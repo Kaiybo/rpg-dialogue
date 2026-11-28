@@ -542,7 +542,7 @@ P:NPC {
     dire_maul = { { id = "tp_dire_maul", text = "Dire Maul was a city of the ancient elves, deep in Feralas, and its libraries are said to hold books older than Stormwind itself. I've an empty shelf waiting for them, and the patience of a man who has outwaited three auctioneers." } },
     stratholme = { { id = "tp_stratholme", text = "Stratholme was a city of fine houses and finer collections, and the dead have them now. I've a list of what was there, and I'd pay handsomely for anything on it, though I'd rather not know how it was got." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran's artefacts are the envy of every collector in the world, and the Kirin Tor won't sell a single one. I've offered, and they've declined, very politely, with a spell on the letter that made my ink run." } },
-    zul_farrak = { { id = "tp_zul_farrak", text = "The sandfury trolls of Zul'Farrak keep idols of gold in their temples, so I'm told, and I've a niche in the east gallery that would suit one perfectly. Do bring back anything small and shiny, won't you?" } },
+    zul_farrak = { { id = "tp_zul_farrak", text = "The Sandfury trolls of Zul'Farrak keep idols of gold in their temples, so I'm told, and I've a niche in the east gallery that would suit one perfectly. Do bring back anything small and shiny, won't you?" } },
     knows = {
       { id = "tp_knows", text = "Oh, I hear everything worth hearing at dinner, and I collect gossip nearly as eagerly as brooches. Ask me anything!" },
     },
@@ -596,7 +596,7 @@ P:NPC {
       },
     },
     prej_a = {
-      lines = { { id = "prej_a_default", text = "Careful. That is the sort of talk that gets a name written in a ledger by Lord Shaw's people, and I've no wish to see yours in it, whatever your father did." } },
+      lines = { { id = "prej_a_default", text = "Careful. That is the sort of talk that gets a name written in a ledger by Master Shaw's people, and I've no wish to see yours in it, whatever your father did." } },
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_b = {
@@ -621,7 +621,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Cured? I'd sooner cure a wolf of its teeth! No, they want dragging before the House in irons, and if your people have some way of sniffing out fel, I'd gladly hear of it." } },
       choices = {
         { text = "Drag them before the House, then. The law should judge them.", next = "BACK", reply = "Splendid, and in irons, I insist. The House has been far too soft about this for far too long.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The House can't judge what it doesn't understand, my lord.", next = "BACK", reply = "Then the House will learn, my good fellow, and quickly, at the end of a rope if need be.", fx = { align = { order = -1 } } },
+        { text = "The House can't judge what it doesn't understand, my lord.", next = "BACK", reply = "Then the House will learn, my good {g:fellow|woman}, and quickly, at the end of a rope if need be.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -678,7 +678,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Splendid, splendid, just the sort of fellow I want behind me when I stand up in the House and say what's under the Lamb." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Splendid, splendid, just the sort of champion I want behind me when I stand up in the House and say what's under the Lamb." },
         { id = "h_default", text = "Lord Baurles K. Wishock, of the House of Nobles, and I am about to cause no end of trouble for some very deserving people. There is a nest of dark practitioners in this city, and I mean to have it cleared out." },
         { id = "h_brew", key = true, when = { questActive = TODO_QUEST("A Noble Brew") },
           text = "The Lamb's lot have stopped serving me, can you believe it? Over a trifling bill! It hardly matters, because the House will have them shut by spring, and I'll toast it somewhere with better wine." },
@@ -688,7 +688,7 @@ P:NPC {
           text = "I'll speak to you, since the law says I must, but I'll keep this chair between us, if it's all the same to you." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You have a furtive look about you, and I'll thank you not to stand behind my chair. The House is full of enough knives as it is." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Excellent. When I've found the nest of warlocks I mean to clear out, I'll want stout fellows like you to break down the door." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Excellent. When I've found the nest of warlocks I mean to clear out, I'll want stout folk like you to break down the door." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. You'll know how to track things to their dens, which is precisely what I need; the dark practitioners in this city are no better than vermin." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! Now there's a decent sort of magic, all trees and fresh air and not a whiff of brimstone. I wish the Lamb's lot would take up gardening." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, eh? Better than the warlocks under the Slaughtered Lamb, I'll give you that. At least your sort fights in daylight." },
@@ -776,7 +776,7 @@ P:NPC {
       lines = { { id = "mage_l", text = "Isn't it? The Sanctum sits on the same street as that tavern and pretends not to smell the brimstone. If you mages were as clean as you claim, I'd not have to give this speech." } },
       choices = {
         { text = "The Sanctum fights the same rot, quietly.", next = "mage2" },
-        { text = "You're right. The Quarter turns a blind eye.", next = "BACK", reply = "Exactly, exactly! Finally a mage with eyes in his head. Tell your Sanctum friends what you've told me, and loudly.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You're right. The Quarter turns a blind eye.", next = "BACK", reply = "Exactly, exactly! Finally a mage with eyes in {g:his|her} head. Tell your Sanctum friends what you've told me, and loudly.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your speech is about your bar tab, my lord.", next = "BACK", reply = "My bar tab is my own concern, and I'll thank you not to bring it up in front of the Regent's clerks.", fx = { affinity = -2, align = { order = -1 } } },
       },
     },

@@ -679,14 +679,14 @@ P:NPC {
       },
     },
     w5_strange = {
-      lines = { { id = "w5_strange_l", text = "A Forsaken came up the rise last winter and bought candles, one for every year since she died. Eleven candles. She lit them in a row on my counter and watched them burn down, and then she paid for them and left without a word." } },
+      lines = { { id = "w5_strange_l", text = "A Forsaken came up the rise last winter and bought candles, one for every year since she died. Five candles. She lit them in a row on my counter and watched them burn down, and then she paid for them and left without a word." } },
       choices = {
         { text = "Did she ever come back?", next = "w5_strange2" },
         { text = "Something else.", next = "BACK" },
       },
     },
     w5_strange2 = {
-      lines = { { id = "w5_strange2_l", text = "Twice since. Twelve candles, then thirteen. I keep a box aside for her now, with one more each time. I do not ask what she is counting toward. Some customers want to be asked, and some want to be left in peace, and you learn which kind by the way they hold their coin." } },
+      lines = { { id = "w5_strange2_l", text = "Twice since. Six candles, then seven. I keep a box aside for her now, with one more each time. I do not ask what she is counting toward. Some customers want to be asked, and some want to be left in peace, and you learn which kind by the way they hold their coin." } },
       choices = {
         { text = "You give her the kindness of not asking.", next = "BACK", reply = "It is the only kindness I could think of. Flour I have, but she has no need of flour." },
         { text = "Something else.", next = "BACK" },
@@ -730,7 +730,7 @@ P:NPC {
     },
     neighbours = {
       lines = {
-        { id = "neighbours_d", text = "Tigor, Siln and Beram Skychaser teach the young shamans across the way, and Xanis Flameweaver frightens them a little, which I think she enjoys. Old Chesmu comes up from the bank on her rest days to complain about the stairs." },
+        { id = "neighbours_d", text = "Tigor, Siln and Beram Skychaser teach the young shamans across the way, and Xanis Flameweaver frightens them a little, which I think he enjoys. Old Chesmu comes up from the bank on her rest days to complain about the stairs." },
       },
       choices = {
         { text = "And Magatha's people?", next = "neighbours_grim" },
@@ -3119,7 +3119,7 @@ P:NPC {
       },
     },
     arrows = {
-      lines = { { id = "arrows_d", text = "In a proper quiver at the hip or the back, never loose in a pack where the fletching is crushed. Kuna Thunderhorn on the high rise makes the arrows, and she would weep to see how some of you carry them." } },
+      lines = { { id = "arrows_d", text = "In a proper quiver at the hip or the back, never loose in a pack where the fletching is crushed. Kuna Thunderhorn on Hunter Rise makes the arrows, and she would weep to see how some of you carry them." } },
       choices = {
         { text = "I'll treat them better.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
@@ -3850,7 +3850,7 @@ P:NPC {
       },
     },
     ore = {
-      lines = { { id = "ore_d", text = "Karn takes the best of it for the forge next door, and Thrag ruins a little of that learning. The rest goes to Gullem and Stampi at the auction, where orc smiths buy it by the stack." } },
+      lines = { { id = "ore_d", text = "Karn takes the best of it for the forge next door, and Thrag ruins a little of that while he learns. The rest goes to Gullem and Stampi at the auction, where orc smiths buy it by the stack." } },
       choices = {
         { text = "Something else.", next = "BACK" },
       },
@@ -6333,7 +6333,7 @@ P:NPC {
       },
       choices = {
         { text = "Learning to keep quiet through a seam is good discipline.", next = "BACK", reply = "It is, and I am nearly there! Tepa will be proud.", fx = { align = { order = 1 } } },
-        { text = "A tailor should talk while she works. It passes the time.", next = "BACK", reply = "Oh, I agree! But do not tell Tepa I said so.", fx = { align = { order = -1 } } },
+        { text = "A tailor should talk while working. It passes the time.", next = "BACK", reply = "Oh, I agree! But do not tell Tepa I said so.", fx = { align = { order = -1 } } },
         { text = "Teach me what you can of tailoring.", next = "BUSINESS" },
         { text = "Tepa says you talk while you count stitches.", next = "talk" },
         { text = "Why did you take up tailoring?", next = "why" },
@@ -7154,7 +7154,7 @@ P:NPC {
     },
     worry_wrong = {
       big = true,
-      lines = { { id = "worry_wrong_d", text = "Once, early on. I gave a hunter a draught for swiftness that had steeped too long, and he ran halfway to Camp Narache before he could stop. He laughed about it afterward, and I have never laughed about it at all." } },
+      lines = { { id = "worry_wrong_d", text = "More than once. Early on, I gave a hunter a draught for swiftness that had steeped too long, and he ran halfway to Camp Narache before he could stop. He laughed about it afterward, and I have never laughed about it at all." } },
       choices = {
         { text = "Keep worrying. Care like that saves lives.", next = "BACK", reply = "Thank you. Most people tell me to stop, and I never know how to explain that I must not.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Nobody was hurt. You must learn to let it go.", next = "BACK", reply = "Bena says the same, and she is wiser than I am. I am trying, a little at a time.", fx = { align = { order = -1 } } },
@@ -7459,7 +7459,7 @@ P:NPC {
       },
     },
     portal_wrong = {
-      lines = { { id = "portal_wrong_d", text = "Then one arrives somewhere near the place, which on a bluff this high is a serious matter. I teach the lodge at the top of Spirit Rise as the anchor, and I insist that my students learn it with their eyes shut." } },
+      lines = { { id = "portal_wrong_d", text = "Then one arrives somewhere near the place, which on a bluff this high is a serious matter. I teach the lodge on the high rise as the anchor, and I insist that my students learn it with their eyes shut." } },
       choices = {
         { text = "Has a student ever missed?", next = "BACK", reply = "One of them arrived in the pond on the high rise. The tauren were very kind about it, and the fishing vendor has not forgiven me." },
         { text = "Something else.", next = "BACK" },
@@ -7907,7 +7907,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     cliff = {
-      lines = { { id = "c_default", text = "The south-facing cliff catches the winds that come up from the Barrens and carries them over all of Mulgore. You'll find a mat and incense already waiting at the ceremonial site, so you only need to bring your own and your prayer." } },
+      lines = { { id = "c_default", text = "The south-facing cliff catches the winds that come up from the Barrens and carries them over all of Mulgore. You'll find a mat and a brazier already waiting at the ceremonial site, so you only need to bring your own and your prayer." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     habit = {
