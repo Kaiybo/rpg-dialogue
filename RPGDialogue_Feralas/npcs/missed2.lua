@@ -319,8 +319,8 @@ P:NPC {
         { id = "h_again2", text = "Go on, I got nowhere to be." },
       },
       choices = {
-        { text = "De jungle be worth seein', mon.", next = "BACK", reply = "It be! Dat's why I stay so long.", fx = { align = { light = 1 } } },
-        { text = "Dis jungle be nothin' but bugs and rain.", next = "BACK", reply = "Den go back to Durotar, mon. More dust for you.", fx = { align = { light = -1 } } },
+        { text = "The jungle is worth seeing.", next = "BACK", reply = "It be! Dat's why I stay so long.", fx = { align = { light = 1 } } },
+        { text = "This jungle is nothing but bugs and rain.", next = "BACK", reply = "Den go back to Durotar, mon. More dust for you.", fx = { align = { light = -1 } } },
         { text = "What did you do on the Echo Isles?", next = "yori_isles" },
         { text = "Darkspear to Darkspear, mon, why stay here?", next = "yori_troll", when = { race = "Troll" } },
         { text = "The forest reminds you of home?", next = "home" },

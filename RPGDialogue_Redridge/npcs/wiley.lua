@@ -65,7 +65,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Honesty, mostly, and patience. A shaman might have both, but I'll be the judge of that." } },
       choices = {
-        { text = "Then I'll earn it fair and square, Wiley.", next = "BACK", reply = "Honestly is the slow road, shaman, and the slow road suits me. Come back when you've walked a bit of it, and we'll see.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll earn it fair and square, Wiley.", next = "BACK", reply = "Honesty is the slow road, shaman, and the slow road suits me. Come back when you've walked a bit of it, and we'll see.", fx = { align = { honor = 1 } } },
         { text = "Keep your secrets. I'll find my own way.", next = "BACK", reply = "Suit yourself, and mind the gnolls on the way. Everybody finds their own way eventually, though most of them find it face down.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

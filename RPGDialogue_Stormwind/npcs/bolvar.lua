@@ -549,7 +549,7 @@ P:NPC {
       success = {
         { id = "s1", text = "I've had little thanks since I took the regency and less that I believed, so I'll take yours as honestly meant. It belongs to the men on the walls as much as to me." },
         { id = "s2", text = "That's kindly said, and plainly, which is rarer in this hall than you'd think. I'll remember who said it when the petitions pile up." },
-        { id = "s3", narr = "sister}. I thank you for it.", text = "Praise from one who carries the Light's hammer weighs more with me than the whole court's applause, {g:brother" },
+        { id = "s3", text = "Praise from one who carries the Light's hammer weighs more with me than the whole court's applause, {g:brother|sister}. I thank you for it." },
       },
       fail = {
         { id = "f1", text = "I hear a dozen speeches like that before noon, and every one of them ends in a request for land or a title. Spare me the rest and tell me what you came for." },
@@ -628,7 +628,7 @@ P:NPC {
     friendship = {
       { id = "fr_1", text = "I do, {name}. A regent has many servants and fewer friends than you'd think, and I count you among the few I'd trust at my back." },
       { id = "fr_2", text = "Aye, and I'll say it plainly, since I say so little plainly these days. You've stood by this city when its own lords would not, and I'll stand by you." },
-      { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "As a friend and as a brother in the Light, if you'll have it. The Silver Hand taught us to know our own, and I know you." },
+      { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "As a friend and as a {g:brother|sister} in the Light, if you'll have it. The Silver Hand taught us to know our own, and I know you." },
     },
     never_told = {
       { id = "nt_1", text = "When Lordaeron fell, I was ordered south with the refugees, and I went. I've told everyone it was duty, but some part of me was glad to leave, and I've never forgiven that part." },

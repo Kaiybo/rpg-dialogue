@@ -149,7 +149,7 @@ P:NPC {
         { text = "You have the look of a pirate about you.", next = "pirate" },
         { text = "What threatens this stretch of coast?", next = "murkeye" },
         { text = "Being dead can't be pleasant.", next = "dead" },
-        { text = "I could help you find rest, captain.", next = "priest", when = { class = "PRIEST" } },
+        { text = "I could help you find rest, Captain.", next = "priest", when = { class = "PRIEST" } },
         { text = "We're both dead. Why aren't you bitter?", next = "scourge", when = { race = "Scourge" } },
         { text = "My people scatter the dead to the wind, Captain.", next = "skyborne", when = { race = "Skyborne" } },
         { text = "A spell could keep your lamp lit without you, Captain.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -159,7 +159,7 @@ P:NPC {
         { text = "I'd think the Light would trouble one like you, Captain.", next = "xapala", when = { class = "PALADIN" } },
         { text = "My people teach that every spirit should pass on. Why do you stay?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Do you mind being a ghost, Captain Grayson?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
-        { text = "Rest easy, captain.", next = "END" },
+        { text = "Rest easy, Captain.", next = "END" },
       },
     },
     stay = {

@@ -386,7 +386,7 @@ P:NPC {
     },
 
     dish = {
-      lines = { { id = "di_default", text = "Redridge goulash, and Breanna up at the inn makes it better than I do, though I'll deny I ever said so. Condor meat, goretusk and crocolisk, slow-cooked until the toughest grunt would beg for a second bowl." } },
+      lines = { { id = "di_default", text = "Redridge goulash, and Breanna up at the inn makes it better than I do, though I'll deny I ever said so. Condor meat, goretusk snout and spider, slow-cooked until the toughest grunt would beg for a second bowl." } },
       choices = {
         { text = "Do you and Breanna compete?", next = "di_comp" },
         { text = "Something else.", next = "BACK" },

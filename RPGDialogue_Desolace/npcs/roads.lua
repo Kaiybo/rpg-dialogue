@@ -1137,7 +1137,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "bw_default", text = "Take what you need and thank whatever gave it, the tauren say, and they're right. The Warsong cut Ashenvale because Orgrimmar needs timber, the night elves kill them for it, and both sides call themselves wronged, but nobody ever asked the forest." },
-        { id = "bw_warsong", when = { origin = "orc_warsong_kin" }, text = "I don't hate you for it, because Orgrimmar needs its walls, but every tree your clan fells is another reason for the night elves to send a sentinel after you. Misha and I have buried enough dead on both sides of that forest to know nobody's winning it." },
+        { id = "bw_warsong", when = { origin = "orc_warsong_kin" }, text = "I don't hate you for it, because Orgrimmar needs its walls, but every tree your clan fells is another reason for the night elves to send a Sentinel after you. Misha and I have buried enough dead on both sides of that forest to know nobody's winning it." },
       },
       choices = {
         { text = "Take only what you need, and leave the forest standing.", next = "BACK", reply = "That is what the tauren understand, and what the Warsong and the elves have both forgotten in Ashenvale.", fx = { affinity = 1, align = { light = 1 } } },

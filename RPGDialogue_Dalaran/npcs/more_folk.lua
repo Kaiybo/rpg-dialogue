@@ -736,7 +736,7 @@ P:NPC {
     },
     jek_sto1 = {
       lines = {
-        { id = "jek_sto1_1", text = "Thanthaldis Snowgleam, a high elf, keeps the dwarves' stores on the far side of the valley. We have never met, but I have read his requisitions when the clan took them off a dead courier, and his hand is very neat." },
+        { id = "jek_sto1_1", text = "Thanthaldis Snowgleam, a night elf, keeps the dwarves' stores on the far side of the valley. We have never met, but I have read his requisitions when the clan took them off a dead courier, and his hand is very neat." },
       },
       choices = {
         { text = "You admire your enemy's handwriting?", next = "jek_sto2" },

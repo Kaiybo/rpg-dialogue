@@ -437,8 +437,8 @@ P:NPC {
         { id = "y_y_hist", text = "I was a fisherman on de Echo Isles before de sea witch came. Thrall saved us, and Vol'jin brought us to Kalimdor. When he asked for guards for dis village, I came. De fish here be different, but de sea be de same." },
       },
       choices = {
-        { text = "Vol'jin chose well, bringin' de Darkspear here.", next = "BACK", reply = "He did. Shadowprey be home now, thanks to him and Thrall.", fx = { align = { order = 1 } } },
-        { text = "De Darkspear should go back to de Echo Isles.", next = "BACK", reply = "De sea witch still waitin' there. You want to go? Keep walkin'.", fx = { align = { order = -1 } } },
+        { text = "Vol'jin chose well, bringing the Darkspear here.", next = "BACK", reply = "He did. Shadowprey be home now, thanks to him and Thrall.", fx = { align = { order = 1 } } },
+        { text = "The Darkspear should go back to the Echo Isles.", next = "BACK", reply = "De sea witch still waitin' there. You want to go? Keep walkin'.", fx = { align = { order = -1 } } },
         { text = "What happened with the sea witch?", next = "y_witch" },
         { text = "Something else.", next = "BACK" },
       },
@@ -555,7 +555,7 @@ P:NPC {
       },
     },
     xtroll = {
-      lines = { { id = "xxtroll_d", text = "De village be good, mon, the fish be fat and de huts be dry. But de loa say somethin' be stirrin' in de deep water, and I listen to de loa." } },
+      lines = { { id = "xxtroll_d", text = "De village be good, mon, de fish be fat and de huts be dry. But de loa say somethin' be stirrin' in de deep water, and I listen to de loa." } },
       choices = {
         { text = "Something else.", next = "BACK" },
       },

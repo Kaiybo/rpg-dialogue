@@ -117,7 +117,7 @@ P:NPC {
 
     trouble = {
       lines = {
-        { id = "tr_default", text = "Anomalies, mostly, little knots of loose magic that wandered off from the Citadel and got into things. We had worse in the bad days, demons and so on, and I'm told that's all finished, but I keep the list of exits memorized anyway." },
+        { id = "tr_default", text = "Anomalies, mostly, little knots of loose magic that wandered off from the Citadel and got into things. We had worse in the bad days, demons and so on, and I'm told that's all finished, but I keep the list of exits memorised anyway." },
       },
       choices = {
         { text = "And if one comes at you?", next = "trouble2" },

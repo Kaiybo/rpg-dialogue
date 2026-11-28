@@ -419,7 +419,7 @@ P:NPC {
   topics = {
     elwynn_forest = { { id = "tp_yelwynn_forest", text = "Where I want my cottage, with a garden and a well." } },
     feathermoon_stronghold = { { id = "tp_yfeathermoon_stronghold", text = "The elves are kind and the beds are hard. We stopped there for a week." } },
-    erik = { { id = "tp_xerik", text = "My husband. Brave, foolish and the reason I'm in a swamp." } },
+    erik = { { id = "tp_xerik", text = "My husband. Brave, foolish and the reason I'm in a jungle." } },
     goldshire = { { id = "tp_xgoldshire", text = "I wanted a cottage there. I'm still hoping." } },
     _none = { { id = "tp_none", text = "That's not in the guidebook, I'm afraid." } } },
 }

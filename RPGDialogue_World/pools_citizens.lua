@@ -3781,7 +3781,7 @@ P:Pool {
     { id = "n_hurt", cat = "gear", when = { durability = { max = 0.3 } },
       text = "The marsh got its teeth into you. Get mended and dry out, before the mold takes what the crocolisks left." },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "Welcome to the swamp, brother. The humans at Theramore sit close by, so keep your axe sharp and your temper sharper." },
+      text = "Welcome to the swamp, {g:brother|sister}. The humans at Theramore sit close by, so keep your axe sharp and your temper sharper." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
       text = "The swamp's full of raptors and crocolisks, and both will take your beast if you let it wander. Keep it close in the reeds." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },

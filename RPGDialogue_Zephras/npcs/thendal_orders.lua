@@ -260,7 +260,7 @@ P:NPC {
 
   notice = {
     { id = "n_human", cat = "race", when = { race = "Human" },
-      text = "A human! Are you one of the Kirin Tor's? It was their magi who saw us through the High Order's keyhole and saw us back, and I've longed to meet one in person ever since." },
+      text = "A human! Are you one of the Kirin Tor's? It was their magi who saw us through the High Order's keyhole and looked back, and I've longed to meet one in person ever since." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "Remarkable. I'd heard the Kirin Tor counted gnomes among their scholars, and I confess I didn't believe it until this moment." },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
@@ -307,7 +307,7 @@ P:NPC {
     },
     xorig_lumin = {
       lines = {
-        { id = "xlu_default", text = "So do mine, and so do every magister's, though most of us would sooner die than say it aloud. You've studied Luminarian, I hear, and he never lacked for power. Do you think his craft holds the answer, or are you only hoping it does?" },
+        { id = "xlu_default", text = "So do mine, and so does every magister's, though most of us would sooner die than say it aloud. You've studied Luminarian, I hear, and he never lacked for power. Do you think his craft holds the answer, or are you only hoping it does?" },
       },
       choices = {
         { text = "His craft holds the answer. I'm sure of it.", next = "BACK", fx = { trait = { curious = 1 } } },

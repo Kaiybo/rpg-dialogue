@@ -1338,7 +1338,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowing a weapon matters more than swinging it.", next = "BACK", reply = "Thank you! I shall quote you to the Sergeant Major, with attribution.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Only someone who's bled with a blade should judge one.", next = "BACK", reply = "I've bled, sir. Gnomeregan wasn't lost quietly. But I take the point as intended.", fx = { align = { order = 1 } } },
+        { text = "Only someone who's bled with a blade should judge one.", next = "BACK", reply = "I've bled, {g:sir|ma'am}. Gnomeregan wasn't lost quietly. But I take the point as intended.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1935,7 +1935,7 @@ P:NPC {
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Good evening! The hall's quieter at night, and the officers who come now mostly come to sit. I don't ask those ones my question." },
     { id = "g_default", text = "Good day! This is the Champions' Hall. Officers of the Alliance may enter freely, and everyone else may enter politely." },
     { id = "g_2", when = { metBefore = true }, text = "Welcome back! Have you been anywhere new since? I'd be glad to hear it, if you've a moment." },
-    { id = "g_3", when = { pvpRank = { min = 6 } }, text = "Sir! The hall's yours, sir. Might I ask which battleground, sir? It's for my notes." },
+    { id = "g_3", when = { pvpRank = { min = 6 } }, text = "{g:Sir|Ma'am}! The hall's yours, {g:sir|ma'am}. Might I ask which battleground, {g:sir|ma'am}? It's for my notes." },
   },
   notice = {
     { id = "n_1", cat = "rank", when = { pvpRank = { min = 1 } },

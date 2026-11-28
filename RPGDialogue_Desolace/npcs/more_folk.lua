@@ -538,7 +538,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, ask. I got all day, and so do the fish." },
       },
       choices = {
-        { text = "Patience is de best bait, mon.", next = "BACK", reply = "Ha! Dat be de first lesson, and you already know it. Good.", fx = { align = { order = 1 } } },
+        { text = "Patience is the best bait.", next = "BACK", reply = "Ha! Dat be de first lesson, and you already know it. Good.", fx = { align = { order = 1 } } },
         { text = "Fishin's for people who can't hunt.", next = "BACK", reply = "Den go hunt, mon, and see how many fish you catch with a spear.", fx = { align = { order = -1 } } },
         { text = "Teach me fishing.", next = "BUSINESS" },
         { text = "What's in the water here?", next = "water" },
@@ -718,8 +718,8 @@ P:NPC {
         { id = "h_again2", text = "Go on, mon. I keep my eyes on de knife and my ears on you." },
       },
       choices = {
-        { text = "A good skinner wastes nothin' of de beast.", next = "BACK", reply = "Dat be right. Waste is an insult to de kill.", fx = { align = { honor = 1 } } },
-        { text = "Take de best hide and leave de rest.", next = "BACK", reply = "Den you be a butcher, not a skinner. Pay, and watch.", fx = { align = { honor = -1 } } },
+        { text = "A good skinner wastes nothing of the beast.", next = "BACK", reply = "Dat be right. Waste is an insult to de kill.", fx = { align = { honor = 1 } } },
+        { text = "Take the best hide and leave the rest.", next = "BACK", reply = "Den you be a butcher, not a skinner. Pay, and watch.", fx = { align = { honor = -1 } } },
         { text = "Teach me skinning.", next = "BUSINESS" },
         { text = "What's worth skinning in Desolace?", next = "worth" },
         { text = "You're very attached to that knife.", next = "knife" },
@@ -2328,8 +2328,8 @@ P:NPC {
         { id = "h_again3", text = "Ya, mon? Talk while I tie, my fingers don't need my ears." },
       },
       choices = {
-        { text = "De sea gives to dose who respect it.", next = "BACK", reply = "You talk like a fisherman, mon. De spirits like dat.", fx = { align = { light = 1 } } },
-        { text = "De sea's just water. Spirits got nothin' to do with it.", next = "BACK", reply = "Careful, mon. De sea hear you, and she don't forget.", fx = { align = { light = -1 } } },
+        { text = "The sea gives to those who respect it.", next = "BACK", reply = "You talk like a fisherman, mon. De spirits like dat.", fx = { align = { light = 1 } } },
+        { text = "The sea's just water. Spirits have nothing to do with it.", next = "BACK", reply = "Careful, mon. De sea hear you, and she don't forget.", fx = { align = { light = -1 } } },
         { text = "Show me your tackle.", next = "BUSINESS" },
         { text = "What are the charms for?", next = "charm" },
         { text = "Is the fishing good off Shadowprey?", next = "good" },
@@ -2675,8 +2675,8 @@ P:NPC {
         { id = "h_again3", text = "Ya, mon?" },
       },
       choices = {
-        { text = "A fair trade makes de road easier.", next = "BACK", reply = "Dat be true, mon. You and me, we understand each other.", fx = { align = { honor = 1 } } },
-        { text = "Everyone cheats a little. Dat's just trade.", next = "BACK", reply = "Maybe, mon. But I be watchin' you close now.", fx = { align = { honor = -1 } } },
+        { text = "A fair trade makes the road easier.", next = "BACK", reply = "Dat be true, mon. You and me, we understand each other.", fx = { align = { honor = 1 } } },
+        { text = "Everyone cheats a little. That's just trade.", next = "BACK", reply = "Maybe, mon. But I be watchin' you close now.", fx = { align = { honor = -1 } } },
         { text = "Show me your goods.", next = "BUSINESS" },
         { text = "What does Desolace use up fastest?", next = "uses" },
         { text = "Shadowprey is a long way from anywhere.", next = "far" },
@@ -2804,7 +2804,7 @@ P:NPC {
         { id = "senjin_d", text = "Ahh, don't tell me dat, mon, now I got to sit down. De fish here be bigger, but nobody smokes dem right, and Wulan keeps tellin' me it's de pepper when I know it's de wood." },
       },
       choices = {
-        { text = "It's de wood, mon. Always de wood.", next = "BACK", reply = "Thank you! Go tell Wulan, and stand back when you do.", fx = { affinity = 2 } },
+        { text = "It's the wood. Always the wood.", next = "BACK", reply = "Thank you! Go tell Wulan, and stand back when you do.", fx = { affinity = 2 } },
         { text = "Something else.", next = "BACK" },
       },
     },

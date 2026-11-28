@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "The best test there is! A shaman might cheat with spirits, though. Will you drink honest?" } },
       choices = {
         { text = "I'll drink honest and run honest, Yorus.", next = "BACK", reply = "Ha, that's the spirit, and I mean the drinkin' kind! Ye'll be the first honest runner I've had since the thaw, so mind ye don't trip on yer own beard.", fx = { align = { honor = 1 } } },
-        { text = "I'll cheat if I must. Spirits are mine to use.", next = "BACK", reply = "Cheatin' with spirits, he says, while the rest o' us cheat with ale! Fair's fair, I suppose, though the gnolls'll not care which kind ye've got in ye.", fx = { align = { honor = -1 } } },
+        { text = "I'll cheat if I must. Spirits are mine to use.", next = "BACK", reply = "Cheatin' with spirits, {g:he|she} says, while the rest o' us cheat with ale! Fair's fair, I suppose, though the gnolls'll not care which kind ye've got in ye.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -893,7 +893,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Not much, for a man still wants his bread fresh from the oven, whatever he can conjure. Mind, a mage once filled my water barrels during a dry spell and wouldn't take a copper for it, and I've thought kindly of your kind ever since." } },
+      lines = { { id = "xmage_default", text = "Not much, because a man still wants his bread fresh from the oven, whatever he can conjure. Mind, a mage once filled my water barrels during a dry spell and wouldn't take a copper for it, and I've thought kindly of your kind ever since." } },
       choices = {
         { text = "I'd fill your barrels gladly, Wental.", next = "BACK", reply = "Then I'll hold you to it come the next dry spell, and I'll think kindly of you every time I knead the bread.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My water isn't for giving away.", next = "BACK", reply = "That's fair, and I'll not ask again. Bread and cheese, then?", fx = { align = { honor = -1 } } },

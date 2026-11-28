@@ -351,7 +351,7 @@ P:NPC {
     },
     xcame = {
       narr = "She smooths her apron and glances shyly at the great trees.",
-      lines = { { id = "xcame_default", text = "My mother kept a bakery in Auberdine. When the druids started coming south to speak with the ancients, someone had to feed them, and I was the quiet daughter. The Grove suited me." } },
+      lines = { { id = "xcame_default", text = "My mother keeps a bakery in Auberdine. When the druids started coming south to speak with the ancients, someone had to feed them, and I was the quiet daughter. The Grove suited me." } },
       choices = {
         { text = "Don't you miss the village?", next = "xmiss" },
         { text = "Something else.", next = "BACK" },

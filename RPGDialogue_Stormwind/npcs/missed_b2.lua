@@ -176,9 +176,9 @@ P:NPC {
       },
     },
     d6_hard3 = {
-      lines = { { id = "d6_hard3_a", text = "Don't tell Lisbeth, or she'll never stop saying it. If Mistress Larson's proud then I suppose I have to keep coming in, and keep threading, at least until a griffon rider needs a coat mended." } },
+      lines = { { id = "d6_hard3_a", text = "Don't tell Lisbeth, or she'll never stop saying it. If Mistress Larson's proud then I suppose I have to keep coming in, and keep threading, at least until a gryphon rider needs a coat mended." } },
       choices = {
-        { text = "A griffon rider will need one someday.", next = "BACK", fx = { affinity = 1 } },
+        { text = "A gryphon rider will need one someday.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else, then.", next = "BACK" },
       },
     },
@@ -214,7 +214,7 @@ P:NPC {
         { text = "Did you really lose that sewing kit?", next = "kit", when = { questDone = TODO_QUEST("Package for Thurman") } },
         { text = "What's the hardest thing she's taught you?", next = "d6_hard" },
         { text = "Who comes to Larson Clothiers to buy?", next = "d6_cust" },
-        { text = "Where do the griffons go when they fly over the shop?", next = "e3_griffons" },
+        { text = "Where do the gryphons go when they fly over the shop?", next = "e3_gryphons" },
         { text = "Back to your hems, Thurman.", next = "END" },
       },
     },
@@ -242,7 +242,7 @@ P:NPC {
     },
     rather = {
       lines = {
-        { id = "r_default", text = "Anything with a griffon in it! I watch them go over from the shop door, and I think that every one of those riders is going somewhere I've never been, and I'm in here with a pincushion." },
+        { id = "r_default", text = "Anything with a gryphon in it! I watch them go over from the shop door, and I think that every one of those riders is going somewhere I've never been, and I'm in here with a pincushion." },
         { id = "r_mage", when = { class = "MAGE" }, text = "What you do! The mages come in for their robes and they can make fire in their hands, and I asked one to teach me and he said to finish his cuffs first." },
       },
       choices = { { text = "Somebody has to make the riders' cloaks. Something else.", next = "BACK", reply = "I never thought of that. I bet I could make a good one, too." } },
@@ -251,18 +251,18 @@ P:NPC {
       lines = { { id = "k_default", text = "I didn't lose it exactly, I just left it under my bed at home, on purpose, where I knew where it was. I thought she'd send me home if I had nothing to sew with, and my mother worked it out before the day was over." } },
       choices = { { text = "Mothers usually do. Something else.", next = "BACK" } },
     },
-    e3_griffons = {
+    e3_gryphons = {
       lines = {
-        { id = "e3_griffons_l0", text = "To the Dwarven District roost, I think, and then out to Lakeshire and Sentinel Hill and Ironforge, because I've asked every rider who comes in for a cloak. One of them said I could feed his griffon one day if I finished my apprenticeship, and I'm holding him to it." },
+        { id = "e3_gryphons_l0", text = "To the Dwarven District roost, I think, and then out to Lakeshire and Sentinel Hill and Ironforge, because I've asked every rider who comes in for a cloak. One of them said I could feed his gryphon one day if I finished my apprenticeship, and I'm holding him to it." },
       },
       choices = {
-        { text = "Then you'd better finish the apprenticeship.", next = "e3_griffons2" },
-        { text = "Griffons bite, you know.", next = "BACK" },
+        { text = "Then you'd better finish the apprenticeship.", next = "e3_gryphons2" },
+        { text = "Gryphons bite, you know.", next = "BACK" },
       },
     },
-    e3_griffons2 = {
+    e3_gryphons2 = {
       lines = {
-        { id = "e3_griffons2_l0", text = "That's what Mistress Larson said, nearly word for word, when I told her about it. She said a rider needs a good cloak, and the best way to meet riders is to make the cloaks, which is either very clever or a trick." },
+        { id = "e3_gryphons2_l0", text = "That's what Mistress Larson said, nearly word for word, when I told her about it. She said a rider needs a good cloak, and the best way to meet riders is to make the cloaks, which is either very clever or a trick." },
       },
       choices = {
         { text = "It's probably both. Something else.", next = "BACK" },

@@ -125,9 +125,9 @@ P:Letter {
   id = "jeneu_blackfathom", npc = "jeneu", delay = 1800,
   when = { cleared = "Blackfathom Deeps", faction = "Horde" },
   subject = "The water be quiet",
-  body = "{name},\n\nI went down to de shore at Zoram'gar last night and put my hands in de sea, and for de first time since I came to dis coast it did not pull back from me. Aku'mai be dead, and whatever de Twilight cultists were feeding in dat drowned temple, dey be feeding it no longer.\n\nDe Earthen Ring will want a long report, and I will give dem one, but I wanted you to hear it from me first, mon. De spirits of de water remember who helps dem, and dey are not so quick to forget as people are.\n\nMarukai say you owe him a drink for all de worrying he did. I say he owes you two. Settle it between yourselves.\n\nJe'neu Sancrea, of the Earthen Ring",
+  body = "{name},\n\nI went down to de shore at Zoram'gar last night and put my hands in de sea, and for de first time since I came to dis coast it did not pull back from me. Aku'mai be dead, and whatever de Twilight cultists were feeding in dat drowned temple, dey be feeding it no longer.\n\nDe Earthen Ring will want a long report, and I will give dem one, but I wanted you to hear it from me first, mon. De spirits of de water remember who helps dem, and dey are not so quick to forget as people are.\n\nMarukai say you owe her a drink for all de worrying she did. I say she owes you two. Settle it between yourselves.\n\nJe'neu Sancrea, of the Earthen Ring",
   replies = {
-    { id = "drink", text = "Tell Marukai I'll buy the first round, and he can buy the next two.", fx = { affinity = 1 } },
+    { id = "drink", text = "Tell Marukai I'll buy the first round, and she can buy the next two.", fx = { affinity = 1 } },
     { id = "sea", text = "I'm glad the water trusts you again, Je'neu.", fx = { affinity = 1 } },
     { id = "cult", text = "The Twilight cult will have other temples. Keep watching the shore.", fx = { opinion = { twilights_hammer = "enemy" } } },
   },

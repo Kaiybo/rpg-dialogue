@@ -893,7 +893,7 @@ P:NPC {
           reply = "I've seen it too, you know, in Gnomeregan, with my own two eyes and one boot. Perhaps that's why I want numbers so badly; numbers would have told us to stop.",
           fx = { align = { order = 1 }, opinion = { gnomes = "reckless" } } },
         { text = "You're right. Our elders hoard what they know.", next = "BACK",
-          reply = "Oh, I didn't expect a kaldorei to say so! Don't tell Thundris I made you, though, because he's been very civil and I'd hate to lose the upstairs table.",
+          reply = "Oh, I didn't expect a kaldorei to say so! Don't tell Thundris I made you say it, though, because he's been very civil and I'd hate to lose the upstairs table.",
           fx = { align = { order = -1 }, opinion = { night_elves = "secretive" } } },
         { text = "What would you ask them, if they'd answer?", next = "ne_ask" },
       },
@@ -1304,7 +1304,7 @@ P:NPC {
         { text = "What's it like, teaching night elves?", next = "xdwarf", when = { race = { "Dwarf", "Gnome" } } },
         { text = "My welds crack in the cold. Why?", next = "xsmith", when = { profession = "Blacksmithing" } },
         { text = "Harlon says you've made his armor better.", next = "xnelf", when = { race = "NightElf" } },
-        { text = "What do ye miss most about Ironforge?", next = "w_miss" },
+        { text = "What do you miss most about Ironforge?", next = "w_miss" },
         { text = "Keep the fire hot, Delfrum.", next = "END" },
       },
     },
@@ -2203,7 +2203,7 @@ P:NPC {
       },
     },
     hnt_sent = {
-      lines = { { id = "hs_d", text = "Nightsabers, when they can win one, and owls for the scouts who need eyes above the canopy. The Sentinels do not keep pets as your kind do, they keep sisters, and a sentinel's saber will sit at her grave for a week if she falls." } },
+      lines = { { id = "hs_d", text = "Nightsabers, when they can win one, and owls for the scouts who need eyes above the canopy. The Sentinels do not keep pets as your kind do, they keep sisters, and a Sentinel's saber will sit at her grave for a week if she falls." } },
       choices = {
         { text = "I'd like a companion like that.", next = "hnt_sent2" },
         { text = "Something else.", next = "BACK" },

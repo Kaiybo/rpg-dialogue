@@ -2186,7 +2186,7 @@ P:NPC {
     { id = "n_2", cat = "stealth", when = { class = "ROGUE" },
       text = "You marked every guard on this square before you reached me. I marked you doing it." },
     { id = "n_3", cat = "rank", when = { pvpRank = { min = 6 } },
-      text = "An officer of the Alliance. Then I'll speak plainly to you, sir, as I can't to the merchants." },
+      text = "An officer of the Alliance. Then I'll speak plainly to you, {g:sir|ma'am}, as I can't to the merchants." },
   },
   start = "hello",
   nodes = {

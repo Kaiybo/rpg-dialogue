@@ -165,8 +165,8 @@ P:NPC {
         { id = "h_again2", text = "Ask. I got the whole day and a good patch of shade." },
       },
       choices = {
-        { text = "De Darkspear belong in de Horde, same as de orcs.", next = "BACK", reply = "Dat be right. Thrall said so himself.", fx = { align = { order = 1 } } },
-        { text = "De trolls should look after demselves, not de orcs.", next = "BACK", reply = "Maybe. But we be here, mon. Go on now.", fx = { align = { order = -1 } } },
+        { text = "The Darkspear belong in the Horde, same as the orcs.", next = "BACK", reply = "Dat be right. Thrall said so himself.", fx = { align = { order = 1 } } },
+        { text = "The trolls should look after themselves, not the orcs.", next = "BACK", reply = "Maybe. But we be here, mon. Go on now.", fx = { align = { order = -1 } } },
         { text = "What do you leave at the north gate?", next = "yfra_offering" },
         { text = "You be a Darkspear too, mon. Talk to me.", next = "yfra_troll", when = { race = "Troll" } },
         { text = "What have the orcs stirred up?", next = "stirred" },
