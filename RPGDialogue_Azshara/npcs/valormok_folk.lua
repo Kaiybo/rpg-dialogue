@@ -156,7 +156,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, then. I've nothing better to do until supper." },
       },
       choices = {
-        { text = "Feeding the camp well keeps it fighting well.", next = "BACK", reply = "That's what I tell Valormok, and he listens, for once.", fx = { align = { order = 1 } } },
+        { text = "Feeding the camp well keeps it fighting well.", next = "BACK", reply = "That's what I tell Ag'tor, and he listens, for once.", fx = { align = { order = 1 } } },
         { text = "A real warrior eats what he kills.", next = "BACK", reply = "Then go and kill something, and stop bothering my cooking.", fx = { align = { order = -1 } } },
         { text = "Ag'tor hadn't been eating?", next = "dd_betrayed", when = { questDone = TODO_QUEST("Betrayed") } },
         { text = "They say the land around Valormok is cursed.", next = "xhsham", when = { class = "SHAMAN" } },
@@ -348,7 +348,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, but quickly. I have blades to finish, and the dead of this camp are still waiting to be avenged." },
       },
       choices = {
-        { text = "A blade is only as honorable as the hand that holds it.", next = "BACK", reply = "True words. Valormok needs more orcs who think like you.", fx = { align = { honor = 1 } } },
+        { text = "A blade is only as honorable as the hand that holds it.", next = "BACK", reply = "True words. Valormok needs more who think like you.", fx = { align = { honor = 1 } } },
         { text = "A sharp blade's all that matters. Honor's for songs.", next = "BACK", reply = "Songs keep the clans together. Buy your blade and go.", fx = { align = { honor = -1 } } },
         { text = "You wanted Rimtori dead more than anyone.", next = "dd_rimtori", when = { killed = { name = "Rimtori" } } },
         { text = "What does Azshara's earth give a weaponsmith, Gruul?", next = "xhsham", when = { class = "SHAMAN" } },

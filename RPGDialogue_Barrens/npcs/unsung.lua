@@ -1169,7 +1169,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Because claws don't come with a story, pal, and this staff here went through three Kolkar raids before it reached my rack. Whether every word of that is true is between me and the staff, but it's more of a story than any claw can tell." } },
       choices = {
         { text = "I'd rather hear the honest story, even if it's duller.", next = "BACK", reply = "Duller? Pal, honest stories don't sell, and you're asking me to go broke. But I'll tell you the true one, for a price.", fx = { align = { honor = 1 } } },
-        { text = "A good story sells. I'd tell it too, true or not.", next = "BACK", reply = "Ha! A druid after my own heart, pal. You'd make a fine salesman, if you ever tire of being a bear.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A good story sells. I'd tell it too, true or not.", next = "BACK", reply = "Ha! A druid after my own heart, pal. You'd make a fine merchant, if you ever tire of being a bear.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

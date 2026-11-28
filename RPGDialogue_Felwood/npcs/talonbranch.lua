@@ -195,7 +195,7 @@ P:NPC {
       lines = {
         { id = "dr_gh_far", when = { class = "DRUID", minLevel = 40 },
           text = "Moonglade is a spell away for you, and still you walked through Felwood to train at my well. I'll teach you the same as any trainer would, but I'd like to know why you came the hard way." },
-        { id = "h_dd_purified", tags = { "news" }, when = { questDone = TODO_QUEST("Purified!") }, text = "Eridan Bluewind sent word from the Sanctuary that you helped him cleanse the Jadefire's corruption, and that something green has begun to grow where it fell. I have waited a long time to hear that, so forgive an old druid for being moved by it." },
+        { id = "h_dd_purified", tags = { "news" }, when = { questDone = TODO_QUEST("Purified!") }, text = "Eridan Bluewind sent word from the Sanctuary that you helped her cleanse the Jadefire's corruption, and that something green has begun to grow where it fell. I have waited a long time to hear that, so forgive an old druid for being moved by it." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "A rogue, by the moonwell. You came in quietly, which I approve of, since this forest is full of things that listen." },
         { id = "h_apaladin", when = { class = "PALADIN", faction = "Alliance" },
