@@ -256,7 +256,7 @@ P:Pool {
     { id = "n_wr_thunderfury", cat = "gear", when = { equipped = THUNDERFURY },
       text = "Your sword is crackling like a storm! Look, my hair's standing up all on its own, and I didn't even touch it." },
     { id = "n_wr_dwarf", cat = "class", when = { class = "WARRIOR", race = "Dwarf" },
-      text = "Is your {g:beard|hair} armour too? My friend says dwarves braid iron into their braids so nobody can grab them in a fight, but I think he made it up." },
+      text = "Is your {g:beard|hair} armour too? My friend says dwarves braid iron into it so nobody can grab it in a fight, but I think he made it up." },
     { id = "n_wr_gnome", cat = "class", when = { class = "WARRIOR", race = "Gnome" },
       text = "You're hardly bigger than me, and you've got a real sword and real armour! If you can be a warrior, then I can be one too, can't I?" },
   },

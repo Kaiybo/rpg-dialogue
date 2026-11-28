@@ -479,7 +479,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     loa = {
-      lines = { { id = "lo_default", text = "The Gurubashi had a serpent god, long ago, and dat brought them nothing but blood, so I leave the big names alone. I keep to the small spirits, cousin, the ones that fit in a basket, and they've been kind to me." } },
+      lines = { { id = "lo_default", text = "The Gurubashi had a serpent god, long ago, and dat brought them nothing but blood, so I leave the big names alone. I keep to the small spirits, mon, the ones that fit in a basket, and they've been kind to me." } },
       choices = { { text = "A wise choice. Something else.", next = "BACK" } },
     },
   },
@@ -662,7 +662,7 @@ P:NPC {
       },
     },
     lost = {
-      lines = { { id = "ls_default", text = "The Valley of Strength is inside the gate, with the bank and the inn. Go north for Wisdom and the Warchief, east through the Drag for Honor, and west through the Cleft of Shadow for Spirits, if you do not mind the dark." } },
+      lines = { { id = "ls_default", text = "The Valley of Strength is inside the gate, with the bank and the inn. Go north for Wisdom and the Warchief, east through the Drag for Honor, and west for Spirits. The Cleft of Shadow is north of the gate, if you do not mind the dark." } },
       choices = {
         { text = "What's wrong with the Cleft?", next = "cleft" },
         { text = "Something else.", next = "BACK" },
@@ -803,7 +803,7 @@ P:NPC {
       },
     },
     beasts = {
-      lines = { { id = "bs_default", text = "A great bear, a great cat and a spider that the scouts speak of quietly, each one old and cunning and grown fat on careless grunts. Senani will tell you where they den, because my part is only to send you to her." } },
+      lines = { { id = "bs_default", text = "A great bear, a great cat and a hippogryph that the scouts speak of quietly, each one old and cunning and grown fat on careless grunts. Senani will tell you where they den, because my part is only to send you to her." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     mojache = {
