@@ -598,7 +598,7 @@ P:NPC {
     },
     dock = {
       lines = {
-        { id = "dock_d", text = "Mai'Lahii sells de hooks and line, and she swears I lose more of dem than I use. Drulzegar Skraghook, the orc, he fishes for clams and other things he don't talk about, and old Thalon keeps his wind riders at the far end where they can frighten the gulls." },
+        { id = "dock_d", text = "Mai'Lahii sells de hooks and line, and she swears I lose more of dem than I use. Drulzegar Skraghook, he fishes for clams and other things he don't talk about, and old Thalon keeps his wind riders at the far end where they can frighten the gulls." },
       },
       choices = {
         { text = "What's Drulzegar after?", next = "dock_drul" },
@@ -1170,7 +1170,7 @@ P:NPC {
         { id = "elves_buy_d", text = "Not a link of it. They wear leaves and moonlight, as far as I can tell, and Shelgrayn at the stables once told me my hauberks were 'loud'. I've been turning that over for a year." },
       },
       choices = {
-        { text = "She's right. Mail does rattle.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "He's right. Mail does rattle.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "Loud armour has saved more lives than quiet leaves.", next = "BACK", reply = "That's what I should have said! I'll use it next time, and I'll not credit you.", fx = { affinity = 1 } },
       },
     },
@@ -1214,7 +1214,7 @@ P:NPC {
   },
   topics = {
     advice = { { id = "tp_ad", text = "Shake your mail out every night in this country. Sand in the rings will wear them through faster than any centaur." } },
-    background = { { id = "tp_bg", text = "Stormwind armourer, out of Old Town. Now a desert armourer, out of my mind." } },
+    background = { { id = "tp_bg", text = "Stormwind armourer, out of the Dwarven District. Now a desert armourer, out of my mind." } },
     _none = { { id = "tp_none", text = "Couldn't tell you, friend. I know rings and oil, not much else." } },
   },
 }
@@ -1268,7 +1268,7 @@ P:NPC {
         { text = "What mounts come through Nijel's Point?", next = "mounts" },
         { text = "The Legion never truly left this land.", next = "legion" },
         { text = "My companion has been restless since Sargeron.", next = "pet", when = { class = "HUNTER" } },
-        { text = "Ishnu-alah, sister. It is long since Ashenvale.", next = "elf", when = { race = "NightElf" } },
+        { text = "Ishnu-alah, brother. It is long since Ashenvale.", next = "elf", when = { race = "NightElf" } },
         { text = "Where do you go when the Point grows too loud?", next = "w7_quiet" },
         { text = "Farewell, Shelgrayn.", next = "END" },
       },
@@ -1389,7 +1389,7 @@ P:NPC {
     },
     elf = {
       lines = {
-        { id = "elf_d", text = "Ishnu-alah. It is long since anywhere green, for all of us here. When you next stand under real trees, sister or brother, breathe once for those who are keeping watch on the stones." },
+        { id = "elf_d", text = "Ishnu-alah. It is long since anywhere green, for all of us here. When you next stand under real trees, {g:brother|sister}, breathe once for those who are keeping watch on the stones." },
       },
       choices = {
         { text = "I will. Elune light your watch.", next = "BACK", fx = { affinity = 1 } },
@@ -1533,7 +1533,7 @@ P:NPC {
     },
     blade_horde = {
       lines = {
-        { id = "blade_horde_d", text = "So I am told, and I have seen Horde warriors kill them with real feeling. It is one of the few matters on which your Warchief and the Alliance's captains would speak the same sentence." },
+        { id = "blade_horde_d", text = "So I am told, and I have seen Horde warriors kill them with real feeling. It is one of the few matters on which the Warchief and the Alliance's captains would speak the same sentence." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -2220,7 +2220,7 @@ P:NPC {
         { id = "buy_d", text = "Malux takes my salt for his hides, Wulan takes my spice for his pots, and Mai'Lahii takes more thread dan anyone, for de nets. Hae'Wilani buys flux and complains it's not hot enough, like I make de stuff." },
       },
       choices = {
-        { text = "And the orc on the dock?", next = "buy_drul" },
+        { text = "And the troll on the dock?", next = "buy_drul" },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2384,7 +2384,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll take a charm with my line.", next = "BACK", reply = "Smart. It be already tied on; I don't sell a line without one.", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Luck. The naga just prefer his bait.", next = "BACK", reply = "Maybe so, maybe so. You go on thinkin' dat, and I go on catchin' fish.", fx = { trait = { skeptical = 1 } } },
+        { text = "Luck. The naga just prefer her bait.", next = "BACK", reply = "Maybe so, maybe so. You go on thinkin' dat, and I go on catchin' fish.", fx = { trait = { skeptical = 1 } } },
       },
     },
     good = {
@@ -2409,7 +2409,7 @@ P:NPC {
     },
     lui = {
       lines = {
-        { id = "lui_d", text = "We been arguin' on dis dock since it was built, mon. He says it's all in de wrist, I say it's all in de tackle, and we both know it's de fish dat decides." },
+        { id = "lui_d", text = "We been arguin' on dis dock since it was built, mon. She says it's all in de wrist, I say it's all in de tackle, and we both know it's de fish dat decides." },
       },
       choices = {
         { text = "Who catches more?", next = "lui_more" },
@@ -2418,7 +2418,7 @@ P:NPC {
     },
     lui_more = {
       lines = {
-        { id = "lui_more_d", text = "Him, on a good day, and he never lets me forget it. But he fishes with my hooks, on my line, so I count half of his as mine." },
+        { id = "lui_more_d", text = "Her, on a good day, and she never lets me forget it. But she fishes with my hooks, on my line, so I count half of hers as mine." },
       },
       choices = {
         { text = "That seems fair.", next = "BACK", fx = { trait = { witty = 1 } } },

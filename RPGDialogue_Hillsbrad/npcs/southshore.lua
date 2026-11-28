@@ -899,7 +899,7 @@ P:NPC {
     hu_mal = {
       lines = {
         { id = "humal_default", key = true,
-          text = "They were, and some of them still sign their letters that way. They're Alterac's nobility, or what's left of it: the same houses that stood behind Lord Perenolde when he sold the Alliance's passes to the Horde in the second war, and lost their kingdom for it." },
+          text = "They were, and some of them still sign their letters that way. They're Alterac's nobility, or what's left of it: the same houses that stood behind Lord Perenolde when he sold the Alliance's passes to the Horde in the Second War, and lost their kingdom for it." },
       },
       choices = {
         { text = "Then they've been traitors twice over.", next = "hu_mal_2" },
@@ -925,7 +925,7 @@ P:NPC {
     hu_mal_3 = {
       lines = {
         { id = "humal3_default",
-          text = "Not many. Gilneas built a great wall across its border and shut the gate, Stromgarde marched home after the second war, and Alterac, well, you've heard. We are very good at making alliances, we humans, and remarkably poor at keeping them." },
+          text = "Not many. Gilneas built a great wall across its border and shut the gate, Stromgarde marched home after the Second War, and Alterac, well, you've heard. We are very good at making alliances, we humans, and remarkably poor at keeping them." },
       },
       choices = {
         { text = "That's a hard thing to admit, Magistrate.", next = "BACK", fx = { affinity = 1 } },
@@ -1278,7 +1278,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "Don't tempt me, because I've sat in this chair long enough to consider worse ideas. But if Major Samuelson ever heard I'd sent some creature of yours to do my duty, I'd be guarding murlocs for the rest of my life, and I mean to see Stormwind again." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Don't tempt me, especially with it standing right there looking so eager to go. But if Major Samuelson ever heard I'd sent a demon to do my duty, I'd be guarding murlocs for the rest of my life, so send {pet} away before he walks past this tent." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Don't tempt me, especially with it standing right there looking so eager to go. But if Major Samuelson ever heard I'd sent a demon to do my duty, I'd be guarding murlocs for the rest of my life, so send {pet} away before he walks past this inn." },
       },
       choices = {
         { text = "Do your own duty, Lieutenant. My kind of help is no shortcut.", next = "BACK", reply = "You sound like Samuelson, and I'm not sure I like it. Fine, my own duty, eventually.", fx = { align = { order = 1 } } },
@@ -1528,7 +1528,7 @@ P:NPC {
       choices = {
         { text = "Pick it sparingly, Bilger, and leave the rest to grow.", next = "BACK", reply = "Sparingly, aye, I suppose, though the moss doesn't know how good it tastes. I'll leave a bit for next season.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Take all you want. Moss grows back fast enough.", next = "BACK", reply = "That's what I tell meself every spring! The falls don't seem to mind, an' neither does the ale.", fx = { align = { order = -1 } } },
-        { text = "Somethin' else.", next = "BACK" },
+        { text = "Something else.", next = "BACK" },
       },
     },
     xwarcl = {

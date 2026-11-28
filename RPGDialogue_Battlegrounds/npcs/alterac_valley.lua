@@ -4208,7 +4208,7 @@ P:NPC {
       },
     },
     b4 = {
-      lines = { { id = "b4_d", text = "Then you know the riders, and you know what we fight for. Ride with us, brother, and we will take this valley back." } },
+      lines = { { id = "b4_d", text = "Then you know the riders, and you know what we fight for. Ride with us, {g:brother|sister}, and we will take this valley back." } },
       choices = {
         { text = "What clan is the strongest?", next = "b4_1" },
         { text = "Something else.", next = "BACK" },
@@ -8429,7 +8429,7 @@ P:NPC {
     y_old = {
       lines = {
         { id = "y_y_old", text = "The shamans, the spirits, the honour of the hunt. Before Gul'dan, before the warlocks, the orcs listened to the land. The Frostwolves never forgot. I came to them to remember what I had been." },
-        { id = "y_y_old_v0", when = { race = "Orc" }, text = "You know them, brother, or you should. The shamans, the spirits, the honour of the hunt. The Frostwolves kept them alive when the rest of us forgot." },
+        { id = "y_y_old_v0", when = { race = "Orc" }, text = "You know them, {g:brother|sister}, or you should. The shamans, the spirits, the honour of the hunt. The Frostwolves kept them alive when the rest of us forgot." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -8536,7 +8536,7 @@ P:NPC {
     { id = "g_default", text = "Warrior. East Frostwolf Tower stands, and so do I." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Good. Every axe matters." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance. You will not reach Drek'Thar." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother of the clan. East Frostwolf Tower is yours as much as mine while you stand here." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister} of the clan. East Frostwolf Tower is yours as much as mine while you stand here." },
     { id = "yg_1", when = { race = "Scourge" }, text = "Forsaken. The cold does not touch you, which makes you a good tower guard. Stand watch with me." },
   },
 
@@ -8680,7 +8680,7 @@ P:NPC {
     { id = "g_default", text = "Warrior. West Frostwolf Tower stands, and so do I." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good. The west gate needs every axe the clan can spare." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance. The west tower is the last thing you will see before the keep, and you will not see the keep." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother of the clan. West Frostwolf Tower is yours as much as mine while you stand here." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister} of the clan. West Frostwolf Tower is yours as much as mine while you stand here." },
     { id = "yg_1", when = { race = "Scourge" }, text = "Forsaken. The cliff wind cannot chill you, which makes you better on these walls than most orcs. Watch the path with me." },
   },
 
@@ -8764,7 +8764,7 @@ P:NPC {
         { text = "What does an oath to Drek'Thar mean?", next = "y_oath" },
         { text = "What happens if the tower falls?", next = "y_fall" },
         { text = "Should a warmaster ever retreat?", next = "y_retreat" },
-        { text = "I'm Frostwolf born.", next = "BACK", when = { race = "Orc" }, reply = "Then you know the oath already, brother. Hold the west gate, and do not let it fall." },
+        { text = "I'm Frostwolf born.", next = "BACK", when = { race = "Orc" }, reply = "Then you know the oath already, {g:brother|sister}. Hold the west gate, and do not let it fall." },
         { text = "How do the dwarves test the west gate?", next = "w2_gate" },
         { text = "That's all for now.", next = "END" },
       },
@@ -8824,7 +8824,7 @@ P:NPC {
     { id = "g_default", text = "Warrior. Iceblood Tower stands, and so do I." },
     { id = "g_back", when = { metBefore = true }, text = "You come back to Iceblood. Good. The dwarves come here first, and they need to meet every axe." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance. You have reached the heart of the valley, and here your march ends." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother of the clan. Iceblood Tower is yours as much as mine while you stand here." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister} of the clan. Iceblood Tower is yours as much as mine while you stand here." },
     { id = "yg_1", when = { race = "Scourge" }, text = "Forsaken. The cold that kills my warriors cannot touch you. Stand the night watch with me; you will last it better." },
   },
 
@@ -8908,7 +8908,7 @@ P:NPC {
         { text = "What does an oath to Drek'Thar mean?", next = "y_oath" },
         { text = "What happens if the tower falls?", next = "y_fall" },
         { text = "Should a warmaster ever retreat?", next = "y_retreat" },
-        { text = "I'm Frostwolf born.", next = "BACK", when = { race = "Orc" }, reply = "Then you know the oath, brother. Hold Iceblood, and add your name to the wall only when you must." },
+        { text = "I'm Frostwolf born.", next = "BACK", when = { race = "Orc" }, reply = "Then you know the oath, {g:brother|sister}. Hold Iceblood, and add your name to the wall only when you must." },
         { text = "How do you stand the cold up here?", next = "w2_cold" },
         { text = "That's all for now.", next = "END" },
       },
@@ -8968,7 +8968,7 @@ P:NPC {
     { id = "g_default", text = "Warrior. Tower Point stands, and so do I." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good. Tower Point needs warriors who do not run." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance. You will not reach the graveyard road, and you will not reach Drek'Thar." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother of the clan. Tower Point is yours as much as mine while you stand here." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister} of the clan. Tower Point is yours as much as mine while you stand here." },
     { id = "yg_1", when = { race = "Scourge" }, text = "Forsaken. You have risen from a grave yourself, so you know why I guard this road. Stand with me." },
   },
 
@@ -9052,7 +9052,7 @@ P:NPC {
         { text = "What does an oath to Drek'Thar mean?", next = "y_oath" },
         { text = "What happens if the tower falls?", next = "y_fall" },
         { text = "Should a warmaster ever retreat?", next = "y_retreat" },
-        { text = "I'm Frostwolf born.", next = "BACK", when = { race = "Orc" }, reply = "Then you know the oath, brother. Hold Tower Point, and let none of our dead be shot as they rise." },
+        { text = "I'm Frostwolf born.", next = "BACK", when = { race = "Orc" }, reply = "Then you know the oath, {g:brother|sister}. Hold Tower Point, and let none of our dead be shot as they rise." },
         { text = "Why does the road to the graveyard matter so much?", next = "w2_road" },
         { text = "That's all for now.", next = "END" },
       },
@@ -9112,7 +9112,7 @@ P:NPC {
     { id = "g_default", text = "You need supplies? I have them, if you have the coin." },
     { id = "g_back", when = { metBefore = true }, text = "You return. I have restocked since you left." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance? I do not sell to the enemy. Leave." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Look over my stall. For the clan, I give a fair price." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Look over my stall. For the clan, I give a fair price." },
     { id = "yg_1", when = { race = "Troll" }, text = "Darkspear. You came a long way to buy iron in the snow." },
   },
 
@@ -9149,7 +9149,7 @@ P:NPC {
     y_fight = {
       lines = {
         { id = "y_y_fight", text = "I fought before the exile ended, when the clan had nothing but snow and hunger. Now my axe hangs above my stall, and I fight with prices. Some days I miss the axe. Some days I do not." },
-        { id = "y_y_fight_v0", when = { race = "Orc" }, text = "You know what the exile was, brother. I fought then, with nothing. Now my axe hangs on the wall, and some days I miss it." },
+        { id = "y_y_fight_v0", when = { race = "Orc" }, text = "You know what the exile was, {g:brother|sister}. I fought then, with nothing. Now my axe hangs on the wall, and some days I miss it." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -9256,7 +9256,7 @@ P:NPC {
     { id = "g_default", text = "You need rope? Torches? Furs? I have all three, and fair coin buys them." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good; the shelves are full again, and the wolf pups have not reached them yet." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance? Nothing on my stall is for you. Turn around before I call the guards." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Take what you need. For the clan, I do not haggle." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Take what you need. For the clan, I do not haggle." },
     { id = "yg_1", when = { race = "Troll" }, text = "Darkspear. You came a long way to buy packs in the snow." },
   },
 
@@ -9293,7 +9293,7 @@ P:NPC {
     y_fight = {
       lines = {
         { id = "y_y_fight", text = "I hunted before the exile ended, when there was nothing in these hills but snow and hunger. Then a Stormpike arrow took my knee, and now I fight with prices. My bow still hangs above the stall." },
-        { id = "y_y_fight_v0", when = { race = "Orc" }, text = "You know the exile, brother. I hunted then, with nothing. Now my bow hangs on the wall, and some mornings I take it down just to feel the string." },
+        { id = "y_y_fight_v0", when = { race = "Orc" }, text = "You know the exile, {g:brother|sister}. I hunted then, with nothing. Now my bow hangs on the wall, and some mornings I take it down just to feel the string." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -9400,7 +9400,7 @@ P:NPC {
     { id = "g_default", text = "Hungry? Sit by the fire. Ram, bread and something hot to drink, if you have coin." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good; the pot is full again, and the ram is fresh." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance? You will get nothing to eat here. Go back to your dwarves and their ale." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Sit and eat. For the clan, the portions are large." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Sit and eat. For the clan, the portions are large." },
     { id = "yg_1", when = { race = "Troll" }, text = "Darkspear. You came a long way to buy food in the snow." },
   },
 
@@ -9437,7 +9437,7 @@ P:NPC {
     y_fight = {
       lines = {
         { id = "y_y_fight", text = "I fought before the exile ended, when the clan had nothing to eat but snow. Now my axe hangs over the cooking fire, and I fight with ladles. Some days I miss the axe more than others." },
-        { id = "y_y_fight_v0", when = { race = "Orc" }, text = "You know what the exile was, brother. My mother fed us on nothing, and I fought with less. Now my axe hangs over the fire, and some nights I look at it longer than I should." },
+        { id = "y_y_fight_v0", when = { race = "Orc" }, text = "You know what the exile was, {g:brother|sister}. My mother fed us on nothing, and I fought with less. Now my axe hangs over the fire, and some nights I look at it longer than I should." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -9544,7 +9544,7 @@ P:NPC {
     { id = "g_default", text = "You need reagents? Or something sharper? I have both, if you have coin." },
     { id = "g_back", when = { metBefore = true }, text = "You return. I have fresh herbs from the cliffs, and the poisons are ready." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance? Nothing I sell is for you, except perhaps on the edge of a blade." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Look over my stall. For the clan, a fair price, and a word of advice with every vial." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Look over my stall. For the clan, a fair price, and a word of advice with every vial." },
     { id = "yg_1", when = { race = "Troll" }, text = "Darkspear. You came a long way to buy poison in the snow." },
   },
 
@@ -9582,7 +9582,7 @@ P:NPC {
     y_fight = {
       lines = {
         { id = "y_y_fight", text = "I gathered herbs before the exile ended, when the clan had nothing but snow and hunger and what I could find in the rock. Now my axe hangs above the stall, and I fight with poison. It is quieter." },
-        { id = "y_y_fight_v0", when = { race = "Orc" }, text = "You know what the exile was, brother. I found herbs in the snow when there was nothing else. Now my axe hangs on the wall, and my vials do its work." },
+        { id = "y_y_fight_v0", when = { race = "Orc" }, text = "You know what the exile was, {g:brother|sister}. I found herbs in the snow when there was nothing else. Now my axe hangs on the wall, and my vials do its work." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -9689,7 +9689,7 @@ P:NPC {
     { id = "g_default", text = "You need cloth? Leather? Thread? I have them, and fair coin will do." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good; the caravan from Orgrimmar arrived, and the leather is good this time." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance? No leather for you. Go and skin your own rams." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Look over my stall. For the clan, my best hides." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Look over my stall. For the clan, my best hides." },
     { id = "yg_1", when = { race = "Troll" }, text = "Darkspear. You came a long way to buy leather in the snow." },
   },
 
@@ -9726,7 +9726,7 @@ P:NPC {
     y_fight = {
       lines = {
         { id = "y_y_fight", text = "I tanned hides during the exile, when the clan had nothing but snow and hunger and the skins of what we ate. Now my axe hangs above my stall, and I fight with needles. Some days the needle is enough." },
-        { id = "y_y_fight_v0", when = { race = "Orc" }, text = "You know what the exile was, brother. I tanned hides then, with nothing to cure them but snow. Now my axe hangs on the wall, and I miss it less than I thought I would." },
+        { id = "y_y_fight_v0", when = { race = "Orc" }, text = "You know what the exile was, {g:brother|sister}. I tanned hides then, with nothing to cure them but snow. Now my axe hangs on the wall, and I miss it less than I thought I would." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -9833,7 +9833,7 @@ P:NPC {
     { id = "g_default", text = "Irondeep is ours. Watch your step, the troggs are hungry." },
     { id = "g_back", when = { metBefore = true }, text = "You come back to the deep. Good." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance, in the mine? The troggs will thank me for the meal." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Mind the troggs. They do not care which clan you come from." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Mind the troggs. They do not care which clan you come from." },
     { id = "yg_1", when = { race = "Troll" }, text = "Darkspear. The troggs down here are uglier than your jungle trolls, and they bite harder." },
   },
 
@@ -10409,7 +10409,7 @@ P:NPC {
     { id = "g_default", text = "Warrior! Ready to tear through the dwarves?" },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good. More raids to make." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance! Reavers, to me!" },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother! The reavers run at the front. Keep up, or keep out of the way." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}! The reavers run at the front. Keep up, or keep out of the way." },
     { id = "yg_1", when = { race = "Troll" }, text = "Darkspear! Your people know how to fight with fury. Show me." },
   },
 
@@ -11012,7 +11012,7 @@ P:NPC {
     { id = "g_default", text = "Warrior. The mines will be ours again soon." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good, there is always more rock to take." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance! The mine is no place for you." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Take a torch and keep close. The tunnels eat those who wander." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Take a torch and keep close. The tunnels eat those who wander." },
     { id = "yg_1", when = { race = "Tauren" }, text = "Tauren. Duck your horns in the low shafts, or the rock will take them." },
   },
 
@@ -11165,7 +11165,7 @@ P:NPC {
     { id = "g_default", text = "Warrior. Five winters I have watched this mine change hands. It will be ours again." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Good. There is always rock to take, and fewer of us every winter to take it." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance! I have buried enough of my brothers in this mine. I will gladly bury you." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Take a torch, and stay close. I have lost too many in the dark to lose another." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Take a torch, and stay close. I have lost too many in the dark to lose another." },
     { id = "yg_1", when = { race = "Tauren" }, text = "Tauren. Bend low in the shafts. I have dug a tauren out of a fall once, and I would rather not again." },
   },
 
@@ -11318,7 +11318,7 @@ P:NPC {
     { id = "g_default", text = "Warrior. The mine will be ours again soon, and I will be the one to raise the clan's banner." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good. There is always rock to take, and I lead the taking." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance! I have driven your kind from Coldtooth more times than you have entered it." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Take a torch and follow me. I know every tunnel; stay close and you will live." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Take a torch and follow me. I know every tunnel; stay close and you will live." },
     { id = "yg_1", when = { race = "Tauren" }, text = "Tauren. Duck your horns in the low shafts. I have taught every tauren in the clan the same, and none has lost a horn yet." },
   },
 
@@ -11471,7 +11471,7 @@ P:NPC {
     { id = "g_default", text = "Warrior. Irondeep will fly the clan's banner again before the moon turns." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good; the dwarves have dug deeper since you left, and we will take what they dug." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance! The deep shafts are no place for you, and the troggs agree with me." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Take a torch, keep close, and do not wander toward the trogg warrens." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Take a torch, keep close, and do not wander toward the trogg warrens." },
     { id = "yg_1", when = { race = "Tauren" }, text = "Tauren. The shafts here were cut by dwarves, for dwarves. Keep your head down or leave your horns in the roof." },
   },
 
@@ -11624,7 +11624,7 @@ P:NPC {
     { id = "g_default", text = "Warrior. Five winters, and Irondeep will be ours again. It always is, for a while." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good. There is always more rock to take, and fewer brothers to take it with." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance! I have buried my brothers in Irondeep. I will not let you walk on their graves." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Take a torch. Keep close. I have lost too many who wandered." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Take a torch. Keep close. I have lost too many who wandered." },
     { id = "yg_1", when = { race = "Tauren" }, text = "Tauren. Keep your horns low; the dwarves dug these shafts small, and the rock takes what it can." },
   },
 
@@ -11777,7 +11777,7 @@ P:NPC {
     { id = "g_default", text = "Warrior. Irondeep will be ours again, and I will be first through the tunnels." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Good. There is rock to take, and I lead the taking." },
     { id = "g_enemy", when = { faction = "Alliance" }, text = "Alliance! The mine is ours by blood. You will not walk out of it." },
-    { id = "yg_0", when = { race = "Orc" }, text = "Brother. Take a torch and follow me. I know where the troggs sleep." },
+    { id = "yg_0", when = { race = "Orc" }, text = "{g:Brother|Sister}. Take a torch and follow me. I know where the troggs sleep." },
     { id = "yg_1", when = { race = "Tauren" }, text = "Tauren. Duck your horns, and follow where I lead; I know where the roof is high." },
   },
 

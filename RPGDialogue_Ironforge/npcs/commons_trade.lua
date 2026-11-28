@@ -913,7 +913,7 @@ P:NPC {
       choices = {
         { text = "A tabard should only be worn by those who've earned the colors.", next = "BACK", reply = "Exactly so, for a crest's a promise, an' I'll no' stitch one for a liar.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Wear whatever colors open doors. A crest is just cloth.", next = "BACK", reply = "Just cloth? I'll thank ye no' tae say that where my needles can hear ye.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "The anvil first. I'm Ironforge before I'm anything else.", next = "BACK", reply = "Spoken like a true son o' the mountain, an' I'll put the anvil front an' centre, wi' the elements round it like a crown.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The anvil first. I'm Ironforge before I'm anything else.", next = "BACK", reply = "Spoken like a true {g:son|daughter} o' the mountain, an' I'll put the anvil front an' centre, wi' the elements round it like a crown.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Put the gryphon on it. The Wildhammers kept the old ways alive.", next = "BACK", reply = "Ha, the old families will choke on their ale, an' I'll love every minute o' it, so a gryphon it is, wings an' all.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

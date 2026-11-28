@@ -2962,7 +2962,7 @@ P:NPC {
     },
     xpt_saelienne = {
       big = true,
-      lines = { { id = "xpt_saelienne_default", text = "More every season, now that the boats run from Auberdine, and most of them are terrified of the height for their first night and charmed by it by their third. I like having them; a tree this tall gets lonely when only the Kaldorei sleep in it." } },
+      lines = { { id = "xpt_saelienne_default", text = "More every season, now that the boats run from Auberdine, and most of them are terrified of the height for their first night and charmed by it by their third. I like having them; a tree this tall gets lonely when only the kaldorei sleep in it." } },
       choices = {
         { text = "Darnassus should stay your people's home. Outsiders can stay in Auberdine.", next = "BACK", reply = "Some would agree, and they mutter it when the boats come in. But the Temple was not built to be hidden from the world.", fx = { align = { order = 1 } } },
         { text = "Open the city to everyone. It's better for it.", next = "BACK", reply = "It is, I think, and it is better for the guests as well. A city that welcomes no one has nothing to teach.", fx = { affinity = 1, align = { order = -1 } } },

@@ -915,7 +915,7 @@ P:Pool {
     holy_light = { { id = "t_hl", text = "A little candle that mortals hold up against the dark. It burns, I'll grant you, but candles go out." } },
     forsaken = { { id = "t_fk", text = "Dead things that still want, master. I find them far more interesting than the living, and far less inclined to blush." } },
     sylvanas = { { id = "t_sy", text = "A dead queen with a bow and a grudge. I'd follow her anywhere, mostly to see what she does next." } },
-    thrall = { { id = "t_th", text = "The orc who threw the Legion out of his people's blood. Brave, and I suspect a little lonely, which is always where I'd start." } },
+    thrall = { { id = "t_th", text = "The orc who led his people out of the Legion's shadow. Brave, and I suspect a little lonely, which is always where I'd start." } },
     background = { { id = "t_bg", text = "I'm your succubus, master. Before that I was someone else's, and before that I was the Legion's, and before that you wouldn't believe me." } },
     advice = { { id = "t_ad", text = "Never let a demon see you hesitate, master, and never, ever let one of us talk you into loosening the chain. Especially me." } },
     _none = { { id = "t_none", text = "I don't know, and I've decided not to care. Ask me about something wicked instead, master." } },

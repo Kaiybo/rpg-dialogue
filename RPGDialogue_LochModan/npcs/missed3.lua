@@ -442,7 +442,7 @@ P:NPC {
         { id = "h_again2", text = "Aye, go on, I like a chat, an' Hammerfall's no' much o' one." },
       },
       choices = {
-        { text = "Every guard at Algaz is doing her duty to Ironforge.", next = "BACK", reply = "Aye, an' that's what I tell myself when I'm missin' the warm halls an' my mam's cookin'.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Every guard at Algaz is doing their duty to Ironforge.", next = "BACK", reply = "Aye, an' that's what I tell myself when I'm missin' the warm halls an' my mam's cookin'.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "If you miss home, just go. Nobody can really stop you.", next = "BACK", reply = "That's no' how it works, an' ye know it. Somebody has tae ask folk how they are.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Why are you so cheerful here?", next = "yyut_cheer" },
         { text = "An elf feels welcome, thank you.", next = "yyut_elf", when = { race = "NightElf" } },
@@ -547,7 +547,7 @@ P:NPC {
   nodes = {
     w2_plan = {
       lines = {
-        { id = "w2_plan_l0", text = "I've thought on it every night for six years, so I've a plan. Ring the bell, fire once, run tae the powder store, an' hope Luxst has stopped enough o' them that I get there." },
+        { id = "w2_plan_l0", text = "I've thought on it every night for four years, so I've a plan. Ring the bell, fire once, run tae the powder store, an' hope Luxst has stopped enough o' them that I get there." },
       },
       choices = {
         { text = "And the powder store?", next = "w2_plan_powder" },
@@ -946,7 +946,7 @@ P:NPC {
     },
     w2_sound_look = {
       lines = {
-        { id = "w2_sound_look_l0", text = "Nae, an' I'm no' ashamed tae say it. I've walked this tunnel for twenty years by knowin' which sounds tae follow an' which tae walk away from, an' that one I walked away from quick." },
+        { id = "w2_sound_look_l0", text = "Nae, an' I'm no' ashamed tae say it. I've walked this tunnel for six years by knowin' which sounds tae follow an' which tae walk away from, an' that one I walked away from quick." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

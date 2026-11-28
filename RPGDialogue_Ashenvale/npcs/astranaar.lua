@@ -933,7 +933,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_tear", tags = { "news" }, when = { questDone = TODO_QUEST("Elune's Tear") }, text = "Pelturas tells me you went all the way to the isle in Iris Lake for Elune's Tear, and that Orendil's patients rest easier for it. I worry for everyone who goes east of the lake, so I am glad to see you come back whole." },
+        { id = "h_dd_tear", tags = { "news" }, when = { questDone = TODO_QUEST("Elune's Tear") }, text = "Papa says you went all the way to the island in Iris Lake for Elune's Tear, just for me! He worries about everyone who goes east of the lake, so I'm glad you came back." },
         { id = "h_default", text = "I'm Relara, and I'm sick, but Papa's fixing it. The dreams are bad, but you're not in them, so that's good." },
         { id = "h_better", when = { questDone = TODO_QUEST("Fallen Sky Lake") },
           text = "The bad dreams stopped, and now I just dream about honey cakes. Papa says that's normal, but I think it's the best dream there is." },
