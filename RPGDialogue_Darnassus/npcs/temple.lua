@@ -1724,7 +1724,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     priest = {
-      lines = { { id = "pr_default", text = "Then welcome home, sister. The moonwell is open to you at any hour, and if you are troubled, the priestesses in the inner court will listen." } },
+      lines = { { id = "pr_default", text = "Then welcome home, {g:brother|sister}. The moonwell is open to you at any hour, and if you are troubled, the priestesses in the inner court will listen." } },
       choices = { { text = "Thank you. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     human = {
@@ -1743,7 +1743,7 @@ P:NPC {
     w_moon2 = {
       lines = {
         { id = "w_moon2_default", text = "We pray with our eyes open, which the priestesses say still counts. It is the one night I am most afraid, because every priestess in Darnassus is standing in one room with her face turned up, and that is exactly when I must look down." },
-        { id = "w_moon2_w1", when = { class = "PRIEST" }, text = "You will stand among them one night, sister, if you are here at the full moon. Sing for both of us; I will be watching the door." },
+        { id = "w_moon2_w1", when = { class = "PRIEST" }, text = "You will stand among them one night, {g:brother|sister}, if you are here at the full moon. Sing for both of us; I will be watching the door." },
       },
       choices = {
         { text = "Someone must watch while others pray.", next = "BACK", fx = { align = { light = 1 } }, reply = "Someone must, and Elune sees the watchers too. I believe that." },

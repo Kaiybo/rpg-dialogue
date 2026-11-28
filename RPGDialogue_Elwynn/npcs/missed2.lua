@@ -115,7 +115,7 @@ P:NPC {
     },
   },
   topics = {
-    raelen = { { id = "yt_raelen", text = "Supervisor Raelen shouts a lot, but he knows the name of every tree in the cutting." } },
+    raelen = { { id = "yt_raelen", text = "Supervisor Raelen shouts a lot, but she knows the name of every tree in the cutting." } },
     wolves = { { id = "yt_wolves", text = "The grey wolves come right up to the woodpile now. The men carry axes even to the privy." } },
     background = { { id = "tp_bg", text = "I live at the logging camp. It's the best place, because there's always something falling over." } },
     _none = { { id = "tp_none", text = "I don't know. Is it to do with trees? I only really know trees." } },

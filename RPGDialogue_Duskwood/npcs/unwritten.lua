@@ -147,7 +147,7 @@ P:NPC {
   topics = {
     night_watch = { { id = "tp_xnight_watch", text = "Darkshire's only real defence. We're thin, we're tired and we're still here." } },
     raven_hill = { { id = "tp_xraven_hill", text = "West of here. Don't go, and if you go, come back past me so I can mark the book." } },
-    background = { { id = "tp_bg", text = "I've served the Watch eleven years. Ten of them at this crossroads, and the first one I'd rather forget." } },
+    background = { { id = "tp_bg", text = "I've served the Watch thirteen years. Twelve of them at this crossroads, and the first one I'd rather forget." } },
     _none = { { id = "tp_none", text = "No idea. Ask in Darkshire, they've more time to think than I do." } },
   },
 }
