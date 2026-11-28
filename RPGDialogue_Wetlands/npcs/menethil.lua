@@ -162,7 +162,7 @@ P:NPC {
       lines = { { id = "xcl_brd_default", text = "Good, an' I'll no' pretend otherwise. His Dark Iron hold Dun Modr up north an' they've been sniffin' at Thandol Span for years, an' every one o' them took orders from that throne. A headless army still bites, mind, but it bites in the wrong direction more often." } },
       choices = {
         { text = "Now's the time to push north and take Dun Modr back.", next = "BACK", reply = "Push north wi' what army? I'd like nothin' better, but Ironforge cannae spare the dwarves, an' neither can I.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Hold the walls, Captain, and let the Dark Iron tear each other apart.", next = "BACK", reply = "That's a captain's thinkin', an' I've half a mind tae agree. Let the Dark Irons feud, an' we'll pick up the pieces after.", fx = { align = { honor = -1 } } },
+        { text = "Hold the walls, Captain, and let the Dark Irons tear each other apart.", next = "BACK", reply = "That's a captain's thinkin', an' I've half a mind tae agree. Let the Dark Irons feud, an' we'll pick up the pieces after.", fx = { align = { honor = -1 } } },
         { text = "Who holds Dun Modr for them now?", next = "xcl_brd2" },
       },
     },
@@ -251,7 +251,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's finish them.", next = "BACK", reply = "Aye, that's the spirit I've been waitin' on, an' there's few enough of it in this bog. Mind ye, Grim Batol's a long climb, so we'll start wi' their camps on the road an' work our way up.", fx = { affinity = 2, learn = { "dragonmaw" }, align = { honor = 1 } } },
-        { text = "Let them rot in the hills, and spare our own dwarves.", next = "BACK", reply = "That's my aim exactly, an' it's why I keep the lads close tae the walls. The Dragonmaw can freeze up there in Grim Batol's shadow for all I care.", fx = { align = { honor = -1 } } },
+        { text = "Let them rot in the hills, and spare our own soldiers.", next = "BACK", reply = "That's my aim exactly, an' it's why I keep the lads close tae the walls. The Dragonmaw can freeze up there in Grim Batol's shadow for all I care.", fx = { align = { honor = -1 } } },
         { text = "No dragons at all?", next = "none", fx = { learn = { "dragonmaw" } } },
       },
     },
@@ -1252,7 +1252,7 @@ P:NPC {
     },
     grumpy_socks = {
       lines = {
-        { id = "gk_default", text = "I've the Light an' a dry pair o' socks for Sundays, an' that's all the company a priest in a marsh needs. Now, did ye want somethin' or no'?" },
+        { id = "gk_default", text = "I've the Light an' a dry pair o' socks for holy days, an' that's all the company a priest in a marsh needs. Now, did ye want somethin' or no'?" },
         { id = "gk_default2", text = "Kind o' ye, I'm sure, but I'm no' one o' yer drowned sailors to be fussed over. Save it for them that need it." },
       },
       choices = {
@@ -1342,7 +1342,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They burned the gatehouse from the inside, for a start, an' the lads on the walls came down screamin'. Whatever that thing at yer heel is, I hope ye set it on them, for I'd no' weep tae see a Dark Iron run screamin' from the likes o' it." },
       },
       choices = {
-        { text = "I'll beat them, Harlo, but not by their methods.", next = "BACK", reply = "Good, for their methods are what burned my lads. Beat them clean, an' ye'll be a better dwarf than any o' them.", fx = { align = { light = 1 } } },
+        { text = "I'll beat them, Harlo, but not by their methods.", next = "BACK", reply = "Good, for their methods are what burned my lads. Beat them clean, an' ye'll be a better soul than any o' them.", fx = { align = { light = 1 } } },
         { text = "Then I'll make them burn by their own trade.", next = "BACK", reply = "Burn by their own trade, aye, an' let them taste what they gave us. I'll no' ask how ye do it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Something else, Harlo.", next = "BACK" },
       },
@@ -1555,7 +1555,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "Ask someone who can walk." } },
     grim_batol = { { id = "tp_grim_batol", text = "Grim Batol's a cursed place, an' every dwarf in Longbraid's regiment knows it. We'd sooner fight Dark Irons at Dun Modr than walk under that mountain." } },
     magni = { { id = "tp_magni", text = "King Magni'll have the Span back, mark me, an' I'll be standin' on it when he does. I cannae stand yet, but I will." } },
-    wildhammer = { { id = "tp_wildhammer", text = "A Wildhammer gryphon rider pulled me off the Span when it fell, an' I never got his name. I'd stand him a barrel if I knew it." } },
+    wildhammer = { { id = "tp_wildhammer", text = "A Wildhammer gryphon rider flew over the horse that carried me south an' kept the Dark Irons off it, an' I never got his name. I'd stand him a barrel if I knew it." } },
   },
 }
 
@@ -1650,8 +1650,8 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "They're breeding in numbers I've never seen, and they've taken two of my carters on the east road this month. I'd sooner thin them than lose the whole road." } },
       choices = {
-        { text = "Thin them, then. Your carters need protecting.", next = "BACK", reply = "Aye, an' I'll thank ye for it. The carters go out wi' a cudgel an' a prayer, an' the raptors have learned the prayers don't work.", fx = { align = { order = 1 } } },
-        { text = "The raptors hunt to live. Guard your carters better.", next = "BACK", reply = "Guard it better? Wi' what, a stick an' a prayer? Ye've never kept sheep in a marsh full o' teeth, I can tell.", fx = { align = { order = -1 } } },
+        { text = "Thin them, then. Your carters need protecting.", next = "BACK", reply = "Aye, and I'll thank you for it. The carters go out with a cudgel and a prayer, and the raptors have learned the prayers don't work.", fx = { align = { order = 1 } } },
+        { text = "The raptors hunt to live. Guard your carters better.", next = "BACK", reply = "Guard them better? With what, a stick and a prayer? You've never run carts through a marsh full of teeth, I can tell.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1719,7 +1719,7 @@ P:NPC {
         { id = "h_night", when = { timeOfDay = "night" },
           text = "Last boat's in, so I count the crates by lantern, and then I count them again, because the lantern lies." },
         { id = "h_druidcl", when = { class = "DRUID" },
-          text = "A druid! Ye'll know the raptors o' the Wetlands better than most, I'd think, an' I'd ask ye what ye make o' them." },
+          text = "A druid! You'll know the raptors of the Wetlands better than most, I'd think, and I'd ask you what you make of them." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior? Good, for I lose crates to the murlocs and to the marsh both, and you can only fight one of those." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! I've crates of shot going out to Ironforge, and I'm told the dwarven hunters can't get enough of it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Stand off the crates, if you don't mind. I had a load of Ironforge powder go up once, and I've a feeling whatever you carry wouldn't help it." },

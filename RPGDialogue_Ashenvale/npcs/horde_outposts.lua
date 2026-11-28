@@ -278,7 +278,7 @@ P:NPC {
     naga_stance = {
       lines = { { id = "ns_default", text = "Hold it against naga in front and elves behind, with a handful of tents and one wind rider? You be brave or you be mad, mon, and out here dat be da same thing." } },
       choices = {
-        { text = "The Horde holds what it takes. Always.", next = "BACK", reply = "Ha! Spoken like a true orc, mon, and maybe you be right. Mad and brave both, dat be the Horde.", fx = { align = { honor = 1 } } },
+        { text = "The Horde holds what it takes. Always.", next = "BACK", reply = "Ha! Spoken like true Horde, mon, and maybe you be right. Mad and brave both, dat be the Horde.", fx = { align = { honor = 1 } } },
         { text = "Hold what pays. Leave the rest to the naga.", next = "BACK", reply = "Practical, mon, and I like practical. But somebody gotta hold dis beach, or da naga take it all.", fx = { align = { honor = -1 } } },
       },
     },
@@ -438,7 +438,7 @@ P:NPC {
     },
     w_charms = {
       lines = {
-        { id = "w_charms_default", text = "Burn dem on de beach at dusk, mon, one for each of my kin, and sing de old boat song while dey go. De smoke carry dem home to de loa, de witch doctors say, and den dey not be wanderin' in dis cold forest no more." },
+        { id = "w_charms_default", text = "Hang one over de door for each of my kin, mon, and burn de sea-grass knot on de beach at dusk while I sing de old boat song. De smoke carry dem home to de loa, de witch doctors say, and den dey not be wanderin' in dis cold forest no more." },
       },
       choices = {
         { text = "Will you sing it alone?", next = "w_charms2" },
@@ -839,7 +839,7 @@ P:NPC {
         { text = "My people say a full pot means a warm heart, Kaylisk.", next = "flirt_yes", when = { race = "Tauren" },
           reply = "Then mine must be scalding, because I've never once let this pot go empty.",
           fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "kaylisk_flirt_yes" }, clear = { "kaylisk_flirt_no" } } } },
-        { text = "You cook like a Darkspear mother, Kaylisk. Dat be high praise.", next = "flirt_yes", when = { race = "Troll" },
+        { text = "You cook like a Darkspear mother, Kaylisk. That is high praise.", next = "flirt_yes", when = { race = "Troll" },
           reply = "From a troll, I'll take it, though I've met your mothers and they frighten me.",
           fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "kaylisk_flirt_yes" }, clear = { "kaylisk_flirt_no" } } } },
         { text = "Throw the bowl at someone else, Kaylisk. I'm only here to eat.", next = "BACK",
@@ -1100,7 +1100,7 @@ P:NPC {
         { id = "h_again2", text = "Ask. Da beasts don't mind." },
       },
       choices = {
-        { text = "Quiet beasts be happy beasts.", next = "BACK", reply = "Dat be true, mon. You learn well.", fx = { align = { light = 1 } } },
+        { text = "Quiet beasts are happy beasts.", next = "BACK", reply = "Dat be true, mon. You learn well.", fx = { align = { light = 1 } } },
         { text = "Beasts need discipline, not coddling.", next = "BACK", reply = "Den keep your own beast, and see how long it stay.", fx = { align = { light = -1 } } },
         { text = "I'd like to use the stables.", next = "BUSINESS" },
         { text = "How do you keep them so calm?", next = "calm" },

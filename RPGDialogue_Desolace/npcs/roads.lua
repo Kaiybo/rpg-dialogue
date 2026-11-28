@@ -761,7 +761,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Patience, mostly, and a good look at the walls before the sun goes down. The cult changes its watch at dusk, and for a few breaths the north side of the fortress is looking the wrong way, which is how Dalinda's trail came back to me at all." } },
       choices = {
-        { text = "Then I'll slip in at dusk and leave no one alive.", next = "BACK", reply = "Leave the killing to the cult's own demons, and bring Dalinda out, because she is the reason I wait here.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll slip in at dusk and leave no one alive.", next = "BACK", reply = "Kill if you must, but bring Dalinda out first, because she is the reason I wait here.", fx = { align = { honor = -1 } } },
         { text = "I'll go in quietly and bring her out alive. Nothing more.", next = "BACK", reply = "Then you are the one I have been waiting for, and I will be ready at the wall when you come out.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -940,7 +940,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "I am not alone; Misha is with me. Cities make people forget what they owe the land, and out here, nothing lets me forget it." } },
       choices = {
-        { text = "The Horde needs its champions near its cities.", next = "BACK", reply = "Perhaps it does, but it has Thrall, and it has Saurfang, and it does not need me at its gates.", fx = { align = { order = 1 } } },
+        { text = "The Horde needs its champions near its cities.", next = "BACK", reply = "Perhaps it does, but it has Thrall, and it has Cairne, and it does not need me at its gates.", fx = { align = { order = 1 } } },
         { text = "The wilds are freer than any city. You chose well.", next = "BACK", reply = "I did, and I would choose it again, because the wilds have never once asked me to lie.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1072,7 +1072,7 @@ P:NPC {
     lonely = {
       lines = {
         { id = "lo_default", text = "Kin is a word for people who stay. My father's people were few when I was born and fewer when I left them, and I've stopped looking for another face like mine on the road." },
-        { id = "lo_warm", when = { disposition = { min = 70 } }, text = "I'll tell you something, since Misha's decided you're worth the trouble. Some nights I wonder whether there's another Mok'nathal left anywhere at all, and I've never said that aloud to anyone who walks on two legs." },
+        { id = "lo_warm", when = { disposition = { min = 70 } }, text = "I'll tell you something, since Misha's decided you're worth the trouble. Some nights I wonder whether there's another Mok'Nathal left anywhere at all, and I've never said that aloud to anyone who walks on two legs." },
       },
       choices = {
         { text = "Misha's kin enough, I'd say.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -1137,7 +1137,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "bw_default", text = "Take what you need and thank whatever gave it, the tauren say, and they're right. The Warsong cut Ashenvale because Orgrimmar needs timber, the night elves kill them for it, and both sides call themselves wronged, but nobody ever asked the forest." },
-        { id = "bw_warsong", when = { origin = "orc_warsong_kin" }, text = "I don't hate you for it, because Orgrimmar needs its walls, but every tree your clan fells is another reason for the night elves to send a sentinel after you. Misha and I have buried enough dead on both sides of that forest to know nobody's winning it." },
+        { id = "bw_warsong", when = { origin = "orc_warsong_kin" }, text = "I don't hate you for it, because Orgrimmar needs its walls, but every tree your clan fells is another reason for the night elves to send a Sentinel after you. Misha and I have buried enough dead on both sides of that forest to know nobody's winning it." },
       },
       choices = {
         { text = "Take only what you need, and leave the forest standing.", next = "BACK", reply = "That is what the tauren understand, and what the Warsong and the elves have both forgotten in Ashenvale.", fx = { affinity = 1, align = { light = 1 } } },
@@ -1365,7 +1365,7 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "The Horde and the Alliance are drifting toward war again, and I fought too hard at Theramore to watch that peace fall apart. I worry I'll be needed, and I don't want to be." },
-      { id = "wy_2", text = "I don't know if any of my mother's people are left anywhere in this world. If I'm the last, there'll be nobody to remember them, and that weighs on me more than I let on." },
+      { id = "wy_2", text = "I don't know if any of my father's people are left anywhere in this world. If I'm the last, there'll be nobody to remember them, and that weighs on me more than I let on." },
     },
     hopes = {
       { id = "hp_1", text = "I hope to find a place where Misha and I can sleep without one eye open. I don't expect to, but it's a good thing to hope for." },

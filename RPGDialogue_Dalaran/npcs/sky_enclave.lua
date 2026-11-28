@@ -117,7 +117,7 @@ P:NPC {
 
     trouble = {
       lines = {
-        { id = "tr_default", text = "Anomalies, mostly, little knots of loose magic that wandered off from the Citadel and got into things. We had worse in the bad days, demons and so on, and I'm told that's all finished, but I keep the list of exits memorized anyway." },
+        { id = "tr_default", text = "Anomalies, mostly, little knots of loose magic that wandered off from the Citadel and got into things. We had worse in the bad days, demons and so on, and I'm told that's all finished, but I keep the list of exits memorised anyway." },
       },
       choices = {
         { text = "And if one comes at you?", next = "trouble2" },
@@ -191,7 +191,7 @@ P:NPC {
         { id = "xho_default", text = "A little, I admit, though Archmage Modera says you're here at her leave. I'm trying very hard to be welcoming, and I'd appreciate it if you didn't make that difficult." },
       },
       choices = {
-        { text = "I'm here to help. You've nothing to fear from me.", next = "BACK", reply = "That's a relief, honestly, and I'm sorry for staring, because the guidebooks don't say much about orcs except where not to stand.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'm here to help. You've nothing to fear from me.", next = "BACK", reply = "That's a relief, honestly, and I'm sorry for staring, because the guidebooks don't say much about the Horde except where not to stand.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Fear's healthy, Arcanist. Keep it.", next = "BACK", reply = "Oh, I intend to, believe me, though I'd rather you didn't sound quite so pleased about it while you're standing that close to the skycutter.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

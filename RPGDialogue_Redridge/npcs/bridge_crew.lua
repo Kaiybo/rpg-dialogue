@@ -29,7 +29,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "If they do, it's a cranky one, because every stone has an opinion about where it sits. A dwarf ought to know that better than me, spirits or no." } },
       choices = {
-        { text = "Set each stone with care, Dmitri. The bridge deserves it.", next = "BACK", reply = "It does, and so do the folk who'll cross it after we're gone. Spoken like a dwarf who's set a few stones of his own.", fx = { align = { order = 1 } } },
+        { text = "Set each stone with care, Dmitri. The bridge deserves it.", next = "BACK", reply = "It does, and so do the folk who'll cross it after we're gone. Spoken like a dwarf who's set a few stones in {g:his|her} time.", fx = { align = { order = 1 } } },
         { text = "Stones are stones. Lay them faster and finish the bridge.", next = "BACK", reply = "Faster, is it? Lay them fast and you'll lay them twice, friend, once now and once when the first cart puts them in the lake.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

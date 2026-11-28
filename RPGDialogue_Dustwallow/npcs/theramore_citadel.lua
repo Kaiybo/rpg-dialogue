@@ -273,7 +273,7 @@ P:NPC {
       lines = { { id = "ew_default", text = "Because she's trying to keep a peace, and nothing says peace like a catapult pointed at Brackenwall. The captain says it's prudence; the archmage says it's an invitation." } },
       choices = {
         { text = "The captain's right. Be ready for war.", next = "BACK", reply = "Prudence, aye, and I'll keep building them, because that's what I'm paid for. If they never get fired, I'll call it the best work I ever did.", fx = { align = { light = -1 } } },
-        { text = "The archmage is right. Weapons invite war.", next = "BACK", reply = "The archmage is a smart lady, I'll give her that, and smarter than me about orcs. Still, the captain signs my orders, so I keep tightening bolts.", fx = { align = { light = 1 } } },
+        { text = "The archmage is right. Weapons invite war.", next = "BACK", reply = "The archmage is a smart man, I'll give him that, and smarter than me about orcs. Still, the captain signs my orders, so I keep tightening bolts.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -380,7 +380,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, there ye are! Guns, powder, an' good advice, free today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Guns an' powder. Advice costs extra." },
     { id = "g_hello", text = "Guns, powder, an' a bit o' good advice. Two o' those cost money." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Let's see that rifle, lad. Aye, it's been dragged through the marsh, I can smell it." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Let's see that rifle, {g:lad|lass}. Aye, it's been dragged through the marsh, I can smell it." },
   },
 
   notice = {
@@ -512,7 +512,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "Guns, powder, an' how tae keep 'em dry in a swamp." } },
-    advice = { { id = "tp_ad", text = "Oilcloth, lad, oilcloth for everythin', or the swamp'll have rust on yer blade by mornin'." } },
+    advice = { { id = "tp_ad", text = "Oilcloth, {g:lad|lass}, oilcloth for everythin', or the swamp'll have rust on yer blade by mornin'." } },
     caz = { { id = "tp_caz", text = "Builds kindlin' an' calls it engines. Good company on a Friday, though." } },
     warsong = { { id = "tp_warsong", text = "I still hear them drums some nights. I'll say no more about it." } },
     _none = { { id = "tp_none", text = "Never heard o' it, an' I'd sooner say so than make somethin' up." } },

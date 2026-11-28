@@ -172,7 +172,7 @@ P:NPC {
     },
     kaldorei = {
       lines = {
-        { id = "b_kaldorei_default", text = "Rarely, and only the sentinels who fell guarding the old roads. They want to know whether the watch was kept after them, and I tell them that it was, because your people are still here." },
+        { id = "b_kaldorei_default", text = "Rarely, and only the Sentinels who fell guarding the old roads. They want to know whether the watch was kept after them, and I tell them that it was, because your people are still here." },
       },
       choices = {
         { text = "Tell them Elune's light still falls on Winterspring.", next = "BACK", fx = { affinity = 1 } },

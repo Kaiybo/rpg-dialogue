@@ -3311,7 +3311,7 @@ P:NPC {
     },
     village = {
       lines = {
-        { id = "village_d", text = "Mahnott Roughwound has the weapons a brave swings, and Harant Ironbrace the shields. Moorat Longstride sells shot for what I sell, and Yaw Sharpmane sends me the hunters once she judges them ready to be trusted with powder." },
+        { id = "village_d", text = "Mahnott Roughwound has the weapons a brave swings, and Harant Ironbrace the shields. Moorat Longstride sells shot for what I sell, and Yaw Sharpmane sends me the hunters once he judges them ready to be trusted with powder." },
       },
       choices = {
         { text = "What does Yaw make of the guns?", next = "village_yaw" },
@@ -3320,7 +3320,7 @@ P:NPC {
     },
     village_yaw = {
       lines = {
-        { id = "village_yaw_d", text = "She teaches both, and she favours neither aloud. I have noticed, though, that she hunts for her own pot with a bow, and I have chosen not to ask her about it." },
+        { id = "village_yaw_d", text = "He teaches both, and he favours neither aloud. I have noticed, though, that he hunts for his own pot with a bow, and I have chosen not to ask him about it." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

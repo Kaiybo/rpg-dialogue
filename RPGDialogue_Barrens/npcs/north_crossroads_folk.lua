@@ -111,7 +111,7 @@ P:NPC {
       },
     },
     buyers_mankrik = {
-      lines = { { id = "bm_default", text = "Mankrik bought the heaviest axe I had, after the Kolkar took his wife on the road, and he didn't haggle, which is how I knew it was bad. He's been out at the south gate with it ever since, waiting for someone to bring him news." } },
+      lines = { { id = "bm_default", text = "Mankrik bought the heaviest axe I had, after the quilboar took his wife on the road, and he didn't haggle, which is how I knew it was bad. He's been out at the south gate with it ever since, waiting for someone to bring him news." } },
       choices = {
         { text = "I'll keep an eye out for her on the plains.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Something else.", next = "BACK" },
@@ -224,7 +224,7 @@ P:NPC {
       },
     },
     respect = {
-      lines = { { id = "r_default", text = "The hunter thanks the beast's spirit, and uses all of it, and takes no more than the herd can spare. It's the Earthmother's way, and the orcs are learning it, slowly." } },
+      lines = { { id = "r_default", text = "The hunter thanks the beast's spirit, and uses all of it, and takes no more than the herd can spare. It's the Earth Mother's way, and the orcs are learning it, slowly." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
@@ -282,7 +282,7 @@ P:NPC {
       },
     },
     druid = {
-      lines = { { id = "dr_default", text = "Then you know better than any of us that a beast is not a coat to be taken off and hung up. The druids I've met wear leather gladly, though, so I think the Earthmother allows it, so long as we remember who wore it first." } },
+      lines = { { id = "dr_default", text = "Then you know better than any of us that a beast is not a coat to be taken off and hung up. The druids I've met wear leather gladly, though, so I think the Earth Mother allows it, so long as we remember who wore it first." } },
       choices = {
         { text = "We remember them, and that's what matters.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
@@ -552,7 +552,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     fu_forgot = {
-      lines = { { id = "ff_default", text = "You can't remember! Earthmother's mercy, sit down this instant, and don't get up again until you've eaten something with a crust on it, because I've chased bigger warriors than you back to a bench." } },
+      lines = { { id = "ff_default", text = "You can't remember! Earth Mother's mercy, sit down this instant, and don't get up again until you've eaten something with a crust on it, because I've chased bigger warriors than you back to a bench." } },
       choices = { { text = "Yes, Moorane.", next = "BACK" } },
     },
     fu_grog = {
@@ -642,7 +642,7 @@ P:NPC {
     why = {
       lines = { { id = "w_default", text = "Because the Horde's got beasts and I've got a shovel and a ledger, so it's a natural partnership, see? The Steamwheedle Cartel don't mind who I work for, as long as the books balance at the end of the month." } },
       choices = {
-        { text = "A neutral trader is a useful thing.", next = "BACK", reply = "Useful? Pal, I'm indispensable, and the Cartel prints that right on my contract. Your wolf don't care whose side I'm on, so long as the hay's fresh.", fx = { align = { order = -1 } } },
+        { text = "A neutral trader is a useful thing.", next = "BACK", reply = "Useful? Pal, I'm indispensable, and the Cartel prints that right on my contract. Your beast don't care whose side I'm on, so long as the hay's fresh.", fx = { align = { order = -1 } } },
         { text = "Pick a side, goblin.", next = "BACK", reply = "Pick a side? I did, friend, the side that pays on time, and right now that's you. Cartel rules, pal, so don't take it personal.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -934,7 +934,7 @@ P:NPC {
       lines = { { id = "w5_source2_l", text = "I'm selling good steel at a fair markup, pal. The fellow who owned it isn't complaining, and his widow, if he had one, isn't walking out to Northwatch to pick it up. Somebody's gotta keep the iron moving." } },
       choices = {
         { text = "The dead's steel should go back to their kin.", next = "BACK", reply = "And who pays for the trip, you? Didn't think so. Still, I'll keep it in mind.", fx = { align = { honor = 1 } } },
-        { text = "The dead don't need swords. Fair enough.", next = "BACK", reply = "Now you're thinking like a businessman. My boys like you already.", fx = { align = { honor = -1 } } },
+        { text = "The dead don't need swords. Fair enough.", next = "BACK", reply = "Now you're thinking like a merchant. My boys like you already.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

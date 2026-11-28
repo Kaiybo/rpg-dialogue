@@ -37,7 +37,7 @@ P:NPC {
     { id = "n_hunter", cat = "class", when = { class = { "HUNTER", "WARRIOR" } },
       text = "You carry yourself like someone who's held a line. Feralas will test that, and so will I." },
     { id = "n_kaldorei", cat = "race", when = { race = "NightElf" },
-      text = "Sister, or brother, of the kaldorei: the Sentinels can always use another. Think on it." },
+      text = "{g:Brother|Sister} of the kaldorei, the Sentinels can always use another. Think on it." },
     { id = "n_lock_armor", cat = "lock_armor", when = { class = "WARLOCK", aura = { 687, 696, 706, 1086, 11733, 11734, 11735 } },
       text = "You wear demon hide like a cloak, and I have seen it worn on the flesh of satyrs in Eldre'Thalas, grown into their own skin. Keep it fastened while you stand in my stronghold, because my Sentinels shoot at that shape on sight." },
     { id = "n_lock_taint", cat = "lock_taint", when = { class = "WARLOCK", taint = { min = 30 } },
@@ -218,7 +218,7 @@ P:NPC {
     },
     druid_sh = {
       lines = {
-        { id = "dsh_default", text = "Eyes on the coast that don't need a boat. The naga come up out of the sea where my scouts can't follow, and a druid who can swim among them and come back to tell me what she saw is worth a dozen archers on the wall." },
+        { id = "dsh_default", text = "Eyes on the coast that don't need a boat. The naga come up out of the sea where my scouts can't follow, and a druid who can swim among them and come back to tell me what {g:he|she} saw is worth a dozen archers on the wall." },
       },
       choices = {
         { text = "I'll scout the waters for you.", next = "BACK", fx = { affinity = 2, standing = { feathermoon = 1 } } },

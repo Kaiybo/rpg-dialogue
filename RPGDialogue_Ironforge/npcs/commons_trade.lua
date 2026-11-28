@@ -399,8 +399,8 @@ P:NPC {
         { id = "hf_default", text = "Mostly, yes, and better than we'd any right to expect, turning up with nothing but our troubles. A few grumble that we're taking the Commons over, but they grumble while they buy our gadgets, so I don't mind." },
       },
       choices = {
-        { text = "Ironforge owes your people that much as allies.", next = "BACK", reply = "Maybe it does. It's kind tae hear somebody say it, when half the Commons would rather we didnae.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Guests ought to keep their heads down, though.", next = "BACK", reply = "We do, mostly, but it's hard tae keep yer head down when ye're three feet tall an' everybody's lookin' at ye anyway.", fx = { align = { honor = -1 }, affinity = -1 } },
+        { text = "Ironforge owes your people that much as allies.", next = "BACK", reply = "Maybe it does. It's kind to hear somebody say it, when half the Commons would rather we didn't.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Guests ought to keep their heads down, though.", next = "BACK", reply = "We do, mostly, but it's hard to keep your head down when you're three feet tall and everybody's looking at you anyway.", fx = { align = { honor = -1 }, affinity = -1 } },
       },
     },
 
@@ -913,7 +913,7 @@ P:NPC {
       choices = {
         { text = "A tabard should only be worn by those who've earned the colors.", next = "BACK", reply = "Exactly so, for a crest's a promise, an' I'll no' stitch one for a liar.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Wear whatever colors open doors. A crest is just cloth.", next = "BACK", reply = "Just cloth? I'll thank ye no' tae say that where my needles can hear ye.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "The anvil first. I'm Ironforge before I'm anything else.", next = "BACK", reply = "Spoken like a true son o' the mountain, an' I'll put the anvil front an' centre, wi' the elements round it like a crown.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The anvil first. I'm Ironforge before I'm anything else.", next = "BACK", reply = "Spoken like a true {g:son|daughter} o' the mountain, an' I'll put the anvil front an' centre, wi' the elements round it like a crown.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Put the gryphon on it. The Wildhammers kept the old ways alive.", next = "BACK", reply = "Ha, the old families will choke on their ale, an' I'll love every minute o' it, so a gryphon it is, wings an' all.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -943,7 +943,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Browns an' greys for the hills, white for the high snows, an' green if ye're bound for the Wetlands. An' I could put yer {pet} on a crest, if ye'd like, for I've stitched bears an' wolves an' one very difficult owl." },
       },
       choices = {
-        { text = "Put my beast on it, not my kills.", next = "BACK", reply = "That's a lovely thought, an' I'll stitch it wi' care, for a hunter who puts his beast on his tabard is a hunter worth his salt.", fx = { align = { honor = 1 } } },
+        { text = "Put my beast on it, not my kills.", next = "BACK", reply = "That's a lovely thought, an' I'll stitch it wi' care, for a hunter who puts their beast on their tabard is a hunter worth their salt.", fx = { align = { honor = 1 } } },
         { text = "Stitch my best trophy on it, big and proud.", next = "BACK", reply = "Big an' proud, eh? Well, I'll stitch it, but it'll take me a week, so mind ye dinnae get eaten by the next one before then.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

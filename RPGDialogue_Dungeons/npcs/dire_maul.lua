@@ -244,7 +244,7 @@ P:NPC {
       },
     },
     door = {
-      lines = { { id = "d_default", text = "When Zevrim falls, I will be free enough to smash the gate that holds the way to Alzzin. It will be the first thing I have done quickly in a thousand years." } },
+      lines = { { id = "d_default", text = "When Zevrim falls, I will be free enough to smash the gate that holds the way to Alzzin. It will be the first thing I have done quickly in ten thousand years." } },
       choices = { { text = "I look forward to it.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
     },
     age = {
@@ -263,7 +263,7 @@ P:NPC {
   topics = {
     warpwood = { { id = "yt_warp", text = "The Warpwood were my brothers. Now they are hollow and angry, and they do not know me." } },
     satyrs = { { id = "yt_satyr", text = "Satyrs are elves who sold themselves to demons. They smell of burnt moss and lies." } },
-    _none = { { id = "yt_none", text = "Hmm. I do not know that, small one. I have only stood here a thousand years, and that is not long enough to learn everything." } },
+    _none = { { id = "yt_none", text = "Hmm. I do not know that, small one. I have only stood here ten thousand years, and that is not long enough to learn everything." } },
     alzzin = { { id = "yt_alz", text = "Alzzin the Wildshaper wears many shapes and loves none of them. He is the root of the rot here." } },
   },
 }
@@ -774,7 +774,7 @@ P:NPC {
         { text = "Where do your provisions come from?", next = "xsource" },
         { text = "Do the ogres trouble your stores?", next = "xogres" },
         { text = "Is the demon's gift worth the cost?", next = "xdemon" },
-        { text = "I'm a night elf. We share a people, once.", next = "xkaldorei", when = { race = "NightElf" } },
+        { text = "I'm a night elf. We were one people, once.", next = "xkaldorei", when = { race = "NightElf" } },
         { text = "Who were you, before the stores?", next = "ywho" },
         { text = "What do you miss from the prince's old table?", next = "w8_tab" },
         { text = "Farewell.", next = "END" },
@@ -818,7 +818,7 @@ P:NPC {
     xdemon = {
       lines = { { id = "xde_default", text = "I am a provisioner, and I know what everything costs. The demon's gift keeps us alive, and some of us pay for it with more than coin, and I have stopped adding up the account." } },
       choices = {
-        { text = "No life is worth that price.", next = "BACK", reply = "Easily said by someone with a life of her own to keep.", fx = { align = { light = 1 } } },
+        { text = "No life is worth that price.", next = "BACK", reply = "Easily said by someone with a life of {g:his|her} own to keep.", fx = { align = { light = 1 } } },
         { text = "Survival comes first. Everything else after.", next = "BACK", reply = "That is the Shen'dralar creed, near enough, though we would never write it down.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1014,7 +1014,7 @@ P:NPC {
     vendetta = {
       lines = { { id = "v_default", text = "Ogres killed my brother, and I hate every brute of them, Gordok's lot here and Omokk's followers in Blackrock Spire alike. Kill them, lots of them, and bring me the beads they wear around their necks." } },
       choices = {
-        { text = "Revenge won't bring your friends back.", next = "BACK", reply = "No, and I doubt I'll feel any better. Bring me the beads anyway.", fx = { align = { light = 1 } } },
+        { text = "Revenge won't bring your brother back.", next = "BACK", reply = "No, and I doubt I'll feel any better. Bring me the beads anyway.", fx = { align = { light = 1 } } },
         { text = "Some debts are only paid in blood.", next = "BACK", reply = "Aye, and I'll be glad to see this one settled.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

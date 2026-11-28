@@ -636,7 +636,7 @@ P:NPC {
       big = true,
       lines = { { id = "gh_default", text = "Once, a young one, an' Talonaxe had the rider muckin' out the aviary for a month. Some folk say gryphons should be kept apart entirely, an' some say beasts should learn tae live together." } },
       choices = {
-        { text = "Keep them apart. It's safer for everyone.", next = "BACK", reply = "Aye, they would, an' I've said so tae Talonaxe. He listened, for once.", fx = { align = { order = 1 } } },
+        { text = "Keep them apart. It's safer for everyone.", next = "BACK", reply = "Aye, it is, an' I've said so tae Talonaxe. He listened, for once.", fx = { align = { order = 1 } } },
         { text = "Let them learn. That's the wild's way.", next = "BACK", reply = "Aye, maybe, but the rider who mucked out the aviary for a month would argue wi' ye. So would I.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

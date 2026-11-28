@@ -336,7 +336,7 @@ P:NPC {
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad is the lich who called Archimonde into this world at Dalaran, and the mountain paid for it. He leads the plague from Naxxramas now, and I would very much like to finish what Hyjal began." } },
     tyrande = {
       { id = "tp_tyrande", text = "The High Priestess does not trust me, and she is right not to. I would rather be distrusted by her than trusted by most." },
-      { id = "tp_tyrande2", when = { race = "NightElf" }, text = "Your Sentinels watch me as though I might turn at any moment, sister. Tell your High Priestess that I have not turned yet." },
+      { id = "tp_tyrande2", when = { race = "NightElf" }, text = "Your Sentinels watch me as though I might turn at any moment, {g:brother|sister}. Tell your High Priestess that I have not turned yet." },
     },
     sylvanas = { { id = "tp_sylvanas", text = "The banshee queen of the Forsaken was once the Ranger-General of Quel'Thalas, and the Scourge made her what she is. I know something of being changed into a weapon, so I watch her closely." } },
     thrall = { { id = "tp_thrall", text = "The orcs fought beside us on this mountain because Thrall chose to bring them. Whatever they are doing in Ashenvale now, that choice was made, and it held." } },
@@ -450,7 +450,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     op_r2 = {
-      lines = { { id = "op_r2_default", text = "So say the wild gods, in our way. The Archdruid did not come to ask us." } },
+      lines = { { id = "op_r2_default", text = "So say the Wild Gods, in our way. The Archdruid did not come to ask us." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     op_r3 = {
@@ -486,7 +486,7 @@ P:NPC {
       again = { { id = "h_again", text = "Another question. Ravens are patient, little one; ask it." } },
       choices = {
         { text = "How could you feel the thorn fall?", next = "dd_celastrus", when = { questDone = TODO_QUEST("Celastrus the Bitter") } },
-        { text = "What do the wild gods make of Teldrassil?", next = "op_ask" },
+        { text = "What do the Wild Gods make of Teldrassil?", next = "op_ask" },
         { text = "This Cradle of Tranquility feels strangely calm.", next = "cradle" },
         { text = "Why do you allow the demon hunter here?", next = "maerion" },
         { text = "What did you see when the Legion came?", next = "legion" },

@@ -72,7 +72,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     shop = {
-      lines = { { id = "s_default", text = "Gruham said there was coin in a port where every ship needs rope an' every traveller forgets his waterskin, an' he was right, bless him. We came down from Loch Modan when Gimlok was a babe." } },
+      lines = { { id = "s_default", text = "Gruham said there was coin in a port where every ship needs rope an' every traveller forgets his waterskin, an' he was right, bless him. We came down from Dun Modr when Gimlok was a babe." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     home = {
@@ -143,7 +143,7 @@ P:NPC {
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "Ye've a proper beard! My da says mine will come in when I stop askin' about it." },
+      text = "{g:Ye've a proper beard|Ye've proper dwarf braids}! My da says my beard will come in when I stop askin' about it." },
   },
   start = "hello",
   nodes = {

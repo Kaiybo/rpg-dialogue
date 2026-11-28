@@ -284,7 +284,7 @@ P:NPC {
       },
       choices = {
         { text = "Then show him no mercy. Destroy him.", next = "BACK", reply = "That is my wish too, and I would see it done, though the priestesses would frown at me for saying so.", fx = { align = { light = -1 } } },
-        { text = "Elune's mercy shouldn't have limits.", next = "BACK", reply = "Perhaps it shouldn't, and perhaps I am too young to understand, but I have seen what he did to the caves.", fx = { align = { light = 1 } } },
+        { text = "Elune's mercy shouldn't have limits.", next = "BACK", reply = "Perhaps it shouldn't, and perhaps I am too bitter to understand, but I have seen what he did to the caves.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -471,7 +471,7 @@ P:NPC {
     },
     w7_train2 = {
       lines = {
-        { id = "w7_train2_l1", text = "Names of stars, mostly, and the roads below, and sometimes a song I learned as a girl in Auberdine. The words don't matter; what matters is that my voice is the same every time, so the bird knows the sky is the same every time too." },
+        { id = "w7_train2_l1", text = "Names of stars, mostly, and the roads below, and sometimes a song I learned as a boy in Auberdine. The words don't matter; what matters is that my voice is the same every time, so the bird knows the sky is the same every time too." },
         { id = "w7_train2_l2", when = { race = "NightElf" }, text = "Old star-names, the ones our grandmothers taught us under the boughs of Ashenvale. You know them, so if a bird ever balks under you, say Elune's names softly in its ear, and it will remember me." },
       },
       choices = {
@@ -488,7 +488,7 @@ P:NPC {
       },
     },
     npoint = {
-      lines = { { id = "npoint_d", text = "Corporal Melkins keeps the watch, and Talendria pays the bounties on centaur, which keeps the Kolkar wary of our walls. We're a handful of soldiers and a few of my people at the end of a long road, and the birds are the only thing that makes us feel less alone." } },
+      lines = { { id = "npoint_d", text = "Corporal Melkins keeps the watch and pays the bounties on centaur, which keeps the Kolkar wary of our walls. We're a handful of soldiers and a few of my people at the end of a long road, and the birds are the only thing that makes us feel less alone." } },
       choices = {
         { text = "A small post for a large country.", next = "npoint_small" },
         { text = "Why hold this place at all?", next = "npoint_why" },
@@ -518,7 +518,7 @@ P:NPC {
       },
     },
     fires_stop = {
-      lines = { { id = "fires_stop_d", text = "Vahlarriel Demonslayer has, and a few of the braver soldiers with her, though none of them speaks much of what they found. If you mean to go yourself, come to me after, and I'll fly you somewhere green to wash the smell out." } },
+      lines = { { id = "fires_stop_d", text = "Vahlarriel Demonslayer has, and a few of the braver soldiers with him, though none of them speaks much of what they found. If you mean to go yourself, come to me after, and I'll fly you somewhere green to wash the smell out." } },
       choices = {
         { text = "I'll hold you to that.", next = "BACK" },
         { text = "Another question, then.", next = "BACK" },

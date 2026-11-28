@@ -159,7 +159,7 @@ P:NPC {
         { id = "xt_default", text = "Maybe they are, and maybe the Earth Mother weeps for them, but I don't. A sick wolf that bites a child still gets put down, and Ror is a sick wolf." },
       },
       choices = {
-        { text = "Then put it down cleanly, and mourn what it was.", next = "BACK", reply = "I'll mourn it after, maybe, tauren. Bring me its hand first.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then put it down cleanly, and mourn what it was.", next = "BACK", reply = "I'll mourn it after, maybe, tauren. Bring me its claw first.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You're right. Sick or not, it dies.", next = "BACK", reply = "You understand, then. Sick or wicked, it took him from me, and it dies.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

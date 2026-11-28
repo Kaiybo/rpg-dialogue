@@ -55,7 +55,7 @@ P:NPC {
     },
     dw_elves2 = {
       lines = {
-        { id = "dw_elves2_default", text = "No' since Quel'Thalas left the Alliance after the war, an' no' many before that. I keep their bows on the wall an' their names in my head, which is more than their own kings did for us." },
+        { id = "dw_elves2_default", text = "Few enough since Quel'Thalas left the Alliance after the war, an' no' many before that. I keep their bows on the wall an' their names in my head, which is more than their own kings did for us." },
       },
       choices = {
         { text = "You sound bitter about it, Marek.", next = "BACK", reply = "Bitter? No, just old, an' I remember who stood wi' us. That's all a lodge like this is, a memory wi' a roof on it." },
@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "Then set me the harder test. I'll meet it.", next = "BACK", reply = "Bold. Hunt the loch's big crocolisks first, then come back an' tell me it was nothin'.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Boasting's half the fun of the hunt, Marek.", next = "BACK", reply = "Half the fun an' all the trouble. Daryl's the same, an' she's been bitten twice this year.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
+        { text = "Boasting's half the fun of the hunt, Marek.", next = "BACK", reply = "Half the fun an' all the trouble. Daryl's the same, an' he's been bitten twice this year.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
         { text = "Something else, Marek.", next = "BACK" },
       },
     },
@@ -143,7 +143,7 @@ P:NPC {
         { id = "h_nelf", when = { race = "NightElf" },
           text = "A night elf! We get more high elves than your kind at this lodge, for the place was named for their rangers, but a good eye's a good eye." },
         { id = "dd_challenge", when = { questDone = TODO_QUEST("A Hunter's Challenge") },
-          text = "Daryl's been boastin' that ye beat her elder boar challenge inside the time. If ye did, ye've earned a wee bit o' my approval, an' I dinnae hand that out for free." },
+          text = "Daryl's been boastin' that ye beat his elder boar challenge inside the time. If ye did, ye've earned a wee bit o' my approval, an' I dinnae hand that out for free." },
       },
       again = {
         { id = "h_again", text = "What else? The fire's warm an' I've nowhere tae be." },

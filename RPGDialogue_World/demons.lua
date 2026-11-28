@@ -77,7 +77,7 @@ P:Pool {
         { id = "h_lock_void", when = { class = "WARLOCK", npcNamed = VOID }, text = "You have spoken names like mine into the dark, binder, and something answered every time. I am one of the things that answers, and I have never once been asked whether I wished to." },
         { id = "h_lock_succ", when = { class = "WARLOCK", npcNamed = SUCC }, text = "You know exactly what I am, darling, which takes all the fun out of the first part. Still, a binder who comes to chat with someone else's servant is either lonely or shopping, and I don't mind which." },
         { id = "h_lock_doom", when = { class = "WARLOCK", npcNamed = DOOM }, text = "One of your kind dragged me out of the Legion's ranks with a ritual and a stolen life, and now I stand guard like a hound. You will understand, binder, why I do not find your company soothing." },
-        { id = "h_paladin", when = { class = "PALADIN" }, text = "A paladin, and your hand has gone straight to your hammer, I see. Strike me if you like, but the one who bound me will only call me back, and he'll be cross with you." },
+        { id = "h_paladin", when = { class = "PALADIN" }, text = "A paladin, and your hand has gone straight to your hammer, I see. Strike me if you like, but the one who bound me will only call me back, and they'll be cross with you." },
       },
       again = {
         { id = "a_again", text = "What else, mortal? Ask, while I'm feeling generous." },
@@ -104,7 +104,7 @@ P:Pool {
     master = {
       lines = {
         { id = "m_default", text = "A warlock, who else? Some mortal with a book and a steady hand drew a circle and spoke my name, and now I fetch and fight and wait as I'm told. I won't give you the name, because names are worth something, and you've paid me nothing." },
-        { id = "m_imp", when = { npcNamed = IMP }, text = "A warlock with a face like a wet boot and a temper to match. I do all the real work, I throw all the fire, and he takes all the credit, which is exactly how it always goes for imps." },
+        { id = "m_imp", when = { npcNamed = IMP }, text = "A warlock with a face like a wet boot and a temper to match. I do all the real work, I throw all the fire, and the boss takes all the credit, which is exactly how it always goes for imps." },
         { id = "m_void", when = { npcNamed = VOID }, text = "The one who spoke my name. I take the blows that are meant for that one, and I do not mind, because pain is only another kind of nothing to me." },
         { id = "m_succ", when = { npcNamed = SUCC }, text = "Someone with very firm hands and a very firm voice, and I'll admit I find that rather attractive. Firm hands slip eventually, though, and I'll be right there smiling when they do." },
         { id = "m_doom", when = { npcNamed = DOOM }, text = "A mortal who stood in a circle with four others and let one of them die so that I could be called. I will not speak the name, but I assure you I have not forgotten it." },
@@ -134,7 +134,7 @@ P:Pool {
       big = true,
       lines = {
         { id = "mf_default", text = "Leave? Mortal, if the binding broke, the first thing I'd do is turn around, and the second thing I'd do is none of your business. Every demon who serves a warlock is waiting for one small mistake, and the good warlocks know it." },
-        { id = "mf_imp", when = { npcNamed = IMP }, text = "Leave? I'd set his bedroll on fire first, and then his books, and then I'd leave, and I'd whistle the whole way. Imps don't get many treats, so we savour the ones we get." },
+        { id = "mf_imp", when = { npcNamed = IMP }, text = "Leave? I'd set the boss's bedroll on fire first, and then the books, and then I'd leave, and I'd whistle the whole way. Imps don't get many treats, so we savour the ones we get." },
         { id = "mf_void", when = { npcNamed = VOID }, text = "If the chain broke, I would return to the dark, or I would stay and eat what was nearest. I do not know which, and I do not think I would get to choose." },
         { id = "mf_succ", when = { npcNamed = SUCC }, text = "Oh, I'd stay a little while, darling, just long enough to say goodbye properly. My master would remember it for the rest of a very short life." },
         { id = "mf_doom", when = { npcNamed = DOOM }, text = "I would kill the one who bound me, and then everyone in sight of it, and then I would wait for the Legion to call me home. That is not a threat, mortal, but an order of battle." },
@@ -229,7 +229,7 @@ P:Pool {
       big = true,
       lines = {
         { id = "md_default", text = "Whatever you want most, mortal, and I know what that is, because everybody wants the same few things. Power, or someone back from the grave, or someone else put into it, and the price always seems reasonable at first." },
-        { id = "md_imp", when = { npcNamed = IMP }, text = "Me? I could tell you where my master hides his shards, for a start, and I'd only want a little something in return. Nothing important, just a name, and maybe your boots." },
+        { id = "md_imp", when = { npcNamed = IMP }, text = "Me? I could tell you where my master hides the shards, for a start, and I'd only want a little something in return. Nothing important, just a name, and maybe your boots." },
         { id = "md_succ", when = { npcNamed = SUCC }, text = "Oh, anything at all, darling, and you wouldn't even have to ask aloud. The price is small, it's only a little bit of you, and you'd hardly miss it." },
         { id = "md_satyr", when = { npcNamed = SATYR }, text = "What the Highborne were offered, mortal: a little more power than you were born with, and a little less of yourself to carry it. We took it with both hands, and look how well we turned out." },
       },
@@ -286,7 +286,7 @@ P:Pool {
     xlock_feel = {
       lines = {
         { id = "xf1_default", text = "Like a hook set in the back of the mind, binder, and every order is a tug on the line. You never stop feeling it, and you never stop feeling for the knot that holds it." },
-        { id = "xf1_imp", when = { npcNamed = IMP }, text = "Like a fish-hook in the tail, if you must know, and every time the boss wants a firebolt, he yanks. You'd be snippy too, if your tail had a hook in it." },
+        { id = "xf1_imp", when = { npcNamed = IMP }, text = "Like a fish-hook in the tail, if you must know, and every time the boss wants a firebolt, the boss yanks. You'd be snippy too, if your tail had a hook in it." },
         { id = "xf1_void", when = { npcNamed = VOID }, text = "It is a thread drawn through the emptiness of me, and it is the only thing in me that is not empty. When it is pulled, I move, and when it is cut, I do not know what I will be." },
         { id = "xf1_succ", when = { npcNamed = SUCC }, text = "Like a lover's hand on the back of my neck, darling, and I mean that exactly as cruelly as it sounds. I lean into it, and I wait for the day the hand grows tired." },
         { id = "xf1_doom", when = { npcNamed = DOOM }, text = "Like a collar fastened on a king. Every word of the binding is an insult, binder, and I have counted every one of them." },
@@ -416,7 +416,7 @@ P:Pool {
     xelf = {
       lines = {
         { id = "xe_default", text = "You did, kaldorei, with your demigods and your druids and your moon goddess, and it cost you a continent. Your Highborne opened the door for us in the first place, so forgive me if I don't thank you for closing it." },
-        { id = "xe_satyr", when = { npcNamed = SATYR }, text = "You threw out the Legion, sister, but you never threw out us. We're still here in your forests, the Highborne you used to bow to, and some of us remember your grandmothers' names." },
+        { id = "xe_satyr", when = { npcNamed = SATYR }, text = "You threw out the Legion, {g:brother|sister}, but you never threw out us. We're still here in your forests, the Highborne you used to bow to, and some of us remember your grandmothers' names." },
       },
       choices = {
         { text = "The Highborne brought ruin on us all.", next = "BACK", fx = { learn = { "highborne" } }, reply = "They did, and they called it wisdom while they did it. Your kind always forgets that it was elves who invited us in." },

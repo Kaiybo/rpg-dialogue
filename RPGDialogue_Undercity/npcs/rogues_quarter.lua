@@ -192,7 +192,7 @@ P:NPC {
     },
     w3_look = {
       lines = {
-        { id = "w3_look_1", text = "Every good one can. I kept my lord alive for eleven years by feeling looks, and the one time I ignored the itch, I was arguing with his steward about a bill." },
+        { id = "w3_look_1", text = "Every good one can. I kept my lord alive for eleven years by feeling looks, and the one time I ignored the itch, a cutpurse had his signet ring while I argued with his steward about a bill." },
       },
       choices = {
         { text = "A costly bill. Something else.", next = "BACK" },

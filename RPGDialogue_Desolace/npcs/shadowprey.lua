@@ -77,7 +77,7 @@ P:NPC {
     },
     w7_shell = {
       lines = {
-        { id = "w7_shell_l1", text = "Sikewa buys dem for her stew, Wulan buys de best ones for herself, and de rest I trade to de Gizelton caravan for things I be too lazy to make. Everybody eats, mon, and I never once got my feet wet." },
+        { id = "w7_shell_l1", text = "Sikewa buys dem for her stew, Wulan buys de best ones for himself, and de rest I trade to de Gizelton caravan for things I be too lazy to make. Everybody eats, mon, and I never once got my feet wet." },
       },
       choices = {
         { text = "How did you learn about the bubble fissures?", next = "w7_shell2" },

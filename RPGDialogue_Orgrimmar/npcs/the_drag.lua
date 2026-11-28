@@ -627,7 +627,7 @@ P:NPC {
     song_tauren = {
       lines = { { id = "st_default", text = "You'd be the third tauren to try, and the other two left looking sorry for me. Go on, then, but slowly, and don't laugh when I get the words wrong." } },
       choices = {
-        { text = "I won't laugh. Every voice honors the Earthmother.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "I won't laugh. Every voice honors the Earth Mother.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I'll only laugh a little.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },

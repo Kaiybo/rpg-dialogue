@@ -87,7 +87,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_troll_default", text = "The Darkspear be jungle trolls and we be forest trolls, so we argue about everything from the loa to the proper way to cook a raptor. But they kept faith with Thrall and so do we, and that makes us closer kin than the Vilebranch who share our blood." } },
       choices = {
-        { text = "Oaths matter more than blood. The Horde comes first.", next = "BACK", reply = "Dat be de Revantusk way too, mon, and it cost us plenty. Good to hear it from a Darkspear mouth.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Oaths matter more than blood. The Horde comes first.", next = "BACK", reply = "Dat be de Revantusk way too, mon, and it cost us plenty. Good to hear it from you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Trolls should look after trolls before they look after orcs.", next = "BACK", reply = "Many of my people say de same, and I hit dem for it. De orcs stood with us when nobody else would.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -317,7 +317,7 @@ P:NPC {
       },
     },
     malkhor = {
-      lines = { { id = "mk_default", text = "My guard captain, and Huntsman Markhor's twin. The Vilebranch did not want him for any altar, so they killed him where he stood and fed him to their beasts, and his post be empty now." } },
+      lines = { { id = "mk_default", text = "My guard captain, and Huntsman Markhor's twin. The Vilebranch did not want him for any altar, so they killed him quick on that hill and fed him to their beasts, and his post be empty now." } },
       choices = {
         { text = "Who will take his post?", next = "malkhor_job" },
         { text = "Something else.", next = "BACK" },
@@ -443,7 +443,7 @@ P:NPC {
       { id = "fr_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You keep your word and you fight straight, mon, and dat be all a troll ask of a friend. You got mine, and you got my people's." },
     },
     never_told = {
-      { id = "nt_1", text = "I was de one who sent my mate to scout Jintha'Alor, mon, de night dey took him. My people think he went on his own, and I never told dem different." },
+      { id = "nt_1", text = "I was de one who sent my mate out to de gate, mon, de night dey came for him. My people think he went on his own, and I never told dem different." },
       { id = "nt_2", text = "Some nights I dream of de old Amani days, when de forest trolls were strong and nobody called us weak. Den I wake and remember why we left all dat behind." },
     },
     _gated = {
@@ -617,15 +617,15 @@ P:NPC {
     mh_tame = {
       lines = { { id = "mht_default", text = "A Silvermane stalker, if you can find one that lets you near, because they be patient and quick and they strike from the brush like the Vilebranch do. Owlbeasts, no, mon, they be too mad, and you leave the gryphons to the dwarves, for a gryphon never forget who caged it." } },
       choices = {
-        { text = "A stalker, then. Patient and quick.", next = "BACK", reply = "Good choice. Feed it well and it will hunt beside you longer than most trolls live.", fx = { trait = { cautious = 1 } } },
-        { text = "I'd take a gryphon, if I could.", next = "BACK", reply = "Then the Wildhammer would hunt you to the end of the world, and I would not blame them.", fx = { trait = { brave = 1 } } },
+        { text = "A stalker, then. Patient and quick.", next = "BACK", reply = "Good choice, mon. Feed it well and it hunt beside you longer dan most trolls live.", fx = { trait = { cautious = 1 } } },
+        { text = "I'd take a gryphon, if I could.", next = "BACK", reply = "Den de Wildhammer hunt you to de end of de world, mon, and I not blame dem.", fx = { trait = { brave = 1 } } },
       },
     },
     mh_know = {
       lines = { { id = "mhk_default", text = "That a hunter be only as good as the last thing he walked away from. You got your mail and your traps and your beast, and that be fine, but out here you learn when to lie down and let the danger pass, and when to stand, and the trainers can't teach you that." } },
       choices = {
-        { text = "Pride gets hunters killed. I know when to lie low.", next = "BACK", reply = "Then you will live long in these hills, hunter.", fx = { align = { honor = -1 } } },
-        { text = "A hunter who hides isn't much of a hunter.", next = "BACK", reply = "My brother said that, mon, and the Vilebranch made sure he never said it twice.", fx = { align = { honor = 1 } } },
+        { text = "Pride gets hunters killed. I know when to lie low.", next = "BACK", reply = "Den you live long in dese hills, hunter.", fx = { align = { honor = -1 } } },
+        { text = "A hunter who hides isn't much of a hunter.", next = "BACK", reply = "My brother said dat, mon, and de Vilebranch made sure he never said it twice.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1987,7 +1987,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "If they mind, they've a funny way of showing it, because they keep the waves calm off this pier and send me nothing but small fry. I think that grouper has a spirit of its own, and it's the stubbornest one on the coast." } },
       choices = {
-        { text = "Be patient and respectful, and the sea will reward you.", next = "BACK", reply = "They do, aye, and I'll keep waiting. I've had a bite from her twice this spring, and the second time she took my best hook with her.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Be patient and respectful, and the sea will reward you.", next = "BACK", reply = "It will, aye, and I'll keep waiting. I've had a bite from it twice this spring, and the second time it took my best hook with it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Forget patience. Net the whole cove and be done with it.", next = "BACK", reply = "Net the cove, and the sea would net you back, I think. I'll stick with the line.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -2005,7 +2005,7 @@ P:NPC {
         { id = "h_night", when = { timeOfDay = "night" },
           text = "Wind riders sleep, the trolls sleep, and the grouper is somewhere out there laughing at me. Where do you need to go?" },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" },
-          text = "A mage, eh? Don't you dare freeze my pier, {class}, because that grouper is down there somewhere and I want him fair and square." },
+          text = "A mage, eh? Don't you dare freeze my pier, {class}, because that grouper is down there somewhere and I want it fair and square." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" },
           text = "You sneak up on an orc fishin', you get a hook in the ear, {class}. Sit down, and keep your shadow off the water." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior, and you want to fly somewhere and hit something, I'd wager. Lok'tar, but wait till I finish this cast, because the grouper is close today, and I can feel it in the line." },

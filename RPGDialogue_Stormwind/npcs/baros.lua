@@ -89,7 +89,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Older cellars than anyone admits to, and the Lamb's crypt is the deepest of them, which your servant seems to know already from the way it keeps looking at the floor. The Quarter's masters wouldn't let my men dig below a certain line, and having seen that thing up close, I'm beginning to understand why." },
       },
       choices = {
-        { text = "Then keep the plans closed. Some doors should stay forgotten.", next = "BACK", reply = "They do, and I'll sleep easier for it. There are doors down there that I'd rather nobody remembered, even me.", fx = { align = { order = 1 } } },
+        { text = "Then keep the plans closed. Some doors should stay forgotten.", next = "BACK", reply = "They should, and I'll sleep easier for it. There are doors down there that I'd rather nobody remembered, even me.", fx = { align = { order = 1 } } },
         { text = "Show me the old plans, Baros. I'll find those doors myself.", next = "BACK", reply = "You'll not find them in this office, and if you go poking under the Lamb, you'll be on your own when the floor gives.", fx = { align = { order = -1 } } },
         { text = "Something else, Baros.", next = "BACK" },
       },
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The gates, always, because every wall I've drawn means nothing if the gate gives. The old city fell from the inside, though, so I check every street I lay out for where a mob could gather." } },
       choices = {
         { text = "A gate is only as good as the soldier standing in it.", next = "BACK", reply = "Aye, that's so, and the best gate in the world won't hold if the man behind it doesn't. Still, I'd rather give him good stone to stand behind.", fx = { align = { order = 1 } } },
-        { text = "Stone does the work. Soldiers just fill the gaps.", next = "BACK", reply = "Spoken like a mason's son, and I'll not argue. Just don't say it in front of the Stormwind Guard; they're touchy about it.", fx = { align = { order = -1 } } },
+        { text = "Stone does the work. Soldiers just fill the gaps.", next = "BACK", reply = "Spoken like a {g:mason's son|mason's daughter}, and I'll not argue. Just don't say it in front of the Stormwind Guard; they're touchy about it.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -447,7 +447,7 @@ P:NPC {
       },
     },
     dwarf_stone = {
-      lines = { { id = "dwarf_stone_l", text = "For human stone, he says, and I'll take it, because I copied half of them from drawings of Ironforge's Great Forge. Edwin used to say a dwarf would see through every shortcut we took, and you're squinting at the third one now." } },
+      lines = { { id = "dwarf_stone_l", text = "For human stone, {g:he|she} says, and I'll take it, because I copied half of them from drawings of Ironforge's Great Forge. Edwin used to say a dwarf would see through every shortcut we took, and you're squinting at the third one now." } },
       choices = {
         { text = "Which shortcut?", next = "dwarf_stone2" },
         { text = "I'll say nothing, Master Alexston.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },

@@ -323,7 +323,7 @@ P:NPC {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "A Darkspear, out here on de dusty road! How be Sen'jin, mon? Still smellin' of fish?" },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "An orc with one little pouch on his belt. Mon, you people carry an axe de size of a door and nowhere to put your lunch." },
+      text = "An orc with one little pouch on {g:his|her} belt. Mon, you people carry an axe de size of a door and nowhere to put your lunch." },
     { id = "n_rich", cat = "purse", when = { money = { min = 500000 } },
       text = "Ooh, I hear dat purse from here, mon. All dat gold and still de same old sack? Treat yourself." },
   },
@@ -510,7 +510,7 @@ P:NPC {
       lines = { { id = "w5_drinkers2_l", text = "A little, for the watch, and only the watch. A grunt who drinks my full grog at dusk is no use on a wall at midnight, and Thork knows exactly whose barrel to blame. The caravan drivers get it neat. They've earned it." } },
       choices = {
         { text = "Good. A drunk guard gets everyone killed.", next = "BACK", reply = "That's what Thork said, nearly word for word, and with his hand on his axe.", fx = { align = { order = 1 } } },
-        { text = "A grunt off duty should drink what he pays for.", next = "BACK", reply = "Tell him that, and I'll tell Thork who said it.", fx = { align = { order = -1 } } },
+        { text = "A grunt off duty should drink what he pays for.", next = "BACK", reply = "Say that to Thork, then, and I'll make sure he knows who said it.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1702,7 +1702,7 @@ P:NPC {
       choices = { { text = "Learn. I'll argue for free. Something else.", next = "BACK" } },
     },
     tauren = {
-      lines = { { id = "ta_default", text = "Hey, don't sell yourself short, big guy, so to speak. Had a tauren through here last year, built the cleanest gearbox I ever saw, used a splinter for a screwdriver. Patience beats small fingers. Ya got the patience, I got the tiny tools, and I rent 'em reasonable." } },
+      lines = { { id = "ta_default", text = "Hey, don't sell yourself short, {g:big guy|big lady}, so to speak. Had a tauren through here last year, built the cleanest gearbox I ever saw, used a splinter for a screwdriver. Patience beats small fingers. Ya got the patience, I got the tiny tools, and I rent 'em reasonable." } },
       choices = { { text = "Then I'll rent the tools. Something else.", next = "BACK" } },
     },
   },
@@ -1816,7 +1816,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     further = {
-      lines = { { id = "fu_default", text = "Not from me, past a point. I'm a field smith; I know mending and plain honest steel. For the fine work, go to Saru Steelfury in Orgrimmar's Valley of Honor, and when she's done with you, the masters at the Burning Anvil will ask you to choose between armor and arms." } },
+      lines = { { id = "fu_default", text = "Not from me, past a point. I'm a field smith; I know mending and plain honest steel. For the fine work, go to Saru Steelfury in Orgrimmar's Valley of Honor, and when he's done with you, the masters at the Burning Anvil will ask you to choose between armor and arms." } },
       choices = { { text = "Orgrimmar, then. Something else.", next = "BACK" } },
     },
     warrior = {
@@ -1856,7 +1856,7 @@ P:NPC {
     },
   },
   topics = {
-    internment = { { id = "tp_internment", text = "I learned to mend in the camps, with a rock for a hammer. A real anvil still feels like a gift, even on the bad days." } },
+    internment = { { id = "tp_internment", text = "My father learned to mend in the camps, with a rock for a hammer, so a real anvil still feels like a gift to me, even on the bad days." } },
     centaur = { { id = "tp_centaur", text = "Kolkar. They fight from the gallop, and whatever they hit, they hit with a horse's weight behind it. I've seen a shield folded like a blanket." } },
     quilboar = { { id = "tp_quilboar", text = "Their spearheads are soft iron with thorn bound round it. Bad metal. I must have melted down a thousand." } },
     thrall = { { id = "tp_thrall", text = "The Warchief put the Crossroads here because every road meets at it. I only wish he'd put a second smith here as well." } },
@@ -3254,7 +3254,7 @@ P:NPC {
       choices = { { text = "I may go. Something else, Gahroot.", next = "BACK" } },
     },
     cook = {
-      lines = { { id = "co_default", text = "Only for myself, and badly! My wife says I can take a zhevra apart with my eyes closed and then burn its leg with my eyes open. Innkeeper Byula feeds the camp, and I bring her the cuts, and we both pretend she does not need my advice." } },
+      lines = { { id = "co_default", text = "Only for myself, and badly! My wife says I can take a zhevra apart with my eyes closed and then burn its leg with my eyes open. Innkeeper Byula feeds the camp, and I bring him the cuts, and we both pretend he does not need my advice." } },
       choices = {
         { text = "Does she take your advice?", next = "cook2" },
         { text = "A butcher who can't cook. That's a fine joke.", next = "cook2" },
@@ -3262,7 +3262,7 @@ P:NPC {
       },
     },
     cook2 = {
-      lines = { { id = "co2_default", text = "Never, and she is right not to. Byula knows what a cut will do over a fire, and I only know where it was on the beast. Between us the camp eats well, and that is what matters, not which of us is cleverer." } },
+      lines = { { id = "co2_default", text = "Never, and he is right not to. Byula knows what a cut will do over a fire, and I only know where it was on the beast. Between us the camp eats well, and that is what matters, not which of us is cleverer." } },
       choices = {
         { text = "I'm tauren. My mother cut and cooked both.", next = "BACK", reply = "Then your mother was a better tauren than I am, and I would be glad to have met her.", when = { race = "Tauren" } },
         { text = "Something else, then.", next = "BACK" },
@@ -4194,7 +4194,7 @@ P:NPC {
         { id = "h_again3", text = "Go on. Magaz says I talk too much, but she is not listening just now." },
       },
       choices = {
-        { text = "Careful study leads to great discoveries.", next = "BACK", reply = "It does! Master Strahd says so.", fx = { align = { order = 1 } } },
+        { text = "Careful study leads to great discoveries.", next = "BACK", reply = "It does! Master Strahad says so.", fx = { align = { order = 1 } } },
         { text = "Study is a waste. Action matters.", next = "BACK", reply = "Please mind the chalk.", fx = { align = { order = -1 } } },
         { text = "What brought you to study under Strahad?", next = "why" },
         { text = "A human, an orc and a Forsaken share this circle.", next = "three" },
@@ -4452,7 +4452,7 @@ P:NPC {
       lines = { { id = "w5_own_l", text = "Not yet, much to my regret. Master Strahad forbids it until my binding is perfect, and he is quite right to. A felhound that slips its leash in a town full of goblin engineers would make a remarkable meal of their enchanted trinkets, and then of the goblins." } },
       choices = {
         { text = "And when your binding is perfect?", next = "w5_own2" },
-        { text = "A felhound would make short work of Scarlet mages.", next = "BACK", when = { race = "Scourge" }, reply = "It would, sister. I have thought of little else on long evenings." },
+        { text = "A felhound would make short work of Scarlet mages.", next = "BACK", when = { race = "Scourge" }, reply = "It would, {g:brother|sister}. I have thought of little else on long evenings." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -4643,7 +4643,7 @@ P:NPC {
       choices = { { text = "A small blessing. Something else.", next = "BACK" } },
     },
     disciples = {
-      lines = { { id = "di_default", text = "They are divided, as I am. Nalpak lets me be, Ebru disapproves and says so kindly, and the night elf Muyoh says nothing at all, which is perhaps the most honest answer. They are druids, and they wish the caverns healed, not harvested." } },
+      lines = { { id = "di_default", text = "They are divided, as I am. Nalpak lets me be, Ebru disapproves and says so kindly, and Muyoh says nothing at all, which is perhaps the most honest answer. They are druids, and they wish the caverns healed, not harvested." } },
       choices = {
         { text = "Do you think the caverns can be healed?", next = "disciples2" },
         { text = "They're right. Harvesting corruption feeds it.", next = "disciples2" },

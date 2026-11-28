@@ -126,7 +126,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_kazzak", when = { killed = { name = "Kazzak" } },
-          text = "So, the great demon in the Scar has been thrown down, and you were there. Kum'isha remembers when such things walked her world by the hundred, so do not expect Kum'isha to dance, but Kum'isha is glad." },
+          text = "So, the great demon in the Scar has been thrown down, and you were there. Kum'isha remembers when such things walked his world by the hundred, so do not expect Kum'isha to dance, but Kum'isha is glad." },
         { id = "h_shamancl", when = { class = "SHAMAN", faction = "Horde" }, text = "A shaman. The orc shamans spoke to the elements on my world once, before they found darker teachers, and my people paid for that lesson." },
         { id = "h_warcl", when = { class = "WARRIOR" },
           text = "A warrior, and you smell of iron and greed together, as all your kind do. You would cut down anything that stood between you and a prize." },
@@ -363,7 +363,7 @@ P:NPC {
       { id = "cf_2", text = "Kum'isha had a name before Kum'isha, a longer one, and a family who said it. He stopped using it when there was no one left to say it to him." },
     },
     trust = {
-      { id = "tr_1", text = "Trust no one in these wastes, {race}, and trust Kum'isha least of all where crystals are concerned. Still, the dwarf Enohar pays what he promises, which is more than most." },
+      { id = "tr_1", text = "Trust no one in these wastes, {race}, and trust Kum'isha least of all where crystals are concerned. Still, the dwarf Enohar pays what she promises, which is more than most." },
       { id = "tr_2", text = "The mages at Nethergarde mean well, and they are fools, and they are honest. Kum'isha would trust them with his life and never with his crystals." },
     },
     watchout = {

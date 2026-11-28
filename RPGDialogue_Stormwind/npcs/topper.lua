@@ -56,7 +56,7 @@ P:NPC {
   },
 
   react = {
-    { id = "r_stealth", on = "stealth", text = "Now where did they go? Twenty years of watching purses, and I still can't see the ones who don't want to be seen." },
+    { id = "r_stealth", on = "stealth", text = "Now where did they go? Six years of watching purses, and I still can't see the ones who don't want to be seen." },
   },
 
   start = "hello",
@@ -1099,7 +1099,7 @@ P:NPC {
       },
     },
     k_forsaken = {
-      lines = { { id = "kf_default", text = "Because you look the way I feel some mornings, friend, and I've never had the heart to flinch at a mirror. Were you a farmer, before? You've got the shoulders of a man who hauled sacks." } },
+      lines = { { id = "kf_default", text = "Because you look the way I feel some mornings, friend, and I've never had the heart to flinch at a mirror. Were you a farmer, before? You've got the shoulders of {g:a man|a woman} who hauled sacks." } },
       choices = {
         { text = "I was. In Lordaeron, before the plague.", next = "k_forsaken2" },
         { text = "I don't remember what I was.", next = "k_forsaken2" },
@@ -1107,7 +1107,7 @@ P:NPC {
     },
     k_forsaken2 = {
       big = true,
-      lines = { { id = "kf2_default", text = "Then we're kin of a sort, friend, two men who lost the ground under them and kept walking about on it anyway. I won't tell the guards you were here, and I'll say a little prayer for whoever you used to be." } },
+      lines = { { id = "kf2_default", text = "Then we're kin of a sort, friend, two souls who lost the ground under them and kept walking about on it anyway. I won't tell the guards you were here, and I'll say a little prayer for whoever you used to be." } },
       choices = {
         { text = "Keep your prayers. The Light abandoned us.", next = "BACK", reply = "I'm sorry to hear it, friend, truly. I'll keep praying anyway, out of habit, and you needn't take any of it.", fx = { align = { light = -1 } } },
         { text = "Thank you. Perhaps someone is still listening.", next = "BACK", reply = "Someone is, friend, I'm sure of it. You did, didn't you, and you're not even a priest.", fx = { affinity = 2, align = { light = 1 } } },
@@ -1291,7 +1291,7 @@ P:NPC {
         { id = "s2", text = "There's no need for that, none at all! I bruise easy and I talk easier, so ask your question and you'll have your answer." },
       },
       fail = {
-        { id = "f1", text = "Friend, I've slept under a bridge through three winters and been moved along by every guard in the city. You'll need something worse than a scowl to frighten Topper McNabb." },
+        { id = "f1", text = "Friend, I've slept under a bridge through six winters and been moved along by every guard in the city. You'll need something worse than a scowl to frighten Topper McNabb." },
         { id = "f2", text = "Go on and shout, then, with the whole street watching you bully a beggar. I've nothing left to lose, and you've a good name that you're spending." },
       },
     },
@@ -1349,7 +1349,7 @@ P:NPC {
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a blessing, the way the old priest was. You'll be in my prayers, friend, and they're not much, but they're honest." },
     },
     never_told = {
-      { id = "nt_1", text = "I write Elsie a letter every Winter Veil and I've never posted one, six now, all saying I'm doing well. They're in a tin under the arch, and you're the only living soul who knows." },
+      { id = "nt_1", text = "I write Elsie a letter every Winter Veil and I've never posted one, six now, all saying I'm doing well. They're in the lining of my coat, and you're the only living soul who knows." },
       { id = "nt_2", text = "When I drove off from the farm, I left the gate open, friend, and I didn't say goodbye to the Saldeans or the Furlbrows. I've told every other part of that story, but never that one." },
     },
     grievance = {

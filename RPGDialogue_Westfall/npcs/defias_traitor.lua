@@ -39,7 +39,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Because they'd have hanged me sooner or later, and the Militia pays better for what I know. Don't look at me like that; your spirits can judge me if they want." } },
       choices = {
         { text = "You did right to come forward. Now see it through.", next = "BACK", reply = "I mean to, if my nerve holds and my neck does too. Just walk close, will you, because every hedge looks like a Defias to me now.", fx = { align = { honor = 1 } } },
-        { text = "A man who sells one crew will sell the next.", next = "BACK", reply = "Maybe so, and you'd be fool not to think it. But the Brotherhood's the only crew I've ever sold, and they'd sooner kill me than pay me.", fx = { align = { honor = -1 } } },
+        { text = "A man who sells one crew will sell the next.", next = "BACK", reply = "Maybe so, and you'd be a fool not to think it. But the Brotherhood's the only crew I've ever sold, and they'd sooner kill me than pay me.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

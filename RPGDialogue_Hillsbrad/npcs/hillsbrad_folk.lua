@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "A sensible arrangement.", next = "BACK" },
-        { text = "Ask you something else, Theodore.", next = "BACK" },
+        { text = "Let me ask you something else, Theodore.", next = "BACK" },
       },
     },
     d2_town = {
@@ -367,7 +367,7 @@ P:NPC {
       },
       choices = {
         { text = "They may yet live.", next = "BACK", reply = "Then prove it to him, and I will sell you any axe on this rack." },
-        { text = "Ask you something else, Ott.", next = "BACK" },
+        { text = "Let me ask you something else, Ott.", next = "BACK" },
       },
     },
     d2_steel = {
@@ -551,7 +551,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope the bats stay home tonight.", next = "BACK" },
-        { text = "Ask you something else, Darla.", next = "BACK" },
+        { text = "Let me ask you something else, Darla.", next = "BACK" },
       },
     },
     d2_wild = {
@@ -688,7 +688,7 @@ P:NPC {
       },
       choices = {
         { text = "Horses are smarter than they look.", next = "BACK", reply = "They are! Smarter than me, some days, and they know it too." },
-        { text = "Ask you something else, Wesley.", next = "BACK" },
+        { text = "Let me ask you something else, Wesley.", next = "BACK" },
       },
     },
     d2_thief = {
@@ -839,7 +839,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep his secret.", next = "BACK" },
-        { text = "Ask you something else, Neema.", next = "BACK" },
+        { text = "Let me ask you something else, Neema.", next = "BACK" },
       },
     },
     d2_stories = {
@@ -854,7 +854,7 @@ P:NPC {
     },
     d2_stories2 = {
       lines = {
-        { id = "d2_stories2_1", text = "I believe he saw something, and that he's had a few since. But I told the Lieutenant, because Farren Orinelle likes to know what the lads are saying, and two days later she sent a patrol up there." },
+        { id = "d2_stories2_1", text = "I believe he saw something, and that he's had a few since. But I told the Lieutenant, because Farren Orinelle likes to know what the lads are saying, and two days later he sent a patrol up there." },
       },
       choices = {
         { text = "And what did they find?", next = "d2_stories3" },

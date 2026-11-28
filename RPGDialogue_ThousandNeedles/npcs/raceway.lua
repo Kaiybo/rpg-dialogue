@@ -658,7 +658,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Who walks intae the gnome tent after dark, mostly, an' that {pet} o' yours would see it too. A beast like that would be worth its weight in gold, keepin' watch outside the right tent." },
       },
       choices = {
-        { text = "What I see, I keep to myself. I'm no informer.", next = "BACK", reply = "A man o' principle, eh, well, there's always room on the flats for one, though they don't usually last long.", fx = { align = { honor = 1 } } },
+        { text = "What I see, I keep to myself. I'm no informer.", next = "BACK", reply = "{g:A man|A woman} o' principle, eh, well, there's always room on the flats for one, though they don't usually last long.", fx = { align = { honor = 1 } } },
         { text = "Information is coin. I'd sell it too.", next = "BACK", reply = "Ye've got the right instincts, friend, an' if ye ever see somethin' worth sellin', I'll pay a fair rate.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

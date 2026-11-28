@@ -24,7 +24,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Bones, mostly, an' old troll stonework. But I'll say this tae a fellow dwarf: the ground here shifts like it's dreamin', an' I'd sooner ye asked it what it dreams than me." } },
       choices = {
-        { text = "Then I'll ask it, and respect what it tells me.", next = "BACK", reply = "Aye, that's the stone-speaker in ye, and I'm glad of it, because a dwarf who listens to the ground lives long enough to grow a proper beard.", fx = { align = { light = 1 } } },
+        { text = "Then I'll ask it, and respect what it tells me.", next = "BACK", reply = "Aye, that's the stone-speaker in ye, and I'm glad of it, because a dwarf who listens to the ground lives long enough to {g:grow a proper beard|go proper grey}.", fx = { align = { light = 1 } } },
         { text = "Dig deeper, Ironboot. The earth's dreams aren't our problem.", next = "BACK", reply = "Easy said by a shaman with clean hands, but I've felt the sand roll over in its sleep, and I'll not be the fool who kicks it awake.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -377,7 +377,7 @@ P:NPC {
   key = "curgle", id = TODO_NPC("Curgle Cranklehop"), name = "Curgle Cranklehop",
   bible = "bibles/tanaris.md", role = "questgiver", tier = "quest",
   impression = {
-    first = "He has a habit of finishing other people's sentences.",
+    first = "She has a habit of finishing other people's sentences.",
     third = "{name} met Curgle Cranklehop, a gnome in Gadgetzan.",
   },
   greetings = {
@@ -405,7 +405,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "I study everything, which is rather my problem, but faith out here interests me most, because the Sandfury pray to loa that answer them and the goblins pray to profit, which also seems to answer them. I'd dearly like to know whether the Light works the same in a desert as it does in a cathedral." } },
       choices = {
         { text = "The Light works the same everywhere. That's rather the point of it.", next = "BACK", reply = "Is it, now? Then I'll mark it down as a constant, and you've just saved me a very long and very sandy experiment.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Out here, the shadow answers faster than the Light ever has.", next = "BACK", reply = "Oh dear, that's not the result I was hoping for, but I'll write it down anyway, because a scholar can't pick his findings.", fx = { align = { light = -1 } } },
+        { text = "Out here, the shadow answers faster than the Light ever has.", next = "BACK", reply = "Oh dear, that's not the result I was hoping for, but I'll write it down anyway, because a scholar can't pick her findings.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -484,7 +484,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE" },
           text = "A mage! Oh, wonderful, you'll know whether the basilisks' stone gaze is an arcane effect or a natural one, because I've been arguing with myself about it for a fortnight." },
         { id = "h_lockcl", when = { class = "WARLOCK" },
-          text = "Is that an imp? Oh, my, it is! May I look at it, from a distance, a safe and sensible distance, preferably with you between us?" },
+          text = "Is that a demon? Oh, my, it is! May I look at it, from a distance, a safe and sensible distance, preferably with you between us?" },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest from the Horde! I've read that troll priests and Forsaken priests pray to entirely different things, and I'd give a week's notes to hear you explain the difference yourself." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "A priest! Oh, wonderful, because I've been wondering whether the Light works the same on a basilisk as on a person, and nobody in Gadgetzan will let me find out." },
@@ -590,7 +590,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Arrows, shot, and a salve for blistered paws. {pet} looks like it's been walking on that sand all day, friend, and Jabbey would say it's earned a tin of the good salve." },
       },
       choices = {
-        { text = "A beast at your side deserves the care you'd give yourself.", next = "BACK", reply = "A hunter after Jabbey's own heart, and the salve's right here, so your wolf can quit dancin' down the main street like a fool.", fx = { align = { light = 1 } } },
+        { text = "A beast at your side deserves the care you'd give yourself.", next = "BACK", reply = "A hunter after Jabbey's own heart, and the salve's right here, so your beast can quit dancin' down the main street like a fool.", fx = { align = { light = 1 } } },
         { text = "A beast toughens up or it doesn't. Coddling helps nobody.", next = "BACK", reply = "Your beast, your call, pal, but Jabbey's watched those tough ones limp home, and then their owners come back for salve at double the panic.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -847,7 +847,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Cloth is cloth, dearie, and coin is coin, and I don't ask what it's going to be used for. Dark wool for a cloak keeps the night cold out, and if it also keeps the Bruisers from seeing someone, that's hardly my stitching's fault." } },
       choices = {
         { text = "You should ask. Somebody pays for what's done in the dark.", next = "BACK", reply = "Somebody always pays, dearie, and so long as it's me getting paid, I'll leave the asking to the Bruisers.", fx = { align = { order = 1 } } },
-        { text = "Good. A tailor sells cloth, not judgment.", next = "BACK", reply = "Oh, I like you, sweetie, and you'll find my dark wool is very reasonably priced for a customer who keeps quiet about where he bought it.", fx = { align = { order = -1 } } },
+        { text = "Good. A tailor sells cloth, not judgment.", next = "BACK", reply = "Oh, I like you, sweetie, and you'll find my dark wool is very reasonably priced for a customer who keeps quiet about where {g:he|she} bought it.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -689,7 +689,7 @@ P:NPC {
       },
       choices = {
         { text = "A people has to live. The Horde needs that timber.", next = "BACK", reply = "At least you say it plainly, and I respect that. Say it to the Sentinels, though, and see whether they let you finish the sentence.", fx = { align = { order = 1 } } },
-        { text = "It's their forest. The Horde should find another way.", next = "BACK", reply = "Hah, an orc would say you've gone soft, but I've heard worse from my own grunts. There's no other way that I've seen, but you're free to look for one.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "It's their forest. The Horde should find another way.", next = "BACK", reply = "Hah, most orcs would say you've gone soft, but I've heard worse from my own grunts. There's no other way that I've seen, but you're free to look for one.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

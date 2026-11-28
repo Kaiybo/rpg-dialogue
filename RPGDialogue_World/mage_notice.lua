@@ -89,9 +89,9 @@ P:Pool {
   id = "mag_guard_horde", role = "guard", faction = "Horde",
   notice = {
     { id = "n_mg_orc", cat = "class", when = { class = "MAGE", race = "Orc" },
-      text = "An orc with a spellbook. The warlocks led our people into the demons' arms, so I'll be watching what you read, but the Warchief says the arcane is no curse in itself, and I'll trust his word." },
+      text = "An orc with a spellbook. The warlocks led your people into the demons' arms, so I'll be watching what you read, but the Warchief says the arcane is no curse in itself, and I'll trust his word." },
     { id = "n_mg_troll", cat = "class", when = { class = "MAGE", race = "Troll" },
-      text = "A Darkspear who throws ice instead of hexes, mon, now there's a strange sight. Keep the frost away from my feet, and you and me be getting along fine." },
+      text = "A Darkspear who throws ice instead of hexes, now there's a strange sight. Keep the frost away from my feet, and you and I will get along fine." },
     { id = "n_mg_forsaken", cat = "class", when = { class = "MAGE", race = "Scourge", zone = { "Undercity", "Tirisfal Glades" } },
       text = "Another of the Magic Quarter's scholars, back from the world above. Some of you studied in Dalaran while you still had blood in you, and you've not stopped reading since." },
     { id = "n_mg_skyborne", cat = "class", when = { class = "MAGE", race = "Skyborne" },
@@ -113,7 +113,7 @@ P:Pool {
     { id = "r_mg_iceblock", on = "aura", when = { aura = ICEBLOCK },
       text = "Ha! Frozen like a fish in a winter pond. Come out of there when you're finished, mage." },
     { id = "r_mg_slowfall", on = "aura", when = { aura = SLOWFALL },
-      text = "Floating, are you? Come down to the ground like an honest orc, mage." },
+      text = "Floating, are you? Come down to the ground like an honest soldier, mage." },
   },
 }
 
@@ -134,7 +134,7 @@ P:Pool {
     { id = "n_mg_gnome", cat = "class", when = { class = "MAGE", race = "Gnome" },
       text = "One of the gnome mages from Ironforge! My brother says your people blew up their own city, but I said that was their engineers, and mages are a different thing altogether, aren't they?" },
     { id = "n_mg_dwarf", cat = "class", when = { class = "MAGE", race = "Dwarf" },
-      text = "I didn't know dwarves could be mages! I thought they all had hammers and beards and opinions about ale, though I suppose you've still got the beard." },
+      text = "I didn't know dwarves could be mages! I thought they all had hammers and beards and opinions about ale, though I suppose you've still got the opinions." },
     { id = "n_mg_elf", cat = "class", when = { class = "MAGE", race = "NightElf" },
       text = "I heard the night elves don't hold with magic like yours, not since something terrible happened a very long time ago. Are you in trouble with your people for it?" },
     { id = "n_mg_conjured", cat = "carry", when = { carrying = CONJ_ALL, ["not"] = { class = "MAGE" } },
@@ -148,9 +148,9 @@ P:Pool {
   id = "mag_citizen_horde", role = "citizen", faction = "Horde",
   notice = {
     { id = "n_mg_orc", cat = "class", when = { class = "MAGE", race = "Orc", zone = { "Orgrimmar", "Durotar" } },
-      text = "An orc mage, in the Warchief's city. My grandmother saw the warlocks raise the Dark Portal, and she still spits when a spellcaster walks past, so don't take it personally if she spits at you." },
+      text = "An orc mage, in the Warchief's city. The old ones who saw the warlocks raise the Dark Portal still spit when a spellcaster walks past, so don't take it personally if one spits at you." },
     { id = "n_mg_troll", cat = "class", when = { class = "MAGE", race = "Troll" },
-      text = "A troll throwing frost and fire, and no loa in it at all! My old granda would say you be stealing the elves' magic, but he says that about everything he doesn't understand." },
+      text = "A troll throwing frost and fire, and no loa in it at all! The old witch doctors would say you're stealing the elves' magic, but they say that about everything they don't understand." },
     { id = "n_mg_tauren", cat = "class", when = { class = "MAGE", race = "Tauren", zone = { "Thunder Bluff", "Mulgore" } },
       text = "The mages on Spirit Rise say the arcane is a river that doesn't belong to the land, little one. Walk carefully with it, and remember to come back to the grass now and then." },
     { id = "n_mg_forsaken", cat = "class", when = { class = "MAGE", race = "Scourge" },

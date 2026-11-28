@@ -116,7 +116,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     gate = {
-      lines = { { id = "ga_default", text = "The North Gate's the road tae Dun Morogh an' Ironforge, through the tunnel at Algaz. If the Dark Irons ever push through Loch Modan, this is where we'll stop them." } },
+      lines = { { id = "ga_default", text = "The North Gate's the road tae Dun Morogh an' Ironforge, through the mountain pass. If the Dark Irons ever push through Loch Modan, this is where we'll stop them." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     track = {

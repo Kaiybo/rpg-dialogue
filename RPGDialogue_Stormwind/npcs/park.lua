@@ -465,7 +465,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Silverleaf, which should never grow in a human city, and a kind of moss that only grows where water runs underground. Your {pet} walks carefully among the roots. It understands, I think, that a garden should be walked through, not over." },
       },
       choices = {
-        { text = "We should take from the land only what we need.", next = "BACK", reply = "That is the kaldorei way, and the only way a forest lives long. I am glad to hear it from a human mouth.", fx = { align = { light = 1 } } },
+        { text = "We should take from the land only what we need.", next = "BACK", reply = "That is the kaldorei way, and the only way a forest lives long. I am glad to hear it said aloud in this city.", fx = { align = { light = 1 } } },
         { text = "The land is there to be used. Take what you can.", next = "BACK", reply = "Then the land will remember you as the orcs' axes are remembered in Ashenvale. Take care what you leave behind.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

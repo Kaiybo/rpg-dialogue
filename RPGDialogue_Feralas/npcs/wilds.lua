@@ -74,7 +74,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Wise? Probably not, friend, but the fruit grows where it grows, and the gordunni haven't found my camp yet. I keep my axe close and my fire small, and I say a word to the Light every night that the arrangement holds." } },
+      lines = { { id = "xapala_default", text = "Wise? Probably not, friend, but the fruit grows where it grows, and the Gordunni haven't found my camp yet. I keep my axe close and my fire small, and I say a word to the Light every night that the arrangement holds." } },
       choices = {
         { text = "A dwarf should never hide from ogres. Stand your ground.", next = "BACK", reply = "Aye, ye're right, an' I'll not hide, but I'll not go knockin' on their doors either, an' that's a fair compromise.", fx = { align = { honor = 1 } } },
         { text = "If they come, bribe them with a cask. It's cheaper.", next = "BACK", reply = "Ha, that's the best idea I've heard all week, though I'd hate tae waste good ale on an ogre's palate.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -93,7 +93,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Gregan Brewspewer, brewer by trade and by calling! I came all the way to Feralas because the fruit and grain out here grow wilder than anything back in Dun Morogh, and wild makes for a grand ale." },
-        { id = "h_c0", when = { race = "Dwarf" }, text = "A fellow son or daughter of Ironforge, out here in the jungle! Ye'll understand, then, why a dwarf goes this far for the perfect brew." },
+        { id = "h_c0", when = { race = "Dwarf" }, text = "A fellow {g:son|daughter} of Ironforge, out here in the jungle! Ye'll understand, then, why a dwarf goes this far for the perfect brew." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman! I don't hold with spirits much myself, but if you can bless a barrel, I'll call it a fair morning's work." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, eh? I don't know whose gods you answer to, friend, but most gods I've heard of approve of a decent ale, so we'll get on." },
         { id = "h_hlock", when = { class = "WARLOCK", race = { "Orc", "Scourge" } }, text = "Ye've a whiff o' brimstone about ye, out here in the wilds. Well, I'll not pretend I like it, but a thirsty soul is a thirsty soul, and I'll not turn ye away from my fire." },
@@ -562,7 +562,7 @@ P:NPC {
   bible = "bibles/feralas.md", role = "questgiver", tier = "quest",
   prejudice = { class = "WARLOCK", amount = 12, why = "Sees in every warlock the Highborne who became the satyrs of Eldre'Thalas." },
   impression = {
-    first = "She keeps her eye on the ruins of the old highborne.",
+    first = "She keeps her eye on the ruins of the old Highborne.",
     third = "{name} met Angelas Moonbreeze at Feathermoon Stronghold in Feralas.",
   },
   greetings = {
@@ -612,7 +612,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Perhaps, in time, but not while the ogres squat in Eldre'Thalas and the naga dig along the coast. The Circle teaches patience, and I'm afraid I have less of it than I should." } },
       choices = {
-        { text = "Be patient. The forest has outlasted worse than ogres.", next = "BACK", reply = "You are right, and I know it, and still I find my hand on my bow every time I look west.", fx = { align = { order = 1 } } },
+        { text = "Be patient. The forest has outlasted worse than ogres.", next = "BACK", reply = "You are right, and I know it, and still I find my hand on my bow every time I look east.", fx = { align = { order = 1 } } },
         { text = "Patience lets the rot spread. Strike now.", next = "BACK", reply = "Perhaps it does, and I want to strike as much as you do, but the Circle would have my oath if I acted alone.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -686,7 +686,7 @@ P:NPC {
       lines = {
         { id = "h_cl_dm", tags = { "news" }, when = { cleared = "Dire Maul", faction = "Alliance" }, text = "You've been inside Eldre'Thalas, haven't you, all the way to its deepest halls? I can see it in the way you hold yourself, as if the walls are still listening." },
         { id = "h_default", key = true, text = "I am Angelas Moonbreeze of Feathermoon Stronghold. While Shandris guards the island, I watch the mainland, especially the ruins where our ancestors' mistakes still linger." },
-        { id = "h_c0", when = { race = "NightElf" }, text = "A sister of Teldrassil, so far from home! The ruins of this land are your history too, though I wish they were a kinder one." },
+        { id = "h_c0", when = { race = "NightElf" }, text = "A {g:brother|sister} of Teldrassil, so far from home! The ruins of this land are your history too, though I wish they were a kinder one." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! Then you'll feel what I feel in the ruins on the mainland, where the old Highborne magic still sours the ground after ten thousand years." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage of the Alliance, here among the ruins of our own Highborne. Look well at what is left of Eldre'Thalas, friend, because it is what becomes of those who love magic more than their own people." },
@@ -699,11 +699,11 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "A paladin. Your order knows what it is to see corruption rise from within its own ranks, so you may understand better than most what waits in the ruins of Eldre'Thalas." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" },
-          text = "A warrior. The highborne ruins hold more than ogres now, and I would sooner send a shield into them than another of my scouts." },
+          text = "A warrior. The Highborne ruins hold more than ogres now, and I would sooner send a shield into them than another of my scouts." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" },
-          text = "A hunter. The beasts avoid the highborne ruins, and I have learned to trust their judgment over any scholar's." },
+          text = "A hunter. The beasts avoid the Highborne ruins, and I have learned to trust their judgment over any scholar's." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You walk like one of my scouts, and I would not mind having one more who can cross the ruins without waking what sleeps there." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman among the Sentinels. The highborne ruins here are full of spirits that never found rest, and I wonder whether they'd speak to you." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman among the Sentinels. The Highborne ruins here are full of spirits that never found rest, and I wonder whether they'd speak to you." },
         { id = "h_dd_cages", tags = { "news" }, when = { questDone = TODO_QUEST("Freedom for All Creatures") }, text = "Kindal says the Grimtotem cages are standing empty and the creatures have gone back to the forest, and that you were the one who opened the doors. Elune smiles on that kind of work, and so do I." },
       },
       again = { { id = "h_again", text = "What else? The ruins have waited ten thousand years to tell their story; they can wait while you ask." }, { id = "h_again2", text = "Speak, friend." } },
@@ -718,10 +718,10 @@ P:NPC {
         { text = "I'm no satyr, Angelas. Not yet.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What haunts the Highborne ruins, Angelas?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Did the Highborne deserve what became of them?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Something besides ogres must lurk in the highborne ruins, Angelas.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
-        { text = "Why do the beasts avoid the highborne ruins, Angelas?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
+        { text = "Something besides ogres must lurk in the Highborne ruins, Angelas.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "Why do the beasts avoid the Highborne ruins, Angelas?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Something must sleep in the ruins, Angelas.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Would the highborne ghosts speak to a dwarf, Angelas?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "Would the Highborne ghosts speak to a dwarf, Angelas?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I've seen the heart of Dire Maul, Angelas.", next = "xcl_dm", when = { cleared = "Dire Maul", faction = "Alliance" } },
         { text = "Farewell.", next = "END" },
       },
@@ -785,7 +785,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Go west against the gordunni and come back. The Light is a fine thing to carry, but I have seen fine things break, and I would rather see you stand against an ogre than hear you talk about your blessings." } },
+      lines = { { id = "xfpala_default", text = "Go west against the Gordunni and come back. The Light is a fine thing to carry, but I have seen fine things break, and I would rather see you stand against an ogre than hear you talk about your blessings." } },
       choices = {
         { text = "I'll prove it in battle, not in words.", next = "BACK", reply = "Good. A warrior proves himself on the field, and Mojache will remember what you do there.", fx = { align = { honor = 1 } } },
         { text = "My blessings speak for me. I owe you no proof.", next = "BACK", reply = "Then let your blessings speak loudly when the ogres come, because I will be listening for them.", fx = { align = { honor = -1 } } },
@@ -802,7 +802,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Fight them as yourself, druid, whether you choose claw or moonlight. I ask only that you don't hold back out of pity, because the gordunni show none to our braves." } },
+      lines = { { id = "dq_default", text = "Fight them as yourself, druid, whether you choose claw or moonlight. I ask only that you don't hold back out of pity, because the Gordunni show none to our braves." } },
       choices = {
         { text = "Even an ogre deserves mercy if it yields.", next = "BACK", reply = "If it yields, perhaps, but I have never seen one yield, and I will not wait for the first.", fx = { align = { light = 1 } } },
         { text = "No pity, then. The camp comes first.", next = "BACK", reply = "Good. Then you will fight well, and the braves will be glad to have you on the line.", fx = { align = { light = -1 } } },
@@ -832,34 +832,34 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Hadoken Swiftstrider. Camp Mojache is home to the tauren of Feralas, and the gordunni ogres to the west threaten us every season, as hail threatens the young grass." },
+        { id = "h_default", key = true, text = "I am Hadoken Swiftstrider. Camp Mojache is home to the tauren of Feralas, and the Gordunni ogres to the west threaten us every season, as hail threatens the young grass." },
         { id = "h_c0", when = { race = "Tauren" }, text = "A child of Mulgore, here among us. Our camp is small, but the fire is warm, and you are welcome to it." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid among the hunters of Mojache! The gordunni to the west have no love for the Earth Mother, and you'll see it in every stump they leave behind." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman. The gordunni have shamans of their own who call fire out of the earth, so I'll want to see whether yours burns hotter." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest. Our braves come back from the gordunni hills burned and broken, so if your prayers can mend them, you've earned a place by our fires." },
-        { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "A mage. The gordunni have spellcasters of their own, and they burn our scouts for sport, so let's see whether your fire is the hotter one." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid among the hunters of Mojache! The Gordunni to the west have no love for the Earth Mother, and you'll see it in every stump they leave behind." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman. The Gordunni have shamans of their own who call fire out of the earth, so I'll want to see whether yours burns hotter." },
+        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest. Our braves come back from the Gordunni hills burned and broken, so if your prayers can mend them, you've earned a place by our fires." },
+        { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "A mage. The Gordunni have spellcasters of their own, and they burn our scouts for sport, so let's see whether your fire is the hotter one." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" },
           text = "You move like a shadow in the grass, and a shadow is what we need against the Gordunni. Their camps are many, but their sentries are lazy." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" },
           text = "You are of the Horde, and so I will fight beside you against the ogres. But I know what walks in your shadow, and I will not call what you do honorable." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" },
-          text = "A warrior. Blades are proven against the gordunni, not in the telling, so I will judge you by what you bring back from their camps." },
+          text = "A warrior. Blades are proven against the Gordunni, not in the telling, so I will judge you by what you bring back from their camps." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. I trust a newcomer only as far as their blade has proven, and yours has proven nothing to me yet, Light or no Light." },
         { id = "h_dd_gordunni", tags = { "news" }, when = { killed = { name = "Gordunni", min = 40 } }, text = "The hunters say the Gordunni don't come down to the river so often now, and that you're the reason. The camp breathes a little easier, friend, and so do I." },
       },
       again = { { id = "h_again", text = "What else do you seek? Ask, and the fire will listen with me." }, { id = "h_again2", text = "Speak, friend." } },
       choices = {
         { text = "Should I fight the ogres as a hunter would?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "Tell me of the gordunni.", next = "b1_1" },
+        { text = "Tell me of the Gordunni.", next = "b1_1" },
         { text = "This seems an odd place for a camp.", next = "b2_1" },
         { text = "Do you trust the Alliance here?", next = "b3_1" },
         { text = "I hunt as well. Show me the trails.", next = "x_1", when = { class = "HUNTER" } },
-        { text = "Are the gordunni shamans dangerous, Hadoken?", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "The gordunni magi seem to worry you.", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
+        { text = "Are the Gordunni shamans dangerous, Hadoken?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "The Gordunni magi seem to worry you.", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "Should we make peace with Feathermoon?", next = "s_1" },
         { text = "Should I strike the Gordunni from hiding?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "What I wield wins battles, Hadoken.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
-        { text = "How do the gordunni fight, Hadoken?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "How do the Gordunni fight, Hadoken?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "How can I prove myself to you, Hadoken?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I've cut down a great many Gordunni, Hadoken.", next = "dd_gordunni", when = { killed = { name = "Gordunni", min = 40 } } },
         { text = "Farewell.", next = "END" },
@@ -900,7 +900,7 @@ P:NPC {
       },
     },
     b3_2 = {
-      lines = { { id = "b3_2_l", text = "They say so, and they are right; the ruins the gordunni crawl through were an elven city long before the ogres came. But the Feathermoon speak as though every tree from here to Darkshore is theirs for having been here first, and if being first were enough, the Earth Mother would own all of it, and her children with her." } },
+      lines = { { id = "b3_2_l", text = "They say so, and they are right; the ruins the Gordunni crawl through were an elven city long before the ogres came. But the Feathermoon speak as though every tree from here to Darkshore is theirs for having been here first, and if being first were enough, the Earth Mother would own all of it, and her children with her." } },
       choices = {
         { text = "They were here first. Their claim is a fair one.", next = "BACK",
           reply = "Fair in their eyes, perhaps, and I will not spit on an old claim. But old claims do not feed a camp through the winter, and we are here now, with calves to feed.",
@@ -918,7 +918,7 @@ P:NPC {
           reply = "So the younger hunters say, and perhaps they are right; a Sentinel who wanted a tauren dead would not have missed. I only wish they had walked over and spoken instead.",
           fx = { align = { light = 1 } } },
         { text = "Next time, the braves should shoot back.", next = "BACK",
-          reply = "And then the Feathermoon would come up from the coast, and the gordunni would laugh at us both from their ruins. No, friend; I have one war at Camp Mojache already, and that is plenty.",
+          reply = "And then the Feathermoon would come up from the coast, and the Gordunni would laugh at us both from their ruins. No, friend; I have one war at Camp Mojache already, and that is plenty.",
           fx = { align = { light = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -942,7 +942,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "They burn our scouts and laugh about it, so yes, they're dangerous, and their brutes are worse. The gordunni crowd the hills to the west, and they won't leave until they're made to." } },
+      lines = { { id = "xhsham_default", text = "They burn our scouts and laugh about it, so yes, they're dangerous, and their brutes are worse. The Gordunni crowd the hills to the west, and they won't leave until they're made to." } },
       choices = {
         { text = "Then we face them openly and drive them back.", next = "BACK", reply = "That is the way I would choose, and the braves will be glad to stand beside you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Then poison their camps and let them sicken.", next = "BACK", reply = "That is not the tauren way, and I would ask you to think on it, though I will not stop you.", fx = { align = { honor = -1 } } },
@@ -953,7 +953,7 @@ P:NPC {
   topics = {
     thrall = { { id = "tp_thrall", text = "The Warchief does not need me to praise him, and I do not need to praise him, because his deeds do it. I serve him by killing ogres." } },
     cairne = { { id = "tp_cairne", text = "Cairne is the greatest warrior of my people, and he is old now, but I would not fight him even so. Old bulls know every trick young bulls have not learned." } },
-    dire_maul = { { id = "tp_dire_maul", text = "The gordunni come out of Dire Maul and raid our camp, and I hunt them back into it. I have never followed them all the way in, and I am not a fool." } },
+    dire_maul = { { id = "tp_dire_maul", text = "The Gordunni come out of Dire Maul and raid our camp, and I hunt them back into it. I have never followed them all the way in, and I am not a fool." } },
     grimtotem = { { id = "tp_grimtotem", text = "The Grimtotem are a shame to every tauren, and they fight beside the ogres when it suits them. I trust a stranger with a blade more than I trust a Grimtotem with a promise." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother gave me a strong arm and a sharp eye, and I give her the ogres in return. She seems pleased with the arrangement." } },
     _none = { { id = "tp_none", text = "The Earth Mother has not shared that knowledge with me." } },
@@ -1036,7 +1036,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I am Jangdor Swiftstrider, and I work the hides of Feralas into armor worthy of hunters. Hadoken Swiftstrider hunts the ogres, and I make sure the hunters who follow him come home whole." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman. Your kind need room to move when the totems go down, so I'll want to fit you for armor that doesn't fight you." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest. Cloth is fine for prayer, I suppose, but a little leather under your robe never hurt anyone who meets the gordunni." },
+        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest. Cloth is fine for prayer, I suppose, but a little leather under your robe never hurt anyone who meets the Gordunni." },
         { id = "h_hlock", when = { class = "WARLOCK", race = { "Orc", "Scourge" } }, text = "Whatever follows you will scorch any leather I make, so I won't be fitting it, but I'll gladly fit you." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" },
           text = "A rogue! Your leathers are worn thin where the knives rub, and they creak like an old tree. Let me show you what proper Feralas hide can do." },

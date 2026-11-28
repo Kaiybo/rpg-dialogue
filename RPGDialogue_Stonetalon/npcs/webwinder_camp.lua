@@ -291,7 +291,7 @@ P:NPC {
 
     home = {
       lines = {
-        { id = "ho_default", text = "Every day, because Ashenvale is green and quiet in the mornings, and here the mornings smell of smoke and goblin oil. But Sentinel Wolfrunner asked, and I came." },
+        { id = "ho_default", text = "Every day, because Ashenvale is green and quiet in the mornings, and here the mornings smell of smoke and goblin oil. But Sentinel Thenysil asked, and I came." },
       },
       choices = {
         { text = "That's loyalty.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -338,7 +338,7 @@ P:NPC {
     sunrock2 = {
       lines = { { id = "sr2_default", text = "In Ashenvale, yes, and I have buried friends there because of it. Here, the goblins are the axe and the Horde only another hand against them. I report what I see to Astranaar and let wiser heads decide what it means, {class}." } },
       choices = {
-        { text = "I'm a night elf. Our wars don't follow us everywhere.", next = "BACK", reply = "Perhaps not, sister of the forest, though in my experience they follow us further than we'd like.", when = { race = "NightElf" } },
+        { text = "I'm a night elf. Our wars don't follow us everywhere.", next = "BACK", reply = "Perhaps not, {g:brother|sister} of the forest, though in my experience they follow us further than we'd like.", when = { race = "NightElf" } },
         { text = "Something else, Kaela.", next = "BACK" },
       },
     },

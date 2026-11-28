@@ -733,7 +733,7 @@ P:NPC {
       },
       choices = {
         { text = "Understood, Executor. Solliden burns on your order.", next = "BACK", reply = "Good, and don't waste your fire on the barns, because the Deathguard may want them later.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll pick my own targets, Executor.", next = "BACK", reply = "Pick them, then, but if you set fire to my scouts, the Society will hear about it. Results, rogue, not fireworks.", fx = { align = { order = -1 } } },
+        { text = "I'll pick my own targets, Executor.", next = "BACK", reply = "Pick them, then, but if you set fire to my scouts, the Society will hear about it. Results, mage, not fireworks.", fx = { align = { order = -1 } } },
         { text = "Why do the Crusaders hate us so?", next = "hate" },
       },
     },
@@ -883,7 +883,7 @@ P:NPC {
     knight = {
       lines = { { id = "kn_default", text = "Then you carry more than the rest of us. You took vows to protect Lordaeron, and Lordaeron is gone, and so are most of the brothers who heard you swear them. I'd say your vows outlived the kingdom, if you choose to keep them." } },
       choices = {
-        { text = "Then I'll keep them too.", next = "BACK", reply = "Then you're my brother in more than the Light, and I'm glad of it. We'll guard what's left of Lordaeron together.", fx = { affinity = 3, align = { honor = 1 } } },
+        { text = "Then I'll keep them too.", next = "BACK", reply = "Then you're my {g:brother|sister} in more than the Light, and I'm glad of it. We'll guard what's left of Lordaeron together.", fx = { affinity = 3, align = { honor = 1 } } },
         { text = "The vows died with the kingdom, Aramis.", next = "BACK", reply = "Then you're freer than I am, and I don't envy you. Some promises are worth keeping after there's nobody left to hold you to them.", fx = { affinity = -1, align = { honor = -1 } } },
       },
     },
@@ -895,7 +895,7 @@ P:NPC {
       },
     },
     sylvanas = {
-      lines = { { id = "sy_default", text = "That we're useful, I think, and that's all she's ever said of it. The deathguards in Brill watch us with something between respect and fear. I don't mind; a paladin who's feared a little by his own side behaves himself." } },
+      lines = { { id = "sy_default", text = "That we're useful, I think, and that's all she's ever said of it. The Deathguards in Brill watch us with something between respect and fear. I don't mind; a paladin who's feared a little by his own side behaves himself." } },
       choices = { { text = "Useful is enough for now.", next = "BACK", fx = { affinity = 1 } } },
     },
     other = {

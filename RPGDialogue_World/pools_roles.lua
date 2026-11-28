@@ -68,7 +68,6 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Fed, watered, brushed: whatever you leave with me comes back in better shape than it went in." },
-        { id = "l_2", text = "*You bow your head and ask the Light to keep them, and whatever they carried in life can be set down now.*" },
         { id = "l_hunter", when = { class = "HUNTER" }, text = "A hunter, then. Feed them before yourself and they'll follow you anywhere." },
         { id = "l_druid", when = { class = "DRUID" }, text = "A druid knows animals from the inside, which is more than I can say. If any of mine look unhappy to you, tell me." },
         { id = "l_warlock", when = { class = "WARLOCK" }, text = "Keep your servants well away from my stalls. Nothing in here was born to stand next to one of those." },
@@ -1131,7 +1130,6 @@ P:Pool {
     shards = {
       lines = {
         { id = "sh_default", text = "No, and I'll thank you not to ask that so loudly. I can guess the sort of work you mean, and I'd rather not know more, so we'll keep to candles and powders between us." },
-        { id = "sh_2", text = "*You listen, and for a moment there's a whisper at the edge of hearing. Then the wind takes it, and the spirit is gone.*" },
       },
       choices = { { text = "Candles and powders it is.", next = "BACK", fx = { trait = { discreet = 1 } } } },
     },
@@ -1526,7 +1524,6 @@ P:Pool {
     why_answer = {
       lines = {
         { id = "wa_default", text = "That's as good a reason as any I've heard, and better than some. Hold on to it, because there'll come a morning when it's the only thing that gets you out of bed and into your armour." },
-        { id = "wa_2", text = "*You stand over them a moment with your weapon lowered. Everyone falls in the end. The trick is how.*" },
       },
       choices = {
         { text = "What got you out of bed?", next = "doubt" },
@@ -1605,7 +1602,7 @@ P:Pool {
       },
       choices = {
         { text = "My oath outlived me. I'll keep it.", next = "BACK", reply = "Then the Light has more company than I thought, and I'll stand beside you, cold hands and all, for as long as you keep that oath.", fx = { align = { honor = 1 }, trait = { pious = 1 } } },
-        { text = "Death released me from that oath.", next = "BACK", reply = "Perhaps it did, and I won't hold you to words spoken by a living man, but I'd hope you'd find something worth swearing to again.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
+        { text = "Death released me from that oath.", next = "BACK", reply = "Perhaps it did, and I won't hold you to words spoken by a living {g:man|woman}, but I'd hope you'd find something worth swearing to again.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1861,7 +1858,7 @@ P:Pool {
     holy_light = {
       { id = "w_light_a", when = { faction = "Alliance" }, text = "The Light dwells in compassion and in sacrifice, and a priest's whole work is to make room for it. Practise kindness until it's as natural to you as breathing, and the Light will do the rest." },
       { id = "w_light_h", when = { faction = "Horde" }, text = "The Light is a power like any other, and it answers whoever has the will to command it. Learn to call it, and don't let anyone tell you that you must first be worthy." },
-      { id = "w_light_ud", when = { faction = "Horde", race = "Scourge" }, text = "We died and the Light still answers us, which the Cathedral has never managed to explain. Use it, and let them keep their sermons." },
+      { id = "w_light_ud", when = { faction = "Horde", race = "Scourge" }, text = "Your people died, and still the Light answers you, which the Cathedral has never managed to explain. Use it, and let them keep their sermons." },
     },
     elune = {
       { id = "w_elune", when = { race = "NightElf" }, text = "Elune hears your prayers as surely as the Light hears a human's, and the Sisterhood has healed under her moon for ten thousand years. Pray to her by name, child; she likes to be asked." },
@@ -2150,7 +2147,7 @@ P:Pool {
       },
     },
     m_tele2 = {
-      lines = { { id = "mt2_default", text = "Any reagent vendor worth the name keeps them, and they'll charge you for the privilege, so buy them in stacks. While you're there, learn Evocation and Blink as well, because a mage who can step away from danger and then catch her breath back again will see a great many more birthdays than one who can't." } },
+      lines = { { id = "mt2_default", text = "Any reagent vendor worth the name keeps them, and they'll charge you for the privilege, so buy them in stacks. While you're there, learn Evocation and Blink as well, because a mage who can step away from danger and then catch their breath again will see a great many more birthdays than one who can't." } },
       choices = {
         { text = "Blink feels like being thrown down a stair.", next = "m_path", reply = "It does, and it never stops feeling that way, but you'll be glad of it the first time a boar's tusk closes on empty air." },
         { text = "Something else about the road.", next = "m_path" },
@@ -2432,7 +2429,6 @@ P:Pool {
     path = {
       lines = {
         { id = "pa_default", text = "More of the same, done better, and then something worse to bind. That's the whole path, and it doesn't end where you'd like it to." },
-        { id = "pa_2", text = "*The Light comes to your hand easily, and you let a little of it settle over them like a blanket. It's all you can give.*" },
         { id = "pa_imp", when = { maxLevel = 9 }, text = "Your imp first, and learn it well, because everything after it is bigger and less forgiving. When you're ready, I'll send you to bind a voidwalker, and you'll have to beat it in the circle before it will serve you." },
         { id = "pa_void", when = { minLevel = 10, maxLevel = 19 }, text = "The voidwalker, if you haven't bound it yet, and the succubus after that. She'll fight you for the binding as the voidwalker did, but she fights with her tongue as well as the whip, so don't believe a word she says." },
         { id = "pa_succ", when = { minLevel = 20, maxLevel = 29 }, text = "The felhunter comes next, a hound that eats magic, and you'll be glad of it the first time a mage or a priest stands against you. Binding one will take you a long way from this room, so settle your affairs before you go." },
@@ -2686,7 +2682,6 @@ P:Pool {
     steed = {
       lines = {
         { id = "fs_default", text = "Then you've earned something few get, a mount the Nether gives you that no stable could ever sell. A felsteed runs on hate and brimstone, and it won't tire, but it remembers every kick of your heels, so ride it hard and dismiss it gently." },
-        { id = "fs_2", text = "*You look down at them with a kind of envy. They got to stay dead, at least, which is more than you managed.*" },
         { id = "fs_riding", when = { aura = { 5784 } }, text = "I can hear it stamping outside, and the street's gone very quiet around it. A felsteed runs on hate and brimstone and never tires, but it remembers every kick of your heels, so ride it hard and dismiss it gently." },
       },
       choices = {
@@ -3190,7 +3185,7 @@ P:Pool {
       lines = {
         { id = "htm_default", text = "Your trainer at home will set you the trial when you're ten, and it's much the same everywhere: a taming rod, three beasts to win over, and then a trainer in the capital who'll teach you to keep one. Go home for it; the beasts there know your people." },
         { id = "htm_elf", when = { race = "NightElf" }, text = "Go to Dazalar in Dolanaar, and she'll give you a taming rod and send you after a webwood lurker, a nightsaber stalker and a strigid screecher in turn. When you've tamed all three, she'll send you up to Jocaste in the Cenarion Enclave to learn the rest." },
-        { id = "htm_dwarf", when = { race = { "Dwarf", "Gnome" } }, text = "Grif Wildheart in Kharanos will hand ye a taming rod and send ye after a crag boar, a snow leopard and an ice claw bear, one after the other. Tame all three and he'll send ye on to Belia Thundergranite in the Hall of Arms, who'll teach ye to keep one for good." },
+        { id = "htm_dwarf", when = { race = { "Dwarf", "Gnome" } }, text = "Grif Wildheart in Kharanos will hand you a taming rod and send you after a crag boar, a snow leopard and an ice claw bear, one after the other. Tame all three and he'll send you on to Belia Thundergranite in the Hall of Arms, who'll teach you to keep one for good." },
         { id = "htm_orc", when = { race = { "Orc", "Troll" } }, text = "Thotar in Razor Hill will give you a taming rod and send you after a dire mottled boar, a surf crawler down on the coast and an armored scorpid in the hills. Tame all three, and he'll send you to Ormak Grimshot in the Valley of Honor to finish the lesson." },
         { id = "htm_tauren", when = { race = "Tauren" }, text = "Yaw Sharpmane at Bloodhoof Village will give you a taming rod and send you after an adult plainstrider, a prairie stalker and the old wind serpent they call Swoop. Tame all three, and he'll send you up to Holt Thunderhorn on Hunter Rise to learn the rest." },
       },
@@ -3213,7 +3208,7 @@ P:Pool {
       lines = {
         { id = "htm3_default", text = "None of them, if you like; the trial's about learning to tame, not about keeping what you tamed. Most young hunters keep the one that fought hardest, and I've never seen a reason to tell them otherwise." },
         { id = "htm3_elf", when = { race = "NightElf" }, text = "Most kaldorei keep the nightsaber, and I'd not blame you, for a cat suits your people the way a sword suits a soldier. The owl's no fool either, mind, and it'll see things in the dark of Teldrassil that even you'd miss." },
-        { id = "htm3_dwarf", when = { race = { "Dwarf", "Gnome" } }, text = "Most mountaineers keep the bear, for it'll stand in front of ye like a brother and never once complain about the cold. The boar's a fine choice too, if ye like a beast that charges first and thinks never." },
+        { id = "htm3_dwarf", when = { race = { "Dwarf", "Gnome" } }, text = "Most mountaineers keep the bear, for it'll stand in front of you like a brother and never once complain about the cold. The boar's a fine choice too, if you like a beast that charges first and thinks never." },
         { id = "htm3_horde", when = { race = { "Orc", "Troll" } }, text = "Most keep the boar, because it charges like a grunt and eats whatever you throw it. The scorpid's tougher than it looks, though, and the crab will outlast everything in Durotar if you've the patience for it." },
         { id = "htm3_tauren", when = { race = "Tauren" }, text = "Many keep the prairie stalker, for a cat runs fast and hits quickly, but Swoop is a fine beast if you can hold its attention. The plainstrider is a friend to everyone and a fighter to no one, so let it go back to its herd." },
       },
@@ -3311,7 +3306,7 @@ P:Pool {
     h_tank = {
       lines = {
         { id = "htk_default", text = "A bear, a boar or a turtle, then. The bear takes the most punishment, the boar charges in and stuns things before they've noticed it, and the turtle can pull itself into its shell and let a whole war go past. A gorilla out of Stranglethorn will stamp the ground hard enough to keep everything looking at it, too." },
-        { id = "htk_dwarf", when = { race = "Dwarf" }, text = "A bear, I'd say, for ye've a bear's own nature and ye'll understand each other. A boar charges first and thinks never, a turtle can wait out a siege in its shell, and a Stranglethorn gorilla will stamp the ground like a mountain giant." },
+        { id = "htk_dwarf", when = { race = "Dwarf" }, text = "A bear, I'd say, for you've a bear's own nature and you'll understand each other. A boar charges first and thinks never, a turtle can wait out a siege in its shell, and a Stranglethorn gorilla will stamp the ground like a mountain giant." },
       },
       choices = { { text = "Tell me about another kind.", next = "h_choose" } },
     },
@@ -3350,7 +3345,7 @@ P:Pool {
       lines = {
         { id = "hml_default", text = "You are, and it'll feel like wearing a cart for the first week. Mail turns a blade that leather won't, though, and you'll be glad of it the first time something gets past your beast and reaches you." },
         { id = "hml_elf", when = { race = "NightElf" }, text = "You are, and I know your people prize silence, so you'll hate the way it whispers when you move. The Sentinels wear it and still go unheard, though, so learn from them and keep the links oiled." },
-        { id = "hml_dwarf", when = { race = "Dwarf" }, text = "Aye, and ye'll take to it better than most, for ye've a mountaineer's shoulders. Keep the links oiled against the snow and they'll turn a troll's spear as well as any plate." },
+        { id = "hml_dwarf", when = { race = "Dwarf" }, text = "Aye, and you'll take to it better than most, for you've a mountaineer's shoulders. Keep the links oiled against the snow and they'll turn a troll's spear as well as any plate." },
       },
       choices = {
         { text = "I'll keep my leathers. Quiet matters more.", next = "h_path", reply = "Quiet won't stop a raptor's teeth, and you'll learn that the hard way, I expect. Still, every hunter decides for themselves.", fx = { trait = { cautious = 1 } } },
@@ -3449,7 +3444,7 @@ P:Pool {
   },
   topics = {
     centaur = {
-      { id = "w_centaur", text = "Centaur are the best hunters on the plains, after us, and they know it. Learn to read their tracks and you'll never be caught out on open ground." },
+      { id = "w_centaur", text = "Centaur are the best hunters on the plains, after the tauren, and they know it. Learn to read their tracks and you'll never be caught out on open ground." },
     },
     quilboar = {
       { id = "w_quilboar", text = "The quilboar keep boars as war beasts, and the beasts are better trained than the riders. Watch how they handle them, and you'll learn something, much as it pains me to say so." },
@@ -3680,7 +3675,7 @@ P:Pool {
       { id = "w_earthmother", text = "The tauren call the land the Earth Mother, and the elements are her children. Thrall learned that from them, and we're all wiser for it." },
     },
     thrall = {
-      { id = "w_thrall", text = "The Warchief is the greatest shaman of our age, and he brought the old ways back to the orcs. Speak to the spirits as he does, with respect, and they'll listen." },
+      { id = "w_thrall", text = "Thrall is the greatest shaman of our age, and he brought the old ways back to the orcs. Speak to the spirits as he does, with respect, and they'll listen." },
     },
     knows = {
       { id = "t_kn1", text = "The spirits speak, and so do the people who come to hear them. These are things I can tell you of." },
@@ -3839,9 +3834,6 @@ P:Pool {
     elune = {
       lines = {
         { id = "e_default", text = "The night elves pray to Elune and the tauren to the Earth Mother, and both bring their druids to Moonglade. Malfurion taught the first druids, and he never asked whom they prayed to, only whether they listened." },
-        { id = "e_2", text = "*You draw the lids down gently with two fingers. Without the stare, they could almost be sleeping.*" },
-        { id = "e_3", text = "*You kneel and close their eyes, and straighten the collar while you're at it. Someone ought to.*" },
-        { id = "e_beast", when = { npcType = "Beast" }, text = "*You smooth the fur over its eyes. It's a small thing to do for an animal, but it feels right.*" },
         { id = "e_skyborne", when = { race = "Skyborne" }, text = "Your own people favour the elements over the moon, I hear. The Circle will take you anyway; it has never asked a druid whom they pray to, only whether they listen." },
       },
       choices = {
@@ -4526,7 +4518,7 @@ P:Pool {
       lines = { { id = "se_default", text = "Mostly, and the Sentinels have kept your forests safe for a very long time with glaive and bow. A kaldorei who comes to a plain soldier to learn the sword instead is a rarer thing, so tell me what brought you here, because I'm curious." } },
       choices = {
         { text = "I wanted a fight on my own terms.", next = "BACK", reply = "That's the best reason there is, and the one that keeps a warrior going when the glory runs out. Shield up, then.", fx = { trait = { proud = 1 } } },
-        { text = "The Sentinels didn't need another glaive.", next = "BACK", reply = "And the world needs more people who'll stand at the front. Their loss, then.", fx = { trait = { practical = 1 } } },
+        { text = "The Sentinels didn't need another glaive.", next = "BACK", reply = "But the world needs more people who'll stand at the front. Their loss, then.", fx = { trait = { practical = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -4657,7 +4649,7 @@ P:Pool {
     w_wind3 = {
       lines = {
         { id = "ww3_default", text = "An axe if you like a heavy swing, a sword if you'd rather be quick, and a hammer if you're stubborn. They'll all hit hard enough with a storm inside them, so pick the one your hands already like." },
-        { id = "ww3_dwarf", when = { race = "Dwarf" }, text = "Ye'll take the hammer, I expect, for I've never yet met a dwarf who'd be told otherwise. The axe swings harder and the sword's quicker, but with a storm inside it, any of the three will do." },
+        { id = "ww3_dwarf", when = { race = "Dwarf" }, text = "You'll take the hammer, I expect, for I've never yet met a dwarf who'd be told otherwise. The axe swings harder and the sword's quicker, but with a storm inside it, any of the three will do." },
       },
       choices = { { text = "Something else about the road.", next = "w_path" } },
     },
@@ -4745,7 +4737,7 @@ P:Pool {
     w_prot = {
       lines = {
         { id = "wpr_default", text = "The shield road, and the hardest one to love. You'll learn Last Stand for when you're nearly finished, and at the end Shield Slam, which knocks the magic clean off whatever you hit; nobody will ever sing about you, but everyone in your party will still be alive." },
-        { id = "wpr_dwarf", when = { race = "Dwarf" }, text = "The shield road, and I'd guess ye've been walking it since ye could stand. Last Stand for when ye're nearly done, and at the end Shield Slam, which knocks the magic clean off whatever ye hit; there's no dwarf alive who wouldn't call that a fine day's work." },
+        { id = "wpr_dwarf", when = { race = "Dwarf" }, text = "The shield road, and I'd guess you've been walking it since you could stand. Last Stand for when you're nearly done, and at the end Shield Slam, which knocks the magic clean off whatever you hit; there's no dwarf alive who wouldn't call that a fine day's work." },
       },
       choices = {
         { text = "Tell me about another road.", next = "w_talents" },
@@ -4768,7 +4760,7 @@ P:Pool {
     w_plate = {
       lines = {
         { id = "wpl_default", text = "You are, and I'll teach you to wear it, but plate's no use if you move like a statue in it. Spend a week fighting in it before you fight anything that matters, and learn where it stops you bending." },
-        { id = "wpl_dwarf", when = { race = "Dwarf" }, text = "Aye, and ye'll take to it faster than most, for yer people have been forging plate since before Ironforge had a gate. Spend a week fighting in it anyway, and learn where it stops ye bending." },
+        { id = "wpl_dwarf", when = { race = "Dwarf" }, text = "Aye, and you'll take to it faster than most, for your people have been forging plate since before Ironforge had a gate. Spend a week fighting in it anyway, and learn where it stops you bending." },
       },
       choices = {
         { text = "It's heavy. Is it worth it?", next = "w_plate2" },
@@ -4911,7 +4903,6 @@ P:Pool {
     troll = {
       lines = {
         { id = "tr_default", text = "They fly the coast past Sen'jin when the route takes them, and every Darkspear I've ever flown leans out to look for home. I hear Zalazane's madmen still hold the islands, though, so it's as well the riders don't land there." },
-        { id = "tr_2", text = "*The ground is torn up here, and the blood trail runs a dozen paces back. They didn't fall where they were hit.*" },
       },
       choices = {
         { text = "One day Vol'jin will take them back.", next = "BACK", reply = "When he does, I'll send a rider over to see it, and I'll tell it to fly low for you." },
@@ -5234,7 +5225,7 @@ P:Pool {
       },
       choices = {
         { text = "The law's the law. Bend it once and it breaks.", next = "law_did", fx = { align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "Let him go. Since when is being hungry a crime?", next = "law_did", fx = { align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "Let him go. Being hungry is no crime.", next = "law_did", fx = { align = { order = -1 }, trait = { kind = 1 } } },
         { text = "What did you do?", next = "law_did" },
       },
     },
@@ -5410,7 +5401,7 @@ P:Pool {
       big = true,
       lines = {
         { id = "wk_default", text = "Near a year now since King Varian went off to his parley and never came home, and the barracks argues about it every night. Lord Bolvar holds the throne, Lady Prestor holds Lord Bolvar's ear, and nobody asks a guard, so I'm asking you: what do you make of it?" },
-        { id = "wk_capital", when = { capital = true }, text = "The Keep's just up the hill, and every soldier on these walls has a view on who ought to be sitting in it. The king's been gone near a year, Lord Bolvar rules for the boy prince and Lady Prestor is never far from his side, so what do you make of it all?" },
+        { id = "wk_capital", when = { capital = true }, text = "The Keep's just up the hill, and every soldier on these walls has a view on who ought to be sitting in it. The king's been gone near a year, Lord Bolvar rules for the boy king and Lady Prestor is never far from his side, so what do you make of it all?" },
       },
       choices = {
         { text = "Bolvar's holding the kingdom together. I trust him.", next = "w_king_bolvar", fx = { opinion = { bolvar = "trust" }, align = { order = 1 }, affinity = 1 } },
@@ -5437,7 +5428,7 @@ P:Pool {
       },
     },
     w_king_varian = {
-      lines = { { id = "wkv_default", text = "That's what my sergeant says, and he lights a candle for the king every night in the barracks chapel. I hope you're both right, because the prince is a good lad, but he's years too young to carry a crown." } },
+      lines = { { id = "wkv_default", text = "That's what my sergeant says, and he lights a candle for the king every night in the barracks chapel. I hope you're both right, because the boy king is a good lad, but he's years too young to carry that crown alone." } },
       choices = {
         { text = "Something else.", next = "BACK" },
       },
@@ -5526,7 +5517,6 @@ P:Pool {
       big = true,
       lines = {
         { id = "pr_default", text = "King Varian sailed off to a council and never came home, and now there's a boy on the throne with Highlord Bolvar at his elbow. I'd follow the Highlord into the Burning Steppes, but the nobles have crowded round that throne like gulls round a fishing boat. Where do you stand on it?" },
-        { id = "pr_2", text = "*You make the sign over them and say the closing words. The prayer isn't for the dead, really. It never was.*" },
         { id = "pr_paladin", when = { class = "PALADIN" }, text = "The Highlord walks in the same Light you do, and I'd trust him with my life. It's the rest of the court that worries the barracks: lords and ladies and advisors, all telling a boy king what's good for him. Where do you stand?" },
         { id = "pr_noble", when = { origin = "human_minor_noble" }, text = "You'd know the court better than I would, coming from one of the old houses. From the barracks it looks as if the nobles have the boy's ear, the Highlord has his sword arm, and nobody has the king himself. Where do you stand?" },
       },
@@ -6235,7 +6225,6 @@ P:Pool {
     rogue = {
       lines = {
         { id = "ro_default", text = "Maybe not, but I'd smell you, and so would every wolf in the pens. The ones who boast about it are never the ones I need to worry about, so walk where I can see you." },
-        { id = "ro_2", text = "*You check the hands, the boots, the belt. Nothing hidden, nothing taken. Just a body, then.*" },
       },
       choices = {
         { text = "Right, I'll walk where you can see me.", next = "BACK" },
@@ -6496,7 +6485,7 @@ P:Pool {
     { id = "n_xcampwatch", cat = "origin", when = { origin = "gnome_kharanos_watch" },
       text = "Ye held the line at the refugee camps by Kharanos, did ye no'? The lads on the gate still talk about the gnome wi' a shield bigger than the one holdin' it." },
     { id = "n_xthrallspy", cat = "origin", when = { origin = "dwarf_searing_gorge_spy" },
-      text = "Ye're one o' the lads the king sent intae the Dark Iron camps in the Searing Gorge. The Captain says ye came back thinner an' quieter, an' he says it like it's a medal." },
+      text = "Ye're one o' the {g:lads|lasses} the king sent intae the Dark Iron camps in the Searing Gorge. The Captain says ye came back thinner an' quieter, an' he says it like it's a medal." },
     { id = "n_dwarf_shaman", cat = "class", when = { race = "Dwarf", class = "SHAMAN" },
       text = "A dwarf shaman! My granddad would've had words, but I've no words; just mind the Great Forge doesn't talk back to ye." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
@@ -7609,12 +7598,16 @@ P:Pool {
     eyes = {
       lines = {
         { id = "e_default", text = "*The lids are cold under your fingers and close easily. It doesn't look like sleep, but it looks a little more like peace.*" },
+        { id = "e_2", text = "*You draw the lids down gently with two fingers. Without the stare, they could almost be sleeping.*" },
+        { id = "e_3", text = "*You kneel and close their eyes, and straighten the collar while you're at it. Someone ought to.*" },
+        { id = "e_beast", when = { npcType = "Beast" }, text = "*You smooth the fur over its eyes. It's a small thing to do for an animal, but it feels right.*" },
       },
       choices = { LEAVE },
     },
     light = {
       lines = {
         { id = "l_default", text = "*You say the short prayer for the dead, the one every child of the Alliance learns, and the words sound small out here.*" },
+        { id = "l_2", text = "*You bow your head and ask the Light to keep them, and whatever they carried in life can be set down now.*" },
         { id = "l_holy", when = { class = { "PRIEST", "PALADIN" } }, text = "*You speak the rite for the dead as you were taught it, and for a moment a faint warmth settles over the body and then is gone.*" },
         { id = "l_dwarf", when = { race = "Dwarf" }, text = "*You mutter the old words for the fallen and ask the Light to see them safe to the halls of their fathers.*" },
       },
@@ -7659,24 +7652,28 @@ P:Pool {
     forsaken = {
       lines = {
         { id = "fs_default", text = "*You look the body over for a long while. It isn't stirring, and nothing in the air says the Scourge has any claim on it. Good.*" },
+        { id = "fs_2", text = "*You look down at them with a kind of envy. They got to stay dead, at least, which is more than you managed.*" },
       },
       choices = { LEAVE },
     },
     shaman = {
       lines = {
         { id = "sh_default", text = "*You still yourself and listen. Whatever spirit lived here is already gone, and the air around the body is quiet and empty.*" },
+        { id = "sh_2", text = "*You listen, and for a moment there's a whisper at the edge of hearing. Then the wind takes it, and the spirit is gone.*" },
       },
       choices = { LEAVE },
     },
     tracks = {
       lines = {
         { id = "tr_default", text = "*The ground tells part of it: a scuffle, then a fall, and tracks that leave in a hurry. Whoever did this didn't stay.*" },
+        { id = "tr_2", text = "*The ground is torn up here, and the blood trail runs a dozen paces back. They didn't fall where they were hit.*" },
       },
       choices = { LEAVE },
     },
     warrior = {
       lines = {
         { id = "wa_default", text = "*You raise your weapon to your brow and hold it there a moment. Whoever they were, they went down on their feet.*" },
+        { id = "wa_2", text = "*You stand over them a moment with your weapon lowered. Everyone falls in the end. The trick is how.*" },
         { id = "wa_you", when = { slain = "you" }, text = "*You raise your weapon to your brow. It's the same weapon that killed them, and the salute is the only apology a soldier has.*" },
       },
       choices = { LEAVE },
@@ -7684,6 +7681,7 @@ P:Pool {
     rogue = {
       lines = {
         { id = "ro_default", text = "*A glance tells you most of it: no struggle worth the name, and the purse already gone. Someone was quicker than you.*" },
+        { id = "ro_2", text = "*You check the hands, the boots, the belt. Nothing hidden, nothing taken. Just a body, then.*" },
         { id = "ro_known", when = { slain = { "npc", "player", "party" } }, text = "*You read the wound the way others read a letter. {slayer}'s {blow} went in clean, and they never had a chance to see it coming.*" },
       },
       choices = { LEAVE },
@@ -7699,6 +7697,7 @@ P:Pool {
     priest = {
       lines = {
         { id = "pr_default", text = "*You speak the rite for the dead in a low voice, and for a moment the silence around the body feels less empty.*" },
+        { id = "pr_2", text = "*You make the sign over them and say the closing words. The prayer isn't for the dead, really. It never was.*" },
         { id = "pr_scourge", when = { race = "Scourge" }, text = "*You speak the rite for the dead, the old words from Lordaeron. You were buried with them once yourself, and they didn't hold.*" },
         { id = "pr_troll", when = { race = "Troll" }, text = "*You speak the rite as the priests taught it, and add a word to the loa under your breath, just in case.*" },
         { id = "pr_nightelf", when = { race = "NightElf" }, text = "*You speak Elune's rite for the fallen, softly, as the priestesses do, and ask her light to find this one in the dark.*" },
@@ -7708,6 +7707,7 @@ P:Pool {
     paladin = {
       lines = {
         { id = "pa_default", text = "*You lay your palm on their chest and reach for the Light. It answers, warm and steady, but there's nothing left here for it to hold on to.*" },
+        { id = "pa_2", text = "*The Light comes to your hand easily, and you let a little of it settle over them like a blanket. It's all you can give.*" },
       },
       choices = { LEAVE },
     },

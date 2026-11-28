@@ -222,7 +222,7 @@ P:NPC {
           when = { heardLine = "neeru.h_default" },
           check = { pass = { any = { { disposition = { min = 65 } }, { questDone = TODO_QUEST("Hidden Enemies") }, { trait = "skeptical" } } } },
           fail = { next = "neeru_not_yet", fx = { affinity = -1 } } },
-        { text = { normal = "Some call my path the old sickness, Warchief. How does the Horde see me?", polite = "Some call my path the old sickness, Warchief. If I may, how does the Horde see me?", blunt = "They call my path the old sickness. How does the Horde see me?" }, next = "warlock", when = { class = "WARLOCK" } },
+        { text = { normal = "Some call my path the old sickness, Warchief. How does the Horde see me?", polite = "My path is called the old sickness, Warchief. May I ask how the Horde sees me?", blunt = "They call my path the old sickness. How does the Horde see me?" }, next = "warlock", when = { class = "WARLOCK" } },
         { text = { normal = "The elements answer me, Warchief, as they answered you.", polite = "With respect, Warchief, the elements answer me as they answered you.", blunt = "The elements answer me, same as they answered you." }, next = "shaman", when = { class = "SHAMAN" } },
         { text = { normal = "I'm an orc who studies the arcane. Does that trouble you?", polite = "I'm an orc who studies the arcane, Warchief. Does that trouble you?", blunt = "I'm an orc mage. Does that bother you?" }, next = "orcmage", when = { race = "Orc", class = "MAGE" } },
         { text = { normal = "I'm Forsaken, and the Light still answers me.", polite = "With respect, Warchief, I'm Forsaken, and the Light still answers me.", blunt = "I'm Forsaken, and the Light answers me anyway." }, next = "paladin", when = { race = "Scourge", class = "PALADIN" } },
@@ -919,7 +919,7 @@ P:NPC {
   nodes = {
     dd_zalazane = {
       lines = {
-        { id = "dd_zl_default", text = "Not yet, mon. Zalazane be dead, but his hexed ones still walk the isles, and they be our own people, wearin' our own faces. We give them peace first, then we go home, and until then Sen'jin village be home enough. What do you think we should do with the hexed?" },
+        { id = "dd_zl_default", text = "Not yet, mon. Zalazane be dead, but his hexed ones still walk the isles, and they be our own people, wearin' our own faces. We give them peace first, then we go home, and until then Sen'jin Village be home enough. What do you think we should do with the hexed?" },
       },
       choices = {
         { text = "Put them down quickly. It's the only mercy left.", next = "BACK", reply = "That be the hard answer, and maybe the true one. Gadrin hopes for a cure, but I be the chief, and a chief can't wait on hope forever.", fx = { align = { light = -1 } } },
@@ -1069,7 +1069,7 @@ P:NPC {
         { text = { normal = "The loa and the Earth Mother can't agree on much.", polite = "With respect, chief, the loa and the Earth Mother can't agree on much.", blunt = "The loa and the Earth Mother don't agree on much." }, next = "druid_q", when = { class = "DRUID" } },
         { text = { normal = "Why follow Thrall?", polite = "If I may ask, chief, why do you follow Thrall?", blunt = "Why follow Thrall, then?" }, next = "thrall" },
         { text = { normal = "Something happened to the Echo Isles, I hear.", polite = "Forgive me, chief, but I hear something happened to the Echo Isles.", blunt = "I hear you lost the Echo Isles." }, next = "isles" },
-        { text = { normal = "I walk with the things that ruined the orcs, chief. Does the tribe mind?", polite = "I walk with the things that ruined the orcs, chief. Does the tribe mind, if I may ask?", blunt = "I walk with what ruined the orcs. Does the tribe mind?" }, next = "warlock", when = { race = "Troll", class = "WARLOCK" } },
+        { text = { normal = "I walk with the things that ruined the orcs, chief. Does the tribe mind?", polite = "I walk with what ruined the orcs, chief. Might I ask if the tribe minds?", blunt = "I walk with what ruined the orcs. Does the tribe mind?" }, next = "warlock", when = { race = "Troll", class = "WARLOCK" } },
         { text = { normal = "The spirits talk to me too, Vol'jin.", polite = "The spirits speak to me too, chief, if I may say so.", blunt = "The spirits talk to me too." }, next = "shaman", when = { race = "Troll", class = "SHAMAN" } },
         { text = { normal = "I hunt heads for the Darkspear.", polite = "I hunt heads for the Darkspear, chief, and proudly.", blunt = "I take heads for the Darkspear." }, next = "hunter", when = { race = "Troll", class = "HUNTER" } },
         { text = { normal = "You don't trust the Forsaken, do you?", polite = "With respect, chief, you don't trust the Forsaken, do you?", blunt = "You don't trust my kind, do you?" }, next = "forsaken", when = { race = "Scourge" } },
@@ -1551,7 +1551,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll learn your spells, and keep my own counsel.", next = "BACK", reply = "A quiet student, how rare. The loud ones usually learn the hard way, and loudly.", fx = { affinity = -1, align = { light = 1 }, trait = { skeptical = 1 } } },
-        { text = "Then let's speak honestly. What do the Horde fear most?", next = "warlock_fear" },
+        { text = "Then let's speak honestly. What does the Horde fear most?", next = "warlock_fear" },
         { text = "Fear is weakness. I'll take every power offered.", next = "BACK", reply = "Every power? Then you'll need someone to watch you, and I'm very good at that.", fx = { affinity = 2, align = { light = -1 } } },
       },
     },
@@ -2162,7 +2162,7 @@ P:NPC {
         { id = "xrogue_default", text = "Would you? No, don't, because then they'd only knock me down harder tomorrow. I was a warrior once and I fought fair, and look where it got me, so maybe you've got the right idea after all." },
       },
       choices = {
-        { text = "Some lessons go down better with a knife at the throat.", next = "BACK", reply = "Ha! You'd have to reach my throat first, little one. Not tonight, though.", fx = { align = { honor = -1 } } },
+        { text = "Some lessons go down better with a knife at the throat.", next = "BACK", reply = "Ha! They'd learn it, I don't doubt, little one. Then they'd come back angrier, and I'd be the one on the floor again.", fx = { align = { honor = -1 } } },
         { text = "Next time, I'll stand beside you openly.", next = "BACK", reply = "You would? Then maybe I'll stand up a little straighter. Thank you, friend.", fx = { align = { honor = 1 } } },
         { text = "Why does everyone attack you?", next = "why" },
       },
@@ -2255,10 +2255,10 @@ P:NPC {
 
   topics = {
     _none = { { id = "tp_none", text = "I don't know. I spend most days looking at the ceiling, and it's a nice ceiling, though not as nice as the sky over Mulgore." } },
-    second_war = { { id = "tp_second_war", text = "I fought in the Second War, and I was good, once. Now I'm good at getting knocked down, which takes a different kind of strength." } },
-    internment = { { id = "tp_internment", text = "The camps took something out of me, and I never quite got it back. Thrall freed my body, but some days I think the rest of me is still behind that fence." } },
+    second_war = { { id = "tp_second_war", text = "The orcs fought their Second War far across the sea, long before my people ever met them. I fought centaur in the Barrens, and I was good, once. Now I'm good at getting knocked down, which takes a different kind of strength." } },
+    internment = { { id = "tp_internment", text = "The orcs who drink here talk about the camps, and the fences, and the years of sitting in the mud. My people never knew a cage, but I think I understand them better than they guess, because the ale took something out of me and I never got it back." } },
     thrall = { { id = "tp_thrall", text = "The Warchief came to this inn once and saw me on the floor, and he helped me up himself. I've never forgotten it, and I never will." } },
-    burning_legion = { { id = "tp_burning_legion", text = "The demons made us strong, and then they made us weak. I don't miss the strength, but I miss feeling like I knew what I was for." } },
+    burning_legion = { { id = "tp_burning_legion", text = "The orcs say the demons made them strong and then made them weak. My people never drank that blood, so I can't blame demons for any of this, only the ale and myself." } },
   },
 }
 
@@ -2299,7 +2299,7 @@ P:NPC {
     },
     w2offwatch2 = {
       lines = {
-        { id = "w2ow2_orc", when = { race = "Orc" }, text = "Never, brother, and you know it never does. It was in our fathers before the demons came and it will be in our sons. The only question an orc can answer is where he points it, and I point it at the doors of this hold." },
+        { id = "w2ow2_orc", when = { race = "Orc" }, text = "Never, {g:brother|sister}, and you know it never does. It was in our fathers before the demons came and it will be in our sons. The only question an orc can answer is where he points it, and I point it at the doors of this hold." },
         { id = "w2ow2_default", text = "Never. It was in my father before the demons ever came, and it will be in my sons. All an orc can choose is where he points it, and I point mine at the doors of this hold." },
       },
       choices = { { text = "Then point it well.", next = "BACK" }, { text = "Something else.", next = "BACK" } },

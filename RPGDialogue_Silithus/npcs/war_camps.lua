@@ -426,7 +426,7 @@ P:NPC {
     },
     bargain_goblins = {
       lines = {
-        { id = "b_bargain_goblins_default", text = "I've spoken to the Ficklespragg brothers exactly once, and I checked my purse and my rings afterwards. They'd sell me my own lost crates if they could find a way to stencil over the Brigade's mark." },
+        { id = "b_bargain_goblins_default", text = "I've spoken to the Ficklespragg cousins exactly once, and I checked my purse and my rings afterwards. They'd sell me my own lost crates if they could find a way to stencil over the Brigade's mark." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

@@ -218,7 +218,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light will grant them peace. I'll see it done.", next = "BACK", reply = "I'll put it in the book in my best hand. A thane laid tae rest by the Light deserves a proper line, no' a scribble.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Peace or not, they'll stay down.", next = "BACK", reply = "Well, I'm no' going tae argue with results, priest, so long as ye write down which ones ye put down an' where they ended up.", fx = { align = { light = -1 } } },
+        { text = "Peace or not, they'll stay down.", next = "BACK", reply = "Well, I'm no' going tae argue with results, Light-bearer, so long as ye write down which ones ye put down an' where they ended up.", fx = { align = { light = -1 } } },
       },
     },
     xshaman = {
@@ -460,7 +460,7 @@ P:NPC {
 
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "*Her gaze settles on your beard and braids, and something like recognition moves across her face.* You are... of the mountain. Then you will understand." },
+      text = "*Her gaze settles on {g:your beard and braids|your braids}, and something like recognition moves across her face.* You are... of the mountain. Then you will understand." },
     { id = "n_priest", cat = "class", when = { class = { "PRIEST", "PALADIN" } },
       text = "*She drifts a little closer to the light you carry, the way a cold hand drifts toward a hearth.*" },
   },

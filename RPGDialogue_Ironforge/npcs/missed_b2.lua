@@ -63,7 +63,7 @@ P:NPC {
       },
     },
     keeper = {
-      lines = { { id = "k_default", text = "I read the fire, the way a brewer reads a mash. When the flow thickens I have the channels cleared, an' when a smith pours careless I have a word wi' him, an' in forty years nae anvil on this ring has gone cold." } },
+      lines = { { id = "k_default", text = "I read the fire, the way a brewer reads a mash. When the flow thickens I have the channels cleared, an' when a smith pours careless I have a word wi' him, an' in sixty years nae anvil on this ring has gone cold." } },
       choices = {
         { text = "And who decides who is worthy of the ring?", next = "keeper2" },
         { text = "Something else.", next = "BACK" },

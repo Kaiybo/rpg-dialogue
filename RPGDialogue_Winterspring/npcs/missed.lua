@@ -325,7 +325,7 @@ P:NPC {
     },
     yfar = {
       lines = {
-        { id = "yyfar_d", text = "Rivern says it is because I see well in snow-glare. I think it is because I argued with her about the young sabers, and she wanted me somewhere I could argue with the wind instead." },
+        { id = "yyfar_d", text = "Rivern says it is because I see well in snow-glare. I think it is because I argued with him about the young sabers, and he wanted me somewhere I could argue with the wind instead." },
       },
       choices = {
         { text = "What did you argue about?", next = "yargue" },
@@ -359,7 +359,7 @@ P:NPC {
     },
     yhome = {
       lines = {
-        { id = "yyhome_v0", when = { race = "NightElf" }, text = "I left before Teldrassil was finished, sister, and have not been back. The snow suits me. Here the stars are close enough to touch, as they were in the old forests." },
+        { id = "yyhome_v0", when = { race = "NightElf" }, text = "I left before Teldrassil was finished, {g:brother|sister}, and have not been back. The snow suits me. Here the stars are close enough to touch, as they were in the old forests." },
         { id = "yyhome_d", text = "I left Darnassus before the tree was finished, and I have not been back. The snow suits me better than the new city. Here the stars are close enough to touch." },
       },
       choices = {
@@ -595,7 +595,7 @@ P:NPC {
         { id = "yylonely_d", text = "The tauren keeps me company, and she does not flinch, which is more than most living do. Some of my kind would say I've grown soft. Others would say I've remembered something worth keeping." },
       },
       choices = {
-        { text = "Friendship is worth keeping, even dead.", next = "BACK", reply = "Yes. I suspect so too, though I'd never say it in the Undercity.", fx = { align = { light = 1 } } },
+        { text = "Friendship is worth keeping, even dead.", next = "BACK", reply = "Yes, I suspect so, though I'd never say it in the Undercity.", fx = { align = { light = 1 } } },
         { text = "The Forsaken stand alone. Trust nobody.", next = "BACK", reply = "That is the Dark Lady's teaching. It is also very cold advice.", fx = { align = { light = -1 } } },
       },
     },

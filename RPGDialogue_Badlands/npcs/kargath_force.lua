@@ -511,7 +511,7 @@ P:NPC {
     },
     home = {
       lines = {
-        { id = "hm_default", text = "Dat's good to hear, brother, real good. I dream of the salt wind some nights, an' wake up with dust in my teeth. You tell Vol'jin, if you see him, dat Razal'blade still be watchin' where he was sent." },
+        { id = "hm_default", text = "Dat's good to hear, {g:brother|sister}, real good. I dream of the salt wind some nights, an' wake up with dust in my teeth. You tell Vol'jin, if you see him, dat Razal'blade still be watchin' where he was sent." },
       },
       choices = {
         { text = "I'll carry the word.", next = "BACK", fx = { affinity = 2 } },

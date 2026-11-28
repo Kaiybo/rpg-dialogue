@@ -284,7 +284,7 @@ P:NPC {
         { text = "Who else trains in this hall?", next = "hall" },
         { text = "Who are your recruits?", next = "recruits" },
         { text = "Train me, Seena.", next = "BUSINESS", when = { class = "WARRIOR" } },
-        { text = "Where does a warrior go once Zephras is behind her?", next = "w_beyond", when = { class = "WARRIOR", race = "Skyborne", minLevel = 8 } },
+        { text = "Where does a warrior go once Zephras is behind them?", next = "w_beyond", when = { class = "WARRIOR", race = "Skyborne", minLevel = 8 } },
         { text = "I guarded the pylons on Anvilas while they failed.", next = "xpylon", when = { origin = "skyborne_anvilas_pylon_guard" } },
         { text = "I trained for the Empyrean Blades.", next = "xblade", when = { origin = "skyborne_empyrean_recruit" } },
         { text = "How do your warriors fight compared to mine?", next = "xoutsider", when = { class = "WARRIOR", ["not"] = { race = "Skyborne" } } },
@@ -1284,7 +1284,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     use = {
-      lines = { { id = "us_default", text = "The cult hides in ruins and caves, and the bandits off the fallen places know every goat path on the isle. A peacekeeper in bright armor can't get near them, but one of mine can, and comes back with names." } },
+      lines = { { id = "us_default", text = "The cult hides in ruins and caves, and the bandits off the fallen places know every goat path on the isle. A Peacekeeper in bright armor can't get near them, but one of mine can, and comes back with names." } },
       choices = {
         { text = "That sounds a lot like spying on our own people.", next = "use2" },
         { text = "Something else.", next = "BACK" },
@@ -1581,7 +1581,7 @@ P:NPC {
       },
     },
     nephew = {
-      lines = { { id = "ne_default", text = "That the Windshapers at Camp Gev'rek have more to learn than they expected, and that the tauren shamans are patient with them. He says the spirits there speak in deeper voices, whatever that means, and that the nights are very quiet without the wind." } },
+      lines = { { id = "nep_default", text = "That the Windshapers at Camp Gev'rek have more to learn than they expected, and that the tauren shamans are patient with them. He says the spirits there speak in deeper voices, whatever that means, and that the nights are very quiet without the wind." } },
       choices = {
         { text = "Does he want to come home?", next = "nephew2" },
         { text = "Something else.", next = "BACK" },

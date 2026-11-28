@@ -58,7 +58,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Only in a charge, and only if you throw it first and run second, which is the order most warriors get wrong. I'd sell you a stick if you were an engineer, but you're not, so I'll sell you a whetstone and save us both the explosion." } },
       choices = {
         { text = "A whetstone, then. I'll trust plain steel.", next = "BACK", reply = "A sensible choice, and plain steel has a ninety-nine percent record of not exploding in its owner's hand, which is better than my best powder manages.", fx = { align = { order = 1 } } },
-        { text = "Sell me the powder anyway. I'll learn quickly.", next = "BACK", reply = "Learn quickly, he says, as if that's how powder works, but very well, I'll sell it, and I'll keep the bandages within arm's reach of the till.", fx = { align = { order = -1 } } },
+        { text = "Sell me the powder anyway. I'll learn quickly.", next = "BACK", reply = "Learn quickly, {g:he|she} says, as if that's how powder works, but very well, I'll sell it, and I'll keep the bandages within arm's reach of the till.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -279,7 +279,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "That's precisely the question, and my best guess is that the arcane doesn't like going in circles. Gnomeregan's engineers had it solved before the fall, but their notes are in the radiation, so I'm starting from nothing." } },
       choices = {
         { text = "Then we'll solve it again, safely, from the beginning.", next = "BACK", reply = "From the beginning is the only way, and the safest, and I've already started on page one, though page one has been rewritten eleven times.", fx = { align = { order = 1 } } },
-        { text = "Explosions are only data. Turn it up and see.", next = "BACK", reply = "Spoken like a true gnome, and I'll do it, but you'll stand behind the blast shield with me, because data is only useful if someone survives to write it down.", fx = { align = { order = -1 } } },
+        { text = "Explosions are only data. Turn it up and see.", next = "BACK", reply = "Spoken like a gnome at heart, and I'll do it, but you'll stand behind the blast shield with me, because data is only useful if someone survives to write it down.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -114,7 +114,7 @@ P:NPC {
     mills = {
       lines = { { id = "m_default", text = "Agamand Mills, north and west of here. My father worked for the Agamands most of his life, and when the grain went bad I begged Thurman to leave with us, and he wouldn't." } },
       choices = {
-        { text = "My father sent me to the mills already.", next = "mills2", when = { any = { { questActive = TODO_QUEST("Deaths in the Family") }, { questActive = TODO_QUEST("The Haunted Mills") } } } },
+        { text = "Your father sent me to the mills already.", next = "mills2", when = { any = { { questActive = TODO_QUEST("Deaths in the Family") }, { questActive = TODO_QUEST("The Haunted Mills") } } } },
         { text = "What is it like there now?", next = "mills2" },
         { text = "Something else.", next = "BACK" },
       },
@@ -122,7 +122,7 @@ P:NPC {
     mills2 = {
       lines = { { id = "m2_default", text = "Full of the Agamand family and their servants, walking about as if there were still work to do. My father sends people there to put them down, and I don't ask him how he feels about it." } },
       choices = {
-        { text = "If you find any more letters there, I'd take them.", next = "BACK", reply = "There won't be any more. Thurman never wrote twice when once would do." },
+        { text = "If I find any more of his letters there, I'll bring them.", next = "BACK", reply = "There won't be any more. Thurman never wrote twice when once would do." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -982,7 +982,7 @@ P:NPC {
       lines = { { id = "wi_default", text = "North as far as the fences at Garren's Haunt on a clear day, and east to where the road bends toward Brightwater Lake. On a clear night I can see the lanterns at the Scarlet tower away to the west, and I count them, for something to do." } },
       choices = {
         { text = "A soldier stands his post even when he's forgotten up here.", next = "BACK", reply = "I do, though I've had a great deal of time to wonder why. Thank you for reminding me.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If they've forgotten you, slip away. Who would ever notice?", next = "BACK", reply = "I've thought of it, more than once. The trouble is, Zygand never forgets anyone.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If they've forgotten you, slip away. Nobody would ever notice.", next = "BACK", reply = "I've thought of it, more than once. The trouble is, Zygand never forgets anyone.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How many lanterns?", next = "window2" },
         { text = "Something else.", next = "BACK" },
       },

@@ -166,7 +166,7 @@ P:NPC {
       choices = { { text = "I'll take that as a compliment.", next = "BACK", fx = { affinity = 1 } } },
     },
     nelf = {
-      lines = { { id = "ne_default", text = "I wasn't here when it fell, little elf; I'm old, but not that old. I've read what was left behind, though, and your ancestors' handwriting was beautiful right up until the end." } },
+      lines = { { id = "ne_default", text = "I was very young when it fell, little elf, and I saw less of it than I would like. I've read what was left behind, though, and your ancestors' handwriting was beautiful right up until the end." } },
       choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     killed = {

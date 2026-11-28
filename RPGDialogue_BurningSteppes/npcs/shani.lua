@@ -146,7 +146,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see you all freed. Vengeance can come after.", next = "BACK", reply = "You'd put us before your own blood-price? My platoon would have liked you, and I think I do too, for whatever a ghost's liking is worth.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Vengeance first. The dead can wait a little longer.", next = "BACK", reply = "Spoken like an orc of Kargath, and I can't fault it. We've waited this long under the drums, so a little more won't break us.", fx = { align = { light = -1 } } },
+        { text = "Vengeance first. The dead can wait a little longer.", next = "BACK", reply = "Spoken like a true soldier, mon, and I can't fault it. We've waited this long under the drums, so a little more won't break us.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

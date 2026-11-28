@@ -104,7 +104,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     life = {
-      lines = { { id = "l_default", text = "I kept the parish records in a village north of the lake, and I wrote down the births and the burials. Then the burials outran the births, and one morning I found that my own name belonged in the second column." } },
+      lines = { { id = "l_default", text = "I kept the parish records in Brill, and I wrote down the births and the burials. Then the burials outran the births, and one morning I found that my own name belonged in the second column." } },
       choices = { { text = "And now you fight for the Dark Lady.", next = "BACK", reply = "I do, and gladly. She gave me back the pen in my own head, and a sword seems a small thing to carry in return.", fx = { affinity = 1 } } },
     },
     alyssa = {
@@ -468,7 +468,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "Gothard Winslow. I tracked game and lost travellers in the Tirisfal woods for thirty years, and there's nothing down here to track but people, so I keep my hand in with those." },
+        { id = "h_default", text = "Gothard Winslow. I tracked game and lost travellers in the Silverpine woods for thirty years, and there's nothing down here to track but people, so I keep my hand in with those." },
         { id = "yh_hunter", when = { class = "HUNTER" }, text = "A hunter. You walk heel first, like a city man. Roll it toward the toe, or every beast in the wood will hear you coming." },
       },
       again = {
@@ -514,7 +514,7 @@ P:NPC {
   topics = {
     silverpine = { { id = "ytp_silver", text = "Silverpine was the best hunting in the kingdom. It's the worst now, for different reasons." } },
     rogues_quarter = { { id = "ytp_rq", text = "Every rogue thinks he walks silent here. The floor disagrees." } },
-    background = { { id = "tp_bg", text = "A woodsman of Tirisfal, back when it had green in it. I knew those woods by their tracks, and I'd not know them now." } },
+    background = { { id = "tp_bg", text = "A woodsman of Silverpine, back when its wolves were only wolves. I knew those woods by their tracks, and I'd not know them now." } },
     _none = { { id = "tp_none", text = "There's no trail to that one that I can find. Ask somebody who deals in talk and not in tracks." } },
   },
 }

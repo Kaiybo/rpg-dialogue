@@ -385,11 +385,11 @@ P:NPC {
     fl = {
       lines = { { id = "fl_default", text = "Me always in a fine mood, mon, but some customers make it better, and you be one of them. A boy from the Echo Isles learn to know a good catch when it swim by, and you got the look of a big one." } },
       choices = {
-        { text = "De right herb heals de sickness.", next = "BACK", reply = "It do, mon! You understand.", fx = { align = { light = 1 } } },
+        { text = "The right herb heals the sickness.", next = "BACK", reply = "It do, mon! You understand.", fx = { align = { light = 1 } } },
         { text = "Herbs are just weeds.", next = "BACK", reply = "Den don't buy any, mon.", fx = { align = { light = -1 } } },
         { text = "Then reel me in, Hula'mahi.", next = "fl_yes", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "hula_fl_yes" }, clear = { "hula_fl_no" } } } },
         { text = "Aren't I a bit large for you, Hula'mahi?", next = "fl_tauren", when = { race = "Tauren" } },
-        { text = "Echo Isles girls always did talk too much.", next = "fl_yes", when = { race = "Troll" }, fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "hula_fl_yes" }, clear = { "hula_fl_no" } } }, reply = "And Echo Isles boys always stand there listenin', mon, so who be the fool?" },
+        { text = "Echo Isles boys always did talk too much.", next = "fl_yes", when = { race = "Troll" }, fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "hula_fl_yes" }, clear = { "hula_fl_no" } } }, reply = "And Echo Isles {g:boys|girls} always stand there listenin', mon, so who be the fool?" },
         { text = "Do you sell a love charm among those herbs?", next = "fl_charm" },
         { text = "I'm flattered, but I'm only after herbs today.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "hula_fl_no" }, clear = { "hula_fl_yes" } } }, reply = "Herbs it be, mon, and Hula'mahi not hold it against you." },
         { text = "Throw this one back, Hula'mahi.", next = "BACK", fx = { trait = { stern = 1 }, npcFlag = { set = { "hula_fl_no", "hula_fl_rebuff" }, clear = { "hula_fl_yes" } } }, reply = "Ha! Back in the sea you go, mon. Hula'mahi got a good net and plenty of patience." },
@@ -427,7 +427,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "Every morning, mon, a little word to the loa so the spirits be watching my stall and not my debts. The Darkspear priests speak to the loa properly, with shadow and offerings and all, but a merchant only need the loa to look kindly on her prices." } },
+      lines = { { id = "xhpriest_default", text = "Every morning, mon, a little word to the loa so the spirits be watching my stall and not my debts. The Darkspear priests speak to the loa properly, with shadow and offerings and all, but a merchant only need the loa to look kindly on his prices." } },
       choices = {
         { text = "The loa deserve proper rites, not a merchant's bargain.", next = "BACK", reply = "You speak like a priest of the Darkspear, mon, and maybe you be right. But a merchant's bargain be better than no word at all.", fx = { align = { order = 1 } } },
         { text = "A bargain with the spirits is still a prayer, I suppose.", next = "BACK", reply = "It be a prayer, mon, a small one, and the loa never complained yet. Maybe they like a good bargain too.", fx = { affinity = 1, align = { order = -1 } } },
@@ -1169,7 +1169,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Because claws don't come with a story, pal, and this staff here went through three Kolkar raids before it reached my rack. Whether every word of that is true is between me and the staff, but it's more of a story than any claw can tell." } },
       choices = {
         { text = "I'd rather hear the honest story, even if it's duller.", next = "BACK", reply = "Duller? Pal, honest stories don't sell, and you're asking me to go broke. But I'll tell you the true one, for a price.", fx = { align = { honor = 1 } } },
-        { text = "A good story sells. I'd tell it too, true or not.", next = "BACK", reply = "Ha! A druid after my own heart, pal. You'd make a fine salesman, if you ever tire of being a bear.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A good story sells. I'd tell it too, true or not.", next = "BACK", reply = "Ha! A druid after my own heart, pal. You'd make a fine merchant, if you ever tire of being a bear.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1177,7 +1177,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xwarlock_default", text = "Because demons get sent home at the worst moment, friend, and your spells take a breath to cast that a raptor won't give you. This dagger here came off a ship from Booty Bay, and every warlock who bought one before you is still alive and still a customer, as far as I know." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Because demons get sent home at the worst moment, friend, and yours looks like it'd enjoy watching you find out. This dagger came off a ship from Booty Bay, and every warlock who bought one is still alive and still a customer, with or without his demon." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Because demons get sent home at the worst moment, friend, and yours looks like it'd enjoy watching you find out. This dagger came off a ship from Booty Bay, and every warlock who bought one is still alive and still a customer, with or without {g:his|her} demon." },
       },
       choices = {
         { text = "Fair price, fair blade. I'll pay what it's worth.", next = "BACK", reply = "A fair customer, pal, and I'll remember you for it. That dagger'll serve you well.", fx = { align = { honor = 1 } } },

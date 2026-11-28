@@ -1213,7 +1213,7 @@ P:NPC {
       },
     },
     wear2 = {
-      lines = { { id = "w2_default", text = "Silk, and after it the mageweave the goblins bring up from the south. Josef Gregorian will tell you the same if you ask him, since he's the one who has to lay the enchantment in, and he complains to me whenever a customer brings him sackcloth." } },
+      lines = { { id = "w2_default", text = "Silk, and after it the mageweave the goblins bring up from the south. Lavinia Crowe will tell you the same if you ask her, since she's the one who has to lay the enchantment in, and she complains to me whenever a customer brings him sackcloth." } },
       choices = {
         { text = "Something else.", next = "BACK" },
       },
@@ -1648,7 +1648,7 @@ P:NPC {
       },
     },
     neighbours2 = {
-      lines = { { id = "n2_default", text = "Josef Gregorian, the enchanter, when he comes for staves to work on. He holds a length of wood and goes quiet for a while before he says anything, and that's a man I can deal with." } },
+      lines = { { id = "n2_default", text = "Malcomb Wynn, the enchanter, when he comes for staves to work on. He holds a length of wood and goes quiet for a while before he says anything, and that's a man I can deal with." } },
       choices = {
         { text = "Two quiet men in a loud quarter.", next = "BACK", reply = "It works well enough. We've said perhaps forty words this year, and all of them were useful.", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
@@ -1861,7 +1861,7 @@ P:NPC {
   nodes = {
     w3_failed = {
       lines = {
-        { id = "w3_failed_1", text = "It goes back to Van Brunt's forge with a note telling him exactly where it gave, and he swears at me through the smoke and puts it back on the anvil. The dents that can't be beaten out go to the Deathguard's training yard, where recruits can ruin it further." },
+        { id = "w3_failed_1", text = "It goes back to Van Brunt's forge with a note telling him exactly where it gave, and he swears at me through the smoke and puts it back on the anvil. The dents that can't be beaten out go to the Deathguard's training yard, where recruits can ruin them further." },
       },
       choices = {
         { text = "You don't sell the seconds cheap?", next = "w3_seconds" },
@@ -3096,7 +3096,7 @@ P:NPC {
       },
       choices = {
         { text = "Best not to know.", next = "BACK" },
-        { text = "Ask you something else, Randolph.", next = "BACK" },
+        { text = "Let me ask you something else, Randolph.", next = "BACK" },
       },
     },
     d2_thieves = {
@@ -3404,7 +3404,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise choice, Tawny.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_buyers = {

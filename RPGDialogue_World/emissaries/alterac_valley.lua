@@ -273,7 +273,7 @@ P:NPC {
       big = true,
       lines = { { id = "ke_default", text = "Ye'll not be the first Sentinel to tell me that, and it's true that dwarves don't always know when to stop digging. But the Frostwolves have no love for any of the Alliance, and if the valley falls to them, ye'll be fighting them a good deal closer to Ashenvale." } },
       choices = {
-        { text = "The Alliance stands together, even in the snow.", next = "BACK", reply = "Spoken like a true sister o' the Alliance, an' I'll no' forget it. Come tae Dun Baldar an' ye'll find dwarves who'll stand by Ashenvale in turn, when the time comes.", fx = { opinion = { alliance = "united" }, align = { order = 1 }, affinity = 1 } },
+        { text = "The Alliance stands together, even in the snow.", next = "BACK", reply = "Spoken like a true {g:brother|sister} o' the Alliance, an' I'll no' forget it. Come tae Dun Baldar an' ye'll find dwarves who'll stand by Ashenvale in turn, when the time comes.", fx = { opinion = { alliance = "united" }, align = { order = 1 }, affinity = 1 } },
         { text = "I'll fight the orcs. Your digging stays your own affair.", next = "BACK", reply = "Fair enough, an' I'll take a Sentinel's bow on any terms ye like. Just keep the orcs off my miners, an' I'll keep my miners out o' your forest.", fx = { opinion = { dwarves = "wary" }, align = { order = -1 } } },
         { text = "Ashenvale has orcs enough already.", next = "BACK", fx = { learn = { "warsong" } } },
       },
@@ -354,7 +354,7 @@ P:NPC {
     { id = "n_rank", cat = "pvp", when = { pvpRank = { min = 6 } },
       text = "You wear the rank of a {rank}, and you wear it like you earned it in blood. Drek'Thar would want to hear what you have seen." },
     { id = "n_orc", cat = "race", when = { race = "Orc" }, place = "before",
-      text = "I smell the old blood on you, brother, the blood that came through the Portal with all of us. Whatever clan your parents named, the Frostwolves would call you kin." },
+      text = "I smell the old blood on you, {g:brother|sister}, the blood that came through the Portal with all of us. Whatever clan your parents named, the Frostwolves would call you kin." },
     { id = "n_kills", cat = "soldier", when = { honorKills = { min = 500 } },
       text = "You have killed many of the Alliance, and it shows in how you hold your weapon. Do not let it make you cold inside, because the clan has no use for a warrior without a heart." },
   },
@@ -372,7 +372,7 @@ P:NPC {
         { id = "h_thunderbluff", when = { zone = "Thunder Bluff" },
           text = "The wind on these bluffs reminds me of the high passes above Frostwolf Keep, and the tauren understand what it means to guard the land of your ancestors from strangers. The dwarves dig in ours, and that is why I came here first." },
         { id = "h_orc", when = { race = "Orc" },
-          text = "Brother, you know the name Frostwolf, for every orc of the Horde knows it. Come and hear what the Stormpike do to the valley that kept our clan alive." },
+          text = "{g:Brother|Sister}, you know the name Frostwolf, for every orc of the Horde knows it. Come and hear what the Stormpike do to the valley that kept our clan alive." },
       },
       again = {
         { id = "h_again", text = "What else do you wish to know? I have time, and the spirits are patient." },

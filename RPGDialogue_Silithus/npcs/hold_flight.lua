@@ -89,7 +89,7 @@ P:NPC {
       big = true,
       lines = { { id = "cs_default", text = "Out here, I am not sure there is a difference. The bugs do not care whose banner we fly, and the sand gets into everyone's eyes the same." } },
       choices = {
-        { text = "Then the nod is worth keeping. Keep it.", next = "BACK", reply = "I will keep it, then, for as long as she keeps hers, and the winds may sort out the rest when this war is done.", fx = { align = { order = 1 } } },
+        { text = "Then the nod is worth keeping. Keep it.", next = "BACK", reply = "I will keep it, then, for as long as he keeps his, and the winds may sort out the rest when this war is done.", fx = { align = { order = 1 } } },
         { text = "A nod won't stop an elf's arrow later.", next = "BACK", reply = "Perhaps not, but I have lived long enough to know that a hand raised first is the one that starts the war, so I will nod and watch.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

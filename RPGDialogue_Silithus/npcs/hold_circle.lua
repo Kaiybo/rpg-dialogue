@@ -23,7 +23,7 @@ P:NPC {
 
   notice = {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "A brother of the plains! Big brother Huum will want to say something solemn at you; let him, it makes him happy." },
+      text = "A {g:brother|sister} of the plains! Big brother Huum will want to say something solemn at you; let him, it makes him happy." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
       text = "A druid! Good; you can talk to the land with Huum, and I'll do the part where we hit the cultists." },
     { id = "n_lock_steed", cat = "lock_steed", when = { class = "WARLOCK", aura = { 5784, 23161 } },

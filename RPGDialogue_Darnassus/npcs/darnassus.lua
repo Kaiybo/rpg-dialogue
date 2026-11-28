@@ -195,7 +195,7 @@ P:NPC {
       },
       choices = {
         { text = "Magic is a tool, High Priestess. Pride was their sin.", next = "BACK", reply = "Pride was their sin, mage, and magic was the blade it held. I pray you never learn the difference the way they did.", fx = { align = { order = -1 } } },
-        { text = "Your caution is earned. Some power should stay sealed.", next = "BACK", reply = "It is, and I am glad an outsider says so, for some of my own people have forgotten. Guard what you know as carefully as what you do not.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Your caution is earned. Some power should stay sealed.", next = "BACK", reply = "It is, and I am glad to hear you say so, for some of my own people have forgotten. Guard what you know as carefully as what you do not.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "What became of the Highborne who survived?", next = "mage_t2" },
       },
     },
@@ -295,7 +295,7 @@ P:NPC {
         { id = "o_alliance_distrust", tags = { "news" }, when = { gossip = { topic = "alliance", stance = "distrust" } },
           text = "Word is you agreed with the Archdruid that we should stand alone. Remember that outsiders stood with us at Hyjal, whatever he tells you now." },
         { id = "h_pt_tyrande", tags = { "news" }, when = { party = { race = { "Human", "Dwarf", "Gnome" } } },
-          text = "You bring {companion} with you into Darnassus, and the sentinels at the gate tell me they were courteous. Elune smiles on friendships between our peoples, though I know not every one of my kin agrees." },
+          text = "You bring {companion} with you into Darnassus, and the Sentinels at the gate tell me they were courteous. Elune smiles on friendships between our peoples, though I know not every one of my kin agrees." },
         { id = "h_cl_bfd", tags = { "news" }, when = { cleared = "Blackfathom Deeps", faction = "Alliance" }, text = "The Sentinels on the Zoram Strand tell me someone went down into Blackfathom and came back up again. That was a temple of Elune once, before the sea took it, and I am grateful to whoever reminded its new tenants of that." },
         { id = "h_rivalfav", when = { rivalFavor = { min = 2 } },
           text = "You have spent your time at the Enclave, and Fandral speaks well of you, which tells me what you said to him. I will still hear you out, but I will listen more carefully." },
@@ -360,7 +360,7 @@ P:NPC {
         { text = "Where would you send a paladin, High Priestess?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Does Elune look kindly on a shaman, High Priestess?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I've been to the bottom of Blackfathom Deeps, High Priestess.", next = "xcl_bfd", when = { cleared = "Blackfathom Deeps", faction = "Alliance" } },
-        { text = "Do the Kaldorei really welcome our allies here, High Priestess?", next = "xpt_tyrande", when = { party = { race = { "Human", "Dwarf", "Gnome" } } } },
+        { text = "Do the kaldorei really welcome our allies here, High Priestess?", next = "xpt_tyrande", when = { party = { race = { "Human", "Dwarf", "Gnome" } } } },
         { text = "Who was it I reminded you of, High Priestess?", next = "xalt_tyrande", when = { alt = true } },
         { text = "Tell me of the old world, before the Sundering.", next = "ne_old", when = { race = "NightElf" } },
         { text = "I feel the years now, High Priestess. I never did before.", next = "ne_years", when = { race = "NightElf" } },
@@ -1002,14 +1002,14 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     op_r5 = {
-      lines = { { id = "op_r5_default", text = "Crumbling, he says. Those ruins rest as we left them, dwarf, and a ruin at rest is not the same thing as a ruin waiting for a shovel." } },
+      lines = { { id = "op_r5_default", text = "Crumbling, {g:he|she} says. Those ruins rest as we left them, dwarf, and a ruin at rest is not the same thing as a ruin waiting for a shovel." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     xpt_fandral = {
       big = true,
       lines = { { id = "xpt_fandral_default", text = "Because every race that has ever come to Kalimdor has wanted something from its forests, and few of them have asked. The humans fell trees to build walls, the dwarves dig until the mountains bleed, and I am expected to call them friends because a war made us share a hill." } },
       choices = {
-        { text = "Teldrassil should stay a home for the Kaldorei alone.", next = "BACK", reply = "For now, perhaps, and that is the Circle's wish. The outsiders have Auberdine and Ironforge, and they have their own lands to tend.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Teldrassil should stay a home for the kaldorei alone.", next = "BACK", reply = "For now, perhaps, and that is the Circle's wish. The outsiders have Auberdine and Ironforge, and they have their own lands to tend.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your people need allies more than pride, Arch Druid.", next = "BACK", reply = "Allies are a necessity, and pride is what makes us worth allying with. I will thank you to know the difference.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -2962,7 +2962,7 @@ P:NPC {
     },
     xpt_saelienne = {
       big = true,
-      lines = { { id = "xpt_saelienne_default", text = "More every season, now that the boats run from Auberdine, and most of them are terrified of the height for their first night and charmed by it by their third. I like having them; a tree this tall gets lonely when only the Kaldorei sleep in it." } },
+      lines = { { id = "xpt_saelienne_default", text = "More every season, now that the boats run from Auberdine, and most of them are terrified of the height for their first night and charmed by it by their third. I like having them; a tree this tall gets lonely when only the kaldorei sleep in it." } },
       choices = {
         { text = "Darnassus should stay your people's home. Outsiders can stay in Auberdine.", next = "BACK", reply = "Some would agree, and they mutter it when the boats come in. But the Temple was not built to be hidden from the world.", fx = { align = { order = 1 } } },
         { text = "Open the city to everyone. It's better for it.", next = "BACK", reply = "It is, I think, and it is better for the guests as well. A city that welcomes no one has nothing to teach.", fx = { affinity = 1, align = { order = -1 } } },
@@ -3066,7 +3066,7 @@ P:NPC {
         { id = "ddt_ne", when = { race = "NightElf" }, text = "Kind things, mostly. The elders say you carry yourself like one of the old Sentinels, and the young ones say you never sit still long enough to be praised properly." },
       },
       choices = {
-        { text = "I don't care much what the Terrace thinks.", next = "BACK", reply = "Then you'll be the only one in Darnassus who doesn't, and they'll talk about that too, I promise you." },
+        { text = "I don't care much what the Terrace thinks.", next = "BACK", reply = "Then you will be the only one in Darnassus who does not, and they will talk about that too, I promise you." },
         { text = "Do they ever say unkind things?", next = "dd_talk2" },
       },
     },
@@ -3075,7 +3075,7 @@ P:NPC {
         { id = "ddt2_default", text = "Of course, because it's a city. Someone always says a newcomer is too loud or too quick with a blade, but I pour their juice and let it pass, and I'd advise you to do the same." },
       },
       choices = {
-        { text = "Let them talk. Deeds outlast gossip.", next = "BACK", reply = "Spoken like a guest I'd be glad to keep. Go on, then, and give them more deeds than they can keep up with.", fx = { affinity = 1 } },
+        { text = "Let them talk. Deeds outlast gossip.", next = "BACK", reply = "Spoken like a guest I would be glad to keep. Go on, then, and give them more deeds than they can keep up with.", fx = { affinity = 1 } },
         { text = "Something else, Saelienne.", next = "BACK" },
       },
     },

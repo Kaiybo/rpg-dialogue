@@ -26,7 +26,7 @@ P:NPC {
 
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A brother of the Light. Then you know why I came here alone, and you will not ask me to leave." },
+      text = "A {g:brother|sister} of the Light. Then you know why I came here alone, and you will not ask me to leave." },
     { id = "n_undead", cat = "race", when = { race = "Scourge" },
       text = "Forsaken. My hand is on my hammer, but I will hear you out. The Baron is a greater enemy than you are." },
   },
@@ -45,7 +45,7 @@ P:NPC {
     w8_hand2 = {
       lines = {
         { id = "w8_hand2_a", text = "It does, I am told, and I am glad of it, though I could not go back and stand among them. I have taken a smaller oath since, to see the Baron answer for this city, and I mean to keep it before I keep any other." },
-        { id = "w8_hand2_pal", when = { class = "PALADIN" }, text = "Then you are my brother in it, or my sister, and I am not as alone in this city as I believed. Keep the oath, whatever Stratholme shows you, because I have seen what happens to those who let it go." },
+        { id = "w8_hand2_pal", when = { class = "PALADIN" }, text = "Then you are my {g:brother|sister} in it, and I am not as alone in this city as I believed. Keep the oath, whatever Stratholme shows you, because I have seen what happens to those who let it go." },
       },
       choices = {
         { text = "The Baron will answer.", next = "BACK" },

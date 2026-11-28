@@ -237,14 +237,14 @@ P:NPC {
       },
       choices = {
         { text = "Then how did it come to tents and ruins?", next = "hu_ni_2" },
-        { text = "Stromgarde left the Alliance after the second war.", next = "hu_ni_2" },
+        { text = "Stromgarde left the Alliance after the Second War.", next = "hu_ni_2" },
       },
     },
     hu_ni_2 = {
       big = true,
       lines = {
         { id = "huni2_default",
-          text = "It did, and I'll not pretend otherwise; Lord Trollbane had his reasons, and the southern kings had theirs for not caring. When the plague war came, nobody marched for Stromgarde, and now the Syndicate hold the keep, the ogres hold the hills and the Witherbark hold everything else." },
+          text = "It did, and I'll not pretend otherwise; King Trollbane had his reasons, and the southern kings had theirs for not caring. When the plague war came, nobody marched for Stromgarde, and now the Syndicate hold the keep, the ogres hold the hills and the Witherbark hold everything else." },
       },
       choices = {
         { text = "Arathor's children owe Stromgarde. I'd fight to retake it.", next = "BACK",
@@ -1001,7 +1001,7 @@ P:NPC {
       { id = "cf_2", text = "I was a grunt in this camp when it was still a camp, with human guards on the walls and our people in chains. I sleep in the room where the warden slept, and I chose it on purpose." },
     },
     trust = {
-      { id = "tr_1", text = "Trust Korin, my mate, who sees further than I do and says less. Trust Gor'mul and any grunt who has bled on these walls." },
+      { id = "tr_1", text = "Trust Korin, my mate, who sees further than I do and says less. Trust Tor'gan and any grunt who has bled on these walls." },
       { id = "tr_2", text = "Trust the Forsaken from Tarren Mill to fight, and nothing more than that. They are allies, but they smile at the wrong things." },
     },
     watchout = {
@@ -1366,7 +1366,7 @@ P:NPC {
   start = "hello",
   nodes = {
     dd_arms = {
-      lines = { { id = "dd_arms_default", text = "Every night they come home whole, and some nights when they don't. My people sing for the hunt and for the rain, but the orcs sing for the ones who fought beside them, and I have come to think it is the same song in a different hide." } },
+      lines = { { id = "dd_arms_default", text = "Some nights they come home whole, and some nights they don't. My people sing for the hunt and for the rain, but the orcs sing for the ones who fought beside them, and I have come to think it is the same song in a different hide." } },
       choices = {
         { text = "A warrior's deeds should be sung. It keeps them honest.", next = "BACK", reply = "Then I hope they sing yours for a long time, and truly. Walk with the Earth Mother.", fx = { align = { honor = 1 } } },
         { text = "Songs are for the living. I fight for what it gets me.", next = "BACK", reply = "That is an honest answer, and a lonely one. The fire is here when you change your mind.", fx = { align = { honor = -1 } } },
@@ -1454,7 +1454,7 @@ P:NPC {
         { id = "h_dd_arms", tags = { "news" }, when = { questDone = TODO_QUEST("Call to Arms") },
           text = "Drum Fel's grunts came in from the Witherbark hills singing your name, or something close to it, since orcs sing the way kodo walk. Sit, and rest a while, for the hills will still be there tomorrow." },
         { id = "h_dd_threat", when = { questDone = TODO_QUEST("The Real Threat") },
-          text = "Korin Fel has been easier in his spirit since you came back from Northfold. He reads his bones every evening by my fire, and lately they have not made him frown." },
+          text = "Korin Fel has been easier in her spirit since you came back from Northfold. She reads her bones every evening by my fire, and lately they have not made him frown." },
       },
       again = { { id = "h_again", text = "Something else? The fire's in no hurry, and neither am I." } },
       choices = {

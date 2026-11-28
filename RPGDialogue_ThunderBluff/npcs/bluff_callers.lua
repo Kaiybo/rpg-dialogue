@@ -227,7 +227,7 @@ P:NPC {
       big = true,
       lines = { { id = "fo_default", text = "The elders argue about it every evening, and I only carry the news, I don't choose it. The Warchief says the Horde needs timber to live, and the night elves say every tree is sacred, and somebody always ends up dead." } },
       choices = {
-        { text = "The Horde needs timber. Ashenvale has plenty.", next = "BACK", reply = "Many in the Horde agree, and the Warchief must feed and house his people. Only remember that the sentinels count every tree, and they count the dead as well.", fx = { align = { light = -1 } } },
+        { text = "The Horde needs timber. Ashenvale has plenty.", next = "BACK", reply = "Many in the Horde agree, and the Warchief must feed and house his people. Only remember that the Sentinels count every tree, and they count the dead as well.", fx = { align = { light = -1 } } },
         { text = "We should leave their forest alone.", next = "BACK", reply = "Some of the elders would cheer to hear you, and some would call you soft. I only cry the news, but I would be glad to cry less of it from Ashenvale.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
       },

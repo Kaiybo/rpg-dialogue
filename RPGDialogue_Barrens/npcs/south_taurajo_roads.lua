@@ -170,7 +170,7 @@ P:NPC {
 
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "An orc face, out here. You don't know how good that is to see, brother, after a week of tusks and snouts." },
+      text = "An orc face, out here. You don't know how good that is to see, {g:brother|sister}, after a week of tusks and snouts." },
     { id = "n_healer", cat = "class", when = { class = { "PRIEST", "SHAMAN", "DRUID", "PALADIN" } },
       text = "You've a healer's eyes, going straight to the leg. Look if you must, but spare me the face you're about to make." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -187,7 +187,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else? Talk quietly, they come round at dusk." },
-        { id = "h_again2", text = "Go on, brother. Talking keeps my mind off the leg." },
+        { id = "h_again2", text = "Go on, {g:brother|sister}. Talking keeps my mind off the leg." },
         { id = "h_again3", text = "Say it low. I've counted their rounds, and we've a little while yet." },
       },
       choices = {
@@ -286,7 +286,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "The Warchief pinned my rank on me himself, in Orgrimmar. I think of his face when I think of what I've done with it." } },
     darkspear = { { id = "tp_darkspear", text = "Good fighters, and they laugh at everything. I'd give a great deal to hear somebody laugh just now." } },
     background = { { id = "tp_bg", text = "I was a grunt in Orgrimmar, then promoted to the Crossroads and sent on to Taurajo, and now this. It was a short climb and a long fall." } },
-    advice = { { id = "tp_ad", text = "Count them twice before you charge, brother. I counted once." } },
+    advice = { { id = "tp_ad", text = "Count them twice before you charge, {g:brother|sister}. I counted once." } },
     _none = { { id = "tp_none", text = "I don't know, and I've other things on my mind just now." } },
   },
 }
@@ -373,8 +373,8 @@ P:NPC {
       big = true,
       lines = { { id = "ta_default", text = "I walked into their camp with my hands open and asked them to leave the burial hills alone, and their prospector laughed and offered to sell me a map of my own land. That was the last time I walked in with my hands open." } },
       choices = {
-        { text = "Then they've earned what comes. Drive them out.", next = "BACK", reply = "They have, and the spirits of my ancestors will not rest until the hills are quiet again. Walk with me in this, and the Venture Company will learn what the Earth Mother's anger looks like.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Try once more, with the Horde behind you.", next = "BACK", reply = "The Horde stands behind me already, and the goblins still laughed. I respect a peaceful heart, young one, but some ground has been walked over too many times to forgive.", fx = { align = { light = 1 } } },
+        { text = "Then they've earned what comes. Drive them out.", next = "BACK", reply = "They have, and the spirits of my ancestors will not rest until the hills are quiet again. Walk with me in this, and the dwarves will learn what the Earth Mother's anger looks like.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Try once more, with the Horde behind you.", next = "BACK", reply = "The Horde stands behind me already, and the dwarves still laughed. I respect a peaceful heart, young one, but some ground has been walked over too many times to forgive.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

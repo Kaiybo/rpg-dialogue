@@ -473,7 +473,7 @@ P:NPC {
         { id = "s2", text = "You've gall, I'll grant you, and gall holds a gate better than good manners ever did. Very well, you have my attention." },
       },
       fail = {
-        { id = "f1", text = "There are better men and women than you under the stones in that hall, and you'll not make sport of what they died holding. Guard your tongue in my keep." },
+        { id = "f1", text = "There are better men and women than you under the stones in that courtyard, and you'll not make sport of what they died holding. Guard your tongue in my keep." },
         { id = "f2", text = "That's the sort of talk I'd expect from a Stormwind courtier who's never smelled a battlefield. I had thought better of you, and I'll not make that mistake twice." },
       },
     },
@@ -574,7 +574,7 @@ P:NPC {
     },
     favor = {
       { id = "fv_1", text = "Next time you're in Stormwind, tell anyone who'll listen that Farholde still stands. Tell them who's holding it, and what it's cost." },
-      { id = "fv_2", text = "Read the memorials in the hall, every name, and remember one or two of them. That's all the dead ask of the living." },
+      { id = "fv_2", text = "Read the memorials in the courtyard, every name, and remember one or two of them. That's all the dead ask of the living." },
     },
     friendship = {
       { id = "fr_1", text = "You're Brotherhood in all but the oath, {name}, and I count you a friend. I don't say that to many, because I've buried most of the ones I said it to." },
@@ -705,8 +705,8 @@ P:NPC {
       lines = { { id = "fd_default", text = "He would. He gave the order and watched his friends ride out through that gate, so he's earned his grudge. I just don't share it." } },
       choices = {
         { text = "Maybe you're both right.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "He's right. Stormwind failed you.", next = "BACK", reply = "He is, and he'd never say so, which is why I do. Thank you for agreeing.", fx = { align = { order = -1 }, opinion = { stormwind = "abandoned_its_own" } } },
-        { text = "Stormwind made the sensible choice, and you know it.", next = "BACK", reply = "Sensible, perhaps, but sensible men don't watch their friends ride out. I'd still hold it against them.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "He's right. Stormwind failed you.", next = "BACK", reply = "He'd be glad to hear someone say it besides him. I only wish I could agree.", fx = { align = { order = -1 }, opinion = { stormwind = "abandoned_its_own" } } },
+        { text = "Stormwind made the sensible choice, and you know it.", next = "BACK", reply = "Sensible, yes, but sensible men don't watch their friends ride out, so I can't blame Demar for his grudge.", fx = { align = { order = 1 }, affinity = 1 } },
       },
     },
     -- Opinion pass: Ashe asks what the player would have Farholde do about the crown.
@@ -921,7 +921,7 @@ P:NPC {
       },
       choices = {
         { text = "I wouldn't touch those things for any price, Ashe.", next = "BACK", reply = "Good. They're not worth it, believe me, and they hum at night.", fx = { align = { honor = 1 } } },
-        { text = "Anything's worth stealing, to the right buyer.", next = "BACK", reply = "Then you'd have to explain it to me within the hour, and to Demar after. I'd rather you didn't.", fx = { align = { honor = -1 } } },
+        { text = "Anything's worth stealing, to the right buyer.", next = "BACK", reply = "Then you'd be explaining yourself to me within the hour, and to Demar after. I'd rather you didn't.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1638,7 +1638,7 @@ P:NPC {
       },
     },
     elf_alliance_king = {
-      lines = { { id = "eak_default", text = "Most humans say that. Some of them even say it kindly, and you did. He had his reasons, and I had mine for coming south anyway." } },
+      lines = { { id = "eak_default", text = "Most folk here say that. Some of them even say it kindly, and you did. He had his reasons, and I had mine for coming south anyway." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     elf_alliance_fail = {
@@ -1906,7 +1906,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope the poor fool lived.", next = "BACK", reply = "He did, barely, and he walked funny the rest of the season. The grey's still proud of it.", fx = { align = { light = 1 } } },
-        { text = "Good horse. Thieves get what they deserve.", next = "BACK", reply = "She is, and I give her an extra carrot every time I think of it.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Good horse. Thieves get what they deserve.", next = "BACK", reply = "He is, and I give him an extra carrot every time I think of it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2338,7 +2338,7 @@ P:NPC {
         { id = "xmg_default", text = "A ring that won't melt, a bowl that won't break, and a box for the trinkets with no seams in it. I made the box; she said thank you, and then she nailed it shut anyway." },
       },
       choices = {
-        { text = "Good. Keep that thing boxed and buried.", next = "BACK", reply = "They should, and this one will. I'll make sure of it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Good. Keep that thing boxed and buried.", next = "BACK", reply = "It will be, boxed and buried deep. I'll make sure of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd have opened it, just to look.", next = "BACK", reply = "You'd not be the first, and the last one regretted it. Leave it shut.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

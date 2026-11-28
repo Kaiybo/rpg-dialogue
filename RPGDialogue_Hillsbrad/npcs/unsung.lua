@@ -263,7 +263,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "A plague, I think, a new one worse than the last, and every barrel that rolls past Southshore on its way up that hill makes me read my labels twice. If you ever ask the earth what's buried under Tarren Mill, I'd rather you didn't tell me the answer before bed." } },
       choices = {
         { text = "A label that lies is as dangerous as poison itself.", next = "BACK", reply = "It's worse, really, because nobody's careful with a flask they think is harmless. That's why I check twice.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Buyers should read the recipe themselves. Labels are your affair, not theirs.", next = "BACK", reply = "Then I'd never sleep again, and I hardly sleep now. No, the labels are my responsibility.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Buyers should read the recipe themselves. Labels are their affair, not yours.", next = "BACK", reply = "Then I'd never sleep again, and I hardly sleep now. No, the labels are my responsibility.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then it must be stopped before it leaves that hill.", next = "BACK", reply = "Stopped, aye, and soon, and by somebody braver than me. I'll keep my labels straight and my antidotes ready for whoever goes.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let them brew. A plague can be turned on its makers.", next = "BACK", reply = "Turned on its makers? You make it sound easy, friend, and I've seen what plague does to the hands that carry it. Be careful.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
@@ -704,7 +704,7 @@ P:NPC {
       },
       choices = {
         { text = "Your machines should stay on the road where they belong.", next = "BACK", reply = "Where they belong is wherever I tell 'em, but I take your point, and I've been lookin' at better legs. Expensive legs.", fx = { align = { order = 1 } } },
-        { text = "Let them roam. A little chaos keeps the road interesting.", next = "BACK", reply = "A little chaos, he says! That bear cost me fifty gold in parts, pal, and you can come pay the invoice if you like it so much.", fx = { align = { order = -1 } } },
+        { text = "Let them roam. A little chaos keeps the road interesting.", next = "BACK", reply = "A little chaos, {g:he|she} says! That bear cost me fifty gold in parts, pal, and you can come pay the invoice if you like it so much.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

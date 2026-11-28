@@ -126,7 +126,7 @@ P:NPC {
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest! Stand back from the ring, then, because my recruits will want to show off for you, and you'll be busy soon enough." },
         { id = "h_default", key = true, text = "I am Frang, and I teach the warriors of the Den to fight like the Horde fights, shoulder to shoulder and never turning their backs. Everything else they learn out in the valley, mostly from boars." },
         { id = "h_warrior", when = { class = "WARRIOR" }, text = "Back from the valley, are you? Tell me what the quilboar taught you today, and then I will teach you something they cannot." },
-        { id = "h_orcwar", when = { race = "Orc", class = "WARRIOR", maxLevel = 9 }, text = "An orc recruit with an axe in his hand and the Warchief's freedom on his back. Your father fought for demons and your grandfather for a clan that is gone, so you will be the first of your line to fight for the Horde as it should be." },
+        { id = "h_orcwar", when = { race = "Orc", class = "WARRIOR", maxLevel = 9 }, text = "An orc recruit with an axe in {g:his|her} hand and the Warchief's freedom on {g:his|her} back. Your father fought for demons and your grandfather for a clan that is gone, so you will be the first of your line to fight for the Horde as it should be." },
         { id = "h_trollwar", when = { race = "Troll", class = "WARRIOR", maxLevel = 9 }, text = "A Darkspear recruit, quick on your feet and laughing at my orcs. Good, laugh, and then show them how you trolls fought the murlocs on the Echo Isles, because they need to see it." },
         { id = "h_w10", tags = { "news" }, when = { class = "WARRIOR", minLevel = 10 }, text = "You have outgrown my Den, recruit, and I am prouder of that than I will ever say again. Tarshaw in Razor Hill and Grezz in Orgrimmar can take you now, and one of them will send you to Uzzek in the Barrens to learn the shield." },
         { id = "h_low", when = { maxLevel = 5 }, text = "You are greener than a cactus apple, but everyone starts green. Just don't stay that way, so get out there and come back hurt." },
@@ -219,7 +219,7 @@ P:NPC {
       lines = { { id = "p_default", text = "In the internment camps, if you can believe it, with sticks behind the guards' backs. When the Warchief broke the camps open, those sticks became axes, and I have not put one down since." } },
       choices = {
         { text = "The camps made the Horde stronger.", next = "BACK", reply = "Stronger, maybe, but at a price no orc should have to pay. I'd rather we'd grown strong some other way.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The camps were a crime. Nothing good came of them.", next = "BACK", reply = "It was, and I'll never forget it. But the axe I picked up there is the one I still carry.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The camps were a crime. Nothing good came of them.", next = "BACK", reply = "They were, and I'll never forget it. But the axe I picked up there is the one I still carry.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -315,10 +315,10 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "All the time, mon, like any family. The Loa want respect and the elements want balance, and the shaman who forget either one find out quick, so Ken'jai keep good terms with everybody and mend whoever get burned." } },
+      lines = { { id = "xhsham_default", text = "All the time, mon, like any family. The loa want respect and the elements want balance, and the shaman who forget either one find out quick, so Ken'jai keep good terms with everybody and mend whoever get burned." } },
       choices = {
         { text = "Respect for every spirit is what keeps us whole.", next = "BACK", reply = "It be, mon, and you got a wise head on young shoulders. Ken'jai wish half his recruits thought so.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The elements serve my purpose, and the Loa can wait.", next = "BACK", reply = "The Loa can wait, but they don't forget, mon. Careful who you keep waiting.", fx = { align = { light = -1 } } },
+        { text = "The elements serve my purpose, and the loa can wait.", next = "BACK", reply = "The loa can wait, but they don't forget, mon. Careful who you keep waiting.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -347,7 +347,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead one carryin' the Light. Frang hits them, I fix them, and you, mon, I don't know what to do with you yet." },
         { id = "h_default", key = true, text = "I be Ken'jai, and I teach the priests of the Den to mend what the warriors break. Frang hits them, I fix them, and between us the young ones learn something." },
         { id = "h_priest", when = { class = "PRIEST" }, text = "Every priest who come back from the valley a little stronger make Ken'jai proud, mon. What you need to learn today?" },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman! The spirits and the Loa be cousins, mon, so you and Ken'jai already be family of a sort." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman! The spirits and the loa be cousins, mon, so you and Ken'jai already be family of a sort." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid, mon! You mend the body with green magic and I mend it with the loa's blessing, so come and help me with Frang's recruits whenever you like." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage, mon! You can make the fire, and I can mend the burns, so between us the young ones will learn quick." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "You come to a priest's hut with that cold on you, mon. Either you be very brave or you be very hurt, and I hope it be the second." },
@@ -358,7 +358,7 @@ P:NPC {
       choices = {
         { text = "Healing is as important as fighting.", next = "BACK", reply = "It be, mon. You understand.", fx = { align = { light = 1 } } },
         { text = "Healers should fight like everyone else.", next = "BACK", reply = "Den who heal you, mon?", fx = { align = { light = -1 } } },
-        { text = "Do your Loa and my elements ever disagree, Ken'jai?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Do your loa and my elements ever disagree, Ken'jai?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Green magic must be very different from a priest's.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Train me.", next = "BUSINESS", when = { class = "PRIEST" } },
         { text = "Where does your healing come from?", next = "power" },
@@ -739,7 +739,7 @@ P:NPC {
       choices = { { text = "Someone taught you smithing well.", next = "advice_craft" } },
     },
     advice_craft = {
-      lines = { { id = "ac_default", text = "Nobody taught me in a proper forge; I learned by mending the guards' blades in the camps, with whatever scrap they threw away. Now I work for orcs instead of guarding against them, and the iron is better too." } },
+      lines = { { id = "ac_default", text = "Nobody taught me in a proper forge; I learned by mending the guards' blades in the camps, with whatever scrap they threw away. Now I work for orcs instead of for their jailers, and the iron is better too." } },
       choices = {
         { text = "That's a fine story, smith.", next = "BACK", fx = { affinity = 2 } },
         { text = "Something else.", next = "BACK" },
@@ -1194,7 +1194,7 @@ P:NPC {
     xorig_spy = {
       lines = { { id = "xsy_default", text = "So you're the one paddling out past the reef while the rest of us sleep. Quiet work and good work, and nobody will ever sing about it, which is the best kind. Has Zalazane's lot ever come close to seeing you?" } },
       choices = {
-        { text = "A rogue's skills should serve Sen'jin.", next = "BACK", reply = "They should. Vol'jin needs us.", fx = { align = { order = 1 } } },
+        { text = "A rogue's skills should serve Sen'jin.", next = "BACK", reply = "They should. Vol'jin needs every quiet blade he has.", fx = { align = { order = 1 } } },
         { text = "A rogue serves only his own pocket.", next = "BACK", reply = "Then go fill your pocket elsewhere.", fx = { align = { order = -1 } } },
         { text = "Once. I lay in the surf until dawn.", next = "BACK", fx = { trait = { cautious = 1 } } },
         { text = "Never. They're hexed, not watchful.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -1278,7 +1278,7 @@ P:NPC {
     { id = "n_weary", cat = "weary", when = { durability = { max = 0.3 } },
       text = "Look at that armor, mon, it be held together with stubbornness. Let Tai'jin look at the cuts underneath before you go back out." },
     { id = "n_lock_taint", cat = "lock_taint", when = { taint = { min = 30 } },
-      text = "There be a fel heat coming off you, mon, like the old orcs who drank Mannoroth's blood and never stopped burning. Tai'jin don't judge, but he think you been drinking from a dark cup a long time." },
+      text = "There be a fel heat coming off you, mon, like the old orcs who drank Mannoroth's blood and never stopped burning. Tai'jin don't judge, but she think you been drinking from a dark cup a long time." },
   },
   start = "hello",
   nodes = {
@@ -1336,7 +1336,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Our shamans talk to the sea and the Loa as much as the elements, because the Echo Isles taught us that. The orcs learned it fresh from Thrall and the old ones who still remember, so they be careful with it, and we be a little more easy, I think." } },
+      lines = { { id = "xhsham_default", text = "Our shamans talk to the sea and the loa as much as the elements, because the Echo Isles taught us that. The orcs learned it fresh from Thrall and the old ones who still remember, so they be careful with it, and we be a little more easy, I think." } },
       choices = {
         { text = "The spirits deserve care, whichever people calls on them.", next = "BACK", reply = "They do, mon, and you be wise to say it. Tai'jin seen orc spirits and troll loa and they both get angry when you treat them like servants.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Careful or easy, power is power, and I'll use it.", next = "BACK", reply = "Then the spirits will be careful with you, mon. Use it wisely.", fx = { align = { light = -1 } } },
@@ -1367,8 +1367,8 @@ P:NPC {
     xorig_bwon = {
       lines = { { id = "xbw_default", text = "Then you carry a heavy song, mon, and I hear you at the fires some nights when the wind come in off the sea. My brother fell on those isles when Zalazane turned, so if you ever have a verse to spare, would you sing his name for me?" } },
       choices = {
-        { text = "Healing serves de whole Horde.", next = "BACK", reply = "Every one of dem, mon, orc an' troll an' tauren alike. A wound don't ask which tribe it be in.", fx = { align = { light = 1 } } },
-        { text = "Healers should only help their own.", next = "BACK", reply = "Den you not understand de Light, mon.", fx = { align = { light = -1 } } },
+        { text = "Every fallen Darkspear deserves to be sung home.", next = "BACK", reply = "Every one of dem, mon, and my brother be glad to hear you say it.", fx = { align = { light = 1 } } },
+        { text = "The dead are gone. Songs are for the living.", next = "BACK", reply = "Maybe so, mon, but de living be de ones who need de song.", fx = { align = { light = -1 } } },
         { text = "I'll sing it tonight, Tai'jin.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Bwonsamdi already knows his name, Tai'jin.", next = "BACK", fx = { trait = { stern = 1 } } },
       },
@@ -1470,7 +1470,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Everything that should not work, interest me. The Light should burn you and it answer you, the same way the elves say a troll should not bend the arcane, and I do. Strange things prove the world be bigger than the rules." } },
       choices = {
         { text = "The Light has its own rules. I keep them.", next = "BACK", reply = "Then you be wiser than most, mon. Un'Thuwa only wish the Light's rules came with the arcane too.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Rules are for those who need them, mon.", next = "BACK", reply = "Ha! That be my kind of thinking, mon. But even I keep a few rules.", fx = { align = { order = -1 } } },
+        { text = "Rules are for those who need them.", next = "BACK", reply = "Ha! That be my kind of thinking, mon. But even I keep a few rules.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

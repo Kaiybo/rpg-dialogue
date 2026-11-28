@@ -332,7 +332,7 @@ P:NPC {
     neutral = {
       lines = { { id = "ne_default", text = "Because nobody else'll drink with me, and the goblins only care if ye pay. I'm nobody's soldier now, friend; sit down and have one, and we'll both forget whose side we're on." } },
       choices = {
-        { text = "One drink, then. Sides can wait until morning.", next = "BACK", reply = "That's the way, orc! *hic* Sit, drink, an' we'll forget the war till sunrise.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "One drink, then. Sides can wait until morning.", next = "BACK", reply = "That's the way, friend! *hic* Sit, drink, an' we'll forget the war till sunrise.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "I remember whose side I'm on, John.", next = "BACK", reply = "Then ye're wiser than me, an' I'll drink to ye anyway. Sides are for sober folk.", fx = { affinity = -1, align = { order = 1 } } },
       },
     },
@@ -375,7 +375,7 @@ P:NPC {
     },
     k_scourge = {
       lines = {
-        { id = "xsc_default", text = "Ha! For the livin', mostly, but I'll pour ye a cup an' we'll see what it does tae a dead man. *hic* Ye've no' got a stomach left tae burn, so ye might be the only one in the Steppes who can drink it straight." },
+        { id = "xsc_default", text = "Ha! For the livin', mostly, but I'll pour ye a cup an' we'll see what it does tae a dead {g:man|woman}. *hic* Ye've no' got a stomach left tae burn, so ye might be the only one in the Steppes who can drink it straight." },
       },
       choices = {
         { text = "Pour it. I've drunk worse in the Undercity.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
@@ -430,7 +430,7 @@ P:NPC {
       { id = "rg_1", text = "I think ye're all right, {g:lad|lass}, an' I don't say that tae many sober folk. Ye've never once looked at me like I'm somethin' the goblins forgot tae sweep up." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "Ye've done more for Windsor than anybody in Stormwind has, an' ye've done it for an old drunk's say-so. I'll no' forget that, no' even at the bottom o' a cask." },
       { id = "rg_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "Ye're a slippery one, an' ye know when tae duck an' when tae talk yer way round a thing. I respect that more than all the charging in the world, because it's how I'm still breathin'." },
-      { id = "rg_dwarf", when = { race = "Dwarf" }, text = "Ye're a son o' the mountain, or near enough, an' ye've no' once told me I'm a disgrace tae Ironforge. My own cousins cannae manage that, so ye're ahead o' them." },
+      { id = "rg_dwarf", when = { race = "Dwarf" }, text = "Ye're a {g:son|daughter} o' the mountain, or near enough, an' ye've no' once told me I'm a disgrace tae Ironforge. My own cousins cannae manage that, so ye're ahead o' them." },
     },
     confide = {
       { id = "cf_1", text = "I'm no' as drunk as I let on, most days. A drunk dwarf hears everythin' in a goblin camp, because nobody thinks tae lower their voice around one." },
@@ -490,7 +490,7 @@ P:NPC {
     magni = { { id = "tp_magni", text = "Magni's a good king an' a better drinker, an' I'd raise a mug to him right now if I had one. Oh, look, I do." } },
     second_war = { { id = "tp_second_war", text = "I fought in the Second War when these hills were still green, if ye can believe it, an' I watched the Horde an' their dragons burn them black. They've never grown back." } },
     blackrock_depths = { { id = "tp_blackrock_depths", text = "The Dark Irons have a whole city under that mountain, an' a bar, they say, wi' the best ale in the world. I'd go in just for that, if I weren't so fond o' breathin'." } },
-    onyxia = { { id = "tp_onyxia", text = "There's a black dragon in Dustwallow, they say, an' she's the daughter o' the biggest black dragon there ever was. I'd stay well clear o' that family, lad." } },
+    onyxia = { { id = "tp_onyxia", text = "There's a black dragon in Dustwallow, they say, an' she's the daughter o' the biggest black dragon there ever was. I'd stay well clear o' that family, {g:lad|lass}." } },
     firegut = { { id = "tp_firegut", text = "The Firegut ogres on Dreadmaul Rock are loud an' stupid an' they can't hold their drink. I tried to share a cask wi' one once, an' I'm lucky I've still got my beard." } },
     _none = { { id = "tp_none", text = "Never heard of it, and I've heard of most things, usually at the bottom of a mug." } },
     _gated = {
@@ -680,7 +680,7 @@ P:NPC {
       choices = { { text = "Partner, you said?", next = "BACK", fx = { affinity = 1, trait = { greedy = 1 } } } },
     },
     archesonus = {
-      lines = { { id = "ar_default", text = "Royal Historian Archesonus, in Ironforge? He knows more about that city than anyone alive, and he'll never sell a word of it, which I find personally offensive as a businessman. Did he mention the Seven at all?" } },
+      lines = { { id = "ar_default", text = "Royal Historian Archesonus, in Ironforge? She knows more about that city than anyone alive, and she'll never sell a word of it, which I find personally offensive as a businessman. Did she mention the Seven at all?" } },
       choices = {
         { text = "He said the accounts all stop at the blast.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'm not telling you.", next = "BACK", fx = { affinity = -1, trait = { witty = 1 } } },
@@ -691,7 +691,7 @@ P:NPC {
         { id = "xlk_default", text = "Professionally! Now that's a word I like, my friend, because professionals pay for what they want and don't ask silly questions about the price. The Seven called up something big under that mountain, and you can bet your last copper they wrote down how." },
       },
       choices = {
-        { text = "Find me the tablet and name your price.", next = "BACK", reply = "Now that's a customer! Name my price, he says, and I'm already countin'.", fx = { align = { light = -1 }, affinity = 2 } },
+        { text = "Find me the tablet and name your price.", next = "BACK", reply = "Now that's a customer! Name my price, {g:he|she} says, and I'm already countin'.", fx = { align = { light = -1 }, affinity = 2 } },
         { text = "Whatever they called up, I want it kept down.", next = "BACK", reply = "Down, pal? Down's where the money is, but I'll keep your opinion in mind. Bring me the tablet anyway.", fx = { align = { light = 1 } } },
         { text = "Who were the Seven?", next = "seven" },
       },
@@ -730,7 +730,7 @@ P:NPC {
 
   notice = {
     { id = "n_engineer", cat = "craft", when = { profession = "Engineering" },
-      text = "Oh, an engineer! You'll appreciate the Draco-Incarcinatrix 900, pal, because nobody else here appreciates it at all, they just ask whether it explodes, and it only does that on Tuesdays." },
+      text = "Oh, an engineer! You'll appreciate the Draco-Incarcinatrix 900, pal, because nobody else here appreciates it at all, they just ask whether it explodes, and it only does that once a week." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "A gnome! Please, please don't look at my wiring, because I know you'll want to fix it, and it's fine, it's perfectly fine, and I'd have to charge you for the lookin' anyway." },
     { id = "n_lock_steed", cat = "lock_steed", when = { class = "WARLOCK", aura = { 5784, 23161 } },
@@ -1055,7 +1055,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "He's paying it now, a little every month, through his cousin in Booty Bay, with interest compounded. The Screwspigots never forget a debt, friend, and that's why we're still in business while everybody else in Flame Crest is on their third shop." } },
       choices = {
-        { text = "Debts get paid. Good for you, Yuka.", next = "BACK", reply = "He should have, pal, but Ribbly never was the sharp one. Interest compounds.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Debts get paid. Good for you, Yuka.", next = "BACK", reply = "They do, pal, every last copper, and that mage is learning it one month at a time. Interest compounds.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "He blew up a crate. Call it a lesson and move on.", next = "BACK", reply = "A lesson, pal? It was a very expensive crate. The Screwspigots don't do free lessons.", fx = { align = { honor = -1 } } },
         { text = "Something else, Yuka.", next = "BACK" },
       },
@@ -1693,7 +1693,7 @@ P:NPC {
 
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "Good to see a brother this far from Durotar, among all these goblins. Keep your axe close; the Blackrock down there call themselves orcs too." },
+      text = "Good to see a {g:brother|sister} this far from Durotar, among all these goblins. Keep your axe close; the Blackrock down there call themselves orcs too." },
     { id = "n_lock_taint", cat = "lock_taint", when = { taint = { min = 30 } },
       text = "You smell of the green fire, like Rend's orcs on the mountain. Keep your distance from the riders, or one of them will mistake you for one of Rend's and put an arrow in you." },
   },
@@ -1812,10 +1812,10 @@ P:NPC {
     },
     dd_vg_krom = {
       lines = {
-        { id = "dd_vg_krom1", text = "They are, and each time they tell it the ogre grows a head taller. Thal'trak will hear it in Kargath before Sha'ni gets home, and I hope he is sitting down when he does, because he had stopped hoping." },
+        { id = "dd_vg_krom1", text = "They are, and each time they tell it the ogre grows a head taller. Thal'trak will hear it in Kargath soon, and I hope it brings him some peace, because her ring is all he has left of her." },
       },
       choices = {
-        { text = "Good. Thal'trak deserves his wife back.", next = "BACK", reply = "He does. Too many of us lost our families in the camps and never got them back.", fx = { align = { light = 1 } } },
+        { text = "Good. Thal'trak deserves to know she's avenged.", next = "BACK", reply = "He does. Too many of us lost our families in the camps and never got them back.", fx = { align = { light = 1 } } },
         { text = "Let them tell it. Fear of the Horde serves us.", next = "BACK", reply = "It does, out here. The ogres will think twice about taking Horde scouts again.", fx = { align = { light = -1 } } },
         { text = "Something else, Vahgruk.", next = "BACK" },
       },
@@ -1836,7 +1836,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid of Thunder Bluff. The wind riders hate this sky, friend, but they've never yet refused to carry one of the Earth Mother's own." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. The beasts will take you home, wherever home is for one like you." },
         { id = "dd_kromgrul", when = { questDone = TODO_QUEST("Krom'Grul") },
-          text = "Sha'ni says you put an end to Krom'Grul, and that she walks out of Dreadmaul with her head still on. The riders have been telling that story all the way to Kargath." },
+          text = "Word is you put an end to Krom'Grul, and that Sha'ni's spirit can rest at last. The riders have been telling that story all the way to Kargath." },
         { id = "dd_fall", when = { deathCause = "falling" },
           text = "You fell from a height, didn't you? The Steppes hide their cliffs in smoke. Next time, take a wind rider, and let the beast worry about where the ground went." },
       },

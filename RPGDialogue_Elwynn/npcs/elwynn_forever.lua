@@ -1342,7 +1342,7 @@ P:NPC {
       },
       choices = {
         { text = "They're only trying to survive, same as us.", next = "BACK", reply = "Aye, an' so's a wolf, but I'll still not let a wolf into the pen. They chose to fight for that mine, an' the miners have bairns to feed.", fx = { align = { light = 1 } } },
-        { text = "Vermin is vermin. Clear them out.", next = "BACK", reply = "That's the job, but don't go in thinkin' it'll be easy. Clever vermin have killed better hunters than you, so mind yer back in them tunnels.", fx = { align = { light = -1 } } },
+        { text = "Vermin is vermin. Clear them out.", next = "BACK", reply = "That's the job, but don't go in thinkin' it'll be easy. Clever vermin have killed better hunters than ye, so mind yer back in them tunnels.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

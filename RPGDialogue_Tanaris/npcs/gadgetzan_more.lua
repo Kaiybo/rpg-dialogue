@@ -239,7 +239,7 @@ P:NPC {
       lines = { { id = "bod_default", text = "He's paying, so I'll do it, and you can tell him to be careful when he sets it off. Who knows if our nineteenth driver would be any good, and I'd hate to break in a new one." } },
       choices = {
         { text = "You should refuse. It'll kill him.", next = "BACK", reply = "Refuse a payin' customer? Pal, if I turned down every job that might kill the fellow, I'd have closed shop the day I opened it.", fx = { align = { honor = 1 } } },
-        { text = "His neck, his choice, his gold.", next = "BACK", reply = "Now you sound like a proper businessman, friend, and I'll tell him you said so when they're pickin' him out of the dunes.", fx = { align = { honor = -1 } } },
+        { text = "His neck, his choice, his gold.", next = "BACK", reply = "Now you sound like a proper trader, friend, and I'll tell him you said so when they're pickin' him out of the dunes.", fx = { align = { honor = -1 } } },
         { text = "Nineteenth driver?", next = "bo_nineteen" },
       },
     },
@@ -365,7 +365,7 @@ P:NPC {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },
       text = "A smith! I can tell by the forearms, and by the way yer eyein' my anvil like it owes ya money." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "An Ironforge dwarf, starin' at a Dark Iron like he's seen a ghost. Relax, I'm Brotherhood, and the Brotherhood don't take orders from Thaurissan." },
+      text = "An Ironforge dwarf, starin' at a Dark Iron like {g:he's|she's} seen a ghost. Relax, I'm Brotherhood, and the Brotherhood don't take orders from Thaurissan." },
   },
 
   start = "hello",
@@ -447,7 +447,7 @@ P:NPC {
       },
     },
     di_more = {
-      lines = { { id = "dim_default", text = "Trust? Ha! The Shadowforge lot would melt me down fer a doorstop if they caught me, and the Ironforge lot cross the street when I walk by. Out here, nobody cares what color my beard is, so long as my goods are good." } },
+      lines = { { id = "dim_default", text = "Ha! The Shadowforge lot would melt me down fer a doorstop if they caught me, and the Ironforge lot cross the street when I walk by. Out here, nobody cares what color my beard is, so long as my goods are good." } },
       choices = {
         { text = "Then here's to good goods.", next = "BACK", fx = { affinity = 1, learn = { "dark_iron" } } },
         { text = "Something else.", next = "BACK" },

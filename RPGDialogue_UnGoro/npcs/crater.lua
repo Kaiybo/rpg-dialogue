@@ -765,7 +765,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Williden told us to always go in pairs, buddy. I didn't listen, and look where it got me." } },
-      choices = { { text = "Williden made that rule for a reason, Ringo.", next = "BACK", reply = "They do, buddy, they really do, and I'll follow every one from now on. Pairs, always pairs.", fx = { affinity = 1, align = { order = 1 } } }, { text = "Sometimes you have to take your own path.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Williden made that rule for a reason, Ringo.", next = "BACK", reply = "He did, buddy, he really did, and I'll follow every rule from now on. Pairs, always pairs.", fx = { affinity = 1, align = { order = 1 } } }, { text = "Sometimes you have to take your own path.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -878,7 +878,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Not boil, temper! The minerals do something to aches and pains, and if a mage could cool it to drinking heat, I could sell it in Gadgetzan by the barrel. I'm not saying the Kirin Tor would approve, but the Kirin Tor aren't paying my bills." } },
       choices = {
         { text = "Magic isn't for peddling bathwater.", next = "BACK", reply = "Bathwater? Friend, it's premium mineral water, and it's worth every copper. But suit yourself.", fx = { align = { order = 1 } } },
-        { text = "A spell's worth whatever someone will pay for it.", next = "BACK", reply = "Now we're talkin'! Name your price, sweetheart, and I'll name a lower one, and we'll meet somewhere in the steam.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "A spell's worth whatever someone will pay for it.", next = "BACK", reply = "Now we're talkin'! Name your price, friend, and I'll name a lower one, and we'll meet somewhere in the steam.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else, Krakle.", next = "BACK" },
       },
     },

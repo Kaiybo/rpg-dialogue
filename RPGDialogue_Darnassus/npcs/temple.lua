@@ -36,7 +36,7 @@ P:NPC {
     { id = "n_shadow", cat = "class", when = { form = "shadow" },
       text = "You come into Elune's house wrapped in shadow. I know your Church teaches it, and I won't send you out, but I'd ask you to set it aside while you're under this roof." },
     { id = "n_nelf_priest", cat = "class", when = { class = "PRIEST", race = "NightElf" },
-      text = "Sister, brother, whichever the moon made you, you've been out in the world, and it shows in how you stand. Come and tell me what you've seen." },
+      text = "{g:Brother|Sister}, you've been out in the world, and it shows in how you stand. Come and tell me what you've seen." },
     { id = "n_mage", cat = "arcane", when = { class = "MAGE" },
       text = "You've brought the arcane in on your sleeves; it smells like old candle smoke. I'll answer your questions, mage, but I will keep my hands folded while I do." },
   },
@@ -175,7 +175,7 @@ P:NPC {
         { id = "h_prayer", tags = { "news" }, when = { questActive = TODO_QUEST("Desperate Prayer") },
           text = "About this time in a priest's training, my sisters learn gifts that belong to Elune alone. I believe your order is the same, so when your business here is finished, go home to High Priestess Laurena in Stormwind." },
         { id = "h_fear", tags = { "news" }, when = { questActive = TODO_QUEST("A Lack of Fear") },
-          text = "Your High Priest Rohan wants you in Ironforge, and I'd not keep a dwarf from his own rites. I wish I could see them, but my place is here, so go with your Light." },
+          text = "Your High Priest Rohan wants you in Ironforge, and I'd not keep a dwarf from {g:his|her} own rites. I wish I could see them, but my place is here, so go with your Light." },
         { id = "h_grace", tags = { "news" }, when = { questActive = TODO_QUEST("Elune's Grace") },
           text = "You've given yourself to Elune and to our people, and she has noticed. Not every one of us reaches that place, and those who do are taught a little more of her grace." },
         { id = "h_stars", tags = { "news" }, when = { questActive = TODO_QUEST("Stars of Elune") },
@@ -260,7 +260,7 @@ P:NPC {
       },
       choices = {
         { text = "Your priests must pray differently, then.", next = "light_pray" },
-        { text = "Some questions should stay open.", next = "BACK", reply = "I am glad to hear an outsider say it. Some answers are better found slowly, over many lifetimes.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
+        { text = "Some questions should stay open.", next = "BACK", reply = "I am glad to hear you say it. Some answers are better found slowly, over many lifetimes.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
         { text = "The Church would want a firmer answer than that.", next = "BACK", reply = "It would, and Laurena tells me so in nearly every letter. I give her the same answer every time, and we are still friends.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
       },
     },
@@ -700,7 +700,7 @@ P:NPC {
         { id = "t2_default", text = "The cult found the tablet, called him a blasphemer and killed him, and his spirit is still caged in the Searing Gorge as a warning to the others. The prayer will be read here, in the Temple, and Elune will hear it whether he expects her to or not." },
       },
       choices = {
-        { text = "He earned that cage.", next = "BACK", reply = "Perhaps he did, and the Light will judge that, not I. Still, I would rather he heard the prayer than not.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "He earned that cage.", next = "BACK", reply = "Perhaps he did, and Elune will judge that, not I. Still, I would rather he heard the prayer than not.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "His repentance should count for something.", next = "BACK", reply = "I believe it should, and so does Elune, I think. Repentance after so long is worth more than none.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "Can a prayer free a spirit?", next = "tablet3" },
       },
@@ -934,7 +934,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde should answer for that.", next = "BACK", reply = "They should, and the Sentinels make them answer every day. I would still rather they stopped cutting.", fx = { align = { honor = 1 }, learn = { "warsong" } } },
-        { text = "Every war has two sets of wounded.", next = "BACK", reply = "There are, and I know it, though I never see theirs. That does not make ours bleed any less.", fx = { align = { honor = -1 }, learn = { "warsong" } } },
+        { text = "Every war has two sets of wounded.", next = "BACK", reply = "It does, and I know it, though I never see theirs. That does not make ours bleed any less.", fx = { align = { honor = -1 }, learn = { "warsong" } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1515,7 +1515,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Trophies, mostly, claws and teeth and once a whole stuffed owl, wings slightly damaged. And your {pet} may not come behind the counter, however politely it asks, because the ledgers are very old and very chewable." },
       },
       choices = {
-        { text = "I keep only what I need from a hunt.", next = "BACK", reply = "That is the kaldorei way, and I am glad to hear it from an outsider. Your vault will stay light.", fx = { align = { honor = 1 } } },
+        { text = "I keep only what I need from a hunt.", next = "BACK", reply = "That is the kaldorei way, and I am glad to hear it said aloud. Your vault will stay light.", fx = { align = { honor = 1 } } },
         { text = "A good trophy is worth keeping forever.", next = "BACK", reply = "Then I will keep it properly listed and properly dusted. Please try not to bring me another owl.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -1670,7 +1670,7 @@ P:NPC {
         { text = "What do you know of the High Priestess?", next = "tyrande" },
         { text = "You've not moved a muscle since I came in.", next = "still" },
         { text = "Why do the Sisterhood lead, and not the druids?", next = "druids" },
-        { text = "I serve Elune too, as a priestess.", next = "priest", when = { class = "PRIEST", race = "NightElf" } },
+        { text = "I serve Elune too, as one of her priests.", next = "priest", when = { class = "PRIEST", race = "NightElf" } },
         { text = "Even a human may pray here?", next = "human", when = { race = "Human" } },
         { text = "What happens here on the night of the full moon?", next = "w_moon" },
         { text = "Elune guide you, Highguard.", next = "END" },
@@ -1724,7 +1724,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     priest = {
-      lines = { { id = "pr_default", text = "Then welcome home, sister. The moonwell is open to you at any hour, and if you are troubled, the priestesses in the inner court will listen." } },
+      lines = { { id = "pr_default", text = "Then welcome home, {g:brother|sister}. The moonwell is open to you at any hour, and if you are troubled, the priestesses in the inner court will listen." } },
       choices = { { text = "Thank you. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     human = {
@@ -1743,7 +1743,7 @@ P:NPC {
     w_moon2 = {
       lines = {
         { id = "w_moon2_default", text = "We pray with our eyes open, which the priestesses say still counts. It is the one night I am most afraid, because every priestess in Darnassus is standing in one room with her face turned up, and that is exactly when I must look down." },
-        { id = "w_moon2_w1", when = { class = "PRIEST" }, text = "You will stand among them one night, sister, if you are here at the full moon. Sing for both of us; I will be watching the door." },
+        { id = "w_moon2_w1", when = { class = "PRIEST" }, text = "You will stand among them one night, {g:brother|sister}, if you are here at the full moon. Sing for both of us; I will be watching the door." },
       },
       choices = {
         { text = "Someone must watch while others pray.", next = "BACK", fx = { align = { light = 1 } }, reply = "Someone must, and Elune sees the watchers too. I believe that." },

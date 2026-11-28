@@ -1517,7 +1517,7 @@ P:NPC {
       },
     },
     voice = {
-      lines = { { id = "voice_default", text = "Forty years of shoutin' down a mine shaft will do that, and I'm far happier shoutin' about prizes. The Faire took me on in Thelsamar and I never looked back." } },
+      lines = { { id = "voice_default", text = "Thirty years of shoutin' down a mine shaft will do that, and I'm far happier shoutin' about prizes. The Faire took me on in Kharanos and I never looked back." } },
       choices = {
         { text = "Don't you miss the mines?", next = "mines" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -1906,7 +1906,7 @@ P:NPC {
     complaint = {
       lines = { { id = "complaint_default", text = "Some field agent of ours got himself buried in a snowdrift up in Alterac and filed a grievance from inside it, if you can believe that. I've got the paperwork right here, and it's very damp." } },
       choices = {
-        { text = "You should send someone to dig him out.", next = "BACK", reply = "And pay for a shovel? Fine, fine, I'll think about it, Mister Generous.", fx = { align = { light = 1 } } },
+        { text = "You should send someone to dig him out.", next = "BACK", reply = "And pay for a shovel? Fine, fine, I'll think about it, {g:Mister|Missus} Generous.", fx = { align = { light = 1 } } },
         { text = "He'll dig himself out. That's good business.", next = "BACK", reply = "See, you get it! Initiative, that's what I pay him for.", fx = { align = { light = -1 } } },
       },
     },
@@ -2024,7 +2024,7 @@ P:NPC {
     },
     xl_elf = {
       lines = {
-        { id = "xle_default", text = "And you, sister. It is good to see a face from home in this stone hall. The Sentinels would welcome your bow at Warsong Gulch, if you can spare it." },
+        { id = "xle_default", text = "And you, {g:brother|sister}. It is good to see a face from home in this stone hall. The Sentinels would welcome your bow at Warsong Gulch, if you can spare it." },
       },
       choices = {
         { text = "Perhaps. Something else.", next = "BACK" },
@@ -2384,7 +2384,7 @@ P:NPC {
       },
     },
     home = {
-      lines = { { id = "home_default", text = "It was, before the troll and the ogres and the Syndicate took most of it. I mean to see my grandchildren walk its streets, and the basin is the first step." } },
+      lines = { { id = "home_default", text = "It was, before the trolls and the ogres and the Syndicate took most of it. I mean to see my grandchildren walk its streets, and the basin is the first step." } },
       choices = {
         { text = "One more thing, then.", next = "BACK" },
       },
@@ -3838,7 +3838,7 @@ P:NPC {
       },
     },
     orc = {
-      lines = { { id = "orc_default", text = "With cold stares and colder silence, brother, but they keep their axes sheathed. That is more than I expected, and more than they would have given us a few years ago." } },
+      lines = { { id = "orc_default", text = "With cold stares and colder silence, {g:brother|sister}, but they keep their axes sheathed. That is more than I expected, and more than they would have given us a few years ago." } },
       choices = {
         { text = "Back to what we were saying.", next = "BACK" },
       },
@@ -3973,7 +3973,7 @@ P:NPC {
     tale = {
       lines = { { id = "t_default", text = "Here's one for ye: an old Bronzebeard smith once fell asleep beside the Midsummer bonfire, and woke with his beard singed clean off. He swore the fire was jealous of it, and he never lit another without a bucket of water beside him." } },
       choices = {
-        { text = "A dwarf's beard is worth guarding.", next = "BACK", when = { race = "Dwarf" }, reply = "Spoken like a true son or daughter of Khaz Modan. Keep it away from the sparks tonight." },
+        { text = "A dwarf's beard is worth guarding.", next = "BACK", when = { race = "Dwarf" }, reply = "Spoken like a true {g:son|daughter} of Khaz Modan. Keep it away from the sparks tonight." },
         { text = "Ha. Something else.", next = "BACK" },
       },
     },
@@ -4245,7 +4245,7 @@ P:NPC {
       choices = { { text = "I'll believe you, then. Something else.", next = "BACK" } },
     },
     horde = {
-      lines = { { id = "ho_default", text = "Of course they do. Great-father Winter visits Orgrimmar as well, and on the night of the Feast, a child of the Horde wishes for the same warm hearth that a child of the Alliance does." } },
+      lines = { { id = "ho_default", text = "Of course they do. Greatfather Winter visits Orgrimmar as well, and on the night of the Feast, a child of the Horde wishes for the same warm hearth that a child of the Alliance does." } },
       choices = {
         { text = "Then the season belongs to everyone.", next = "BACK", reply = "Ho ho! Now that is the true spirit of Winter Veil.", fx = { align = { order = -1 } } },
         { text = "Gifts for the Horde seem a mistake to me.", next = "BACK", reply = "Perhaps, but I'll go on hoping you see it differently someday.", fx = { align = { order = 1 } } },
@@ -4327,8 +4327,8 @@ P:NPC {
       lines = { { id = "h_default", text = "I stand for King Magni Bronzebeard and the Ironforge Guard, and I'll point ye wherever ye need to go, from the Great Forge to the Hall of Explorers. What'll it be?" } },
       again = { { id = "h_again", text = "Anything else, then? Out with it, an' keep yer hand off yer weapon while ye speak." } },
       choices = {
-        { text = "The king's law keeps Ironforge safe, and every dwarf should follow it.", next = "BACK", reply = "Aye, for King Magni's law is what keeps the gates open to friends and shut to the Dark Irons.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Some laws are written by fools. A good dwarf breaks those.", next = "BACK", reply = "Then that dwarf can explain himself to the guard captain, for I'll be bringin' him there myself.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "The king's law keeps Ironforge safe, and everyone should follow it.", next = "BACK", reply = "Aye, for King Magni's law is what keeps the gates open to friends and shut to the Dark Irons.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Some laws are written by fools. A wise soul breaks those.", next = "BACK", reply = "Then ye can explain yerself to the guard captain, for I'll be bringin' ye there myself.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "I need directions.", next = "BUSINESS" },
         { text = "Any trouble in Dun Morogh?", next = "trouble" },
         { text = "You lot look proud of your king.", next = "magni" },
@@ -4492,7 +4492,7 @@ P:NPC {
     proud = {
       lines = { { id = "p_default", text = "Aye, though me mam wanted me in the forge, where it's warm and nobody shoots back. Sometimes I wonder if she had the right of it." } },
       choices = {
-        { text = "Duty to your clan comes first.", next = "BACK", reply = "Spoken like a true son of the mountain.", fx = { align = { order = 1 } } },
+        { text = "Duty to your clan comes first.", next = "BACK", reply = "Spoken like a true {g:son|daughter} of the mountain.", fx = { align = { order = 1 } } },
         { text = "You should choose your own road.", next = "BACK", reply = "Bah, ye sound like me mam, but I'll think on it.", fx = { align = { order = -1 } } },
       },
     },

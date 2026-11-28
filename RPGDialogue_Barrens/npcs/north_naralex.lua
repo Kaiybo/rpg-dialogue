@@ -79,7 +79,7 @@ P:NPC {
     woken = {
       lines = { { id = "w_default", text = "One of us believes so, and he's gone down to try. If someone strong enough walks with him past the Druids of the Fang and the beasts, he says he can call Naralex back, though I've buried enough hope in those caves not to count on it." } },
       choices = {
-        { text = "Then I'll help him try.", next = "BACK", reply = "Then go with him, and may the Earth Mother guide your steps through the dark. If you bring Naralex back, I'll dig up all that buried hope and plant it again.", fx = { align = { light = 1 }, learn = { "naralex" } } },
+        { text = "Then I'll help him try.", next = "BACK", reply = "Then go with him, and may Elune guide your steps through the dark. If you bring Naralex back, I'll dig up all that buried hope and plant it again.", fx = { align = { light = 1 }, learn = { "naralex" } } },
         { text = "Some sleepers are better left alone.", next = "BACK", reply = "Some are, and I've wondered whether he is one of them. But whatever he dreams is spilling into our world, so leaving him alone has stopped being a choice.", fx = { align = { light = -1 }, learn = { "naralex" } } },
         { text = "Something else.", next = "BACK", fx = { learn = { "naralex" } } },
       },

@@ -337,8 +337,8 @@ P:NPC {
       big = true,
       lines = { { id = "cw_default", text = "Power, Kindal thinks, or spite against the forest that won't bow to them. I don't care why anymore. Some of my sisters say we should try to reason with their elders; I say an arrow is the only reason they'll hear." } },
       choices = {
-        { text = "Then let arrows do the talking.", next = "BACK", reply = "Then you and I agree, and Kindal can keep his patience while we keep our bows strung.", fx = { align = { light = -1 } } },
-        { text = "Try reasoning first. Not all of them choose this.", next = "BACK", reply = "Kindal would like you, and perhaps he is right, but I have seen the cages, and I have run out of reasons to talk.", fx = { align = { light = 1 } } },
+        { text = "Then let arrows do the talking.", next = "BACK", reply = "Then you and I agree, and Kindal can keep her patience while we keep our bows strung.", fx = { align = { light = -1 } } },
+        { text = "Try reasoning first. Not all of them choose this.", next = "BACK", reply = "Kindal would like you, and perhaps she is right, but I have seen the cages, and I have run out of reasons to talk.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -184,7 +184,7 @@ P:NPC {
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID", faction = "Horde" }, text = "A tauren druid. Your people were hunted by centaur before Thrall found you, I've heard, so you know what it is to be chained to fear." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead thing carrying the Light, like the knights who rode past this camp when I was in chains. I thought I had seen everything there was to see, and I was wrong, which is the first thing to surprise me in years." },
         { id = "h_dd_arms", when = { questDone = TODO_QUEST("Call to Arms") },
-          text = "Drum Fel tells everyone you answered his call to arms and came back with Witherbark blood to the elbow. Good; the spirits I'm raising here have less to be angry about." },
+          text = "Drum Fel tells everyone you answered his call to arms and came back with Witherbark blood to the elbow. Good; the spirits Tor'gan tends here have less to be angry about." },
       },
       again = {
         { id = "h_again", text = "Something more? Ask, then, for all the good it will do you." },
@@ -300,7 +300,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Never turn your back on a horseman. That is the only lesson the camps taught me worth keeping." } },
     doomhammer = { { id = "tp_doom", text = "He came for us, and he died for it, here.", next = "night" } },
     internment = { { id = "tp_internment", text = "I was in this camp, chained and beaten, the night Thrall and Doomhammer came. Doomhammer died here, and I watched him fall, and I've never stopped seeing it." } },
-    thrall = { { id = "tp_thrall", text = "Thrall was a slave like me, and he became the Warchief, and he came back for us. I'd die for him, if he asked, and I'd die gladly." } },
+    thrall = { { id = "tp_thrall", text = "Thrall was a slave like me, and he became the Warchief, and he came back for us. I want to believe in him, and on the good days I nearly do." } },
     second_war = { { id = "tp_second_war", text = "The Second War was glory and then it was chains, and I don't remember which came first anymore. It doesn't matter, I suppose." } },
     _none = { { id = "tp_none", text = "I don't know, and I find I don't care. Ask Tor'gan; he cares about everything enough for both of us." } },
   },
@@ -331,7 +331,7 @@ P:NPC {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "Darkspear blood, like mine. The Witherbark down the hill be no cousins of ours, so don't you go feelin' sorry for them." },
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
-      text = "The spirits be pullin' back from you, mon, like a cat from a hot stone, and the ground here was quiet before you came. Torgan don't judge you for it, but Torgan feel it, and the spirits feel it worse." },
+      text = "The spirits be pullin' back from you, mon, like a cat from a hot stone, and the ground here was quiet before you came. Tor'gan don't judge you for it, but Tor'gan feel it, and the spirits feel it worse." },
   },
 
   start = "hello",
@@ -560,7 +560,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Not a beast's, and not a man's, but something between, moving in the dark around my husband's banner. I would not ask a grunt to look, for he would tell Drum Fel, but a hunter keeps what he finds until he is ready to speak." },
+        { id = "xhuntcl_default", text = "Not a beast's, and not a man's, but something between, moving in the dark around my husband's banner. I would not ask a grunt to look, for he would tell Drum Fel, but a hunter keeps what {g:he|she} finds until {g:he|she} is ready to speak." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Not a beast's, and not a man's, but something between, moving in the dark around my husband's banner. {pet} watches the door the way my stones watch the night, so keep it near you in Stromgarde, and tell only me what you find." },
       },
       choices = {

@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "The Light. Always the Light.", next = "watch_light", fx = { affinity = 1, trait = { pious = 1 } } },
         { text = "The loa, the way my grandmother did.", next = "watch_loa", when = { race = "Troll" }, fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "The Earthmother.", next = "watch_earth", when = { race = "Tauren" }, fx = { trait = { pious = 1 } } },
+        { text = "The Earth Mother.", next = "watch_earth", when = { race = "Tauren" }, fx = { trait = { pious = 1 } } },
         { text = "Nobody answered when I died.", next = "watch_dead", when = { race = "Scourge" }, fx = { trait = { skeptical = 1 } } },
         { text = "Nobody. I get myself out.", next = "watch_self", fx = { trait = { independent = 1 } } },
       },
@@ -104,7 +104,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     watch_earth = {
-      lines = { { id = "we_default", text = "The Earthmother be a big quiet one, mon, and she never gossips with the loa, which they don't like at all. Keep her close, because she be steadier than most." } },
+      lines = { { id = "we_default", text = "The Earth Mother be a big quiet one, mon, and she never gossips with the loa, which they don't like at all. Keep her close, because she be steadier than most." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     watch_dead = {
@@ -519,7 +519,7 @@ P:NPC {
   notices = { "craft" },
   impression = {
     first = "Every seedling in the shop has been given a name.",
-    third = "{name} met Jandi, the herbalism trainer in Orgrimmar's Valley of Spirits.",
+    third = "{name} met Jandi, the herbalism trainer at Jandi's Arboretum in Orgrimmar's Drag.",
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend, you never step on de seedlings. Come, walk where you like." },

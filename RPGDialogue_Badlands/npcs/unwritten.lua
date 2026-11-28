@@ -30,7 +30,7 @@ P:NPC {
       lines = { { id = "ycamps_x", text = "Grey. Everything was grey, the walls, the food, our skin. The humans gave us knives only to tan the hides of cattle we were not allowed to eat. I learned the work there. I hated every hide. Now I love it. Strange." } },
       choices = {
         { text = "A dragonscale should be earned by the hunter who wears it.", next = "BACK", reply = "So it should. A hide bought from a trader never fits right, and every leatherworker knows it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Buy the scales cheap from others. Why risk the whelps yourself?", next = "BACK", reply = "Because the one who bought it cheap will die in it, and I'll not have my craft blamed.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Buy the scales cheap from others and don't risk the whelps yourself.", next = "BACK", reply = "No. Whoever wears armour bought cheap dies in it, and I'll not have my craft blamed.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you hate the humans still?", next = "yhate" },
         { text = "Something else.", next = "BACK" },
       },
@@ -148,7 +148,7 @@ P:NPC {
       lines = { { id = "ybladefist_x", text = "Some. A few of them went into the mountain with Rend and wear Blackrock colours now. One was my shield-brother. If he walked through our gate tomorrow, should I take his head, or hear him first?" } },
       choices = {
         { text = "Take his head. A traitor is a traitor.", next = "BACK", reply = "Aye. That is the law of Kargath, and I am its hand.", fx = { align = { order = 1 } } },
-        { text = "Hear him first. He was your chieftain once.", next = "BACK", reply = "Hm. Perhaps. Then I would take his head anyway, but I would listen first.", fx = { align = { order = -1 } } },
+        { text = "Hear him first. He was your shield-brother once.", next = "BACK", reply = "Hm. Perhaps. Then I would take his head anyway, but I would listen first.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -166,7 +166,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Nuzrak, and when the Horde judges a traitor in the Badlands, it is my axe that carries out the sentence. Kargath watches the Blackrock and the Dark Irons both, and my work is never finished." },
-        { id = "yh_orc", when = { race = "Orc" }, text = "I am Nuzrak, executioner of Kargath. An orc, good. You know the weight of blood, then. Speak plainly, brother, and I will answer the same." },
+        { id = "yh_orc", when = { race = "Orc" }, text = "I am Nuzrak, executioner of Kargath. An orc, good. You know the weight of blood, then. Speak plainly, {g:brother|sister}, and I will answer the same." },
         { id = "yh_tauren", when = { race = "Tauren" }, text = "I am Nuzrak, executioner of Kargath. A tauren, far from the plains. The Badlands will not be kind to your hooves, but my axe will not trouble you unless you give it cause." },
       },
       again = { { id = "h_again", text = "What else, {class}? Speak, and choose your words as carefully as I choose my strokes." } },

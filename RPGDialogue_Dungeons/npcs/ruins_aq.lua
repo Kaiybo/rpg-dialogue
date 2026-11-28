@@ -29,7 +29,7 @@ P:NPC {
 
   notice = {
     { id = "n_ne", cat = "race", when = { race = "NightElf" },
-      text = "One of our own. Ishnu-alah, sister or brother. Your grandmothers' grandmothers fought on this very sand." },
+      text = "One of our own. Ishnu-alah, {g:brother|sister}. Your grandmothers' grandmothers fought on this very sand." },
     { id = "n_horde", cat = "race", when = { race = { "Orc", "Troll", "Tauren", "Scourge" } },
       text = "The Circle says Horde and Alliance stand together here, and I will honor that. The qiraji do not care which banner you fly." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },

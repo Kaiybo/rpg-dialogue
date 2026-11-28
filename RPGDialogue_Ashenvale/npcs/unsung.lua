@@ -315,7 +315,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not much, though the Sentinels tell me I should, since they fight in the open under Elune's eye. The orcs who killed my friends at the lumber camps didn't give them a fair fight, so I won't weep if you don't give them one." } },
       choices = {
-        { text = "I'll fight them fairly. That's what separates us from them.", next = "BACK", reply = "Then you're a better elf than me, and I'll not argue. Elune would approve.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight them fairly. That's what separates us from them.", next = "BACK", reply = "Then you're a better soul than me, and I'll not argue. Elune would approve.", fx = { align = { honor = 1 } } },
         { text = "They earned a knife in the dark. I'll give it.", next = "BACK", reply = "They did, and I'll not stop you. Just don't tell the Sentinels I said so.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -490,7 +490,7 @@ P:NPC {
     warsong = { { id = "tp_ws", text = "The Warsong cut our trees and kill our Sentinels. Every blade I sell is meant for them." } },
     background = { { id = "tp_bg", text = "I sell weapons in Astranaar. I've lost friends to the orcs, and that's all I'll say about it." } },
     thrall = { { id = "tp_thrall", text = "Thrall's orcs killed my brother at the lumber camps. I've nothing more to say about the warchief than that." } },
-    blackfathom = { { id = "tp_blackfathom", text = "If you're going into Blackfathom, buy a short blade. Long ones catch on the walls, and the nagas are faster than they look." } },
+    blackfathom = { { id = "tp_blackfathom", text = "If you're going into Blackfathom, buy a short blade. Long ones catch on the walls, and the naga are faster than they look." } },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "There's an arena in Stranglethorn for people who like to fight for coin. I prefer to sell to people who fight for a reason." } },
     _none = { { id = "tp_none", text = "I don't know, and I've more urgent things to think about, with the Warsong camped on our eastern edge." } },
   },

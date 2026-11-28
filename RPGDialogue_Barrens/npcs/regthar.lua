@@ -55,7 +55,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Regthar Deathgate. I command the Horde's fight against the Kolkar in these lands, and I've scouts at every oasis from here to the Stagnant Pool. If a centaur sneezes in the northern Barrens, I hear of it." },
+        { id = "h_default", key = true, text = "Regthar Deathgate. I command the Horde's fight against the Kolkar in these lands, and I've scouts at every oasis from here to the Stagnant Oasis. If a centaur sneezes in the northern Barrens, I hear of it." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Centaur Bracers") },
           text = "The Kolkar leadership relies on a core of trusted warriors to keep the rest in line. Thin those warriors out and the herd has no spine, so I've a bounty for any {class} who'll go hunting." },
         { id = "h_leaders", when = { questActive = TODO_QUEST("Kolkar Leaders") },

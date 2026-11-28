@@ -156,7 +156,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_sarkoth", tags = { "news" }, when = { killed = { name = "Sarkoth" } },
-          text = "Hana'zua is still telling anyone who'll listen how you went into his cave and finished Sarkoth. He's a proud orc, so if he's praising you to strangers, you must have done it properly." },
+          text = "Hana'zua is still telling anyone who'll listen how you went up to the plateau and finished Sarkoth. He's a proud troll, so if he's praising you to strangers, you must have done it properly." },
         { id = "h_dd_peons", when = { questDone = TODO_QUEST("Lazy Peons") },
           text = "Foreman Thazz'ril's peons are working again, and he says it was you who woke them up. I'll admit I've wanted to do that myself more than once." },
         { id = "h_alt_kin", tags = { "news" }, when = { alt = { kin = true } },
@@ -218,7 +218,7 @@ P:NPC {
       choices = { { text = "I'll ask him.", next = "BACK" } },
     },
     campborn = {
-      lines = { { id = "cb_default", text = "Then you know the smell of those pens, and you know why I stand at this gate. Nobody greeted us when the humans opened the doors, and I swore that every orc who came after would get a name and a road." } },
+      lines = { { id = "cb_default", text = "Then you know the smell of those pens, and you know why I stand at this gate. Somebody greeted me when the humans opened the doors, and I swore that every orc who came after would get the same, a name and a road." } },
       choices = { { text = "Thank you, Kaltunk.", next = "BACK", fx = { affinity = 3 } } },
     },
     valley = {
@@ -521,12 +521,12 @@ P:NPC {
   },
   confides = {
     { id = "cnf_1", text = "Yarrog Baneshadow keeps to the deepest chamber of the cave north of the Den, and his imps stay with him, so clear the cultists by the entrance before you go any further." },
-    { id = "cnf_2", text = "The scorpid Sarkoth hides in the canyon to the northeast and only comes out when there's fresh prey, so bring a boar carcass and wait." },
+    { id = "cnf_2", text = "The scorpid Sarkoth hides up on the plateau and only comes out when there's fresh prey, so bring a boar carcass and wait." },
     { id = "cnf_3", text = "The peons in the Valley know where every cache of supplies is buried, because they're the ones who dig them, and they'll tell you if you're kind to them." },
   },
   blurts = {
     { id = "bl1", text = "The Burning Blade coven in the cave to the north answers to a warlock called Yarrog Baneshadow. Kill him, and the rest are just frightened cultists." },
-    { id = "bl2", text = "There's a scorpid called Sarkoth in the canyon to the northeast that nearly killed Hana'zua, and nobody has gone back for it." },
+    { id = "bl2", text = "There's a scorpid called Sarkoth up on the plateau that nearly killed Hana'zua, and nobody has gone back for it." },
   },
   topics = {
     regard = {
@@ -757,7 +757,7 @@ P:NPC {
       choices = {
         { text = "A demon is a tool. I bind it, it serves, and that's all.", next = "warlock_bind" },
         { text = "I'll never kneel. You have my word.", next = "BACK", reply = "Then you'll be one of the few who keeps it. I'll hold you to that word.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Maybe the Blade understand something the rest of us fear.", next = "BACK", reply = "They understand that power is hungry, and they feed it with their own people. I saw what that did to the clans, and I'll not watch it again.", fx = { affinity = -2, align = { light = -1 } } },
+        { text = "Maybe the Blade understands something the rest of us fear.", next = "BACK", reply = "They understand that power is hungry, and they feed it with their own people. I saw what that did to the clans, and I'll not watch it again.", fx = { affinity = -2, align = { light = -1 } } },
       },
     },
     warlock_bind = {

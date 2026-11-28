@@ -1224,7 +1224,7 @@ P:NPC {
       },
     },
     swoops_how = {
-      lines = { { id = "sh_default", text = "I shout, and I throw, and if neither works I have my bow, though I would rather not use it over the heads of the little ones. Yaw Sharpmane says I shoot well enough to be a hunter, and I tell her that someone must mind the shore." } },
+      lines = { { id = "sh_default", text = "I shout, and I throw, and if neither works I have my bow, though I would rather not use it over the heads of the little ones. Yaw Sharpmane says I shoot well enough to be a hunter, and I tell him that someone must mind the shore." } },
       choices = {
         { text = "A hunter's eye is wasted on a post.", next = "BACK", when = { class = "HUNTER" }, reply = "You sound just like Yaw! Perhaps one day, when there is another brave who likes children and dislikes birds." },
         { text = "The shore is lucky to have you. Something else.", next = "BACK", fx = { affinity = 1 } },

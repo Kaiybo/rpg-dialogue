@@ -237,7 +237,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Sharpening stones, mostly, and coal for whoever does your repairs, because Verner's forge is cold half the time. A warrior who sharpens his own blade is a warrior I'd sell to before any other." } },
       choices = {
-        { text = "I'll keep my own edge. A warrior should know his steel.", next = "BACK", reply = "Now that's a warrior talking. I'll sell you the best whetstone I've got, the grey one that came over from Ironforge.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my own edge. A warrior should know their own steel.", next = "BACK", reply = "Now that's a warrior talking. I'll sell you the best whetstone I've got, the grey one that came over from Ironforge.", fx = { align = { order = 1 } } },
         { text = "That's a smith's job. I pay for the work.", next = "BACK", reply = "Then pay Verner, if his forge is lit. I'll sell you coal for it.", fx = { align = { order = -1 } } },
         { text = "Something else, Karen.", next = "BACK" },
       },

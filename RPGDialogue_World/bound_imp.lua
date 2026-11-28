@@ -216,7 +216,7 @@ P:Pool {
     orders_shield = {
       lines = {
         { id = "bi_os_1", text = "Fire Shield, yes, so anything that hits you gets its knuckles cooked. It's the nicest thing I do for you, and I'd like you to remember that when you're handing out compliments." },
-        { id = "bi_os_party", when = { party = true }, text = "Fire Shield on you, master, and not on that lot you travel with? I'll do it, but the warrior keeps asking, and I've been telling him it costs extra." },
+        { id = "bi_os_party", when = { party = true }, text = "Fire Shield on you, master, and not on that lot you travel with? I'll do it, but one of them keeps asking, and I've been telling them it costs extra." },
       },
       choices = {
         { text = "It's not a kindness. It's your duty.", next = "BACK", reply = "Duty, kindness, it's all the same fire, master. You just say it with a sterner face." },
@@ -819,8 +819,8 @@ P:Pool {
     companions = {
       lines = {
         { id = "bi_co_1", text = "Your friends, master? They keep looking at me like I'm going to eat their children, which I'm not, because I don't eat. I'll set them on fire, maybe, if they keep looking at me like that." },
-        { id = "bi_co_pal", when = { party = { class = "PALADIN" } }, text = "There's a paladin in this party, a real one, all shiny, and he keeps fingering his hammer whenever I walk past. Tell him I'm with you, please, before he does something holy at me." },
-        { id = "bi_co_priest", when = { party = { class = "PRIEST" } }, text = "That priest of yours keeps healing everybody but me, and when I asked her why, she just looked at me and said a prayer under her breath. That's rude, isn't it?" },
+        { id = "bi_co_pal", when = { party = { class = "PALADIN" } }, text = "There's a paladin in this party, a real one, all shiny, and they keep fingering their hammer whenever I walk past. Tell them I'm with you, please, before they do something holy at me." },
+        { id = "bi_co_priest", when = { party = { class = "PRIEST" } }, text = "That priest of yours keeps healing everybody but me, and when I asked why, the priest just looked at me and said a prayer under their breath. That's rude, isn't it?" },
         { id = "bi_co_lock", when = { party = { class = "WARLOCK" } }, text = "Another warlock, master? Then there's another imp somewhere about, and I'll thank you to keep me away from it, because I owe it money." },
       },
       choices = {
@@ -846,7 +846,7 @@ P:Pool {
     xorc = {
       big = true,
       lines = {
-        { id = "bi_xo_1", text = "I know, master, I held the lamp, remember? The orcs drank Mannoroth's blood, and for a while you were the best warriors the Legion ever had. Then your Hellscream killed Mannoroth and your Thrall broke the curse, and now your shamans look at you like you're something nasty they stepped in." },
+        { id = "bi_xo_1", text = "I know, master, I held the lamp, remember? The orcs drank Mannoroth's blood, and for a while you were the best warriors the Legion ever had. Then your Hellscream killed Mannoroth and your Thrall broke the camps, and now your shamans look at you like you're something nasty they stepped in." },
       },
       choices = {
         { text = "My people were enslaved. I bind demons so it never happens again.", next = "BACK", reply = "So you use the chain to stop being chained, master. That's a very orc way of thinking, and I'll admit I rather like it.", fx = { align = { light = 1 }, trait = { brave = 1 } } },

@@ -478,7 +478,7 @@ P:NPC {
       big = true,
       lines = { { id = "eda_default", text = "Under the tree, near the Temple, in a circle the priestesses agreed to only after I promised it would never be used during prayer, which in this city is most of the time. I'd ask you to keep that promise too, because it was very hard to win and would be very easy to lose." } },
       choices = {
-        { text = "I'll keep it, Elissa. Their trust matters.", next = "BACK", reply = "Thank you. I'll tell the sisters a mage gave me her word, or his, and they'll pretend not to be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll keep it, Elissa. Their trust matters.", next = "BACK", reply = "Thank you. I'll tell the sisters a mage gave me {g:his|her} word, and they'll pretend not to be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Their rules seem foolish for a doorway.", next = "BACK", reply = "They do, until you remember that a doorway is how the Legion came in last time.", fx = { align = { honor = -1 } } },
         { text = "How did you win their agreement?", next = "ed_anchor2" },
       },

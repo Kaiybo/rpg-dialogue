@@ -24,7 +24,7 @@ P:NPC {
     { id = "n_weary", cat = "weary", place = "before", when = { resSick = true },
       text = "You look chilled through, and not from the snow. Sit by the fire a while; nothing helps quite like it." },
     { id = "n_lock_shards", cat = "lock_shards", when = { class = "WARLOCK", carrying = { id = 6265, min = 5 } },
-      text = "Whatever ye've got in that pack is colder than the wind off the peaks, an' my fire's leanin' away from it. Come an' sit anyway, but set the bag on the far side, so the flames have a bit o' room tae breathe." },
+      text = "Whatever you've got in that pack is colder than the wind off the peaks, and my fire's leaning away from it. Come and sit anyway, but set the bag on the far side, so the flames have a bit of room to breathe." },
   },
 
   start = "hello",
@@ -1044,7 +1044,7 @@ P:NPC {
     hu_x_soft = {
       lines = {
         { id = "huxs_default", key = true, fx = { npcFlag = { set = { "ragnar_human_soft" } } },
-          text = "Without water? Now there's a human who knows what he's askin' for! Get that down ye, an' if ye're still standin' I'll tell the whole of Kharanos there's hope for yer kind yet." },
+          text = "Without water? Now there's a human who knows what {g:he|she}'s askin' for! Get that down ye, an' if ye're still standin' I'll tell the whole of Kharanos there's hope for yer kind yet." },
       },
       choices = {
         { text = "Still standing, Ragnar. Mostly.", next = "BACK", fx = { affinity = 2 } },
@@ -1200,7 +1200,7 @@ P:NPC {
         { id = "xmage_default", text = "Improve it? Thunder Ale's been brewed the same way since my grandfather's day, an' no gnome or mage has ever made it better, though plenty have tried. Bring me boar ribs instead, for I'm short a supplier an' long on hungry customers." },
       },
       choices = {
-        { text = "Fair. Tradition makes the best ale.", next = "BACK", reply = "Spoken like a true dwarf, an' ye'll have the first mug o' the next batch, I mean, ye'll have my thanks along wi' it.", fx = { align = { order = 1 } } },
+        { text = "Fair. Tradition makes the best ale.", next = "BACK", reply = "Spoken like a proper Kharanos drinker, an' ye'll have the first mug o' the next batch, I mean, ye'll have my thanks along wi' it.", fx = { align = { order = 1 } } },
         { text = "A little frost wouldn't hurt it, Ragnar.", next = "BACK", reply = "Frost, in Thunder Ale? I'll have ye know my grandfather would rise from his grave tae box yer ears, an' I'd hold yer arms for him.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -1387,7 +1387,7 @@ P:NPC {
       },
       choices = {
         { text = "Thunder Ale it is. The Barleybrews can boil their boots.", next = "BACK", reply = "Ha! Now that's a customer worth keepin'. Ye'll drink in my hall any time, an' ye'll say that louder next time Rejold's in.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "A friendly rivalry makes both brews better.", next = "BACK", reply = "Friendly, he says! Well, maybe it is, under all the shoutin', an' I'll admit my stout's never been better than the year Rejold almost beat it.", fx = { align = { honor = 1 } } },
+        { text = "A friendly rivalry makes both brews better.", next = "BACK", reply = "Friendly, {g:he|she} says! Well, maybe it is, under all the shoutin', an' I'll admit my stout's never been better than the year Rejold almost beat it.", fx = { align = { honor = 1 } } },
         { text = "Something else, Ragnar.", next = "BACK" },
       },
     },

@@ -235,7 +235,7 @@ P:NPC {
         { text = "Would you show me that last counter?", next = "counter", when = { class = { "WARRIOR", "ROGUE", "PALADIN" } } },
         { text = "Did you have a family in Lordaeron?", next = "yfamily" },
         { text = "What do you think of the Red and Blue teams?", next = "yteams" },
-        { text = "My people fought the undead too.", next = "BACK", when = { race = "NightElf" }, reply = "I saw your sentinels at Hyjal only in the stories the Lady's guards told. If half of it is true, I'd learn a great deal from watching one of you." },
+        { text = "My people fought the undead too.", next = "BACK", when = { race = "NightElf" }, reply = "I know your Sentinels at Hyjal only from the stories the Lady's guards told. If half of it is true, I'd learn a great deal from watching one of you." },
         { text = "Why did you choose the sword?", next = "ychoose" },
         { text = "What do you do after the recruits leave the yard?", next = "w7_after" },
         { text = "I'll stand clear. Good day.", next = "END" },
@@ -562,7 +562,7 @@ P:NPC {
       },
     },
     slate = {
-      lines = { { id = "s_default", text = "That Blue leads by four bouts this season, or by five if you count the day Guard Lana went down in the mud. Andrews says the mud doesn't count, and I say the marsh won't ask whether the ground was fair." } },
+      lines = { { id = "s_default", text = "That the Blues lead by four bouts this season, or by five if you count the day Guard Lana went down in the mud. Andrews says the mud doesn't count, and I say the marsh won't ask whether the ground was fair." } },
       choices = {
         { text = "You and Andrews go back a long way.", next = "andrews" },
         { text = "Something else.", next = "BACK" },
@@ -577,7 +577,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     sara = {
-      lines = { { id = "sa_default", text = "The Pierce girl, yes. She marched up to me and announced she was joining the Guard, and a recruit that certain deserves a salute. I've pencilled her in for the Blue Team in about ten years." } },
+      lines = { { id = "sa_default", text = "The Pierce girl, yes. She marched up to me and announced she was joining the Guard, and a recruit that certain deserves a salute. I've pencilled her in for the Blue Team in about eight years." } },
       choices = { { text = "She'll hold you to it. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -624,7 +624,7 @@ P:NPC {
         { text = "Strength is what wins fights.", next = "BACK", reply = "That's what I keep telling everyone!", fx = { align = { honor = 1 } } },
         { text = "Strength is nothing without patience.", next = "BACK", reply = "Patience is for the Blues. Watch this.", fx = { align = { honor = -1 } } },
         { text = "Who gives you the hardest bout?", next = "hardest" },
-        { text = "Strength isn't everything in a fight.", next = "strength" },
+        { text = "Has anyone told you strength isn't everything?", next = "strength" },
         { text = "Who's the strongest on the Blue Team?", next = "xblue" },
         { text = "Have you ever lost a bout?", next = "xlost" },
         { text = "Strength isn't everything in a fight.", next = "xnot" },
@@ -1579,7 +1579,7 @@ P:NPC {
     yrest = {
       lines = {
         { id = "ybpained1", text = "When the Lady sleeps, I sit by her door and watch the stairs. It is rest enough. My people do not need as much sleep as yours, and the night is when I hear best." },
-        { id = "ybpained2", when = { race = "NightElf" }, text = "You know how it is, sister. The night is ours, and Elune watches with me." },
+        { id = "ybpained2", when = { race = "NightElf" }, text = "You know how it is, {g:brother|sister}. The night is ours, and Elune watches with me." },
       },
       choices = {
         { text = "Guarding the Lady is an honor.", next = "BACK", reply = "It is. I would give my life for her.", fx = { align = { order = 1 } } },

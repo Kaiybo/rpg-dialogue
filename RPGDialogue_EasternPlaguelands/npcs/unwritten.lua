@@ -598,10 +598,10 @@ P:NPC {
       },
     },
     ystrike = {
-      lines = { { id = "ystrike_x", text = "Highlord Fordring wants to wait until the Dawn is stronger. Others want to assault it at once. I'm torn. Should we strike before we're ready, or wait and risk it moving?" } },
+      lines = { { id = "ystrike_x", text = "Commander Dawnbringer wants to wait until the Dawn is stronger. Others want to assault it at once. I'm torn. Should we strike before we're ready, or wait and risk it moving?" } },
       choices = {
         { text = "Strike now. Waiting gives the Scourge time.", next = "BACK", reply = "Bold. I'd like to agree. I'll carry your view to the council.", fx = { align = { order = -1 } } },
-        { text = "Wait. Fordring knows what he's doing.", next = "BACK", reply = "Aye, he usually does. Patience, then.", fx = { align = { order = 1 } } },
+        { text = "Wait. Dawnbringer knows what he's doing.", next = "BACK", reply = "Aye, he usually does. Patience, then.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -706,7 +706,7 @@ P:NPC {
   },
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A brother of the Light. Mograine would have been glad to see one more of us standing here." },
+      text = "A {g:brother|sister} of the Light. Mograine would have been glad to see one more of us standing here." },
   },
   start = "hello",
   nodes = {
@@ -813,7 +813,7 @@ P:NPC {
     regard = {
       { id = "rg_1", text = "I think you stand where you are needed, and you do not ask how many of you there are. The Brotherhood respects that above all things." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have brought me proof from the field more times than I can count, and you never once asked for a reward. That is how a soldier of the Light behaves." },
-      { id = "rg_paladin", when = { class = "PALADIN" }, text = "You are a brother of the Light, and you carry it as Mograine did, steadily and without fear. I am glad to have you in this chapel." },
+      { id = "rg_paladin", when = { class = "PALADIN" }, text = "You are a {g:brother|sister} of the Light, and you carry it as Mograine did, steadily and without fear. I am glad to have you in this chapel." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light is strong in you, and it shows in how you fight and how you speak. The Brotherhood could use a hundred more like you." },
       { id = "rg_al_dark", when = { alignment = { axis = "light", max = -30 } }, text = "There is a shadow on you, and I will not pretend I do not see it. Still, you fight the Scourge, and the Brotherhood takes any blade that does." },
     },
@@ -900,7 +900,7 @@ P:NPC {
   start = "hello",
   nodes = {
     ylife = {
-      lines = { { id = "ylife_x", text = "A sentinel of the old kingdom, long before the Sundering. I guarded the roads near the Well of Eternity, and I watched the Highborne grow proud. I left before the end. Not all my sisters did." } },
+      lines = { { id = "ylife_x", text = "A sentinel of the old kingdom, long before the Sundering. I guarded the roads near the Well of Eternity, and I watched the Highborne grow proud. I left before the end. Not all my kin did." } },
       choices = {
         { text = "Do you regret leaving?", next = "yregret" },
         { text = "Something else.", next = "BACK" },
@@ -1016,7 +1016,7 @@ P:NPC {
   },
   notice = {
     { id = "n_orc", cat = "faction", when = { race = "Orc" },
-      text = "Another son of the Horde. Good. These towers will not take themselves." },
+      text = "Another {g:son|daughter} of the Horde. Good. These towers will not take themselves." },
   },
   start = "hello",
   nodes = {
@@ -1176,7 +1176,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Whitebeard, emissary for the Alliance. Me orders are simple: get our banners up on the old towers before the Horde does." },
-        { id = "yh_dwarf", when = { race = "Dwarf" }, text = "A son of Khaz Modan! Good. Ye'll know what a tower's worth, then. Stone holds, and so do dwarves." },
+        { id = "yh_dwarf", when = { race = "Dwarf" }, text = "A {g:son|daughter} of Khaz Modan! Good. Ye'll know what a tower's worth, then. Stone holds, and so do dwarves." },
       },
       again = { { id = "h_again", text = "Aye? What else, then? Out with it, before Gormok wanders over to listen." } },
       choices = {

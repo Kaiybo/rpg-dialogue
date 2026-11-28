@@ -394,7 +394,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "A paladin come to Mau'ari's fire, mon! Your Light don't burn so cold as you'd think up here, and Mau'ari wonder if de spirits of de beasts be likin' it or fearin' it." },
         { id = "h_warcl", when = { class = "WARRIOR" },
-          text = "A warrior, mon, come all de way up de mountain wit a big blade! Mau'ari like dat, because de spirits up here respect anyone who walk in de cold wit no magic to keep him warm." },
+          text = "A warrior, mon, come all de way up de mountain wit a big blade! Mau'ari like dat, because de spirits up here respect anyone who walk in de cold wit no magic to keep {g:him|her} warm." },
         { id = "h_lockcl", when = { class = "WARLOCK" },
           text = "Ah, somebody come up de mountain with a shadow on dem! Mau'ari feel de demon on you, mon, cold as dis snow and twice as hungry, so you be careful which spirit you be feedin'." },
         { id = "h_magecl", when = { class = "MAGE" },

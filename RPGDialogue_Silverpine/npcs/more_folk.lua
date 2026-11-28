@@ -258,7 +258,7 @@ P:NPC {
         { id = "d2_orc_1", text = "They would, and they would be half right. An orcish hammer moves more iron in a stroke, but it moves the iron where the arm wants it and not always where the work does, and I would rather strike twice and strike true." },
       },
       choices = {
-        { text = "We strike once and it stays struck.", next = "BACK", reply = "So I have seen, on the gates at Orgrimmar's caravans. I concede the gates." },
+        { text = "We strike once and it stays struck.", next = "BACK", reply = "So I have seen, on the gates of Orgrimmar. I concede the gates." },
         { text = "Fair. Something else.", next = "BACK" },
       },
     },
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "Arugal, you mean.", next = "BACK", reply = "I did not say the name, and you will notice I am careful not to. The wall has taught me that much too." },
         { text = "I'll keep clear of the keep.", next = "BACK" },
-        { text = "Ask another thing.", next = "BACK" },
+        { text = "Let me ask another thing.", next = "BACK" },
       },
     },
     d2_camp = {
@@ -442,7 +442,7 @@ P:NPC {
       },
       choices = {
         { text = "An enchanter should only sell dust he knows is genuine.", next = "BACK", reply = "Agreed. I have seen false dust ruin a good blade, and I would sooner sell nothing at all.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Cut the dust with ash. Who out here would ever know?", next = "BACK", reply = "I would know, and I keep my own company out here. I prefer it to be honest company.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Cut the dust with ash. Nobody out here would ever know.", next = "BACK", reply = "I would know, and I keep my own company out here. I prefer it to be honest company.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you carry.", next = "BUSINESS" },
         { text = "Nobody keeps shop out here by accident.", next = "why" },
         { text = "What do you make of the wall itself?", next = "wall" },
@@ -562,7 +562,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my line near the dock.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_small = {

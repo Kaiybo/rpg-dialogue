@@ -556,7 +556,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, I've time while the Terrace is quiet." },
       },
       choices = {
-        { text = "A blade tells you about its wielder.", next = "BACK", reply = "It does! Show me how someone keeps her blade, and I will tell you how she keeps her word.", fx = { align = { honor = 1 } } },
+        { text = "A blade tells you about its wielder.", next = "BACK", reply = "It does! Show me how someone keeps a blade, and I will tell you how they keep their word.", fx = { align = { honor = 1 } } },
         { text = "A blade is just steel.", next = "BACK", reply = "Then buy any steel.", fx = { align = { honor = -1 } } },
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "How do I choose the right weapon?", next = "choose" },

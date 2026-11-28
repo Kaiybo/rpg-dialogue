@@ -169,7 +169,7 @@ P:NPC {
       again = { { id = "h_again", text = "Somethin' else, mon? I still got eyes on de islands." } },
       choices = {
         { text = "Watching the water keeps Sen'jin safe.", next = "BACK", reply = "It does, mon. De Echo Isles be close.", fx = { align = { order = 1 } } },
-        { text = "De water's safe. Nobody comes from de sea.", next = "BACK", reply = "De naga do, mon. Keep walkin'.", fx = { align = { order = -1 } } },
+        { text = "The water's safe. Nobody comes from the sea.", next = "BACK", reply = "De Kul Tirans do, mon. Keep walkin'.", fx = { align = { order = -1 } } },
         { text = "Who is Zalazane?", next = "zalazane" },
         { text = "Why did your people leave the isles?", next = "left" },
         { text = "What's life like in Sen'jin?", next = "xlife" },
@@ -346,7 +346,7 @@ P:NPC {
         { id = "x_xinvolve", text = "Some of the boys say we should only break up fights that hurt the merchandise. I say a peaceful market sells more, so I break up all of 'em." },
       },
       choices = {
-        { text = "Keep the peace everywhere. Good for everyone.", next = "BACK", reply = "Now that's a fella who understands business.", fx = { align = { order = 1 } } },
+        { text = "Keep the peace everywhere. Good for everyone.", next = "BACK", reply = "Now that's somebody who understands business.", fx = { align = { order = 1 } } },
         { text = "Only protect what you're paid to.", next = "BACK", reply = "Sure, sure, and save the knuckles for overtime.", fx = { align = { order = -1 } } },
       },
     },
@@ -1204,7 +1204,7 @@ P:NPC {
   },
   topics = {
     thrall = { { id = "ytp_thrall", text = "Thrall is young, but he carries the old ways well. Tell him the dead are proud of him." } },
-    draenor = { { id = "ytp_draenor", text = "I was born under a red sky in Draenor. I died under a blue one in Kalimdor. Both were home." } },
+    draenor = { { id = "ytp_draenor", text = "I was born under a red sky in Draenor. I died under a dark one at Blackrock. Both were home." } },
     harvest_festival = { { id = "tp_xharvest_festival", text = "The Harvest Festival is when we honour the fallen. It is our time to walk among you." } },
     background = { { id = "tp_bg", text = "I am one of the fallen. That is all the living need know." } },
     _none = { { id = "tp_none", text = "The dead do not keep up with such things, child." } },

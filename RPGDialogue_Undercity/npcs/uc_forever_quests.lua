@@ -56,7 +56,7 @@ P:NPC {
       },
       choices = {
         { text = "That's honest of you.", next = "BACK" },
-        { text = "Ask you something else, Garen.", next = "BACK" },
+        { text = "Let me ask you something else, Garen.", next = "BACK" },
       },
     },
     d2_students = {

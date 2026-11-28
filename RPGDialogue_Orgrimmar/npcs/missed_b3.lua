@@ -61,7 +61,7 @@ P:NPC {
       },
     },
     orcs = {
-      lines = { { id = "or_default", text = "More than will admit to it. Durotar gives us boar, scorpid and more boar, and after a season of that even a proud warrior will sit quietly on a rock for a fish." } },
+      lines = { { id = "or_default", text = "More than will admit it. Durotar gives us boar, scorpid and more boar, and after a season of that even a proud warrior will sit quietly on a rock for a fish." } },
       choices = {
         { text = "Who are your best customers?", next = "customers" },
         { text = "Something else.", next = "BACK" },
@@ -206,7 +206,7 @@ P:NPC {
     y_walls = {
       lines = {
         { id = "y_walls_d", text = "Human walls, in the Second War, with a ram and later with my own axe. I broke the gate at a keep in Hillsbrad, and I watched what the Horde did after. I have not broken anything since but bread." },
-        { id = "y_walls_orc", when = { race = "Orc" }, text = "Human walls, brother, in the Second War. I broke a gate in Hillsbrad and watched what came after. You know what the old Horde was. I break nothing now but bread." },
+        { id = "y_walls_orc", when = { race = "Orc" }, text = "Human walls, {g:brother|sister}, in the Second War. I broke a gate in Hillsbrad and watched what came after. You know what the old Horde was. I break nothing now but bread." },
       },
       choices = {
         { text = "Do you regret what came after?", next = "y_regret" },
@@ -225,7 +225,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     y_zastysh = {
-      lines = { { id = "y_zastysh_d", text = "Zas'Tysh is a troll who loves anything with too many legs. We argue over feeding times and agree on everything else. He is my friend, though I would not tell him." } },
+      lines = { { id = "y_zastysh_d", text = "Zas'Tysh is an orc who loves anything with too many legs. We argue over feeding times and agree on everything else. He is my friend, though I would not tell him." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
   },
@@ -269,7 +269,7 @@ P:NPC {
     },
     w2names2 = {
       lines = {
-        { id = "w2nm2_troll", when = { race = "Troll" }, text = "He grumbles, of course, but I hear him calling Doomhammer when he thinks I've gone home. You are Darkspear, cousin, so you know a name has power in it, and a roach with a great name walks a little taller." },
+        { id = "w2nm2_troll", when = { race = "Troll" }, text = "He grumbles, of course, but I hear him calling Doomhammer when he thinks I've gone home. You are Darkspear, so you know a name has power in it, and a roach with a great name walks a little taller." },
         { id = "w2nm2_default", text = "He grumbles that it shames the heroes, and then I hear him calling Doomhammer to supper when he thinks I've gone home. A great name makes even a roach walk a little taller, I say." },
       },
       choices = { { text = "I'll greet Doomhammer properly, then.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
@@ -479,7 +479,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     loa = {
-      lines = { { id = "lo_default", text = "The Gurubashi had a serpent god, long ago, and dat brought them nothing but blood, so I leave the big names alone. I keep to the small spirits, cousin, the ones that fit in a basket, and they've been kind to me." } },
+      lines = { { id = "lo_default", text = "The Gurubashi had a serpent god, long ago, and dat brought them nothing but blood, so I leave the big names alone. I keep to the small spirits, mon, the ones that fit in a basket, and they've been kind to me." } },
       choices = { { text = "A wise choice. Something else.", next = "BACK" } },
     },
   },
@@ -662,7 +662,7 @@ P:NPC {
       },
     },
     lost = {
-      lines = { { id = "ls_default", text = "The Valley of Strength is inside the gate, with the bank and the inn. Go north for Wisdom and the Warchief, east through the Drag for Honor, and west through the Cleft of Shadow for Spirits, if you do not mind the dark." } },
+      lines = { { id = "ls_default", text = "The Valley of Strength is inside the gate, with the bank and the inn. Go north for Wisdom and the Warchief, east through the Drag for Honor, and west for Spirits. The Cleft of Shadow is north of the gate, if you do not mind the dark." } },
       choices = {
         { text = "What's wrong with the Cleft?", next = "cleft" },
         { text = "Something else.", next = "BACK" },
@@ -803,7 +803,7 @@ P:NPC {
       },
     },
     beasts = {
-      lines = { { id = "bs_default", text = "A great bear, a great cat and a spider that the scouts speak of quietly, each one old and cunning and grown fat on careless grunts. Senani will tell you where they den, because my part is only to send you to her." } },
+      lines = { { id = "bs_default", text = "A great bear, a great cat and a hippogryph that the scouts speak of quietly, each one old and cunning and grown fat on careless grunts. Senani will tell you where they den, because my part is only to send you to her." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     mojache = {

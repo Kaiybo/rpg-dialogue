@@ -107,7 +107,7 @@ P:NPC {
     },
     yhelp = {
       lines = {
-        { id = "yyhelp_v0", when = { race = "Orc" }, text = "Then come with me, brother, and we will cut through the webs together. Bring fire, for the spiders hate it, and a strong stomach." },
+        { id = "yyhelp_v0", when = { race = "Orc" }, text = "Then come with me, {g:brother|sister}, and we will cut through the webs together. Bring fire, for the spiders hate it, and a strong stomach." },
         { id = "yyhelp_d", text = "Then come with me when I go, and we will cut a path through the webs together. Bring fire, for the spiders hate it. And bring a strong stomach." },
       },
       choices = {
@@ -182,7 +182,7 @@ P:NPC {
       },
     },
     den = {
-      lines = { { id = "d_default", text = "A hollow in the living rock where the druids of the talon have gathered since before your grandsires' grandsires. Keeper Albagorm speaks for us there, and he has more patience with the young races than I have yet learned." } },
+      lines = { { id = "d_default", text = "A hollow in the living rock where the druids of the Talon have gathered since before your grandsires' grandsires. Keeper Albagorm speaks for us there, and he has more patience with the young races than I have yet learned." } },
       choices = { { text = "Another question.", next = "BACK" } },
     },
     cutting = {

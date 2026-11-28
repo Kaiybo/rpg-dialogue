@@ -84,7 +84,7 @@ P:NPC {
 
     master = {
       lines = {
-        { id = "ma_default", text = "Because he pays well and he doesn't mind my diet, pal, and do you know how rare that is in an employer? I worked for a trading company once, and they said I scared the customers, which was only true on Tuesdays and I never once charged extra for it." },
+        { id = "ma_default", text = "Because he pays well and he doesn't mind my diet, pal, and do you know how rare that is in an employer? I worked for a trading company once, and they said I scared the customers, which was only true on alternate days and I never once charged extra for it." },
       },
       choices = {
         { text = "Mor'zul looks like he'd frighten anyone.", next = "master_fear" },

@@ -631,11 +631,11 @@ P:NPC {
     xhcast = {
       big = true,
       lines = {
-        { id = "xhcast_lock", when = { class = "WARLOCK" }, text = "They mind the smell of it, and a demon's smell they hate worst of all, so your imp walks or it waits here. They'll carry you, though, because I tell them to." },
+        { id = "xhcast_lock", when = { class = "WARLOCK" }, text = "They mind the smell of it, and a demon's smell they hate worst of all, so your demon walks or it waits here. They'll carry you, though, because I tell them to." },
         { id = "xhcast_default", text = "They mind the smell of it, whatever it is you lot carry about, burnt hair or graveyard or worse. They'll carry you, though, because I tell them to, and they listen to me better than the grunts do." },
       },
       choices = {
-        { text = "I'll wash before I fly. It's only fair to the riders.", next = "BACK", reply = "They'll notice, believe me. And leave the imp on the ground; they hate the smell of it worse than yours.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll wash before I fly. It's only fair to the riders.", next = "BACK", reply = "They'll notice, believe me. And if you keep a demon, leave it on the ground; they hate its smell worse than yours.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "They'll carry me as I am. That's their job.", next = "BACK", reply = "It is, and they'll do it, but they'll make you pay for it in the air. Hold on tight.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

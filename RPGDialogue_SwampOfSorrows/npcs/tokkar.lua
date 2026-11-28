@@ -43,7 +43,7 @@ P:NPC {
     },
     w8_best2 = {
       lines = {
-        { id = "w8_best2_a", text = "Soft? Don't let him hear you, or you'll be on night patrol till the tide stops. The claw came off a sawtooth that took two grunts and a whole afternoon to kill, and we ate the rest of it for a week." },
+        { id = "w8_best2_a", text = "Don't let Katar hear I told you that, or you'll be on night patrol till the tide stops. The claw came off a sawtooth that took two grunts and a whole afternoon to kill, and we ate the rest of it for a week." },
         { id = "w8_best2_bs", when = { profession = "Blacksmithing" }, text = "Better than iron in this wet, because it doesn't rust, only dulls, and you can grind it back on beach stone. It cracks if you strike bone at the wrong angle, though, so it's a weapon for murlocs, not for ogres." },
       },
       choices = {

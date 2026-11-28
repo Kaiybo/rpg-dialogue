@@ -106,7 +106,7 @@ P:NPC {
       },
     },
     before = {
-      lines = { { id = "bf_default", text = "Brill was a market town with a good inn and too many dogs. On fair days you could hear the fiddles from the Gallows' End all the way out here, and now all I hear is Renferrel's shovel." } },
+      lines = { { id = "bf_default", text = "Brill was a market town with a good inn and too many dogs. On fair days you could hear the fiddles from the Gallows' End all the way out here, and now all I hear is the gravediggers' shovels." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     watch = {

@@ -858,7 +858,7 @@ P:Thread {
     {
       id = "b1_lyria", npc = "lyria",
       when = { class = "WARRIOR", minLevel = 6, thread = { id = "war_willem", notBeat = "b1_lyria" }, ["not"] = { thread = { id = "war_willem", beat = "b1_llane" } } },
-      text = "Keep your shield up, because this is a story about a shield. I sent a Goldshire boy named Willem Tarn on to Harry Burlguard, as I'll send you, and he had the finest shield arm I ever trained. The army took him west, and now the barracks have a word for him I won't say in my yard.",
+      text = "Keep your shield up, because this is a story about a shield. I sent a Northshire boy named Willem Tarn on to Harry Burlguard, as I'll send you, and he had the finest shield arm I ever trained. The army took him west, and now the barracks have a word for him I won't say in my yard.",
       fx = { thread = { id = "war_willem", beat = "b1_lyria", state = "stirring" } },
     },
     {
@@ -1593,9 +1593,9 @@ P:Thread {
       third = "{name} heard of Aelthas Leafwhisper, a young druid of Shadowglen who took the bear's shape to save Dolanaar and never took it off." },
     unfolding = { first = "Aelthas has gone from Teldrassil to Moonglade to Darkshore's sick bears and on into Ashenvale, and he guards the groves there now, as a bear, from anyone with an axe. Dendrite Starblaze in Moonglade has to decide whether the Circle should go and bring him home.",
       third = "{name} followed Aelthas Leafwhisper's tracks from Teldrassil to Ashenvale, where he guards the groves as a bear, and learned that Dendrite Starblaze must decide whether to fetch him home." },
-    resolved = { first = "Dendrite heard what I'd said of druids, that we keep a balance and can be trusted to find it, and she sent Aelthas an invitation instead of a hunting party. He walked into Moonglade on two feet a week later, and he hasn't said much, but he's sleeping indoors.",
+    resolved = { first = "Dendrite heard what I'd said of druids, that we keep a balance and can be trusted to find it, and he sent Aelthas an invitation instead of a hunting party. He walked into Moonglade on two feet a week later, and he hasn't said much, but he's sleeping indoors.",
       third = "{name} spoke up for the druids' balance, and Dendrite Starblaze let Aelthas Leafwhisper find his own way back to Moonglade, which he did, on two feet." },
-    soured = { first = "Dendrite heard me say that druids who live as beasts forget they were ever people, and she sent the Circle to fetch Aelthas home in roots. He's back in Darnassus, and he speaks when spoken to, and he looks out of the window at the trees all day.",
+    soured = { first = "Dendrite heard me say that druids who live as beasts forget they were ever people, and he sent the Circle to fetch Aelthas home in roots. He's back in Darnassus, and he speaks when spoken to, and he looks out of the window at the trees all day.",
       third = "{name} said that shapeshifters forget themselves, and Dendrite Starblaze had Aelthas Leafwhisper brought home from Ashenvale by force." },
   },
   npcs = { "mardant", "kal", "mathrengyl", "great_bear", "tharnariun", "shaeldryn", "dendrite" },
@@ -1644,7 +1644,7 @@ P:Thread {
     {
       id = "b5_shaeldryn", npc = "shaeldryn",
       when = { class = "DRUID", minLevel = 20, thread = { id = "dru_alliance", beat = "b4_tharnariun" }, ["not"] = { thread = { id = "dru_alliance", beat = "b5_shaeldryn" } } },
-      text = "The bear with the druid's eyes? He guards the groves east of here, and orcs who bring axes near them come home without them. I am a daughter of Cenarius and I am glad of him, but he no longer answers to his name. Dendrite Starblaze in Moonglade asks after him, and I think she means to decide something.",
+      text = "The bear with the druid's eyes? He guards the groves east of here, and orcs who bring axes near them come home without them. I am a daughter of Cenarius and I am glad of him, but he no longer answers to his name. Dendrite Starblaze in Moonglade asks after him, and I think he means to decide something.",
       fx = { thread = { id = "dru_alliance", beat = "b5_shaeldryn" }, learn = { "ashenvale", "warsong" } },
     },
     {
@@ -1721,7 +1721,7 @@ P:Thread {
       id = "b2_turak", npc = "turak",
       when = { class = "DRUID", any = { { thread = { id = "dru_horde", beat = "b1_gart" } }, { thread = { id = "dru_horde", beat = "b1_gennia" } } },
                ["not"] = { thread = { id = "dru_horde", beat = "b2_turak" } } },
-      text = "I sent Mahka to Moonglade, as I sent you, and there she heard of Naralex, who went into the earth to heal the Barrens and came out mad. She asked if that could happen to her, and I said no, though I am not sure. The Earth Mother gives us these shapes, little one, but not always ourselves in them.",
+      text = "I sent Mahka to Moonglade, as I sent you, and there she heard of Naralex, who went into the earth to heal the Barrens and fell into a nightmare he has never woken from. She asked if that could happen to her, and I said no, though I am not sure. The Earth Mother gives us these shapes, little one, but not always ourselves in them.",
       fx = { thread = { id = "dru_horde", beat = "b2_turak", state = "unfolding" }, learn = { "cenarion_circle" } },
     },
     {

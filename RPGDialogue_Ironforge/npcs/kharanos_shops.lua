@@ -487,7 +487,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I make armor for whoever needs it, but I'll admit I prefer the ones who fight wi' axes. Yer {pet} there does yer fightin' for ye, an' I've measured many a dwarf in my time, but I'd no' know where tae start on that, so it'll have tae go bare." },
       },
       choices = {
-        { text = "I fight my own battles, Boran. My servant only helps.", next = "BACK", reply = "Glad tae hear it, an' I'll find ye somethin' that fits, for anyone who fights his own battles needs armour as much as anybody.", fx = { align = { light = 1 } } },
+        { text = "I fight my own battles, Boran. My servant only helps.", next = "BACK", reply = "Glad tae hear it, an' I'll find ye somethin' that fits, for anyone who fights their own battles needs armour as much as anybody.", fx = { align = { light = 1 } } },
         { text = "My servant bleeds so I don't have to. That's the point.", next = "BACK", reply = "That's a cold way tae see it. Still, it means ye'll need less armour than most, so I cannae fault the sums.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

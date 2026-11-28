@@ -36,7 +36,7 @@ P:NPC {
     li_mana = {
       lines = { { id = "lim_default", text = "The ones you've brewed yourself, if you can, because then you'll know what's in the flask and what it will do to you. My sisters would be scandalised to hear me say it, but a mage who runs dry in Ashenvale is a mage the Sentinels must carry home, and I would rather you stood on your own feet." } },
       choices = {
-        { text = "A true alchemist learns her craft through patient study.", next = "BACK", reply = "Yes, as my mother learned hers, before the Legion came.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A true alchemist learns the craft through patient study.", next = "BACK", reply = "Yes, as my mother learned hers, before the Legion came.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Brew whatever sells; the old recipes are slow and dull.", next = "BACK", reply = "The old recipes kept my people alive through the War of the Ancients, and you would do well to respect them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do your sisters truly hate mages so much?", next = "li_mana2" },
         { text = "Then teach me to brew them.", next = "BUSINESS" },
@@ -52,7 +52,7 @@ P:NPC {
       lines = { { id = "lin_default", text = "I will, and I will pray for you while I do it, which you may take however you like. The Highborne were our grandmothers' grandmothers, and I would rather see one of us learn the arcane carefully in Stormwind than carelessly where nobody is watching." } },
       choices = {
         { text = "I'll be careful, for all our sakes.", next = "BACK", reply = "Then Elune go with you, and I mean that more kindly than it sounds.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Keep your prayers. I know what I'm doing.", next = "BACK", reply = "So did they, sister, every one of them. I will pray anyway, quietly.", fx = { align = { light = -1 } } },
+        { text = "Keep your prayers. I know what I'm doing.", next = "BACK", reply = "So did they, {g:brother|sister}, every one of them. I will pray anyway, quietly.", fx = { align = { light = -1 } } },
         { text = "Something else, Lilyssia.", next = "BACK" },
       },
     },
@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The elders trust slowly and have reason to, but the humans of this city have treated me fairly, and I say so in my letters home. Whether Stormwind remembers us when the orcs push deeper into Ashenvale is another question, and I can't answer it from here." } },
       choices = {
-        { text = "Stormwind will keep its word, Lilyssia. I believe that.", next = "BACK", reply = "I hope you are right. I will write that a human believes it, and my elders will be surprised.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Stormwind will keep its word, Lilyssia. I believe that.", next = "BACK", reply = "I hope you are right. I will write that a druid of the Circle believes it, and my elders will take note.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "We shouldn't wait on human promises. We'll guard Ashenvale ourselves.", next = "BACK", reply = "That is what my sisters say, and perhaps they are right. Still, I would rather we stood together.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -160,7 +160,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. You will fight the battles I dream of every night while I stay here among the humans' stone, and I envy you more than a Sentinel's daughter ought to say." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. The hunters of my people walk the forests beside the night sabers, and I think of them often, here among the stone." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Elune guide you, druid. Some days I'd trade my mortar for your claws, because my place is outside these walls with the Sentinels." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You move like one of my sisters on the watch, and that's rare among humans. Have you come to learn alchemy, or to steal it?" },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You move like one of my sisters on the watch, and that's rare outside Ashenvale. Have you come to learn alchemy, or to steal it?" },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I would rather be on the Ashenvale road with a glaive, but I teach alchemy out of duty, as Elune asks of me. Do your spirits demand duty too?" },
       },
       again = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "Herbs carried from Teldrassil should be sold at a fair price.", next = "BACK", reply = "As a sign of our alliance, yes, and I would not dishonour it with greed.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the humans whatever they'll pay; they don't know better.", next = "BACK", reply = "Then I would dishonour the trust my people placed in this alliance, and I will not.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "The earth's memory is worth honouring. Thank you.", next = "BACK", reply = "Thank you. Most who buy these stones in Stormwind only ask whether they will fetch a good price in Ironforge.", fx = { align = { light = 1 } } },
+        { text = "The earth's memory is worth honouring. Thank you.", next = "BACK", reply = "Thank you. Most who buy these herbs in Stormwind only ask whether they will fetch a good price in Ironforge.", fx = { align = { light = 1 } } },
         { text = "Herbs are herbs. Let's talk about price.", next = "BACK", reply = "Of course. The earth will forgive me for discussing coin, I hope.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -343,7 +343,7 @@ P:NPC {
           text = "A rogue. I carried these tools across the sea, and I would be very sad to see them leave without being paid for." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage. My people do not love the arcane, but I was taught to be courteous to guests, and you are a guest here, as I am." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, at my stall. These are tools for craftsmen, though I suppose a warrior must mend his own gear when he's far from a forge." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, at my stall. These are tools for craftsmen, though I suppose a warrior must mend their own gear when far from a forge." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. Welcome; the tools I sell were made on Teldrassil, and many of them were made for hunters, so they will feel familiar in your hands." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Ishnu-alah, druid. These tools crossed the sea with me from Teldrassil, and it gladdens me to see someone who knows the wood they were carved from." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You carry a shadow with you, and my people know that shadow too well. I'll still show you my wares, but I'll ask you to stand back from the herbs." },
@@ -611,7 +611,7 @@ P:NPC {
       lines = { { id = "alm_default", text = "The best and the worst, because they cut cloth with a spell when they grow impatient, and a spell doesn't know where the chalk line is. The ones who sew by hand make robes that fit, and the ones who don't come back to me for more mageweave." } },
       choices = {
         { text = "A supplier should tell the buyer where every bolt came from.", next = "BACK", reply = "I always do, and that's why the tailors here trust me.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Call any cloth silk from the south; who'll check?", next = "BACK", reply = "Every tailor in this quarter checks, friend, and they'd never trust me again.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Call any cloth silk from the south; nobody will check.", next = "BACK", reply = "Every tailor in this quarter checks, friend, and they'd never trust me again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll sew by hand, then.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else, Alexandra.", next = "BACK" },
       },
@@ -670,7 +670,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The sensible ones do, because a torn tabard on the road is a torn tabard for a month. I've sold more thread to Barracks men than you'd guess, though they all say it's for their wives." } },
       choices = {
-        { text = "A warrior should know how to mend his own gear.", next = "BACK", reply = "The sensible ones do. Here, I'll sell you a needle and save you the walk back.", fx = { align = { order = 1 } } },
+        { text = "A warrior should know how to mend their own gear.", next = "BACK", reply = "The sensible ones do. Here, I'll sell you a needle and save you the walk back.", fx = { align = { order = 1 } } },
         { text = "I'll pay someone to sew. I've better things to do.", next = "BACK", reply = "Then Georgio will be glad of your coin. He'll lecture you for free.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -798,7 +798,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "That everything holds together if the threads are true. Your spirits must be threads of some kind too." } },
       choices = {
-        { text = "A tailor learns her craft one honest stitch at a time.", next = "BACK", reply = "Precisely, and each stitch is a thread in the great loom of the craft.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A tailor learns the craft one honest stitch at a time.", next = "BACK", reply = "Precisely, and each stitch is a thread in the great loom of the craft.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sew fast and sloppy; nobody looks inside a robe.", next = "BACK", reply = "I look inside every robe, my friend, and so does every master tailor in the city.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "True threads hold the world together. Well said, Lawrence.", next = "BACK", reply = "Thank you! I'll tell Master Bolero, though he'll only say I'm being sentimental again.", fx = { align = { order = 1 } } },
         { text = "Threads break. Don't trust them so much.", next = "BACK", reply = "They do break, and that's why you double the stitch. Master Bolero taught me that.", fx = { align = { order = -1 } } },
@@ -1002,7 +1002,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Terribly, for the workshops and the materials and the gossip, though not the politics. Your spirits must have politics too." } },
       choices = {
-        { text = "I'll honour what Dalaran made, Ardwyn. It deserves remembering.", next = "BACK", reply = "Thank you. I learned my trade in those workshops, and most of the hands that taught me are gone now.", fx = { align = { honor = 1 } } },
+        { text = "I'll honour what Dalaran made, Ardwyn. It deserves remembering.", next = "BACK", reply = "Thank you. I learned my trade from the wands those workshops made, and most of the hands that made them are gone now.", fx = { align = { honor = 1 } } },
         { text = "Dalaran's gone. Look forward, not back.", next = "BACK", reply = "I try, but the wood keeps reminding me. I'll look forward when I can.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1338,7 +1338,7 @@ P:NPC {
   },
   topics = {
     dalaran = { { id = "tp_dalaran", text = "Most of the curios on my shelves came out of Dalaran before the plague, and I'll not see their like again until the city opens its gates. Each one has a story, and I'll tell it to you if you're quiet." } },
-    scourge = { { id = "tp_scourge", text = "A refugee brought me a little silver bell from Lordaeron, and it rings by itself on cold nights. I've never sold it, and I never will, because I think it's waiting for someone." } },
+    scourge = { { id = "tp_scourge", text = "A refugee brought me a little silver music box from Lordaeron, and it plays by itself on cold nights. I've never sold it, and I never will, because I think it's waiting for someone." } },
     zul_farrak = { { id = "tp_zul_farrak", text = "I have a little troll idol from Zul'Farrak, brought back by an explorer who wouldn't say how he got it. It's very ugly, and very old, and I keep it facing the wall." } },
     background = { { id = "tp_bg", text = "I've kept this little shop for years, among things older and stranger than me. I find it restful, most days." } },
     _none = { { id = "tp_none", text = "I'm afraid I don't know. Perhaps one of my trinkets does, but they won't say." } },
@@ -1386,7 +1386,7 @@ P:NPC {
     },
     wy_mage = {
       big = true,
-      lines = { { id = "wym_default", text = "Deep sleeves for reagents, a collar that won't catch a spark and a hem they can run in, though they never ask for that last one until they've had to run. The Kirin Tor wore violet so the world would know them, and I always ask a mage whether she wants to be known or wants to get home." } },
+      lines = { { id = "wym_default", text = "Deep sleeves for reagents, a collar that won't catch a spark and a hem they can run in, though they never ask for that last one until they've had to run. The Kirin Tor wore violet so the world would know them, and I always ask a mage whether they want to be known or want to get home." } },
       choices = {
         { text = "Violet. Let them know a mage is coming.", next = "BACK", reply = "Then I'll cut it bold and line it well, and I'll pray it's fireproof enough for the attention.", fx = { align = { honor = 1 } } },
         { text = "Plain cloth. Nobody should see me coming.", next = "BACK", reply = "A sensible choice, and a rogue's one, though I'd never say so in the Sanctum.", fx = { align = { honor = -1 } } },

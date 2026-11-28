@@ -158,7 +158,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "They mind the smell of your blood, but they'll carry you, and they'll be good about it. A bat's not like a horse, because a horse remembers who it used to belong to, and a bat only remembers who fed it last." } },
       choices = {
-        { text = "Then I'll feed them myself before I fly.", next = "BACK", reply = "Good, and they'll like you for it. A bat that's been fed by the rider is a bat that doesn't drop him.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll feed them myself before I fly.", next = "BACK", reply = "Good, and they'll like you for it. A bat that's been fed by the rider is a bat that doesn't drop {g:him|her}.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A mount is a mount. Feeding it is your job.", next = "BACK", reply = "It is, and I do it, but a friendly hand never hurts. Suit yourself, druid.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -608,7 +608,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "We tried once, but the imp kept setting the notes on fire, and Master Faranell decided the results weren't reproducible. Yours may watch me work so long as it watches from over there, because prisoners are tidier, and they don't argue with the method." },
       },
       choices = {
-        { text = "Prisoners scream, Zinge, but the work matters more.", next = "BACK", reply = "It is, and someone has to do it. I'm glad not everyone looks at me sideways for it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Prisoners scream, Zinge, but the work matters more.", next = "BACK", reply = "It does, and someone has to do it. I'm glad not everyone looks at me sideways for it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Even I find testing on prisoners beneath us, Zinge.", next = "BACK", reply = "Beneath us? We're beneath the ground, warlock, and so are they. The work carries on.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Faranell seems a hard master.", next = "faranell" },
       },

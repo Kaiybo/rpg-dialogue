@@ -491,7 +491,7 @@ P:NPC {
       },
     },
     xmage = {
-      lines = { { id = "xma_default", text = "Can you blink past the Blackrock outriders and the gnolls in the hills both? I've walked that road for three years, and the only safe way I've found is eyes open and feet quick." } },
+      lines = { { id = "xma_default", text = "Can you blink past the Blackrock outriders and the gnolls in the hills both? I've walked that road for eleven years, and the only safe way I've found is eyes open and feet quick." } },
       choices = {
         { text = "Eyes open, then. I'll walk it your way.", next = "BACK", reply = "Good, and you'll get there in one piece. Eyes open, feet quick.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My way's quicker. I'll trust the spell.", next = "BACK", reply = "Then I'll not be the one picking you up when it goes wrong. Good luck.", fx = { align = { order = -1 } } },

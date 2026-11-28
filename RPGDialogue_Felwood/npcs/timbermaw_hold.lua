@@ -17,7 +17,7 @@ P:NPC {
 
 
     { id = "g_rep2", when = { rep = { faction = "Timbermaw Hold", min = "Exalted" } }, text = "You are Timbermaw now in all but fur, and Gorn would fight anyone who says otherwise." },
-    { id = "g_rep1", when = { rep = { faction = "Timbermaw Hold", min = "Honored" } }, text = "Gorn see you, friend of Timbermaw. The tribe speaks your name at the fires now." },
+    { id = "g_rep1", when = { rep = { faction = "Timbermaw Hold", min = "Honored" } }, text = "Gorn sees you, friend of the Timbermaw. The tribe speaks your name at the fires now." },
     { id = "g_default", text = "You stand in the halls of the Timbermaw, outsider. Gorn sees you with one eye, and that is enough to see whether you mean us harm." },
     { id = "g_hated", when = { reputation = { faction = "Timbermaw Hold", max = "unfriendly" } }, text = "You smell of Timbermaw blood, outsider. Gorn will speak, because the elders say even an enemy may be heard, but Gorn will not turn his back." },
     { id = "g_friend", when = { reputation = { faction = "Timbermaw Hold", min = "honored" } }, text = "The hold knows your name now, friend. Sit by Gorn's fire, if you have time for an old furbolg." },

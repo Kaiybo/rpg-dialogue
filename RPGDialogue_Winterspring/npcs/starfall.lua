@@ -166,7 +166,7 @@ P:NPC {
         { id = "ct_default", text = "I trust the Arch Druid more than I trust anyone who'd be tempted to use it, and that includes me. You could have kept it, you know, and you didn't, and I shall remember that." },
       },
       choices = {
-        { text = "Power like that should be locked away.", next = "BACK", reply = "Then we agree, and Elune knows I sleep easier with it in Rabine's keeping. I would not want it within a day's ride of Everlook's auction house.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Power like that should be locked away.", next = "BACK", reply = "Then we agree, and Elune knows I sleep easier with it in Fandral's keeping. I would not want it within a day's ride of Everlook's auction house.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd have kept it, if I'd known what it was.", next = "BACK", reply = "Then I am glad you didn't know, and I think you'd be gladder still, given time. I have seen what the Highborne left of Eldarath, and they knew exactly what they held.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -361,8 +361,8 @@ P:NPC {
         { id = "cp_default", text = "That's kind o' ye, and I'll not stop ye, but don't go getting yerself killed over an old dwarf's guilt. One of us lost in the snow is enough for this season." },
       },
       choices = {
-        { text = "No one gets left out there. I'll look.", next = "BACK", reply = "Bless ye, and may the stone keep yer feet steady out there. If ye find any trace of my lads, even a boot, bring word back to an old dwarf who's been waitin' too long.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "You're right. The living matter more than the lost.", next = "BACK", reply = "Aye, ye're wiser than me, and that's not hard. Still, I'll be keeping a lantern lit by the tent, just in case one of 'em finds his way back on his own.", fx = { align = { honor = -1 } } },
+        { text = "No one gets left out there. I'll look.", next = "BACK", reply = "Bless ye, and may the stone keep yer feet steady out there. If ye find any trace of my friend, even a boot, bring word back to an old dwarf who's been waitin' too long.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "You're right. The living matter more than the lost.", next = "BACK", reply = "Aye, ye're wiser than me, and that's not hard. Still, I'll be keeping a lantern lit by the tent, just in case he finds his way back on his own.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

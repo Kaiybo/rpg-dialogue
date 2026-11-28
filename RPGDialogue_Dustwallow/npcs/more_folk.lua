@@ -2597,7 +2597,7 @@ P:NPC {
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "A fellow son o' Khaz Modan, out in this muck! Ye'll understand, then, why I'd trade my rifle for one dry pair o' boots." },
+      text = "A fellow {g:son|daughter} o' Khaz Modan, out in this muck! Ye'll understand, then, why I'd trade my rifle for one dry pair o' boots." },
     { id = "n_rogue", cat = "class", when = { class = "ROGUE", faction = "Alliance" },
       text = "Ye walk like one o' Shaw's lot. Dinnae tell me who sent ye, an' I'll no' tell ye who sent me." },
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
@@ -2610,7 +2610,7 @@ P:NPC {
       narr = "He has a half-mended gnomish gadget open on his knee, and he closes it as you approach.",
       lines = {
         { id = "h_default", key = true, text = "Sully McLeary, of the Stormwind lads who dinnae officially exist, an' I'm out here on a wee errand for king an' country. It concerns Alcaz, and that's as much as ye'll get out o' me without a great deal of ale." },
-        { id = "h_dwarf", when = { race = "Dwarf" }, text = "Sully McLeary, lad, SI:7, an' it's a rare treat tae hear a proper accent in this swamp. I'm here on business out at Alcaz, an' it's the kind o' business I cannae talk about, even tae kin." },
+        { id = "h_dwarf", when = { race = "Dwarf" }, text = "Sully McLeary, {g:lad|lass}, SI:7, an' it's a rare treat tae hear a proper accent in this swamp. I'm here on business out at Alcaz, an' it's the kind o' business I cannae talk about, even tae kin." },
       },
       again = {
         { id = "h_again", text = "What else, then? Quick, before the mosquitoes carry me off." },
@@ -2665,7 +2665,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     gadget = {
-      lines = { { id = "g_default", text = "Aye, a gnome built it, an' a gnome would've built it twice as complicated as it needed tae be. I've taken out four springs an' it works better than it ever did, though I'll no' tell the gnome." } },
+      lines = { { id = "gad_default", text = "Aye, a gnome built it, an' a gnome would've built it twice as complicated as it needed tae be. I've taken out four springs an' it works better than it ever did, though I'll no' tell the gnome." } },
       choices = {
         { text = "Simple beats clever every time.", next = "BACK", reply = "Spoken like a dwarf, an' I'll drink tae it, when I've somethin' tae drink.", fx = { align = { order = 1 } } },
         { text = "The gnomes might know something you don't.", next = "BACK", reply = "Aye, they might, an' they'd tell ye at great length, too. Still, my way, it doesnae explode.", fx = { align = { order = -1 } } },

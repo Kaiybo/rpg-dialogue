@@ -135,7 +135,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I found a shiny thing by the lake, and I'm only showing you, nobody else." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Go away. I don't like you very much, and Mum says I don't have to talk to you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Go away. I don't like you very much, and Mama says I don't have to talk to you." },
     { id = "g_default", text = "Hello! Are you an adventurer? You look like an adventurer, because you've got a sword and you're all dirty." },
   },
   start = "hello",
@@ -186,7 +186,7 @@ P:NPC {
         { text = "What's the biggest fish you've seen?", next = "xfish" },
         { text = "Why do you carry a stick?", next = "xstick" },
         { text = "Do you have any friends to play with?", next = "xfriends" },
-        { text = "I'm a gnome. Am I the littlest adventurer?", next = "BACK", when = { race = "Gnome" }, reply = "You're even littler than my cousin Tommy! But you've got a sword, so you're the littlest and bravest adventurer." },
+        { text = "I'm a gnome. Am I the littlest adventurer?", next = "BACK", when = { race = "Gnome" }, reply = "You're even littler than my cousin Tommy! But you're out adventuring, so you're the littlest and bravest adventurer." },
         { text = "Who's your mama?", next = "ymama" },
         { text = "What does Mister Solomon do all day?", next = "d6_solomon" },
         { text = "What's your favourite flower?", next = "d6_flower" },

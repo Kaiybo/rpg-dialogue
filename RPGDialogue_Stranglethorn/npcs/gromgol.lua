@@ -176,7 +176,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. I don't care what you pray to, only whether you're here to work, because the road to Stonard needs keeping." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it, warrior; the next caravan won't guard itself." },
+        { id = "h_again", text = "What else? Be quick about it, {class}; the next caravan won't guard itself." },
         { id = "h_again2", text = "Speak, then, but speak while you walk if you can." },
       },
       choices = {
@@ -242,7 +242,7 @@ P:NPC {
         { text = "Who's hitting the caravans?", next = "road_raiders" },
         { text = "You speak of Stonard like it's home.", next = "road_stonard" },
         { text = "Then I'll help you count.", next = "BACK", reply = "Then you have my thanks, and a place at the fire when the next caravan rolls in safe. Every one we count is a life saved.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "Stonard's caravans are someone else's problem.", next = "BACK", reply = "Someone else's problem is how the Horde lost its way before, warrior. Stonard is ours, and so are its caravans.", fx = { align = { honor = -1 } } },
+        { text = "Stonard's caravans are someone else's problem.", next = "BACK", reply = "Someone else's problem is how the Horde lost its way before, {class}. Stonard is ours, and so are its caravans.", fx = { align = { honor = -1 } } },
       },
     },
     road_raiders = {
@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "Holding is a soldier's honor. I'll take dawn.", next = "BACK", reply = "Lok'tar, warrior! Dawn is yours, and the raptors will learn what a real wall looks like.", fx = { align = { order = 1 }, affinity = 2, standing = { gromgol = 1 } } },
-        { text = "Holding is how you lose. Let me hunt the raiders.", next = "BACK", reply = "Spoken like a young orc, and I was one once. Hold first, and when the raiders break, I'll let you chase them.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Holding is how you lose. Let me hunt the raiders.", next = "BACK", reply = "Spoken like a young warrior, and I was one once. Hold first, and when the raiders break, I'll let you chase them.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Somebody must be raiding the caravans.", next = "road_raiders" },
       },
     },
@@ -628,7 +628,7 @@ P:NPC {
     },
     hu_view = {
       lines = {
-        { id = "hum_v_default", text = "Nimboya make them troll-killers, because dat be what they made a sword for. Trol'kalar hang on dis wall now, and the humans of Arathor forged it for nothing but cutting down trolls." },
+        { id = "hum_v_default", text = "Nimboya call them troll-killers, because dat be what they made a sword for. Trol'kalar hang on dis wall now, and the humans of Arathor forged it for nothing but cutting down trolls." },
         { id = "hum_v_troll", when = { race = "Troll" },
           text = "You see dat sword on the wall, Darkspear? Trol'kalar, the humans' troll-killer, and they forged it for nothing but our necks, so don't let any human tell you dey just came for trade." },
       },
@@ -780,7 +780,7 @@ P:NPC {
         { id = "k_default", text = "Then you hear me as kin, not as some hired axe. The chief need his son's spirit back from whoever hold it, and every Darkspear who help be standing with Vol'jin himself." },
       },
       choices = {
-        { text = "For Vol'jin, then.", next = "BACK", reply = "For Vol'jin, and for every Darkspear who ever lose kin to the Bloodscalp. The loa walk with you, brother.", fx = { affinity = 3, align = { order = 1 } } },
+        { text = "For Vol'jin, then.", next = "BACK", reply = "For Vol'jin, and for every Darkspear who ever lose kin to the Bloodscalp. The loa walk with you, {g:brother|sister}.", fx = { affinity = 3, align = { order = 1 } } },
         { text = "I help for the boy's sake, not for any chief.", next = "BACK", reply = "Dat be a good heart, mon, and the boy need that more than any chief do. Bring him back, whatever your reason.", fx = { align = { order = -1 } } },
         { text = "Does Vol'jin speak of him?", next = "kin_chief" },
       },
@@ -1226,7 +1226,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "The elements answer the shaman and the Light answers the paladin, and I have never needed to choose between them. What I wonder is what it asks of you in return, for a power that crosses death must ask a heavy price." } },
       choices = {
         { text = "It asks that I serve, and I serve gladly.", next = "BACK", reply = "Then the Light chose well when it woke in you. Service given gladly is a blessing the elements would recognise too.", fx = { align = { light = 1 } } },
-        { text = "It asks nothing. I take what it gives.", next = "BACK", reply = "That is how a young shaman speaks before the storm teaches him manners. The Light may give freely, but even a gift remembers the hand that grabbed it.", fx = { align = { light = -1 } } },
+        { text = "It asks nothing. I take what it gives.", next = "BACK", reply = "That is how the young speak before the storm teaches them manners. The Light may give freely, but even a gift remembers the hand that grabbed it.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1314,7 +1314,7 @@ P:NPC {
         { id = "h_cl_zg", tags = { "news" }, when = { cleared = "Zul'Gurub", faction = "Horde" }, text = "The beasts of Stranglethorn are calmer tonight, and I felt it before any runner told me. They say you went into Zul'Gurub and silenced the blood god, and the spirits around this fire agree." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde. The beasts of this jungle carry old power, and you'll feel it if you sit by my fire, though it isn't the kind your prayers were made for." },
         { id = "h_druidx", when = { class = "DRUID" },
-          text = "Earthmother keep you, druid. Thunder Bluff is far, but the spirits of this jungle know your kind." },
+          text = "Earth Mother keep you, druid. Thunder Bluff is far, but the spirits of this jungle know your kind." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I remember the day the spirits stopped answering us, and I remember who was to blame. Say what you want from an old far seer, and then leave my fire." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "The spirits do not flee from you anymore, and I have stopped expecting them to. Sit, if you like." },
         { id = "h_default", key = true,

@@ -464,7 +464,7 @@ P:NPC {
         { text = "I'll help.", next = "END", reply = "Good, and the Earth Mother will thank you for it. Walk carefully, and if the fel ever answers you, don't answer back.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I can't see how the Light could be turned to corruption.", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
         { text = "Would Felwood's corruption tempt a Forsaken paladin, Greta?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
-        { text = "Power's power, and I'll take what this forest offers.", next = "END", reply = "Then go carefully, shaman, for the forest offers a great deal and takes even more. I'll pray you remember the difference.", fx = { align = { light = -1 } } },
+        { text = "Power's power, and I'll take what this forest offers.", next = "END", reply = "Then go carefully, for the forest offers a great deal and takes even more. I'll pray you remember the difference.", fx = { align = { light = -1 } } },
       },
     },
     council = {
@@ -674,7 +674,7 @@ P:NPC {
         { text = "What use is a warrior in mending a forest?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "There must be clean plants somewhere in Felwood.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "The Emerald Circle must need something from me.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
-        { text = "I'll help mend it.", next = "END", reply = "Oh, thank you, I knew a priest would understand! Go well, and come back with your hands full of amber.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll help mend it.", next = "END", reply = "Oh, thank you, I knew you would understand! Go well, and come back with your hands full of amber.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Must I kill elementals? The spirits are my kin.", next = "shaman_mb", when = { class = "SHAMAN", any = { { questActive = TODO_QUEST("Cleansing Felwood") }, { questDone = TODO_QUEST("Cleansing Felwood") } } } },
         { text = "How can a paladin help mend Felwood, Maybess?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Can a mage's magic really heal a forest, Maybess?", next = "xmage", when = { class = "MAGE" } },
@@ -925,7 +925,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_rescue", when = { questDone = TODO_QUEST("Rescue From Jaedenar") }, text = "Jessir Moonbow came through the Sanctuary yesterday with her friend Arko'narin beside her, and she told me who had brought her out of Jaedenar. Ten thousand years, and I still find myself surprised by kindness." },
+        { id = "h_dd_rescue", when = { questDone = TODO_QUEST("Rescue From Jaedenar") }, text = "Jessir Moonbow came through the Sanctuary yesterday, and she told me who had brought her friend Arko'narin out of Jaedenar. Ten thousand years, and I still find myself surprised by kindness." },
         { id = "h_magecl", when = { class = "MAGE" },
           text = "A mage. I spent a morning watching one clean flower by the road, and I'd wager you've spent mornings watching stranger things, so perhaps we're more alike than we look." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" },
@@ -966,7 +966,7 @@ P:NPC {
         { text = "Would you accept a Horde priest's help against the curse?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Why would a hunter make a good cleanser, Arathandris?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Can the corruption be undone, Arathandris?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "I'll help cleanse it.", next = "END", reply = "Then speak with the land and lend your hands, and I'll be glad of you, Horde or not. Go well, shaman.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll help cleanse it.", next = "END", reply = "Then speak with the land and lend your hands, and I'll be glad of you, whatever banner you fly. Go well.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I'd rather fight something I can hit.", next = "warrior_ar", when = { class = "WARRIOR" } },
         { text = "Your people look worn down by the curse.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Can a paladin be of use in cleansing work?", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
@@ -974,7 +974,7 @@ P:NPC {
         { text = "Will you accept a Forsaken paladin's help, Arathandris?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Does the curse here go deeper than the trees?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'm not the one who poisoned Felwood, Arathandris.", next = "pj_arath", when = { prejudiced = true } },
-        { text = "I'll leave the salving to you, because it isn't my fight.", next = "END", reply = "As you like, shaman, and the forest will manage without you. Go well, all the same.", fx = { align = { light = -1 } } },
+        { text = "I'll leave the salving to you, because it isn't my fight.", next = "END", reply = "As you like, and the forest will manage without you. Go well, all the same.", fx = { align = { light = -1 } } },
       },
     },
     years = {

@@ -242,18 +242,18 @@ P:NPC {
   nodes = {
     dd_iruxos = {
       lines = {
-        { id = "dd_ix_default", text = "Bury it deep, she say, and bless the ground over it so nothin' can dig it up again. The demons left their mark all over Mannoroc Coven, and Taiga don't want even a scrap of them comin' near Shadowprey. What would you have done with it?" },
+        { id = "dd_ix_default", text = "Bury it deep, he says, and bless the ground over it so nothing can dig it up again. The demons left their mark all over Mannoroc Coven, and Taiga doesn't want even a scrap of them coming near Shadowprey. What would you have done with it?" },
       },
       choices = {
-        { text = "Burned it to ash and scattered it at sea.", next = "BACK", reply = "Ha, dat be the troll way, mon, and maybe the best. Fire and salt water, nothin' comes back from that.", fx = { align = { order = -1 } } },
-        { text = "Done as Taiga says. The elders know best.", next = "BACK", reply = "Spoken with respect, and Taiga would like to hear it. She be wiser than all of us put together.", fx = { align = { order = 1 } } },
+        { text = "Burned it to ash and scattered it at sea.", next = "BACK", reply = "Ha, that's the troll way, and maybe the best. Fire and salt water, and nothing comes back from that.", fx = { align = { order = -1 } } },
+        { text = "Done as Taiga says. The elders know best.", next = "BACK", reply = "Spoken with respect, and Taiga would like to hear it. He is wiser than all of us put together.", fx = { align = { order = 1 } } },
         { text = "Something else, Sikewa.", next = "BACK" },
       },
     },
     hello = {
       lines = {
         { id = "h_dd_iruxos", tags = { "news" }, when = { questDone = TODO_QUEST("Hand of Iruxos") },
-          text = "Taiga Wisemane sat at my table last night, and she told the whole inn you brought back the Hand of Iruxos from Mannoroc Coven. Half my guests wanted to shake your hand, mon, and the other half wanted to know if it was cursed." },
+          text = "Taiga Wisemane sat at my table last night, and he told the whole inn you brought back the Hand of Iruxos from Mannoroc Coven. Half my guests wanted to shake your hand, and the other half wanted to know if it was cursed." },
         { id = "h_default", key = true,
           text = "I'm Sikewa, and I keep the inn at Shadowprey, where the trolls fish, the tauren watch the centaur, and travellers wash the grey dust off their boots. Rest here, and I'll make this your home while you're on the coast." },
       },
@@ -264,7 +264,7 @@ P:NPC {
       choices = {
         { text = "An inn is a shelter for all, friend or stranger.", next = "BACK", reply = "That is how I run it. Most nights, at least.", fx = { align = { light = 1 } } },
         { text = "An inn's a business. Shelter's what you pay for.", next = "BACK", reply = "Then pay for it, and we will both be happy.", fx = { align = { light = -1 } } },
-        { text = "Did Taiga say what she'll do with the hand?", next = "dd_iruxos", when = { questDone = TODO_QUEST("Hand of Iruxos") } },
+        { text = "Did Taiga say what he'll do with the hand?", next = "dd_iruxos", when = { questDone = TODO_QUEST("Hand of Iruxos") } },
         { text = "A tauren innkeeper in a troll village?", next = "trolls" },
         { text = "What's the news on the coast?", next = "news" },
         { text = "Who should I talk to here?", next = "people" },
@@ -315,7 +315,7 @@ P:NPC {
     pot_nets = {
       lines = { { id = "pot_nets_d", text = "Along the coast and out past the docks, but never near Ranazjar Isle to the north. The Slitherblade naga took that island, and a boat that drifts too close comes back empty, if it comes back at all." } },
       choices = {
-        { text = "The naga go unchallenged?", next = "BACK", reply = "For now. Taiga Wisemane says they're watching us as much as we're watching them, and I believe her." },
+        { text = "The naga go unchallenged?", next = "BACK", reply = "For now. Taiga Wisemane says they're watching us as much as we're watching them, and I believe him." },
         { text = "I'll keep clear of that island. Something else.", next = "BACK" },
       },
     },
@@ -519,10 +519,10 @@ P:NPC {
     },
     see_names = {
       lines = {
-        { id = "sn_default", text = "I name each one, though I don't tell travellers the names, because they'd only shout them in the air and confuse the poor beasts. The oldest is called Grey Wind, and that one I'll tell you, since she won't answer to it anyway." },
+        { id = "sn_default", text = "I name each one, though I don't tell travellers the names, because they'd only shout them in the air and confuse the poor beasts. The oldest is called Grey Wing, and that one I'll tell you, since she won't answer to it anyway." },
       },
       choices = {
-        { text = "Grey Wind. I'll remember the name.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Grey Wing. I'll remember the name.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
       },
     },

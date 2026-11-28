@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Easy, friend. Evermore likes you. She wouldn't bite you even if I asked, I think." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Easy, friend. Evermore likes you. He wouldn't bite you even if I asked, I think." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Easy. Evermore won't bite unless I ask. Today, I might ask." },
     { id = "g_default", text = "Easy. Evermore won't bite unless I ask, and I rarely ask." },
     { id = "g_back", when = { metBefore = true }, text = "Evermore remembers you. See the ears? That's as much welcome as he gives anyone but me." },
@@ -356,8 +356,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Greetings, friend. Come into the shade, and Mon'ye will show you the best he has." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Greetings, {class}. Mon'ye will show you his wares, and Mon'ye will count them after you leave." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Greetings, friend. Come into the shade, and Mon'ye will show you the best she has." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Greetings, {class}. Mon'ye will show you her wares, and Mon'ye will count them after you leave." },
     { id = "g_default", text = "Greetings, {class}. Come into the shade and let Mon'ye see what you be wearing, and what you could be wearing instead." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Either you liked the last look, or you've grown tired of it, and both be good for business." },
     { id = "g_naked", when = { nearlyNaked = true }, text = "Mon'ye can change how your armor looks, {class}, but first you got to be wearing some." },

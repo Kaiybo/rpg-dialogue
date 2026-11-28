@@ -248,7 +248,7 @@ P:NPC {
         { text = "What do you need for the arrows?", next = "owls" },
         { text = "What's attacking the camp?", next = "threat" },
         { text = "How fare the Darkspear here?", next = "xtroll", when = { race = "Troll" } },
-        { text = "Who are your fletchers, mon?", next = "fletch" },
+        { text = "Who are your fletchers?", next = "fletch" },
         { text = "What brought the Darkspear up this mountain?", next = "came" },
         { text = "What will you do when you finally get home?", next = "w2home" },
         { text = "Stay strong, Zet'gan.", next = "END" },
@@ -327,7 +327,7 @@ P:NPC {
       },
     },
     came2 = {
-      lines = { { id = "cm2_default", text = "Somebody important, an' somebody far away, which be da same thing to a troll in da snow. Thylaen say da mountain be hurtin' an' don't want ta be left alone wit' its hurt. Maybe she right, mon. Maybe dat be why we keep comin' back." } },
+      lines = { { id = "cm2_default", text = "Somebody important, an' somebody far away, which be da same thing to a troll in da snow. Thylaen say da mountain be hurtin' an' don't want ta be left alone wit' its hurt. Maybe Thylaen be right, mon. Maybe dat be why we keep comin' back." } },
       choices = {
         { text = "I'm a shaman. The spirits here are restless.", next = "BACK", reply = "Den ask 'em ta let us go, cousin, an' ask nice. I be tired o' dis view.", when = { class = "SHAMAN" } },
         { text = "Something else, Zet'gan.", next = "BACK" },
@@ -388,7 +388,7 @@ P:NPC {
       lines = { { id = "xorigin_default", text = "Quel'Thalas, in my youth, and later wherever my curiosity led. My people study the arcane above all. I found the elements more honest; they never pretend to be anything but what they are." } },
       choices = {
         { text = "The elements deserve respect, not commands.", next = "BACK", reply = "Quite so. They answer courtesy far more readily than they answer force.", fx = { align = { light = 1 } } },
-        { text = "The elements are tools. Use them and move on.", next = "BACK", reply = "Tools, he says. They will remember that, and so shall I.", fx = { align = { light = -1 } } },
+        { text = "The elements are tools. Use them and move on.", next = "BACK", reply = "Tools, {g:he|she} says. They will remember that, and so shall I.", fx = { align = { light = -1 } } },
         { text = "Do you miss your homeland?", next = "xhome" },
         { text = "Something else.", next = "BACK" },
       },

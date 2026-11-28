@@ -113,7 +113,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! The sisters of Elune grow herbs for healing in our temples, and I think you'd find our ways and yours closer than either would admit." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, in the Park! You walk heavily for a guest of the trees, but you mean well, I think, and that counts for something." },
         { id = "h_default", text = "I am Tannysa. On Teldrassil every child learns the herbs at her mother's knee, but in this city most would rather buy them than gather them, so I teach any who will listen." },
-        { id = "h_cond", when = { race = "NightElf" }, text = "A sister of the forest, so far from home! You will find the herbs here tamer than ours, but they still answer to a gentle hand." },
+        { id = "h_cond", when = { race = "NightElf" }, text = "A {g:brother|sister} of the forest, so far from home! You will find the herbs here tamer than ours, but they still answer to a gentle hand." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You walk softly, as the Sentinels do, though I suspect you learned it in a different forest. Mind the seedlings, because they cannot hear you coming." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
@@ -238,7 +238,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A steady few, because the priests ask too many questions and the Lamb's own people ask none at all. I'll dress a burn for anyone, but I'll ask your demon to wait out of arm's reach while I work, because it's watching my bandages the way a dog watches a butcher." },
       },
       choices = {
-        { text = "Some burns are never only burns, Shaina. Mind the green ones.", next = "BACK", reply = "No, it isn't, and I've learned that the hard way. I'll take more care with them, thank you.", fx = { align = { light = 1 } } },
+        { text = "Some burns are never only burns, Shaina. Mind the green ones.", next = "BACK", reply = "No, they aren't, and I've learned that the hard way. I'll take more care with them, thank you.", fx = { align = { light = 1 } } },
         { text = "A burn's a burn, and I'm glad you see it so.", next = "BACK", reply = "Most of the time, yes, and I'm glad of it. Mind you stay out of my book, though.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

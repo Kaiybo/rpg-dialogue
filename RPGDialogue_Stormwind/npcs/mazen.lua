@@ -471,7 +471,7 @@ P:NPC {
   confides = {
     { id = "cnf_1", text = "The Academy's restricted shelves are locked with a ward, but the ward was set by an apprentice in a hurry and it doesn't cover the ladder. I've reported it four times, and I've given up and started sleeping in the stacks." },
     { id = "cnf_2", text = "Watcher Mahar Ba at Nethergarde Keep will tell an honest visitor more about the Dark Portal in an hour than the Keep has heard in a year. Mention my name and he'll at least offer you tea, which at Nethergarde is a great kindness." },
-    { id = "cnf_3", text = "A clerk from the court comes by every few weeks asking for anything we hold on the black dragonflight, and always with a different excuse. I've started lending him the dullest volumes I own." },
+    { id = "cnf_3", text = "A clerk from the court comes by every few weeks asking for anything we hold on the Black Dragonflight, and always with a different excuse. I've started lending him the dullest volumes I own." },
   },
   topics = {
     regard = {
@@ -484,7 +484,7 @@ P:NPC {
     confide = {
       { id = "cf_1", text = "The library's caught fire three times since I took it on, and only one of those was the orcs. Another was an apprentice's candle, and the third was a book that burned itself, dedicated to someone's patient master, and I've never been able to bring myself to throw out the ashes." },
       { id = "cf_2", text = "I write to Dalaran every month asking after Khadgar's old papers, and nobody has answered in two years. I keep writing anyway, because one day somebody new will open the post." },
-      { id = "cf_3", text = "Acolyte Dellis is the finest cataloguer I've ever had and is now terrified of potted ferns, which is entirely my fault for sending her to the Swamp of Sorrows. I've hidden every plant in the Academy." },
+      { id = "cf_3", text = "Acolyte Dellis is the finest cataloguer I've ever had and is now terrified of potted ferns, which is entirely my fault for sending him to the Swamp of Sorrows. I've hidden every plant in the Academy." },
     },
     trust = {
       { id = "tr_1", text = "Adair Gilroy, without question, and Milton Sheaf at the Royal Library, though you'll need a free afternoon. Both of them treat a book as though it had feelings, which is the correct attitude." },
@@ -498,7 +498,7 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "I worry that something terrible is written down in this library and I've simply not found it yet, and that someone else will find it first. That's the librarian's nightmare, and I have it most nights." },
-      { id = "wy_2", text = "I worry that I sent Dellis somewhere dangerous because I was too busy to go myself. She came back, thank the Light, but I'm not sure all of her did." },
+      { id = "wy_2", text = "I worry that I sent Dellis somewhere dangerous because I was too busy to go myself. He came back, thank the Light, but I'm not sure all of him did." },
       { id = "wy_3", text = "I worry about the Dark Portal, honestly, more than anyone in the Keep seems to. Khadgar wrote that a door once opened is never truly shut, and he was right about nearly everything." },
     },
     hopes = {

@@ -167,7 +167,7 @@ P:NPC {
       },
     },
     kron_death = {
-      lines = { { id = "kd_default", text = "He tracked something bigger than he should have, alone, because he was proud like his father. The hunters who found him brought back his spear but not his amulet, and that is the part I cannot let rest." } },
+      lines = { { id = "kd_default", text = "He tracked something bigger than he should have, alone, because he was proud like his father. The hunters who found him brought back his axe but not his amulet, and that is the part I cannot let rest." } },
       choices = { { text = "What was the amulet?", next = "kron_amulet" } },
     },
     kron_amulet = {
@@ -569,8 +569,8 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "A rogue, come to a shaman's fire. The spirits don't mind you, but they always notice you, however quietly you walk." },
       },
       choices = {
-        { text = "De elements should be respected.", next = "BACK", reply = "Dey should, mon. You understand.", fx = { align = { light = 1 } } },
-        { text = "De elements should be commanded.", next = "BACK", reply = "Den dey won't answer you, mon.", fx = { align = { light = -1 } } },
+        { text = "The elements should be respected.", next = "BACK", reply = "Dey should, mon. You understand.", fx = { align = { light = 1 } } },
+        { text = "The elements should be commanded.", next = "BACK", reply = "Den dey won't answer you, mon.", fx = { align = { light = -1 } } },
         { text = "The elements must resent the shadow a priest draws on.", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "What do the spirits of Durotar say, Swart?", next = "druid_q", when = { class = "DRUID" } },
         { text = "What do the spirits say of Durotar?", next = "land" },
@@ -683,7 +683,7 @@ P:NPC {
         { id = "xmage_default", text = "Stay close enough to hear a warning, and don't throw fire at whatever's tangled with my grunts. I teach them to stay alive long enough to be useful, and you'd do well to learn the same lesson." },
       },
       choices = {
-        { text = "Close and careful. I'll mind your grunts.", next = "BACK", reply = "That's all I ask. My grunts have had enough of shamans who throw lightning over their heads.", fx = { align = { honor = 1 } } },
+        { text = "Close and careful. I'll mind your grunts.", next = "BACK", reply = "That's all I ask. My grunts have had enough of mages who throw fire over their heads.", fx = { align = { honor = 1 } } },
         { text = "Your grunts should mind my fire, not the reverse.", next = "BACK", reply = "Then my grunts will be watching your fire instead of the enemy, and that gets everyone killed. Mind them.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

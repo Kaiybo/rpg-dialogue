@@ -65,7 +65,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Fed, brushed an' talked tae every day, for a beast that's left alone starts tae think it's been abandoned. Yer {pet} looks well, I'm glad tae see; ye've been feedin' it properly, I can tell from the coat." },
       },
       choices = {
-        { text = "I'd never leave a beast longer than I must.", next = "BACK", reply = "They count the days, I swear it. A hunter who comes back on time is a hunter whose beast will never let him down.", fx = { align = { honor = 1 } } },
+        { text = "I'd never leave a beast longer than I must.", next = "BACK", reply = "They count the days, I swear it. A hunter who comes back on time is a hunter whose beast will never let {g:him|her} down.", fx = { align = { honor = 1 } } },
         { text = "A beast is a tool. It'll keep while I'm gone.", next = "BACK", reply = "It'll keep, aye, but it'll pine, an' a pinin' beast fights slower, so ye might find yer tool a wee bit blunter when ye come back.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -294,7 +294,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Oh, I think so, because a priest who can't defend herself is a priest who'll be healing herself, and that's no good to anyone. But I'll admit the Mystic Ward's priests think differently, and they're very polite when they tell me so." } },
+      lines = { { id = "xapriest_default", text = "Oh, I think so, because a priest who can't defend {g:himself|herself} is a priest who'll be healing {g:himself|herself}, and that's no good to anyone. But I'll admit the Mystic Ward's priests think differently, and they're very polite when they tell me so." } },
       choices = {
         { text = "A priest's strength is in faith. I'll keep my hands open.", next = "BACK", reply = "That's a lovely thought, and I won't argue with faith, but keep a little knife in your boot anyway, purely for emergencies.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You're right. A healer who can't fight is a target.", next = "BACK", reply = "Exactly! The Mystic Ward's priests keep coming to me with bruises, asking where they went wrong.", fx = { align = { light = -1 } } },
@@ -348,7 +348,7 @@ P:NPC {
     },
     xorig_tt = {
       lines = {
-        { id = "xtt_default", text = "Oh, me too, and every dwarf in the Ward tried to hand me an axe twice my height and then laughed when I fell over! So I learned the dagger, and then I learned to throw it, and then they stopped laughing, which I think is the whole lesson of Tinker Town, really." },
+        { id = "xtt_default", text = "Oh, I know it well, for every dwarf in the Ward tried to hand me an axe twice my height and then laughed when I fell over! So I learned the dagger, and then I learned to throw it, and then they stopped laughing, which I think is the whole lesson of Tinker Town, really." },
       },
       choices = {
         { text = "Twice as clever and half as loud. That's what I learned.", next = "xorig_tt2", fx = { trait = { witty = 1 }, affinity = 1 } },
@@ -537,7 +537,7 @@ P:NPC {
         { text = "I learned my trade picking pockets on the canals.", next = "k_canal", when = { origin = "human_canal_pickpocket" } },
         { text = "Why would rogues pay for a mage who keeps secrets?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Do your lot and mine share the Forlorn Cavern peacefully?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "Why should a warrior keep his purse close down here?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
+        { text = "Why should a warrior keep a purse close down here?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "How does a hunter's beast give me away, Ormyr?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do your rogues ever need a priest's help, Ormyr?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Why shouldn't a paladin report what you teach down here, Ormyr?", next = "xapala", when = { class = "PALADIN" } },
@@ -680,7 +680,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They think it makes the fish easier tae catch, but it only makes them angry an' cold. Use a rod like an honest dwarf, an' ye'll find it's more pleasant than any spell." } },
       choices = {
-        { text = "A rod it is, then. I'll fish the honest way.", next = "BACK", reply = "Ye'll find it far more pleasant. There's nothin' like the tug on a line tae make a mage forget his books.", fx = { align = { honor = 1 } } },
+        { text = "A rod it is, then. I'll fish the honest way.", next = "BACK", reply = "Ye'll find it far more pleasant. There's nothin' like the tug on a line tae make a mage forget their books.", fx = { align = { honor = 1 } } },
         { text = "A frozen fish is still a fish, Grimnur.", next = "BACK", reply = "Aye, but an angry, cold fish isnae worth eatin', an' the rest o' the loch will remember ye, so try a rod first.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -782,7 +782,7 @@ P:NPC {
         { id = "wy_default", text = "Because fish are food, an' food's life when ye're far from an inn. An' because sittin' quiet by the water is the only time some adventurers ever stop tae think, an' most o' them need it." },
       },
       choices = {
-        { text = "The sitting's the best part. The fish are a bonus.", next = "BACK", reply = "Ha, that's the right answer, an' ye'll make a fine fisherman, for the ones who come for the sittin' always catch the most.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "The sitting's the best part. The fish are a bonus.", next = "BACK", reply = "Ha, that's the right answer, an' ye'll make a fine fisher, for the ones who come for the sittin' always catch the most.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'd rather be doing something useful.", next = "BACK", reply = "Fishin' is useful, an' ye'll find out how useful the first time ye're far from an inn wi' nothin' but a rod an' an empty belly.", fx = { align = { order = -1 } } },
       },
     },
@@ -871,7 +871,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Because the ones I make for the cavern's rogues get used for all sorts of things besides fishing, and I make a point of not asking. A quiet line's a useful tool, and I'm a gnome who appreciates a useful tool." } },
       choices = {
-        { text = "I'll only use it for fishing, Tansy, you have my word.", next = "BACK", reply = "Thank you, that's very reassuring, and I'll make you a nice one, though I'll pretend I didn't hear the honestly part.", fx = { align = { honor = 1 } } },
+        { text = "Honestly, I'll only use it for fishing, Tansy. You have my word.", next = "BACK", reply = "Thank you, that's very reassuring, and I'll make you a nice one, though I'll pretend I didn't hear the honestly part.", fx = { align = { honor = 1 } } },
         { text = "Better you don't ask what it's really for.", next = "BACK", reply = "Then I won't, and I'll be very careful not to think about it, though I may sleep a little less well tonight.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -921,7 +921,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Tansy Puddlefizz, fishing supplies, and assistant to Grimnur, who teaches the fishing. I sell the rods and the lures, and I tinker with them when nobody's looking, which is most of the time down here." },
         { id = "h_tinkertown", when = { origin = "gnome_ironforge_raised" },
-          text = "Hello, neighbour! You grew up in Tinker Town too, didn't you? Then you know why I came out to the Forlorn Cavern, because it's the one place in the city where nobody stares at a gnome with a fishing rod." },
+          text = "Hello, neighbour! You grew up in Tinker Town, didn't you? Then you know why I came out to the Forlorn Cavern, because it's the one place in the city where nobody stares at a gnome with a fishing rod." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "A rogue! You'll be wanting a fishing line that doesn't squeak, I expect, and I've just the thing." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },

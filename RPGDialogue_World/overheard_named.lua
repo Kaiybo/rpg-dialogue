@@ -204,7 +204,7 @@ P:Exchange { id = "ex_revilgaz_seahorn", a = { npc = "revilgaz" }, b = { npc = "
   { who = "a", text = "Then hire them, and send me the invoice, because a dead debtor's still cheaper than a dead harbour." },
 } }
 P:Exchange { id = "ex_krazek_kebok", a = { npc = "krazek" }, b = { npc = "kebok" }, lines = {
-  { who = "a", text = "Kebok, you sold that adventurer a map to the gurubashi treasure, and he came back with half a leg. Bad for repeat business, pal." },
+  { who = "a", text = "Kebok, you sold that adventurer a map to the Gurubashi treasure, and he came back with half a leg. Bad for repeat business, pal." },
   { who = "b", text = "The map was real, Krazek, and the leg's his own fault, so I'd call that a fair transaction with a happy ending." },
 } }
 

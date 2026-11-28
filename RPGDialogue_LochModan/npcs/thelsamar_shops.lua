@@ -662,7 +662,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "None, if ye ask me, for the troggs are up from the deep an' Dark Iron sappers have been seen by the dam. Keep tae the roads near Thelsamar an' ye'll likely live tae see next week." } },
       choices = {
-        { text = "Good counsel. I'll keep to the roads.", next = "BACK", reply = "Good, an' I'll sleep easier knowin' ye're safe. There's troggs on the hills an' ogres past the south fork this year.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Good counsel. I'll keep to the roads.", next = "BACK", reply = "Good, an' I'll sleep easier knowin' ye're safe. There's troggs on the hills an' ogres up the north-east shore this year.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A druid walks where the wild is. Roads are for dwarves.", next = "BACK", reply = "Suit yerself, but the wild here has troggs in it. Mind ye come back wi' all yer limbs.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -683,7 +683,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Stay out o' Mo'grosh, up in the north-east, for the ogres there would sooner eat ye than look at ye. Yer {pet} looks like it could handle a bear, though I'd no' send it intae Mo'grosh either." },
       },
       choices = {
-        { text = "I'll stay clear of Mo'grosh until I'm ready.", next = "BACK", reply = "Wise, an' ye'll live longer for it. The ogres o' Mo'grosh have eaten braver dwarves than you.", fx = { align = { order = 1 } } },
+        { text = "I'll stay clear of Mo'grosh until I'm ready.", next = "BACK", reply = "Wise, an' ye'll live longer for it. The ogres o' Mo'grosh have eaten braver folk than you.", fx = { align = { order = 1 } } },
         { text = "Ogres or not, I'll hunt where I please.", next = "BACK", reply = "Then I'll sell ye a pick tae dig yer own grave. Ogres arenae bears, friend, an' they hunt back.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

@@ -670,7 +670,7 @@ P:NPC {
   },
   topics = {
     echo_isles = { { id = "tp_echo_isles", text = "Zalazane sits dere now, with our own kin hexed into servin' him. Every bandage I roll be for de day we go back." } },
-    voljin = { { id = "tp_voljin", text = "He was a boy when his father died on de beach. He has carried all of us since, and I have never seen him set us down." } },
+    voljin = { { id = "tp_voljin", text = "He watched his father die in de murloc caves. He has carried all of us since, and I have never seen him set us down." } },
     darkspear = { { id = "tp_darkspear", text = "Small, stubborn, and still here, mon. Dat be more dan de Gurubashi ever expected of us." } },
     thrall = { { id = "tp_thrall", text = "He gave us a valley in his own city and never once made us feel it was a gift. I would weave him a cloak if he would wear one." } },
     advice = { { id = "tp_advice", text = "Never throw away a rag, mon. Somebody be bleedin' somewhere." } },
@@ -2522,7 +2522,7 @@ P:NPC {
     },
     trakgen2 = {
       lines = {
-        { id = "trakgen2_default", text = "A whole crate of my thread, in the first year, to a tailor who said she'd pay at the new moon. It was three new moons before we saw her again. Trak'gen said she had children to clothe. I said that I'd rent to pay, and we didn't speak for a week." },
+        { id = "trakgen2_default", text = "A whole crate of my thread, in the first year, to a tailor who said she'd pay at the new moon. It was three new moons before we saw her again. Trak'gen said she had children to clothe. I said that I had rent to pay, and we didn't speak for a week." },
       },
       choices = {
         { text = "Did the tailor ever pay?", next = "trakgen3" },

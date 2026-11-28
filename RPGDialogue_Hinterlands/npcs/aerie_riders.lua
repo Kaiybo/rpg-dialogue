@@ -607,7 +607,7 @@ P:NPC {
     },
     rounds_odd = {
       lines = {
-        { id = "rod_default", text = "Kerr's been up on the wall later than he used tae be, an' Fraggar's been starin' at the east as though it owes him money. When the watcher an' the shaman both go quiet, I'd say the trolls are up tae somethin'." },
+        { id = "rod_default", text = "Kerr's been up on the wall later than she used tae be, an' Fraggar's been starin' at the east as though it owes him money. When the watcher an' the shaman both go quiet, I'd say the trolls are up tae somethin'." },
       },
       choices = {
         { text = "You notice more than they'd guess.", next = "BACK", fx = { affinity = 1 } },

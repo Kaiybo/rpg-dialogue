@@ -33,7 +33,7 @@ P:NPC {
   nodes = {
     dd_wb_100 = {
       lines = {
-        { id = "dd_wb_1001", text = "A hundred! I've been at it six years an' stopped countin' at four hundred, so ye've a way tae go, but it's a fine start. The trouble is they keep comin' up out o' the dig at Uldaman faster than either of us can count." },
+        { id = "dd_wb_1001", text = "A hundred! I've been at it six years an' stopped countin' at four hundred, so ye've a way tae go, but it's a fine start. The trouble is they keep comin' up out o' Ironband's dig faster than either of us can count." },
       },
       choices = {
         { text = "Fight the troggs face to face, not from the shadows.", next = "BACK", reply = "Ha! That's the way! A trogg deserves tae see the dwarf that's about tae flatten it.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -220,7 +220,7 @@ P:NPC {
   nodes = {
     w2_count = {
       lines = {
-        { id = "w2_count_l0", text = "Forty-one seen, nineteen shot, six that might have been the same one twice. I keep it in a book, an' the book goes tae Rugelfuss, an' Rugelfuss sends it tae Ironforge, an' nobody in Ironforge reads it." },
+        { id = "w2_count_l0", text = "Forty-one seen, twenty-six shot, six that might have been the same one twice. I keep it in a book, an' the book goes tae Rugelfuss, an' Rugelfuss sends it tae Ironforge, an' nobody in Ironforge reads it." },
       },
       choices = {
         { text = "How do you know nobody reads it?", next = "w2_count_read" },
@@ -417,7 +417,7 @@ P:NPC {
         { text = "What's the valley like for a new recruit?", next = "valley" },
         { text = "What do you make of Wallbang and Langarr?", next = "elders" },
         { text = "You're holding that rifle like it might bite.", next = "rifle" },
-        { text = "Ye remind me of myself at your age, lass.", next = "dwarf", when = { race = "Dwarf", minLevel = 20 } },
+        { text = "You remind me of myself at your age, lass.", next = "dwarf", when = { race = "Dwarf", minLevel = 20 } },
         { text = "I could use a strong arm. Ever fought beside a paladin?", next = "paladin", when = { class = "PALADIN" } },
         { text = "What's the scariest thing you've seen out here?", next = "w2_scary" },
         { text = "Good luck on your patrol, Gwarth.", next = "END" },

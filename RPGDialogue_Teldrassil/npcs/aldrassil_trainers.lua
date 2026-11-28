@@ -149,7 +149,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     outsiders = {
-      lines = { { id = "ou_default", text = "Not as we are, I think; the shapes come from Cenarius, and he taught only our people. But a friend of the forest doesn't need claws to be one, and I'd rather have a careful human here than a careless druid." } },
+      lines = { { id = "ou_default", text = "Not as we are, I think; the shapes come from Cenarius, and he taught them only to our people and the tauren. But a friend of the forest doesn't need claws to be one, and I'd rather have a careful human here than a careless druid." } },
       choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -182,7 +182,7 @@ P:NPC {
     { id = "g_hello", text = "Stand up straight, because if you slouch like that against a grell, it'll take your ear off." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still standing, which is a good start. Show me what you've learned since." },
     { id = "g_sigil", when = { questActive = TODO_QUEST("Simple Sigil") },
-      text = "The Simple Sigil, good. I sent it because Ilthalaine says you've a strong arm, and now we'll find out if he's right." },
+      text = "The Simple Sigil, good. Ilthalaine sent you with it because he says you've a strong arm, and now we'll find out if he's right." },
   },
 
   notice = {
@@ -734,7 +734,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Shanda, and I teach the priests of Elune who wake in Shadowglen. The Mother Moon gives us her light to heal and to guard, and I'll show you the first of it here." },
         { id = "h_pri", when = { class = "PRIEST" },
-          text = "A priestess of Elune, or a priest, newly come to her. Sit with me, and we'll begin with the simplest prayer, which is also the hardest to mean." },
+          text = "A {g:priest|priestess} of Elune, newly come to her. Sit with me, and we'll begin with the simplest prayer, which is also the hardest to mean." },
         { id = "h_favor", tags = { "news" }, when = { questActive = TODO_QUEST("In Favor of Elune") },
           text = "Go to Laurna Morninglight in Dolanaar when your work here is done. She'll give you your first garments of the Moon, and she'll test you a little first." },
       },

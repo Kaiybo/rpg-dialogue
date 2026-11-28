@@ -323,7 +323,7 @@ P:NPC {
       lines = { { id = "ncb2_1", text = "Not that I can prove, which is why I keep my peace. But this land is soaked in demon magic, child, and whatever runs in these beasts' blood runs in the soldiers' after, and the Light alone knows what it will do to them in ten years." } },
       choices = {
         { text = "Then watch them closely. You're their best ward.", next = "BACK", fx = { affinity = 1 } },
-        { text = "A soldier who lives now worries about ten years later.", next = "BACK", reply = "That's what the bloodmages say, and on the worst nights I can't fault them." },
+        { text = "A soldier must live through today before worrying about ten years on.", next = "BACK", reply = "That's what the bloodmages say, and on the worst nights I can't fault them." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -338,7 +338,7 @@ P:NPC {
     nc_sleep2 = {
       lines = { { id = "ncs2_1", text = "The soldiers themselves, mostly, who hold each other down while I set the bones, and write letters home for the ones who can't. A boy from Lakeshire writes the best of them, and I've begun to think he missed his calling." } },
       choices = {
-        { text = "I'll say a prayer for your patients.", next = "BACK", reply = "Thank you, child. The Light hears every voice, but it does seem to hear more of them." },
+        { text = "I'll say a prayer for your patients.", next = "BACK", reply = "Thank you, child. The Light hears every voice, but it does seem to hear more when there are more of them." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -518,7 +518,7 @@ P:NPC {
     },
 
     w9_best2 = {
-      lines = { { id = "w9_best2_d", text = "Told him? Light, no, he'd ask for a raise, and Stormwind doesn't send raises, only more red dust. I put him on the easier shift when I can, and he thinks it's luck, and I let him think so." } },
+      lines = { { id = "w9_best2_d", text = "Nothing slows him, and I'll never tell him he's the best, or he'd ask for a raise, and Stormwind doesn't send raises, only more red dust. I put him on the easier shift when I can, and he thinks it's luck, and I let him think so." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK", reply = "Good. Now get out of the cart lane before you're flattened." },
         { text = "Something else.", next = "BACK" },

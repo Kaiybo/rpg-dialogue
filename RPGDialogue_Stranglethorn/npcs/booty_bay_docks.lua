@@ -130,7 +130,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "dd_negolash_heming", tags = { "news" }, when = { killed = { name = "Negolash" } },
-          text = "Negolash is dead, they tell me, and you're the one who sent him back under the waves. I've fished these waters for forty years, and I've seen that ogre's sails on the horizon more nights than I care to count, so you've my thanks." },
+          text = "Negolash is dead, they tell me, and you're the one who sent him back under the waves. I've fished these waters for sixty years, and I've seen that giant wading the shallows off the Cape more nights than I care to count, so you've my thanks." },
 
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, by the tides! Sit down a spell if your armor lets you, though I'll warn you that anyone in plate who falls off this dock goes straight to the bottom and stays there." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, by the tides! Sit down and hold this rod a moment, because I've always thought the Light must favor fishermen, seeing how much patience we need and how little we're paid for it." },
@@ -380,7 +380,7 @@ P:NPC {
           text = "Mazk Snipeshot, gunsmith to the finest pirates, hunters and lunatics in the South Seas! Everything on this table shoots straight, mostly, and anything that doesn't is on sale, no refunds on eyebrows." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue! Now, I know your sort likes things quiet, but let me tell you, pal, nothing ends an argument faster than a nice loud gun." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "A warlock! Now that's something I've never sold a gun to, pal, though I'd bet a demon would look mighty fine with a blunderbuss on its shoulder." },
-        { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior! Swords are lovely, chum, really, but a warrior with a good rifle on his back can start the argument from forty yards off and finish it up close." },
+        { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior! Swords are lovely, chum, really, but a warrior with a good rifle on {g:his|her} back can start the argument from forty yards off and finish it up close." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter! Now, I know some of you are bow people, but believe me, pal, nothing introduces you to a tiger like a nice loud gun." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! Now, I know your kind doesn't care for guns, buddy, but hear me out: a rifle never once turned into a bear and ate its owner." },
       },
@@ -399,7 +399,7 @@ P:NPC {
         { text = "What use is a gun to a warrior, Mazk?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "A gun seems a noisy choice for a hunter, Mazk.", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Why would a druid ever buy a gun from you, Mazk?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "Why would a paladin ever trade his hammer for a gun, Mazk?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Why would a paladin ever trade {g:his|her} hammer for a gun, Mazk?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Has one of your guns ever blown up on a customer?", next = "w8_boom" },
         { text = "Not today.", next = "END" },
       },

@@ -174,7 +174,7 @@ P:NPC {
       },
     },
     ytire = {
-      lines = { { id = "ytire_x", text = "My voice has no lungs to tire, only a memory of breath that I push through a dead throat. I was a town crier in Lordaeron. I called the coronation of a prince who later killed us all, and I sometimes think this is my penance." } },
+      lines = { { id = "ytire_x", text = "My voice has no lungs to tire, only a memory of breath that I push through a dead throat. I was a town crier in Lordaeron. I called the homecoming of a prince who later killed us all, and I sometimes think this is my penance." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     hello = {
@@ -325,7 +325,7 @@ P:NPC {
         { text = "Send me to the gulch.", next = "BUSINESS" },
         { text = "How did an Outrider end up in the Undercity?", next = "kb_here" },
         { text = "What are the Silverwing like?", next = "kb_silverwing" },
-        { text = "Lok'tar, brother. How fares the Warsong?", next = "BACK", when = { race = "Orc" }, reply = "Bleeding and winning, brother. As it should be." },
+        { text = "Lok'tar, brother. How fares the Warsong?", next = "BACK", when = { race = "Orc" }, reply = "Bleeding and winning, {g:brother|sister}. As it should be." },
         { text = "What happened to Grom Hellscream?", next = "ygrom" },
         { text = "Who leads the Outriders?", next = "ylead" },
         { text = "What do you want most?", next = "ywant" },
@@ -445,7 +445,7 @@ P:NPC {
       },
     },
     ymane = {
-      lines = { { id = "ymane_x", text = "The rest of my mane, you mean. A Stormpike blade took it at Dun Baldar's bridge. I took his hand in return, and I wear his ring on a cord. Drek'Thar says it's vanity. Drek'Thar is right." } },
+      lines = { { id = "ymane_x", text = "This? It's a Stormpike's, from Dun Baldar's bridge. He came for the rest of my mane, and I took his hand instead, and I wear his ring on a cord. Drek'Thar says it's vanity. Drek'Thar is right." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     hello = {
@@ -1385,7 +1385,7 @@ P:NPC {
       lines = { { id = "mm_s_default", text = "The Horde goes to Ironforge and Stormwind and carries off their city flames, and they do the same to us. It's sport, mostly. Some say it shames the holiday, and some say a flame stolen from your enemy burns sweeter." } },
       choices = {
         { text = "A sacred fire should be honoured, not stolen.", next = "BACK", reply = "You'd have got on with my wife. She never jumped either.", fx = { align = { honor = 1 } } },
-        { text = "Take their fire. It's war, even on holidays.", next = "BACK", reply = "Spoken like a true Horde. Bring it back without burning me.", fx = { align = { honor = -1 } } },
+        { text = "Take their fire. It's war, even on holidays.", next = "BACK", reply = "Spoken like a true soldier of the Horde. Bring it back without burning me.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

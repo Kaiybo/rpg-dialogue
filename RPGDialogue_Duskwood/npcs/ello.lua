@@ -18,12 +18,12 @@ P:NPC {
 
   greetings = {
     { id = "g_hu", when = { race = "Human" }, priority = 5,
-      text = "A son of Stormwind in Darkshire! Or near enough, at any rate. Come in, come in, and tell me the Keep still remembers it has a town in these woods." },
+      text = "A {g:son|daughter} of Stormwind in Darkshire! Or near enough, at any rate. Come in, come in, and tell me the Keep still remembers it has a town in these woods." },
     { id = "g_hu_north", when = { race = "Human", origin = "human_lordaeron_refugee" }, priority = 6,
       text = "Ah. You've the north in your voice, I think. Darkshire has taken in a good many of Lordaeron's people, and I am sure they are very grateful." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "ello_hu_soft" }, priority = 10,
       text = "There you are, my friend from the north. I have been practising a speech to the council about Lordaeron's debt, and I would value your ear on it." },
-    { id = "g_op_watch_soldiers", when = { opinion = { topic = "night_watch", stance = "needs_soldiers" } }, text = "Ah, my ally in correspondence! The twelfth letter has gone, with your opinion in it underlined, and I await the Crown's thirteenth refusal with great interest." },
+    { id = "g_op_watch_soldiers", when = { opinion = { topic = "night_watch", stance = "needs_soldiers" } }, text = "Ah, my ally in correspondence! The twelfth letter has gone, with your opinion in it underlined, and I await the Crown's twelfth refusal with great interest." },
     { id = "g_mayor", text = "The mayor's time is precious, {class}, and Darkshire's is more precious still." },
     { id = "g_army", when = { minLevel = 25 }, text = "Has Stormwind sent you? Please, tell me that Stormwind has finally sent you." },
     { id = "g_hero", when = { townStanding = { town = "darkshire", min = 55 } }, text = "Ah, Darkshire's favourite! Come in, come in, and mind the council's chairs, because they're older than they look." },
@@ -592,7 +592,7 @@ P:NPC {
     hopes = {
       { id = "hp_1", text = "I hope to see a company of the Stormwind Army march into Darkshire square with banners flying. I'd host a feast the like of which this town hasn't seen in thirty years, if we had the food." },
       { id = "hp_2", text = "I hope to restore the Ebonlocke name to what it was in Brightwood's day, when lords from Stormwind came here to hunt and stayed for the summer. Darkshire was a fine town once." },
-      { id = "hp_3", text = "I'd like the Commander and I to agree on something, just once, in front of the whole council. It would cause a sensation, and the minutes would be fascinating." },
+      { id = "hp_3", text = "I'd like the Commander and me to agree on something, just once, in front of the whole council. It would cause a sensation, and the minutes would be fascinating." },
     },
     favor = {
       { id = "fv_1", text = "If you go to Stormwind, call at the House of Nobles and ask, in a loud voice, whether they've received my letters. Somebody there is burying them, and I'd like them to feel watched." },
@@ -655,6 +655,6 @@ P:NPC {
   },
   blurts = {
     { id = "bl_1", text = "That old hermit on Raven Hill isn't harmless, whatever the watchers think. Lights burn in his hut at strange hours, and I've heard of things walking down from that hill." },
-    { id = "bl_2", text = "I've written to the House of Nobles every week for a year, and not one letter has been answered. Somebody in the Keep is burying them, and I'd give a great deal to know who." },
+    { id = "bl_2", text = "I've written to the House of Nobles every week for a year, and not one has been answered with more than two lines and a seal. Somebody in the Keep is burying them, and I'd give a great deal to know who." },
   },
 }

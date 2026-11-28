@@ -171,7 +171,7 @@ P:NPC {
     },
 
     w9_count2 = {
-      lines = { { id = "w9_count2_d", text = "Seven, and there were none when I came here. Commander Mar'alith will want to know what each one means, and I will have to tell her that I only know they were tall, and quiet, and that the drones made way for them." } },
+      lines = { { id = "w9_count2_d", text = "Seven, and there were none when I came here. Commander Mar'alith will want to know what each one means, and I will have to tell him that I only know they were tall, and quiet, and that the drones made way for them." } },
       choices = {
         { text = "Seven is enough to worry about.", next = "BACK", reply = "It is. Carry that to the Hold if you go, and say it plainly." },
         { text = "Something else.", next = "BACK" },

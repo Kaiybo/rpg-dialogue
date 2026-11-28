@@ -92,7 +92,7 @@ P:NPC {
         { id = "el_default", text = "The elves made them, mon, and then left everyone else to clean up the mess, which is very like the elves. But that's how power goes, isn't it? You reach for it, and it reaches back. Do you think they deserved what happened?" },
       },
       choices = {
-        { text = "They chose demons. They deserve every horn.", next = "BACK", reply = "Ha, dat's a troll's answer, mon, and I'll drink to it, because every horn I break be one less for de elves to forget.", fx = { align = { light = -1 } } },
+        { text = "They chose demons. They deserve every horn.", next = "BACK", reply = "Ha, dat's my kind of answer, mon, and I'll drink to it, because every horn I break be one less for de elves to forget.", fx = { align = { light = -1 } } },
         { text = "Nobody deserves that. They were fools, but they were people.", next = "BACK", reply = "Maybe so, mon, and maybe dat's de worst part of it, because people made de choice, and people still pay for it.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },

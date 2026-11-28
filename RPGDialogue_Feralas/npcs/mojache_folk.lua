@@ -255,7 +255,7 @@ P:NPC {
     },
 
     companion = {
-      lines = { { id = "co_default", text = "For a time I travelled with a night elf scholar called Runethorn, who was hunting the same elf for his own reasons. We parted at the sea, politely, each sure the other would get there second." } },
+      lines = { { id = "co_default", text = "For a time I travelled with a night elf scholar called Runethorn, who was hunting the same elf for her own reasons. We parted at the sea, politely, each sure the other would get there second." } },
       choices = {
         { text = "Who got there first?", next = "companion_race" },
         { text = "Something else.", next = "BACK" },

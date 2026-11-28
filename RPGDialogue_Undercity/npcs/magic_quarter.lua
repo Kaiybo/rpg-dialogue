@@ -753,7 +753,7 @@ P:NPC {
       lines = { { id = "mot_default", text = "A great deal, if you stand in front. A warrior who holds the door lets me finish a spell, and I've told you what I think of mages who don't finish their spells." } },
       choices = {
         { text = "I'll hold the door, then.", next = "BACK", reply = "Then you'll be the only thing between me and the Scarlets that I don't despise.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Hold your own doors, mage.", next = "BACK", reply = "I will, and I'll freeze whoever comes through it, you included if you're slow.", fx = { align = { honor = -1 } } },
+        { text = "Hold your own doors, mage.", next = "BACK", reply = "I will, and I'll freeze whoever comes through them, you included if you're slow.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1148,7 +1148,7 @@ P:NPC {
       lines = { { id = "ar_default", text = "Patience, mostly, and an eye for which dust is worth keeping. Anyone can break a sword into powder, but it takes years to learn which swords deserve it." } },
       choices = {
         { text = "Every craft needs a master's standards.", next = "BACK", reply = "It does, and I'm pleased to hear it said. Come to my bench when you're ready to learn which swords deserve it.", fx = { align = { order = 1 } } },
-        { text = "Results matter more than standards, Gregorian.", next = "BACK", reply = "Results, he says, as though a fine sword ground to dust were a result. Go and break things elsewhere.", fx = { align = { order = -1 } } },
+        { text = "Results matter more than standards, Gregorian.", next = "BACK", reply = "Results, {g:he|she} says, as though a fine sword ground to dust were a result. Go and break things elsewhere.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -1277,7 +1277,7 @@ P:NPC {
       lines = { { id = "ktj_default", text = "I cooked for the Admiral's own crew, and I've fed his daughter's soldiers every day since he died on this island, and there's not a night I don't think about that. She let the orcs and those trolls cut down her own father, and then she asked us to set the table for the Warchief's envoys." } },
       choices = {
         { text = "That's betrayal, plain and simple.", next = "BACK", reply = "It is, and I've said it to my pots every night for years. They're the only ones who don't argue.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
-        { text = "The Admiral attacked allies. She had to choose.", next = "BACK", reply = "Allies, he calls them. Well, maybe you're right, but I'll not be the one to tell the old crew so.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
+        { text = "The Admiral attacked allies. She had to choose.", next = "BACK", reply = "Allies, {g:he|she} calls them. Well, maybe you're right, but I'll not be the one to tell the old crew so.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
         { text = "Something else.", next = "BACK" },
       },
     },
