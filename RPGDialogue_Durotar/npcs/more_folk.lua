@@ -5846,7 +5846,7 @@ P:NPC {
     { id = "n_mage", cat = "class", when = { class = { "MAGE", "WARLOCK" } },
       text = "Whoa, whoa, hands where I can see 'em, spellcaster. Not one spark on my ship. That bag overhead is full of somethin' that really, really don't like fire." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "A tauren, huh. No offence, big fella, but stand in the middle of the deck. It's a weight distribution thing, I got a chart." },
+      text = "A tauren, huh. No offence, {g:big fella|big lady}, but stand in the middle of the deck. It's a weight distribution thing, I got a chart." },
   },
   start = "hello",
   nodes = {

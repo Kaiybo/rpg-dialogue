@@ -1237,7 +1237,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Because the dead are walking the Raven Hill cemetery, and every time I go near, something with my neighbour's face comes shambling out. I don't want to fight them, I only want to stand at the stone and say what I never got to say." } },
       choices = {
-        { text = "I'll clear the gardens. Your father deserves a visit.", next = "BACK", reply = "You'd do that? Then I'll be ready, whenever you say. Thank you.", fx = { align = { light = 1 } } },
+        { text = "I'll clear the cemetery. Your father deserves a visit.", next = "BACK", reply = "You'd do that? Then I'll be ready, whenever you say. Thank you.", fx = { align = { light = 1 } } },
         { text = "The dead are everywhere. Grieve from here, Farrin.", next = "BACK", reply = "From here? I've tried, and it doesn't work. I'll keep pacing.", fx = { align = { light = -1 } } },
         { text = "Something else, Farrin.", next = "BACK" },
       },

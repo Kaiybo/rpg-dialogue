@@ -519,7 +519,7 @@ P:NPC {
   notices = { "craft" },
   impression = {
     first = "Every seedling in the shop has been given a name.",
-    third = "{name} met Jandi, the herbalism trainer in Orgrimmar's Valley of Spirits.",
+    third = "{name} met Jandi, the herbalism trainer at Jandi's Arboretum in Orgrimmar's Drag.",
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend, you never step on de seedlings. Come, walk where you like." },

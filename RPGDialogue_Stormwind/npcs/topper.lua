@@ -56,7 +56,7 @@ P:NPC {
   },
 
   react = {
-    { id = "r_stealth", on = "stealth", text = "Now where did they go? Twenty years of watching purses, and I still can't see the ones who don't want to be seen." },
+    { id = "r_stealth", on = "stealth", text = "Now where did they go? Six years of watching purses, and I still can't see the ones who don't want to be seen." },
   },
 
   start = "hello",

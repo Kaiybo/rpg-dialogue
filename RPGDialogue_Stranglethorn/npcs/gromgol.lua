@@ -780,7 +780,7 @@ P:NPC {
         { id = "k_default", text = "Then you hear me as kin, not as some hired axe. The chief need his son's spirit back from whoever hold it, and every Darkspear who help be standing with Vol'jin himself." },
       },
       choices = {
-        { text = "For Vol'jin, then.", next = "BACK", reply = "For Vol'jin, and for every Darkspear who ever lose kin to the Bloodscalp. The loa walk with you, brother.", fx = { affinity = 3, align = { order = 1 } } },
+        { text = "For Vol'jin, then.", next = "BACK", reply = "For Vol'jin, and for every Darkspear who ever lose kin to the Bloodscalp. The loa walk with you, {g:brother|sister}.", fx = { affinity = 3, align = { order = 1 } } },
         { text = "I help for the boy's sake, not for any chief.", next = "BACK", reply = "Dat be a good heart, mon, and the boy need that more than any chief do. Bring him back, whatever your reason.", fx = { align = { order = -1 } } },
         { text = "Does Vol'jin speak of him?", next = "kin_chief" },
       },
