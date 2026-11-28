@@ -541,7 +541,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember him, if I go there.", next = "BACK", reply = "Thank you, little one, and he will feel it, I think, even through the poison. He was a good son once.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Whatever he's become, I'll cut him down if he stands in my way.", next = "BACK", reply = "If you must, little one, then do it quickly and do it well. But remember he is my brother's son, and I will grieve him.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Whatever he's become, I'll cut him down if he stands in my way.", next = "BACK", reply = "If you must, little one, then do it quickly and do it well. But remember he is my son, and I will grieve him.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
