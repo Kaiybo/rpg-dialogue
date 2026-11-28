@@ -150,7 +150,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_bg", text = "I'm an orc who keeps a strongbox and a tower. I was good at it until the lizards came." } },
-    advice = { { id = "tp_ad", text = "Lock your valuables up high. Raptors can't climb, or I hope they can't, anyway." } },
+    advice = { { id = "tp_ad", text = "Lock your valuables in a vault, not a tower. Raptors can climb, as I found out the hard way." } },
     centaur = { { id = "tp_centaur", text = "The Kolkar raid caravans out west, and at least nobody blames them for the silver. I'd still rather fight them than face the unpaid guards again." } },
     quilboar = { { id = "tp_quilboar", text = "The Razormane come up the road and test our walls like they think we won't notice. We notice, and we have arrows enough for all of them." } },
     ratchet = { { id = "tp_ratchet", text = "The goblins would've kept the silver in a vault with three locks and a trap. I'm starting to think the goblins have a point." } },

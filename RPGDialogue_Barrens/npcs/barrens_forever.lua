@@ -1135,7 +1135,7 @@ P:NPC {
       },
     },
     w5_thrall = {
-      lines = { { id = "w5_thrall_l", text = "Ahh, now you ask me a good question, mon. Somet'ing dark, wit' a little storm in de weave, so it move when he move. Not too fancy. De Warchief, he wear dat old plate of his father's, and nobody gonna tell him to take it off." } },
+      lines = { { id = "w5_thrall_l", text = "Ahh, now you ask me a good question, mon. Somet'ing dark, wit' a little storm in de weave, so it move when he move. Not too fancy. De Warchief, he wear dat old plate of Doomhammer's, and nobody gonna tell him to take it off." } },
       choices = {
         { text = "Should a Warchief dress plainly?", next = "w5_thrall2" },
         { text = "My Warchief would never wear troll silk.", next = "BACK", when = { race = "Orc" }, reply = "Dat's because nobody ever offer him de good stuff, mon. One day." },
@@ -1234,7 +1234,7 @@ P:NPC {
   },
   notice = {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "Sister of the plains, or brother. You will understand why I don't let the orcs shout at my kodo." },
+      text = "{g:Brother|Sister} of the plains. You will understand why I don't let the orcs shout at my kodo." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
       text = "A hunter, with a beast at your side. Then you know a creature works best for someone it trusts." },
   },

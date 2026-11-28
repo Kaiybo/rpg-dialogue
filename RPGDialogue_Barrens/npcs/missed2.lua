@@ -79,7 +79,7 @@ P:NPC {
     },
     yfolk = {
       lines = {
-        { id = "yyfolk_d", text = "My father is a grunt at the Crossroads and my mother makes bread, which is why I carry it. She says if I don't come back by dark she'll come looking with a rolling pin, and that's scarier than centaur." },
+        { id = "yyfolk_d", text = "My father is a grunt at the Crossroads and my mother hauls water for the inn, so the bread is my job. She says if I don't come back by dark she'll come looking with a rolling pin, and that's scarier than centaur." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -407,7 +407,7 @@ P:NPC {
   },
   topics = {
     papa = { { id = "ytp_papa", text = "Papa talks to fire. I talk to rocks. They don't talk back, but they listen." } },
-    necklace = { { id = "ytp_necklace", text = "My necklace has seven rocks now. I need about a hundred more." } },
+    necklace = { { id = "ytp_necklace", text = "My necklace has seven rocks now. I only need a few more, but they have to be perfect." } },
     karu = { { id = "ytp_karu", text = "Karu is the best cook. She doesn't let me help with the fire, though." } },
     gruk = { { id = "ytp_gruk", text = "Gruk is my friend by the road. He's going to be a guard someday." } },
     background = { { id = "tp_bg", text = "My papa is Kranal Fiss and my sister is Karu and my brother is Trok. I'm the littlest, so I get to look for rocks." } },
@@ -554,7 +554,7 @@ P:NPC {
     pigs = { { id = "ytp_pigs", text = "The pigs are hungry. They're always hungry. I'm sorry, pigs." } },
     karu = { { id = "ytp_karu", text = "Karu's my big sister. She's cross with me right now, and she's usually right." } },
     bees = { { id = "ytp_bees", text = "They are very small and very angry. I have learned my lesson." } },
-    background = { { id = "tp_bg", text = "I'm Kranal Fiss's son, and I'm going to be a shaman too. I'm starting with fire, and it isn't going well." } },
+    background = { { id = "tp_bg", text = "I'm Kranal Fiss's son, and Papa wants me to be a shaman too. I tried starting with fire, and it isn't going well." } },
     _none = { { id = "tp_none", text = "I don't know! I can't think about anything but bees!" } },
   },
 }

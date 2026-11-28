@@ -50,7 +50,7 @@ P:NPC {
         { id = "h_deadwar", when = { class = "WARRIOR", race = "Scourge" },
           text = "One of the Forsaken. I won't pretend you don't make my skin crawl, but I've never cared what a fighter is, only how he fights, so the grate will judge you like anyone else." },
         { id = "h_trollwar", when = { class = "WARRIOR", race = "Troll" },
-          text = "A troll on Fray Island, grinning like he's already won. The Darkspear I've seen fight are fast and mean, and I'll be interested to see if the grate takes the grin off you." },
+          text = "A troll on Fray Island, grinning like {g:he's|she's} already won. The Darkspear I've seen fight are fast and mean, and I'll be interested to see if the grate takes the grin off you." },
         { id = "h_affray_done", when = { class = "WARRIOR", questDone = TODO_QUEST("The Affray") },
           text = "You've the berserker's stance now, and you won it here, which nobody can take from you. If you want a weapon to go with it, I know a troll in the north who'll make you one, if you'll fight a storm for it." },
         { id = "h_caster", when = { class = { "MAGE", "PRIEST", "WARLOCK" } },
@@ -83,10 +83,10 @@ P:NPC {
       choices = {
         { text = "For the people standing behind me. That's the whole of it.", next = "harlan_others",
           fx = { thread = { id = "war_harlan", state = "resolved" }, align = { order = 1 }, affinity = 1 },
-          journal = { first = "I told Klannoc I fight for the people behind me. Harlan Vey never had an answer like that.", third = "{name} told Klannoc Macleod that {name} fought for the people behind them." } },
+          journal = { first = "I told Klannoc I fight for the people behind me. Harlan Vey never had an answer like that.", third = "{name} told Klannoc Macleod that {g:he|she} fought for the people behind {g:him|her}." } },
         { text = "Because I'm good at it, the same as Harlan was.", next = "harlan_good",
           fx = { thread = { id = "war_harlan", state = "soured" }, align = { order = -1 } },
-          journal = { first = "I told Klannoc I fight because I'm good at it. He said that's what Harlan said.", third = "{name} told Klannoc Macleod that {name} fought because {name} was good at it." } },
+          journal = { first = "I told Klannoc I fight because I'm good at it. He said that's what Harlan said.", third = "{name} told Klannoc Macleod that {g:he|she} fought because {g:he|she} was good at it." } },
         { text = "I'm still working that out, Klannoc.", next = "BACK" },
       },
     },
@@ -185,7 +185,7 @@ P:NPC {
     test2 = {
       lines = {
         { id = "te2_default", text = "Then I've learned what I needed to, and the challengers will teach you the rest. Go and stand on the grate when you're ready, and not a moment before." },
-        { id = "te2_orc", when = { race = "Orc" }, text = "Then I've learned what I needed to. Your people fought for a long time for reasons that weren't their own, so it's good to hear an orc answer for himself." },
+        { id = "te2_orc", when = { race = "Orc" }, text = "Then I've learned what I needed to. Your people fought for a long time for reasons that weren't their own, so it's good to hear an orc answer for {g:himself|herself}." },
       },
       choices = {
         { text = "I'm ready now.", next = "BUSINESS" },

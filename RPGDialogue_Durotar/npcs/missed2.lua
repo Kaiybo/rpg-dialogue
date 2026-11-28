@@ -235,7 +235,7 @@ P:NPC {
   topics = {
     durotar = { { id = "ytp_durotar", text = "Durotar is red and dry, but things grow, if you're stubborn enough." } },
     camps = { { id = "ytp_camps", text = "The camps were bad. I don't remember much. Rokar says that's lucky." } },
-    background = { { id = "tp_bg", text = "I was born in a camp and I don't remember it, which Rokar says is a gift. This farm is the first place I've had a job to do." } },
+    background = { { id = "tp_bg", text = "I was born in a camp and I remember very little of it, which Rokar says is a gift. This farm is the first place I've had a job to do." } },
     _none = { { id = "tp_none", text = "I don't hear much out here, {class}. Rokar might know, if you ask him while he's weeding." } },
   },
 }

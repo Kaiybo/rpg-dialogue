@@ -111,7 +111,7 @@ P:NPC {
       },
     },
     buyers_mankrik = {
-      lines = { { id = "bm_default", text = "Mankrik bought the heaviest axe I had, after the Kolkar took his wife on the road, and he didn't haggle, which is how I knew it was bad. He's been out at the south gate with it ever since, waiting for someone to bring him news." } },
+      lines = { { id = "bm_default", text = "Mankrik bought the heaviest axe I had, after the quilboar took his wife on the road, and he didn't haggle, which is how I knew it was bad. He's been out at the south gate with it ever since, waiting for someone to bring him news." } },
       choices = {
         { text = "I'll keep an eye out for her on the plains.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Something else.", next = "BACK" },
@@ -552,7 +552,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     fu_forgot = {
-      lines = { { id = "ff_default", text = "You can't remember! Earthmother's mercy, sit down this instant, and don't get up again until you've eaten something with a crust on it, because I've chased bigger warriors than you back to a bench." } },
+      lines = { { id = "ff_default", text = "You can't remember! Earth Mother's mercy, sit down this instant, and don't get up again until you've eaten something with a crust on it, because I've chased bigger warriors than you back to a bench." } },
       choices = { { text = "Yes, Moorane.", next = "BACK" } },
     },
     fu_grog = {
@@ -642,7 +642,7 @@ P:NPC {
     why = {
       lines = { { id = "w_default", text = "Because the Horde's got beasts and I've got a shovel and a ledger, so it's a natural partnership, see? The Steamwheedle Cartel don't mind who I work for, as long as the books balance at the end of the month." } },
       choices = {
-        { text = "A neutral trader is a useful thing.", next = "BACK", reply = "Useful? Pal, I'm indispensable, and the Cartel prints that right on my contract. Your wolf don't care whose side I'm on, so long as the hay's fresh.", fx = { align = { order = -1 } } },
+        { text = "A neutral trader is a useful thing.", next = "BACK", reply = "Useful? Pal, I'm indispensable, and the Cartel prints that right on my contract. Your beast don't care whose side I'm on, so long as the hay's fresh.", fx = { align = { order = -1 } } },
         { text = "Pick a side, goblin.", next = "BACK", reply = "Pick a side? I did, friend, the side that pays on time, and right now that's you. Cartel rules, pal, so don't take it personal.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },

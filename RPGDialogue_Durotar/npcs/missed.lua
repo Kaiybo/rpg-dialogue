@@ -264,7 +264,7 @@ P:NPC {
     },
     ymany = {
       lines = {
-        { id = "yymany_d", text = "Six, maybe seven. I killed two before the third put a spear through my arm. The rest ran back to the keep. Humans are brave when there are more of them." },
+        { id = "yymany_d", text = "Four, the same patrol. I killed two before the third put a spear through my arm, and the other two ran back to the keep. Humans are brave when there are more of them." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

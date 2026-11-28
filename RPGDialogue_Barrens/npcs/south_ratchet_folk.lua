@@ -588,7 +588,7 @@ P:NPC {
     source = {
       lines = { { id = "so_default", text = "Some I hammer myself, some comes off the boat from Booty Bay, and some comes in from customers who don't need it anymore, if you follow me. I polish it all the same, and nobody's ever asked for a refund." } },
       choices = {
-        { text = "You mean customers who don't need it anymore.", next = "source2" },
+        { text = "You mean dead customers?", next = "source2" },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -624,7 +624,7 @@ P:NPC {
       choices = { { text = "Something else, Grazlix.", next = "BACK" } },
     },
     booty = {
-      lines = { { id = "bo_default", fx = { learn = { "booty_bay" } }, text = "Booty Bay, pal, down in Stranglethorn, where the pirates and the Bloodsail fight over the harbor and an armorer never runs out of customers. I hammered dents for six years under Baron Revilgaz's flag, and every one of 'em was in somebody I'd met." } },
+      lines = { { id = "bo_default", fx = { learn = { "booty_bay" } }, text = "Booty Bay, pal, down in Stranglethorn, where the Bloodsail pirates and the Baron's men fight over the harbor and an armorer never runs out of customers. I hammered dents for six years under Baron Revilgaz's flag, and every one of 'em was in somebody I'd met." } },
       choices = {
         { text = "Why leave a place with that much business?", next = "booty_leave" },
         { text = "Something else.", next = "BACK" },
