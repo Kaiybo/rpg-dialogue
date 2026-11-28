@@ -30,7 +30,7 @@ P:NPC {
     { id = "n_smith", cat = "craft", when = { profession = { "Blacksmithing" } },
       text = "A smith, eh? Then ye'll want what's in my ledger, and ye'll know it's worth every core of fire it costs." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "A Bronzebeard in the Guzzler. Mind yer beard, lad, because half the room would trade it for a round." },
+      text = "A Bronzebeard in the Guzzler. Mind yer beard, {g:lad|lass}, because half the room would trade it for a round." },
   },
 
   start = "hello",
@@ -444,7 +444,7 @@ P:NPC {
 
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "A brother of the Horde! Lok'tar, warrior, though I wish we met in better halls than these." },
+      text = "A {g:brother|sister} of the Horde! Lok'tar, warrior, though I wish we met in better halls than these." },
     { id = "n_ally", cat = "faction", when = { faction = "Alliance" },
       text = "Alliance, here? Then the Dark Irons have made enemies of everyone, and that, at least, pleases me." },
   },

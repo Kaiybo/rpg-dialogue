@@ -238,7 +238,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A steady few, because the priests ask too many questions and the Lamb's own people ask none at all. I'll dress a burn for anyone, but I'll ask your demon to wait out of arm's reach while I work, because it's watching my bandages the way a dog watches a butcher." },
       },
       choices = {
-        { text = "Some burns are never only burns, Shaina. Mind the green ones.", next = "BACK", reply = "No, it isn't, and I've learned that the hard way. I'll take more care with them, thank you.", fx = { align = { light = 1 } } },
+        { text = "Some burns are never only burns, Shaina. Mind the green ones.", next = "BACK", reply = "No, they aren't, and I've learned that the hard way. I'll take more care with them, thank you.", fx = { align = { light = 1 } } },
         { text = "A burn's a burn, and I'm glad you see it so.", next = "BACK", reply = "Most of the time, yes, and I'm glad of it. Mind you stay out of my book, though.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

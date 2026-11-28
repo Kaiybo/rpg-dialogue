@@ -26,7 +26,7 @@ P:NPC {
     { id = "n_mount", cat = "mount", when = { mounted = true },
       text = "Please get down before you come any closer. The birds don't like strange mounts, and they like them even less when it's been raining." },
     { id = "n_lock_pact", cat = "lock_pact", when = { aura = { 6307, 7804, 7805, 11766, 11767 } },
-      text = "The gryphons are hissin' at you, and I'd wager it's that fever-heat on you, the kind a warlock's imp leaves in a body's blood. They'll still carry you, but please don't pat them on the way up." },
+      text = "The gryphons are hissing at you, and I'd wager it's that fever-heat on you, the kind a warlock's imp leaves in a body's blood. They'll still carry you, but please don't pat them on the way up." },
   },
 
   start = "hello",
@@ -43,12 +43,12 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "They will, for they'll carry anybody who pays the fare and doesn't pull feathers. Only keep whatever follows ye well away from the roost, for a bird that takes fright over the mountains takes a week tae find again." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They will, for they'll carry anybody who pays the fare and doesn't pull feathers, but look at them backing up the roost now your demon's on the platform. Keep it well away from them, for a bird that takes fright over the mountains takes a week tae find again." },
+        { id = "xlock_default", text = "They will, for they'll carry anybody who pays the fare and doesn't pull feathers. Only keep whatever follows you well away from the roost, for a bird that takes fright over the mountains takes a week to find again." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They will, for they'll carry anybody who pays the fare and doesn't pull feathers, but look at them backing up the roost now your demon's on the platform. Keep it well away from them, for a bird that takes fright over the mountains takes a week to find again." },
       },
       choices = {
-        { text = "I'll respect your birds, Shellei. No tricks aboard.", next = "BACK", reply = "Then they'll carry ye gladly, an' I'll sleep easier. A gryphon that trusts its rider will bring ye home through any storm off the bay.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Your birds will have to get used to me.", next = "BACK", reply = "They'll get used tae ye about as fast as I would tae a hot coal in my bed, which is tae say never. Keep yer company well away, or walk tae Thelsamar.", fx = { align = { order = -1 } } },
+        { text = "I'll respect your birds, Shellei. No tricks aboard.", next = "BACK", reply = "Then they'll carry you gladly, and I'll sleep easier. A gryphon that trusts its rider will bring you home through any storm off the bay.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your birds will have to get used to me.", next = "BACK", reply = "They'll get used to you about as fast as I would to a hot coal in my bed, which is to say never. Keep your company well away, or walk to Thelsamar.", fx = { align = { order = -1 } } },
         { text = "Something else, Shellei.", next = "BACK" },
       },
     },
@@ -129,7 +129,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, is it? You'll be heavy, then, so I'll give you one of the stronger birds." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Good, then you'll know better than to let your beast near my birds." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid. I'll ask you not to startle my roost, since my gryphons are cross enough about the rain without a bear wandering past." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "My gryphons are pullin' at their tethers, an' it's you they're lookin' at. They don't care for the smell of brimstone, so you'll forgive them if they ruffle up when you climb on." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "My gryphons are pulling at their tethers, and it's you they're looking at. They don't care for the smell of brimstone, so you'll forgive them if they ruffle up when you climb on." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! My birds fly over the mountains every day, and they'd thank you for a calmer wind over Dun Algaz." },
         { id = "dd_fall", when = { deathCause = "falling" },
           text = "You came down off something high and didn't land well, I'd wager. The Arathi cliffs to the north are steep, so next time take a bird, for they've never once dropped a passenger." },
@@ -639,7 +639,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Now and then a warrior wanders up here by mistake, and I send him back down to the bar, for my goods are no use to a sword and shield. I find warriors prefer their fights loud and fair, which is admirable, and bad for business." } },
       choices = {
-        { text = "A fair fight needs no poison.", next = "BACK", reply = "Spoken like a man who's never been outnumbered in a dark alley. Down the stairs you go, then, and enjoy the bar.", fx = { align = { honor = 1 } } },
+        { text = "A fair fight needs no poison.", next = "BACK", reply = "Spoken like someone who's never been outnumbered in a dark alley. Down the stairs you go, then, and enjoy the bar.", fx = { align = { honor = 1 } } },
         { text = "A win is a win, however it's earned.", next = "BACK", reply = "Ah, a practical warrior, and a rare beast that is. Come and sit down, and we'll see what I have for an axe blade.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

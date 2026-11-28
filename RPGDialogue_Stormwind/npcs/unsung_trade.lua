@@ -556,7 +556,7 @@ P:NPC {
   topics = {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire's folk keep an account here, and they deposit the strangest things. Last week it was a stuffed murloc and a jar of something that winked at me." } },
     booty_bay = { { id = "tp_booty_bay", text = "A merchant from Booty Bay asked me last week whether we'd take goblin gold. I said gold is gold, and he looked at me as though I'd said something very naive." } },
-    valley_of_heroes = { { id = "tp_valley_of_heroes", text = "My grandfather carved stone for the Valley of Heroes, and he said every statue there is a debt the city owes. I think of that every morning, when I open the door." } },
+    valley_of_heroes = { { id = "tp_valley_of_heroes", text = "My grandfather kept the ledgers for the stone carved in the Valley of Heroes, and he said every statue there is a debt the city owes. I think of that every morning, when I open the door." } },
     background = { { id = "tp_bg", text = "Born a Burnside, raised behind a counter, and happy enough there. My grandfather saved the ledgers when the city burned, and we've kept them since." } },
     _none = { { id = "tp_none", text = "I'm sorry, friend, I wouldn't know about that. Ask me about the bank and I'm your man." } },
   },

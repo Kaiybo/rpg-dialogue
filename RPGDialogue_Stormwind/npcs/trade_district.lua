@@ -1282,7 +1282,7 @@ P:NPC {
     },
 
     routes = {
-      lines = { { id = "r_default", text = "Because a gryphon always knows the way home to its capital, but it learns a new roost only once it's seen a rider land there. Fly to Thor in Westfall once, on foot or otherwise, and after that the birds know him too." } },
+      lines = { { id = "r_default", text = "Because a gryphon always knows the way home to its capital, but it learns a new roost only once it's seen a rider land there. Reach Thor in Westfall once, on foot or otherwise, and after that the birds know him too." } },
       choices = {
         { text = "So the walking's not wasted.", next = "routes_walk" },
         { text = "Something else.", next = "BACK" },

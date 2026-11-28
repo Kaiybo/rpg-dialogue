@@ -515,7 +515,7 @@ P:NPC {
       choices = { { text = "I'll take the side door, then.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     x_druid = {
-      lines = { { id = "xd_default", text = "It's true, and I won't lie to a druid about it. Hellscream's warriors killed Cenarius in that forest, and the night elves will never forgive us, but the Warsong of today were children then, and we fight for wood, not for gods." } },
+      lines = { { id = "xd_default", text = "It's true, and I won't lie to a druid about it. Hellscream's warriors killed Cenarius in that forest, and the night elves will never forgive us, but most of the Warsong at the mill never saw that battle, and we fight for wood, not for gods." } },
       choices = {
         { text = "I'll pray the forest forgives you, even if they don't.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Something else, Outrider.", next = "BACK" },

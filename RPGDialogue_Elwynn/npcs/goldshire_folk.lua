@@ -435,7 +435,7 @@ P:NPC {
   },
   notice = {
     { id = "n_lock_pact", cat = "lock_pact", when = { aura = { 6307, 7804, 7805, 11766, 11767 } },
-      text = "You're flushed like a man with a fever, and your blood's running hot enough that I can see the vein at your neck. Meat spoils near heat like that, so stand back from the hooks while we talk." },
+      text = "You're flushed like someone with a fever, and your blood's running hot enough that I can see the vein at your neck. Meat spoils near heat like that, so stand back from the hooks while we talk." },
   },
 
   start = "hello",
@@ -637,7 +637,7 @@ P:NPC {
   bible = "bibles/goldshire_folk.md", role = "vendor", tier = "service", communities = { "goldshire" },
   temper = { "steady" }, values = { "ambitious" }, notices = { "lock_soulstone" },
   impression = {
-    first = "She dreams openly of a gold-lettered sign in the Trade District.",
+    first = "He dreams openly of a gold-lettered sign in the Trade District.",
     third = "{name} met Tharynn Bouden, a trade supplier who works from a roadside wagon and dreams of a shop in Stormwind.",
   },
   greetings = {
@@ -1508,7 +1508,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. If you've a blessing for horses, I'll take it, because I've a gelding with colic and he's past my remedies." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! I've a warhorse in the end stall who'll be glad to see plate again; he was a knight's, once." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! I've a warhorse in the corner stall who'll be glad to see plate again; he was a knight's, once." },
         { id = "h_default", text = "I'm Erma, and I keep the stables. Most of my guests have four legs and better manners than the ones with two." },
         { id = "h_hunter", when = { race = "Human", class = "HUNTER" }, text = "Not many humans keep a beast at heel. Bring yours by anytime; I'll treat it like visiting royalty." },
         { id = "h_sing", when = { metBefore = true }, text = "Had a mare in last week who wouldn't eat unless someone sang to her, so I sang, and you didn't hear that from me." },

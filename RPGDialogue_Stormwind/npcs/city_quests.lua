@@ -292,7 +292,7 @@ P:NPC {
 
   notice = {
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
-      text = "One of the Kaldorei, here, among the humans! Tell me, how fares Auberdine? I have been away too long." },
+      text = "One of the kaldorei, here, among the humans! Tell me, how fares Auberdine? I have been away too long." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
       text = "A druid. You will feel it too, then, the strain in the land across the sea, even from this far away." },
   },

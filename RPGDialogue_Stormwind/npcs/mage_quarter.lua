@@ -720,9 +720,9 @@ P:NPC {
 
   topics = {
     sylvanas = { { id = "tp_sylvanas", text = "Sylvanas Windrunner was the Ranger-General of Silvermoon, and she died defending our gates against the prince. Now she leads the dead, they tell me, and I can't decide whether to pray for her or for us." } },
-    arthas = { { id = "tp_arthas", text = "Arthas Menethil marched on Quel'Thalas and broke our gates and our Sunwell, and I watched my homeland burn from a hill above the city. I stayed here to teach, because there was nothing left to go back to." } },
-    scourge = { { id = "tp_scourge", text = "The Scourge took my homeland, and I've seen what's left of it, which is very little. I teach the young mages here so they'll be ready if the dead ever come south." } },
-    dalaran = { { id = "tp_dalaran", text = "I studied in Dalaran for a century before the plague, and I loved its libraries more than my own home. They're rebuilding it now, and I'd go back if they'd let me, though I don't know what I'd find." } },
+    arthas = { { id = "tp_arthas", text = "Arthas Menethil marched on Quel'Thalas and broke our gates and our Sunwell, and I heard of it from a courier in this very tower. I stayed here to teach, because there was nothing left to go back to." } },
+    scourge = { { id = "tp_scourge", text = "The Scourge took my homeland, and I've heard what's left of it, which is very little. I teach the young mages here so they'll be ready if the dead ever come south." } },
+    dalaran = { { id = "tp_dalaran", text = "I spent a season in Dalaran long before the plague, and I loved its libraries more than my own home. They're rebuilding it now, and I'd go back if they'd let me, though I don't know what I'd find." } },
     forsaken = { { id = "tp_forsaken", text = "Some of my people are among the Forsaken now, raised by the Scourge and freed by Sylvanas. I don't know if I'd want to meet them, and I don't know if they'd want to meet me." } },
     knows = {
       { id = "tp_knows", text = "I've watched this city for longer than most of its citizens have been alive, and I listen more than I speak. Ask." },
@@ -821,7 +821,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "In principle, yes, once someone of sufficient skill anchors one there, though I doubt your elders would let a human mage carve a door into their tree. Until then you'll take the boat from Menethil like everyone else." } },
+      lines = { { id = "xdruid_default", text = "They can, but only for a mage taught the anchoring under your own tree, because your elders won't let anyone else teach it. Everyone else takes the boat from Menethil." } },
       choices = {
         { text = "My elders are right. Some places should stay hard to reach.", next = "BACK", reply = "I respect it, truly, though I'll admit I find it professionally frustrating.", fx = { align = { order = 1 } } },
         { text = "They should allow it. Distance only keeps allies strangers.", next = "BACK", reply = "My thinking exactly, though I suspect your elders will need more convincing than you do.", fx = { affinity = 1, align = { order = -1 } } },

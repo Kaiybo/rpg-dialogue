@@ -940,7 +940,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "I am not alone; Misha is with me. Cities make people forget what they owe the land, and out here, nothing lets me forget it." } },
       choices = {
-        { text = "The Horde needs its champions near its cities.", next = "BACK", reply = "Perhaps it does, but it has Thrall, and it has Saurfang, and it does not need me at its gates.", fx = { align = { order = 1 } } },
+        { text = "The Horde needs its champions near its cities.", next = "BACK", reply = "Perhaps it does, but it has Thrall, and it has Cairne, and it does not need me at its gates.", fx = { align = { order = 1 } } },
         { text = "The wilds are freer than any city. You chose well.", next = "BACK", reply = "I did, and I would choose it again, because the wilds have never once asked me to lie.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1072,7 +1072,7 @@ P:NPC {
     lonely = {
       lines = {
         { id = "lo_default", text = "Kin is a word for people who stay. My father's people were few when I was born and fewer when I left them, and I've stopped looking for another face like mine on the road." },
-        { id = "lo_warm", when = { disposition = { min = 70 } }, text = "I'll tell you something, since Misha's decided you're worth the trouble. Some nights I wonder whether there's another Mok'nathal left anywhere at all, and I've never said that aloud to anyone who walks on two legs." },
+        { id = "lo_warm", when = { disposition = { min = 70 } }, text = "I'll tell you something, since Misha's decided you're worth the trouble. Some nights I wonder whether there's another Mok'Nathal left anywhere at all, and I've never said that aloud to anyone who walks on two legs." },
       },
       choices = {
         { text = "Misha's kin enough, I'd say.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -1365,7 +1365,7 @@ P:NPC {
     },
     worries = {
       { id = "wy_1", text = "The Horde and the Alliance are drifting toward war again, and I fought too hard at Theramore to watch that peace fall apart. I worry I'll be needed, and I don't want to be." },
-      { id = "wy_2", text = "I don't know if any of my mother's people are left anywhere in this world. If I'm the last, there'll be nobody to remember them, and that weighs on me more than I let on." },
+      { id = "wy_2", text = "I don't know if any of my father's people are left anywhere in this world. If I'm the last, there'll be nobody to remember them, and that weighs on me more than I let on." },
     },
     hopes = {
       { id = "hp_1", text = "I hope to find a place where Misha and I can sleep without one eye open. I don't expect to, but it's a good thing to hope for." },

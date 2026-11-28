@@ -779,7 +779,7 @@ P:NPC {
   nodes = {
     w3_shoe = {
       lines = {
-        { id = "w3_shoe_1", text = "Same as a living one, only it doesn't flinch and it doesn't kick, which takes the fun out of it if I'm honest. Angus makes the shoes from old scrap and I nail them on, and Jorin pretends he doesn't know where the nails come from." },
+        { id = "w3_shoe_1", text = "Same as a living one, only it doesn't flinch when the nail goes in, which takes the fun out of it if I'm honest. Angus makes the shoes from old scrap and I nail them on, and Jorin pretends he doesn't know where the nails come from." },
       },
       choices = {
         { text = "Does a dead horse even need shoes?", next = "w3_need" },

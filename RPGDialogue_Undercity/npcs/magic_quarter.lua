@@ -1148,7 +1148,7 @@ P:NPC {
       lines = { { id = "ar_default", text = "Patience, mostly, and an eye for which dust is worth keeping. Anyone can break a sword into powder, but it takes years to learn which swords deserve it." } },
       choices = {
         { text = "Every craft needs a master's standards.", next = "BACK", reply = "It does, and I'm pleased to hear it said. Come to my bench when you're ready to learn which swords deserve it.", fx = { align = { order = 1 } } },
-        { text = "Results matter more than standards, Gregorian.", next = "BACK", reply = "Results, he says, as though a fine sword ground to dust were a result. Go and break things elsewhere.", fx = { align = { order = -1 } } },
+        { text = "Results matter more than standards, Gregorian.", next = "BACK", reply = "Results, {g:he|she} says, as though a fine sword ground to dust were a result. Go and break things elsewhere.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

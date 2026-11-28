@@ -249,7 +249,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "If it does, it's a tired one, dear, carrying the whole city's rubbish to the sea. I've carried it buckets for twenty years, so we'd understand each other." } },
+      lines = { { id = "xdsham_default", text = "If it does, it's a tired one, dear, carrying the whole city's rubbish to the sea. I've carried its buckets for years, so we'd understand each other." } },
       choices = {
         { text = "Then the two of you deserve some kindness from this city.", next = "BACK", reply = "Kindness? From this city? I'll believe it when I see it, dearie. Still, it's nice of you.", fx = { align = { light = 1 } } },
         { text = "Water's just water, Emma. Don't go soft on it.", next = "BACK", reply = "Soft? Me? I'm as hard as these cobbles, dearie. I only talk to the water when nobody's listening.", fx = { align = { light = -1 } } },
@@ -301,7 +301,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Just the one, dearie, and he came home with a broken nose and a story that got longer every winter. He always said the hardest part of soldiering was standing still while everyone else ran about." } },
       choices = {
-        { text = "Standing your ground is the hardest thing there is.", next = "BACK", reply = "It is, and my Jem knew it. He'd have liked you, I think.", fx = { align = { order = 1 } } },
+        { text = "Standing your ground is the hardest thing there is.", next = "BACK", reply = "It is, and my Harold knew it. He'd have liked you, I think.", fx = { align = { order = 1 } } },
         { text = "Better to charge in than stand guarding an empty bridge.", next = "BACK", reply = "Then you'd have been the broken nose, dearie, and the story'd be about you.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -309,8 +309,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "I grew up on a farm past Goldshire, dearie, and I miss the crickets and nothing else. The wolves took two of my father's sheep every spring, and he never once forgave them for it." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I grew up on a farm past Goldshire, dearie, and I miss the crickets and nothing else. And who's this, then? {pet}, is it?" },
+        { id = "xhuntcl_default", text = "I grew up on a farm in the north, dearie, and I miss the crickets and nothing else. The wolves took two of my father's sheep every spring, and he never once forgave them for it." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I grew up on a farm in the north, dearie, and I miss the crickets and nothing else. And who's this, then? {pet}, is it?" },
       },
       choices = {
         { text = "The wolves only take what they need to live, Emma.", next = "BACK", reply = "They do, and my father never blamed them. He just shot them.", fx = { align = { light = 1 } } },
@@ -415,7 +415,7 @@ P:NPC {
       },
     },
     home_family = {
-      lines = { { id = "hf_default", text = "My Jem went in the first war with the orcs, and I've had no word of my boys or my sister since the plague came. You do the sum yourself, dearie; I've done it more times than I can count." } },
+      lines = { { id = "hf_default", text = "My Harold's long in the ground, and I've had no word of my boys or my sister since the plague came. You do the sum yourself, dearie; I've done it more times than I can count." } },
       choices = {
         { text = "No word isn't the same as no hope.", next = "home_hope", fx = { align = { light = 1 } } },
         { text = "Some sums are better left alone.", next = "BACK", reply = "Some are, dearie. Thank you for not asking me to do it.", fx = { align = { light = -1 }, affinity = 1 } },
@@ -761,7 +761,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "You could, I suppose, and they'd taste of nothing at all, like most things made by magic. A fish you've waited for tastes of the morning you spent on the bank, and no spell can cook that in." } },
       choices = {
         { text = "Some things should be earned the slow way.", next = "BACK", reply = "They should, and the fish taste better for it. Pick up a line.", fx = { align = { order = 1 } } },
-        { text = "Why wait, when a spell gets dinner on the table faster.", next = "BACK", reply = "Because a spell's dinner tastes of nothing, friend. Try it my way once.", fx = { align = { order = -1 } } },
+        { text = "Why wait, when a spell gets dinner on the table faster?", next = "BACK", reply = "Because a spell's dinner tastes of nothing, friend. Try it my way once.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -931,7 +931,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Bit o' both, guv, an' it changes with the weather. The truth is the farm took itself, what with the Defias an' the drought, but nobody tips a man for a drought." } },
       choices = {
         { text = "Then tell the truth, Morris. It's harder, but it's yours.", next = "BACK", reply = "Yours, aye, and nobody pays for it. Still, you're kinder than most.", fx = { align = { honor = 1 } } },
-        { text = "Keep the orcs. A good story feeds you better than the truth.", next = "BACK", reply = "That's what I've always said, guv. The wolf's done right by me.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Keep the orcs. A good story feeds you better than the truth.", next = "BACK", reply = "That's what I've always said, guv. The orcs have done right by me.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1160,7 +1160,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Maybe, but only if I can still fish, because Adam says warriors have to march all day and you can't fish when you're marching. My uncle was in the Stormwind Guard and he says the worst bit is the boots." } },
       choices = {
-        { text = "Being a warrior means looking after people, Billy. Remember that.", next = "BACK", reply = "I'll remember. My uncle looked after people, and he was the bravest one I knew.", fx = { align = { order = 1 } } },
+        { text = "Being a warrior means looking after people, Billy. Remember that.", next = "BACK", reply = "I'll remember. My uncle looks after people, and he's the bravest one I know.", fx = { align = { order = 1 } } },
         { text = "Being a warrior means you never have to do chores, Billy.", next = "BACK", reply = "No chores? Then I'll be a warrior tomorrow, and Mum can do the dishes.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

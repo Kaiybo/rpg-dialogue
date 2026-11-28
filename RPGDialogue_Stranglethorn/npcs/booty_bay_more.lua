@@ -836,7 +836,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They're salted and pitted and sharpened so often they're more file than blade, and they'll snap on a troll's skull just when you need them. New steel costs more, but a warrior who dies saving silver hasn't saved a thing." } },
       choices = {
-        { text = "A warrior who skimps on steel doesn't respect his trade.", next = "BACK", reply = "They don't, and I tell them so every day. A warrior with cheap steel is a warrior who doesn't come back.", fx = { align = { order = 1 } } },
+        { text = "A warrior who skimps on steel doesn't respect their trade.", next = "BACK", reply = "They don't, and I tell them so every day. A warrior with cheap steel is a warrior who doesn't come back.", fx = { align = { order = 1 } } },
         { text = "I've killed with scrap before. It's the arm that matters.", next = "BACK", reply = "The arm matters, sure, until the scrap snaps on a troll's skull and the arm goes with it. I've seen it happen.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

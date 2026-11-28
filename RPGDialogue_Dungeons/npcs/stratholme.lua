@@ -26,7 +26,7 @@ P:NPC {
 
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A brother of the Light. Then you know why I came here alone, and you will not ask me to leave." },
+      text = "A {g:brother|sister} of the Light. Then you know why I came here alone, and you will not ask me to leave." },
     { id = "n_undead", cat = "race", when = { race = "Scourge" },
       text = "Forsaken. My hand is on my hammer, but I will hear you out. The Baron is a greater enemy than you are." },
   },

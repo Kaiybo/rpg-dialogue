@@ -171,7 +171,7 @@ P:Pool {
     { id = "l_h_harv2", when = { holiday = "harvest" }, text = "There's a feast laid out for anyone who wants it, and we set a place for those who didn't come home. It's a sad sort of happy, the Harvest." },
     { id = "l_h_love1", when = { holiday = "love_is_in_the_air" }, text = "The guards have been handing out tokens all week, and the city's gone soft in the head. I've had three proposals, and I'm married." },
     { id = "l_h_noble1", when = { holiday = "noblegarden" }, text = "Noblegarden's a spring thing, really: eggs and flowers and too much chocolate. The children love it and the dentists love it more." },
-    { id = "l_h_kids1", when = { holiday = "childrens_week" }, text = "I grew up in the Stormwind orphanage myself, so Children's Week means something to me. One adventurer took me to see the Barrens once, and I never forgot it." },
+    { id = "l_h_kids1", when = { holiday = "childrens_week", ["not"] = { npcRace = { "Dwarf", "Gnome", "NightElf" } } }, text = "I grew up in the Stormwind orphanage myself, so Children's Week means something to me. One adventurer took me to see the Barrens once, and I never forgot it." },
     { id = "l_h_lunar1", when = { holiday = "lunar" }, text = "At the Lunar Festival you're meant to honor the elders who've passed. I've been thinking about my grandmother all week, and smiling more than I expected." },
     { id = "l_h_lunar2", when = { holiday = "lunar" }, text = "The druids say the elders' spirits gather in Moonglade for the festival. I can't say I understand it, but the fireworks are lovely." },
     { id = "l_nr_dw1", when = { npcRace = "Dwarf" }, text = "My grandda used to say the mountain remembers every hammer that ever struck it. I like to think it remembers mine kindly." },
@@ -188,7 +188,7 @@ P:Pool {
     { id = "l_nr_ne4", when = { npcRace = "NightElf" }, text = "Our druids have woken from their long dreaming, and the world they woke to is louder than they remember. So am I, in my way." },
     -- Druid patch: what people make of druids and shapeshifters.
     { id = "l_dr_bear", text = "A great brown bear walked into the Lion's Pride last spring and sat down by the fire, and nobody moved until it turned into a night elf and asked for tea. The innkeeper says it tipped better than most of the regulars." },
-    { id = "l_dr_elves", text = "The night elves have druids the way we have priests, I'm told, only theirs sleep in the woods and turn into owls. I'd think it was a tall tale, except I've seen the owl." },
+    { id = "l_dr_elves", when = { ["not"] = { npcRace = "NightElf" } }, text = "The night elves have druids the way we have priests, I'm told, only theirs sleep in the woods and turn into owls. I'd think it was a tall tale, except I've seen the owl." },
     { id = "l_dr_ask", when = { class = "DRUID" }, text = "Is it true you can turn into a cat, a proper big one? Only my youngest has asked me every night for a week, and I promised I'd find out." },
     -- Mage patch: what people make of mages and the arcane.
     { id = "l_mg_sheep", text = "My cousin called a mage a charlatan in a tavern in Lakeshire, and he spent the rest of the evening as a sheep. He says the worst of it wasn't the wool, it was how much he enjoyed the grass." },
@@ -197,7 +197,7 @@ P:Pool {
     { id = "l_ask", when = { ["not"] = { npcFlag = "op_told" } }, text = "Everyone's got a view on the regent and the war these days, and I've heard them all twice. What's yours, if you don't mind my asking?" },
     { id = "l1", text = "Everything costs more since the war. Bread, boots, lamp oil, the lot of it, and nobody's wages have kept up." },
     { id = "l2", text = "My uncle says the Alliance isn't what it was, with Gilneas walled off and Lordaeron gone to the dead. I tell him Ironforge and Darnassus still stand with us, and he can't argue with that." },
-    { id = "l3", text = "Night elves, now, on our side! A few years ago nobody'd heard of them, and now they're selling arrows in the market." },
+    { id = "l3", when = { ["not"] = { npcRace = "NightElf" } }, text = "Night elves, now, on our side! A few years ago nobody'd heard of them, and now they're selling arrows in the market." },
     { id = "l4", text = "They say the orcs have a city of their own across the sea now. I don't know how I feel about it, except that I'd rather they stayed over there." },
     { id = "l5", text = "Every family I know has someone out in the field: Westfall, Redridge, Ashenvale, somewhere. We light a candle and hope the letters keep coming." },
     { id = "l6", when = { band = { "Greenhorn", "Blooded" } }, text = "You're young for the road. Be careful out there, won't you? My sister's boy went off looking just like you." },
@@ -217,7 +217,7 @@ P:Pool {
     { id = "l_g_nobles", when = { gossip = { topic = "war_taxes", stance = "the_nobles_pay_first" } }, text = "Word is you said the nobles ought to pay the war debts before the rest of us. You've a friend at every market stall now, and an enemy in every manor." },
     { id = "l_contra", when = { contradiction = "peace" }, text = "Folk are saying you're for the peace with the orcs at one door and against it at the next. Which is it, then? I'd like to know before I agree with you." },
     -- How others see humans (Human patch).
-    { id = "l_hu_numbers", text = "There are more humans in the Alliance than the rest of us put together, so Stormwind's word carries furthest. The dwarves say that's why the dwarves do the digging and the humans do the deciding." },
+    { id = "l_hu_numbers", text = "There are more humans in the Alliance than everyone else put together, so Stormwind's word carries furthest. The dwarves say that's why the dwarves do the digging and the humans do the deciding." },
   },
   -- Opinion pass: the player can say what they think. Each reply sets a flag that the
   -- greeting above answers when the talk comes back round; "op_told" keeps it to one per person.
@@ -362,7 +362,7 @@ P:Pool {
       text = "Frostwolf! My grandfather spoke of your clan the way other orcs speak of the days before the blood, so throm-ka, friend, and honor to the Frostwolves." },
   },
   lines = {
-    { id = "l_h_hall1", when = { holiday = "hallows_end" }, text = "The Forsaken say Hallow's End marks their freedom. I was wary of celebrating with the dead, but their sweets are very good, as long as you don't ask what's in them." },
+    { id = "l_h_hall1", when = { holiday = "hallows_end", ["not"] = { npcRace = "Scourge" } }, text = "The Forsaken say Hallow's End marks their freedom. I was wary of celebrating with the dead, but their sweets are very good, as long as you don't ask what's in them." },
     { id = "l_h_hall2", when = { holiday = "hallows_end", npcRace = "Scourge" }, text = "Hallow's End is ours, the night we tore the Lich King's voice out of our heads. Eat your sweets and remember us, living one." },
     { id = "l_h_wv1", when = { holiday = "winter_veil" }, text = "I don't know where this Greatfather Winter comes from, and I don't think he does either. But he gave my son a toy wolf, so he is welcome here." },
     { id = "l_h_mid1", when = { holiday = "midsummer" }, text = "At Midsummer the fires are lit across all of Kalimdor. My uncle jumps over ours every year, and every year he loses a bit more of his beard." },
@@ -397,8 +397,8 @@ P:Pool {
     { id = "l_mg_warlocks", text = "The old grunts spit when a mage walks past. They remember what Gul'dan's warlocks did with power that didn't come from the spirits, and they've no patience for anyone explaining the difference." },
     { id = "l_mg_who", text = "Most of the Horde's mages are dead men from the Undercity or trolls from the Echo Isles, and the orcs keep their distance from both. The Warchief says we need them, so we nod and walk wide." },
     { id = "l_ask", when = { ["not"] = { npcFlag = "op_told" } }, text = "Some grunts say the Warchief's too patient with the humans, and others say his patience is all that keeps us standing. Where do you stand?" },
-    { id = "l1", text = "My father spent ten years in a human camp, and now I sleep under my own roof in a land the Warchief found for us. Some days I can hardly believe it." },
-    { id = "l2", text = "The tauren taught us the land, the trolls taught us the coast, and the Forsaken are still teaching us patience. It's a strange family, but it's ours." },
+    { id = "l1", when = { npcRace = "Orc" }, text = "My father spent ten years in a human camp, and now I sleep under my own roof in a land the Warchief found for us. Some days I can hardly believe it." },
+    { id = "l2", when = { npcRace = "Orc" }, text = "The tauren taught us the land, the trolls taught us the coast, and the Forsaken are still teaching us patience. It's a strange family, but it's ours." },
     { id = "l3", text = "Everything here was built in a few short years, out of red rock and stubbornness. It isn't pretty, but it stands, and nobody gave it to us." },
     { id = "l4", text = "The Alliance holds Theramore and Northwatch, and every now and then their ships come sniffing at our coast. Let them sniff." },
     { id = "l5", text = "Thrall says the Horde is done with the old ways of blood and demons. I believe him, because I've seen what the old ways left of the orcs who followed them." },
@@ -406,7 +406,7 @@ P:Pool {
     -- 0.80.0: political talk, and word of what the player said elsewhere in town.
     { id = "l7", text = "My cousin rides with the Warsong in Ashenvale. He writes that the trees there scream when they fall, and I can't tell whether he means it as a joke." },
     { id = "l8", text = "Some of the old grunts say the Warchief has made us soft with all his peace. I've never seen soft orcs raise a city out of red rock in a handful of years." },
-    { id = "l9", text = "The Forsaken pay their debts and keep their word, I'll give them that. I don't like the way they smell, but the Horde is family, and you don't get to choose how your family smells." },
+    { id = "l9", when = { ["not"] = { npcRace = "Scourge" } }, text = "The Forsaken pay their debts and keep their word, I'll give them that. I don't like the way they smell, but the Horde is family, and you don't get to choose how your family smells." },
     { id = "l10", text = "There's a human city across the water in Dustwallow, and the Warchief lets it stand. My mother calls that wisdom, and my uncle calls it a dagger left lying on the table." },
     { id = "l11", text = "The goblins in Ratchet will sell you anything, and they'll sell the humans the same thing an hour later. My father says that's treachery, and my wife says it's just how goblins are." },
     { id = "l_g_peace", when = { gossip = { topic = "peace", stance = "for" } }, text = "Someone at the cookfire said you spoke up for the Warchief's peace with the humans. Good. I've had enough of burying friends for one lifetime." },
@@ -419,7 +419,7 @@ P:Pool {
     { id = "l_g_soft", when = { gossip = { topic = "old_ways", stance = "the_horde_has_gone_soft" } }, text = "I hear you think the Horde's gone soft. I'd like to see you say that to a Darkspear headhunter or a tauren with a totem in his hand." },
     { id = "l_contra", when = { contradiction = "peace" }, text = "Folk at one fire say you're for the Warchief's peace, and folk at another say you're against it. The Horde doesn't care much for a tongue that changes with the wind." },
     -- How others see humans (Human patch).
-    { id = "l_hu_camps", text = "My mother was born behind the walls of an internment camp and never saw an open sky until she was grown. When the young grunts say the humans have changed, she only laughs." },
+    { id = "l_hu_camps", when = { npcRace = "Orc" }, text = "My mother was born behind the walls of an internment camp and never saw an open sky until she was grown. When the young grunts say the humans have changed, she only laughs." },
   },
   -- Opinion pass: the player can say what they think. Each reply sets a flag that the
   -- greeting above answers when the talk comes back round; "op_told" keeps it to one per person.
@@ -542,7 +542,7 @@ P:Pool {
     { id = "g_dwarf", when = { subzone = "Dwarven District" }, text = "Hear that hammering? The smiths in this district never stop, and after a while you can't sleep without it." },
     { id = "g_mage", when = { subzone = "Mage Quarter" }, text = "Don't touch anything that glows in the Mage Quarter. I touched one once, and my eyebrows took a month to grow back." },
     { id = "g_park", when = { subzone = "The Park" }, text = "Lovely in the Park today, isn't it? It's the only place in the city where you can hear the birds over the carts." },
-    { id = "g_away", when = { away = { min = 7, max = 44 } }, text = "Back in Stormwind after {away} away, are you? The canals haven't changed, but the price of bread has, and not in your favor." },
+    { id = "g_away", when = { away = { min = 7, max = 44 } }, text = "Back in Stormwind after {away}, are you? The canals haven't changed, but the price of bread has, and not in your favor." },
     { id = "g_away_long", when = { away = 45 }, text = "Light bless me, it's you! You've been gone {away}, and I'd half heard you'd taken ship for Kalimdor and never come back." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk in the Trade District are saying you did the city a good turn while I wasn't looking. Stormwind needs more of that, and fewer speeches." },
     { id = "g_word_caughtlying", when = { word = "caughtLying" }, text = "I had it from {source} that you were caught telling a tale that didn't hold water. I'll take what you say with a pinch of salt, if you don't mind." },

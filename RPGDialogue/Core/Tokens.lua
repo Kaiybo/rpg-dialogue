@@ -106,6 +106,9 @@ function Tokens.Render(text, ctx, env, when)
     if fn then return fn(ctx, env) end
     return nil
   end)
+  -- "a {race}"/"a {altrace}" with an orc renders "a orc"; orc is the only race or class
+  -- name that starts with a vowel.
+  text = text:gsub("%f[%a]([Aa]) ([Oo]rc)%f[%A]", "%1n %2")
   return text
 end
 

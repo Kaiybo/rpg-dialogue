@@ -341,7 +341,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Commander Karl Philips, and I keep General Vanndar's orders moving out to the field. Towers, graveyards, mines; every one we hold is a step closer to Frostwolf Keep, and every one we lose is a step back." },
         { id = "h_human", when = { race = "Human" },
-          text = "Another son of Stormwind or Lordaeron, among all these beards. The dwarves are good company, but I'll admit it's nice to hear a voice without a burr." },
+          text = "Another {g:son|daughter} of Stormwind or Lordaeron, among all these beards. The dwarves are good company, but I'll admit it's nice to hear a voice without a burr." },
         { id = "h_gy_done", tags = { "news" }, when = { questRecent = { 7081, days = 3 } },
           text = "That graveyard's ours thanks to you, and every soldier who rises there will owe you a step. Well done." },
       },

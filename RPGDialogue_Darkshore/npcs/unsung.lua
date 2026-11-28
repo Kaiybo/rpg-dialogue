@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "It is, for fishing, though Nessa Shadowsong over in Rut'theran would argue. Ask your water spirits, and I'd wager they side with me." } },
       choices = {
         { text = "Fair fishing on a fair coast, Laird.", next = "BACK", reply = "Fair fishing, aye, and a fair price for it at my stall. Nessa can keep her opinions on her own side of the water.", fx = { align = { honor = 1 } } },
-        { text = "Fish wherever pays best.", next = "BACK", reply = "Spoken like a man from Menethil, and I can't say you're wrong. Still, the best fish are where the murlocs are, so mind yourself.", fx = { align = { honor = -1 } } },
+        { text = "Fish wherever pays best.", next = "BACK", reply = "Spoken like {g:a man|a woman} from Menethil, and I can't say you're wrong. Still, the best fish are where the murlocs are, so mind yourself.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

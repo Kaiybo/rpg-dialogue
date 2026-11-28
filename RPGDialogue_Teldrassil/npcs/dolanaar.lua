@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "g_prejlock1", when = { class = "WARLOCK", prejudiced = true }, text = "You'll stay well clear of the moonwells, demon-caller. One of them is fouled already, and I'll not have you near the others." },
     { id = "g_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've walked past my wells many times now and the water stayed clean. I'll stop counting your steps, though I'll keep counting the wells." },
-    { id = "g_prej", when = { race = { "Human", "Dwarf", "Gnome" }, prejudiced = true }, text = "You've come a long way from your own lands to walk under Teldrassil. I'll ask you to keep to the paths, outsider, and to remember that this tree was planted for the Kaldorei." },
+    { id = "g_prej", when = { race = { "Human", "Dwarf", "Gnome" }, prejudiced = true }, text = "You've come a long way from your own lands to walk under Teldrassil. I'll ask you to keep to the paths, outsider, and to remember that this tree was planted for the kaldorei." },
     { id = "g_prej_over", when = { race = { "Human", "Dwarf", "Gnome" }, prejudiced = "overcome" }, text = "Welcome back to Dolanaar. I said once that the tree was not for outsiders, and you've made a liar of me in the kindest way." },
     { id = "g_well", text = "The moonwells of Teldrassil each have a voice. Listen, and you'll hear that they don't all sing the same note." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and in that time the third well has not grown any sweeter. Listen to it with me, and tell me I'm wrong." },
@@ -60,7 +60,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The third one does, and I am certain of it. The water is blessed by Elune, yet something sour has crept in. If your spirits of water feel it too, then I am not a foolish old elf." } },
       choices = {
-        { text = "Then test each well carefully, Corithras. Certainty needs proof.", next = "BACK", reply = "I will, though my tongue has rarely lied to me in four hundred years of tasting these waters. Proof it is, then, and quickly.", fx = { align = { order = 1 } } },
+        { text = "Then test each well carefully, Corithras. Certainty needs proof.", next = "BACK", reply = "I will, though my tongue has rarely lied to me in all my years of tasting moonwell water. Proof it is, then, and quickly.", fx = { align = { order = 1 } } },
         { text = "Trust your tongue and act now. Waiting lets the rot spread.", next = "BACK", reply = "My heart agrees with you, shaman, but the Council will want more than my tongue before it acts. Help me give it to them.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -377,7 +377,7 @@ P:NPC {
     },
     hunter_a = {
       lines = {
-        { id = "ha_default", text = "Rabid is the right word, and it grieves me to hear a hunter say it so easily. The Gnarlpine kept these woods with us for longer than you've been alive, so take what you must, but look at their eyes before you loose, and tell me what you see." },
+        { id = "ha_default", text = "Rabid is the right word, and it grieves me to hear a hunter say it so easily. The Gnarlpine have kept these woods with us since the tree first took root, so take what you must, but look at their eyes before you loose, and tell me what you see." },
       },
       choices = {
         { text = "I'll hunt them as I'd hunt any sick beast.", next = "BACK", reply = "Then hunt them as a sick beast is hunted, with mercy and a clean kill. That is all I ask.", fx = { align = { light = -1 } } },
@@ -421,7 +421,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Speak plainly, then, as I do. The Gnarlpine were never our enemies, and I would know whether your spirits can tell me what poisoned them." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak quickly, if you would; I watched the Gnarlpine for centuries, and I never saw them fall so fast." },
+        { id = "h_again", text = "What else? Speak quickly, if you would; I have watched the Gnarlpine since this tree first grew, and I never saw them fall so fast." },
         { id = "h_again2", text = "Speak, then, for the Gnarlpine won't wait on us." },
       },
       choices = {
