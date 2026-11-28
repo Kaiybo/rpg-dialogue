@@ -58,7 +58,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Only in a charge, and only if you throw it first and run second, which is the order most warriors get wrong. I'd sell you a stick if you were an engineer, but you're not, so I'll sell you a whetstone and save us both the explosion." } },
       choices = {
         { text = "A whetstone, then. I'll trust plain steel.", next = "BACK", reply = "A sensible choice, and plain steel has a ninety-nine percent record of not exploding in its owner's hand, which is better than my best powder manages.", fx = { align = { order = 1 } } },
-        { text = "Sell me the powder anyway. I'll learn quickly.", next = "BACK", reply = "Learn quickly, he says, as if that's how powder works, but very well, I'll sell it, and I'll keep the bandages within arm's reach of the till.", fx = { align = { order = -1 } } },
+        { text = "Sell me the powder anyway. I'll learn quickly.", next = "BACK", reply = "Learn quickly, {g:he|she} says, as if that's how powder works, but very well, I'll sell it, and I'll keep the bandages within arm's reach of the till.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -233,7 +233,7 @@ P:NPC {
     centaur = { { id = "tp_centaur", text = "Centaur use short horn bows, I've heard, very strong and very stubborn to draw. I'd like to get my hands on one and see what I could learn." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw make bows of their own, rough-cut but true. I traded one off a Sentinel once, and I still use it to teach." } },
     everlook = { { id = "tp_everlook", text = "Winterspring yew is the best there is, but the goblins of Everlook sell it at prices that make my splinters ache. I buy a little anyway." } },
-    _none = { { id = "tp_none", text = "I don't know about that. Ask Keldamyr at the inn; everyone talks to her, and she remembers all of it." } },
+    _none = { { id = "tp_none", text = "I don't know about that. Ask Keldamyr at the inn; everyone talks to him, and he remembers all of it." } },
   },
 }
 
@@ -919,7 +919,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Only when the work is done carelessly, because a beast that gave its life deserves a hide worked with care. Radnaal thanks every one he skins, in his own quiet way, and I like to think I finish the thanks with my stitching." } },
       choices = {
-        { text = "Giving thanks for every life taken is right.", next = "BACK", reply = "It is, and Radnaal would be glad to hear you say it. He still thanks every hide aloud before he cuts it, even the boar's.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Giving thanks for every life taken is right.", next = "BACK", reply = "It is, and Radnaal would be glad to hear you say it. He still thanks every hide before he cuts it, even the boar's.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hide is a hide, and thanks won't make it softer.", next = "BACK", reply = "No, it will not, but it makes the work better. You will see the difference.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

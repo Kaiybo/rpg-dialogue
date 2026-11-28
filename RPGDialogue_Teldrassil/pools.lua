@@ -27,7 +27,7 @@ P:Pool {
     { id = "l_y0", when = { class = "HUNTER" }, text = "Hunters keep this road safer than any wall could. Watch the treetops; the Gnarlpine climb higher than you expect." },
     { id = "l_x1", text = "The moonwell in Dolanaar is the heart of the village. Drink from it with respect; the priestesses notice who does not." },
     { id = "l_x2", text = "Fel Rock to the east has gone foul. Something dark nests in that cave, and our novices come back pale from it." },
-    { id = "l_x3", when = { race = "NightElf" }, text = "You walk like someone born under these branches. Teldrassil is still young, sister or brother, so tend it gently." },
+    { id = "l_x3", when = { race = "NightElf" }, text = "You walk like someone born under these branches. Teldrassil is still young, {g:brother|sister}, so tend it gently." },
 
     { id = "l_default", text = "We watch the roads between Shadowglen and Darnassus. The forest is young, and not all that grows in it is healthy; some of it bites, and some of it just smells of rot." },
   },

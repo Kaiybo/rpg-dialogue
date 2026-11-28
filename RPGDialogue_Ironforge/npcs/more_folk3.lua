@@ -257,7 +257,7 @@ P:NPC {
       choices = { { text = "A mount with opinions. I've been warned.", next = "BACK", fx = { trait = { witty = 1 } } }, { text = "Something else.", next = "BACK" } },
     },
     ranch = {
-      lines = { { id = "ra_default", text = "We hold on. The Frostmane trolls raid the low pasture, an' there's a wendigo, Vagash, that's been takin' rams from the high pasture. Rudra's been askin' anybody wi' a weapon tae deal wi' the beast." } },
+      lines = { { id = "ra_default", text = "We hold on. The Frostmane trolls raid the low pasture, an' there's a yeti, Vagash, that's been takin' rams from the high pasture. Rudra's been askin' anybody wi' a weapon tae deal wi' the beast." } },
       choices = { { text = "I'll speak to Rudra about it.", next = "BACK", fx = { trait = { brave = 1 } } }, { text = "Something else.", next = "BACK" } },
     },
     pick = {
@@ -1023,7 +1023,7 @@ P:NPC {
       },
     },
     d0_road_help = {
-      lines = { { id = "d0rh_default", text = "Senator Mehr Stonehallow out at Gol'Bolar Quarry will take any hammer offered against the troggs. An' Rudra Amberstill will thank ye for any word o' the wendigo that's been takin' her rams." } },
+      lines = { { id = "d0rh_default", text = "Senator Mehr Stonehallow out at Gol'Bolar Quarry will take any hammer offered against the troggs. An' Rudra Amberstill will thank ye for any word o' the yeti that's been takin' her rams." } },
       choices = {
         { text = "I'll start at Gol'Bolar.", next = "BACK", fx = { trait = { brave = 1 } } },
         { text = "Something else, Azar.", next = "BACK" },
@@ -1045,7 +1045,7 @@ P:NPC {
       },
     },
     long = {
-      lines = { { id = "lo_default", text = "No' so long as ye'd think. I finished my own trainin' under Valgar Highforge only a few years back. I was a mountaineer before, an' I took a troll's axe that should have killed me, an' a paladin closed it wi' his bare hand." } },
+      lines = { { id = "lo_default", text = "No' so long as ye'd think. I finished my own trainin' under Valgar Highforge only a few years back. I was a mountaineer before, an' years after that day on the road I took a troll's axe that should have killed me, an' a paladin closed it wi' his bare hand." } },
       choices = {
         { text = "And that was your calling?", next = "long_call" },
         { text = "Something else.", next = "BACK" },
@@ -1274,7 +1274,7 @@ P:NPC {
     w2_learn = {
       narr = "He keeps peeling, and the peel comes off in one unbroken curl.",
       lines = {
-        { id = "w2_learn_l0", text = "In the alleys o' Stormwind, before the second war, from a human who could take a ring off yer finger while shakin' yer hand. I was a dwarf in a city o' men, an' nobody ever looks down far enough tae see a dwarf comin'." },
+        { id = "w2_learn_l0", text = "In the alleys o' Stormwind, before the Second War, from a human who could take a ring off yer finger while shakin' yer hand. I was a dwarf in a city o' men, an' nobody ever looks down far enough tae see a dwarf comin'." },
       },
       choices = {
         { text = "Why come back to Dun Morogh?", next = "w2_learn_back" },

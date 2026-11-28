@@ -185,7 +185,7 @@ P:NPC {
         { id = "xm_default", text = "Can there be blacksmithing without mining? An impossibility! The accomplished smith must also be an accomplished miner, and Galvan won't hear otherwise." },
       },
       choices = {
-        { text = "A smith should dig his own ore. Agreed.", next = "BACK", reply = "At last, somebody with sense in their beard! Ore that ye dug yerself tells ye its secrets on the anvil, and ore ye bought only tells ye the price.", fx = { align = { honor = 1 } } },
+        { text = "A smith should dig their own ore. Agreed.", next = "BACK", reply = "At last, somebody with sense in their beard! Ore that ye dug yerself tells ye its secrets on the anvil, and ore ye bought only tells ye the price.", fx = { align = { honor = 1 } } },
         { text = "I'd rather buy my ore than dig for it.", next = "BACK", reply = "Bought ore! Galvan's own apprentices would be thrown in the forge-water for saying such a thing, and Galvan would hold them under a wee while longer.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

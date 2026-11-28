@@ -24,7 +24,7 @@ P:NPC {
     { id = "n_weary", cat = "weary", place = "before", when = { resSick = true },
       text = "You look chilled through, and not from the snow. Sit by the fire a while; nothing helps quite like it." },
     { id = "n_lock_shards", cat = "lock_shards", when = { class = "WARLOCK", carrying = { id = 6265, min = 5 } },
-      text = "Whatever ye've got in that pack is colder than the wind off the peaks, an' my fire's leanin' away from it. Come an' sit anyway, but set the bag on the far side, so the flames have a bit o' room tae breathe." },
+      text = "Whatever you've got in that pack is colder than the wind off the peaks, and my fire's leaning away from it. Come and sit anyway, but set the bag on the far side, so the flames have a bit of room to breathe." },
   },
 
   start = "hello",
@@ -1044,7 +1044,7 @@ P:NPC {
     hu_x_soft = {
       lines = {
         { id = "huxs_default", key = true, fx = { npcFlag = { set = { "ragnar_human_soft" } } },
-          text = "Without water? Now there's a human who knows what he's askin' for! Get that down ye, an' if ye're still standin' I'll tell the whole of Kharanos there's hope for yer kind yet." },
+          text = "Without water? Now there's a human who knows what {g:he|she}'s askin' for! Get that down ye, an' if ye're still standin' I'll tell the whole of Kharanos there's hope for yer kind yet." },
       },
       choices = {
         { text = "Still standing, Ragnar. Mostly.", next = "BACK", fx = { affinity = 2 } },

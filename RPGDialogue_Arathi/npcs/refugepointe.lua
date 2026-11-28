@@ -384,7 +384,7 @@ P:NPC {
     knows = { { id = "tp_knows", text = "Enchanting, reagents and a little history. Ask, and I'll check my notes." } },
     background = { { id = "tp_bg", text = "An apprentice from Stormwind, sent north to learn and to carry things.", next = "malin" } },
     advice = { { id = "tp_ad", text = "Label everything you collect. The witch doctors' pouches all look alike after a day in a pack." } },
-    dalaran = { { id = "tp_dalaran", text = "Archmage Malin studied in Dalaran, like every mage worth the name, and he says the rebuilt city is lovelier than the old. I hope to see it someday, though I'd miss Skuerto's grumbling." } },
+    dalaran = { { id = "tp_dalaran", text = "Archmage Malin studied in Dalaran, like every mage worth the name, and he says it was the loveliest city in the north before Archimonde burned it. I hope to see it rebuilt someday, though I'd miss Skuerto's grumbling." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor are the greatest mages in the world, and I'm only an apprentice. Archmage Malin says I've potential, and I'm trying very hard to believe him." } },
     stromgarde = { { id = "tp_stromgarde", text = "Stromgarde was magnificent once, so Archmage Malin tells me, with libraries to rival Dalaran's. I'd like to see them, if the ogres haven't burned them yet." } },
     _none = { { id = "tp_none", text = "I'm afraid that isn't in my notes. Skuerto might know, if you catch him in a good mood." } },

@@ -385,7 +385,7 @@ P:NPC {
     fl = {
       lines = { { id = "fl_default", text = "Me always in a fine mood, mon, but some customers make it better, and you be one of them. A boy from the Echo Isles learn to know a good catch when it swim by, and you got the look of a big one." } },
       choices = {
-        { text = "De right herb heals de sickness.", next = "BACK", reply = "It do, mon! You understand.", fx = { align = { light = 1 } } },
+        { text = "The right herb heals the sickness.", next = "BACK", reply = "It do, mon! You understand.", fx = { align = { light = 1 } } },
         { text = "Herbs are just weeds.", next = "BACK", reply = "Den don't buy any, mon.", fx = { align = { light = -1 } } },
         { text = "Then reel me in, Hula'mahi.", next = "fl_yes", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "hula_fl_yes" }, clear = { "hula_fl_no" } } } },
         { text = "Aren't I a bit large for you, Hula'mahi?", next = "fl_tauren", when = { race = "Tauren" } },

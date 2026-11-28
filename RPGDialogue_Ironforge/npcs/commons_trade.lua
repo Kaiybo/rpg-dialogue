@@ -399,8 +399,8 @@ P:NPC {
         { id = "hf_default", text = "Mostly, yes, and better than we'd any right to expect, turning up with nothing but our troubles. A few grumble that we're taking the Commons over, but they grumble while they buy our gadgets, so I don't mind." },
       },
       choices = {
-        { text = "Ironforge owes your people that much as allies.", next = "BACK", reply = "Maybe it does. It's kind tae hear somebody say it, when half the Commons would rather we didnae.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Guests ought to keep their heads down, though.", next = "BACK", reply = "We do, mostly, but it's hard tae keep yer head down when ye're three feet tall an' everybody's lookin' at ye anyway.", fx = { align = { honor = -1 }, affinity = -1 } },
+        { text = "Ironforge owes your people that much as allies.", next = "BACK", reply = "Maybe it does. It's kind to hear somebody say it, when half the Commons would rather we didn't.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Guests ought to keep their heads down, though.", next = "BACK", reply = "We do, mostly, but it's hard to keep your head down when you're three feet tall and everybody's looking at you anyway.", fx = { align = { honor = -1 }, affinity = -1 } },
       },
     },
 

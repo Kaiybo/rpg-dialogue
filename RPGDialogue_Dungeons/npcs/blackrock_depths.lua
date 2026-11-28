@@ -829,7 +829,7 @@ P:NPC {
   start = "hello",
   nodes = {
     w8_gry = {
-      lines = { { id = "w8_gry_a", text = "Thunderclaw, an' she's the best flier at Aerie Peak, whatever Falstad says about his own. She took a Dark Iron bolt for me on the slopes, an' I dinnae ken if she lived, for they dragged me off before I could see." } },
+      lines = { { id = "w8_gry_a", text = "Skyrender, an' she's the best flier at Aerie Peak, whatever Falstad says about his own. She took a Dark Iron bolt for me on the slopes, an' I dinnae ken if she lived, for they dragged me off before I could see." } },
       choices = {
         { text = "A gryphon is hard to kill.", next = "w8_gry2" },
         { text = "I'm sorry, Dughal.", next = "w8_gry2" },

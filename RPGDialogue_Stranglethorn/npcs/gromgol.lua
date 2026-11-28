@@ -176,7 +176,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. I don't care what you pray to, only whether you're here to work, because the road to Stonard needs keeping." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it, warrior; the next caravan won't guard itself." },
+        { id = "h_again", text = "What else? Be quick about it, {class}; the next caravan won't guard itself." },
         { id = "h_again2", text = "Speak, then, but speak while you walk if you can." },
       },
       choices = {
@@ -242,7 +242,7 @@ P:NPC {
         { text = "Who's hitting the caravans?", next = "road_raiders" },
         { text = "You speak of Stonard like it's home.", next = "road_stonard" },
         { text = "Then I'll help you count.", next = "BACK", reply = "Then you have my thanks, and a place at the fire when the next caravan rolls in safe. Every one we count is a life saved.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "Stonard's caravans are someone else's problem.", next = "BACK", reply = "Someone else's problem is how the Horde lost its way before, warrior. Stonard is ours, and so are its caravans.", fx = { align = { honor = -1 } } },
+        { text = "Stonard's caravans are someone else's problem.", next = "BACK", reply = "Someone else's problem is how the Horde lost its way before, {class}. Stonard is ours, and so are its caravans.", fx = { align = { honor = -1 } } },
       },
     },
     road_raiders = {
@@ -628,7 +628,7 @@ P:NPC {
     },
     hu_view = {
       lines = {
-        { id = "hum_v_default", text = "Nimboya make them troll-killers, because dat be what they made a sword for. Trol'kalar hang on dis wall now, and the humans of Arathor forged it for nothing but cutting down trolls." },
+        { id = "hum_v_default", text = "Nimboya call them troll-killers, because dat be what they made a sword for. Trol'kalar hang on dis wall now, and the humans of Arathor forged it for nothing but cutting down trolls." },
         { id = "hum_v_troll", when = { race = "Troll" },
           text = "You see dat sword on the wall, Darkspear? Trol'kalar, the humans' troll-killer, and they forged it for nothing but our necks, so don't let any human tell you dey just came for trade." },
       },
