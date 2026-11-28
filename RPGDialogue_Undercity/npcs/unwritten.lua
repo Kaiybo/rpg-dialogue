@@ -325,7 +325,7 @@ P:NPC {
         { text = "Send me to the gulch.", next = "BUSINESS" },
         { text = "How did an Outrider end up in the Undercity?", next = "kb_here" },
         { text = "What are the Silverwing like?", next = "kb_silverwing" },
-        { text = "Lok'tar, brother. How fares the Warsong?", next = "BACK", when = { race = "Orc" }, reply = "Bleeding and winning, brother. As it should be." },
+        { text = "Lok'tar, brother. How fares the Warsong?", next = "BACK", when = { race = "Orc" }, reply = "Bleeding and winning, {g:brother|sister}. As it should be." },
         { text = "What happened to Grom Hellscream?", next = "ygrom" },
         { text = "Who leads the Outriders?", next = "ylead" },
         { text = "What do you want most?", next = "ywant" },

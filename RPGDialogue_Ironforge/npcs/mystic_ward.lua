@@ -1596,7 +1596,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "There were more o' them than there were o' me, which is the usual way o' things wi' Dark Irons. If ye go south o' Helm's Bed Lake, keep yer shield up an' yer back tae a rock, for they come from every side at once." } },
       choices = {
         { text = "Then I'll go south and stand where you stood.", next = "BACK", reply = "Bless ye. Keep yer back tae a rock, mind, for they come at ye from three sides, an' the fire comes from the fourth.", fx = { align = { honor = 1 } } },
-        { text = "I'll wait till they scatter, then strike from behind.", next = "BACK", reply = "Ha, that's a Dark Iron's own trick, an' they'll no' be expectin' it from a dwarf, so it might just work.", fx = { align = { honor = -1 } } },
+        { text = "I'll wait till they scatter, then strike from behind.", next = "BACK", reply = "Ha, that's a Dark Iron's own trick, an' they'll no' be expectin' it from one o' us, so it might just work.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1646,7 +1646,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd fight the Dark Irons beside a trogg wi' a frying pan if it meant gettin' Narm back, an' I'll say the same o' that thing at yer heel, though it's a mercy Tiza's no' here tae see it by my bed. She'd have words wi' me for sayin' so, but she's no' the one lyin' here wi' stitches." },
       },
       choices = {
-        { text = "Tiza's right. A paladin should choose his allies.", next = "BACK", reply = "She usually is. I'd still thank the trogg, frying pan an' all.", fx = { align = { order = 1 } } },
+        { text = "Tiza's right. A paladin should choose their allies.", next = "BACK", reply = "She usually is. I'd still thank the trogg, frying pan an' all.", fx = { align = { order = 1 } } },
         { text = "Good. In a fight, an ally is an ally.", next = "BACK", reply = "That's my thinkin' too, an' I'm glad o' it, for Narm's waitin', an' I'll take any help that gets me tae him.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
