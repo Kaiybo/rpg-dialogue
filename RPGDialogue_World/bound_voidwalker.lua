@@ -29,7 +29,7 @@ P:Pool {
   },
   notice = {
     { id = "n_party_holy", cat = "party", when = { party = { class = { "PRIEST", "PALADIN" } } },
-      text = "Your {companion} keeps a hand near the Light whenever I move, master. I do not blame them, and I stand on the side of you that is furthest from them." },
+      text = "{companion} keeps a hand near the Light whenever I move, master. I do not blame them, and I stand on the side of you that is furthest from them." },
     { id = "n_party_lock", cat = "party", when = { party = { class = "WARLOCK" } },
       text = "There is another binder among your companions, and another chain in the air. Theirs is held more loosely than yours, I think." },
     { id = "n_drunk", cat = "drunk", when = { drunk = { min = 3 } },
@@ -412,9 +412,9 @@ P:Pool {
     companions = {
       lines = {
         { id = "cp_default", text = "Your companions are warm, master, and they move quickly, and they do not look at me if they can help it. I do not mind; I am not something people are meant to look at." },
-        { id = "cp_holy", when = { party = { class = { "PRIEST", "PALADIN" } } }, text = "Your {companion} carries the Light, master, and it stings when they use it near me. I do not think they mean it to, and I stand a little further off so that they do not have to choose." },
-        { id = "cp_lock", when = { party = { class = "WARLOCK" } }, text = "Your {companion} is a binder too, master, and their demon and I have been looking at one another since you met. We have nothing to say, but we have been saying it for a long time." },
-        { id = "cp_kin", when = { party = { kin = true } }, text = "Your {companion} is one of your own people, master. They look at you the way you look at me when you think I am not watching, as if they are not sure what you are." },
+        { id = "cp_holy", when = { party = { class = { "PRIEST", "PALADIN" } } }, text = "{companion} carries the Light, master, and it stings when they use it near me. I do not think they mean it to, and I stand a little further off so that they do not have to choose." },
+        { id = "cp_lock", when = { party = { class = "WARLOCK" } }, text = "{companion} is a binder too, master, and their demon and I have been looking at one another since you met. We have nothing to say, but we have been saying it for a long time." },
+        { id = "cp_kin", when = { party = { kin = true } }, text = "{companion} is one of your own people, master. They look at you the way you look at me when you think I am not watching, as if they are not sure what you are." },
       },
       choices = {
         { text = "Would you protect them as you protect me?", next = "companions_protect" },

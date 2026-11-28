@@ -2147,7 +2147,7 @@ P:Pool {
       },
     },
     m_tele2 = {
-      lines = { { id = "mt2_default", text = "Any reagent vendor worth the name keeps them, and they'll charge you for the privilege, so buy them in stacks. While you're there, learn Evocation and Blink as well, because a mage who can step away from danger and then catch her breath back again will see a great many more birthdays than one who can't." } },
+      lines = { { id = "mt2_default", text = "Any reagent vendor worth the name keeps them, and they'll charge you for the privilege, so buy them in stacks. While you're there, learn Evocation and Blink as well, because a mage who can step away from danger and then catch their breath again will see a great many more birthdays than one who can't." } },
       choices = {
         { text = "Blink feels like being thrown down a stair.", next = "m_path", reply = "It does, and it never stops feeling that way, but you'll be glad of it the first time a boar's tusk closes on empty air." },
         { text = "Something else about the road.", next = "m_path" },

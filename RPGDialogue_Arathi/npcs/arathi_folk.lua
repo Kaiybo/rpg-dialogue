@@ -585,7 +585,7 @@ P:NPC {
     },
     nd_hungry = {
       lines = {
-        { id = "nd_hungry_1", text = "Sergeant Maclear, without a doubt, for he eats like a dwarf an' fights like two. He comes in every mornin' for a slab o' boar an' tells me it's the best thing in the Highlands, which is the only reason I put up wi' his bill." },
+        { id = "nd_hungry_1", text = "Sergeant Maclear, without a doubt, for she eats like a dwarf an' fights like two. She comes in every mornin' for a slab o' boar an' tells me it's the best thing in the Highlands, which is the only reason I put up wi' her bill." },
       },
       choices = {
         { text = "He owes you money?", next = "nd_owe" },

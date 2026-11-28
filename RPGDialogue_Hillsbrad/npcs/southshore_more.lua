@@ -535,7 +535,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "That you're tall, quiet and polite, and you tip in silver, which makes you better than most. The fishermen think you can call the fish, and the soldiers think you can't hold a line, and I think both of them are drunk." } },
       choices = {
-        { text = "Let them think what they like. Rumor's harmless enough.", next = "BACK", reply = "They're harmless enough now, and you're right that they rarely last past closing. I'll let them run.", fx = { align = { order = -1 } } },
+        { text = "Let them think what they like. Rumors are harmless enough.", next = "BACK", reply = "They're harmless enough now, and you're right that they rarely last past closing. I'll let them run.", fx = { align = { order = -1 } } },
         { text = "Set them straight, Kelly. Rumors grow into grudges.", next = "BACK", reply = "I'll try, though it's hard work talking sense into fishermen. You might do better yourself.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1035,7 +1035,7 @@ P:NPC {
       choices = {
         { text = "Timber and a sharp eye. That's honest work, Darren.", next = "BACK", reply = "Timber an' an eye, aye, that's how my granddaddy did it, an' it never failed him.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A better mage would have done it right. Try again.", next = "BACK", reply = "Maybe I will, if I can find one that don't scare my horses half to death.", fx = { align = { order = -1 } } },
-        { text = "Somethin' else, then.", next = "BACK" },
+        { text = "Something else, then.", next = "BACK" },
       },
     },
     hello = {
