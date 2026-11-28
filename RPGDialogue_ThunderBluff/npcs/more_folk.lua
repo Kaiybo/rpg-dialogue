@@ -8209,7 +8209,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     tailor = {
-      lines = { { id = "ta_default", text = "Measure twice and cut once, and never sew in the dark, whatever the hour. And go see Mahu on the middle rise; her thread is the best on the bluff, and she'll tell you which patterns are worth your coin better than I will." } },
+      lines = { { id = "ta_default", text = "Measure twice and cut once, and never sew in the dark, whatever the hour. And go see Mahu on the middle rise; his thread is the best on the bluff, and he'll tell you which patterns are worth your coin better than I will." } },
       choices = { { text = "I'll find Mahu. Something else.", next = "BACK" } },
     },
   },
