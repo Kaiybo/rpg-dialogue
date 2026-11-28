@@ -69,7 +69,7 @@ P:Pool {
     { id = "n_wr_forsaken", cat = "class", when = { class = "WARRIOR", race = "Scourge", zone = { "Undercity", "Tirisfal Glades" } },
       text = "You were a soldier of Lordaeron once, I'd wager, and you still hold a blade like one. The Dark Lady has more use for that than for anything else you kept from those days." },
     { id = "n_wr_troll", cat = "class", when = { class = "WARRIOR", race = "Troll" },
-      text = "A Darkspear with a big axe and a bigger grin. Sen'jin would've liked you, mon, and Vol'jin can always use your kind out on the Echo Isles." },
+      text = "A Darkspear with a big axe and a bigger grin. Sen'jin would've liked you, and Vol'jin can always use your kind out on the Echo Isles." },
     { id = "n_wr_battered", cat = "gear", when = { class = "WARRIOR", durability = BATTERED },
       text = "Your armour has more holes in it than a peon's excuses, warrior. See a smith before you go looking for your next fight, or the next fight will be your last." },
     { id = "n_wr_shout", cat = "aura", when = { aura = SHOUT },

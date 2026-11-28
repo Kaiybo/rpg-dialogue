@@ -1946,7 +1946,7 @@ P:Pool { id = "fondness_militia", role = "militia", askOnly = true, topics = {
   },
   never_told = {
     { id = "n1", text = "I've never actually fought anything. A year of night watches, and I've not once raised this spear in anger." },
-    { id = "n2", text = "I only joined up because my wife told me to. I'm glad of it now, but I didn't want to at the time." },
+    { id = "n2", text = "I only joined up because my mother told me to. I'm glad of it now, but I didn't want to at the time." },
   },
 } }
 
@@ -2093,7 +2093,7 @@ cityFondness("undercity", "Undercity", -20, function() return {
   },
   never_told = {
     { id = "n_uc1", text = "I still remember the taste of bread, warm from my mother's oven. I'd give a great deal for one more bite." },
-    { id = "n_uc2", text = "When I first woke, I was glad my wife hadn't risen with me. Then I wondered where she'd gone, and I've wondered ever since." },
+    { id = "n_uc2", text = "When I first woke, I was glad my beloved hadn't risen with me. Then I wondered where they'd gone, and I've wondered ever since." },
   },
 } end, "Scourge")
 

@@ -265,7 +265,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     engineer = {
-      lines = { { id = "en_default", text = "Would ya? Oh, pal, you're a prince, I say, a prince! Third gear from the top, it's got a tooth that's worn round, and every eleventh turn she skips. Don't touch the red lever while you're up there. I mean it. The last fella's still bein' collected." } },
+      lines = { { id = "en_default", text = "Would ya? Oh, pal, you're a {g:prince|princess}, I say, a {g:prince|princess}! Third gear from the top, it's got a tooth that's worn round, and every eleventh turn she skips. Don't touch the red lever while you're up there. I mean it. The last fella's still bein' collected." } },
       choices = { { text = "I'll leave the red lever alone. Something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     strong = {

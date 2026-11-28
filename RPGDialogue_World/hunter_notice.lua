@@ -100,7 +100,7 @@ P:Pool {
     { id = "n_hn_orc", cat = "class", when = { class = "HUNTER", race = "Orc", zone = { "Orgrimmar", "Durotar" } },
       text = "An orc hunter with a beast at heel, as in the old days before the demon blood. The Valley of Honor keeps your trainers; go and show them what the Durotar wilds have made of you." },
     { id = "n_hn_troll", cat = "class", when = { class = "HUNTER", race = "Troll" },
-      text = "A Darkspear hunter, with a beast that grins near as wide as you do. Vol'jin's people never needed a city to hunt in, mon, but you're welcome in this one." },
+      text = "A Darkspear hunter, with a beast that grins near as wide as you do. Vol'jin's people never needed a city to hunt in, but you're welcome in this one." },
     { id = "n_hn_tauren", cat = "class", when = { class = "HUNTER", race = "Tauren", zone = { "Thunder Bluff", "Mulgore" } },
       text = "The braves on the lift saw your beast come up beside you and said nothing, which is a tauren's way of saying well done. Hunt well on the plains, hunter." },
     { id = "n_hn_forsaken", cat = "class", when = { class = "HUNTER", race = "Scourge", pet = BEAST },

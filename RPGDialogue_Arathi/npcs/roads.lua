@@ -367,7 +367,7 @@ P:NPC {
         { text = "You seem frightened of what that courier carries, Kinelory.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Not today, I'm afraid.", next = "END" },
       },
-      again = { { id = "h_again", text = "Something else? Talking helps, so please do; it's better than listening to the kobolds." } },
+      again = { { id = "h_again", text = "Something else? Talking helps, so please do; it's better than listening to the orcs down at the farm." } },
     },
     xrogue = {
       big = true,
@@ -575,7 +575,7 @@ P:NPC {
     },
     research = {
       lines = {
-        { id = "re_default", text = "Submerged salvage, my dear fellow! There's treasure sunk off the Arathi coast, and I've worked out how to reach it, or I had, before the kobolds took a fancy to my notebook." },
+        { id = "re_default", text = "Submerged salvage, my dear {g:fellow|lady}! There's treasure sunk off the Arathi coast, and I've worked out how to reach it, or I had, before the kobolds took a fancy to my notebook." },
       },
       choices = { { text = "So they stole your notes.", next = "notes" } },
     },

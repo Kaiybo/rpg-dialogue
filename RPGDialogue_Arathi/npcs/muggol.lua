@@ -153,7 +153,7 @@ P:NPC {
 
     clan = {
       lines = {
-        { id = "cl_default", text = "We left Grim Batol after the war o' the hammers an' made our home in the Hinterlands, among the trees an' the sky. We've kin in Ironforge, an' a treaty, an' a long memory, an' we're happiest when we're flyin' somewhere else." },
+        { id = "cl_default", text = "We left Grim Batol after the War o' the Three Hammers an' made our home in the Hinterlands, among the trees an' the sky. We've kin in Ironforge, an' a treaty, an' a long memory, an' we're happiest when we're flyin' somewhere else." },
       },
       choices = {
         { text = "You fought alongside the Alliance, didn't you?", next = "clan_alliance" },

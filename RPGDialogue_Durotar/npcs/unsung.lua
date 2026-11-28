@@ -739,7 +739,7 @@ P:NPC {
       choices = { { text = "Someone taught you smithing well.", next = "advice_craft" } },
     },
     advice_craft = {
-      lines = { { id = "ac_default", text = "Nobody taught me in a proper forge; I learned by mending the guards' blades in the camps, with whatever scrap they threw away. Now I work for orcs instead of guarding against them, and the iron is better too." } },
+      lines = { { id = "ac_default", text = "Nobody taught me in a proper forge; I learned by mending the guards' blades in the camps, with whatever scrap they threw away. Now I work for orcs instead of for their jailers, and the iron is better too." } },
       choices = {
         { text = "That's a fine story, smith.", next = "BACK", fx = { affinity = 2 } },
         { text = "Something else.", next = "BACK" },

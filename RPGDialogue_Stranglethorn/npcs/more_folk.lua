@@ -924,7 +924,7 @@ P:NPC {
       },
       choices = {
         { text = "There's wisdom in that. Strength should be protected.", next = "BACK", reply = "Yes. A warrior who lives fights a hundred battles for the Horde, not one.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "A true warrior trusts his fury, not his breastplate.", next = "BACK", reply = "That is the blood-haze speaking. I have heard it before, and from the dead.", fx = { align = { order = -1 } } },
+        { text = "A true warrior trusts their fury, not their breastplate.", next = "BACK", reply = "That is the blood-haze speaking. I have heard it before, and from the dead.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1615,7 +1615,7 @@ P:NPC {
     },
     crew = {
       lines = {
-        { id = "crew_1", text = "Jang's my apprentice, buys up the spare Tastyfish and keeps the tally, and never smiles, which is good for business since nobody argues with him. The Fishbot 5000 weighs the rare ones, on account of a machine can't be bribed, or anyway nobody's found where to put the coin." },
+        { id = "crew_1", text = "Jang's my apprentice, buys up the spare Tastyfish and keeps the tally, and never smiles, which is good for business since nobody argues with her. The Fishbot 5000 weighs the rare ones, on account of a machine can't be bribed, or anyway nobody's found where to put the coin." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -1870,7 +1870,7 @@ P:NPC {
   start = "hello",
   nodes = {
     w8_nes = {
-      lines = { { id = "w8_nes_a", text = "Oh, regularly, and they're my best customers for shot and powder, though they keep asking me to make their rifles quieter, which defeats the whole charm of a rifle! Sir Hemet himself came up once and talked about panthers for two hours, and I took notes." } },
+      lines = { { id = "w8_nes_a", text = "Oh, regularly, and they're my best customers for shot and powder, though they keep asking me to make their rifles quieter, which defeats the whole charm of a rifle! Old Hemet himself came up once and talked about panthers for two hours, and I took notes." } },
       choices = {
         { text = "What did you learn about panthers?", next = "w8_nes2" },
         { text = "A quieter rifle sounds useful to me.", next = "w8_nes2" },
@@ -1880,7 +1880,7 @@ P:NPC {
     },
     w8_nes2 = {
       lines = {
-        { id = "w8_nes2_a", text = "That they're ninety percent muscle and ten percent bad temper, and that Sir Hemet loves them more than most people love their children, which is a strange way to feel about something you shoot. I put it all in a notebook labelled 'Panthers, Social Behaviour of', and it's my most-read volume." },
+        { id = "w8_nes2_a", text = "That they're ninety percent muscle and ten percent bad temper, and that old Hemet loves them more than most people love their children, which is a strange way to feel about something you shoot. I put it all in a notebook labelled 'Panthers, Social Behaviour of', and it's my most-read volume." },
         { id = "w8_nes2_eng", when = { profession = "Engineering" }, text = "A colleague with ambition! I've tried three, and the first one worked, the second one exploded and the third one was so quiet the rifle wouldn't fire at all. If you crack it, bring me the schematic, and I'll put your name on the patent next to mine, slightly smaller." },
       },
       choices = {

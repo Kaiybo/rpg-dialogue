@@ -1609,7 +1609,7 @@ P:NPC {
       },
     },
     customers = {
-      lines = { { id = "customers_default", text = "Tognus Flintfire, for flux an' coal, an' Thrawn Boltar sells him the rest. Gremlock Pilsnor in the distillery kitchen, for salt an' spice. An' every recruit who's just learned a trade at Anvilmar an' used up what they were given on the walk here." } },
+      lines = { { id = "customers_default", text = "Tognus Flintfire, for flux, an' Thrawn Boltar sells him the rest. Gremlock Pilsnor in the distillery kitchen, for salt an' spice. An' every recruit who's just learned a trade at Anvilmar an' used up what they were given on the walk here." } },
       choices = { { text = "The trainers send their students to you.", next = "customers_send" }, { text = "Something else.", next = "BACK" } },
     },
     customers_send = {
@@ -1683,7 +1683,7 @@ P:NPC {
   nodes = {
     w2_lost = {
       lines = {
-        { id = "w2_lost_l0", text = "One, a gnome lad in his first winter out o' Gnomeregan, who wouldnae buy a cloak because he said he'd make himself a heated one. They found him near the Grizzled Den wi' a half-finished coil o' copper wire in his hands." },
+        { id = "w2_lost_l0", text = "Two. The first was a gnome lad in his first winter out o' Gnomeregan, who wouldnae buy a cloak because he said he'd make himself a heated one. They found him near the Grizzled Den wi' a half-finished coil o' copper wire in his hands." },
       },
       choices = {
         { text = "I'm sorry.", next = "w2_lost_after" },
@@ -1763,7 +1763,7 @@ P:NPC {
     },
     cold_lost = {
       big = true,
-      lines = { { id = "cold_lost_default", text = "One, three winters back. A human lad, in a hurry for Loch Modan, who wouldnae buy a cloak because he'd nae coin tae spare. I let him go wi'out. They found him by the tunnel road in the thaw." } },
+      lines = { { id = "cold_lost_default", text = "Two, an' the last was three winters back. A human lad, in a hurry for Loch Modan, who wouldnae buy a cloak because he'd nae coin tae spare. I let him go wi'out. They found him by the tunnel road in the thaw." } },
       choices = {
         { text = "You should have given him the cloak. A life is worth a loss.", next = "BACK", reply = "Aye. I've given away eleven since, an' I've never told my wife the number.", fx = { align = { light = 1 } } },
         { text = "He made his choice. You can't clothe every fool who passes.", next = "BACK", reply = "That's what I was told at the time. It didnae help me sleep then, an' it doesnae now.", fx = { align = { light = -1 } } },
@@ -1805,13 +1805,13 @@ P:NPC {
   communities = { "kharanos" }, temper = { "gruff", "exact" }, values = { "craft", "practical" },
   notices = { "craft", "kit" },
   impression = {
-    first = "Thrawn Boltar sells hammers, flux and coal beside the forge in Kharanos and keeps the tools on his wall in strict order of weight. He has firm views on what a village smith needs and no time for showpieces.",
+    first = "Thrawn Boltar sells hammers, tongs and coal beside the forge in Kharanos and keeps the tools on his wall in strict order of weight. He has firm views on what a village smith needs and no time for showpieces.",
     third = "{name} met Thrawn Boltar, who sells blacksmithing supplies at Kharanos in Dun Morogh.",
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye again, an' wi' the same hammer as last time! Ye look after yer tools, an' that's a thing I always respect." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. Hammers are there, tongs are there, an' ye can pick them out yerself today." },
-    { id = "g_hi", text = "Hammers, tongs, flux an' coal. If ye're here tae look at swords, the weaponsmith's that way." },
+    { id = "g_hi", text = "Hammers, tongs an' coal. If ye're here tae look at swords, the weaponsmith's that way." },
     { id = "g_back", when = { metBefore = true }, text = "Ye again. Have ye worn out that hammer already, or only lost it?" },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "A smith, good! Tell me what ye're makin' an' I'll tell ye what ye're missin'." },
   },
@@ -1896,7 +1896,7 @@ P:NPC {
     },
     order = {
       lines = { { id = "order_default", text = "By weight, left tae right, lightest first. A smith in the middle o' a heat cannae stop tae hunt for the right hammer. He reaches, an' it's there. Tognus borrows them an' hangs them back anywhere he pleases, an' I move them when he's no' lookin'." } },
-      choices = { { text = "Does he know you move them?", next = "BACK", reply = "He thinks they sort themselves. I've let him think it nine years.", fx = { trait = { witty = 1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Does he know you move them?", next = "BACK", reply = "He kens fine, for he does it on purpose, an' we've kept it up nine years.", fx = { trait = { witty = 1 } } }, { text = "Something else.", next = "BACK" } },
     },
     village = {
       lines = { { id = "village_default", text = "Ram shoes, pick heads an' nails. That's the truth o' it. The young ones come wantin' tae forge a great axe, an' Tognus has them make two hundred nails first. A smith who cannae make a nail square has nae business near an edge." } },
@@ -3351,7 +3351,7 @@ P:NPC {
     },
     larder_fetch = {
       lines = { { id = "larder_fetch_default", text = "Ye'd have tae go through forty troggs for a sack o' mushrooms. I'm a cook, an' even I wouldnae ask it. But if ye're goin' down for the Senator anyway, it's the shed wi' the green door. I'll say nae more." } },
-      choices = { { text = "If I pass a green door, I'll look.", next = "BACK", reply = "Ye're a prince among customers.", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "If I pass a green door, I'll look.", next = "BACK", reply = "Ye're a {g:prince|princess} among customers.", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
     },
     miners = {
       lines = { { id = "miners_default", text = "The best! A quarryman kens how tae be patient wi' somethin' hard an' how tae hit it at the right moment, an' that's cookin'. There's a lad on the second crew who makes a crust ye could roof a house wi'. I've told him it's meant as praise." } },

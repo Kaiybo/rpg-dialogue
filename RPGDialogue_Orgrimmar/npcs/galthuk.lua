@@ -114,7 +114,7 @@ P:NPC {
           text = "At last, someone in this city with sense. I was in Lordaeron when the plague came, and I watched the dead get up out of the grain towns, and talking doesn't make them any less dead." },
       },
       choices = {
-        { text = "Thrall chose them as allies. Trust his judgment.", next = "BACK", reply = "I trust him with my life, and I still won't trust them with my back. Maybe he sees further than a grain seller, but I'll keep my eyes open.", fx = { align = { order = 1 } } },
+        { text = "Thrall chose them as allies. Trust his judgment.", next = "BACK", reply = "I trust him with my life, and I still won't trust them with my back. Maybe he sees further than an old axe seller, but I'll keep my eyes open.", fx = { align = { order = 1 } } },
         { text = "Then tell Thrall he's wrong. Someone should.", next = "BACK", reply = "I've told him, more or less, in a crowd at the Hold, and he listened and didn't change his mind. That's the Warchief for you.", fx = { align = { order = -1 } } },
         { text = "Who did you lose in Lordaeron?", next = "lost" },
       },
@@ -352,11 +352,11 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "Half the blades I sell were forged by the same smith in the Valley of Honor, and I put a different mark on them depending on who's buying. The steel's good, and the mark is for vanity." },
-      { id = "cf_2", text = "I still wake up counting the guards on the camp walls, the way I did behind the camp walls. Twenty years free, and my eyes still do the counting for me." },
+      { id = "cf_2", text = "I still wake up counting the guards on the walls, the way I did in the camps. Twenty years free, and my eyes still do the counting for me." },
     },
     trust = {
       { id = "tr_1", text = "Trust the Kor'kron and the grunts who did time in the camps. We learned what a promise costs in there, and most of us still pay ours." },
-      { id = "tr_2", text = "Not the Cleft of Shadow, and not the witch doctors' huts in the Drag, and not anyone who sells you a blade with jewels on the hilt. Buy plain, trust plain." },
+      { id = "tr_2", text = "Not the Cleft of Shadow, and not the witch doctors' huts in the Valley of Spirits, and not anyone who sells you a blade with jewels on the hilt. Buy plain, trust plain." },
     },
     watchout = {
       { id = "wo_1", text = "Watch the hooded ones who go down the steps to the Cleft at night and come back up smelling of sulfur. The Burning Blade don't wear their badges in the street." },

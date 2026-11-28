@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "w5_last2_l", text = "Because anyone can kill. Holding is harder. A helm is for someone who will stand when it would be easier to swing, and she stood on a broken leg. I made her helm with a crest of eagle feathers, so that every time she wears it, the wind reminds her." } },
       choices = {
         { text = "Holding the line is greater than any kill.", next = "BACK", reply = "Yes. You might earn a helm one day, if you mean that.", fx = { align = { honor = 1 } } },
-        { text = "A warrior's worth is in what she defeats.", next = "BACK", reply = "Then you will wait a long time for a helm from me, {class}.", fx = { align = { honor = -1 } } },
+        { text = "A warrior's worth is in what they defeat.", next = "BACK", reply = "Then you will wait a long time for a helm from me, {class}.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

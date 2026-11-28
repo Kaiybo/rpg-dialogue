@@ -24,7 +24,7 @@ P:NPC {
   notice = {
     { id = "n_gnome", cat = "race", when = { race = "Gnome" }, place = "before",
       text = "Spoogledorf's eyebrows climb nearly to the top of his head, and he looks you over with the soft, careful look gnomes give each other since Gnomeregan." },
-    { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
+    { id = "n_dwarf", cat = "race", when = { race = "Dwarf", gender = "male" },
       text = "He gives your beard a long, measuring glance, then smooths his own with visible satisfaction." },
   },
 
