@@ -363,7 +363,7 @@ P:NPC {
     },
     w8_bb2 = {
       lines = {
-        { id = "w8_bb2_a", text = "We do, a little, for powder and the odd tiger pelt, but Sir Hemet's men are hunters and not quartermasters. Barnil Stonepot will trade us shot for a good story, and I've told him every story I know twice." },
+        { id = "w8_bb2_a", text = "We do, a little, for powder and the odd tiger pelt, but Hemet's men are hunters and not quartermasters. Barnil Stonepot will trade us shot for a good story, and I've told him every story I know twice." },
         { id = "w8_bb2_pr", when = { class = "PRIEST" }, text = "Light bless you, {class}, and Brother Nimetz will bless you twice. Take what you can spare to his cots by the fire, because the prayers we've got and the bandages we haven't." },
       },
       choices = {

@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Easy, friend. Evermore likes you. She wouldn't bite you even if I asked, I think." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Easy, friend. Evermore likes you. He wouldn't bite you even if I asked, I think." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Easy. Evermore won't bite unless I ask. Today, I might ask." },
     { id = "g_default", text = "Easy. Evermore won't bite unless I ask, and I rarely ask." },
     { id = "g_back", when = { metBefore = true }, text = "Evermore remembers you. See the ears? That's as much welcome as he gives anyone but me." },

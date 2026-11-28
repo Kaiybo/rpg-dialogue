@@ -117,7 +117,7 @@ P:Pool {
     { id = "n_lk_forsaken", cat = "class", when = { class = "WARLOCK", zone = "Undercity" },
       text = "Another warlock for the Magic Quarter. Mind you don't let your pets loose near the Apothecarium; they spoil the samples, and the samples are worth more than you." },
     { id = "n_lk_troll", cat = "class", when = { class = "WARLOCK", race = "Troll" },
-      text = "A Darkspear who talks to demons, eh? De loa won't like it much, but de loa don't like most things, mon, so you be in good company." },
+      text = "A Darkspear who talks to demons, eh? The loa won't like it much, but the loa don't like most things, so you're in good company." },
     { id = "n_lk_imp", cat = "pet", when = { pet = { family = "Imp" } },
       text = "Your imp is laughing at me. I've been laughed at by peons and by ogres, but never by something the size of my boot." },
     { id = "n_lk_void", cat = "pet", when = { pet = { family = "Voidwalker" } },

@@ -89,9 +89,9 @@ P:Pool {
   id = "mag_guard_horde", role = "guard", faction = "Horde",
   notice = {
     { id = "n_mg_orc", cat = "class", when = { class = "MAGE", race = "Orc" },
-      text = "An orc with a spellbook. The warlocks led our people into the demons' arms, so I'll be watching what you read, but the Warchief says the arcane is no curse in itself, and I'll trust his word." },
+      text = "An orc with a spellbook. The warlocks led your people into the demons' arms, so I'll be watching what you read, but the Warchief says the arcane is no curse in itself, and I'll trust his word." },
     { id = "n_mg_troll", cat = "class", when = { class = "MAGE", race = "Troll" },
-      text = "A Darkspear who throws ice instead of hexes, mon, now there's a strange sight. Keep the frost away from my feet, and you and me be getting along fine." },
+      text = "A Darkspear who throws ice instead of hexes, now there's a strange sight. Keep the frost away from my feet, and you and I will get along fine." },
     { id = "n_mg_forsaken", cat = "class", when = { class = "MAGE", race = "Scourge", zone = { "Undercity", "Tirisfal Glades" } },
       text = "Another of the Magic Quarter's scholars, back from the world above. Some of you studied in Dalaran while you still had blood in you, and you've not stopped reading since." },
     { id = "n_mg_skyborne", cat = "class", when = { class = "MAGE", race = "Skyborne" },

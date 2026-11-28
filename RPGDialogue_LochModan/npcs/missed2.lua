@@ -1173,7 +1173,7 @@ P:NPC {
       },
       choices = {
         { text = "Keeping the town's rules is how we keep the children safe.", next = "BACK", reply = "That's it exactly. Every rule I enforce, I'm thinkin' o' the green door while I do it.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Children should run free, rules or no rules.", next = "BACK", reply = "Free tae run under a ram's hooves, ye mean? Ye've never been a father, I can tell.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Children should run free, rules or no rules.", next = "BACK", reply = "Free tae run under a ram's hooves, ye mean? Ye've never been a {g:father|mother}, I can tell.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What do you miss about masonry?", next = "yrog_mason" },
         { text = "My kin are still on the road from Gnomeregan.", next = "yrog_gnome", when = { race = "Gnome" } },
         { text = "Tell me about your eldest.", next = "yrog_ladle" },

@@ -528,7 +528,7 @@ P:NPC {
     background = { { id = "tp_ba", text = "Wildhammer born, gryphon raised, an' Thane by right o' bein' the loudest! The Second War made a rider o' me, an' the Hinterlands made a Thane.", next = "gryphons" } },
     advice = { { id = "tp_ad", text = "Never fight a troll on its own ground; fight it from above, for everythin' is easier from above." } },
     dark_iron = { { id = "tp_dark_iron", text = "Dark Irons! Don't get me started, or we'll be here till the sun's down an' up again." } },
-    wildhammer = { { id = "tp_wildhammer", text = "We're the Wildhammer, lad, the dwarves who chose the sky over the stone, an' we've never once regretted it. Aerie Peak's our home, an' every gryphon in it is kin." } },
+    wildhammer = { { id = "tp_wildhammer", text = "We're the Wildhammer, {g:lad|lass}, the dwarves who chose the sky over the stone, an' we've never once regretted it. Aerie Peak's our home, an' every gryphon in it is kin." } },
     magni = { { id = "tp_magni", text = "Magni's a fine king fer the Bronzebeards, an' I'll drink tae his health any day. He rules his mountain an' I rule my sky, an' that suits us both." } },
     grim_batol = { { id = "tp_grim_batol", text = "Grim Batol was ours once, before the Dark Irons' witch cursed it wi' her dyin' breath. We left it tae the dark an' the Dragonmaw, an' we built Aerie Peak instead, an' it's the better home." } },
     second_war = { { id = "tp_second_war", text = "We flew wi' the Alliance in the Second War, an' Kurdran an' his riders were the terror o' the Horde. We bled fer the humans, an' we'd do it again, though we'd want a thank ye this time." } },
@@ -539,7 +539,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "Never heard o' it! Is it a troll, now? Then I'll hear of it soon enough." } },
     grievance = {
       { id = "gv_1", text = "I've a hall full o' riders an' a sky tae keep, an' ye've given me nae reason tae like ye. That's the whole o' it." },
-      { id = "gv_prej", when = { grudge = "prejudice", race = "Dwarf" }, text = "Ye smell o' Ironforge, lad, an' Ironforge drove my folk out o' Grim Batol. We've long memories in the Wildhammer." },
+      { id = "gv_prej", when = { grudge = "prejudice", race = "Dwarf" }, text = "Ye smell o' Ironforge, {g:lad|lass}, an' Ironforge drove my folk out o' Grim Batol. We've long memories in the Wildhammer." },
       { id = "gv_human", when = { grudge = "prejudice", race = "Human" }, text = "Lordaeron's lords treated my riders like hired beasts in the war. Ye've the look o' them, an' I'll no' pretend otherwise." },
       { id = "gv_wr", when = { grudge = { worst = "wronged" } }, text = "Ye spoke tae a High Thane like he was a stable boy. No Wildhammer forgets that, an' I'm the least forgettin' o' them all." },
     },
@@ -560,7 +560,7 @@ P:NPC {
   blurts = {
     { id = "bl_1", text = "The Vilebranch keep their prisoners at the top o' Jintha'Alor, past the altars. If ye mean tae free anyone, ye'll be climbin' through the whole tribe." },
     { id = "bl_2", text = "The Witherbark at Shadra'Alor pray tae a spider, an' their priests are weaker than they look once ye break the idols. Don't tell the Revantusk I said that." },
-    { id = "bl_3", text = "Grim Batol was our home, an' it's cursed now by Thaurissan's death. We dinnae go back, an' we dinnae talk about it." },
+    { id = "bl_3", text = "Grim Batol was our home, an' it's cursed now by Modgud's dyin' breath. We dinnae go back, an' we dinnae talk about it." },
   },
 }
 
@@ -764,7 +764,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Aye, it might, for the Vilebranch priests work blood magic on their altars, an' I've heard it said their curses slide off the Light like rain off a slate roof. But I'll no' send ye up there on a bird tae play the hero, for Sharpbeak's the one that matters, an' a dead paladin cannae carry a gryphon chick home." } },
       choices = {
-        { text = "The chick comes first. Glory can wait, Talonaxe.", next = "BACK", reply = "Aye, that's my thinkin', an' the chick will thank ye when she's grown.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The chick comes first. Glory can wait, Talonaxe.", next = "BACK", reply = "Aye, that's my thinkin', an' the chick will thank ye when he's grown.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll smash their altars first. The chick can wait.", next = "BACK", reply = "Then ye'll find the chick dead when ye're done, an' I'll find ye a very long walk home.", fx = { align = { honor = -1 } } },
         { text = "Something else, Talonaxe.", next = "BACK" },
       },

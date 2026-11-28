@@ -126,7 +126,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Now there's someone who knows the worth o' a good mace. I forge 'em for every soldier at Refuge Pointe, an' they come back dented, which is how I know they're bein' used." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, eh? I've a few arrowheads coolin' by the forge, an' I'll tell ye now, a dwarf's arrowhead weighs twice what a human's does an' flies twice as true." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf druid in Refuge Pointe! I doubt ye'll need a mace, but ye're welcome to admire one." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "I'll sell ye a mace if ye want one, lad, though by those cold hands I've a feelin' ye'll rarely swing it, an' I'll ask ye to keep whatever creeps after ye off me anvil." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "I'll sell ye a mace if ye want one, {g:lad|lass}, though by those cold hands I've a feelin' ye'll rarely swing it, an' I'll ask ye to keep whatever creeps after ye off me anvil." },
       },
       again = {
         { id = "h_again", text = "What else d'ye want to know about the Pointe?" },
