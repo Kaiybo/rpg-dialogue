@@ -178,7 +178,7 @@ P:NPC {
         { text = "How do you spot one?", next = "spot" },
         { text = "You've caught the same cutpurse four times?", next = "cutpurse" },
         { text = "What happens when you catch one?", next = "catch" },
-        { text = "I'm no thief, I'll have you know.", next = "BACK", when = { class = "ROGUE" }, reply = "Then ye'll no' mind me watchin' yer hands while we talk. An honest dwarf has naethin' tae fear from a look." },
+        { text = "I'm no thief, I'll have you know.", next = "BACK", when = { class = "ROGUE" }, reply = "Then ye'll no' mind me watchin' yer hands while we talk. An honest soul has naethin' tae fear from a look." },
         { text = "Do you watch gnomes closer than dwarves?", next = "gnomes", when = { race = "Gnome" } },
         { text = "What's the hardest part of your work?", next = "w2_hard" },
         { text = "Carry on, thief catcher.", next = "END" },

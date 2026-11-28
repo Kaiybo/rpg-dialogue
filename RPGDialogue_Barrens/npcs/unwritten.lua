@@ -449,7 +449,7 @@ P:NPC {
         { text = "What do you think of the orcs here?", next = "xorcs" },
         { text = "Have you killed many raiders?", next = "xraiders" },
         { text = "Tell me about Zalazane.", next = "xzala", when = { race = "Troll" } },
-        { text = "What do you do on the quiet nights, mon?", next = "w5_quiet" },
+        { text = "What do you do on the quiet nights?", next = "w5_quiet" },
         { text = "Stay sharp.", next = "END" },
       },
     },

@@ -655,7 +655,7 @@ P:NPC {
       big = true,
       lines = { { id = "ch_default", text = "Axe, mace, sword or dagger, all o' them forged wi' that Umbral ore, an' I'll tell ye now that the choosin' says more about ye than the weapon does. The mace is for the patient, the axe for the stubborn, the sword for the quick, an' the dagger for the ones who should've been rogues." } },
       choices = {
-        { text = "The axe. Stubborn suits me.", next = "BACK", reply = "Ha! A dwarf's answer, whatever ye are.", fx = { affinity = 1 } },
+        { text = "The axe. Stubborn suits me.", next = "BACK", reply = "Ha! A proper dwarf's answer, that.", fx = { affinity = 1 } },
         { text = "The mace. I'll wait for the right blow.", next = "BACK", reply = "Good, patience is the rarest metal in this hall.", fx = { trait = { cautious = 1 } } },
         { text = "The sword. Quick hands win fights.", next = "BACK", reply = "They do, until they meet a dwarf wi' a mace. Choose it anyway.", fx = { trait = { brave = 1 } } },
       },
@@ -1334,7 +1334,7 @@ P:NPC {
       big = true,
       lines = { { id = "hl_default", text = "Nobody, an' everybody, which isnae how it should be. Some say we should rebuild the order; others say we should go north an' fight. What say ye?" } },
       choices = {
-        { text = "Rebuild first. A scattered order can't fight.", next = "BACK", reply = "That's my thinking too, an' it's a slow, patient road.", fx = { align = { order = 1 } } },
+        { text = "Rebuild first. A scattered order can't fight.", next = "BACK", reply = "That's my thinkin' too, an' it's a slow, patient road.", fx = { align = { order = 1 } } },
         { text = "Go north now. The dead won't wait.", next = "BACK", reply = "Brave, an' maybe right. I pray for those who've gone.", fx = { align = { order = -1 } } },
       },
     },

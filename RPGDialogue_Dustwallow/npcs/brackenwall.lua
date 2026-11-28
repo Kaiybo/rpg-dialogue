@@ -483,7 +483,7 @@ P:NPC {
     grievance = {
       { id = "gv_1", text = "My problem is that I have a burned inn, dead travellers, and no time for anyone who isn't helping. You haven't helped." },
       { id = "gv_enemy", when = { grudge = "enemy" }, text = "You come from Theramore's side of the marsh, and an inn full of my people burned. I'll want better than your word before I trust you." },
-      { id = "gv_wr", when = { grudge = { worst = "wronged" } }, text = "You spoke to me like a grunt who doesn't know his work. I command Brackenwall, and I remember who forgets that." },
+      { id = "gv_wr", when = { grudge = { worst = "wronged" } }, text = "You spoke to me like a grunt who doesn't know {g:his|her} work. I command Brackenwall, and I remember who forgets that." },
     },
     amends = {
       { id = "am_1", text = "Find out who burned the Shady Rest, and bring the answer to me first. Then we'll talk." },
