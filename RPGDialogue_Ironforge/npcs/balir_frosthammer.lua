@@ -141,7 +141,7 @@ P:NPC {
       },
     },
     king = {
-      lines = { { id = "k_default", text = "I hope so. I've sent word, an' Mountaineer Grelin up by the troll caves has sent his own reports, so I can only pray the King an' the Senate are takin' steps." },
+      lines = { { id = "k_default", text = "I hope so. I've sent word, an' Envoy Grelin up by the troll caves has sent his own reports, so I can only pray the King an' the Senate are takin' steps." },
       },
       choices = {
         { text = "The Senate will act. Trust in the proper channels.", next = "BACK", reply = "I hope ye're right, I truly do, but the Senate has a way o' takin' steps so slow ye'd think they were climbin' the mountain backwards.", fx = { align = { order = 1 } } },

@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "dr_thm_default", text = "I think Nighthaven's a lovely meadow full of druids who'd rather talk about balance than climb a mountain and do some. The Keeper's wise, I'll give him that, but wisdom doesn't pull up thornbushes or carry wounded owls down a slope." } },
       choices = {
         { text = "Somebody has to keep the glade. I'll defend Nighthaven.", next = "d_road", reply = "Defend it all you like; I'm not saying it should burn. I'm saying it should send me twelve more druids, and it never does.", fx = { align = { order = 1 } } },
-        { text = "You're right. The work is up here, not in a meadow.", next = "d_road", reply = "There, you see? I knew I liked you. Go and find Thylaen, and tell him I said you're useful.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "You're right. The work is up here, not in a meadow.", next = "d_road", reply = "There, you see? I knew I liked you. Go and find Thylaen, and say I told you you're useful.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Back to the Circle.", next = "d_road" },
       },
     },
@@ -233,7 +233,7 @@ P:NPC {
       },
       choices = {
         { text = "The mountain needs hands. Let them come.", next = "BACK", reply = "Then you'd better be one of the hands that knows where the demons are, because I'm tired of hauling travellers out of the gorge by their packs.", fx = { align = { order = -1 } } },
-        { text = "It should have stayed sealed until it healed.", next = "BACK", reply = "That's what I said to Omnuron, and he told me I was being rash, which is the first time anyone has accused me of being too careful.", fx = { align = { order = 1 } } },
+        { text = "It should have stayed sealed until it healed.", next = "BACK", reply = "That's what I said to Omnuron, and he told me I was being timid, which is the first time anyone has accused me of being too careful.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -558,7 +558,7 @@ P:NPC {
       { id = "rg_chaos", when = { fondness = "alignment", alignment = { axis = "order", max = -30 } }, text = "You don't wait for permission any more than I do, and look how much we get done between us. The Skylord would hate you, which is the best thing I can say about anyone." },
     },
     confide = {
-      { id = "cf_1", text = "During the battle I carried messages over the lines in owl shape, and I was younger than any Talon ought to have been. I saw things from the air that I still dream about, and I've never told the Skylord how bad the dreams get." },
+      { id = "cf_1", text = "During the battle I carried messages over the lines in crow shape, and I was younger than any Talon ought to have been. I saw things from the air that I still dream about, and I've never told the Skylord how bad the dreams get." },
       { id = "cf_2", text = "The Skylord thinks I'm reckless, and he's right, but he's wrong about why. I'm not brave, {name}, I just can't stand waiting while something I love gets hurt." },
     },
     trust = {

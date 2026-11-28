@@ -1335,7 +1335,7 @@ P:NPC {
       },
       choices = {
         { text = "It'll keep quiet. You have my word.", next = "BACK", reply = "That's a relief. The spiders have opinions about howling.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "If the worgen howl, it can howl right back.", next = "BACK", reply = "Then the spiders will howl back, and I'll get no sleep. Not that I sleep.", fx = { align = { honor = -1 } } },
+        { text = "If the worgen howl, it can howl right back.", next = "BACK", reply = "Then the worgen will howl louder, and I'll get no sleep. Not that I sleep.", fx = { align = { honor = -1 } } },
       },
     },
     xhsham = {

@@ -2421,7 +2421,7 @@ P:NPC {
       lines = { { id = "ch_default", text = "And why not? I answer the same question two hundred times a day, and every answer is a crate I'm not carrying. A copper each would feed my family through winter. Adam thinks that makes me a pirate." } },
       choices = {
         { text = "You've a family to feed. Charge the copper.", next = "BACK", reply = "There, somebody with sense. I'll tell Adam it's two against one.", fx = { align = { honor = -1 } } },
-        { text = "Adam's right. A lost traveller isn't a customer.", next = "BACK", reply = "Hmph. You and him both. Fine, it's this pier, and that one was free.", fx = { align = { honor = 1 } } },
+        { text = "Adam's right. A lost traveller isn't a customer.", next = "BACK", reply = "Hmph. You and him both. Fine, then, the directions on this pier stay free.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

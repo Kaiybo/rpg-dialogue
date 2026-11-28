@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "The prisoner must wait for the Commander's questioner, as ordered.", next = "BACK", reply = "Yes, and that is why I stand here in the mud instead of doing it myself.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Why wait for a questioner? Make the human talk now.", next = "BACK", reply = "Because the Commander said wait, and a grunt who forgets his orders is no grunt at all.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Don't wait for a questioner. Make the human talk now.", next = "BACK", reply = "No. The Commander said wait, and a grunt who forgets his orders is no grunt at all.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Who is the prisoner?", next = "prisoner" },
         { text = "You sound tired of guard duty.", next = "duty" },
         { text = "What does Stonard fight out there?", next = "fight" },

@@ -88,7 +88,7 @@ P:NPC {
           text = "You've met the ones at the Harborage, then, and you know the Lost Ones were their kin once. I can't decide whether that makes it better or worse, and I've had a lot of nights to think about it." },
       },
       choices = {
-        { text = "They're mad, not wicked. They deserve pity.", next = "BACK", reply = "Pity, aye, I suppose they do, and I'd give it if I could stop seeing my lads' faces. Maybe you're a better man than me.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "They're mad, not wicked. They deserve pity.", next = "BACK", reply = "Pity, aye, I suppose they do, and I'd give it if I could stop seeing my lads' faces. Maybe you're a better {g:man|woman} than me.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "They killed your men. Pity can wait.", next = "BACK", reply = "That's what I keep telling myself, but it doesn't sit as easy as it should. They talk, you see, and that's the hard part.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

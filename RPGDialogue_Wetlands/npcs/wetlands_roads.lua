@@ -706,7 +706,7 @@ P:NPC {
       },
       choices = {
         { text = "Those are Wildhammer graves. Leave them be.", next = "BACK", reply = "Graves, some of them, and I'd not touch those. But a lost forge or a library? The Wildhammers left them behind, and the League means to learn from them.", fx = { align = { light = 1 } } },
-        { text = "Dig it all. The dead don't need their treasures.", next = "BACK", reply = "Careful, now, or you'll sound like a Reclaimer. The League keeps records, and that's the difference between a dig and a robbery.", fx = { align = { light = -1 } } },
+        { text = "Dig it all. The dead don't need their treasures.", next = "BACK", reply = "Careful, now, or you'll sound like a grave robber. The League keeps records, and that's the difference between a dig and a robbery.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

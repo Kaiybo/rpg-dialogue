@@ -645,7 +645,7 @@ P:NPC {
       lines = { { id = "forgive_l", text = "I believe it can, and I've seen men who didn't deserve it receive it anyway. Whether a paladin should be the one to offer it is a harder question, and I've never answered it to my own satisfaction." } },
       choices = {
         { text = "We should offer mercy first, always.", next = "BACK", reply = "That's what I believe, and what I pray to keep believing. Mercy first, and then we'll see.", fx = { affinity = 1, align = { light = 2 } } },
-        { text = "Some deeds put a man beyond mercy.", next = "BACK", reply = "Maybe some are, friend, but I've never been brave enough to name which. I leave that to the Light.", fx = { align = { light = -1, order = 1 } } },
+        { text = "Some deeds put a man beyond mercy.", next = "BACK", reply = "Maybe some do, friend, but I've never been brave enough to name which. I leave that to the Light.", fx = { align = { light = -1, order = 1 } } },
         { text = "Who didn't deserve it?", next = "forgive_who" },
       },
     },

@@ -407,7 +407,7 @@ P:Views { topic = "gurubashi_arena", views = {
 
 P:Views { topic = "darkmoon_faire", views = {
   { id = "fun", text = "The Faire's the best thing to roll into town all year.", fx = { align = { order = -1 }, opinion = { darkmoon_faire = "fond" }, trait = { kind = 1 } }, replies = {
-    { id = "a", text = "On that we agree. The music, the games, the fortune teller in her tent, and for once nobody's trying to kill anyone.", fx = { affinity = 1 } },
+    { id = "a", text = "On that we agree. The music, the games, the fortune teller in his tent, and for once nobody's trying to kill anyone.", fx = { affinity = 1 } },
     { id = "b", text = "Best for the children, anyway. The rest of us just try not to lose our purses on the carnival games." },
   } },
   { id = "swindle", text = "Silas Darkmoon's a charming swindler, and I'd guard my coin.", fx = { align = { order = 1 }, opinion = { darkmoon_faire = "distrust" }, trait = { skeptical = 1 } }, replies = {
@@ -415,7 +415,7 @@ P:Views { topic = "darkmoon_faire", views = {
     { id = "b", text = "Guard it all you like; you'll spend it anyway. That's the trick of a good Faire." },
   } },
   { id = "fortune", text = "I'd like the fortune teller to read my future.", fx = { opinion = { darkmoon_faire = "curious" }, trait = { curious = 1 } }, replies = {
-    { id = "a", text = "Be careful what you ask her. Some folk come out of that tent laughing, and some come out very quiet indeed.", fx = { affinity = 1 } },
+    { id = "a", text = "Be careful what you ask him. Some folk come out of that tent laughing, and some come out very quiet indeed.", fx = { affinity = 1 } },
     { id = "b", text = "Your future's simple, {class}. Long roads, bad food and someone always wanting something killed." },
   } },
 } }
@@ -504,7 +504,7 @@ P:Views { topic = "timbermaw", views = {
     { id = "b", text = "Strength, aye, and stubbornness. They'll not trust you until you've done them a few favours, but they'll not forget you after." },
   } },
   { id = "wary", text = "Friendly or not, they're still furbolgs. I'd keep my distance.", fx = { align = { order = 1 }, opinion = { timbermaw = "distrust" }, trait = { cautious = 1 } }, replies = {
-    { id = "a", text = "They'd keep theirs from you too, if you came at them that way. Kill a few Deadwood and bring them the beads, and you'll see a different side of them." },
+    { id = "a", text = "They'd keep theirs from you too, if you came at them that way. Kill a few Deadwood and bring them the feathers, and you'll see a different side of them." },
     { id = "b", text = "Keep it, then, but they're the only safe road between Felwood and Winterspring. You'll need their hold sooner or later." },
   } },
   { id = "pity", text = "Their kin in Felwood lost to the fel is a cruel fate.", fx = { opinion = { timbermaw = "pity" }, trait = { kind = 1 } }, replies = {
@@ -807,7 +807,7 @@ P:Views { topic = "tauren", views = {
   { id = "w2_horde_pawn", text = "Cairne sold his people's freedom to an orc for a strip of grass.", fx = { opinion = { tauren = "pity" }, trait = { stern = 1 }, align = { light = -1 } }, replies = {
     { id = "a", text = "The centaur were killing them by the tribe until Thrall's warriors came, so I'd call it a fair trade, and so would any tauren you asked." },
     { id = "b", when = { race = "Tauren" }, text = "Say that again at the foot of the bluff, {class}, and you'll hear what the Earth Mother's children think of it.", fx = { affinity = -2 } },
-    { id = "c", when = { faction = "Alliance" }, text = "You're not the first to say so in Theramore, though it's a crueller way of putting it than most." },
+    { id = "c", when = { faction = "Alliance" }, text = "You're not the first on our side to say so, though it's a crueller way of putting it than most." },
   } },
   { id = "w2_slow", text = "They take a week to say what an orc says in a breath.", fx = { opinion = { tauren = "slow" }, trait = { witty = 1 } }, replies = {
     { id = "a", text = "And they're right twice as often, so the week is cheap at the price. I'd sooner wait on a tauren than mend what an orc broke in a hurry." },

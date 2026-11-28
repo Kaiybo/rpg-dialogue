@@ -1300,7 +1300,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Easier, as it happens, because you and I wore the same colours before either of us wore the Dawn's. The Dawn says every race faces one enemy here, and you're proof of it, because the Light chose you after everything that should have kept it away." } },
       choices = {
         { text = "Then we stand together, Garush, Horde and Dawn alike.", next = "BACK", reply = "Together, aye, and that's the Dawn's whole meaning. Welcome, {g:brother|sister}.", fx = { align = { honor = 1 } } },
-        { text = "We fight together. That doesn't make old wars forgotten.", next = "BACK", reply = "No, they don't, and I'll not ask you to forget them. Fight beside me and we'll see what we remember after.", fx = { align = { honor = -1 } } },
+        { text = "We fight together. That doesn't make old wars forgotten.", next = "BACK", reply = "No, it doesn't, and I'll not ask you to forget them. Fight beside me and we'll see what we remember after.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

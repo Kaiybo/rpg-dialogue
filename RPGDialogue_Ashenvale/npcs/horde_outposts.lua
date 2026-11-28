@@ -278,7 +278,7 @@ P:NPC {
     naga_stance = {
       lines = { { id = "ns_default", text = "Hold it against naga in front and elves behind, with a handful of tents and one wind rider? You be brave or you be mad, mon, and out here dat be da same thing." } },
       choices = {
-        { text = "The Horde holds what it takes. Always.", next = "BACK", reply = "Ha! Spoken like a true orc, mon, and maybe you be right. Mad and brave both, dat be the Horde.", fx = { align = { honor = 1 } } },
+        { text = "The Horde holds what it takes. Always.", next = "BACK", reply = "Ha! Spoken like true Horde, mon, and maybe you be right. Mad and brave both, dat be the Horde.", fx = { align = { honor = 1 } } },
         { text = "Hold what pays. Leave the rest to the naga.", next = "BACK", reply = "Practical, mon, and I like practical. But somebody gotta hold dis beach, or da naga take it all.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1100,7 +1100,7 @@ P:NPC {
         { id = "h_again2", text = "Ask. Da beasts don't mind." },
       },
       choices = {
-        { text = "Quiet beasts be happy beasts.", next = "BACK", reply = "Dat be true, mon. You learn well.", fx = { align = { light = 1 } } },
+        { text = "Quiet beasts are happy beasts.", next = "BACK", reply = "Dat be true, mon. You learn well.", fx = { align = { light = 1 } } },
         { text = "Beasts need discipline, not coddling.", next = "BACK", reply = "Den keep your own beast, and see how long it stay.", fx = { align = { light = -1 } } },
         { text = "I'd like to use the stables.", next = "BUSINESS" },
         { text = "How do you keep them so calm?", next = "calm" },

@@ -316,7 +316,7 @@ P:NPC {
       },
     },
     watched = {
-      lines = { { id = "w_default", text = "Everyone, I expect, and I watch them back, so we are all kept honest by mutual suspicion. A kinsman of mine sells arrows in the War Quarter and says it is friendlier there, but he has never had a talent for subtlety." } },
+      lines = { { id = "w_default", text = "Everyone, I expect, and I watch them back, so we are all kept honest by mutual suspicion. A kinsman of mine sells weapons in the War Quarter and says it is friendlier there, but he has never had a talent for subtlety." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     advice = {
@@ -582,7 +582,7 @@ P:NPC {
   topics = {
     lordaeron = { { id = "tp_lordaeron_x", text = "Every road in it is somebody's grave road now. I'd still walk them, given leave." } },
     advice = { { id = "tp_advice_x", text = "Learn the ring first, then the quarters. A lost soul down here can end up in the Apothecarium by mistake." } },
-    background = { { id = "tp_bg", text = "I lived in the capital above us and never once came down to its sewers. Now I know them better than I knew my own street." } },
+    background = { { id = "tp_bg", text = "I kept an inn by the Thondroril and never once came down to the capital's sewers. Now I know them better than I knew my own street." } },
     _none = { { id = "tp_none", text = "We haven't heard a word about that on our rounds. Ask me again in a lap or two." } },
   },
 }

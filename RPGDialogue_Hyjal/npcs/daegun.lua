@@ -249,7 +249,7 @@ P:NPC {
         { id = "xa_default", text = "We did. Your sorceress brought her people over the sea, and Thrall brought ours, and the night elves held the summit while we held the slopes. Now your people and mine kill each other in Ashenvale over firewood, and I wonder sometimes what the dead would make of it." },
       },
       choices = {
-        { text = "I'd fight beside the Horde again, gladly.", next = "BACK", reply = "Then you are rarer than you know, human, and if we ever stand on the same field again, I will be glad to see you on my side of it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd fight beside the Horde again, gladly.", next = "BACK", reply = "Then you are rarer than you know, friend, and if we ever stand on the same field again, I will be glad to see you on my side of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Hyjal was one battle. Ashenvale is the war.", next = "BACK", reply = "You are probably right, and that is what grieves me, because I bled on this mountain beside your people and now I am told to forget it.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

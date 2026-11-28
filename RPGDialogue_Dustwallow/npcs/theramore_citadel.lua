@@ -273,7 +273,7 @@ P:NPC {
       lines = { { id = "ew_default", text = "Because she's trying to keep a peace, and nothing says peace like a catapult pointed at Brackenwall. The captain says it's prudence; the archmage says it's an invitation." } },
       choices = {
         { text = "The captain's right. Be ready for war.", next = "BACK", reply = "Prudence, aye, and I'll keep building them, because that's what I'm paid for. If they never get fired, I'll call it the best work I ever did.", fx = { align = { light = -1 } } },
-        { text = "The archmage is right. Weapons invite war.", next = "BACK", reply = "The archmage is a smart lady, I'll give her that, and smarter than me about orcs. Still, the captain signs my orders, so I keep tightening bolts.", fx = { align = { light = 1 } } },
+        { text = "The archmage is right. Weapons invite war.", next = "BACK", reply = "The archmage is a smart man, I'll give him that, and smarter than me about orcs. Still, the captain signs my orders, so I keep tightening bolts.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -327,7 +327,7 @@ P:NPC {
       },
     },
     came2 = {
-      lines = { { id = "cm2_default", text = "Somebody important, an' somebody far away, which be da same thing to a troll in da snow. Thylaen say da mountain be hurtin' an' don't want ta be left alone wit' its hurt. Maybe she right, mon. Maybe dat be why we keep comin' back." } },
+      lines = { { id = "cm2_default", text = "Somebody important, an' somebody far away, which be da same thing to a troll in da snow. Thylaen say da mountain be hurtin' an' don't want ta be left alone wit' its hurt. Maybe Thylaen be right, mon. Maybe dat be why we keep comin' back." } },
       choices = {
         { text = "I'm a shaman. The spirits here are restless.", next = "BACK", reply = "Den ask 'em ta let us go, cousin, an' ask nice. I be tired o' dis view.", when = { class = "SHAMAN" } },
         { text = "Something else, Zet'gan.", next = "BACK" },

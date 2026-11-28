@@ -4518,7 +4518,7 @@ P:Pool {
       lines = { { id = "se_default", text = "Mostly, and the Sentinels have kept your forests safe for a very long time with glaive and bow. A kaldorei who comes to a plain soldier to learn the sword instead is a rarer thing, so tell me what brought you here, because I'm curious." } },
       choices = {
         { text = "I wanted a fight on my own terms.", next = "BACK", reply = "That's the best reason there is, and the one that keeps a warrior going when the glory runs out. Shield up, then.", fx = { trait = { proud = 1 } } },
-        { text = "The Sentinels didn't need another glaive.", next = "BACK", reply = "And the world needs more people who'll stand at the front. Their loss, then.", fx = { trait = { practical = 1 } } },
+        { text = "The Sentinels didn't need another glaive.", next = "BACK", reply = "But the world needs more people who'll stand at the front. Their loss, then.", fx = { trait = { practical = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -5225,7 +5225,7 @@ P:Pool {
       },
       choices = {
         { text = "The law's the law. Bend it once and it breaks.", next = "law_did", fx = { align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "Let him go. Since when is being hungry a crime?", next = "law_did", fx = { align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "Let him go. Being hungry is no crime.", next = "law_did", fx = { align = { order = -1 }, trait = { kind = 1 } } },
         { text = "What did you do?", next = "law_did" },
       },
     },

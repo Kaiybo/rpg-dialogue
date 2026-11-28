@@ -524,10 +524,10 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     alliance = {
-      lines = { { id = "al_default", text = "Strange indeed, though I will not refuse an open door because of the hand that holds it. Tell your king that Gor'shak of the Horde pays his debts, even to humans." } },
+      lines = { { id = "al_default", text = "Strange indeed, though I will not refuse an open door because of the hand that holds it. Tell your king that Gor'shak of the Horde pays his debts, even to the Alliance." } },
       choices = {
         { text = "Our peoples have common enemies in this mountain.", next = "BACK", reply = "They do. Perhaps that is how the old wars end, one cell at a time.", fx = { align = { order = 1 } } },
-        { text = "Don't mistake this for friendship, orc.", next = "BACK", reply = "I would never, human. An honest enemy is worth more to me than a false friend.", fx = { align = { order = -1 } } },
+        { text = "Don't mistake this for friendship, orc.", next = "BACK", reply = "I would never, {class}. An honest enemy is worth more to me than a false friend.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -2162,7 +2162,7 @@ P:NPC {
         { id = "xrogue_default", text = "Would you? No, don't, because then they'd only knock me down harder tomorrow. I was a warrior once and I fought fair, and look where it got me, so maybe you've got the right idea after all." },
       },
       choices = {
-        { text = "Some lessons go down better with a knife at the throat.", next = "BACK", reply = "Ha! You'd have to reach my throat first, little one. Not tonight, though.", fx = { align = { honor = -1 } } },
+        { text = "Some lessons go down better with a knife at the throat.", next = "BACK", reply = "Ha! They'd learn it, I don't doubt, little one. Then they'd come back angrier, and I'd be the one on the floor again.", fx = { align = { honor = -1 } } },
         { text = "Next time, I'll stand beside you openly.", next = "BACK", reply = "You would? Then maybe I'll stand up a little straighter. Thank you, friend.", fx = { align = { honor = 1 } } },
         { text = "Why does everyone attack you?", next = "why" },
       },

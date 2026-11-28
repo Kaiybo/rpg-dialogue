@@ -151,7 +151,7 @@ P:NPC {
     voodoo2 = {
       lines = { { id = "vd2_default", text = "Sometimes, mon, and those times I don't charge. Once I told a tauren brave not to go down de Webwinder dat day, and I don't know why I said it. He listened, and de next day he came back and bought every vial I had. I still don't know why." } },
       choices = {
-        { text = "I'm Darkspear. Bwonsamdi hears more than you'd think.", next = "BACK", reply = "Hush, cousin, don't say his name so loud on a mountain. Tuu'li still has to sleep tonight.", when = { race = "Troll" } },
+        { text = "I'm Darkspear. The loa hear more than you'd think.", next = "BACK", reply = "Hush, cousin, don't speak of them so loud on a mountain. Tuu'li still has to sleep tonight.", when = { race = "Troll" } },
         { text = "Something else, Tuu'li.", next = "BACK" },
       },
     },

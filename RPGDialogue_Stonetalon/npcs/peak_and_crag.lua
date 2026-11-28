@@ -602,7 +602,7 @@ P:NPC {
     },
     ylong = {
       lines = {
-        { id = "yylong_d", text = "Forty years, which is not long, for my people. I came after the Third War, when the Circle sent druids to every wounded forest. Stonetalon was wounded worse than most." },
+        { id = "yylong_d", text = "A handful of years, which is no time at all, for my people. I came after the Third War, when the Circle sent druids to every wounded forest. Stonetalon was wounded worse than most." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

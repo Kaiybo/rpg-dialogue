@@ -969,7 +969,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "If my books are right, the Scholomance stinks of necromancy to anything with a good nose, so even the plagued wolves give the island a wide berth. I'd trust a wolf's nose over a book, frankly, but the wolves won't sit still to be questioned. Does {pet} bristle when the wind comes off Darrowmere, {class}?" },
       },
       choices = {
-        { text = "Trust the beasts. They know evil better than any book.", next = "BACK", reply = "So would I. The books were written by people who never had a nose for anything.", fx = { align = { order = -1 } } },
+        { text = "Trust the beasts. They know evil better than any book.", next = "BACK", reply = "I'm inclined to agree. The books were written by people who never had a nose for anything.", fx = { align = { order = -1 } } },
         { text = "Books first, Arbington. A beast's nose is only guesswork.", next = "BACK", reply = "Books first, but I'll keep a wolf in mind. They're surprisingly good at reading.", fx = { align = { order = 1 } } },
         { text = "Let us speak of something else.", next = "BACK" },
       },
@@ -1207,7 +1207,7 @@ P:NPC {
       lines = { { id = "xcl_scholo_default", text = "Quiet's a mercy, and more than they ever gave the servants. Father and Mother are still in there, I suppose, in whatever state Kel'Thuzad left them, and my sister Jandice too, and I'll confess I didn't send you in to bring any of them home." } },
       choices = {
         { text = "They were your family. You owe them a proper burial.", next = "BACK", reply = "A proper burial? I'll see to it when the deeds are settled. They'd want the paperwork done first.", fx = { align = { honor = 1 } } },
-        { text = "They chose Kel'Thuzad. They don't deserve your grief.", next = "BACK", reply = "They didn't, and I'll confess I agree with you. Still, they were Barovs, and Barovs were never easy to love.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "They chose Kel'Thuzad. They don't deserve your grief.", next = "BACK", reply = "They don't, and I'll confess I agree with you. Still, they were Barovs, and Barovs were never easy to love.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Did you ever love them, Weldon?", next = "xcl_scholo2" },
       },
     },

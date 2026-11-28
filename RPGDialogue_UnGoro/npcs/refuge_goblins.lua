@@ -32,7 +32,7 @@ P:NPC {
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
       text = "An engineer! Oh, by my last copper, finally somebody who knows a rotor from a rolling pin. Don't look too close at my welds, though; I was in a hurry and the welds know it." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
-      text = "A gnome, huh? No offense, sweetheart, but if you so much as breathe on my flyer it'll probably grow a second propeller and explode. I've heard about you people." },
+      text = "A gnome, huh? No offense, pal, but if you so much as breathe on my flyer it'll probably grow a second propeller and explode. I've heard about you people." },
     { id = "n_high", cat = "level", when = { minLevel = 58 },
       text = "Whoa, look at you, all scarred up and confident. A pterrordax would take one look at you and fly the other way, and frankly I'd pay to see it." },
   },
@@ -438,7 +438,7 @@ P:NPC {
     { id = "n_warrior", cat = "class", when = { class = { "WARRIOR", "PALADIN" } },
       text = "Now there's a customer who knows the value of a heavy blade. You'll want two-handed, I'm guessing, because devilsaurs don't care about your shield." },
     { id = "n_mage", cat = "class", when = { class = { "MAGE", "WARLOCK", "PRIEST" } },
-      text = "A spellcaster, huh? I've got a staff or two, but between you and me, sweetheart, a fireball doesn't stop a stegodon like a mace does." },
+      text = "A spellcaster, huh? I've got a staff or two, but between you and me, pal, a fireball doesn't stop a stegodon like a mace does." },
   },
 
   start = "hello",

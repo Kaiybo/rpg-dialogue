@@ -632,7 +632,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Badly, at first. The hot air rises off the dunes and throws them about, and the young ones fight it, so I teach them to ride it instead, the way an old shaman once taught me to ride my temper." } },
       choices = {
-        { text = "The wind needs a firm hand, like any beast.", next = "BACK", reply = "Spoken like a young orc, and I was one once, until the wind threw me on my back three times in one day and taught me better.", fx = { align = { order = 1 } } },
+        { text = "The wind needs a firm hand, like any beast.", next = "BACK", reply = "Spoken like a young rider, and I was one once, until the wind threw me on my back three times in one day and taught me better.", fx = { align = { order = 1 } } },
         { text = "Ride it, never rein it. The wind won't be owned.", next = "BACK", reply = "That is what the old shaman told me, word for word, and it took me ten years to understand it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1017,7 +1017,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A barrel that doesn't warp in the sun and a stock that doesn't crack, and clean it every night. Keep {pet} well back when you test-fire, though, because a hunter's cat bolted into my workshop once and I lost a keg of powder and most of my eyebrows." },
       },
       choices = {
-        { text = "A clean rifle is a disciplined hunter's rifle. I tend mine daily.", next = "BACK", reply = "A customer who cleans his gun, friend, and I'll treasure you, because most of them bring them back full of sand and blame me.", fx = { align = { order = 1 } } },
+        { text = "A clean rifle is a disciplined hunter's rifle. I tend mine daily.", next = "BACK", reply = "A customer who cleans {g:his|her} gun, friend, and I'll treasure you, because most of them bring them back full of sand and blame me.", fx = { align = { order = 1 } } },
         { text = "I trust my eye, not my gear. Any gun will do.", next = "BACK", reply = "Then you'll be back with a jammed barrel inside a week, pal, and I'll sell you a proper one with a smile on my face.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

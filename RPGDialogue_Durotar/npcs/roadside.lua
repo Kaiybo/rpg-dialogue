@@ -569,8 +569,8 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "A rogue, come to a shaman's fire. The spirits don't mind you, but they always notice you, however quietly you walk." },
       },
       choices = {
-        { text = "De elements should be respected.", next = "BACK", reply = "Dey should, mon. You understand.", fx = { align = { light = 1 } } },
-        { text = "De elements should be commanded.", next = "BACK", reply = "Den dey won't answer you, mon.", fx = { align = { light = -1 } } },
+        { text = "The elements should be respected.", next = "BACK", reply = "Dey should, mon. You understand.", fx = { align = { light = 1 } } },
+        { text = "The elements should be commanded.", next = "BACK", reply = "Den dey won't answer you, mon.", fx = { align = { light = -1 } } },
         { text = "The elements must resent the shadow a priest draws on.", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "What do the spirits of Durotar say, Swart?", next = "druid_q", when = { class = "DRUID" } },
         { text = "What do the spirits say of Durotar?", next = "land" },

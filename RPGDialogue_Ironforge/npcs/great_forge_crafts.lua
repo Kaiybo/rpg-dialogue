@@ -190,7 +190,7 @@ P:NPC {
         { id = "h_hu_prej", when = { race = "Human", ["not"] = { npcFlagBefore = "bengus_human_soft" } },
           text = "Bengus Deepforge, an' this is the Great Forge. Yer folk come down here for blades on credit, an' I've a ledger o' Stormwind names as long as my beard tae prove it." },
         { id = "h_hu_soft", when = { race = "Human", npcFlagBefore = "bengus_human_soft" },
-          text = "Back at my anvil, are ye? Good, for I've told the whole hall there's one human who pays what he owes, an' I'd hate tae be made a liar." },
+          text = "Back at my anvil, are ye? Good, for I've told the whole hall there's one human who pays what {g:he|she} owes, an' I'd hate tae be made a liar." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest at the Great Forge! Ye'll want tae stand back from the heat, for I've seen yer robes catch before, an' I'd rather no' see it again." },
         { id = "h_default", key = true,
           text = "Bengus Deepforge, an' this is the Great Forge, the fire at the heart o' Ironforge, which has never once gone out. If ye want tae learn tae work metal, there's no better place on this world tae learn it." },

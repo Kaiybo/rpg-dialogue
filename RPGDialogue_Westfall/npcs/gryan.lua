@@ -416,7 +416,7 @@ P:NPC {
     masons_cathedral = {
       lines = { { id = "mc_default", text = "Then pray for them there, and for the farmers they've robbed as well. If the Light can hold both at once, it's bigger than I am." } },
       choices = {
-        { text = "It is. I'll pray for both.", next = "BACK", reply = "Then you're a better man of faith than I am. I'm grateful someone can.", fx = { affinity = 2, align = { light = 2 } } },
+        { text = "It is. I'll pray for both.", next = "BACK", reply = "Then your faith is stronger than mine. I'm grateful someone can.", fx = { affinity = 2, align = { light = 2 } } },
         { text = "I'll pray for the farmers. The thieves chose their road.", next = "BACK", reply = "That's fair, and it's what I'd do, if I could pray at all. The farmers will thank you.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

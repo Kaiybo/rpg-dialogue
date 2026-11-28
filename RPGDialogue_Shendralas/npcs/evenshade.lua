@@ -371,7 +371,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they were right to cast you out.", next = "BACK", reply = "Perhaps they were, and I have stopped arguing that point with myself. We earned our exile, and the only question left to us is whether we can earn anything else.", fx = { opinion = { shd_highborne = "guilty" }, align = { order = 1 }, affinity = -1 } },
-        { text = "Ten thousand years is long enough to forgive.", next = "BACK", reply = "You speak with the haste of the young, though I am grateful for the kindness in it. Ten thousand years is long enough to remember, I think, and whether it is long enough to forgive is for the Kaldorei to decide.", fx = { opinion = { shd_highborne = "forgiven" }, align = { order = -1 }, affinity = 1 } },
+        { text = "Ten thousand years is long enough to forgive.", next = "BACK", reply = "You speak with the haste of the young, though I am grateful for the kindness in it. Ten thousand years is long enough to remember, I think, and whether it is long enough to forgive is for the kaldorei to decide.", fx = { opinion = { shd_highborne = "forgiven" }, align = { order = -1 }, affinity = 1 } },
         { text = "Something else.", next = "BACK" },
       },
     },

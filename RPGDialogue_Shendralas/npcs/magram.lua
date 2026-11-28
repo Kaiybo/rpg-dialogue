@@ -212,7 +212,7 @@ P:NPC {
       },
       choices = {
         { text = "I did it for the clan. That's all.", next = "BACK", reply = "Then you understand more than some who were born in this valley. I will not ask you why; the answer would only spoil it.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I did it for the reward. Don't make it more.", next = "BACK", reply = "Then you are honest about your greed, which is more than the Gelkis manage, and I prefer a mercenary who knows his price to a friend who does not.", fx = { align = { honor = -1 } } },
+        { text = "I did it for the reward. Don't make it more.", next = "BACK", reply = "Then you are honest about your greed, which is more than the Gelkis manage, and I prefer a mercenary who knows {g:his|her} price to a friend who does not.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -852,7 +852,7 @@ P:NPC {
       },
     },
     el_ask_wait = {
-      lines = { { id = "eaw_default", text = "Uthek would like you. I do not, at this moment, but I will think about what you said, which is more than I do for most of his speeches." } },
+      lines = { { id = "eaw_default", text = "Uthek would like you. I do not, at this moment, but I will think about what you said, which is more than I do for most of her speeches." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     el_ask_act = {

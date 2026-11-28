@@ -2030,7 +2030,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "The Grimtotem fear very little, and certainly not that thing glaring at me from your side, though I'll grant it has a hungry look. I've seen what demons made of the orcs, and I'll tell you what Cairne won't, which is that any power that makes you its servant is a poor bargain." },
       },
       choices = {
-        { text = "You're right. Nothing I keep will ever be my master.", next = "BACK", reply = "Good, see that you never do. The orcs said the same once, and look what it cost them.", fx = { align = { light = 1 } } },
+        { text = "You're right. Nothing I keep will ever be my master.", next = "BACK", reply = "Good, see that it never is. The orcs said the same once, and look what it cost them.", fx = { align = { light = 1 } } },
         { text = "Strength is strength, and I'll pay whatever it asks of me.", next = "BACK", reply = "Then you'll pay, child, and pay dearly, as everyone does. I only hope your strength is worth the price.", fx = { align = { light = -1 } } },
         { text = "And what do the Grimtotem want?", next = "want" },
       },
@@ -2187,7 +2187,7 @@ P:NPC {
       },
       choices = {
         { text = "The elements speak for no one tribe, Elder.", next = "BACK", reply = "They don't, child, and that is precisely the trouble. They answer the strongest voice, and Cairne's voice grows softer every year.", fx = { affinity = -1, align = { order = 1 } } },
-        { text = "Then teach me to make them speak louder.", next = "BACK", reply = "Ha! Now that's a question worth answering. Come to me when you're ready, and bring your spine.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "Then teach me to make them speak louder.", next = "BACK", reply = "Ha! Now that's a request worth answering. Come to me when you're ready, and bring your spine.", fx = { affinity = 2, align = { order = -1 } } },
       },
     },
     forsaken = {

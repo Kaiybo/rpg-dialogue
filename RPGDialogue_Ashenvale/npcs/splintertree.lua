@@ -76,7 +76,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Because you are here to fight in it, and a warrior who knows what they fight for fights better. The Warsong cut and the elves strike back, and I only ask that you remember the trees were here before either of us." } },
       choices = {
-        { text = "I'll remember. The forest deserves that much.", next = "BACK", reply = "Thank you, young one. A warrior who remembers what he fights over fights better, and wounds less.", fx = { align = { light = 1 } } },
+        { text = "I'll remember. The forest deserves that much.", next = "BACK", reply = "Thank you, young one. A warrior who remembers what they fight over fights better, and wounds less.", fx = { align = { light = 1 } } },
         { text = "Trees don't win wars. I'm here to fight.", next = "BACK", reply = "Perhaps they don't, but they shelter the ones who do. I hope you'll remember that, even so.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },

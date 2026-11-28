@@ -438,7 +438,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Everything can be measured, given enough instruments. If your spirits have rules, I'd like to know them. If they don't, I'd like to know why." } },
       choices = {
         { text = "Good engineering means checking every sum twice before you build.", next = "BACK", reply = "Three times, ideally, which is why I still have both my eyebrows.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If it works, it doesn't matter whose blueprint I copied.", next = "BACK", reply = "The fellow whose blueprint it was, and the fellow standing beside it when it explodes.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If it works, it doesn't matter whose blueprint I copied.", next = "BACK", reply = "It matters to the fellow whose blueprint it was, and to the fellow standing beside it when it explodes.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Measure what you can, Lilliam. Respect what you can't.", next = "BACK", reply = "Oh, that's very sensible, and very frustrating. I'll respect it, provisionally, until I find a better instrument.", fx = { align = { order = 1 } } },
         { text = "Spirits don't follow rules. Let some mysteries be.", next = "BACK", reply = "Mysteries are just measurements nobody's finished yet! But all right, I'll leave the spirits alone, for now.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },

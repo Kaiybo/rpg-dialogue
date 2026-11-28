@@ -887,7 +887,7 @@ P:NPC {
         { text = "Fair food at a fair price keeps a hungry town going.", next = "BACK", reply = "That's my thinking. With the roads cut, nobody in Lakeshire can afford to be robbed at the counter.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "With the roads cut, you could charge triple for bread.", next = "BACK", reply = "I could, and then I'd be the most hated man in Lakeshire. I'll leave that honour to the orcs.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Good humour's a virtue, Wental. Keep it.", next = "BACK", reply = "I will, friend, it's the only virtue I've got left. Bread and cheese?", fx = { align = { honor = 1 } } },
-        { text = "Just serve the ale. People want it.", next = "BACK", reply = "I'd love to, friend, but Daniels has it and he hasn't got any. Bread and milk it is.", fx = { align = { honor = -1 } } },
+        { text = "Just serve the ale. People want it.", next = "BACK", reply = "I'd love to, friend, but ale's Daniels's trade, and he hasn't got any. Bread and milk it is.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -905,7 +905,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every warrior thinks so, and they all ask me, and I tell them all the same thing: bread and milk will carry you further than ale. The ones who listen tend to come back, and the ones who don't tend to ask Daniels." } },
       choices = {
         { text = "Bread and milk, then. I'll fight with a clear head.", next = "BACK", reply = "That's the way, and you'll come back, I'd wager. Milk's on the counter.", fx = { align = { order = 1 } } },
-        { text = "I'll see Daniels. A warrior needs his courage.", next = "BACK", reply = "Then you'll be disappointed, since he's out. Come back for bread when you're done.", fx = { align = { order = -1 } } },
+        { text = "I'll see Daniels. A warrior needs some courage.", next = "BACK", reply = "Then you'll be disappointed, since he's out. Come back for bread when you're done.", fx = { align = { order = -1 } } },
         { text = "Something else, Wental.", next = "BACK" },
       },
     },
@@ -1100,7 +1100,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Peacebloom for the bruises and silverleaf for the cuts, and a good poultice will have you back on your feet before the healer's finished his prayer. You'd be surprised how many warriors don't know a single plant that could save their life." } },
       choices = {
-        { text = "Teach me a few. A warrior should know how to heal himself.", next = "BACK", reply = "Gladly, and you'll thank me for it. Peacebloom first, then silverleaf.", fx = { align = { order = 1 } } },
+        { text = "Teach me a few. A warrior should know how to tend wounds.", next = "BACK", reply = "Gladly, and you'll thank me for it. Peacebloom first, then silverleaf.", fx = { align = { order = 1 } } },
         { text = "That's what healers are for. I'll swing the sword.", next = "BACK", reply = "Then I hope there's always a healer nearby. There usually isn't.", fx = { align = { order = -1 } } },
         { text = "Something else, Alma.", next = "BACK" },
       },

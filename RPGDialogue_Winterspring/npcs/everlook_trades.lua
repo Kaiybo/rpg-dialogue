@@ -469,7 +469,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It keeps in the sweat, which is the trouble, because the cold freezes it and Vizzie's fire thaws it, over and over until the padding rots. Every warrior who comes through Everlook smells of it, and I sell more heavy thread to your kind than to the tailors." } },
       choices = {
-        { text = "I'll mend it properly myself. A warrior keeps the kit in order.", next = "BACK", reply = "Glad to hear it, pal, and I'll sell you the thread at the usual rate. A warrior who mends his own kit lasts longer and smells a little better.", fx = { align = { order = 1 } } },
+        { text = "I'll mend it properly myself. A warrior keeps the kit in order.", next = "BACK", reply = "Glad to hear it, pal, and I'll sell you the thread at the usual rate. A warrior who mends {g:his|her} own kit lasts longer and smells a little better.", fx = { align = { order = 1 } } },
         { text = "I'll wear it till it falls apart and find new off a corpse.", next = "BACK", reply = "Your choice, pal, and the furbolgs aren't known for washing, so it won't smell any better. I'll be here when you need a proper patch.", fx = { align = { order = -1 } } },
         { text = "Something else, Qia.", next = "BACK" },
       },
@@ -521,7 +521,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Every one that passes through, Horde or Alliance, since the cold eats a robe faster than any battle does. A troll priest bought rune thread from me last month and told me her loa liked a neat hem, and I've thought better of the loa ever since." } },
       choices = {
         { text = "A neat robe shows a disciplined mind.", next = "BACK", reply = "That's what I tell every customer, pal, and none of them believe me. I've seen archmages with mud on their hems, and they still get the spells right.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My robes go ragged, and the loa don't mind.", next = "BACK", reply = "Ha! That's what the troll said too, and he bought more thread than anyone. The loa might not mind, but the wind up here goes straight through the holes.", fx = { align = { order = -1 } } },
+        { text = "My robes go ragged, and the loa don't mind.", next = "BACK", reply = "Ha! That's what the troll said too, and she bought more thread than anyone. The loa might not mind, but the wind up here goes straight through the holes.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

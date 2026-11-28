@@ -2583,7 +2583,7 @@ P:NPC {
       lines = { { id = "su3_default", text = "He sends recruits to thin them out, and I'll say he sends them promptly. I'd have him burn the keep to its stones and be done, but he tells me the Warchief wants no wider war with the humans than we have, and so my oil keeps going missing." } },
       choices = {
         { text = "The Warchief is right to keep the war small.", next = "BACK", reply = "He usually is, and it usually costs me. I'll grumble and obey, like every orc in this town.", fx = { align = { order = 1 } } },
-        { text = "Invaders on our shore should be burned out.", next = "BACK", reply = "Now there's a customer who understands trade. Go and tell the commander, and see how far you get.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Invaders on our shore should be burned out.", next = "BACK", reply = "Spoken like a grunt, not a customer. Go and tell the commander, and see how far you get.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

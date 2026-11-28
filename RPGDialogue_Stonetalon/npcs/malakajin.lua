@@ -59,7 +59,7 @@ P:NPC {
       lines = { { id = "w5_master_l", text = "Learn the curse that turns a man's boots into frogs, first. Then everything else. I've read about it in an old book I got off a trader in Ratchet. Nobody here will teach me. They say I'd use it on the innkeeper." } },
       choices = {
         { text = "Would you use it on the innkeeper?", next = "w5_master2" },
-        { text = "I'm a troll too. That book sounds like nonsense.", next = "BACK", when = { race = "Troll" }, reply = "It probably is, mon. But it's my nonsense, and it's better than sitting up here waiting." },
+        { text = "I'm a troll. That book sounds like nonsense.", next = "BACK", when = { race = "Troll" }, reply = "It probably is. But it's my nonsense, and it's better than sitting up here waiting." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -393,7 +393,7 @@ P:NPC {
         { id = "dd_de_default", text = "No brew keep a fool alive, mon, and no brew kill a careful one. What I give you mend the body after, but the dying itself, dat be your choice every time you charge in first. Do you charge in first?" },
       },
       choices = {
-        { text = "Always. Somebody has to, and it might as well be me.", next = "BACK", reply = "Then you keep me in business, and Bwonsamdi too. I'll have a draught ready when you come back.", fx = { align = { order = -1 } } },
+        { text = "Always. Somebody has to, and it might as well be me.", next = "BACK", reply = "Then you keep me in business, and the spirit healers too. I'll have a draught ready when you come back.", fx = { align = { order = -1 } } },
         { text = "Not anymore. I've learned to wait for my moment.", next = "BACK", reply = "Good, dat be wisdom, and wisdom cost less than my draughts. Come back anyway, mon, because I like the company.", fx = { align = { order = 1 } } },
         { text = "Something else, Ken'zigla.", next = "BACK" },
       },
