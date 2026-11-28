@@ -3837,7 +3837,7 @@ P:NPC {
     },
     xidol = {
       lines = {
-        { id = "xidol_default", text = "Goma, of course! And the Warchief, and Overlord Saurfang, and the grunts at the gate, and anyone who has fought a centaur." },
+        { id = "xidol_default", text = "Goma, of course! And the Warchief, and Overlord Runthak, and the grunts at the gate, and anyone who has fought a centaur." },
       },
       choices = {
         { text = "Goma's stories might not be true.", next = "xtrue" },
@@ -3899,7 +3899,7 @@ P:NPC {
   topics = {
     advice = { { id = "tp_x_advice", text = "Goma says always attack first, before they know you're there! Sarok says always look first, which is much less fun." } },
     goma = { { id = "y_tp_goma", text = "Goma is the greatest warrior I know. Well, the greatest one who tells stories." } },
-    saurfang = { { id = "y_tp_saur", text = "Overlord Saurfang is the bravest orc alive! I saw him once at Grommash Hold. He did not look at me." } },
+    saurfang = { { id = "y_tp_saur", text = "Saurfang? Goma says he was a great hero in the old wars, far across the sea. Overlord Runthak is the bravest orc in this city! I saw him once at Grommash Hold. He did not look at me." } },
     crossroads = { { id = "y_tp_xr", text = "The Crossroads is where Goma fought fifty centaur. Or twenty. Sarok says six." } },
     razor_hill = { { id = "y_tp_rh", text = "Razor Hill has scorpids as big as dogs! My uncle would not let me fight one." } },
     _none = { { id = "tp_none", text = "I don't know! But I will find out when I'm a warrior!" } },
