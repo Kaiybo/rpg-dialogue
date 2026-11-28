@@ -213,7 +213,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     dwarf = {
-      lines = { { id = "d_default", text = "Then I'm glad o' ye, kinsman, more than I can say. We'll bring my lads home, or we'll try." } },
+      lines = { { id = "d_default", text = "Then I'm glad o' ye, {g:kinsman|kinswoman}, more than I can say. We'll bring my lads home, or we'll try." } },
       choices = { { text = "We'll bring them home.", next = "BACK", fx = { affinity = 2 } } },
     },
   },

@@ -377,7 +377,7 @@ P:NPC {
       },
     },
     ramp = {
-      lines = { { id = "rp_default", text = "Up the ramp to the north, pal, on the back of a kodo with a nervous driver, and then across the Shimmering Flats to Gadgetzan. Every crate pays three tolls: the driver, the dinosaurs, and me, and only one of those three gives receipts." } },
+      lines = { { id = "rp_default", text = "Up the ramp to the north, pal, on the back of a kodo with a nervous driver, and then across the Tanaris dunes to Gadgetzan. Every crate pays three tolls: the driver, the dinosaurs, and me, and only one of those three gives receipts." } },
       choices = {
         { text = "The dinosaurs take a toll?", next = "ramp2" },
         { text = "And you give receipts? I doubt it.", next = "ramp2" },

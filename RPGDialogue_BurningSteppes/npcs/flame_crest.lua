@@ -430,7 +430,7 @@ P:NPC {
       { id = "rg_1", text = "I think ye're all right, {g:lad|lass}, an' I don't say that tae many sober folk. Ye've never once looked at me like I'm somethin' the goblins forgot tae sweep up." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "Ye've done more for Windsor than anybody in Stormwind has, an' ye've done it for an old drunk's say-so. I'll no' forget that, no' even at the bottom o' a cask." },
       { id = "rg_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "Ye're a slippery one, an' ye know when tae duck an' when tae talk yer way round a thing. I respect that more than all the charging in the world, because it's how I'm still breathin'." },
-      { id = "rg_dwarf", when = { race = "Dwarf" }, text = "Ye're a son o' the mountain, or near enough, an' ye've no' once told me I'm a disgrace tae Ironforge. My own cousins cannae manage that, so ye're ahead o' them." },
+      { id = "rg_dwarf", when = { race = "Dwarf" }, text = "Ye're a {g:son|daughter} o' the mountain, or near enough, an' ye've no' once told me I'm a disgrace tae Ironforge. My own cousins cannae manage that, so ye're ahead o' them." },
     },
     confide = {
       { id = "cf_1", text = "I'm no' as drunk as I let on, most days. A drunk dwarf hears everythin' in a goblin camp, because nobody thinks tae lower their voice around one." },
@@ -730,7 +730,7 @@ P:NPC {
 
   notice = {
     { id = "n_engineer", cat = "craft", when = { profession = "Engineering" },
-      text = "Oh, an engineer! You'll appreciate the Draco-Incarcinatrix 900, pal, because nobody else here appreciates it at all, they just ask whether it explodes, and it only does that on Tuesdays." },
+      text = "Oh, an engineer! You'll appreciate the Draco-Incarcinatrix 900, pal, because nobody else here appreciates it at all, they just ask whether it explodes, and it only does that once a week." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "A gnome! Please, please don't look at my wiring, because I know you'll want to fix it, and it's fine, it's perfectly fine, and I'd have to charge you for the lookin' anyway." },
     { id = "n_lock_steed", cat = "lock_steed", when = { class = "WARLOCK", aura = { 5784, 23161 } },
@@ -1055,7 +1055,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "He's paying it now, a little every month, through his cousin in Booty Bay, with interest compounded. The Screwspigots never forget a debt, friend, and that's why we're still in business while everybody else in Flame Crest is on their third shop." } },
       choices = {
-        { text = "Debts get paid. Good for you, Yuka.", next = "BACK", reply = "They do, pal, every last copper, and Ribbly's learning it one month at a time. Interest compounds.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Debts get paid. Good for you, Yuka.", next = "BACK", reply = "They do, pal, every last copper, and that mage is learning it one month at a time. Interest compounds.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "He blew up a crate. Call it a lesson and move on.", next = "BACK", reply = "A lesson, pal? It was a very expensive crate. The Screwspigots don't do free lessons.", fx = { align = { honor = -1 } } },
         { text = "Something else, Yuka.", next = "BACK" },
       },
@@ -1812,10 +1812,10 @@ P:NPC {
     },
     dd_vg_krom = {
       lines = {
-        { id = "dd_vg_krom1", text = "They are, and each time they tell it the ogre grows a head taller. Thal'trak will hear it in Kargath before Sha'ni gets home, and I hope he is sitting down when he does, because he had stopped hoping." },
+        { id = "dd_vg_krom1", text = "They are, and each time they tell it the ogre grows a head taller. Thal'trak will hear it in Kargath soon, and I hope it brings him some peace, because her ring is all he has left of her." },
       },
       choices = {
-        { text = "Good. Thal'trak deserves his wife back.", next = "BACK", reply = "He does. Too many of us lost our families in the camps and never got them back.", fx = { align = { light = 1 } } },
+        { text = "Good. Thal'trak deserves to know she's avenged.", next = "BACK", reply = "He does. Too many of us lost our families in the camps and never got them back.", fx = { align = { light = 1 } } },
         { text = "Let them tell it. Fear of the Horde serves us.", next = "BACK", reply = "It does, out here. The ogres will think twice about taking Horde scouts again.", fx = { align = { light = -1 } } },
         { text = "Something else, Vahgruk.", next = "BACK" },
       },
@@ -1836,7 +1836,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid of Thunder Bluff. The wind riders hate this sky, friend, but they've never yet refused to carry one of the Earth Mother's own." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. The beasts will take you home, wherever home is for one like you." },
         { id = "dd_kromgrul", when = { questDone = TODO_QUEST("Krom'Grul") },
-          text = "Sha'ni says you put an end to Krom'Grul, and that she walks out of Dreadmaul with her head still on. The riders have been telling that story all the way to Kargath." },
+          text = "Word is you put an end to Krom'Grul, and that Sha'ni's spirit can rest at last. The riders have been telling that story all the way to Kargath." },
         { id = "dd_fall", when = { deathCause = "falling" },
           text = "You fell from a height, didn't you? The Steppes hide their cliffs in smoke. Next time, take a wind rider, and let the beast worry about where the ground went." },
       },

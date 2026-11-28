@@ -340,7 +340,7 @@ P:NPC {
     },
     mage_jd = {
       lines = {
-        { id = "mjd_default", text = "An orc mage, out here with the tablets? Somebody in Orgrimmar's going to have kittens about that. Read all you like, but you'll pay what Magatha Grimtotem's agents pay, because a mage's curiosity is worth more to me than his loyalty." },
+        { id = "mjd_default", text = "An orc mage, out here with the tablets? Somebody in Orgrimmar's going to have kittens about that. Read all you like, but you'll pay what Magatha Grimtotem's agents pay, because your curiosity is worth more to me than your loyalty." },
         { id = "mjd_camp", when = { origin = "orc_camp_primer" },
           text = "Learned your letters from a primer in the internment camps, I'd bet; plenty of us did. Look where it's got you, reading dead elves' homework in a ruined forest, same as me." },
       },

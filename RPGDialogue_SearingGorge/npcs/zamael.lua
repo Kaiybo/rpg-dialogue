@@ -26,7 +26,7 @@ P:NPC {
     { id = "n_kaldorei", cat = "race", when = { race = "NightElf" },
       text = "One of my own people, and you look at me as Darnassus would, with pity and a little disgust. Both are deserved, so do not trouble to hide them." },
     { id = "n_priest", cat = "priest", when = { class = "PRIEST", race = "NightElf" },
-      text = "A priestess of the Moon, or near enough. I once thought I would never stand before one again without shame, and I was right." },
+      text = "{g:A priest|A priestess} of the Moon, or near enough. I once thought I would never stand before one again without shame, and I was right." },
   },
 
   start = "hello",

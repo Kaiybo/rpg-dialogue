@@ -898,7 +898,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "I hear things on the supply runs, friend, when I'm not worrying, which isn't often! Ask me about any of these." },
     },
-    background = { { id = "tp_ba", text = "I'm a Gadgetzan girl, a supply runner and a worrier, in that order, friend, and sometimes all at once." } },
+    background = { { id = "tp_ba", text = "I'm a Booty Bay girl, a supply runner and a worrier, in that order, friend, and sometimes all at once." } },
     advice = { { id = "tp_ad", text = "Pack twice the water you think you'll need, friend, even if it costs twice as much. Ringo didn't, and look how that went." } },
     steamwheedle = { { id = "tp_steamwheedle", text = "I came out from Gadgetzan because they said it was steady work at good wages, friend, and now I sleep on a ledge above dinosaurs." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "Gadgetzan's where the expedition sends the bills, friend, and they come back unpaid about half the time. I worry about that too, as you'd expect." } },
