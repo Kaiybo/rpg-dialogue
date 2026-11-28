@@ -81,7 +81,7 @@ P:Thread {
   theme = "The Gurubashi priests are calling Hakkar back, and everyone who hears the drums agrees on nothing else.",
   title = "The Soulflayer's priests",
   story = {   -- the journal's Stories page, by state
-    stirring = { first = "The Zandalari Emissary in Booty Bay says the priests of Zul'Gurub are calling their Soulflayer back into the world, and that his people sailed from their islands because of it. He said it as calmly as a man reads the weather, and that frightened me more than shouting would.",
+    stirring = { first = "The Zandalarian Emissary in Booty Bay says the priests of Zul'Gurub are calling their Soulflayer back into the world, and that his people sailed from their islands because of it. He said it as calmly as a man reads the weather, and that frightened me more than shouting would.",
       third = "{name} heard the Zandalarian Emissary in Booty Bay say that Zul'Gurub's priests were calling Hakkar back." },
     unfolding = { first = "Mok'thardin feels the jungle's blood running wrong, and Brother Nimetz treats men who wake screaming from drums they heard miles away. In Tanaris, old Yeh'kinya talks about the Soulflayer more warmly than anyone should.",
       third = "{name} heard the drums of Zul'Gurub spoken of at Grom'gol, at the Rebel Camp and by the water in Tanaris." },

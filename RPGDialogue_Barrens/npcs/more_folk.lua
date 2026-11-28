@@ -4194,7 +4194,7 @@ P:NPC {
         { id = "h_again3", text = "Go on. Magaz says I talk too much, but she is not listening just now." },
       },
       choices = {
-        { text = "Careful study leads to great discoveries.", next = "BACK", reply = "It does! Master Strahd says so.", fx = { align = { order = 1 } } },
+        { text = "Careful study leads to great discoveries.", next = "BACK", reply = "It does! Master Strahad says so.", fx = { align = { order = 1 } } },
         { text = "Study is a waste. Action matters.", next = "BACK", reply = "Please mind the chalk.", fx = { align = { order = -1 } } },
         { text = "What brought you to study under Strahad?", next = "why" },
         { text = "A human, an orc and a Forsaken share this circle.", next = "three" },
@@ -4643,7 +4643,7 @@ P:NPC {
       choices = { { text = "A small blessing. Something else.", next = "BACK" } },
     },
     disciples = {
-      lines = { { id = "di_default", text = "They are divided, as I am. Nalpak lets me be, Ebru disapproves and says so kindly, and the night elf Muyoh says nothing at all, which is perhaps the most honest answer. They are druids, and they wish the caverns healed, not harvested." } },
+      lines = { { id = "di_default", text = "They are divided, as I am. Nalpak lets me be, Ebru disapproves and says so kindly, and Muyoh says nothing at all, which is perhaps the most honest answer. They are druids, and they wish the caverns healed, not harvested." } },
       choices = {
         { text = "Do you think the caverns can be healed?", next = "disciples2" },
         { text = "They're right. Harvesting corruption feeds it.", next = "disciples2" },
