@@ -970,7 +970,7 @@ P:NPC {
       { id = "hp_2", text = "I hope to watch the young ones of Shadowglen go out into the whole wide world and come back now and then to tell me of it. You are one of them, if you will allow me." },
     },
     favor = {
-      { id = "fv_1", text = "If you go through Dolanaar, tell the innkeeper that old Tenaron is still up his tree and still well. She worries about me, and I would rather she did not." },
+      { id = "fv_1", text = "If you go through Dolanaar, tell the innkeeper that old Tenaron is still up his tree and still well. He worries about me, and I would rather he did not." },
       { id = "fv_2", text = "Come up and tell me what you have seen out in the world whenever you are passing. My eyes are good from up here, but they do not reach past the edge of Teldrassil." },
     },
     friendship = {
@@ -1399,6 +1399,6 @@ P:NPC {
     blackfathom = { { id = "tp_blackfathom", text = "There are spiders in Blackfathom Deeps that grow larger than any on this tree, or so a scholar told me. I'd go and see, if they didn't also have naga." } },
     elune = { { id = "tp_elune", text = "Elune's light is good for spider-watching, actually, because the webs catch it. I don't think the priestesses would approve of the use, but I find it devotional." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "I'd like to know if there are spiders in the Emerald Dream. I asked a druid once, and she told me not to dream about it." } },
-    _none = { { id = "tp_none", text = "Spiders I know, and the Webwood has kept me busy enough for a century. Most other things, less so." } },
+    _none = { { id = "tp_none", text = "Spiders I know, and the Webwood has kept me busy since the tree first grew. Most other things, less so." } },
   },
 }

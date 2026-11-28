@@ -488,7 +488,7 @@ P:NPC {
     prestor = { { id = "tp_prestor", text = "Lady Prestor appeared at court with a pedigree nobody can quite trace, and now the House of Nobles answers to her smile. I'd love to know where she came from, and so would a few of my old friends." } },
     bolvar = { { id = "tp_bolvar", text = "Highlord Fordragon is an honest soldier in a nest of courtiers, and that makes him either very brave or very blind. I haven't decided which." } },
     ravenholdt = {
-      { id = "tp_ravenholdt", text = "Ravenholdt is a manor in the hills of Alterac that doesn't exist, and if you ever find it, they'll have found you first. I've never been invited, and I prefer it that way." },
+      { id = "tp_ravenholdt", text = "Ravenholdt is a manor in the hills of Alterac that doesn't exist, and if you ever find it, they'll have found you first. I've been invited once, and I'd not go back uninvited for any price." },
       { id = "tp_ravenholdt2", when = { class = "ROGUE" }, text = "You've heard of Ravenholdt, then, and you know better than to talk about it in a tavern. Keep your blades clean and your mouth shut, and maybe one day they'll come looking for you." },
     },
     gurubashi_arena = { { id = "tp_gurubashi_arena", text = "The Arena is where people go to die for a box, and it's also where I go to watch who carries what out of it. Everyone's honest when they think they're about to die." } },
