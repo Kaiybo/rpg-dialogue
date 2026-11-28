@@ -976,7 +976,7 @@ P:NPC {
     mean = {
       lines = { { id = "m_default", text = "Mean? He made the bet, matey, I only hold him to it. In Booty Bay a man's word is the only coin that never runs out, and when he breaks it, he pays the price." } },
       choices = {
-        { text = "A debt is a debt. He should pay.", next = "BACK", reply = "Spoken like a true Booty Bay man! I like ye already.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A debt is a debt. He should pay.", next = "BACK", reply = "Spoken like a true Booty Bay {g:man|woman}! I like ye already.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Scaring a nervous man is just cruelty.", next = "BACK", reply = "Cruelty, business, ye say potato. He'll live, matey.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -2286,7 +2286,7 @@ P:NPC {
       },
       choices = {
         { text = "Warn your buyers. It's the honest thing.", next = "BACK", reply = "Fine, fine. I'll print a warning. Very small print.", fx = { align = { honor = 1 } } },
-        { text = "Mystery sells. Keep it quiet.", next = "BACK", reply = "That's the goblin way! You'd make a fine salesman.", fx = { align = { honor = -1 } } },
+        { text = "Mystery sells. Keep it quiet.", next = "BACK", reply = "That's the goblin way! You'd make a fine merchant.", fx = { align = { honor = -1 } } },
       },
     },
   },

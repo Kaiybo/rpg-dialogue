@@ -10,7 +10,7 @@ P:NPC {
   notices = { "purse", "lock_soulstone" },
 
   impression = {
-    first = "He counts every coin twice, once for the Cartel and once himself.",
+    first = "He counts every coin twice, once for the Cartel and once for himself.",
     third = "{name} met Gimblethorn, the goblin who keeps the bank in Gadgetzan.",
   },
 
@@ -585,8 +585,8 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "She'll know by tomorrow, because she knows everything that happens in this yard, and so do I. We nod at each other every morning, and I think she'll nod a little longer when she sees you, since her paladins never smelled like that." } },
       choices = {
-        { text = "Nod back to him. Gadgetzan's truce deserves respect.", next = "BACK", reply = "Good. The dwarf has never broken the truce, and I will not be the one to break it first.", fx = { align = { honor = 1 } } },
-        { text = "He's Alliance. I'd trust him with nothing.", next = "BACK", reply = "Then trust nothing, but keep your axe sheathed in this yard, because the Bruisers do not care whose blood started it.", fx = { align = { honor = -1 } } },
+        { text = "Nod back to her. Gadgetzan's truce deserves respect.", next = "BACK", reply = "Good. The dwarf has never broken the truce, and I will not be the one to break it first.", fx = { align = { honor = 1 } } },
+        { text = "She's Alliance. I'd trust her with nothing.", next = "BACK", reply = "Then trust nothing, but keep your axe sheathed in this yard, because the Bruisers do not care whose blood started it.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -594,7 +594,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They bite whoever they please, but they bite less if you sit straight and do not flinch. A wind rider smells fear the way a wolf does, and a warrior who has stood against the Wastewanderers should have none left to show it." } },
       choices = {
-        { text = "A warrior earns a beast's trust. He doesn't take it.", next = "BACK", reply = "You speak like a true warrior. My oldest wind rider took three seasons to let me near her, and now she will fly through a sandstorm on my word.", fx = { align = { honor = 1 } } },
+        { text = "A warrior earns a beast's trust rather than taking it.", next = "BACK", reply = "You speak like a true warrior. My oldest wind rider took three seasons to let me near her, and now she will fly through a sandstorm on my word.", fx = { align = { honor = 1 } } },
         { text = "A strong hand on the reins is all a beast needs.", next = "BACK", reply = "A strong hand, yes, but not a cruel one, because a wind rider remembers the rider who hurt it, and it has a long memory and longer claws.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -829,7 +829,7 @@ P:NPC {
       },
       choices = {
         { text = "My servant goes where I please.", next = "BACK", reply = "And my kitchen goes where I please, pal, which is to say, away from your little friend, so mind the stove.", fx = { align = { order = -1 } } },
-        { text = "I'll keep the imp out of your soup.", next = "BACK", reply = "Bless you, friend, and if you do, I'll toss the imp a scrap of something charred so it doesn't feel left out.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my demon out of your soup.", next = "BACK", reply = "Bless you, friend, and if you do, I'll toss it a scrap of something charred so it doesn't feel left out.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Something else, Dirge.", next = "BACK" },
       },
     },

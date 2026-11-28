@@ -89,7 +89,7 @@ P:NPC {
           text = "Razor Hill, eh? Many of the warriors buried here learned their trade on that same parade ground. They'd want one of their own doing this, so I'll not argue." },
       },
       choices = {
-        { text = "She'll see me coming. On my honour.", next = "BACK", reply = "Good. That's how an orc answers for his dead, and they'll hear it in the ancestors' halls.", fx = { align = { honor = 1 }, standing = { valormok = 1 } } },
+        { text = "She'll see me coming. On my honour.", next = "BACK", reply = "Good. That's how the Horde answers for its dead, and they'll hear it in the ancestors' halls.", fx = { align = { honor = 1 }, standing = { valormok = 1 } } },
         { text = "She betrayed them. She gets no warning.", next = "BACK", reply = "I'll not stop you, but I'll not sing about it either. The dead deserved a fair fight, and so does she.", fx = { align = { honor = -1 } } },
       },
     },
@@ -312,7 +312,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "They'd make a study of you and then a weapon, which is what they did with everything. I'd make a profit, which is more honest, and I suspect you'd prefer me, though you'd never say so." } },
       choices = {
-        { text = "Profit's no excuse for selling dangerous relics.", next = "BACK", reply = "Excuse? It's a living, and a better one than Belgrom gave me. You'd prefer me anyway, I'd wager.", fx = { align = { honor = 1 } } },
+        { text = "Profit's no excuse for selling dangerous relics.", next = "BACK", reply = "Excuse? It's a living, and a better one than Belgrom gave me. You'd buy from me anyway, I'd wager.", fx = { align = { honor = 1 } } },
         { text = "Profit's honest enough. Sell them all.", next = "BACK", reply = "There's someone with sense, and I'll give you first look. Profit's the only honest thing in this cursed place.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

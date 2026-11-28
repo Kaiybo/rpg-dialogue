@@ -428,7 +428,7 @@ P:NPC {
     { id = "n_weary", cat = "weary", when = { durability = { max = 0.3 } },
       text = "Light, look at you, your gear's in pieces. Sit, eat, and let someone who knows a hammer see to the rest before you go out again." },
     { id = "n_lock_healthstone", cat = "lock_stones", when = { carrying = { 5512, 19004, 19005, 5511, 19006, 19007, 5509, 19008, 19009, 5510, 19010, 19011, 9421, 19012, 19013 } },
-      text = "If that green stone is what I think it is, keep it in your pack while you eat. The soldiers have seen enough strange glows out in the plaguelands without one at the supper table." },
+      text = "If that green stone is what I think it is, keep it in your pack while you eat. The soldiers have seen enough strange glows out in the Plaguelands without one at the supper table." },
   },
 
   start = "hello",
@@ -545,7 +545,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" },
           text = "A druid, at my inn! You'll want a window that faces the hills, I expect, though I'll warn you the view hasn't been green in a long while." },
         { id = "h_default", key = true,
-          text = "Jessica Chambers, and this is the inn at Light's Hope, such as it is. I keep the beds clean and the pot full for the Argent Dawn and anyone else who comes in from the plaguelands, and I don't ask anyone's colours." },
+          text = "Jessica Chambers, and this is the inn at Light's Hope, such as it is. I keep the beds clean and the pot full for the Argent Dawn and anyone else who comes in from the Plaguelands, and I don't ask anyone's colours." },
         { id = "h_cl_strat", tags = { "news" }, when = { cleared = "Stratholme" },
           text = "You've the look of someone who came back from Stratholme, and I've learned that look well in this room. Sit down, there's soup, and you can tell me or not, and either is fine." },
         { id = "h_night", when = { timeOfDay = "night" },
@@ -553,7 +553,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" },
           text = "Keep that little creature of yours off the beds, {name}, for I've washed those sheets twice today, and whatever it is, it smells of struck matches." },
         { id = "h_magecl", when = { class = "MAGE" },
-          text = "A mage, good, {class}, for the well's been tasting of the plaguelands again, and I've boiled it twice already this week." },
+          text = "A mage, good, {class}, for the well's been tasting of the Plaguelands again, and I've boiled it twice already this week." },
         { id = "h_roguecl", when = { class = "ROGUE" },
           text = "Sit with your back to the wall if you like, {class}, everybody does here. I've seen too many soldiers come in shaking to mind a rogue who checks the door." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
@@ -840,7 +840,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_ba", text = "I keep the supplies straight so the soldiers don't have to think about them, and that suits me fine." } },
-    advice = { { id = "tp_ad", text = "Buy your vials here rather than carrying glass across the plaguelands, because I've seen too many packs full of broken ones." } },
+    advice = { { id = "tp_ad", text = "Buy your vials here rather than carrying glass across the Plaguelands, because I've seen too many packs full of broken ones." } },
     scarlet_crusade = { { id = "tp_scarlet", text = "They've taken our wagons twice and told us the Light wanted them to. I don't believe the Light wanted my thread." } },
     scourge = { { id = "tp_scourge", text = "The Scourge makes everything harder to get here, from thread to steel to bread. Every spool on my counter came a long way, and I price it accordingly." } },
     stratholme = { { id = "tp_stratholme", text = "Stratholme was the trade capital of the north, before the plague. Now it's a graveyard, and I'm selling thread out of a chapel." } },
