@@ -1987,7 +1987,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "If they mind, they've a funny way of showing it, because they keep the waves calm off this pier and send me nothing but small fry. I think that grouper has a spirit of its own, and it's the stubbornest one on the coast." } },
       choices = {
-        { text = "Be patient and respectful, and the sea will reward you.", next = "BACK", reply = "They do, aye, and I'll keep waiting. I've had a bite from it twice this spring, and the second time it took my best hook with it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Be patient and respectful, and the sea will reward you.", next = "BACK", reply = "It will, aye, and I'll keep waiting. I've had a bite from it twice this spring, and the second time it took my best hook with it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Forget patience. Net the whole cove and be done with it.", next = "BACK", reply = "Net the cove, and the sea would net you back, I think. I'll stick with the line.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

@@ -519,7 +519,7 @@ P:NPC {
       lines = { { id = "ths_default", text = "There's always a spy in the Bay, friend, because the Bloodsail keep a man in every tavern on this coast. I've my suspicions about a few of the faces in here, but I'll keep them to myself until I've proof, since a wrong accusation in this town gets ye thrown in the bay." } },
       choices = {
         { text = "Find him and hand him to the Bruisers.", next = "BACK", reply = "That's the honest way, and the Bruisers would thank ye for it. I'll not name names till I'm sure, mind, because a wrong guess ends in the harbour.", fx = { align = { order = 1 }, learn = { "bloodsail" } } },
-        { text = "Find him and feed him lies instead.", next = "BACK", reply = "Ha! Now there's a dwarf's trick if ever I heard one, and ye're not even a dwarf. Lies cost nothing to feed a spy, and they spoil the whole Bloodsail table.", fx = { align = { order = -1 }, learn = { "bloodsail" } } },
+        { text = "Find him and feed him lies instead.", next = "BACK", reply = "Ha! Now there's a sly trick if ever I heard one, and I wish I'd thought of it first. Lies cost nothing to feed a spy, and they spoil the whole Bloodsail table.", fx = { align = { order = -1 }, learn = { "bloodsail" } } },
         { text = "Something else.", next = "BACK" },
       },
     },
