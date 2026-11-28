@@ -518,7 +518,7 @@ P:NPC {
     },
 
     w9_best2 = {
-      lines = { { id = "w9_best2_d", text = "Told him? Light, no, he'd ask for a raise, and Stormwind doesn't send raises, only more red dust. I put him on the easier shift when I can, and he thinks it's luck, and I let him think so." } },
+      lines = { { id = "w9_best2_d", text = "Nothing slows him, and I'll never tell him he's the best, or he'd ask for a raise, and Stormwind doesn't send raises, only more red dust. I put him on the easier shift when I can, and he thinks it's luck, and I let him think so." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK", reply = "Good. Now get out of the cart lane before you're flattened." },
         { text = "Something else.", next = "BACK" },

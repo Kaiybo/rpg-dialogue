@@ -546,7 +546,7 @@ P:NPC {
       choices = { { text = "Don't do that just yet. Something else.", next = "BACK" } },
     },
     ogres = {
-      lines = { { id = "og_default", text = "They've seen me, and they know what I took from their stores at Lost Point, and they'd like a word, I expect. The Stonemaul hold the south of the marsh at Brackenwall with the Horde now, so I keep well north of them and sleep lightly." } },
+      lines = { { id = "og_default", text = "They've seen me, and they know what I took from their stores at Brackenwall, and they'd like a word, I expect. The Stonemaul hold the south of the marsh at Brackenwall with the Horde now, so I keep well north of them and sleep lightly." } },
       choices = {
         { text = "Why did you raid their stores at all?", next = "ogres2" },
         { text = "Robbing ogres is a bold way to make enemies.", next = "ogres2" },
@@ -554,7 +554,7 @@ P:NPC {
       },
     },
     ogres2 = {
-      lines = { { id = "og2_default", text = "Because the men at Lost Point were hungry and Theramore had forgotten we existed. I'm not proud of it, and I'm not ashamed either. Balos called it a breach of the peace. I called it supper, and he called the Guard." } },
+      lines = { { id = "og2_default", text = "Because the men at Lost Point were hungry and Theramore had forgotten we existed. I'm not proud of it, and I'm not ashamed either. Balos called it a breach of the peace. I called it supper, and he showed me the door." } },
       choices = {
         { text = "I'm Horde. The Stonemaul may not forgive you easily.", next = "BACK", reply = "Then don't tell them where I am, and I'll not tell Theramore where you were. Fair?", when = { faction = "Horde" } },
         { text = "Something else, Reethe.", next = "BACK" },
