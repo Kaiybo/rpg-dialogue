@@ -1385,7 +1385,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The news says shamans are mostly orcs and trolls of the Horde, so a shaman of the Alliance is news in itself, and I shall proclaim it." } },
       choices = {
-        { text = "Shout only what's true, Herald. People believe you.", next = "BACK", reply = "I only shout what I hear, though I do try to hear it from good sources. A shaman of the Alliance is good news, either way.", fx = { align = { order = 1 } } },
+        { text = "Shout only what's true, Herald. People believe you.", next = "BACK", reply = "I only shout what I hear, though I do try to hear it from good sources. A dwarven shaman is good news, either way.", fx = { align = { order = 1 } } },
         { text = "Keep me out of your proclamations.", next = "BACK", reply = "As you wish, though the Terrace will hear of you sooner or later. Heroes rarely stay quiet for long.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

@@ -369,7 +369,7 @@ P:NPC {
     hunter = {
       lines = { { id = "hunter_l", text = "Perhaps. My agents read people well enough, but they're hopeless in a forest, and the Defias have learned to camp where the roads give out. Someone who can follow a trail through Westfall's hills and keep a beast quiet is worth a conversation." },
         { id = "hunter_woods", when = { origin = "human_eastvale_woodsman" },
-          text = "An Eastvale woodsman, by the file, and that's useful; my agents are hopeless in a forest, and the Defias have learned to camp where the roads give out." } },
+          text = "An Eastvale {g:woodsman|woodswoman}, by the file, and that's useful; my agents are hopeless in a forest, and the Defias have learned to camp where the roads give out." } },
       choices = {
         { text = "Then point me at a trail.", next = "hunter_trail" },
         { text = "I don't spy, Master Shaw. I hunt.", next = "BACK", reply = "Call it whatever you like, as long as you bring back where the Defias are sleeping.", fx = { align = { honor = 1 } } },
@@ -679,7 +679,7 @@ P:NPC {
       },
       choices = {
         { text = "Every trade has something to teach the others, Magus.", next = "BACK", reply = "Exactly so. I'd send every apprentice in the Quarter to walk a season with a Hillsbrad hunter, if the Sanctum would let me.", fx = { align = { order = 1 } } },
-        { text = "Mages stick to their books. I'll stick to my trails.", next = "BACK", reply = "Then let's hope you never need a ward in the snow. Still, I respect a hunter who knows her trade.", fx = { align = { order = -1 } } },
+        { text = "Mages stick to their books. I'll stick to my trails.", next = "BACK", reply = "Then let's hope you never need a ward in the snow. Still, I respect a hunter who knows {his} trade.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

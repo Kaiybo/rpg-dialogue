@@ -1002,7 +1002,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Terribly, for the workshops and the materials and the gossip, though not the politics. Your spirits must have politics too." } },
       choices = {
-        { text = "I'll honour what Dalaran made, Ardwyn. It deserves remembering.", next = "BACK", reply = "Thank you. I learned my trade in those workshops, and most of the hands that taught me are gone now.", fx = { align = { honor = 1 } } },
+        { text = "I'll honour what Dalaran made, Ardwyn. It deserves remembering.", next = "BACK", reply = "Thank you. I learned my trade from the wands those workshops made, and most of the hands that made them are gone now.", fx = { align = { honor = 1 } } },
         { text = "Dalaran's gone. Look forward, not back.", next = "BACK", reply = "I try, but the wood keeps reminding me. I'll look forward when I can.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1338,7 +1338,7 @@ P:NPC {
   },
   topics = {
     dalaran = { { id = "tp_dalaran", text = "Most of the curios on my shelves came out of Dalaran before the plague, and I'll not see their like again until the city opens its gates. Each one has a story, and I'll tell it to you if you're quiet." } },
-    scourge = { { id = "tp_scourge", text = "A refugee brought me a little silver bell from Lordaeron, and it rings by itself on cold nights. I've never sold it, and I never will, because I think it's waiting for someone." } },
+    scourge = { { id = "tp_scourge", text = "A refugee brought me a little silver music box from Lordaeron, and it plays by itself on cold nights. I've never sold it, and I never will, because I think it's waiting for someone." } },
     zul_farrak = { { id = "tp_zul_farrak", text = "I have a little troll idol from Zul'Farrak, brought back by an explorer who wouldn't say how he got it. It's very ugly, and very old, and I keep it facing the wall." } },
     background = { { id = "tp_bg", text = "I've kept this little shop for years, among things older and stranger than me. I find it restful, most days." } },
     _none = { { id = "tp_none", text = "I'm afraid I don't know. Perhaps one of my trinkets does, but they won't say." } },
@@ -1386,7 +1386,7 @@ P:NPC {
     },
     wy_mage = {
       big = true,
-      lines = { { id = "wym_default", text = "Deep sleeves for reagents, a collar that won't catch a spark and a hem they can run in, though they never ask for that last one until they've had to run. The Kirin Tor wore violet so the world would know them, and I always ask a mage whether she wants to be known or wants to get home." } },
+      lines = { { id = "wym_default", text = "Deep sleeves for reagents, a collar that won't catch a spark and a hem they can run in, though they never ask for that last one until they've had to run. The Kirin Tor wore violet so the world would know them, and I always ask a mage whether they want to be known or want to get home." } },
       choices = {
         { text = "Violet. Let them know a mage is coming.", next = "BACK", reply = "Then I'll cut it bold and line it well, and I'll pray it's fireproof enough for the attention.", fx = { align = { honor = 1 } } },
         { text = "Plain cloth. Nobody should see me coming.", next = "BACK", reply = "A sensible choice, and a rogue's one, though I'd never say so in the Sanctum.", fx = { align = { honor = -1 } } },

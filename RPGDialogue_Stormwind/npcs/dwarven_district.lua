@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Some o' the Quarter's lot have offered tae heat my iron wi' a spell, an' I've told every one o' them no. Arcane fire burns too even, an' steel needs a fire that argues wi' it a bit." } },
       choices = {
         { text = "Then the old way's best, and I'll keep my spells away.", next = "BACK", reply = "Good. Keep yer sparks in the Quarter, an' I'll keep my fire honest.", fx = { align = { order = 1 } } },
-        { text = "A good spell could teach the old forge a few tricks.", next = "BACK", reply = "Maybe it could, but this forge has seen three hundred years o' dwarves, an' it doesnae like surprises.", fx = { align = { order = -1 } } },
+        { text = "A good spell could teach the old forge a few tricks.", next = "BACK", reply = "Maybe it could, but this forge has seen thirty years o' dwarves, an' it doesnae like surprises.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -385,7 +385,7 @@ P:NPC {
       },
     },
     tram_middle = {
-      lines = { { id = "tm_default", text = "Water, all around, wi' fish lookin' in at ye, an' the whole sea leanin' on the glass. I'm a dwarf; I like rock over my head, no' a lake." } },
+      lines = { { id = "tm_default", text = "Water, all around, wi' fish lookin' in at ye, an' the whole sea leanin' on the glass. I'm a dwarf; I like rock over my head, no' a sea." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
   },

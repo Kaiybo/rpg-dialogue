@@ -172,9 +172,9 @@ P:NPC {
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID" }, text = "A tauren druid, in Tirisfal. The Crusade calls us unnatural, and I expect they'll call you the same, in between the arrows." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter. The Crusade's scouts creep through the woods north of Brill, and I would rather they were tracked than merely counted." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, then. The Crusade burns priests of every kind but their own, so you'll be high on their lists, and I'd sooner you were high on mine." },
-        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Scarlet", min = 40 } }, text = "The Scarlet patrols near Brill have grown thin and nervous, and my deathguards tell me you're the reason. The Dark Lady values that kind of work, and so do I." },
+        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Scarlet", min = 40 } }, text = "The Scarlet patrols near Brill have grown thin and nervous, and my Deathguards tell me you're the reason. The Dark Lady values that kind of work, and so do I." },
         { id = "h_cl_sm", tags = { "news" }, when = { cleared = "Scarlet Monastery", faction = "Horde" },
-          text = "The Monastery's leaders are dead, and my deathguards report Scarlet patrols on the north road wandering without orders. That is your doing, I'm told, and it is good work." },
+          text = "The Monastery's leaders are dead, and my Deathguards report Scarlet patrols on the north road wandering without orders. That is your doing, I'm told, and it is good work." },
       },
       choices = {
         { text = "You think I still serve the Crusade, Executor.", next = "prej_zygand", when = { prejudiced = true } },
@@ -945,7 +945,7 @@ P:NPC {
 
   notice = {
     { id = "n_drunk", cat = "drink", when = { drunk = { min = 2 } },
-      text = "Drinking? I miss it, you know, the taste of it. Enjoy it for me, there's a good fellow." },
+      text = "Drinking? I miss it, you know, the taste of it. Enjoy it for me, there's a good {g:fellow|lass}." },
     { id = "n_lock_soulstone", cat = "lock_soulstone", when = { aura = { 20707, 20762, 20763, 20764, 20765 } },
       text = "Somebody's tucked your soul away in a stone, haven't they? I came back once without anyone asking my leave, and I'd have liked to choose, so I envy you a little." },
   },
@@ -1173,7 +1173,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "I'd ask it to let me feel something again, even the cold, because I can't feel its warmth and I can't feel the night's chill either. The old priest in Brill used to tell us the Light was a fire that never went out, and I sit here hoping some of it is in this hearth after all." } },
       choices = {
         { text = "Some warmth is still in you, Gretchen. Keep sitting by it.", next = "BACK", reply = "I'll try, dear, and perhaps one day it'll reach me. Until then, I'll sit by the hearth and pretend it already has.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The Light lied to you, Gretchen. Find something truer.", next = "BACK", reply = "Something truer, he says, as though I've not looked. I'll keep the old lie by the fire, dear, because it's the only warm thing I have.", fx = { align = { light = -1 } } },
+        { text = "The Light lied to you, Gretchen. Find something truer.", next = "BACK", reply = "Something truer, {g:he|she} says, as though I've not looked. I'll keep the old lie by the fire, dear, because it's the only warm thing I have.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -157,7 +157,7 @@ P:NPC {
     },
     e3_ducks = {
       lines = {
-        { id = "e3_ducks_l0", text = "Eleven of them, and I've named every one after a sergeant who ever shouted at me, which passes the time better than you'd think. The fat one that won't share the bread is Sergeant Willem, and if you tell the Deputy, I'll deny it." },
+        { id = "e3_ducks_l0", text = "Eleven of them, and I've named every one after a sergeant who ever shouted at me, which passes the time better than you'd think. The fat one that won't share the bread is Deputy Willem, and if you tell him, I'll deny it." },
       },
       choices = {
         { text = "Which one's Marshal Dughan?", next = "e3_ducks2" },

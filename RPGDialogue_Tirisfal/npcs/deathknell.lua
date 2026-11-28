@@ -883,7 +883,7 @@ P:NPC {
     knight = {
       lines = { { id = "kn_default", text = "Then you carry more than the rest of us. You took vows to protect Lordaeron, and Lordaeron is gone, and so are most of the brothers who heard you swear them. I'd say your vows outlived the kingdom, if you choose to keep them." } },
       choices = {
-        { text = "Then I'll keep them too.", next = "BACK", reply = "Then you're my brother in more than the Light, and I'm glad of it. We'll guard what's left of Lordaeron together.", fx = { affinity = 3, align = { honor = 1 } } },
+        { text = "Then I'll keep them too.", next = "BACK", reply = "Then you're my {g:brother|sister} in more than the Light, and I'm glad of it. We'll guard what's left of Lordaeron together.", fx = { affinity = 3, align = { honor = 1 } } },
         { text = "The vows died with the kingdom, Aramis.", next = "BACK", reply = "Then you're freer than I am, and I don't envy you. Some promises are worth keeping after there's nobody left to hold you to them.", fx = { affinity = -1, align = { honor = -1 } } },
       },
     },

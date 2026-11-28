@@ -252,7 +252,7 @@ P:NPC {
       big = true,
       lines = { { id = "hw_default", text = "That's the whole of it, and I know it's not fair to every shield in the world. The orcs who lived were penned in camps after the war, and now they've broken out and gone over the sea, and I never know what I think of it." } },
       choices = {
-        { text = "After what they did, they should have stayed caged.", next = "BACK", reply = "Maybe they are. I walk past the guards and I still remember what the orcs did.", fx = { align = { light = -1 } } },
+        { text = "After what they did, they should have stayed caged.", next = "BACK", reply = "Maybe they should have. I walk past the guards and I still remember what the orcs did.", fx = { align = { light = -1 } } },
         { text = "The war was over. Caging them forever was never justice.", next = "BACK", reply = "That's a brave thing to say in Old Town, and maybe a true one. I've no answer to it.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },

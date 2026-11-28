@@ -1702,7 +1702,7 @@ P:NPC {
       choices = { { text = "Learn. I'll argue for free. Something else.", next = "BACK" } },
     },
     tauren = {
-      lines = { { id = "ta_default", text = "Hey, don't sell yourself short, big guy, so to speak. Had a tauren through here last year, built the cleanest gearbox I ever saw, used a splinter for a screwdriver. Patience beats small fingers. Ya got the patience, I got the tiny tools, and I rent 'em reasonable." } },
+      lines = { { id = "ta_default", text = "Hey, don't sell yourself short, {g:big guy|big lady}, so to speak. Had a tauren through here last year, built the cleanest gearbox I ever saw, used a splinter for a screwdriver. Patience beats small fingers. Ya got the patience, I got the tiny tools, and I rent 'em reasonable." } },
       choices = { { text = "Then I'll rent the tools. Something else.", next = "BACK" } },
     },
   },
@@ -1856,7 +1856,7 @@ P:NPC {
     },
   },
   topics = {
-    internment = { { id = "tp_internment", text = "I learned to mend in the camps, with a rock for a hammer. A real anvil still feels like a gift, even on the bad days." } },
+    internment = { { id = "tp_internment", text = "My father learned to mend in the camps, with a rock for a hammer, so a real anvil still feels like a gift to me, even on the bad days." } },
     centaur = { { id = "tp_centaur", text = "Kolkar. They fight from the gallop, and whatever they hit, they hit with a horse's weight behind it. I've seen a shield folded like a blanket." } },
     quilboar = { { id = "tp_quilboar", text = "Their spearheads are soft iron with thorn bound round it. Bad metal. I must have melted down a thousand." } },
     thrall = { { id = "tp_thrall", text = "The Warchief put the Crossroads here because every road meets at it. I only wish he'd put a second smith here as well." } },

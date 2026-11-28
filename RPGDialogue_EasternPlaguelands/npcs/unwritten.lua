@@ -706,7 +706,7 @@ P:NPC {
   },
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A brother of the Light. Mograine would have been glad to see one more of us standing here." },
+      text = "A {g:brother|sister} of the Light. Mograine would have been glad to see one more of us standing here." },
   },
   start = "hello",
   nodes = {
@@ -1016,7 +1016,7 @@ P:NPC {
   },
   notice = {
     { id = "n_orc", cat = "faction", when = { race = "Orc" },
-      text = "Another son of the Horde. Good. These towers will not take themselves." },
+      text = "Another {g:son|daughter} of the Horde. Good. These towers will not take themselves." },
   },
   start = "hello",
   nodes = {

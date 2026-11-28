@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "g_hu", when = { race = "Human" }, priority = 5,
-      text = "A son of Stormwind at Light's Hope. The Dawn is glad of you, as it would be of anyone, and that last part matters to me more than you may know." },
+      text = "A {g:son|daughter} of Stormwind at Light's Hope. The Dawn is glad of you, as it would be of anyone, and that last part matters to me more than you may know." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The Dawn turns no one away who fights the Scourge, and I keep to that. But I know what you deal with, and I'll not pretend it sits easily with me in this chapel." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "You are standing on consecrated ground with the Nether in your hands. Say what brings you, and say it quickly." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have done more for this chapel than many who pray in it, and I find I can't argue with that. I'll not bless what you carry, but I'll take your hand." },

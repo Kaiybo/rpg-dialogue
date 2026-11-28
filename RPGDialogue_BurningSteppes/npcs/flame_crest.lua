@@ -1693,7 +1693,7 @@ P:NPC {
 
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "Good to see a brother this far from Durotar, among all these goblins. Keep your axe close; the Blackrock down there call themselves orcs too." },
+      text = "Good to see a {g:brother|sister} this far from Durotar, among all these goblins. Keep your axe close; the Blackrock down there call themselves orcs too." },
     { id = "n_lock_taint", cat = "lock_taint", when = { taint = { min = 30 } },
       text = "You smell of the green fire, like Rend's orcs on the mountain. Keep your distance from the riders, or one of them will mistake you for one of Rend's and put an arrow in you." },
   },

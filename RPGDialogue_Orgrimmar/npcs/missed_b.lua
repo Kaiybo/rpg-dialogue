@@ -38,7 +38,7 @@ P:NPC {
     },
     w2elf2 = {
       lines = {
-        { id = "w2e2_hunter", when = { class = "HUNTER" }, text = "Never whole, hunter, because no grunt wants to walk about in an elf's coat. I cut them apart and study the seams, and the best of what I learn goes into jerkins like the ones a hunter of yours would wear." },
+        { id = "w2e2_hunter", when = { class = "HUNTER" }, text = "Never whole, hunter, because no grunt wants to walk about in an elf's coat. I cut them apart and study the seams, and the best of what I learn goes into jerkins like the ones a hunter like you would wear." },
         { id = "w2e2_default", text = "Never whole, because no grunt wants to walk about in an elf's coat. I cut them apart and study how the seams are made, and I put what I learn into my own work, and I tell nobody where I learned it." },
       },
       choices = { { text = "Learning from the enemy is wise.", next = "BACK" }, { text = "Something else.", next = "BACK" } },

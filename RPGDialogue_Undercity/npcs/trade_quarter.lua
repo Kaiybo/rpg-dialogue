@@ -302,7 +302,7 @@ P:NPC {
     buyers = {
       lines = { { id = "bu_default", text = "The dead who want to feel dressed, the living who want a souvenir of the Undercity, and the occasional goblin who wants to buy my whole stock and sell it in Booty Bay. I tell the goblins no, because some things are art." } },
       choices = {
-        { text = "Art, Luca. They are only shirts.", next = "BACK", reply = "Only shirts, he says! You may leave, and take your colourless soul with you.", fx = { align = { honor = -1 } } },
+        { text = "Art, Luca. They are only shirts.", next = "BACK", reply = "Only shirts, {g:he|she} says! You may leave, and take your colourless soul with you.", fx = { align = { honor = -1 } } },
         { text = "Good. Some things shouldn't be for sale.", next = "BACK", reply = "Exactly so, and the goblins can find their own sky to sell. Mine stays in the Undercity.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },

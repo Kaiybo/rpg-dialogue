@@ -648,7 +648,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'll serve anyone who pays and doesn't set the curtains on fire, love, but I'll not pour for your {pet}, however hard it stares at the taps. The last one of yours ordered a drink for his imp, and Reese still hasn't forgiven me for pouring it." },
       },
       choices = {
-        { text = "I'll leave my companion outside. It's only polite.", next = "BACK", reply = "That's very kind, love. Rena will be glad not to serve one of those again.", fx = { align = { light = 1 } } },
+        { text = "I'll leave my companion outside. It's only polite.", next = "BACK", reply = "That's very kind, love. Reese will be glad not to see one of those again.", fx = { align = { light = 1 } } },
         { text = "My companions drink where I drink, and that's that.", next = "BACK", reply = "Then your companion pays its own way, love, and it sits at the back.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

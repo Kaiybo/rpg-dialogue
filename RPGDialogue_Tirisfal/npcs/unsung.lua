@@ -540,7 +540,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xrogue_default", text = "It would, I suppose, but the dead don't get hungry the way the living do, so you'd have stolen a loaf for nothing but the principle of it. I'd rather you paid all the same; old habits, you understand." },
-        { id = "xrogue_scourge", when = { race = "Scourge" }, text = "I had a boy lift apples off my cart in the old days, and I chased him three streets before I gave up. If that was you, I'm glad to see you've come down in the world as far as I have." },
+        { id = "xrogue_scourge", when = { race = "Scourge" }, text = "I had a {g:boy|girl} lift apples off my cart in the old days, and I chased him three streets before I gave up. If that was you, I'm glad to see you've come down in the world as far as I have." },
       },
       choices = {
         { text = "I'll pay, Kien. Shopkeepers deserve that much.", next = "BACK", reply = "Thank you, and it's nice to hear. I still count the change twice, though nobody's cheated me since I died.", fx = { affinity = 1, align = { order = 1 } } },

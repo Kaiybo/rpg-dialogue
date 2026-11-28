@@ -90,7 +90,7 @@ P:NPC {
     },
     xnews = {
       lines = {
-        { id = "xnews_default", text = "The Scourge still hold the plaguelands to the east, and the Scarlet Crusade burns anything that moves in the west. The Dark Lady holds the middle, as ever, with a great many fewer soldiers than she would like." },
+        { id = "xnews_default", text = "The Scourge still hold the Plaguelands to the east, and the Scarlet Crusade burns anything that moves in the west. The Dark Lady holds the middle, as ever, with a great many fewer soldiers than she would like." },
       },
       choices = {
         { text = "Why doesn't the Horde send more help?", next = "xhelp" },
@@ -374,7 +374,7 @@ P:NPC {
     },
     xwho = {
       lines = {
-        { id = "xwho_default", text = "Under Overlord Saurfang, for a short while, at the walls of Orgrimmar when the city was young. Then I was given this door, and I have not asked to leave it." },
+        { id = "xwho_default", text = "Under Overlord Runthak, for a short while, at the walls of Orgrimmar when the city was young. Then I was given this door, and I have not asked to leave it." },
       },
       choices = {
         { text = "You don't miss the field?", next = "xmiss" },
@@ -658,7 +658,7 @@ P:NPC {
       },
     },
     riggle = {
-      lines = { { id = "r_default", text = "Riggle Bassbait, the finest judge of a fish in the Steamwheedle Cartel, and a gnome, which I don't hold against him. He stands on the Booty Bay docks and shouts the start, and after that it's every angler for themselves.", fx = { learn = { "steamwheedle" } } } },
+      lines = { { id = "r_default", text = "Riggle Bassbait, the finest judge of a fish in the Steamwheedle Cartel, and a goblin after my own heart. He stands on the Booty Bay docks and shouts the start, and after that it's every angler for themselves.", fx = { learn = { "steamwheedle" } } } },
       choices = { { text = "Another question.", next = "BACK" } },
     },
     losers = {

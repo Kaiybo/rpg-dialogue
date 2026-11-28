@@ -421,7 +421,7 @@ P:NPC {
     },
     rats = {
       lines = {
-        { id = "ra_default", text = "Large ones! I had to report them to General Turalyon himself, four pages with diagrams, and I like to think he read them." },
+        { id = "ra_default", text = "Large ones! I had to report them to Highlord Fordragon himself, four pages with diagrams, and I like to think he read them." },
       },
       choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
@@ -1833,7 +1833,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, fine, but mind yer beast doesnae chew the maps, for they took me a winter tae draw." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid. The League's turned up a few kaldorei relics in the hills, an' I suppose ye'll want tae tell me they're no' mine." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The League's got opinions about ye, an' so have I, an' I'll keep mine tae myself today." },
-        { id = "h_dw_kin", when = { origin = "dwarf_stormpike" }, text = "Well, look at that: Alterac snow still on yer boots an' a Stormpike jaw under yer beard. Sit, then, kinsman, an' I'll even put the book down." },
+        { id = "h_dw_kin", when = { origin = "dwarf_stormpike" }, text = "Well, look at that: Alterac snow still on yer boots an' a Stormpike jaw on ye. Sit, then, {g:kinsman|kinswoman}, an' I'll even put the book down." },
       },
       again = {
         { id = "h_again", text = "What is it now, then?" },
@@ -2021,7 +2021,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_prej", when = { prejudiced = true }, text = "A night elf in the High Seat. Say your piece quickly, if you please; the senate sits within the hour, and I'll not keep it waiting on ten thousand years of manners." },
+    { id = "g_prej", when = { prejudiced = true }, text = "A night elf at my quarry. Say your piece quickly, if you please; the troggs come up within the hour, and I'll not keep them waiting on ten thousand years of manners." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, you. I've told the senate twice now that at least one Kaldorei knows how to pull their weight, and they look at me as though I've grown a second beard." },
     { id = "g_quarry", text = "Watch yer footing, for the troggs come up out o' the quarry like water from a cracked pipe." },
     { id = "g_back", when = { metBefore = true }, text = "There are fewer o' the troggs since ye were last here, I'll grant ye, though no' none, mind." },
