@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Why study water where there is none?", next = "dry" },
         { text = "Aren't you afraid, alone among the quilboar?", next = "alone" },
-        { text = "You said hope. What do you hope for?", next = "hope" },
+        { text = "What gives you hope out here?", next = "hope" },
         { text = "What must I do to hear the water?", next = "task", when = { class = "SHAMAN" } },
         { text = "How do you live up here, with no water to hand?", next = "live" },
         { text = "Islen Waterseer sends you her shaman. You know her well?", next = "islen" },

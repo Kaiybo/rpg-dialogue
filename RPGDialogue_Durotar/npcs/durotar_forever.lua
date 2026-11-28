@@ -749,7 +749,7 @@ P:NPC {
         { id = "ow_default", text = "Maybe he does, mon, and maybe the day comes. Vol'jin says we wait until we're strong, and the young ones say we're strong enough now. Which do you think is right?" },
       },
       choices = {
-        { text = "Vol'jin is right. Strike once, and strike when you'll win.", next = "BACK", reply = "That be Vol'jin's wisdom, mon, and I think he's right. I waited three days on a branch once for one Kolkar scout, and I'd wait three more.", fx = { align = { order = 1 } } },
+        { text = "Vol'jin is right. Strike once, and strike when you'll win.", next = "BACK", reply = "That be Vol'jin's wisdom, mon, and I think he's right. I've waited years to see the isles free, and I can wait a little longer.", fx = { align = { order = 1 } } },
         { text = "The young ones are right. Every day you wait, more are hexed.", next = "BACK", reply = "That be the young ones talkin', and maybe they're right. Every day I see more hexed faces on the isles, and it burn me.", fx = { align = { order = -1 } } },
         { text = "That isn't my choice to make.", next = "BACK" },
       },
@@ -1310,7 +1310,7 @@ P:NPC {
       },
       choices = {
         { text = "Obey the Warchief. A quiet Durotar is a strong one.", next = "BACK", reply = "That's what I tell myself, every day, though it chafes. The Warchief knows best, and I'll trust him.", fx = { align = { order = 1 } } },
-        { text = "Burn them out. Leaving them there dishonors our dead.", next = "BACK", reply = "That's what my heart says, and I've had to swallow it. Maybe one day Orgnil will say yes, and I'll be first to the shore.", fx = { align = { order = -1 } } },
+        { text = "Burn them out. Leaving them there dishonors our dead.", next = "BACK", reply = "That's what my heart says, and I've had to swallow it. Maybe one day Gar'Thok will say yes, and I'll be first to the shore.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1365,7 +1365,7 @@ P:NPC {
         { id = "w_default", text = "Because we can't bring the bodies home, and an orc who isn't remembered dies twice. A weapon on the wall says that they fought, and that the Horde hasn't forgotten them." },
       },
       choices = {
-        { text = "Honor the dead, and the living fight harder.", next = "BACK", reply = "They do, and that's why I hang every weapon I can find. That axe by the door belonged to a grunt who held Tiragarde's gate alone, and nobody passes it without nodding.", fx = { align = { honor = 1 } } },
+        { text = "Honor the dead, and the living fight harder.", next = "BACK", reply = "They do, and that's why I hang every weapon I can find. That axe by the door belonged to a grunt who fell on Tiragarde's walls, and nobody passes it without nodding.", fx = { align = { honor = 1 } } },
         { text = "The dead don't care. Weapons belong in living hands.", next = "BACK", reply = "Maybe the dead don't, but the living do. A grunt sees his friend's blade on my wall and knows he won't be forgotten either.", fx = { align = { honor = -1 } } },
         { text = "Where will you hang them?", next = "wall" },
         { text = "Something else.", next = "BACK" },

@@ -883,7 +883,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE" },
           text = "A mage! Don't you dare conjure your little bread rolls in front of the greatest living chef in Azeroth, because I'll take it as a personal insult." },
         { id = "h_lockcl", when = { class = "WARLOCK" },
-          text = "Your imp keeps looking at my meat, friend, and I'll thank you to tell it that the greatest chef in Azeroth doesn't cook for demons." },
+          text = "Your demon keeps looking at my meat, friend, and I'll thank you to tell it that the greatest chef in Azeroth doesn't cook for demons." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest! You can bless my meat if you like, but I'll tell you now, it's already the finest in Azeroth, and no loa or Light could improve on it." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "A priest! Wonderful, you can tell everybody my meat is perfectly clean, because I swear on my cleaver it comes from honest beasts and not from anywhere a priest wouldn't like." },
@@ -909,7 +909,7 @@ P:NPC {
         { text = "Tell me about these chimaerok chops.", next = "chops", when = { minLevel = 55 } },
         { text = "Any tips for a fellow cook?", next = "cook", when = { profession = "Cooking" } },
         { text = "You seem to have no love for conjured food, Dirge.", next = "xmage", when = { class = "MAGE" } },
-        { text = "My imp only wants to admire your work. And your knives.", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "My demon only wants to admire your work. And your knives.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Do you ever cook for the hungry who can't pay?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Where does your meat come from in a drought, Dirge?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "What does the greatest living chef feed a warrior, Dirge?", next = "xwarcl", when = { class = "WARRIOR" } },
@@ -1084,7 +1084,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep him well away. Your eyebrows have suffered enough.", next = "BACK", reply = "Much obliged, friend, because my eyebrows have only just grown back, and I'd hate for them to go again before the auction.", fx = { align = { order = 1 } } },
-        { text = "He does what he likes. Move the kegs.", next = "BACK", reply = "Move the kegs? Pal, I'd sooner move the shop, and if your imp so much as sneezes near them, you're paying for the roof.", fx = { align = { order = -1 } } },
+        { text = "He does what he likes. Move the kegs.", next = "BACK", reply = "Move the kegs? Pal, I'd sooner move the shop, and if your demon so much as sneezes near them, you're paying for the roof.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1502,7 +1502,7 @@ P:NPC {
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "The Soulflayer, mon, Hakkar, who the Gurubashi fed with blood and who some of the Sandfury still whisper to in Zul'Farrak. A priest who listens to the wrong voice out here can find himself serving a god who was meant to stay dead." } },
+      lines = { { id = "xhcast_default", text = "The Soulflayer, mon, Hakkar, who the Gurubashi fed with blood and who some of the Sandfury still whisper to in Zul'Farrak. A priest who listens to the wrong voice out here can find {g:himself|herself} serving a god who was meant to stay dead." } },
       choices = {
         { text = "Then I'll pray to the loa who guard us, not those who feed.", next = "BACK", reply = "Smart priest, mon, and Yeh'kinya will tell you which loa dose be, so you don't knock on de wrong door.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A dead god's voice might still teach me something worth hearing.", next = "BACK", reply = "It might, mon, and it might teach you to bleed for it, so listen from far away and don't answer.", fx = { align = { light = -1 } } },
