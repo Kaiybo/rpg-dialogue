@@ -168,7 +168,7 @@ P:NPC {
         { text = "The Darkspear belong in the Horde, same as the orcs.", next = "BACK", reply = "Dat be right. Thrall said so himself.", fx = { align = { order = 1 } } },
         { text = "The trolls should look after themselves, not the orcs.", next = "BACK", reply = "Maybe. But we be here, mon. Go on now.", fx = { align = { order = -1 } } },
         { text = "What do you leave at the north gate?", next = "yfra_offering" },
-        { text = "You be a Darkspear too, mon. Talk to me.", next = "yfra_troll", when = { race = "Troll" } },
+        { text = "I'm Darkspear too. Talk to me.", next = "yfra_troll", when = { race = "Troll" } },
         { text = "What have the orcs stirred up?", next = "stirred" },
         { text = "How do the Darkspear find Ashenvale?", next = "ashenvale" },
         { text = "You do not seem busy.", next = "busy" },
@@ -787,7 +787,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I was an herbalist in Brill before the Plague. Death has improved my focus considerably." } },
+    background = { { id = "tp_bg", text = "I was a physician's assistant in Lordaeron before the Plague. Death has improved my focus considerably." } },
     cenarion_circle = { { id = "tp_cc", text = "Druids, who believe plants have feelings. I have dissected a great many plants and found none." } },
     _none = { { id = "tp_none", text = "That is not my field, and I do not guess outside it. Ask at Splintertree." } },
   },
