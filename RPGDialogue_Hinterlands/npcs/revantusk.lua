@@ -317,7 +317,7 @@ P:NPC {
       },
     },
     malkhor = {
-      lines = { { id = "mk_default", text = "My guard captain, and Huntsman Markhor's twin. The Vilebranch did not want him for any altar, so they killed him where he stood and fed him to their beasts, and his post be empty now." } },
+      lines = { { id = "mk_default", text = "My guard captain, and Huntsman Markhor's twin. The Vilebranch did not want him for any altar, so they killed him quick on that hill and fed him to their beasts, and his post be empty now." } },
       choices = {
         { text = "Who will take his post?", next = "malkhor_job" },
         { text = "Something else.", next = "BACK" },
@@ -443,7 +443,7 @@ P:NPC {
       { id = "fr_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You keep your word and you fight straight, mon, and dat be all a troll ask of a friend. You got mine, and you got my people's." },
     },
     never_told = {
-      { id = "nt_1", text = "I was de one who sent my mate to scout Jintha'Alor, mon, de night dey took him. My people think he went on his own, and I never told dem different." },
+      { id = "nt_1", text = "I was de one who sent my mate out to de gate, mon, de night dey came for him. My people think he went on his own, and I never told dem different." },
       { id = "nt_2", text = "Some nights I dream of de old Amani days, when de forest trolls were strong and nobody called us weak. Den I wake and remember why we left all dat behind." },
     },
     _gated = {
@@ -1987,7 +1987,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "If they mind, they've a funny way of showing it, because they keep the waves calm off this pier and send me nothing but small fry. I think that grouper has a spirit of its own, and it's the stubbornest one on the coast." } },
       choices = {
-        { text = "Be patient and respectful, and the sea will reward you.", next = "BACK", reply = "They do, aye, and I'll keep waiting. I've had a bite from her twice this spring, and the second time she took my best hook with her.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Be patient and respectful, and the sea will reward you.", next = "BACK", reply = "They do, aye, and I'll keep waiting. I've had a bite from it twice this spring, and the second time it took my best hook with it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Forget patience. Net the whole cove and be done with it.", next = "BACK", reply = "Net the cove, and the sea would net you back, I think. I'll stick with the line.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -2005,7 +2005,7 @@ P:NPC {
         { id = "h_night", when = { timeOfDay = "night" },
           text = "Wind riders sleep, the trolls sleep, and the grouper is somewhere out there laughing at me. Where do you need to go?" },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" },
-          text = "A mage, eh? Don't you dare freeze my pier, {class}, because that grouper is down there somewhere and I want him fair and square." },
+          text = "A mage, eh? Don't you dare freeze my pier, {class}, because that grouper is down there somewhere and I want it fair and square." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" },
           text = "You sneak up on an orc fishin', you get a hook in the ear, {class}. Sit down, and keep your shadow off the water." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior, and you want to fly somewhere and hit something, I'd wager. Lok'tar, but wait till I finish this cast, because the grouper is close today, and I can feel it in the line." },

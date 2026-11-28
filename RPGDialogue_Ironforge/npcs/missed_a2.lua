@@ -438,7 +438,7 @@ P:NPC {
       },
       choices = {
         { text = "Mail should be riveted properly, every link, even where nobody looks.", next = "BACK", reply = "Every link, aye, for the one ye skip is always the one the arrow finds.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Leave the links under the arm loose. Who'd ever look there?", next = "BACK", reply = "The orc with the spear would look there, and Olthran would have yer hide for sayin' it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Leave the links under the arm loose. Nobody ever looks there.", next = "BACK", reply = "The orc with the spear would look there, and Olthran would have yer hide for sayin' it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Every single ring?", next = "rings" },
         { text = "Why choose mail over plate?", next = "plate" },
         { text = "How do you and Olthran get along?", next = "olthran" },

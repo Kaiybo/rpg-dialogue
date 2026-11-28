@@ -158,7 +158,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, with a blade for skinning and a quiver for everything else. I can sharpen the one, but I don't make arrows, so don't ask." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf, and not a buckle of steel on you, so I expect you've come for directions rather than repairs." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "I mend blades and buckles, and I'll mend yours, but I won't mend whatever's following you about. Don't think I haven't seen it." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf with totems on {his} belt. I don't know what your spirits make of that armour, but I'd say it needs mending before it needs blessing." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf with totems on {g:his|her} belt. I don't know what your spirits make of that armour, but I'd say it needs mending before it needs blessing." },
       },
       again = {
         { id = "h_again", text = "What else? Talk over the hammer and I'll catch most of it." },

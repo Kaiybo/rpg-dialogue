@@ -1581,7 +1581,7 @@ P:NPC {
       },
     },
     nephew = {
-      lines = { { id = "ne_default", text = "That the Windshapers at Camp Gev'rek have more to learn than they expected, and that the tauren shamans are patient with them. He says the spirits there speak in deeper voices, whatever that means, and that the nights are very quiet without the wind." } },
+      lines = { { id = "nep_default", text = "That the Windshapers at Camp Gev'rek have more to learn than they expected, and that the tauren shamans are patient with them. He says the spirits there speak in deeper voices, whatever that means, and that the nights are very quiet without the wind." } },
       choices = {
         { text = "Does he want to come home?", next = "nephew2" },
         { text = "Something else.", next = "BACK" },

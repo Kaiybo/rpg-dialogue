@@ -761,7 +761,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "You could, I suppose, and they'd taste of nothing at all, like most things made by magic. A fish you've waited for tastes of the morning you spent on the bank, and no spell can cook that in." } },
       choices = {
         { text = "Some things should be earned the slow way.", next = "BACK", reply = "They should, and the fish taste better for it. Pick up a line.", fx = { align = { order = 1 } } },
-        { text = "Why wait, when a spell gets dinner on the table faster?", next = "BACK", reply = "Because a spell's dinner tastes of nothing, friend. Try it my way once.", fx = { align = { order = -1 } } },
+        { text = "Don't wait, when a spell gets dinner on the table faster.", next = "BACK", reply = "Because a spell's dinner tastes of nothing, friend. Try it my way once.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

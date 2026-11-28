@@ -55,7 +55,7 @@ P:NPC {
     },
     dw_elves2 = {
       lines = {
-        { id = "dw_elves2_default", text = "No' since Quel'Thalas left the Alliance after the war, an' no' many before that. I keep their bows on the wall an' their names in my head, which is more than their own kings did for us." },
+        { id = "dw_elves2_default", text = "Few enough since Quel'Thalas left the Alliance after the war, an' no' many before that. I keep their bows on the wall an' their names in my head, which is more than their own kings did for us." },
       },
       choices = {
         { text = "You sound bitter about it, Marek.", next = "BACK", reply = "Bitter? No, just old, an' I remember who stood wi' us. That's all a lodge like this is, a memory wi' a roof on it." },

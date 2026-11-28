@@ -239,7 +239,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Maybe, maybe not, I'd need to test it a hundred times! The mages say enchanting's a lesser craft, and they'd say the same of yours, so we'd be good company." } },
       choices = {
         { text = "An enchantment's worth comes from patient study, not shortcuts.", next = "BACK", reply = "Yes, exactly! A hundred tests, then a hundred more, and only then do you trust it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Why study runes when you can copy someone else's work?", next = "BACK", reply = "Because a copied rune fails the moment you need it most, and usually loudly.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Don't study runes when you can copy someone else's work.", next = "BACK", reply = "Because a copied rune fails the moment you need it most, and usually loudly.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Test it properly, Kitta. Careful work outlasts guesses.", next = "BACK", reply = "Ha, you sound like Theocritus! I'll test it, I promise, at least fifty times.", fx = { align = { order = 1 } } },
         { text = "Forget the tests. Try it and see what happens.", next = "BACK", reply = "That's how I learned most of what I know, and how I lost an eyebrow. I like you.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },

@@ -68,7 +68,7 @@ P:NPC {
       },
     },
     op_dragons_1 = {
-      lines = { { id = "op_dragons_r1", text = "The court is gratified to hear it from someone who doesn't sign {his} letters 'Magistrate'. Write it down, sign it, and I'll send it to the Keep with the rest." } },
+      lines = { { id = "op_dragons_r1", text = "The court is gratified to hear it from someone who doesn't sign {g:his|her} letters 'Magistrate'. Write it down, sign it, and I'll send it to the Keep with the rest." } },
       choices = { { text = "Something else, Magistrate.", next = "BACK" } },
     },
     op_dragons_2 = {

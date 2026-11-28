@@ -572,7 +572,7 @@ P:NPC {
   nodes = {
     dd_barnil_b = {
       lines = {
-        { id = "dd_barnil_b_a", text = "Writing about it? He's written a whole chapter, lad, and it's mostly about how the great cat moved through the grass, and very little about you. That's Hemet; the hunt's the story, and the hunter's only the one who was lucky enough to be there." },
+        { id = "dd_barnil_b_a", text = "Writing about it? He's written a whole chapter, {g:lad|lass}, and it's mostly about how the great cat moved through the grass, and very little about you. That's Hemet; the hunt's the story, and the hunter's only the one who was lucky enough to be there." },
       },
       choices = {
         { text = "That's how it should be. Bangalash deserves the chapter.", next = "dd_barnil_b2", fx = { align = { honor = 1 } } },
@@ -802,7 +802,7 @@ P:NPC {
       choices = {
         { text = "Come with me next time.", next = "fight_offer", fx = { affinity = 1, trait = { generous = 1 } } },
         { text = "The camp needs you here.", next = "BACK", reply = "It does, an' I'll stay as long as it does. A soldier knows where he's needed, even when he'd rather be elsewhere.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "You should fight where you choose, not where you're posted.", next = "BACK", reply = "Ach, ye sound like a young man wi' no sergeant tae shout at him. I chose this post, friend, an' I'll stand at it.", fx = { align = { order = -1 } } },
+        { text = "You should fight where you choose, not where you're posted.", next = "BACK", reply = "Ach, ye sound like a young {g:man|woman} wi' no sergeant tae shout at him. I chose this post, friend, an' I'll stand at it.", fx = { align = { order = -1 } } },
       },
     },
     fight_offer = {

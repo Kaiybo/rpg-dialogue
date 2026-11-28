@@ -1015,8 +1015,8 @@ P:NPC {
     goblins_op = {
       lines = { { id = "go_default", text = "I do, friend, though the grunts mutter that a tauren should not traffic with goblins. My suppliers are all goblins, so tell me honestly: what do you think of them?" } },
       choices = {
-        { text = "You make the best machines in Kalimdor. I respect that.", next = "go_respect", fx = { affinity = 2, opinion = { goblins = "respect" } } },
-        { text = "You'd sell the Horde's guns to the Alliance tomorrow.", next = "go_distrust", fx = { affinity = -1, opinion = { goblins = "distrust" } } },
+        { text = "They make the best machines in Kalimdor. I respect that.", next = "go_respect", fx = { affinity = 2, opinion = { goblins = "respect" } } },
+        { text = "They'd sell the Horde's guns to the Alliance tomorrow.", next = "go_distrust", fx = { affinity = -1, opinion = { goblins = "distrust" } } },
         { text = "Useful, as long as the coin flows our way.", next = "go_useful", fx = { opinion = { goblins = "useful" } } },
         { text = "You keep my quiver full, Kaja. I like goblins fine.", next = "go_fond", when = { class = "HUNTER" }, fx = { affinity = 2, opinion = { goblins = "fond" } } },
         { text = "Just browsing, Kaja.", next = "BACK" },
@@ -1027,15 +1027,15 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     go_distrust = {
-      lines = { { id = "god_default", text = "Tomorrow? No, the Alliance pays slowly and haggles hard, so it would be next week at the earliest. That is why I count every crate they bring me." } },
+      lines = { { id = "god_default", text = "Tomorrow? No, the Alliance pays slowly and haggles hard, so a goblin would wait until next week at the earliest. That is why I count every crate they bring me." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     go_useful = {
-      lines = { { id = "gou_default", text = "Useful is the word I would choose too, friend, and it flows both ways, because your gold is very useful to me as well." } },
+      lines = { { id = "gou_default", text = "Useful is the word I would choose too, friend, and it flows both ways, because your gold is very useful to them as well." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     go_fond = {
-      lines = { { id = "gof_default", text = "You hear that, everybody? A loyal customer! Next crate of shot's got your name on it, at full price, because I've got principles." } },
+      lines = { { id = "gof_default", text = "You hear that, everybody? A loyal customer! The next crate of shot has your name on it, friend, at full price, because I have principles." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     dwarves = {

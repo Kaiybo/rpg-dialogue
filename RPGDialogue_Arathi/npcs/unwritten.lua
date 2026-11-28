@@ -663,7 +663,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn Hammerfall to the ground, then.", next = "BACK", reply = "Aye, and we'd lose half our men doing it. Someday, maybe.", fx = { align = { honor = -1 } } },
-        { text = "You caged them. Can you blame them for hating you?", next = "BACK", reply = "No, I suppose I can't. Doesn't mean I'll lower my spear.", fx = { align = { honor = 1 } } },
+        { text = "You caged them. You can't blame them for hating you.", next = "BACK", reply = "No, I suppose I can't. Doesn't mean I'll lower my spear.", fx = { align = { honor = 1 } } },
       },
     },
     xdwarf = {

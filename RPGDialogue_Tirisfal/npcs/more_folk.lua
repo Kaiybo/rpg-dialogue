@@ -982,7 +982,7 @@ P:NPC {
       lines = { { id = "wi_default", text = "North as far as the fences at Garren's Haunt on a clear day, and east to where the road bends toward Brightwater Lake. On a clear night I can see the lanterns at the Scarlet tower away to the west, and I count them, for something to do." } },
       choices = {
         { text = "A soldier stands his post even when he's forgotten up here.", next = "BACK", reply = "I do, though I've had a great deal of time to wonder why. Thank you for reminding me.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If they've forgotten you, slip away. Who would ever notice?", next = "BACK", reply = "I've thought of it, more than once. The trouble is, Zygand never forgets anyone.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If they've forgotten you, slip away. Nobody would ever notice.", next = "BACK", reply = "I've thought of it, more than once. The trouble is, Zygand never forgets anyone.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How many lanterns?", next = "window2" },
         { text = "Something else.", next = "BACK" },
       },

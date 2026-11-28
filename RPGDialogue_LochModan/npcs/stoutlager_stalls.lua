@@ -279,7 +279,7 @@ P:NPC {
       },
       choices = {
         { text = "A good merchant keeps a secret.", next = "BACK", reply = "It does, an' it keeps a customer too. I'll take my guess tae the grave, or at least tae the next harvest.", fx = { align = { honor = 1 } } },
-        { text = "Tell me your guess anyway.", next = "BACK", reply = "An' lose my best spice buyer? No' a chance, friend. He'd hear it was me by suppertime.", fx = { align = { honor = -1 } } },
+        { text = "Tell me your guess anyway.", next = "BACK", reply = "An' lose my best spice buyer? No' a chance, friend. She'd hear it was me by suppertime.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -412,7 +412,7 @@ P:NPC {
     },
     vb_serious = {
       lines = {
-        { id = "vb_serious_1", text = "Aye, an' I'm the one who fires blunderbusses indoors. The mountaineers say the spiders are comin' down from the hills north o' town, an' they'll no' stop till somethin' stops them, so mind yerself." },
+        { id = "vb_serious_1", text = "Aye, an' I'm the one who fires blunderbusses indoors. The mountaineers say the spiders are comin' down from the hills west o' town, an' they'll no' stop till somethin' stops them, so mind yerself." },
       },
       choices = {
         { text = "I'll mind myself.", next = "BACK" },
@@ -605,7 +605,7 @@ P:NPC {
       },
       choices = {
         { text = "A family craft is worth keeping alive.", next = "BACK", reply = "It is, an' that's why I keep payin' for the root. My mother would turn in her grave if the red died wi' me.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Find a new colour. Times change.", next = "BACK", reply = "A new colour? Ye might as well tell me tae change my name. My grandmother dyed that red in Dun Morogh, an' it'll stay red.", fx = { align = { order = -1 } } },
+        { text = "Find a new colour. Times change.", next = "BACK", reply = "A new colour? Ye might as well tell me tae change my name. My mother dyed that red in Ironforge, an' it'll stay red.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

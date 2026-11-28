@@ -31,7 +31,7 @@ P:Pool {
     { id = "n_wr_dwarf_if", cat = "class", when = { class = "WARRIOR", race = "Dwarf", zone = "Ironforge" },
       text = "Another shield for the Military Ward, by the look of ye. Report to the Hall of Arms before ye go wandering off to Loch Modan, {g:lad|lass}; the Dun Algaz watch could use every axe it can get." },
     { id = "n_wr_wildhammer", cat = "origin", when = { class = "WARRIOR", origin = "dwarf_wildhammer_kin" },
-      text = "Ye talk like a Wildhammer, and ye carry that axe like ye'd sooner throw it. Keep it in yer hand while ye're in the city, for the Bronzebeards have long memories about the War of the Three Hammers." },
+      text = "You talk like a Wildhammer, and you carry that axe like you'd sooner throw it. Keep it in your hand while you're in the city, for the Bronzebeards have long memories about the War of the Three Hammers." },
     { id = "n_wr_human", cat = "class", when = { class = "WARRIOR", race = "Human", zone = "Stormwind City" },
       text = "You've the stance of someone who drilled in the Old Town barracks, {g:sir|ma'am}. If you're after Harry Burlguard, he's in the Pig and Whistle as usual, teaching recruits how to lose a fight to a drunk." },
     { id = "n_wr_gnome", cat = "class", when = { class = "WARRIOR", race = "Gnome", zone = "Ironforge" },
@@ -195,7 +195,7 @@ P:Pool {
   id = "war_flightmaster_alliance", role = "flightmaster", faction = "Alliance",
   notice = {
     { id = "n_wr_wildhammer", cat = "origin", when = { class = "WARRIOR", origin = "dwarf_wildhammer_kin" },
-      text = "Ye'll have flown gryphons at Aerie Peak, I'd wager, and these birds can smell it on ye. They'll fly ye straighter than they'd fly any Bronzebeard, and don't tell my cousins I said so." },
+      text = "You'll have flown gryphons at Aerie Peak, I'd wager, and these birds can smell it on you. They'll fly you straighter than they'd fly any Bronzebeard, and don't tell Ironforge I said so." },
     { id = "n_wr_battered", cat = "gear", when = { class = "WARRIOR", durability = BATTERED },
       text = "You're going up on one of my birds looking like that? If a strap snaps over the mountains, the gryphon won't circle back to pick up the pieces." },
     { id = "n_wr_plate", cat = "class", when = { class = "WARRIOR", minLevel = 40 },

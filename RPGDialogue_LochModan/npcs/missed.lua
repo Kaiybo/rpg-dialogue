@@ -637,7 +637,7 @@ P:NPC {
     },
     db_help = {
       lines = {
-        { id = "db_help_1", text = "Would ye? They come down from the hills north o' town, an' they're thick as my arm, wi' eyes that catch the lamplight. If ye clear a few, I'll sleep a night through for the first time since spring." },
+        { id = "db_help_1", text = "Would ye? They come down from the hills west o' town, an' they're thick as my arm, wi' eyes that catch the lamplight. If ye clear a few, I'll sleep a night through for the first time since spring." },
       },
       choices = {
         { text = "I'll clear them for you, Dakk.", next = "BACK", fx = { affinity = 1 } },

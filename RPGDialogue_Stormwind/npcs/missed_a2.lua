@@ -518,7 +518,7 @@ P:NPC {
         { id = "x_stance_l0", text = "Harmless? I like to think so, though Joachim reckons each free drink I promise costs him a customer's good temper." },
       },
       choices = {
-        { text = "Your promises bring people in. Where's the harm?", next = "BACK", reply = "That's what I tell him, and he never listens.", fx = { align = { honor = -1 } } },
+        { text = "Your promises bring people in. There's no harm in that.", next = "BACK", reply = "That's what I tell him, and he never listens.", fx = { align = { honor = -1 } } },
         { text = "You shouldn't promise what isn't yours to give.", next = "BACK", reply = "Ah, a stern one, and my brother would like you.", fx = { align = { honor = 1 } } },
       },
     },
