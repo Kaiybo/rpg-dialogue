@@ -925,7 +925,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_rescue", when = { questDone = TODO_QUEST("Rescue From Jaedenar") }, text = "Jessir Moonbow came through the Sanctuary yesterday with her friend Arko'narin beside her, and she told me who had brought her out of Jaedenar. Ten thousand years, and I still find myself surprised by kindness." },
+        { id = "h_dd_rescue", when = { questDone = TODO_QUEST("Rescue From Jaedenar") }, text = "Jessir Moonbow came through the Sanctuary yesterday, and she told me who had brought her friend Arko'narin out of Jaedenar. Ten thousand years, and I still find myself surprised by kindness." },
         { id = "h_magecl", when = { class = "MAGE" },
           text = "A mage. I spent a morning watching one clean flower by the road, and I'd wager you've spent mornings watching stranger things, so perhaps we're more alike than we look." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" },
