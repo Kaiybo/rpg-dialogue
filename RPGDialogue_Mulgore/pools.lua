@@ -29,7 +29,7 @@ P:Pool {
     { id = "ybloodh_l2", when = { class = "DRUID" }, text = "A druid! The kodo are calmer when your kind walk among them. Stay a while, if you can." },
     { id = "ybloodh_l3", when = { race = "Orc" }, text = "Friend of Thrall, friend of Mulgore. The Warchief's people are welcome by our fires." },
   },
-  choices = { { text = "Thank you, Brave.", next = "END", fx = { standing = { bloodhoof = 1 } } } , { text = "Drive the goblins out before they take more land.", next = "END", reply = "Many of us want to. Baine says patience, and we listen to Baine.", fx = { align = { honor = 1 } } }, { text = "Trade with the goblins. Their coin can help the village.", next = "END", reply = "Some do. But the trees remember who cut them, and so do we.", fx = { align = { honor = -1 } } }, { text = "What news from Thunder Bluff?", next = "END", reply = "Cairne is well, the lifts still run, and the Grimtotem keep to themselves on Spirit Rise. Mostly." } },
+  choices = { { text = "Thank you, Brave.", next = "END", fx = { standing = { bloodhoof = 1 } } } , { text = "Drive the goblins out before they take more land.", next = "END", reply = "Many of us want to. Baine says patience, and we listen to Baine.", fx = { align = { honor = 1 } } }, { text = "Trade with the goblins. Their coin can help the village.", next = "END", reply = "Some do. But the trees remember who cut them, and so do we.", fx = { align = { honor = -1 } } }, { text = "What news from Thunder Bluff?", next = "END", reply = "Cairne is well, the lifts still run, and the Grimtotem keep to themselves on Elder Rise. Mostly." } },
   topics = {
     venture_company = { { id = "ybloodh_tp_venture_company", text = "The Venture Company digs and cuts and leaves nothing behind. They are the worst neighbours a village could have." } },
     palemane = { { id = "ybloodh_tp_palemane", text = "The Palemane gnolls steal and run. Brave Rainchaser tracks them better than anyone." } },
@@ -70,7 +70,7 @@ P:Pool {
     { text = "Hunt the quilboar back into the hills.", next = "END", reply = "So the hunters say, and so they do, every season.", fx = { align = { honor = 1 } } },
     { text = "Guard the young, but don't hunt for vengeance.", next = "END", reply = "Wise words. Vengeance never filled a tauren's belly.", fx = { align = { honor = -1 } } },
     { text = "Earth Mother keep you.", next = "END", fx = { standing = { narache = 1 } } },
-   { text = "What happened to the Greatmother?", next = "END", reply = "Greatmother Hawkwind fell to the quilboar raiders, and the whole camp mourned. Her son Grull keeps her memory, and her bow." } },
+   { text = "What happened to the Greatmother?", next = "END", reply = "Greatmother Hawkwind fell to the quilboar raiders, and the whole camp mourned. Her grandson Grull keeps her memory, and her bow." } },
   topics = {
     grull = { { id = "ynarach_tp_grull", text = "Grull Hawkwind sets the Rite of Strength. Do not argue with him, he enjoys it too much." } },
     red_cloud_mesa = { { id = "ynarach_tp_red_cloud_mesa", text = "Red Cloud Mesa is the first land every young tauren learns. It holds Camp Narache, and the old bones." } },

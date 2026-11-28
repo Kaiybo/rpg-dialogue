@@ -102,7 +102,7 @@ P:NPC {
         { id = "wh_default", text = "Beyond this gulch is Ashenvale, and the Warsong orcs have been felling it since they first came to these lands. The Lumber Mill at the far end feeds their camps, and every log that leaves it is an ancient tree that will never grow again." },
       },
       choices = {
-        { text = "Their warchief's father killed Cenarius, I've heard.", next = "why_grom" },
+        { text = "Their old chieftain Hellscream killed Cenarius, I've heard.", next = "why_grom" },
         { text = "Something else, Sentinel.", next = "BACK" },
       },
     },

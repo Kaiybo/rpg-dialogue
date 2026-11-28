@@ -66,7 +66,7 @@ P:NPC {
       },
       choices = {
         { text = "Then he'll come back for you too.", next = "BACK" },
-        { text = "Ask you something else, Drull.", next = "BACK" },
+        { text = "Let me ask you something else, Drull.", next = "BACK" },
       },
     },
     d2_synd = {
@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "Wait. Help is coming.", next = "BACK", reply = "Then I will wait, though I will keep counting. Counting is cheaper than hope." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_thrall = {
@@ -333,7 +333,7 @@ P:NPC {
       },
       choices = {
         { text = "Then nothing here is permanent.", next = "BACK", reply = "I pray you're right. I've prayed that every night for a year." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_window = {
@@ -490,7 +490,7 @@ P:NPC {
       },
       choices = {
         { text = "She'd want to know, I think.", next = "BACK", reply = "Maybe she would. You'll forgive me if I don't send you to tell her." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_raven = {

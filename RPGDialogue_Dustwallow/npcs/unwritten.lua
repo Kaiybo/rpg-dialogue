@@ -1637,7 +1637,7 @@ P:NPC {
     },
   },
   topics = {
-    vanhowzen = { { id = "tp_xvanhowzen", text = "My teacher. He's stern, but every soldier in Theramore owes her a scar that healed clean." } },
+    vanhowzen = { { id = "tp_xvanhowzen", text = "My teacher. He's stern, but every soldier in Theramore owes him a scar that healed clean." } },
     first_aid = { { id = "tp_xfirst_aid", text = "Pressure, clean water, tight wraps. I'm learning, slowly." } },
    
     _none = { { id = "tp_none", text = "Oh, I wouldn't know about that. Ask my teacher at the infirmary; he knows everything, or at least he sounds like he does." } },

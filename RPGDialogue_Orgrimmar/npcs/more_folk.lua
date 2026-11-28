@@ -960,7 +960,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     herb = {
-      lines = { { id = "he_default", text = "They're different in the one way that matters, which is that a herb you've mistaken leaves you with a bad poultice and a mushroom you've mistaken leaves you dead. Jandi up in the Drag knows her leaves. If you find anything with a cap, bring it to me before you taste it." } },
+      lines = { { id = "he_default", text = "They're different in the one way that matters, which is that a herb you've mistaken leaves you with a bad poultice and a mushroom you've mistaken leaves you dead. Jandi in the Valley of Spirits knows her leaves. If you find anything with a cap, bring it to me before you taste it." } },
       choices = { { text = "I'll bring it to you first. Something else.", next = "BACK" } },
     },
     forsaken = {

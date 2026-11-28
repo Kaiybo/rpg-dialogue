@@ -490,7 +490,7 @@ P:NPC {
     },
     students = {
       lines = {
-        { id = "students_d", text = "Lanka Farshot sends me her hunters once they can hit what they aim at, because she says a hunter who cannot dress a kill has only done half the work. Grull Hawkwind sends the rest, usually with a carcass already going stiff." },
+        { id = "students_d", text = "Lanka Farshot sends me his hunters once they can hit what they aim at, because he says a hunter who cannot dress a kill has only done half the work. Grull Hawkwind sends the rest, usually with a carcass already going stiff." },
       },
       choices = {
         { text = "And the other junior trainers?", next = "students_others" },
@@ -832,7 +832,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     leaders = {
-      lines = { { id = "l_default", text = "Chief Hawkwind, who was a great hunter before her hooves grew old, and Grull Hawkwind, her son, who sets the hunts. Seer Ravenfeather tends the spirits, and Brave Windfeather watches the high ground, and the rest of us do as we're told." } },
+      lines = { { id = "l_default", text = "Chief Hawkwind, who was a great hunter before his hooves grew old, and Grull Hawkwind, his son, who sets the hunts. Seer Ravenfeather tends the spirits, and Brave Windfeather watches the high ground, and the rest of us do as we're told." } },
       choices = {
         { text = "And Cairne?", next = "cairne" },
         { text = "Something else.", next = "BACK" },

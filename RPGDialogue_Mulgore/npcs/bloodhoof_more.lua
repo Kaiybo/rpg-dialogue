@@ -629,7 +629,7 @@ P:NPC {
       },
     },
     ko_die = {
-      lines = { { id = "kod_default", text = "They walk to the graveyard in the Barrens, the old ones, and lie down among their ancestors. The Kolkar and the hunters of other peoples go there to take their bones, and I do not speak of those hunters kindly." } },
+      lines = { { id = "kod_default", text = "They walk to the graveyard in Desolace, the old ones, and lie down among their ancestors. The Kolkar and the hunters of other peoples go there to take their bones, and I do not speak of those hunters kindly." } },
       choices = {
         { text = "Nor should you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Have you seen the graveyard yourself?", next = "ko_grave" },

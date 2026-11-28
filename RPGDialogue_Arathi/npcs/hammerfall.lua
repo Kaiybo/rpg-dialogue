@@ -331,7 +331,7 @@ P:NPC {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "Darkspear blood, like mine. The Witherbark down the hill be no cousins of ours, so don't you go feelin' sorry for them." },
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
-      text = "The spirits be pullin' back from you, mon, like a cat from a hot stone, and the ground here was quiet before you came. Torgan don't judge you for it, but Torgan feel it, and the spirits feel it worse." },
+      text = "The spirits be pullin' back from you, mon, like a cat from a hot stone, and the ground here was quiet before you came. Tor'gan don't judge you for it, but Tor'gan feel it, and the spirits feel it worse." },
   },
 
   start = "hello",

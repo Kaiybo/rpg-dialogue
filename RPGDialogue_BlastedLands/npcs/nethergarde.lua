@@ -547,7 +547,7 @@ P:NPC {
     },
     op_arc_danger = {
       lines = {
-        { id = "opad_default", text = "Locked away? Well, I suppose that's what Nethergarde is, really, a very large lock on a very large door. I don't agree with you, but I'll admit I sleep better knowing someone holds the key." },
+        { id = "opad_default", text = "Dangerous, you think? Well, I suppose that's what Nethergarde is, really, a very large lock on a very large door. I don't agree with you, but I'll admit I sleep better knowing someone holds the key." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -1060,7 +1060,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "As real as yer fireballs, though it doesnae make as pretty a noise. The Watchers measure the Portal wi' crystals an' charts, an' I ask the smoke what it's seen, an' half the time we get the same answer, though I'll no' tell them that." } },
       choices = {
         { text = "Chants or charts, whatever works should be used.", next = "BACK", reply = "Aye, whatever works, an' I'm glad ye see it. Chants or charts, the Portal doesnae care.", fx = { align = { order = -1 } } },
-        { text = "Proper study beats chanting, Thadius. Respectfully.", next = "BACK", reply = "Respectfully, he says! Ye're a polite one for a mage, an' I'll grant ye study has its place. But so does a good chant.", fx = { align = { order = 1 } } },
+        { text = "Proper study beats chanting, Thadius. Respectfully.", next = "BACK", reply = "Respectfully, {g:he|she} says! Ye're a polite one for a mage, an' I'll grant ye study has its place. But so does a good chant.", fx = { align = { order = 1 } } },
         { text = "Something else, Thadius.", next = "BACK" },
       },
     },

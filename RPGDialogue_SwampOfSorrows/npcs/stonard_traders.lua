@@ -408,7 +408,7 @@ P:NPC {
     w8_frg2 = {
       lines = {
         { id = "w8_frg2_a", text = "It hangs over the forge, ugly and bent, and I'd not trade it for the Great Axe and all the gold in Booty Bay. Every blade on this rack was shaped by a hand that remembers being chained, and that's why I make them well." },
-        { id = "w8_frg2_orc", when = { race = "Orc" }, text = "Then you know why I make them well. Take the blade you need, brother, and if you ever have a hammer of your own from those days, hang it where you'll see it every morning." },
+        { id = "w8_frg2_orc", when = { race = "Orc" }, text = "Then you know why I make them well. Take the blade you need, {g:brother|sister}, and if you ever have a hammer of your own from those days, hang it where you'll see it every morning." },
       },
       choices = {
         { text = "Lok'tar, Hartash.", next = "BACK" },

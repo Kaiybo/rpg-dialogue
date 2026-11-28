@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "You can see me? Then hear me, mortal, for I have waited so long for someone to listen." },
     { id = "g_crystal", when = { questActive = TODO_QUEST("Tormented By the Past") }, text = "That light you carry... the crystal of Zin-Malor. Bring it closer, please. I have not seen it whole since I died." },
-    { id = "g_wynd", when = { questActive = TODO_QUEST("Remorseful Highborne") }, text = "Go to Wynd Nightchaser at Starfall. Let her decide what becomes of the crystal, and of us." },
+    { id = "g_wynd", when = { questActive = TODO_QUEST("Remorseful Highborne") }, text = "Go to Wynd Nightchaser at Starfall. Let him decide what becomes of the crystal, and of us." },
   },
   start = "hello",
   nodes = {
@@ -177,7 +177,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     xkin = {
-      lines = { { id = "xkin_default", text = "Dun Morogh, born and bred, so I know cold, lad. But this Winterspring cold is a different beast. It gets into your beard and argues with ye. Sit down and warm yerself!" } },
+      lines = { { id = "xkin_default", text = "Dun Morogh, born and bred, so I know cold, {g:lad|lass}. But this Winterspring cold is a different beast. It gets into your beard and argues with ye. Sit down and warm yerself!" } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
 
@@ -224,7 +224,7 @@ P:NPC {
     jaron = {
       lines = { { id = "ja_default", text = "Because Jaron likes the cold more than any sane dwarf ought to, and because the ruins are full of angry ghosts. I'll dig a nice warm tunnel any day, but I'll not argue with a banshee." } },
       choices = {
-        { text = "Somebody has to face those ghosts.", next = "BACK", reply = "Aye, and that somebody can be you, lad.", fx = { align = { honor = 1 } } },
+        { text = "Somebody has to face those ghosts.", next = "BACK", reply = "Aye, and that somebody can be you, {g:lad|lass}.", fx = { align = { honor = 1 } } },
         { text = "Staying warm is the smarter choice.", next = "BACK", reply = "Ha! A dwarf after my own heart.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -251,7 +251,7 @@ P:NPC {
     },
     ybest = {
       lines = {
-        { id = "yybest_v0", when = { race = "Dwarf" }, text = "A silver comb wi' moonstones, from a drowned house. Dinnae tell the League, kinsman. I mean tae leave it by the water for the weepin' lady." },
+        { id = "yybest_v0", when = { race = "Dwarf" }, text = "A silver comb wi' moonstones, from a drowned house. Dinnae tell the League, {g:kinsman|kinswoman}. I mean tae leave it by the water for the weepin' lady." },
         { id = "yybest_d", text = "A wee silver comb wi' moonstones in it, from a drowned house by the lake. I'll nae sell it. Some night I'll leave it by the water for the weepin' lady, an' maybe she'll stop weepin'." },
       },
       choices = {
@@ -315,14 +315,14 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Umaron Stragarelm, at your service, though I don't actually provide any services. I'm here for the cartel, keepin' an eye on who buys what and who's selling it cheap." },
+        { id = "h_default", key = true, text = "Umaron Stragarelm, at your service, though I don't actually provide any services. I'm here for the Cartel, keepin' an eye on who buys what and who's selling it cheap." },
       },
       again = {
         { id = "h_again", text = "What else you wanna know, pal?" },
         { id = "h_again2", text = "Still here? Good. Talk's cheap, so let's have some." },
       },
       choices = {
-        { text = "What does the cartel want with you here?", next = "xcartel" },
+        { text = "What does the Cartel want with you here?", next = "xcartel" },
         { text = "What's the biggest deal you've seen here?", next = "xdeal" },
         { text = "Do you ever leave the town?", next = "xleave" },
         { text = "Got any tips for a fellow goblin?", next = "xgoblin", when = { race = "Goblin" } },
@@ -403,7 +403,7 @@ P:NPC {
   topics = {
     cartel = { { id = "ytp_cartel", text = "The Steamwheedle Cartel keeps the peace in Everlook. Peace is profitable." } },
     everlook = { { id = "ytp_everlook", text = "Everlook is a Steamwheedle town. Neutral ground, high prices, good profits." } },
-    steamwheedle = { { id = "tp_xsteam", text = "The cartel. Everlook, Gadgetzan, Booty Bay and Ratchet. Neutral, profitable, and always watchin'." } },
+    steamwheedle = { { id = "tp_xsteam", text = "The Cartel. Everlook, Gadgetzan, Booty Bay and Ratchet. Neutral, profitable, and always watchin'." } },
     timbermaw = { { id = "tp_xtimbermaw", text = "Furbolgs who still have their wits. Good traders, if you've made friends first." } },
   },
 }
@@ -636,7 +636,7 @@ P:NPC {
     },
     ybuilt = {
       lines = {
-        { id = "yybuilt_v0", when = { race = "NightElf" }, text = "Our foremothers, sister, before the Sundering. They built small shrines along the paths so no traveller walked far from Elune's light. We have forgotten most of them." },
+        { id = "yybuilt_v0", when = { race = "NightElf" }, text = "Our foremothers, {g:brother|sister}, before the Sundering. They built small shrines along the paths so no traveller walked far from Elune's light. We have forgotten most of them." },
         { id = "yybuilt_d", text = "Priestesses of old, before the Sundering, when Winterspring was a green valley called by another name. They built small shrines along the paths, so travellers would never walk far from Elune's light." },
       },
       choices = {

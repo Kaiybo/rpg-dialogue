@@ -375,7 +375,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Perhaps, if anyone knew what it was, and nobody in the Sepulcher does. I watch Pyrewood every night, druid, and I've seen a woman bolt her shutters at dusk and a worgen climb out of the same window an hour later." } },
       choices = {
         { text = "Then the villagers deserve mercy, if it can be found.", next = "BACK", reply = "If it can be found, yes, and I'd welcome it. Bring me something better than fire.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then the village is the danger, and it should burn.", next = "BACK", reply = "You sound like the High Executor, and she may be right. I'd like to be sure first.", fx = { align = { light = -1 } } },
+        { text = "Then the village is the danger, and it should burn.", next = "BACK", reply = "You sound like the High Executor, and he may be right. I'd like to be sure first.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

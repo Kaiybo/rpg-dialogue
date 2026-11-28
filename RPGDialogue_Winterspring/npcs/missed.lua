@@ -359,7 +359,7 @@ P:NPC {
     },
     yhome = {
       lines = {
-        { id = "yyhome_v0", when = { race = "NightElf" }, text = "I left before Teldrassil was finished, sister, and have not been back. The snow suits me. Here the stars are close enough to touch, as they were in the old forests." },
+        { id = "yyhome_v0", when = { race = "NightElf" }, text = "I left before Teldrassil was finished, {g:brother|sister}, and have not been back. The snow suits me. Here the stars are close enough to touch, as they were in the old forests." },
         { id = "yyhome_d", text = "I left Darnassus before the tree was finished, and I have not been back. The snow suits me better than the new city. Here the stars are close enough to touch." },
       },
       choices = {

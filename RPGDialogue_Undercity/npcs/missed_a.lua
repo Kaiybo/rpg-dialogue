@@ -520,7 +520,7 @@ P:NPC {
       },
       choices = {
         { text = "I might.", next = "BACK", reply = "Then you're wiser than most captains. Buy iron before the next push." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_strange = {

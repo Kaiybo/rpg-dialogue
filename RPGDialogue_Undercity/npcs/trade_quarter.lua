@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "Tough little creatures.", next = "BACK", reply = "Tougher than any of us. That's the whole point of them." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_names = {

@@ -200,7 +200,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "why_default", text = "Because nobody else would, pal, which means no competition and a captive market. The supply wagons come up from the Barrens once a week, if the Stromgarde patrols don't get 'em first." } },
+      lines = { { id = "why_default", text = "Because nobody else would, pal, which means no competition and a captive market. The supply wagons come up from Tarren Mill once a week, if the Stromgarde patrols don't get 'em first." } },
       choices = {
         { text = "Do the patrols often get them?", next = "patrols" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -355,7 +355,7 @@ P:NPC {
       },
     },
     burned = {
-      lines = { { id = "burned_default", text = "Once by ogres, once by a Syndicate thug who didn't like my prices. I rebuilt both times, because a goblin who quits is a goblin with no income." } },
+      lines = { { id = "burned_default", text = "Once by Syndicate torches, once by my own cook fire. I rebuilt both times, because a goblin who quits is a goblin with no income." } },
       choices = {
         { text = "One more thing, then.", next = "BACK" },
       },
@@ -712,7 +712,7 @@ P:NPC {
     w2_hides2 = {
       lines = {
         { id = "w2_hides2_l", text = "Water is the hardest, for the land here is dry and bloody. I take the hides of the crocolisks at Faldir's Cove, on the coast, and I thank the water spirits each time. They have not yet refused me." },
-        { id = "w2_hides2_l1", when = { race = "Tauren" }, text = "Water is the hardest here, as you would guess, for this land is not the Gold Road. I take crocolisk hides from Faldir's Cove and I thank the water spirits each time, as my mother taught us both." },
+        { id = "w2_hides2_l1", when = { race = "Tauren" }, text = "Water is the hardest here, as you would guess, for this land is not the Gold Road. I take crocolisk hides from Faldir's Cove and I thank the water spirits each time, as our mothers taught us both." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

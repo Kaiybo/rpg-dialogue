@@ -1579,7 +1579,7 @@ P:NPC {
     yrest = {
       lines = {
         { id = "ybpained1", text = "When the Lady sleeps, I sit by her door and watch the stairs. It is rest enough. My people do not need as much sleep as yours, and the night is when I hear best." },
-        { id = "ybpained2", when = { race = "NightElf" }, text = "You know how it is, sister. The night is ours, and Elune watches with me." },
+        { id = "ybpained2", when = { race = "NightElf" }, text = "You know how it is, {g:brother|sister}. The night is ours, and Elune watches with me." },
       },
       choices = {
         { text = "Guarding the Lady is an honor.", next = "BACK", reply = "It is. I would give my life for her.", fx = { align = { order = 1 } } },

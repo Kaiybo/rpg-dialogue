@@ -357,7 +357,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. The marsh has been kind to your hands; I can see you have learned to gather with care." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. Touch nothing on the drying racks, and we will have no quarrel." },
-    { id = "g_default", text = "Ishnu-alah, traveler. Mind the bundles by the door, they're still drying." },
+    { id = "g_default", text = "Ishnu-alah, traveller. Mind the bundles by the door, they're still drying." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned, and your hands smell of swamp. Good, that means you've been working." },
   },
 
@@ -632,7 +632,7 @@ P:NPC {
       },
     },
     trouble = {
-      lines = { { id = "tr_default", text = "Leeches, foot rot an' the smell o' raptor on the wind, which sets the ponies kickin' all night. An' every time the Dragonmaw's dragons fly over, I lose a day's work calmin' them down." } },
+      lines = { { id = "tr_default", text = "Leeches, foot rot an' the smell o' raptor on the wind, which sets the ponies kickin' all night. An' every time the Dragonmaw's war drums sound from the hills, I lose a day's work calmin' them down." } },
       choices = { { text = "Something else.", next = "BACK", fx = { learn = { "dragonmaw" } } } },
     },
   },

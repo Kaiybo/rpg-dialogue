@@ -206,7 +206,7 @@ P:NPC {
     y_walls = {
       lines = {
         { id = "y_walls_d", text = "Human walls, in the Second War, with a ram and later with my own axe. I broke the gate at a keep in Hillsbrad, and I watched what the Horde did after. I have not broken anything since but bread." },
-        { id = "y_walls_orc", when = { race = "Orc" }, text = "Human walls, brother, in the Second War. I broke a gate in Hillsbrad and watched what came after. You know what the old Horde was. I break nothing now but bread." },
+        { id = "y_walls_orc", when = { race = "Orc" }, text = "Human walls, {g:brother|sister}, in the Second War. I broke a gate in Hillsbrad and watched what came after. You know what the old Horde was. I break nothing now but bread." },
       },
       choices = {
         { text = "Do you regret what came after?", next = "y_regret" },

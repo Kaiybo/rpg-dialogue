@@ -301,7 +301,7 @@ P:NPC {
       },
       choices = {
         { text = "So it worked by accident?", next = "w2_perfect2" },
-        { text = "Gigget's a good business partner.", next = "BACK" },
+        { text = "Lucky accidents count. Something else.", next = "BACK" },
       },
     },
     w2_perfect2 = {
@@ -310,7 +310,7 @@ P:NPC {
         { id = "w2_perfect2_l1", when = { race = "Gnome" }, text = "Every gnome knows that engineering is a series of fortunate accidents, documented afterward to look like intention. I've written it on the inside of my toolbox lid, right under my Gnomeregan guild number." },
       },
       choices = {
-        { text = "Gigget's a good business partner.", next = "BACK" },
+        { text = "Lucky accidents count. Something else.", next = "BACK" },
       },
     },
     hello = {

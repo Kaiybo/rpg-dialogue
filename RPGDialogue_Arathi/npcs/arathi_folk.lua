@@ -373,7 +373,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do you get the spirits?", next = "w2_tools2" },
-        { text = "A good student is hard to lose. Something else.", next = "BACK" },
+        { text = "Clean wounds, then. Something else.", next = "BACK" },
       },
     },
     w2_tools2 = {
@@ -381,7 +381,7 @@ P:NPC {
         { id = "w2_tools2_l", text = "Kosco Copperpinch sells me his worst rum by the barrel, and I don't let anyone drink it. He thinks I have a terrible habit. I let him think so, since it keeps the price down." },
       },
       choices = {
-        { text = "A good student is hard to lose. Something else.", next = "BACK" },
+        { text = "Clean wounds, then. Something else.", next = "BACK" },
       },
     },
     hello = {
@@ -532,7 +532,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't anything steal them?", next = "w2_fresh2" },
-        { text = "That's a good man's choice.", next = "BACK" },
+        { text = "Fair enough. Something else.", next = "BACK" },
       },
     },
     w2_fresh2 = {
@@ -540,7 +540,7 @@ P:NPC {
         { id = "w2_fresh2_l", text = "The buzzards try, an' I've a sling for them. Once a Witherbark scout tried, an' I've a cleaver for them. He's no' been back, an' I think he's told his friends, for the buzzards are all that come now." },
       },
       choices = {
-        { text = "That's a good man's choice.", next = "BACK" },
+        { text = "Fair enough. Something else.", next = "BACK" },
       },
     },
     w2_how = {
@@ -549,7 +549,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you been paid since?", next = "w2_how2" },
-        { text = "That's a good man's choice.", next = "BACK" },
+        { text = "Fair enough. Something else.", next = "BACK" },
       },
     },
     w2_how2 = {
@@ -557,7 +557,7 @@ P:NPC {
         { id = "w2_how2_l", text = "Once, at midsummer, an' in Stromgarde coin, which spends nowhere but here. I've a box o' it under my cot. When the war's won I'll have it melted down for a new cleaver an' call it square." },
       },
       choices = {
-        { text = "That's a good man's choice.", next = "BACK" },
+        { text = "Fair enough. Something else.", next = "BACK" },
       },
     },
     hello = {
@@ -853,7 +853,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Drum Fel ever help?", next = "w2_late2" },
-        { text = "Bandages keep the fort alive.", next = "BACK" },
+        { text = "Fair enough. Something else.", next = "BACK" },
       },
     },
     w2_late2 = {
@@ -861,7 +861,7 @@ P:NPC {
         { id = "w2_late2_l", text = "Once he sent three grunts to find a lost wagon, and they came back with the wagon and an ogre's head. The ogre had eaten the salt. I charged the fort for the salt anyway, and Drum paid, laughing." },
       },
       choices = {
-        { text = "Bandages keep the fort alive.", next = "BACK" },
+        { text = "Fair enough. Something else.", next = "BACK" },
       },
     },
     w2_count = {
@@ -870,7 +870,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever beat her at it?", next = "w2_count2" },
-        { text = "Bandages keep the fort alive.", next = "BACK" },
+        { text = "Fair enough. Something else.", next = "BACK" },
       },
     },
     w2_count2 = {
@@ -878,7 +878,7 @@ P:NPC {
         { id = "w2_count2_l", text = "Once. She caught me shorting her by two coppers and laughed so hard she gave me the two coppers. Then she fired me. I came to Hammerfall the next season, and I have never been shorted since." },
       },
       choices = {
-        { text = "Bandages keep the fort alive.", next = "BACK" },
+        { text = "Fair enough. Something else.", next = "BACK" },
       },
     },
     hello = {

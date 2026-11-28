@@ -87,7 +87,7 @@ P:NPC {
       },
     },
     moon_ne = {
-      lines = { { id = "moon_ne_d", text = "Ishnu-alah, sister. The moon shines on these briars as it shines on Teldrassil, but here its light turns grey before it touches the ground, and I have prayed under it every night without feeling her answer." } },
+      lines = { { id = "moon_ne_d", text = "Ishnu-alah, {g:brother|sister}. The moon shines on these briars as it shines on Teldrassil, but here its light turns grey before it touches the ground, and I have prayed under it every night without feeling her answer." } },
       choices = {
         { text = "Elune hears, even when she's silent.", next = "BACK", reply = "You are kind to remind me. I will keep praying, and keep watching." },
         { text = "Something else, then.", next = "BACK" },
@@ -219,11 +219,11 @@ P:NPC {
     },
     w7_name2 = {
       lines = {
-        { id = "w7_name2_l1", text = "You think so? Then it goes to the top of the list, and I will tell Nyse a traveller agreed with me, which will make him sigh. He sighs a great deal around me, but I think he means it kindly." },
+        { id = "w7_name2_l1", text = "You think so? Then it goes to the top of the list, and I will tell Nyse a traveller agreed with me, which will make her sigh. She sighs a great deal around me, but I think she means it kindly." },
         { id = "w7_name2_l2", when = { race = "Tauren" }, text = "You think so? My grandmother in Bloodhoof would say a name is a wish you give to the young one, and I would wish a storm's courage on it. Thank you; it goes to the top." },
       },
       choices = {
-        { text = "I'm sure he does.", next = "BACK", reply = "I hope so. I mean to make him proud, one day soon." },
+        { text = "I'm sure she does.", next = "BACK", reply = "I hope so. I mean to make her proud, one day soon." },
         { text = "Something else.", next = "BACK" },
       },
     },

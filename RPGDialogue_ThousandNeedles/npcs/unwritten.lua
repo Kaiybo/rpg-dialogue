@@ -1649,7 +1649,7 @@ P:NPC {
     },
   },
   topics = {
-    gnomes = { { id = "yt_gnomes", text = "The gnome crew measure twice, cut once, and lose anyway. I respect it, a little, on account." } },
+    gnomes = { { id = "yt_gnomes", text = "The gnome crew measure twice, cut once, and lose anyway. I respect it, a little, on account of the effort." } },
     mirage_raceway = { { id = "yt_mirage", text = "Mirage Raceway: the only track in Kalimdor where the crowd pays extra to sit farther back." } },
     ratchet = { { id = "yt_ratchet", text = "Ratchet's a fine port if you like fish, fog and fines. I liked one of the three." } },
     fuel = { { id = "yt_fuel", text = "Our fuel is proprietary, flammable, and very slightly alive. Don't ask follow-ups." } },
@@ -1893,7 +1893,7 @@ P:NPC {
       },
     },
     kin = {
-      lines = { { id = "k_default", text = "Then we are sisters in the moonlight, whatever our years. Keep faith with her, and she will keep faith with you." } },
+      lines = { { id = "k_default", text = "Then we are {g:brother and sister|sisters} in the moonlight, whatever our years. Keep faith with her, and she will keep faith with you." } },
       choices = { { text = "I'll remember that. Something else.", next = "BACK" } },
     },
     yland = {

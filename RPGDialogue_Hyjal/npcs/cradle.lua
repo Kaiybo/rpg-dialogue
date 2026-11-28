@@ -336,7 +336,7 @@ P:NPC {
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad is the lich who called Archimonde into this world at Dalaran, and the mountain paid for it. He leads the plague from Naxxramas now, and I would very much like to finish what Hyjal began." } },
     tyrande = {
       { id = "tp_tyrande", text = "The High Priestess does not trust me, and she is right not to. I would rather be distrusted by her than trusted by most." },
-      { id = "tp_tyrande2", when = { race = "NightElf" }, text = "Your Sentinels watch me as though I might turn at any moment, sister. Tell your High Priestess that I have not turned yet." },
+      { id = "tp_tyrande2", when = { race = "NightElf" }, text = "Your Sentinels watch me as though I might turn at any moment, {g:brother|sister}. Tell your High Priestess that I have not turned yet." },
     },
     sylvanas = { { id = "tp_sylvanas", text = "The banshee queen of the Forsaken was once the Ranger-General of Quel'Thalas, and the Scourge made her what she is. I know something of being changed into a weapon, so I watch her closely." } },
     thrall = { { id = "tp_thrall", text = "The orcs fought beside us on this mountain because Thrall chose to bring them. Whatever they are doing in Ashenvale now, that choice was made, and it held." } },

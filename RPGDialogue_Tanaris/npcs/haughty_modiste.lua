@@ -71,7 +71,7 @@ P:NPC {
     },
 
     w9_rival2 = {
-      lines = { { id = "w9_rival2_d", text = "A hat is a hat, he says. Mine are authentic, sweetie, taken from genuine pirates by genuine adventurers, cleaned, blocked and given a story, and the story is what the nobles pay for. My imitators sell cloth, and I sell the idea of danger to people who would faint at the real thing." } },
+      lines = { { id = "w9_rival2_d", text = "Mine are authentic, sweetie, taken from genuine pirates by genuine adventurers, cleaned, blocked and given a story, and the story is what the nobles pay for. My imitators sell cloth, and I sell the idea of danger to people who would faint at the real thing." } },
       choices = {
         { text = "That's surprisingly honest of you.", next = "BACK", reply = "Don't spread it about. Honesty is terrible for my image, sweetie." },
         { text = "Something else.", next = "BACK" },

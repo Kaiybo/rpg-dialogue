@@ -380,7 +380,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, there ye are! Guns, powder, an' good advice, free today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Guns an' powder. Advice costs extra." },
     { id = "g_hello", text = "Guns, powder, an' a bit o' good advice. Two o' those cost money." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Let's see that rifle, lad. Aye, it's been dragged through the marsh, I can smell it." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Let's see that rifle, {g:lad|lass}. Aye, it's been dragged through the marsh, I can smell it." },
   },
 
   notice = {
@@ -512,7 +512,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "Guns, powder, an' how tae keep 'em dry in a swamp." } },
-    advice = { { id = "tp_ad", text = "Oilcloth, lad, oilcloth for everythin', or the swamp'll have rust on yer blade by mornin'." } },
+    advice = { { id = "tp_ad", text = "Oilcloth, {g:lad|lass}, oilcloth for everythin', or the swamp'll have rust on yer blade by mornin'." } },
     caz = { { id = "tp_caz", text = "Builds kindlin' an' calls it engines. Good company on a Friday, though." } },
     warsong = { { id = "tp_warsong", text = "I still hear them drums some nights. I'll say no more about it." } },
     _none = { { id = "tp_none", text = "Never heard o' it, an' I'd sooner say so than make somethin' up." } },

@@ -297,10 +297,10 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "They say the arcane once broke their world, and that their highborne grew so proud of it that the Sundering was the price. I don't know every word of it, child, but the Runetotem have kept that warning alongside the rest of what the night elves gave us." },
+        { id = "xmage_default", text = "They say the arcane once broke their world, and that their Highborne grew so proud of it that the Sundering was the price. I don't know every word of it, child, but the Runetotem have kept that warning alongside the rest of what the night elves gave us." },
       },
       choices = {
-        { text = "Then I'll study with care, and remember the warning.", next = "BACK", reply = "Good, that's all the warning asks of you. Remember it, and the arcane will serve you better than it served the highborne.", fx = { align = { order = 1 } } },
+        { text = "Then I'll study with care, and remember the warning.", next = "BACK", reply = "Good, that's all the warning asks of you. Remember it, and the arcane will serve you better than it served the Highborne.", fx = { align = { order = 1 } } },
         { text = "That was ten thousand years ago. Magic has moved on.", next = "BACK", reply = "Magic may have moved on, but pride hasn't, and it was pride that broke the world. The night elves still won't speak of it at their own fires.", fx = { align = { order = -1 } } },
         { text = "How did the tauren learn from the night elves?", next = "elves" },
       },

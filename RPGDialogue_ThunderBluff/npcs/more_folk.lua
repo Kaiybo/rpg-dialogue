@@ -2289,7 +2289,7 @@ P:NPC {
     w5_hope2 = {
       lines = { { id = "w5_hope2_l", text = "Slowly, Atepa says, which is the one thing I am not good at. I have started counting everything twice, aloud, even when I already know the answer. The customers like it. I think they like seeing me be slow on purpose." } },
       choices = {
-        { text = "Patience can be learned, like sums.", next = "BACK", reply = "That is what Chesmu says. He also says it took him forty years, which does not help." },
+        { text = "Patience can be learned, like sums.", next = "BACK", reply = "That is what Chesmu says. She also says it took her forty years, which does not help." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -6797,7 +6797,7 @@ P:NPC {
       },
     },
     w5_danger = {
-      lines = { { id = "w5_danger_l", text = "A spoon. Truly. I wanted to see whether a spoon could be made to stir by itself, and I put too much in it. It stirred the soup, then the pot, then tried to stir the table. Nata caught it with a tongs and buried it on the far side of the rise." } },
+      lines = { { id = "w5_danger_l", text = "A spoon. Truly. I wanted to see whether a spoon could be made to stir by itself, and I put too much in it. It stirred the soup, then the pot, then tried to stir the table. Nata caught it with a pair of tongs and buried it on the far side of the rise." } },
       choices = {
         { text = "Your father must have been furious.", next = "w5_danger2" },
         { text = "Something else.", next = "BACK" },

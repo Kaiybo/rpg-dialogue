@@ -388,7 +388,7 @@ P:NPC {
       lines = { { id = "xorigin_default", text = "Quel'Thalas, in my youth, and later wherever my curiosity led. My people study the arcane above all. I found the elements more honest; they never pretend to be anything but what they are." } },
       choices = {
         { text = "The elements deserve respect, not commands.", next = "BACK", reply = "Quite so. They answer courtesy far more readily than they answer force.", fx = { align = { light = 1 } } },
-        { text = "The elements are tools. Use them and move on.", next = "BACK", reply = "Tools, he says. They will remember that, and so shall I.", fx = { align = { light = -1 } } },
+        { text = "The elements are tools. Use them and move on.", next = "BACK", reply = "Tools, {g:he|she} says. They will remember that, and so shall I.", fx = { align = { light = -1 } } },
         { text = "Do you miss your homeland?", next = "xhome" },
         { text = "Something else.", next = "BACK" },
       },

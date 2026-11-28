@@ -328,7 +328,7 @@ P:NPC {
       },
       choices = {
         { text = "Good to know you're careful.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_dwarf = {

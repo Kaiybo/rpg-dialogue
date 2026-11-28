@@ -72,7 +72,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep the secret.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     hello = {

@@ -63,7 +63,7 @@ P:NPC {
     southshore = {
       lines = { { id = "s_default", text = "So it is, and some of my old neighbours live there now, behind the walls with the Alliance. They'd shoot me on sight, and I can't decide whether that makes me sad or only tired." } },
       choices = {
-        { text = "They're your enemies now. Forget them.", next = "BACK", reply = "That's what the Executor says, and he says it more kindly than you.", fx = { align = { honor = -1 } } },
+        { text = "They're your enemies now. Forget them.", next = "BACK", reply = "That's what the Executor says, and she says it more kindly than you.", fx = { align = { honor = -1 } } },
         { text = "Maybe one day there'll be peace between you.", next = "BACK", reply = "Maybe, {class}. I'll sit on these steps and wait for it.", fx = { align = { honor = 1 } } },
       },
     },
@@ -215,7 +215,7 @@ P:NPC {
     },
     xlydon = {
       lines = {
-        { id = "xl1", text = "Lydon runs the alchemy in Tarren Mill for the Royal Apothecary Society, and he answers to Putress and the Undercity, or says he does. He's clever, and cold, and he hums while he works, which is worse. Whatever he brews in those vats is meant for Southshore, and nobody will tell me more than that." },
+        { id = "xl1", text = "Lydon runs the alchemy in Tarren Mill for the Royal Apothecary Society, and he answers to Master Apothecary Faranell and the Undercity, or says he does. He's clever, and cold, and he hums while he works, which is worse. Whatever he brews in those vats is meant for Southshore, and nobody will tell me more than that." },
       },
       choices = {
         { text = "Does that trouble you?", next = "xtrouble" },
@@ -641,7 +641,7 @@ P:NPC {
     },
     xtold = {
       lines = {
-        { id = "xt1", text = "I told Magistrate Maltory, and he told me to keep it quiet so as not to frighten folk. So I'm telling you instead, quietly, and now it's your worry too." },
+        { id = "xt1", text = "I told Magistrate Maleb, and he told me to keep it quiet so as not to frighten folk. So I'm telling you instead, quietly, and now it's your worry too." },
       },
       choices = {
         { text = "I'll keep an eye out.", next = "BACK" },
@@ -734,17 +734,17 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "I ran all the way down from the hills, and I saw them, cloaked figures moving through the trees toward town. They must be after Magistrate Maltory again, and I've got to warn the guards!" } },
+      lines = { { id = "h_default", text = "I ran all the way down from the hills, and I saw them, cloaked figures moving through the trees toward town. They must be after Magistrate Maleb again, and I've got to warn the guards!" } },
       again = { { id = "h_again", text = "Quickly, {class}, there's no time, and my voice is going!" } },
       choices = {
         { text = "Calm down. Who are you, exactly?", next = "xwho" },
-        { text = "Why does anyone want Maltory dead?", next = "xmaltory" },
+        { text = "Why does anyone want Maleb dead?", next = "xmaltory" },
         { text = "You're making a lot of noise for a warning.", next = "xnoise" },
         { text = "Who would want the Magistrate dead?", next = "who" },
         { text = "Where did you see them?", next = "where" },
         { text = "How long have you been the crier?", next = "ylong" },
         { text = "Is your job ever easy?", next = "yeasy" },
-        { text = "What does Maltory think of you?", next = "ymalt" },
+        { text = "What does Maleb think of you?", next = "ymalt" },
         { text = "I could help you be heard.", next = "ymage", when = { class = "MAGE" } },
         { text = "What's the best news you ever cried?", next = "w3_best" },
         { text = "I'll guard the town.", next = "END" },
@@ -789,7 +789,7 @@ P:NPC {
         { id = "xh1", text = "Maybe so. He's kept the gates shut and the walls manned, and Southshore still stands while Tarren Mill doesn't. But I carried a frozen child to the chapel last winter because the gate stayed shut." },
       },
       choices = {
-        { text = "Then Maltory had no right to turn them away.", next = "BACK", reply = "I'd agree, if anyone asked a crier, and nobody does.", fx = { align = { order = -1 } } },
+        { text = "Then Maleb had no right to turn them away.", next = "BACK", reply = "I'd agree, if anyone asked a crier, and nobody does.", fx = { align = { order = -1 } } },
         { text = "He can't save everyone. The gates must hold.", next = "BACK", reply = "That's what the guards said, too, and they're probably right, Light help us.", fx = { align = { order = 1 } } },
       },
     },
@@ -838,7 +838,7 @@ P:NPC {
   },
   topics = {
     southshore = { { id = "ytp_southshore", text = "Southshore's a good town with bad neighbours. I cry for both." } },
-    maltory = { { id = "ytp_maltory", text = "Magistrate Maltory is a stern man. He says the town comes first, and he means it." } },
+    maltory = { { id = "ytp_maltory", text = "Magistrate Maleb is a stern man. He says the town comes first, and he means it." } },
     syndicate = { { id = "xtp_sy", text = "Alterac's lords, gone bad, and their sons gone worse. They want Hillsbrad back, and they don't care who's in it." } },
     ravenholdt = { { id = "xtp_rv", text = "There's a manor up in the hills nobody talks about. I don't run messages up there, and I never will." } },
     _none = { { id = "tp_none", text = "No time for that now! Assassins!" } },
@@ -944,7 +944,7 @@ P:NPC {
     },
     ywed = {
       lines = {
-        { id = "yywed_d", text = "Farmer Ray's daughter, two springs ago. She married a lad from Southshore, and they danced in the barn until the lamps ran out. A month later the plague came, and I've not made another since." },
+        { id = "yywed_d", text = "Farmer Ray's daughter, the last spring before the plague. She married a lad from Southshore, and they danced in the barn until the lamps ran out. A month later the plague came, and I've not made another since." },
       },
       choices = {
         { text = "I'm sorry. Something else.", next = "BACK" },
@@ -962,7 +962,7 @@ P:NPC {
     yfine = {
       lines = {
         { id = "yyfine_v0", when = { profession = "Tailoring" }, text = "A cloak in blue wool, lined with silk, for the magistrate's wife. You'd have liked the seams, colleague. I used a double stitch all round." },
-        { id = "yyfine_d", text = "A cloak for Magistrate Maltory's wife, blue wool lined with silk. She wore it to the Southshore fair and every woman there asked who made it. Those were good days." },
+        { id = "yyfine_d", text = "A cloak for Magistrate Maleb's wife, blue wool lined with silk. She wore it to the Southshore fair and every woman there asked who made it. Those were good days." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -1737,7 +1737,7 @@ P:NPC {
     },
     xwhy = {
       lines = {
-        { id = "xw1", text = "Because it is our home, {class}. When Gul'dan's madness tore through the clans, Durotan's father led the Frostwolves here in exile, and these mountains took us in when no one else would. Now the dwarves come with their picks and their banners, and they call it a claim. We call it a theft." },
+        { id = "xw1", text = "Because it is our home, {class}. When Gul'dan's madness tore through the clans, Durotan led the Frostwolves here in exile, and these mountains took us in when no one else would. Now the dwarves come with their picks and their banners, and they call it a claim. We call it a theft." },
       },
       choices = {
         { text = "The dwarves say they were here first.", next = "xfirst" },
@@ -2031,7 +2031,7 @@ P:NPC {
     },
     xsouth = {
       lines = {
-        { id = "xs1", text = "Southshore is a fine town if you like fish, damp, and Magistrate Maltory's speeches. I stood a gate there for six years and the worst I saw was a drunk fisherman. Then the Forsaken took Tarren Mill and suddenly the gate mattered, and I found I'd rather fight where the fighting's honest." },
+        { id = "xs1", text = "Southshore is a fine town if you like fish, damp, and Magistrate Maleb's speeches. I stood a gate there for six years and the worst I saw was a drunk fisherman. Then the Forsaken took Tarren Mill and suddenly the gate mattered, and I found I'd rather fight where the fighting's honest." },
       },
       choices = {
         { text = "Isn't Tarren Mill honest fighting?", next = "xmill" },
@@ -2127,7 +2127,7 @@ P:NPC {
       lines = { { id = "f_default", text = "They've picks, haven't they? Half of them fought in the Second War. But a miner's no soldier." } },
       choices = {
         { text = "Every man should defend his own home.", next = "BACK", reply = "Aye, and they will, if it comes to that.", fx = { align = { order = -1 } } },
-        { text = "Southshore should send proper guards.", next = "BACK", reply = "Tell Magistrate Henry that. I've tried.", fx = { align = { order = 1 } } },
+        { text = "Southshore should send proper guards.", next = "BACK", reply = "Tell Magistrate Maleb that. I've tried.", fx = { align = { order = 1 } } },
       },
     },
     work = {

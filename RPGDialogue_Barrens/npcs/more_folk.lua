@@ -323,7 +323,7 @@ P:NPC {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "A Darkspear, out here on de dusty road! How be Sen'jin, mon? Still smellin' of fish?" },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "An orc with one little pouch on his belt. Mon, you people carry an axe de size of a door and nowhere to put your lunch." },
+      text = "An orc with one little pouch on {g:his|her} belt. Mon, you people carry an axe de size of a door and nowhere to put your lunch." },
     { id = "n_rich", cat = "purse", when = { money = { min = 500000 } },
       text = "Ooh, I hear dat purse from here, mon. All dat gold and still de same old sack? Treat yourself." },
   },
@@ -4452,7 +4452,7 @@ P:NPC {
       lines = { { id = "w5_own_l", text = "Not yet, much to my regret. Master Strahad forbids it until my binding is perfect, and he is quite right to. A felhound that slips its leash in a town full of goblin engineers would make a remarkable meal of their enchanted trinkets, and then of the goblins." } },
       choices = {
         { text = "And when your binding is perfect?", next = "w5_own2" },
-        { text = "A felhound would make short work of Scarlet mages.", next = "BACK", when = { race = "Scourge" }, reply = "It would, sister. I have thought of little else on long evenings." },
+        { text = "A felhound would make short work of Scarlet mages.", next = "BACK", when = { race = "Scourge" }, reply = "It would, {g:brother|sister}. I have thought of little else on long evenings." },
         { text = "Something else.", next = "BACK" },
       },
     },

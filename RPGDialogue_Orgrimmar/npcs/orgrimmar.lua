@@ -222,7 +222,7 @@ P:NPC {
           when = { heardLine = "neeru.h_default" },
           check = { pass = { any = { { disposition = { min = 65 } }, { questDone = TODO_QUEST("Hidden Enemies") }, { trait = "skeptical" } } } },
           fail = { next = "neeru_not_yet", fx = { affinity = -1 } } },
-        { text = { normal = "Some call my path the old sickness, Warchief. How does the Horde see me?", polite = "Some call my path the old sickness, Warchief. If I may, how does the Horde see me?", blunt = "They call my path the old sickness. How does the Horde see me?" }, next = "warlock", when = { class = "WARLOCK" } },
+        { text = { normal = "Some call my path the old sickness, Warchief. How does the Horde see me?", polite = "My path is called the old sickness, Warchief. May I ask how the Horde sees me?", blunt = "They call my path the old sickness. How does the Horde see me?" }, next = "warlock", when = { class = "WARLOCK" } },
         { text = { normal = "The elements answer me, Warchief, as they answered you.", polite = "With respect, Warchief, the elements answer me as they answered you.", blunt = "The elements answer me, same as they answered you." }, next = "shaman", when = { class = "SHAMAN" } },
         { text = { normal = "I'm an orc who studies the arcane. Does that trouble you?", polite = "I'm an orc who studies the arcane, Warchief. Does that trouble you?", blunt = "I'm an orc mage. Does that bother you?" }, next = "orcmage", when = { race = "Orc", class = "MAGE" } },
         { text = { normal = "I'm Forsaken, and the Light still answers me.", polite = "With respect, Warchief, I'm Forsaken, and the Light still answers me.", blunt = "I'm Forsaken, and the Light answers me anyway." }, next = "paladin", when = { race = "Scourge", class = "PALADIN" } },
@@ -1069,7 +1069,7 @@ P:NPC {
         { text = { normal = "The loa and the Earth Mother can't agree on much.", polite = "With respect, chief, the loa and the Earth Mother can't agree on much.", blunt = "The loa and the Earth Mother don't agree on much." }, next = "druid_q", when = { class = "DRUID" } },
         { text = { normal = "Why follow Thrall?", polite = "If I may ask, chief, why do you follow Thrall?", blunt = "Why follow Thrall, then?" }, next = "thrall" },
         { text = { normal = "Something happened to the Echo Isles, I hear.", polite = "Forgive me, chief, but I hear something happened to the Echo Isles.", blunt = "I hear you lost the Echo Isles." }, next = "isles" },
-        { text = { normal = "I walk with the things that ruined the orcs, chief. Does the tribe mind?", polite = "I walk with the things that ruined the orcs, chief. Does the tribe mind, if I may ask?", blunt = "I walk with what ruined the orcs. Does the tribe mind?" }, next = "warlock", when = { race = "Troll", class = "WARLOCK" } },
+        { text = { normal = "I walk with the things that ruined the orcs, chief. Does the tribe mind?", polite = "I walk with what ruined the orcs, chief. Might I ask if the tribe minds?", blunt = "I walk with what ruined the orcs. Does the tribe mind?" }, next = "warlock", when = { race = "Troll", class = "WARLOCK" } },
         { text = { normal = "The spirits talk to me too, Vol'jin.", polite = "The spirits speak to me too, chief, if I may say so.", blunt = "The spirits talk to me too." }, next = "shaman", when = { race = "Troll", class = "SHAMAN" } },
         { text = { normal = "I hunt heads for the Darkspear.", polite = "I hunt heads for the Darkspear, chief, and proudly.", blunt = "I take heads for the Darkspear." }, next = "hunter", when = { race = "Troll", class = "HUNTER" } },
         { text = { normal = "You don't trust the Forsaken, do you?", polite = "With respect, chief, you don't trust the Forsaken, do you?", blunt = "You don't trust my kind, do you?" }, next = "forsaken", when = { race = "Scourge" } },
@@ -2299,7 +2299,7 @@ P:NPC {
     },
     w2offwatch2 = {
       lines = {
-        { id = "w2ow2_orc", when = { race = "Orc" }, text = "Never, brother, and you know it never does. It was in our fathers before the demons came and it will be in our sons. The only question an orc can answer is where he points it, and I point it at the doors of this hold." },
+        { id = "w2ow2_orc", when = { race = "Orc" }, text = "Never, {g:brother|sister}, and you know it never does. It was in our fathers before the demons came and it will be in our sons. The only question an orc can answer is where he points it, and I point it at the doors of this hold." },
         { id = "w2ow2_default", text = "Never. It was in my father before the demons ever came, and it will be in my sons. All an orc can choose is where he points it, and I point mine at the doors of this hold." },
       },
       choices = { { text = "Then point it well.", next = "BACK" }, { text = "Something else.", next = "BACK" } },

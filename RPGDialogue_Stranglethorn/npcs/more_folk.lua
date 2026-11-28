@@ -1191,7 +1191,7 @@ P:NPC {
     },
 
     d6_herbs = {
-      lines = { { id = "d6_herbs_a", text = "Kingsblood, liferoot, khadgar's whisker if you're lucky, and purple lotus if you're very lucky and a little stupid. The lotus grows round the old troll stones inland, pal, and the trolls who live in those stones don't like visitors with sacks." } },
+      lines = { { id = "d6_herbs_a", text = "Kingsblood, liferoot, Khadgar's whisker if you're lucky, and purple lotus if you're very lucky and a little stupid. The lotus grows round the old troll stones inland, pal, and the trolls who live in those stones don't like visitors with sacks." } },
       choices = {
         { text = "My potions keep clouding. Any advice?", next = "d6_herbs2", when = { profession = "Alchemy" } },
         { text = "Purple lotus sounds worth a few trolls.", next = "d6_herbs2" },

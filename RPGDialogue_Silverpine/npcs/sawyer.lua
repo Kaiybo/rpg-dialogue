@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep my own bow for now.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     hello = {

@@ -316,7 +316,7 @@ P:NPC {
     },
 
     xiggs = {
-      lines = { { id = "xi_default", text = "Pilot Xiggs Fuselighter, a gnome who flies anywhere for a fee, an' lands nearly anywhere for a bigger one. He's waitin' off the coast o' Azshara for whoever I send, an' he's never once dropped a passenger, an' for a gnome pilot that's near a miracle." } },
+      lines = { { id = "xi_default", text = "Pilot Xiggs Fuselighter, a dwarf who flies anywhere for a fee, an' lands nearly anywhere for a bigger one. He's waitin' off the coast o' Azshara for whoever I send, an' he's never once dropped a passenger, an' for a pilot that's near a miracle." } },
       choices = {
         { text = "That's reassuring.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "Something else.", next = "BACK" },
