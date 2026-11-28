@@ -1204,7 +1204,7 @@ P:NPC {
   },
   topics = {
     thrall = { { id = "ytp_thrall", text = "Thrall is young, but he carries the old ways well. Tell him the dead are proud of him." } },
-    draenor = { { id = "ytp_draenor", text = "I was born under a red sky in Draenor. I died under a blue one in Kalimdor. Both were home." } },
+    draenor = { { id = "ytp_draenor", text = "I was born under a red sky in Draenor. I died under a dark one at Blackrock. Both were home." } },
     harvest_festival = { { id = "tp_xharvest_festival", text = "The Harvest Festival is when we honour the fallen. It is our time to walk among you." } },
     background = { { id = "tp_bg", text = "I am one of the fallen. That is all the living need know." } },
     _none = { { id = "tp_none", text = "The dead do not keep up with such things, child." } },

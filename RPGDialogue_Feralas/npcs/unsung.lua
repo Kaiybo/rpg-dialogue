@@ -848,7 +848,7 @@ P:NPC {
     { id = "n_crafter", cat = "craft", when = { profession = { "Tailoring", "Leatherworking", "Blacksmithing" } },
       text = "A crafter, good; I sell more to you than to anyone else. The hides in Feralas are fine, and the ogre cloth is surprisingly sturdy, once you wash the smell out." },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "An orc, so far from Durotar! The jungle must seem strange after the desert, but you'll grow used to the rain, as we all have." },
+      text = "An orc, so far from Durotar! The forest must seem strange after the desert, but you'll grow used to the rain, as we all have." },
   },
 
   start = "hello",
@@ -1014,7 +1014,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I traded in Thunder Bluff before I came here. The work's harder, but the people are kinder." } },
     advice = { { id = "tp_ad", text = "Never leave your goods unwatched at night. The Woodpaw gnolls will steal anything that isn't tied down, and they will chew through the rope if it is." } },
     cairne = { { id = "tp_cairne", text = "Cairne's caravans make the long walk from Thunder Bluff to Mojache, and they always arrive a little lighter than they left. The road takes its toll, and so do the centaur." } },
-    centaur = { { id = "tp_centaur", text = "The centaur of Desolace raid the road between here and Thunder Bluff, and I count the caravans that don't come in. The count is too high this season." } },
+    centaur = { { id = "tp_centaur", text = "The Galak centaur raid the road between here and Thunder Bluff, and I count the caravans that don't come in. The count is too high this season." } },
     thrall = { { id = "tp_thrall", text = "The Warchief keeps the roads open for us, as much as anyone can. He sends grunts to guard the worst stretches, and they eat everything I sell." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "Goblin traders come up from Gadgetzan and charge me for sand in the bottom of every sack. I pay, because nobody else sells what they sell." } },
     _none = { { id = "tp_none", text = "That's beyond my shelves, friend. Hadoken Swiftstrider hears more of the forest than I do, so ask him." } },
