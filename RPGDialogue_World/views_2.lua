@@ -22,7 +22,7 @@ P:Views { topic = "explorers_league", views = {
 -- The Dragonmaw clan.
 P:Views { topic = "dragonmaw", views = {
   { id = "shame", when = { faction = "Horde" }, text = "They chose chains and dragons over Thrall's freedom. A shame on every orc.", fx = { opinion = { dragonmaw = "hate" }, trait = { proud = 1 }, align = { honor = 1 } }, replies = {
-    { id = "a", text = "Strong words, and fair ones. Every Dragonmaw grunt is a reminder of what we were before the camps and the Warchief.", fx = { affinity = 1 } },
+    { id = "a", text = "Strong words, and fair ones. Every Dragonmaw grunt is a reminder of what the orcs were before the camps and the Warchief.", fx = { affinity = 1 } },
     { id = "b", text = "Shame, aye, but they're still orcs. The Warchief would rather see them freed of the old ways than buried." },
   } },
   { id = "drive", when = { faction = "Alliance" }, text = "Drive them out of the Wetlands and free those red dragons.", fx = { opinion = { dragonmaw = "hate" }, trait = { brave = 1 }, align = { light = 1 } }, replies = {
@@ -162,7 +162,7 @@ P:Views { topic = "mirage_raceway", views = {
 -- The Burning Blade.
 P:Views { topic = "burning_blade", views = {
   { id = "purge", when = { race = "Orc" }, text = "Demon worship is what chained us. Every cultist in Skull Rock must die.", fx = { opinion = { burning_blade = "hate" }, trait = { stern = 1 }, align = { light = 2 } }, replies = {
-    { id = "a", text = "Lok'tar, and well said. We drank that blood once, and we know better than anyone what it costs.", fx = { affinity = 1 } },
+    { id = "a", text = "Lok'tar, and well said. Your people drank that blood once, and they know better than anyone what it costs.", fx = { affinity = 1 } },
     { id = "b", text = "Must, aye, and soon. They hide right under Orgrimmar's walls, as if to laugh at us." },
   } },
   { id = "hate", text = "Cultists with demon masters, right on the Horde's doorstep. Burn them out.", fx = { opinion = { burning_blade = "hate" }, trait = { brave = 1 }, align = { light = 1 } }, replies = {
@@ -276,7 +276,7 @@ P:Views { topic = "argent_dawn", views = {
   } },
   { id = "doubt", when = { race = "Scourge" }, text = "They tolerate us for now. I don't expect the tolerance to last.", fx = { opinion = { argent_dawn = "doubt" }, trait = { skeptical = 1 }, align = { light = -1 } }, replies = {
     { id = "a", text = "Keep expecting it, {name}, and keep your hand near your blade. Still, they've kept their word so far." },
-    { id = "b", text = "A fair suspicion. Most of them came out of the same Lordaeron that hanged our kind from the walls." },
+    { id = "b", text = "A fair suspicion. Most of them came out of the same Lordaeron that hanged your kind from the walls." },
   } },
   { id = "serve", text = "I'd stand a watch with them. The Scourge is everyone's enemy.", fx = { opinion = { argent_dawn = "trust" }, trait = { brave = 1 } }, replies = {
     { id = "a", text = "Then go north to the Plaguelands, or see Gregor Greystone in Everlook. They're always short of blades.", fx = { affinity = 1 } },
@@ -560,7 +560,7 @@ P:Views { topic = "morbent_fel", views = {
   } },
   { id = "curious", text = "Raising the dead is a craft like any other. I'd like to know how.", fx = { opinion = { morbent_fel = "curious" }, trait = { curious = 1 }, align = { light = -2 } }, replies = {
     { id = "a", text = "Keep that thought out of Darkshire, {class}. The Night Watch hangs men for less.", fx = { affinity = -1 } },
-    { id = "b", when = { race = "Scourge" }, text = "You of all of us know what it costs the dead, {name}. Morbent doesn't ask them first." },
+    { id = "b", when = { race = "Scourge" }, text = "You of all people know what it costs the dead, {name}. Morbent doesn't ask them first." },
   } },
   { id = "fear", text = "Anyone who sits on a hill pulling the dead's strings frightens me.", fx = { opinion = { morbent_fel = "fear" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "Good. Fear keeps you away from Raven Hill at night, which is when he works." },

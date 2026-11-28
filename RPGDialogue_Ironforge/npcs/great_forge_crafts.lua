@@ -910,7 +910,7 @@ P:NPC {
       },
       choices = {
         { text = "Real spice is worth the price, then.", next = "BACK", reply = "It is. Ye'll taste the difference the first time, an' then ye'll never go back tae conjured salt.", fx = { align = { order = 1 } } },
-        { text = "Conjured is cheaper. Flavour's overrated.", next = "BACK", reply = "Overrated, he says, in my shop, an' I'll forgive ye this once, but only because ye've clearly never tasted proper saffron.", fx = { align = { order = -1 } } },
+        { text = "Conjured is cheaper. Flavour's overrated.", next = "BACK", reply = "Overrated, {g:he|she} says, in my shop, an' I'll forgive ye this once, but only because ye've clearly never tasted proper saffron.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },

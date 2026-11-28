@@ -182,7 +182,7 @@ P:NPC {
         { text = "What have you seen down here?", next = "seen" },
         { text = "You don't look like a herbalist, Henry.", next = "herbalist" },
         { text = "I've brewed a few things with Darkspear herbs myself.", next = "darkspear", when = { race = "Troll" } },
-        { text = "A shaman knows a good root when he sees one.", next = "darkspear", when = { class = "SHAMAN" } },
+        { text = "A shaman knows a good root on sight.", next = "darkspear", when = { class = "SHAMAN" } },
         { text = "Can you teach me something?", next = "BUSINESS" },
         { text = "Who are you cooking for, back home?", next = "yhome" },
         { text = "What's the best meal you ever cooked?", next = "w8_meal" },

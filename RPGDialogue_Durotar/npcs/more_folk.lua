@@ -4810,7 +4810,7 @@ P:NPC {
       lines = { { id = "wa3_default", narr = "He looks toward the hills to the north for a moment before he answers.", text = "One came to his senses, and teaches now. The other was found among the Burning Blade at Skull Rock, and did not come home. I have asked myself whether naming him drove him there, and I have no answer I trust." } },
       choices = {
         { text = "You did your duty. He chose his own road.", next = "BACK", reply = "So Gan'rul told me, and in the same words. I hold to it, most days.", fx = { align = { order = 1 } } },
-        { text = "A young one watched as a traitor may become one.", next = "BACK", reply = "That is the thought that keeps me company at night. I'll not dismiss it only because it is uncomfortable.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Watch a young one like a traitor, and he may become one.", next = "BACK", reply = "That is the thought that keeps me company at night. I'll not dismiss it only because it is uncomfortable.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -5174,7 +5174,7 @@ P:NPC {
       },
     },
     tx_iron2 = {
-      lines = { { id = "tx_iron2_l", text = "When de sea gives one up, yes, and de admiral's men don't come back for dere dead. De orcs fair me well for iron, but a wreck be free, and I don't see why a good blade should go to de crabs." } },
+      lines = { { id = "tx_iron2_l", text = "When de sea gives one up, yes, and de admiral's men don't come back for dere dead. De orcs treat me fair for iron, but a wreck be free, and I don't see why a good blade should go to de crabs." } },
       choices = {
         { text = "Taking from the drowned dead is wrong.", next = "BACK", reply = "Maybe, mon, but de drowned don't use dere iron no more. I say a word for dem to de loa, if dat makes you happy.", fx = { align = { light = 1 } } },
         { text = "The sea gives, and you take. That's fair.", next = "BACK", reply = "Dat be de troll way, mon. De sea took plenty from us, so she owes us a little back.", fx = { align = { light = -1 } } },
