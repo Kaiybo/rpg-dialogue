@@ -376,7 +376,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Not well, by my beard. They're mountain birds, built for snow, and every morning I comb a fistful of sand out of their feathers and listen to them sulk about it." } },
+      lines = { { id = "dq_default", text = "Not well, by my hammer. They're mountain birds, built for snow, and every morning I comb a fistful of sand out of their feathers and listen to them sulk about it." } },
       choices = {
         { text = "Send them home to the mountains. This is no place for them.", next = "BACK", reply = "I've asked the Explorers' League three times for a rotation, and three times they've told me the birds are needed here, so here we stay.", fx = { align = { light = 1 } } },
         { text = "They'll adapt. Everything out here does, or it dies.", next = "BACK", reply = "They're adapting, I'll grant ye, by sulking harder and biting more often, so I'm not sure it's the adaptation I'd hoped for.", fx = { align = { light = -1 } } },
@@ -450,7 +450,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "A paladin! My father fought beside your order in the Second War, and he swore he never saw a braver lot, though he also said they snored louder than dwarves." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" },
-          text = "A warrior of the Alliance! Good, I've a crate of dispatches for Theramore that keeps drawin' bandits, and by my beard they could stand to meet you." },
+          text = "A warrior of the Alliance! Good, I've a crate of dispatches for Theramore that keeps drawin' bandits, and by my hammer they could stand to meet you." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" },
           text = "A hunter, and one of ours! Mind your beast near my gryphons, though, because they're sick of the sand and in no mood to be sniffed." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Keep whatever ye've got in that satchel away from the roost, friend. My gryphons are jumpy enough in this heat, an' they've no love for anythin' that smells o' brimstone." },

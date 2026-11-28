@@ -269,7 +269,7 @@ P:Views { topic = "nordrassil", views = {
 P:Views { topic = "aviana", views = {
   { id = "honor", text = "Aviana gave her life against the Legion. She deserves to be remembered.", fx = { opinion = { aviana = "admire" }, trait = { pious = 1 }, align = { order = 1 } }, replies = {
     { id = "a", text = "She does, and the druids of the Talon keep her shrine on Hyjal so that nobody forgets. Few outsiders even know her name.", fx = { affinity = 1 } },
-    { id = "b", when = { race = "NightElf" }, text = "Every night elf child learns how the demons surrounded her and brought her down. It's good to hear an outsider say it too.", fx = { affinity = 1 } },
+    { id = "b", when = { race = "NightElf" }, text = "Every night elf child learns how the demons surrounded her and brought her down. It's good to hear it said aloud.", fx = { affinity = 1 } },
     { id = "c", when = { class = "DRUID" }, text = "The Talon would welcome you for saying so. Her gift is in every druid who has ever taken wing." },
   } },
   { id = "fury", text = "A goddess who died fighting. I'd rather take her anger than her grave.", fx = { opinion = { aviana = "respect" }, trait = { brave = 1 }, align = { order = -1 } }, replies = {
@@ -278,7 +278,7 @@ P:Views { topic = "aviana", views = {
   } },
   { id = "doubt", text = "I've never heard of her. Are you sure she was real?", fx = { opinion = { aviana = "doubt" }, trait = { skeptical = 1 } }, replies = {
     { id = "a", text = "Ask any night elf, and they'll tell you a seed from her Mother Tree became Nordrassil. Gods leave marks like that behind them." },
-    { id = "b", when = { race = "NightElf" }, text = "You're a kaldorei and you ask me that? Some of our eldest watched her fly with their own eyes.", fx = { affinity = -1 } },
+    { id = "b", when = { race = "NightElf" }, text = "You're a kaldorei and you ask me that? Some of your eldest watched her fly with their own eyes.", fx = { affinity = -1 } },
   } },
 } }
 
@@ -870,7 +870,7 @@ P:Views { topic = "shendralar", views = {
 P:Views { topic = "thrall", views = {
   { id = "w2_freedom", when = { faction = "Horde" }, text = "He broke the camps open with his own hands. I'll follow him anywhere.", fx = { opinion = { thrall = "loyal" }, trait = { brave = 1 }, align = { order = 1 } }, replies = {
     { id = "a", text = "So would every orc in Durotar, and half the trolls besides. Just make sure it's him you follow, and not someone shouting his name.", fx = { affinity = 1 } },
-    { id = "b", when = { race = "Orc" }, text = "Lok'tar, {class}. Some of us still remember the smell of those pens, and we'll never forget who opened them.", fx = { affinity = 1 } },
+    { id = "b", when = { race = "Orc" }, text = "Lok'tar, {class}. Plenty of orcs still remember the smell of those pens, and they'll never forget who opened them.", fx = { affinity = 1 } },
     { id = "c", when = { race = "Scourge" }, text = "Anywhere? The Forsaken follow the Dark Lady first, I'd thought. Mind you don't have to choose one day." },
   } },
   { id = "w2_soft", when = { faction = "Horde" }, text = "Making peace with humans while the Alliance arms itself is weakness.", fx = { opinion = { thrall = "soft" }, trait = { stern = 1 }, align = { order = -1 } }, replies = {
@@ -911,7 +911,7 @@ P:Views { topic = "gnomeregan", views = {
 
 P:Views { topic = "internment", views = {
   { id = "w2_never", when = { race = "Orc" }, text = "I'll never wear a human collar again. I'd die on the field first.", fx = { opinion = { internment = "defiant" }, trait = { brave = 1 } }, replies = {
-    { id = "a", text = "Spoken like one who remembers the pens, and I'd not expect any orc to say otherwise. Thrall made sure none of us ever have to.", fx = { affinity = 1 } },
+    { id = "a", text = "Spoken like one who remembers the pens, and I'd not expect any orc to say otherwise. Thrall made sure no orc ever has to.", fx = { affinity = 1 } },
     { id = "b", text = "Good, though the Warchief would rather you lived free than died proud. Remember that before you charge alone." },
   } },
   { id = "w2_mercy", when = { faction = "Alliance" }, text = "The camps were a mercy. The alternative was killing every orc we caught.", fx = { opinion = { internment = "necessary" }, trait = { practical = 1 } }, replies = {
