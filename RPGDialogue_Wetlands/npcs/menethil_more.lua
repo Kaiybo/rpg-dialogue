@@ -755,7 +755,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "In Theramore, certainly, for Lady Proudmoore welcomes anyone useful. In the rest of it, that depends on who's holding the spear. The tauren are said to revere the earth as much as any dwarf, and the night elves have their druids, so you'd have plenty to talk about, if nobody shot you first." } },
       choices = {
-        { text = "I'd go as a guest, and earn my welcome.", next = "BACK", reply = "A guest who earns his welcome is the best kind, friend, and Theramore will love you for it. The tauren, too, I'd wager.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd go as a guest, and earn my welcome.", next = "BACK", reply = "A guest who earns a welcome is the best kind, friend, and Theramore will love you for it. The tauren, too, I'd wager.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd go where the earth leads, welcome or not.", next = "BACK", reply = "Bold talk! The earth may lead you, friend, but the spears won't care where it's leading. Mind your step over there.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1685,7 +1685,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "My father's stock rode with the Alliance in the last war, and a few came back with scars and better manners than their riders. I breed for nerve now, because a horse that bolts at an orc's shout is worse than no horse at all." } },
       choices = {
-        { text = "Nerve comes from training. Discipline makes the warhorse.", next = "BACK", reply = "Training, aye, and discipline, and a rider who doesn't flinch. You've the makings of a cavalryman.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Nerve comes from training. Discipline makes the warhorse.", next = "BACK", reply = "Training, aye, and discipline, and a rider who doesn't flinch. You've the makings of a cavalry rider.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Nerve comes from spirit. Let them run a little wild.", next = "BACK", reply = "A little wild, eh? You'd be surprised how many of the best warhorses had a wild streak. Maybe you're right.", fx = { align = { order = -1 } } },
         { text = "Something else, Unger.", next = "BACK" },
       },

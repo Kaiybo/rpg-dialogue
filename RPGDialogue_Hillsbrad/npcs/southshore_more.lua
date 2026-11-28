@@ -1404,7 +1404,7 @@ P:NPC {
       },
       choices = {
         { text = "Breeding and training make a sound animal. That's the right way.", next = "BACK", reply = "It does, and I've always thought so. Some of my mares go back five generations, and you can see it in how they stand.", fx = { align = { order = 1 } } },
-        { text = "The wild makes the best companions. No pedigree needed.", next = "BACK", reply = "They do, and I've seen it. I'll keep my pedigrees, but I'll not argue with your bond.", fx = { align = { order = -1 } } },
+        { text = "The wild makes the best companions. No pedigree needed.", next = "BACK", reply = "It does, and I've seen it. I'll keep my pedigrees, but I'll not argue with your bond.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

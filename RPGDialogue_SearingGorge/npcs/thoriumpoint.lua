@@ -1123,7 +1123,7 @@ P:NPC {
           text = "A dead man with the Light in him, lecturing me on vengeance. Your own people hunt the Scourge for revenge, so your sermon rings a little hollow in my ears." },
       },
       choices = {
-        { text = "Justice has rules. Vengeance doesn't.", next = "BACK", reply = "Then follow your rules, paladin, and I'll follow mine. We'll see whose lands the blow.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "Justice has rules. Vengeance doesn't.", next = "BACK", reply = "Then follow your rules, paladin, and I'll follow mine. We'll see whose blow lands.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "You're right. Call it what you like; I'll help.", next = "BACK", reply = "Good, that's all I need. Bring me what I ask.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "Tell me about your father.", next = "father" },
       },

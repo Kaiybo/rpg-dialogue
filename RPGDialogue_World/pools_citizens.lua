@@ -77,7 +77,7 @@ P:Pool {
   },
   choices = {
     { text = "Fair enough. I'll leave you in peace.", next = "END", reply = "Good. That's the best thing anyone's said to me today.", fx = { align = { order = 1 } } },
-    { text = "Everyone has a story. What's yours?", next = "END", reply = "Not one I'm telling a stranger. Go on, now.", fx = { align = { order = -1 } } },
+    { text = "Everyone has a story. I'd hear yours, if you'd tell it.", next = "END", reply = "Not one I'm telling a stranger. Go on, now.", fx = { align = { order = -1 } } },
     { text = "Sorry to bother you.", next = "END", reply = "No bother. Just go on, now." },
     { text = "Never mind.", next = "END" },
   },

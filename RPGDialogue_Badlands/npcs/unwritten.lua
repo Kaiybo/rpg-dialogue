@@ -30,7 +30,7 @@ P:NPC {
       lines = { { id = "ycamps_x", text = "Grey. Everything was grey, the walls, the food, our skin. The humans gave us knives only to tan the hides of cattle we were not allowed to eat. I learned the work there. I hated every hide. Now I love it. Strange." } },
       choices = {
         { text = "A dragonscale should be earned by the hunter who wears it.", next = "BACK", reply = "So it should. A hide bought from a trader never fits right, and every leatherworker knows it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Buy the scales cheap from others and don't risk the whelps yourself.", next = "BACK", reply = "Because the one who bought it cheap will die in it, and I'll not have my craft blamed.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Buy the scales cheap from others and don't risk the whelps yourself.", next = "BACK", reply = "No. Whoever wears armour bought cheap dies in it, and I'll not have my craft blamed.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you hate the humans still?", next = "yhate" },
         { text = "Something else.", next = "BACK" },
       },

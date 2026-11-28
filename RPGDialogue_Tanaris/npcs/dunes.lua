@@ -405,7 +405,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "I study everything, which is rather my problem, but faith out here interests me most, because the Sandfury pray to loa that answer them and the goblins pray to profit, which also seems to answer them. I'd dearly like to know whether the Light works the same in a desert as it does in a cathedral." } },
       choices = {
         { text = "The Light works the same everywhere. That's rather the point of it.", next = "BACK", reply = "Is it, now? Then I'll mark it down as a constant, and you've just saved me a very long and very sandy experiment.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Out here, the shadow answers faster than the Light ever has.", next = "BACK", reply = "Oh dear, that's not the result I was hoping for, but I'll write it down anyway, because a scholar can't pick her findings.", fx = { align = { light = -1 } } },
+        { text = "Out here, the shadow answers faster than the Light ever has.", next = "BACK", reply = "Oh dear, that's not the result I was hoping for, but I'll write it down anyway, because a scholar can't pick his findings.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -847,7 +847,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Cloth is cloth, dearie, and coin is coin, and I don't ask what it's going to be used for. Dark wool for a cloak keeps the night cold out, and if it also keeps the Bruisers from seeing someone, that's hardly my stitching's fault." } },
       choices = {
         { text = "You should ask. Somebody pays for what's done in the dark.", next = "BACK", reply = "Somebody always pays, dearie, and so long as it's me getting paid, I'll leave the asking to the Bruisers.", fx = { align = { order = 1 } } },
-        { text = "Good. A tailor sells cloth, not judgment.", next = "BACK", reply = "Oh, I like you, sweetie, and you'll find my dark wool is very reasonably priced for a customer who keeps quiet about where he bought it.", fx = { align = { order = -1 } } },
+        { text = "Good. A tailor sells cloth, not judgment.", next = "BACK", reply = "Oh, I like you, sweetie, and you'll find my dark wool is very reasonably priced for a customer who keeps quiet about where {g:he|she} bought it.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

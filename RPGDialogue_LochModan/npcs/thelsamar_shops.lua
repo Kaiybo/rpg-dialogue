@@ -683,7 +683,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Stay out o' Mo'grosh, up in the north-east, for the ogres there would sooner eat ye than look at ye. Yer {pet} looks like it could handle a bear, though I'd no' send it intae Mo'grosh either." },
       },
       choices = {
-        { text = "I'll stay clear of Mo'grosh until I'm ready.", next = "BACK", reply = "Wise, an' ye'll live longer for it. The ogres o' Mo'grosh have eaten braver dwarves than you.", fx = { align = { order = 1 } } },
+        { text = "I'll stay clear of Mo'grosh until I'm ready.", next = "BACK", reply = "Wise, an' ye'll live longer for it. The ogres o' Mo'grosh have eaten braver folk than you.", fx = { align = { order = 1 } } },
         { text = "Ogres or not, I'll hunt where I please.", next = "BACK", reply = "Then I'll sell ye a pick tae dig yer own grave. Ogres arenae bears, friend, an' they hunt back.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

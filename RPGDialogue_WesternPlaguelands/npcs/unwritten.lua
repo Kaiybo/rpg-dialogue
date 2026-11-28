@@ -497,7 +497,7 @@ P:NPC {
       lines = { { id = "w9_basket2_d", text = "I can feel the weight of them, dear, I'm sure I can, and I'm sure I'll find the market around the very next corner. You mustn't upset an old woman, it isn't kind, and Caer Darrow has always been a kind town." } },
       choices = {
         { text = "Telling the truth is kinder.", next = "BACK", fx = { align = { order = -1 } }, reply = "Is it? Then why does it feel so cold, dear?" },
-        { text = "Let her believe. It harms no one.", next = "BACK", fx = { align = { order = 1 } }, reply = "There, you see. You're a kind one too. Off to the market, then." },
+        { text = "(Let her keep believing. It harms no one.)", next = "BACK", fx = { align = { order = 1 } }, reply = "There, you see. You're a kind one too. Off to the market, then." },
         { text = "Something else.", next = "BACK" },
       },
     },

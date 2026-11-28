@@ -249,7 +249,7 @@ P:NPC {
       lines = { { id = "khw_default", text = "Because a flask runs dry on the second day and conjured water doesn't, and because the first spell that makes something instead of breaking something is the one that teaches you what magic is for. Every student I've sent on to Goldshire learned the water before the fireball, and I mean to keep it that way." } },
       choices = {
         { text = "Mastery of the arcane comes from years of honest study.", next = "BACK", reply = "Exactly so, and Dalaran would agree with you. Shortcuts in magic end in scorch marks.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Don't study for years when a stolen tome works faster.", next = "BACK", reply = "Because stolen tomes have a way of being trapped, and the trap is usually fire.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Don't study for years when a stolen tome works faster.", next = "BACK", reply = "I'd not advise it. Stolen tomes have a way of being trapped, and the trap is usually fire.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Making before breaking. I like that.", next = "BACK", reply = "Good, then you've understood the lesson before I finished it, which almost never happens. Conjure me a cup, and we'll see how it tastes.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I came here for the fireball, Khelden.", next = "BACK", reply = "Everyone does, and everyone learns the water first anyway, because I don't teach fireballs to the thirsty.", fx = { align = { light = -1 } } },
         { text = "What did you learn first?", next = "kh_first" },

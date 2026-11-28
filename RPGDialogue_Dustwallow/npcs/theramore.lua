@@ -1351,7 +1351,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "That whoever burned the inn wanted it found, and wanted Horde blamed. Orcs on a raid don't leave a Theramore badge in the cinders, and they don't hang a black shield over the hearth like a calling card." } },
       choices = {
         { text = "Then we follow the evidence, wherever it leads.", next = "BACK", reply = "Good, then we're of a mind. Whatever it says, I'll follow it.", fx = { align = { order = 1 } } },
-        { text = "Evidence can be argued. The Horde is still the Horde.", next = "BACK", reply = "It is, and they've kept their word so far. The evidence says otherwise, and I'll listen to it.", fx = { align = { order = -1 } } },
+        { text = "Evidence can be argued. The Horde is still the Horde.", next = "BACK", reply = "Maybe it is, but they've kept their word so far, and the evidence doesn't point their way. I'll listen to it.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

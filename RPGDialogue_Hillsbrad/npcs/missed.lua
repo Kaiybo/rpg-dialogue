@@ -991,7 +991,7 @@ P:NPC {
       },
       choices = {
         { text = "It's... memorable. Something else.", next = "BACK" },
-        { text = "Best I've had since Ironforge.", next = "BACK", when = { race = "Dwarf" }, reply = "Ha! Ye're a liar an' a dwarf both, an' I'll drink tae that. Sit a while, kinsman." },
+        { text = "Best I've had since Ironforge.", next = "BACK", when = { race = "Dwarf" }, reply = "Ha! Ye're a liar an' a dwarf both, an' I'll drink tae that. Sit a while, {g:kinsman|kinswoman}." },
       },
     },
     hello = {
@@ -1134,7 +1134,7 @@ P:NPC {
       },
       choices = {
         { text = "A Stormpike's oath holds even after death.", next = "BACK", reply = "Aye, it does, an' that's why I'm still standin' here. I swore tae hold this hall, an' I've nae been relieved.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Your oath died with you. Nobody holds a ghost to her post.", next = "BACK", reply = "Mebbe nae one holds me, but I hold mysel', an' I'll nae hear Dun Garok called forsaken by me.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Your oath died with you. Nobody holds a ghost to her post.", next = "BACK", reply = "Mebbe nae one holds me, but I hold mysel', an' I'll nae leave Dun Garok forsaken.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How did you fall?", next = "fall" },
         { text = "Why do you stay?", next = "stay" },
         { text = "Tell me about your rifle.", next = "rifle" },

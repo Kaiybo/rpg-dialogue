@@ -315,7 +315,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not much, though the Sentinels tell me I should, since they fight in the open under Elune's eye. The orcs who killed my friends at the lumber camps didn't give them a fair fight, so I won't weep if you don't give them one." } },
       choices = {
-        { text = "I'll fight them fairly. That's what separates us from them.", next = "BACK", reply = "Then you're a better elf than me, and I'll not argue. Elune would approve.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight them fairly. That's what separates us from them.", next = "BACK", reply = "Then you're a better soul than me, and I'll not argue. Elune would approve.", fx = { align = { honor = 1 } } },
         { text = "They earned a knife in the dark. I'll give it.", next = "BACK", reply = "They did, and I'll not stop you. Just don't tell the Sentinels I said so.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

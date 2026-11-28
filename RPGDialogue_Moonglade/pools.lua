@@ -28,7 +28,7 @@ P:Pool {
 
     { id = "yl_felwood", text = "The road south runs through Felwood, and what grows there now is sick to the root. If you came that way, wash your boots in the lake before you walk the herb beds." },
     { id = "yl_timbermaw", text = "The Timbermaw furbolgs hold the tunnel from Winterspring and Felwood both. Keep their good will, or keep a long way from their caves." },
-    { id = "yl_x_tauren", when = { race = "Tauren" }, text = "Thunder Bluff sent its druids to Moonglade before your grandmother's grandmother was a calf, cousin. The glade knows hooves as well as it knows elven feet." },
+    { id = "yl_x_tauren", when = { race = "Tauren" }, text = "Thunder Bluff sends its druids to Moonglade now, cousin, and the glade has come to know hooves as well as it knows elven feet." },
     { id = "yl_x_nelf", when = { race = "NightElf" }, text = "Elune-adore, kaldorei. Remulos keeps this glade as Cenarius kept it, and you will find it little changed since the War of the Ancients, save for the orcs at the inn." },
     { id = "l_default", text = "We stop fights before they start. Orc, elf, tauren, human: nobody draws a blade in the Keeper's glade." },
   },

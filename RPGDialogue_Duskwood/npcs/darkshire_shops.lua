@@ -246,7 +246,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Should he? In Darkshire, he'd better, because Morg can only fix so many dented breastplates in a day. A spool of good thread and some leather patches can keep you alive on the road between here and Raven Hill." } },
       choices = {
-        { text = "I'll learn. A warrior should keep his own kit.", next = "BACK", reply = "That's sense, and you'll live longer for it. Here's thread and patches, if you're buying.", fx = { align = { order = 1 } } },
+        { text = "I'll learn. A warrior should keep up their own kit.", next = "BACK", reply = "That's sense, and you'll live longer for it. Here's thread and patches, if you're buying.", fx = { align = { order = 1 } } },
         { text = "I've no time for needlework. That's what armorers are for.", next = "BACK", reply = "Then you'll wait in Morg's queue with the others. Your choice.", fx = { align = { order = -1 } } },
         { text = "Something else, Gunder.", next = "BACK" },
       },
@@ -1416,7 +1416,7 @@ P:NPC {
     xrogue = {
       lines = { { id = "xro_default", text = "Three? Then two of 'em are fakes, my friend, and I'd be happy to sell you the real one at a modest markup. You got a good eye, which I respect, though not so much that I'll lower my prices." } },
       choices = {
-        { text = "Fine, then show me the real one.", next = "BACK", reply = "Honest? Pal, honesty costs extra. But sure, I'll show you.", fx = { align = { honor = 1 } } },
+        { text = "Fine, then show me the real one.", next = "BACK", reply = "The real one? Pal, honesty costs extra. But sure, I'll show you.", fx = { align = { honor = 1 } } },
         { text = "I'll buy all three and sell them back to you.", next = "BACK", reply = "Ha! Now that's a goblin's trick, pal, and I respect it. Not today, though.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Why set up shop out here?", next = "why" },
       },

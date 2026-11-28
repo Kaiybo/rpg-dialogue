@@ -162,7 +162,7 @@ P:NPC {
       lines = { { id = "xcl_brd_default", text = "Good, an' I'll no' pretend otherwise. His Dark Iron hold Dun Modr up north an' they've been sniffin' at Thandol Span for years, an' every one o' them took orders from that throne. A headless army still bites, mind, but it bites in the wrong direction more often." } },
       choices = {
         { text = "Now's the time to push north and take Dun Modr back.", next = "BACK", reply = "Push north wi' what army? I'd like nothin' better, but Ironforge cannae spare the dwarves, an' neither can I.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Hold the walls, Captain, and let the Dark Iron tear each other apart.", next = "BACK", reply = "That's a captain's thinkin', an' I've half a mind tae agree. Let the Dark Irons feud, an' we'll pick up the pieces after.", fx = { align = { honor = -1 } } },
+        { text = "Hold the walls, Captain, and let the Dark Irons tear each other apart.", next = "BACK", reply = "That's a captain's thinkin', an' I've half a mind tae agree. Let the Dark Irons feud, an' we'll pick up the pieces after.", fx = { align = { honor = -1 } } },
         { text = "Who holds Dun Modr for them now?", next = "xcl_brd2" },
       },
     },
@@ -251,7 +251,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's finish them.", next = "BACK", reply = "Aye, that's the spirit I've been waitin' on, an' there's few enough of it in this bog. Mind ye, Grim Batol's a long climb, so we'll start wi' their camps on the road an' work our way up.", fx = { affinity = 2, learn = { "dragonmaw" }, align = { honor = 1 } } },
-        { text = "Let them rot in the hills, and spare our own dwarves.", next = "BACK", reply = "That's my aim exactly, an' it's why I keep the lads close tae the walls. The Dragonmaw can freeze up there in Grim Batol's shadow for all I care.", fx = { align = { honor = -1 } } },
+        { text = "Let them rot in the hills, and spare our own soldiers.", next = "BACK", reply = "That's my aim exactly, an' it's why I keep the lads close tae the walls. The Dragonmaw can freeze up there in Grim Batol's shadow for all I care.", fx = { align = { honor = -1 } } },
         { text = "No dragons at all?", next = "none", fx = { learn = { "dragonmaw" } } },
       },
     },
@@ -1342,7 +1342,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They burned the gatehouse from the inside, for a start, an' the lads on the walls came down screamin'. Whatever that thing at yer heel is, I hope ye set it on them, for I'd no' weep tae see a Dark Iron run screamin' from the likes o' it." },
       },
       choices = {
-        { text = "I'll beat them, Harlo, but not by their methods.", next = "BACK", reply = "Good, for their methods are what burned my lads. Beat them clean, an' ye'll be a better dwarf than any o' them.", fx = { align = { light = 1 } } },
+        { text = "I'll beat them, Harlo, but not by their methods.", next = "BACK", reply = "Good, for their methods are what burned my lads. Beat them clean, an' ye'll be a better soul than any o' them.", fx = { align = { light = 1 } } },
         { text = "Then I'll make them burn by their own trade.", next = "BACK", reply = "Burn by their own trade, aye, an' let them taste what they gave us. I'll no' ask how ye do it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Something else, Harlo.", next = "BACK" },
       },

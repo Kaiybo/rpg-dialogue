@@ -528,7 +528,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Now and then, when I lie awake, though I've decided that a peace with nothing behind it doesn't last a season. I'd rather my blades hung on the wall all their lives, and most of the ones I sell to the guard never draw blood at all." } },
       choices = {
         { text = "Peace kept by fear is a poor peace. Pray it holds without steel.", next = "BACK", reply = "I pray so too, every night, and I'll keep praying. But I'll keep forging too, I'm afraid.", fx = { align = { light = 1 } } },
-        { text = "Peace needs a sharp edge behind it. Keep forging.", next = "BACK", reply = "That's my thinking, and I'm glad to hear it from a paladin. I'll keep forging, and hope the edge stays dull.", fx = { align = { light = -1 } } },
+        { text = "Peace needs a sharp edge behind it. Keep forging.", next = "BACK", reply = "That's my thinking, and I'm glad to hear it from a priest. I'll keep forging, and hope the edge stays dull.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

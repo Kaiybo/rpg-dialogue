@@ -104,7 +104,7 @@ P:NPC {
         { text = "Tell me about your sister.", next = "y_sister" },
         { text = "Caught anything strange lately?", next = "y_strange" },
         { text = "What should be done with corrupted fish?", next = "y_stance" },
-        { text = "I'm a fisherman too.", next = "BACK", when = { profession = "Fishing" }, reply = "Then you know the hardest part is waiting. Sit, and let's wait together." },
+        { text = "I'm a fisher too.", next = "BACK", when = { profession = "Fishing" }, reply = "Then you know the hardest part is waiting. Sit, and let's wait together." },
         { text = "What do you do with the fish you can't name?", next = "w_name" },
         { text = "Good fishing, Heldan.", next = "END" },
       },

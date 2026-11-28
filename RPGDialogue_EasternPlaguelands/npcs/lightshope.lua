@@ -99,7 +99,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} looks well fed and clear-eyed, and in these lands I've seen wolves with the plague's grey in their gums. The Dawn's stables are open to it, {class}, if it needs a quiet night." },
       },
       choices = {
-        { text = "I'll scout carefully and bring every report to your officers.", next = "BACK", reply = "Good. A careful scout brings back more than reports; she brings back herself, and I've written too many letters this year as it is.", fx = { align = { order = 1 } } },
+        { text = "I'll scout carefully and bring every report to your officers.", next = "BACK", reply = "Good. A careful scout brings back more than reports; {g:he|she} brings back {g:himself|herself}, and I've written too many letters this year as it is.", fx = { align = { order = 1 } } },
         { text = "I'll follow the packs alone and strike when I see fit.", next = "BACK", reply = "Strike when you see fit, but send word before you do. I'd like to know where to send help.", fx = { align = { order = -1 } } },
         { text = "Something else, my lord.", next = "BACK" },
       },
@@ -430,7 +430,7 @@ P:NPC {
     friendship = {
       { id = "fr_1", text = "I count you a friend, and I don't say that easily. You've stood with the Dawn when it cost you, and that's the measure I keep." },
       { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "After everything you've done for this chapel? You're a friend of the Dawn and of mine, for as long as either of us stands." },
-      { id = "fr_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "We walk the same Light, you and I, and you carry it with humility. That makes you a friend, and more than that, a brother in the faith." },
+      { id = "fr_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "We walk the same Light, you and I, and you carry it with humility. That makes you a friend, and more than that, a {g:brother|sister} in the faith." },
     },
     never_told = {
       { id = "nt_1", text = "I nearly stayed with the Crusade when the Hand turned. I'd friends there, and I believed in what they said, until I watched them burn a farmer at Hearthglen for hiding his plagued daughter." },

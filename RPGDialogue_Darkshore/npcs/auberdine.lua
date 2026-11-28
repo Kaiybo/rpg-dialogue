@@ -1271,7 +1271,7 @@ P:NPC {
       },
       choices = {
         { text = "It was a fair bargain, and I'd make it again.", next = "BACK", reply = "It was, and I would make it again, though my sisters still grumble. The beach is safer for it.", fx = { align = { order = -1 } } },
-        { text = "I should have been caught. You did Auberdine no favors.", next = "BACK", reply = "Perhaps you should have been, and perhaps I will be yet. But Auberdine is still standing.", fx = { align = { order = 1 } } },
+        { text = "I should have been caught. You did Auberdine no favors.", next = "BACK", reply = "Perhaps you should have been, and perhaps I will answer for it yet. But Auberdine is still standing.", fx = { align = { order = 1 } } },
         { text = "Something else, Sentinel.", next = "BACK" },
       },
     },

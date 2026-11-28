@@ -71,7 +71,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Oh, all the time, sugar, mostly on their way to fight the Winterfall or coming back from them with claw marks. They eat like bears, sleep like bears and tip like bears, which is to say not at all, and every one of 'em swears they'll kill my beetle and then leaves it alive." } },
       choices = {
-        { text = "In a neutral town, a warrior keeps the blade sheathed and the temper too.", next = "BACK", reply = "Oh, bless you, sugar, because the last fella who drew steel by my fire knocked over a whole pot of stew. The bruisers love a guest who keeps his hands still.", fx = { align = { order = 1 } } },
+        { text = "In a neutral town, a warrior keeps the blade sheathed and the temper too.", next = "BACK", reply = "Oh, bless you, sugar, because the last fella who drew steel by my fire knocked over a whole pot of stew. The bruisers love a guest who keeps {g:his|her} hands still.", fx = { align = { order = 1 } } },
         { text = "If someone starts trouble at your fire, I'll finish it, Bruisers or no.", next = "BACK", reply = "Oh no, no, no, sugar, please don't, because the bruisers bill me for every broken chair! Let them do the finishing, and you just keep eating your soup.", fx = { align = { order = -1 } } },
         { text = "Something else, sugar.", next = "BACK" },
       },
@@ -250,7 +250,7 @@ P:NPC {
         { id = "h_hu_human", when = { race = "Human" },
           text = "A human, sugar, and from the look of you, you came up from Felwood with no proper coat. Your people never pack for the snow, and I swear that on my firewood bill." },
         { id = "h_dd_pamela", tags = { "news" }, when = { questDone = TODO_QUEST("Sister Pamela") },
-          text = "Jessica's been humming behind the bar all week, sugar, and she never hums. She says you found word of her little niece down in the Plaguelands, and if that's true, your next bowl of stew comes with my very best wishes." },
+          text = "Jessica's been humming behind the bar all week, sugar, and she never hums. She says you found word of her little sister down in the Plaguelands, and if that's true, your next bowl of stew comes with my very best wishes." },
         { id = "h_dd_deaths", when = { deaths = { min = 10 } },
           text = "You look like someone who's been dying a lot lately, and I say that as a friend. Sit by the fire for a bit; the cold doesn't care how tough you are." },
         { id = "h_alt_other", when = { alt = { faction = "other" }, metBefore = false },
@@ -387,7 +387,7 @@ P:NPC {
       },
       choices = {
         { text = "A prank's harmless. My demon isn't. I'll keep it leashed.", next = "BACK", reply = "Oh, would you? Thank you, because a flaming yeti is a whole different project and I haven't designed the fire-suppression yet! Keep it at least three yards away from the fur.", fx = { align = { order = 1 } } },
-        { text = "A little fire would make the joke unforgettable.", next = "BACK", reply = "Ooh, a pyrotechnic module, now that's a thought, though the fur's about eighty percent flammable, by my last count. Let me run the numbers before your imp runs anything.", fx = { align = { order = -1 } } },
+        { text = "A little fire would make the joke unforgettable.", next = "BACK", reply = "Ooh, a pyrotechnic module, now that's a thought, though the fur's about eighty percent flammable, by my last count. Let me run the numbers before your demon runs anything.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

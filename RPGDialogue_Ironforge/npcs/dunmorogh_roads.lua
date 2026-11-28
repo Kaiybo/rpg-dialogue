@@ -437,7 +437,7 @@ P:NPC {
 
   impression = {
     first = "He talks fast about fuelling and feeding his flying machine.",
-    third = "{name} met Pilot Bellowfiz at Steelgrill's Depot, a dwarf pilot hungry for his next flight.",
+    third = "{name} met Pilot Bellowfiz at Steelgrill's Depot, a gnome pilot hungry for his next flight.",
   },
 
   greetings = {

@@ -757,7 +757,7 @@ P:NPC {
       choices = {
         { text = "A demon is a tool. I bind it, it serves, and that's all.", next = "warlock_bind" },
         { text = "I'll never kneel. You have my word.", next = "BACK", reply = "Then you'll be one of the few who keeps it. I'll hold you to that word.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Maybe the Blade understand something the rest of us fear.", next = "BACK", reply = "They understand that power is hungry, and they feed it with their own people. I saw what that did to the clans, and I'll not watch it again.", fx = { affinity = -2, align = { light = -1 } } },
+        { text = "Maybe the Blade understands something the rest of us fear.", next = "BACK", reply = "They understand that power is hungry, and they feed it with their own people. I saw what that did to the clans, and I'll not watch it again.", fx = { affinity = -2, align = { light = -1 } } },
       },
     },
     warlock_bind = {

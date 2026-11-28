@@ -408,7 +408,7 @@ P:NPC {
       },
       choices = {
         { text = "The troggs on that ridge should be hunted by proper orders.", next = "BACK", reply = "Aye, an' if the orders came faster, there'd be fewer o' them watchin' us right now.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "I'll hunt troggs when I please, not when a captain says.", next = "BACK", reply = "Then ye'll hunt them alone, an' troggs like nothin' better than a dwarf on his own.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "I'll hunt troggs when I please, not when a captain says.", next = "BACK", reply = "Then ye'll hunt them alone, an' troggs like nothin' better than a hunter on their own.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Why won't anyone listen to you?", next = "yfaz_listen" },
         { text = "Could a dwarf like me help you watch?", next = "yfaz_dwarf", when = { race = "Dwarf" } },
         { text = "What happened at the quarry?", next = "yfaz_quarry" },

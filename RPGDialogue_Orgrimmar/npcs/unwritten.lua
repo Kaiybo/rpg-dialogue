@@ -805,7 +805,7 @@ P:NPC {
       lines = { { id = "w_default", text = "I do not know, friend, and that is the truth. I only know that the wounded will come whether it is worth it or not, and I will be ready for them." } },
       choices = {
         { text = "Some wars must be fought, healer.", next = "BACK", reply = "Perhaps, and those who fight them deserve clean bandages.", fx = { align = { order = 1 } } },
-        { text = "Every war is a waste of good lives.", next = "BACK", reply = "Then we agree, though I will not say so to an orc.", fx = { align = { order = -1 } } },
+        { text = "Every war is a waste of good lives.", next = "BACK", reply = "Then we agree, though I will not say so where the orcs can hear.", fx = { align = { order = -1 } } },
       },
     },
     aid = {
@@ -1289,7 +1289,7 @@ P:NPC {
       lines = { { id = "al_default", text = "They gather their own supplies in Ironforge, and there is even a dwarf ambassador here to count ours. I do not like it, but I like the bugs even less." } },
       choices = {
         { text = "Fighting beside them is necessary.", next = "BACK", reply = "Necessary, aye, but I will keep my back to a wall.", fx = { align = { order = 1 } } },
-        { text = "The Horde needs no help from them.", next = "BACK", reply = "That is the orc in you talking, and I agree.", fx = { align = { order = -1 } } },
+        { text = "The Horde needs no help from them.", next = "BACK", reply = "That is the Horde's pride talking, and I agree with it.", fx = { align = { order = -1 } } },
       },
     },
     where = {

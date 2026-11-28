@@ -332,7 +332,7 @@ P:NPC {
     neutral = {
       lines = { { id = "ne_default", text = "Because nobody else'll drink with me, and the goblins only care if ye pay. I'm nobody's soldier now, friend; sit down and have one, and we'll both forget whose side we're on." } },
       choices = {
-        { text = "One drink, then. Sides can wait until morning.", next = "BACK", reply = "That's the way, orc! *hic* Sit, drink, an' we'll forget the war till sunrise.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "One drink, then. Sides can wait until morning.", next = "BACK", reply = "That's the way, friend! *hic* Sit, drink, an' we'll forget the war till sunrise.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "I remember whose side I'm on, John.", next = "BACK", reply = "Then ye're wiser than me, an' I'll drink to ye anyway. Sides are for sober folk.", fx = { affinity = -1, align = { order = 1 } } },
       },
     },
@@ -691,7 +691,7 @@ P:NPC {
         { id = "xlk_default", text = "Professionally! Now that's a word I like, my friend, because professionals pay for what they want and don't ask silly questions about the price. The Seven called up something big under that mountain, and you can bet your last copper they wrote down how." },
       },
       choices = {
-        { text = "Find me the tablet and name your price.", next = "BACK", reply = "Now that's a customer! Name my price, he says, and I'm already countin'.", fx = { align = { light = -1 }, affinity = 2 } },
+        { text = "Find me the tablet and name your price.", next = "BACK", reply = "Now that's a customer! Name my price, {g:he|she} says, and I'm already countin'.", fx = { align = { light = -1 }, affinity = 2 } },
         { text = "Whatever they called up, I want it kept down.", next = "BACK", reply = "Down, pal? Down's where the money is, but I'll keep your opinion in mind. Bring me the tablet anyway.", fx = { align = { light = 1 } } },
         { text = "Who were the Seven?", next = "seven" },
       },
@@ -1055,7 +1055,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "He's paying it now, a little every month, through his cousin in Booty Bay, with interest compounded. The Screwspigots never forget a debt, friend, and that's why we're still in business while everybody else in Flame Crest is on their third shop." } },
       choices = {
-        { text = "Debts get paid. Good for you, Yuka.", next = "BACK", reply = "He should have, pal, but Ribbly never was the sharp one. Interest compounds.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Debts get paid. Good for you, Yuka.", next = "BACK", reply = "They do, pal, every last copper, and Ribbly's learning it one month at a time. Interest compounds.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "He blew up a crate. Call it a lesson and move on.", next = "BACK", reply = "A lesson, pal? It was a very expensive crate. The Screwspigots don't do free lessons.", fx = { align = { honor = -1 } } },
         { text = "Something else, Yuka.", next = "BACK" },
       },

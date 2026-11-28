@@ -965,7 +965,7 @@ P:NPC {
       },
       choices = {
         { text = "Some things shouldn't be learned, Klockmort.", next = "BACK", reply = "Some things, yes, and that's very sensible, and I'll try to stop wondering, though my curiosity has never once listened to me.", fx = { align = { light = 1 } } },
-        { text = "I'll test it for you, if you like.", next = "BACK", reply = "Oh, that's very generous of you, but Mathiel would never write to me again if she heard, and her letters are my favourite thing.", fx = { align = { light = -1 } } },
+        { text = "I'll test it for you, if you like.", next = "BACK", reply = "Oh, that's very generous of you, but Mathiel would never write to me again if he heard, and his letters are my favourite thing.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

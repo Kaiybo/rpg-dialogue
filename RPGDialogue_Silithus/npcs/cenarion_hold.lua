@@ -1704,7 +1704,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Sandworm, mostly, which is bitter however long I stew it, and once a scorpid tail I still don't know what to do with. {pet} looks thirsty, the poor thing, so let it rest in the shade by the door, away from the worm stew." },
       },
       choices = {
-        { text = "A hunter should feed the Hold before himself.", next = "BACK", reply = "That's a kind heart, dear, and I'll gladly cook whatever you bring, even if it's another scorpid tail.", fx = { align = { light = 1 } } },
+        { text = "A hunter should feed the Hold before feeding themselves.", next = "BACK", reply = "That's a kind heart, dear, and I'll gladly cook whatever you bring, even if it's another scorpid tail.", fx = { align = { light = 1 } } },
         { text = "I hunt for my own pot first. Others can manage.", next = "BACK", reply = "Then do, dear, but if you've any left over, my pot is always hungry, and so are the riders.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1714,7 +1714,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Some of them do, dear, because they come back from the Twilight camps with nightmares that a bowl of worm stew won't touch. I'm only an innkeeper, so I give them a blanket and a lamp, but a priest might give them something more." } },
       choices = {
         { text = "I'll sit with them tonight, and keep the lamp lit.", next = "BACK", reply = "Bless you, dear, and I'll bring you tea, because those nights are long and the lamp needs someone beside it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Nightmares harden a soldier. Let them face their own.", next = "BACK", reply = "Perhaps it does, dear, but I've seen what nightmares do to a soldier, and I'd rather they didn't face them alone.", fx = { align = { light = -1 } } },
+        { text = "Nightmares harden a soldier. Let them face their own.", next = "BACK", reply = "Perhaps they do, dear, but I've seen what nightmares do to a soldier, and I'd rather they didn't face them alone.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1975,7 +1975,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Only if you start charging, pal, and then we'd have to talk about splitting the market. Between you and me, the venom out of those stingers is nasty stuff, and if your Light or your loa can ease Noggle where my potions can't, I'll call it a fair trade and a cheap one." } },
       choices = {
         { text = "I'll tend Noggle for nothing. Keep your potions for others.", next = "BACK", reply = "You're a better person than I am, pal, and I'll tell Noggle that, though he'll probably try to bill you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My healing has a price too, Beetix. Name your cut.", next = "BACK", reply = "Ha, a fellow businessman, and I respect that, pal, so let's call it ten percent and a free bandage.", fx = { align = { light = -1 } } },
+        { text = "My healing has a price too, Beetix. Name your cut.", next = "BACK", reply = "Ha, a fellow professional, and I respect that, pal, so let's call it ten percent and a free bandage.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

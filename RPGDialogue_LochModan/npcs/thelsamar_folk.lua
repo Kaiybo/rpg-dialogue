@@ -346,7 +346,7 @@ P:NPC {
         { id = "rw_default", text = "Dwarves, Ironforge says, an' they say it loud so nobody asks again. I say the stone's older than any dwarf clan has a name for, an' the League's job is tae find out, no' tae decide first." },
       },
       choices = {
-        { text = "Follow the evidence, wherever it leads.", next = "BACK", reply = "Wherever it leads, aye, an' Ironforge can stamp its feet. Ye'd make a fine field man.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Follow the evidence, wherever it leads.", next = "BACK", reply = "Wherever it leads, aye, an' Ironforge can stamp its feet. Ye'd make a fine field hand.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Ironforge's scholars know better than a field hand.", next = "BACK", reply = "Better? Ye've no' met them, then. They've never held a trowel in their lives, an' they argue about stones they've never touched.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } },
       },

@@ -347,7 +347,7 @@ P:NPC {
       lines = { { id = "id_default", text = "Course it's dangerous, chum! If survival was your first priority, you could never be a real goblin engineer. We goblin engineers laugh at danger, and sometimes danger laughs back, and that's just the overhead." } },
       choices = {
         { text = "Fortune favors the bold. I'd try it.", next = "BACK", reply = "Ha! That's the spirit, chum, and I'll put you down as a test subject, I mean a valued customer, right after I find my other eyebrow. Sign here, and here, and initial where it says 'probably'.", fx = { align = { order = -1 } } },
-        { text = "Some risks aren't worth any profit.", next = "BACK", reply = "Sure, and some folks never leave the house, and they never get to see a yeti turn inside out either. Your loss, pal, but I respect a coward who knows his own mind.", fx = { align = { order = 1 } } },
+        { text = "Some risks aren't worth any profit.", next = "BACK", reply = "Sure, and some folks never leave the house, and they never get to see a yeti turn inside out either. Your loss, pal, but I respect a coward who knows {g:his|her} own mind.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

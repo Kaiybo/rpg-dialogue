@@ -138,7 +138,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "That's because you're thinking like a rogue! A poison does one thing and does it badly, but my elixir does several things and does them interestingly, and only one or two of them involve becoming a skeleton for a while." } },
       choices = {
         { text = "You should test it properly before you sell it.", next = "BACK", reply = "Properly? Friend, every bottle I sell is a test, and every customer is a very well-paid volunteer, so I'd say it's tested constantly.", fx = { align = { order = 1 } } },
-        { text = "Sell it now. Let the buyers take the risk.", next = "BACK", reply = "Spoken like a true businessman, pal, and if you ever want a job selling elixirs at the dock, I've a stall that needs a friendly face.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Sell it now. Let the buyers take the risk.", next = "BACK", reply = "Spoken like a true merchant, pal, and if you ever want a job selling elixirs at the dock, I've a stall that needs a friendly face.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1279,7 +1279,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Quietly would be new, pal, because my lads go in loud and come out running, and they drop the expensive gear every time. If you can slip into a bandit camp and slip out again, you'd be the first plan of mine in a month that didn't go wrong." } },
       choices = {
         { text = "Leave the thieves alone. Your gear isn't worth blood.", next = "BACK", reply = "It isn't, friend, but the Cartel will dock it from my wages anyway, so maybe the blood isn't mine to spare either.", fx = { align = { light = 1 } } },
-        { text = "Thieves deserve what's coming to them.", next = "BACK", reply = "Then you're the fellow I've been looking for, pal, and if you can bring back even one of my rods, I'll owe you more than I can afford to say.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Thieves deserve what's coming to them.", next = "BACK", reply = "Then you're the one I've been looking for, pal, and if you can bring back even one of my rods, I'll owe you more than I can afford to say.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Something else, then.", next = "BACK" },
       },
     },

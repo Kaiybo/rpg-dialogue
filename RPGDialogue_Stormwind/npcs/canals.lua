@@ -761,7 +761,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "You could, I suppose, and they'd taste of nothing at all, like most things made by magic. A fish you've waited for tastes of the morning you spent on the bank, and no spell can cook that in." } },
       choices = {
         { text = "Some things should be earned the slow way.", next = "BACK", reply = "They should, and the fish taste better for it. Pick up a line.", fx = { align = { order = 1 } } },
-        { text = "Don't wait, when a spell gets dinner on the table faster.", next = "BACK", reply = "Because a spell's dinner tastes of nothing, friend. Try it my way once.", fx = { align = { order = -1 } } },
+        { text = "Don't wait, when a spell gets dinner on the table faster.", next = "BACK", reply = "I'll wait, because a spell's dinner tastes of nothing, friend. Try it my way once.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1047,7 +1047,7 @@ P:NPC {
       lines = { { id = "ft_default", text = "Both, guv, or neither, or some of each. A man tells the story that gets the coin, and soldiers give for the orcs and farmers give for the army, so I keep both in my pocket." } },
       choices = {
         { text = "Lying for coin is still lying.", next = "BACK", reply = "It is, guv, but so's an empty stomach. I'll take your word under advisement.", fx = { align = { honor = 1 }, affinity = -1 } },
-        { text = "A hungry man tells the story that feeds him.", next = "BACK", reply = "Exactly, guv! A man of the world, you are.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "A hungry man tells the story that feeds him.", next = "BACK", reply = "Exactly, guv! You know the world, you do.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
     coin = {

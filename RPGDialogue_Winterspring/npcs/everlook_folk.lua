@@ -123,7 +123,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_yeti", when = { killed = { name = "Yeti", min = 30 } },
-          text = "Darling, the yetis up at Owl Wing Thicket are getting scarce, and I hear you're to blame. Where am I supposed to find inspiration for my little pranks on Umi if you keep killing it?" },
+          text = "Darling, the yetis up at Owl Wing Thicket are getting scarce, and I hear you're to blame. Where am I supposed to find inspiration for my little pranks on Umi if you keep killing them?" },
         { id = "h_lockcl", when = { class = "WARLOCK" },
           text = "Ooh, a warlock! Now there's somebody who knows what real scary looks like, darling, and I'd wager you wouldn't jump at Umi's silly yeti, would you?" },
         { id = "h_warcl", when = { class = "WARRIOR" },
@@ -521,7 +521,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Not that I know of, but mages travel farther than anyone, so every one who comes through Everlook, I ask whether they've heard any news of the folk from Darrowshire. They all shake their heads, and I keep asking anyway." } },
       choices = {
         { text = "Don't stop asking. Someone may know.", next = "BACK", reply = "I won't, I promise, and thank you for saying so. I've asked every mage who's come through Everlook since spring, and one of them is bound to know something.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They're probably dead. You should let go.", next = "BACK", reply = "Maybe he is, and maybe I'm a fool, but it's a fool's hope that gets me out of bed. Please, just leave me that much.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "They're probably dead. You should let go.", next = "BACK", reply = "Maybe they are, and maybe I'm a fool, but it's a fool's hope that gets me out of bed. Please, just leave me that much.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'm sorry. I've heard nothing of them.", next = "BACK" },
       },
     },
@@ -1081,7 +1081,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "I believe they do. Ursius of the Shardtooth, Brumeran of the Chillwind and Shy-Rotam the frostsaber have lived long enough to grow great, and nothing in this snow grows old without the land's favour. I hunt them with respect and give the spirits thanks after every hunt, because a hunter who forgets his thanks soon stops coming home." } },
       choices = {
         { text = "A hunt given thanks is the only honourable hunt.", next = "BACK", reply = "It is, and the beasts know it, I believe, as they pass into the wind. Walk that way, and the spirits will walk beside you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The spirits don't choose who's hunted. Strength decides.", next = "BACK", reply = "Strength decides the end of the hunt, perhaps, but not its honour. My father hunted these hills before me, and he never once took a beast he did not thank.", fx = { align = { honor = -1 } } },
+        { text = "The spirits don't choose who's hunted. Strength decides.", next = "BACK", reply = "Strength decides the end of the hunt, perhaps, but not its honour. My father hunted the plains of Mulgore before me, and he never once took a beast he did not thank.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

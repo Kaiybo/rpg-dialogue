@@ -219,7 +219,7 @@ P:NPC {
       lines = { { id = "p_default", text = "In the internment camps, if you can believe it, with sticks behind the guards' backs. When the Warchief broke the camps open, those sticks became axes, and I have not put one down since." } },
       choices = {
         { text = "The camps made the Horde stronger.", next = "BACK", reply = "Stronger, maybe, but at a price no orc should have to pay. I'd rather we'd grown strong some other way.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The camps were a crime. Nothing good came of them.", next = "BACK", reply = "It was, and I'll never forget it. But the axe I picked up there is the one I still carry.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The camps were a crime. Nothing good came of them.", next = "BACK", reply = "They were, and I'll never forget it. But the axe I picked up there is the one I still carry.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

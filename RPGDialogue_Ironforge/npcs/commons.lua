@@ -875,7 +875,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Depends which senator ye ask an' how much he's had tae drink. The old families say the Titans gave us all the answers we need, an' others mutter that Thaurissan started wi' callin' on fire, an' look where that went. I remind them the King's own friend is a Wildhammer shaman, an' I watch them change the subject." } },
       choices = {
-        { text = "The Senate should hear us out. I'll make my case properly.", next = "BACK", reply = "I'll see ye get a fair hearin'. The Senate likes a dwarf who comes through the front door wi' his hat in his hand.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Senate should hear us out. I'll make my case properly.", next = "BACK", reply = "I'll see ye get a fair hearin'. The Senate likes a dwarf who comes through the front door wi' hat in hand.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I don't need the Senate's blessing to hear the stone.", next = "BACK", reply = "Maybe ye dinnae, but ye'll want it eventually, so I'd tread carefully, for the Senate has long memories an' short tempers.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

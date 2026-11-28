@@ -317,7 +317,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     against = {
-      lines = { { id = "a_default", text = "Robert Gossom, mostly, who bets with his heart and always backs Tyler to stay on his feet. Marla Fowler won't wager at all, and says shouting is its own reward, which is easy to say when you're as good at it as she is." } },
+      lines = { { id = "a_default", text = "Robert Gossom, mostly, who bets with his heart and always backs Tyler to stay on his feet. Marla Fowler only ever bets against Andrew Hartwell, and says the shouting is the real reward, which is easy to say when you're as good at it as she is." } },
       choices = {
         { text = "Gossom must owe you a fortune.", next = "owes" },
         { text = "Something else.", next = "BACK" },
@@ -445,7 +445,7 @@ P:NPC {
       choices = { { text = "I'll grant you the abomination. Something else.", next = "BACK" } },
     },
     rb_tyler_life = {
-      lines = { { id = "rb_t_default", text = "Tyler drove the mail coach out of Brill, and I drove the cart that followed it, eating his dust for six years. When we both came back from the Scourge he knew my face straight off, which is more than my own brother managed." } },
+      lines = { { id = "rb_t_default", text = "Tyler brawled in every tavern on my cart road out of Brill, and I hauled him home in the back of my cart for six years before he took service at Andorhal. When we both came back from the Scourge he knew my face straight off, which is more than my own brother managed." } },
       choices = {
         { text = "What happened to your brother?", next = "rb_brother" },
         { text = "Tyler might like a Tauren to cheer him too.", next = "BACK", when = { race = "Tauren" }, reply = "Ha! He'd like a Tauren to stand behind him in the pit, more like. Shout as loud as you like." },
@@ -453,7 +453,7 @@ P:NPC {
       },
     },
     rb_brother = {
-      lines = { { id = "rb_b_default", text = "He's a Scarlet now, up at the monastery, or so a Deathguard told me. He saw me at a window in Brill once, after I rose, and he crossed himself and ran. I keep hoping Malach brings him to the pit, and I keep hoping he doesn't." } },
+      lines = { { id = "rb_b_default", text = "He's a Scarlet now, up at the monastery, or so a Deathguard told me. He saw me at a window in Brill once, after I rose, and he made the sign of the Light and ran. I keep hoping Malach brings him to the pit, and I keep hoping he doesn't." } },
       choices = {
         { text = "If he came to the pit, would you want him spared?", next = "rb_stance" },
         { text = "Something else.", next = "BACK" },
@@ -534,7 +534,7 @@ P:NPC {
       },
     },
     ystrange = {
-      lines = { { id = "ystrange_x", text = "A Kirin Tor ledger listing the debts of a magister named Kel'Thuzad, unpaid since he left Dalaran. Whoever kept it wrote late in the margin, in red. I have read it eleven times and I still find it funny." } },
+      lines = { { id = "ystrange_x", text = "A Kirin Tor ledger listing the debts of a magister named Kel'Thuzad, unpaid since he left Dalaran. Whoever kept it wrote 'late' in the margin, in red. I have read it eleven times and I still find it funny." } },
       choices = {
         { text = "Why does Gutterspeak matter to you?", next = "ytongue" },
         { text = "Something else.", next = "BACK" },
@@ -598,7 +598,7 @@ P:NPC {
   },
   topics = {
     gutterspeak = { { id = "ytp_gs", text = "Our own tongue, made of rot and stubbornness. I'm very fond of it." } },
-    pierce_shackleton = { { id = "ytp_pierce", text = "Pierce teaches frost and fire to students who never listen. We get along by never speaking." } },
+    pierce_shackleton = { { id = "ytp_pierce", text = "Pierce teaches frost and fire to students who never listen. We get along splendidly, so long as I correct him in writing." } },
     background = { { id = "tp_bg", text = "The Shackletons were scholars in Lordaeron, of the sort who were never invited to Dalaran. I've more to read now than I ever had in life." } },
     _none = { { id = "tp_none", text = "I've not come across it in anything I've read, and I'd sooner say so than invent it. Ask Pierce, though he may invent it." } },
   },
@@ -628,7 +628,7 @@ P:NPC {
   nodes = {
     w3_davitt = {
       lines = {
-        { id = "w3_davitt_1", text = "Only a small one, since he's a dear and very easy to embarrass. Every evening, when we pass the Apothecarium, he slips a copper into the hand of that ghost child, Spoops, and asks her to tell him what the rats have been saying." },
+        { id = "w3_davitt_1", text = "Only a small one, since he's a dear and very easy to embarrass. Every evening at Hallow's End, when we pass the Apothecarium, he slips a copper into the hand of that ghost child, Spoops, and asks her to tell him what the rats have been saying." },
       },
       choices = {
         { text = "Davitt pays a ghost for rat gossip?", next = "w3_spoops" },
@@ -645,7 +645,7 @@ P:NPC {
       },
     },
     ylife = {
-      lines = { { id = "ylife_x", text = "A lady's maid in a noble house near the capital, the sort of servant nobody notices. I learned that the quietest person in a room hears everything. Death has only made me quieter." } },
+      lines = { { id = "ylife_x", text = "A lady's maid in a noble house near the capital, and later the keeper of a boarding house, the sort of woman nobody notices. I learned that the quietest person in a room hears everything. Death has only made me quieter." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     ysecret = {
@@ -782,14 +782,14 @@ P:NPC {
       },
     },
     yfear = {
-      lines = { { id = "yfear_x", text = "That I'll send them out before they're ready, because the Bulwark's always shouting for more. Blaye's eager, Partridge thinks too much, and Bosk hasn't said a word in a week. I'll lose one. I always lose one." } },
+      lines = { { id = "yfear_x", text = "That I'll send them out before they're ready, because the Bulwark's always shouting for more. Blaye's eager, Partridge thinks too much, and Bosk talks to cover how frightened he is. I'll lose one. I always lose one." } },
       choices = {
-        { text = "Why doesn't Bosk speak?", next = "ybosk" },
+        { text = "What frightens Bosk?", next = "ybosk" },
         { text = "Something else.", next = "BACK" },
       },
     },
     ybosk = {
-      lines = { { id = "ybosk_x", text = "Travist Bosk woke in a Deathknell grave with no name and took the first one he heard. He drills like a golem and speaks like one too. I think he remembers something he'd rather not. I don't push." } },
+      lines = { { id = "ybosk_x", text = "Travist Bosk woke in a crypt near Deathknell with next to nothing left of himself but a baker's hands. He chatters about bread and drills a beat late. I think he remembers something he'd rather not. I don't push." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     hello = {
@@ -849,7 +849,7 @@ P:NPC {
   },
   topics = {
     the_bulwark = { { id = "ytp_bulwark", text = "The Bulwark takes my recruits and sends back reports. Some of the reports have names on them." } },
-    travist_bosk = { { id = "ytp_bosk", text = "Bosk says nothing and hits hard. I've had worse recruits." } },
+    travist_bosk = { { id = "ytp_bosk", text = "Bosk talks too much and swings late. I've had worse recruits." } },
     background = { { id = "tp_bg", text = "Sergeant of foot in Lordaeron's army, and now a sergeant in the Dark Lady's. I've changed sovereigns, but never trades." } },
     _none = { { id = "tp_none", text = "That's above a sergeant's station, {class}. Ask an officer, and salute him first." } },
   },

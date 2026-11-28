@@ -450,7 +450,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     op_r2 = {
-      lines = { { id = "op_r2_default", text = "So say the wild gods, in our way. The Archdruid did not come to ask us." } },
+      lines = { { id = "op_r2_default", text = "So say the Wild Gods, in our way. The Archdruid did not come to ask us." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     op_r3 = {
@@ -486,7 +486,7 @@ P:NPC {
       again = { { id = "h_again", text = "Another question. Ravens are patient, little one; ask it." } },
       choices = {
         { text = "How could you feel the thorn fall?", next = "dd_celastrus", when = { questDone = TODO_QUEST("Celastrus the Bitter") } },
-        { text = "What do the wild gods make of Teldrassil?", next = "op_ask" },
+        { text = "What do the Wild Gods make of Teldrassil?", next = "op_ask" },
         { text = "This Cradle of Tranquility feels strangely calm.", next = "cradle" },
         { text = "Why do you allow the demon hunter here?", next = "maerion" },
         { text = "What did you see when the Legion came?", next = "legion" },
