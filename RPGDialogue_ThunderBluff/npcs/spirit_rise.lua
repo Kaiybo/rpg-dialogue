@@ -210,7 +210,7 @@ P:NPC {
       big = true,
       lines = { { id = "we_default", text = "It's both, and anyone who tells you otherwise has never been in a real fight. The spirits will answer a reverent shaman, but they can't help one who's already dead." } },
       choices = {
-        { text = "Reverence comes first, and tactics follow.", next = "BACK", reply = "Fine words, and true enough in the lodge. Let's see if they hold up when a quillboar is charging you and your totem's still in your pack.", fx = { align = { order = 1 } } },
+        { text = "Reverence comes first, and tactics follow.", next = "BACK", reply = "Fine words, and true enough in the lodge. Let's see if they hold up when a quilboar is charging you and your totem's still in your pack.", fx = { align = { order = 1 } } },
         { text = "Use what works. The spirits will understand.", next = "BACK", reply = "They'll understand, mostly, if you thank them afterward. Just don't let it become a habit, or one day they'll stop picking up when you call.", fx = { affinity = 1, align = { order = -1 } } },
       },
     },

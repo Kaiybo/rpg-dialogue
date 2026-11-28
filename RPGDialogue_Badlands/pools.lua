@@ -12,7 +12,7 @@ P:Pool {
     { id = "b_xwater", text = "Water ration's cut again. Goretooth says the Badlands are good for the spirit. My spirit is thirsty." },
   },
   greetings = {
-    { id = "g_kargath", text = "This is Kargath, the last Horde wall before the Blackrock, so keep yer weapon close." },
+    { id = "g_kargath", text = "This is Kargath, the last Horde wall before the Blackrock, so keep your weapon close." },
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },

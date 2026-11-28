@@ -315,10 +315,10 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "All the time, mon, like any family. The Loa want respect and the elements want balance, and the shaman who forget either one find out quick, so Ken'jai keep good terms with everybody and mend whoever get burned." } },
+      lines = { { id = "xhsham_default", text = "All the time, mon, like any family. The loa want respect and the elements want balance, and the shaman who forget either one find out quick, so Ken'jai keep good terms with everybody and mend whoever get burned." } },
       choices = {
         { text = "Respect for every spirit is what keeps us whole.", next = "BACK", reply = "It be, mon, and you got a wise head on young shoulders. Ken'jai wish half his recruits thought so.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The elements serve my purpose, and the Loa can wait.", next = "BACK", reply = "The Loa can wait, but they don't forget, mon. Careful who you keep waiting.", fx = { align = { light = -1 } } },
+        { text = "The elements serve my purpose, and the loa can wait.", next = "BACK", reply = "The loa can wait, but they don't forget, mon. Careful who you keep waiting.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -347,7 +347,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead one carryin' the Light. Frang hits them, I fix them, and you, mon, I don't know what to do with you yet." },
         { id = "h_default", key = true, text = "I be Ken'jai, and I teach the priests of the Den to mend what the warriors break. Frang hits them, I fix them, and between us the young ones learn something." },
         { id = "h_priest", when = { class = "PRIEST" }, text = "Every priest who come back from the valley a little stronger make Ken'jai proud, mon. What you need to learn today?" },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman! The spirits and the Loa be cousins, mon, so you and Ken'jai already be family of a sort." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman! The spirits and the loa be cousins, mon, so you and Ken'jai already be family of a sort." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid, mon! You mend the body with green magic and I mend it with the loa's blessing, so come and help me with Frang's recruits whenever you like." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage, mon! You can make the fire, and I can mend the burns, so between us the young ones will learn quick." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "You come to a priest's hut with that cold on you, mon. Either you be very brave or you be very hurt, and I hope it be the second." },
@@ -358,7 +358,7 @@ P:NPC {
       choices = {
         { text = "Healing is as important as fighting.", next = "BACK", reply = "It be, mon. You understand.", fx = { align = { light = 1 } } },
         { text = "Healers should fight like everyone else.", next = "BACK", reply = "Den who heal you, mon?", fx = { align = { light = -1 } } },
-        { text = "Do your Loa and my elements ever disagree, Ken'jai?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Do your loa and my elements ever disagree, Ken'jai?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Green magic must be very different from a priest's.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Train me.", next = "BUSINESS", when = { class = "PRIEST" } },
         { text = "Where does your healing come from?", next = "power" },
@@ -1336,7 +1336,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Our shamans talk to the sea and the Loa as much as the elements, because the Echo Isles taught us that. The orcs learned it fresh from Thrall and the old ones who still remember, so they be careful with it, and we be a little more easy, I think." } },
+      lines = { { id = "xhsham_default", text = "Our shamans talk to the sea and the loa as much as the elements, because the Echo Isles taught us that. The orcs learned it fresh from Thrall and the old ones who still remember, so they be careful with it, and we be a little more easy, I think." } },
       choices = {
         { text = "The spirits deserve care, whichever people calls on them.", next = "BACK", reply = "They do, mon, and you be wise to say it. Tai'jin seen orc spirits and troll loa and they both get angry when you treat them like servants.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Careful or easy, power is power, and I'll use it.", next = "BACK", reply = "Then the spirits will be careful with you, mon. Use it wisely.", fx = { align = { light = -1 } } },

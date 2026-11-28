@@ -148,7 +148,7 @@ P:NPC {
       lines = { { id = "ybladefist_x", text = "Some. A few of them went into the mountain with Rend and wear Blackrock colours now. One was my shield-brother. If he walked through our gate tomorrow, should I take his head, or hear him first?" } },
       choices = {
         { text = "Take his head. A traitor is a traitor.", next = "BACK", reply = "Aye. That is the law of Kargath, and I am its hand.", fx = { align = { order = 1 } } },
-        { text = "Hear him first. He was your chieftain once.", next = "BACK", reply = "Hm. Perhaps. Then I would take his head anyway, but I would listen first.", fx = { align = { order = -1 } } },
+        { text = "Hear him first. He was your shield-brother once.", next = "BACK", reply = "Hm. Perhaps. Then I would take his head anyway, but I would listen first.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
