@@ -9,14 +9,14 @@ P:NPC {
   notices = { "race", "kin" },
 
   impression = {
-    first = "He keeps looking east, where his wife went with her platoon.",
+    first = "He keeps looking west, where his wife went with her platoon.",
     third = "{name} met Thal'trak Proudtusk at Kargath, a troll soldier waiting on word of his wife, Sha'ni.",
   },
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend, you come back! Sit, mon, and tell me what the road be saying today." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I got enough trouble waiting on my Sha'ni without your kind of trouble too." },
-    { id = "g_default", text = "Hey, mon, you be coming from the east? You see any troll soldiers on the road, any word at all?" },
+    { id = "g_default", text = "Hey, mon, you be coming from the west? You see any troll soldiers on the road, any word at all?" },
     { id = "g_back", when = { metBefore = true }, text = "You be back, mon. Sit with me a while, I still be watching that road." },
     { id = "g_away", when = { away = 14 }, text = "You been gone {away}, and I been standing right here every day of it, because the Warlord say I can't leave my post, and my feet be blistered to the bone from it." },
     { id = "g_grief", when = { questDone = TODO_QUEST("Krom'Grul") }, text = "You again, mon. I don't watch the road no more, so I don't know what I be doing out here." },
@@ -218,6 +218,6 @@ P:NPC {
       { id = "tp_firegut", text = "The Firegut ogres took Sha'ni's platoon, mon, I know it in my bones. Some day I go up that mountain myself." },
       { id = "tp_firegut2", when = { questDone = TODO_QUEST("Krom'Grul") }, text = "The Firegut be fewer now, mon, because of you. It don't bring her back, but it be something." },
     },
-    _none = { { id = "tp_none", text = "I don't know nothing about that, mon. Ask me about the road east, that be all I watch." } },
+    _none = { { id = "tp_none", text = "I don't know nothing about that, mon. Ask me about the road west, that be all I watch." } },
   },
 }

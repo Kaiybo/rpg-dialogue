@@ -1882,7 +1882,7 @@ P:NPC {
   nodes = {
     dw_nerve = {
       lines = {
-        { id = "dw_nerve_default", text = "Nerve, or a short memory, kin. Every flight over the mountain, I look down at Blackrock and think of the Dark Irons inside, Thaurissan's folk, still sore about a war we won three hundred years ago." },
+        { id = "dw_nerve_default", text = "Nerve, or a short memory, kin. Every flight over the mountain, I look down at Blackrock and think of the Dark Irons inside, Thaurissan's folk, still sore about a war we won two hundred years ago." },
       },
       choices = {
         { text = "Let them be sore. We'll win the next war too.", next = "BACK", reply = "Aye, that's the spirit, and I'll fly ye to it. Just don't shout it while we're over their chimneys.", fx = { align = { light = -1 } } },
