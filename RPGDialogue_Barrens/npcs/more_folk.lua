@@ -3254,7 +3254,7 @@ P:NPC {
       choices = { { text = "I may go. Something else, Gahroot.", next = "BACK" } },
     },
     cook = {
-      lines = { { id = "co_default", text = "Only for myself, and badly! My wife says I can take a zhevra apart with my eyes closed and then burn its leg with my eyes open. Innkeeper Byula feeds the camp, and I bring her the cuts, and we both pretend she does not need my advice." } },
+      lines = { { id = "co_default", text = "Only for myself, and badly! My wife says I can take a zhevra apart with my eyes closed and then burn its leg with my eyes open. Innkeeper Byula feeds the camp, and I bring him the cuts, and we both pretend he does not need my advice." } },
       choices = {
         { text = "Does she take your advice?", next = "cook2" },
         { text = "A butcher who can't cook. That's a fine joke.", next = "cook2" },
@@ -3262,7 +3262,7 @@ P:NPC {
       },
     },
     cook2 = {
-      lines = { { id = "co2_default", text = "Never, and she is right not to. Byula knows what a cut will do over a fire, and I only know where it was on the beast. Between us the camp eats well, and that is what matters, not which of us is cleverer." } },
+      lines = { { id = "co2_default", text = "Never, and he is right not to. Byula knows what a cut will do over a fire, and I only know where it was on the beast. Between us the camp eats well, and that is what matters, not which of us is cleverer." } },
       choices = {
         { text = "I'm tauren. My mother cut and cooked both.", next = "BACK", reply = "Then your mother was a better tauren than I am, and I would be glad to have met her.", when = { race = "Tauren" } },
         { text = "Something else, then.", next = "BACK" },

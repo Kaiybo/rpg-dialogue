@@ -1276,7 +1276,7 @@ P:NPC {
       lines = {
         { id = "h_dd_honor", when = { honorKills = { min = 100 } }, text = "You have blooded yourself against the Horde, and more than once, by the look of you. Good. The Sentinels in Ashenvale need warriors who have stood against orcs and not only against beasts." },
         { id = "h_pt_ariasta", tags = { "news" }, when = { party = { class = "WARRIOR" } },
-          text = "You walk with a warrior. {companion} carries a blade the way a sentinel would want it carried, low and ready, and I would guess they have stood in front of you more than once." },
+          text = "You walk with a warrior. {companion} carries a blade the way a Sentinel would want it carried, low and ready, and I would guess they have stood in front of you more than once." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. I teach only those with the warrior's spirit, but I'll grant that some healers have more of it than the fighters they heal." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. You may have the warrior's spirit, {class}, though I'll want to see it for myself before I say so." },
         { id = "h_default", key = true, text = "I am Arias'ta Bladesinger, and I teach the art of war on this Terrace. I can see the warrior's spirit in those who have it, and I teach only them." },
@@ -1385,7 +1385,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The news says shamans are mostly orcs and trolls of the Horde, so a shaman of the Alliance is news in itself, and I shall proclaim it." } },
       choices = {
-        { text = "Shout only what's true, Herald. People believe you.", next = "BACK", reply = "I only shout what I hear, though I do try to hear it from good sources. A dwarven shaman is good news, either way.", fx = { align = { order = 1 } } },
+        { text = "Shout only what's true, Herald. People believe you.", next = "BACK", reply = "I only shout what I hear, though I do try to hear it from good sources. A shaman of the Alliance is good news, either way.", fx = { align = { order = 1 } } },
         { text = "Keep me out of your proclamations.", next = "BACK", reply = "As you wish, though the Terrace will hear of you sooner or later. Heroes rarely stay quiet for long.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1466,7 +1466,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_rank", tags = { "news" }, when = { pvpRank = 6 }, text = "Hear ye! Your rank among the Alliance's soldiers has been read out on the Terrace of Warriors, and I read it louder than anyone! It is not every day a crier gets to shout the name of someone standing right in front of him." },
+        { id = "h_dd_rank", tags = { "news" }, when = { pvpRank = 6 }, text = "Hear ye! Your rank among the Alliance's soldiers has been read out on the Terrace of Warriors, and I read it louder than anyone! It is not every day a crier gets to shout the name of someone standing right in front of her." },
         { id = "h_dd_branch", when = { questDone = TODO_QUEST("The Branch of Cenarius") }, text = "I cried the news from every terrace in the city that the Branch of Cenarius was taken back from the satyr Geltharis in Ashenvale! I may have added a little thunder to the telling, but only a little." },
         { id = "h_default", text = "I am Herald Moonstalker, crier of Darnassus! I walk every path in the city so that no hero misses a summons, and my feet will tell you I take that seriously." },
         { id = "h_plague", tags = { "news" }, when = { questActive = TODO_QUEST("A Call to Arms: The Plaguelands!") },
@@ -1524,7 +1524,7 @@ P:NPC {
         { id = "ka_default", text = "The Cenarion Circle wants explorers for the crater beyond Gadgetzan, and Feathermoon wants heroes for the old elven ruins in Feralas. There's never been a better time to be brave on our own continent." },
       },
       choices = {
-        { text = "Our own continent comes first.", next = "BACK", reply = "It does, and the Cenarion Circle would agree with you. Silithus and Feralas are our own concern.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Our own continent comes first.", next = "BACK", reply = "It does, and the Cenarion Circle would agree with you. Un'Goro and Feralas are our own concern.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'll go wherever the reward is.", next = "BACK", reply = "Then you will find plenty of work, and plenty of coin. Feralas alone could keep you busy for a year.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
         { text = "What's in the Feralas ruins?", next = "kalimdor2" },
       },
@@ -1643,7 +1643,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I do, and I'm proud of it: dried meat for the cats, fish for the ones who'll eat it, and bread for the strange ones. Your {pet} looks like it eats well, so tell me what it favors, and I'll see whether it's on my shelves." },
       },
       choices = {
-        { text = "My companion eats before I do. Always.", next = "BACK", reply = "That is a good hunter, and a good friend. Your cat will follow you anywhere for it.", fx = { align = { honor = 1 } } },
+        { text = "My companion eats before I do. Always.", next = "BACK", reply = "That is a good hunter, and a good friend. Your companion will follow you anywhere for it.", fx = { align = { honor = 1 } } },
         { text = "It can hunt its own supper.", next = "BACK", reply = "It can, but it will be happier if it does not have to. I keep dried fish under the counter for that very reason.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },

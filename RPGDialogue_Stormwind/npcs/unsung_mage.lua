@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The elders trust slowly and have reason to, but the humans of this city have treated me fairly, and I say so in my letters home. Whether Stormwind remembers us when the orcs push deeper into Ashenvale is another question, and I can't answer it from here." } },
       choices = {
-        { text = "Stormwind will keep its word, Lilyssia. I believe that.", next = "BACK", reply = "I hope you are right. I will write that a human believes it, and my elders will be surprised.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Stormwind will keep its word, Lilyssia. I believe that.", next = "BACK", reply = "I hope you are right. I will write that a druid of the Circle believes it, and my elders will take note.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "We shouldn't wait on human promises. We'll guard Ashenvale ourselves.", next = "BACK", reply = "That is what my sisters say, and perhaps they are right. Still, I would rather we stood together.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -160,7 +160,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. You will fight the battles I dream of every night while I stay here among the humans' stone, and I envy you more than a Sentinel's daughter ought to say." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. The hunters of my people walk the forests beside the night sabers, and I think of them often, here among the stone." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Elune guide you, druid. Some days I'd trade my mortar for your claws, because my place is outside these walls with the Sentinels." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You move like one of my sisters on the watch, and that's rare among humans. Have you come to learn alchemy, or to steal it?" },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You move like one of my sisters on the watch, and that's rare outside Ashenvale. Have you come to learn alchemy, or to steal it?" },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I would rather be on the Ashenvale road with a glaive, but I teach alchemy out of duty, as Elune asks of me. Do your spirits demand duty too?" },
       },
       again = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "Herbs carried from Teldrassil should be sold at a fair price.", next = "BACK", reply = "As a sign of our alliance, yes, and I would not dishonour it with greed.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the humans whatever they'll pay; they don't know better.", next = "BACK", reply = "Then I would dishonour the trust my people placed in this alliance, and I will not.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "The earth's memory is worth honouring. Thank you.", next = "BACK", reply = "Thank you. Most who buy these stones in Stormwind only ask whether they will fetch a good price in Ironforge.", fx = { align = { light = 1 } } },
+        { text = "The earth's memory is worth honouring. Thank you.", next = "BACK", reply = "Thank you. Most who buy these herbs in Stormwind only ask whether they will fetch a good price in Ironforge.", fx = { align = { light = 1 } } },
         { text = "Herbs are herbs. Let's talk about price.", next = "BACK", reply = "Of course. The earth will forgive me for discussing coin, I hope.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -343,7 +343,7 @@ P:NPC {
           text = "A rogue. I carried these tools across the sea, and I would be very sad to see them leave without being paid for." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage. My people do not love the arcane, but I was taught to be courteous to guests, and you are a guest here, as I am." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, at my stall. These are tools for craftsmen, though I suppose a warrior must mend his own gear when he's far from a forge." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, at my stall. These are tools for craftsmen, though I suppose a warrior must mend their own gear when far from a forge." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. Welcome; the tools I sell were made on Teldrassil, and many of them were made for hunters, so they will feel familiar in your hands." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Ishnu-alah, druid. These tools crossed the sea with me from Teldrassil, and it gladdens me to see someone who knows the wood they were carved from." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You carry a shadow with you, and my people know that shadow too well. I'll still show you my wares, but I'll ask you to stand back from the herbs." },

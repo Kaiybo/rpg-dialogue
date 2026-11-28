@@ -1473,7 +1473,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Ah, a dark one! I've a song about a sorcerer and his horned little servant, though nothing rhymes with servant but fervent, so it's mostly about a very keen goat." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! I've a song about Wildhammer shamans calling storms over the Hinterlands, but none about a Bronzebeard. Give me a week and I'll write one." },
         { id = "dd_halyndor", when = { questDone = TODO_QUEST("Lifting the Curse") },
-          text = "I'm writing a song about the Wave Mistress and her drowned captain, and you're in the third verse, if Fitzsimmons tells it true. I've still not found a rhyme for Halyndor." },
+          text = "I'm writing a song about the Intrepid and her drowned captain, and you're in the third verse, if Fitzsimmons tells it true. I've still not found a rhyme for Halyndor." },
       },
       again = {
         { id = "h_again", text = "Another question? I've a song for most things, and a joke for the rest." },

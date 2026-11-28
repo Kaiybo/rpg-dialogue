@@ -753,7 +753,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "The quilboar of Razorfen to the south, and the Bristlebacks especially, who grow bolder every season. The dwarves at Bael Modan are no friends either, though they mostly dig and leave us be, so a warrior here will find more than enough to keep his axe busy." } },
+      lines = { { id = "xwarcl_default", text = "The quilboar of Razorfen to the south, and the Bristlebacks especially, who grow bolder every season. The dwarves at Bael Modan are no friends either, though they mostly dig and leave us be, so a warrior here will find more than enough to keep {his} axe busy." } },
       choices = {
         { text = "I'll help keep Taurajo safe, Byula.", next = "BACK", reply = "Then you're welcome by my fire as long as you like. Taurajo is small, and every spear that guards it is counted.", fx = { align = { honor = 1 } } },
         { text = "I'll go where the fighting's thickest and the loot best.", next = "BACK", reply = "You'll find both to the south, and you'll find the Razorfen thorns as well. Come back and tell me which hurt more.", fx = { align = { honor = -1 } } },

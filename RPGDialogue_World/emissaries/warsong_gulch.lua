@@ -29,7 +29,7 @@ P:NPC {
     { id = "n_kills", cat = "soldier", when = { honorKills = { min = 250 } },
       text = "You've the bearing of someone who has faced the Horde many times and walked away, and few of the recruits who come to me can claim the same. The Gulch could use that steadiness." },
     { id = "n_kaldorei", cat = "race", when = { race = "NightElf" }, place = "before",
-      text = "One of our own, and a long way from the boughs of Teldrassil! Ashenvale is your forest too, sister or brother, and it is bleeding." },
+      text = "One of our own, and a long way from the boughs of Teldrassil! Ashenvale is your forest too, {g:brother|sister}, and it is bleeding." },
   },
 
   start = "hello",
@@ -179,7 +179,7 @@ P:NPC {
       },
     },
     marks_why = {
-      lines = { { id = "mkw_default", text = "We keep a tally at the Hold of every friend from outside the forest who has bled for it, and the marks are how we know you stood there with us. It means little to a dwarf, perhaps, but a night elf remembers for a very long time." } },
+      lines = { { id = "mkw_default", text = "We keep a tally at the Hold of every friend from outside the forest who has bled for it, and the marks are how we know you stood there with us. It means little to most outsiders, perhaps, but a night elf remembers for a very long time." } },
       choices = {
         { text = "I'd like to be remembered that long.", next = "BACK", fx = { affinity = 1 } },
         { text = "I fight for my own reasons, not a tally.", next = "BACK", fx = { trait = { stern = 1 } } },
