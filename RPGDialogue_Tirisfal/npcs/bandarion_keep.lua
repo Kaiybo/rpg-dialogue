@@ -1922,7 +1922,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The walls are still standing, and so am I, so state your business and be about it." },
     { id = "g_default", text = "Walk in the Light, or at least walk carefully. This keep is held by the Light's own dead, and we keep a sharp watch." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The walls are still standing, if that was your question." },
-    { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "A brother of the order, risen like the rest of us. The Light welcomes you home, whatever the Apothecaries mutter." },
+    { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "A {g:brother|sister} of the order, risen like the rest of us. The Light welcomes you home, whatever the Apothecaries mutter." },
   },
   notice = {
     { id = "n_living_pal", cat = "class", when = { class = "PALADIN", race = { "Human", "Dwarf" } },

@@ -539,7 +539,7 @@ P:NPC {
     },
     crate = {
       lines = {
-        { id = "crate_default", text = "Dense dynamite, for the miners, and it's sweating a little, which they tell me is normal. Lunnix Sprocketslip buys it by the case for the thorium seams, and he's still got most of his fingers." },
+        { id = "crate_default", text = "Dense dynamite, for the miners, and it's sweating a little, which they tell me is normal. Lunnix Sprocketslip buys it by the case for the thorium seams, and she's still got most of her fingers." },
       },
       choices = {
         { text = "Most of them?", next = "crate_most" },
