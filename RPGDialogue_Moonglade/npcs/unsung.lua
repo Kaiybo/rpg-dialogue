@@ -669,7 +669,7 @@ P:NPC {
     },
     roads = {
       lines = {
-        { id = "ro_default", text = "South through the furbolg tunnels to Felwood, or north into the snows of Winterspring. Druids can fly from the hippogryph and wind rider posts here, but everyone else walks, and both roads are rough." },
+        { id = "ro_default", text = "South through the furbolg tunnels to Felwood, or north into the snows of Winterspring. The flight masters here will carry anyone over both, but those who walk will find both roads rough." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

@@ -1635,7 +1635,7 @@ P:NPC {
     },
     ywua_lina = {
       lines = {
-        { id = "yywua_lina_d", text = "Lina Hearthstove, Vidra's sister, an' the kindest hand wi' a ram I've ever seen. She knows every beast in her stable by name an' temper, an' she'd sooner lose a customer than sell a ram tae a bad rider." },
+        { id = "yywua_lina_d", text = "Lina Hearthstove, Vidra's aunt, an' the kindest hand wi' a ram I've ever seen. She knows every beast in her stable by name an' temper, an' she'd sooner lose a customer than sell a ram tae a bad rider." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Stormwind owes this fight. We finish what Lordaeron started.", next = "BACK",
-          reply = "That's the spirit of the Alliance, soldier, the one that won the second war. Report to MacDonnell and she'll find you a cauldron.",
+          reply = "That's the spirit of the Alliance, soldier, the one that won the Second War. Report to MacDonnell and she'll find you a cauldron.",
           fx = { align = { honor = 1 }, opinion = { lordaeron = "debt" } } },
         { text = "Lordaeron's lost. Hold the south and let the north burn.", next = "BACK",
           reply = "I hear that from the High Command more than I'd like. Maybe it's sense, but I'll not be the one to tell those dead farmers they're on their own.",
@@ -1491,7 +1491,7 @@ P:NPC {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
       text = "Silver Hand? I was too, until Mograine fell and the order went red. Lord Tyrosus and I walked out the same day, and the Light walked out with us, whatever the Crusade says." },
     { id = "n_lock_pact", cat = "lock_pact", when = { aura = { 6307, 7804, 7805, 11766, 11767 } },
-      text = "You've a fevered look about you, and in the plaguelands that makes me reach for a cure, but this heat is an imp's pact, isn't it? Good, because that's one less soul I have to worry over today." },
+      text = "You've a fevered look about you, and in the Plaguelands that makes me reach for a cure, but this heat is an imp's pact, isn't it? Good, because that's one less soul I have to worry over today." },
   },
 
   start = "hello",

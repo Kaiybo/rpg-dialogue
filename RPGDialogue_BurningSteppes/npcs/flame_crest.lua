@@ -375,7 +375,7 @@ P:NPC {
     },
     k_scourge = {
       lines = {
-        { id = "xsc_default", text = "Ha! For the livin', mostly, but I'll pour ye a cup an' we'll see what it does tae a dead man. *hic* Ye've no' got a stomach left tae burn, so ye might be the only one in the Steppes who can drink it straight." },
+        { id = "xsc_default", text = "Ha! For the livin', mostly, but I'll pour ye a cup an' we'll see what it does tae a dead {g:man|woman}. *hic* Ye've no' got a stomach left tae burn, so ye might be the only one in the Steppes who can drink it straight." },
       },
       choices = {
         { text = "Pour it. I've drunk worse in the Undercity.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
@@ -490,7 +490,7 @@ P:NPC {
     magni = { { id = "tp_magni", text = "Magni's a good king an' a better drinker, an' I'd raise a mug to him right now if I had one. Oh, look, I do." } },
     second_war = { { id = "tp_second_war", text = "I fought in the Second War when these hills were still green, if ye can believe it, an' I watched the Horde an' their dragons burn them black. They've never grown back." } },
     blackrock_depths = { { id = "tp_blackrock_depths", text = "The Dark Irons have a whole city under that mountain, an' a bar, they say, wi' the best ale in the world. I'd go in just for that, if I weren't so fond o' breathin'." } },
-    onyxia = { { id = "tp_onyxia", text = "There's a black dragon in Dustwallow, they say, an' she's the daughter o' the biggest black dragon there ever was. I'd stay well clear o' that family, lad." } },
+    onyxia = { { id = "tp_onyxia", text = "There's a black dragon in Dustwallow, they say, an' she's the daughter o' the biggest black dragon there ever was. I'd stay well clear o' that family, {g:lad|lass}." } },
     firegut = { { id = "tp_firegut", text = "The Firegut ogres on Dreadmaul Rock are loud an' stupid an' they can't hold their drink. I tried to share a cask wi' one once, an' I'm lucky I've still got my beard." } },
     _none = { { id = "tp_none", text = "Never heard of it, and I've heard of most things, usually at the bottom of a mug." } },
     _gated = {

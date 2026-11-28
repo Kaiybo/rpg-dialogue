@@ -730,7 +730,7 @@ P:Pool {
     { id = "b_feathermoon_4", text = "The rain off the Forgotten Coast never truly stops, and the Sentinels' cloaks are never quite dry." },
     { id = "b_feathermoon_5", text = "The Grimtotem tauren have been seen near the ruins of Isildien, and they mean no good by it." },
     { id = "b_feathermoon_6", when = { timeOfDay = "night" }, text = "The sea is calm tonight, {class}, and Elune's light glitters across the water to Sardor Isle." },
-    { id = "b_feathermoon_7", when = { race = "NightElf" }, text = "Elune-adore, sister of the forest; Feathermoon is your home here at the edge of the world." },
+    { id = "b_feathermoon_7", when = { race = "NightElf" }, text = "Elune-adore, {g:brother|sister} of the forest; Feathermoon is your home here at the edge of the world." },
     { id = "b_feathermoon_8", when = { class = "HUNTER" }, text = "A {class}! The yetis and hippogryphs of Feralas will test your skill and your nerve." },
     { id = "b_feathermoon_9", when = { ghost = true }, text = "A ghost? The sea air carries spirits strangely here, so follow the wisp and do not tarry." },
     { id = "b_feathermoon_10", when = { word = "helped" }, text = "Shandris has heard of your deeds, {name}, and she does not waste her praise on idle archers." },
@@ -921,7 +921,7 @@ P:Pool {
     { id = "b_refuge_pointe_8", when = { class = "PALADIN" }, text = "A {class}! The Light shines on Refuge Pointe, and we need every scrap of it against the Syndicate." },
     { id = "b_refuge_pointe_9", when = { ghost = true }, text = "A ghost? Hurry back to your body before the Syndicate strip it bare." },
     { id = "b_refuge_pointe_10", when = { word = "helped" }, text = "The soldiers of the Pointe speak of you with respect, {name}, and that's not easily earned here." },
-    { id = "b_refuge_pointe_11", text = "Danath Trollbane's men are spread thin across Arathi, so we need every blade we can find." },
+    { id = "b_refuge_pointe_11", text = "Stromgarde's soldiers are spread thin across Arathi, so we need every blade we can find." },
   },
 }
 
@@ -930,8 +930,8 @@ P:Pool {
   barks = {
     { id = "b_sepulcher_1", text = "The Sepulcher hides beneath Silverpine's dark pines, and the Dark Lady's will reaches even here." },
     { id = "b_sepulcher_2", text = "Arugal's worgen haunt Shadowfang Keep, and their howls carry across the forest every night." },
-    { id = "b_sepulcher_3", text = "The Pyrewood villagers are cursed, men by day and beasts by night, and the fools don't even know it." },
-    { id = "b_sepulcher_4", text = "Dalaran's walls glimmer to the south, and the mages within hide behind their violet shield like frightened children." },
+    { id = "b_sepulcher_3", text = "The Pyrewood villagers are cursed, men by day and beasts by night, and their council still meets each morning as if nothing were wrong." },
+    { id = "b_sepulcher_4", text = "Dalaran's walls glimmer to the east, and the mages within hide behind their violet shield like frightened children." },
     { id = "b_sepulcher_5", text = "The Royal Apothecary Society has business in Silverpine, and you'd do best not to ask about it." },
     { id = "b_sepulcher_6", when = { timeOfDay = "night" }, text = "Silverpine is darker than ever at night, {class}, and the worgen hunt among the pines." },
     { id = "b_sepulcher_7", when = { race = "Scourge" }, text = "Another of the Forsaken; the Dark Lady's will brought us here, and we serve her gladly." },

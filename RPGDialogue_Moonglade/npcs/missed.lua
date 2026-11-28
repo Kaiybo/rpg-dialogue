@@ -101,7 +101,7 @@ P:NPC {
       },
     },
     remulos2 = {
-      lines = { { id = "rm2_default", text = "Once for a druid who wished to bring a weapon into the glade, and once for news from the Dream that he would not share with us. He bore the second alone, and still does, I think. Rabine Saturna may know more, but she will not say either." } },
+      lines = { { id = "rm2_default", text = "Once for a druid who wished to bring a weapon into the glade, and once for news from the Dream that he would not share with us. He bore the second alone, and still does, I think. Rabine Saturna may know more, but he will not say either." } },
       choices = { { text = "Then I won't press. Something else.", next = "BACK" } },
     },
     plant = {

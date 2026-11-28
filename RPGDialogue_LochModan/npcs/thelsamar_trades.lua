@@ -322,7 +322,7 @@ P:NPC {
     },
     kh_woods = {
       lines = {
-        { id = "kh_woods_1", text = "Safe enough by day, if ye keep tae the edges an' watch for the big spiders. At night, I'd no' go past the farms, for the spiders come down from the north an' they're no' particular what they bite." },
+        { id = "kh_woods_1", text = "Safe enough by day, if ye keep tae the edges an' watch for the big spiders. At night, I'd no' go past the farms, for the spiders come down from the west an' they're no' particular what they bite." },
       },
       choices = {
         { text = "Where do the best herbs grow, then?", next = "kh_best" },

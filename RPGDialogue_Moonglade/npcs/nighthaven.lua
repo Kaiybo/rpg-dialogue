@@ -2536,7 +2536,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I think they do, though they've never told me so in words. They grow restless before storms and calm when the lake is still, and you've the same feeling about you as a clear morning, so they're curious, and they're not often curious about anyone." } },
       choices = {
-        { text = "Then I'll speak gently with them, and leave them be.", next = "BACK", reply = "That's kind of you, and they'll notice, even if they pretend not to. The old one might even bow to you, which he's never once done for me.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll speak gently with them, and leave them be.", next = "BACK", reply = "That's kind of you, and they'll notice, even if they pretend not to. The old one might even bow to you, which she's never once done for me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're just birds. Don't read too much into it.", next = "BACK", reply = "Perhaps, but they've never once been wrong about a storm. I'd rather read too much than too little.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
