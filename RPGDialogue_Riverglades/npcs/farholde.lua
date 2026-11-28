@@ -921,7 +921,7 @@ P:NPC {
       },
       choices = {
         { text = "I wouldn't touch those things for any price, Ashe.", next = "BACK", reply = "Good. They're not worth it, believe me, and they hum at night.", fx = { align = { honor = 1 } } },
-        { text = "Anything's worth stealing, to the right buyer.", next = "BACK", reply = "Then you'd have to explain it to me within the hour, and to Demar after. I'd rather you didn't.", fx = { align = { honor = -1 } } },
+        { text = "Anything's worth stealing, to the right buyer.", next = "BACK", reply = "Then you'd be explaining yourself to me within the hour, and to Demar after. I'd rather you didn't.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2338,7 +2338,7 @@ P:NPC {
         { id = "xmg_default", text = "A ring that won't melt, a bowl that won't break, and a box for the trinkets with no seams in it. I made the box; she said thank you, and then she nailed it shut anyway." },
       },
       choices = {
-        { text = "Good. Keep that thing boxed and buried.", next = "BACK", reply = "They should, and this one will. I'll make sure of it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Good. Keep that thing boxed and buried.", next = "BACK", reply = "It will be, boxed and buried deep. I'll make sure of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd have opened it, just to look.", next = "BACK", reply = "You'd not be the first, and the last one regretted it. Leave it shut.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
