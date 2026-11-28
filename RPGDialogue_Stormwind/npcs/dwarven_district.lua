@@ -438,7 +438,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Everything can be measured, given enough instruments. If your spirits have rules, I'd like to know them. If they don't, I'd like to know why." } },
       choices = {
         { text = "Good engineering means checking every sum twice before you build.", next = "BACK", reply = "Three times, ideally, which is why I still have both my eyebrows.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If it works, who cares whose blueprint I copied?", next = "BACK", reply = "The fellow whose blueprint it was, and the fellow standing beside it when it explodes.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If it works, it doesn't matter whose blueprint I copied.", next = "BACK", reply = "The fellow whose blueprint it was, and the fellow standing beside it when it explodes.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Measure what you can, Lilliam. Respect what you can't.", next = "BACK", reply = "Oh, that's very sensible, and very frustrating. I'll respect it, provisionally, until I find a better instrument.", fx = { align = { order = 1 } } },
         { text = "Spirits don't follow rules. Let some mysteries be.", next = "BACK", reply = "Mysteries are just measurements nobody's finished yet! But all right, I'll leave the spirits alone, for now.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
@@ -651,7 +651,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I miss it every day. I came tae help rebuild Stormwind an' teach miners, an' when I've taught enough I'll go home, where the rock has some backbone." } },
       choices = {
         { text = "A miner earns his ore with honest sweat and a sharp pick.", next = "BACK", reply = "Aye, an' every vein I ever worked in Dun Morogh taught me the same.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Why dig when you can buy another miner's claim off him cheap?", next = "BACK", reply = "Because his claim'll run dry, an' ye'll have nae idea where tae dig next.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Don't dig when you can buy another miner's claim cheap.", next = "BACK", reply = "Because his claim'll run dry, an' ye'll have nae idea where tae dig next.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Finish the work properly, Gelman, then go home with honour.", next = "BACK", reply = "Aye, that's the plan, an' I'll leave 'em a few good miners tae show for it.", fx = { align = { order = 1 } } },
         { text = "Go home now. Stormwind can dig its own mines.", next = "BACK", reply = "They'd collapse half the hills inside a year, an' I'd never hear the end o' it. I'll finish first.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },

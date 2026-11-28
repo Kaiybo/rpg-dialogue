@@ -158,7 +158,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "They mind the smell of your blood, but they'll carry you, and they'll be good about it. A bat's not like a horse, because a horse remembers who it used to belong to, and a bat only remembers who fed it last." } },
       choices = {
-        { text = "Then I'll feed them myself before I fly.", next = "BACK", reply = "Good, and they'll like you for it. A bat that's been fed by the rider is a bat that doesn't drop {him}.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll feed them myself before I fly.", next = "BACK", reply = "Good, and they'll like you for it. A bat that's been fed by the rider is a bat that doesn't drop {g:him|her}.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A mount is a mount. Feeding it is your job.", next = "BACK", reply = "It is, and I do it, but a friendly hand never hurts. Suit yourself, druid.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

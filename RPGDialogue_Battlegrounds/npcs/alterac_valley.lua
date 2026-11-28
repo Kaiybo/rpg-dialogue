@@ -5540,7 +5540,7 @@ P:NPC {
       },
       choices = {
         { text = "A soldier keeps their post, even when nobody's watching.", next = "BACK", reply = "Aye, an' that's the kind o' soldier I want beside me on these walls at midnight.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sleep at your post if nobody's watching; who'll know?", next = "BACK", reply = "The Frostwolves'll know, an' they'll come over the wall while ye snore.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Sleep at your post if nobody's watching; no one will know.", next = "BACK", reply = "The Frostwolves'll know, an' they'll come over the wall while ye snore.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you miss Ironforge?", next = "y_miss" },
         { text = "Something else.", next = "BACK" },
       },

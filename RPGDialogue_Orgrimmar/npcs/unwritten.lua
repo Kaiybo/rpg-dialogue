@@ -4130,7 +4130,7 @@ P:NPC {
       lines = { { id = "y_stay_d", text = "Every year, friend, when the moon grows full and they fade. Some of the young ones say we should find a way to keep them, through magic or shamanism. What do you think?" } },
       choices = {
         { text = "Let them go. That is the natural way.", next = "BACK", reply = "Yes. The Earth Mother would agree with you.", fx = { align = { order = 1 } } },
-        { text = "If there's a way, why not try?", next = "BACK", reply = "A bold thought. Be careful the Forsaken do not hear it.", fx = { align = { order = -1 } } },
+        { text = "If there's a way, it's worth trying.", next = "BACK", reply = "A bold thought. Be careful the Forsaken do not hear it.", fx = { align = { order = -1 } } },
       },
     },
     y_orcs2 = {

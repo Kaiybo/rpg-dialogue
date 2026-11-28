@@ -525,7 +525,7 @@ P:NPC {
     },
     d2_strange = {
       lines = {
-        { id = "d2_strange_1", text = "Mourning veils, one spring, selling faster than bandages. It turned out the Scourge had broken through at a farm near the Bulwark, and the families of the deathguards there were buying veils before the official list came down." },
+        { id = "d2_strange_1", text = "Mourning veils, one spring, selling faster than bandages. It turned out the Scourge had broken through at a farm near the Bulwark, and the families of the Deathguards there were buying veils before the official list came down." },
       },
       choices = {
         { text = "They knew before the captains.", next = "d2_strange2" },

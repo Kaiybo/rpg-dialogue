@@ -39,7 +39,7 @@ P:NPC {
   nodes = {
     op_undeath = {
       lines = {
-        { id = "opu_q", text = "I've spent my life easing the dead to rest, and now the Forsaken walk the world and say they want no rest at all. You've seen them, and you've seen the spirits of the sentinels in the Southwind ruins. What do you think the dead are owed?" },
+        { id = "opu_q", text = "I've spent my life easing the dead to rest, and now the Forsaken walk the world and say they want no rest at all. You've seen them, and you've seen the spirits of the Sentinels in the Southwind ruins. What do you think the dead are owed?" },
         { id = "opu_q_sc", when = { race = "Scourge" }, text = "You're one of the Forsaken, and I'll ask you gently, because I've never had the chance before. What do you think the dead are owed?" },
       },
       choices = {

@@ -828,7 +828,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Better pepper, I'd hope! It came in damp through the Wetlands, an' I swear the whole crate's been sulkin' since. Daryl says I'm daft tae think spices have moods, but Daryl also says he's the better-lookin' brother, so ye can see where his judgment lies." } },
       choices = {
         { text = "Damp pepper should be sold as damp pepper, and cheaper.", next = "BACK", reply = "Aye, an' it is, wi' a sign tae say so, though my brother calls that bad business.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Dry the crate out and sell it as fresh. Who'd ever know?", next = "BACK", reply = "The Kettle would know, an' my brother's tongue would know, so I'll thank ye for nothin'.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Dry the crate out and sell it as fresh. Nobody would ever know.", next = "BACK", reply = "The Kettle would know, an' my brother's tongue would know, so I'll thank ye for nothin'.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll not pretend, Emrul. Spices have no spirits.", next = "BACK", reply = "Ha, fair enough, an' Daryl would agree wi' ye, but I'll still be talkin' tae my pepper when nobody's watchin'.", fx = { align = { honor = 1 } } },
         { text = "For a fair price, I'll whisper sweet things to your pepper.", next = "BACK", reply = "Now there's a business proposal I can respect, an' I'll pay ye in pepper, if it ever stops sulkin' long enough tae be sold.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },

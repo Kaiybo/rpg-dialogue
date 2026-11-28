@@ -679,7 +679,7 @@ P:NPC {
       },
       choices = {
         { text = "Every trade has something to teach the others, Magus.", next = "BACK", reply = "Exactly so. I'd send every apprentice in the Quarter to walk a season with a Hillsbrad hunter, if the Sanctum would let me.", fx = { align = { order = 1 } } },
-        { text = "Mages stick to their books. I'll stick to my trails.", next = "BACK", reply = "Then let's hope you never need a ward in the snow. Still, I respect a hunter who knows {his} trade.", fx = { align = { order = -1 } } },
+        { text = "Mages stick to their books. I'll stick to my trails.", next = "BACK", reply = "Then let's hope you never need a ward in the snow. Still, I respect a hunter who knows {g:his|her} trade.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -141,7 +141,7 @@ P:NPC {
         { id = "ld_default", text = "Old houses, they say, an' a road, from before the valley was flooded. I've pulled up a door hinge once, rusted through, an' I hung it over my hearth, for I couldnae bring myself tae throw it back." },
       },
       choices = {
-        { text = "Leave the drowned houses in peace.", next = "BACK", reply = "Aye, that's my thinkin', an' I hung the hinge on my door as a kind o' apology. Whoever lived down there deserves tae sleep.", fx = { align = { light = 1 } } },
+        { text = "Leave the drowned houses in peace.", next = "BACK", reply = "Aye, that's my thinkin', an' I hung the hinge over my hearth as a kind o' apology. Whoever lived down there deserves tae sleep.", fx = { align = { light = 1 } } },
         { text = "Dive down and see what's left.", next = "BACK", reply = "Dive? In that cold? Ye'd come up blue an' wi' nothin' but weed. Go on, though, an' tell me what's down there if ye find it.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK", fx = { learn = { "stonewrought_dam" } } },
       },
@@ -512,7 +512,7 @@ P:NPC {
       },
       choices = {
         { text = "Brave is never daft.", next = "BACK", reply = "Is it no'? Ye'd make a fine sergeant, an' I'd follow ye anywhere. Brave an' daft both, that's me.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Your sergeant was right to rein you in.", next = "BACK", reply = "Aye, he was, though I'll no' admit it tae his face. I wanted tae charge the whole trogg camp alone, an' I'd be in it now, in bits.", fx = { align = { order = 1 } } },
+        { text = "Your sergeant was right to rein you in.", next = "BACK", reply = "Aye, he was, though I'll no' admit it tae his face. I wanted tae go straight back intae the Gorge after him alone, an' I'd be in it now, in bits.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

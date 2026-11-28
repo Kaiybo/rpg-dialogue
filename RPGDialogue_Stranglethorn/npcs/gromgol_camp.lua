@@ -110,7 +110,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "dd_bangalash_durik", when = { killed = { name = "Bangalash" } },
-          text = "You killed the great white tiger that the human hunter wanted, Bangalash. I'd have tamed him, given a season, but I won't pretend he didn't need killing, because he'd taken three of our raptors off the jungle trail." },
+          text = "You killed the great white tiger that the dwarf hunter wanted, Bangalash. I'd have tamed him, given a season, but I won't pretend he didn't need killing, because he'd taken three of our raptors off the jungle trail." },
 
         { id = "h_default", key = true,
           text = "Durik, stable master of Grom'gol. I keep beasts fed, rested and out of the jaws of what lives in this jungle, and that last part is most of the work." },

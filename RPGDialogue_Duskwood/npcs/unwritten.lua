@@ -465,7 +465,7 @@ P:NPC {
       },
       choices = {
         { text = "If you won't go to the grove, say so plainly.", next = "BACK", reply = "I say it every day, {class}, loud enough for the Commander to hear. I'm not ashamed of turning back, only of lying about it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Tell the Commander you patrolled the grove; who's going to check?", next = "BACK", reply = "The dragons, maybe, and I'd rather not meet the ones who'd tell him. No, I'll go as far as I go and say exactly where that is.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Tell the Commander you patrolled the grove; nobody's going to check.", next = "BACK", reply = "The dragons, maybe, and I'd rather not meet the ones who'd tell him. No, I'll go as far as I go and say exactly where that is.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's in the Twilight Grove?", next = "grove" },
         { text = "What else walks this road?", next = "road" },
         { text = "Have you ever seen the dragons?", next = "xseen" },

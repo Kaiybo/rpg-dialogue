@@ -611,7 +611,7 @@ P:NPC {
       lines = { { id = "alm_default", text = "The best and the worst, because they cut cloth with a spell when they grow impatient, and a spell doesn't know where the chalk line is. The ones who sew by hand make robes that fit, and the ones who don't come back to me for more mageweave." } },
       choices = {
         { text = "A supplier should tell the buyer where every bolt came from.", next = "BACK", reply = "I always do, and that's why the tailors here trust me.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Call any cloth silk from the south; who'll check?", next = "BACK", reply = "Every tailor in this quarter checks, friend, and they'd never trust me again.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Call any cloth silk from the south; nobody will check.", next = "BACK", reply = "Every tailor in this quarter checks, friend, and they'd never trust me again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll sew by hand, then.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else, Alexandra.", next = "BACK" },
       },

@@ -431,7 +431,7 @@ P:NPC {
       },
     },
     gnolls = {
-      lines = { { id = "g_default", text = "They took one bag, couldn't read a word of it, and ate the seed packets somebody was sendin' to a farm in Elwynn. The sender wants a refund, and I told 'em to take it up with the Redridge Gnolls, care of the hills." },
+      lines = { { id = "gn_default", text = "They took one bag, couldn't read a word of it, and ate the seed packets somebody was sendin' to a farm in Elwynn. The sender wants a refund, and I told 'em to take it up with the Redridge Gnolls, care of the hills." },
       },
       choices = {
         { text = "Refund the farmer. It's only fair.", next = "BACK", reply = "Fair? Fair ain't in the small print, pal. But fine, I'll ask the boss, and he'll say no.", fx = { align = { honor = 1 } } },

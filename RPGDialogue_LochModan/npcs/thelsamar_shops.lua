@@ -662,7 +662,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "None, if ye ask me, for the troggs are up from the deep an' Dark Iron sappers have been seen by the dam. Keep tae the roads near Thelsamar an' ye'll likely live tae see next week." } },
       choices = {
-        { text = "Good counsel. I'll keep to the roads.", next = "BACK", reply = "Good, an' I'll sleep easier knowin' ye're safe. There's troggs on the hills an' ogres past the south fork this year.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Good counsel. I'll keep to the roads.", next = "BACK", reply = "Good, an' I'll sleep easier knowin' ye're safe. There's troggs on the hills an' ogres up the north-east shore this year.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A druid walks where the wild is. Roads are for dwarves.", next = "BACK", reply = "Suit yerself, but the wild here has troggs in it. Mind ye come back wi' all yer limbs.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

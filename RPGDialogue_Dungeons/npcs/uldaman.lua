@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd rather learn the art properly than buy shortcuts from charlatans.", next = "BACK", reply = "Good. The cheap enchanters in the cities cut corners, and their runes fade before the season's out.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If a cheap rune sells, why bother with the hard ones?", next = "BACK", reply = "Because I can tell a cheap rune from across the room, and so can anyone worth enchanting for.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If a cheap rune sells, don't bother with the hard ones.", next = "BACK", reply = "Because I can tell a cheap rune from across the room, and so can anyone worth enchanting for.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Why hide in Uldaman?", next = "hide" },
         { text = "The titans' stone hums?", next = "stone" },
         { text = "Teach me.", next = "BUSINESS", when = { profession = { "Enchanting" } } },

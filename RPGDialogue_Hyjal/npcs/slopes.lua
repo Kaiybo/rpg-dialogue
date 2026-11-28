@@ -248,7 +248,7 @@ P:NPC {
         { text = "What do you need for the arrows?", next = "owls" },
         { text = "What's attacking the camp?", next = "threat" },
         { text = "How fare the Darkspear here?", next = "xtroll", when = { race = "Troll" } },
-        { text = "Who are your fletchers, mon?", next = "fletch" },
+        { text = "Who are your fletchers?", next = "fletch" },
         { text = "What brought the Darkspear up this mountain?", next = "came" },
         { text = "What will you do when you finally get home?", next = "w2home" },
         { text = "Stay strong, Zet'gan.", next = "END" },

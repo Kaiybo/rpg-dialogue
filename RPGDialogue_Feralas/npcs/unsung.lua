@@ -43,7 +43,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Not skittish, only wise, for many of them flew wild over Feralas before they came to us, and they remember the ogres' clubs. They learn to trust a warrior who moves slowly, and to carry {him}, but they never forget the sound of a blade." } },
+      lines = { { id = "xwarcl_default", text = "Not skittish, only wise, for many of them flew wild over Feralas before they came to us, and they remember the ogres' clubs. They learn to trust a warrior who moves slowly, and to carry {g:him|her}, but they never forget the sound of a blade." } },
       choices = {
         { text = "I'll respect the roost's rules. The birds come first here.", next = "BACK", reply = "Then you will be welcome at the roost, and the birds will carry you as gently as they carry our wounded.", fx = { align = { order = 1 } } },
         { text = "A warrior goes armed. The birds will have to adjust.", next = "BACK", reply = "Then you will walk to the mainland, warrior. I will not force a frightened bird into the air for anyone's pride.", fx = { align = { order = -1 } } },

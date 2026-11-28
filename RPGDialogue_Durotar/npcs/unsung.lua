@@ -1194,7 +1194,7 @@ P:NPC {
     xorig_spy = {
       lines = { { id = "xsy_default", text = "So you're the one paddling out past the reef while the rest of us sleep. Quiet work and good work, and nobody will ever sing about it, which is the best kind. Has Zalazane's lot ever come close to seeing you?" } },
       choices = {
-        { text = "A rogue's skills should serve Sen'jin.", next = "BACK", reply = "They should. Vol'jin needs us.", fx = { align = { order = 1 } } },
+        { text = "A rogue's skills should serve Sen'jin.", next = "BACK", reply = "They should. Vol'jin needs every quiet blade he has.", fx = { align = { order = 1 } } },
         { text = "A rogue serves only his own pocket.", next = "BACK", reply = "Then go fill your pocket elsewhere.", fx = { align = { order = -1 } } },
         { text = "Once. I lay in the surf until dawn.", next = "BACK", fx = { trait = { cautious = 1 } } },
         { text = "Never. They're hexed, not watchful.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -1367,8 +1367,8 @@ P:NPC {
     xorig_bwon = {
       lines = { { id = "xbw_default", text = "Then you carry a heavy song, mon, and I hear you at the fires some nights when the wind come in off the sea. My brother fell on those isles when Zalazane turned, so if you ever have a verse to spare, would you sing his name for me?" } },
       choices = {
-        { text = "Healing serves the whole Horde.", next = "BACK", reply = "Every one of dem, mon, orc an' troll an' tauren alike. A wound don't ask which tribe it be in.", fx = { align = { light = 1 } } },
-        { text = "Healers should only help their own.", next = "BACK", reply = "Den you not understand de Light, mon.", fx = { align = { light = -1 } } },
+        { text = "Every fallen Darkspear deserves to be sung home.", next = "BACK", reply = "Every one of dem, mon, and my brother be glad to hear you say it.", fx = { align = { light = 1 } } },
+        { text = "The dead are gone. Songs are for the living.", next = "BACK", reply = "Maybe so, mon, but de living be de ones who need de song.", fx = { align = { light = -1 } } },
         { text = "I'll sing it tonight, Tai'jin.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Bwonsamdi already knows his name, Tai'jin.", next = "BACK", fx = { trait = { stern = 1 } } },
       },

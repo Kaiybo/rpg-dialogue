@@ -1520,7 +1520,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light's gifts must be earned through prayer and patience.", next = "BACK", reply = "So they are, friend, and the Light remembers every hour you spend on your knees.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If a prayer saves a life, who cares how I learned it?", next = "BACK", reply = "The Light cares, friend, and in time I think you will as well.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If a prayer saves a life, it doesn't matter how I learned it.", next = "BACK", reply = "The Light cares, friend, and in time I think you will as well.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Braver. Each death teaches me what's worth fighting for.", next = "dd_joshua_d2", fx = { align = { light = 1 } } },
         { text = "Careless, maybe. Death doesn't frighten me any more.", next = "dd_joshua_d2", fx = { align = { light = -1 } } },
       },

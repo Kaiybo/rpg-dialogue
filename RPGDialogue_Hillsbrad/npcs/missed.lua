@@ -742,7 +742,7 @@ P:NPC {
       },
       choices = {
         { text = "An honest goblin weighs his reagents fair, even up on this wall.", next = "BACK", reply = "Hey, I do! Mostly 'cause anybody who climbs past ogres to buy from me is the kind who comes back to complain.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Up here you can charge whatever you like. Who else is selling?", next = "BACK", reply = "Now that's thinkin', pal! Mind you, I already do, so it's nice to hear you agree with my pricin' model.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Up here you can charge whatever you like, since nobody else is selling.", next = "BACK", reply = "Now that's thinkin', pal! Mind you, I already do, so it's nice to hear you agree with my pricin' model.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Why set up shop above a city of ogres?", next = "why" },
         { text = "What do you sell that's worth the climb?", next = "stock" },
         { text = "Don't the ogres ever come up here?", next = "ogres" },

@@ -121,7 +121,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That {g:he|she} walks into the dark carrying {his} own light, and that the light flickers whenever {g:he|she} is tempted to show mercy. The cards don't say whether he should, child, only that he will have to choose." } },
+      lines = { { id = "xapala_default", text = "That {g:he|she} walks into the dark carrying {g:his|her} own light, and that the light flickers whenever {g:he|she} is tempted to show mercy. The cards don't say whether he should, child, only that he will have to choose." } },
       choices = {
         { text = "Then I'll choose mercy, whenever I can.", next = "BACK", reply = "Mercy will cost you, child, and you'll pay it gladly or you'll pay it bitterly. The cards will be watching which.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Justice comes first. Mercy is for those who earn it.", next = "BACK", reply = "That is the road most paladins take, and it is a straight one. Mind it doesn't run straight past someone who needed you.", fx = { align = { light = -1 } } },

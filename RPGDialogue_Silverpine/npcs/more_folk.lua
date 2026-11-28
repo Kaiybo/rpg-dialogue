@@ -442,7 +442,7 @@ P:NPC {
       },
       choices = {
         { text = "An enchanter should only sell dust he knows is genuine.", next = "BACK", reply = "Agreed. I have seen false dust ruin a good blade, and I would sooner sell nothing at all.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Cut the dust with ash. Who out here would ever know?", next = "BACK", reply = "I would know, and I keep my own company out here. I prefer it to be honest company.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Cut the dust with ash. Nobody out here would ever know.", next = "BACK", reply = "I would know, and I keep my own company out here. I prefer it to be honest company.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you carry.", next = "BUSINESS" },
         { text = "Nobody keeps shop out here by accident.", next = "why" },
         { text = "What do you make of the wall itself?", next = "wall" },

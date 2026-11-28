@@ -1973,7 +1973,7 @@ P:NPC {
       },
       choices = {
         { text = "Sell herbs that are fresh, even if old stock is cheaper.", next = "BACK", reply = "Quite right. Martha would give it away, but I'll at least sell it honestly.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Dry the old herbs and sell them as fresh. Who'll know?", next = "BACK", reply = "Martha would know, and she'd never speak to me again. Neither would I.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Dry the old herbs and sell them as fresh. Nobody will know.", next = "BACK", reply = "Martha would know, and she'd never speak to me again. Neither would I.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see what you sell.", next = "BUSINESS" },
         { text = "You and Martha work side by side.", next = "sisters" },
         { text = "Can anything grow down here?", next = "grow" },

@@ -2018,7 +2018,7 @@ P:NPC {
       },
       choices = {
         { text = "You should tell her. She deserves the truth.", next = "BACK", reply = "Ye're right, an' I know it. I'll tell her tonight, over supper, an' bear the shoutin'.", fx = { align = { honor = 1 } } },
-        { text = "Keep it quiet. Why frighten her for nothing?", next = "BACK", reply = "Aye, that's what I thought. Still, it sits heavy on me when I walk in the door.", fx = { align = { honor = -1 } } },
+        { text = "Keep it quiet. There's no sense frightening her for nothing.", next = "BACK", reply = "Aye, that's what I thought. Still, it sits heavy on me when I walk in the door.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

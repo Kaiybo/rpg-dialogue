@@ -1470,7 +1470,7 @@ P:NPC {
       },
       choices = {
         { text = "An insignia means nothing unless the soldier truly earned it.", next = "BACK", reply = "Exactly, and that's why I polish every one as if it were my own.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Wear a higher insignia than you've earned; who checks?", next = "BACK", reply = "I do, my friend, and so does the Sergeant Major, with considerably less patience.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Wear a higher insignia than you've earned; nobody checks.", next = "BACK", reply = "I do, my friend, and so does the Sergeant Major, with considerably less patience.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "What counts as an accessory?", next = "counts" },
         { text = "Who wears your insignia?", next = "wears" },
