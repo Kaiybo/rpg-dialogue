@@ -950,7 +950,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "They call me the Sea Wolf, on account of my years on the sea, though these days I prefer to hunt men who owe me money. Shaky Phillipe, for one, owes me plenty, and he's not been in any hurry to pay." } },
-      again = { { id = "h_again", text = "Aye, what else, matey? Ask fast, because the next chest drops when the crowd's thirsty enough to bleed for it." } },
+      again = { { id = "h_again", text = "Aye, what else, matey? Ask fast, because there's debts to collect before the tide turns." } },
       choices = {
         { text = "What does Shaky owe you?", next = "shaky" },
         { text = "How did you get the name Sea Wolf?", next = "name" },
@@ -1011,7 +1011,7 @@ P:NPC {
         { id = "xxforgive_0", text = "Once, for a friend who died before he could pay. Shaky's no friend, though. Some say a man who's lost everything should be let off. What's your view on it?" },
       },
       choices = {
-        { text = "A debt's a debt, Mackinley. Collect it.", next = "BACK", reply = "Aye, that's how the sea taught me, and the sea's never wrong.", fx = { align = { honor = 1 } } },
+        { text = "A debt's a debt, MacKinley. Collect it.", next = "BACK", reply = "Aye, that's how the sea taught me, and the sea's never wrong.", fx = { align = { honor = 1 } } },
         { text = "He's lost his ship already. Show some mercy.", next = "BACK", reply = "Mercy? Hmph. Maybe. When he's paid half, I'll think about mercy.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1138,7 +1138,7 @@ P:NPC {
     },
     xout = {
       lines = {
-        { id = "xxout_0", text = "Pay Mackinley, I suppose, but I'd need a ship and a cargo and some luck for that. Or I could leave town, though then I'd never sail from Booty Bay again." },
+        { id = "xxout_0", text = "Pay MacKinley, I suppose, but I'd need a ship and a cargo and some luck for that. Or I could leave town, though then I'd never sail from Booty Bay again." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

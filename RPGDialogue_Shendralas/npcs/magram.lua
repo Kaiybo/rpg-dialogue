@@ -466,7 +466,7 @@ P:NPC {
     },
     scarlet_crusade = { { id = "tp_crusade", text = "Red-robed humans with hammers who come to smash my servants. The dead are not frightened of them, and neither am I." } },
     highborne = { { id = "tp_highborne", text = "Elves who lived in the ruins to the south and threw their strength away. The old one on the hill is all that walks there now, apart from the ghosts." } },
-    background = { { id = "tp_bg", text = "I am Magram, and I serve my clan with the dead of this valley. That is all you need to know about me, outsider." } },
+    background = { { id = "tp_bg", text = "I am Orgrul of the Magram, and I serve my clan with the dead of this valley. That is all you need to know about me, outsider." } },
     advice = { { id = "tp_ad", text = "Never turn your back on the bones in this valley, even the ones that seem to be resting. Especially those ones." } },
     centaur = { { id = "tp_centaur", text = "The Magram are strong, and the strong survive, and the dead serve the strong as well as the living do. The Gelkis call this a sickness, and they say it from their knees." } },
     maraudon = { { id = "tp_maraudon", text = "Maraudon is the tomb of our father, and the Gelkis and the Maraudine squabble over it like dogs. The Magram have their own dead to tend, here in this valley." } },

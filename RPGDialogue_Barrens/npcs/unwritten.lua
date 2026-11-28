@@ -633,7 +633,7 @@ P:NPC {
     },
     yhero = {
       lines = {
-        { id = "yyhero_d", text = "A grunt named Gazrog who held the Crossroads gate alone against a Kolkar charge until the others came. He died at the gate, and I cried his name so loud they heard it in Orgrimmar." },
+        { id = "yyhero_d", text = "A grunt named Torvak who held the Crossroads gate alone against a Kolkar charge until the others came. He died at the gate, and I cried his name so loud they heard it in Orgrimmar." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -2015,7 +2015,7 @@ P:NPC {
     },
     yhere = {
       lines = {
-        { id = "yyhere_v0", when = { race = "NightElf" }, text = "You know why, child of the Kaldorei. These plains were forest once, and our grandmothers walked them. I stand where her feet stood, and I remember." },
+        { id = "yyhere_v0", when = { race = "NightElf" }, text = "You know why, child of the Kaldorei. These plains were forest once, and our grandmothers walked them. I stand where their feet stood, and I remember." },
         { id = "yyhere_d", text = "Because the dead are not bound by kingdoms. My grandmother walked these plains before there were Barrens, when the forest reached farther south. I stand where her feet stood, and I remember her." },
       },
       choices = {
@@ -2277,7 +2277,7 @@ P:NPC {
     xlord = {
       narr = "He wipes his sooty hands on his trousers, slowly, and does not look up.",
       lines = {
-        { id = "x_xlord", text = "Aye, from Southshore, before everything went to ash and plague. I came over with the Lady's fleet and I've not looked back, mostly because I can't bear to." },
+        { id = "x_xlord", text = "Aye, from a village outside Stratholme, before everything went to ash and plague. I came over with the Lady's fleet and I've not looked back, mostly because I can't bear to." },
       },
       choices = {
         { text = "I'm sorry for what you lost.", next = "BACK", reply = "Kind of you. Now let me get back to my gun before I get maudlin.", fx = { affinity = 1 } },
@@ -2953,7 +2953,7 @@ P:NPC {
       choices = { { text = "Stay sharp, then.", next = "BACK" } },
     },
     rifle = {
-      lines = { { id = "r_default", text = "Made in Ironforge, and it's been with me since Dun Morogh. I call her Bessie, for my mother, who had much the same temper." } },
+      lines = { { id = "r_default", text = "Made in Ironforge, and it's been with me since Dun Morogh. I call her Bessie, for my grandmother, who had much the same temper." } },
       choices = {
         { text = "Does Bessie ever miss?", next = "miss" },
         { text = "Something else.", next = "BACK" },
@@ -3587,7 +3587,7 @@ P:NPC {
         { id = "x_xmiss", text = "A bit, but he says a grunt's son must be the strong one at home. So I catch the fish and I don't cry, mostly, unless it's at night." },
       },
       choices = {
-        { text = "Strength is keeping on when you're scared. You're doing well.", next = "BACK", reply = "I will be! Fang and me both.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Strength is keeping on when you're scared. You're doing well.", next = "BACK", reply = "I am! Fang and me both.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "It's fine to cry, Erk. Warriors weep too.", next = "BACK", reply = "Really? Even big ones? Don't tell Guard Kurall I asked.", fx = { align = { honor = -1 } } },
       },
     },

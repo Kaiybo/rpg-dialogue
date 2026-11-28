@@ -99,7 +99,7 @@ P:NPC {
     w7_stitch2 = {
       lines = {
         { id = "w7_stitch2_l1", text = "Over Krog's hut, with my seam across its middle like a scar. The grunts touch it when they go out on patrol, and they think I don't notice, and I do." },
-        { id = "w7_stitch2_l2", when = { race = "Orc" }, text = "Over Krog's hut, with a seam like a scar. You know what a banner means to us, brother. Touch it when you go out; every orc here does, and it has not failed them yet." },
+        { id = "w7_stitch2_l2", when = { race = "Orc" }, text = "Over Krog's hut, with a seam like a scar. You know what a banner means to us, {g:brother|sister}. Touch it when you go out; every orc here does, and it has not failed them yet." },
       },
       choices = {
         { text = "I'll touch it on my way out.", next = "BACK", reply = "Good. Throm-ka." },

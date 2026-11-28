@@ -981,7 +981,7 @@ P:NPC {
         { text = "What do you fear most, watching?", next = "yfear" },
         { text = "Who taught you to watch?", next = "yteacher" },
         { text = "What's the hardest part of standing watch on the bluff?", next = "w5_hard" },
-        { text = "Walk with the Earthmother.", next = "END" },
+        { text = "Walk with the Earth Mother.", next = "END" },
       },
     },
     w5_hard = {

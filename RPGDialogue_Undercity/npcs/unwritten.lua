@@ -174,7 +174,7 @@ P:NPC {
       },
     },
     ytire = {
-      lines = { { id = "ytire_x", text = "My voice has no lungs to tire, only a memory of breath that I push through a dead throat. I was a town crier in Lordaeron. I called the coronation of a prince who later killed us all, and I sometimes think this is my penance." } },
+      lines = { { id = "ytire_x", text = "My voice has no lungs to tire, only a memory of breath that I push through a dead throat. I was a town crier in Lordaeron. I called the homecoming of a prince who later killed us all, and I sometimes think this is my penance." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     hello = {
@@ -445,7 +445,7 @@ P:NPC {
       },
     },
     ymane = {
-      lines = { { id = "ymane_x", text = "The rest of my mane, you mean. A Stormpike blade took it at Dun Baldar's bridge. I took his hand in return, and I wear his ring on a cord. Drek'Thar says it's vanity. Drek'Thar is right." } },
+      lines = { { id = "ymane_x", text = "This? It's a Stormpike's, from Dun Baldar's bridge. He came for the rest of my mane, and I took his hand instead, and I wear his ring on a cord. Drek'Thar says it's vanity. Drek'Thar is right." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     hello = {

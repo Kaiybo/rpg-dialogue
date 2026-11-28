@@ -922,7 +922,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Glyphs, mostly, an' stonework that runs deeper than any shaft we've sunk. If the stone remembers who built it, ask it, because Ironforge won't send an army on my say-so." } },
       choices = {
-        { text = "The stone's memory belongs to everyone. I'll share it.", next = "BACK", reply = "Spoken like a true son of the mountain, and I'll be glad tae have ye at the dig, because Ironforge needs more like ye.", fx = { align = { honor = 1 } } },
+        { text = "The stone's memory belongs to everyone. I'll share it.", next = "BACK", reply = "Spoken like a true {g:son|daughter} of the mountain, and I'll be glad tae have ye at the dig, because Ironforge needs more like ye.", fx = { align = { honor = 1 } } },
         { text = "If the stone talks, I'll keep what it says to myself.", next = "BACK", reply = "Then ye're no better than the stone itself, friend, and I'll thank ye tae keep at least a wee bit for the League.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

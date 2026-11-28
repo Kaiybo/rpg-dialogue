@@ -768,7 +768,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I would sooner wait for the boat in silence, if you will allow it." },
     { id = "g_default", text = "Ishnu-alah. You are not one of the sailors, so I will assume you have not come to tell me the boat is late again." },
     { id = "g_nelf", when = { race = "NightElf" }, priority = 5,
-      text = "Ishnu-alah, sister. It is good to see a face that will still be young when this harbor's grandchildren are old. Are you bound for home, or away from it?" },
+      text = "Ishnu-alah, {g:brother|sister}. It is good to see a face that will still be young when this harbor's grandchildren are old. Are you bound for home, or away from it?" },
     { id = "g_back", when = { metBefore = true }, text = "You again. The boat has still not come, so the tide and I are keeping each other company." },
   },
   notice = {
@@ -783,7 +783,7 @@ P:NPC {
       lines = {
         { id = "h_default", text = "I came east to see the human kingdoms with my own eyes, rather than trust the stories the Sentinels bring home. Now I am going back, and I find I have more questions than I left with." },
         { id = "h_nelf", when = { race = "NightElf" },
-          text = "I came east to see the human kingdoms with my own eyes, sister. The sailors laugh at us behind their hands, but they laugh at the dwarves too, and at each other most of all." },
+          text = "I came east to see the human kingdoms with my own eyes, {g:brother|sister}. The sailors laugh at us behind their hands, but they laugh at the dwarves too, and at each other most of all." },
       },
       again = { { id = "h_again", text = "Ask, then. The tide will not turn any faster for my silence." } },
       choices = {

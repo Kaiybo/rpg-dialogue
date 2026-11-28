@@ -246,7 +246,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Doctor Draxlegauge, engineer, physician when required, and the reason half the Professor's machines still work. The treasure's on the sea floor so long it's calcified into thick stone, but a little gnomish ingenuity goes a long way!" },
+          text = "Doctor Draxlegauge, engineer, physician when required, and the reason half the Professor's machines still work. The treasure's been on the sea floor so long it's calcified into thick stone, but a little gnomish ingenuity goes a long way!" },
         { id = "h_gems_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Sunken Treasure"), days = 3 } },
           text = "The gems are with O'Breen, and the Captain will be very pleased, and just wait until word gets back to Fleet Master Seahorn! I've already started a paper on the goggles, though nobody here will read it." },
         { id = "h_engineer", when = { profession = "Engineering" },
@@ -1774,7 +1774,7 @@ P:NPC {
       },
       choices = {
         { text = "You fed the camp. I'd have paid them too.", next = "BACK", reply = "That's how I reckon it. A tradesman's first duty is to arrive.", fx = { align = { honor = -1 } } },
-        { text = "Paying bandits only buys more bandits.", next = "BACK", reply = "So Captain Nials told me, and at some length. He's right, and I'd still do it again with an empty forge waiting.", fx = { align = { honor = 1 } } },
+        { text = "Paying bandits only buys more bandits.", next = "BACK", reply = "So Captain Nials told me, and at some length. She's right, and I'd still do it again with an empty forge waiting.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1858,7 +1858,7 @@ P:NPC {
       },
       choices = {
         { text = "And when it rains?", next = "w2_cure2" },
-        { text = "I'll look him up when the cask arrives.", next = "BACK" },
+        { text = "A patient craft. Something else.", next = "BACK" },
       },
     },
     w2_cure2 = {
@@ -1866,7 +1866,7 @@ P:NPC {
         { id = "w2_cure2_l", text = "Then I bring the racks inside the tent and sleep among them, which is why I smell the way I do. Nobody shares my tent, and I've stopped asking anyone to." },
       },
       choices = {
-        { text = "I'll look him up when the cask arrives.", next = "BACK" },
+        { text = "A patient craft. Something else.", next = "BACK" },
       },
     },
     hello = {
@@ -2048,7 +2048,7 @@ P:NPC {
     },
     w2_brew2 = {
       lines = {
-        { id = "w2_brew2_l", text = "Ye can, if ye promise no' tae tell Captain Nials, for he thinks I'm keepin' lamp oil in it. An' ye'll no' make a face, for I've had enough faces made at it already." },
+        { id = "w2_brew2_l", text = "Ye can, if ye promise no' tae tell Captain Nials, for she thinks I'm keepin' lamp oil in it. An' ye'll no' make a face, for I've had enough faces made at it already." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -2056,7 +2056,7 @@ P:NPC {
     },
     w2_home = {
       lines = {
-        { id = "w2_home_l", text = "The Great Forge still burns an' the King still frets about his brother's lot in the Searing Gorge. Every letter my cousin sends ends the same: when are ye comin' home, ye great fool?" },
+        { id = "w2_home_l", text = "The Great Forge still burns an' the King still frets about his daughter in Blackrock Mountain. Every letter my cousin sends ends the same: when are ye comin' home, ye great fool?" },
       },
       choices = {
         { text = "And when are you going home?", next = "w2_home2" },
@@ -2391,7 +2391,7 @@ P:NPC {
       },
       choices = {
         { text = "How many have you shot?", next = "w2_shoot2" },
-        { text = "A bow from a fence post is a hard lesson.", next = "BACK" },
+        { text = "Good practice. Something else.", next = "BACK" },
       },
     },
     w2_shoot2 = {
@@ -2399,7 +2399,7 @@ P:NPC {
         { id = "w2_shoot2_l", text = "Three hundred and eleven this summer, and I missed perhaps forty. Slagg says I have cost him a fortune, but I have seen his face when the racks are full, and he is not suffering." },
       },
       choices = {
-        { text = "A bow from a fence post is a hard lesson.", next = "BACK" },
+        { text = "Good practice. Something else.", next = "BACK" },
       },
     },
     hello = {
@@ -2433,7 +2433,7 @@ P:NPC {
     },
     mu_taught = {
       lines = {
-        { id = "mu_taught_1", text = "An old hunter in the internment camps, who carved bows from fence posts when the guards weren't looking. He said a bow was the only thing the humans let us keep, because they did not think an orc could make one worth fearing." },
+        { id = "mu_taught_1", text = "An old hunter in the internment camps, who carved bows from fence posts when the guards weren't looking. She said a bow was the only thing the humans let us keep, because they did not think an orc could make one worth fearing." },
       },
       choices = {
         { text = "They were wrong, I take it.", next = "mu_wrong" },
@@ -2443,7 +2443,7 @@ P:NPC {
     },
     mu_wrong = {
       lines = {
-        { id = "mu_wrong_1", text = "They were. He killed a guard with one when Thrall came, at a hundred paces, from the very walls of this place. I keep his first bow unstrung in my tent, and I string it only once a year, on the day Hammerfall was freed." },
+        { id = "mu_wrong_1", text = "They were. She killed a guard with one when Thrall came, at a hundred paces, from the very walls of this place. I keep her first bow unstrung in my tent, and I string it only once a year, on the day Hammerfall was freed." },
       },
       choices = {
         { text = "That's a fine way to remember him.", next = "BACK", fx = { affinity = 1 } },
@@ -2578,7 +2578,7 @@ P:NPC {
       },
       choices = {
         { text = "Which ones did he make you take down?", next = "w2_own2" },
-        { text = "A whole banner for a strong fort. Something else.", next = "BACK" },
+        { text = "A cloak of every colour. Something else.", next = "BACK" },
       },
     },
     w2_own2 = {
@@ -2586,7 +2586,7 @@ P:NPC {
         { id = "w2_own2_l", text = "A wolf's head in white, for a clan that some of the grunts belonged to before the camps. He said Hammerfall flies the Horde's colours and no clan's, and he was right, but I kept the cloth." },
       },
       choices = {
-        { text = "A whole banner for a strong fort. Something else.", next = "BACK" },
+        { text = "A cloak of every colour. Something else.", next = "BACK" },
       },
     },
     hello = {
@@ -2763,7 +2763,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still have the knife?", next = "w2_learn2" },
-        { text = "A secret weapon, indeed.", next = "BACK" },
+        { text = "A knife worth keeping. Something else.", next = "BACK" },
       },
     },
     w2_learn2 = {
@@ -2771,7 +2771,7 @@ P:NPC {
         { id = "w2_learn2_l", text = "Here, on my belt. It is a bad knife, a human knife, and the edge does not hold. I have better ones, but I would not trade this one for a raptor hide with the tail on." },
       },
       choices = {
-        { text = "A secret weapon, indeed.", next = "BACK" },
+        { text = "A knife worth keeping. Something else.", next = "BACK" },
       },
     },
     hello = {

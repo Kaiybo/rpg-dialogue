@@ -465,7 +465,7 @@ P:NPC {
       },
     },
     buyers = {
-      lines = { { id = "by_default", text = "Innkeeper Shay takes a basket each morning for her guests, and Derak Nightfall takes the ugly ones for his stews, which is where ugly mushrooms belong. Krusk's orcs buy the rest, and they pay without counting, bless them." } },
+      lines = { { id = "by_default", text = "Innkeeper Shay takes a basket each morning for his guests, and Derak Nightfall takes the ugly ones for his stews, which is where ugly mushrooms belong. Krusk's orcs buy the rest, and they pay without counting, bless them." } },
       choices = {
         { text = "And the deathguards?", next = "buyers2" },
         { text = "Something else.", next = "BACK" },
@@ -474,7 +474,7 @@ P:NPC {
     buyers2 = {
       lines = { { id = "by2_default", text = "Samsa buys one, every week, and sets it on the wall where he stands watch. He never eats it. I asked him why once, and he said it gives the crows something to look at besides him, which is the only joke I've ever heard him make." } },
       choices = {
-        { text = "That's nearly friendly, for a deathguard.", next = "BACK", reply = "I thought so! I gave her the next one free, and she reported me for bribery.", fx = { trait = { witty = 1 } } },
+        { text = "That's nearly friendly, for a deathguard.", next = "BACK", reply = "I thought so! I gave him the next one free, and he reported me for bribery.", fx = { trait = { witty = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -634,7 +634,7 @@ P:NPC {
       },
     },
     town = {
-      lines = { { id = "t_default", text = "Mallen for thread, always. Apothecary Lydon for his sacks and aprons, which come back to me with holes burned through them and no explanation. And Innkeeper Shay, whose bed linen I do as a kindness, because her living guests complain of the old sheets." } },
+      lines = { { id = "t_default", text = "Mallen for thread, always. Apothecary Lydon for his sacks and aprons, which come back to me with holes burned through them and no explanation. And Innkeeper Shay, whose bed linen I do as a kindness, because his living guests complain of the old sheets." } },
       choices = {
         { text = "What's wrong with the old sheets?", next = "BACK", reply = "Nothing I can see. I'm told it was the smell, and I've had to take that on trust." },
         { text = "Something else.", next = "BACK" },
@@ -879,7 +879,7 @@ P:NPC {
       },
       choices = {
         { text = "The land would not approve.", next = "BACK", reply = "The land isn't fighting the Alliance. I am, and so is everyone who lives here now." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     hello = {
@@ -1035,7 +1035,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair warning, then.", next = "BACK", reply = "It is the only warning you will have from me. Treasure it." },
-        { text = "Ask another thing.", next = "BACK" },
+        { text = "Let me ask another thing.", next = "BACK" },
       },
     },
     d2_light = {
@@ -1183,7 +1183,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't tell him either.", next = "BACK" },
-        { text = "Ask you something else, Bront.", next = "BACK" },
+        { text = "Let me ask you something else, Bront.", next = "BACK" },
       },
     },
     d2_count = {
@@ -1364,11 +1364,11 @@ P:NPC {
     },
     d2_best2 = {
       lines = {
-        { id = "d2_best2_1", text = "Orinelle wears whatever's nearest and wears it out in a month, because she's always the first over a wall. I've stopped making her anything fine and started making her things that are easy to mend, and she's never noticed the difference." },
+        { id = "d2_best2_1", text = "Orinelle wears whatever's nearest and wears it out in a month, because he's always the first over a wall. I've stopped making him anything fine and started making him things that are easy to mend, and he's never noticed the difference." },
       },
       choices = {
         { text = "Wise of you.", next = "BACK" },
-        { text = "Ask you something else, Robert.", next = "BACK" },
+        { text = "Let me ask you something else, Robert.", next = "BACK" },
       },
     },
     d2_shield = {
@@ -1406,7 +1406,7 @@ P:NPC {
         { text = "Show me your armor.", next = "BUSINESS" },
         { text = "You can read a fight from the damage?", next = "read" },
         { text = "Where do you get your iron?", next = "iron" },
-        { text = "What do they call superior about it?", next = "superior" },
+        { text = "What makes you a superior armorsmith?", next = "superior" },
         { text = "How would you temper mail for these hills?", next = "temper", when = { profession = "Blacksmithing" } },
         { text = "Dwarven mail's lighter. You know that.", next = "dwarf", when = { race = "Dwarf" } },
         { text = "Who wears your best work?", next = "d2_best" },
@@ -1544,7 +1544,7 @@ P:NPC {
       },
       choices = {
         { text = "Kind of you.", next = "BACK" },
-        { text = "Ask you something else, Sarah.", next = "BACK" },
+        { text = "Let me ask you something else, Sarah.", next = "BACK" },
       },
     },
     d2_breath = {
@@ -1701,7 +1701,7 @@ P:NPC {
       },
       choices = {
         { text = "A poisoner's charity.", next = "BACK", reply = "Call it a professional courtesy. He looks after my soul, and I look after his joints." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_back = {
@@ -2156,7 +2156,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll not ask what the note said.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_forge = {
@@ -2546,7 +2546,7 @@ P:NPC {
       },
     },
     horde2 = {
-      lines = { { id = "horde2_1", text = "Perhaps. If I go, it will be when these ones can stand a watch without me. A master does not leave a lesson at the ninth hundredth cut. Tell them in Orgrimmar that Kang still drills, and that he has not forgotten the tongue." } },
+      lines = { { id = "horde2_1", text = "Perhaps. If I go, it will be when these ones can stand a watch without me. A master does not leave a lesson at the nine hundredth cut. Tell them in Orgrimmar that Kang still drills, and that he has not forgotten the tongue." } },
       choices = {
         { text = "Lok'tar, Master Kang. I'll tell them.", next = "BACK", reply = "Lok'tar. Walk straight, {class}." },
         { text = "Let me ask about something else.", next = "BACK" },

@@ -455,7 +455,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "They do, in their way, which is the way of the hand that slips between the herd and the wolf. a dagger in the dark has saved more than one camp, it's true, though I still prefer the wolf to see us coming and choose to leave." },
+        { id = "xrogue_default", text = "They do, in their way, which is the way of the hand that slips between the herd and the wolf. A dagger in the dark has saved more than one camp, it's true, though I still prefer the wolf to see us coming and choose to leave." },
       },
       choices = {
         { text = "Better the wolf sees us and runs. Agreed.", next = "BACK", reply = "Good, that's the tauren way, and I'm glad to hear it from a rogue. There's more honour in a wolf that leaves than in one that dies.", fx = { align = { honor = 1 } } },

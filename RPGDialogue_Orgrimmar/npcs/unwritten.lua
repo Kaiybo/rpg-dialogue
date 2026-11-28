@@ -1491,7 +1491,7 @@ P:NPC {
   start = "hello",
   nodes = {
     w2count = {
-      lines = { { id = "w2cn_default", text = "Orcs don't count, lad, they heap. Ask a grunt how much copper's in the crate an' he'll say 'a lot', an' ask a troll an' he'll say 'enough', an' the tauren just look at ye kindly an' say the Earth Mother provides." } },
+      lines = { { id = "w2cn_default", text = "Orcs don't count, {g:lad|lass}, they heap. Ask a grunt how much copper's in the crate an' he'll say 'a lot', an' ask a troll an' he'll say 'enough', an' the tauren just look at ye kindly an' say the Earth Mother provides." } },
       choices = {
         { text = "So how do you get a number?", next = "w2count2" },
         { text = "Maybe 'a lot' is good enough.", next = "w2count2" },
@@ -1566,7 +1566,7 @@ P:NPC {
     },
     xorc = {
       lines = {
-        { id = "xorc_default", text = "Strange days indeed, lad. My grandda fought yer kind at Grim Batol, and here I am countin' yer arrows for ye. He'd have had words, and so would I, a few years back." },
+        { id = "xorc_default", text = "Strange days indeed, {g:lad|lass}. My grandda fought yer kind at Grim Batol, and here I am countin' yer arrows for ye. He'd have had words, and so would I, a few years back." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -1826,7 +1826,7 @@ P:NPC {
     y_miss = {
       lines = {
         { id = "y_miss_d", text = "Not the killing, friend. I miss the songs at night, and the comrades. The Faire has its own songs now, and its own comrades, and fewer of them die before morning." },
-        { id = "y_miss_orc", when = { race = "Orc" }, text = "Not the killing, brother, and you will understand that. I miss the songs at night, and the comrades. The Faire gave me both back, without the dying." },
+        { id = "y_miss_orc", when = { race = "Orc" }, text = "Not the killing, {g:brother|sister}, and you will understand that. I miss the songs at night, and the comrades. The Faire gave me both back, without the dying." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -3613,7 +3613,7 @@ P:NPC {
     y_before = {
       lines = {
         { id = "y_before_d", text = "I was a grunt in the Warchief's army! I marched from Durotar to the Barrens and killed centaur all the way. Then a centaur arrow went through my knee, and the healers said I should rest, so I rest here." },
-        { id = "y_before_orc", when = { race = "Orc" }, text = "Same as any orc, I was a grunt! I marched to the Barrens and killed centaur all the way, until an arrow went through my knee. You know how it is, brother." },
+        { id = "y_before_orc", when = { race = "Orc" }, text = "Same as any orc, I was a grunt! I marched to the Barrens and killed centaur all the way, until an arrow went through my knee. You know how it is, {g:brother|sister}." },
       },
       choices = {
         { text = "Do you miss the fighting?", next = "y_miss" },
@@ -3743,7 +3743,7 @@ P:NPC {
     y_after = {
       lines = {
         { id = "y_after_d", text = "We followed Thrall. We fought at the Crossroads and in the Barrens, and Goma talked the whole way. Then his knee went, and I came with him to Orgrimmar. Someone had to." },
-        { id = "y_after_orc", when = { race = "Orc" }, text = "What every freed orc did, brother. We followed Thrall. Goma talked, I fought, and when his knee went, I came here with him. Someone had to." },
+        { id = "y_after_orc", when = { race = "Orc" }, text = "What every freed orc did, {g:brother|sister}. We followed Thrall. Goma talked, I fought, and when his knee went, I came here with him. Someone had to." },
       },
       choices = {
         { text = "You gave up the fight for a friend?", next = "y_gave" },
@@ -4134,7 +4134,7 @@ P:NPC {
       },
     },
     y_orcs2 = {
-      lines = { { id = "y_orcs2_d", text = "Elder Darkhorn waits near Grommash Hold. The orcs pass him with their heads lowered, and some of them weep. I have never seen an orc weep anywhere else." } },
+      lines = { { id = "y_orcs2_d", text = "Elder Darkhorn waits near Grommash Hold. The orcs pass her with their heads lowered, and some of them weep. I have never seen an orc weep anywhere else." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
   },
@@ -4413,7 +4413,7 @@ P:NPC {
     },
     w2feed2 = {
       lines = {
-        { id = "w2fd2_hunter", when = { class = "HUNTER" }, text = "Nipped, not caught, brother, and the boy deserved it for turning his back. You keep a beast, so you know: a raptor respects the hand that feeds it only as long as the hand stays in front of it." },
+        { id = "w2fd2_hunter", when = { class = "HUNTER" }, text = "Nipped, not caught, {g:brother|sister}, and the boy deserved it for turning his back. You keep a beast, so you know: a raptor respects the hand that feeds it only as long as the hand stays in front of it." },
         { id = "w2fd2_default", text = "Nipped, not caught, and the boy deserved it for turning his back. A raptor respects the hand that feeds it only as long as that hand stays in front of its eyes." },
       },
       choices = { { text = "I'll keep my hands in front.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
@@ -4489,7 +4489,7 @@ P:NPC {
     y_fallen = {
       lines = {
         { id = "y_fallen_d", text = "It honours rank, and rank is won by those who live. The fallen get a name on a stone in the Valley of Honor, if someone remembers to carve it. I carve some myself, at night." },
-        { id = "y_fallen_orc", when = { race = "Orc" }, text = "It honours rank, brother, and rank goes to the living. The dead get a stone in the Valley of Honor if someone carves it. I carve some myself, at night, when the hall is empty." },
+        { id = "y_fallen_orc", when = { race = "Orc" }, text = "It honours rank, {g:brother|sister}, and rank goes to the living. The dead get a stone in the Valley of Honor if someone carves it. I carve some myself, at night, when the hall is empty." },
       },
       choices = {
         { text = "Whose names do you carve?", next = "y_names" },
@@ -4741,7 +4741,7 @@ P:NPC {
     y_long = {
       lines = {
         { id = "y_long_d", text = "Since the walls went up. Before that I fought with the Warchief at the Crossroads and in Ashenvale. I asked for city duty when my shoulder stopped healing right. No shame in it." },
-        { id = "y_long_orc", when = { race = "Orc" }, text = "Since the walls went up, brother. Before that, the Crossroads and Ashenvale. My shoulder asked for city duty before I did. You know how it goes." },
+        { id = "y_long_orc", when = { race = "Orc" }, text = "Since the walls went up, {g:brother|sister}. Before that, the Crossroads and Ashenvale. My shoulder asked for city duty before I did. You know how it goes." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },

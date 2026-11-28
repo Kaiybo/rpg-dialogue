@@ -598,10 +598,10 @@ P:NPC {
       },
     },
     ystrike = {
-      lines = { { id = "ystrike_x", text = "Highlord Fordring wants to wait until the Dawn is stronger. Others want to assault it at once. I'm torn. Should we strike before we're ready, or wait and risk it moving?" } },
+      lines = { { id = "ystrike_x", text = "Commander Dawnbringer wants to wait until the Dawn is stronger. Others want to assault it at once. I'm torn. Should we strike before we're ready, or wait and risk it moving?" } },
       choices = {
         { text = "Strike now. Waiting gives the Scourge time.", next = "BACK", reply = "Bold. I'd like to agree. I'll carry your view to the council.", fx = { align = { order = -1 } } },
-        { text = "Wait. Fordring knows what he's doing.", next = "BACK", reply = "Aye, he usually does. Patience, then.", fx = { align = { order = 1 } } },
+        { text = "Wait. Dawnbringer knows what he's doing.", next = "BACK", reply = "Aye, he usually does. Patience, then.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -900,7 +900,7 @@ P:NPC {
   start = "hello",
   nodes = {
     ylife = {
-      lines = { { id = "ylife_x", text = "A sentinel of the old kingdom, long before the Sundering. I guarded the roads near the Well of Eternity, and I watched the Highborne grow proud. I left before the end. Not all my sisters did." } },
+      lines = { { id = "ylife_x", text = "A sentinel of the old kingdom, long before the Sundering. I guarded the roads near the Well of Eternity, and I watched the Highborne grow proud. I left before the end. Not all my kin did." } },
       choices = {
         { text = "Do you regret leaving?", next = "yregret" },
         { text = "Something else.", next = "BACK" },

@@ -1048,7 +1048,7 @@ P:NPC {
       },
       choices = {
         { text = "Then hope they come by another road.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_food = {

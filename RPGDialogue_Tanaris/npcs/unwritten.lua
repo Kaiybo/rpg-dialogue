@@ -37,7 +37,7 @@ P:NPC {
     },
     y_wait = {
       lines = {
-        { id = "y_y_wait", text = "For the scarab wall to weaken, as it now does. The qiraji stir behind it, and the silithid crawl further north each season. When the wall fails, someone must be ready. I would prefer that it be you." },
+        { id = "y_y_wait", text = "For the Scarab Wall to weaken, as it now does. The qiraji stir behind it, and the silithid crawl further north each season. When the wall fails, someone must be ready. I would prefer that it be you." },
         { id = "y_y_wait_v0", when = { race = "NightElf" }, text = "For the wall to weaken, kaldorei, as it now does. Your ancestors bled to raise it. I would prefer that their children be ready when it falls." },
       },
       choices = {
@@ -231,7 +231,7 @@ P:NPC {
       },
     },
     tally = {
-      lines = { { id = "t_default", text = "Four caravans, eleven crates of gears, one prized goggles and two good friends. The friends I count separately, in red ink, because I'm not ready to cross them out." } },
+      lines = { { id = "t_default", text = "Four caravans, eleven crates of gears, one prized pair of goggles and two good friends. The friends I count separately, in red ink, because I'm not ready to cross them out." } },
       choices = {
         { text = "Your friends might still be alive.", next = "friends" },
         { text = "Something else.", next = "BACK" },
@@ -1077,7 +1077,7 @@ P:NPC {
     { id = "yg_1", when = { class = "PALADIN" }, text = "A paladin! The Light's a long way from here, but ye're a sight for sore eyes." },
   },
   notice = {
-    { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "A fellow son o' the mountain! Tell me, how's the ale in Ironforge these days?" },
+    { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "A fellow {g:son|daughter} o' the mountain! Tell me, how's the ale in Ironforge these days?" },
   },
   start = "hello",
   nodes = {
@@ -1093,7 +1093,7 @@ P:NPC {
     y_again = {
       lines = {
         { id = "y_y_again", text = "Aye, without blinkin'. Mind ye, I'd bring more water, an' a hat, an' maybe a friend. But ye dinnae get tae stand beside a titan gate twice in a lifetime, an' I'd nae trade it for all the ale in Kharanos." },
-        { id = "y_y_again_v0", when = { race = "Dwarf" }, text = "Aye, kinsman, without blinkin'. Ye know it in yer beard: a titan gate's worth any amount o' sunburn." },
+        { id = "y_y_again_v0", when = { race = "Dwarf" }, text = "Aye, {g:kinsman|kinswoman}, without blinkin'. Ye know it in yer beard: a titan gate's worth any amount o' sunburn." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -1137,7 +1137,7 @@ P:NPC {
     w9_book = {
       lines = {
         { id = "w9_book_d", text = "Aye, it's my whole life out here, and half of it's sand by now. Every glyph on those gates, every crack in the stone and every time the light changes on 'em, I've drawn it, for the League'll want proof I wasnae just sittin' in the shade." },
-        { id = "w9_book_v1", when = { race = "Dwarf" }, text = "Ye'd understand, kinsman, for every dwarf o' the League keeps one like a second beard. Every glyph on those gates is in here, an' every crack, an' every time the light shifts, because Ironforge'll want proof an' not just a tale." },
+        { id = "w9_book_v1", when = { race = "Dwarf" }, text = "Ye'd understand, {g:kinsman|kinswoman}, for every dwarf o' the League keeps one like a second beard. Every glyph on those gates is in here, an' every crack, an' every time the light shifts, because Ironforge'll want proof an' not just a tale." },
       },
       choices = {
         { text = "Have you found anything in the glyphs?", next = "w9_book2" },

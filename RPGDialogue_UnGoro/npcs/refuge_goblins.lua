@@ -192,7 +192,7 @@ P:NPC {
     },
     walk = {
       lines = {
-        { id = "w_default", text = "Walk, he says! Past the devilsaurs and the stegodons and the raptors and the big angry rock fellas at the volcano? The ramp to Tanaris is a long way off, friend, and I'd make it maybe halfway, which is the worst way to make it." },
+        { id = "w_default", text = "Walk, {g:he|she} says! Past the devilsaurs and the stegodons and the raptors and the big angry rock fellas at the volcano? The ramp to Tanaris is a long way off, friend, and I'd make it maybe halfway, which is the worst way to make it." },
       },
       choices = {
         { text = "I could escort you.", next = "escort" },
@@ -479,7 +479,7 @@ P:NPC {
     },
 
     w9_worst2 = {
-      lines = { { id = "w9_worst2_d", text = "Drop the price? On a quality spear? Friend, I'd sooner drop the spear on my foot. No, I wait, and sooner or later somebody comes back from the jungle missin' a chunk of shoulder, and that's the fella who buys a spear." } },
+      lines = { { id = "w9_worst2_d", text = "Sell axes, or drop the price on a quality spear? Friend, I'd sooner drop the spear on my foot. No, I wait, and sooner or later somebody comes back from the jungle missin' a chunk of shoulder, and that's the fella who buys a spear." } },
       choices = {
         { text = "That's dark, Gibbert.", next = "BACK", reply = "That's retail, pal. Same thing, mostly." },
         { text = "Something else.", next = "BACK" },

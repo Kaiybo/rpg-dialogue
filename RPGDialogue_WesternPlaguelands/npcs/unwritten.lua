@@ -21,7 +21,7 @@ P:NPC {
   },
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A knight of the Silver Hand! Welcome, sir, Lord Barov will be glad to have one of Uther's own in the keep." },
+      text = "A knight of the Silver Hand! Welcome, {g:sir|madam}, Lord Barov will be glad to have one of Uther's own in the keep." },
   },
   start = "hello",
   nodes = {
@@ -274,7 +274,7 @@ P:NPC {
     third = "{name} spoke with the ghost of one of Caer Darrow's horsemen.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, traveller! My steed tossed his head when he saw you, and he's a good judge of folk." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, traveller! My steed tossed her head when she saw you, and she's a good judge of folk." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand aside from the road, traveller, because I'll not slow for you twice." },
     { id = "g_default", text = "Whoa, steady there! You came up so quiet, traveller, I nearly rode you down." },
     { id = "g_back", when = { metBefore = true }, text = "You again, traveller! Have you come to ride with me, or just to stare?" },
@@ -1140,7 +1140,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     barov = {
-      lines = { { id = "ba_default", text = "Lord Alexei Barov and his kin, nobles of Lordaeron who gave their keep at Caer Darrow to the Cult for the promise of unlife. Two of his children squabble over his lands still, one among the Forsaken and one at Southshore, as if anything were left to inherit." } },
+      lines = { { id = "ba_default", text = "Lord Alexei Barov and his kin, nobles of Lordaeron who gave their keep at Caer Darrow to the Cult for the promise of unlife. Two of his children squabble over his lands still, one among the Forsaken and one at Chillwind Camp, as if anything were left to inherit." } },
       choices = {
         { text = "And the Barovs themselves?", next = "barovs2" },
         { text = "Something else.", next = "BACK" },

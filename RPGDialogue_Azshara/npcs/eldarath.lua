@@ -327,7 +327,7 @@ P:NPC {
       },
     },
     druid = {
-      lines = { { id = "dr_default", text = "And yours, brother. The Circle is thin on this coast; you are the first of us I have seen in a season. Tell them at Nighthaven that Ogtinc still keeps his watch." } },
+      lines = { { id = "dr_default", text = "And yours, {g:brother|sister}. The Circle is thin on this coast; you are the first of us I have seen in a season. Tell them at Nighthaven that Ogtinc still keeps his watch." } },
       choices = { { text = "I'll tell them.", next = "BACK", fx = { affinity = 2 } } },
     },
     timbermaw = {

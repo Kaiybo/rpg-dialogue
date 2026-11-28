@@ -227,7 +227,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage, an' welcome. Most o' the mages in my city are gnomes who came tae us wi' nothin' after Gnomeregan fell, an' I'll no' have it said Ironforge turned them away." },
         { id = "dd_thaurissan", when = { questDone = TODO_QUEST("The Smoldering Ruins of Thaurissan") },
-          text = "Archesonus tells me ye've been up tae the ruins o' Thaurissan an' brought him back what he needed. He's my historian, an' a dry one, but when he speaks well o' somebody I listen." },
+          text = "Archesonus tells me ye've been up tae the ruins o' Thaurissan an' brought her back what she needed. She's my historian, an' a dry one, but when she speaks well o' somebody I listen." },
       },
       again = {
         { id = "h_again", text = "What else, then? The court can wait; it's well used tae it." },

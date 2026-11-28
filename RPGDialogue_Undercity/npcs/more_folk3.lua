@@ -68,7 +68,7 @@ P:NPC {
       },
       choices = {
         { text = "I know which I'd rather be.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_orc = {
@@ -234,7 +234,7 @@ P:NPC {
       },
       choices = {
         { text = "Good of you.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_creak = {
@@ -380,7 +380,7 @@ P:NPC {
       },
       choices = {
         { text = "That's kind of you.", next = "BACK", reply = "It feels right, somehow. Don't tell Mr. Ellingson, please." },
-        { text = "Ask you something else, Timothy.", next = "BACK" },
+        { text = "Let me ask you something else, Timothy.", next = "BACK" },
       },
     },
     d2_heavy = {
@@ -551,7 +551,7 @@ P:NPC {
     },
     d2_vanbrunt = {
       lines = {
-        { id = "d2_vanbrunt_1", text = "James and his brother Samuel, who sells the smithing supplies. James forges honest plate in the War Quarter, and Samuel counts every nail as though he'd lose a finger for each one missing, and between them they keep the city's smiths in iron." },
+        { id = "d2_vanbrunt_1", text = "James and his cousin Samuel, who sells the smithing supplies. James forges honest plate in the War Quarter, and Samuel counts every nail as though he'd lose a finger for each one missing, and between them they keep the city's smiths in iron." },
       },
       choices = {
         { text = "You approve of them?", next = "d2_vanbrunt2" },
@@ -712,7 +712,7 @@ P:NPC {
       },
       choices = {
         { text = "Goblins will be goblins.", next = "BACK" },
-        { text = "Ask you something else, Ronald.", next = "BACK" },
+        { text = "Let me ask you something else, Ronald.", next = "BACK" },
       },
     },
     d2_meat = {
@@ -878,7 +878,7 @@ P:NPC {
       },
       choices = {
         { text = "What does it tell you?", next = "BACK", reply = "That the Society is very busy, and very thirsty for glass. I'll leave the rest to you." },
-        { text = "Ask you something else, Felicia.", next = "BACK" },
+        { text = "Let me ask you something else, Felicia.", next = "BACK" },
       },
     },
     d2_late = {
@@ -1043,7 +1043,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a kind habit.", next = "BACK" },
-        { text = "Ask you something else, Eleanor.", next = "BACK" },
+        { text = "Let me ask you something else, Eleanor.", next = "BACK" },
       },
     },
     d2_care = {
@@ -1352,7 +1352,7 @@ P:NPC {
       },
       choices = {
         { text = "Gallows humour suits you.", next = "BACK", reply = "It's the only humour that keeps down here. The other sort spoils." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_worstcase = {
@@ -1517,7 +1517,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the blue anyway.", next = "BACK", reply = "I will, in a drawer. One day someone will want it, I'm sure." },
-        { text = "Ask you something else, Merill.", next = "BACK" },
+        { text = "Let me ask you something else, Merill.", next = "BACK" },
       },
     },
     d2_return = {
@@ -1681,7 +1681,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good story.", next = "BACK", reply = "It's the only kind I care to tell, so I tell it often." },
-        { text = "Ask you something else, sergeant.", next = "BACK" },
+        { text = "Let me ask you something else, sergeant.", next = "BACK" },
       },
     },
     d2_drill = {
@@ -1845,7 +1845,7 @@ P:NPC {
       },
       choices = {
         { text = "Some questions are better unasked.", next = "BACK" },
-        { text = "Ask you something else, Mr. Eliot.", next = "BACK" },
+        { text = "Let me ask you something else, Mr. Eliot.", next = "BACK" },
       },
     },
     d2_taste = {
@@ -2009,7 +2009,7 @@ P:NPC {
       },
       choices = {
         { text = "A mystery gift. Lucky man.", next = "BACK" },
-        { text = "Ask you something else, Geoffrey.", next = "BACK" },
+        { text = "Let me ask you something else, Geoffrey.", next = "BACK" },
       },
     },
     d2_odd = {
@@ -2178,7 +2178,7 @@ P:NPC {
       },
       choices = {
         { text = "Good to hear.", next = "BACK" },
-        { text = "Ask you something else, Nicholas.", next = "BACK" },
+        { text = "Let me ask you something else, Nicholas.", next = "BACK" },
       },
     },
     d2_source = {
@@ -2265,7 +2265,7 @@ P:NPC {
     },
     helena = {
       big = true,
-      lines = { { id = "helena_1", text = "A sister, Helena, who thinks I've lost my wits. She says a Forsaken ought to fight in a Forsaken way, with blight and arrow, and not with a dwarf's toy. I say we use whatever kills the Scourge. Which of us has the right of it?" } },
+      lines = { { id = "helena_1", text = "A sister, Agnes, who thinks I've lost my wits. She says a Forsaken ought to fight in a Forsaken way, with blight and arrow, and not with a dwarf's toy. I say we use whatever kills the Scourge. Which of us has the right of it?" } },
       choices = {
         { text = "You do. Take any weapon that works.", next = "BACK", reply = "Ha! I'll tell her. She won't listen, but I'll tell her.", fx = { align = { order = -1 } } },
         { text = "She does. A people should keep its own ways.", next = "BACK", reply = "Hm. Then we'd best hope our own ways are enough.", fx = { align = { order = 1 } } },
@@ -2343,7 +2343,7 @@ P:NPC {
       },
       choices = {
         { text = "High praise, from you.", next = "BACK", reply = "It's arithmetic, not praise. I'm sorry if the two sound alike." },
-        { text = "Ask you something else, Samuel.", next = "BACK" },
+        { text = "Let me ask you something else, Samuel.", next = "BACK" },
       },
     },
     d2_short = {
@@ -2509,7 +2509,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope you get there.", next = "BACK" },
-        { text = "Ask you something else, Sarah.", next = "BACK" },
+        { text = "Let me ask you something else, Sarah.", next = "BACK" },
       },
     },
     d2_found = {
@@ -2694,7 +2694,7 @@ P:NPC {
       },
       choices = {
         { text = "A good end for it.", next = "BACK" },
-        { text = "Ask you something else, Cain.", next = "BACK" },
+        { text = "Let me ask you something else, Cain.", next = "BACK" },
       },
     },
     d2_kodo = {
@@ -2839,7 +2839,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_goblins = {
@@ -3003,7 +3003,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they believe you?", next = "BACK", reply = "No, and they keep coming to buy frocks, which I take as a compliment." },
-        { text = "Ask you something else, Leeka.", next = "BACK" },
+        { text = "Let me ask you something else, Leeka.", next = "BACK" },
       },
     },
     d2_trouble = {
@@ -3167,7 +3167,7 @@ P:NPC {
       },
       choices = {
         { text = "Some debts end with the grave.", next = "BACK", reply = "They should. The ledger says otherwise, and I have learned to obey the ledger." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_books = {
@@ -3330,7 +3330,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my questions short.", next = "BACK", reply = "You've kept them short so far. I'll put that in my book of small mercies." },
-        { text = "Ask you something else, Rhyker.", next = "BACK" },
+        { text = "Let me ask you something else, Rhyker.", next = "BACK" },
       },
     },
     d2_fav = {
@@ -3493,7 +3493,7 @@ P:NPC {
       },
       choices = {
         { text = "A magpie's honest wish.", next = "BACK", reply = "I've been called worse, and usually by Leeka." },
-        { text = "Ask you something else, Tricket.", next = "BACK" },
+        { text = "Let me ask you something else, Tricket.", next = "BACK" },
       },
     },
     d2_hoard = {
@@ -3657,7 +3657,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll ask you again next month.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_others = {

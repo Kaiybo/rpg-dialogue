@@ -1517,7 +1517,7 @@ P:NPC {
       },
     },
     voice = {
-      lines = { { id = "voice_default", text = "Forty years of shoutin' down a mine shaft will do that, and I'm far happier shoutin' about prizes. The Faire took me on in Thelsamar and I never looked back." } },
+      lines = { { id = "voice_default", text = "Thirty years of shoutin' down a mine shaft will do that, and I'm far happier shoutin' about prizes. The Faire took me on in Kharanos and I never looked back." } },
       choices = {
         { text = "Don't you miss the mines?", next = "mines" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -2024,7 +2024,7 @@ P:NPC {
     },
     xl_elf = {
       lines = {
-        { id = "xle_default", text = "And you, sister. It is good to see a face from home in this stone hall. The Sentinels would welcome your bow at Warsong Gulch, if you can spare it." },
+        { id = "xle_default", text = "And you, {g:brother|sister}. It is good to see a face from home in this stone hall. The Sentinels would welcome your bow at Warsong Gulch, if you can spare it." },
       },
       choices = {
         { text = "Perhaps. Something else.", next = "BACK" },
@@ -2384,7 +2384,7 @@ P:NPC {
       },
     },
     home = {
-      lines = { { id = "home_default", text = "It was, before the troll and the ogres and the Syndicate took most of it. I mean to see my grandchildren walk its streets, and the basin is the first step." } },
+      lines = { { id = "home_default", text = "It was, before the trolls and the ogres and the Syndicate took most of it. I mean to see my grandchildren walk its streets, and the basin is the first step." } },
       choices = {
         { text = "One more thing, then.", next = "BACK" },
       },
@@ -3838,7 +3838,7 @@ P:NPC {
       },
     },
     orc = {
-      lines = { { id = "orc_default", text = "With cold stares and colder silence, brother, but they keep their axes sheathed. That is more than I expected, and more than they would have given us a few years ago." } },
+      lines = { { id = "orc_default", text = "With cold stares and colder silence, {g:brother|sister}, but they keep their axes sheathed. That is more than I expected, and more than they would have given us a few years ago." } },
       choices = {
         { text = "Back to what we were saying.", next = "BACK" },
       },
@@ -4245,7 +4245,7 @@ P:NPC {
       choices = { { text = "I'll believe you, then. Something else.", next = "BACK" } },
     },
     horde = {
-      lines = { { id = "ho_default", text = "Of course they do. Great-father Winter visits Orgrimmar as well, and on the night of the Feast, a child of the Horde wishes for the same warm hearth that a child of the Alliance does." } },
+      lines = { { id = "ho_default", text = "Of course they do. Greatfather Winter visits Orgrimmar as well, and on the night of the Feast, a child of the Horde wishes for the same warm hearth that a child of the Alliance does." } },
       choices = {
         { text = "Then the season belongs to everyone.", next = "BACK", reply = "Ho ho! Now that is the true spirit of Winter Veil.", fx = { align = { order = -1 } } },
         { text = "Gifts for the Horde seem a mistake to me.", next = "BACK", reply = "Perhaps, but I'll go on hoping you see it differently someday.", fx = { align = { order = 1 } } },

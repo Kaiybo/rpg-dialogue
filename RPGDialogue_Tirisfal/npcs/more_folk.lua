@@ -114,7 +114,7 @@ P:NPC {
     mills = {
       lines = { { id = "m_default", text = "Agamand Mills, north and west of here. My father worked for the Agamands most of his life, and when the grain went bad I begged Thurman to leave with us, and he wouldn't." } },
       choices = {
-        { text = "My father sent me to the mills already.", next = "mills2", when = { any = { { questActive = TODO_QUEST("Deaths in the Family") }, { questActive = TODO_QUEST("The Haunted Mills") } } } },
+        { text = "Your father sent me to the mills already.", next = "mills2", when = { any = { { questActive = TODO_QUEST("Deaths in the Family") }, { questActive = TODO_QUEST("The Haunted Mills") } } } },
         { text = "What is it like there now?", next = "mills2" },
         { text = "Something else.", next = "BACK" },
       },

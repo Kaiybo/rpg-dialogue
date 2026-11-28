@@ -84,7 +84,7 @@ P:NPC {
         { id = "h_plea_back", tags = { "news" }, when = { questRecent = { TODO_QUEST("Plea To The Alliance"), days = 5 } },
           text = "Ye're back from Refuge Pointe, then. Whatever Nials said, I can see from yer face it wasnae the answer we wanted." },
         { id = "h_plea", when = { questActive = TODO_QUEST("Plea To The Alliance") },
-          text = "Refuge Pointe, north in the Highlands, an' ask for Captain Nials. Tell him Longbraid would take any soldiers he can spare, an' tell him we said please." },
+          text = "Refuge Pointe, north in the Highlands, an' ask for Captain Nials. Tell her Longbraid would take any soldiers she can spare, an' tell him we said please." },
         { id = "h_span_done", when = { questDone = TODO_QUEST("Plea To The Alliance") },
           text = "Nials has her own fallen city tae weep over, an' I cannae blame her for it. So it's us an' the reserves o' Ironforge, whenever they come." },
         { id = "h_dad_resolved", tags = { "news" }, when = { thread = { id = "dwarves_and_dark_iron", state = "resolved" } },

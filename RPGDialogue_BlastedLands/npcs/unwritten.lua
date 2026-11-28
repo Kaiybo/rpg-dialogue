@@ -338,7 +338,7 @@ P:NPC {
     nc_sleep2 = {
       lines = { { id = "ncs2_1", text = "The soldiers themselves, mostly, who hold each other down while I set the bones, and write letters home for the ones who can't. A boy from Lakeshire writes the best of them, and I've begun to think he missed his calling." } },
       choices = {
-        { text = "I'll say a prayer for your patients.", next = "BACK", reply = "Thank you, child. The Light hears every voice, but it does seem to hear more of them." },
+        { text = "I'll say a prayer for your patients.", next = "BACK", reply = "Thank you, child. The Light hears every voice, but it does seem to hear more when there are more of them." },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -501,7 +501,7 @@ P:NPC {
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "karnik_human_soft" }, priority = 10,
       text = "Ah, my human correspondent! I've added a footnote on Lothar's dwarven allies because of you, and the Curator says it's the best thing in the chapter." },
     { id = "g_busy", text = "Welcome tae the Explorers' League. If ye need information an' it's in book form, I might be able tae help ye." },
-    { id = "g_brisk", when = { disposition = { max = 34 } }, text = "Another traveler wantin' somethin'. I've nae time for meaningless questions just now." },
+    { id = "g_brisk", when = { disposition = { max = 34 } }, text = "Another traveller wantin' somethin'. I've nae time for meaningless questions just now." },
   },
 
   notice = {

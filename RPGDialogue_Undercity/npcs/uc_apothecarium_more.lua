@@ -65,7 +65,7 @@ P:NPC {
       },
       choices = {
         { text = "Then keep him pleased.", next = "BACK", reply = "I intend to. I have no wish to study the sewers, though Fuely says the oozes there are marvellous." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_azshara = {
@@ -363,7 +363,7 @@ P:NPC {
       },
       choices = {
         { text = "A fair bargain.", next = "BACK" },
-        { text = "Ask you something else, Parqual.", next = "BACK" },
+        { text = "Let me ask you something else, Parqual.", next = "BACK" },
       },
     },
     d2_lies = {

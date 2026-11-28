@@ -37,7 +37,7 @@ P:Pool {
     { text = "Stand fast.", next = "END", fx = { standing = { light_hope = 1 } } } },
   topics = {
     naxxramas = { { id = "yt_naxx", text = "The black citadel over the Plaguewood. Nobody who's gone near it has come back to tell us what's inside." } },
-    tirion = { { id = "yt_tirion", text = "There's an old paladin in a hut by the Western Plaguelands lake, they say, who was cast out for befriending an orc. Some of the Dawn's officers speak of him with great respect." } },
+    tirion = { { id = "yt_tirion", text = "There's an old paladin in a hut by a lake on the western edge of these lands, they say, who was cast out for befriending an orc. Some of the Dawn's officers speak of him with great respect." } },
     stratholme = { { id = "xt_st", text = "A tomb of a city to the north. Don't go without friends." } },
     tyrosus = { { id = "xt_ty", text = "Our commander. He's never once lost his temper, which frightens me more than if he had." } },
     argent_dawn = { { id = "t_dawn", text = "Humans, dwarves, orcs, tauren, even Forsaken, all with one cause, and the only thing we quarrel about is whose turn it is on the night wall." } },

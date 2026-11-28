@@ -1779,7 +1779,7 @@ P:NPC {
       choices = { { text = "That's a kindness to them.", next = "hides_kind" }, { text = "Something else.", next = "BACK" } },
     },
     hides_kind = {
-      lines = { { id = "hides_kind_default", text = "It's a kindness that pays. The same lad comes back in a year wi' a clean snow leopard pelt an' willnae sell it tae anybody else. Gamili bought his first, an' he remembers." } },
+      lines = { { id = "hides_kind_default", text = "It's a kindness that pays. The same lad comes back in a year wi' a clean snow leopard pelt an' willnae sell it tae anybody else. I bought his first, an' he remembers." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     shops = {

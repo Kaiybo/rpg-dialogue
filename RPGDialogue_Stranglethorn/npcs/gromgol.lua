@@ -1314,7 +1314,7 @@ P:NPC {
         { id = "h_cl_zg", tags = { "news" }, when = { cleared = "Zul'Gurub", faction = "Horde" }, text = "The beasts of Stranglethorn are calmer tonight, and I felt it before any runner told me. They say you went into Zul'Gurub and silenced the blood god, and the spirits around this fire agree." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde. The beasts of this jungle carry old power, and you'll feel it if you sit by my fire, though it isn't the kind your prayers were made for." },
         { id = "h_druidx", when = { class = "DRUID" },
-          text = "Earthmother keep you, druid. Thunder Bluff is far, but the spirits of this jungle know your kind." },
+          text = "Earth Mother keep you, druid. Thunder Bluff is far, but the spirits of this jungle know your kind." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I remember the day the spirits stopped answering us, and I remember who was to blame. Say what you want from an old far seer, and then leave my fire." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "The spirits do not flee from you anymore, and I have stopped expecting them to. Sit, if you like." },
         { id = "h_default", key = true,

@@ -784,7 +784,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Your smith quenched it in water, I'd wager, and folded nothing, so it will turn a furbolg's claw and split under a real blow. A Brotherhood smith would work thorium and fire into it until it rang, and you'd never need another set." } },
       choices = {
-        { text = "Good steel is earned. I'll earn the Brotherhood's the honest way.", next = "BACK", reply = "Honest, he says, as if the Brotherhood had ever handed anything out for less. Bring the ore and the patience, and we'll see what you're worth.", fx = { align = { honor = 1 } } },
+        { text = "Good steel is earned. I'll earn the Brotherhood's the honest way.", next = "BACK", reply = "Honest, {g:he|she} says, as if the Brotherhood had ever handed anything out for less. Bring the ore and the patience, and we'll see what you're worth.", fx = { align = { honor = 1 } } },
         { text = "I'll take Brotherhood steel off a corpse in Blackrock Spire, cheaper.", next = "BACK", reply = "Then go and pry it off a corpse, ant, and see how well it fits a living back. Stolen steel was never forged for you.", fx = { align = { honor = -1 } } },
         { text = "Never mind my armour.", next = "BACK" },
       },
@@ -854,7 +854,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I feel its absence, ant, which is worse. My people still bow to the fire under Blackrock, and the Brotherhood walked away from it with nothing but our hammers. Your kind speak of balance with the land; a Dark Iron who's left the mountain learns what balance costs, and I paid it." } },
       choices = {
         { text = "Breaking that chain took courage. You chose rightly, Malyfous.", next = "BACK", reply = "It took fire, and the loss of it, and I still dream of the halls. But I'd not go back, druid, not for all the warmth beneath Blackrock.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A smith with no fire is still a smith. Stop brooding.", next = "BACK", reply = "Brooding, he calls it, as though grief were a thing to be stopped by asking. I'll brood as I like, ant, and forge while I do.", fx = { align = { honor = -1 } } },
+        { text = "A smith with no fire is still a smith. Stop brooding.", next = "BACK", reply = "Brooding, {g:he|she} calls it, as though grief were a thing to be stopped by asking. I'll brood as I like, ant, and forge while I do.", fx = { align = { honor = -1 } } },
         { text = "Something else, Malyfous.", next = "BACK" },
       },
     },
@@ -945,7 +945,7 @@ P:NPC {
     dwarf = {
       lines = { { id = "dw_default", text = "Your people and mine fought a war over a mountain long before you were born, and we lost, and we've been paying for it since. I'll sell you good work, Bronzebeard, but don't ask me to love you for it." } },
       choices = {
-        { text = "That war's done. We can trade like honest folk.", next = "BACK", reply = "Honest folk, he says, and a Bronzebeard at that. I'll trade with you, then, and we'll leave the old war under its stone.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That war's done. We can trade like honest folk.", next = "BACK", reply = "Honest folk, {g:he|she} says, and a Bronzebeard at that. I'll trade with you, then, and we'll leave the old war under its stone.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A Dark Iron's word isn't worth much in Ironforge.", next = "BACK", reply = "Nor is a Bronzebeard's worth much under Blackrock, so we're even. Buy what you came for and spare me the history.", fx = { affinity = -2, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

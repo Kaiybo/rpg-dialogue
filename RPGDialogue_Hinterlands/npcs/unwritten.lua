@@ -33,7 +33,7 @@ P:NPC {
       },
       choices = {
         { text = "Did your grandfather fight at Grim Batol?", next = "w2_horn2" },
-        { text = "Two of six is a fine count.", next = "BACK" },
+        { text = "A fine heirloom. Something else.", next = "BACK" },
       },
     },
     w2_horn2 = {
@@ -41,7 +41,7 @@ P:NPC {
         { id = "w2_horn2_l", text = "Aye, against the Red Dragonflight an' the orcs that rode them. He came home wi' a burn down his arm an' a story he never told the same way twice. I believe the burn, an' I keep the horn." },
       },
       choices = {
-        { text = "Two of six is a fine count.", next = "BACK" },
+        { text = "A fine heirloom. Something else.", next = "BACK" },
       },
     },
     hello = {
