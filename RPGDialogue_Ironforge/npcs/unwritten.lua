@@ -3973,7 +3973,7 @@ P:NPC {
     tale = {
       lines = { { id = "t_default", text = "Here's one for ye: an old Bronzebeard smith once fell asleep beside the Midsummer bonfire, and woke with his beard singed clean off. He swore the fire was jealous of it, and he never lit another without a bucket of water beside him." } },
       choices = {
-        { text = "A dwarf's beard is worth guarding.", next = "BACK", when = { race = "Dwarf" }, reply = "Spoken like a true son or daughter of Khaz Modan. Keep it away from the sparks tonight." },
+        { text = "A dwarf's beard is worth guarding.", next = "BACK", when = { race = "Dwarf" }, reply = "Spoken like a true {g:son|daughter} of Khaz Modan. Keep it away from the sparks tonight." },
         { text = "Ha. Something else.", next = "BACK" },
       },
     },
@@ -4327,8 +4327,8 @@ P:NPC {
       lines = { { id = "h_default", text = "I stand for King Magni Bronzebeard and the Ironforge Guard, and I'll point ye wherever ye need to go, from the Great Forge to the Hall of Explorers. What'll it be?" } },
       again = { { id = "h_again", text = "Anything else, then? Out with it, an' keep yer hand off yer weapon while ye speak." } },
       choices = {
-        { text = "The king's law keeps Ironforge safe, and every dwarf should follow it.", next = "BACK", reply = "Aye, for King Magni's law is what keeps the gates open to friends and shut to the Dark Irons.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Some laws are written by fools. A good dwarf breaks those.", next = "BACK", reply = "Then that dwarf can explain himself to the guard captain, for I'll be bringin' him there myself.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "The king's law keeps Ironforge safe, and everyone should follow it.", next = "BACK", reply = "Aye, for King Magni's law is what keeps the gates open to friends and shut to the Dark Irons.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Some laws are written by fools. A wise soul breaks those.", next = "BACK", reply = "Then ye can explain yerself to the guard captain, for I'll be bringin' ye there myself.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "I need directions.", next = "BUSINESS" },
         { text = "Any trouble in Dun Morogh?", next = "trouble" },
         { text = "You lot look proud of your king.", next = "magni" },
@@ -4492,7 +4492,7 @@ P:NPC {
     proud = {
       lines = { { id = "p_default", text = "Aye, though me mam wanted me in the forge, where it's warm and nobody shoots back. Sometimes I wonder if she had the right of it." } },
       choices = {
-        { text = "Duty to your clan comes first.", next = "BACK", reply = "Spoken like a true son of the mountain.", fx = { align = { order = 1 } } },
+        { text = "Duty to your clan comes first.", next = "BACK", reply = "Spoken like a true {g:son|daughter} of the mountain.", fx = { align = { order = 1 } } },
         { text = "You should choose your own road.", next = "BACK", reply = "Bah, ye sound like me mam, but I'll think on it.", fx = { align = { order = -1 } } },
       },
     },

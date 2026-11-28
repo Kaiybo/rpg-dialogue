@@ -680,7 +680,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They think it makes the fish easier tae catch, but it only makes them angry an' cold. Use a rod like an honest dwarf, an' ye'll find it's more pleasant than any spell." } },
       choices = {
-        { text = "A rod it is, then. I'll fish the honest way.", next = "BACK", reply = "Ye'll find it far more pleasant. There's nothin' like the tug on a line tae make a mage forget his books.", fx = { align = { honor = 1 } } },
+        { text = "A rod it is, then. I'll fish the honest way.", next = "BACK", reply = "Ye'll find it far more pleasant. There's nothin' like the tug on a line tae make a mage forget their books.", fx = { align = { honor = 1 } } },
         { text = "A frozen fish is still a fish, Grimnur.", next = "BACK", reply = "Aye, but an angry, cold fish isnae worth eatin', an' the rest o' the loch will remember ye, so try a rod first.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -782,7 +782,7 @@ P:NPC {
         { id = "wy_default", text = "Because fish are food, an' food's life when ye're far from an inn. An' because sittin' quiet by the water is the only time some adventurers ever stop tae think, an' most o' them need it." },
       },
       choices = {
-        { text = "The sitting's the best part. The fish are a bonus.", next = "BACK", reply = "Ha, that's the right answer, an' ye'll make a fine fisherman, for the ones who come for the sittin' always catch the most.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "The sitting's the best part. The fish are a bonus.", next = "BACK", reply = "Ha, that's the right answer, an' ye'll make a fine fisher, for the ones who come for the sittin' always catch the most.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'd rather be doing something useful.", next = "BACK", reply = "Fishin' is useful, an' ye'll find out how useful the first time ye're far from an inn wi' nothin' but a rod an' an empty belly.", fx = { align = { order = -1 } } },
       },
     },

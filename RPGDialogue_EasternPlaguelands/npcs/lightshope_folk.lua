@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are again! The birds have missed ye, I swear, an' I've saved the steadiest one for the flight out o' this blight." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye want a bird? Fine, I'll give ye one, but I'll not pretend it's a pleasure to see ye back." },
     { id = "g_default", text = "Need a bird out of this blighted country? I don't blame ye, and by the forge, the gryphons don't either." },
-    { id = "g_xhand", when = { origin = "dwarf_silver_hand" }, text = "Took the oath back home in Ironforge, did you? Good on you, lad or lass, and the Dawn could use a dozen more like you, so mind you come back out of this country in one piece." },
+    { id = "g_xhand", when = { origin = "dwarf_silver_hand" }, text = "Took the oath back home in Ironforge, did you? Good on you, {g:lad|lass}, and the Dawn could use a dozen more like you, so mind you come back out of this country in one piece." },
     { id = "g_horde", when = { faction = "Horde" }, text = "My birds won't take you, friend, but Georgia's bats will. She's just over there, and she doesn't bite, though her bats might." },
   },
 
@@ -121,9 +121,9 @@ P:NPC {
           text = "I heard you took a fall somewhere and didn't get up the first time. Take it from someone who flies for a living: the ground always wins, so stop giving it the chance." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman, at Light's Hope! The birds hate the air up here, {class}, but they'll fly calmer with someone aboard who knows what the wind's thinking." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID" },
-          text = "A night elf druid! If you're flying out over the plaguelands, mind you don't take a deep breath, because the birds won't, and they're smarter than most soldiers." },
+          text = "A night elf druid! If you're flying out over the Plaguelands, mind you don't take a deep breath, because the birds won't, and they're smarter than most soldiers." },
         { id = "h_default", key = true,
-          text = "Khaelyn Steelwing, gryphon master for the Alliance at Light's Hope. The air over these plaguelands is fouler than a Dark Iron's breath and the birds hate every mile of it, but they'll get ye to Chillwind or anywhere else ye need to be." },
+          text = "Khaelyn Steelwing, gryphon master for the Alliance at Light's Hope. The air over these Plaguelands is fouler than a Dark Iron's breath and the birds hate every mile of it, but they'll get ye to Chillwind or anywhere else ye need to be." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage who still wants a gryphon, {class}! Good, because a portal can't get you anywhere near Light's Hope, and my birds can." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
@@ -187,7 +187,7 @@ P:NPC {
     air_sick = {
       lines = { { id = "as_default", text = "Not to any of mine, and I mean to keep it that way. The Argent Dawn's priests bless the roost when they've a moment, and I won't say no to any help that's offered." } },
       choices = {
-        { text = "The Light watches over them, then.", next = "BACK", reply = "Aye, I like tae think so. The priests bless the roost every Sunday, an' I've never yet lost a bird the week after.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Light watches over them, then.", next = "BACK", reply = "Aye, I like tae think so. The priests bless the roost every week, an' I've never yet lost a bird the week after.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Hard work keeps them well, not blessings.", next = "BACK", reply = "Hard work does, an' so does a clean roost. I'll take the blessin's anyway.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

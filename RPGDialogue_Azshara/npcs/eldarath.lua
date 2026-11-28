@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Very little that a healer can give, I fear, for the Highborne ghosts there do not want healing. But Felwood still waits for the Circle's medicines, and every herb gathered here goes south to the sick woods." } },
       choices = {
         { text = "Then I'll gather for Felwood, and pray it helps.", next = "BACK", reply = "Then Felwood will be grateful, and so will Ogtinc. Prayer and gathering both help.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Felwood isn't my concern. Let it fend for itself.", next = "BACK", reply = "Ogtinc understands the strong survive, but Ogtinc cannot watch them suffer. Leave them, then, but gently.", fx = { align = { light = -1 } } },
+        { text = "Felwood isn't my concern. Let it fend for itself.", next = "BACK", reply = "Ogtinc understands, but Felwood cannot fend for itself, and so Ogtinc will gather for it all the same.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -725,7 +725,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Because Kim'jael is a goblin of business, not a goblin of punching, and also because they had swords and I had a stuffed chicken. You have a sword, so you see how this works out better for everybody, especially me." } },
       choices = {
-        { text = "I'll get it back because it's right, not for your coin.", next = "BACK", reply = "Not for coin? Partner, you're a terrible businessman, and I love you for it. I'll owe you one, which is a very rare thing.", fx = { align = { honor = 1 } } },
+        { text = "I'll get it back because it's right, not for your coin.", next = "BACK", reply = "Not for coin? Partner, you're a terrible {g:businessman|businesswoman}, and I love you for it. I'll owe you one, which is a very rare thing.", fx = { align = { honor = 1 } } },
         { text = "I'll get it back, but the price just went up.", next = "BACK", reply = "Of course it did, of course it did, everybody's a businessman when Kim'jael's in trouble. Fine, fine, name your price.", fx = { align = { honor = -1 } } },
         { text = "Something else, Kim'jael.", next = "BACK" },
       },
