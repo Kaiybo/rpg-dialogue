@@ -1583,7 +1583,7 @@ P:NPC {
   },
   notice = {
     { id = "n_goblin", cat = "race", when = { race = "Goblin" },
-      text = "A fellow businessman! Don't even think about undercuttin' me, sweetheart, I know all the tricks because I invented half of 'em." },
+      text = "A fellow merchant! Don't even think about undercuttin' me, sweetheart, I know all the tricks because I invented half of 'em." },
   },
   start = "hello",
   nodes = {
@@ -1875,7 +1875,7 @@ P:NPC {
       lines = { { id = "b_default", text = "Listen, listen, I'm a goblin of Booty Bay, and a bullet doesn't care who fires it, so neither do I. Out here, though, the customers are all green or grey or horned, and I'm not about to walk to Northwatch to drum up trade." } },
       choices = {
         { text = "Selling to both sides is just good business.", next = "BACK", reply = "See, you get it! Neutrality's the most profitable position on any map, pal.", fx = { align = { order = -1 } } },
-        { text = "A man should know which side he stands on.", next = "BACK", reply = "I stand on the side with the money, sweetheart, and today that's yours, so let's not spoil it.", fx = { align = { order = 1 } } },
+        { text = "A man should know which side he stands on.", next = "BACK", reply = "I stand on the side with the money, pal, and today that's yours, so let's not spoil it.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

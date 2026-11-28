@@ -683,7 +683,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Help? It could make us rich! But I've a feelin' the spirits would take it badly if we went diggin' up whatever they told us about, so I'll keep tae honest salvage." } },
       choices = {
         { text = "Honest salvage only. The earth isn't a treasure map.", next = "BACK", reply = "Aye, that's the Reclaimers' creed, near enough, an' I'll drink tae it, even if the ledgers would rather I didnae.", fx = { align = { honor = 1 } } },
-        { text = "If the earth tells me where treasure lies, I'll dig.", next = "BACK", reply = "Ye're a dwarf after my own heart, but mind the spirits don't take it out on yer shovel.", fx = { align = { honor = -1 } } },
+        { text = "If the earth tells me where treasure lies, I'll dig.", next = "BACK", reply = "Ye're after my own heart, friend, but mind the spirits don't take it out on yer shovel.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -925,7 +925,7 @@ P:NPC {
       },
       choices = {
         { text = "I fight the undead too, with whatever I have.", next = "BACK", reply = "Then you are fighting the right enemy, and I will pray that the craft does not turn on you first.", fx = { align = { light = -1 } } },
-        { text = "Maybe it isn't too late. Pray for me.", next = "BACK", reply = "I will, and gladly, and I hope you will let me, because I would rather save you than watch you burn.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Maybe it isn't too late. Pray for me.", next = "BACK", reply = "I will, and gladly, every night, because I would rather save you than watch you burn.", fx = { align = { light = 1 }, affinity = 1 } },
       },
     },
     xrogue = {

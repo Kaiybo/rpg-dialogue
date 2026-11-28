@@ -1200,7 +1200,7 @@ P:NPC {
         { id = "xmage_default", text = "Improve it? Thunder Ale's been brewed the same way since my grandfather's day, an' no gnome or mage has ever made it better, though plenty have tried. Bring me boar ribs instead, for I'm short a supplier an' long on hungry customers." },
       },
       choices = {
-        { text = "Fair. Tradition makes the best ale.", next = "BACK", reply = "Spoken like a true dwarf, an' ye'll have the first mug o' the next batch, I mean, ye'll have my thanks along wi' it.", fx = { align = { order = 1 } } },
+        { text = "Fair. Tradition makes the best ale.", next = "BACK", reply = "Spoken like a proper Kharanos drinker, an' ye'll have the first mug o' the next batch, I mean, ye'll have my thanks along wi' it.", fx = { align = { order = 1 } } },
         { text = "A little frost wouldn't hurt it, Ragnar.", next = "BACK", reply = "Frost, in Thunder Ale? I'll have ye know my grandfather would rise from his grave tae box yer ears, an' I'd hold yer arms for him.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },

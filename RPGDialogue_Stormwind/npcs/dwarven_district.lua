@@ -651,7 +651,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I miss it every day. I came tae help rebuild Stormwind an' teach miners, an' when I've taught enough I'll go home, where the rock has some backbone." } },
       choices = {
         { text = "A miner earns his ore with honest sweat and a sharp pick.", next = "BACK", reply = "Aye, an' every vein I ever worked in Dun Morogh taught me the same.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Don't dig when you can buy another miner's claim cheap.", next = "BACK", reply = "Because his claim'll run dry, an' ye'll have nae idea where tae dig next.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Don't dig when you can buy another miner's claim cheap.", next = "BACK", reply = "An' when his claim runs dry, ye'll have nae idea where tae dig next.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Finish the work properly, Gelman, then go home with honour.", next = "BACK", reply = "Aye, that's the plan, an' I'll leave 'em a few good miners tae show for it.", fx = { align = { order = 1 } } },
         { text = "Go home now. Stormwind can dig its own mines.", next = "BACK", reply = "They'd collapse half the hills inside a year, an' I'd never hear the end o' it. I'll finish first.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },

@@ -902,7 +902,7 @@ P:NPC {
         { id = "xmg_default", text = "Alden Amberhall, Ashe's father, the only one of the charge who rode back through that gate. He threw fire like he was angry at it, and the Horde camp was burning before Howard's lances reached it." },
       },
       choices = {
-        { text = "He rode back. That's its own kind of courage.", next = "BACK", reply = "It is, and Alden knows it, even if he won't say so. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "He rode back. That's its own kind of courage.", next = "BACK", reply = "It is, and Alden knew it, even if he never said so. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fire wins wars. Courage only fills the memorials.", next = "BACK", reply = "Maybe it does, but I'd still rather have courage in the ground than fire in my mug. Leave me be.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
