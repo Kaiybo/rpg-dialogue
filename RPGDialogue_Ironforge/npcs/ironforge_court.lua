@@ -2143,9 +2143,9 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Every government does, an' anyone who tells ye otherwise is either a fool or one o' them. Stormwind has its SI:7, an' we've our own ways, but I'll no' discuss them in a hall wi' this many echoes." } },
+      lines = { { id = "xrogue_default", text = "Every government does, an' anyone who tells ye otherwise is either a fool or one o' them. Stormwind has its SI:7, an' we've our own ways, but I'll no' discuss them in a quarry wi' this many echoes." } },
       choices = {
-        { text = "Unsung work in the King's service is still honourable.", next = "BACK", reply = "It is. I'll no' say more in a hallway, but the right people will know yer name if ye do it well.", fx = { align = { order = 1 } } },
+        { text = "Unsung work in the King's service is still honourable.", next = "BACK", reply = "It is. I'll no' say more out here, but the right people will know yer name if ye do it well.", fx = { align = { order = 1 } } },
         { text = "Secret work pays best when it serves nobody's flag.", next = "BACK", reply = "It does pay best, I'll grant ye. But a dwarf who serves nobody's flag soon finds nobody's flag will shelter him either.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -2212,9 +2212,9 @@ P:NPC {
         { id = "h_campfire", when = { questActive = TODO_QUEST("A Visitor to Dun Morogh") },
           text = "A campfire on the ridge above my quarry? I saw it, an' I took it for troggs learnin' fire. Go an' look, then, for I'm busy." },
         { id = "h_druidcl", when = { class = "DRUID" },
-          text = "A druid in the Senate halls is a rare sight, so I'll be brief, friend: Ironforge wants timber rights in Ashenvale, an' Darnassus doesnae care tae grant them." },
+          text = "A druid at my quarry is a rare sight, so I'll be brief, friend: Ironforge wants timber rights in Ashenvale, an' Darnassus doesnae care tae grant them." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
-          text = "The Senate has its own sort o' quiet folk, an' I'd guess ye know a few o' them. Speak softly in this hall; the walls have long ears." },
+          text = "The Senate has its own sort o' quiet folk, an' I'd guess ye know a few o' them. Speak softly out here; the rocks have long ears." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage, an' I'll wager ye've an opinion about the Mystic Ward's funding. Everyone does, an' every one o' them comes tae me." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },

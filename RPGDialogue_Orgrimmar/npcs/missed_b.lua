@@ -987,7 +987,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "An old soldier, and now an old builder with nothing left to build. Sarlek keeps me from growing bored." } },
-    internment = { { id = "tp_x_internment", text = "We waited out the camps together, Sarlek and I. He talked and I listened, and I think the talking kept him alive." } },
+    internment = { { id = "tp_x_internment", text = "We waited out the camps together, Sarlek and I. When he finally found his voice again I listened, and I think the talking kept him alive." } },
     thrall = { { id = "tp_x_thrall", text = "The Warchief gave us our freedom and then a city to keep it in. I am content to sit in a corner of it." } },
     _none = { { id = "tp_none", text = "I could not say. Ask Sarlek, and he will give you an answer whether he has one or not." } },
   },

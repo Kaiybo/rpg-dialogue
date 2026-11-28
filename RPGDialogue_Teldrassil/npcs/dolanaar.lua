@@ -1081,7 +1081,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Most of them, fresh from Kyra Windblade's lessons in Shadowglen and sure they're ready for Ashenvale already. I pour them tea and let them talk, and by the second cup they usually admit they'd like a bed before they go." } },
+      lines = { { id = "xwarcl_default", text = "Most of them, fresh from Alyissia's lessons in Shadowglen and sure they're ready for Ashenvale already. I pour them tea and let them talk, and by the second cup they usually admit they'd like a bed before they go." } },
       choices = {
         { text = "I'll rest first. Ashenvale can wait a night.", next = "BACK", reply = "Good, and you will reach Ashenvale all the stronger. Sleep well, warrior.", fx = { align = { order = 1 } } },
         { text = "No bed for me. The front won't wait.", next = "BACK", reply = "Then go, and take some tea with you for the road. Ashenvale will still be there tomorrow.", fx = { align = { order = -1 } } },

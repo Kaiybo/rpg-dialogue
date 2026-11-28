@@ -895,7 +895,7 @@ P:NPC {
       },
     },
     sylvanas = {
-      lines = { { id = "sy_default", text = "That we're useful, I think, and that's all she's ever said of it. The deathguards in Brill watch us with something between respect and fear. I don't mind; a paladin who's feared a little by his own side behaves himself." } },
+      lines = { { id = "sy_default", text = "That we're useful, I think, and that's all she's ever said of it. The Deathguards in Brill watch us with something between respect and fear. I don't mind; a paladin who's feared a little by his own side behaves himself." } },
       choices = { { text = "Useful is enough for now.", next = "BACK", fx = { affinity = 1 } } },
     },
     other = {
