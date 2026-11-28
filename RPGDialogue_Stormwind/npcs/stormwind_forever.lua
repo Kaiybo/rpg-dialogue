@@ -921,7 +921,7 @@ P:NPC {
         { id = "xsm_default", text = "I will pretend I did not hear that, since I keep a dock and not a ledger. But the Sentinels have long memories, so if you return, come by the front of the pier, as everyone else does." },
       },
       choices = {
-        { text = "I'll keep it honest from now on.", next = "BACK", reply = "Then the front of the boat will welcome you. Safe sailing, traveller.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep it honest from now on.", next = "BACK", reply = "Then the front of the pier will welcome you. Safe sailing, traveller.", fx = { align = { honor = 1 } } },
         { text = "What the Sentinels don't see harms no one.", next = "BACK", reply = "The Sentinels see more than you think. I would come by the front, if I were you.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1262,7 +1262,7 @@ P:NPC {
 
     xnoble = {
       lines = {
-        { id = "xn_default", text = "Has it? I don't suppose... no, I shouldn't ask. Well, if your family ever wanted someone to dust the shelves for nothing but the chance to read them, I'd come with my own rag." },
+        { id = "xn_default", text = "Does it? I don't suppose... no, I shouldn't ask. Well, if your family ever wanted someone to dust the shelves for nothing but the chance to read them, I'd come with my own rag." },
       },
       choices = {
         { text = "I'll ask them. Books should be read.", next = "BACK", reply = "Would you? Oh, you'd make a poor copyist very happy. I'll bring my own candles.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -1387,7 +1387,7 @@ P:NPC {
       choices = {
         { text = "Which do you think is wiser?", next = "why_wiser" },
         { text = "Remembering everything keeps you trapped.", next = "BACK", reply = "Sometimes, yes, and my people know it better than anyone. Still, I would not forget them.", fx = { align = { order = -1 } } },
-        { text = "Remembering is how a people avoids making the same mistakes twice.", next = "BACK", reply = "That is my hope, and I am glad to hear it from a human. Your kind forget so quickly.", fx = { align = { order = 1 } } },
+        { text = "Remembering is how a people avoids making the same mistakes twice.", next = "BACK", reply = "That is my hope, and I am glad to hear it from you. Humans forget so quickly.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1562,7 +1562,7 @@ P:NPC {
       },
       choices = {
         { text = "Embarrassed. A true paladin seeks no glory.", next = "BACK", reply = "I think so too, and I think he would be glad of it. The humble ones are easiest to love.", fx = { align = { honor = 1 } } },
-        { text = "Pleased. Heroes should be remembered loudly, to inspire others.", next = "BACK", reply = "Perhaps, and perhaps the stone does inspire. Your children certainly stop to look at him.", fx = { align = { honor = -1 } } },
+        { text = "Pleased. Heroes should be remembered loudly, to inspire others.", next = "BACK", reply = "Perhaps, and perhaps the stone does inspire. The children certainly stop to look at him.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

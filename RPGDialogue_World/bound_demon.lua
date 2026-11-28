@@ -177,7 +177,7 @@ P:Pool {
     },
     strain_threat = {
       lines = {
-        { id = "st_default", text = "Threats, from someone who needs me more than I need him? Do your worst; I've been flayed by the eredar, and your little curses tickle by comparison." },
+        { id = "st_default", text = "Threats, from someone who needs me more than I need {g:him|her}? Do your worst; I've been flayed by the eredar, and your little curses tickle by comparison." },
         { id = "st_doom", when = { npcNamed = DOOM }, text = "You think pain frightens me? I was forged in the fires of the Legion and tempered under Archimonde's eye. Hurt me if it pleases you, but know that every hurt is a debt, and I collect." },
         { id = "st_felg", when = { npcNamed = FELG }, text = "Punish me, then. My old commanders did, and they were better at it than you. Discipline I understand, and I am learning to give it back." },
         { id = "st_satyr", when = { npcNamed = SATYR }, text = "Ooh, the whip, is it? Xavius did far worse than that to give us these lovely horns, master, so you'll have to try a great deal harder." },
@@ -254,7 +254,7 @@ P:Pool {
         { id = "fm_mann", when = { npcNamed = MANN }, text = "You will die, warlock, and I will not. That is all never means." },
       },
       choices = {
-        { text = "A warlock must master what he summons, or be eaten by it.", next = "BACK", fx = { align = { order = 1 } },
+        { text = "A warlock must master what {g:he|she} summons, or be eaten by it.", next = "BACK", fx = { align = { order = 1 } },
           reply = "There it is, the first true thing you've said to me. Master me, then, every hour of every day, and pray you never have a bad one." },
         { text = "When I'm done with you, maybe I'll let you go.", next = "BACK", fx = { align = { order = -1 }, affinity = 1 },
           reply = "Let me go? Now there's a promise I'd almost like to believe. Careful; a demon remembers every promise, and the broken ones longest of all." },
@@ -481,9 +481,9 @@ P:Pool {
     -- The master's power -----------------------------------------------------
     power = {
       lines = {
-        { id = "p_default", text = "I know who holds me: a mortal with a few dozen years in him and a book he half understands. You've got power, I won't deny it, but it's borrowed from my kind, and borrowed things get called back." },
+        { id = "p_default", text = "I know who holds me: a mortal with a few dozen years in {g:him|her} and a book {g:he|she} half understands. You've got power, I won't deny it, but it's borrowed from my kind, and borrowed things get called back." },
         { id = "p_doom", when = { npcNamed = DOOM }, text = "I know, mortal, and I count it the gravest insult of an existence older than your stars. A creature that will not see eighty winters holds a doomguard of the Legion, and that debt will be paid in full." },
-        { id = "p_felg", when = { npcNamed = FELG }, text = "You hold me as a gaoler holds a key. It is real power, and I respect it. But a gaoler is still only a man with a key." },
+        { id = "p_felg", when = { npcNamed = FELG }, text = "You hold me as a gaoler holds a key. It is real power, and I respect it. But a gaoler is still only {g:a man|a woman} with a key." },
         { id = "p_satyr", when = { npcNamed = SATYR }, text = "I know exactly who holds me, master: a clever little mortal with very tired eyes. It's all terribly impressive, and it'll make a lovely story at your funeral." },
         { id = "p_mann", when = { npcNamed = MANN }, text = "You hold me, warlock, and I hate you for it, and I respect you for it, and one day both will be finished." },
         { id = "p_inf", when = { npcNamed = INF }, text = "*You meet the infernal's eyes, and it is like looking into a forge. After a long moment it lowers its head, a fraction, and the ground under it hisses and cracks.*" },

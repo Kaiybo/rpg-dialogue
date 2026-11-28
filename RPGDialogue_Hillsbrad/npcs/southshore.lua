@@ -1554,7 +1554,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Trust is a strong word, lad, but cold ale is a stronger one, an' I've had worse in me cellar than a mage. When the Hand broke up, I swore I'd never take another oath, but I'll swear by a cold mug any day o' the week." } },
+      lines = { { id = "xmage_default", text = "Trust is a strong word, {g:lad|lass}, but cold ale is a stronger one, an' I've had worse in me cellar than a mage. When the Hand broke up, I swore I'd never take another oath, but I'll swear by a cold mug any day o' the week." } },
       choices = {
         { text = "You've earned a cold drink, old knight. I'll chill the keg.", next = "BACK", reply = "Now that's a kindness I'll not forget! I'll drink it slow, an' think of ye with every mouthful.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A broken oath is still broken. Drink won't fix it.", next = "BACK", reply = "No, it won't, but it makes the breakin' easier to bear, hic. Ye've a hard tongue for one so young.", fx = { align = { light = -1 } } },
@@ -1595,7 +1595,7 @@ P:NPC {
         { id = "h_night", when = { timeOfDay = "night" },
           text = "It's the night shift in the cellar, hic. The casks talk at night, ye know, an' mostly they say 'more'." },
         { id = "h_xsilverhand", when = { origin = "dwarf_silver_hand" },
-          text = "Ye've the look o' a dwarf who knelt before Uther, same as I did, hic, an' ye're still sober, which is more than I can say. Sit doon, brother, an' don't tell the others what I used to be." },
+          text = "Ye've the look o' a dwarf who knelt before Uther, same as I did, hic, an' ye're still sober, which is more than I can say. Sit doon, {g:brother|sister}, an' don't tell the others what I used to be." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage, hic! Ye wouldn't be able to chill a keg, would ye? The cellar gets warm in summer, an' warm ale is a sin even I won't forgive." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Ye've a chill on ye, hic, like a cellar door left open. In the old days, the Hand would've had the likes o' ye in irons, an' now I'll just ask ye to keep yer wee shadow away from me barrels." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, hic, an' a proper one by the dents! I carried a hammer for the Hand once, an' I'll tell ye now, plate's heavier when ye've nothin' left to believe in." },

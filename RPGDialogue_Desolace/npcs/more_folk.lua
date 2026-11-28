@@ -430,7 +430,7 @@ P:NPC {
         { id = "village_trolls_d", text = "They understand raptors, which is a different thing, because a raptor wants to be feared a little and a kodo wants to be left in peace. Lui'Mala keeps trying to feed mine fish, and they look at her as if she had insulted their mothers." },
       },
       choices = {
-        { text = "He means well, I'm sure.", next = "BACK", fx = { trait = { kind = 1 } } },
+        { text = "She means well, I'm sure.", next = "BACK", fx = { trait = { kind = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -534,7 +534,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ya? Keep your voice down, somethin' be nibblin'." },
-        { id = "h_again", text = "What else, mon? The knife be gettin' bored. The tide's comin' in." },
+        { id = "h_again", text = "What else, mon? The tide's comin' in." },
         { id = "h_again2", text = "Ask, ask. I got all day, and so do the fish." },
       },
       choices = {
