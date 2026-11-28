@@ -33,8 +33,7 @@ P:Pool {
     { text = "Forsaken shouldn't stand watch beside the living.", next = "END", reply = "Maybe not, in your city. Out here, I'll take any blade that points at the Scourge.", fx = { align = { light = 1 } } },
     { text = "Any blade against the Scourge is welcome, dead or alive.", next = "END", reply = "That's the Dawn's creed, and mine. Good to hear it from you.", fx = { align = { light = -1 } } },
     { text = "Has the chapel ever fallen?", next = "END", reply = "Never. The Scourge broke against these walls in the war, and they'll break again." },
-    { text = "Stand fast.", next = "END", reply = "And you, out there. Don't let the dead get behind you." },
-    { text = "Stand fast.", next = "END", fx = { standing = { light_hope = 1 } } } },
+    { text = "Stand fast.", next = "END", reply = "And you, out there. Don't let the dead get behind you.", fx = { standing = { light_hope = 1 } } } },
   topics = {
     naxxramas = { { id = "yt_naxx", text = "The black citadel over the Plaguewood. Nobody who's gone near it has come back to tell us what's inside." } },
     tirion = { { id = "yt_tirion", text = "There's an old paladin in a hut by a lake on the western edge of these lands, they say, who was cast out for befriending an orc. Some of the Dawn's officers speak of him with great respect." } },
