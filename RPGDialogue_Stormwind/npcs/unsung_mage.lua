@@ -52,7 +52,7 @@ P:NPC {
       lines = { { id = "lin_default", text = "I will, and I will pray for you while I do it, which you may take however you like. The Highborne were our grandmothers' grandmothers, and I would rather see one of us learn the arcane carefully in Stormwind than carelessly where nobody is watching." } },
       choices = {
         { text = "I'll be careful, for all our sakes.", next = "BACK", reply = "Then Elune go with you, and I mean that more kindly than it sounds.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Keep your prayers. I know what I'm doing.", next = "BACK", reply = "So did they, sister, every one of them. I will pray anyway, quietly.", fx = { align = { light = -1 } } },
+        { text = "Keep your prayers. I know what I'm doing.", next = "BACK", reply = "So did they, {g:brother|sister}, every one of them. I will pray anyway, quietly.", fx = { align = { light = -1 } } },
         { text = "Something else, Lilyssia.", next = "BACK" },
       },
     },

@@ -798,7 +798,7 @@ P:NPC {
       big = true,
       lines = { { id = "pe_default", text = "It is, and that's why I keep at it. Everyone else is choosing between the orders or chasing cultists, and I'd rather sit by the water and feed my neighbours, though some call that hiding." } },
       choices = {
-        { text = "Feeding people is its own duty. Keep at it.", next = "BACK", reply = "Thank you. I'll tell that to the next peacekeeper who sneers at my rod.", fx = { align = { order = 1 } } },
+        { text = "Feeding people is its own duty. Keep at it.", next = "BACK", reply = "Thank you. I'll tell that to the next Peacekeeper who sneers at my rod.", fx = { align = { order = 1 } } },
         { text = "It is hiding, and the isle needs every hand.", next = "BACK", reply = "Maybe so. But hungry hands don't fight well either.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

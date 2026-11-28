@@ -752,7 +752,7 @@ P:NPC {
       choices = { { text = "Fewer than a hundred. Something else.", next = "BACK", reply = "I knew it! I'm telling Justin." } },
     },
     crocs = {
-      lines = { { id = "cr_default", text = "That's what Brandon says! I said why would there be crocolisks in a canal, and he said somebody's pet got too big and they tipped it in. I don't believe him, but I'm not putting my feet in." } },
+      lines = { { id = "cr_default", text = "That's what Justin says! I said why would there be crocolisks in a canal, and he said somebody's pet got too big and they tipped it in. I don't believe him, but I'm not putting my feet in." } },
       choices = { { text = "That seems wise either way. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     x_big = {
@@ -1071,6 +1071,6 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I'm Ironforge born an' Ironforge trained, an' I'll go home when the humans can make their own barrels." } },
     rumors = { { id = "tp_rumors_x", text = "They say the Dark Irons are stirrin' in the Burning Steppes, an' I'd no' be surprised if they're sellin' arms tae the Blackrock." } },
-    _none = { { id = "tp_none", text = "I kinna tell ye that, {g:lad|lass}. Ask at the tavern; a dwarf'll know, or say he does." } },
+    _none = { { id = "tp_none", text = "I cannae tell ye that, {g:lad|lass}. Ask at the tavern; a dwarf'll know, or say he does." } },
   },
 }

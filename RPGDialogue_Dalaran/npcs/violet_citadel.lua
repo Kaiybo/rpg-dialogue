@@ -372,10 +372,10 @@ P:NPC {
     xhorde = {
       big = true,
       lines = {
-        { id = "xh_default", text = "Because if Dalaran falls, it takes everything with it, your Undercity included, and your masters know that as well as I do. I'd rather have you in my sewers under my eye than outside my walls guessing." },
+        { id = "xh_default", text = "Because if Dalaran falls, it takes everything with it, your Orgrimmar included, and your Warchief knows that as well as I do. I'd rather have you in my sewers under my eye than outside my walls guessing." },
       },
       choices = {
-        { text = "Then we're allies, for now. I'll keep faith.", next = "BACK", reply = "Then we understand each other, and that's more than I expected from the Dark Lady's people, so keep to it and you'll find me fair.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then we're allies, for now. I'll keep faith.", next = "BACK", reply = "Then we understand each other, and that's more than I expected from the Horde, so keep to it and you'll find me fair.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "We'll take what we came for, Archmage.", next = "BACK", reply = "I expected nothing less, and so did my guards, so take what you were sent for and leave my sewers in better order than you found them.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -767,7 +767,7 @@ P:NPC {
     xhorde = {
       big = true,
       lines = {
-        { id = "xh_default", text = "Your masters in Tarren Mill wanted a seat at our table, and they bargained with our own property, that mote, to get one. I'd call that a poor beginning, whatever they meant by it." },
+        { id = "xh_default", text = "Your master in Tarren Mill wanted a seat at our table, and he bargained with our own property, that mote, to get one. I'd call that a poor beginning, whatever he meant by it." },
       },
       choices = {
         { text = "Then let's begin better. I'll deal straight with you.", next = "BACK", reply = "That's a better beginning than your master gave us, and I'll meet it, though you'll forgive me if I count what's on my shelves when you leave.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -938,7 +938,7 @@ P:NPC {
       again = { { id = "h_again", text = "Anything else? There's a column of requisitions here that adds up differently every time I look at it." } },
       choices = {
         { text = "I'd sooner pay full price than see the scaffolds go short.", next = "BACK", reply = "I'm relieved to hear it, because most people shout at me when I explain the rationing.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Surely a borrowed Kirin Tor seal gets me past the rationing.", next = "BACK", reply = "It might, until you met the people who guard the seals, and they are not as polite as I am.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Surely a borrowed Kirin Tor seal gets me past the rationing.", next = "BACK", reply = "It might, until you meet the people who guard the seals, and they are not as polite as I am.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Your shelves are nearly bare.", next = "thin" },
         { text = "Who buys from the Kirin Tor?", next = "who" },
         { text = "Tell me about the Kirin Tor tabard.", next = "tabard" },

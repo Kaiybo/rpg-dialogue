@@ -247,14 +247,14 @@ P:Letter {
   id = "origin_skyborne_sky_enclave_student_1", from = "Liraan Starweave", stranger = true, delay = 1200,
   when = { origin = "skyborne_sky_enclave_student", minLevel = 6 },
   subject = "From the Enclave",
-  body = "{name},\n\nThe Enclave is very quiet without your experiments. Nobody has set a curtain on fire since you left, and the human apprentices across the courtyard have stopped looking over at our windows in hope.\n\nElaadrin Evengale asked after you at the last lecture and then said, in front of everyone, that a student who brings nothing useful home has wasted the Kirin Tor's patience as well as ours. I believe she meant it kindly, though it was difficult to tell.\n\nThe Dalaran libraries are as vast as you said, and as badly catalogued. I have found three books on wind magic so far, and two of them were wrong.\n\nLiraan, Dalaran",
+  body = "{name},\n\nThe Enclave is very quiet without your experiments. Nobody has set a curtain on fire since you left, and the human apprentices across the courtyard have stopped looking over at our windows in hope.\n\nElaadrin Evengale asked after you at the last lecture and then said, in front of everyone, that a student who brings nothing useful home has wasted the Kirin Tor's patience as well as ours. I believe he meant it kindly, though it was difficult to tell.\n\nThe Dalaran libraries are as vast as you said, and as badly catalogued. I have found three books on wind magic so far, and two of them were wrong.\n\nLiraan, Dalaran",
 }
 
 P:Letter {
   id = "origin_skyborne_sky_enclave_student_2", from = "Liraan Starweave", stranger = true, delay = 2400,
   when = { origin = "skyborne_sky_enclave_student", cleared = "Shadowfang Keep" },
   subject = "Arugal",
-  body = "{name},\n\nThe Kirin Tor do not speak about Arugal if they can help it, so when word came that he was dead in Shadowfang Keep, the halls went very quiet indeed. Then someone mentioned that it was a Skyborne who had done it, and every head in the room turned toward the Enclave.\n\nI think we have earned a little respect from the human magi today, and I think it was you who earned it. Elaadrin Evengale said nothing, but she went to her study smiling, which she does not do.\n\nArugal was one of their own once, and he went wrong in exactly the way they fear a mage might. Remember that the next time you think a spell is worth any price.\n\nLiraan",
+  body = "{name},\n\nThe Kirin Tor do not speak about Arugal if they can help it, so when word came that he was dead in Shadowfang Keep, the halls went very quiet indeed. Then someone mentioned that it was a Skyborne who had done it, and every head in the room turned toward the Enclave.\n\nI think we have earned a little respect from the human magi today, and I think it was you who earned it. Elaadrin Evengale said nothing, but he went to his study smiling, which he does not do.\n\nArugal was one of their own once, and he went wrong in exactly the way they fear a mage might. Remember that the next time you think a spell is worth any price.\n\nLiraan",
 }
 
 ---------------------------------------------------------------------------

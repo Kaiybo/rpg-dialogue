@@ -94,7 +94,7 @@ P:Letter {
   id = "origin_forsaken_risen_knight_1", from = "Dame Ysolde Marrow", stranger = true, delay = 1200,
   when = { origin = "forsaken_risen_knight", minLevel = 6 },
   subject = "Another one",
-  body = "{g:Brother|Sister} of the Hand,\n\nThe apothecaries told me that another of the order had risen and that the Light still answered you. I didn't believe them, because they lie for sport, so I went to the Undercity's chapel to see for myself, and the priest there showed me the burns on the floor where you knelt.\n\nI took my vows at Stratholme in the year of the second war. I died there too, though not, I think, in the way Uther would have wanted to hear about. The Light comes to me as well, and it comes like a hot iron, and every morning I accept it anyway.\n\nThere are not many of us, and the Dark Lady does not trust us. Write to me at the Sepulcher if you ever want to compare scars.\n\nDame Ysolde Marrow",
+  body = "{g:Brother|Sister} of the Hand,\n\nThe apothecaries told me that another of the order had risen and that the Light still answered you. I didn't believe them, because they lie for sport, so I went to the Undercity's chapel to see for myself, and the priest there showed me the burns on the floor where you knelt.\n\nI took my vows at Stratholme in the year of the Second War. I died there too, though not, I think, in the way Uther would have wanted to hear about. The Light comes to me as well, and it comes like a hot iron, and every morning I accept it anyway.\n\nThere are not many of us, and the Dark Lady does not trust us. Write to me at the Sepulcher if you ever want to compare scars.\n\nDame Ysolde Marrow",
 }
 
 P:Letter {

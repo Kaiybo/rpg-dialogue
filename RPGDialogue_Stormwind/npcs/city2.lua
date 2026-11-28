@@ -410,7 +410,7 @@ P:NPC {
     friendship = {
       { id = "fr_1", text = "I do, and I have not said that to anyone since Lordaeron fell. You will forgive me if I say it stiffly; I have fallen out of practice." },
       { id = "fr_2", text = "You are a friend, and I would stand beside you in any line you chose to hold. From me, that is more than courtesy." },
-      { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a brother of the Light in all but oath. If ever you would take the oath, I would be honoured to hear it." },
+      { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a {g:brother|sister} of the Light in all but oath. If ever you would take the oath, I would be honoured to hear it." },
     },
     never_told = {
       { id = "nt_1", text = "I was at Stratholme's gates when the prince gave his order, and I rode away with Uther. I told myself I chose rightly, but I have never stopped hearing that city burn." },

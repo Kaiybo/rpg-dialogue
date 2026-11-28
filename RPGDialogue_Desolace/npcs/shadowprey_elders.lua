@@ -244,7 +244,7 @@ P:NPC {
     },
     hu_stance = {
       lines = {
-        { id = "hum_s_default", text = "Not yet, and I'd keep it that way. I've scars from human swords from the Second War, but I've scars from centaur and nagas since, and I've learned a warrior picks his enemies or they pick him." },
+        { id = "hum_s_default", text = "Not yet, and I'd keep it that way. I've scars from human swords from the Second War, but I've scars from centaur and naga since, and I've learned a warrior picks his enemies or they pick him." },
       },
       choices = {
         { text = "Leave them be. Desolace has enemies enough.", next = "BACK", reply = "That's my thinking, and it's kept Shadowprey alive. Let the elves and their humans dig at the dust, it won't grow anything for them either.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },

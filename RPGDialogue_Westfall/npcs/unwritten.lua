@@ -94,7 +94,7 @@ P:NPC {
     },
     e3_dog = {
       lines = {
-        { id = "e3_dog_l0", text = "A big shaggy grey thing with one ear up and one ear down, and he trots beside me as far as the old well and then sits and waits there till I come back. Verna says he used to walk the farm boundary with her husband every evening, before they lost the farm." },
+        { id = "e3_dog_l0", text = "A big shaggy brown thing with one ear up and one ear down, and he trots beside me as far as the old well and then sits and waits there till I come back. Verna says he used to walk the farm boundary with her husband every evening, before they lost the farm." },
       },
       choices = {
         { text = "He's still walking the boundary, then.", next = "e3_dog2" },
@@ -349,7 +349,7 @@ P:NPC {
       },
     },
     burn = {
-      lines = { { id = "b_default", text = "Because hungry people are easier to recruit, and Van Cleef knows it. Burn the mill and every family on this hill has to choose between starving and taking up the red mask.", fx = { learn = { "defias" } } } },
+      lines = { { id = "b_default", text = "Because hungry people are easier to recruit, and VanCleef knows it. Burn the mill and every family on this hill has to choose between starving and taking up the red mask.", fx = { learn = { "defias" } } } },
       choices = {
         { text = "Then the mill matters more than any wall.", next = "BACK", reply = "Exactly. Stoutmantle understood that before anyone, and that's why I'm here.", fx = { align = { light = 1 } } },
         { text = "Burn their camps first, then. Make them hungry.", next = "BACK", reply = "Some of the militia say that, and maybe they're right. I'll still guard the mill.", fx = { align = { light = -1 } } },
@@ -501,7 +501,7 @@ P:NPC {
       },
     },
     lumber = {
-      lines = { { id = "l_default", text = "Because the Defias need wood too, for their ships and their stockades down in the Deadmines. Every plank they steal from us is one less roof over a family's head and one more mast on Van Cleef's boat.", fx = { learn = { "deadmines" } } } },
+      lines = { { id = "l_default", text = "Because the Defias need wood too, for their ships and their stockades down in the Deadmines. Every plank they steal from us is one less roof over a family's head and one more mast on VanCleef's boat.", fx = { learn = { "deadmines" } } } },
       choices = {
         { text = "They have a ship?", next = "ship" },
         { text = "Something else.", next = "BACK" },

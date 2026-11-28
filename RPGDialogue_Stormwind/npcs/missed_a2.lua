@@ -105,11 +105,11 @@ P:NPC {
     },
     x_stance = {
       lines = {
-        { id = "x_stance_l0", text = "My dad says believe what you see and half of what you hear. Justin says that's no way to make friends." },
+        { id = "x_stance_l0", text = "My mum says believe what you see and half of what you hear. Justin says that's no way to make friends." },
       },
       choices = {
         { text = "Trust your friends, even when the story's tall.", next = "BACK", reply = "All right, but only the stories that don't have thirty-six orcs.", fx = { align = { order = -1 } } },
-        { text = "Your dad's right. Ask for proof.", next = "BACK", reply = "That's what I keep saying, and Justin keeps saying I'm no fun.", fx = { align = { order = 1 } } },
+        { text = "Your mum's right. Ask for proof.", next = "BACK", reply = "That's what I keep saying, and Justin keeps saying I'm no fun.", fx = { align = { order = 1 } } },
       },
     },
     x_mage = {

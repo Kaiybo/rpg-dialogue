@@ -58,7 +58,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Give them a corner and they'd take the whole hillside and the cellar with it, because a boar has no idea of sharing. Still, Roberto says the old vines grew better when the woods came closer, and I've never known him to be wrong about grapes." } },
       choices = {
         { text = "The vines are yours. Fence the boars out and keep them out.", next = "BACK", reply = "That's what I'd do, but Roberto won't hear of it. He'd sooner talk to the boars.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The boars were there first. Leave them their corner and plant elsewhere.", next = "BACK", reply = "Elsewhere, he says, as if we had a second hillside. I'll tell Roberto you agree with him.", fx = { align = { order = -1 } } },
+        { text = "The boars were there first. Leave them their corner and plant elsewhere.", next = "BACK", reply = "Elsewhere, {g:he|she} says, as if we had a second hillside. I'll tell Roberto you agree with him.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -101,7 +101,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "They blame the axes, and the axes are ours, so I suppose they blame us all. The Earthmother teaches that we take only what we need, and I have watched the Warsong take far more than that, and I grieve for it." } },
+      lines = { { id = "xhsham_default", text = "They blame the axes, and the axes are ours, so I suppose they blame us all. The Earth Mother teaches that we take only what we need, and I have watched the Warsong take far more than that, and I grieve for it." } },
       choices = {
         { text = "Then the Horde must take less and make peace with the forest.", next = "BACK", reply = "That is my hope too, and I'll keep praying for it. The Earth Mother is patient with her children.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Horde needs timber to survive. The forest will grow back.", next = "BACK", reply = "It will, in time, if we let it. I only ask that we let it.", fx = { align = { light = -1 } } },

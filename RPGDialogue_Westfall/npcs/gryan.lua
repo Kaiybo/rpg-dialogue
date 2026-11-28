@@ -992,7 +992,7 @@ P:NPC {
     friendship = {
       { id = "fr_1", text = "I do, {name}, and I'd put your name on the Militia's roll of honour if we had one. Every farmer on this hill counts you a friend, and so do I." },
       { id = "fr_2", text = "Aye, a friend, and the best kind, the sort who stands on the wall at night when they could be sleeping somewhere warm. Westfall doesn't forget that, and neither will I." },
-      { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend and a brother in the Light, as the Silver Hand would have said it. I've not said that to anyone since I left the order, and I mean it." },
+      { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend and a {g:brother|sister} in the Light, as the Silver Hand would have said it. I've not said that to anyone since I left the order, and I mean it." },
     },
     never_told = {
       { id = "nt_1", text = "I almost went with VanCleef when he left the city, {name}. He asked me first, before any of the others, and I said I'd think on it, and I thought on it for three days before I said no." },

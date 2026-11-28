@@ -447,7 +447,7 @@ P:NPC {
       },
     },
     dwarf_stone = {
-      lines = { { id = "dwarf_stone_l", text = "For human stone, he says, and I'll take it, because I copied half of them from drawings of Ironforge's Great Forge. Edwin used to say a dwarf would see through every shortcut we took, and you're squinting at the third one now." } },
+      lines = { { id = "dwarf_stone_l", text = "For human stone, {g:he|she} says, and I'll take it, because I copied half of them from drawings of Ironforge's Great Forge. Edwin used to say a dwarf would see through every shortcut we took, and you're squinting at the third one now." } },
       choices = {
         { text = "Which shortcut?", next = "dwarf_stone2" },
         { text = "I'll say nothing, Master Alexston.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },

@@ -965,7 +965,7 @@ P:Pool {
     { id = "b_stonard_1", text = "Stonard rises out of the Swamp of Sorrows, and the mud here swallows careless travelers whole." },
     { id = "b_stonard_2", text = "The Temple of Atal'Hakkar sinks deeper into the swamp, and the trolls inside worship a blood god." },
     { id = "b_stonard_3", text = "The Blasted Lands lie to the south, where the Dark Portal stands silent and broken." },
-    { id = "b_stonard_4", text = "The Bloodscale and Sorrowscale naga lurk in the swamp's waters, and they strike without warning." },
+    { id = "b_stonard_4", text = "The marsh murlocs lurk in the swamp's waters, and they strike without warning." },
     { id = "b_stonard_5", text = "Stonard was built by orcs who would not bow, and we hold it with pride and stone." },
     { id = "b_stonard_6", when = { timeOfDay = "night" }, text = "The swamp fogs up thick at night, {class}, and the naga move just below the surface." },
     { id = "b_stonard_7", when = { race = "Orc" }, text = "Lok'tar, orc; Stonard is a fortress of the Horde in this cursed swamp, and it will stand." },

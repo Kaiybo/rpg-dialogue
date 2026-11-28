@@ -3112,7 +3112,7 @@ P:NPC {
 
     king = {
       lines = {
-        { id = "k_default", text = "None that I'm allowed to share, and none I'd share if I had it. The king went on a diplomatic voyage and didn't come back, and the young prince sits the throne with Highlord Bolvar beside him, and the army does as it's told." },
+        { id = "k_default", text = "None that I'm allowed to share, and none I'd share if I had it. The king went on a diplomatic voyage and didn't come back, and his young son sits the throne with Highlord Bolvar beside him, and the army does as it's told." },
       },
       choices = {
         { text = "And Lady Prestor? She's always at court.", next = "king_prestor" },
@@ -3567,7 +3567,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", text = "Lieutenant Karter, war mount quartermaster to the Alliance. I keep the finest battle-trained beasts in the kingdom for those who've earned a Commander's rank, and I keep them away from everyone else." },
-        { id = "h_commander", when = { pvpRank = 11 }, text = "A Commander of the Alliance, at my stall, and not before time. The steed, the ram, the battlestrider or the tiger, sir, and don't let anyone tell you the choice doesn't matter." },
+        { id = "h_commander", when = { pvpRank = 11 }, text = "A Commander of the Alliance, at my stall, and not before time. The steed, the ram, the battlestrider or the tiger, {g:sir|ma'am}, and don't let anyone tell you the choice doesn't matter." },
       },
       again = {
         { id = "h_again", text = "Anything else, soldier? These beasts won't brush themselves." },
@@ -3701,7 +3701,7 @@ P:NPC {
 
     xcommander = {
       lines = {
-        { id = "xc_default", text = "So you are, sir, and it's been a pleasure watching the stripes come in. Take your pick, and ride it into Alterac first, so the Frostwolves know who they're dealing with." },
+        { id = "xc_default", text = "So you are, {g:sir|ma'am}, and it's been a pleasure watching the stripes come in. Take your pick, and ride it into Alterac first, so the Frostwolves know who they're dealing with." },
       },
       choices = {
         { text = "I'll ride it there tomorrow.", next = "BUSINESS", fx = { affinity = 1 } },

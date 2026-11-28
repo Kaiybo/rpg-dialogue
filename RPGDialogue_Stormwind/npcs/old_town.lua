@@ -54,7 +54,7 @@ P:NPC {
       },
       choices = {
         { text = "I fight for Stormwind, Harry, not like the Horde.", next = "BACK", reply = "Aye, you do, and I'll give you that. Just keep the green fire away from my curtains.", fx = { align = { honor = 1 } } },
-        { text = "Dirty fighting wins wars, Harry. Ask any orc.", next = "BACK", reply = "Ask any orc in an internment camp how that went. Dirty wins battles, lad, but it doesn't win wars.", fx = { align = { honor = -1 } } },
+        { text = "Dirty fighting wins wars, Harry. Ask any orc.", next = "BACK", reply = "Ask any orc in an internment camp how that went. Dirty wins battles, {g:lad|lass}, but it doesn't win wars.", fx = { align = { honor = -1 } } },
         { text = "Something else, Harry.", next = "BACK" },
       },
     },
@@ -256,7 +256,7 @@ P:NPC {
       lines = { { id = "bgm_default", text = "He carried it through the Second War, so he says, from Southshore to Blackrock and back, though I've heard three different stories about which battle. True or not, he'll fight for it harder than any gnoll will fight for a scrap of meat, and that's the lesson." } },
       choices = {
         { text = "Then I'll give it back to him after.", next = "BACK", reply = "You will, because I'll hand it back myself with a full pint in it. Off you go.", fx = { align = { light = 1 } } },
-        { text = "A mug's a mug. I'll take it and be done.", next = "BACK", reply = "That's what the gnolls think about Westfall's farms, lad. Mind who you sound like.", fx = { align = { light = -1 } } },
+        { text = "A mug's a mug. I'll take it and be done.", next = "BACK", reply = "That's what the gnolls think about Westfall's farms, {g:lad|lass}. Mind who you sound like.", fx = { align = { light = -1 } } },
         { text = "Something else, Harry.", next = "BACK" },
       },
     },

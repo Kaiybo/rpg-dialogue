@@ -401,7 +401,7 @@ P:NPC {
     },
     x_dwarf = {
       lines = {
-        { id = "x_dwarf_l0", text = "Aye, lad, an' half o' Dun Morogh wi' me in those days. Some went home after, but I'd found a friend and a tavern I liked, an' a dwarf's no' a fool tae leave both." },
+        { id = "x_dwarf_l0", text = "Aye, {g:lad|lass}, an' half o' Dun Morogh wi' me in those days. Some went home after, but I'd found a friend and a tavern I liked, an' a dwarf's no' a fool tae leave both." },
       },
       choices = {
         { text = "Fair enough. Something else.", next = "BACK" },

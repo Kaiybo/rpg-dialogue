@@ -166,13 +166,13 @@ P:NPC {
     d6_marris = {
       lines = { { id = "d6_marris_a", text = "He's hard, and he's fair, and his curfew keeps children off the streets at night, whatever the grumblers say. He lost a whole company up at Stonewatch, and he hasn't stopped trying to get them back." } },
       choices = {
-        { text = "Bravo Company, you mean?", next = "d6_marris2" },
+        { text = "Keeshan's regiment, you mean?", next = "d6_marris2" },
         { text = "Hard men make for safe towns.", next = "d6_marris2" },
         { text = "Let's leave the Marshal be.", next = "BACK" },
       },
     },
     d6_marris2 = {
-      lines = { { id = "d6_marris2_a", text = "Bravo Company, aye, Keeshan's lot, lost behind the Blackrock lines. Marris goes up the tower every night and looks toward Stonewatch, and the watch pretend not to see him, because we all know what he's looking for." } },
+      lines = { { id = "d6_marris2_a", text = "The 12th Sabre, aye, Keeshan's lot, lost behind the Blackrock lines. Marris goes up the tower every night and looks toward Stonewatch, and the watch pretend not to see him, because we all know what he's looking for." } },
       choices = {
         { text = "Then someone should go and find them.", next = "BACK", fx = { learn = { "blackrock" } } },
         { text = "Something else, Hiett.", next = "BACK" },

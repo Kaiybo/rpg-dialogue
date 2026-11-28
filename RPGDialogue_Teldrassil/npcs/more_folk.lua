@@ -433,7 +433,7 @@ P:NPC {
       },
       choices = {
         { text = "Why slowly?", next = "w_teach2" },
-        { text = "Was the waking hard?", next = "w_teach2" },
+        { text = "Why does slowness matter?", next = "w_teach2" },
       },
     },
     w_teach2 = {
@@ -2093,7 +2093,7 @@ P:NPC {
         { id = "stock2_default", text = "They have been good for my shelves. Whether they are good for the island is a question for the Arch Druid. I will say that a dwarf examined my whetstones for a quarter hour last spring and then bought all of them, and I have rarely felt so well understood." },
       },
       choices = {
-        { text = "Trade binds peoples. The alliance is a good thing.", next = "BACK", reply = "On the evidence of the whetstones, I am inclined to agree.", fx = { align = { order = -1 } } },
+        { text = "Trade binds peoples. The Alliance is a good thing.", next = "BACK", reply = "On the evidence of the whetstones, I am inclined to agree.", fx = { align = { order = -1 } } },
         { text = "We managed ten thousand years without them.", next = "BACK", reply = "We did. We also managed without good flux. I know which I prefer.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -2916,7 +2916,7 @@ P:NPC {
     background = { { id = "tp_background", text = "I cut and sell leather armor in Dolanaar. I have done so since the village was planted." } },
     furbolgs = { { id = "tp_furbolgs", text = "I will not buy a hide taken near the Gnarlpine. Something has soured the beasts there, as it soured them." } },
     teldrassil = { { id = "tp_teldrassil", text = "The leather tells me the tree is not well. Hides from the eastern boughs have not cured properly for some years." } },
-    sentinels = { { id = "tp_sentinels", text = "The Sentinels wear mail, and Meri fits them. They come to me for the straps, which matter more than they admit." } },
+    sentinels = { { id = "tp_sentinels", text = "The Sentinels wear leather, and Meri fits their shields. They come to me for the straps, which matter more than they admit." } },
     advice = { { id = "tp_advice", text = "Oil your leather before the rain, never after it. Most of what I mend was ruined by kindness that came too late." } },
     _none = { { id = "tp_none", text = "That is beyond my bench. Ask Innkeeper Keldamyr, for he hears everything that passes through Dolanaar." } },
   },
@@ -3633,7 +3633,7 @@ P:NPC {
     },
     kin = {
       lines = {
-        { id = "kin_default", text = "Fylerian. Yes, I know of her, and she knows of me, and we have managed for a very long time on that. The Nightwings are an old family with many branches, and not all of them went to the druids or the Temple. Some of us only wanted to walk in the woods." },
+        { id = "kin_default", text = "Fylerian. Yes, I know of him, and he knows of me, and we have managed for a very long time on that. The Nightwings are an old family with many branches, and not all of them went to the druids or the Temple. Some of us only wanted to walk in the woods." },
       },
       choices = {
         { text = "No quarrel between you, then?", next = "kin2" },
@@ -3642,7 +3642,7 @@ P:NPC {
     },
     kin2 = {
       lines = {
-        { id = "kin2_default", text = "None at all. She serves the Enclave, and it is not easy service these days, from what comes down the road. I should not trade my stall for her place beside the Arch Druid, though hers has the better view." },
+        { id = "kin2_default", text = "None at all. He serves the Enclave, and it is not easy service these days, from what comes down the road. I should not trade my stall for his place beside the Arch Druid, though his has the better view." },
       },
       choices = {
         { text = "Nor would I, from what I hear. Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
@@ -3694,7 +3694,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_background", text = "I sell leather armor in Aldrassil. Before that I hunted these boughs, and I still do, after dusk." } },
     teldrassil = { { id = "tp_teldrassil", text = "The webwood spiders are spinning lower over the paths. I count them, and the count does not please me." } },
-    cenarion_circle = { { id = "tp_cenarion_circle", text = "I have kin in the Enclave. I am content to leave the Circle's business to her." } },
+    cenarion_circle = { { id = "tp_cenarion_circle", text = "I have kin in the Enclave. I am content to leave the Circle's business to him." } },
     advice = { { id = "tp_advice", text = "Walk as if the forest were listening, because it is. Leather helps, but only feet can do the rest." } },
     _none = { { id = "tp_none", text = "That is no business of mine. Ask Conservator Ilthalaine, who makes everything his business." } },
   },
