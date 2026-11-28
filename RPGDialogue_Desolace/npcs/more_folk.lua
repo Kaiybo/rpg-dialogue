@@ -2659,7 +2659,7 @@ P:NPC {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
       text = "A hunter, and one who's been shootin' at somethin' big, by how light dat quiver sits. I got arrows and shot both, so don't be shy." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "One of de tauren, like Taiga and her kin up de hill. Your people buy slow and never haggle, and I can't decide if I like dat or miss de fight." },
+      text = "One of de tauren, like Taiga and his kin up de hill. Your people buy slow and never haggle, and I can't decide if I like dat or miss de fight." },
   },
   start = "hello",
   nodes = {

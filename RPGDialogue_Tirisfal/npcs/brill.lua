@@ -921,7 +921,7 @@ P:NPC {
     forsaken = { { id = "tp_forsaken", text = "We are a people with graves still to settle and a kingdom to take back, and very little patience left for the living who stand in our way. The Royal Apothecary Society is doing its part." } },
     scourge = { { id = "tp_scourge", text = "The Scourge's plague is a crude and clumsy thing, and the Society means to make something better, purely for use against the Scourge, of course. I'll say no more than that, because Master Faranell prefers discretion." } },
     new_plague = { { id = "tp_new_plague", text = "Oh, it's coming along very nicely, and it's all in the service of the Dark Lady's war on the Scourge. Bring me the reagents I ask for, and don't stand quite so close to the green ones." } },
-    stratholme = { { id = "tp_stratholme", text = "The plague first spread through the grain at Stratholme, carried in by the Cult of the Damned. From an alchemical point of view it was remarkably efficient, and I hope you'll forgive me for saying so." } },
+    stratholme = { { id = "tp_stratholme", text = "The plague first spread through the grain out of Andorhal, carried by the Cult of the Damned. From an alchemical point of view it was remarkably efficient, and I hope you'll forgive me for saying so." } },
     dalaran = { { id = "tp_dalaran", text = "Dalaran's alchemists never shared their notes with anyone outside their towers. Now their city is rebuilding and still won't open its gates, so I expect nothing has changed." } },
     _none = { { id = "tp_none", text = "Unless it can be distilled, I've no interest." } },
   },
