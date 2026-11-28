@@ -536,7 +536,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Niby wants nothing from priests, since they are always trying to banish things, which is very rude. Still, a priest who dabbles in shadow might see that the remains of Kroshius, the doomguard who fell near here, are a great opportunity, and Niby rewards those who see opportunity." } },
       choices = {
         { text = "I banish demons, Niby. I don't wake them.", next = "BACK", reply = "Banish, banish, banish, it's all you priests ever think about! Niby will take his business elsewhere.", fx = { align = { light = 1 } } },
-        { text = "Shadow is shadow. Tell me about this opportunity.", next = "BACK", reply = "Ooh, a Forsaken with ambition, Niby likes you already. The opportunity is very dead and very large.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Shadow is shadow. Tell me about this opportunity.", next = "BACK", reply = "Ooh, a priest with ambition, Niby likes you already. The opportunity is very dead and very large.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

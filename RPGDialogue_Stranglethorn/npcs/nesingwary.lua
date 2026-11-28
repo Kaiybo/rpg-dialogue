@@ -802,7 +802,7 @@ P:NPC {
       choices = {
         { text = "Come with me next time.", next = "fight_offer", fx = { affinity = 1, trait = { generous = 1 } } },
         { text = "The camp needs you here.", next = "BACK", reply = "It does, an' I'll stay as long as it does. A soldier knows where he's needed, even when he'd rather be elsewhere.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "You should fight where you choose, not where you're posted.", next = "BACK", reply = "Ach, ye sound like a young {g:man|woman} wi' no sergeant tae shout at him. I chose this post, friend, an' I'll stand at it.", fx = { align = { order = -1 } } },
+        { text = "You should fight where you choose, not where you're posted.", next = "BACK", reply = "Ach, ye sound like a young {g:man|woman} wi' no sergeant tae shout at ye. I chose this post, friend, an' I'll stand at it.", fx = { align = { order = -1 } } },
       },
     },
     fight_offer = {

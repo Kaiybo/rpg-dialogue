@@ -680,7 +680,7 @@ P:NPC {
       choices = { { text = "Partner, you said?", next = "BACK", fx = { affinity = 1, trait = { greedy = 1 } } } },
     },
     archesonus = {
-      lines = { { id = "ar_default", text = "Royal Historian Archesonus, in Ironforge? He knows more about that city than anyone alive, and he'll never sell a word of it, which I find personally offensive as a businessman. Did he mention the Seven at all?" } },
+      lines = { { id = "ar_default", text = "Royal Historian Archesonus, in Ironforge? She knows more about that city than anyone alive, and she'll never sell a word of it, which I find personally offensive as a businessman. Did she mention the Seven at all?" } },
       choices = {
         { text = "He said the accounts all stop at the blast.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'm not telling you.", next = "BACK", fx = { affinity = -1, trait = { witty = 1 } } },

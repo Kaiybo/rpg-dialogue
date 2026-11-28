@@ -484,7 +484,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE" },
           text = "A mage! Oh, wonderful, you'll know whether the basilisks' stone gaze is an arcane effect or a natural one, because I've been arguing with myself about it for a fortnight." },
         { id = "h_lockcl", when = { class = "WARLOCK" },
-          text = "Is that an imp? Oh, my, it is! May I look at it, from a distance, a safe and sensible distance, preferably with you between us?" },
+          text = "Is that a demon? Oh, my, it is! May I look at it, from a distance, a safe and sensible distance, preferably with you between us?" },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest from the Horde! I've read that troll priests and Forsaken priests pray to entirely different things, and I'd give a week's notes to hear you explain the difference yourself." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "A priest! Oh, wonderful, because I've been wondering whether the Light works the same on a basilisk as on a person, and nobody in Gadgetzan will let me find out." },
@@ -590,7 +590,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Arrows, shot, and a salve for blistered paws. {pet} looks like it's been walking on that sand all day, friend, and Jabbey would say it's earned a tin of the good salve." },
       },
       choices = {
-        { text = "A beast at your side deserves the care you'd give yourself.", next = "BACK", reply = "A hunter after Jabbey's own heart, and the salve's right here, so your wolf can quit dancin' down the main street like a fool.", fx = { align = { light = 1 } } },
+        { text = "A beast at your side deserves the care you'd give yourself.", next = "BACK", reply = "A hunter after Jabbey's own heart, and the salve's right here, so your beast can quit dancin' down the main street like a fool.", fx = { align = { light = 1 } } },
         { text = "A beast toughens up or it doesn't. Coddling helps nobody.", next = "BACK", reply = "Your beast, your call, pal, but Jabbey's watched those tough ones limp home, and then their owners come back for salve at double the panic.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
