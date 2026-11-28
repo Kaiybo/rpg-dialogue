@@ -365,7 +365,7 @@ P:NPC {
     },
     glade_folk = {
       lines = {
-        { id = "gf_default", text = "Mishellena and her hippogryphs, who carry everything we eat, and Malygen, who sells reagents and fusses about the damp. Taronn Redfeather studies the wildkin of Winterspring and talks about them to anyone who sits still, so don't sit still near him unless you have an afternoon to give." },
+        { id = "gf_default", text = "Mishellena and her hippogryphs, who carry everything we eat, and Malygen, who sells reagents and fusses about the damp. Kaerbrus trains the hunters, and his cat Shi'alune decides whether you're welcome before he does." },
       },
       choices = {
         { text = "I'll keep moving, then.", next = "BACK", fx = { trait = { witty = 1 } } },

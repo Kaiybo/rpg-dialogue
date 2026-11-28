@@ -365,7 +365,7 @@ P:NPC {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },
       text = "A smith! I can tell by the forearms, and by the way yer eyein' my anvil like it owes ya money." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "An Ironforge dwarf, starin' at a Dark Iron like he's seen a ghost. Relax, I'm Brotherhood, and the Brotherhood don't take orders from Thaurissan." },
+      text = "An Ironforge dwarf, starin' at a Dark Iron like {g:he's|she's} seen a ghost. Relax, I'm Brotherhood, and the Brotherhood don't take orders from Thaurissan." },
   },
 
   start = "hello",

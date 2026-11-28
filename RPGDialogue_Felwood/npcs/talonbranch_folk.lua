@@ -200,7 +200,7 @@ P:NPC {
 
   topics = {
     furbolgs = { { id = "tp_furb", text = "The Timbermaw are the only sane furbolgs left in the north, and they guard the only good road to Winterspring. Be polite to them, as you would be to any proud host." } },
-    cenarion_circle = { { id = "tp_circ", text = "The Circle gathers druids of the People and of the elves alike, and here at the Sanctuary we are the Emerald Circle. Greta Mosshoof and I are the only tauren among us, so we keep each other company." } },
+    cenarion_circle = { { id = "tp_circ", text = "The Circle gathers druids of the People and of the elves alike, and here at the Sanctuary we are the Emerald Circle. Greta Mosshoof, Maybess Riverbreeze and I are the only tauren among us, so we keep each other company." } },
     advice = { { id = "tp_ad", text = "Look at a creature's eyes before you decide it is a monster. Most of the time it will be one, but not always." } },
     _none = { { id = "tp_none", text = "I know the land and the beasts and very little else, I am afraid. Ask Kelek; he reads more books than I ever will." } },
   },
