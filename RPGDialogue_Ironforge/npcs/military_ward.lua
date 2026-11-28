@@ -515,7 +515,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll fight that way and let them bleed.", next = "BACK", reply = "Ha! Now ye're talkin' like a dwarf o' the old wars. Mind ye come home.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "I'll keep it for the end of a fight, no sooner.", next = "BACK", reply = "Kelv's been at ye, I see. Fair enough, it's a wise man's answer, even if it's dull.", fx = { align = { order = 1 } } },
+        { text = "I'll keep it for the end of a fight, no sooner.", next = "BACK", reply = "Kelv's been at ye, I see. Fair enough, it's a wise answer, even if it's dull.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

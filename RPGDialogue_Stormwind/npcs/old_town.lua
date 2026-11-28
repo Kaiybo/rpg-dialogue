@@ -111,7 +111,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Loud, shining and very hard to kill, and the men fought better with one nearby. They never ran, and that was the trouble sometimes, because a soldier who won't run will stay when he ought to fall back." } },
       choices = {
         { text = "A paladin holds the line. That's what the oath means.", next = "BACK", reply = "That's the oath, and the good ones kept it to the last. Mind you keep it too.", fx = { align = { honor = 1 } } },
-        { text = "A wise paladin knows when to fall back and save his men.", next = "BACK", reply = "There's wisdom in that, and I saw it save men more than once. Keep both in your head.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A wise paladin knows when to fall back and save lives.", next = "BACK", reply = "There's wisdom in that, and I saw it save men more than once. Keep both in your head.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -414,7 +414,7 @@ P:NPC {
       },
       choices = {
         { text = "Right, Bartleby. I'll keep my elbows off your end of the bar.", next = "BACK", reply = "Good. My end of the bar's sacred, and so's my ale.", fx = { align = { order = 1 } } },
-        { text = "My pet sits where it likes. It's a free tavern.", next = "BACK", reply = "Free tavern my foot! That dog's not getting so much as a sniff of my ale.", fx = { align = { order = -1 } } },
+        { text = "My pet sits where it likes. It's a free tavern.", next = "BACK", reply = "Free tavern my foot! That beast's not getting so much as a sniff of my ale.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -768,7 +768,7 @@ P:NPC {
     regulars_si7 = {
       lines = { { id = "rs_default", text = "I don't ask, love, and they tip well for not asking. Old Town's like that; you learn which questions keep the tips coming." } },
       choices = {
-        { text = "Smart. Some questions aren't worth asking.", next = "BACK", reply = "Smart and profitable, love. You'd make a fine barmaid.", fx = { align = { order = 1 }, trait = { discreet = 1 } } },
+        { text = "Smart. Some questions aren't worth asking.", next = "BACK", reply = "Smart and profitable, love. You'd do well behind a bar.", fx = { align = { order = 1 }, trait = { discreet = 1 } } },
         { text = "Secrets in a city are never a good sign.", next = "BACK", reply = "Maybe not, love, but they're good for tips. I'll leave the worrying to the guards.", fx = { align = { order = -1 } } },
       },
     },

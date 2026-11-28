@@ -2146,7 +2146,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Every government does, an' anyone who tells ye otherwise is either a fool or one o' them. Stormwind has its SI:7, an' we've our own ways, but I'll no' discuss them in a quarry wi' this many echoes." } },
       choices = {
         { text = "Unsung work in the King's service is still honourable.", next = "BACK", reply = "It is. I'll no' say more out here, but the right people will know yer name if ye do it well.", fx = { align = { order = 1 } } },
-        { text = "Secret work pays best when it serves nobody's flag.", next = "BACK", reply = "It does pay best, I'll grant ye. But a dwarf who serves nobody's flag soon finds nobody's flag will shelter him either.", fx = { align = { order = -1 } } },
+        { text = "Secret work pays best when it serves nobody's flag.", next = "BACK", reply = "It does pay best, I'll grant ye. But anyone who serves nobody's flag soon finds nobody's flag will shelter them either.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

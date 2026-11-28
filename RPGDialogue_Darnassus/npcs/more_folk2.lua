@@ -741,7 +741,7 @@ P:NPC {
       },
       choices = {
         { text = "Speed. A quick blade decides the fight.", next = "BACK", reply = "A person of sense! Stand there where Ealyshia can hear you say it.", fx = { affinity = 1 } },
-        { text = "One heavy stroke, well placed.", next = "BACK", reply = "Then your stall is the next one along. I shall try not to hold it against you." },
+        { text = "One heavy stroke, well placed.", next = "BACK", reply = "Then the stall you want is the next one along. I shall try not to hold it against you." },
         { text = "Whatever's nearest to hand.", next = "BACK", reply = "That is Glorandiir's answer. Go and make him happy.", fx = { trait = { practical = 1 } } },
       },
     },

@@ -2575,7 +2575,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "More than ye'd think, because yer kind fights in the shape of beasts and comes back with leather torn in places no tailor would expect. The leather's no problem; it's the moss growin' in the seams I can't abide." } },
       choices = {
         { text = "Leave the moss, Strumner. It means the armour's still alive.", next = "BACK", reply = "Alive? Ha! I'll leave it, then, an' tell the next soldier it's a feature.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Scrape it out. A druid's armour should be as tidy as anyone's.", next = "BACK", reply = "Tidy, aye, an' I'll scrape it, though it'll grow back by the next fight. Druid armor's a whole trade unto itself.", fx = { align = { order = 1 } } },
+        { text = "Scrape it out. A druid's armour should be as tidy as anyone's.", next = "BACK", reply = "Tidy, aye, an' I'll scrape it, though it'll grow back by the next fight. Druid armour's a whole trade unto itself.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

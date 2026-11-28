@@ -323,7 +323,7 @@ P:NPC {
       lines = { { id = "ncb2_1", text = "Not that I can prove, which is why I keep my peace. But this land is soaked in demon magic, child, and whatever runs in these beasts' blood runs in the soldiers' after, and the Light alone knows what it will do to them in ten years." } },
       choices = {
         { text = "Then watch them closely. You're their best ward.", next = "BACK", fx = { affinity = 1 } },
-        { text = "A soldier who lives now worries about ten years later.", next = "BACK", reply = "That's what the bloodmages say, and on the worst nights I can't fault them." },
+        { text = "A soldier must live through today before worrying about ten years on.", next = "BACK", reply = "That's what the bloodmages say, and on the worst nights I can't fault them." },
         { text = "Something else.", next = "BACK" },
       },
     },

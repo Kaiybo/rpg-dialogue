@@ -3066,7 +3066,7 @@ P:NPC {
         { id = "ddt_ne", when = { race = "NightElf" }, text = "Kind things, mostly. The elders say you carry yourself like one of the old Sentinels, and the young ones say you never sit still long enough to be praised properly." },
       },
       choices = {
-        { text = "I don't care much what the Terrace thinks.", next = "BACK", reply = "Then you'll be the only one in Darnassus who doesn't, and they'll talk about that too, I promise you." },
+        { text = "I don't care much what the Terrace thinks.", next = "BACK", reply = "Then you will be the only one in Darnassus who does not, and they will talk about that too, I promise you." },
         { text = "Do they ever say unkind things?", next = "dd_talk2" },
       },
     },
@@ -3075,7 +3075,7 @@ P:NPC {
         { id = "ddt2_default", text = "Of course, because it's a city. Someone always says a newcomer is too loud or too quick with a blade, but I pour their juice and let it pass, and I'd advise you to do the same." },
       },
       choices = {
-        { text = "Let them talk. Deeds outlast gossip.", next = "BACK", reply = "Spoken like a guest I'd be glad to keep. Go on, then, and give them more deeds than they can keep up with.", fx = { affinity = 1 } },
+        { text = "Let them talk. Deeds outlast gossip.", next = "BACK", reply = "Spoken like a guest I would be glad to keep. Go on, then, and give them more deeds than they can keep up with.", fx = { affinity = 1 } },
         { text = "Something else, Saelienne.", next = "BACK" },
       },
     },

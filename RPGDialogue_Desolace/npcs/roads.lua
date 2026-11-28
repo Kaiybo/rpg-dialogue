@@ -761,7 +761,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Patience, mostly, and a good look at the walls before the sun goes down. The cult changes its watch at dusk, and for a few breaths the north side of the fortress is looking the wrong way, which is how Dalinda's trail came back to me at all." } },
       choices = {
-        { text = "Then I'll slip in at dusk and leave no one alive.", next = "BACK", reply = "Leave the killing to the cult's own demons, and bring Dalinda out, because she is the reason I wait here.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll slip in at dusk and leave no one alive.", next = "BACK", reply = "Kill if you must, but bring Dalinda out first, because she is the reason I wait here.", fx = { align = { honor = -1 } } },
         { text = "I'll go in quietly and bring her out alive. Nothing more.", next = "BACK", reply = "Then you are the one I have been waiting for, and I will be ready at the wall when you come out.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },

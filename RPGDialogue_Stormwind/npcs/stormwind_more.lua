@@ -1869,7 +1869,7 @@ P:NPC {
         { id = "h_again3", text = "Something more? Make it interesting." },
       },
       choices = {
-        { text = "A rogue earns his reputation through skill, not cheap tricks.", next = "BACK", reply = "Quite right, my friend. The cards favour skill far more often than luck.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A rogue earns a reputation through skill, not cheap tricks.", next = "BACK", reply = "Quite right, my friend. The cards favour skill far more often than luck.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mark the deck; a clever cheat always wins the pot.", next = "BACK", reply = "Until someone notices, and then you're the one in the canal.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "A lord, teaching rogues? How did that happen?", next = "lord" },
         { text = "Nobody wins by playing fair? Explain that.", next = "fair" },

@@ -934,7 +934,7 @@ P:NPC {
       lines = { { id = "w5_source2_l", text = "I'm selling good steel at a fair markup, pal. The fellow who owned it isn't complaining, and his widow, if he had one, isn't walking out to Northwatch to pick it up. Somebody's gotta keep the iron moving." } },
       choices = {
         { text = "The dead's steel should go back to their kin.", next = "BACK", reply = "And who pays for the trip, you? Didn't think so. Still, I'll keep it in mind.", fx = { align = { honor = 1 } } },
-        { text = "The dead don't need swords. Fair enough.", next = "BACK", reply = "Now you're thinking like a businessman. My boys like you already.", fx = { align = { honor = -1 } } },
+        { text = "The dead don't need swords. Fair enough.", next = "BACK", reply = "Now you're thinking like a merchant. My boys like you already.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

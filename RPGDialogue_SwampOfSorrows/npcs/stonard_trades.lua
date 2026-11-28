@@ -504,7 +504,7 @@ P:NPC {
     { id = "n_rust", cat = "kit", when = { durability = { max = 0.3 } },
       text = "Your gear's gone orange at the rivets, which is the swamp's doing. See to it today, because tomorrow it'll be worse." },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "An orc who looks after his own steel, I hope. Half the grunts here wait until the axe head falls off." },
+      text = "An orc who looks after {g:his|her} own steel, I hope. Half the grunts here wait until the axe head falls off." },
     { id = "n_miner", cat = "craft", when = { profession = "Mining" },
       text = "That's a miner's pick on your pack, and it's seen use. If you've ore to sell, I'm listening." },
     { id = "n_smith", cat = "craft", when = { profession = { "Blacksmithing", "Mining" } },

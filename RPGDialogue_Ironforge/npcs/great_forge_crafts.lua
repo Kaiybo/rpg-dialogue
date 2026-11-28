@@ -668,7 +668,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Somethin' that sticks tae yer ribs, like boar an' barley stew, an' plenty o' it, for a paladin on an empty stomach is just a very heavy dwarf. I'll teach ye how tae make it, an' ye'll thank me in the Wetlands." } },
       choices = {
-        { text = "I'd share it with the soldiers marching beside me.", next = "BACK", reply = "That's the right answer, an' I'll teach ye tae make enough for the whole column, for a paladin who feeds his soldiers leads them well.", fx = { align = { honor = 1 } } },
+        { text = "I'd share it with the soldiers marching beside me.", next = "BACK", reply = "That's the right answer, an' I'll teach ye tae make enough for the whole column, for a paladin who feeds their soldiers leads them well.", fx = { align = { honor = 1 } } },
         { text = "A paladin's strength comes first. I'll eat my fill before sharing.", next = "BACK", reply = "Fair enough, for an empty paladin's no use tae anyone, but mind ye leave a bowl for the lads at the back.", fx = { align = { honor = -1 } } },
         { text = "Something else, Daryl.", next = "BACK" },
       },
@@ -1110,7 +1110,7 @@ P:NPC {
         { id = "xrogue_default", text = "Because ye work alone, an' there's nobody comin' tae patch ye up when a job goes wrong in some dark corner. Learn tae wrap a wound tight an' quick, an' ye'll walk out o' places other folk get carried out of." },
       },
       choices = {
-        { text = "Teach me, then. I'll learn it properly.", next = "BACK", reply = "I'll teach ye tight an' quick. A rogue who can bandage himself in the dark is a rogue who comes home.", fx = { align = { order = 1 } } },
+        { text = "Teach me, then. I'll learn it properly.", next = "BACK", reply = "I'll teach ye tight an' quick. A rogue who can bandage a wound in the dark is a rogue who comes home.", fx = { align = { order = 1 } } },
         { text = "I don't get hit, Nissa.", next = "BACK", reply = "Everyone gets hit eventually, an' the ones who say they dinnae are the ones I see on my table, so learn it anyway.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -1299,7 +1299,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Stronger, yes, and sharper and brighter, if you like that sort of thing, which most paladins do. But a hammer is only as good as the arm that swings it, and I can't enchant your arm, though I've thought about it." } },
       choices = {
-        { text = "A paladin's strength is in his oath. Enchantments are just extras.", next = "BACK", reply = "That's very noble, and I'll respect it, though an extra sparkle on the hammer never hurt anyone's oath.", fx = { align = { honor = 1 } } },
+        { text = "A paladin's strength is in the oath. Enchantments are just extras.", next = "BACK", reply = "That's very noble, and I'll respect it, though an extra sparkle on the hammer never hurt anyone's oath.", fx = { align = { honor = 1 } } },
         { text = "Every advantage is worth having. Enchant my hammer, then.", next = "BACK", reply = "Splendid, a practical paladin, and I'll make it shine so brightly that the troggs will need to squint at you.", fx = { align = { honor = -1 } } },
         { text = "Something else, Gimble.", next = "BACK" },
       },

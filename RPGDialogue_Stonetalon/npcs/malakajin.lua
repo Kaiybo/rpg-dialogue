@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "Find a real master first. Rushing gets apprentices killed.", next = "BACK", reply = "I know, and I've the scorch marks to prove it. I'll keep writing to Jin'Zil, then, and keep my hands on the safe jars.", fx = { align = { order = 1 } } },
-        { text = "Don't wait for anyone's blessing. Teach yourself.", next = "BACK", reply = "Ha! That's the orc in you talking, and the orc in me agrees. When my chance comes, I'll take it with both hands.", fx = { align = { order = -1 } } },
+        { text = "Don't wait for anyone's blessing. Teach yourself.", next = "BACK", reply = "Ha! That's how an orc talks, and the orc in me agrees. When my chance comes, I'll take it with both hands.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -528,7 +528,7 @@ P:NPC {
         { id = "x_xzala", text = "De mad witch doctor who took de Echo Isles and made our own kin into his puppets. One day Vol'jin gonna call de Darkspear home, and on dat day I be first in de boat." },
       },
       choices = {
-        { text = "I'll be in the boat beside you.", next = "BACK", reply = "Den we row together, brudda. De loa be watchin'.", fx = { affinity = 1 } },
+        { text = "I'll be in the boat beside you.", next = "BACK", reply = "Den we row together, cousin. De loa be watchin'.", fx = { affinity = 1 } },
       },
     },
   },
@@ -662,7 +662,7 @@ P:NPC {
       },
       choices = {
         { text = "I fight for glory. Let them hear my name.", next = "BACK", reply = "Then fight well, and I will be listening.", fx = { align = { honor = -1 } } },
-        { text = "I fight for the Horde, not for my name.", next = "BACK", reply = "Then you are the kind I cry the loudest.", fx = { align = { honor = 1 } } },
+        { text = "I fight for the Horde, not for my name.", next = "BACK", reply = "Then yours is the kind of name I cry the loudest.", fx = { align = { honor = 1 } } },
       },
     },
     yhonor = {
@@ -2504,8 +2504,8 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Aye? Somethin' else? Be quick, the foreman's countin' shovels." } },
       choices = {
-        { text = "Diggin' is honest work.", next = "BACK", reply = "Aye, it is.", fx = { align = { honor = 1 } } },
-        { text = "Diggin' is a waste of time.", next = "BACK", reply = "Then dinnae dig.", fx = { align = { honor = -1 } } },
+        { text = "Digging is honest work.", next = "BACK", reply = "Aye, it is.", fx = { align = { honor = 1 } } },
+        { text = "Digging is a waste of time.", next = "BACK", reply = "Then dinnae dig.", fx = { align = { honor = -1 } } },
         { text = "What are you digging for?", next = "dig" },
         { text = "The tauren don't seem happy you're here.", next = "tauren" },
         { text = "How long have you been digging out here?", next = "xlong" },
@@ -3077,8 +3077,8 @@ P:NPC {
       },
       again = { { id = "h_again", text = "What else you be wantin', mon?" } },
       choices = {
-        { text = "Watching de north keeps de Horde safe.", next = "BACK", reply = "It do, mon.", fx = { align = { order = 1 } } },
-        { text = "De Alliance won't come down here.", next = "BACK", reply = "Dey already do, mon.", fx = { align = { order = -1 } } },
+        { text = "Watching the north keeps the Horde safe.", next = "BACK", reply = "It do, mon.", fx = { align = { order = 1 } } },
+        { text = "The Alliance won't come down here.", next = "BACK", reply = "Dey already do, mon.", fx = { align = { order = -1 } } },
         { text = "What comes out of Ashenvale?", next = "north" },
         { text = "How good is your aim?", next = "aim" },
         { text = "How long have you held this post?", next = "xlong" },

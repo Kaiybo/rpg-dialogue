@@ -753,7 +753,7 @@ P:NPC {
       lines = { { id = "mot_default", text = "A great deal, if you stand in front. A warrior who holds the door lets me finish a spell, and I've told you what I think of mages who don't finish their spells." } },
       choices = {
         { text = "I'll hold the door, then.", next = "BACK", reply = "Then you'll be the only thing between me and the Scarlets that I don't despise.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Hold your own doors, mage.", next = "BACK", reply = "I will, and I'll freeze whoever comes through it, you included if you're slow.", fx = { align = { honor = -1 } } },
+        { text = "Hold your own doors, mage.", next = "BACK", reply = "I will, and I'll freeze whoever comes through them, you included if you're slow.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

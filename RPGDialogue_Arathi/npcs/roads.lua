@@ -217,7 +217,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you make of the Forsaken, Quae?", next = "opn_forsaken" },
-        { text = "Stealing their papers beats a fight.", next = "BACK", reply = "It is, and it's safer for Kinelory. Thank you for seeing it that way.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Stealing their papers beats a fight.", next = "BACK", reply = "It does, and it's safer for Kinelory. Thank you for seeing it that way.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "We should face the courier openly and take them.", next = "BACK", reply = "Openly? Kinelory would love that, and I'd spend the whole time terrified. Let's try it quietly first.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
