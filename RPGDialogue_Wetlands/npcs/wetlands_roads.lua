@@ -207,7 +207,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. You'll have come up past the raptors, then, which tells me you know your trade." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "My clan fell at Grim Batol when the orcs came wi' their warlocks an' their dragons, an' I was one o' the few who walked out. Ye'll get nothin' from me but what the King's orders demand." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Ye've proved more use than I'd have guessed. I'll answer ye, but I'll no' forget what ye carry." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Ye've the eyes o' someone who reads what he shouldnae. I'll take any help that's goin', though I'll no' smile about it, an' they'll tell ye I dinnae smile about anythin'." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Ye've the eyes o' someone who reads what {g:he|she} shouldnae. I'll take any help that's goin', though I'll no' smile about it, an' they'll tell ye I dinnae smile about anythin'." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The Dark Irons have their own fire-callers, an' they used them on us at Dun Modr. I'll judge ye by what ye do, but I'll be watchin'." },
       },
       again = {
@@ -264,7 +264,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     dwarf = {
-      lines = { { id = "dw_default", text = "Then ye already know, kinsman: go out there and fight. And when ye get back to Ironforge, tell them Longbraid still holds." } },
+      lines = { { id = "dw_default", text = "Then ye already know, {g:kinsman|kinswoman}: go out there and fight. And when ye get back to Ironforge, tell them Longbraid still holds." } },
       choices = { { text = "I'll tell them.", next = "BACK", fx = { affinity = 2 } } },
     },
   },
@@ -305,7 +305,7 @@ P:NPC {
         { id = "dw_clan_default", text = "Old enough, kin, and stubborn enough to settle the Wetlands when everyone said we'd drown. Rhag's my brother, and between us we've buried more Garmasons than I like to count, every one of them on the wrong side of a Dark Iron blade." },
       },
       choices = {
-        { text = "Then they'll be avenged. I'll see to it.", next = "BACK", reply = "Aye, that's the Garmason way, and you've got the beard for it. Bring me the Dark Iron dead, and I'll name you in the tally.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then they'll be avenged. I'll see to it.", next = "BACK", reply = "Aye, that's the Garmason way, and you've got the blood for it. Bring me the Dark Iron dead, and I'll name you in the tally.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Revenge has already cost your family plenty.", next = "BACK", reply = "It has, and Rhag says the same when he's had a drink. But I don't know how to stop, and I'm no' sure I want to.", fx = { align = { honor = -1 } } },
         { text = "Something else, Motley.", next = "BACK" },
       },

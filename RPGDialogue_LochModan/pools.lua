@@ -28,7 +28,7 @@ P:Pool {
     { id = "l_default", text = "The Mountaineers keep the roads open between Ironforge an' the loch, an' we've a fair few tae keep 'em open against: troggs, kobolds an' Dark Irons." },
     { id = "xl_garrison", text = "Half the garrison's gone off tae the Wetlands an' Arathi, so the rest of us stand double watches an' grumble about it at the inn." },
     { id = "xl_troggs", text = "The troggs came up out o' Uldaman an' the deep places, an' now they're thick in every cave from the dam tae the Badlands road." },
-    { id = "xl_captain", text = "Captain Rugelfuss runs the watch from the tower by the inn, an' he's strict, but he's never sent a Mountaineer where he wouldnae go himsel'." },
+    { id = "xl_captain", text = "Captain Rugelfuss runs the watch from the Valley o' Kings, an' he's strict, but he's never sent a Mountaineer where he wouldnae go himsel'." },
   },
   choices = {
     { text = "The troggs will be cleared. I'll see to it.", next = "END", reply = "Big words, an' I hope ye mean 'em, for we could use the help.", fx = { align = { order = 1 } } },

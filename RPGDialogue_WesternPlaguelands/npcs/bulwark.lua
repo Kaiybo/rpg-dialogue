@@ -404,7 +404,7 @@ P:NPC {
       { id = "fr_al_cunning", when = { alignment = { axis = "honor", max = -30 } }, text = "You think like a tactician and you don't waste time on glory. If I'm to call anyone friend, it ought to be someone who'd win the war rather than die gloriously in it." },
     },
     never_told = {
-      { id = "nt_1", text = "I was a merchant's clerk in Lordaeron before the plague, and I'd never held a sword. Everything I know about war, I learned on this wall after I died." },
+      { id = "nt_1", text = "I was a minor lord of Lordaeron before the plague, and I'd only ever held a sword for show. Everything I know about war, I learned on this wall after I died." },
       { id = "nt_2", text = "The survivors who held the Bulwark before us were still alive when I first came here, and I couldn't save them. I keep their names in a drawer in my desk, and I read them on the bad nights." },
     },
     grievance = {
@@ -1299,7 +1299,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Easier, as it happens, because you and I wore the same colours before either of us wore the Dawn's. The Dawn says every race faces one enemy here, and you're proof of it, because the Light chose you after everything that should have kept it away." } },
       choices = {
-        { text = "Then we stand together, Garush, Horde and Dawn alike.", next = "BACK", reply = "Together, aye, and that's the Dawn's whole meaning. Welcome, brother.", fx = { align = { honor = 1 } } },
+        { text = "Then we stand together, Garush, Horde and Dawn alike.", next = "BACK", reply = "Together, aye, and that's the Dawn's whole meaning. Welcome, {g:brother|sister}.", fx = { align = { honor = 1 } } },
         { text = "We fight together. That doesn't make old wars forgotten.", next = "BACK", reply = "No, they don't, and I'll not ask you to forget them. Fight beside me and we'll see what we remember after.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

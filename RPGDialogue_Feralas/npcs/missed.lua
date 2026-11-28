@@ -1004,7 +1004,7 @@ P:NPC {
         { text = "Keeping watch from on high saves lives.", next = "BACK", reply = "It does. Feathermoon knows what comes long before it arrives.", fx = { align = { order = 1 } } },
         { text = "You could see more by walking the forest floor.", next = "BACK", reply = "And you could die more quickly, too. Stay back from the edge.", fx = { align = { order = -1 } } },
         { text = "How long since you last came down?", next = "ykal_down" },
-        { text = "A druid could fly you down, Kalin.", next = "ykal_druid", when = { class = "DRUID" } },
+        { text = "A druid could help you down, Kalin.", next = "ykal_druid", when = { class = "DRUID" } },
         { text = "What can you see from here?", next = "see" },
         { text = "Marli decides when you come down?", next = "marli" },
         { text = "It's a lonely post.", next = "lonely" },
@@ -1025,7 +1025,7 @@ P:NPC {
     w7_food2 = {
       lines = {
         { id = "w7_food2_l1", text = "A left boot, very good leather, not mine and not hers. We have argued for a season about where it came from, and I have decided it is a sign that one day she will send the right one." },
-        { id = "w7_food2_l2", when = { class = "DRUID" }, text = "A boot. You might fly up with something more useful next time, if you're passing in bird form; I would trade you the boot for a loaf, and I would think it a bargain." },
+        { id = "w7_food2_l2", when = { class = "DRUID" }, text = "A boot. You might bring up something more useful next time, if you're passing; I would trade you the boot for a loaf, and I would think it a bargain." },
       },
       choices = {
         { text = "Good luck with the second boot.", next = "BACK", reply = "Thank you. I live in hope, and in one boot." },

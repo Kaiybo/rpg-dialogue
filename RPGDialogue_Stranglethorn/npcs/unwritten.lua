@@ -885,7 +885,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, me trusted matey! There's nobody in Booty Bay I'd sooner send after a debt, and that's high praise from an old sea wolf." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I've jobs for them as keep their word, matey, and I'm not yet sure ye're one of them." },
-    { id = "g_default", text = "Ahoy, matey! Ye've the look of someone who can collect a debt and keep his mouth shut after, and old MacKinley's got just the job." },
+    { id = "g_default", text = "Ahoy, matey! Ye've the look of someone who can collect a debt and keep {g:his|her} mouth shut after, and old MacKinley's got just the job." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Good, good, there's always another debt to collect in this town." },
   },
   notice = {
@@ -958,7 +958,7 @@ P:NPC {
         { text = "What did you do before hunting debtors?", next = "xsea" },
         { text = "What does Shaky owe you, exactly?", next = "xowe" },
         { text = "Do you ever forgive a debt?", next = "xforgive" },
-        { text = "Are you a sailor from Kul Tiras?", next = "BACK", when = { race = "Human" }, reply = "Kul Tiras, Stormwind, the bottom of the sea, I've called them all home at one time or another. These days it's Booty Bay, God help me." },
+        { text = "Are you a sailor from Kul Tiras?", next = "BACK", when = { race = "Human" }, reply = "Kul Tiras, Stormwind, the bottom of the sea, I've called them all home at one time or another. These days it's Booty Bay, Light help me." },
         { text = "How exactly do you mean to scare Shaky?", next = "d6_scare" },
         { text = "Who else in this port owes you money?", next = "d6_debts" },
         { text = "Did you ever cross the Bloodsail when you sailed?", next = "w8_bs" },
@@ -1120,7 +1120,7 @@ P:NPC {
     },
     xsurvive = {
       lines = {
-        { id = "xxsurvive_0", text = "I hid in a rum barrel for two days. Two days, friend, and I still can't smell rum without shaking. Some sailors call it cowardice. Maybe it was." },
+        { id = "xxsurvive_0", text = "I hid in a barrel of salt fish for two days. Two days, friend, and I still can't smell fish without shaking. Some sailors call it cowardice. Maybe it was." },
       },
       choices = {
         { text = "Was it cowardice?", next = "xcoward" },
@@ -1647,10 +1647,10 @@ P:NPC {
     },
     xyears = {
       lines = {
-        { id = "xxyears_0", text = "Eight years with the Blackwater Cartel, pal, and six of 'em on these docks. Before that I hauled crates in Undermine till my back went funny, so this is a step up." },
+        { id = "xxyears_0", text = "Eight years with the Steamwheedle Cartel, pal, and six of 'em on these docks. Before that I hauled crates in Undermine till my back went funny, so this is a step up." },
       },
       choices = {
-        { text = "What's the Blackwater Cartel to you?", next = "xcartel" },
+        { text = "What's the Steamwheedle Cartel to you?", next = "xcartel" },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2084,7 +2084,7 @@ P:NPC {
     },
     xpast = {
       lines = {
-        { id = "xxpast_0", text = "Colonel Kurzen's company, sent from Stormwind to train the Stranglethorn natives. The colonel went strange in this heat, and the men who wouldn't follow him walked off with Sergeant Yohwa." },
+        { id = "xxpast_0", text = "Colonel Kurzen's company, sent from Stormwind to train the Stranglethorn natives. The colonel went strange in this heat, and the men who wouldn't follow him walked off with Lieutenant Doren." },
       },
       choices = {
         { text = "Strange how?", next = "xkurzen2" },
@@ -2137,7 +2137,7 @@ P:NPC {
     },
     ylead = {
       lines = {
-        { id = "yrebelw_ylead_d", text = "Lieutenant Doren, who led us out of Kurzen's compound. He's young but steady, and he's never once asked a man to do something he wouldn't do himself. I'd follow him into the Gurubashi ruins." },
+        { id = "yrebelw_ylead_d", text = "Lieutenant Doren, who led us out of Kurzen's compound. He's steady, and he's never once asked a man to do something he wouldn't do himself. I'd follow him into the Gurubashi ruins." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
