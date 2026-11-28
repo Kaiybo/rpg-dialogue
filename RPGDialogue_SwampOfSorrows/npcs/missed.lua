@@ -41,7 +41,7 @@ P:NPC {
     },
     tha_zuul2 = {
       lines = {
-        { id = "tha_zuul2_1", text = "That a grunt who can stand still is worth more than one who can only charge, he says. He sat in the humans' camps for years before Thrall freed us, and he learned patience from the wrong end of a human spear." },
+        { id = "tha_zuul2_1", text = "That a grunt who can stand still is worth more than one who can only charge, he says. He grew up hiding in these reeds from the humans' patrols, and he learned patience from the wrong end of a human spear." },
       },
       choices = {
         { text = "Then he knows more about prisoners than anyone.", next = "tha_zuul3" },

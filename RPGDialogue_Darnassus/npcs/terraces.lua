@@ -338,7 +338,7 @@ P:NPC {
       { id = "tp_thrall2", when = { faction = "Horde" }, text = "Your warchief stood at Hyjal, and I respected him there. Tell him his Warsong are making that harder every season." },
     },
     centaur = { { id = "tp_centaur", text = "The centaur are a southern problem, but my patrols have met them on the edge of the Barrens. They don't give ground, so neither do we." } },
-    blackfathom = { { id = "tp_blackfathom", text = "Blackfathom Deeps is a drowned temple with cultists and nagas in it, and it's on my map in red. If you're going in, go with four others you trust." } },
+    blackfathom = { { id = "tp_blackfathom", text = "Blackfathom Deeps is a drowned temple with cultists and naga in it, and it's on my map in red. If you're going in, go with four others you trust." } },
     burning_legion = { { id = "tp_burning_legion", text = "My Sentinels fought the Legion at Hyjal, and many didn't come back. If the demons return, we'll stand again, and hope it's enough." } },
     onyxia = { { id = "tp_onyxia", text = "A black dragon south of Theramore, according to the humans. I'm glad it's their swamp and not our forest." } },
     _none = { { id = "tp_none", text = "That isn't a Sentinel matter. Ask in the Temple of the Moon or the Enclave." } },
@@ -618,7 +618,7 @@ P:NPC {
     },
     el_berserk = {
       big = true,
-      lines = { { id = "elb_default", text = "So I had guessed, and I will not hide that it troubles me. Our people unleashed their passions once, at the Well of Eternity, and the world was broken for it, so when a kaldorei warrior learns to let go of every restraint, I want to know what will call her back." },
+      lines = { { id = "elb_default", text = "So I had guessed, and I will not hide that it troubles me. Our people unleashed their passions once, at the Well of Eternity, and the world was broken for it, so when a kaldorei warrior learns to let go of every restraint, I want to know what will call {g:him|her} back." },
         { id = "elb_other", when = { ["not"] = { race = "NightElf" } }, text = "So I had guessed, and among your people it may be only a stance. Among mine it is a memory of the Well of Eternity, where passion without restraint broke the world, so forgive me if I ask what will call you back." },
       },
       choices = {
@@ -1209,7 +1209,7 @@ P:NPC {
     ar_berserk = {
       big = true,
       lines = {
-        { id = "arb_default", text = "So you have, and you have come back to tell me, which means you still remember who taught you to stand. The berserker gives up the guard for the strike, and a kaldorei who gives up her guard must keep her mind, or she becomes what we fought at Hyjal." },
+        { id = "arb_default", text = "So you have, and you have come back to tell me, which means you still remember who taught you to stand. The berserker gives up the guard for the strike, and a kaldorei who gives up {g:his|her} guard must keep {g:his|her} mind, or {g:he|she} becomes what we fought at Hyjal." },
       },
       choices = {
         { text = "A warrior fights with honor.", next = "BACK", reply = "She does. You understand.", fx = { align = { honor = 1 } } },

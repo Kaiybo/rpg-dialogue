@@ -425,7 +425,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpriest_default", text = "To anything that'll listen, and most loudly when the clouds turn green. My crew pray to the Light, the tides and a carved fish Tamsin keeps in her pocket, and I've stopped asking which of them does the work." } },
       choices = {
-        { text = "The Light hears every sailor's prayer, Captain.", next = "BACK", reply = "I hope so, {class}, because we've given it plenty to listen to. If ye've a spare prayer, say one for the Gull's Wing.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Light hears every sailor's prayer, Captain.", next = "BACK", reply = "I hope so, {class}, because we've given it plenty to listen to. If ye've a spare prayer, say one for the Gull's Wager.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Keep the fish. Prayer won't patch a hull.", next = "BACK", reply = "No, but neither will the fish, and my crew love it anyway. Prayer patches their nerves, and the carpenter patches the hull.", fx = { align = { light = -1 } } },
         { text = "Something else, Captain.", next = "BACK" },
       },

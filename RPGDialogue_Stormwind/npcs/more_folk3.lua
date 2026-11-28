@@ -40,8 +40,8 @@ P:NPC {
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
-        { text = "A good pick's worth payin' for, an' a fair seller'll say so plain.", next = "BACK", reply = "Aye, an' I'll put my name tae every handle on that rack.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sell cracked handles tae the humans; they'll blame the rock.", next = "BACK", reply = "They'll blame the rock once, an' then they'll come lookin' for the dwarf who sold it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A good pick's worth paying for, and a fair seller will say so plainly.", next = "BACK", reply = "Aye, an' I'll put my name tae every handle on that rack.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Sell cracked handles to the humans; they'll blame the rock.", next = "BACK", reply = "They'll blame the rock once, an' then they'll come lookin' for the dwarf who sold it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see the mining supplies.", next = "BUSINESS" },
         { text = "What should a miner carry?", next = "carry" },
         { text = "Tell me about Gelman.", next = "gelman" },
@@ -195,15 +195,15 @@ P:NPC {
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
-        { text = "A blade worth havin' takes weeks at the forge, an' nae less.", next = "BACK", reply = "Aye, an' every one o' those weeks shows in the edge.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Buy a cheap blade, polish it up, an' call it yer own work.", next = "BACK", reply = "Then ye're nae a smith at all, just a liar wi' a whetstone.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A blade worth having takes weeks at the forge, and no less.", next = "BACK", reply = "Aye, an' every one o' those weeks shows in the edge.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Buy a cheap blade, polish it up, and call it your own work.", next = "BACK", reply = "Then ye're nae a smith at all, just a liar wi' a whetstone.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me what you know.", next = "BUSINESS" },
         { text = "Therum says you're the best he's met.", next = "therum" },
         { text = "What makes a weapon good?", next = "good" },
         { text = "You try to break everything you make?", next = "breaks" },
         { text = "A smith who arms killers shares the guilt.", next = "guilt" },
         { text = "Who else works the forges here?", next = "forges" },
-        { text = "What's the hardest thing ye've forged?", next = "hardest", when = { profession = "Blacksmithing" } },
+        { text = "What's the hardest thing you've forged?", next = "hardest", when = { profession = "Blacksmithing" } },
         { text = "Is it true the Dark Irons forge better?", next = "darkiron", when = { race = "Dwarf" } },
         { text = "Where does your steel come from?", next = "e3_ore" },
         { text = "Good day, Borgus.", next = "END" },
@@ -834,8 +834,8 @@ P:NPC {
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
-        { text = "A good shot is earned by years at the range, an' nothin' else.", next = "BACK", reply = "Aye, an' I've the years an' the deaf ear tae prove it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Shoot from behind yer pet an' let it take the blows.", next = "BACK", reply = "Well, that's half what a pet's for, but ye'll still need tae hit the target, {g:lad|lass}.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A good shot is earned by years at the range, and nothing else.", next = "BACK", reply = "Aye, an' I've the years an' the deaf ear tae prove it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Shoot from behind your pet and let it take the blows.", next = "BACK", reply = "Well, that's half what a pet's for, but ye'll still need tae hit the target, {g:lad|lass}.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Are you really the best shot in the city?", next = "best" },
         { text = "Gun or bow?", next = "gun" },
@@ -1034,8 +1034,8 @@ P:NPC {
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
-        { text = "A hunter learns from every mistake, an' wears the scars honestly.", next = "BACK", reply = "Aye, I've the scars for every lesson I teach, an' I'm nae ashamed o' one.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Let some other hunter make the mistakes, an' learn from them.", next = "BACK", reply = "That works until there's naebody there but ye an' the beast.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A hunter learns from every mistake, and wears the scars honestly.", next = "BACK", reply = "Aye, I've the scars for every lesson I teach, an' I'm nae ashamed o' one.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Let some other hunter make the mistakes, and learn from them.", next = "BACK", reply = "That works until there's naebody there but ye an' the beast.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "What do you do when the beast charges?", next = "charge" },
         { text = "You've a good many scars.", next = "scars" },
@@ -1881,7 +1881,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
-        { text = "A florist should sell her flowers fresh, the same day they're cut.", next = "BACK", reply = "That's what Felicia always says, and she's never once been wrong about flowers.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A florist should sell his flowers fresh, the same day they're cut.", next = "BACK", reply = "That's what Felicia always says, and she's never once been wrong about flowers.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell yesterday's roses to the soldiers; they won't notice.", next = "BACK", reply = "Their sweethearts will, though, and then we never see the soldiers again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see the flowers.", next = "BUSINESS" },
         { text = "Can you guess what a bouquet is for?", next = "guess" },
@@ -3447,7 +3447,7 @@ P:NPC {
         { text = "What's it like, policing mages?", next = "mages" },
         { text = "Were you really turned into a sheep?", next = "sheep" },
         { text = "What do you know about the Slaughtered Lamb?", next = "lamb" },
-        { text = "Mages should answer to the same law as anyone.", next = "law" },
+        { text = "Do mages answer to the same law as anyone?", next = "law" },
         { text = "What's the worst the Quarter's given you?", next = "worst" },
         { text = "I trained in the tower. We weren't that bad.", next = "tower", when = { class = "MAGE" } },
         { text = "You know what's under that tavern, Officer. Keep knowing it quietly.", next = "cellar", when = { class = "WARLOCK" } },

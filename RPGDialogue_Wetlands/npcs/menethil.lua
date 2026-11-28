@@ -1252,7 +1252,7 @@ P:NPC {
     },
     grumpy_socks = {
       lines = {
-        { id = "gk_default", text = "I've the Light an' a dry pair o' socks for Sundays, an' that's all the company a priest in a marsh needs. Now, did ye want somethin' or no'?" },
+        { id = "gk_default", text = "I've the Light an' a dry pair o' socks for holy days, an' that's all the company a priest in a marsh needs. Now, did ye want somethin' or no'?" },
         { id = "gk_default2", text = "Kind o' ye, I'm sure, but I'm no' one o' yer drowned sailors to be fussed over. Save it for them that need it." },
       },
       choices = {
@@ -1555,7 +1555,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "Ask someone who can walk." } },
     grim_batol = { { id = "tp_grim_batol", text = "Grim Batol's a cursed place, an' every dwarf in Longbraid's regiment knows it. We'd sooner fight Dark Irons at Dun Modr than walk under that mountain." } },
     magni = { { id = "tp_magni", text = "King Magni'll have the Span back, mark me, an' I'll be standin' on it when he does. I cannae stand yet, but I will." } },
-    wildhammer = { { id = "tp_wildhammer", text = "A Wildhammer gryphon rider pulled me off the Span when it fell, an' I never got his name. I'd stand him a barrel if I knew it." } },
+    wildhammer = { { id = "tp_wildhammer", text = "A Wildhammer gryphon rider flew over the horse that carried me south an' kept the Dark Irons off it, an' I never got his name. I'd stand him a barrel if I knew it." } },
   },
 }
 
@@ -1650,8 +1650,8 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "They're breeding in numbers I've never seen, and they've taken two of my carters on the east road this month. I'd sooner thin them than lose the whole road." } },
       choices = {
-        { text = "Thin them, then. Your carters need protecting.", next = "BACK", reply = "Aye, an' I'll thank ye for it. The carters go out wi' a cudgel an' a prayer, an' the raptors have learned the prayers don't work.", fx = { align = { order = 1 } } },
-        { text = "The raptors hunt to live. Guard your carters better.", next = "BACK", reply = "Guard it better? Wi' what, a stick an' a prayer? Ye've never kept sheep in a marsh full o' teeth, I can tell.", fx = { align = { order = -1 } } },
+        { text = "Thin them, then. Your carters need protecting.", next = "BACK", reply = "Aye, and I'll thank you for it. The carters go out with a cudgel and a prayer, and the raptors have learned the prayers don't work.", fx = { align = { order = 1 } } },
+        { text = "The raptors hunt to live. Guard your carters better.", next = "BACK", reply = "Guard them better? With what, a stick and a prayer? You've never run carts through a marsh full of teeth, I can tell.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1719,7 +1719,7 @@ P:NPC {
         { id = "h_night", when = { timeOfDay = "night" },
           text = "Last boat's in, so I count the crates by lantern, and then I count them again, because the lantern lies." },
         { id = "h_druidcl", when = { class = "DRUID" },
-          text = "A druid! Ye'll know the raptors o' the Wetlands better than most, I'd think, an' I'd ask ye what ye make o' them." },
+          text = "A druid! You'll know the raptors of the Wetlands better than most, I'd think, and I'd ask you what you make of them." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior? Good, for I lose crates to the murlocs and to the marsh both, and you can only fight one of those." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! I've crates of shot going out to Ironforge, and I'm told the dwarven hunters can't get enough of it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Stand off the crates, if you don't mind. I had a load of Ironforge powder go up once, and I've a feeling whatever you carry wouldn't help it." },

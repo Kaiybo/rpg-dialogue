@@ -553,7 +553,7 @@ P:NPC {
     },
     o_bow2 = {
       big = true,
-      lines = { { id = "obw2_default", text = "Because the ancients want to know the hunter, not her friends. Any warrior can win with a shaman behind him, but a hunter is meant to be enough alone, with a beast that trusts the hand that feeds it and nothing else. I'd like to think I trained one who could do it." } },
+      lines = { { id = "obw2_default", text = "Because the ancients want to know the hunter, not {g:his|her} friends. Any warrior can win with a shaman behind him, but a hunter is meant to be enough alone, with a beast that trusts the hand that feeds it and nothing else. I'd like to think I trained one who could do it." } },
       choices = {
         { text = "Then I'll go alone, with my beast, and prove it.", next = "o_road", reply = "Then I've trained you well. Come back and show me the bow, and I'll show it to every recruit in this valley.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A bow isn't worth dying alone for.", next = "o_road", reply = "Maybe it isn't, and you're alive to say so. Still, think on it when you've nothing left to hunt.", fx = { align = { honor = -1 } } },

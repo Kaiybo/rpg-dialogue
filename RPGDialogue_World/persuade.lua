@@ -8,6 +8,31 @@
 -- No bribes, no alignment, no promises the game can't keep.
 local P = RPGDialogueAPI:Pack("rpgd.world")
 
+-- Home-city sets speak as the city's own people. These keep a line off an NPC whose race the
+-- client reports as another one (an unknown race still passes, since `not` fails open).
+local RACES = { "Human", "Dwarf", "Gnome", "NightElf", "Orc", "Troll", "Tauren", "Scourge", "Goblin" }
+local function others(race)
+  local out = {}
+  for _, r in ipairs(RACES) do if r ~= race then out[#out + 1] = r end end
+  return out
+end
+local function notRace(line, race)
+  line.when = line.when or {}
+  if line.when["not"] == nil then line.when["not"] = { npcRace = others(race) } end
+  return line
+end
+local function own(race)
+  return function(def)
+    for _, action in ipairs({ "admire", "taunt", "intimidate", "joke" }) do
+      for _, result in ipairs({ "success", "fail" }) do
+        local list = def[action] and def[action][result]
+        for _, line in ipairs(list or {}) do notRace(line, race) end
+      end
+    end
+    return P:Persuade(def)
+  end
+end
+
 ---------------------------------------------------------------------------
 -- Everyone
 ---------------------------------------------------------------------------
@@ -28,7 +53,7 @@ P:Persuade { id = "any",
       { id = "f2", text = "If you want something, {class}, ask for it plainly instead of wasting both our time with compliments." },
       { id = "f3", text = "That's very pretty, and I don't believe a word of it." },
       { id = "f4", text = "Flattery's the cheapest coin there is, and you're spending it like you've a cartload." },
-      { id = "f5", when = { race = "Scourge" }, text = "A compliment from a corpse. I can't decide if that's charming or just unsettling, and I'm leaning toward the second." },
+      { id = "f5", when = { race = "Scourge", ["not"] = { npcRace = "Scourge" } }, text = "A compliment from a corpse. I can't decide if that's charming or just unsettling, and I'm leaning toward the second." },
       { id = "f6", when = { race = "NightElf" }, text = "Your people have had ten thousand years to practise courtesy, and that's the best you could manage?" },
     },
   },
@@ -44,8 +69,8 @@ P:Persuade { id = "any",
       { id = "f2", text = "Is that meant to be clever? Go and bother somebody with more patience than I have." },
       { id = "f3", text = "Charming. I'll remember that, {class}, and not fondly." },
       { id = "f4", text = "There's no call to talk to me like that. I've done nothing to you." },
-      { id = "f5", when = { race = "Gnome" }, text = "Big words from someone I could put in my coat pocket. Run along." },
-      { id = "f6", when = { race = "Troll" }, text = "You can keep that sort of talk for the Echo Isles, troll, because it isn't welcome here." },
+      { id = "f5", when = { race = "Gnome", ["not"] = { npcRace = "Gnome" } }, text = "Big words from someone I could put in my coat pocket. Run along." },
+      { id = "f6", when = { race = "Troll", ["not"] = { npcRace = "Troll" } }, text = "You can keep that sort of talk for the Echo Isles, troll, because it isn't welcome here." },
     },
   },
   intimidate = {
@@ -55,7 +80,7 @@ P:Persuade { id = "any",
       { id = "s3", text = "I... yes, of course. Whatever you say. I didn't mean to give offence." },
       { id = "s4", when = { race = "Orc" }, text = "By all that's holy, you're a big one. Fine, fine, I'll mind my manners." },
       { id = "s5", when = { race = "Tauren" }, text = "You needn't loom like that, I can see you perfectly well. Ask what you like, then." },
-      { id = "s6", when = { race = "Scourge" }, text = "Keep your distance, please, and I'll tell you anything you like. Just keep your distance." },
+      { id = "s6", when = { race = "Scourge", ["not"] = { npcRace = "Scourge" } }, text = "Keep your distance, please, and I'll tell you anything you like. Just keep your distance." },
     },
     fail = {
       { id = "f1", text = "Are you threatening me? I've stood up to worse than you, and in better boots." },
@@ -130,10 +155,10 @@ P:Persuade { id = "alliance", faction = "Alliance",
 ---------------------------------------------------------------------------
 -- Home cities and starting lands: the speaker's own people
 ---------------------------------------------------------------------------
-P:Persuade { id = "orcs", zone = { "Orgrimmar", "Durotar" },
+own("Orc") { id = "orcs", zone = { "Orgrimmar", "Durotar" },
   admire = {
     success = { { id = "s1", text = "You speak well of me. Good; I'll see you're worth the words in battle." } },
-    fail = { { id = "f1", text = "An orc doesn't need praise to know his worth. Say something useful or say nothing." } },
+    fail = { { id = "f1", text = "An orc doesn't need praise to know their own worth. Say something useful or say nothing." } },
   },
   taunt = {
     success = { { id = "s1", text = "Ha! Lok'tar! You've a warrior's tongue, whatever else you are." } },
@@ -145,7 +170,7 @@ P:Persuade { id = "orcs", zone = { "Orgrimmar", "Durotar" },
   },
 }
 
-P:Persuade { id = "trolls", subzone = { "Sen'jin Village", "Echo Isles", "Darkspear Strand" },
+own("Troll") { id = "trolls", subzone = { "Sen'jin Village", "Echo Isles", "Darkspear Strand" },
   admire = {
     success = { { id = "s1", text = "Ah, you be a sweet talker, mon. I like dat, so long as you don't overdo it." } },
     fail = { { id = "f1", text = "Sweet words from a stranger, dat's how de Darkspear learned to watch their backs." } },
@@ -160,7 +185,7 @@ P:Persuade { id = "trolls", subzone = { "Sen'jin Village", "Echo Isles", "Darksp
   },
 }
 
-P:Persuade { id = "tauren", zone = { "Thunder Bluff", "Mulgore" },
+own("Tauren") { id = "tauren", zone = { "Thunder Bluff", "Mulgore" },
   admire = {
     success = { { id = "s1", text = "Your words are gentle as spring rain. The Earth Mother smiles on kindness, and so do I." } },
     fail = { { id = "f1", text = "Words that come too easily blow away just as easily, young one." } },
@@ -175,7 +200,7 @@ P:Persuade { id = "tauren", zone = { "Thunder Bluff", "Mulgore" },
   },
 }
 
-P:Persuade { id = "forsaken", zone = { "Undercity", "Tirisfal Glades" },
+own("Scourge") { id = "forsaken", zone = { "Undercity", "Tirisfal Glades" },
   admire = {
     success = { { id = "s1", text = "How quaint. It's been a long while since anyone said something kind to me, and I find it doesn't entirely revolt me." } },
     fail = { { id = "f1", text = "Spare me the pleasantries. My heart stopped beating long ago, and flattery won't restart it." } },
@@ -190,7 +215,7 @@ P:Persuade { id = "forsaken", zone = { "Undercity", "Tirisfal Glades" },
   },
 }
 
-P:Persuade { id = "dwarves", zone = { "Ironforge", "Dun Morogh" },
+own("Dwarf") { id = "dwarves", zone = { "Ironforge", "Dun Morogh" },
   admire = {
     success = { { id = "s1", text = "Och, away with ye! But aye, go on, say it again, I didnae quite catch it." } },
     fail = { { id = "f1", text = "Save yer sweet talk for the elves, {g:lad|lass}. A dwarf wants plain words and a full mug." } },
@@ -205,7 +230,7 @@ P:Persuade { id = "dwarves", zone = { "Ironforge", "Dun Morogh" },
   },
 }
 
-P:Persuade { id = "gnomes", subzone = { "Tinker Town", "Gnomeregan Exiles", "Anvilmar" },
+own("Gnome") { id = "gnomes", subzone = { "Tinker Town", "Gnomeregan Exiles", "Anvilmar" },
   admire = {
     success = { { id = "s1", text = "Oh! Well, that's very kind, and I'd estimate at least seventy percent sincere, which is better than most." } },
     fail = { { id = "f1", text = "I've built machines that compliment better than that, and they were faulty." } },
@@ -220,7 +245,7 @@ P:Persuade { id = "gnomes", subzone = { "Tinker Town", "Gnomeregan Exiles", "Anv
   },
 }
 
-P:Persuade { id = "kaldorei", zone = { "Darnassus", "Teldrassil" },
+own("NightElf") { id = "kaldorei", zone = { "Darnassus", "Teldrassil" },
   admire = {
     success = { { id = "s1", text = "Your words are kind, and kindly meant, I think. Elune-adore, traveller." } },
     fail = { { id = "f1", text = "I have heard ten thousand years of honeyed speech. Yours is not the sweetest of it." } },
@@ -235,7 +260,7 @@ P:Persuade { id = "kaldorei", zone = { "Darnassus", "Teldrassil" },
   },
 }
 
-P:Persuade { id = "humans", zone = { "Stormwind City", "Elwynn Forest" },
+own("Human") { id = "humans", zone = { "Stormwind City", "Elwynn Forest" },
   admire = {
     success = { { id = "s1", text = "Well, aren't you a gentle sort! Stormwind could use more folk like you, and fewer tax collectors." } },
     fail = { { id = "f1", text = "I've heard nobles say prettier things than that, and I didn't believe them either." } },
@@ -246,7 +271,7 @@ P:Persuade { id = "humans", zone = { "Stormwind City", "Elwynn Forest" },
   },
   intimidate = {
     success = { { id = "s1", text = "All right, no need for that. I've a family, you know, so let's keep this friendly." } },
-    fail = { { id = "f1", text = "Threaten me in the king's own city? Go on, try it, and see where you spend the night." } },
+    fail = { { id = "f1", text = "Threaten me on the king's own lands? Go on, try it, and see where you spend the night." } },
   },
 }
 
@@ -406,7 +431,7 @@ P:Persuade { id = "joke_any",
       { id = "s5", text = "That's terrible, truly terrible, and I'm laughing anyway, so I suppose you win." },
       { id = "s6", when = { race = "Gnome" }, text = "Ha! I didn't expect that from a gnome; I was braced for something about gear ratios." },
       { id = "s7", when = { race = "Dwarf" }, text = "Ha! Trust a dwarf to know a good one. That's a joke with some ale behind it." },
-      { id = "s8", when = { race = "Troll" }, text = "Ha! You trolls laugh at the strangest things, and it seems I do too." },
+      { id = "s8", when = { race = "Troll", ["not"] = { npcRace = "Troll" } }, text = "Ha! You trolls laugh at the strangest things, and it seems I do too." },
       { id = "s9", when = { race = "Scourge" }, text = "Gallows humour from someone who's been to the gallows and back. I shouldn't laugh, but there it is." },
       { id = "s10", text = "Ha! I shouldn't laugh. I really shouldn't. And yet here we both are." },
       { id = "s11", text = "Oh, that's dreadful. I'm stealing it, naturally, but it's dreadful." },
@@ -421,9 +446,9 @@ P:Persuade { id = "joke_any",
       { id = "f3", text = "Hm. I'm sure it's very amusing wherever you come from." },
       { id = "f4", text = "I've had a long day, friend, and that didn't make it any shorter." },
       { id = "f5", text = "You'll forgive me if I don't laugh. There's not been much to laugh about around here lately." },
-      { id = "f6", when = { race = "Tauren" }, text = "Perhaps it's funnier in your own tongue. In mine it just sort of lay there, I'm afraid." },
+      { id = "f6", when = { race = "Tauren", ["not"] = { npcRace = "Tauren" } }, text = "Perhaps it's funnier in your own tongue. In mine it just sort of lay there, I'm afraid." },
       { id = "f7", when = { race = "NightElf" }, text = "Ten thousand years to polish a jest, and that's the one you chose to bring me?" },
-      { id = "f8", when = { race = "Scourge" }, text = "Jokes from the dead, now. I liked it better when your sort only moaned." },
+      { id = "f8", when = { race = "Scourge", ["not"] = { npcRace = "Scourge" } }, text = "Jokes from the dead, now. I liked it better when your sort only moaned." },
       { id = "f9", text = "I've heard that one before. I've also heard it told well, which is worse for you." },
       { id = "f10", text = "That joke died on the way here, {class}. Shall I fetch the spirit healer for it?" },
       { id = "f11", text = "They say laughter is the best medicine. That one was more of a mild poison." },
@@ -457,56 +482,56 @@ P:Persuade { id = "joke_alliance", faction = "Alliance",
   },
 }
 
-P:Persuade { id = "joke_orcs", zone = { "Orgrimmar", "Durotar" },
+own("Orc") { id = "joke_orcs", zone = { "Orgrimmar", "Durotar" },
   joke = {
     success = { { id = "s1", text = "Ha! Even my old wolf would have laughed at that, and he bites people who smile at him." } },
     fail = { { id = "f1", text = "Orcs laugh after the battle, not instead of it. Bring me a victory, and then your jest." } },
   },
 }
 
-P:Persuade { id = "joke_trolls", subzone = { "Sen'jin Village", "Echo Isles", "Darkspear Strand" },
+own("Troll") { id = "joke_trolls", subzone = { "Sen'jin Village", "Echo Isles", "Darkspear Strand" },
   joke = {
     success = { { id = "s1", text = "Ha ha! Dat's a good one, mon. Even Bwonsamdi be laughin' at dat, and he's heard dem all." } },
     fail = { { id = "f1", text = "Ya tell it like a tax collector, mon. A joke needs a little rhythm, and you got none." } },
   },
 }
 
-P:Persuade { id = "joke_tauren", zone = { "Thunder Bluff", "Mulgore" },
+own("Tauren") { id = "joke_tauren", zone = { "Thunder Bluff", "Mulgore" },
   joke = {
     success = { { id = "s1", text = "Ho! The Earth Mother gave us laughter for days like this one. That was well told, friend." } },
     fail = { { id = "f1", text = "I've turned it over twice, as I'd turn a stone, and I still can't find the laughter under it." } },
   },
 }
 
-P:Persuade { id = "joke_forsaken", zone = { "Undercity", "Tirisfal Glades" },
+own("Scourge") { id = "joke_forsaken", zone = { "Undercity", "Tirisfal Glades" },
   joke = {
     success = { { id = "s1", text = "Ha. I didn't know I could still do that. How unsettling, and how pleasant." } },
     fail = { { id = "f1", text = "I died once already, and that was a livelier affair than your joke." } },
   },
 }
 
-P:Persuade { id = "joke_dwarves", zone = { "Ironforge", "Dun Morogh" },
+own("Dwarf") { id = "joke_dwarves", zone = { "Ironforge", "Dun Morogh" },
   joke = {
     success = { { id = "s1", text = "Hah! By my beard, that's a good one! Ye'll tell it again at the tavern, and I'll stand there laughin' twice." } },
     fail = { { id = "f1", text = "I've heard funnier from a cracked anvil, {g:lad|lass}. Try it again after an ale or three." } },
   },
 }
 
-P:Persuade { id = "joke_gnomes", subzone = { "Tinker Town", "Gnomeregan Exiles", "Anvilmar" },
+own("Gnome") { id = "joke_gnomes", subzone = { "Tinker Town", "Gnomeregan Exiles", "Anvilmar" },
   joke = {
     success = { { id = "s1", text = "Ha! Oh, that's excellent, and structurally sound too: set-up, misdirection, payoff. I'm writing it down." } },
     fail = { { id = "f1", text = "I see what you were attempting, but the timing was off by at least a second and a half." } },
   },
 }
 
-P:Persuade { id = "joke_kaldorei", zone = { "Darnassus", "Teldrassil" },
+own("NightElf") { id = "joke_kaldorei", zone = { "Darnassus", "Teldrassil" },
   joke = {
     success = { { id = "s1", text = "Ha. It has been a long age since an outsider made me laugh, and I thank you for it." } },
     fail = { { id = "f1", text = "The young races laugh so easily. I wonder sometimes what it is you hear that we don't." } },
   },
 }
 
-P:Persuade { id = "joke_humans", zone = { "Stormwind City", "Elwynn Forest" },
+own("Human") { id = "joke_humans", zone = { "Stormwind City", "Elwynn Forest" },
   joke = {
     success = { { id = "s1", text = "Ha! That's better than anything the criers have had to say all week, I can tell you." } },
     fail = { { id = "f1", text = "I'd keep that one away from the Cathedral Square if I were you, {class}." } },
@@ -1103,8 +1128,8 @@ P:Generic { id = "fondness", topics = {
     { id = "rg_human", when = { race = "Human" }, text = "I think you've the best of your people in you, {name}: stubborn, hopeful and too foolish to quit." },
     { id = "rg_dwarf", when = { race = "Dwarf" }, text = "I think you're as solid as the mountain you came from, and twice as hard to shift once your mind's made up." },
     { id = "rg_gnome", when = { race = "Gnome" }, text = "I think you're the cleverest person I know, and you've never once made me feel slow for it." },
-    { id = "rg_ne", when = { race = "NightElf" }, text = "I think you've seen more years than I'll ever have, and you still bother to listen to me. That means something." },
-    { id = "rg_orc", when = { race = "Orc" }, text = "I think you're proof of what your people can be now the old fury's gone out of them, and I'd say so to anyone." },
+    { id = "rg_ne", when = { race = "NightElf", ["not"] = { npcRace = "NightElf" } }, text = "I think you've seen more years than I'll ever have, and you still bother to listen to me. That means something." },
+    { id = "rg_orc", when = { race = "Orc", ["not"] = { npcRace = "Orc" } }, text = "I think you're proof of what your people can be now the old fury's gone out of them, and I'd say so to anyone." },
     { id = "rg_troll", when = { race = "Troll" }, text = "I think you laugh more than anyone I've met, and you mean it every time. The world could use more of that." },
     { id = "rg_tauren", when = { race = "Tauren" }, text = "I think you're the gentlest soul I've ever met who could also knock a door down with your head." },
     { id = "rg_scourge", when = { race = "Scourge" }, text = "I think there's more of the living left in you than you'd ever admit, {name}, and I'm glad of it." },
@@ -1201,7 +1226,7 @@ P:Generic { id = "fondness", topics = {
     { id = "wo_war", when = { class = "WARRIOR" }, text = "Watch your temper in a fight. Rage wins battles, but it walks you into ambushes and loses you friends." },
     { id = "wo_mag", when = { class = "MAGE" }, text = "Watch your mana and watch your back. A mage with an empty head and a raptor behind them doesn't last long." },
     { id = "wo_wlk", when = { class = "WARLOCK" }, text = "Watch the thing you've bound, and watch the folk who'd like to see you lose hold of it. There are plenty of both." },
-    { id = "wo_pal", when = { class = "PALADIN" }, text = "Watch for the Scarlet Crusade. They'll call you brother, then ask why you're not burning heretics alongside them." },
+    { id = "wo_pal", when = { class = "PALADIN" }, text = "Watch for the Scarlet Crusade. They'll call you {g:brother|sister}, then ask why you're not burning heretics alongside them." },
     { id = "wo_dru", when = { class = "DRUID" }, text = "Watch for poachers and Venture Company crews. They'll see a bear in the woods and never stop to ask who it is." },
     { id = "wo_rog", when = { class = "ROGUE" }, text = "Watch for the Syndicate and the Defias. They don't take kindly to anyone working their roads without leave." },
     { id = "wo_hun", when = { class = "HUNTER" }, text = "Watch for other hunters' traps on the trails. They can't tell your beast from a wild one, and neither can a snare." },
@@ -1240,7 +1265,7 @@ P:Generic { id = "fondness", topics = {
     { id = "wy_al_chaos", when = { alignment = { axis = "order", max = -30 } }, text = "That you'll cross one too many of the folk who make the rules. I like you free, but I'd like you alive more." },
     { id = "wy_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "That the folk you take orders from don't deserve your loyalty. Not all of them do, you know." },
     { id = "wy_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "That someone will use your good word against you. Honest folk make easy marks for clever liars." },
-    { id = "wy_orc", when = { race = "Orc" }, text = "That folk still look at your people and see the old Horde. You've shown me different, but not everyone's been listening." },
+    { id = "wy_orc", when = { race = "Orc", ["not"] = { npcRace = "Orc" } }, text = "That folk still look at your people and see the old Horde. You've shown me different, but not everyone's been listening." },
     { id = "wy_human", when = { race = "Human" }, text = "That your kingdoms are falling apart in the north while the south looks away. Lordaeron was your people's too." },
     { id = "wy_ne", when = { race = "NightElf" }, text = "That your people are losing their forests to axes and fire. I've seen what Ashenvale looks like now, and it grieves me." },
     { id = "wy_low", when = { maxLevel = 15 }, text = "That you'll go out there before you're ready. I've seen it happen, and I'd not want it to be you." },
@@ -1334,10 +1359,10 @@ P:Generic { id = "fondness", topics = {
     { id = "fr_a", when = { faction = "Alliance" }, text = "A friend, and a comrade besides. We've all got to stand together these days, and I'm glad I stand with you." },
     { id = "fr_human", when = { race = "Human" }, text = "Friend, and as good as any I grew up with. Better than most of them, if I'm honest." },
     { id = "fr_gnome", when = { race = "Gnome" }, text = "A friend, and the cleverest one I've got. I'd climb into any contraption you built, more or less." },
-    { id = "fr_ne", when = { race = "NightElf" }, text = "A friend, if you'll have me. Your years are long and mine are short, but I'd like to be remembered kindly." },
-    { id = "fr_orc", when = { race = "Orc" }, text = "A friend, and I'm proud to say it. Whatever anyone says about your people, I know better now." },
+    { id = "fr_ne", when = { race = "NightElf", ["not"] = { npcRace = "NightElf" } }, text = "A friend, if you'll have me. Your years are long and mine are short, but I'd like to be remembered kindly." },
+    { id = "fr_orc", when = { race = "Orc", ["not"] = { npcRace = "Orc" } }, text = "A friend, and I'm proud to say it. Whatever anyone says about your people, I know better now." },
     { id = "fr_troll", when = { race = "Troll" }, text = "A friend, and a good one. You make me laugh when nothing else does, and that's worth more than gold." },
-    { id = "fr_scourge", when = { race = "Scourge" }, text = "A friend, dead or not. I stopped caring about that a long while ago, and I'm glad I did." },
+    { id = "fr_scourge", when = { race = "Scourge", ["not"] = { npcRace = "Scourge" } }, text = "A friend, dead or not. I stopped caring about that a long while ago, and I'm glad I did." },
     { id = "fr_rog", when = { class = "ROGUE" }, text = "A friend, and a dangerous one to have. Still, I'd sooner have you on my side than anybody's." },
     { id = "fr_war", when = { class = "WARRIOR" }, text = "A friend and a shield both. I'd stand behind you in any fight and never once worry." },
     { id = "fr_wlk", when = { class = "WARLOCK" }, text = "A friend, whatever company you keep inside that little circle of yours. I've decided not to ask." },
@@ -1351,10 +1376,10 @@ P:Generic { id = "fondness", topics = {
     { id = "nt3", text = "I still talk to someone I lost, some nights, as if they were sitting across the table. Foolish, I know." },
     { id = "nt4", text = "I don't believe half of what I'm told to believe. I just keep my mouth shut and do my work." },
     { id = "nt5", text = "I had a chance to leave all this behind, once. I stayed, and I've never been sure it was right." },
-    { id = "nt_scourge", when = { race = "Scourge" }, text = "I'm afraid of your kind, a little, even of you. I've never said that aloud, and I'm ashamed of it." },
-    { id = "nt_orc", when = { race = "Orc" }, text = "When I was young, I was taught that your people were monsters. Knowing you has made me ashamed of that." },
-    { id = "nt_human", when = { race = "Human" }, text = "I used to envy humans, how quickly you live and how much you squeeze into it. I still do, a little." },
-    { id = "nt_ne", when = { race = "NightElf" }, text = "I've always been a little in awe of your people, all those centuries behind your eyes. You make me feel very young." },
+    { id = "nt_scourge", when = { race = "Scourge", ["not"] = { npcRace = "Scourge" } }, text = "I'm afraid of your kind, a little, even of you. I've never said that aloud, and I'm ashamed of it." },
+    { id = "nt_orc", when = { race = "Orc", ["not"] = { npcRace = "Orc" } }, text = "When I was young, I was taught that your people were monsters. Knowing you has made me ashamed of that." },
+    { id = "nt_human", when = { race = "Human", ["not"] = { npcRace = "Human" } }, text = "I used to envy humans, how quickly you live and how much you squeeze into it. I still do, a little." },
+    { id = "nt_ne", when = { race = "NightElf", ["not"] = { npcRace = "NightElf" } }, text = "I've always been a little in awe of your people, all those centuries behind your eyes. You make me feel very young." },
     { id = "nt6", text = "I can't read. I've hidden it for years, nodding along at the notices on the board, and you're the first to know." },
     { id = "nt7", text = "I had a sister who ran off to be a soldier. I never wrote to her, and now I don't know where I'd send it." },
     { id = "nt8", text = "When I was young I stole a loaf from a widow. She saw me and let me go, and I've thought of her every day since." },
@@ -1371,7 +1396,7 @@ P:Generic { id = "fondness", topics = {
     { id = "nt_tauren", when = { race = "Tauren" }, text = "I once watched one of your people sing to a dying kodo until it passed. I wept like a child, and I've never told a soul." },
     { id = "nt_gnome", when = { race = "Gnome" }, text = "I've always envied your people's cleverness. I built a clockwork bird once, and it caught fire on the first wind." },
     { id = "nt_dwarf", when = { race = "Dwarf" }, text = "I've never been able to hold my ale. Don't tell anyone, {name}, and certainly not your kin." },
-    { id = "nt_troll", when = { race = "Troll" }, text = "I used to be frightened of trolls, the whole lot of you. Knowing you cured me of it, and I've never said so." },
+    { id = "nt_troll", when = { race = "Troll", ["not"] = { npcRace = "Troll" } }, text = "I used to be frightened of trolls, the whole lot of you. Knowing you cured me of it, and I've never said so." },
     { id = "nt_high", when = { minLevel = 50 }, text = "I tell everyone I'm not afraid of what's in the Plaguelands. I'm terrified, and I'm glad it's you going and not me." },
     { id = "nt_low", when = { maxLevel = 15 }, text = "You remind me of myself at your age, before I learned to be afraid of everything. Don't learn it too quickly." },
   },
@@ -1936,11 +1961,14 @@ P:Pool { id = "fondness_militia", role = "militia", askOnly = true, topics = {
 local cityRoles = { "guard", "citizen", "vendor", "blacksmith", "auctioneer", "banker", "trainer",
   "innkeeper", "flightmaster", "stablemaster", "worker", "soldier", "priest", "militia",
   "noble", "scholar", "questgiver", "farmer" }
-local function cityFondness(id, zone, priority, build)
+local function cityFondness(id, zone, priority, build, race)
   for _, role in ipairs(cityRoles) do
     local topics = build()
     for _, list in pairs(topics) do
-      for _, line in ipairs(list) do line.priority = line.priority or priority end
+      for _, line in ipairs(list) do
+        line.priority = line.priority or priority
+        if race then notRace(line, race) end
+      end
     end
     P:Pool { id = "fondness_" .. id .. "_" .. role, role = role, zone = zone, askOnly = true, topics = topics }
   end
@@ -1985,7 +2013,7 @@ cityFondness("orgrimmar", "Orgrimmar", -20, function() return {
     { id = "n_org1", text = "I remember the rage of the old Horde, and how good it felt. That is what shames me most, even now." },
     { id = "n_org2", text = "I wept when we left the camps, and not from joy. I had never seen the sky so wide, and it frightened me." },
   },
-} end)
+} end, "Orc")
 
 cityFondness("thunderbluff", "Thunder Bluff", -20, function() return {
   regard = {
@@ -2026,7 +2054,7 @@ cityFondness("thunderbluff", "Thunder Bluff", -20, function() return {
     { id = "n_tb1", text = "When I was young I longed to leave Mulgore and see the sea, and I was ashamed of it. I still dream of the waves." },
     { id = "n_tb2", text = "I once lost a whole herd to a storm because I was too proud to turn back. The Earth Mother forgave me long before I forgave myself." },
   },
-} end)
+} end, "Tauren")
 
 cityFondness("undercity", "Undercity", -20, function() return {
   regard = {
@@ -2067,7 +2095,7 @@ cityFondness("undercity", "Undercity", -20, function() return {
     { id = "n_uc1", text = "I still remember the taste of bread, warm from my mother's oven. I'd give a great deal for one more bite." },
     { id = "n_uc2", text = "When I first woke, I was glad my wife hadn't risen with me. Then I wondered where she'd gone, and I've wondered ever since." },
   },
-} end)
+} end, "Scourge")
 
 cityFondness("ironforge", "Ironforge", -20, function() return {
   regard = {
@@ -2108,7 +2136,7 @@ cityFondness("ironforge", "Ironforge", -20, function() return {
     { id = "n_if1", text = "I'm afraid of the deep places. A dwarf afraid of tunnels, can ye credit it? I've never told a soul." },
     { id = "n_if2", text = "When I was a wee bairn I wanted to be a Wildhammer and ride gryphons in the open air. My da would've skinned me." },
   },
-} end)
+} end, "Dwarf")
 
 local function tinker() return { subzone = "Tinker Town" } end
 cityFondness("tinkertown", "Ironforge", -20, function() return {
@@ -2150,7 +2178,7 @@ cityFondness("tinkertown", "Ironforge", -20, function() return {
     { id = "n_tt1", when = tinker(), text = "I left someone behind in Gnomeregan when the radiation came, and I've told everyone I didn't know them. I did." },
     { id = "n_tt2", when = tinker(), text = "Sometimes I don't understand my own blueprints, so I just nod and keep tinkering and hope nobody asks." },
   },
-} end)
+} end, "Gnome")
 
 cityFondness("darnassus", "Darnassus", -20, function() return {
   regard = {
@@ -2191,7 +2219,7 @@ cityFondness("darnassus", "Darnassus", -20, function() return {
     { id = "n_dn1", text = "I fought in the War of the Ancients, and I was afraid every moment of it. Ten thousand years, and I have never said so aloud." },
     { id = "n_dn2", text = "Some nights I envy the Highborne their magic, and then I hate myself for it until dawn." },
   },
-} end)
+} end, "NightElf")
 
 cityFondness("stormwind", "Stormwind City", -20, function() return {
   regard = {
@@ -2232,7 +2260,7 @@ cityFondness("stormwind", "Stormwind City", -20, function() return {
     { id = "n_sw1", text = "I lost my brother in the Second War, and I've never once visited his grave. I tell folk it's too far, but I'm only afraid." },
     { id = "n_sw2", text = "I've never been past Goldshire. I talk as though I've seen the world, but this city's all I know." },
   },
-} end)
+} end, "Human")
 
 local function senjin() return { subzone = { "Sen'jin Village", "Echo Isles", "Darkspear Strand" } } end
 cityFondness("senjin", "Durotar", -35, function() return {
@@ -2274,4 +2302,4 @@ cityFondness("senjin", "Durotar", -35, function() return {
     { id = "n_sj1", when = senjin(), text = "I been scared of de sea ever since de witch's storm, and I still be. A troll from de islands who hates boats, can you believe it?" },
     { id = "n_sj2", when = senjin(), text = "I almost followed Zalazane once, back before he went mad. He talked so pretty, and I wanted to believe him." },
   },
-} end)
+} end, "Troll")

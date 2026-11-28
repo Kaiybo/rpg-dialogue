@@ -129,7 +129,7 @@ P:NPC {
     },
     xcl_sm = {
       big = true,
-      lines = { { id = "xcl_sm_default", text = "Good, because every crusader who dies in Tirisfal is one fewer to stiffen Southshore's flank. The Crusade likes to think it stands apart from the Alliance, but a human with a torch is a human with a torch, and my deathguards don't stop to ask which banner it marches under." } },
+      lines = { { id = "xcl_sm_default", text = "Good, because every crusader who dies in Tirisfal is one fewer to stiffen Southshore's flank. The Crusade likes to think it stands apart from the Alliance, but a human with a torch is a human with a torch, and my Deathguards don't stop to ask which banner it marches under." } },
       choices = {
         { text = "They were fanatics, but they fought bravely. I'll grant them that.", next = "BACK", reply = "Brave, yes, in the way a rabid hound is brave. Grant them whatever you like, so long as you also grant them a grave.", fx = { align = { honor = 1 } } },
         { text = "Their bravery doesn't matter. They died, and that's all I wanted.", next = "BACK", reply = "Good, because that is the only thing about them that matters to me. Every one buried is a torch that will never reach the Mill.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -476,9 +476,9 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "I think you are useful to the front, which is the only measure I keep. You measure well, and I have noted it." },
-      { id = "rg_earned", when = { fondness = "earned" }, text = "You have taken fields from Southshore for the Dark Lady and come back to report it. That is more than most of my deathguards manage in a season." },
+      { id = "rg_earned", when = { fondness = "earned" }, text = "You have taken fields from Southshore for the Dark Lady and come back to report it. That is more than most of my Deathguards manage in a season." },
       { id = "rg_scourge", when = { race = "Scourge" }, text = "You were taken by the Lich King as I was, and you came back as I did, and now you serve the Dark Lady's front. I do not need to know more of you than that." },
-      { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders and you do not argue them in front of the deathguards. That is discipline, and I value it above courage." },
+      { id = "rg_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You follow orders and you do not argue them in front of the Deathguards. That is discipline, and I value it above courage." },
       { id = "rg_al_light", when = { alignment = { axis = "light", max = -30 } }, text = "You do not shy from the Society's work or the dark that comes with it. The squeamish do not last in Tarren Mill, and you are not squeamish." },
     },
     confide = {
@@ -486,7 +486,7 @@ P:NPC {
       { id = "cf_2", text = "I was a quartermaster's daughter in Tarren Mill before the plague. I know which cellars still hold dry grain and which wells were poisoned before the Society ever arrived." },
     },
     trust = {
-      { id = "tr_1", text = "Trust Apothecary Lydon's work, and never his hospitality. Trust the deathguards on the ridge, because they have nowhere else to go." },
+      { id = "tr_1", text = "Trust Apothecary Lydon's work, and never his hospitality. Trust the Deathguards on the ridge, because they have nowhere else to go." },
       { id = "tr_2", text = "Trust Varimathras's orders, because they come from the Dark Lady through him. Trust your own count of the dead more than anyone's report." },
     },
     watchout = {
@@ -512,7 +512,7 @@ P:NPC {
       { id = "fr_al_order", when = { alignment = { axis = "order", min = 30 } }, text = "You hold the line, keep your word and follow orders without needing them explained. I call that a comrade, which is better than a friend." },
     },
     never_told = {
-      { id = "nt_1", text = "I watched my own mill burn while I still had a mind, before the Scourge took me. I have never told the deathguards that Tarren Mill was my home, because they would wonder why I am so patient with it." },
+      { id = "nt_1", text = "I watched my own mill burn while I still had a mind, before the Scourge took me. I have never told the Deathguards that Tarren Mill was my home, because they would wonder why I am so patient with it." },
       { id = "nt_2", text = "I knew Marshal Redpath, before. He bought grain from my father, and he was kind to me once at a harvest fair, and I think of it when I plan his town's fall." },
     },
     _gated = {
@@ -536,7 +536,7 @@ P:NPC {
     grievance = {
       { id = "gv_1", text = "You have been of little use to the Dark Lady's front, and I measure everyone by that. You measure poorly." },
       { id = "gv_prej", when = { grudge = "prejudice" }, text = "The living Horde flinch when they see us, and you flinched. I return the courtesy." },
-      { id = "gv_enemy", when = { grudge = "enemy" }, text = "You wear the Alliance's colours in Tarren Mill, and my deathguards have long memories. I am restraining them, for now." },
+      { id = "gv_enemy", when = { grudge = "enemy" }, text = "You wear the Alliance's colours in Tarren Mill, and my Deathguards have long memories. I am restraining them, for now." },
     },
     amends = {
       { id = "am_1", text = "Go to Southshore and do the Dark Lady's work. Results are all I count." },
@@ -858,7 +858,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Then you'll appreciate that I'm doing in a hut what Dalaran did in towers, only with less funding and more fumes. Don't tell me what the city looked like when you left it; I'd rather not have to feel anything about it." } },
       choices = {
-        { text = "I won't mention them.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "I won't mention it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "What are you working on?", next = "work" },
       },
     },
@@ -903,7 +903,7 @@ P:NPC {
     { id = "g_xbrill", when = { origin = "forsaken_brill_farmer" }, text = "You look out at the fields the way a farmer does, Brill-born, I'd guess. The farms below the Mill grew much the same before the plague, and now the living fight us for every furrow." },
     { id = "g_home", when = { homeInn = { "Tarren Mill" } }, text = "Back at the Mill, then. Your bed's where you left it, and nobody's slept in it, since nobody here sleeps." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and your bed's not been touched, since nobody here sleeps. Do lie in it, if only so it remembers what it's for." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "One of the deathguards came in nearly cheerful after a word with you, which I didn't think was possible any more. Whatever you said, do say it again." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "One of the Deathguards came in nearly cheerful after a word with you, which I didn't think was possible any more. Whatever you said, do say it again." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone at the Mill's in a black mood over something you said. I'd sit near the door tonight, though the dead are patient, so it may keep." },
   },
 

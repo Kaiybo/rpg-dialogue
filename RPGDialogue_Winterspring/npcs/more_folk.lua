@@ -1019,10 +1019,10 @@ P:NPC {
     },
     world_rivern = {
       lines = {
-        { id = "wr_default", text = "No, she hasn't, and she'll tell you about the cave and the cubs if you let her, and she's right to grieve it. But Jaron eats at my brazier every evening and toasts my broth as if it were Ironforge ale, and I can't make myself think of him as a fire waiting to happen." },
+        { id = "wr_default", text = "No, he hasn't, and he'll tell you about the cave and the cubs if you let him, and he's right to grieve it. But Jaron eats at my brazier every evening and toasts my broth as if it were Ironforge ale, and I can't make myself think of him as a fire waiting to happen." },
       },
       choices = {
-        { text = "Grief makes people judge whole races.", next = "BACK", reply = "It does, and I try not to blame her for it. I only bring her a bowl and talk about something else.", fx = { affinity = 1 } },
+        { text = "Grief makes people judge whole races.", next = "BACK", reply = "It does, and I try not to blame him for it. I only bring him a bowl and talk about something else.", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
       },
     },

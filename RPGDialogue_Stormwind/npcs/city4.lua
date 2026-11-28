@@ -448,8 +448,8 @@ P:NPC {
       { id = "am_prej", when = { grudge = "prejudice" }, text = "Fight for Westfall or Redridge, and let the men there see your craft on their side. I'll believe it when they write to me." },
     },
     spite = {
-      { id = "sp1", text = "I think you're the sort of soldier who gets his whole squad killed and lives to tell the tale. I've written too many letters to widows because of men like you." },
-      { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think warlock fire killed better men than you will ever be. I'll keep my courtesy, but not my respect." },
+      { id = "sp1", text = "I think you're the sort of soldier who gets {g:his|her} whole squad killed and lives to tell the tale. I've written too many letters to widows because of soldiers like you." },
+      { id = "sp_prej", when = { grudge = { worst = "prejudice" } }, text = "I think warlock fire killed better soldiers than you will ever be. I'll keep my courtesy, but not my respect." },
     },
     _gated = {
       { id = "gt1", text = "That's not something I discuss with every traveller who rides through my gate. Come back when I know you better, and I may." },
@@ -545,7 +545,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Sometimes we need a distraction, pal, and nobody's more distracting than a big guy yellin' in a courtyard, and you come cheaper than a barrel of blasting powder. While you're gettin' stabbed at the front, Renzik's people slip in the back, and everybody wins except the guy who was guardin' the back." } },
+      lines = { { id = "xwarcl_default", text = "Sometimes we need a distraction, pal, and nobody's more distracting than somebody big yellin' in a courtyard, and you come cheaper than a barrel of blasting powder. While you're gettin' stabbed at the front, Renzik's people slip in the back, and everybody wins except the guy who was guardin' the back." } },
       choices = {
         { text = "I'll make the noise, if it gets the job done for the kingdom.", next = "BACK", reply = "There ya go, pal! Loud and patriotic, that's what Renzik likes. It's the cheapest kind of brave.", fx = { align = { order = 1 } } },
         { text = "I'm nobody's distraction. Find someone else to get stabbed.", next = "BACK", reply = "Fair enough, but you ain't gettin' stabbed, pal, that's the point. You're just gettin' looked at, real hard.", fx = { align = { order = -1 } } },
