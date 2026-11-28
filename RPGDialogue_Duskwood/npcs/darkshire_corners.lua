@@ -75,7 +75,7 @@ P:NPC {
       },
     },
     mi_back = {
-      lines = { { id = "mib_default", text = "Some do, ragged and wide-eyed, and the first thing they ask for is a lamp. Sven Yorgen's the one who still won't come in, out in his camp by the ruined farm, and I've given up shouting at him to try." } },
+      lines = { { id = "mib_default", text = "Some do, ragged and wide-eyed, and the first thing they ask for is a lamp. Sven Yorgen's the one who still won't come in, out in his camp by the western river, and I've given up shouting at him to try." } },
       choices = { { text = "Something else.", next = "BACK", fx = { learn = { "sven_yorgen" } } } },
     },
     curfew = {
@@ -84,7 +84,7 @@ P:NPC {
     },
 
     watch = {
-      lines = { { id = "wa_default", text = "Commander Althea Ebonlocke runs the Night Watch, and her father Lord Ello sits on the council, so between them they've got the town and the road both in hand. Most of the Watch are farmers' sons with a borrowed spear, mind you, and they know it." } },
+      lines = { { id = "wa_default", text = "Commander Althea Ebonlocke runs the Night Watch, and her kinsman Lord Ello sits on the council, so between them they've got the town and the road both in hand. Most of the Watch are farmers' sons with a borrowed spear, mind you, and they know it." } },
       choices = {
         { text = "Farmers with spears won't hold against the dead.", next = "wa_odds" },
         { text = "What do the Watch need most?", next = "wa_need" },

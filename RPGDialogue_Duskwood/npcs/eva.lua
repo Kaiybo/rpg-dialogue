@@ -121,7 +121,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That he walks into the dark carrying his own light, and that the light flickers whenever he is tempted to show mercy. The cards don't say whether he should, child, only that he will have to choose." } },
+      lines = { { id = "xapala_default", text = "That {g:he|she} walks into the dark carrying {his} own light, and that the light flickers whenever {g:he|she} is tempted to show mercy. The cards don't say whether he should, child, only that he will have to choose." } },
       choices = {
         { text = "Then I'll choose mercy, whenever I can.", next = "BACK", reply = "Mercy will cost you, child, and you'll pay it gladly or you'll pay it bitterly. The cards will be watching which.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Justice comes first. Mercy is for those who earn it.", next = "BACK", reply = "That is the road most paladins take, and it is a straight one. Mind it doesn't run straight past someone who needed you.", fx = { align = { light = -1 } } },
@@ -180,7 +180,7 @@ P:NPC {
       lines = {
         { id = "h_hu", when = { race = "Human" },
           text = "Human fortunes are the easiest to read and the hardest to tell, because the cards always say the same thing and nobody ever listens." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. The cards turned up the Knight this morning, and I wondered which way he would be facing when he came in." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. The cards turned up the Knight this morning, and I wondered which way {g:he|she} would be facing when {g:he|she} came in." },
         { id = "h_druidx", when = { class = "DRUID" },
           text = "The wood speaks to you too, then. It has been screaming for years, druid, and few enough have ears to hear it." },
         { id = "h_default", text = "I am Madame Eva, and I follow the old arts. I read what the cards say and what the stars refuse to, and while horrors wait in the night here, I simply know their names." },

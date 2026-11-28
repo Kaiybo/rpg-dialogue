@@ -1677,7 +1677,7 @@ P:NPC {
         { id = "xlk_default", text = "I would use anyone who knows the enemy's face, and you know it better than the soldiers on this wall. Whether that makes you a weapon or a warning, I haven't decided, and I'm not certain you have either." },
       },
       choices = {
-        { text = "A weapon. Point me south.", next = "BACK", reply = "A weapon who points himself, then. Go south, and come back with the cult's names.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "A weapon. Point me south.", next = "BACK", reply = "A weapon who points {g:himself|herself}, then. Go south, and come back with the cult's names.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "A warning. I know what it costs.", next = "BACK", reply = "Then you understand the price better than most, and I'll trust you more for it. A warning carried wisely is worth an army.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Which enemy do you mean?", next = "legion" },
       },
@@ -2063,7 +2063,7 @@ P:NPC {
     },
     k_rogue = {
       lines = {
-        { id = "xro_default", text = "Steal it back! Now there's a lad or lass after my own heart, though I'd no' call it stealin' when it was mine tae begin wi'. The Dark Irons keep it in their camp like it's treasure, which, tae be fair, it is." },
+        { id = "xro_default", text = "Steal it back! Now there's a {g:lad|lass} after my own heart, though I'd no' call it stealin' when it was mine tae begin wi'. The Dark Irons keep it in their camp like it's treasure, which, tae be fair, it is." },
       },
       choices = {
         { text = "Consider it reclaimed, not stolen.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
@@ -2205,9 +2205,9 @@ P:NPC {
     dd_sharpbeak = {
       lines = {
         { id = "dd_sharpbeak_1",
-          text = "Every gryphon master between Aerie Peak and Nethergarde knows it. He was the Wildhammer's finest, and the Dark Irons took him for some foul purpose of their own, and the Aerie's been sending letters asking after him for longer than I'd like to say." },
+          text = "Every gryphon master between Aerie Peak and Nethergarde knows it. He's Swiftwind and Keenclaw's chick, the pride of the Aerie, and the Vilebranch took him for some foul purpose of their own, and the Aerie's been sending letters asking after him for longer than I'd like to say." },
         { id = "dd_sharpbeak_2",
-          text = "A gryphon that's been caged doesn't always fly right again, mind. But he'll be home, among his own kind, and that's more than most creatures get out of the Dark Irons." },
+          text = "A gryphon that's been caged doesn't always fly right again, mind. But he'll be home, among his own kind, and that's more than most creatures get out of the Vilebranch." },
       },
       choices = {
         { text = "He deserved to fly free. I'd do it again.", next = "BACK", fx = { align = { light = 1 } } },
@@ -2218,7 +2218,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_sharpbeak", tags = { "news" }, when = { questDone = TODO_QUEST("Saving Sharpbeak") },
-          text = "Thadius tells me you got Sharpbeak out of the Dark Iron cage and sent him home to the Hinterlands. I've had a bird in a cage once, and I cried for a week when I got her back, so you have my thanks for that one." },
+          text = "Thadius tells me you got Sharpbeak out of the Vilebranch cage and sent him home to the Hinterlands. I've had a bird in a cage once, and I cried for a week when I got her back, so you have my thanks for that one." },
         { id = "h_dd_fall", when = { deathCause = "falling" },
           text = "I hear you came down from a height somewhere without wings to break it. My birds have been flying in this wind for years, so next time, let one of them do the falling for you." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "A rogue. Stay clear of the roost if you can't help creeping, because a gryphon that hears someone sneak up behind it will bite first and think about it afterward." },

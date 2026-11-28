@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Defias, using my barn to hide stolen goods, and they've made themselves very comfortable there. My wife planted the garden behind it, and I'd like to see it again before I die, even if nothing grows." } },
       choices = {
         { text = "I'll clear them out and give you back your farm, Sven.", next = "BACK", reply = "Do that, and I'll stand in my wife's garden one more time and tell her it's ours again. That's all I want from this life.", fx = { align = { order = 1 } } },
-        { text = "Your farm's lost. Find somewhere new to live.", next = "BACK", reply = "Somewhere new, he says, as if I could plant my memories somewhere else. No, I'll stay here till I'm dust.", fx = { align = { order = -1 } } },
+        { text = "Your farm's lost. Find somewhere new to live.", next = "BACK", reply = "Somewhere new, you say, as if I could plant my memories somewhere else. No, I'll stay here till I'm dust.", fx = { align = { order = -1 } } },
         { text = "Something else, Sven.", next = "BACK" },
       },
     },

@@ -280,7 +280,7 @@ P:NPC {
     },
 
     althea = {
-      lines = { { id = "al_default", text = "Commander Ebonlocke's the best soldier in Duskwood, and harder on herself than on any of us. Her father's the mayor, and they don't agree on much, so we try to stay out of the way when they're in the same room." } },
+      lines = { { id = "al_default", text = "Commander Ebonlocke's the best soldier in Duskwood, and harder on herself than on any of us. Her kinsman's the mayor, and they don't agree on much, so we try to stay out of the way when they're in the same room." } },
       choices = { { text = "Something else.", next = "BACK", fx = { learn = { "night_watch" } } } },
     },
     e3_fire = {

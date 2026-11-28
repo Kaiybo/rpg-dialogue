@@ -410,7 +410,7 @@ P:NPC {
     },
     confide = {
       { id = "cf_1", text = "The Scarlet Raven was my father's, and before that it was a coaching house on the Brightwood road. There's a painted sign in the cellar from those days, and some nights I go down and look at it." },
-      { id = "cf_2", text = "Haggard and I spent a whole year on the Mistmantle murders, and we came close, closer than the records show. The pages wouldn't match, and without them we had nothing a magistrate would hear." },
+      { id = "cf_2", text = "Haggard and I spent a whole season on the Mistmantle murders, and we came close, closer than the records show. The pages wouldn't match, and without them we had nothing a magistrate would hear." },
       { id = "cf_3", text = "Grual's stew is half of what keeps this town going, and he's never once had all the proper ingredients. Don't ask what's in it, friend; it's better that way, for both of us." },
     },
     trust = {

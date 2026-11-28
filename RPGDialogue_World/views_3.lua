@@ -191,8 +191,8 @@ P:Views { topic = "stonewrought_dam", views = {
 
 P:Views { topic = "teldrassil", views = {
   { id = "home", when = { race = "NightElf" }, text = "Teldrassil is home now, though it was never blessed like Nordrassil.", fx = { align = { order = 1 }, opinion = { teldrassil = "home" }, trait = { honest = 1 } }, replies = {
-    { id = "a", text = "Many of us feel it and few will say it aloud. The Archdruid is sure of his work, and I pray that he is right.", fx = { affinity = 1 } },
-    { id = "b", text = "Home is where our people are, and they are there. The rest is in Elune's keeping." },
+    { id = "a", text = "Many of your people feel it and few will say it aloud. The Archdruid is sure of his work, and I pray that he is right.", fx = { affinity = 1 } },
+    { id = "b", text = "Home is where your people are, and they are there. The rest is in Elune's keeping." },
   } },
   { id = "scorn", when = { faction = "Horde" }, text = "Elves up a tree while their forest burns below. Fitting, somehow.", fx = { opinion = { teldrassil = "scorn" }, trait = { witty = 1 } }, replies = {
     { id = "a", text = "Ha! Don't let a Sentinel hear you say it, though. They shoot straighter when they're angry." },
@@ -380,7 +380,7 @@ P:Views { topic = "plague_cauldrons", views = {
 P:Views { topic = "andorhal", views = {
   { id = "forsaken", when = { race = "Scourge" }, text = "Andorhal belongs to the Dark Lady now, if we can hold it.", fx = { opinion = { andorhal = "claim" }, trait = { proud = 1 }, align = { order = 1 } }, replies = {
     { id = "a", text = "If is the word. The Scourge hold the streets, the Alliance holds the road, and the Bulwark is a long way back." },
-    { id = "b", text = "Some of us lived there, once. I'd like it back too, though I'm not sure what I'd do with it now." },
+    { id = "b", text = "Some of your people lived there, once. I can see why you'd want it back, though I'm not sure what anyone would do with it now." },
   } },
   { id = "reclaim", when = { faction = "Alliance" }, text = "Lordaeron will take it back, street by street.", fx = { opinion = { andorhal = "reclaim" }, trait = { brave = 1 }, align = { honor = 1 } }, replies = {
     { id = "a", text = "They tell themselves that every morning at Chillwind Camp. It's easy to say and bloody to do, but somebody has to start.", fx = { affinity = 1 } },
@@ -516,7 +516,7 @@ P:Views { topic = "firegut", views = {
 
 P:Views { topic = "dark_portal", views = {
   { id = "orc", when = { race = "Orc" }, text = "My people came through that gate, and it still means something to me.", fx = { opinion = { dark_portal = "remember" }, trait = { honest = 1 } }, replies = {
-    { id = "a", text = "Nor should you. It's where your people's story here begins, for good and ill, and it's honest to say so." },
+    { id = "a", text = "And so it should. It's where your people's story here begins, for good and ill, and it's honest to say so." },
     { id = "b", text = "A lot of people would sooner forget it, and a lot of people never will. Stand there long enough and you'll feel both." },
   } },
   { id = "smash", text = "That gate let the Horde into this world. I'd see it smashed.", fx = { opinion = { dark_portal = "hate" }, trait = { stern = 1 }, align = { order = 1 } }, replies = {

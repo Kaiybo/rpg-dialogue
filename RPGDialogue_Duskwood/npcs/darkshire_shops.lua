@@ -707,7 +707,7 @@ P:NPC {
       },
     },
     stopped = {
-      lines = { { id = "s_default", fx = { learn = { "worgen" } }, text = "There was a good mine south-east of here, past the Rotting Orchard, and one season the worgen made their den in it. We lost good men in that mine. Folk call it Roland's Doom now, and nobody's gone back down since." } },
+      lines = { { id = "s_default", fx = { learn = { "worgen" } }, text = "There was a good mine south-west of here, past the Rotting Orchard, and one season the worgen made their den in it. We lost good men in that mine. Folk call it Roland's Doom now, and nobody's gone back down since." } },
       choices = {
         { text = "What drew the worgen there?", next = "stopped_why" },
         { text = "Something else.", next = "BACK" },
@@ -1171,7 +1171,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Never once. I keep coming back. Your spirits might give me an answer the council won't." } },
       choices = {
         { text = "Keep asking, Hogan. They'll have to answer you eventually.", next = "BACK", reply = "I will, as long as I have breath. Someone has to.", fx = { align = { order = 1 } } },
-        { text = "Stop waiting on the council. Act yourself.", next = "BACK", reply = "With what? A pitchfork and a dog? I'll keep asking.", fx = { align = { order = -1 } } },
+        { text = "Stop waiting on the council. Act yourself.", next = "BACK", reply = "With what? A pitchfork and a pair of bad knees? I'll keep asking.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1253,7 +1253,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "dd_dead_hogan", when = { killed = { name = "Skeletal", min = 50 } },
-          text = "The council still hasn't answered me, but somebody's been doing something about the dead, and I hear it's you. You've done more in a month than the Town Hall has done in a year of my standing here." },
+          text = "The council still hasn't answered me, but somebody's been doing something about the dead, and I hear it's you. You've done more in a month than the Town Hall has done in all my mornings standing here." },
 
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. The council says pray, and I've prayed, and the dead still walk past my fence, so tell me what I'm doing wrong." },
         { id = "h_default", text = "Hogan Ference, and I've been coming to this hall every morning for a month to ask the council one question, which is what they mean to do about the undead. I'll keep coming until somebody gives me an answer." },
@@ -1299,7 +1299,7 @@ P:NPC {
       big = true,
       lines = { { id = "cc_default", text = "Then what they can isn't enough, and someone should say so. I'm not asking for miracles, only for the council to stop waiting and spend what coin we have on swords instead of letters." } },
       choices = {
-        { text = "The council must follow proper channels. Be patient.", next = "BACK", reply = "I've been patient for a year. I'll keep being patient, I suppose.", fx = { align = { order = 1 } } },
+        { text = "The council must follow proper channels. Be patient.", next = "BACK", reply = "I've been patient every morning for a month. I'll keep being patient, I suppose.", fx = { align = { order = 1 } } },
         { text = "You're right. Stop writing and start fighting.", next = "BACK", reply = "That's what I've been saying, and nobody listens. Thank you.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1449,9 +1449,9 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Once, pal, a carved bow a sailor swore came off a sentinel, and I flipped it to a Stormwind lordling inside the hour at three times what I paid. I didn't ask how the sailor got it, and I'm bettin' you'd rather I didn't find out." } },
+      lines = { { id = "xdruid_default", text = "Once, pal, a carved bow a sailor swore came off a Sentinel, and I flipped it to a Stormwind lordling inside the hour at three times what I paid. I didn't ask how the sailor got it, and I'm bettin' you'd rather I didn't find out." } },
       choices = {
-        { text = "Stolen goods should go back where they belong.", next = "BACK", reply = "Back where? The sentinel's not askin', pal, and the lordling's happy. Everybody wins.", fx = { align = { honor = 1 } } },
+        { text = "Stolen goods should go back where they belong.", next = "BACK", reply = "Back where? The Sentinel's not askin', pal, and the lordling's happy. Everybody wins.", fx = { align = { honor = 1 } } },
         { text = "A bow's a bow. Whoever pays for it owns it.", next = "BACK", reply = "Exactly, pal, you get it! Business is business, and the bow don't care whose shoulder it's on.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
