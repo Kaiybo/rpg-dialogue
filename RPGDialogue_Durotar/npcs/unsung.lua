@@ -1367,7 +1367,7 @@ P:NPC {
     xorig_bwon = {
       lines = { { id = "xbw_default", text = "Then you carry a heavy song, mon, and I hear you at the fires some nights when the wind come in off the sea. My brother fell on those isles when Zalazane turned, so if you ever have a verse to spare, would you sing his name for me?" } },
       choices = {
-        { text = "Healing serves de whole Horde.", next = "BACK", reply = "Every one of dem, mon, orc an' troll an' tauren alike. A wound don't ask which tribe it be in.", fx = { align = { light = 1 } } },
+        { text = "Healing serves the whole Horde.", next = "BACK", reply = "Every one of dem, mon, orc an' troll an' tauren alike. A wound don't ask which tribe it be in.", fx = { align = { light = 1 } } },
         { text = "Healers should only help their own.", next = "BACK", reply = "Den you not understand de Light, mon.", fx = { align = { light = -1 } } },
         { text = "I'll sing it tonight, Tai'jin.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Bwonsamdi already knows his name, Tai'jin.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -1470,7 +1470,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Everything that should not work, interest me. The Light should burn you and it answer you, the same way the elves say a troll should not bend the arcane, and I do. Strange things prove the world be bigger than the rules." } },
       choices = {
         { text = "The Light has its own rules. I keep them.", next = "BACK", reply = "Then you be wiser than most, mon. Un'Thuwa only wish the Light's rules came with the arcane too.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Rules are for those who need them, mon.", next = "BACK", reply = "Ha! That be my kind of thinking, mon. But even I keep a few rules.", fx = { align = { order = -1 } } },
+        { text = "Rules are for those who need them.", next = "BACK", reply = "Ha! That be my kind of thinking, mon. But even I keep a few rules.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

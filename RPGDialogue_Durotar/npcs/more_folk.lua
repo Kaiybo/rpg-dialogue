@@ -2113,7 +2113,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "hr_default", text = "De hunter's road, mon, starts right here in de dust, with a bow you can barely pull and a beast you don't have yet. I can walk you the first stretch of it, and then Thotar takes the next, and after that the road be yours." },
-        { id = "hr_note", when = { questActive = TODO_QUEST("Etched Parchment") }, text = "You read de parchment I left for you, so you already know de first lesson: a hunter goes lookin' for what she needs. The rest of the road starts here, mon, so sit." },
+        { id = "hr_note", when = { questActive = TODO_QUEST("Etched Parchment") }, text = "You read de parchment I left for you, so you already know de first lesson: a hunter goes lookin' for what {g:he|she} needs. The rest of the road starts here, mon, so sit." },
         { id = "hr_ten", when = { minLevel = 10 }, text = "You be past my stretch of de road already, mon, and I can see de next one on you. Still, sit and tell me what you learned, because a teacher likes to hear she got somethin' right." },
       },
       again = {
@@ -2141,7 +2141,7 @@ P:NPC {
       lines = { { id = "jrs2_default", text = "Slow be de point, young one. On de islands we hunted with poisoned darts long before any of us saw a bow, and nobody went hungry for bein' patient. The orcs call it sly, and the orcs eat what we bring back." } },
       choices = {
         { text = "Sly or not, the hunter who lives is right.", next = "h_road", reply = "Ha! Now you talk like a Darkspear, mon. Stay alive, and let de poison argue.", fx = { align = { honor = -1 } } },
-        { text = "I'd still rather face the beast and end it clean.", next = "h_road", reply = "Den learn to shoot clean, and use de sting when you can't. A good hunter keeps both in her quiver.", fx = { align = { honor = 1 } } },
+        { text = "I'd still rather face the beast and end it clean.", next = "h_road", reply = "Den learn to shoot clean, and use de sting when you can't. A good hunter keeps both in {g:his|her} quiver.", fx = { align = { honor = 1 } } },
         { text = "Back to the road.", next = "h_road" },
       },
     },
@@ -2279,7 +2279,7 @@ P:NPC {
       },
     },
     m_water = {
-      lines = { { id = "mw_default", text = "Because a mage who cannot feed herself be a burden, and a mage who can feed de whole camp be a friend to everybody. De peons drink mine at midday, and dey stopped scowlin' at me about a week after I started." } },
+      lines = { { id = "mw_default", text = "Because a mage who cannot feed {g:himself|herself} be a burden, and a mage who can feed de whole camp be a friend to everybody. De peons drink mine at midday, and dey stopped scowlin' at me about a week after I started." } },
       choices = {
         { text = "Then I'll share my water with the peons.", next = "m_first", reply = "Den you will have friends in every camp in Durotar before you have a single good spell.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My water is for me. They have a well.", next = "m_first", reply = "Dey do, mon, and it be a long walk away. Remember dat when you be thirsty in de Barrens.", fx = { align = { light = -1 } } },
@@ -2820,8 +2820,8 @@ P:NPC {
         { id = "h_again3", text = "Mm? Ask, I got one hand free." },
       },
       choices = {
-        { text = "Patience is de fisherman's gift.", next = "BACK", reply = "Yes, mon. You understand.", fx = { align = { order = 1 } } },
-        { text = "Fishin's too slow. Spear dem instead.", next = "BACK", reply = "Den go spear, mon. Walk soft.", fx = { align = { order = -1 } } },
+        { text = "Patience is the fisherman's gift.", next = "BACK", reply = "Yes, mon. You understand.", fx = { align = { order = 1 } } },
+        { text = "Fishing's too slow. Spear them instead.", next = "BACK", reply = "Den go spear, mon. Walk soft.", fx = { align = { order = -1 } } },
         { text = "Teach me to fish, Lau'Tiki.", next = "BUSINESS" },
         { text = "What runs in these waters?", next = "catch" },
         { text = "You keep looking out at those islands.", next = "isles" },
@@ -2922,9 +2922,9 @@ P:NPC {
   start = "hello",
   nodes = {
     mi_miao = {
-      lines = { { id = "mi_miao_l", text = "Everything, and she asks for more, because a brewer never has enough. He dances over his pot while it boils, and de potions come out strong, so I don't argue with his methods, mon, even when he knocks over my racks." } },
+      lines = { { id = "mi_miao_l", text = "Everything, and he asks for more, because a brewer never has enough. He dances over his pot while it boils, and de potions come out strong, so I don't argue with his methods, mon, even when he knocks over my racks." } },
       choices = {
-        { text = "Does she pay you for the herbs?", next = "mi_miao2" },
+        { text = "Does he pay you for the herbs?", next = "mi_miao2" },
         { text = "You two seem to get along well.", next = "mi_miao2" },
         { text = "Something else.", next = "BACK" },
       },
@@ -3411,7 +3411,7 @@ P:NPC {
       lines = { { id = "ob3_default", text = "The demons made slaves of our whole people once. Every imp I put on a leash pays back a little of that debt, and the Horde gets a weapon in the bargain, though I know others in this valley don't see it my way." } },
       choices = {
         { text = "Turning their own kind against them is fitting.", next = "BACK", reply = "It is. Hold to that, and hold the leash tighter than you hold the thought.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "A debt paid in demons only grows.", next = "BACK", reply = "Shikrik says that, in nearly those words. I've not found an answer that satisfies him, and I've stopped looking for one.", fx = { align = { light = 1 } } },
+        { text = "A debt paid in demons only grows.", next = "BACK", reply = "Shikrik says that, in nearly those words. I've not found an answer that satisfies her, and I've stopped looking for one.", fx = { align = { light = 1 } } },
         { text = "Back to the grimoires, then.", next = "BACK" },
       },
     },
@@ -3995,7 +3995,7 @@ P:NPC {
     dw_saru2 = {
       lines = { { id = "dw_saru2_l", text = "Much better, and I am not ashamed to say it. He works the great forges in the Valley of Honor, where the heat is enough to melt a lesser orc, and he has forgotten more about steel than I will ever learn." } },
       choices = {
-        { text = "Then I'll go to her when I'm ready.", next = "BACK" },
+        { text = "Then I'll go to him when I'm ready.", next = "BACK" },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -5484,7 +5484,7 @@ P:NPC {
         { id = "h_again3", text = "Ask it! De pot's got a while yet." },
       },
       choices = {
-        { text = "Brewin' healing potions is a fine gift.", next = "BACK", reply = "It be, mon! It save lives.", fx = { align = { light = 1 } } },
+        { text = "Brewing healing potions is a fine gift.", next = "BACK", reply = "It be, mon! It save lives.", fx = { align = { light = 1 } } },
         { text = "Potions are just for the weak.", next = "BACK", reply = "Den don't drink one, mon.", fx = { align = { light = -1 } } },
         { text = "Teach me alchemy.", next = "BUSINESS" },
         { text = "Why do you dance while you brew?", next = "dance" },

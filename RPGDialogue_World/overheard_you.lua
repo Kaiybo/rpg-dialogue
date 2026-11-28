@@ -125,7 +125,7 @@ P:Exchange { id = "ex_you_20", a = { role = "citizen" }, b = { role = "citizen" 
 P:Exchange { id = "ex_you_21", a = { role = "guard" }, b = { role = "guard" }, when = { zone = "Darnassus", race = "Dwarf" },
   lines = {
     { who = "a", text = "Another dwarf on the Craftsmen's Terrace. I fear for the bark of our trees." },
-    { who = "b", text = "This one carries no axe, at least, which is more courtesy than most of them show. Hush, sister, {g:he|she} hears us." },
+    { who = "b", text = "This one carries no axe, at least, which is more courtesy than most of them show. Hush, {g:he|she} hears us." },
   } }
 
 P:Exchange { id = "ex_you_22", a = { role = "citizen" }, b = { role = "citizen" }, when = { zone = "Darnassus", mounted = true },
@@ -274,7 +274,7 @@ P:Exchange { id = "ex_you_45", a = { role = "guard" }, b = { role = "guard" }, w
 
 P:Exchange { id = "ex_you_46", a = { role = "citizen" }, b = { role = "citizen" }, when = { zone = "Elwynn Forest", subzone = "Goldshire", faction = "Alliance", word = "helped" },
   lines = {
-    { who = "a", text = "That's the {class} who cleared the kobolds out of the Fargodeep mine, my husband says." },
+    { who = "a", text = "That's the {class} who cleared the kobolds out of the Fargodeep mine, my neighbour says." },
     { who = "b", text = "Then I'll stop locking my candles away, though I suppose I'll keep them close just in case." },
   } }
 

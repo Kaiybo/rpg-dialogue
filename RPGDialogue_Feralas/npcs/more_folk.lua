@@ -750,7 +750,7 @@ P:NPC {
     },
     alone = {
       lines = {
-        { id = "b_alone_default", text = "Not quite alone, little one. Innkeeper Greul takes half the bread for his tables, and Sheendra Tallgrass trades me salt and spice when the caravans bring her any." },
+        { id = "b_alone_default", text = "Not quite alone, little one. Innkeeper Greul takes half the bread for her tables, and Sheendra Tallgrass trades me salt and spice when the caravans bring her any." },
       },
       choices = {
         { text = "And when they don't?", next = "alone_without" },
@@ -1029,8 +1029,8 @@ P:NPC {
     },
     w7_hard2 = {
       lines = {
-        { id = "w7_hard2_l1", text = "He went north to the ogre ruins with his raptor saying no, and he was right to listen. It came back alone that night, bloody and limping, and it has not stopped watching the north road since." },
-        { id = "w7_hard2_l2", when = { race = "Troll" }, text = "He was one of yours, and he went north into the Gordunni ruins without it. It came back alone. If you know a troll named Zul'mak, tell his family his raptor waits here, and that I feed it well." },
+        { id = "w7_hard2_l1", text = "He went north to the ogre ruins with his raptor saying no, and he should have listened. It came back alone that night, bloody and limping, and it has not stopped watching the north road since." },
+        { id = "w7_hard2_l2", when = { race = "Troll" }, text = "He was one of yours, and he went north into the Gordunni ruins with it. It came back alone. If you know a troll named Zul'mak, tell his family his raptor waits here, and that I feed it well." },
       },
       choices = {
         { text = "That's a sad beast.", next = "BACK", reply = "It is a loyal one. Loyal beasts are always the sad ones." },
@@ -1166,7 +1166,7 @@ P:NPC {
         { id = "h_alliance", when = { faction = "Alliance" },
           text = "You are of the Alliance, and I cannot teach you. Still, the forest belongs to neither of us, so speak if you must." },
         { id = "h_dr_forty", when = { class = "DRUID", faction = "Horde", minLevel = 40, maxLevel = 49 },
-          text = "You have reached the season when a druid begins to give away what she has, as well as use it. Sit under the tree with me, and we will talk about Innervate, and about what the old forest asks of those who come this far." },
+          text = "You have reached the season when a druid begins to give away what {g:he|she} has, as well as use it. Sit under the tree with me, and we will talk about Innervate, and about what the old forest asks of those who come this far." },
         { id = "h_dr_fifty", when = { class = "DRUID", faction = "Horde", minLevel = 50 },
           text = "You walk like a druid who has been to the Dream and back, and Feralas can feel it too; the leaves turned as you came up the path. There is not much left I can teach you, but I can listen, if you have something to tell." },
       },
@@ -2430,7 +2430,7 @@ P:NPC {
       },
     },
     mojache = {
-      lines = { { id = "mojache_d", text = "Krueg Skullsplitter leads us, and he is an orc who listens before he strikes, which is rarer than it ought to be. Shyrka Wolfrunner keeps the wind riders, and Innkeeper Greul keeps everyone else fed, and between them this camp has held against the ogres longer than anyone in Orgrimmar expected." } },
+      lines = { { id = "mojache_d", text = "Krueg Skullsplitter leads us, and he is an orc who listens before he strikes, which is rarer than it ought to be. Shyrka Wolfrunner keeps the beasts, and Innkeeper Greul keeps everyone else fed, and between them this camp has held against the ogres longer than anyone in Orgrimmar expected." } },
       choices = {
         { text = "The ogres trouble you here?", next = "mojache_ogres" },
         { text = "An orc who listens is worth following.", next = "BACK", reply = "He is, and I have told him so, which embarrassed us both." },
@@ -2802,7 +2802,7 @@ P:NPC {
     },
     gather = {
       lines = {
-        { id = "gather_default", text = "Ruw brings the best of it, for she teaches the herb-gatherers and will not have her students sell me bruised stems. Tarhus brings some too, though he picks as if each leaf were a favour." },
+        { id = "gather_default", text = "Ruw brings the best of it, for he teaches the herb-gatherers and will not have his students sell me bruised stems. Tarhus brings some too, though he picks as if each leaf were a favour." },
       },
       choices = {
         { text = "You'd rather he picked more.", next = "gather_more" },
@@ -2887,7 +2887,7 @@ P:NPC {
     advice = { { id = "tp_advice", text = "Smell every herb before you buy it, even from me. A good seller will not be offended." } },
     earth_mother = { { id = "tp_earth_mother", text = "She has put a remedy beside every harm, if we are patient enough to look for it. That is what my craft believes." } },
     thrall = { { id = "tp_b_thrall", text = "The orcs who came with his banners drink my tonics without flinching. I have great respect for a people with stomachs like that." } },
-    rumors = { { id = "tp_b_rumors", text = "Ruw says that a new flower has come up near the ruins east of camp, one that she has no name for. I want to see it, and I am a little afraid to." } },
+    rumors = { { id = "tp_b_rumors", text = "Ruw says that a new flower has come up near the ruins east of camp, one that he has no name for. I want to see it, and I am a little afraid to." } },
     _none = { { id = "tp_none", text = "I cannot say, friend. If it grew in the ground, I might know it." } },
   },
 }

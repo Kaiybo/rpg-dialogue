@@ -443,7 +443,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Every tauren hunter once carried a spear, long before the orcs brought their guns across the sea. A spear keeps a charging beast at arm's length, and a hunter who knows how to use one will stand when others fall." },
+        { id = "xhuntcl_default", text = "Every tauren hunter once carried a spear, long before anyone brought guns to Mulgore. A spear keeps a charging beast at arm's length, and a hunter who knows how to use one will stand when others fall." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Yes, because a spear keeps a charging beast at arm's length. {pet} will thank you for learning it, {class}, since a hunter who can protect a companion is worth following." },
       },
       choices = {
@@ -653,7 +653,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "They did once, when a young druid followed my cousin home from near the Red Rocks and asked her which tree she'd taken. Now I gather only fallen wood along the shore of Stonebull Lake, and I swear the bows draw sweeter for it." } },
+      lines = { { id = "xdruid_default", text = "They did once, when a young druid followed me home from near the Red Rocks and asked me which tree I'd taken. Now I gather only fallen wood along the shore of Stonebull Lake, and I swear the bows draw sweeter for it." } },
       choices = {
         { text = "The druids were right to set limits on the cutting.", next = "BACK", reply = "They were, and I'll admit it now, though I grumbled at the time. The fallen wood makes better bows anyway.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A bowyer knows her wood. She shouldn't need anyone's leave.", next = "BACK", reply = "I thought so too, until the druid showed me what I'd taken. A bowyer who listens makes better bows than one who doesn't.", fx = { align = { order = -1 } } },
@@ -1124,7 +1124,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Because a full belly makes a calm mind, and a calm mind makes good choices. My brother Kah would say fishing does the same, but he's never had to feed a war band." } },
       choices = {
         { text = "Sharing food builds trust.", next = "BACK", reply = "It does, and I've seen enemies become friends over a pot of stew. Two Grimtotem and a Bloodhoof once shared my last bowl, and nobody drew a knife.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "A good meal is just fuel.", next = "BACK", reply = "Fuel, he says, as if the stew in my pot were firewood. Eat it slowly next time, dear, and see if you still think so.", fx = { align = { honor = -1 } } },
+        { text = "A good meal is just fuel.", next = "BACK", reply = "Fuel, {g:he|she} says, as if the stew in my pot were firewood. Eat it slowly next time, dear, and see if you still think so.", fx = { align = { honor = -1 } } },
       },
     },
     xhsham = {

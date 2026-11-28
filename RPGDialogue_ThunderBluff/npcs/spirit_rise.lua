@@ -1383,7 +1383,7 @@ P:NPC {
     },
     x_how2 = {
       lines = {
-        { id = "xh2", text = "Quieter than Undercity, and with better air, though the wind on these bridges will carry off a dead man's hat if he lets it. I have lost two, and I am told one landed in a kodo's water trough." },
+        { id = "xh2", text = "Quieter than the Undercity, and with better air, though the wind on these bridges will carry off a dead man's hat if he lets it. I have lost two, and I am told one landed in a kodo's water trough." },
       },
       choices = {
         { text = "Do you miss Lordaeron?", next = "x_how3" },

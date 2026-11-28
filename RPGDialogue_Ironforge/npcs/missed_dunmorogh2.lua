@@ -325,7 +325,7 @@ P:NPC {
       },
     },
     leopard = {
-      lines = { { id = "le_default", text = "Bonny tae look at an' too thin tae be worth the stitchin'. A leopard pelt's fer a rich dwarf's floor, an' I sell coats fer folk who've work tae do in the cold." } },
+      lines = { { id = "le_default", text = "Most are bonny tae look at an' too thin tae be worth the stitchin', bar the rare one off the high peaks. A leopard pelt's fer a rich dwarf's floor, an' I sell coats fer folk who've work tae do in the cold." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     safe = {
@@ -721,7 +721,7 @@ P:NPC {
       },
     },
     giveway = {
-      lines = { { id = "gw_default", text = "No' in my lifetime, for Dun Morogh never thaws. It's what walks across the ice that worries me, for the Frostmane have a hold beyond the far shore an' the lake's nae barrier tae them.", fx = { learn = { "frostmane" } } } },
+      lines = { { id = "gw_default", text = "No' on its own, for Dun Morogh never thaws, an' only Paxton's ever found a soft spot. It's what walks across the ice that worries me, for the Frostmane have a hold beyond the far shore an' the lake's nae barrier tae them.", fx = { learn = { "frostmane" } } } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     thief = {

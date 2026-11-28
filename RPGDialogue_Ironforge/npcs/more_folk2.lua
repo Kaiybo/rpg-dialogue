@@ -43,7 +43,7 @@ P:NPC {
     },
     w2_break_out = {
       lines = {
-        { id = "w2_break_out_l0", text = "Fixed the boiler from inside, an' drove straight intae the trolls' camp wi' them still on the hatch. They fell off at the first bump. I've never been prouder o' a machine nor angrier at it." },
+        { id = "w2_break_out_l0", text = "Fixed the boiler from inside, an' Stonegear drove straight intae the trolls' camp wi' them still on the hatch. They fell off at the first bump. I've never been prouder o' a machine nor angrier at it." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -1298,7 +1298,7 @@ P:NPC {
       choices = { { text = "I'll tell him you said so.", next = "BACK", reply = "You'll do no such thing. Tell him the usual terms apply and to stand upwind.", fx = { affinity = 1 } } },
     },
     trust = {
-      lines = { { id = "tr_default", text = "Would you, in my position? There are leper gnomes under this mountain who were perfectly sensible people once, and I'd rather my work didn't find its way down the tram to whatever they've become." } },
+      lines = { { id = "tr_default", text = "Would you, in my position? There are leper gnomes under this mountain who were perfectly sensible people once, and I'd rather my work didn't find its way back to Gnomeregan and whatever they've become." } },
       choices = {
         { text = "That's a fair reason to be careful.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
@@ -1833,7 +1833,7 @@ P:NPC {
       },
     },
     d0_longbeard_true = {
-      lines = { { id = "d0lt_default", text = "Edris says aye, for she saw the gryphon after, an' it wouldnae look at the sky for a week. I say a dwarf who tells a story that often has stopped bein' sure himself, an' I pour him another anyway." } },
+      lines = { { id = "d0lt_default", text = "Edris says aye, for she saw the gyrocopter after, an' it wouldnae fly straight for a week. I say a dwarf who tells a story that often has stopped bein' sure himself, an' I pour him another anyway." } },
       choices = {
         { text = "A good story's worth the ale.", next = "BACK" },
         { text = "Something else.", next = "BACK" },
@@ -2357,8 +2357,8 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're back! I've two by the forge with your name on them, figuratively, and they're the meat ones, as you like." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The pies are hot, sir or madam, but I'm afraid I'm not feeling very warm about it today." },
-    { id = "g_dwarf", when = { race = "Dwarf" }, text = "Pies! Hot pies! And they're the meat ones today, sir or madam, I know you'll ask." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The pies are hot, {g:sir|madam}, but I'm afraid I'm not feeling very warm about it today." },
+    { id = "g_dwarf", when = { race = "Dwarf" }, text = "Pies! Hot pies! And they're the meat ones today, {g:sir|madam}, I know you'll ask." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Oh! You're up late. I've two left, and they've been by the forge all evening, so they're warmer than I am." },
     { id = "g_hi", text = "Pies! Hot pies! Well, warm pies, I've been walking a while, but they were very hot when I started!" },
     { id = "g_back", when = { metBefore = true }, text = "Oh, hello again! Was the last one all right? You can tell me if it wasn't, I'd rather know." },
@@ -2673,7 +2673,7 @@ P:NPC {
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
       text = "An engineer! You make things that go bang for a reason, and I make things that go bang for no reason at all, so we're practically cousins." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "A dwarf! Your people only ever ask how loud it is. It's very loud, and it's also purple, which I think deserves a mention." },
+      text = "A dwarf! Your people only ever ask how loud it is. It's very loud, and it's also blue, which I think deserves a mention." },
   },
   start = "hello",
   nodes = {
@@ -2727,7 +2727,7 @@ P:NPC {
       },
     },
     d0_buyers_big = {
-      lines = { { id = "d0bb_default", text = "Forty dozen rockets for the Midsummer fire outside the gates, ordered by a senator who then forgot to tell the guards. Half the Military Ward turned out with rifles, and the senator paid in full and has never ordered again." } },
+      lines = { { id = "d0bb_default", text = "Forty dozen rockets for the Harvest Festival outside the gates, ordered by a senator who then forgot to tell the guards. Half the Military Ward turned out with rifles, and the senator paid in full and has never ordered again." } },
       choices = {
         { text = "A memorable evening, I imagine.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "Something else, Fizzlebang.", next = "BACK" },
@@ -3783,7 +3783,7 @@ P:NPC {
       choices = { { text = "Reaching and arriving. I like that.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
     },
     granis = {
-      lines = { { id = "gr_default", text = "A cousin, aye, an' he teaches the young warriors down at the Thunderbrew. He sends them up tae me when they've outgrown their trainin' axe, an' I send him a cask at Brewfest for the custom." } },
+      lines = { { id = "gr_default", text = "A cousin, aye, an' he teaches the young warriors down at the Thunderbrew. He sends them up tae me when they've outgrown their trainin' axe, an' I send him a cask at Winter Veil for the custom." } },
       choices = { { text = "A family business, then, one way or another.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
     },
     hands = {
@@ -4217,7 +4217,7 @@ P:NPC {
       },
     },
     tidy_always = {
-      lines = { { id = "ta_default", text = "I kept a parts store on the second level of Gnomeregan, with eleven thousand drawers, and I could find any washer in it blindfolded. I left with what I could carry, so I'm rather attached to the shelves I have now." } },
+      lines = { { id = "ta_default", text = "I kept a parts store on the second level of Gnomeregan, with twenty thousand drawers, and I could find any washer in it blindfolded. I left with what I could carry, so I'm rather attached to the shelves I have now." } },
       choices = { { text = "I'm sorry about the drawers.", next = "BACK", reply = "That's kind of you. I still dream about the indexing.", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
     },
     arrows = {
@@ -4267,7 +4267,7 @@ P:NPC {
   communities = { "ironforge" }, temper = { "sharp", "warm" }, values = { "family", "practical" },
   notices = { "drunk", "class" },
   impression = {
-    first = "Edris Barleybeard carries the mugs at Bruuk's Corner in the Military Ward and can hold six in each hand. She knows which soldier owes what and who has had enough, and she is rarely argued with twice.",
+    first = "Edris Barleybeard carries the mugs at Bruuk's Corner in the Military Ward and can hold four in each hand. She knows which soldier owes what and who has had enough, and she is rarely argued with twice.",
     third = "{name} met Edris Barleybeard, the barmaid at Bruuk's Corner in the Military Ward of Ironforge.",
   },
   greetings = {
@@ -7063,7 +7063,7 @@ P:NPC {
     },
     hp_end = {
       big = true,
-      lines = { { id = "hpe_default", text = "The best hunters I've known carried a rifle built by the best smiths in Ironforge an' wore the Beaststalker mail, pieced together from Scholomance an' Stratholme an' the Blackrock spire. The night elves will tell ye about a bow grown by an ancient in Felwood, an' I'll grant it's a fine tale, but I'd still rather have a good rifle." } },
+      lines = { { id = "hpe_default", text = "The best hunters I've known carried a rifle built by the best smiths in Ironforge an' wore the Beaststalker mail, pieced together from Scholomance an' Stratholme an' Blackrock Spire. The night elves will tell ye about a bow grown by an ancient in Felwood, an' I'll grant it's a fine tale, but I'd still rather have a good rifle." } },
       choices = {
         { text = "I'd take the ancient's bow over any rifle.", next = "BACK", reply = "Then ye're a heretic, but a heretic wi' good taste, an' I'll forgive ye.", fx = { affinity = 1 } },
         { text = "A dwarven rifle, every time.", next = "BACK", reply = "That's my pupil! Bring the Beaststalker mail back here an' we'll have it framed.", fx = { trait = { brave = 1 } } },
@@ -7256,7 +7256,7 @@ P:NPC {
       },
     },
     boar = {
-      lines = { { id = "bo_default", text = "I do, an' she deserves it. It's a fine boar, I'll grant her, an' it would follow her intae a volcano. But it ate my left boot last Brewfest, an' she said the boot must have provoked it." } },
+      lines = { { id = "bo_default", text = "I do, an' she deserves it. It's a fine boar, I'll grant her, an' it would follow her intae a volcano. But it ate my left boot last Winter Veil, an' she said the boot must have provoked it." } },
       choices = { { text = "Did the boot provoke it?", next = "BACK", reply = "It was sittin' there bein' leather. That's all the provocation a boar wants.", fx = { trait = { witty = 1 } } }, { text = "Something else.", next = "BACK" } },
     },
     rule = {
@@ -7958,7 +7958,7 @@ P:NPC {
       },
     },
     permit_loose = {
-      lines = { { id = "pl_default", text = "An imp did once, as far as the Commons, where it stole a pie from a vendor called Sraaz and was back in its circle within the minute. The vendor was compensated, and the student responsible now scrubs the binding floor." } },
+      lines = { { id = "pl_default", text = "An imp did once, as far as the Great Forge, where it stole a pie from a vendor called Sraaz and was back in its circle within the minute. The vendor was compensated, and the student responsible now scrubs the binding floor." } },
       choices = { { text = "A stolen pie is a mild disaster.", next = "BACK", reply = "It was a warning, and I treated it as one, because the next thing won't want pie.", fx = { trait = { cautious = 1 } } }, { text = "Back to the lessons, then.", next = "BACK" } },
     },
     permit_dwarves = {

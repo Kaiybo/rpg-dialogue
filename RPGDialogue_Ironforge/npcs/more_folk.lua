@@ -1256,7 +1256,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Ye've returned, an' that's good, for a body that comes back tae this hall o' its own accord is half taught already." },
     { id = "g_human", when = { race = "Human" }, text = "The Light be wi' ye, {g:son|daughter} o' Lordaeron or Stormwind, whichever it is. Yer people brought the Hand tae us, an' ye're welcome here." },
     { id = "g_hi", text = "The Light be with ye. Are ye here tae learn, or tae listen?" },
-    { id = "g_pal", when = { class = "PALADIN" }, text = "Welcome back, brother or sister o' the Hand. What would ye learn today?" },
+    { id = "g_pal", when = { class = "PALADIN" }, text = "Welcome back, {g:brother|sister} o' the Hand. What would ye learn today?" },
   },
   notice = {
     { id = "n_dwarfpal", cat = "class", when = { class = "PALADIN", race = "Dwarf" },

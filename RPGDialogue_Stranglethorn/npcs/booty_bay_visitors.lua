@@ -491,7 +491,7 @@ P:NPC {
       big = true,
       lines = { { id = "sf_default", text = "Modest for a hero, sport, which is a lot for anybody else. I paid for it, I stored it, I kept the damp off it, and the vendors charge me plenty, so if I ask a bit more than you sold it for, well, that's what regret costs." } },
       choices = {
-        { text = "Charging people for their own rewards is just wrong.", next = "BACK", reply = "Wrong? Pal, storage costs money, damp costs money, and my brother's eyebrows cost a fortune in salve. You want it free, you should've carried it out yourself.", fx = { align = { honor = 1 }, affinity = -1 } },
+        { text = "Charging people for their own rewards is just wrong.", next = "BACK", reply = "Wrong? Pal, storage costs money, damp costs money, and my own eyebrows cost a fortune in salve. You want it free, you should've carried it out yourself.", fx = { align = { honor = 1 }, affinity = -1 } },
         { text = "They sold it. It's yours now, so charge what you like.", next = "BACK", reply = "Finally, a hero with a head for business! Possession's nine-tenths of the law in this port, sport, and the Baron collects on the other tenth.", fx = { align = { honor = -1 } } },
         { text = "Regret costs a lot in Booty Bay.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
@@ -896,7 +896,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "Welcome to the berth of the Maiden's Fancy, passenger! Have you tried the chowder yet? You should try the chowder." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, passenger! Either you missed the boat or you came back for the chowder, and I hope it's the chowder." },
-    { id = "g_away", when = { away = 14 }, text = "Gone {away}, passenger, and the Fancy's made the crossing four times while you were away. Kelsey Yance at the inn has changed his clams twice, too, so you've got some catching up to do." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, passenger, and the Fancy's made the crossing four times while you were away. Kelsey Yance at the cook shop has changed his clams twice, too, so you've got some catching up to do." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde passengers ride the Fancy same as anybody, at the same fare, and they're sick over the same rail, passenger." },
   },
 
@@ -946,10 +946,10 @@ P:NPC {
     },
     chowder_offer = {
       big = true,
-      lines = { { id = "co_default", text = "Forty gold, passenger, and a free crossing every month for life, and she laughed me off the kitchen step. I've half a mind to hire somebody to sneak in and watch her at the stove, but she's got a ladle and a long memory." } },
+      lines = { { id = "co_default", text = "Forty gold, passenger, and a free crossing every month for life, and he laughed me off the kitchen step. I've half a mind to hire somebody to sneak in and watch him at the stove, but he's got a ladle and a long memory." } },
       choices = {
-        { text = "Her recipe is hers. Leave it be.", next = "BACK", reply = "Leave it be? Passenger, that chowder's the finest thing on this coast, and recipes are a commodity like any other. Still, she'd brain me with a ladle, so maybe you've got a point.", fx = { align = { honor = 1 } } },
-        { text = "A good recipe is fair game. Watch her and learn.", next = "BACK", reply = "My thinking exactly, passenger, and I'll pay a spy in clams if I have to. One day that chowder will be served on the Maiden's Fancy, and she'll never know how.", fx = { align = { honor = -1 } } },
+        { text = "His recipe is his. Leave it be.", next = "BACK", reply = "Leave it be? Passenger, that chowder's the finest thing on this coast, and recipes are a commodity like any other. Still, he'd brain me with a ladle, so maybe you've got a point.", fx = { align = { honor = 1 } } },
+        { text = "A good recipe is fair game. Watch him and learn.", next = "BACK", reply = "My thinking exactly, passenger, and I'll pay a spy in clams if I have to. One day that chowder will be served on the Maiden's Fancy, and he'll never know how.", fx = { align = { honor = -1 } } },
         { text = "A free crossing every month? I'll take that deal.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },

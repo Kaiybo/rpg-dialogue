@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "Not once, though I've stood at its doors more evenings than I'd care to admit. It is their house, built for their Light, and I've never been sure whether a priestess of the Moon would be a guest there or a curiosity." } },
       choices = {
         { text = "Every faith should keep its own house. You're wise to wait.", next = "BACK", reply = "Perhaps, though I think wisdom and fear wear very similar robes on the Cathedral steps. Thank you for being kind about it.", fx = { align = { order = 1 } } },
-        { text = "Doors are for walking through, Nara. Go in tomorrow.", next = "BACK", reply = "Tomorrow, you say? You humans are so very brave about doors. Perhaps I shall, and perhaps Laurena will pour the tea after.", fx = { align = { order = -1 } } },
+        { text = "Doors are for walking through, Nara. Go in tomorrow.", next = "BACK", reply = "Tomorrow, you say? You young folk are so very brave about doors. Perhaps I shall, and perhaps Laurena will pour the tea after.", fx = { align = { order = -1 } } },
         { text = "I'll walk in with you some evening, if you like.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -394,7 +394,7 @@ P:NPC {
       big = true,
       lines = { { id = "sw_default", text = "Some days he said Stormwind was rebuilt on the backs of the men who fought for it, and some days he said the nobles took the credit and left the soldiers the bills. I think both were true, and I think it ate at him that the stonemasons who rebuilt the city were never paid for it either." } },
       choices = {
-        { text = "The crown keeps the kingdom safe. Soldiers know what they sign for.", next = "BACK", reply = "My husband would have said the same some days, and then cursed the crown at supper. I suppose both were true.", fx = { align = { order = 1 } } },
+        { text = "The crown keeps the kingdom safe. Soldiers know what they sign for.", next = "BACK", reply = "My father would have said the same some days, and then cursed the crown at supper. I suppose both were true.", fx = { align = { order = 1 } } },
         { text = "Then the nobles owe them still, and should be made to pay.", next = "BACK", reply = "He'd have liked you, I think. He'd have bought you a drink and told you about the wall at Grim Batol until closing.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

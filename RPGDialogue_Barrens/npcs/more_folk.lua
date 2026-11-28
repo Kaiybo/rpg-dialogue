@@ -1816,7 +1816,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     further = {
-      lines = { { id = "fu_default", text = "Not from me, past a point. I'm a field smith; I know mending and plain honest steel. For the fine work, go to Saru Steelfury in Orgrimmar's Valley of Honor, and when she's done with you, the masters at the Burning Anvil will ask you to choose between armor and arms." } },
+      lines = { { id = "fu_default", text = "Not from me, past a point. I'm a field smith; I know mending and plain honest steel. For the fine work, go to Saru Steelfury in Orgrimmar's Valley of Honor, and when he's done with you, the masters at the Burning Anvil will ask you to choose between armor and arms." } },
       choices = { { text = "Orgrimmar, then. Something else.", next = "BACK" } },
     },
     warrior = {
