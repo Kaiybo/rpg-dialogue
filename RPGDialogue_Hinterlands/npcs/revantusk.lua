@@ -87,7 +87,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_troll_default", text = "The Darkspear be jungle trolls and we be forest trolls, so we argue about everything from the loa to the proper way to cook a raptor. But they kept faith with Thrall and so do we, and that makes us closer kin than the Vilebranch who share our blood." } },
       choices = {
-        { text = "Oaths matter more than blood. The Horde comes first.", next = "BACK", reply = "Dat be de Revantusk way too, mon, and it cost us plenty. Good to hear it from a Darkspear mouth.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Oaths matter more than blood. The Horde comes first.", next = "BACK", reply = "Dat be de Revantusk way too, mon, and it cost us plenty. Good to hear it from you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Trolls should look after trolls before they look after orcs.", next = "BACK", reply = "Many of my people say de same, and I hit dem for it. De orcs stood with us when nobody else would.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -617,15 +617,15 @@ P:NPC {
     mh_tame = {
       lines = { { id = "mht_default", text = "A Silvermane stalker, if you can find one that lets you near, because they be patient and quick and they strike from the brush like the Vilebranch do. Owlbeasts, no, mon, they be too mad, and you leave the gryphons to the dwarves, for a gryphon never forget who caged it." } },
       choices = {
-        { text = "A stalker, then. Patient and quick.", next = "BACK", reply = "Good choice. Feed it well and it will hunt beside you longer than most trolls live.", fx = { trait = { cautious = 1 } } },
-        { text = "I'd take a gryphon, if I could.", next = "BACK", reply = "Then the Wildhammer would hunt you to the end of the world, and I would not blame them.", fx = { trait = { brave = 1 } } },
+        { text = "A stalker, then. Patient and quick.", next = "BACK", reply = "Good choice, mon. Feed it well and it hunt beside you longer dan most trolls live.", fx = { trait = { cautious = 1 } } },
+        { text = "I'd take a gryphon, if I could.", next = "BACK", reply = "Den de Wildhammer hunt you to de end of de world, mon, and I not blame dem.", fx = { trait = { brave = 1 } } },
       },
     },
     mh_know = {
       lines = { { id = "mhk_default", text = "That a hunter be only as good as the last thing he walked away from. You got your mail and your traps and your beast, and that be fine, but out here you learn when to lie down and let the danger pass, and when to stand, and the trainers can't teach you that." } },
       choices = {
-        { text = "Pride gets hunters killed. I know when to lie low.", next = "BACK", reply = "Then you will live long in these hills, hunter.", fx = { align = { honor = -1 } } },
-        { text = "A hunter who hides isn't much of a hunter.", next = "BACK", reply = "My brother said that, mon, and the Vilebranch made sure he never said it twice.", fx = { align = { honor = 1 } } },
+        { text = "Pride gets hunters killed. I know when to lie low.", next = "BACK", reply = "Den you live long in dese hills, hunter.", fx = { align = { honor = -1 } } },
+        { text = "A hunter who hides isn't much of a hunter.", next = "BACK", reply = "My brother said dat, mon, and de Vilebranch made sure he never said it twice.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

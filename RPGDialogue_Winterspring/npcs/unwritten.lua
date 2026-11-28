@@ -225,7 +225,7 @@ P:NPC {
       lines = { { id = "ja_default", text = "Because Jaron likes the cold more than any sane dwarf ought to, and because the ruins are full of angry ghosts. I'll dig a nice warm tunnel any day, but I'll not argue with a banshee." } },
       choices = {
         { text = "Somebody has to face those ghosts.", next = "BACK", reply = "Aye, and that somebody can be you, {g:lad|lass}.", fx = { align = { honor = 1 } } },
-        { text = "Staying warm is the smarter choice.", next = "BACK", reply = "Ha! A dwarf after my own heart.", fx = { align = { honor = -1 } } },
+        { text = "Staying warm is the smarter choice.", next = "BACK", reply = "Ha! A soul after my own heart.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

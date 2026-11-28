@@ -1428,7 +1428,7 @@ P:NPC {
         { id = "xmage_default", text = "Because Tyrande and the Archdruid wouldn't have one, and no kaldorei mage has dared ask in ten thousand years. If you want lessons, Stormwind or Ironforge will have them, and meanwhile you're welcome to admire the city as a visitor." },
       },
       choices = {
-        { text = "That's fair. It's your city, and your choice.", next = "BACK", reply = "It is, and I am glad to hear an outsider say so. The High Priestess will be pleased.", fx = { align = { order = 1 } } },
+        { text = "That's fair. It's your city, and your choice.", next = "BACK", reply = "It is, and I am glad to hear you say so. The High Priestess will be pleased.", fx = { align = { order = 1 } } },
         { text = "Ten thousand years is a long time to be afraid.", next = "BACK", reply = "It is, and perhaps one day someone will be brave enough to say so to the High Priestess. It will not be me.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1898,7 +1898,7 @@ P:NPC {
         { id = "xcl_kraul_after", when = { questDone = TODO_QUEST("Mortality Wanes") }, text = "Then you've walked the same tunnels he died in, and you went further than he ever could. He believed the quilboar could be talked with if someone only learned their gods, and the Kraul answered him the way it answers everyone." },
       },
       choices = {
-        { text = "He was right. Even the quilboar deserve to be understood.", next = "BACK", reply = "He would have agreed with you, and so do I. He believed even the quilboar could be understood.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "He was right. Even the quilboar deserve to be understood.", next = "BACK", reply = "He would have been glad to hear you say it, and so am I. He never stopped believing it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some things can't be reasoned with, and the Kraul is one.", next = "BACK", reply = "Perhaps, but he believed otherwise, and he died believing it. I will not say he was wrong.", fx = { align = { light = -1 } } },
         { text = "What did Heralath write about their boar god?", next = "xcl_kraul2" },
       },

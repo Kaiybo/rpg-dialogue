@@ -386,7 +386,7 @@ P:NPC {
         { text = "What do the spirits tell you here, Mulgris?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "The arcane might have cured you, Mulgris.", next = "xmage", when = { class = "MAGE" } },
         { text = "Do the beasts really fear what walks with me, Mulgris?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "I'll ease their suffering.", next = "END", reply = "Thank you, child of the stone, for they suffer and I can no longer go to them. Walk gently among them, and the Earth Mother will know your kindness even when they do not.", fx = { affinity = 2, trait = { kind = 1 }, align = { light = 1 } } },
+        { text = "I'll ease their suffering.", next = "END", reply = "Thank you, little one, for they suffer and I can no longer go to them. Walk gently among them, and the Earth Mother will know your kindness even when they do not.", fx = { affinity = 2, trait = { kind = 1 }, align = { light = 1 } } },
         { text = "Sick wolves are no concern of mine.", next = "END", reply = "Then go your way, and may the Earth Mother find you kinder hands than mine when your own time comes.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "There must be something that can be done for you.", next = "cure", when = { ["not"] = { questActive = TODO_QUEST("Glyphed Oaken Branch") } } },
         { text = "You're a long way from home.", next = "came", when = { ["not"] = { any = { { questActive = TODO_QUEST("Glyphed Oaken Branch") }, { questDone = TODO_QUEST("Glyphed Oaken Branch") } } } } },
@@ -532,7 +532,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Every week, on the road between Darrowshire and Andorhal, with Pamela on his shoulders and a sweet in his pocket for her. He was a soldier, but he moved like a cat when he had a mind to, and she'd shriek with laughter every time he caught her." } },
       choices = {
-        { text = "Then I'll find Pamela, for his sake and yours.", next = "BACK", reply = "Thank you. Find her, and tell her Mama hasn't stopped looking.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll find Pamela, for his sake and yours.", next = "BACK", reply = "Thank you. Find her, and tell her Aunt Marlene hasn't stopped looking.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Darrowshire's dead, Marlene. Let them rest.", next = "BACK", reply = "Rest, perhaps, but not until I know where Pamela is. I can't rest without her.", fx = { align = { light = -1 } } },
         { text = "Something else, Marlene.", next = "BACK" },
       },
@@ -663,7 +663,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_ba", text = "I lived on Sorrow Hill, on the road to Darrowshire, and I suppose I still do, in a way.", next = "darrowshire" } },
     advice = { { id = "tp_ad", text = "If you go east to Darrowshire, go gently. The people there were brave, and some of them haven't stopped fighting." } },
-    lordaeron = { { id = "tp_lordaeron", text = "I lived in Darrowshire, a little village on the edge of the forest, and it was a good place to raise a child. It's gone now, and I'm still here, which doesn't seem fair." } },
+    lordaeron = { { id = "tp_lordaeron", text = "Darrowshire was a little village on the edge of the forest, and it was a good place to raise a child. It's gone now, and I'm still here, which doesn't seem fair." } },
     scourge = { { id = "tp_scourge", text = "The Scourge came to Darrowshire and my brother Joseph went out to fight them. I hid Pamela where they wouldn't find her, and I've been waiting for word of her ever since." } },
     holy_light = { { id = "tp_holy_light", text = "I prayed to the Light every night for Pamela, and I still do. I don't know if it hears ghosts." } },
     _none = { { id = "tp_none", text = "I'm sorry, I don't know. I only know Darrowshire and the road there, and Pamela." } },
@@ -780,7 +780,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "Not openly, for their priests can sniff out shadow the way a hound sniffs out a hare. But something sent ahead to make noise at the gate would give a quiet scout all the time she needed, and I'd have liked that kind of help." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not openly, for their priests sniff out shadow like hounds, and they'd smell yours from the valley floor. My people remember the Legion's servants from long before the humans had kingdoms, so I'll not pretend I like it at your heel, but sent ahead to make noise at the gate it would buy a quiet scout the time she needed." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not openly, for their priests sniff out shadow like hounds, and they'd smell yours from the valley floor. I grew up on stories of what the orcs' warlocks did to Stormwind, so I'll not pretend I like it at your heel, but sent ahead to make noise at the gate it would buy a quiet scout the time she needed." },
       },
       choices = {
         { text = "The Crusade deserves no mercy. Use me, and what I bring.", next = "BACK", reply = "There's someone after my own heart. Make it loud, whatever it is.", fx = { affinity = 1, align = { light = -1 } } },

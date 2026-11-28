@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "prej_default", text = "Aye, an' my grandfather had a worse one! Ye know the War o' the Three Hammers as well as I do, how the Bronzebeards took Ironforge an' showed us the door, an' a clan doesnae forget that because a king sends a letter." } },
       choices = {
         { text = "That's an old grudge, Thane. We bled side by side in the Second War.", next = "BACK", reply = "Side by side, aye, an' I'll drink tae that any night ye like. But my grandfather would turn in his cairn if I forgot Grim Batol entirely.", fx = { align = { order = 1 } } },
-        { text = "Grudges keep a clan proud. I'd not drop it either.", next = "BACK", reply = "Ha! A Bronzebeard wi' sense! Keep yer grudge an' I'll keep mine, an' we'll fight the trolls together in between.", fx = { align = { order = -1 } } },
+        { text = "Grudges keep a clan proud. I'd not drop it either.", next = "BACK", reply = "Ha! Somebody from Ironforge wi' sense! Keep yer grudge an' I'll keep mine, an' we'll fight the trolls together in between.", fx = { align = { order = -1 } } },
         { text = "Tease away. I'll still out-drink you.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "What do your folk really think of Ironforge?", next = "prej_why" },
         { text = "Something else, Falstad.", next = "BACK" },
@@ -189,7 +189,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_dwarf_default", text = "Odds is a strong word for brothers who argue at the same table, though we've been arguing since the War of the Three Hammers and we'll argue long after this one. Ironforge digs and counts and we ride and drink, and each of us thinks the other forgot what it means to be a dwarf." } },
       choices = {
-        { text = "The Wildhammer are right to keep their own skies.", next = "BACK", reply = "They are, aye, an' it's good tae hear it from kin. We'll keep our sky an' share our hammers when they're needed.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The Wildhammer are right to keep their own skies.", next = "BACK", reply = "They are, aye, an' it's good tae hear it said. We'll keep our sky an' share our hammers when they're needed.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The clans should stand as one again, under one king.", next = "BACK", reply = "One king? Magni's a fine dwarf, but the Wildhammer bow tae the storm an' nae crown. Ask me again in a hundred years.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1327,7 +1327,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Welcome ye? They'll smother ye, for half this keep thinks Ironforge went deaf when it went underground, an' here's one o' ye provin' it didnae. Mind, ye'll hear some teasin' about Bronzebeard tunnels an' Bronzebeard beards, but it's the friendly sort, an' it ends wi' a round." } },
       choices = {
-        { text = "Ironforge's ways have their worth. I'll defend them gladly.", next = "BACK", reply = "Aye, they have, an' ye'll find the old riders respect a dwarf who stands for his own. Drink up.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Ironforge's ways have their worth. I'll defend them gladly.", next = "BACK", reply = "Aye, they have, an' ye'll find the old riders respect a dwarf who stands for {g:his|her} own. Drink up.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "They're right. Ironforge forgot the sky, and I'm glad I didn't.", next = "BACK", reply = "Ha! Ye'll fit right in, then. Grab a stool an' I'll pour ye one.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

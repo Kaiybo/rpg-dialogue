@@ -92,7 +92,7 @@ P:NPC {
       big = true,
       lines = { { id = "ss_default", text = "Kilram be a smith, not a fool. Da Spire be full of orcs and dragons, and Kilram would die on da first stair. So I trade what I know for what I want, and some say dat be cowardly, and some say dat be smart." } },
       choices = {
-        { text = "A man should settle his own scores.", next = "BACK", reply = "Hah, you sound like a young troll who never lost a brother on a bad hunt, mon. Kilram settled plenty of scores before, and now he be old enough to pick which ones be worth dyin' for.", fx = { align = { honor = 1 } } },
+        { text = "A man should settle his own scores.", next = "BACK", reply = "Hah, you sound like a young one who never lost a brother on a bad hunt, mon. Kilram settled plenty of scores before, and now he be old enough to pick which ones be worth dyin' for.", fx = { align = { honor = 1 } } },
         { text = "Smart. Let others take the risk.", next = "BACK", reply = "Ya, you understand Kilram, and dat be why he still got both his hands for de anvil. Let de heroes climb dat Spire, and Kilram will sell dem de axes when dey come back down.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

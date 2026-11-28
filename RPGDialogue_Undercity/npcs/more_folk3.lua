@@ -1919,7 +1919,7 @@ P:NPC {
       lines = { { id = "history3_1", text = "I am, to strangers, for coin. I tell myself a fine blade should be carried, and not left to rust under a fallen roof, and that Lord So-and-so would prefer it. I do not, in truth, know what he would prefer. What is your view of it?" } },
       choices = {
         { text = "Better carried with honour than left to rust.", next = "BACK", reply = "That is my own argument, and I am relieved to hear it from another mouth.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "You're a well-dressed grave robber, Eliot.", next = "BACK", reply = "Sir or madam, I have been called worse by better. But the remark has landed, I admit it.", fx = { align = { honor = -1 } } },
+        { text = "You're a well-dressed grave robber, Eliot.", next = "BACK", reply = "{g:Sir|Madam}, I have been called worse by better. But the remark has landed, I admit it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },

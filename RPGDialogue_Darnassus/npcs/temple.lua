@@ -260,7 +260,7 @@ P:NPC {
       },
       choices = {
         { text = "Your priests must pray differently, then.", next = "light_pray" },
-        { text = "Some questions should stay open.", next = "BACK", reply = "I am glad to hear an outsider say it. Some answers are better found slowly, over many lifetimes.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
+        { text = "Some questions should stay open.", next = "BACK", reply = "I am glad to hear you say it. Some answers are better found slowly, over many lifetimes.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
         { text = "The Church would want a firmer answer than that.", next = "BACK", reply = "It would, and Laurena tells me so in nearly every letter. I give her the same answer every time, and we are still friends.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
       },
     },

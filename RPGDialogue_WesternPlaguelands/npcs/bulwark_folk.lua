@@ -215,7 +215,7 @@ P:NPC {
       },
     },
     bd_land2 = {
-      lines = { { id = "bdl2_1", text = "The Earth Mother is patient, and grass comes back to a burned plain in time. But the farms to the north, Felstone and Dalson's and the one they call Gahrron's Withering, are worse than burned, and I think it will take more than rain." } },
+      lines = { { id = "bdl2_1", text = "The Earth Mother is patient, and grass comes back to a burned plain in time. But the farms to the east, Felstone and Dalson's and the one they call Gahrron's Withering, are worse than burned, and I think it will take more than rain." } },
       choices = {
         { text = "I'm a shaman. The earth spirits here are silent.", next = "BACK", when = { class = "SHAMAN" }, reply = "Then you feel it more than I do, and I am sorry for it. Speak to them anyway; silence is not the same as gone." },
         { text = "The Dawn is cleansing those farms, I hear.", next = "BACK", reply = "Then the Dawn does the Earth Mother's work, whatever they call it. I will tell them so, when I pass." },

@@ -460,7 +460,7 @@ P:NPC {
 
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "*Her gaze settles on your beard and braids, and something like recognition moves across her face.* You are... of the mountain. Then you will understand." },
+      text = "*Her gaze settles on {g:your beard and braids|your braids}, and something like recognition moves across her face.* You are... of the mountain. Then you will understand." },
     { id = "n_priest", cat = "class", when = { class = { "PRIEST", "PALADIN" } },
       text = "*She drifts a little closer to the light you carry, the way a cold hand drifts toward a hearth.*" },
   },

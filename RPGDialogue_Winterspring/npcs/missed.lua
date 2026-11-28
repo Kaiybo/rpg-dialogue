@@ -595,7 +595,7 @@ P:NPC {
         { id = "yylonely_d", text = "The tauren keeps me company, and she does not flinch, which is more than most living do. Some of my kind would say I've grown soft. Others would say I've remembered something worth keeping." },
       },
       choices = {
-        { text = "Friendship is worth keeping, even dead.", next = "BACK", reply = "Yes. I suspect so too, though I'd never say it in the Undercity.", fx = { align = { light = 1 } } },
+        { text = "Friendship is worth keeping, even dead.", next = "BACK", reply = "Yes, I suspect so, though I'd never say it in the Undercity.", fx = { align = { light = 1 } } },
         { text = "The Forsaken stand alone. Trust nobody.", next = "BACK", reply = "That is the Dark Lady's teaching. It is also very cold advice.", fx = { align = { light = -1 } } },
       },
     },

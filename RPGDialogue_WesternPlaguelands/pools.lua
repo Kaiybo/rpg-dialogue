@@ -66,13 +66,11 @@ P:Pool {
   },
   choices = {
     { text = "What lies beyond the wall?", next = "END", reply = "The Plaguelands. Andorhal, the dead fields, and nothing that loves you." },
-    { text = "For the Dark Lady.", next = "END", reply = "For the Dark Lady. Keep your blade clean." },
-    { text = "For the Dark Lady.", next = "END", fx = { standing = { bulwark = 1 } } } , { text = "Hold the line. The Bulwark must not fall.", next = "END", reply = "It won't, while we stand.", fx = { align = { order = 1 } } }, { text = "Push into the plaguelands. Defence alone won't win.", next = "END", reply = "Bold words. Say them to the commander.", fx = { align = { order = -1 } } } },
+    { text = "For the Dark Lady.", next = "END", reply = "For the Dark Lady. Keep your blade clean.", fx = { standing = { bulwark = 1 } } }, { text = "Hold the line. The Bulwark must not fall.", next = "END", reply = "It won't, while we stand.", fx = { align = { order = 1 } } }, { text = "Push into the Plaguelands. Defence alone won't win.", next = "END", reply = "Bold words. Say them to the commander.", fx = { align = { order = -1 } } } },
   topics = {
     bulwark = { { id = "ybulwar_tp_bulwark", text = "The Bulwark is the Forsaken's wall against the Scourge in the Plaguelands. It has never fallen, not yet." } },
-    scourge = { { id = "ybulwar_tp_scourge", text = "The Scourge never stop. They do not tire, they do not fear, and they do not forget." } },
-
-    scourge = { { id = "xt_sc", text = "They come every night, and they never learn. Neither do we, but we're winning." } },
+    scourge = { { id = "ybulwar_tp_scourge", text = "The Scourge never stop. They do not tire, they do not fear, and they do not forget." },
+      { id = "xt_sc", text = "They come every night, and they never learn. Neither do we, but we're winning." } },
     dawn = { { id = "xt_ad", text = "The Argent Dawn has a camp at Chillwind, with the Alliance. They're useful, I'll admit." } },
     andorhal = { { id = "t_andorhal", text = "It's east of here and full of the dead, and not our kind of dead, either." } },
     scarlet_crusade = { { id = "t_scarlet", text = "They come at us from the north as well, so it seems everyone wants the Bulwark, which is very flattering." } },

@@ -65,7 +65,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Fed, brushed an' talked tae every day, for a beast that's left alone starts tae think it's been abandoned. Yer {pet} looks well, I'm glad tae see; ye've been feedin' it properly, I can tell from the coat." },
       },
       choices = {
-        { text = "I'd never leave a beast longer than I must.", next = "BACK", reply = "They count the days, I swear it. A hunter who comes back on time is a hunter whose beast will never let him down.", fx = { align = { honor = 1 } } },
+        { text = "I'd never leave a beast longer than I must.", next = "BACK", reply = "They count the days, I swear it. A hunter who comes back on time is a hunter whose beast will never let {g:him|her} down.", fx = { align = { honor = 1 } } },
         { text = "A beast is a tool. It'll keep while I'm gone.", next = "BACK", reply = "It'll keep, aye, but it'll pine, an' a pinin' beast fights slower, so ye might find yer tool a wee bit blunter when ye come back.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -294,7 +294,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Oh, I think so, because a priest who can't defend herself is a priest who'll be healing herself, and that's no good to anyone. But I'll admit the Mystic Ward's priests think differently, and they're very polite when they tell me so." } },
+      lines = { { id = "xapriest_default", text = "Oh, I think so, because a priest who can't defend {g:himself|herself} is a priest who'll be healing {g:himself|herself}, and that's no good to anyone. But I'll admit the Mystic Ward's priests think differently, and they're very polite when they tell me so." } },
       choices = {
         { text = "A priest's strength is in faith. I'll keep my hands open.", next = "BACK", reply = "That's a lovely thought, and I won't argue with faith, but keep a little knife in your boot anyway, purely for emergencies.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You're right. A healer who can't fight is a target.", next = "BACK", reply = "Exactly! The Mystic Ward's priests keep coming to me with bruises, asking where they went wrong.", fx = { align = { light = -1 } } },
@@ -348,7 +348,7 @@ P:NPC {
     },
     xorig_tt = {
       lines = {
-        { id = "xtt_default", text = "Oh, me too, and every dwarf in the Ward tried to hand me an axe twice my height and then laughed when I fell over! So I learned the dagger, and then I learned to throw it, and then they stopped laughing, which I think is the whole lesson of Tinker Town, really." },
+        { id = "xtt_default", text = "Oh, I know it well, for every dwarf in the Ward tried to hand me an axe twice my height and then laughed when I fell over! So I learned the dagger, and then I learned to throw it, and then they stopped laughing, which I think is the whole lesson of Tinker Town, really." },
       },
       choices = {
         { text = "Twice as clever and half as loud. That's what I learned.", next = "xorig_tt2", fx = { trait = { witty = 1 }, affinity = 1 } },
