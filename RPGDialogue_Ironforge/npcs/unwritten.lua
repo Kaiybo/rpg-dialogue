@@ -1906,7 +1906,7 @@ P:NPC {
     complaint = {
       lines = { { id = "complaint_default", text = "Some field agent of ours got himself buried in a snowdrift up in Alterac and filed a grievance from inside it, if you can believe that. I've got the paperwork right here, and it's very damp." } },
       choices = {
-        { text = "You should send someone to dig him out.", next = "BACK", reply = "And pay for a shovel? Fine, fine, I'll think about it, Mister Generous.", fx = { align = { light = 1 } } },
+        { text = "You should send someone to dig him out.", next = "BACK", reply = "And pay for a shovel? Fine, fine, I'll think about it, {g:Mister|Missus} Generous.", fx = { align = { light = 1 } } },
         { text = "He'll dig himself out. That's good business.", next = "BACK", reply = "See, you get it! Initiative, that's what I pay him for.", fx = { align = { light = -1 } } },
       },
     },

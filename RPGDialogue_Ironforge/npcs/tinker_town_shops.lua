@@ -279,7 +279,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "That's precisely the question, and my best guess is that the arcane doesn't like going in circles. Gnomeregan's engineers had it solved before the fall, but their notes are in the radiation, so I'm starting from nothing." } },
       choices = {
         { text = "Then we'll solve it again, safely, from the beginning.", next = "BACK", reply = "From the beginning is the only way, and the safest, and I've already started on page one, though page one has been rewritten eleven times.", fx = { align = { order = 1 } } },
-        { text = "Explosions are only data. Turn it up and see.", next = "BACK", reply = "Spoken like a true gnome, and I'll do it, but you'll stand behind the blast shield with me, because data is only useful if someone survives to write it down.", fx = { align = { order = -1 } } },
+        { text = "Explosions are only data. Turn it up and see.", next = "BACK", reply = "Spoken like a gnome at heart, and I'll do it, but you'll stand behind the blast shield with me, because data is only useful if someone survives to write it down.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
