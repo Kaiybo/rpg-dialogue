@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my power where the law can see it, my lord.", next = "BACK", reply = "How admirably proper of you. The law sees a great deal less than you'd think, but I respect the sentiment.", fx = { align = { order = 1 } } },
-        { text = "Then remember my name, my lord, when you need a quiet man.", next = "BACK", reply = "I've a long memory for useful names, and yours is now among them. Do keep it clean until I call.", fx = { align = { order = -1 } } },
+        { text = "Then remember my name, my lord, when you need a quiet {g:man|woman}.", next = "BACK", reply = "I've a long memory for useful names, and yours is now among them. Do keep it clean until I call.", fx = { align = { order = -1 } } },
         { text = "Something else, my lord.", next = "BACK" },
       },
     },
@@ -293,7 +293,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "My fists dinnae lie tae me, an' yer spirits might, for all I know. Still, I can respect a dwarf who stands his ground." } },
+      lines = { { id = "xdsham_default", text = "My fists dinnae lie tae me, an' yer spirits might, for all I know. Still, I can respect a dwarf who stands {g:his|her} ground." } },
       choices = {
         { text = "Fight fair, Dashel, and I'll stand beside you any day.", next = "BACK", reply = "Fair? Fair's a funny word in Old Town, but I'll give it a go for you, friend.", fx = { align = { honor = 1 } } },
         { text = "Fists are honest enough. I'll buy you the next round.", next = "BACK", reply = "Now that's the right answer! Barkeep, two pints, an' this one's on my new friend.", fx = { align = { honor = -1 } } },
@@ -364,7 +364,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Oh, ye fight, I've seen it, but ye fight fair, an' fair's a hard habit tae keep in Old Town. Somebody'll swing a bottle at ye from behind sooner or later, an' I'd like tae see what the Light says about that." } },
       choices = {
-        { text = "I'll fight fair, Fist, even if the other man won't.", next = "BACK", reply = "Then ye'll get hit from behind, but ye'll go down a better man than me. I'll watch yer back.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight fair, Fist, even if the other man won't.", next = "BACK", reply = "Then ye'll get hit from behind, but ye'll go down a better {g:man|woman} than me. I'll watch yer back.", fx = { align = { honor = 1 } } },
         { text = "If a man swings from behind, I'll answer him the same way.", next = "BACK", reply = "Now ye're learnin' Old Town! Just don't tell yer Cathedral I taught ye.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -521,11 +521,11 @@ P:NPC {
   nodes = {
     dw_back = {
       lines = {
-        { id = "dw_back_default", text = "That's what my uncle said, kin, wi' a good deal more cursin'. But Elmore learned his trade from dwarves who came south after the Second War tae rebuild this city, so I'm only takin' back what we lent him, wi' interest." },
+        { id = "dw_back_default", text = "That's what my uncle said, kin, wi' a good deal more cursin'. But Elmore came south after the Second War tae help rebuild this city, an' I'd learn from him in a pigsty if that's where he kept his anvil." },
       },
       choices = {
         { text = "A good smith learns from anyone. Your uncle's wrong.", next = "BACK", reply = "Aye, I think so too, though I'll no' tell him at Winter Veil. He still thinks Stormwind steel bends in the rain.", fx = { align = { order = -1 } } },
-        { text = "Dwarven craft should stay with dwarven masters.", next = "BACK", reply = "Plenty in the Great Forge would agree wi' ye. But they've never seen what Elmore does wi' a shield rim.", fx = { align = { order = 1 } } },
+        { text = "Dwarven craft belongs in Ironforge, not a human city.", next = "BACK", reply = "Plenty in the Great Forge would agree wi' ye. But they've never seen what Elmore does wi' a shield rim.", fx = { align = { order = 1 } } },
         { text = "Something else, Furen.", next = "BACK" },
       },
     },
@@ -650,13 +650,13 @@ P:NPC {
         { text = "Could you fit armour that changes shape along with me, Furen?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Is there anything you'd make for someone in black robes, Furen?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Does the forge fire speak to you, Furen?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
-        { text = "A dwarf smith learning from a human master? Isn't that backwards?", next = "dw_back", when = { race = "Dwarf" } },
+        { text = "A dwarf smith learning his trade in a human city? Isn't that backwards?", next = "dw_back", when = { race = "Dwarf" } },
         { text = "Later.", next = "END" },
       },
     },
     yorus_shield = {
       big = true,
-      lines = { { id = "ys_default", text = "Och, he would say that, an' he's right, curse his barley. I owe Yorus for a night in Lakeshire I'll no' describe, so ye'll have yer shield, but tell me first what ye want it for, because I make a shield different for a lad who means tae hide behind it." } },
+      lines = { { id = "ys_default", text = "Och, he would say that, an' he's right, curse his barley. I owe Yorus for a night in Lakeshire I'll no' describe, so ye'll have yer shield, but tell me first what ye want it for, because I make a shield different for a {g:lad|lass} who means tae hide behind it." } },
       choices = {
         { text = "To stand in front of my friends.", next = "BACK", reply = "Then I'll make the face broad an' the rim thick, an' ye'll take a troll's axe on it.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "To keep myself alive. That's all.", next = "BACK", reply = "Honest, an' I'll make it light enough tae move wi'. Nae shame in livin'.", fx = { align = { honor = -1 } } },
@@ -962,7 +962,7 @@ P:NPC {
     cells_nerve = {
       lines = {
         { id = "cn_default", text = "Ask the Captain whatever you like, and he'll tell you the Warden of the Stockade follows his orders and the House's, which I do. I'm nervous, not a fool." },
-        { id = "cn_default2", text = "You'll forgive me, but I've been threatened by better men than you this month, and most of them are in a cell. The letters are the House's business, not yours." },
+        { id = "cn_default2", text = "You'll forgive me, but I've been threatened by tougher customers than you this month, and most of them are in a cell. The letters are the House's business, not yours." },
       },
       choices = {
         { text = "Fine. Something else.", next = "BACK" },

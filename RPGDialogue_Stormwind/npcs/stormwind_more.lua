@@ -3255,7 +3255,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I've had two wars, one gate and thirty years of standing in the same place.", next = "war" } },
+    background = { { id = "tp_bg", text = "I've had two wars, one gate and thirty years in uniform.", next = "war" } },
     advice = { { id = "tp_ad", text = "Count the enemy before you charge. Then count again." } },
     valley_of_heroes = { { id = "tp_valley_of_heroes", text = "The Valley of Heroes is my post and my pride, and every statue in it is someone who did more than I ever will.", next = "valley" } },
     _none = { { id = "tp_none", text = "Not my business, soldier. Ask at the Keep, and good luck getting an answer." } },
@@ -3550,7 +3550,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The mounts are for officers, and I'll check your rank twice before I hand one over." },
     { id = "g_default", text = "Champions' Hall is behind me, and the war mounts are beside me, and both are for officers. What can I do for you?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Let's see if that rank has moved since last time." },
-    { id = "g_commander", when = { pvpRank = 11 }, text = "Commander! Stand easy, sir; you've earned the right to choose your mount, and I've a beauty waiting." },
+    { id = "g_commander", when = { pvpRank = 11 }, text = "Commander! Stand easy, {g:sir|ma'am}; you've earned the right to choose your mount, and I've a beauty waiting." },
     { id = "g_none", when = { pvpRank = false }, text = "No rank on you that I can see. The battlegrounds are calling, soldier, if you've the stomach for them." },
   },
 

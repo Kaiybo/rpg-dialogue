@@ -1778,7 +1778,7 @@ P:NPC {
         { id = "h_gossip", when = { metBefore = true }, text = "Three new rumors since you left, and one of them's about you! Don't worry, it's a flattering one, mostly, and I've only sold it twice." },
         { id = "h_smotts", when = { heardLine = "smotts.h_default" }, text = "Smotts told you about the giants? He tells everyone, for free, which is a terrible business model, and I think the giants have heard it by now too." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage! Now, you'd be just the type to appreciate some of the trinkets that come up out of the old troll ruins, and I've got a crate of them that hum when you get close, priced to move, since frankly the humming's bad for business." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "A warlock! Now there's a customer who knows the value of a deal with something bigger than himself, and I've got a few deals that might interest you, small print and all." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "A warlock! Now there's a customer who knows the value of a deal with something bigger than {g:himself|herself}, and I've got a few deals that might interest you, small print and all." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior! Steel's dear down here, friend, since everything rusts, so I hope you've oiled that armor or you'll be paying Zarena for new plates by the end of the week, and she doesn't haggle." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter, good, good! I've got buyers for panther pelts, raptor hides and basilisk scales, and not one of my buyers has ever asked how the animal felt about it." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, in Booty Bay! You'd be amazed what the jungle trade pays for a pelt, and I'd be amazed if you approved of any of it, so let's just not look at the ledger together." },
@@ -2241,7 +2241,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "My favorite contractor is back! Don't tell the others I said so, because they'd want a raise." },
     { id = "g_away", when = { away = 14 }, text = "My favorite contractor, back after {away} away! I kept a few jobs warm for you, with only a small fee for the keeping, payable on completion." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word is you talked someone into a deal they didn't want, and I'm proud of you, kid, I really am. Just remember who taught you the business, and remember my commission." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word is somebody caught you telling a fib. Rookie mistake, pal, because in a town like this you never get caught twice; the second time they just send the invoice to your widow." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word is somebody caught you telling a fib. Rookie mistake, pal, because in a town like this you never get caught twice; the second time they just send the invoice to your {g:widow|widower}." },
   },
 
   notice = {
@@ -3253,7 +3253,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Their ships run on secrecy, so find their coves, read their orders and blow up their powder before it's ever loaded. Fleet Master Seahorn won't put it in writing, but a spell in the right hold is worth twenty cannons, and it's a whole lot cheaper." } },
       choices = {
-        { text = "Burn their powder and sink their ships. Gladly.", next = "BACK", reply = "Gladly, he says! I like you already, friend. Blow their powder and the Bloodsail will be sailing on rowboats.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Burn their powder and sink their ships. Gladly.", next = "BACK", reply = "Gladly, {g:he|she} says! I like you already, friend. Blow their powder and the Bloodsail will be sailing on rowboats.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Sinking ships drowns honest sailors too, Crazz.", next = "BACK", reply = "Honest sailors on a Bloodsail ship? Friend, there's no such thing, or if there was, they'd have jumped long ago.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },

@@ -438,8 +438,8 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "It froze half of Arnold's lines and none of the fish, and the Watch fined him for blocking the barges. Fishing doesn't care how clever you are, which is the thing I like best about it." } },
       choices = {
-        { text = "The Watch was right to fine him. Rules are rules.", next = "BACK", reply = "They were, and I'd have fined him twice. But don't tell Arnold I said so.", fx = { align = { order = 1 } } },
-        { text = "A fine for trying something new seems unfair.", next = "BACK", reply = "Maybe, but you didn't have to chip the barges loose. Arnold had it coming.", fx = { align = { order = -1 } } },
+        { text = "The Watch was right to fine him. Rules are rules.", next = "BACK", reply = "They were, and I'd have fined him twice. So would Arnold, mind.", fx = { align = { order = 1 } } },
+        { text = "A fine for trying something new seems unfair.", next = "BACK", reply = "Maybe, but you didn't have to chip the barges loose. That mage had it coming.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -529,7 +529,7 @@ P:NPC {
       lines = { { id = "c2_default", text = "Sure enough that I'd still dip my feet, though I won't tell the children that. A bit of fear keeps them away from the edge, and that's no bad thing." } },
       choices = {
         { text = "Better to tell them the truth.", next = "BACK", reply = "Maybe so, but the truth gets children drowned. I'll keep my story.", fx = { align = { honor = 1 } } },
-        { text = "A useful story never hurt anyone.", next = "BACK", reply = "That's my view too. Every child who's frightened of the canal ghost is a child who doesn't fall in the canal.", fx = { align = { honor = -1 } } },
+        { text = "A useful story never hurt anyone.", next = "BACK", reply = "That's my view too. Every child who's frightened of the canal crocolisks is a child who doesn't fall in the canal.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -1157,7 +1157,7 @@ P:NPC {
     },
     eaters = {
       lines = {
-        { id = "et_default", text = "Gor'mul's grunts, the wyvern riders who come through with Urda, and the dead ones from the Undercity who sit and do not eat. Innkeeper Adegwa sends her guests to me when her own pot runs low, and I send the thirsty ones back to her." },
+        { id = "et_default", text = "Gor'mul's grunts, the wyvern riders who come through with Urda, and the dead ones from the Undercity who sit and do not eat. Innkeeper Adegwa sends his guests to me when his own pot runs low, and I send the thirsty ones back to him." },
       },
       choices = {
         { text = "A cook should use only good, fresh meat for the warriors.", next = "BACK", reply = "Yes. A warrior fed on rotten meat fights like rotten meat, and the Horde deserves better.", fx = { align = { honor = 1 } } }, -- dp_stance

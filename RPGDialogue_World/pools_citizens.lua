@@ -508,7 +508,7 @@ P:Pool {
     { id = "g_op_sw_masons", priority = 100, when = { npcFlag = "op_sw_masons" }, fx = { npcFlag = { clear = "op_sw_masons" } },
       text = "Shh! You'll have the guards on us both. But you're right, and every mason's widow in the Trade District would tell you so if she dared." },
     { id = "g_op_sw_varian", priority = 100, when = { npcFlag = "op_sw_varian" }, fx = { npcFlag = { clear = "op_sw_varian" } },
-      text = "Light grant it! The prince is a sweet boy, but a city needs its king, and the children have started asking whether he's dead." },
+      text = "Light grant it! Young Anduin is a sweet boy, but a city needs his father, and the children have started asking whether he's dead." },
     { id = "g_op_sw_prestor", priority = 100, when = { npcFlag = "op_sw_prestor" }, fx = { npcFlag = { clear = "op_sw_prestor" } },
       text = "Oh, she's lovely at the festivals, everyone says so. Mind, my cousin scrubs floors at the Keep and says the servants won't go near her rooms after dark, which is a strange thing to say about a lady." },
     { id = "g_op_sw_westfall", priority = 100, when = { npcFlag = "op_sw_westfall" }, fx = { npcFlag = { clear = "op_sw_westfall" } },

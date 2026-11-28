@@ -675,7 +675,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I have hunted these woods since before the tree was grown. Before that, I hunted the old forests of Ashenvale." } },
+    background = { { id = "tp_bg", text = "I have hunted these woods since the tree was grown. Before that, I hunted the old forests of Ashenvale." } },
     centaur = { { id = "tp_centaur", text = "Centaur ride the southern plains in war bands, and they hunt the way we do, without mercy. I respect them, and I'd shoot one without hesitation." } },
     green_dragons = { { id = "tp_green_dragons", text = "In the old forest I saw a green dragon once, sleeping under a great tree. The beasts all went quiet around it, and so did I." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw used to trade furs with us before the corruption came. Those who are left are as proud as ever, and twice as wary." } },

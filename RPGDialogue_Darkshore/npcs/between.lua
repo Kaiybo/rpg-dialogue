@@ -106,7 +106,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "I am Asterion, once a mage of Bashal'Aran, and now its prisoner. A seal binds my spirit to this shrine, and I have stared at these pillars for longer than your kingdoms have stood." },
-        { id = "h_cond", when = { race = "NightElf" }, text = "One of the Kaldorei, and how strange that your face should comfort me. I was Highborne, and your people have little cause to love mine, yet you have not run from my shade." },
+        { id = "h_cond", when = { race = "NightElf" }, text = "One of the kaldorei, and how strange that your face should comfort me. I was Highborne, and your people have little cause to love mine, yet you have not run from my shade." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. I cannot lift a blade against the Deth'ryll from inside these pillars, but you could, and I would be glad to watch." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. The satyrs of Bashal'Aran leave tracks like goats and a stink like the Legion, and you will know them when you find them." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, come to a ghost. Then perhaps you can feel what still haunts Bashal'Aran, besides myself." },
@@ -418,7 +418,7 @@ P:NPC {
         { id = "h_hu_prej", when = { race = "Human", ["not"] = { npcFlagBefore = "remtravel_human_soft" } },
           text = "Prospector Remtravel, Explorers' League! Welcome, welcome, only please don't touch anything; the last humans I had on a dig broke something terribly old." },
         { id = "h_hu_soft", when = { race = "Human", npcFlagBefore = "remtravel_human_soft" },
-          text = "Back again! I've told the whole of Auberdine there's a human who looks before he digs, and nobody believed me." },
+          text = "Back again! I've told the whole of Auberdine there's a human who looks before {g:he|she} digs, and nobody believed me." },
         { id = "o_explorers_league_wrong", tags = { "news" }, when = { opinion = { topic = "explorers_league", stance = "wrong" } },
           text = "You're the one who thinks the League should leave the ruins be, aren't you? You're welcome to the opinion, so long as you keep it out of my trenches." },
         { id = "h_default", text = "Remtravel's the name, prospector for the Explorers' League, and these old elven ruins are the finest dig I've had in years. If only I could remember where I left the bloody fossil." },
@@ -685,7 +685,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll go and burn them out.", next = "BACK", reply = "Then my roots will be glad of it. Burn them out, and do not linger to hear what they offer you.", fx = { align = { light = 1 } } },
-        { text = "Perhaps they'd tell me something worth knowing.", next = "BACK", reply = "It would tell you a great deal, and all of it bait. I have watched that hook take wiser fish than you.", fx = { align = { light = -1 } } },
+        { text = "Perhaps they'd tell me something worth knowing.", next = "BACK", reply = "They would tell you a great deal, and all of it bait. I have watched that hook take wiser fish than you.", fx = { align = { light = -1 } } },
         { text = "Who keeps the grove with you?", next = "grove" },
       },
     },

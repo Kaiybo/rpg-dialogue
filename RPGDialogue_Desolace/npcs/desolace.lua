@@ -339,7 +339,7 @@ P:NPC {
         { id = "s2", text = "I weigh threats for a living, and I've just moved you up the list. Let's keep this civil, shall we?" },
       },
       fail = {
-        { id = "f1", text = "I've five centaur clans and a valley full of demons trying to frighten me, so you'll have to wait your turn. Stand down." },
+        { id = "f1", text = "I've four centaur clans and a valley full of demons trying to frighten me, so you'll have to wait your turn. Stand down." },
         { id = "f2", text = "Threatening an officer of Stormwind at his own post is a poor piece of judgment. I'll overlook it once, because I'm short of swords." },
       },
     },
@@ -379,7 +379,7 @@ P:NPC {
     background = { { id = "tp_ba", text = "I'm Stormwind Army, with a long string of postings nobody else wanted. This is the dustiest, though it isn't the worst." } },
     advice = { { id = "tp_ad", text = "Never let a centaur clan see you leaving another clan's camp. Leave by the back; there's always a back." } },
     cenarion_circle = { { id = "tp_circle", text = "Keeper Marandis is on his own errand. I don't ask and he doesn't explain, and we get along." } },
-    centaur = { { id = "tp_centaur", text = "There are five centaur clans in Desolace, and if they ever stopped hating each other for a week, Nijel's Point would be gone. I spend my days making sure that week never comes." } },
+    centaur = { { id = "tp_centaur", text = "There are four centaur clans in Desolace, and if they ever stopped hating each other for a week, Nijel's Point would be gone. I spend my days making sure that week never comes." } },
     maraudon = { { id = "tp_maraudon", text = "The centaur call Maraudon a holy place, the tomb of their father, and something down there is poisoning the valley around it. I'd rather it stayed their problem, though I doubt it will." } },
     bolvar = { { id = "tp_bolvar", text = "The Highlord writes to say Stormwind has no troops to spare, and he writes it politely. I'd rather he wrote less politely and sent more men." } },
     prestor = { { id = "tp_prestor", text = "Lady Prestor's office signs off on our supply requests, eventually, and with very elegant handwriting. I've never seen a lady take so long to approve so little." } },
@@ -1782,7 +1782,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "The thunder lizards on the plains, if you have the stomach for it, and the kodo herds if you have the patience. My people don't hunt the old kodos that walk toward the Graveyard, though, and I'd ask the same of you." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The thunder lizards on the plains, if you have the stomach for it, and the kodo herds if you have the patience. {pet} has the look of a beast that knows the land it's walking on. That's more than I can say for most hunters who come through Shadowprey." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The thunder lizards on the plains, if you have the stomach for it, and the kodo herds if you have the patience. {pet} has the look of a beast that knows the land it's walking on. That's more than I can say for most hunters who come through this post." },
       },
       choices = {
         { text = "The old kodos walk in peace. I'll leave them be.", next = "BACK", reply = "Thank you, and my elders will thank you too, if they ever hear of it.", fx = { align = { honor = 1 } } },
@@ -1862,7 +1862,7 @@ P:NPC {
         { id = "h_catch_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Catch of the Day"), days = 2 } },
           text = "My hoof still tingles from that Bloodbelly fish, and the whole post smelled of frying for an evening. That's the best thing to happen here all season." },
         { id = "h_druidcl", when = { class = "DRUID" },
-          text = "A druid, here at Shadowprey? Sit down, sit down. The sea is the only thing in Desolace that hasn't given up, and I suspect you'll like it." },
+          text = "A druid, out here in Desolace? Sit down, sit down. The sea is the only thing in Desolace that hasn't given up, and I suspect you'll like it." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, out here in Desolace? The spirits of this place are tired, so be gentle with them." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, come all the way out to Desolace. The land here could use a prayer, though I think it would be content just to be left alone for a while." },
         { id = "h_hrogue", when = { class = "ROGUE", race = { "Orc", "Troll", "Scourge" } }, text = "You came up so quietly the fish didn't even notice, which is more than I can manage. Sit, if you like, and tell me what you're really doing in Desolace." },

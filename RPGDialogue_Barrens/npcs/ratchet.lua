@@ -52,7 +52,7 @@ P:NPC {
       lines = { { id = "prej_gazlowe_default", text = "Nothin' personal, pal, it's just the numbers. Every night elf who comes through here buys one bandage, complains about the smoke for an hour and writes a letter to Astranaar about the Venture Company, which ain't even us, by the way. That's a lot of overhead for one bandage." } },
       choices = {
         { text = "Then I'll be the first night elf to pay full price.", next = "BACK", reply = "Full price? Pal, you just became my favourite night elf in the whole of Kalimdor. Pay it in cash and complain about the smoke all you like, because the customer's always right.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Steamwheedle profits from the smoke. Expect more letters.", next = "BACK", reply = "Write all the letters you want, sweetheart, I'll sell you the stamps. Smoke means the forges are running, and running forges mean Ratchet's still open.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "Steamwheedle profits from the smoke. Expect more letters.", next = "BACK", reply = "Write all the letters you want, {g:pal|sweetheart}, I'll sell you the stamps. Smoke means the forges are running, and running forges mean Ratchet's still open.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "I'll judge Ratchet on what Ratchet does, Gazlowe.", next = "prej_gazlowe_calm", fx = { affinity = 1 } },
         { text = "Is Ratchet tied up with the Venture Company?", next = "prej_gazlowe_why" },
       },
@@ -152,7 +152,7 @@ P:NPC {
         { id = "xmage_default", text = "Expensive is the best word in the language, pal, and I respect a professional who charges for it. The last mage who worked my docks froze a Southsea boarding party solid and then froze half my pier along with 'em, and I'm still payin' off the carpenters, so if you want work around here, you aim better than he did." },
       },
       choices = {
-        { text = "I'll be careful with your pier. Precision is the job.", next = "BACK", reply = "Precision, he says, and I almost believe it. Do the job clean, pal, and I'll stop wincing every time you walk onto the pier.", fx = { align = { order = 1 } } },
+        { text = "I'll be careful with your pier. Precision is the job.", next = "BACK", reply = "Precision, {g:he|she} says, and I almost believe it. Do the job clean, pal, and I'll stop wincing every time you walk onto the pier.", fx = { align = { order = 1 } } },
         { text = "A little damage to the pier is part of the price.", next = "BACK", reply = "Part of the price, sure, and part of the bill too, which you'll be payin'. Freeze the pirates all you like, but the pier's not on your tab for free.", fx = { align = { order = -1 } } },
         { text = "Who else should I know around Ratchet?", next = "town" },
       },
@@ -483,7 +483,7 @@ P:NPC {
       },
     },
     b_theramore = {
-      lines = { { id = "bth_default", text = "Lady Proudmoore runs a tidy town and pays her freight on time, which puts her ahead of most kings I've ever invoiced. Her soldiers up at Northwatch Hold, now, they're another story, sitting up the coast glaring at my docks like I'm hiding orcs in the crates." } },
+      lines = { { id = "bth_default", text = "Lady Proudmoore runs a tidy town and pays her freight on time, which puts her ahead of most kings I've ever invoiced. Her soldiers down at Northwatch Hold, now, they're another story, sitting down the coast glaring at my docks like I'm hiding orcs in the crates." } },
       choices = {
         { text = "Sounds like you might be hiding orcs in those crates.", next = "b_theramore2" },
         { text = "Something else.", next = "BACK" },
@@ -889,7 +889,7 @@ P:NPC {
       },
       choices = {
         { text = "Sleeping guards make for easy work. Count me in.", next = "BACK", reply = "Shh, shh, I never said any such thing, pal, so don't go quoting me. But a fella who needs a good night's sleep knows where to find me.", fx = { align = { honor = -1 } } },
-        { text = "No. I'd rather keep my business honest.", next = "BACK", reply = "Honest business, he says, and in Ratchet of all places. Well, good for you, friend, and I'll pretend I never mentioned the draught.", fx = { align = { honor = 1 } } },
+        { text = "No. I'd rather keep my business honest.", next = "BACK", reply = "Honest business, {g:he|she} says, and in Ratchet of all places. Well, good for you, friend, and I'll pretend I never mentioned the draught.", fx = { align = { honor = 1 } } },
         { text = "Do your tonics actually work, Mebok?", next = "work" },
       },
     },
@@ -921,15 +921,15 @@ P:NPC {
       },
       choices = {
         { text = "A deal's a deal, Mebok. I'll bring the horns.", next = "BACK", reply = "That's what I like, a customer with honor and a hunting knife. Bring me those horns, and your hands will be steady as stone.", fx = { align = { honor = 1 } } },
-        { text = "I'll take the tonic now and see about the horns later.", next = "BACK", reply = "Later, he says, like I don't hear that every day. Horns first, pal, then tonic, because credit's for customers I've known longer.", fx = { align = { honor = -1 } } },
+        { text = "I'll take the tonic now and see about the horns later.", next = "BACK", reply = "Later, {g:he|she} says, like I don't hear that every day. Horns first, pal, then tonic, because credit's for customers I've known longer.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
     hello = {
       lines = {
         { id = "h_dd_samophlange", when = { questDone = TODO_QUEST("Samophlange") },
-          text = "Sputtervalve says you got his samophlange back from the Venture boys, and he hasn't stopped tinkering since, which means he's stopped bothering my customers. That's worth a lot to me, friend, though not in coin, naturally." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead paladin! Now there's a customer with special needs, and special needs mean special prices. My tonics refresh the living, sweetheart, but I'm sure I can find something for you." },
+          text = "Sputtervalve says you got his Samophlange back from the Venture boys, and he hasn't stopped tinkering since, which means he's stopped bothering my customers. That's worth a lot to me, friend, though not in coin, naturally." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead paladin! Now there's a customer with special needs, and special needs mean special prices. My tonics refresh the living, {g:pal|sweetheart}, but I'm sure I can find something for you." },
         { id = "h_default", key = true,
           text = "Mebok Mizzyrix, purveyor of fine tonics and quality refreshment at prices that'll make you weep, with joy, naturally. I'm always looking for a few special ingredients, and the Barrens is full of 'em, if you've got the stomach to collect." },
         { id = "h_horns", when = { questActive = TODO_QUEST("Raptor Horns") },
@@ -984,7 +984,7 @@ P:NPC {
       choices = { { text = "Good to know.", next = "BACK" } },
     },
     tauren = {
-      lines = { { id = "t_default", text = "No offense meant, big fella, I'd never sell against the Earth Mother. My stuff's for folks who want a quick kick, not a spiritual journey." } },
+      lines = { { id = "t_default", text = "No offense meant, {g:big fella|big lady}, I'd never sell against the Earth Mother. My stuff's for folks who want a quick kick, not a spiritual journey." } },
       choices = { { text = "See that you don't.", next = "BACK", fx = { affinity = -1 } } },
     },
   },

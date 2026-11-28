@@ -3185,7 +3185,7 @@ P:Pool {
       lines = {
         { id = "htm_default", text = "Your trainer at home will set you the trial when you're ten, and it's much the same everywhere: a taming rod, three beasts to win over, and then a trainer in the capital who'll teach you to keep one. Go home for it; the beasts there know your people." },
         { id = "htm_elf", when = { race = "NightElf" }, text = "Go to Dazalar in Dolanaar, and she'll give you a taming rod and send you after a webwood lurker, a nightsaber stalker and a strigid screecher in turn. When you've tamed all three, she'll send you up to Jocaste in the Cenarion Enclave to learn the rest." },
-        { id = "htm_dwarf", when = { race = { "Dwarf", "Gnome" } }, text = "Grif Wildheart in Kharanos will hand ye a taming rod and send ye after a crag boar, a snow leopard and an ice claw bear, one after the other. Tame all three and he'll send ye on to Belia Thundergranite in the Hall of Arms, who'll teach ye to keep one for good." },
+        { id = "htm_dwarf", when = { race = { "Dwarf", "Gnome" } }, text = "Grif Wildheart in Kharanos will hand you a taming rod and send you after a crag boar, a snow leopard and an ice claw bear, one after the other. Tame all three and he'll send you on to Belia Thundergranite in the Hall of Arms, who'll teach you to keep one for good." },
         { id = "htm_orc", when = { race = { "Orc", "Troll" } }, text = "Thotar in Razor Hill will give you a taming rod and send you after a dire mottled boar, a surf crawler down on the coast and an armored scorpid in the hills. Tame all three, and he'll send you to Ormak Grimshot in the Valley of Honor to finish the lesson." },
         { id = "htm_tauren", when = { race = "Tauren" }, text = "Yaw Sharpmane at Bloodhoof Village will give you a taming rod and send you after an adult plainstrider, a prairie stalker and the old wind serpent they call Swoop. Tame all three, and he'll send you up to Holt Thunderhorn on Hunter Rise to learn the rest." },
       },
@@ -3208,7 +3208,7 @@ P:Pool {
       lines = {
         { id = "htm3_default", text = "None of them, if you like; the trial's about learning to tame, not about keeping what you tamed. Most young hunters keep the one that fought hardest, and I've never seen a reason to tell them otherwise." },
         { id = "htm3_elf", when = { race = "NightElf" }, text = "Most kaldorei keep the nightsaber, and I'd not blame you, for a cat suits your people the way a sword suits a soldier. The owl's no fool either, mind, and it'll see things in the dark of Teldrassil that even you'd miss." },
-        { id = "htm3_dwarf", when = { race = { "Dwarf", "Gnome" } }, text = "Most mountaineers keep the bear, for it'll stand in front of ye like a brother and never once complain about the cold. The boar's a fine choice too, if ye like a beast that charges first and thinks never." },
+        { id = "htm3_dwarf", when = { race = { "Dwarf", "Gnome" } }, text = "Most mountaineers keep the bear, for it'll stand in front of you like a brother and never once complain about the cold. The boar's a fine choice too, if you like a beast that charges first and thinks never." },
         { id = "htm3_horde", when = { race = { "Orc", "Troll" } }, text = "Most keep the boar, because it charges like a grunt and eats whatever you throw it. The scorpid's tougher than it looks, though, and the crab will outlast everything in Durotar if you've the patience for it." },
         { id = "htm3_tauren", when = { race = "Tauren" }, text = "Many keep the prairie stalker, for a cat runs fast and hits quickly, but Swoop is a fine beast if you can hold its attention. The plainstrider is a friend to everyone and a fighter to no one, so let it go back to its herd." },
       },
@@ -3306,7 +3306,7 @@ P:Pool {
     h_tank = {
       lines = {
         { id = "htk_default", text = "A bear, a boar or a turtle, then. The bear takes the most punishment, the boar charges in and stuns things before they've noticed it, and the turtle can pull itself into its shell and let a whole war go past. A gorilla out of Stranglethorn will stamp the ground hard enough to keep everything looking at it, too." },
-        { id = "htk_dwarf", when = { race = "Dwarf" }, text = "A bear, I'd say, for ye've a bear's own nature and ye'll understand each other. A boar charges first and thinks never, a turtle can wait out a siege in its shell, and a Stranglethorn gorilla will stamp the ground like a mountain giant." },
+        { id = "htk_dwarf", when = { race = "Dwarf" }, text = "A bear, I'd say, for you've a bear's own nature and you'll understand each other. A boar charges first and thinks never, a turtle can wait out a siege in its shell, and a Stranglethorn gorilla will stamp the ground like a mountain giant." },
       },
       choices = { { text = "Tell me about another kind.", next = "h_choose" } },
     },
@@ -3345,7 +3345,7 @@ P:Pool {
       lines = {
         { id = "hml_default", text = "You are, and it'll feel like wearing a cart for the first week. Mail turns a blade that leather won't, though, and you'll be glad of it the first time something gets past your beast and reaches you." },
         { id = "hml_elf", when = { race = "NightElf" }, text = "You are, and I know your people prize silence, so you'll hate the way it whispers when you move. The Sentinels wear it and still go unheard, though, so learn from them and keep the links oiled." },
-        { id = "hml_dwarf", when = { race = "Dwarf" }, text = "Aye, and ye'll take to it better than most, for ye've a mountaineer's shoulders. Keep the links oiled against the snow and they'll turn a troll's spear as well as any plate." },
+        { id = "hml_dwarf", when = { race = "Dwarf" }, text = "Aye, and you'll take to it better than most, for you've a mountaineer's shoulders. Keep the links oiled against the snow and they'll turn a troll's spear as well as any plate." },
       },
       choices = {
         { text = "I'll keep my leathers. Quiet matters more.", next = "h_path", reply = "Quiet won't stop a raptor's teeth, and you'll learn that the hard way, I expect. Still, every hunter decides for themselves.", fx = { trait = { cautious = 1 } } },
@@ -3444,7 +3444,7 @@ P:Pool {
   },
   topics = {
     centaur = {
-      { id = "w_centaur", text = "Centaur are the best hunters on the plains, after us, and they know it. Learn to read their tracks and you'll never be caught out on open ground." },
+      { id = "w_centaur", text = "Centaur are the best hunters on the plains, after the tauren, and they know it. Learn to read their tracks and you'll never be caught out on open ground." },
     },
     quilboar = {
       { id = "w_quilboar", text = "The quilboar keep boars as war beasts, and the beasts are better trained than the riders. Watch how they handle them, and you'll learn something, much as it pains me to say so." },
@@ -3675,7 +3675,7 @@ P:Pool {
       { id = "w_earthmother", text = "The tauren call the land the Earth Mother, and the elements are her children. Thrall learned that from them, and we're all wiser for it." },
     },
     thrall = {
-      { id = "w_thrall", text = "The Warchief is the greatest shaman of our age, and he brought the old ways back to the orcs. Speak to the spirits as he does, with respect, and they'll listen." },
+      { id = "w_thrall", text = "Thrall is the greatest shaman of our age, and he brought the old ways back to the orcs. Speak to the spirits as he does, with respect, and they'll listen." },
     },
     knows = {
       { id = "t_kn1", text = "The spirits speak, and so do the people who come to hear them. These are things I can tell you of." },
@@ -4649,7 +4649,7 @@ P:Pool {
     w_wind3 = {
       lines = {
         { id = "ww3_default", text = "An axe if you like a heavy swing, a sword if you'd rather be quick, and a hammer if you're stubborn. They'll all hit hard enough with a storm inside them, so pick the one your hands already like." },
-        { id = "ww3_dwarf", when = { race = "Dwarf" }, text = "Ye'll take the hammer, I expect, for I've never yet met a dwarf who'd be told otherwise. The axe swings harder and the sword's quicker, but with a storm inside it, any of the three will do." },
+        { id = "ww3_dwarf", when = { race = "Dwarf" }, text = "You'll take the hammer, I expect, for I've never yet met a dwarf who'd be told otherwise. The axe swings harder and the sword's quicker, but with a storm inside it, any of the three will do." },
       },
       choices = { { text = "Something else about the road.", next = "w_path" } },
     },
@@ -4737,7 +4737,7 @@ P:Pool {
     w_prot = {
       lines = {
         { id = "wpr_default", text = "The shield road, and the hardest one to love. You'll learn Last Stand for when you're nearly finished, and at the end Shield Slam, which knocks the magic clean off whatever you hit; nobody will ever sing about you, but everyone in your party will still be alive." },
-        { id = "wpr_dwarf", when = { race = "Dwarf" }, text = "The shield road, and I'd guess ye've been walking it since ye could stand. Last Stand for when ye're nearly done, and at the end Shield Slam, which knocks the magic clean off whatever ye hit; there's no dwarf alive who wouldn't call that a fine day's work." },
+        { id = "wpr_dwarf", when = { race = "Dwarf" }, text = "The shield road, and I'd guess you've been walking it since you could stand. Last Stand for when you're nearly done, and at the end Shield Slam, which knocks the magic clean off whatever you hit; there's no dwarf alive who wouldn't call that a fine day's work." },
       },
       choices = {
         { text = "Tell me about another road.", next = "w_talents" },
@@ -4760,7 +4760,7 @@ P:Pool {
     w_plate = {
       lines = {
         { id = "wpl_default", text = "You are, and I'll teach you to wear it, but plate's no use if you move like a statue in it. Spend a week fighting in it before you fight anything that matters, and learn where it stops you bending." },
-        { id = "wpl_dwarf", when = { race = "Dwarf" }, text = "Aye, and ye'll take to it faster than most, for yer people have been forging plate since before Ironforge had a gate. Spend a week fighting in it anyway, and learn where it stops ye bending." },
+        { id = "wpl_dwarf", when = { race = "Dwarf" }, text = "Aye, and you'll take to it faster than most, for your people have been forging plate since before Ironforge had a gate. Spend a week fighting in it anyway, and learn where it stops you bending." },
       },
       choices = {
         { text = "It's heavy. Is it worth it?", next = "w_plate2" },
@@ -5401,7 +5401,7 @@ P:Pool {
       big = true,
       lines = {
         { id = "wk_default", text = "Near a year now since King Varian went off to his parley and never came home, and the barracks argues about it every night. Lord Bolvar holds the throne, Lady Prestor holds Lord Bolvar's ear, and nobody asks a guard, so I'm asking you: what do you make of it?" },
-        { id = "wk_capital", when = { capital = true }, text = "The Keep's just up the hill, and every soldier on these walls has a view on who ought to be sitting in it. The king's been gone near a year, Lord Bolvar rules for the boy prince and Lady Prestor is never far from his side, so what do you make of it all?" },
+        { id = "wk_capital", when = { capital = true }, text = "The Keep's just up the hill, and every soldier on these walls has a view on who ought to be sitting in it. The king's been gone near a year, Lord Bolvar rules for the boy king and Lady Prestor is never far from his side, so what do you make of it all?" },
       },
       choices = {
         { text = "Bolvar's holding the kingdom together. I trust him.", next = "w_king_bolvar", fx = { opinion = { bolvar = "trust" }, align = { order = 1 }, affinity = 1 } },
@@ -5428,7 +5428,7 @@ P:Pool {
       },
     },
     w_king_varian = {
-      lines = { { id = "wkv_default", text = "That's what my sergeant says, and he lights a candle for the king every night in the barracks chapel. I hope you're both right, because the prince is a good lad, but he's years too young to carry a crown." } },
+      lines = { { id = "wkv_default", text = "That's what my sergeant says, and he lights a candle for the king every night in the barracks chapel. I hope you're both right, because the boy king is a good lad, but he's years too young to carry that crown alone." } },
       choices = {
         { text = "Something else.", next = "BACK" },
       },
@@ -6485,7 +6485,7 @@ P:Pool {
     { id = "n_xcampwatch", cat = "origin", when = { origin = "gnome_kharanos_watch" },
       text = "Ye held the line at the refugee camps by Kharanos, did ye no'? The lads on the gate still talk about the gnome wi' a shield bigger than the one holdin' it." },
     { id = "n_xthrallspy", cat = "origin", when = { origin = "dwarf_searing_gorge_spy" },
-      text = "Ye're one o' the lads the king sent intae the Dark Iron camps in the Searing Gorge. The Captain says ye came back thinner an' quieter, an' he says it like it's a medal." },
+      text = "Ye're one o' the {g:lads|lasses} the king sent intae the Dark Iron camps in the Searing Gorge. The Captain says ye came back thinner an' quieter, an' he says it like it's a medal." },
     { id = "n_dwarf_shaman", cat = "class", when = { race = "Dwarf", class = "SHAMAN" },
       text = "A dwarf shaman! My granddad would've had words, but I've no words; just mind the Great Forge doesn't talk back to ye." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },

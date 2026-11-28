@@ -661,10 +661,10 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Sorry doesn't find her. I've no use for prayers, dead man, and less for the Light. If you want to do something holy, go out into the grass and find out what the quilboar did with her. That's the only miracle I'm waiting for." } },
+      lines = { { id = "xfpala_default", text = "Sorry doesn't find her. I've no use for prayers, {g:dead man|dead woman}, and less for the Light. If you want to do something holy, go out into the grass and find out what the quilboar did with her. That's the only miracle I'm waiting for." } },
       choices = {
         { text = "Then I'll search for her, and pray as I go.", next = "BACK", reply = "Pray as you like, as long as you're searching. If the Light can find her where I couldn't, I'll take back what I said.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "No miracles. Just a sword and a search.", next = "BACK", reply = "Good, that's what I wanted to hear. Bring me back some word of her, dead man, whatever it is.", fx = { align = { light = -1 } } },
+        { text = "No miracles. Just a sword and a search.", next = "BACK", reply = "Good, that's what I wanted to hear. Bring me back some word of her, {g:dead man|dead woman}, whatever it is.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -813,7 +813,10 @@ P:NPC {
       },
     },
     tauren = {
-      lines = { { id = "ta_default", text = "One of your people, a kodo herder heading for Taurajo, and he carried me to the Crossroads on his own back. I never got his name, and I owe him a debt I can't pay to a stranger." } },
+      lines = {
+        { id = "ta_default", text = "A tauren kodo herder heading for Taurajo, and he carried me to the Crossroads on his own back. I never got his name, and I owe him a debt I can't pay to a stranger." },
+        { id = "ta_tauren", when = { race = "Tauren" }, text = "One of your people, a kodo herder heading for Taurajo, and he carried me to the Crossroads on his own back. I never got his name, and I owe him a debt I can't pay to a stranger." },
+      },
       choices = { { text = "I'll ask after him at Taurajo.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } } },
     },
     olgra = {
@@ -1295,12 +1298,12 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "The Forsaken trust nobody, which makes us admirably fair about it. The Dark Lady keeps a dreadlord of her own on a short chain in Undercity, so your sort of scholar is welcome among us for exactly as long as he remembers who is holding the chain." },
+        { id = "xwarlock_default", text = "The Forsaken trust nobody, which makes us admirably fair about it. The Dark Lady keeps a dreadlord of her own on a short chain in Undercity, so your sort of scholar is welcome among us for exactly as long as you remember who is holding the chain." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "The Forsaken trust nobody, and I've just watched your demon sniff at my reagents, so I trust it rather less than nobody. The Dark Lady keeps a dreadlord of her own on a short chain, and you're welcome here for as long as you keep this one on yours." },
       },
       choices = {
         { text = "Every power needs a master, and I hold my chain tightly.", next = "BACK", reply = "Good, then you'll get on admirably with the Society. Remember who holds the chain, and who holds yours.", fx = { align = { order = 1 } } },
-        { text = "Chains are for the weak. What I keep and I need none.", next = "BACK", reply = "Then I'll be watching with considerable interest to see who's holding whom. Do let me know how it ends, if you're able.", fx = { align = { order = -1 } } },
+        { text = "Chains are for the weak. What I keep needs none.", next = "BACK", reply = "Then I'll be watching with considerable interest to see who's holding whom. Do let me know how it ends, if you're able.", fx = { align = { order = -1 } } },
         { text = "Does the Society send you word from Undercity?", next = "forsaken" },
       },
     },

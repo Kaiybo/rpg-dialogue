@@ -8,7 +8,7 @@ P:NPC {
   bible = "bibles/winterspring.md", role = "questgiver", tier = "quest",
   communities = { "frostsaber_rock" }, temper = { "reserved" }, values = { "patient", "proud" },
   impression = {
-    first = "She expects a rider to earn a frostsaber with seasons of work.",
+    first = "He expects a rider to earn a frostsaber with seasons of work.",
     third = "{name} met Rivern Frostwind of the Wintersaber Trainers in Winterspring.",
   },
 

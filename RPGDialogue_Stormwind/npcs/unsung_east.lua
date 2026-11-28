@@ -280,7 +280,7 @@ P:NPC {
       },
       choices = {
         { text = "A good plain cloak is all I need.", next = "BACK", reply = "Then I've just the thing, dear. A good cloak's worth more than any breastplate on a cold night.", fx = { align = { order = 1 } } },
-        { text = "If it's not armour, I don't want it.", next = "BACK", reply = "Then Agustus will be happy to see you, dear. He's across the square.", fx = { align = { order = -1 } } },
+        { text = "If it's not armour, I don't want it.", next = "BACK", reply = "Then Agustus will be happy to see you, dear. He's at the other counter.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -1260,7 +1260,7 @@ P:NPC {
           text = "A priest! You'll bless the bisque, I hope, because it's the closest thing Southshore has to a holy relic, and folk certainly pray for it." },
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "A paladin! You'll be hungry, then, because I've never fed a knight yet who didn't ask for seconds and then thirds." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Now you'll eat properly, I hope, because a fighting man can't live on hardtack, and Southshore has the best cooking north of Stormwind, whatever Darkshire says." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Now you'll eat properly, I hope, because a fighting {g:man|woman} can't live on hardtack, and Southshore has the best cooking north of Stormwind, whatever Darkshire says." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! Perhaps you can tell me what's happened to the turtles, for my bisque has been ruined by their absence." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "In my kitchen with that smell on you? Fine, but if whatever trails you so much as breathes on my stock pot, I'll cook it, and I'll serve it to Bilger, and he won't notice." },
       },

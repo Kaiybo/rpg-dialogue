@@ -919,7 +919,7 @@ P:NPC {
   nodes = {
     dd_zalazane = {
       lines = {
-        { id = "dd_zl_default", text = "Not yet, mon. Zalazane be dead, but his hexed ones still walk the isles, and they be our own people, wearin' our own faces. We give them peace first, then we go home, and until then Sen'jin village be home enough. What do you think we should do with the hexed?" },
+        { id = "dd_zl_default", text = "Not yet, mon. Zalazane be dead, but his hexed ones still walk the isles, and they be our own people, wearin' our own faces. We give them peace first, then we go home, and until then Sen'jin Village be home enough. What do you think we should do with the hexed?" },
       },
       choices = {
         { text = "Put them down quickly. It's the only mercy left.", next = "BACK", reply = "That be the hard answer, and maybe the true one. Gadrin hopes for a cure, but I be the chief, and a chief can't wait on hope forever.", fx = { align = { light = -1 } } },
@@ -1551,7 +1551,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll learn your spells, and keep my own counsel.", next = "BACK", reply = "A quiet student, how rare. The loud ones usually learn the hard way, and loudly.", fx = { affinity = -1, align = { light = 1 }, trait = { skeptical = 1 } } },
-        { text = "Then let's speak honestly. What do the Horde fear most?", next = "warlock_fear" },
+        { text = "Then let's speak honestly. What does the Horde fear most?", next = "warlock_fear" },
         { text = "Fear is weakness. I'll take every power offered.", next = "BACK", reply = "Every power? Then you'll need someone to watch you, and I'm very good at that.", fx = { affinity = 2, align = { light = -1 } } },
       },
     },
@@ -2255,10 +2255,10 @@ P:NPC {
 
   topics = {
     _none = { { id = "tp_none", text = "I don't know. I spend most days looking at the ceiling, and it's a nice ceiling, though not as nice as the sky over Mulgore." } },
-    second_war = { { id = "tp_second_war", text = "I fought in the Second War, and I was good, once. Now I'm good at getting knocked down, which takes a different kind of strength." } },
-    internment = { { id = "tp_internment", text = "The camps took something out of me, and I never quite got it back. Thrall freed my body, but some days I think the rest of me is still behind that fence." } },
+    second_war = { { id = "tp_second_war", text = "The orcs fought their Second War far across the sea, long before my people ever met them. I fought centaur in the Barrens, and I was good, once. Now I'm good at getting knocked down, which takes a different kind of strength." } },
+    internment = { { id = "tp_internment", text = "The orcs who drink here talk about the camps, and the fences, and the years of sitting in the mud. My people never knew a cage, but I think I understand them better than they guess, because the ale took something out of me and I never got it back." } },
     thrall = { { id = "tp_thrall", text = "The Warchief came to this inn once and saw me on the floor, and he helped me up himself. I've never forgotten it, and I never will." } },
-    burning_legion = { { id = "tp_burning_legion", text = "The demons made us strong, and then they made us weak. I don't miss the strength, but I miss feeling like I knew what I was for." } },
+    burning_legion = { { id = "tp_burning_legion", text = "The orcs say the demons made them strong and then made them weak. My people never drank that blood, so I can't blame demons for any of this, only the ale and myself." } },
   },
 }
 

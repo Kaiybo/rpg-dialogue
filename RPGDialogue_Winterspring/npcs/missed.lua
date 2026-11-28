@@ -325,7 +325,7 @@ P:NPC {
     },
     yfar = {
       lines = {
-        { id = "yyfar_d", text = "Rivern says it is because I see well in snow-glare. I think it is because I argued with her about the young sabers, and she wanted me somewhere I could argue with the wind instead." },
+        { id = "yyfar_d", text = "Rivern says it is because I see well in snow-glare. I think it is because I argued with him about the young sabers, and he wanted me somewhere I could argue with the wind instead." },
       },
       choices = {
         { text = "What did you argue about?", next = "yargue" },

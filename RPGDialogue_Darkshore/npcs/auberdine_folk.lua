@@ -420,7 +420,7 @@ P:NPC {
         { id = "h_low", when = { maxLevel = 15 },
           text = "You're green yet, and I'll not send you south until you've some more seasoning. Help the folk of Auberdine first, and come back to me when the bears and murlocs stop worrying you." },
         { id = "h_nelf", when = { race = "NightElf" },
-          text = "Sister of the forest, or brother, well met. Ashenvale is our oldest home and it's burning at the edges, so if you've grown strong here, I'd ask you to take that strength south." },
+          text = "{g:Brother|Sister} of the forest, well met. Ashenvale is our oldest home and it's burning at the edges, so if you've grown strong here, I'd ask you to take that strength south." },
       },
       again = {
         { id = "h_again", text = "What else? I'm on watch, but I can talk and watch at once." },
@@ -571,7 +571,7 @@ P:NPC {
       choices = { { text = "That would unsettle anyone. Something else.", next = "BACK" } },
     },
     cerellean = {
-      lines = { { id = "ce_default", text = "That is Cerellean Whiteclaw, and he has stood there since before I took this post. He looks north toward Ameth'Aran, where someone he loved is said to walk still, and he asks the same favour of every traveler with a kind face. I bring him water and I do not ask." } },
+      lines = { { id = "ce_default", text = "That is Cerellean Whiteclaw, and he has stood there since before I took this post. He looks south toward Ameth'Aran, where someone he loved is said to walk still, and he asks the same favour of every traveler with a kind face. I bring him water and I do not ask." } },
       choices = {
         { text = "Someone should tell him to let go.", next = "BACK", reply = "Perhaps, friend, but it will not be me. A dock is a place for waiting, and he harms no one by it.", fx = { align = { light = -1 } } },
         { text = "Let him keep his vigil. Grief has no tide.", next = "BACK", reply = "That is well said, and I think I shall borrow it. He would thank you, if he looked round.", fx = { align = { light = 1 } } },
@@ -620,7 +620,7 @@ P:NPC {
     danger = {
       lines = { { id = "da_default", text = "There are things under the Great Sea that could swallow a ship whole, and every sailor here has seen a shadow pass under the hull that was longer than the hull. They've never come up for the Bravery, and I say a word to Elune each time she leaves, just to keep it that way." } },
       choices = {
-        { text = "Elune keeps the ships. That's good enough for me.", next = "BACK", reply = "It is good enough for me, too, and for every sailor on this dock. We have never lost a ship on the crossing to Rut'theran.", fx = { align = { order = 1 } } },
+        { text = "Elune keeps the ships. That's good enough for me.", next = "BACK", reply = "It is good enough for me, too, and for every sailor on this dock. We have never lost a ship on either crossing.", fx = { align = { order = 1 } } },
         { text = "Prayers don't patch hulls. I'll trust the carpenters.", next = "BACK", reply = "They do not, I know, and the carpenters are very good. But I pray anyway.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -698,7 +698,7 @@ P:NPC {
     { id = "n_miner", cat = "craft", when = { profession = "Mining" },
       text = "Ye've the shoulders of somebody who's swung a pick, at least. Let's see if ye've learned to swing it right." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "A Bronzebeard face! Pull up a crate, lad, and tell me something about the mountain that isn't about rain." },
+      text = "A Bronzebeard face! Pull up a crate, {g:lad|lass}, and tell me something about the mountain that isn't about rain." },
   },
 
   start = "hello",
@@ -747,7 +747,7 @@ P:NPC {
       },
     },
     ore_silver = {
-      lines = { { id = "os_default", text = "Silver, aye, threaded through the copper like a vein through a hand, and gone before ye've got a proper look at it. Ye'll find it by accident or not at all, so keep swinging at copper and let the silver find you." } },
+      lines = { { id = "os_default", text = "Silver, aye, threaded through the copper like a vein through a hand, and gone before ye've got a proper look at it. Ye'll find it by accident or not at all, so keep swinging at copper and let the silver find ye." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     elves = {
@@ -781,7 +781,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     hills = {
-      lines = { { id = "hi_default", text = "The Blackwood furbolgs up north, who've gone mad as a hatter and twice as mean, and the moonkin, who look soft and aren't. Down on the shore the murlocs will take your boots off your feet if ye stop to dig near the water." } },
+      lines = { { id = "hi_default", text = "The Blackwood furbolgs up north, who've gone mad as a hatter and twice as mean, and the moonkin, who look soft and aren't. Down on the shore the murlocs will take yer boots off yer feet if ye stop to dig near the water." } },
       choices = {
         { text = "Any miners gone missing?", next = "hills_missing" },
         { text = "Something else.", next = "BACK" },
