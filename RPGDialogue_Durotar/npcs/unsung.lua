@@ -1278,7 +1278,7 @@ P:NPC {
     { id = "n_weary", cat = "weary", when = { durability = { max = 0.3 } },
       text = "Look at that armor, mon, it be held together with stubbornness. Let Tai'jin look at the cuts underneath before you go back out." },
     { id = "n_lock_taint", cat = "lock_taint", when = { taint = { min = 30 } },
-      text = "There be a fel heat coming off you, mon, like the old orcs who drank Mannoroth's blood and never stopped burning. Tai'jin don't judge, but he think you been drinking from a dark cup a long time." },
+      text = "There be a fel heat coming off you, mon, like the old orcs who drank Mannoroth's blood and never stopped burning. Tai'jin don't judge, but she think you been drinking from a dark cup a long time." },
   },
   start = "hello",
   nodes = {

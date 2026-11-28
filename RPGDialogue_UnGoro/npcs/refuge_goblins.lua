@@ -397,7 +397,7 @@ P:NPC {
       },
     },
     williden2 = {
-      lines = { { id = "wd2_default", text = "Feel bad? Listen, listen, the Expedition eats because of me, the rope holds because of me, and the eggheads get their crystals because I know a fella. If somebody wants to tell him, go ahead, and then you go find rope in a crater full of raptors." } },
+      lines = { { id = "wd2_default", text = "Listen, listen, the Expedition eats because of me, the rope holds because of me, and the eggheads get their crystals because I know a fella. If somebody wants to tell him, go ahead, and then you go find rope in a crater full of raptors." } },
       choices = {
         { text = "I'm a rogue. I can see why you two get along.", next = "BACK", reply = "Ha! Takes one to know one, pal. Don't go pickin' my pockets, I already picked 'em myself.", when = { class = "ROGUE" } },
         { text = "Something else, Quixxil.", next = "BACK" },

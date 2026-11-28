@@ -447,7 +447,7 @@ P:NPC {
       },
     },
     di_more = {
-      lines = { { id = "dim_default", text = "Trust? Ha! The Shadowforge lot would melt me down fer a doorstop if they caught me, and the Ironforge lot cross the street when I walk by. Out here, nobody cares what color my beard is, so long as my goods are good." } },
+      lines = { { id = "dim_default", text = "Ha! The Shadowforge lot would melt me down fer a doorstop if they caught me, and the Ironforge lot cross the street when I walk by. Out here, nobody cares what color my beard is, so long as my goods are good." } },
       choices = {
         { text = "Then here's to good goods.", next = "BACK", fx = { affinity = 1, learn = { "dark_iron" } } },
         { text = "Something else.", next = "BACK" },

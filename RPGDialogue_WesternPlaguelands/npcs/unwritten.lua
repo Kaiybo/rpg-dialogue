@@ -527,7 +527,7 @@ P:NPC {
     },
     xbarov = {
       lines = {
-        { id = "xb1", text = "Lord Alexei and his lady, and their children, Alexei the younger and Weldon and the girl. They held a harvest festival every autumn and gave a loaf to every house, and we all loved them for it." },
+        { id = "xb1", text = "Lord Alexei and his lady, and their children, Alexi and Weldon and the girl. They held a harvest festival every autumn and gave a loaf to every house, and we all loved them for it." },
       },
       choices = {
         { text = "The Barovs traded your town to the Scourge.", next = "xtrade" },

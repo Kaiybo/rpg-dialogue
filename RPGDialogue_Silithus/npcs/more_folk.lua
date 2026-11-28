@@ -210,7 +210,7 @@ P:NPC {
     },
 
     w9_dwarf2 = {
-      lines = { { id = "w9_dwarf2_d", text = "If the truce broke, yes, and he would fight me, and one of us would die in the shade we argue over every morning. I would rather the bugs kill us both on the same day, because then neither of us has to win." } },
+      lines = { { id = "w9_dwarf2_d", text = "If the truce broke, he would fight me, alike or not, and one of us would die in the shade we argue over every morning. I would rather the bugs kill us both on the same day, because then neither of us has to win." } },
       choices = {
         { text = "That's a grim kind of friendship.", next = "BACK", reply = "It is the only kind this desert allows." },
         { text = "Something else.", next = "BACK" },

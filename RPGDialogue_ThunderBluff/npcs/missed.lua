@@ -107,7 +107,7 @@ P:NPC {
         { id = "xs1", text = "So the old ones said when the city was new, and then they found they liked Orgrimmar's iron and Undercity's cloth. A herd that only grazes one field grows thin, my friend." },
       },
       choices = {
-        { text = "Trade makes the tribes strong. You're right.", next = "BACK", reply = "Ha! Stamp for you, friend. Gullem will be pleased.", fx = { align = { order = -1 } } },
+        { text = "Trade makes the tribes strong. You're right.", next = "BACK", reply = "Ha! Sold, to you, friend. Gullem will be pleased.", fx = { align = { order = -1 } } },
         { text = "The old ways fed us long before markets.", next = "BACK", reply = "They did, and I honour them, though I still like the auctions.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },

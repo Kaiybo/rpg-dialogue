@@ -6503,7 +6503,7 @@ P:NPC {
       },
     },
     news_half = {
-      lines = { { id = "news_half_d", text = "Is the half that would cause trouble, and so it stays with me. A merchant who repeats everything soon has no customers who trust him, and I would rather be trusted than interesting." } },
+      lines = { { id = "news_half_d", text = "It is the half that would cause trouble, and so it stays with me. A merchant who repeats everything soon has no customers who trust him, and I would rather be trusted than interesting." } },
       choices = {
         { text = "A sensible choice.", next = "BACK", reply = "It has kept me in business, and kept the peace between the tents." },
         { text = "Another question.", next = "BACK" },

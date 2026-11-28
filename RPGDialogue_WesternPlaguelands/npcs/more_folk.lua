@@ -1119,7 +1119,7 @@ P:NPC {
       lines = { { id = "r_default", text = "All right! But no magic and no pushing, and you have to go round the fountain twice. Sammy, you say it. Not yet. Not yet! Sammy!" } },
       choices = {
         { text = "I let her win by a nose.", next = "BACK", reply = "I beat a grown-up! I beat a grown-up! You're quite fast, though. Best two out of three?", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "I ran my best and beat her.", next = "BACK", reply = "HEY! No fair! Your legs are older. Wanna race again? I wasn't ready." },
+        { text = "I ran my best and beat you.", next = "BACK", reply = "HEY! No fair! Your legs are older. Wanna race again? I wasn't ready." },
         { text = "Something else.", next = "BACK" },
       },
     },
