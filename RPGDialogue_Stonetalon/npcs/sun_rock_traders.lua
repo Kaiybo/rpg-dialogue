@@ -190,7 +190,7 @@ P:NPC {
     { id = "n_alch", cat = "craft", when = { profession = "Alchemy" },
       text = "An alchemist, so you'll want vials, and you'll want more of them than you think, because the mountain is hard on glass." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "Earth Mother's blessing on you, kinsman. It's good to see a tauren face that isn't worried about the Grimtotem for once." },
+      text = "Earth Mother's blessing on you, {g:kinsman|kinswoman}. It's good to see a tauren face that isn't worried about the Grimtotem for once." },
   },
 
   start = "hello",

@@ -1263,7 +1263,7 @@ P:NPC {
   topics = {
     knows = { { id = "tp_knows", text = "I read the outside o' a great many letters, which is no' the same as readin' the inside. Here's what I can tell ye." } },
     background = { { id = "tp_bg", text = "Priest trainer, letter-sorter, an' the one who finds folk when the High Priest cannae. I like the work." } },
-    advice = { { id = "tp_ad", text = "Write tae someone when ye've a moment. A priest on the road forgets that somebody's prayin' for her too." } },
+    advice = { { id = "tp_ad", text = "Write tae someone when ye've a moment. A priest on the road forgets that somebody's prayin' for {g:him|her} too." } },
     teldrassil = { { id = "tp_teldrassil", text = "That's where Alathea's letters come from, the Temple o' the Moon. They smell o' leaves, which is a strange thing tae find in a mountain." } },
     elune = { { id = "tp_elune", text = "The night elf priestesses write tae us now an' then, an' their letters smell o' moonflowers. They pray tae Elune as we pray tae the Light, an' I think both prayers end up in the same place." } },
     tyrande = { { id = "tp_tyrande", text = "Tyrande Whisperwind leads the night elves, priestess an' general both, an' her letters tae the Hall are courteous an' very short. I've a great respect fer anyone who can say a lot in few words." } },

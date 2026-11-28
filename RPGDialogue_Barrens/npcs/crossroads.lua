@@ -574,7 +574,7 @@ P:NPC {
         { id = "hra_troll", when = { race = "Troll" }, text = "They are, and you'll know raptors better than any orc here, since your people raised them on the islands. Tell me plainly, can the scytheclaws be tamed, or have I got to kill every one of them?" },
       },
       choices = {
-        { text = "Tame the young ones, and kill the leaders.", next = "hunter", reply = "That's how a Darkspear would see it, I suppose. I'll leave the taming to you lot.", fx = { affinity = 1, trait = { practical = 1 } } },
+        { text = "Tame the young ones, and kill the leaders.", next = "hunter", reply = "That's how the Darkspear handle them, I hear. I'll leave the taming to you.", fx = { affinity = 1, trait = { practical = 1 } } },
         { text = "Back to the hunting.", next = "hunter" },
       },
     },
@@ -717,7 +717,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I hate the stink of the things, and yours is standing close enough that I can taste the sulphur. But if it puts its claws in the quilboar who swarmed us, I won't spit when it walks past me, so get it out of my sight and go do that." },
       },
       choices = {
-        { text = "Claws are claws, whoever owns them, and revenge is revenge.", next = "BACK", reply = "Then let it, and I'll look away when it's done. Just make sure the quilboar know why they're dying.", fx = { align = { light = -1 } } },
+        { text = "Claws are claws, whoever owns them, and revenge is revenge.", next = "BACK", reply = "Then let it do the work, and I'll look away when it's done. Just make sure the quilboar know why they're dying.", fx = { align = { light = -1 } } },
         { text = "I'll do it with my own hands. Nothing else touches them.", next = "BACK", reply = "Good, that's the right way, and I'd have thought less of you otherwise. Leave the thing in its cage and use your own hands.", fx = { align = { light = 1 } } },
         { text = "Who was the tauren who found you?", next = "tauren" },
       },

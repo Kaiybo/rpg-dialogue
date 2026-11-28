@@ -1042,7 +1042,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Both, like a good axe, an' it depends entirely on whose hand is on the haft. I've seen things in the chalk that I'd rather not have seen, an' I've found lost gryphons an' lost children, an' I'll not be ashamed o' the second for fear o' the first." } },
       choices = {
-        { text = "Then use it in the open, and I'll not judge it.", next = "BACK", reply = "Honestly, aye, an' that's all I ask o' anyone. Thank ye, paladin, ye're fairer than most o' yer order.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then use it in the open, and I'll not judge it.", next = "BACK", reply = "Openly, aye, an' that's all I ask o' anyone. Thank ye, paladin, ye're fairer than most o' yer order.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some doors should stay shut, whatever good comes through.", next = "BACK", reply = "Mebbe some should, an' I'll no' argue the point too hard. But this one's already open, an' I'd rather know what comes through.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1144,7 +1144,7 @@ P:NPC {
     why_shamans = {
       lines = { { id = "ws_default", text = "That some knowledge is better left alone, which is exactly what a man says when he's afraid o' it. I'm afraid o' it too, mind; I just read it anyway." } },
       choices = {
-        { text = "Some knowledge ought to stay buried.", next = "BACK", reply = "Mebbe it should, an' I've thought that myself. But I'm no' afraid o' it, an' that's the difference.", fx = { align = { light = 1 } } },
+        { text = "Some knowledge ought to stay buried.", next = "BACK", reply = "Mebbe it should, an' I've thought that myself. But fear's never stopped me readin' yet, an' that's the difference.", fx = { align = { light = 1 } } },
         { text = "Knowledge is knowledge. Fear is no reason to stop.", next = "BACK", reply = "Exactly, an' that's what I told the elders at Aerie Peak. They didnae like it, but they couldnae argue.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Something else.", next = "BACK" },
       },

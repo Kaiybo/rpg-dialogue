@@ -943,7 +943,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Browns an' greys for the hills, white for the high snows, an' green if ye're bound for the Wetlands. An' I could put yer {pet} on a crest, if ye'd like, for I've stitched bears an' wolves an' one very difficult owl." },
       },
       choices = {
-        { text = "Put my beast on it, not my kills.", next = "BACK", reply = "That's a lovely thought, an' I'll stitch it wi' care, for a hunter who puts his beast on his tabard is a hunter worth his salt.", fx = { align = { honor = 1 } } },
+        { text = "Put my beast on it, not my kills.", next = "BACK", reply = "That's a lovely thought, an' I'll stitch it wi' care, for a hunter who puts their beast on their tabard is a hunter worth their salt.", fx = { align = { honor = 1 } } },
         { text = "Stitch my best trophy on it, big and proud.", next = "BACK", reply = "Big an' proud, eh? Well, I'll stitch it, but it'll take me a week, so mind ye dinnae get eaten by the next one before then.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

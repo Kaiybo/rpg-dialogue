@@ -236,7 +236,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Respect it, certainly, for every power in this world asks a price of those who wield it. The paladins who frightened me were never the doubtful ones, only those who were sure the Light could never be wrong." } },
       choices = {
-        { text = "A paladin follows the order's teaching, not his own certainty.", next = "BACK", reply = "A sound order and a humble knight, then. Uther would have liked you, I think.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A paladin follows the order's teaching, not mere certainty.", next = "BACK", reply = "A sound order and a humble knight, then. Uther would have liked you, I think.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A paladin must trust conscience above any teacher.", next = "BACK", reply = "Conscience, yes, if it's been tested. Certainty without testing is what frightened me.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
