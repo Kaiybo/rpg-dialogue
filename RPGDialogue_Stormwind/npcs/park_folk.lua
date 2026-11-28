@@ -1074,7 +1074,7 @@ P:NPC {
       big = true,
       lines = { { id = "xh_default", text = "I could tell you to look at the edges of a print, not the middle, and to read a trail backward to see where the beast was afraid. Whether you use that to hunt for food or for sport is your business, though I'll think less of you for one of them." } },
       choices = {
-        { text = "I hunt what I need, and nothing more.", next = "BACK", reply = "Then you hunt as my people do, and the forest will remember you kindly. That's more than most humans can say.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I hunt what I need, and nothing more.", next = "BACK", reply = "Then you hunt as my people do, and the forest will remember you kindly. That's more than most hunters can say.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The hunt is the sport. That's what makes it worth doing.", next = "BACK", reply = "Sport, is it? Then you'll learn nothing from me, and one day the forest will teach you the rest itself.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

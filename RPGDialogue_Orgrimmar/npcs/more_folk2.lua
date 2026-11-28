@@ -2522,7 +2522,7 @@ P:NPC {
     },
     trakgen2 = {
       lines = {
-        { id = "trakgen2_default", text = "A whole crate of my thread, in the first year, to a tailor who said she'd pay at the new moon. It was three new moons before we saw her again. Trak'gen said she had children to clothe. I said that I'd rent to pay, and we didn't speak for a week." },
+        { id = "trakgen2_default", text = "A whole crate of my thread, in the first year, to a tailor who said she'd pay at the new moon. It was three new moons before we saw her again. Trak'gen said she had children to clothe. I said that I had rent to pay, and we didn't speak for a week." },
       },
       choices = {
         { text = "Did the tailor ever pay?", next = "trakgen3" },

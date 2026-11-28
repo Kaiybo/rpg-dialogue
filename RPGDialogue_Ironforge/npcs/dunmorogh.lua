@@ -1387,7 +1387,7 @@ P:NPC {
       },
       choices = {
         { text = "Thunder Ale it is. The Barleybrews can boil their boots.", next = "BACK", reply = "Ha! Now that's a customer worth keepin'. Ye'll drink in my hall any time, an' ye'll say that louder next time Rejold's in.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "A friendly rivalry makes both brews better.", next = "BACK", reply = "Friendly, he says! Well, maybe it is, under all the shoutin', an' I'll admit my stout's never been better than the year Rejold almost beat it.", fx = { align = { honor = 1 } } },
+        { text = "A friendly rivalry makes both brews better.", next = "BACK", reply = "Friendly, {g:he|she} says! Well, maybe it is, under all the shoutin', an' I'll admit my stout's never been better than the year Rejold almost beat it.", fx = { align = { honor = 1 } } },
         { text = "Something else, Ragnar.", next = "BACK" },
       },
     },
