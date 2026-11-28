@@ -2581,7 +2581,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, eh? The Stonefire's full o' fish stories, but a good bear story beats them all, if ye've got one." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Pull up a stool, an' tell that wee thing at yer heel there's no' a keg in this tavern it's allowed tae set alight, however much it begs." },
         { id = "dd_balloo", tags = { "news" }, when = { questDone = TODO_QUEST("A King's Tribute") },
-          text = "The whole tavern's heard ye carried Sara Balloo's plea all the way tae the King's own ear. That lass has been tryin' tae get word tae the throne since her brother fell, an' half o' Ironforge cheered when they heard." },
+          text = "The whole tavern's heard ye carried Sara Balloo's plea all the way tae the King's own ear. That lass has been tryin' tae get word tae the throne since her husband fell, an' half o' Ironforge cheered when they heard." },
         { id = "dd_exalted", when = { reputation = { faction = "Ironforge", min = "exalted" } },
           text = "There's no' a dwarf in this city who doesnae know yer name now, an' I've heard it toasted at my own bar more nights than I can count." },
       },
