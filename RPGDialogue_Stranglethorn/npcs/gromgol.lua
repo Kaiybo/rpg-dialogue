@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "Holding is a soldier's honor. I'll take dawn.", next = "BACK", reply = "Lok'tar, warrior! Dawn is yours, and the raptors will learn what a real wall looks like.", fx = { align = { order = 1 }, affinity = 2, standing = { gromgol = 1 } } },
-        { text = "Holding is how you lose. Let me hunt the raiders.", next = "BACK", reply = "Spoken like a young orc, and I was one once. Hold first, and when the raiders break, I'll let you chase them.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Holding is how you lose. Let me hunt the raiders.", next = "BACK", reply = "Spoken like a young warrior, and I was one once. Hold first, and when the raiders break, I'll let you chase them.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Somebody must be raiding the caravans.", next = "road_raiders" },
       },
     },
@@ -1226,7 +1226,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "The elements answer the shaman and the Light answers the paladin, and I have never needed to choose between them. What I wonder is what it asks of you in return, for a power that crosses death must ask a heavy price." } },
       choices = {
         { text = "It asks that I serve, and I serve gladly.", next = "BACK", reply = "Then the Light chose well when it woke in you. Service given gladly is a blessing the elements would recognise too.", fx = { align = { light = 1 } } },
-        { text = "It asks nothing. I take what it gives.", next = "BACK", reply = "That is how a young shaman speaks before the storm teaches him manners. The Light may give freely, but even a gift remembers the hand that grabbed it.", fx = { align = { light = -1 } } },
+        { text = "It asks nothing. I take what it gives.", next = "BACK", reply = "That is how the young speak before the storm teaches them manners. The Light may give freely, but even a gift remembers the hand that grabbed it.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

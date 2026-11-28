@@ -1385,7 +1385,7 @@ P:NPC {
       lines = { { id = "mm_s_default", text = "The Horde goes to Ironforge and Stormwind and carries off their city flames, and they do the same to us. It's sport, mostly. Some say it shames the holiday, and some say a flame stolen from your enemy burns sweeter." } },
       choices = {
         { text = "A sacred fire should be honoured, not stolen.", next = "BACK", reply = "You'd have got on with my wife. She never jumped either.", fx = { align = { honor = 1 } } },
-        { text = "Take their fire. It's war, even on holidays.", next = "BACK", reply = "Spoken like a true Horde. Bring it back without burning me.", fx = { align = { honor = -1 } } },
+        { text = "Take their fire. It's war, even on holidays.", next = "BACK", reply = "Spoken like a true soldier of the Horde. Bring it back without burning me.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

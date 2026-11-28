@@ -501,7 +501,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, I'm still on shift. I'm always on shift." },
       },
       choices = {
-        { text = "A warrior keeps her shield up for the one beside her.", next = "BACK", reply = "Exactly. The shield isn't for you. It's for whoever stands next to you.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A warrior keeps the shield up for the one beside them.", next = "BACK", reply = "Exactly. The shield isn't for you. It's for whoever stands next to you.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Look after your own hide first. The line can manage.", next = "BACK", reply = "Then you'll be standing alone in the line, and not for long.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "So you held a gate here, in life.", next = "gate" },
         { text = "What makes a good warrior?", next = "good" },
