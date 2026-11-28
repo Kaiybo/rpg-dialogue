@@ -169,7 +169,7 @@ P:NPC {
       },
       again = { { id = "h_again_x", text = "Aye, what else? I've nowhere to be but this tree." },
         { id = "h_again", text = "Aye, what else? I've nothin' but time and leaves here." },
-        { id = "h_again2", text = "Go on, lad, speak up." },
+        { id = "h_again2", text = "Go on, {g:lad|lass}, speak up." },
       },
       choices = {
         { text = "The Stormpike Guard fights for Ironforge.", next = "BACK", reply = "Aye, we do! Join us!", fx = { align = { order = 1 } } },
@@ -228,7 +228,7 @@ P:NPC {
     },
     x_how3 = {
       lines = {
-        { id = "xh3", text = "Ha! Fair hit, lad. Aye, I'll stop grumbling about the trees once they stop dropping leaves in me ale. I don't expect that'll be soon." },
+        { id = "xh3", text = "Ha! Fair hit, {g:lad|lass}. Aye, I'll stop grumbling about the trees once they stop dropping leaves in me ale. I don't expect that'll be soon." },
       },
       choices = {
         { text = "Probably not. Something else.", next = "BACK" },
@@ -280,7 +280,7 @@ P:NPC {
   },
   topics = {
     magni = { { id = "tp_mag", text = "King Magni's a good king, and he lets Vanndar fight his own war. That's the best kind o' king." } },
-    _none = { { id = "tp_none", text = "Ach, no idea, lad. I'm a soldier, not an encyclopedia with a beard." } },
+    _none = { { id = "tp_none", text = "Ach, no idea, {g:lad|lass}. I'm a soldier, not an encyclopedia with a beard." } },
   },
 }
 
@@ -307,8 +307,8 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I'm Keras Wolfheart of the League of Arathor. We're fighting the Forsaken's Defilers for Arathi Basin, the farms, the mines and the mill that once fed all of Stromgarde." },
       },
-      again = { { id = "h_again_x", text = "Go on, then. The trail will wait a little longer for me." },
-        { id = "h_again", text = "Something else, hunter? My cat grows restless when I talk too long." },
+      again = { { id = "h_again_x", text = "Go on, then. The basin will wait a little longer for me." },
+        { id = "h_again", text = "Something else, friend? The League's rolls won't fill themselves while I talk." },
         { id = "h_again2", text = "Go ahead. I've time for one more question." },
       },
       choices = {
@@ -576,7 +576,7 @@ P:NPC {
     yafter = {
       lines = {
         { id = "ybdarmoonshadow1", text = "Return to Ashenvale, and walk the forest with my sister, and not count a single thing for a hundred years. That is my dream. I suspect the Sentinels will find more for me to count." },
-        { id = "ybdarmoonshadow2", when = { race = "NightElf" }, text = "You will know the feeling, sister. The watch never truly ends for our people." },
+        { id = "ybdarmoonshadow2", when = { race = "NightElf" }, text = "You will know the feeling, {g:brother|sister}. The watch never truly ends for our people." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

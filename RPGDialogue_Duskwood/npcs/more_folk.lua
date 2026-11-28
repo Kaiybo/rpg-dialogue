@@ -69,7 +69,7 @@ P:NPC {
     },
     itself = {
       big = true,
-      lines = { { id = "i_default", text = "It does, sir, every night, with lamps and a handful of farmers in the Watch's colours. But we are subjects of the crown and we pay its taxes, and a crown that takes and gives nothing is no crown worth the name." } },
+      lines = { { id = "i_default", text = "It does, {g:sir|madam}, every night, with lamps and a handful of farmers in the Watch's colours. But we are subjects of the crown and we pay its taxes, and a crown that takes and gives nothing is no crown worth the name." } },
       choices = {
         { text = "You're right. The crown owes you its protection.", next = "BACK", reply = "Thank you! Would you put that in writing? I'd attach it to my next letter.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Waiting on nobles won't save anyone. Act yourselves.", next = "BACK", reply = "We do act, but a council can't hold a sword, and I can only write letters.", fx = { align = { order = -1 } } },
@@ -109,13 +109,13 @@ P:NPC {
       },
       choices = {
         { text = "I'll make them listen. Darkshire is owed an answer.", next = "BACK", reply = "Then the council is in your debt, and I do not say that lightly.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Letters are wasted ink. Hire swords with the tax money instead.", next = "BACK", reply = "Withhold the crown's taxes? Sir, that is how a town stops being a town and becomes a camp.", fx = { align = { order = -1 } } },
+        { text = "Letters are wasted ink. Hire swords with the tax money instead.", next = "BACK", reply = "Withhold the crown's taxes? {g:Sir|Madam}, that is how a town stops being a town and becomes a camp.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
     e3_coat = {
       lines = {
-        { id = "e3_coat_l0", text = "Because I represent Darkshire, sir, and Darkshire should be represented by something better than mud and lamp-soot. It is my last good coat, cut in Stormwind before the troubles, and I brush it every morning so that the House of Nobles will see we are not yet beaten." },
+        { id = "e3_coat_l0", text = "Because I represent Darkshire, {g:sir|madam}, and Darkshire should be represented by something better than mud and lamp-soot. It is my last good coat, cut in Stormwind before the troubles, and I brush it every morning so that the House of Nobles will see we are not yet beaten." },
       },
       choices = {
         { text = "Do the nobles notice the coat?", next = "e3_coat2" },

@@ -350,7 +350,7 @@ P:NPC {
         { text = "Where do I get the materials?", next = "dust" },
         { text = "The arcane seems a dangerous thing to toy with.", next = "danger" },
         { text = "Should every mage learn enchanting, Kitta?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Does a darker sort of power ruin an enchantment, Azora?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Does a darker sort of power ruin an enchantment, Kitta?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Could an enchantment really make my sword cut deeper?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What would an enchanter do to a hunter's bow?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Could an enchanter's rune ever hold a blessing, Kitta?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
