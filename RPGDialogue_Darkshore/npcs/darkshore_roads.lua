@@ -43,7 +43,7 @@ P:NPC {
         { id = "h_pala", when = { class = "PALADIN" },
           text = "A paladin of the Light, here at the tower! Delgren told me his order would send more of you one day, and I confess I didn't believe him." },
         { id = "h_nelf_pri", when = { race = "NightElf", class = "PRIEST" },
-          text = "A priestess of Elune, or a priest, forgive me, the light's poor here. You may think me strange, a kaldorei learning a human faith, but I've found the two don't argue as much as you'd expect." },
+          text = "A {g:priest|priestess} of Elune, I think, though the light's poor here. You may think me strange, a kaldorei learning a human faith, but I've found the two don't argue as much as you'd expect." },
       },
       again = {
         { id = "h_again", text = "What else? Keep your voice down when you ask it." },
@@ -87,7 +87,7 @@ P:NPC {
     delgren_mind = {
       lines = { { id = "dm_default", text = "Some of the elder ones think I've forgotten Elune, and they say so, usually when I'm in earshot. I haven't forgotten her at all, but Delgren speaks to me as an equal, and the elders never once have." } },
       choices = {
-        { text = "Good teachers earn loyalty. You chose well.", next = "BACK", reply = "They do, and I would choose him again a hundred times. He taught me to read a trail by moonlight when I could barely hold a bow.", fx = { align = { honor = 1 } } },
+        { text = "Good teachers earn loyalty. You chose well.", next = "BACK", reply = "They do, and I would choose him again a hundred times. He taught me more in one season than my elders did in a century.", fx = { align = { honor = 1 } } },
         { text = "Your elders have a point. Remember who you are.", next = "BACK", reply = "They do, I suppose, and I have never truly forgotten. But my elders never sat up with me through a fever, and he did.", fx = { align = { honor = -1 } } },
       },
     },
@@ -208,7 +208,7 @@ P:NPC {
     { id = "n_pri", cat = "class", when = { class = { "PRIEST", "PALADIN" } },
       text = "You've a blessed look about you. The spirits in Ameth'Aran may not care for it, though, so don't count on it to keep them off." },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
-      text = "The ruins are our people's, sister or brother, and the dead in them were kaldorei once. Remember that, even when they're trying to kill you." },
+      text = "The ruins are our people's, {g:brother|sister}, and the dead in them were kaldorei once. Remember that, even when they're trying to kill you." },
   },
 
   start = "hello",

@@ -1763,7 +1763,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "Brimbuzzle and Brimbuzzle, outta Ratchet. I'm the one who does the talkin', and Melizza's the one who does the thinkin', which is why I need her back." } },
+    background = { { id = "tp_bg", text = "Brimbuzzle and Brimbuzzle, outta Gadgetzan. I'm the one who does the talkin', and Melizza's the one who does the thinkin', which is why I need her back." } },
     advice = { { id = "tp_ad", text = "Don't stand downwind of a ghost magnet, friend. Trust me, the smell don't wash out." } },
     _none = { { id = "tp_none", text = "Not in my inventory, pal. Try the big folks at Ghost Walker Post." } },
   },

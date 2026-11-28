@@ -1179,7 +1179,7 @@ P:NPC {
     },
     yday = {
       lines = {
-        { id = "yyday_d", text = "The Syndicate came first, an' then the ogres, an' then the walls were burnin'. I held the inner door till my arm gave out. I remember the cold, an' then I remember nothin', an' then I was standin' here." },
+        { id = "yyday_d", text = "The dead came up out o' Tarren Mill by night, an' then the walls were burnin'. I held the inner door till my arm gave out. I remember the cold, an' then I remember nothin', an' then I was standin' here." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

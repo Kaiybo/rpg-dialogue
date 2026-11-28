@@ -3829,7 +3829,7 @@ P:NPC {
       lines = {
         { id = "ks_default", text = "He knows? Then it's Kravel's fault, all of it! It's Zanzil's troll mixture stirred into a cask of Fool's Stout for the racers, and Kravel swore nobody would taste it under the stout, and if Pozzik's coming I'm leaving on the next boat." },
         { id = "ks_gnome", when = { race = "Gnome" },
-          text = "That gnome told you? Of course he did, you people stick together! Fine: it's Zanzil's troll mixture in a cask of Fool's Stout for the racers, it was Kravel's idea, and I'm leaving on the next boat." },
+          text = "Pozzik told a gnome? Of course he did, he's gone soft on your lot since the races started! Fine: it's Zanzil's troll mixture in a cask of Fool's Stout for the racers, it was Kravel's idea, and I'm leaving on the next boat." },
       },
       choices = {
         { text = "Relax, Crank, I made that up.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -4244,7 +4244,7 @@ P:NPC {
         { text = "Would you really make armor for a demon, Drizzlik?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Is your leather any use under a warrior's mail, Drizzlik?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Which jungle hides make the best leather, Drizzlik?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why would a paladin need your leather under his plate, Drizzlik?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Why would a paladin need your leather under {g:his|her} plate, Drizzlik?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do the pirates in this port buy your boots?", next = "w8_pir" },
         { text = "Later.", next = "END" },
       },
@@ -4517,7 +4517,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It took one of our bosuns, who once held a gangplank against four Bloodsail by himself, and laid him out shaking for a fortnight. The fever doesn't care how hard you hit, pal, so get your medicine before you go swinging at trolls." } },
       choices = {
-        { text = "Strength isn't everything. A warrior should know his limits.", next = "BACK", reply = "You're right, buddy, and the fever proved it on him first. A warrior who knows his limits lives to fight again.", fx = { align = { order = 1 } } },
+        { text = "Strength isn't everything. A warrior should know their limits.", next = "BACK", reply = "You're right, buddy, and the fever proved it on him first. A warrior who knows his limits lives to fight again.", fx = { align = { order = 1 } } },
         { text = "I'll fight through any fever. Pain's no reason to stop.", next = "BACK", reply = "Through any fever? Buddy, that's what the bosun said, and look where it got him. Lie down when the shakes come.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
