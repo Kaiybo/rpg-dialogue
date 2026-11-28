@@ -1623,7 +1623,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They say you can call rain, which the sailors like, and lightning, which the Bruisers don't, on account of the powder stores. Mostly they say you pay in coin like everyone else, and around here, buddy, that's the highest praise there is." } },
       choices = {
-        { text = "I'll keep the peace here. The Bruisers have nothing to fear from me.", next = "BACK", reply = "Glad to hear it, pal, and the Bruisers will be too. A peaceful shaman's worth his weight in rain.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep the peace here. The Bruisers have nothing to fear from me.", next = "BACK", reply = "Glad to hear it, pal, and the Bruisers will be too. A peaceful shaman's worth {g:his|her} weight in rain.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the Bruisers worry. I answer to the elements, not the Cartel.", next = "BACK", reply = "The elements, sure, pal, but the Bruisers answer to the Baron, and the Baron's got a lot of clubs. Just a friendly warning.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -2030,7 +2030,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "A gnome once paid me in conjured gold, and it went to air the minute he was out the door. I found him in the end, and he paid twice, once for the debt and once for the insult, and he does his sums in real coin now." } },
       choices = {
         { text = "A debt's a debt. He should have paid in honest coin.", next = "BACK", reply = "My thinking exactly, and I've been telling gnomes the same ever since. Honest coin never vanishes on you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Anyone who cheats a moneylender has my admiration.", next = "BACK", reply = "Do I, now? Then I'll keep an eye on yer purse while ye admire him. Cheats always get collected in the end.", fx = { align = { order = -1 } } },
+        { text = "Anyone who cheats a moneylender has my admiration.", next = "BACK", reply = "Does he, now? Then I'll keep an eye on yer purse while ye admire him. Cheats always get collected in the end.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2258,7 +2258,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A warrior makes a better corpse-preventer, which is what I really need, since the Skullsplitters take the head off anyone carrying my crates. Walk my goods past their camps and still have your head at the end of it, and I'll call it a good season and a sound investment." } },
       choices = {
         { text = "I'd carry your goods openly and meet any troll head on.", next = "BACK", reply = "A brave answer, buddy, and the trolls love brave answers, they make for easy targets. But fine, carry them proud and I'll pay danger rates.", fx = { align = { honor = 1 } } },
-        { text = "I'd rather sneak the crates past them at night.", next = "BACK", reply = "Now there's a businessman! Quiet's cheaper than heroics, and a lot less funeral costs.", fx = { align = { honor = -1 } } },
+        { text = "I'd rather sneak the crates past them at night.", next = "BACK", reply = "Now there's a smart operator! Quiet's cheaper than heroics, and a lot less funeral costs.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -3758,7 +3758,7 @@ P:NPC {
         { text = "I'm a gnome. I know a scheme when I see one.", next = "gnome", when = { race = "Gnome" } },
         { text = "You must have work for a warrior, Crank.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Who buys live animals out of Stranglethorn, Crank?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "I'm listening, so tell me the job.", next = "END", reply = "Wonderful, buddy, I knew you were a businessman at heart! Come back when you're ready and I'll have the details waiting.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I'm listening, so tell me the job.", next = "END", reply = "Wonderful, buddy, I knew you were a merchant at heart! Come back when you're ready and I'll have the details waiting.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I don't work for swindlers, Crank.", next = "END", reply = "Swindler is a strong word, buddy, I prefer entrepreneur. Off you go, then, and no hard feelings, mostly.", fx = { align = { honor = 1 } } },
         { text = "Those singing crystals are just quartz. I'm a mage.", next = "k_mage", when = { class = "MAGE" } },
         { text = "What deals aren't on the Baron's books, Crank?", next = "xrogue", when = { class = "ROGUE" } },

@@ -674,7 +674,7 @@ P:NPC {
       },
       choices = {
         { text = "Those things should go back to their clans.", next = "BACK", reply = "Back tae their clans? For a fee, maybe, an' only if the clan asks. Reclaimers aren't a charity.", fx = { align = { honor = 1 } } },
-        { text = "Finders keepers. That's fair trade.", next = "BACK", reply = "Now ye're talkin' like a Reclaimer! I'll make a businessman o' ye yet.", fx = { align = { honor = -1 } } },
+        { text = "Finders keepers. That's fair trade.", next = "BACK", reply = "Now ye're talkin' like a Reclaimer! I'll make a {g:businessman|businesswoman} o' ye yet.", fx = { align = { honor = -1 } } },
         { text = "Something else, Kreldig.", next = "BACK" },
       },
     },

@@ -195,7 +195,7 @@ P:NPC {
       },
       choices = {
         { text = "Magic is a tool, High Priestess. Pride was their sin.", next = "BACK", reply = "Pride was their sin, mage, and magic was the blade it held. I pray you never learn the difference the way they did.", fx = { align = { order = -1 } } },
-        { text = "Your caution is earned. Some power should stay sealed.", next = "BACK", reply = "It is, and I am glad an outsider says so, for some of my own people have forgotten. Guard what you know as carefully as what you do not.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Your caution is earned. Some power should stay sealed.", next = "BACK", reply = "It is, and I am glad to hear you say so, for some of my own people have forgotten. Guard what you know as carefully as what you do not.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "What became of the Highborne who survived?", next = "mage_t2" },
       },
     },

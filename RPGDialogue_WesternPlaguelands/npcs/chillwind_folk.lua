@@ -97,7 +97,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "It serves everyone who fights the Scourge, and the ledger doesn't know an orc from a dwarf, only a name and a tally. Some of the soldiers here grumble about it, and I let them, because grumbling is cheaper than arguing, and the Scourge doesn't grumble about anything." } },
       choices = {
-        { text = "One enemy, one ledger. The Dawn has it right.", next = "BACK", reply = "It does, and I'm very pleased to hear an orc or a dwarf say so. One ledger, one tally, one enemy.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "One enemy, one ledger. The Dawn has it right.", next = "BACK", reply = "It does, and I'm very pleased to hear you say so. One ledger, one tally, one enemy.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The soldiers have a point. Old grudges run deep.", next = "BACK", reply = "They do, and I let them grumble, because grumbling is cheaper than fighting. The tally stays the same.", fx = { align = { honor = -1 } } },
         { text = "Something else, Quartermaster.", next = "BACK" },
       },

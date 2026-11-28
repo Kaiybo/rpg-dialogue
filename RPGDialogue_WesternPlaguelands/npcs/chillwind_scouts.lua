@@ -257,7 +257,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_scarlet", when = { killed = { name = "Scarlet", min = 25 } },
-          text = "Word at the fire is ye've been thinnin' out the Scarlets round Hearthglen. That's a road I've got to walk soon, lass or lad, so I'll not complain about fewer crusaders on it." },
+          text = "Word at the fire is ye've been thinnin' out the Scarlets round Hearthglen. That's a road I've got to walk soon, {g:lad|lass}, so I'll not complain about fewer crusaders on it." },
         { id = "h_default", key = true,
           text = "Alexia Ironknife. I've heard that before the Scarlet Crusade went mad, they had a mage workin' for them, makin' bows an' guns better than any soldier had a right tae carry. The Crusade killed him before any of it left the workshop, an' I mean tae find out why." },
       },
@@ -278,7 +278,7 @@ P:NPC {
     w9_finest = {
       lines = {
         { id = "w9_finest_d", text = "A dwarven war axe in a Southshore tavern, owned by a fella who couldnae lift it, an' I've thought about the balance o' that thing ever since. Whoever forged it knew the steel the way a mother knows a bairn, an' I'd walk to Hearthglen twice tae see another like it." },
-        { id = "w9_finest_v1", when = { race = "Dwarf" }, text = "A war axe from yer own forges, kinsman, hangin' in a Southshore tavern on a fella who couldnae lift it. Whoever forged it knew the steel like a mother knows a bairn, an' I'd wager it came out o' the Great Forge itself." },
+        { id = "w9_finest_v1", when = { race = "Dwarf" }, text = "A war axe from yer own forges, {g:kinsman|kinswoman}, hangin' in a Southshore tavern on a fella who couldnae lift it. Whoever forged it knew the steel like a mother knows a bairn, an' I'd wager it came out o' the Great Forge itself." },
       },
       choices = {
         { text = "What happened to it?", next = "w9_finest2" },

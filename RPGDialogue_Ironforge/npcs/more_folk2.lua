@@ -116,7 +116,7 @@ P:NPC {
       big = true,
       lines = { { id = "ewi_default", text = "Every time one comes back wi' a crack in the boiler, aye, for I'd like tae see what did it. But somebody has tae stay an' mend them, an' I'm better wi' a spanner than an axe. Would ye stay, or go?" } },
       choices = {
-        { text = "Stay. Somebody has to keep the machines running.", next = "BACK", reply = "That's how I tell myself, an' most days I believe it. The Depot needs a steady hand.", fx = { align = { order = 1 } } },
+        { text = "Stay. Somebody has to keep the machines running.", next = "BACK", reply = "That's what I tell myself, an' most days I believe it. The Depot needs a steady hand.", fx = { align = { order = 1 } } },
         { text = "Go. You'd build better if you'd seen the front.", next = "BACK", reply = "Ye might be right, an' that's what keeps me up at night. Maybe someday.", fx = { align = { order = -1 } } },
       },
     },
@@ -1725,7 +1725,7 @@ P:NPC {
         { id = "drd_dwarf", when = { race = "Dwarf" }, text = "No' tae this gate yet, but ye'll have heard what they're doin' on the Wetlands road: burnin' carts an' takin' our miners south tae the Searing Gorge in chains, dwarves enslavin' dwarves. I count every driver I wave through, so I'll know whose mother tae write tae." },
       },
       choices = {
-        { text = "Then someone should go and free those miners.", next = "BACK", reply = "Aye, an' braver dwarves than me have gone tae try it. If ye ever do, come back by this gate, for I'd like tae buy that dwarf a stout.", fx = { align = { honor = 1 } } },
+        { text = "Then someone should go and free those miners.", next = "BACK", reply = "Aye, an' braver dwarves than me have gone tae try it. If ye ever do, come back by this gate, for I'd like tae buy ye a stout.", fx = { align = { honor = 1 } } },
         { text = "Better to hold the roads than lose more chasing them.", next = "BACK", reply = "That's what the captain says, an' it's sense, I'll grant. But it's cold sense, an' it doesnae sit well wi' me when the carts come back empty.", fx = { align = { honor = -1 } } },
         { text = "Something else, Mountaineer.", next = "BACK" },
       },
@@ -4530,7 +4530,7 @@ P:NPC {
     },
     source = {
       lines = { { id = "so_default", text = "Spider glands from the Wetlands, certain mushrooms from the deep tunnels, and a salt the miners would rather not know they're selling me. I test every batch on a measured scale, and I have never once sold a preparation that was stronger or weaker than I said." } },
-      choices = { { text = "Precision, even in this.", next = "BACK", reply = "Especially in this. A careless grocer gives you a stomach ache, and a careless one of me is a funeral.", fx = { trait = { curious = 1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Precision, even in this.", next = "BACK", reply = "Especially in this. A careless grocer gives you a stomach ache, and a careless one in my trade is a funeral.", fx = { trait = { curious = 1 } } }, { text = "Something else.", next = "BACK" } },
     },
     rule = {
       lines = { { id = "ru_default", text = "Gloves, and then a second pair of gloves. After that, never coat a blade you mean to sheathe against your own leg, which sounds obvious until you meet the number of rogues who limp." } },
