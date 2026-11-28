@@ -146,7 +146,7 @@ P:NPC {
     },
 
     others = {
-      lines = { { id = "ot_default", text = "Executor Arren puts up with it, because the Forsaken need every weapon they can lay hands on against the Scourge and the Scarlets. The deathguards give my imp a wide berth, and Novice Elreth keeps a bucket of water by the door, which he finds very insulting." } },
+      lines = { { id = "ot_default", text = "Executor Arren puts up with it, because the Forsaken need every weapon they can lay hands on against the Scourge and the Scarlets. The Deathguards give my imp a wide berth, and Novice Elreth keeps a bucket of water by the door, which he finds very insulting." } },
       choices = {
         { text = "Is the bucket ever needed?", next = "others2" },
         { text = "Back to the other questions.", next = "BACK" },
@@ -259,7 +259,7 @@ P:NPC {
     },
     source = {
       big = true,
-      lines = { { id = "s_default", text = "From the Undercity's tailors, mostly, and the rest from what the deathguards bring back off the fields, washed twice and mended once. Some of it belonged to the Scarlets, and I unpick the red before I sell it, stitch by tedious stitch." } },
+      lines = { { id = "s_default", text = "From the Undercity's tailors, mostly, and the rest from what the Deathguards bring back off the fields, washed twice and mended once. Some of it belonged to the Scarlets, and I unpick the red before I sell it, stitch by tedious stitch." } },
       choices = {
         { text = "Spoils of war are fair. I'd wear the red proudly.", next = "BACK", reply = "Then you'll be the only one in Deathknell wearing it, and the Scarlets do love a target that announces itself. Wear it proudly, by all means, but walk quickly.", fx = { align = { honor = -1 } } },
         { text = "I'd rather wear something not stripped off a corpse.", next = "BACK", reply = "So would I, but the dead are poor weavers and nobody in the Glades has kept sheep since the plague. Everything here is washed and mended, at least, which is more honesty than the Crusade ever wore.", fx = { align = { honor = 1 } } },

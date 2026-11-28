@@ -1462,7 +1462,7 @@ P:NPC {
       choices = {
         { text = "Sell good canvas to the sailors; their lives hang on it.", next = "BACK", reply = "Course I do, pal, a ripped sail is a ship on the reef and a customer I never see again. Good canvas is good repeat business.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Rotten canvas tears faster, and torn sails mean more sales.", next = "BACK", reply = "Now that's a cold-blooded business model, and I gotta admire the math. But dead sailors don't buy patches, pal.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "You're right. A soldier should look after his colors.", next = "BACK", reply = "There's a soldier who listens! Bring it by, pal, and I'll have it looking like parade day by morning.", fx = { align = { order = 1 } } },
+        { text = "You're right. A soldier should look after their colors.", next = "BACK", reply = "There's a soldier who listens! Bring it by, pal, and I'll have it looking like parade day by morning.", fx = { align = { order = 1 } } },
         { text = "My tabard's torn from fighting. That's all it needs to say.", next = "BACK", reply = "It says plenty, pal, mostly that nobody loves you. Bring it in, and I'll make it say something better.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

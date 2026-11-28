@@ -239,8 +239,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some o' the old-timers grumble about orc magic, but no' me. Ye're one o' ours, an' ye buy from the right shop, which matters more." } },
       choices = {
-        { text = "A fair price is what keeps a smith's customers comin' back.", next = "BACK", reply = "Aye, an' that's why I'm cheaper than the Bazaar, an' prouder of it besides.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sell cheap coal as good coal; most smiths cannae tell.", next = "BACK", reply = "Every smith can tell, the moment it fails tae take the heat, an' they'll come lookin' for ye.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A fair price is what keeps a smith's customers coming back.", next = "BACK", reply = "Aye, an' that's why I'm cheaper than the Bazaar, an' prouder of it besides.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Sell cheap coal as good coal; most smiths can't tell.", next = "BACK", reply = "Every smith can tell, the moment it fails tae take the heat, an' they'll come lookin' for ye.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll always buy honest dwarven goods, Kaita.", next = "BACK", reply = "That's the spirit! Ye'll find nae better goods west o' Dun Morogh.", fx = { align = { honor = 1 } } },
         { text = "The Trade District has bargains too. You're too proud.", next = "BACK", reply = "Bargains, aye, an' half o' them break in a month. Proud I am, an' rightly so.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
@@ -650,8 +650,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I miss it every day. I came tae help rebuild Stormwind an' teach miners, an' when I've taught enough I'll go home, where the rock has some backbone." } },
       choices = {
-        { text = "A miner earns his ore with honest sweat an' a sharp pick.", next = "BACK", reply = "Aye, an' every vein I ever worked in Dun Morogh taught me the same.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Why dig when ye can buy another miner's claim off him cheap?", next = "BACK", reply = "Because his claim'll run dry, an' ye'll have nae idea where tae dig next.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A miner earns his ore with honest sweat and a sharp pick.", next = "BACK", reply = "Aye, an' every vein I ever worked in Dun Morogh taught me the same.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Why dig when you can buy another miner's claim off him cheap?", next = "BACK", reply = "Because his claim'll run dry, an' ye'll have nae idea where tae dig next.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Finish the work properly, Gelman, then go home with honour.", next = "BACK", reply = "Aye, that's the plan, an' I'll leave 'em a few good miners tae show for it.", fx = { align = { order = 1 } } },
         { text = "Go home now. Stormwind can dig its own mines.", next = "BACK", reply = "They'd collapse half the hills inside a year, an' I'd never hear the end o' it. I'll finish first.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
