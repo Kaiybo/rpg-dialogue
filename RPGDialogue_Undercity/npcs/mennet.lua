@@ -48,7 +48,7 @@ P:NPC {
     },
     w3_chambers = {
       lines = {
-        { id = "w3_chambers_1", text = "I said a cheerful bag seller, and I named no one, and you'd be wise to do the same. Jonathan, if that's who you mean, simply enjoys talking to people, and I simply enjoy listening to what he enjoyed." },
+        { id = "w3_chambers_1", text = "I said a cheerful bag seller, and I named no one, and you'd be wise to do the same. Jonathan, if that's who you mean, simply enjoys talking to people, and I simply enjoy listening to what he hears." },
       },
       choices = {
         { text = "Understood. Something else.", next = "BACK" },

@@ -14,7 +14,7 @@ P:NPC {
 
   greetings = {
     { id = "g_hush", text = "Quietly, please, because the guards come round every few minutes." },
-    { id = "g_escort", when = { questActive = TODO_QUEST("Free From the Hold") }, text = "Lead on, and quickly, before they notice the empty cell. Ratchet is south down the coast, and I'll follow as close as your shadow." },
+    { id = "g_escort", when = { questActive = TODO_QUEST("Free From the Hold") }, text = "Lead on, and quickly, before they notice the empty cell. Ratchet is north up the coast, and I'll follow as close as your shadow." },
   },
 
   notice = {

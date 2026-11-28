@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Oh, you're sweet to say it, but there's a dozen of them in our house and only one of you. If you do go up there, mind you bring out Theodore's pocket watch first, because he'd sooner have that than the walls." } },
       choices = {
         { text = "I'll bring back what's yours, Verna. That's a promise.", next = "BACK", reply = "Oh, the pocket watch, really? He'd weep, you know, though he'd pretend it was the dust. Thank you, dear.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Some things are better left lost, Verna.", next = "BACK", reply = "Maybe so, but that watch was his father's. Still, I'd rather have you back whole than the watch.", fx = { align = { honor = -1 } } },
+        { text = "Some things are better left lost, Verna.", next = "BACK", reply = "Maybe so, but that watch was my father's. Still, I'd rather have you back whole than the watch.", fx = { align = { honor = -1 } } },
         { text = "Something else, Verna.", next = "BACK" },
       },
     },

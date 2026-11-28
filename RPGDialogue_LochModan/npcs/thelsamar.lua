@@ -1366,7 +1366,7 @@ P:NPC {
     { id = "n_soldier", cat = "soldier", when = { class = { "WARRIOR", "PALADIN" } },
       text = "A fighting sort, good. The King's lands need defenders more than they need visitors, and the stone here has had its fill of visitors." },
     { id = "n_lock_steed", cat = "lock_steed", when = { class = "WARLOCK", aura = { 5784, 23161 } },
-      text = "Ye rode up on a horse wi' burnin' hooves, an' it's left black prints all the way down the Valley o' Kings. Those statues have stood there since before my grandfather's grandfather, so keep that beast on the road an' off the stone." },
+      text = "You rode up on a horse with burning hooves, and it's left black prints all the way down the Valley of Kings. Those statues have stood there since before my grandfather's grandfather, so keep that beast on the road and off the stone." },
   },
 
   start = "hello",
@@ -1434,7 +1434,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "In the Valley o' Kings, among the old statues, where the troggs come up out o' the ground in packs. Freeze a pack an' my mountaineers can do the rest, an' between us we might keep them off the road for a week." } },
+      lines = { { id = "xmage_default", text = "In the Valley of Kings, among the old statues, where the troggs come up out of the ground in packs. Freeze a pack and my mountaineers can do the rest, and between us we might keep them off the road for a week." } },
       choices = {
         { text = "I'll go where you send me, Captain.", next = "BACK", reply = "Good, then I'll send you to the western statues, where the packs are thickest. My mountaineers will be glad of you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll choose my own ground, Captain.", next = "BACK", reply = "Your own ground, is it? Then choose it well, and don't come crying to me when the troggs choose it for you.", fx = { align = { order = -1 } } },

@@ -38,7 +38,7 @@ P:NPC {
     },
     w2elf2 = {
       lines = {
-        { id = "w2e2_hunter", when = { class = "HUNTER" }, text = "Never whole, hunter, because no grunt wants to walk about in an elf's coat. I cut them apart and study the seams, and the best of what I learn goes into jerkins like the ones a hunter of yours would wear." },
+        { id = "w2e2_hunter", when = { class = "HUNTER" }, text = "Never whole, hunter, because no grunt wants to walk about in an elf's coat. I cut them apart and study the seams, and the best of what I learn goes into jerkins like the ones a hunter like you would wear." },
         { id = "w2e2_default", text = "Never whole, because no grunt wants to walk about in an elf's coat. I cut them apart and study how the seams are made, and I put what I learn into my own work, and I tell nobody where I learned it." },
       },
       choices = { { text = "Learning from the enemy is wise.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
@@ -987,7 +987,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "An old soldier, and now an old builder with nothing left to build. Sarlek keeps me from growing bored." } },
-    internment = { { id = "tp_x_internment", text = "We waited out the camps together, Sarlek and I. He talked and I listened, and I think the talking kept him alive." } },
+    internment = { { id = "tp_x_internment", text = "We waited out the camps together, Sarlek and I. When he finally found his voice again I listened, and I think the talking kept him alive." } },
     thrall = { { id = "tp_x_thrall", text = "The Warchief gave us our freedom and then a city to keep it in. I am content to sit in a corner of it." } },
     _none = { { id = "tp_none", text = "I could not say. Ask Sarlek, and he will give you an answer whether he has one or not." } },
   },

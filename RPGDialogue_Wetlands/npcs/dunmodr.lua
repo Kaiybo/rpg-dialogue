@@ -84,7 +84,7 @@ P:NPC {
         { id = "h_plea_back", tags = { "news" }, when = { questRecent = { TODO_QUEST("Plea To The Alliance"), days = 5 } },
           text = "Ye're back from Refuge Pointe, then. Whatever Nials said, I can see from yer face it wasnae the answer we wanted." },
         { id = "h_plea", when = { questActive = TODO_QUEST("Plea To The Alliance") },
-          text = "Refuge Pointe, north in the Highlands, an' ask for Captain Nials. Tell him Longbraid would take any soldiers he can spare, an' tell him we said please." },
+          text = "Refuge Pointe, north in the Highlands, an' ask for Captain Nials. Tell her Longbraid would take any soldiers she can spare, an' tell her we said please." },
         { id = "h_span_done", when = { questDone = TODO_QUEST("Plea To The Alliance") },
           text = "Nials has her own fallen city tae weep over, an' I cannae blame her for it. So it's us an' the reserves o' Ironforge, whenever they come." },
         { id = "h_dad_resolved", tags = { "news" }, when = { thread = { id = "dwarves_and_dark_iron", state = "resolved" } },
@@ -198,7 +198,7 @@ P:NPC {
     },
     help_nials = {
       lines = {
-        { id = "hn_default", text = "That Stromgarde's fallen, an' they'll no' leave the Highlands till its banner flies again. I understand him, for I'd say the same o' Dun Modr, but it doesnae put a single axe on our wall." },
+        { id = "hn_default", text = "That Stromgarde's fallen, an' they'll no' leave the Highlands till its banner flies again. I understand her, for I'd say the same o' Dun Modr, but it doesnae put a single axe on our wall." },
       },
       choices = {
         { text = "Is Stromgarde worth Nials's stubbornness?", next = "opn_stromgarde" },

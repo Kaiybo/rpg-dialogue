@@ -26,7 +26,7 @@ P:NPC {
     { id = "n_x1", cat = "class", when = { race = "NightElf" },
       text = "A night elf! Yer folk have a way with the big cats that I'd give my best boar to learn. Don't tell the boar I said so." },
     { id = "n_x2", cat = "race", when = { race = "Gnome" },
-      text = "A gnome! If ye've come about training one o' those clockwork chickens, lass or lad, I'll tell ye now it's nae a beast and I'll nae be bitten by a spring again." },
+      text = "A gnome! If ye've come about training one o' those clockwork chickens, {g:lad|lass}, I'll tell ye now it's nae a beast and I'll nae be bitten by a spring again." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
       text = "A hunter, and one that keeps their beast fed, by the shine on its coat. That's more than half of them manage." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
@@ -165,7 +165,7 @@ P:NPC {
     flagging = {
       lines = {
         { id = "flagging_1", text = "Then it's hungry, or it's hurting, or it thinks ye've stopped noticing. Feed it before the fight and nae after, mend it when it's bleeding, and say its name out loud when it's done well, and ye'll see it stand twice as long." },
-        { id = "flagging_2", when = { pet = { family = "Boar" } }, text = "A boar? Then it's hungry, and I'd stake my beard on it. A boar fights on its belly, lad or lass, so feed {pet} before every scrap and it'll charge through a stone wall for ye." },
+        { id = "flagging_2", when = { pet = { family = "Boar" } }, text = "A boar? Then it's hungry, and I'd stake my beard on it. A boar fights on its belly, {g:lad|lass}, so feed {pet} before every scrap and it'll charge through a stone wall for ye." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -1053,7 +1053,7 @@ P:NPC {
     third = "{name} met Sergeant Major Clate, armour quartermaster of Stormwind's Champions' Hall.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! Ye've earned yer rank honestly, an' I've a breastplate here that's been waitin' for a dwarf like ye." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! Ye've earned yer rank honestly, an' I've a breastplate here that's been waitin' for ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Rank's rank, an' I'll sell what yours allows, but I'll nae pretend ye've earned my good opinion." },
     { id = "g_default", text = "Well met. The armour on these racks is for those the Alliance has ranked, and I'm the one who checks the rank. Let's see yours." },
     { id = "g_2", when = { metBefore = true }, text = "Ye've returned. Has the rank changed, or only the dents?" },
@@ -1065,7 +1065,7 @@ P:NPC {
     { id = "n_2", cat = "kit", when = { durability = { max = 0.3 } },
       text = "That plate's been through a battleground and not seen a hammer since. I sell new armour, but I'll not watch ye walk out in that without saying so." },
     { id = "n_3", cat = "race", when = { race = "Dwarf" },
-      text = "A kinsman. Good. I'll not have to explain why a breastplate should outlast its owner." },
+      text = "A {g:kinsman|kinswoman}. Good. I'll not have to explain why a breastplate should outlast its owner." },
   },
   start = "hello",
   nodes = {
@@ -1125,7 +1125,7 @@ P:NPC {
         { text = "Who else serves in this hall?", next = "hall" },
         { text = "What happens to armour that comes back broken?", next = "d6_broken" },
         { text = "How does Ironforge smithing differ from Stormwind's?", next = "d6_smith" },
-        { text = "Do ye drill the recruits too, Sergeant Major?", next = "e3_drill" },
+        { text = "Do you drill the recruits too, Sergeant Major?", next = "e3_drill" },
         { text = "Good day, Sergeant Major.", next = "END" },
       },
     },
@@ -1338,7 +1338,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowing a weapon matters more than swinging it.", next = "BACK", reply = "Thank you! I shall quote you to the Sergeant Major, with attribution.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Only someone who's bled with a blade should judge one.", next = "BACK", reply = "I've bled, sir. Gnomeregan wasn't lost quietly. But I take the point as intended.", fx = { align = { order = 1 } } },
+        { text = "Only someone who's bled with a blade should judge one.", next = "BACK", reply = "I've bled, {g:sir|ma'am}. Gnomeregan wasn't lost quietly. But I take the point as intended.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1470,7 +1470,7 @@ P:NPC {
       },
       choices = {
         { text = "An insignia means nothing unless the soldier truly earned it.", next = "BACK", reply = "Exactly, and that's why I polish every one as if it were my own.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Wear a higher insignia than you've earned; who checks?", next = "BACK", reply = "I do, my friend, and so does the Sergeant Major, with considerably less patience.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Wear a higher insignia than you've earned; nobody checks.", next = "BACK", reply = "I do, my friend, and so does the Sergeant Major, with considerably less patience.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "What counts as an accessory?", next = "counts" },
         { text = "Who wears your insignia?", next = "wears" },
@@ -1859,7 +1859,7 @@ P:NPC {
         { id = "proud_1", text = "I'm proud of the soldiers who went home because a charge broke forty yards short of them. I'm not proud of how I broke it. Those are separate ledgers, and a mage who lets them run together ends by enjoying his work." },
       },
       choices = {
-        { text = "Power should weigh on the one who uses it.", next = "BACK", reply = "It should. I'm glad to hear someone say it who isn't a mage.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Power should weigh on the one who uses it.", next = "BACK", reply = "It should. I'm glad to hear someone say it aloud, for once.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "In war you use what wins, and you don't apologise.", next = "BACK", reply = "I use it, and I've never refused. I only decline to be cheerful about it.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1935,7 +1935,7 @@ P:NPC {
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Good evening! The hall's quieter at night, and the officers who come now mostly come to sit. I don't ask those ones my question." },
     { id = "g_default", text = "Good day! This is the Champions' Hall. Officers of the Alliance may enter freely, and everyone else may enter politely." },
     { id = "g_2", when = { metBefore = true }, text = "Welcome back! Have you been anywhere new since? I'd be glad to hear it, if you've a moment." },
-    { id = "g_3", when = { pvpRank = { min = 6 } }, text = "Sir! The hall's yours, sir. Might I ask which battleground, sir? It's for my notes." },
+    { id = "g_3", when = { pvpRank = { min = 6 } }, text = "{g:Sir|Ma'am}! The hall's yours, {g:sir|ma'am}. Might I ask which battleground, {g:sir|ma'am}? It's for my notes." },
   },
   notice = {
     { id = "n_1", cat = "rank", when = { pvpRank = { min = 1 } },
@@ -2113,7 +2113,7 @@ P:NPC {
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Evening. Night watch on this door is the easy one; it's the officers who can't sleep, and they only want a nod." },
     { id = "g_default", text = "Good day to you. Champions' Hall. Wipe your boots, mind your manners, and you'll have no trouble from me." },
     { id = "g_2", when = { metBefore = true }, text = "Back again, good. Boots, please, the same as before." },
-    { id = "g_3", when = { pvpRank = { min = 6 } }, text = "Sir. Welcome to the hall. Quine will want to ask you a question, and I'd take it as a kindness if you'd answer him." },
+    { id = "g_3", when = { pvpRank = { min = 6 } }, text = "{g:Sir|Ma'am}. Welcome to the hall. Quine will want to ask you a question, and I'd take it as a kindness if you'd answer him." },
   },
   notice = {
     { id = "n_1", cat = "soldier", when = { class = { "WARRIOR", "PALADIN" } },
@@ -2141,7 +2141,7 @@ P:NPC {
       },
     },
     d6_partners = {
-      lines = { { id = "d6_partners_a", text = "Four of them, and every one moved on to something better, which is the point of training a man. One went to the Night Watch in Duskwood, one to the barracks as an instructor, and one married a baker in Goldshire and never looked back, which I count as a success too." } },
+      lines = { { id = "d6_partners_a", text = "Four of them, and every one moved on to something better, which is the point of training a man. One went to Sentinel Hill in Westfall, one to the barracks as an instructor, and one married a baker in Goldshire and never looked back, which I count as a success too." } },
       choices = {
         { text = "And the fourth?", next = "d6_partners2" },
         { text = "Any advice for a paladin on the road?", next = "d6_partners2", when = { class = "PALADIN" } },
@@ -2170,7 +2170,7 @@ P:NPC {
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
-        { text = "Order in the city starts with doors kept properly.", next = "BACK", reply = "That's thirty years on this door said better than I could say it, friend.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Order in the city starts with doors kept properly.", next = "BACK", reply = "That's thirty years in the guard said better than I could say it, friend.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A little disorder keeps the guards on their toes.", next = "BACK", reply = "It keeps the Stockade full, more like, and I've walked enough men there.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "You've had this door a long time.", next = "long" },
         { text = "What do you make of young Quine?", next = "quine" },
@@ -2284,14 +2284,14 @@ P:NPC {
     third = "{name} met Wilder Thistlenettle, a dwarf miner who lost his brother and his company in the Deadmines.",
   },
   greetings = {
-    { id = "g_default", text = "Pull up a stool, if ye like. There's not shortage of them, as ye can see." },
+    { id = "g_default", text = "Pull up a stool, if ye like. There's no shortage of them, as ye can see." },
     { id = "g_2", when = { metBefore = true }, text = "Ye came back. Most folk hear the story once and find somewhere else to drink." },
     { id = "g_3", when = { questActive = TODO_QUEST("Collecting Memories") }, text = "Have ye been down there yet? I see their faces every night, and I'd like to hold their cards and see the names instead." },
     { id = "g_4", when = { questDone = TODO_QUEST("Oh Brother. . .") }, text = "There ye are. I've his badge here on the table, where he can keep an eye on my drinking." },
   },
   notice = {
     { id = "n_1", cat = "race", when = { race = "Dwarf" },
-      text = "A kinsman. Sit. I've been among humans so long I've started to forget how a proper silence sounds." },
+      text = "A {g:kinsman|kinswoman}. Sit. I've been among humans so long I've started to forget how a proper silence sounds." },
     { id = "n_2", cat = "craft", when = { profession = "Mining" },
       text = "Ye've a miner's hands. Then ye know the sound a prop makes before it goes, and ye know there's never time enough after ye hear it." },
     { id = "n_3", cat = "drink", when = { drunk = true },
@@ -2431,7 +2431,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "Mind your shadow, friend, you're scarin' the fish. Not that it makes a deal of difference." },
-    { id = "g_2", when = { metBefore = true }, text = "You again. Sit down wind, and don't talk loud." },
+    { id = "g_2", when = { metBefore = true }, text = "You again. Sit downwind, and don't talk loud." },
     { id = "g_3", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "You've got the look of somebody carryin' a letter. If it's for me, hand it over slow, like you're passin' me bait." },
   },
   notice = {
@@ -4275,7 +4275,7 @@ P:NPC {
         { id = "e3_barefoot2_l0", text = "Eventually, after I'd stood in his office three mornings running with the boots' twin on my arm. Now he sends me the worst-shod recruits before they march, and I'd like to think a few blisters were saved." },
       },
       choices = {
-        { text = "Good work, love. Something else.", next = "BACK" },
+        { text = "Good work, Mayda. Something else.", next = "BACK" },
         { text = "The army should buy proper boots.", next = "BACK" },
       },
     },
@@ -5280,7 +5280,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "hello_1", text = "I am Tel'Athir. Lilyssia Nightbreeze is my shan'do in this craft, and she permits me to teach those who are beginning. I have studied the herbs of Teldrassil for two centuries, and the herbs of your kingdom for two years, and the second is harder." },
+        { id = "hello_1", text = "I am Tel'Athir. Lilyssia Nightbreeze is my shan'do in this craft, and she permits me to teach those who are beginning. I have studied the herbs of Ashenvale for two centuries, and the herbs of your kingdom for two years, and the second is harder." },
       },
       again = {
         { id = "hello_again1", text = "What more would you ask? I enjoy it." },

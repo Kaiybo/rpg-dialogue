@@ -1230,7 +1230,7 @@ P:NPC {
     },
     buyers = {
       big = true,
-      lines = { { id = "bu_default", text = "Rangers, peacekeepers, and young ones going out after the Al'Aketh with more courage than sense. I'd sooner arm a child than send them out bare, but I'd sooner still nobody needed arming at all." } },
+      lines = { { id = "bu_default", text = "Rangers, Peacekeepers, and young ones going out after the Al'Aketh with more courage than sense. I'd sooner arm a child than send them out bare, but I'd sooner still nobody needed arming at all." } },
       choices = {
         { text = "Arm them well. Thendal has to defend itself.", next = "BACK", reply = "That's the sense of it, and I'll keep hammering. I only wish I liked it more.", fx = { align = { order = 1 } } },
         { text = "Then talk them out of going. Fighting isn't the answer.", next = "BACK", reply = "I try, and they nod, and then they buy a shield anyway. Talk to them yourself, if you think you'd do better.", fx = { align = { order = -1 }, trait = { kind = 1 } } },

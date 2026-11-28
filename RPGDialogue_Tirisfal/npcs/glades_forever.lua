@@ -373,7 +373,7 @@ P:NPC {
         { id = "di_default", text = "Zygand hands that motivator to every stranger who'll carry it, and half my fellow Deathguard thank him for the pain. I've said it before: there is no escape, even in death, and I'm not certain he means that as a comfort." },
       },
       choices = {
-        { text = "A little pain keeps soldiers sharp. He's right.", next = "BACK", reply = "Perhaps it does, though I've yet to see a ghoul slow down because a deathguard was bruised. Zygand will be glad to hear you agree, at any rate.", fx = { align = { order = 1 } } },
+        { text = "A little pain keeps soldiers sharp. He's right.", next = "BACK", reply = "Perhaps it does, though I've yet to see a ghoul slow down because a Deathguard was bruised. Zygand will be glad to hear you agree, at any rate.", fx = { align = { order = 1 } } },
         { text = "Beating your own soldiers wins nothing.", next = "BACK", reply = "No, it doesn't, and I'm glad to hear someone say so out loud. Keep that thought, and keep it away from Zygand's hearing.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

@@ -169,7 +169,7 @@ P:NPC {
     ylife = {
       lines = { { id = "ylife_x", text = "A miller's girl from outside Andorhal. I carried flour sacks all day and wished somebody would hand me a sword instead. Then the plague came through and somebody did, though it took dying first." } },
       choices = {
-        { text = "A fighter should face her enemy openly and give her name.", next = "BACK", reply = "That's how I'd like to go out, sword up and shouting. Ha!", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fighter should face the enemy openly and give a name.", next = "BACK", reply = "That's how I'd like to go out, sword up and shouting. Ha!", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strike from behind if you can. Nobody remembers how you won.", next = "BACK", reply = "The ghouls at Andorhal fought like that. I didn't care for it then either.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Andorhal. Do you ever think of going back?", next = "yandorhal" },
         { text = "Something else.", next = "BACK" },
@@ -520,12 +520,12 @@ P:NPC {
       },
       choices = {
         { text = "I might.", next = "BACK", reply = "Then you're wiser than most captains. Buy iron before the next push." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_strange = {
       lines = {
-        { id = "d2_strange_1", text = "Mourning veils, one spring, selling faster than bandages. It turned out the Scourge had broken through at a farm near the Bulwark, and the families of the deathguards there were buying veils before the official list came down." },
+        { id = "d2_strange_1", text = "Mourning veils, one spring, selling faster than bandages. It turned out the Scourge had broken through at a farm near the Bulwark, and the families of the Deathguards there were buying veils before the official list came down." },
       },
       choices = {
         { text = "They knew before the captains.", next = "d2_strange2" },

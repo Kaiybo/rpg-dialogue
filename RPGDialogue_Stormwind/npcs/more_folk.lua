@@ -751,7 +751,7 @@ P:NPC {
     },
     d6_readers2 = {
       lines = {
-        { id = "d6_readers2_a", text = "One, I'll grant, and it surprised me. Lady Prestor takes the genealogies of the old houses, the ones of Stormwind and Lordaeron both, and she returns every one on the day it's due, which is more than the young Prince's tutors manage." },
+        { id = "d6_readers2_a", text = "One, I'll grant, and it surprised me. Lady Prestor takes the genealogies of the old houses, the ones of Stormwind and Lordaeron both, and she returns every one on the day it's due, which is more than the young King's tutors manage." },
         { id = "d6_readers2_mage", when = { class = "MAGE" }, text = "They do, and they return our histories with notes in the margins about where the histories are wrong. I've asked them to write on a separate page, and they've asked me whether I'd prefer the history to stay wrong, and so we go on." },
       },
       choices = {

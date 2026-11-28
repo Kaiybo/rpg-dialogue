@@ -346,7 +346,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "Thendal born, ranger by trade, and bug-catcher by misfortune, which is not a heirloom anyone hopes to inherit." } },
+    background = { { id = "tp_bg", text = "Thendal born, ranger by trade, and bug-catcher by misfortune, which is not an heirloom anyone hopes to inherit." } },
     advice = { { id = "tp_ad", text = "Watch the big ones. It's good advice for bugs and better advice for people." } },
     the_elements = { { id = "tp_the_elements", text = "The winds used to keep the pests down, and now the cirrusflies breed unchecked. When the spirits come back, I hope they bring a swatter." } },
     highborne = { { id = "tp_highborne", text = "The High Order keeps telling me I'm Highborne, as if I'd misplaced it. I'm a ranger, and that's a perfectly good thing to be." } },

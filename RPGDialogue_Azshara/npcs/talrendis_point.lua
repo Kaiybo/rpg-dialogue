@@ -268,7 +268,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help you push.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 }, standing = { talrendis_point = 1 } } },
         { text = "They chose demons. They get no mercy from me.", next = "BACK", reply = "They chose, I know, and the trees have paid for their choice. I will not ask you for mercy.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "Even satyr were elves once. I'd pity them.", next = "BACK", reply = "They were, and the elves remember it more painfully than anyone. Pity them, friend, and fight them all the same.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
+        { text = "Even satyrs were elves once. I'd pity them.", next = "BACK", reply = "They were, and the elves remember it more painfully than anyone. Pity them, friend, and fight them all the same.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
       },
     },
     land_spirits = {

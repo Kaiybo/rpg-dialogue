@@ -1500,7 +1500,7 @@ P:NPC {
     },
     w_hard = {
       lines = {
-        { id = "w_hard_default", text = "Keeping up with him, mostly. He walks all night and prays all morning, and he expects a stable hand from Goldshire to do the same. I've managed it for two years now, and I still fall asleep in the saddle every third day." },
+        { id = "w_hard_default", text = "Keeping up with him, mostly. He walks all night and prays all morning, and he expects a stable hand from Goldshire to do the same. I've managed it for six years now, and I still fall asleep in the saddle every third day." },
       },
       choices = {
         { text = "Why do you stay with him?", next = "w_hard2" },
@@ -2631,7 +2631,7 @@ P:NPC {
       },
     },
     camp = {
-      lines = { { id = "cp_default", text = "Marukai keeps watch on the naga and counts heads, and he's never once lost count. Je'neu Sancrea is a shaman of the Earthen Ring, and he goes into the deep places on the coast to learn what the naga are digging for. Both of them are trolls, and both of them are good at their work." } },
+      lines = { { id = "cp_default", text = "Marukai keeps watch on the naga and counts heads, and she's never once lost count. Je'neu Sancrea is a shaman of the Earthen Ring, and he goes into the deep places on the coast to learn what the naga are digging for. Both of them are trolls, and both of them are good at their work." } },
       choices = {
         { text = "What do you think the naga want?", next = "camp2" },
         { text = "An orc praising trolls. That's rare.", next = "camp2" },
@@ -2735,8 +2735,8 @@ P:NPC {
         { id = "h_again3", text = "Go on, I be listening." },
       },
       choices = {
-        { text = "De sea be generous to dose who share.", next = "BACK", reply = "Dat be true, mon. You understand.", fx = { align = { light = 1 } } },
-        { text = "De sea's just water. Take what you can.", next = "BACK", reply = "Den de sea take from you, mon. Pay and go.", fx = { align = { light = -1 } } },
+        { text = "The sea is generous to those who share.", next = "BACK", reply = "Dat be true, mon. You understand.", fx = { align = { light = 1 } } },
+        { text = "The sea's just water. Take what you can.", next = "BACK", reply = "Den de sea take from you, mon. Pay and go.", fx = { align = { light = -1 } } },
         { text = "Show me what you've got.", next = "BUSINESS" },
         { text = "You don't seem worried, like the others.", next = "worry" },
         { text = "What do you pull out of this water?", next = "water" },
@@ -2888,7 +2888,7 @@ P:NPC {
         { id = "h_again3", text = "I be listening." },
       },
       choices = {
-        { text = "Quiet is de first lesson.", next = "BACK", reply = "Ya learn it well.", fx = { align = { order = 1 } } },
+        { text = "Quiet is the first lesson.", next = "BACK", reply = "Ya learn it well.", fx = { align = { order = 1 } } },
         { text = "Fishing's just waiting around for luck.", next = "BACK", reply = "Den go and wait for luck somewhere else.", fx = { align = { order = -1 } } },
         { text = "Teach me to fish.", next = "BUSINESS" },
         { text = "The sea is troubled, you say?", next = "troubled" },

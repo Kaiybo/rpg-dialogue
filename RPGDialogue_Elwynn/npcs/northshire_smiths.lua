@@ -332,7 +332,7 @@ P:NPC {
       },
     },
     leather_more = {
-      lines = { { id = "lm_default", text = "Eagan Peltskinner down in Goldshire tans better than I ever could, I'll admit. When I've coin to spare I buy from him instead." } },
+      lines = { { id = "lm_default", text = "Helene Peltskinner down in Goldshire tans better than I ever could, I'll admit. When I've coin to spare I buy from her instead." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     e3_candle = {

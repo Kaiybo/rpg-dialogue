@@ -299,7 +299,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, and do not look at the bandage." },
       },
       choices = {
-        { text = "A sentinel who holds her post wounded is a credit to her order.", next = "BACK", reply = "Then tell that to the priestess, would you? She wants me in a bed.", fx = { align = { order = 1 } } },
+        { text = "A Sentinel who holds her post wounded is a credit to her order.", next = "BACK", reply = "Then tell that to the priestess, would you? She wants me in a bed.", fx = { align = { order = 1 } } },
         { text = "You'd serve better resting than fumbling with one arm.", next = "BACK", reply = "I'll serve how I choose, and I'll thank you to watch my glaive.", fx = { align = { order = -1 } } },
         { text = "How were you wounded?", next = "wound" },
         { text = "You ought to be resting in Dolanaar.", next = "rest" },
@@ -627,7 +627,7 @@ P:NPC {
     sisters = {
       lines = { { id = "si_default", text = "No, there were others with me, and I do not know where they are now. I pray they reached the Oracle Glade, or Dolanaar, or anywhere that is not this road." } },
       choices = {
-        { text = "They'll be safe. Sentinels are hard to kill.", next = "BACK", reply = "You sound like my instructors. I hope you are all right.", fx = { affinity = 1 } },
+        { text = "They'll be safe. Sentinels are hard to kill.", next = "BACK", reply = "You sound like my instructors. I hope you are right.", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
       },
     },

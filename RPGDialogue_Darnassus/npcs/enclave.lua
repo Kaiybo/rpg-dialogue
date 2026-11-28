@@ -800,7 +800,7 @@ P:NPC {
     },
     hr_rhok = {
       lines = {
-        { id = "hrr_default", text = "Rhok'delar, the longbow of the Ancient Keepers. Vartrus the Ancient guards the old groves of Felwood, and they say he will shape it for a hunter who brings him a petrified leaf from the deepest fires under Blackrock and proves herself against the demons that hunt hunters." },
+        { id = "hrr_default", text = "Rhok'delar, the longbow of the Ancient Keepers. Vartrus the Ancient guards the old groves of Felwood, and they say he will shape it for a hunter who brings him a petrified leaf from the deepest fires under Blackrock and proves {g:himself|herself} against the demons that hunt hunters." },
       },
       choices = {
         { text = "Demons that hunt hunters?", next = "hr_rhok2" },
@@ -834,7 +834,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Feed your companion before you feed yourself. It's watching to see whether you will." } },
     centaur = { { id = "tp_centaur", text = "The centaur of the Barrens and Desolace ride in war bands and hold nothing sacred but the hunt. Respect that, because it means they're good at it." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw are proud and quick to anger, but they keep their word, even to those they would sooner see gone from their tunnels." } },
-    blackfathom = { { id = "tp_blackfathom", text = "The drowned temple off Ashenvale's coast, where the nagas crawl. Bring a pet that can swim, and don't go alone." } },
+    blackfathom = { { id = "tp_blackfathom", text = "The drowned temple off Ashenvale's coast, where the naga crawl. Bring a pet that can swim, and don't go alone." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "I leave the Dream to the druids. A hunter's job is the waking world, and that keeps me plenty busy." } },
     _none = { { id = "tp_none", text = "That's no concern of the hunt, and Elune gave me only so many years to learn the hunt in. Ask someone else." } },
   },
@@ -1184,7 +1184,7 @@ P:NPC {
       { id = "tp_emerald_dream", text = "The Dream is the world as it might have been, green and unbroken, and every druid feels it at the edges of sleep. Don't chase it yet, because it will find you when you're ready." },
       { id = "tp_emerald_dream2", when = { class = "DRUID" }, text = "You've felt it already, haven't you, at the edges of your sleep. Be patient with it, because it's been waiting a long time and can wait a little longer." },
     },
-    nordrassil = { { id = "tp_nordrassil", text = "Nordrassil is the first World Tree, on Hyjal's summit, and it keeps our long lives. Every young druid should see it once before they decide they know everything." } },
+    nordrassil = { { id = "tp_nordrassil", text = "Nordrassil is the first World Tree, on Hyjal's summit, and it once kept our long lives. Every young druid should see it once before they decide they know everything." } },
     green_dragons = { { id = "tp_green_dragons", text = "Ysera's flight guards the Dream and the druids who walk it. Be respectful if you ever meet one, and don't ask them to explain themselves." } },
     elune = { { id = "tp_elune", text = "Elune and Cenarius were close in the old stories, closer than the Temple and the Enclave are now. I'd like to see that again." } },
     _none = { { id = "tp_none", text = "The forest hasn't told me that one. Try the Temple, perhaps." } },

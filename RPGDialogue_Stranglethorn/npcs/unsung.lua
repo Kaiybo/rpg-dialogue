@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, buddy, my best mace man's back! You swing heavy and you pay heavy, and that's the kinda partnership I believe in." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, buddy, my best {g:mace man|mace woman}'s back! You swing heavy and you pay heavy, and that's the kinda partnership I believe in." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you, buddy. Pick one up and feel the weight, and then feel the price, 'cause for you it ain't so reasonable." },
     { id = "g_shop", text = "Maces, cudgels, hammers, all of it heavy and all of it for sale, pal! Come in and pick one up; you'll feel the difference, and then you'll feel the price, which is also very reasonable." },
     { id = "g_back", when = { metBefore = true }, text = "Back for something heavier, buddy? I knew you'd come round to it, and I've marked up the heavy ones special." },
@@ -270,7 +270,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Once, when a tauren told me a white panther hide was sacred to something, and he looked big enough to make me believe it. I sold it to a human the next day for a very sacred price, so the respect lasted about as long as he was in the shop." } },
       choices = {
-        { text = "Some things should stay sacred, even in Booty Bay.", next = "BACK", reply = "Maybe so, friend, and the big tauren certainly thought so. I sold it to him at cost, which for me is a holy act.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Some things should stay sacred, even in Booty Bay.", next = "BACK", reply = "Maybe so, friend, and the big tauren certainly thought so. I knocked a copper off his salt for a month, which for me is a holy act.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sacred doesn't pay rent. You were right to sell it.", next = "BACK", reply = "Ha! That's the Booty Bay answer, and it's the one I wanted to give him. He was very big, though.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -670,7 +670,7 @@ P:NPC {
       choices = {
         { text = "Iron should be sold by honest weight, not by the eye.", next = "BACK", reply = "Every bar on the scale, in front of the buyer. The goblins here would catch me otherwise, but I'd do it regardless.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Goblins short everybody, so short them back.", next = "BACK", reply = "It's tempting, in this town, but I'd not last a week. I'm the honest human with the coal, and that's why they buy from me.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "A warrior looks after his gear before it fails him.", next = "BACK", reply = "You'd be surprised how few do, friend. Look after it and it'll look after you, that's what my old master said.", fx = { align = { order = 1 } } },
+        { text = "A warrior looks after their gear before it fails them.", next = "BACK", reply = "You'd be surprised how few do, friend. Look after it and it'll look after you, that's what my old master said.", fx = { align = { order = 1 } } },
         { text = "Armor's meant to take a beating. That's its whole job.", next = "BACK", reply = "It is, aye, but the beating has to stop somewhere, and that's at my iron. Bring it in before it's too late.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1291,8 +1291,8 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Not as many as I'd like, because warriors who come this deep into the jungle already have their axes and they're very attached to them. I only get the ones whose old axe broke on a troll's skull, and they always want the biggest thing in the tent." } },
       choices = {
         { text = "Face the panther up close, not from a hide in a tree.", next = "BACK", reply = "That's my sort of talk. The hunters here sit in trees with their bows and call it sport, but the panthers always find the ladder.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A hunter should never come within reach of what he's killing.", next = "BACK", reply = "That works right up until a panther gets inside your shot, and then you'll be in my tent. Bring coin when you come.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "A warrior should keep his weapon in repair, not replace it.", next = "BACK", reply = "A careful warrior, I see, and you'll last longer than most. Bring it in when it chips and I'll tell you if it's worth saving.", fx = { align = { order = 1 } } },
+        { text = "A hunter should never come within reach of what they're killing.", next = "BACK", reply = "That works right up until a panther gets inside your shot, and then you'll be in my tent. Bring coin when you come.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A warrior should keep their weapon in repair, not replace it.", next = "BACK", reply = "A careful warrior, I see, and you'll last longer than most. Bring it in when it chips and I'll tell you if it's worth saving.", fx = { align = { order = 1 } } },
         { text = "When it breaks, get a bigger one. That's my rule.", next = "BACK", reply = "Ha! That's my father's rule too, and he cut timber in Elwynn for thirty years. Bigger always works, till it doesn't.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1486,7 +1486,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Once, for a troll who poured the first bowl into the sea. I've never cooked for a dwarf shaman, so if your spirits want a fish stew, you tell me how they like it." } },
       choices = {
         { text = "A cook should tell sailors plainly when the fish is off.", next = "BACK", reply = "I do, every time, and half of them eat it anyway. At least the infirmary can't say I didn't warn them.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Pepper hides a bad fish, so why waste it?", next = "BACK", reply = "It hides it from the tongue, not the stomach. I'd rather lose a fish than send a sailor to the infirmary.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Pepper hides a bad fish, so don't waste it.", next = "BACK", reply = "It hides it from the tongue, not the stomach. I'd rather lose a fish than send a sailor to the infirmary.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The first bowl goes to the sea, Kelsey. Always.", next = "BACK", reply = "Then I'll pour it, and I'll remember you said so. The sea's always been kind to my pot.", fx = { align = { light = 1 } } },
         { text = "The spirits can catch their own fish.", next = "BACK", reply = "Ha! Maybe they can, and maybe that's why the fishing's so poor some days. I'll keep my bowls for the living.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },

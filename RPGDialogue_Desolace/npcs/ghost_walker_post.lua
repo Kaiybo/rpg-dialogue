@@ -139,8 +139,8 @@ P:NPC {
         { id = "cg_default", text = "Then go and earn their trust in Magram blood. Uthek the Wise is old, and she will want to know why a stranger would spill blood for her clan, so have an answer ready." },
       },
       choices = {
-        { text = "For the Horde. That's answer enough.", next = "BACK", reply = "It will satisfy me, and it may satisfy Uthek, though he is old and will look at you a long time before he decides.", fx = { align = { order = 1 } } },
-        { text = "For the coin and the glory, if I'm honest.", next = "BACK", reply = "Honest, at least, and Uthek respects honesty, though he may not respect what you were honest about.", fx = { align = { order = -1 } } },
+        { text = "For the Horde. That's answer enough.", next = "BACK", reply = "It will satisfy me, and it may satisfy Uthek, though she is old and will look at you a long time before she decides.", fx = { align = { order = 1 } } },
+        { text = "For the coin and the glory, if I'm honest.", next = "BACK", reply = "Honest, at least, and Uthek respects honesty, though she may not respect what you were honest about.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -534,7 +534,7 @@ P:NPC {
       },
     },
     forsaken_g = {
-      lines = { { id = "forsaken_g_d", text = "Some of them do, and you'll forgive them for it. They've seen what walks out on that plain at night, so a dead man at my counter in daylight takes a moment to get used to." } },
+      lines = { { id = "forsaken_g_d", text = "Some of them do, and you'll forgive them for it. They've seen what walks out on that plain at night, so a {g:dead man|dead woman} at my counter in daylight takes a moment to get used to." } },
       choices = {
         { text = "I'm the kind that pays in coin.", next = "BACK", reply = "Then you're the kind I'm glad to see, whatever the braves think." },
         { text = "Something else.", next = "BACK" },

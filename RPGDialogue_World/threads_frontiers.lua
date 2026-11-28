@@ -40,7 +40,7 @@ P:Thread {
     {
       id = "b1_mastok_orc", npc = "mastok",
       when = { race = "Orc", faction = "Horde", thread = { id = "ashenvale_axes", notBeat = "b1_mastok" } },
-      text = "Forty wagons of timber left this post last month, and beside them in my ledger I wrote eleven names, orcs like you taken off the road by the Sentinels. Orgrimmar counts the wagons, warrior, so somebody of our blood had better count the names.",
+      text = "Forty wagons of timber left this post last month, and beside them in my ledger I wrote eleven names, orcs like you taken off the road by the Sentinels. Orgrimmar counts the wagons, {class}, so somebody of our blood had better count the names.",
       fx = { thread = { id = "ashenvale_axes", beat = "b1_mastok", state = "stirring" }, learn = { "warsong" } },
     },
     {

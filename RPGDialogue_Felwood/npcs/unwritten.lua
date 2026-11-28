@@ -284,7 +284,7 @@ P:NPC {
       again = { { id = "h_again", text = "Ask what you need to. Then go and finish it." } },
       choices = {
         { text = "How long were you held in Shadow Hold?", next = "yark_long" },
-        { text = "I'm a Sentinel's sister too. What do you need?", next = "yark_elf", when = { race = "NightElf" } },
+        { text = "I'm a Sentinel's {g:brother|sister} too. What do you need?", next = "yark_elf", when = { race = "NightElf" } },
         { text = "Tell me about Trey.", next = "trey" },
         { text = "Who is Rakaiah?", next = "rakaiah" },
         { text = "Where will you go now?", next = "home" },

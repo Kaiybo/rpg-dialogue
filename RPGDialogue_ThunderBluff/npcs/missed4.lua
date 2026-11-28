@@ -325,7 +325,7 @@ P:NPC {
       lines = { { id = "w5_ask_l", text = "Most ask nothing. A few ask me to say their names aloud, the names they had when they were alive. They tell me, and I say them, once, and they listen as if they had not heard them in a very long time." } },
       choices = {
         { text = "Why does that matter to them?", next = "w5_ask2" },
-        { text = "Will you say my old name? I'll tell you it.", next = "BACK", when = { race = "Scourge" }, reply = "Tell me, then, and I will say it as gently as my grandmother said mine." },
+        { text = "Will you say my old name? I'll tell it to you.", next = "BACK", when = { race = "Scourge" }, reply = "Tell me, then, and I will say it as gently as my grandmother said mine." },
         { text = "Something else.", next = "BACK" },
       },
     },

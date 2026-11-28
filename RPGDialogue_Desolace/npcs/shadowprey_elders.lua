@@ -244,7 +244,7 @@ P:NPC {
     },
     hu_stance = {
       lines = {
-        { id = "hum_s_default", text = "Not yet, and I'd keep it that way. I've scars from human swords from the Second War, but I've scars from centaur and nagas since, and I've learned a warrior picks his enemies or they pick him." },
+        { id = "hum_s_default", text = "Not yet, and I'd keep it that way. I've scars from human swords from Proudmoore's war, but I've scars from centaur and naga since, and I've learned a warrior picks his enemies or they pick him." },
       },
       choices = {
         { text = "Leave them be. Desolace has enemies enough.", next = "BACK", reply = "That's my thinking, and it's kept Shadowprey alive. Let the elves and their humans dig at the dust, it won't grow anything for them either.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
@@ -281,7 +281,7 @@ P:NPC {
         { text = "Why does a warrior care about plants?", next = "plants" },
         { text = "What do you need?", next = "BUSINESS" },
         { text = "Druids of my circle would want this healed too.", next = "druid", when = { class = "DRUID" } },
-        { text = "An orc guarding flowers. Thrall's Horde is strange.", next = "orc", when = { race = "Orc" } },
+        { text = "A warrior guarding flowers. Thrall's Horde is strange.", next = "orc", when = { race = "Orc" } },
         { text = "Farewell, Vark.", next = "END" },
       },
     },
@@ -412,7 +412,7 @@ P:NPC {
     },
     orc = {
       lines = {
-        { id = "orc_d", text = "Ha! It is, and I've been laughed at for it by better orcs than you. But we drank the demons' blood once and called it strength, so I'll take a vial of plant-water over that any day of my life." },
+        { id = "orc_d", text = "Ha! It is, and I've been laughed at for it by better orcs than you. But your people drank the demons' blood once and called it strength, so I'll take a vial of plant-water over that any day of my life." },
       },
       choices = {
         { text = "So would I.", next = "BACK", fx = { affinity = 1 } },

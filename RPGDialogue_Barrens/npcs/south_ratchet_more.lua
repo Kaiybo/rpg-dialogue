@@ -265,7 +265,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     engineer = {
-      lines = { { id = "en_default", text = "Would ya? Oh, pal, you're a prince, I say, a prince! Third gear from the top, it's got a tooth that's worn round, and every eleventh turn she skips. Don't touch the red lever while you're up there. I mean it. The last fella's still bein' collected." } },
+      lines = { { id = "en_default", text = "Would ya? Oh, pal, you're a {g:prince|princess}, I say, a {g:prince|princess}! Third gear from the top, it's got a tooth that's worn round, and every eleventh turn she skips. Don't touch the red lever while you're up there. I mean it. The last fella's still bein' collected." } },
       choices = { { text = "I'll leave the red lever alone. Something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     strong = {
@@ -371,7 +371,7 @@ P:NPC {
       choices = {
         { text = "Do you even remember their names?", next = "sharks2" },
         { text = "Risk is the price of profit. That's fair.", next = "BACK", reply = "Finally, somebody who reads the small print before they sign. You'd do fine aboard that ship, pal, and I'd put you on the best terms I've got.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "You're spending lives to fill your pockets.", next = "BACK", reply = "Lives, pockets, they both go down with the tide eventually, sweetheart. Nobody climbs that rope at knifepoint, and every one of 'em went up grinning about the gold.", fx = { align = { light = 1 } } },
+        { text = "You're spending lives to fill your pockets.", next = "BACK", reply = "Lives, pockets, they both go down with the tide eventually, pal. Nobody climbs that rope at knifepoint, and every one of 'em went up grinning about the gold.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

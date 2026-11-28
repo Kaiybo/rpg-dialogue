@@ -970,8 +970,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Miss it? My dear shaman, I serve the Dark Lady now, faithfully and gladly, and the Legion's affairs are no concern of mine. Still, I do remember how eagerly the orcs drank, and I wonder now and then how thirsty their children are." } },
       choices = {
-        { text = "We'll never drink again, dreadlord. Not one drop.", next = "BACK", reply = "A noble vow, shaman, and I'm sure you'll keep it. Your fathers made such vows too, before the cup came round.", fx = { align = { light = 1 } } },
-        { text = "A strong people takes power wherever it finds it.", next = "BACK", reply = "How very wise, and how very like your fathers. I do hope you find a generous supplier.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "The Horde will never drink again, dreadlord. Not one drop.", next = "BACK", reply = "A noble vow, shaman, and I'm sure you'll keep it. The orcs' fathers made such vows too, before the cup came round.", fx = { align = { light = 1 } } },
+        { text = "A strong people takes power wherever it finds it.", next = "BACK", reply = "How very wise, and how very like the orcs' fathers. I do hope you find a generous supplier.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

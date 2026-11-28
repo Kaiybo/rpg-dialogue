@@ -195,7 +195,7 @@ P:NPC {
       lines = {
         { id = "dr_gh_far", when = { class = "DRUID", minLevel = 40 },
           text = "Moonglade is a spell away for you, and still you walked through Felwood to train at my well. I'll teach you the same as any trainer would, but I'd like to know why you came the hard way." },
-        { id = "h_dd_purified", tags = { "news" }, when = { questDone = TODO_QUEST("Purified!") }, text = "Eridan Bluewind sent word from the Sanctuary that you helped him cleanse the Jadefire's corruption, and that something green has begun to grow where it fell. I have waited a long time to hear that, so forgive an old druid for being moved by it." },
+        { id = "h_dd_purified", tags = { "news" }, when = { questDone = TODO_QUEST("Purified!") }, text = "Eridan Bluewind sent word from the Sanctuary that you helped her cleanse the Jadefire's corruption, and that something green has begun to grow where it fell. I have waited a long time to hear that, so forgive an old druid for being moved by it." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "A rogue, by the moonwell. You came in quietly, which I approve of, since this forest is full of things that listen." },
         { id = "h_apaladin", when = { class = "PALADIN", faction = "Alliance" },
@@ -232,7 +232,7 @@ P:NPC {
         { text = "You remember Felwood green. What happened to it?", next = "before" },
         { text = "You speak of my people as if we poisoned this forest.", next = "xhuman", when = { race = "Human" } },
         { text = "You've softened toward humans, Golhine.", next = "xsoft", when = { npcFlagBefore = "golhine_soft" } },
-        { text = "What does a druid learn here that she can't at home?", next = "lesson", when = { class = "DRUID" } },
+        { text = "What does a druid learn here that can't be learned at home?", next = "lesson", when = { class = "DRUID" } },
         { text = "I mean the moonwell no harm. Why so wary?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Could the arcane help keep the moonwell clean?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Is the moonwell's water holy, the way a blessing is?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -365,7 +365,7 @@ P:NPC {
     },
     glade_folk = {
       lines = {
-        { id = "gf_default", text = "Mishellena and her hippogryphs, who carry everything we eat, and Malygen, who sells reagents and fusses about the damp. Taronn Redfeather studies the wildkin of Winterspring and talks about them to anyone who sits still, so don't sit still near him unless you have an afternoon to give." },
+        { id = "gf_default", text = "Mishellena and her hippogryphs, who carry everything we eat, and Malygen, who sells reagents and fusses about the damp. Kaerbrus trains the hunters, and his cat Shi'alune decides whether you're welcome before he does." },
       },
       choices = {
         { text = "I'll keep moving, then.", next = "BACK", fx = { trait = { witty = 1 } } },

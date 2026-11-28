@@ -320,7 +320,7 @@ P:NPC {
     },
     w_strange2 = {
       lines = {
-        { id = "w_strange2_default", text = "His father was a Sentinel who fell in Ashenvale, and he wanted to carry something of hers without bringing war into the glade. I've made three more since, for other children of the fallen. It's the best work I do, and I charge almost nothing for it." },
+        { id = "w_strange2_default", text = "His mother was a Sentinel who fell in Ashenvale, and he wanted to carry something of hers without bringing war into the glade. I've made three more since, for other children of the fallen. It's the best work I do, and I charge almost nothing for it." },
         { id = "w_strange2_w1", when = { race = "NightElf" }, text = "If you've lost someone to the war, and you want one, come back and ask. I'll know what you mean." },
       },
       choices = {
@@ -477,7 +477,7 @@ P:NPC {
     },
     favourites = {
       lines = {
-        { id = "fa_default", text = "Of course I do; it's the first thing I learn about anyone. Loganaar likes his fish plain, Dendrite pretends not to take a second roll, and Bunthen the windrider master eats anything at all and says thank you every time." },
+        { id = "fa_default", text = "Of course I do; it's the first thing I learn about anyone. Loganaar likes his fish plain, Dendrite pretends not to take a second roll, and Bunthen the wind rider master eats anything at all and says thank you every time." },
       },
       choices = {
         { text = "And what would you guess is mine?", next = "favourites_mine" },
@@ -659,8 +659,8 @@ P:NPC {
     },
     w_dye2 = {
       lines = {
-        { id = "w_dye2_default", text = "A young tauren druid in bird form, who flies up and brings it back in her beak. She refuses payment, so I dye her a scarf every year in whatever colour she likes, and she always picks red, which the old druids hate. I think she does it on purpose." },
-        { id = "w_dye2_w1", when = { class = "DRUID" }, text = "You could fly up there yourself, I suppose, if you have the shape for it. Bring me a beakful of lichen some full moon, and I'll dye you any colour you like, even red." },
+        { id = "w_dye2_default", text = "A young tauren druid, who climbs up and brings it back in her pouch. She refuses payment, so I dye her a scarf every year in whatever colour she likes, and she always picks red, which the old druids hate. I think she does it on purpose." },
+        { id = "w_dye2_w1", when = { class = "DRUID" }, text = "You could climb up there yourself, I suppose, if you have the legs for it. Bring me a pouch of lichen some full moon, and I'll dye you any colour you like, even red." },
       },
       choices = {
         { text = "Red is a fine choice.", next = "BACK", fx = { trait = { witty = 1 } } },

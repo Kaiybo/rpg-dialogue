@@ -481,7 +481,7 @@ P:NPC {
       },
       choices = {
         { text = "Stand your own watch, Hansel. That's the job.", next = "BACK", reply = "Aye, aye, I know it is. Ye sound like Lolo.", fx = { align = { order = 1 } } },
-        { text = "Happy to help, Hansel. It won't tell anyone.", next = "BACK", reply = "Bless ye, friend. Just keep it well clear o' Lolo's nose.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Happy to help, Hansel. My demon won't tell anyone.", next = "BACK", reply = "Bless ye, friend. Just keep it well clear o' Lolo's nose.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -820,7 +820,7 @@ P:NPC {
       lines = { { id = "m_default", text = "Whips, mostly, held by Maltorius, overseer o' the slaves still workin' the Gorge for the Firelord's people. Ye can hear 'em from the cliff on a still night, an' I'd like tae stop hearin' 'em." } },
       choices = {
         { text = "Then someone should stop those whips.", next = "BACK", reply = "Aye, someone should, an' I'd go myself if I could see past my own nose. Maltorius is down in the Cauldron.", fx = { align = { light = 1 } } },
-        { text = "Slaves in the Gorge are the Firelord's business, not mine.", next = "BACK", reply = "Is it, now? Then go deaf on the cliff, friend, an' tell me how well ye sleep.", fx = { align = { light = -1 } } },
+        { text = "Slaves in the Gorge are the Firelord's business, not mine.", next = "BACK", reply = "Are they, now? Then go deaf on the cliff, friend, an' tell me how well ye sleep.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1123,7 +1123,7 @@ P:NPC {
           text = "A dead man with the Light in him, lecturing me on vengeance. Your own people hunt the Scourge for revenge, so your sermon rings a little hollow in my ears." },
       },
       choices = {
-        { text = "Justice has rules. Vengeance doesn't.", next = "BACK", reply = "Then follow your rules, paladin, and I'll follow mine. We'll see whose lands the blow.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "Justice has rules. Vengeance doesn't.", next = "BACK", reply = "Then follow your rules, paladin, and I'll follow mine. We'll see whose blow lands.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "You're right. Call it what you like; I'll help.", next = "BACK", reply = "Good, that's all I need. Bring me what I ask.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "Tell me about your father.", next = "father" },
       },

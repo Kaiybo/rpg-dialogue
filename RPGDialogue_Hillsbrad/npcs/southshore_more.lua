@@ -535,7 +535,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "That you're tall, quiet and polite, and you tip in silver, which makes you better than most. The fishermen think you can call the fish, and the soldiers think you can't hold a line, and I think both of them are drunk." } },
       choices = {
-        { text = "Let them think what they like. Rumor's harmless enough.", next = "BACK", reply = "They're harmless enough now, and you're right that they rarely last past closing. I'll let them run.", fx = { align = { order = -1 } } },
+        { text = "Let them think what they like. Rumors are harmless enough.", next = "BACK", reply = "They're harmless enough now, and you're right that they rarely last past closing. I'll let them run.", fx = { align = { order = -1 } } },
         { text = "Set them straight, Kelly. Rumors grow into grudges.", next = "BACK", reply = "I'll try, though it's hard work talking sense into fishermen. You might do better yourself.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1035,7 +1035,7 @@ P:NPC {
       choices = {
         { text = "Timber and a sharp eye. That's honest work, Darren.", next = "BACK", reply = "Timber an' an eye, aye, that's how my granddaddy did it, an' it never failed him.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A better mage would have done it right. Try again.", next = "BACK", reply = "Maybe I will, if I can find one that don't scare my horses half to death.", fx = { align = { order = -1 } } },
-        { text = "Somethin' else, then.", next = "BACK" },
+        { text = "Something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -1260,7 +1260,7 @@ P:NPC {
           text = "A priest! You'll bless the bisque, I hope, because it's the closest thing Southshore has to a holy relic, and folk certainly pray for it." },
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "A paladin! You'll be hungry, then, because I've never fed a knight yet who didn't ask for seconds and then thirds." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Now you'll eat properly, I hope, because a fighting man can't live on hardtack, and Southshore has the best cooking north of Stormwind, whatever Darkshire says." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Now you'll eat properly, I hope, because a fighting {g:man|woman} can't live on hardtack, and Southshore has the best cooking north of Stormwind, whatever Darkshire says." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! Perhaps you can tell me what's happened to the turtles, for my bisque has been ruined by their absence." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "In my kitchen with that smell on you? Fine, but if whatever trails you so much as breathes on my stock pot, I'll cook it, and I'll serve it to Bilger, and he won't notice." },
       },
@@ -1404,7 +1404,7 @@ P:NPC {
       },
       choices = {
         { text = "Breeding and training make a sound animal. That's the right way.", next = "BACK", reply = "It does, and I've always thought so. Some of my mares go back five generations, and you can see it in how they stand.", fx = { align = { order = 1 } } },
-        { text = "The wild makes the best companions. No pedigree needed.", next = "BACK", reply = "They do, and I've seen it. I'll keep my pedigrees, but I'll not argue with your bond.", fx = { align = { order = -1 } } },
+        { text = "The wild makes the best companions. No pedigree needed.", next = "BACK", reply = "It does, and I've seen it. I'll keep my pedigrees, but I'll not argue with your bond.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

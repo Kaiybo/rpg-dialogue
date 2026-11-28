@@ -1623,7 +1623,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They say you can call rain, which the sailors like, and lightning, which the Bruisers don't, on account of the powder stores. Mostly they say you pay in coin like everyone else, and around here, buddy, that's the highest praise there is." } },
       choices = {
-        { text = "I'll keep the peace here. The Bruisers have nothing to fear from me.", next = "BACK", reply = "Glad to hear it, pal, and the Bruisers will be too. A peaceful shaman's worth his weight in rain.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep the peace here. The Bruisers have nothing to fear from me.", next = "BACK", reply = "Glad to hear it, pal, and the Bruisers will be too. A peaceful shaman's worth {g:his|her} weight in rain.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the Bruisers worry. I answer to the elements, not the Cartel.", next = "BACK", reply = "The elements, sure, pal, but the Bruisers answer to the Baron, and the Baron's got a lot of clubs. Just a friendly warning.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1778,7 +1778,7 @@ P:NPC {
         { id = "h_gossip", when = { metBefore = true }, text = "Three new rumors since you left, and one of them's about you! Don't worry, it's a flattering one, mostly, and I've only sold it twice." },
         { id = "h_smotts", when = { heardLine = "smotts.h_default" }, text = "Smotts told you about the giants? He tells everyone, for free, which is a terrible business model, and I think the giants have heard it by now too." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage! Now, you'd be just the type to appreciate some of the trinkets that come up out of the old troll ruins, and I've got a crate of them that hum when you get close, priced to move, since frankly the humming's bad for business." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "A warlock! Now there's a customer who knows the value of a deal with something bigger than himself, and I've got a few deals that might interest you, small print and all." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "A warlock! Now there's a customer who knows the value of a deal with something bigger than {g:himself|herself}, and I've got a few deals that might interest you, small print and all." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior! Steel's dear down here, friend, since everything rusts, so I hope you've oiled that armor or you'll be paying Zarena for new plates by the end of the week, and she doesn't haggle." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter, good, good! I've got buyers for panther pelts, raptor hides and basilisk scales, and not one of my buyers has ever asked how the animal felt about it." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, in Booty Bay! You'd be amazed what the jungle trade pays for a pelt, and I'd be amazed if you approved of any of it, so let's just not look at the ledger together." },
@@ -2030,7 +2030,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "A gnome once paid me in conjured gold, and it went to air the minute he was out the door. I found him in the end, and he paid twice, once for the debt and once for the insult, and he does his sums in real coin now." } },
       choices = {
         { text = "A debt's a debt. He should have paid in honest coin.", next = "BACK", reply = "My thinking exactly, and I've been telling gnomes the same ever since. Honest coin never vanishes on you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Anyone who cheats a moneylender has my admiration.", next = "BACK", reply = "Do I, now? Then I'll keep an eye on yer purse while ye admire him. Cheats always get collected in the end.", fx = { align = { order = -1 } } },
+        { text = "Anyone who cheats a moneylender has my admiration.", next = "BACK", reply = "Does he, now? Then I'll keep an eye on yer purse while ye admire him. Cheats always get collected in the end.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2241,7 +2241,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "My favorite contractor is back! Don't tell the others I said so, because they'd want a raise." },
     { id = "g_away", when = { away = 14 }, text = "My favorite contractor, back after {away} away! I kept a few jobs warm for you, with only a small fee for the keeping, payable on completion." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word is you talked someone into a deal they didn't want, and I'm proud of you, kid, I really am. Just remember who taught you the business, and remember my commission." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word is somebody caught you telling a fib. Rookie mistake, pal, because in a town like this you never get caught twice; the second time they just send the invoice to your widow." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word is somebody caught you telling a fib. Rookie mistake, pal, because in a town like this you never get caught twice; the second time they just send the invoice to your {g:widow|widower}." },
   },
 
   notice = {
@@ -2258,7 +2258,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A warrior makes a better corpse-preventer, which is what I really need, since the Skullsplitters take the head off anyone carrying my crates. Walk my goods past their camps and still have your head at the end of it, and I'll call it a good season and a sound investment." } },
       choices = {
         { text = "I'd carry your goods openly and meet any troll head on.", next = "BACK", reply = "A brave answer, buddy, and the trolls love brave answers, they make for easy targets. But fine, carry them proud and I'll pay danger rates.", fx = { align = { honor = 1 } } },
-        { text = "I'd rather sneak the crates past them at night.", next = "BACK", reply = "Now there's a businessman! Quiet's cheaper than heroics, and a lot less funeral costs.", fx = { align = { honor = -1 } } },
+        { text = "I'd rather sneak the crates past them at night.", next = "BACK", reply = "Now there's a smart operator! Quiet's cheaper than heroics, and a lot less funeral costs.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -3253,7 +3253,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Their ships run on secrecy, so find their coves, read their orders and blow up their powder before it's ever loaded. Fleet Master Seahorn won't put it in writing, but a spell in the right hold is worth twenty cannons, and it's a whole lot cheaper." } },
       choices = {
-        { text = "Burn their powder and sink their ships. Gladly.", next = "BACK", reply = "Gladly, he says! I like you already, friend. Blow their powder and the Bloodsail will be sailing on rowboats.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Burn their powder and sink their ships. Gladly.", next = "BACK", reply = "Gladly, {g:he|she} says! I like you already, friend. Blow their powder and the Bloodsail will be sailing on rowboats.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Sinking ships drowns honest sailors too, Crazz.", next = "BACK", reply = "Honest sailors on a Bloodsail ship? Friend, there's no such thing, or if there was, they'd have jumped long ago.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -3758,7 +3758,7 @@ P:NPC {
         { text = "I'm a gnome. I know a scheme when I see one.", next = "gnome", when = { race = "Gnome" } },
         { text = "You must have work for a warrior, Crank.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Who buys live animals out of Stranglethorn, Crank?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "I'm listening, so tell me the job.", next = "END", reply = "Wonderful, buddy, I knew you were a businessman at heart! Come back when you're ready and I'll have the details waiting.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I'm listening, so tell me the job.", next = "END", reply = "Wonderful, buddy, I knew you were a merchant at heart! Come back when you're ready and I'll have the details waiting.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I don't work for swindlers, Crank.", next = "END", reply = "Swindler is a strong word, buddy, I prefer entrepreneur. Off you go, then, and no hard feelings, mostly.", fx = { align = { honor = 1 } } },
         { text = "Those singing crystals are just quartz. I'm a mage.", next = "k_mage", when = { class = "MAGE" } },
         { text = "What deals aren't on the Baron's books, Crank?", next = "xrogue", when = { class = "ROGUE" } },
@@ -3829,7 +3829,7 @@ P:NPC {
       lines = {
         { id = "ks_default", text = "He knows? Then it's Kravel's fault, all of it! It's Zanzil's troll mixture stirred into a cask of Fool's Stout for the racers, and Kravel swore nobody would taste it under the stout, and if Pozzik's coming I'm leaving on the next boat." },
         { id = "ks_gnome", when = { race = "Gnome" },
-          text = "That gnome told you? Of course he did, you people stick together! Fine: it's Zanzil's troll mixture in a cask of Fool's Stout for the racers, it was Kravel's idea, and I'm leaving on the next boat." },
+          text = "Pozzik told a gnome? Of course he did, he's gone soft on your lot since the races started! Fine: it's Zanzil's troll mixture in a cask of Fool's Stout for the racers, it was Kravel's idea, and I'm leaving on the next boat." },
       },
       choices = {
         { text = "Relax, Crank, I made that up.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -4244,7 +4244,7 @@ P:NPC {
         { text = "Would you really make armor for a demon, Drizzlik?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Is your leather any use under a warrior's mail, Drizzlik?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Which jungle hides make the best leather, Drizzlik?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Why would a paladin need your leather under his plate, Drizzlik?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Why would a paladin need your leather under {g:his|her} plate, Drizzlik?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do the pirates in this port buy your boots?", next = "w8_pir" },
         { text = "Later.", next = "END" },
       },
@@ -4517,7 +4517,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It took one of our bosuns, who once held a gangplank against four Bloodsail by himself, and laid him out shaking for a fortnight. The fever doesn't care how hard you hit, pal, so get your medicine before you go swinging at trolls." } },
       choices = {
-        { text = "Strength isn't everything. A warrior should know his limits.", next = "BACK", reply = "You're right, buddy, and the fever proved it on him first. A warrior who knows his limits lives to fight again.", fx = { align = { order = 1 } } },
+        { text = "Strength isn't everything. A warrior should know their limits.", next = "BACK", reply = "You're right, buddy, and the fever proved it on him first. A warrior who knows his limits lives to fight again.", fx = { align = { order = 1 } } },
         { text = "I'll fight through any fever. Pain's no reason to stop.", next = "BACK", reply = "Through any fever? Buddy, that's what the bosun said, and look where it got him. Lie down when the shakes come.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

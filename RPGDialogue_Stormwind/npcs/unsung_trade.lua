@@ -556,7 +556,7 @@ P:NPC {
   topics = {
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire's folk keep an account here, and they deposit the strangest things. Last week it was a stuffed murloc and a jar of something that winked at me." } },
     booty_bay = { { id = "tp_booty_bay", text = "A merchant from Booty Bay asked me last week whether we'd take goblin gold. I said gold is gold, and he looked at me as though I'd said something very naive." } },
-    valley_of_heroes = { { id = "tp_valley_of_heroes", text = "My grandfather carved stone for the Valley of Heroes, and he said every statue there is a debt the city owes. I think of that every morning, when I open the door." } },
+    valley_of_heroes = { { id = "tp_valley_of_heroes", text = "My grandfather kept the ledgers for the stone carved in the Valley of Heroes, and he said every statue there is a debt the city owes. I think of that every morning, when I open the door." } },
     background = { { id = "tp_bg", text = "Born a Burnside, raised behind a counter, and happy enough there. My grandfather saved the ledgers when the city burned, and we've kept them since." } },
     _none = { { id = "tp_none", text = "I'm sorry, friend, I wouldn't know about that. Ask me about the bank and I'm your man." } },
   },
@@ -1858,10 +1858,10 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Sand from the Westfall shore, blown thick and cooled slowly, the way the old Dalaran glassblowers did it before they went home behind their wall. Kyra says I lecture, and she's right, but glass deserves a lecture." } },
+      lines = { { id = "xmage_default", text = "Sand from Loch Modan, blown thick and cooled slowly by Ironforge glassblowers, the way the old Dalaran masters did it before they went home behind their wall. Kyra says I lecture, and she's right, but glass deserves a lecture." } },
       choices = {
         { text = "Craft done slowly and properly is worth the price.", next = "BACK", reply = "It is, and Kyra agrees with me, though she says the same about her own goods.", fx = { align = { order = 1 } } },
-        { text = "Fast and cheap serves most people well enough.", next = "BACK", reply = "It does, until the glass cracks in someone's hand. I'll keep blowing it slowly.", fx = { align = { order = -1 } } },
+        { text = "Fast and cheap serves most people well enough.", next = "BACK", reply = "It does, until the glass cracks in someone's hand. I'll keep buying the slow kind.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2068,9 +2068,9 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because you only need one when someone's died, and I've sold enough of them to know what that means. I wrap each one carefully, and I try not to think about where it's going." } },
+      lines = { { id = "xapala_default", text = "Because you only need one when someone's dying, and I've sold enough of them to know what that means. I wrap each one carefully, and I try not to think about where it's going." } },
       choices = {
-        { text = "Every one I use brings someone back. That's a blessing.", next = "BACK", reply = "I'll try to think of it that way, next time I'm stitching one. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every one I use spares a life. That's a blessing.", next = "BACK", reply = "I'll try to think of it that way, next time I'm wrapping one. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Death is part of war, Kyra. You can't wrap it away.", next = "BACK", reply = "I can't, but I can wrap it carefully. That's all I can do.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

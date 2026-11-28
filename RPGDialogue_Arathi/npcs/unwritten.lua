@@ -200,7 +200,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "why_default", text = "Because nobody else would, pal, which means no competition and a captive market. The supply wagons come up from the Barrens once a week, if the Stromgarde patrols don't get 'em first." } },
+      lines = { { id = "why_default", text = "Because nobody else would, pal, which means no competition and a captive market. The supply wagons come up from Tarren Mill once a week, if the Stromgarde patrols don't get 'em first." } },
       choices = {
         { text = "Do the patrols often get them?", next = "patrols" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -355,7 +355,7 @@ P:NPC {
       },
     },
     burned = {
-      lines = { { id = "burned_default", text = "Once by ogres, once by a Syndicate thug who didn't like my prices. I rebuilt both times, because a goblin who quits is a goblin with no income." } },
+      lines = { { id = "burned_default", text = "Once by Syndicate torches, once by my own cook fire. I rebuilt both times, because a goblin who quits is a goblin with no income." } },
       choices = {
         { text = "One more thing, then.", next = "BACK" },
       },
@@ -539,7 +539,7 @@ P:NPC {
         { id = "xd1", text = "Orgrim Doomhammer was Warchief before Thrall, and he broke these camps open with his own hammer. He fell at the last of them, and Thrall took up his armor, and his hammer still goes to war in our Warchief's hands." },
       },
       choices = {
-        { text = "Lok'tar ogar.", next = "BACK", reply = "Lok'tar, brother. Hold your head high here." },
+        { text = "Lok'tar ogar.", next = "BACK", reply = "Lok'tar, {g:brother|sister}. Hold your head high here." },
       },
     },
   },
@@ -663,7 +663,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn Hammerfall to the ground, then.", next = "BACK", reply = "Aye, and we'd lose half our men doing it. Someday, maybe.", fx = { align = { honor = -1 } } },
-        { text = "You caged them. Can you blame them for hating you?", next = "BACK", reply = "No, I suppose I can't. Doesn't mean I'll lower my spear.", fx = { align = { honor = 1 } } },
+        { text = "You caged them. You can't blame them for hating you.", next = "BACK", reply = "No, I suppose I can't. Doesn't mean I'll lower my spear.", fx = { align = { honor = 1 } } },
       },
     },
     xdwarf = {
@@ -712,7 +712,7 @@ P:NPC {
     w2_hides2 = {
       lines = {
         { id = "w2_hides2_l", text = "Water is the hardest, for the land here is dry and bloody. I take the hides of the crocolisks at Faldir's Cove, on the coast, and I thank the water spirits each time. They have not yet refused me." },
-        { id = "w2_hides2_l1", when = { race = "Tauren" }, text = "Water is the hardest here, as you would guess, for this land is not the Gold Road. I take crocolisk hides from Faldir's Cove and I thank the water spirits each time, as my mother taught us both." },
+        { id = "w2_hides2_l1", when = { race = "Tauren" }, text = "Water is the hardest here, as you would guess, for this land is not the Gold Road. I take crocolisk hides from Faldir's Cove and I thank the water spirits each time, as our mothers taught us both." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

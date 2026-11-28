@@ -259,7 +259,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     learn = {
-      lines = { { id = "lr_default", text = "Go to Saru Steelfury and learn to fold the metal first, warrior. When your hands know the hammer, come back to Orokk, and he will see if they know the Omosh way." } },
+      lines = { { id = "lr_default", text = "Go to Saru Steelfury and learn to fold the metal first, friend. When your hands know the hammer, come back to Orokk, and he will see if they know the Omosh way." } },
       choices = { { text = "Something else, Orokk.", next = "BACK" } },
     },
   },

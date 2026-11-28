@@ -31,7 +31,7 @@ P:NPC {
   nodes = {
     d2_ruin = {
       lines = {
-        { id = "d2_ruin_1", text = "It does, and the Dark Lady prefers it so. The prince killed his father on that floor and walked out to the cheers of the city, and she would rather rule from the crypts beneath than sit in a chair with that much blood under it." },
+        { id = "d2_ruin_1", text = "It does, and the Dark Lady prefers it so. The prince walked in to the cheers of the city and killed his father on that floor, and she would rather rule from the crypts beneath than sit in a chair with that much blood under it." },
       },
       choices = {
         { text = "Does she ever go up there?", next = "d2_ruin2" },
@@ -45,7 +45,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll read it so.", next = "BACK" },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_ogres = {

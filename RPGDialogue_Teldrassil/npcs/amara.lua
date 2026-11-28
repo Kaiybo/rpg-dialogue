@@ -27,7 +27,7 @@ P:NPC {
     { id = "n_mount", cat = "mount", when = { mounted = true },
       text = "A good mount, and it carries you well, but the Gnarlpine throw stones at riders first. Keep your head low through the trees." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST", race = "NightElf" },
-      text = "A sister of the Temple, out on the road! The priestesses inside the walls forget that Elune walks out here too, so I am glad to see you." },
+      text = "A {g:brother|sister} of the Temple, out on the road! The priestesses inside the walls forget that Elune walks out here too, so I am glad to see you." },
   },
 
   start = "hello",
@@ -103,7 +103,7 @@ P:NPC {
       },
       choices = {
         { text = "The road comes first. I'll do what's needed.", next = "BACK", reply = "The road does come first, and I am glad you understand it. Do what you must, and I will do the praying for both of us.", fx = { align = { light = -1 } } },
-        { text = "I'll fight them, but I'll pray for them too.", next = "BACK", reply = "Then you have the heart of a priestess under that {class}'s gear, and Elune will see it. Go gently, even with a blade drawn.", fx = { align = { light = 1 } } },
+        { text = "I'll fight them, but I'll pray for them too.", next = "BACK", reply = "Then you have the heart of a {g:priest|priestess} under that {class}'s gear, and Elune will see it. Go gently, even with a blade drawn.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

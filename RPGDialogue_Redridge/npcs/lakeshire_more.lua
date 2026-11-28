@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "The best test there is! A shaman might cheat with spirits, though. Will you drink honest?" } },
       choices = {
         { text = "I'll drink honest and run honest, Yorus.", next = "BACK", reply = "Ha, that's the spirit, and I mean the drinkin' kind! Ye'll be the first honest runner I've had since the thaw, so mind ye don't trip on yer own beard.", fx = { align = { honor = 1 } } },
-        { text = "I'll cheat if I must. Spirits are mine to use.", next = "BACK", reply = "Cheatin' with spirits, he says, while the rest o' us cheat with ale! Fair's fair, I suppose, though the gnolls'll not care which kind ye've got in ye.", fx = { align = { honor = -1 } } },
+        { text = "I'll cheat if I must. Spirits are mine to use.", next = "BACK", reply = "Cheatin' with spirits, {g:he|she} says, while the rest o' us cheat with ale! Fair's fair, I suppose, though the gnolls'll not care which kind ye've got in ye.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -887,13 +887,13 @@ P:NPC {
         { text = "Fair food at a fair price keeps a hungry town going.", next = "BACK", reply = "That's my thinking. With the roads cut, nobody in Lakeshire can afford to be robbed at the counter.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "With the roads cut, you could charge triple for bread.", next = "BACK", reply = "I could, and then I'd be the most hated man in Lakeshire. I'll leave that honour to the orcs.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Good humour's a virtue, Wental. Keep it.", next = "BACK", reply = "I will, friend, it's the only virtue I've got left. Bread and cheese?", fx = { align = { honor = 1 } } },
-        { text = "Just serve the ale. People want it.", next = "BACK", reply = "I'd love to, friend, but Daniels has it and he hasn't got any. Bread and milk it is.", fx = { align = { honor = -1 } } },
+        { text = "Just serve the ale. People want it.", next = "BACK", reply = "I'd love to, friend, but ale's Daniels's trade, and he hasn't got any. Bread and milk it is.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Not much, for a man still wants his bread fresh from the oven, whatever he can conjure. Mind, a mage once filled my water barrels during a dry spell and wouldn't take a copper for it, and I've thought kindly of your kind ever since." } },
+      lines = { { id = "xmage_default", text = "Not much, because a man still wants his bread fresh from the oven, whatever he can conjure. Mind, a mage once filled my water barrels during a dry spell and wouldn't take a copper for it, and I've thought kindly of your kind ever since." } },
       choices = {
         { text = "I'd fill your barrels gladly, Wental.", next = "BACK", reply = "Then I'll hold you to it come the next dry spell, and I'll think kindly of you every time I knead the bread.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My water isn't for giving away.", next = "BACK", reply = "That's fair, and I'll not ask again. Bread and cheese, then?", fx = { align = { honor = -1 } } },
@@ -905,7 +905,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every warrior thinks so, and they all ask me, and I tell them all the same thing: bread and milk will carry you further than ale. The ones who listen tend to come back, and the ones who don't tend to ask Daniels." } },
       choices = {
         { text = "Bread and milk, then. I'll fight with a clear head.", next = "BACK", reply = "That's the way, and you'll come back, I'd wager. Milk's on the counter.", fx = { align = { order = 1 } } },
-        { text = "I'll see Daniels. A warrior needs his courage.", next = "BACK", reply = "Then you'll be disappointed, since he's out. Come back for bread when you're done.", fx = { align = { order = -1 } } },
+        { text = "I'll see Daniels. A warrior needs some courage.", next = "BACK", reply = "Then you'll be disappointed, since he's out. Come back for bread when you're done.", fx = { align = { order = -1 } } },
         { text = "Something else, Wental.", next = "BACK" },
       },
     },
@@ -1100,7 +1100,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Peacebloom for the bruises and silverleaf for the cuts, and a good poultice will have you back on your feet before the healer's finished his prayer. You'd be surprised how many warriors don't know a single plant that could save their life." } },
       choices = {
-        { text = "Teach me a few. A warrior should know how to heal himself.", next = "BACK", reply = "Gladly, and you'll thank me for it. Peacebloom first, then silverleaf.", fx = { align = { order = 1 } } },
+        { text = "Teach me a few. A warrior should know how to tend wounds.", next = "BACK", reply = "Gladly, and you'll thank me for it. Peacebloom first, then silverleaf.", fx = { align = { order = 1 } } },
         { text = "That's what healers are for. I'll swing the sword.", next = "BACK", reply = "Then I hope there's always a healer nearby. There usually isn't.", fx = { align = { order = -1 } } },
         { text = "Something else, Alma.", next = "BACK" },
       },

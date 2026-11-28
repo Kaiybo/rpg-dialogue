@@ -136,7 +136,7 @@ P:NPC {
     },
 
     heroes = {
-      lines = { { id = "he_default", text = "Davil Lightfire came to us when he heard we were in trouble, and he didn't have to, because it wasn't his town. He fought like ten men and fell like one, and I never got to thank him." } },
+      lines = { { id = "he_default", text = "Davil Lightfire came to us when he heard we were in trouble, and he didn't have to, because the Hand never sent him. He fought like ten men and fell like one, and I never got to thank him." } },
       choices = {
         { text = "Who were the ones leading the Scourge?", next = "villains" },
         { text = "Something else.", next = "BACK" },

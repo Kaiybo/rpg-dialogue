@@ -42,7 +42,7 @@ P:NPC {
   nodes = {
     dd_haggard_def = {
       lines = {
-        { id = "dd_haggard_def_a", text = "I'd guessed. Thirty years I wore the badge, and I've seen how it starts: a man isn't paid, so he takes, and then he's taking from the farmer next door. It's the nobles who should be answering for it, not just the men with bandanas." },
+        { id = "dd_haggard_def_a", text = "I'd guessed. Forty years I wore the badge, and I've seen how it starts: a man isn't paid, so he takes, and then he's taking from the farmer next door. It's the nobles who should be answering for it, not just the men with bandanas." },
       },
       choices = {
         { text = "They chose to rob honest farmers. They answer for that.", next = "dd_haggard_def2", fx = { align = { order = 1 } } },

@@ -636,7 +636,7 @@ P:NPC {
     elune = { { id = "tp_elune", text = "The night elves pray tae their moon goddess wi' as much faith as any priest o' the Light. I've talked wi' their priestesses, an' I'll no' say they're wrong." } },
     _none = { { id = "tp_none", text = "That's beyond the Hall's walls an' my knowledge, I'm afraid. Ask in the Commons; somebody there always thinks they know." } },
     grievance = {
-      { id = "gv_1", text = "I'll pray for anyone, lad, but I've had a hard time prayin' for ye. That's my trouble." },
+      { id = "gv_1", text = "I'll pray for anyone, {g:lad|lass}, but I've had a hard time prayin' for ye. That's my trouble." },
       { id = "gv_val", when = { grudge = "values" }, text = "Ye've no' shown an ounce o' mercy since ye came tae this hall. The Light doesnae ask much, but it asks that." },
       { id = "gv_wr", when = { grudge = { worst = "wronged" } }, text = "Ye spoke harshly tae an old priest in his own hall. I forgive easily, but I'm still workin' on that one." },
     },
@@ -966,7 +966,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "More than ye'd think, though they come at night when nobody's watchin', for a paladin's no' supposed tae need anythin'. I listen, an' I tell them the Light doesnae ask them tae carry everythin' alone, an' some o' them believe me." } },
       choices = {
         { text = "Then I'll remember it. Even a paladin needs help sometimes.", next = "BACK", reply = "That's the wisest thing a paladin's ever said tae me, an' I'll be here whenever ye need tae set somethin' down.", fx = { align = { light = 1 } } },
-        { text = "A paladin carries his own burdens. That's part of the oath.", next = "BACK", reply = "It is. But even the oath was never meant tae be carried alone, so mind ye remember my door.", fx = { align = { light = -1 } } },
+        { text = "A paladin carries their own burdens. That's part of the oath.", next = "BACK", reply = "It is. But even the oath was never meant tae be carried alone, so mind ye remember my door.", fx = { align = { light = -1 } } },
         { text = "Something else, Toldren.", next = "BACK" },
       },
     },
@@ -1263,7 +1263,7 @@ P:NPC {
   topics = {
     knows = { { id = "tp_knows", text = "I read the outside o' a great many letters, which is no' the same as readin' the inside. Here's what I can tell ye." } },
     background = { { id = "tp_bg", text = "Priest trainer, letter-sorter, an' the one who finds folk when the High Priest cannae. I like the work." } },
-    advice = { { id = "tp_ad", text = "Write tae someone when ye've a moment. A priest on the road forgets that somebody's prayin' for her too." } },
+    advice = { { id = "tp_ad", text = "Write tae someone when ye've a moment. A priest on the road forgets that somebody's prayin' for {g:him|her} too." } },
     teldrassil = { { id = "tp_teldrassil", text = "That's where Alathea's letters come from, the Temple o' the Moon. They smell o' leaves, which is a strange thing tae find in a mountain." } },
     elune = { { id = "tp_elune", text = "The night elf priestesses write tae us now an' then, an' their letters smell o' moonflowers. They pray tae Elune as we pray tae the Light, an' I think both prayers end up in the same place." } },
     tyrande = { { id = "tp_tyrande", text = "Tyrande Whisperwind leads the night elves, priestess an' general both, an' her letters tae the Hall are courteous an' very short. I've a great respect fer anyone who can say a lot in few words." } },
@@ -1566,7 +1566,7 @@ P:NPC {
     { id = "n_priest", cat = "class", place = "before", when = { class = "PRIEST" },
       text = "Another priest! Are ya the one doin' the stitchin' now? No? Then sit there an' don't poke, for I've been poked enough this week." },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN", race = "Dwarf" },
-      text = "A paladin wi' a proper beard, jus' like Narm. He'd like ya, an' he'd tell ya so, loudly." },
+      text = "A dwarf paladin, jus' like Narm. He'd like ya, an' he'd tell ya so, loudly." },
     { id = "n_lock_pact", cat = "lock_pact", when = { aura = { 6307, 7804, 7805, 11766, 11767 } },
       text = "*cough* Ye're givin' off heat like a stove, friend, an' it's no' honest heat, it's an imp's pact sittin' in yer blood. My wounds feel it, an' they ache, but I'll no' complain, for I've had worse company in the Dark Iron cells." },
   },
@@ -1596,7 +1596,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "There were more o' them than there were o' me, which is the usual way o' things wi' Dark Irons. If ye go south o' Helm's Bed Lake, keep yer shield up an' yer back tae a rock, for they come from every side at once." } },
       choices = {
         { text = "Then I'll go south and stand where you stood.", next = "BACK", reply = "Bless ye. Keep yer back tae a rock, mind, for they come at ye from three sides, an' the fire comes from the fourth.", fx = { align = { honor = 1 } } },
-        { text = "I'll wait till they scatter, then strike from behind.", next = "BACK", reply = "Ha, that's a Dark Iron's own trick, an' they'll no' be expectin' it from a dwarf, so it might just work.", fx = { align = { honor = -1 } } },
+        { text = "I'll wait till they scatter, then strike from behind.", next = "BACK", reply = "Ha, that's a Dark Iron's own trick, an' they'll no' be expectin' it from one o' us, so it might just work.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1646,7 +1646,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd fight the Dark Irons beside a trogg wi' a frying pan if it meant gettin' Narm back, an' I'll say the same o' that thing at yer heel, though it's a mercy Tiza's no' here tae see it by my bed. She'd have words wi' me for sayin' so, but she's no' the one lyin' here wi' stitches." },
       },
       choices = {
-        { text = "Tiza's right. A paladin should choose his allies.", next = "BACK", reply = "She usually is. I'd still thank the trogg, frying pan an' all.", fx = { align = { order = 1 } } },
+        { text = "Tiza's right. A paladin should choose their allies.", next = "BACK", reply = "She usually is. I'd still thank the trogg, frying pan an' all.", fx = { align = { order = 1 } } },
         { text = "Good. In a fight, an ally is an ally.", next = "BACK", reply = "That's my thinkin' too, an' I'm glad o' it, for Narm's waitin', an' I'll take any help that gets me tae him.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },

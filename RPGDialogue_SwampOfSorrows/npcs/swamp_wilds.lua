@@ -305,7 +305,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find the truth, whatever it costs, and bring it back plainly.", next = "BACK", reply = "Plainly, yes, however it cuts. Find it, and bring it, and I will thank you from beyond the grave.", fx = { align = { honor = 1 } } },
-        { text = "Some truths are better left buried, spirit.", next = "BACK", reply = "Better buried? Not for my soldiers, spirit to spirit. They deserve to know why they died.", fx = { align = { honor = -1 } } },
+        { text = "Some truths are better left buried, spirit.", next = "BACK", reply = "Better buried? Not for my soldiers. They deserve to know why they died.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

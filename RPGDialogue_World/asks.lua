@@ -47,8 +47,8 @@ P:Pool {
       { id = "ad_druid", when = { class = "DRUID" }, text = "Take your own shape before you come through the gate. We've standing orders about bears." },
     },
     background = {
-      { id = "bg_w2_alliance", when = { faction = "Alliance" }, text = "My father stood the walls after the First War, when there was hardly a wall left to stand on, and I took his place when his knees went. It's quieter now, though not by much." },
-      { id = "bg_w2_horde", when = { faction = "Horde" }, text = "I spent my youth in a human camp watching their guards walk the fence, and now I walk one of my own. I try to do it better than they did." },
+      { id = "bg_w2_alliance", when = { faction = "Alliance", ["not"] = { npcRace = "NightElf" } }, text = "My father stood the walls after the First War, when there was hardly a wall left to stand on, and I took his place when his knees went. It's quieter now, though not by much." },
+      { id = "bg_w2_horde", when = { faction = "Horde", ["not"] = { npcRace = { "Troll", "Tauren", "Scourge", "Goblin" } } }, text = "I spent my youth in a human camp watching their guards walk the fence, and now I walk one of my own. I try to do it better than they did." },
       { id = "bg1", text = "I signed on because it paid regular and the boots came free, and I'll tell you now they were not good boots." },
       { id = "bg2", text = "I grew up three streets from this post and never left, and I never needed to, because trouble always comes to the gate sooner or later." },
     },
@@ -72,7 +72,7 @@ P:Pool {
     advice = {
       { id = "ad_w2_dwarf", when = { race = "Dwarf" }, text = "Our ale isn't Thunderbrew, I'll admit that before you do, so take it slow and don't send it back. The cellarman takes it to heart." },
       { id = "ad_w2_undead", when = { race = "Scourge" }, text = "I've a corner table by the cellar stair where it's cool and nobody minds the quiet. I keep it for your sort, and I don't charge you for the food you won't eat." },
-      { id = "ad_w2_tauren", when = { race = "Tauren" }, text = "The big chair by the hearth is the only one that'll hold you, so claim it early before some dwarf puts his boots up on it." },
+      { id = "ad_w2_tauren", when = { race = "Tauren" }, text = "The big chair by the hearth is the only one that'll hold you, so claim it early before some orc puts his boots up on it." },
       { id = "ad_w2_gnome", when = { race = "Gnome" }, text = "Mind you don't take apart the bellows again. Somebody did last spring, and they put it back together so it blew smoke into the dining room." },
       { id = "ad_w2_priest", when = { class = "PRIEST" }, text = "Say a word over the supper now and then, would you? It does the room good to hear it, even the ones who pretend they aren't listening." },
       { id = "ad1", text = "Make this your home if you like, and I'll remember your face. Eat before you sleep, though, not after; you'll thank me in the morning." },
@@ -127,7 +127,7 @@ P:Pool {
     background = {
       { id = "bg1", text = "My family's sold from this very spot for three generations, and the spot never moved, {class}; the town just grew up round it." },
       { id = "bg2", text = "I came here with a cart and a debt, and I'm proud to say I've still got the cart." },
-      { id = "bg_dwarf", when = { race = "Dwarf" }, text = "My cousins sell ale in Ironforge, and I sell everything else out here, so between us we've the whole of Khaz Modan covered, {g:lad|lass}." },
+      { id = "bg_dwarf", when = { race = "Dwarf", ["not"] = { npcRace = { "Human", "Gnome", "NightElf", "Goblin" } } }, text = "My cousins sell ale in Ironforge, and I sell everything else out here, so between us we've the whole of Khaz Modan covered, {g:lad|lass}." },
     },
   },
 }
@@ -160,10 +160,10 @@ P:Pool {
       { id = "ad_druid", when = { class = "DRUID" }, text = "Leather breathes the way you do, so don't let any smith talk you into anything heavier, even me." },
     },
     background = {
-      { id = "bg_w2_horde", when = { faction = "Horde" }, text = "I learned to work iron in a human camp, mending their chains for scraps of bread. Now I make axes for the Horde, and I like to think every blade pays off a little of that debt." },
+      { id = "bg_w2_horde", when = { faction = "Horde", ["not"] = { npcRace = { "Troll", "Tauren", "Scourge", "Goblin" } } }, text = "I learned to work iron in a human camp, mending their chains for scraps of bread. Now I make axes for the Horde, and I like to think every blade pays off a little of that debt." },
       { id = "bg1", text = "I was apprenticed at eight and burned my hand at nine, and by ten I'd learned the difference between hot and very hot, which is the whole trade really." },
       { id = "bg2", text = "My father beat iron at this same anvil, and his father before him, and I've the burn scars to prove the family's good name." },
-      { id = "bg_dwarf", when = { race = "Dwarf" }, text = "I learned the forge in Ironforge, {g:lad|lass}, where a smith who can't hear when the steel is ready isn't let near the Great Forge twice." },
+      { id = "bg_dwarf", when = { race = "Dwarf", ["not"] = { npcRace = { "Human", "Gnome", "NightElf", "Goblin" } } }, text = "I learned the forge in Ironforge, {g:lad|lass}, where a smith who can't hear when the steel is ready isn't let near the Great Forge twice." },
     },
   },
 }
@@ -399,8 +399,8 @@ P:Pool {
       { id = "ad_druid", when = { class = "DRUID" }, text = "Be the bear when the line breaks, and the healer when it holds. Most druids get it backwards once, and the bear gets the blame." },
     },
     background = {
-      { id = "bg_w2_horde", when = { faction = "Horde" }, text = "I fought at Hyjal beside the Warchief, with the night elves on one side and the humans on the other, and if you'd told me that before the battle I'd have laughed in your face." },
-      { id = "bg_w2_alliance", when = { faction = "Alliance" }, text = "I marched with Lordaeron's last army until there was no Lordaeron left, then I took ship south with what was left of my company, and here I am." },
+      { id = "bg_w2_horde", when = { faction = "Horde", ["not"] = { npcRace = "Scourge" } }, text = "I fought at Hyjal beside the Warchief, with the night elves on one side and the humans on the other, and if you'd told me that before the battle I'd have laughed in your face." },
+      { id = "bg_w2_alliance", when = { faction = "Alliance", ["not"] = { npcRace = "NightElf" } }, text = "I marched with Lordaeron's last army until there was no Lordaeron left, then I took ship south with what was left of my company, and here I am." },
       { id = "bg1", text = "I joined young and stayed because the others did. Now I'm the one the young ones stay for." },
       { id = "bg_warm", when = { disposition = { min = 65 } }, text = "I had a brother in the same company, once. I don't talk about him much, but you've the same way of standing, and it made me think of him." },
     },
@@ -453,7 +453,7 @@ P:Pool {
     },
     background = {
       { id = "bg1", text = "I've worked since I could walk, and before that I watched my mother do it, so I suppose I've been learning the trade all my life." },
-      { id = "bg_warm", when = { disposition = { min = 65 } }, text = "My father helped lay stone on Stormwind's walls after the First War, and he never saw a copper of what he was owed for it." },
+      { id = "bg_warm", when = { faction = "Alliance", disposition = { min = 65 } }, text = "My father helped lay stone on Stormwind's walls after the First War, and he never saw a copper of what he was owed for it." },
     },
   },
 }
@@ -529,8 +529,8 @@ P:Pool {
       { id = "ad_horde", when = { faction = "Horde" }, text = "Show respect to the elders and the warriors both, and you'll find the Horde takes care of its own." },
     },
     background = {
-      { id = "bg_w2_horde", when = { faction = "Horde" }, text = "I came across the sea with the Warchief's people, crammed into the hold of a stolen human ship, and I've never been so glad to see dry land as when we sighted Kalimdor." },
-      { id = "bg_w2_alliance", when = { faction = "Alliance" }, text = "My family came down from Lordaeron with the refugees, three wagons and a goat, and only the goat ever complained about the road." },
+      { id = "bg_w2_horde", when = { faction = "Horde", ["not"] = { npcRace = { "Tauren", "Scourge", "Goblin" } } }, text = "I came across the sea with the Warchief's people, crammed into the hold of a stolen human ship, and I've never been so glad to see dry land as when we sighted Kalimdor." },
+      { id = "bg_w2_alliance", when = { faction = "Alliance", ["not"] = { npcRace = { "NightElf", "Dwarf", "Gnome" } } }, text = "My family came down from Lordaeron with the refugees, three wagons and a goat, and only the goat ever complained about the road." },
       { id = "bg1", text = "There's nothing in my life anyone would bother writing down, and I'd like to keep it that way." },
       { id = "bg_warm", when = { disposition = { min = 65 } }, text = "I lost my home in the wars like half the people you'll meet, and I've made a new one here. It's smaller, but it's mine." },
     },
@@ -653,7 +653,7 @@ P:Pool {
     forsaken = {
       { id = "w_forsaken_a", when = { faction = "Alliance" }, text = "The dead of Lordaeron who woke with their own minds back, or so they claim. They've sided with the Horde and they're squatting in the old capital, so you can draw your own conclusions." },
       { id = "w_forsaken_h", when = { faction = "Horde" }, text = "They're dead, they smell like it, and they're on our side, for now. The Warchief took them in, and I won't argue with the Warchief, though I do stand upwind of them." },
-      { id = "w_forsaken_ud", when = { faction = "Horde", race = "Scourge" }, text = "You'd know better than I would, wouldn't you? I've no quarrel with you, so long as you keep your plagues on your own side of the sea." },
+      { id = "w_forsaken_ud", when = { faction = "Horde", race = "Scourge", ["not"] = { npcRace = "Scourge" } }, text = "You'd know better than I would, wouldn't you? I've no quarrel with you, so long as you keep your plagues on your own side of the sea." },
     },
     thrall = {
       { id = "w_thrall_a", when = { faction = "Alliance" }, text = "The orc who broke out of Durnholde and emptied every camp in Lordaeron behind him. They say he wants peace now, but he wanted out of the camps too, and he got that with an axe." },
@@ -837,11 +837,11 @@ P:Pool {
   topics = {
     second_war = {
       { id = "w_secondwar_a", when = { faction = "Alliance" }, text = "The old sergeants still tell it the same way: the Horde came up through Khaz Modan with dragons in front and fire behind, and we held at the Thandol Span until we didn't. We won in the end, but we buried more than half the men who marched." },
-      { id = "w_secondwar_h", when = { faction = "Horde" }, text = "The Horde was a weapon then, pointed by warlocks and fed on demon blood. We fought like madmen and lost like madmen, and the ones who lived woke up in human cages." },
+      { id = "w_secondwar_h", when = { faction = "Horde", ["not"] = { npcRace = { "Troll", "Tauren", "Scourge", "Goblin" } } }, text = "The Horde was a weapon then, pointed by warlocks and fed on demon blood. We fought like madmen and lost like madmen, and the ones who lived woke up in human cages." },
     },
     internment = {
       { id = "w_intern_a", when = { faction = "Alliance" }, text = "I did a year on the walls at one of the camps, and the orcs inside barely lifted their heads. It was the dullest posting in Lordaeron, right up until the day it wasn't." },
-      { id = "w_intern_h", when = { faction = "Horde" }, text = "We sat in the dirt behind human walls for years, too sick with the lethargy to care. Thrall woke us, and I'll fight for him until there's no fight left in me." },
+      { id = "w_intern_h", when = { faction = "Horde", ["not"] = { npcRace = { "Troll", "Tauren", "Scourge", "Goblin" } } }, text = "We sat in the dirt behind human walls for years, too sick with the lethargy to care. Thrall woke us, and I'll fight for him until there's no fight left in me." },
     },
     scourge = {
       { id = "w_scourge_a", when = { faction = "Alliance" }, text = "You can't scare them, you can't starve them and you can't wait them out, and every man you lose stands up and joins them. Aim for the head and burn what's left, and don't let a friend lie where he falls." },
@@ -882,7 +882,7 @@ P:Pool {
       { id = "w_centaur", text = "Fast, cruel and fearless, and they'll ride straight through a line if you let them. Plant your spears, keep your shields tight and let them come to you." },
     },
     zul_gurub = {
-      { id = "w_zg", text = "The Gurubashi trolls have woken something in the heart of Stranglethorn, a blood god called Hakkar, and the priests of Zanza on Yojamba Isle are calling for anyone with a blade. It's the jungle, so take more men than you think you need, and then take some more." },
+      { id = "w_zg", text = "The Gurubashi trolls have woken something in the heart of Stranglethorn, a blood god called Hakkar, and the Zandalar on Yojamba Isle are calling for anyone with a blade. It's the jungle, so take more men than you think you need, and then take some more." },
     },
     wildhammer = {
       { id = "w_wildhammer_a", when = { faction = "Alliance" }, text = "Gryphon riders out of Aerie Peak, and they flew with us all through the Second War. They're wild and they drink like fish, but there's no better friend above a battlefield." },
@@ -897,7 +897,7 @@ P:Pool {
     holy_light = {
       { id = "w_light_a", when = { faction = "Alliance" }, text = "The Light is no god that sits on a throne, but a truth that lives in every act of compassion and courage. Call on it with a whole heart and it answers, and that's all the theology a soldier ever needs." },
       { id = "w_light_h", when = { faction = "Horde" }, text = "The humans speak of the Light as if it belongs to them, but it heals whoever has the will to call on it. Some of us call on it still, though we ask it for strength and not forgiveness." },
-      { id = "w_light_ud", when = { faction = "Horde", race = "Scourge" }, text = "The Light still answers us, though we died, and that troubles the Cathedral far more than it troubles us. It answers our will rather than our worthiness, and that's something the Cathedral would rather not hear." },
+      { id = "w_light_ud", when = { faction = "Horde", race = "Scourge", ["not"] = { npcRace = { "Orc", "Troll", "Tauren", "Goblin" } } }, text = "The Light still answers us, though we died, and that troubles the Cathedral far more than it troubles us. It answers our will rather than our worthiness, and that's something the Cathedral would rather not hear." },
     },
     scourge = {
       { id = "w_scourge_a", when = { faction = "Alliance" }, text = "A plague of the soul as much as the body, and every one of those poor dead was somebody's child. The Light can lay them to rest, and that's the kindest thing anyone can do for them now." },
@@ -972,7 +972,7 @@ P:Pool {
       { id = "w_sunken", text = "The Temple of Atal'Hakkar, sunk into the Swamp of Sorrows by a green dragon to punish the priests who served Hakkar. It's still down there under the water, and still occupied, from what I hear." },
     },
     dire_maul = {
-      { id = "w_diremaul", text = "The ruins of Eldre'Thalas in Feralas, a highborne city older than anything else on Kalimdor. Ogres hold the gates and the old elves still keep some part of it, and the library inside is a temptation I've had to resist for years." },
+      { id = "w_diremaul", text = "The ruins of Eldre'Thalas in Feralas, a Highborne city older than anything else on Kalimdor. Ogres hold the gates and the old elves still keep some part of it, and the library inside is a temptation I've had to resist for years." },
     },
     maraudon = {
       { id = "w_maraudon", text = "A cavern in Desolace where the centaur bury their prophet, and the centaur say Zaetar was the son of a demigod. Something has poisoned the place since, and the Cenarion Circle wants to know what." },
@@ -1044,7 +1044,7 @@ P:Pool {
   id = "ask_vendor_world", role = "vendor", askOnly = true,
   topics = {
     booty_bay = {
-      { id = "w_bootybay", text = "Half of what I sell came through Booty Bay at some point, and the goblins took their cut at every dock along the way. If I could buy straight off the ships, I'd be a rich man, and the goblins know it." },
+      { id = "w_bootybay", text = "Half of what I sell came through Booty Bay at some point, and the goblins took their cut at every dock along the way. If I could buy straight off the ships, I'd be rich by now, and the goblins know it." },
     },
     gadgetzan = {
       { id = "w_gadgetzan", text = "The goblins sell water in Gadgetzan for the price of wine, and they sell wine for the price of gold, and everyone pays because there's nowhere else for a hundred miles. I admire them, I really do." },
@@ -1429,7 +1429,7 @@ P:Pool {
   id = "ask_citizen_peoples", role = "citizen", askOnly = true,
   topics = {
     humans = {
-      { id = "p_humans_a", when = { faction = "Alliance", race = { "Dwarf", "Gnome", "NightElf" } }, text = "The humans run the kingdom, and they'd tell you so if you didn't know it. They mean well, mostly, and they built the biggest city I've ever got lost in." },
+      { id = "p_humans_a", when = { faction = "Alliance", race = { "Dwarf", "Gnome", "NightElf" }, ["not"] = { npcRace = "Human" } }, text = "The humans run the kingdom, and they'd tell you so if you didn't know it. They mean well, mostly, and they built the biggest city I've ever got lost in." },
       { id = "p_humans_a2", when = { faction = "Alliance" }, text = "We're humans, mostly, round here, and we've been through two wars and a plague and come out still arguing about the taxes. I suppose that's a kind of strength." },
       { id = "p_humans_h", when = { faction = "Horde" }, text = "The old ones still flinch at a human voice, and the young ones have never heard one except at the end of a sword. I don't know which is worse." },
     },
@@ -1473,7 +1473,7 @@ P:Pool {
   id = "ask_priest_peoples", role = "priest", askOnly = true,
   topics = {
     humans = {
-      { id = "p_humans_a", when = { faction = "Alliance" }, text = "We are a short-lived people with long memories for our griefs, and the Light asks us to set some of them down. Most of my work is helping folk find which ones." },
+      { id = "p_humans_a", when = { faction = "Alliance", ["not"] = { npcRace = { "Dwarf", "Gnome", "NightElf" } } }, text = "We are a short-lived people with long memories for our griefs, and the Light asks us to set some of them down. Most of my work is helping folk find which ones." },
       { id = "p_humans_h", when = { faction = "Horde" }, text = "The humans claim the Light as theirs, but the Light has never asked whose it is. I pray that one day they'll learn to see an orc as something other than a memory of the war." },
     },
     kaldorei = {

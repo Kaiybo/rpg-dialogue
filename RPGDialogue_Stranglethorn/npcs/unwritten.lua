@@ -885,7 +885,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, me trusted matey! There's nobody in Booty Bay I'd sooner send after a debt, and that's high praise from an old sea wolf." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I've jobs for them as keep their word, matey, and I'm not yet sure ye're one of them." },
-    { id = "g_default", text = "Ahoy, matey! Ye've the look of someone who can collect a debt and keep his mouth shut after, and old MacKinley's got just the job." },
+    { id = "g_default", text = "Ahoy, matey! Ye've the look of someone who can collect a debt and keep {g:his|her} mouth shut after, and old MacKinley's got just the job." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Good, good, there's always another debt to collect in this town." },
   },
   notice = {
@@ -950,7 +950,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "They call me the Sea Wolf, on account of my years on the sea, though these days I prefer to hunt men who owe me money. Shaky Phillipe, for one, owes me plenty, and he's not been in any hurry to pay." } },
-      again = { { id = "h_again", text = "Aye, what else, matey? Ask fast, because the next chest drops when the crowd's thirsty enough to bleed for it." } },
+      again = { { id = "h_again", text = "Aye, what else, matey? Ask fast, because there's debts to collect before the tide turns." } },
       choices = {
         { text = "What does Shaky owe you?", next = "shaky" },
         { text = "How did you get the name Sea Wolf?", next = "name" },
@@ -958,7 +958,7 @@ P:NPC {
         { text = "What did you do before hunting debtors?", next = "xsea" },
         { text = "What does Shaky owe you, exactly?", next = "xowe" },
         { text = "Do you ever forgive a debt?", next = "xforgive" },
-        { text = "Are you a sailor from Kul Tiras?", next = "BACK", when = { race = "Human" }, reply = "Kul Tiras, Stormwind, the bottom of the sea, I've called them all home at one time or another. These days it's Booty Bay, God help me." },
+        { text = "Are you a sailor from Kul Tiras?", next = "BACK", when = { race = "Human" }, reply = "Kul Tiras, Stormwind, the bottom of the sea, I've called them all home at one time or another. These days it's Booty Bay, Light help me." },
         { text = "How exactly do you mean to scare Shaky?", next = "d6_scare" },
         { text = "Who else in this port owes you money?", next = "d6_debts" },
         { text = "Did you ever cross the Bloodsail when you sailed?", next = "w8_bs" },
@@ -976,7 +976,7 @@ P:NPC {
     mean = {
       lines = { { id = "m_default", text = "Mean? He made the bet, matey, I only hold him to it. In Booty Bay a man's word is the only coin that never runs out, and when he breaks it, he pays the price." } },
       choices = {
-        { text = "A debt is a debt. He should pay.", next = "BACK", reply = "Spoken like a true Booty Bay man! I like ye already.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A debt is a debt. He should pay.", next = "BACK", reply = "Spoken like a true Booty Bay {g:man|woman}! I like ye already.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Scaring a nervous man is just cruelty.", next = "BACK", reply = "Cruelty, business, ye say potato. He'll live, matey.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1011,7 +1011,7 @@ P:NPC {
         { id = "xxforgive_0", text = "Once, for a friend who died before he could pay. Shaky's no friend, though. Some say a man who's lost everything should be let off. What's your view on it?" },
       },
       choices = {
-        { text = "A debt's a debt, Mackinley. Collect it.", next = "BACK", reply = "Aye, that's how the sea taught me, and the sea's never wrong.", fx = { align = { honor = 1 } } },
+        { text = "A debt's a debt, MacKinley. Collect it.", next = "BACK", reply = "Aye, that's how the sea taught me, and the sea's never wrong.", fx = { align = { honor = 1 } } },
         { text = "He's lost his ship already. Show some mercy.", next = "BACK", reply = "Mercy? Hmph. Maybe. When he's paid half, I'll think about mercy.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1120,7 +1120,7 @@ P:NPC {
     },
     xsurvive = {
       lines = {
-        { id = "xxsurvive_0", text = "I hid in a rum barrel for two days. Two days, friend, and I still can't smell rum without shaking. Some sailors call it cowardice. Maybe it was." },
+        { id = "xxsurvive_0", text = "I hid in a barrel of salt fish for two days. Two days, friend, and I still can't smell fish without shaking. Some sailors call it cowardice. Maybe it was." },
       },
       choices = {
         { text = "Was it cowardice?", next = "xcoward" },
@@ -1138,7 +1138,7 @@ P:NPC {
     },
     xout = {
       lines = {
-        { id = "xxout_0", text = "Pay Mackinley, I suppose, but I'd need a ship and a cargo and some luck for that. Or I could leave town, though then I'd never sail from Booty Bay again." },
+        { id = "xxout_0", text = "Pay MacKinley, I suppose, but I'd need a ship and a cargo and some luck for that. Or I could leave town, though then I'd never sail from Booty Bay again." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -1647,10 +1647,10 @@ P:NPC {
     },
     xyears = {
       lines = {
-        { id = "xxyears_0", text = "Eight years with the Blackwater Cartel, pal, and six of 'em on these docks. Before that I hauled crates in Undermine till my back went funny, so this is a step up." },
+        { id = "xxyears_0", text = "Eight years with the Steamwheedle Cartel, pal, and six of 'em on these docks. Before that I hauled crates in Undermine till my back went funny, so this is a step up." },
       },
       choices = {
-        { text = "What's the Blackwater Cartel to you?", next = "xcartel" },
+        { text = "What's the Steamwheedle Cartel to you?", next = "xcartel" },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2084,7 +2084,7 @@ P:NPC {
     },
     xpast = {
       lines = {
-        { id = "xxpast_0", text = "Colonel Kurzen's company, sent from Stormwind to train the Stranglethorn natives. The colonel went strange in this heat, and the men who wouldn't follow him walked off with Sergeant Yohwa." },
+        { id = "xxpast_0", text = "Colonel Kurzen's company, sent from Stormwind to train the Stranglethorn natives. The colonel went strange in this heat, and the men who wouldn't follow him walked off with Lieutenant Doren." },
       },
       choices = {
         { text = "Strange how?", next = "xkurzen2" },
@@ -2137,7 +2137,7 @@ P:NPC {
     },
     ylead = {
       lines = {
-        { id = "yrebelw_ylead_d", text = "Lieutenant Doren, who led us out of Kurzen's compound. He's young but steady, and he's never once asked a man to do something he wouldn't do himself. I'd follow him into the Gurubashi ruins." },
+        { id = "yrebelw_ylead_d", text = "Lieutenant Doren, who led us out of Kurzen's compound. He's steady, and he's never once asked a man to do something he wouldn't do himself. I'd follow him into the Gurubashi ruins." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -2286,7 +2286,7 @@ P:NPC {
       },
       choices = {
         { text = "Warn your buyers. It's the honest thing.", next = "BACK", reply = "Fine, fine. I'll print a warning. Very small print.", fx = { align = { honor = 1 } } },
-        { text = "Mystery sells. Keep it quiet.", next = "BACK", reply = "That's the goblin way! You'd make a fine salesman.", fx = { align = { honor = -1 } } },
+        { text = "Mystery sells. Keep it quiet.", next = "BACK", reply = "That's the goblin way! You'd make a fine merchant.", fx = { align = { honor = -1 } } },
       },
     },
   },

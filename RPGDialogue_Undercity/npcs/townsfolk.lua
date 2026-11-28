@@ -732,7 +732,7 @@ P:NPC {
       },
       choices = {
         { text = "Honest iron, then. I'll keep the whispers from your forge.", next = "BACK", reply = "Thank you. Honest iron makes honest work, and that's my name on it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Whispering or not, metal holds an edge, Van Brunt.", next = "BACK", reply = "It isn't, and I'll not argue the point twice. Find another smith.", fx = { align = { order = -1 } } },
+        { text = "Whispering or not, metal holds an edge, Van Brunt.", next = "BACK", reply = "Not that metal, it doesn't, and I'll not argue the point twice. Find another smith.", fx = { align = { order = -1 } } },
         { text = "Is smithing different when you're dead?", next = "dead" },
       },
     },
@@ -1146,7 +1146,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I think the Light is a habit, and habits come with old friends attached. If a knight of the Crusade called you by your old name at the Scarlet Monastery, I'd want to know what you'd do, and so would the Dark Lady." } },
       choices = {
-        { text = "A rogue should keep faith with the friends who stood by her.", next = "BACK", reply = "Friends are a luxury. Still, the ones I keep, I keep for good.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A rogue should keep faith with the friends who stood by them.", next = "BACK", reply = "Friends are a luxury. Still, the ones I keep, I keep for good.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Old friends are the easiest marks. Use them first.", next = "BACK", reply = "Practical. Remember I'm an old friend of nobody's, then.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'd answer to the Dark Lady first, whatever name they called.", next = "BACK", reply = "A good answer, and the right one to give me. The Dark Lady will hear of it.", fx = { align = { order = 1 } } },
         { text = "I'd answer to my own conscience. Nobody else holds it now.", next = "BACK", reply = "Your conscience is your own, and I respect that. Just make sure it never answers louder than she does.", fx = { align = { order = -1 } } },

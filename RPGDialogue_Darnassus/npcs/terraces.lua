@@ -338,7 +338,7 @@ P:NPC {
       { id = "tp_thrall2", when = { faction = "Horde" }, text = "Your warchief stood at Hyjal, and I respected him there. Tell him his Warsong are making that harder every season." },
     },
     centaur = { { id = "tp_centaur", text = "The centaur are a southern problem, but my patrols have met them on the edge of the Barrens. They don't give ground, so neither do we." } },
-    blackfathom = { { id = "tp_blackfathom", text = "Blackfathom Deeps is a drowned temple with cultists and nagas in it, and it's on my map in red. If you're going in, go with four others you trust." } },
+    blackfathom = { { id = "tp_blackfathom", text = "Blackfathom Deeps is a drowned temple with cultists and naga in it, and it's on my map in red. If you're going in, go with four others you trust." } },
     burning_legion = { { id = "tp_burning_legion", text = "My Sentinels fought the Legion at Hyjal, and many didn't come back. If the demons return, we'll stand again, and hope it's enough." } },
     onyxia = { { id = "tp_onyxia", text = "A black dragon south of Theramore, according to the humans. I'm glad it's their swamp and not our forest." } },
     _none = { { id = "tp_none", text = "That isn't a Sentinel matter. Ask in the Temple of the Moon or the Enclave." } },
@@ -618,7 +618,7 @@ P:NPC {
     },
     el_berserk = {
       big = true,
-      lines = { { id = "elb_default", text = "So I had guessed, and I will not hide that it troubles me. Our people unleashed their passions once, at the Well of Eternity, and the world was broken for it, so when a kaldorei warrior learns to let go of every restraint, I want to know what will call her back." },
+      lines = { { id = "elb_default", text = "So I had guessed, and I will not hide that it troubles me. Our people unleashed their passions once, at the Well of Eternity, and the world was broken for it, so when a kaldorei warrior learns to let go of every restraint, I want to know what will call {g:him|her} back." },
         { id = "elb_other", when = { ["not"] = { race = "NightElf" } }, text = "So I had guessed, and among your people it may be only a stance. Among mine it is a memory of the Well of Eternity, where passion without restraint broke the world, so forgive me if I ask what will call you back." },
       },
       choices = {
@@ -1209,7 +1209,7 @@ P:NPC {
     ar_berserk = {
       big = true,
       lines = {
-        { id = "arb_default", text = "So you have, and you have come back to tell me, which means you still remember who taught you to stand. The berserker gives up the guard for the strike, and a kaldorei who gives up her guard must keep her mind, or she becomes what we fought at Hyjal." },
+        { id = "arb_default", text = "So you have, and you have come back to tell me, which means you still remember who taught you to stand. The berserker gives up the guard for the strike, and a kaldorei who gives up {g:his|her} guard must keep {g:his|her} mind, or {g:he|she} becomes what we fought at Hyjal." },
       },
       choices = {
         { text = "A warrior fights with honor.", next = "BACK", reply = "She does. You understand.", fx = { align = { honor = 1 } } },
@@ -1276,7 +1276,7 @@ P:NPC {
       lines = {
         { id = "h_dd_honor", when = { honorKills = { min = 100 } }, text = "You have blooded yourself against the Horde, and more than once, by the look of you. Good. The Sentinels in Ashenvale need warriors who have stood against orcs and not only against beasts." },
         { id = "h_pt_ariasta", tags = { "news" }, when = { party = { class = "WARRIOR" } },
-          text = "You walk with a warrior. {companion} carries a blade the way a sentinel would want it carried, low and ready, and I would guess they have stood in front of you more than once." },
+          text = "You walk with a warrior. {companion} carries a blade the way a Sentinel would want it carried, low and ready, and I would guess they have stood in front of you more than once." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. I teach only those with the warrior's spirit, but I'll grant that some healers have more of it than the fighters they heal." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. You may have the warrior's spirit, {class}, though I'll want to see it for myself before I say so." },
         { id = "h_default", key = true, text = "I am Arias'ta Bladesinger, and I teach the art of war on this Terrace. I can see the warrior's spirit in those who have it, and I teach only them." },
@@ -1428,7 +1428,7 @@ P:NPC {
         { id = "xmage_default", text = "Because Tyrande and the Archdruid wouldn't have one, and no kaldorei mage has dared ask in ten thousand years. If you want lessons, Stormwind or Ironforge will have them, and meanwhile you're welcome to admire the city as a visitor." },
       },
       choices = {
-        { text = "That's fair. It's your city, and your choice.", next = "BACK", reply = "It is, and I am glad to hear an outsider say so. The High Priestess will be pleased.", fx = { align = { order = 1 } } },
+        { text = "That's fair. It's your city, and your choice.", next = "BACK", reply = "It is, and I am glad to hear you say so. The High Priestess will be pleased.", fx = { align = { order = 1 } } },
         { text = "Ten thousand years is a long time to be afraid.", next = "BACK", reply = "It is, and perhaps one day someone will be brave enough to say so to the High Priestess. It will not be me.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1466,7 +1466,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_rank", tags = { "news" }, when = { pvpRank = 6 }, text = "Hear ye! Your rank among the Alliance's soldiers has been read out on the Terrace of Warriors, and I read it louder than anyone! It is not every day a crier gets to shout the name of someone standing right in front of him." },
+        { id = "h_dd_rank", tags = { "news" }, when = { pvpRank = 6 }, text = "Hear ye! Your rank among the Alliance's soldiers has been read out on the Terrace of Warriors, and I read it louder than anyone! It is not every day a crier gets to shout the name of someone standing right in front of her." },
         { id = "h_dd_branch", when = { questDone = TODO_QUEST("The Branch of Cenarius") }, text = "I cried the news from every terrace in the city that the Branch of Cenarius was taken back from the satyr Geltharis in Ashenvale! I may have added a little thunder to the telling, but only a little." },
         { id = "h_default", text = "I am Herald Moonstalker, crier of Darnassus! I walk every path in the city so that no hero misses a summons, and my feet will tell you I take that seriously." },
         { id = "h_plague", tags = { "news" }, when = { questActive = TODO_QUEST("A Call to Arms: The Plaguelands!") },
@@ -1524,7 +1524,7 @@ P:NPC {
         { id = "ka_default", text = "The Cenarion Circle wants explorers for the crater beyond Gadgetzan, and Feathermoon wants heroes for the old elven ruins in Feralas. There's never been a better time to be brave on our own continent." },
       },
       choices = {
-        { text = "Our own continent comes first.", next = "BACK", reply = "It does, and the Cenarion Circle would agree with you. Silithus and Feralas are our own concern.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Our own continent comes first.", next = "BACK", reply = "It does, and the Cenarion Circle would agree with you. Un'Goro and Feralas are our own concern.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'll go wherever the reward is.", next = "BACK", reply = "Then you will find plenty of work, and plenty of coin. Feralas alone could keep you busy for a year.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
         { text = "What's in the Feralas ruins?", next = "kalimdor2" },
       },
@@ -1643,7 +1643,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I do, and I'm proud of it: dried meat for the cats, fish for the ones who'll eat it, and bread for the strange ones. Your {pet} looks like it eats well, so tell me what it favors, and I'll see whether it's on my shelves." },
       },
       choices = {
-        { text = "My companion eats before I do. Always.", next = "BACK", reply = "That is a good hunter, and a good friend. Your cat will follow you anywhere for it.", fx = { align = { honor = 1 } } },
+        { text = "My companion eats before I do. Always.", next = "BACK", reply = "That is a good hunter, and a good friend. Your companion will follow you anywhere for it.", fx = { align = { honor = 1 } } },
         { text = "It can hunt its own supper.", next = "BACK", reply = "It can, but it will be happier if it does not have to. I keep dried fish under the counter for that very reason.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -1898,7 +1898,7 @@ P:NPC {
         { id = "xcl_kraul_after", when = { questDone = TODO_QUEST("Mortality Wanes") }, text = "Then you've walked the same tunnels he died in, and you went further than he ever could. He believed the quilboar could be talked with if someone only learned their gods, and the Kraul answered him the way it answers everyone." },
       },
       choices = {
-        { text = "He was right. Even the quilboar deserve to be understood.", next = "BACK", reply = "He would have agreed with you, and so do I. He believed even the quilboar could be understood.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "He was right. Even the quilboar deserve to be understood.", next = "BACK", reply = "He would have been glad to hear you say it, and so am I. He never stopped believing it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some things can't be reasoned with, and the Kraul is one.", next = "BACK", reply = "Perhaps, but he believed otherwise, and he died believing it. I will not say he was wrong.", fx = { align = { light = -1 } } },
         { text = "What did Heralath write about their boar god?", next = "xcl_kraul2" },
       },

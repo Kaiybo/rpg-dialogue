@@ -156,7 +156,7 @@ P:NPC {
       lines = { { id = "xhrogue_default", text = "More than they need and fewer than they think, pal, which is the Venture Company all over, cutting wages and cutting corners. The operators knock off for lunch at the same time every day like clockwork, so if you were a clever sort, that's when you'd go in." } },
       choices = {
         { text = "I'll take whatever else isn't nailed down too.", next = "BACK", reply = "Ha! A sticky-fingered partner, my favourite kind, pal. Just make sure the plans come back first, and the rest is your business.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I'll take the plans and leave the workers alone.", next = "BACK", reply = "A gentleman thief, pal, how refreshing. The workers will never know they were robbed, and that's the best kind of job.", fx = { align = { honor = 1 } } },
+        { text = "I'll take the plans and leave the workers alone.", next = "BACK", reply = "A {g:gentleman|lady} thief, pal, how refreshing. The workers will never know they were robbed, and that's the best kind of job.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -368,7 +368,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "My aunt told me the Forsaken were our allies, but he never said anything about the Light. I don't care, though, not really. If you'll walk me home to Sun Rock, you can glow all you like." } },
+      lines = { { id = "xfpala_default", text = "My aunt told me the Forsaken were our allies, but she never said anything about the Light. I don't care, though, not really. If you'll walk me home to Sun Rock, you can glow all you like." } },
       choices = {
         { text = "I'll walk you home and keep you safe.", next = "BACK", reply = "Thank you, thank you, I knew you were kind the moment I saw you. I'll walk right behind you the whole way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Keep up. I won't wait for stragglers.", next = "BACK", reply = "I'll keep up, I promise, I'm faster than I look. Please don't leave me behind, though.", fx = { align = { honor = -1 } } },
@@ -460,7 +460,7 @@ P:NPC {
         { id = "uncle_default", text = "My aunt Tammra, and she worries about everything, so she'll be beside herself by now. I'd like to see her face when I walk in, even if she shouts at me after." },
       },
       choices = {
-        { text = "He'll be glad to see you.", next = "BACK" },
+        { text = "She'll be glad to see you.", next = "BACK" },
       },
     },
     road = {

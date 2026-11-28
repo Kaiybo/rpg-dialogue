@@ -68,7 +68,7 @@ P:NPC {
       },
     },
     op_dragons_1 = {
-      lines = { { id = "op_dragons_r1", text = "The court is gratified to hear it from someone who doesn't sign his letters 'Magistrate'. Write it down, sign it, and I'll send it to the Keep with the rest." } },
+      lines = { { id = "op_dragons_r1", text = "The court is gratified to hear it from someone who doesn't sign {g:his|her} letters 'Magistrate'. Write it down, sign it, and I'll send it to the Keep with the rest." } },
       choices = { { text = "Something else, Magistrate.", next = "BACK" } },
     },
     op_dragons_2 = {
@@ -783,7 +783,7 @@ P:NPC {
       { id = "cf_3", text = "Marshal Marris is the finest officer in Redridge and he knows it, which makes him difficult to command. I give him what he asks for and pretend it was my idea." },
     },
     trust = {
-      { id = "tr_1", text = "Trust Marshal Marris with the defence of this town and with your life. Trust Bravo Company if you can find them, though they keep their own counsel in the hills." },
+      { id = "tr_1", text = "Trust Marshal Marris with the defence of this town and with your life. Trust what's left of the 12th Sabre if you can find them, though they keep their own counsel in the hills." },
       { id = "tr_2", text = "Trust Gryan Stoutmantle in Westfall, who has never written me a dishonest line. We both ask for what we cannot get, and we understand each other perfectly." },
       { id = "tr_3", text = "Do not trust any assurance from the Keep that soldiers are coming. I have received six such assurances, {name}, and not one soldier." },
     },

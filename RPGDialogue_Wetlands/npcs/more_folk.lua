@@ -59,7 +59,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Yes? Sorry, I heard a splash, but I think it was only a gull. Go on." },
         { id = "h_again", text = "What else? Quickly, before Regina notices I've stopped watching." },
-        { id = "h_again2", text = "Go on, I'm listening, though I'll keep one eye on the girls while you talk, if you don't mind." },
+        { id = "h_again2", text = "Go on, I'm listening, though I'll keep one eye on the children while you talk, if you don't mind." },
       },
       choices = {
         { text = "Tell me about your children.", next = "kids" },
@@ -607,7 +607,7 @@ P:NPC {
       choices = {
         { text = "What do the herbalists in Darnassus make of your notes?", next = "w8_sail2" },
         { text = "You've grown fond of this damp place.", next = "w8_sail2" },
-        { text = "I sail that route myself, sister.", next = "w8_sail2", when = { race = "NightElf" } },
+        { text = "I sail that route myself, brother.", next = "w8_sail2", when = { race = "NightElf" } },
         { text = "Something else, Dewin.", next = "BACK" },
       },
     },
@@ -633,7 +633,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Speak, and I will listen as the reeds listen to the tide." },
       },
       choices = {
-        { text = "A good alchemist is honest about every ingredient in a potion.", next = "BACK", reply = "That is so. A healer who hides her recipe has something to hide besides.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A good alchemist is honest about every ingredient in a potion.", next = "BACK", reply = "That is so. A healer who hides his recipe has something to hide besides.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the potions down. Most drinkers will never know.", next = "BACK", reply = "They would know when it failed them in the marsh, and so would I.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "What grows in the Wetlands?", next = "grows" },
@@ -1678,7 +1678,7 @@ P:NPC {
     menethil = { { id = "tp_menethil", text = "It's wet, it smells of fish, and it's the only safe bed between Dun Algaz and the Thandol Span. You learn to like it." } },
     edwina = { { id = "tp_edwina", text = "Edwina Monzor is the other bowyer. She makes a strong bow and a strong pot of tea, and I'd trust her with either." } },
     murndan = { { id = "tp_murndan", text = "Murndan Derth sells guns to the dwarves, and powder that's damp half the year. He'll never admit a bow has the advantage here." } },
-    background = { { id = "tp_bg", text = "I learned bowmaking in Stormwind and came north for the work. There's always work where there's a wall and a marsh." } },
+    background = { { id = "tp_bg", text = "I learned bowmaking from my father in Lordaeron and came south for the work. There's always work where there's a wall and a marsh." } },
     _none = { { id = "tp_none", text = "I couldn't tell you. Ask at the tavern, they know everything and half of it's true." } },
   },
 }
@@ -1993,7 +1993,7 @@ P:NPC {
   topics = {
     menethil = { { id = "tp_menethil", text = "A fine harbor and a dreadful climate. If the Wetlands were dry I'd have nothing to complain about, and I'd miss it." } },
     theramore = { { id = "tp_theramore", text = "Lady Proudmoore's mages come through on their way to Ironforge. They buy the best I have and never haggle, which tells you how Theramore is supplied." } },
-    dewin = { { id = "tp_dewin", text = "Dewin Shimmerdawn sells alchemists their supplies, and we share a salt merchant. She is far calmer about the damp than I am." } },
+    dewin = { { id = "tp_dewin", text = "Dewin Shimmerdawn sells alchemists their supplies, and we share a salt merchant. He is far calmer about the damp than I am." } },
     background = { { id = "tp_bg", text = "I was a clerk to a mage in Stormwind, and I learned what they run short of. It seemed wiser to sell it than to cast it." } },
     _none = { { id = "tp_none", text = "I'm afraid I don't know. I'd hate to tell you wrong and send you into the marsh for nothing." } },
   },
@@ -2421,7 +2421,7 @@ P:NPC {
       lines = { { id = "ch_default", text = "And why not? I answer the same question two hundred times a day, and every answer is a crate I'm not carrying. A copper each would feed my family through winter. Adam thinks that makes me a pirate." } },
       choices = {
         { text = "You've a family to feed. Charge the copper.", next = "BACK", reply = "There, somebody with sense. I'll tell Adam it's two against one.", fx = { align = { honor = -1 } } },
-        { text = "Adam's right. A lost traveller isn't a customer.", next = "BACK", reply = "Hmph. You and him both. Fine, it's this pier, and that one was free.", fx = { align = { honor = 1 } } },
+        { text = "Adam's right. A lost traveller isn't a customer.", next = "BACK", reply = "Hmph. You and him both. Fine, then, the directions on this pier stay free.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

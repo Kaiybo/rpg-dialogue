@@ -597,7 +597,7 @@ P:NPC {
       big = true,
       lines = { { id = "wsgf_default", text = "They say it, and some of the shamans in Orgrimmar say it too, quietly. But Ashenvale has trees enough for a thousand cities, and the night elves would let us freeze before they'd share one, so tell me, warrior, who's in the right?" } },
       choices = {
-        { text = "We are, and we must. A people has to build to survive.", next = "BACK", reply = "Spoken like an orc who has felt winter in Durotar, and I will not argue, because our children need roofs more than the night elves need another grove.", fx = { align = { light = -1 } } },
+        { text = "We are, and we must. A people has to build to survive.", next = "BACK", reply = "Spoken like one who has felt winter in Durotar, and I will not argue, because our children need roofs more than the night elves need another grove.", fx = { align = { light = -1 } } },
         { text = "The shamans. We should take only what we need.", next = "BACK", reply = "The shamans would be glad of you, and maybe you are right, but tell that to the peons who die felling those trees with Sentinel arrows in their backs.", fx = { align = { light = 1 } } },
         { text = "Another field.", next = "BACK" },
       },

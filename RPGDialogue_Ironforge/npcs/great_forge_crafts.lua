@@ -190,7 +190,7 @@ P:NPC {
         { id = "h_hu_prej", when = { race = "Human", ["not"] = { npcFlagBefore = "bengus_human_soft" } },
           text = "Bengus Deepforge, an' this is the Great Forge. Yer folk come down here for blades on credit, an' I've a ledger o' Stormwind names as long as my beard tae prove it." },
         { id = "h_hu_soft", when = { race = "Human", npcFlagBefore = "bengus_human_soft" },
-          text = "Back at my anvil, are ye? Good, for I've told the whole hall there's one human who pays what he owes, an' I'd hate tae be made a liar." },
+          text = "Back at my anvil, are ye? Good, for I've told the whole hall there's one human who pays what {g:he|she} owes, an' I'd hate tae be made a liar." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest at the Great Forge! Ye'll want tae stand back from the heat, for I've seen yer robes catch before, an' I'd rather no' see it again." },
         { id = "h_default", key = true,
           text = "Bengus Deepforge, an' this is the Great Forge, the fire at the heart o' Ironforge, which has never once gone out. If ye want tae learn tae work metal, there's no better place on this world tae learn it." },
@@ -281,7 +281,7 @@ P:NPC {
       lines = {
         { id = "kp_default", text = "Aye, an' many a paladin's walked away from this forge wi' a hammer they'll carry till they die. Bring me yours some day an' I'll tell ye straight whether it's worthy o' the Light ye put through it." },
         { id = "kp_dwarf", when = { race = "Dwarf" },
-          text = "Spoken like a son o' Ironforge. There's been a paladin's hammer on the Great Anvil every week since Uther's day, an' I've made a few that've seen more battles than their owners." },
+          text = "Spoken like a {g:son|daughter} o' Ironforge. There's been a paladin's hammer on the Great Anvil every week since Uther's day, an' I've made a few that've seen more battles than their owners." },
       },
       choices = {
         { text = "The Light matters more than the hammer.", next = "BACK", reply = "Maybe it does. Bring me the hammer anyway, for the Light likes a good edge as much as anybody.", fx = { align = { light = 1 } } },
@@ -668,7 +668,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Somethin' that sticks tae yer ribs, like boar an' barley stew, an' plenty o' it, for a paladin on an empty stomach is just a very heavy dwarf. I'll teach ye how tae make it, an' ye'll thank me in the Wetlands." } },
       choices = {
-        { text = "I'd share it with the soldiers marching beside me.", next = "BACK", reply = "That's the right answer, an' I'll teach ye tae make enough for the whole column, for a paladin who feeds his soldiers leads them well.", fx = { align = { honor = 1 } } },
+        { text = "I'd share it with the soldiers marching beside me.", next = "BACK", reply = "That's the right answer, an' I'll teach ye tae make enough for the whole column, for a paladin who feeds their soldiers leads them well.", fx = { align = { honor = 1 } } },
         { text = "A paladin's strength comes first. I'll eat my fill before sharing.", next = "BACK", reply = "Fair enough, for an empty paladin's no use tae anyone, but mind ye leave a bowl for the lads at the back.", fx = { align = { honor = -1 } } },
         { text = "Something else, Daryl.", next = "BACK" },
       },
@@ -828,7 +828,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Better pepper, I'd hope! It came in damp through the Wetlands, an' I swear the whole crate's been sulkin' since. Daryl says I'm daft tae think spices have moods, but Daryl also says he's the better-lookin' brother, so ye can see where his judgment lies." } },
       choices = {
         { text = "Damp pepper should be sold as damp pepper, and cheaper.", next = "BACK", reply = "Aye, an' it is, wi' a sign tae say so, though my brother calls that bad business.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Dry the crate out and sell it as fresh. Who'd ever know?", next = "BACK", reply = "The Kettle would know, an' my brother's tongue would know, so I'll thank ye for nothin'.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Dry the crate out and sell it as fresh. Nobody would ever know.", next = "BACK", reply = "The Kettle would know, an' my brother's tongue would know, so I'll thank ye for nothin'.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll not pretend, Emrul. Spices have no spirits.", next = "BACK", reply = "Ha, fair enough, an' Daryl would agree wi' ye, but I'll still be talkin' tae my pepper when nobody's watchin'.", fx = { align = { honor = 1 } } },
         { text = "For a fair price, I'll whisper sweet things to your pepper.", next = "BACK", reply = "Now there's a business proposal I can respect, an' I'll pay ye in pepper, if it ever stops sulkin' long enough tae be sold.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
@@ -910,7 +910,7 @@ P:NPC {
       },
       choices = {
         { text = "Real spice is worth the price, then.", next = "BACK", reply = "It is. Ye'll taste the difference the first time, an' then ye'll never go back tae conjured salt.", fx = { align = { order = 1 } } },
-        { text = "Conjured is cheaper. Flavour's overrated.", next = "BACK", reply = "Overrated, he says, in my shop, an' I'll forgive ye this once, but only because ye've clearly never tasted proper saffron.", fx = { align = { order = -1 } } },
+        { text = "Conjured is cheaper. Flavour's overrated.", next = "BACK", reply = "Overrated, {g:he|she} says, in my shop, an' I'll forgive ye this once, but only because ye've clearly never tasted proper saffron.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -1110,7 +1110,7 @@ P:NPC {
         { id = "xrogue_default", text = "Because ye work alone, an' there's nobody comin' tae patch ye up when a job goes wrong in some dark corner. Learn tae wrap a wound tight an' quick, an' ye'll walk out o' places other folk get carried out of." },
       },
       choices = {
-        { text = "Teach me, then. I'll learn it properly.", next = "BACK", reply = "I'll teach ye tight an' quick. A rogue who can bandage himself in the dark is a rogue who comes home.", fx = { align = { order = 1 } } },
+        { text = "Teach me, then. I'll learn it properly.", next = "BACK", reply = "I'll teach ye tight an' quick. A rogue who can bandage a wound in the dark is a rogue who comes home.", fx = { align = { order = 1 } } },
         { text = "I don't get hit, Nissa.", next = "BACK", reply = "Everyone gets hit eventually, an' the ones who say they dinnae are the ones I see on my table, so learn it anyway.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -1299,7 +1299,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Stronger, yes, and sharper and brighter, if you like that sort of thing, which most paladins do. But a hammer is only as good as the arm that swings it, and I can't enchant your arm, though I've thought about it." } },
       choices = {
-        { text = "A paladin's strength is in his oath. Enchantments are just extras.", next = "BACK", reply = "That's very noble, and I'll respect it, though an extra sparkle on the hammer never hurt anyone's oath.", fx = { align = { honor = 1 } } },
+        { text = "A paladin's strength is in the oath. Enchantments are just extras.", next = "BACK", reply = "That's very noble, and I'll respect it, though an extra sparkle on the hammer never hurt anyone's oath.", fx = { align = { honor = 1 } } },
         { text = "Every advantage is worth having. Enchant my hammer, then.", next = "BACK", reply = "Splendid, a practical paladin, and I'll make it shine so brightly that the troggs will need to squint at you.", fx = { align = { honor = -1 } } },
         { text = "Something else, Gimble.", next = "BACK" },
       },

@@ -410,7 +410,7 @@ P:NPC {
     friendship = {
       { id = "fr_1", text = "I do, and I have not said that to anyone since Lordaeron fell. You will forgive me if I say it stiffly; I have fallen out of practice." },
       { id = "fr_2", text = "You are a friend, and I would stand beside you in any line you chose to hold. From me, that is more than courtesy." },
-      { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a brother of the Light in all but oath. If ever you would take the oath, I would be honoured to hear it." },
+      { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend, and a {g:brother|sister} of the Light in all but oath. If ever you would take the oath, I would be honoured to hear it." },
     },
     never_told = {
       { id = "nt_1", text = "I was at Stratholme's gates when the prince gave his order, and I rode away with Uther. I told myself I chose rightly, but I have never stopped hearing that city burn." },
@@ -645,7 +645,7 @@ P:NPC {
       lines = { { id = "forgive_l", text = "I believe it can, and I've seen men who didn't deserve it receive it anyway. Whether a paladin should be the one to offer it is a harder question, and I've never answered it to my own satisfaction." } },
       choices = {
         { text = "We should offer mercy first, always.", next = "BACK", reply = "That's what I believe, and what I pray to keep believing. Mercy first, and then we'll see.", fx = { affinity = 1, align = { light = 2 } } },
-        { text = "Some deeds put a man beyond mercy.", next = "BACK", reply = "Maybe some are, friend, but I've never been brave enough to name which. I leave that to the Light.", fx = { align = { light = -1, order = 1 } } },
+        { text = "Some deeds put a man beyond mercy.", next = "BACK", reply = "Maybe some do, friend, but I've never been brave enough to name which. I leave that to the Light.", fx = { align = { light = -1, order = 1 } } },
         { text = "Who didn't deserve it?", next = "forgive_who" },
       },
     },
@@ -1303,7 +1303,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     jorgen = {
-      lines = { { id = "j_default", text = "Jorgen, of course it's Jorgen. Very well: my contacts and your legs, and I save on couriers. Go to Darkshire, up the north road, and find a Night Watchman called Backus." } },
+      lines = { { id = "j_default", text = "Jorgen, of course it's Jorgen. Very well: my contacts and your legs, and I save on couriers. Go to Darkshire, down the south road, and find a Night Watchman called Backus." } },
       choices = {
         { text = "I'll need to know what to ask Backus.", next = "jorgen_backus" },
         { text = "Something else.", next = "BACK" },

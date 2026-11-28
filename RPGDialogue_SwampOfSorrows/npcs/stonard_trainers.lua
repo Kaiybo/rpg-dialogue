@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "Strict rules keep a warlock alive. I'd follow yours.", next = "BACK", reply = "Then you may live long enough to teach it yourself, so here is the first rule: never believe your demon likes you.", fx = { align = { order = 1 } } },
-        { text = "Rules are for the timid. A real warlock finds his own way.", next = "BACK", reply = "Every warlock in the old Horde found his own way, and I helped bury what was left of them. Come back and tell me that again when you've lost a finger.", fx = { align = { order = -1 } } },
+        { text = "Rules are for the timid. A real warlock finds their own way.", next = "BACK", reply = "Every warlock in the old Horde found their own way, and I helped bury what was left of them. Come back and tell me that again when you've lost a finger.", fx = { align = { order = -1 } } },
         { text = "Back to the lessons, then.", next = "BACK" },
       },
     },
@@ -267,7 +267,7 @@ P:NPC {
       },
       choices = {
         { text = "A true hunter tracks the quarry and earns the kill.", next = "BACK", reply = "That is the old way, and the swamp still rewards it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Why track it? Bait a trap and wait somewhere dry.", next = "BACK", reply = "Then the crocolisks will eat your bait, and after that they will come and eat you.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Don't bother tracking it. Bait a trap and wait somewhere dry.", next = "BACK", reply = "Then the crocolisks will eat your bait, and after that they will come and eat you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Killing them is cleaner than taming them.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Grokor's right. A tamed beast is worth ten dead ones.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "Something else, Ogromm.", next = "BACK" },
@@ -390,7 +390,7 @@ P:NPC {
         { id = "tw_default", text = "The swamp did, mostly by letting me walk into crocolisks until I stopped. A hunter learns patience or he learns what the inside of a crocolisk looks like, and I've taught both lessons in my time." },
       },
       choices = {
-        { text = "Patience is the whole craft. A hunter waits for the right shot.", next = "BACK", reply = "It is, and you'll do well in this swamp with that in your head. The crocolisks reward impatience.", fx = { align = { order = 1 } } },
+        { text = "Patience is the whole craft. A hunter waits for the right shot.", next = "BACK", reply = "It is, and you'll do well in this swamp with that in your head. The crocolisks punish impatience.", fx = { align = { order = 1 } } },
         { text = "Sometimes you charge in and trust your instincts.", next = "BACK", reply = "Instinct, aye, and a long scar to show for it. The swamp teaches that lesson to everyone once.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

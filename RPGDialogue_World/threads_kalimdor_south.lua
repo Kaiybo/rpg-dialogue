@@ -5,33 +5,33 @@
 local P = RPGDialogueAPI:Pack("rpgd.world")
 local TODO_QUEST = P.TODO_QUEST
 
--- Gadgetzan's water. The Wastewanderers sit on the springs, the Bruisers keep the peace only inside
+-- Gadgetzan's water. The Wastewanders sit on the springs, the Bruisers keep the peace only inside
 -- the walls, and the Cartel pays the Southsea to stay away. Marin asks the player whether to pay the
 -- bandits the same way. Neutral; both factions. The player decides the ending.
 P:Thread {
   id = "gadgetzan_water",
-  theme = "Gadgetzan drinks what the Wastewanderers leave it, and every goblin in Tanaris is wondering what it would cost to buy the rest.",
+  theme = "Gadgetzan drinks what the Wastewanders leave it, and every goblin in Tanaris is wondering what it would cost to buy the rest.",
   title = "Gadgetzan's water",
   story = {   -- the journal's Stories page, by state
-    stirring = { first = "Gadgetzan drinks what the Water Company pumps up at Waterspring Field, and the Wastewanderers sit on half the springs outside the walls. The Bruisers keep the peace in town, and Chief Engineer Bilgewhizzle says the peace stops at the gate.",
-      third = "{name} learned that the Wastewanderers held half of Gadgetzan's water, and that the Bruisers didn't guard it beyond the walls." },
-    unfolding = { first = "Fizzledowser draws his new springs in pencil, Luglunket buys stolen pouches back one bounty at a time, and down at Steamwheedle Port the Cartel pays the Southsea pirates to leave its ships alone. Everyone in Tanaris seems to be wondering what the Wastewanderers would charge.",
-      third = "{name} heard Gadgetzan's goblins wonder aloud whether the Wastewanderers could simply be paid, as the Southsea were." },
-    resolved = { first = "I told Baron Noggenfogger not to pay the Wastewanderers a copper, and to send the Bruisers out to the pumps instead. He grumbled about the overhead, and then he wrote it down.",
-      third = "{name} counselled Marin Noggenfogger to guard Gadgetzan's water instead of buying it back from the Wastewanderers." },
-    soured = { first = "I told Baron Noggenfogger to pay the Wastewanderers and be done with it. He liked the arithmetic, and Chief Engineer Bilgewhizzle hasn't said a civil word to me since.",
-      third = "{name} counselled Marin Noggenfogger to pay the Wastewanderers off, as the Cartel pays the Southsea." },
+    stirring = { first = "Gadgetzan drinks what the Water Company pumps up at Waterspring Field, and the Wastewanders sit on half the springs outside the walls. The Bruisers keep the peace in town, and Chief Engineer Bilgewhizzle says the peace stops at the gate.",
+      third = "{name} learned that the Wastewanders held half of Gadgetzan's water, and that the Bruisers didn't guard it beyond the walls." },
+    unfolding = { first = "Fizzledowser draws his new springs in pencil, Luglunket buys stolen pouches back one bounty at a time, and down at Steamwheedle Port the Cartel pays the Southsea pirates to leave its ships alone. Everyone in Tanaris seems to be wondering what the Wastewanders would charge.",
+      third = "{name} heard Gadgetzan's goblins wonder aloud whether the Wastewanders could simply be paid, as the Southsea were." },
+    resolved = { first = "I told Baron Noggenfogger not to pay the Wastewanders a copper, and to send the Bruisers out to the pumps instead. He grumbled about the overhead, and then he wrote it down.",
+      third = "{name} counselled Marin Noggenfogger to guard Gadgetzan's water instead of buying it back from the Wastewanders." },
+    soured = { first = "I told Baron Noggenfogger to pay the Wastewanders and be done with it. He liked the arithmetic, and Chief Engineer Bilgewhizzle hasn't said a civil word to me since.",
+      third = "{name} counselled Marin Noggenfogger to pay the Wastewanders off, as the Cartel pays the Southsea." },
   },
   npcs = { "bilgewhizzle", "fizzledowser", "luglunket", "security_bilgewhizzle", "marin" },
   states = { "dormant", "stirring", "unfolding", "resolved", "soured" },
   endings = {
     resolved = "The player told Marin to guard the water and pay the bandits nothing. Marin put the Bruisers on the pipes and complained about the overhead.",
-    soured = "The player told Marin to pay the Wastewanderers as the Cartel pays the Southsea. Marin liked the sums, and the Chief Engineer did not.",
+    soured = "The player told Marin to pay the Wastewanders as the Cartel pays the Southsea. Marin liked the sums, and the Chief Engineer did not.",
   },
   pacing = { minConversations = 3, minSeconds = 1200 },
   reflection = {
-    first = "In Gadgetzan every cup of water has a price, and the Wastewanderers set half of them.",
-    third = "{name} had learned that in Gadgetzan every cup of water had a price, and the Wastewanderers set half of them.",
+    first = "In Gadgetzan every cup of water has a price, and the Wastewanders set half of them.",
+    third = "{name} had learned that in Gadgetzan every cup of water had a price, and the Wastewanders set half of them.",
   },
   beats = {
     {
@@ -65,7 +65,7 @@ P:Thread {
       when = { all = { { thread = { id = "gadgetzan_water", beat = "b1_bilgewhizzle" } },
                        { any = { { thread = { id = "gadgetzan_water", beat = "b2_fizzledowser" } }, { thread = { id = "gadgetzan_water", beat = "b3_luglunket" } }, { thread = { id = "gadgetzan_water", beat = "b4_security" } } } } },
                ["not"] = { thread = { id = "gadgetzan_water", beat = "b5_marin" } } },
-      text = "Everybody in this town has come through my door this month with an opinion about the Wastewanderers, pal, and every opinion comes with a price tag stapled to it. The Cartel wants Gadgetzan neutral and drinking, and I'd like an outsider's sums on how to keep it that way before I hand over mine.",
+      text = "Everybody in this town has come through my door this month with an opinion about the Wastewanders, pal, and every opinion comes with a price tag stapled to it. The Cartel wants Gadgetzan neutral and drinking, and I'd like an outsider's sums on how to keep it that way before I hand over mine.",
       fx = { thread = { id = "gadgetzan_water", beat = "b5_marin", state = "unfolding" } },
     },
   },

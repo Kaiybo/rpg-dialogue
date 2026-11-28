@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "Write it down next time.", next = "BACK", reply = "That is what Halsey says, and I resent it every time he says it." },
-        { text = "Ask you something else, Doctor.", next = "BACK" },
+        { text = "Let me ask you something else, Doctor.", next = "BACK" },
       },
     },
     d2_felben = {
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "Then you're freer than you thought.", next = "BACK", reply = "I suppose I am. It's a strange feeling, and not entirely comfortable." },
-        { text = "Ask you something else, Malcomb.", next = "BACK" },
+        { text = "Let me ask you something else, Malcomb.", next = "BACK" },
       },
     },
     d2_hard = {
@@ -522,7 +522,7 @@ P:NPC {
       },
       choices = {
         { text = "A great honour.", next = "BACK" },
-        { text = "Ask you something else, Mistress Lister.", next = "BACK" },
+        { text = "Let me ask you something else, Mistress Lister.", next = "BACK" },
       },
     },
     d2_pupils = {
@@ -687,7 +687,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep it handy.", next = "BACK", reply = "I do. You never know, in this city." },
-        { text = "Ask you something else, Rhiannon.", next = "BACK" },
+        { text = "Let me ask you something else, Rhiannon.", next = "BACK" },
       },
     },
     d2_lauren = {
@@ -850,7 +850,7 @@ P:NPC {
       },
       choices = {
         { text = "Honesty is a kind of praise.", next = "BACK", reply = "Maybe so. I'd not know how to give the other sort anyway." },
-        { text = "Ask you something else, Basil.", next = "BACK" },
+        { text = "Let me ask you something else, Basil.", next = "BACK" },
       },
     },
     d2_copper = {
@@ -1626,7 +1626,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "hello_1", key = true, text = "I am Thersa Windsong, of Thunder Bluff. I fought the naga on the shores of Azshara, and afterward I drank from a tide pool, being thirsty and foolish. Whatever was in that water has not left me since." },
-        { id = "hello_2", when = { race = "Tauren" }, text = "I am Thersa Windsong. Our own healers sang over me for a month, and the trolls tried their roots, and the orcs their poultices. When all of it failed I came to the dead, sister of the plains, for there was no one left to ask." },
+        { id = "hello_2", when = { race = "Tauren" }, text = "I am Thersa Windsong. Our own healers sang over me for a month, and the trolls tried their roots, and the orcs their poultices. When all of it failed I came to the dead, {g:brother|sister} of the plains, for there was no one left to ask." },
         { id = "hello_3", when = { questDone = TODO_QUEST("Seeping Corruption") }, text = "I am Thersa Windsong, and I am told you carried what the chemists asked for. They are very pleased. I am still waiting to learn what it is they are pleased about." },
       },
       again = {
@@ -1930,7 +1930,7 @@ P:NPC {
       },
       choices = {
         { text = "They're a brave try, though.", next = "BACK", reply = "That's what Martha says, when she's feeling kind. It's not often." },
-        { text = "Ask you something else, Katrina.", next = "BACK" },
+        { text = "Let me ask you something else, Katrina.", next = "BACK" },
       },
     },
     d2_gather = {
@@ -1973,7 +1973,7 @@ P:NPC {
       },
       choices = {
         { text = "Sell herbs that are fresh, even if old stock is cheaper.", next = "BACK", reply = "Quite right. Martha would give it away, but I'll at least sell it honestly.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Dry the old herbs and sell them as fresh. Who'll know?", next = "BACK", reply = "Martha would know, and she'd never speak to me again. Neither would I.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Dry the old herbs and sell them as fresh. Nobody will know.", next = "BACK", reply = "Martha would know, and she'd never speak to me again. Neither would I.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see what you sell.", next = "BUSINESS" },
         { text = "You and Martha work side by side.", next = "sisters" },
         { text = "Can anything grow down here?", next = "grow" },
@@ -2095,7 +2095,7 @@ P:NPC {
       },
       choices = {
         { text = "Some habits outlast everything.", next = "BACK" },
-        { text = "Ask you something else, Thaddeus.", next = "BACK" },
+        { text = "Let me ask you something else, Thaddeus.", next = "BACK" },
       },
     },
     d2_wynn = {
@@ -2260,7 +2260,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep it safe.", next = "BACK" },
-        { text = "Ask you something else, Bloch.", next = "BACK" },
+        { text = "Let me ask you something else, Bloch.", next = "BACK" },
       },
     },
     d2_parqual = {
@@ -2424,7 +2424,7 @@ P:NPC {
       },
       choices = {
         { text = "Good for your business.", next = "BACK", reply = "Very good. I'd never say so to her, mind." },
-        { text = "Ask you something else, Millie.", next = "BACK" },
+        { text = "Let me ask you something else, Millie.", next = "BACK" },
       },
     },
     d2_guard = {
@@ -2590,7 +2590,7 @@ P:NPC {
       },
       choices = {
         { text = "A good attitude for the canal.", next = "BACK" },
-        { text = "Ask you something else, Lizbeth.", next = "BACK" },
+        { text = "Let me ask you something else, Lizbeth.", next = "BACK" },
       },
     },
     d2_herself = {
@@ -2755,7 +2755,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise of them.", next = "BACK" },
-        { text = "Ask you something else, Mr. Seaton.", next = "BACK" },
+        { text = "Let me ask you something else, Mr. Seaton.", next = "BACK" },
       },
     },
     d2_quarter = {
@@ -2919,7 +2919,7 @@ P:NPC {
       },
       choices = {
         { text = "Or she's wiser than you.", next = "BACK", reply = "That's what she says. I've no answer to it, which is very annoying." },
-        { text = "Ask you something else, Nathaniel.", next = "BACK" },
+        { text = "Let me ask you something else, Nathaniel.", next = "BACK" },
       },
     },
     d2_supply = {
@@ -3085,7 +3085,7 @@ P:NPC {
       },
       choices = {
         { text = "He sounds happy.", next = "BACK", reply = "He is. That's the most exasperating part of all." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_lloyd = {

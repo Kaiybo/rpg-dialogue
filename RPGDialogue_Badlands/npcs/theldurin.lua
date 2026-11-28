@@ -37,7 +37,7 @@ P:NPC {
         { id = "dw_cult_default", text = "The same way any dwarf ends up anywhere: he digs too deep. I wanted to know what the titans buried and why, and the cult had answers when the League only had more questions. They were the wrong answers, and I learned that too late." },
       },
       choices = {
-        { text = "You were seeking truth. That's no crime.", next = "BACK", reply = "It's no crime, no, but it's a door, and I walked through it gladly. Be careful which doors you open, kinsman.", fx = { align = { light = 1 } } },
+        { text = "You were seeking truth. That's no crime.", next = "BACK", reply = "It's no crime, no, but it's a door, and I walked through it gladly. Be careful which doors you open, {g:kinsman|kinswoman}.", fx = { align = { light = 1 } } },
         { text = "You betrayed your own people. Own it.", next = "BACK", reply = "I own it every night, with the wind in the rocks for company. You needn't remind me, but I don't blame you for trying.", fx = { align = { light = -1 } } },
         { text = "Something else, Theldurin.", next = "BACK" },
       },

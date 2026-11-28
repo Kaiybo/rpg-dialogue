@@ -836,7 +836,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They're salted and pitted and sharpened so often they're more file than blade, and they'll snap on a troll's skull just when you need them. New steel costs more, but a warrior who dies saving silver hasn't saved a thing." } },
       choices = {
-        { text = "A warrior who skimps on steel doesn't respect his trade.", next = "BACK", reply = "They don't, and I tell them so every day. A warrior with cheap steel is a warrior who doesn't come back.", fx = { align = { order = 1 } } },
+        { text = "A warrior who skimps on steel doesn't respect their trade.", next = "BACK", reply = "They don't, and I tell them so every day. A warrior with cheap steel is a warrior who doesn't come back.", fx = { align = { order = 1 } } },
         { text = "I've killed with scrap before. It's the arm that matters.", next = "BACK", reply = "The arm matters, sure, until the scrap snaps on a troll's skull and the arm goes with it. I've seen it happen.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1462,7 +1462,7 @@ P:NPC {
       choices = {
         { text = "Sell good canvas to the sailors; their lives hang on it.", next = "BACK", reply = "Course I do, pal, a ripped sail is a ship on the reef and a customer I never see again. Good canvas is good repeat business.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Rotten canvas tears faster, and torn sails mean more sales.", next = "BACK", reply = "Now that's a cold-blooded business model, and I gotta admire the math. But dead sailors don't buy patches, pal.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "You're right. A soldier should look after his colors.", next = "BACK", reply = "There's a soldier who listens! Bring it by, pal, and I'll have it looking like parade day by morning.", fx = { align = { order = 1 } } },
+        { text = "You're right. A soldier should look after their colors.", next = "BACK", reply = "There's a soldier who listens! Bring it by, pal, and I'll have it looking like parade day by morning.", fx = { align = { order = 1 } } },
         { text = "My tabard's torn from fighting. That's all it needs to say.", next = "BACK", reply = "It says plenty, pal, mostly that nobody loves you. Bring it in, and I'll make it say something better.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

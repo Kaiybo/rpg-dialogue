@@ -153,7 +153,7 @@ P:NPC {
         { id = "whw_default", text = "Hate's a big word for it. I'd call it a debt, and I'm the only one left who remembers what it's owed for. If I let it go, then Edric was just a boy who stood on a wall, and that's not good enough for him." },
       },
       choices = {
-        { text = "Edric deserved better than to be your reason.", next = "BACK", reply = "Maybe he did, and maybe I'm a stubborn old fool for it. But a boy of sixteen with no grave deserves somebody to remember him, and I've nobody else to do it.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "Edric deserved better than to be your reason.", next = "BACK", reply = "Maybe he did, and maybe I'm a stubborn old fool for it. But a boy of nineteen with no grave deserves somebody to remember him, and I've nobody else to do it.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "Some debts should never be forgiven.", next = "BACK", reply = "Aye, and you'll find a fair few in Old Town who'd buy you a drink for saying so. Mind that it doesn't eat you hollow, though, the way it has me.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -211,7 +211,7 @@ P:NPC {
     camps_old = {
       big = true,
       lines = {
-        { id = "co_default", key = true, text = "There was an grey one we called Grandfather, because none of us could say his name. He whittled firewood with a spoon edge, and one winter he pushed a little footman through the wire to me, with my nose on it, cruel and very accurate. It's on the shelf behind me, and I've never known what to do with it." },
+        { id = "co_default", key = true, text = "There was a grey one we called Grandfather, because none of us could say his name. He whittled firewood with a spoon edge, and one winter he pushed a little footman through the wire to me, with my nose on it, cruel and very accurate. It's on the shelf behind me, and I've never known what to do with it." },
       },
       choices = {
         { text = "What happened to him?", next = "camps_old_fate" },
@@ -252,7 +252,7 @@ P:NPC {
       },
     },
     horde_peace = {
-      lines = { { id = "hp_default", text = "Worth a try, he says. You go and try it, then, and when they've burned your house you can tell me how worthwhile it was. I'll have a breastplate ready for you." } },
+      lines = { { id = "hp_default", text = "Worth a try, {g:he|she} says. You go and try it, then, and when they've burned your house you can tell me how worthwhile it was. I'll have a breastplate ready for you." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     horde_war = {
@@ -352,7 +352,7 @@ P:NPC {
     admire = {
       success = {
         { id = "s1", text = "Well, that's decently said, and I'll not pretend an old armorer doesn't like to hear it. Every plate on that wall was hammered to keep some soldier breathing, and it's good when folk see that." },
-        { id = "s2", narr = "lass}.", text = "You know good plate when you see it, then, which is more than most who come through that door. I'll take the word kindly, {g:lad" },
+        { id = "s2", text = "You know good plate when you see it, then, which is more than most who come through that door. I'll take the word kindly, {g:lad|lass}." },
       },
       fail = {
         { id = "f1", text = "I've been buttered up by quartermasters from here to Lordaeron, and it never once knocked a copper off the steel. Say what you need and say it plainly." },

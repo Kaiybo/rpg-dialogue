@@ -39,7 +39,7 @@ P:NPC {
   nodes = {
     op_undeath = {
       lines = {
-        { id = "opu_q", text = "I've spent my life easing the dead to rest, and now the Forsaken walk the world and say they want no rest at all. You've seen them, and you've seen the spirits of the sentinels in the Southwind ruins. What do you think the dead are owed?" },
+        { id = "opu_q", text = "I've spent my life easing the dead to rest, and now the Forsaken walk the world and say they want no rest at all. You've seen them, and you've seen the spirits of the Sentinels in the Southwind ruins. What do you think the dead are owed?" },
         { id = "opu_q_sc", when = { race = "Scourge" }, text = "You're one of the Forsaken, and I'll ask you gently, because I've never had the chance before. What do you think the dead are owed?" },
       },
       choices = {
@@ -169,7 +169,7 @@ P:NPC {
         { id = "h_object", tags = { "news" }, when = { questRecent = { TODO_QUEST("Hive in the Tower"), days = 5 } },
           text = "I keep turning that thing you found over in my hands. It's crusted with chitin like a beetle's shell, but there's a book underneath, I'd swear it, and a book from Southwind would be a window into the past." },
         { id = "h_warm", when = { disposition = { min = 70 } },
-          text = "It does me good to see you, {name}. Sit a while among the stones; they have kept their silence for ten thousand years, and I find that restful." },
+          text = "It does me good to see you, {name}. Sit a while among the stones; they have kept their silence for a thousand years, and I find that restful." },
         { id = "h_warcl", when = { class = "WARRIOR" },
           text = "A warrior. Many who rest here carried a blade as you do, {class}, and came to these wastes to stand against what lies beyond them." },
         { id = "h_huntcl", when = { class = "HUNTER" },
@@ -336,7 +336,7 @@ P:NPC {
     x_warlock_enemies = {
       lines = { { id = "xwe_default", text = "So the Twilight's Hammer would have said of the druids and sentinels they tortured at Southwind. I do not say you are like them, only that the reasoning sounds the same, and I hope you will think on it." } },
       choices = {
-        { text = "I'll think on it, Layo.", next = "BACK", reply = "That is all I ask of anyone, and more than most will give, so thank you for hearing an old watcher out.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll think on it, Layo.", next = "BACK", reply = "That is all I ask of anyone, and more than most will give, so thank you for hearing a tired watcher out.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their reasoning isn't my concern. My enemies are.", next = "BACK", reply = "Every cultist I have met said the same thing, and I hope with all my heart that you are different from them in the end.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -922,7 +922,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Glyphs, mostly, an' stonework that runs deeper than any shaft we've sunk. If the stone remembers who built it, ask it, because Ironforge won't send an army on my say-so." } },
       choices = {
-        { text = "The stone's memory belongs to everyone. I'll share it.", next = "BACK", reply = "Spoken like a true son of the mountain, and I'll be glad tae have ye at the dig, because Ironforge needs more like ye.", fx = { align = { honor = 1 } } },
+        { text = "The stone's memory belongs to everyone. I'll share it.", next = "BACK", reply = "Spoken like a true {g:son|daughter} of the mountain, and I'll be glad tae have ye at the dig, because Ironforge needs more like ye.", fx = { align = { honor = 1 } } },
         { text = "If the stone talks, I'll keep what it says to myself.", next = "BACK", reply = "Then ye're no better than the stone itself, friend, and I'll thank ye tae keep at least a wee bit for the League.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

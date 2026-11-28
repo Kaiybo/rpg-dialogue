@@ -183,7 +183,7 @@ P:NPC {
       },
     },
     relics = {
-      lines = { { id = "r_default", text = "Saints' medals, plague charms, a lock of hair in a silver case, and a farmer's token against the murrain that plainly did not work. Lordaeron was full of little protections, and I find it instructive to hold them now and consider what they were up against." } },
+      lines = { { id = "r_default", text = "Saints' medals, plague charms, a lock of hair in a tin locket, and a farmer's token against the murrain that plainly did not work. Lordaeron was full of little protections, and I find it instructive to hold them now and consider what they were up against." } },
       choices = {
         { text = "Do any of them still work?", next = "work" },
         { text = "Something else.", next = "BACK" },
@@ -354,7 +354,7 @@ P:NPC {
   topics = {
     scarlet_crusade = { { id = "tp_scarlet_crusade_x", text = "They hunted me through the woods for a season. I learned to be quieter than they were." } },
     advice = { { id = "tp_advice_x", text = "Carry less than you think you need. You run faster light, and you'll run." } },
-    background = { { id = "tp_bg", text = "I set snares for a living near Agamand Mills, before the plague. I rose alone and stayed out in the woods until the Dark Lady's people found me." } },
+    background = { { id = "tp_bg", text = "I set snares for a living near Agamand Mills, before the plague. I rose in a field near the mills and stayed out in the woods until the Dark Lady's people found me." } },
     _none = { { id = "tp_none", text = "I don't know it, and I don't guess. Guessing is how people get found." } },
   },
 }
@@ -707,7 +707,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     crowd = {
-      lines = { { id = "cr_default", text = "Every word, and none of it's any use. There's a woman up there who tells me I drop my shoulder, and a fellow called Gossom who cheers when I fall over, and I've grown fond of the pair of them without ever learning what they look like." } },
+      lines = { { id = "cr_default", text = "Every word, and none of it's any use. There's a woman up there who tells me I drop my shoulder, and a fellow called Gossom who cheers loudest when I get back up, and I've grown fond of the pair of them without ever learning what they look like." } },
       choices = { { text = "She's right about the shoulder. Something else.", next = "BACK" } },
     },
     abom = {
@@ -888,7 +888,7 @@ P:NPC {
       },
     },
     ylife = {
-      lines = { { id = "ylife_x", text = "A Kerwin, which in Lordaeron meant a family of scribes and dull clerics. I was the dullest of them, by design. I went to the cathedral every day and prayed for something interesting to happen. Something did." } },
+      lines = { { id = "ylife_x", text = "A Kerwin, which in Lordaeron meant a family of respectable scribes with a quiet taste for the forbidden arts. I was the dullest of them, by design. I went to the cathedral every day and prayed for something interesting to happen. Something did." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     ywant = {

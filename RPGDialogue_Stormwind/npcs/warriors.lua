@@ -743,7 +743,7 @@ P:NPC {
       },
     },
     ic_nelf = {
-      lines = { { id = "icn_default", text = "Your sentinels told me as much, very politely, while looking at me as if I were a bonfire someone had left burning. Balance is lovely, but a warrior with no rage is just a person holding a sword, so find your own kind of anger and keep it as tidy as you like." } },
+      lines = { { id = "icn_default", text = "Your Sentinels told me as much, very politely, while looking at me as if I were a bonfire someone had left burning. Balance is lovely, but a warrior with no rage is just a person holding a sword, so find your own kind of anger and keep it as tidy as you like." } },
       choices = {
         { text = "Then my rage will be quiet and cold.", next = "BACK", reply = "Quiet and cold works. It's the hottest anger I've ever seen, if you want the truth.", fx = { align = { order = 1 } } },
         { text = "Maybe my people are wrong about rage.", next = "BACK", reply = "Maybe they are! Don't tell them I said so, because I'd like to visit Darnassus someday.", fx = { affinity = 1, align = { order = -1 } } },
@@ -999,7 +999,7 @@ P:NPC {
     ag_wall = {
       lines = {
         { id = "agw_default", text = "Then you've the last thing a defender learns before the hard years start, and you're to use it when everything else has failed, not before. Shield Wall is the moment you stop fighting and simply refuse to fall, and I've seen it buy a whole party the ten heartbeats it needed." },
-        { id = "agw_human", when = { race = "Human" }, text = "Then you've the thing that held Stormwind's gate in the Second War, for a while, and I was behind one of those shields. Use it when everything else has failed, because it is the moment you stop fighting and simply refuse to fall." },
+        { id = "agw_human", when = { race = "Human" }, text = "Then you've the thing that held Stormwind's gate in the First War, for a while, and I was behind one of those shields. Use it when everything else has failed, because it is the moment you stop fighting and simply refuse to fall." },
       },
       choices = {
         { text = "When everything else fails. I'll remember.", next = "BACK", reply = "You will, because the day you need it is a day you never forget.", fx = { align = { order = 1 } } },
@@ -1065,7 +1065,7 @@ P:NPC {
   },
 
   topics = {
-    second_war = { { id = "tp_second_war", text = "The shield wall held Stormwind's gate in the Second War, until it didn't, and I've never forgotten the lesson. Every soldier I train learns to hold the line, because one broken shield breaks the whole of it." } },
+    second_war = { { id = "tp_second_war", text = "The shield wall held Stormwind's gate in the First War, until it didn't, and I've never forgotten the lesson. Every soldier I train learns to hold the line, because one broken shield breaks the whole of it." } },
     scourge = { { id = "tp_scourge", text = "The dead don't stop, and they don't break, and they don't fear a shield wall. I've had reports from Lordaeron that would make you weep, and I train every soldier as if they'll face them someday." } },
     valley_of_heroes = { { id = "tp_valley_of_heroes", text = "General Jonathan holds the Valley of Heroes with too few men, and I send him every soldier I can spare. I'd like to send him more, and I'd like the provinces to stop needing them." } },
     bolvar = { { id = "tp_bolvar", text = "The Highlord's a soldier, and he understands the line better than any noble in the Keep. I wish the Keep would let him hold it the way he'd like." } },

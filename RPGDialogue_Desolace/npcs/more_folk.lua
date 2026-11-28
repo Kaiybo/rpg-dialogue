@@ -430,7 +430,7 @@ P:NPC {
         { id = "village_trolls_d", text = "They understand raptors, which is a different thing, because a raptor wants to be feared a little and a kodo wants to be left in peace. Lui'Mala keeps trying to feed mine fish, and they look at her as if she had insulted their mothers." },
       },
       choices = {
-        { text = "He means well, I'm sure.", next = "BACK", fx = { trait = { kind = 1 } } },
+        { text = "She means well, I'm sure.", next = "BACK", fx = { trait = { kind = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -534,11 +534,11 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ya? Keep your voice down, somethin' be nibblin'." },
-        { id = "h_again", text = "What else, mon? The knife be gettin' bored. The tide's comin' in." },
+        { id = "h_again", text = "What else, mon? The tide's comin' in." },
         { id = "h_again2", text = "Ask, ask. I got all day, and so do the fish." },
       },
       choices = {
-        { text = "Patience is de best bait, mon.", next = "BACK", reply = "Ha! Dat be de first lesson, and you already know it. Good.", fx = { align = { order = 1 } } },
+        { text = "Patience is the best bait.", next = "BACK", reply = "Ha! Dat be de first lesson, and you already know it. Good.", fx = { align = { order = 1 } } },
         { text = "Fishin's for people who can't hunt.", next = "BACK", reply = "Den go hunt, mon, and see how many fish you catch with a spear.", fx = { align = { order = -1 } } },
         { text = "Teach me fishing.", next = "BUSINESS" },
         { text = "What's in the water here?", next = "water" },
@@ -598,7 +598,7 @@ P:NPC {
     },
     dock = {
       lines = {
-        { id = "dock_d", text = "Mai'Lahii sells de hooks and line, and she swears I lose more of dem than I use. Drulzegar Skraghook, the orc, he fishes for clams and other things he don't talk about, and old Thalon keeps his wind riders at the far end where they can frighten the gulls." },
+        { id = "dock_d", text = "Mai'Lahii sells de hooks and line, and she swears I lose more of dem than I use. Drulzegar Skraghook, he fishes for clams and other things he don't talk about, and old Thalon keeps his wind riders at the far end where they can frighten the gulls." },
       },
       choices = {
         { text = "What's Drulzegar after?", next = "dock_drul" },
@@ -718,8 +718,8 @@ P:NPC {
         { id = "h_again2", text = "Go on, mon. I keep my eyes on de knife and my ears on you." },
       },
       choices = {
-        { text = "A good skinner wastes nothin' of de beast.", next = "BACK", reply = "Dat be right. Waste is an insult to de kill.", fx = { align = { honor = 1 } } },
-        { text = "Take de best hide and leave de rest.", next = "BACK", reply = "Den you be a butcher, not a skinner. Pay, and watch.", fx = { align = { honor = -1 } } },
+        { text = "A good skinner wastes nothing of the beast.", next = "BACK", reply = "Dat be right. Waste is an insult to de kill.", fx = { align = { honor = 1 } } },
+        { text = "Take the best hide and leave the rest.", next = "BACK", reply = "Den you be a butcher, not a skinner. Pay, and watch.", fx = { align = { honor = -1 } } },
         { text = "Teach me skinning.", next = "BUSINESS" },
         { text = "What's worth skinning in Desolace?", next = "worth" },
         { text = "You're very attached to that knife.", next = "knife" },
@@ -1170,7 +1170,7 @@ P:NPC {
         { id = "elves_buy_d", text = "Not a link of it. They wear leaves and moonlight, as far as I can tell, and Shelgrayn at the stables once told me my hauberks were 'loud'. I've been turning that over for a year." },
       },
       choices = {
-        { text = "She's right. Mail does rattle.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "He's right. Mail does rattle.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "Loud armour has saved more lives than quiet leaves.", next = "BACK", reply = "That's what I should have said! I'll use it next time, and I'll not credit you.", fx = { affinity = 1 } },
       },
     },
@@ -1214,7 +1214,7 @@ P:NPC {
   },
   topics = {
     advice = { { id = "tp_ad", text = "Shake your mail out every night in this country. Sand in the rings will wear them through faster than any centaur." } },
-    background = { { id = "tp_bg", text = "Stormwind armourer, out of Old Town. Now a desert armourer, out of my mind." } },
+    background = { { id = "tp_bg", text = "Stormwind armourer, out of the Dwarven District. Now a desert armourer, out of my mind." } },
     _none = { { id = "tp_none", text = "Couldn't tell you, friend. I know rings and oil, not much else." } },
   },
 }
@@ -1268,7 +1268,7 @@ P:NPC {
         { text = "What mounts come through Nijel's Point?", next = "mounts" },
         { text = "The Legion never truly left this land.", next = "legion" },
         { text = "My companion has been restless since Sargeron.", next = "pet", when = { class = "HUNTER" } },
-        { text = "Ishnu-alah, sister. It is long since Ashenvale.", next = "elf", when = { race = "NightElf" } },
+        { text = "Ishnu-alah, brother. It is long since Ashenvale.", next = "elf", when = { race = "NightElf" } },
         { text = "Where do you go when the Point grows too loud?", next = "w7_quiet" },
         { text = "Farewell, Shelgrayn.", next = "END" },
       },
@@ -1389,7 +1389,7 @@ P:NPC {
     },
     elf = {
       lines = {
-        { id = "elf_d", text = "Ishnu-alah. It is long since anywhere green, for all of us here. When you next stand under real trees, sister or brother, breathe once for those who are keeping watch on the stones." },
+        { id = "elf_d", text = "Ishnu-alah. It is long since anywhere green, for all of us here. When you next stand under real trees, {g:brother|sister}, breathe once for those who are keeping watch on the stones." },
       },
       choices = {
         { text = "I will. Elune light your watch.", next = "BACK", fx = { affinity = 1 } },
@@ -1533,7 +1533,7 @@ P:NPC {
     },
     blade_horde = {
       lines = {
-        { id = "blade_horde_d", text = "So I am told, and I have seen Horde warriors kill them with real feeling. It is one of the few matters on which your Warchief and the Alliance's captains would speak the same sentence." },
+        { id = "blade_horde_d", text = "So I am told, and I have seen Horde warriors kill them with real feeling. It is one of the few matters on which the Warchief and the Alliance's captains would speak the same sentence." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -1763,7 +1763,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "Brimbuzzle and Brimbuzzle, outta Ratchet. I'm the one who does the talkin', and Melizza's the one who does the thinkin', which is why I need her back." } },
+    background = { { id = "tp_bg", text = "Brimbuzzle and Brimbuzzle, outta Gadgetzan. I'm the one who does the talkin', and Melizza's the one who does the thinkin', which is why I need her back." } },
     advice = { { id = "tp_ad", text = "Don't stand downwind of a ghost magnet, friend. Trust me, the smell don't wash out." } },
     _none = { { id = "tp_none", text = "Not in my inventory, pal. Try the big folks at Ghost Walker Post." } },
   },
@@ -1912,7 +1912,7 @@ P:NPC {
     },
     mine = {
       lines = {
-        { id = "mine_d", text = "Whoa, hey, easy, big fella! Look, I, uh, I only take the ones that already fell off, I don't dig, I swear. And they'd just be lyin' there. Right? ...You're doin' the starin' thing too. They all do the starin' thing." },
+        { id = "mine_d", text = "Whoa, hey, easy, {g:big fella|big lady}! Look, I, uh, I only take the ones that already fell off, I don't dig, I swear. And they'd just be lyin' there. Right? ...You're doin' the starin' thing too. They all do the starin' thing." },
       },
       choices = {
         { text = "Take no more, and we've no quarrel.", next = "BACK", reply = "Sure, sure, absolutely, I hear ya. I, uh, I got enough stock for now anyway.", fx = { trait = { stern = 1 } } },
@@ -2220,7 +2220,7 @@ P:NPC {
         { id = "buy_d", text = "Malux takes my salt for his hides, Wulan takes my spice for his pots, and Mai'Lahii takes more thread dan anyone, for de nets. Hae'Wilani buys flux and complains it's not hot enough, like I make de stuff." },
       },
       choices = {
-        { text = "And the orc on the dock?", next = "buy_drul" },
+        { text = "And the troll on the dock?", next = "buy_drul" },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2328,8 +2328,8 @@ P:NPC {
         { id = "h_again3", text = "Ya, mon? Talk while I tie, my fingers don't need my ears." },
       },
       choices = {
-        { text = "De sea gives to dose who respect it.", next = "BACK", reply = "You talk like a fisherman, mon. De spirits like dat.", fx = { align = { light = 1 } } },
-        { text = "De sea's just water. Spirits got nothin' to do with it.", next = "BACK", reply = "Careful, mon. De sea hear you, and she don't forget.", fx = { align = { light = -1 } } },
+        { text = "The sea gives to those who respect it.", next = "BACK", reply = "You talk like a fisherman, mon. De spirits like dat.", fx = { align = { light = 1 } } },
+        { text = "The sea's just water. Spirits have nothing to do with it.", next = "BACK", reply = "Careful, mon. De sea hear you, and she don't forget.", fx = { align = { light = -1 } } },
         { text = "Show me your tackle.", next = "BUSINESS" },
         { text = "What are the charms for?", next = "charm" },
         { text = "Is the fishing good off Shadowprey?", next = "good" },
@@ -2384,7 +2384,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll take a charm with my line.", next = "BACK", reply = "Smart. It be already tied on; I don't sell a line without one.", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Luck. The naga just prefer his bait.", next = "BACK", reply = "Maybe so, maybe so. You go on thinkin' dat, and I go on catchin' fish.", fx = { trait = { skeptical = 1 } } },
+        { text = "Luck. The naga just prefer her bait.", next = "BACK", reply = "Maybe so, maybe so. You go on thinkin' dat, and I go on catchin' fish.", fx = { trait = { skeptical = 1 } } },
       },
     },
     good = {
@@ -2409,7 +2409,7 @@ P:NPC {
     },
     lui = {
       lines = {
-        { id = "lui_d", text = "We been arguin' on dis dock since it was built, mon. He says it's all in de wrist, I say it's all in de tackle, and we both know it's de fish dat decides." },
+        { id = "lui_d", text = "We been arguin' on dis dock since it was built, mon. She says it's all in de wrist, I say it's all in de tackle, and we both know it's de fish dat decides." },
       },
       choices = {
         { text = "Who catches more?", next = "lui_more" },
@@ -2418,7 +2418,7 @@ P:NPC {
     },
     lui_more = {
       lines = {
-        { id = "lui_more_d", text = "Him, on a good day, and he never lets me forget it. But he fishes with my hooks, on my line, so I count half of his as mine." },
+        { id = "lui_more_d", text = "Her, on a good day, and she never lets me forget it. But she fishes with my hooks, on my line, so I count half of hers as mine." },
       },
       choices = {
         { text = "That seems fair.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -2659,7 +2659,7 @@ P:NPC {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
       text = "A hunter, and one who's been shootin' at somethin' big, by how light dat quiver sits. I got arrows and shot both, so don't be shy." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "One of de tauren, like Taiga and her kin up de hill. Your people buy slow and never haggle, and I can't decide if I like dat or miss de fight." },
+      text = "One of de tauren, like Taiga and his kin up de hill. Your people buy slow and never haggle, and I can't decide if I like dat or miss de fight." },
   },
   start = "hello",
   nodes = {
@@ -2675,8 +2675,8 @@ P:NPC {
         { id = "h_again3", text = "Ya, mon?" },
       },
       choices = {
-        { text = "A fair trade makes de road easier.", next = "BACK", reply = "Dat be true, mon. You and me, we understand each other.", fx = { align = { honor = 1 } } },
-        { text = "Everyone cheats a little. Dat's just trade.", next = "BACK", reply = "Maybe, mon. But I be watchin' you close now.", fx = { align = { honor = -1 } } },
+        { text = "A fair trade makes the road easier.", next = "BACK", reply = "Dat be true, mon. You and me, we understand each other.", fx = { align = { honor = 1 } } },
+        { text = "Everyone cheats a little. That's just trade.", next = "BACK", reply = "Maybe, mon. But I be watchin' you close now.", fx = { align = { honor = -1 } } },
         { text = "Show me your goods.", next = "BUSINESS" },
         { text = "What does Desolace use up fastest?", next = "uses" },
         { text = "Shadowprey is a long way from anywhere.", next = "far" },
@@ -2804,7 +2804,7 @@ P:NPC {
         { id = "senjin_d", text = "Ahh, don't tell me dat, mon, now I got to sit down. De fish here be bigger, but nobody smokes dem right, and Wulan keeps tellin' me it's de pepper when I know it's de wood." },
       },
       choices = {
-        { text = "It's de wood, mon. Always de wood.", next = "BACK", reply = "Thank you! Go tell Wulan, and stand back when you do.", fx = { affinity = 2 } },
+        { text = "It's the wood. Always the wood.", next = "BACK", reply = "Thank you! Go tell Wulan, and stand back when you do.", fx = { affinity = 2 } },
         { text = "Something else.", next = "BACK" },
       },
     },

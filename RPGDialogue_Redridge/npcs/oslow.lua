@@ -85,7 +85,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep the beasts away from your bridge.", next = "BACK", reply = "Then my crew will toast your name at the inn, and they'll grumble about it. Mind the big boar, though, because it's got a temper like the Magistrate.", fx = { align = { honor = 1 } } },
-        { text = "Your scaffolding's your problem. I've bigger game.", next = "BACK", reply = "Bigger game, he says, while my scaffolds lie in the mud. Off you go, then, and I'll keep chasing dogs with a shovel.", fx = { align = { honor = -1 } } },
+        { text = "Your scaffolding's your problem. I've bigger game.", next = "BACK", reply = "Bigger game, {g:he|she} says, while my scaffolds lie in the mud. Off you go, then, and I'll keep chasing dogs with a shovel.", fx = { align = { honor = -1 } } },
         { text = "Something else, Foreman.", next = "BACK" },
       },
     },

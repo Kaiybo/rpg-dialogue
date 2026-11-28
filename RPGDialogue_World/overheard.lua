@@ -36,7 +36,7 @@ P:Exchange { id = "ex_sw_trainers_cathedral", a = { role = "trainer" }, b = { ro
 P:Exchange { id = "ex_sw_child_king", a = { role = "child" }, b = { role = "citizen" }, when = { zone = "Stormwind City" },
   lines = {
     { who = "a", text = "Is it true the king just went away on a boat and never came home, and now his son has to be king instead?" },
-    { who = "b", text = "Hush, now, and don't go saying that near the keep. Prince Anduin is only a boy, and the regent looks after things for him." },
+    { who = "b", text = "Hush, now, and don't go saying that near the keep. Anduin is only a boy, and the regent looks after things for him." },
   } }
 
 P:Exchange { id = "ex_sw_guard_notice", a = { role = "guard" }, b = { role = "guard" }, when = { zone = "Stormwind City" },
@@ -66,7 +66,7 @@ P:Exchange { id = "ex_if_smith_ore", a = { role = "blacksmith" }, b = { role = "
 P:Exchange { id = "ex_if_inn_ale", a = { role = "innkeeper" }, b = { role = "citizen" }, when = { zone = "Ironforge" },
   lines = {
     { who = "b", text = "This is the third keg o' Thunderbrew ye've tapped tonight, and it's no' even past the supper bell." },
-    { who = "a", text = "It's the Explorers' League, lad. They come back from Uldaman wi' tales o' titans and a thirst like a dry riverbed." },
+    { who = "a", text = "It's the Explorers' League, friend. They come back from Uldaman wi' tales o' titans and a thirst like a dry riverbed." },
   } }
 
 P:Exchange { id = "ex_if_trainer_magni", a = { role = "trainer" }, b = { role = "trainer" }, when = { zone = "Ironforge" },
@@ -78,13 +78,13 @@ P:Exchange { id = "ex_if_trainer_magni", a = { role = "trainer" }, b = { role = 
 P:Exchange { id = "ex_if_child_gnome", a = { role = "child" }, b = { role = "citizen" }, when = { zone = "Ironforge" },
   lines = {
     { who = "a", text = "The gnome boy in Tinker Town says he can make my pony fly if I let him borrow it for one afternoon." },
-    { who = "b", text = "Ye'll do no such thing, lass. Last time a gnome made somethin' fly, we were sweepin' it off the Great Forge for a week." },
+    { who = "b", text = "Ye'll do no such thing, wee one. Last time a gnome made somethin' fly, we were sweepin' it off the Great Forge for a week." },
   } }
 
 P:Exchange { id = "ex_da_sentinels_warsong", a = { role = "guard" }, b = { role = "guard" }, when = { zone = "Darnassus" },
   lines = {
     { who = "a", text = "The reports from Ashenvale grow darker by the week. The Warsong orcs fell trees as though the forest owed them a debt." },
-    { who = "b", text = "Then the Sentinels will collect it, sister. Elune has watched over those groves for ten thousand years, and she is not done." },
+    { who = "b", text = "Then the Sentinels will collect it. Elune has watched over those groves for ten thousand years, and she is not done." },
   } }
 
 P:Exchange { id = "ex_da_druids_dream", a = { role = "trainer" }, b = { role = "trainer" }, when = { zone = "Darnassus" },
@@ -215,7 +215,7 @@ P:Exchange { id = "ex_uc_vendor_living", a = { role = "vendor" }, b = { role = "
 
 P:Exchange { id = "ex_uc_inn_memory", a = { role = "innkeeper" }, b = { role = "citizen" }, when = { zone = "Undercity" },
   lines = {
-    { who = "b", text = "I passed my old house on the road to Lordaeron yesterday, and somebody had planted roses where my wife kept her herbs." },
+    { who = "b", text = "I passed my old house on the road to Lordaeron yesterday, and somebody had planted roses where my mother kept her herbs." },
     { who = "a", text = "The living do love to tidy up after us. Do you want something to drink, or would you rather just stand there and remember?" },
   } }
 
@@ -523,7 +523,7 @@ P:Exchange { id = "ex_if_vendor_romance", a = { role = "vendor" }, b = { role = 
 P:Exchange { id = "ex_if_inn_wager", a = { role = "innkeeper" }, b = { role = "citizen" }, when = { zone = "Ironforge" },
   lines = {
     { who = "b", text = "I'll wager ye a silver I can drink more o' that Dark Iron stout than any gnome in Tinker Town." },
-    { who = "a", text = "Ye'd win, lad, but the gnome would build a machine tae drink for him, and then ye'd lose. I've seen it happen." },
+    { who = "a", text = "Ye'd win, friend, but the gnome would build a machine tae drink for him, and then ye'd lose. I've seen it happen." },
   } }
 
 P:Exchange { id = "ex_if_trainer_hunters", a = { role = "trainer" }, b = { role = "trainer" }, when = { zone = "Ironforge" },
@@ -738,20 +738,20 @@ P:Exchange { id = "ex_al_westfall_hunger", a = { role = "citizen" }, b = { role 
 
 P:Exchange { id = "ex_al_redridge_night", a = { role = "guard" }, b = { role = "guard" }, when = { zone = "Redridge Mountains", faction = "Alliance", timeOfDay = "night" },
   lines = {
-    { who = "a", text = "Gnolls laughing out past the Three Corners all night again, and I swear one of them was imitating my wife." },
-    { who = "b", text = "Was it a good imitation? Because I've met your wife, and that gnoll had better watch himself." },
+    { who = "a", text = "Gnolls laughing out past the Three Corners all night again, and I swear one of them was imitating my mother-in-law." },
+    { who = "b", text = "Was it a good imitation? Because I've met your mother-in-law, and that gnoll had better watch himself." },
   } }
 
 P:Exchange { id = "ex_al_duskwood_night", a = { role = "citizen" }, b = { role = "citizen" }, when = { zone = "Duskwood", faction = "Alliance", timeOfDay = "night" },
   lines = {
-    { who = "a", text = "Don't walk past the old cemetery after dark, my lad. The dead there don't rest like they used to." },
+    { who = "a", text = "Don't walk past the old cemetery after dark, my friend. The dead there don't rest like they used to." },
     { who = "b", text = "They never rested in Duskwood, did they? Nothing here rests, not even the trees." },
   } }
 
 P:Exchange { id = "ex_al_loch_ale", a = { role = "innkeeper" }, b = { role = "citizen" }, when = { zone = "Loch Modan", faction = "Alliance" },
   lines = {
     { who = "b", text = "The Thelsamar boar sausages are the best in all o' Khaz Modan, and I'll fight any dwarf who says otherwise." },
-    { who = "a", text = "Nobody's arguin', lad. Sit down before ye knock over the mustard." },
+    { who = "a", text = "Nobody's arguin', friend. Sit down before ye knock over the mustard." },
   } }
 
 P:Exchange { id = "ex_ho_durotar_peon", a = { role = "peon" }, b = { role = "peon" }, when = { zone = "Durotar", faction = "Horde" },

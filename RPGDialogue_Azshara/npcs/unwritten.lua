@@ -134,7 +134,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You're a sight for sore eyes, friend. Sit down; the naga have been quiet, thanks to you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hold there. I know you, and I'd rather not. Say what you need, and then let me get back to the watch." },
     { id = "g_default", text = "Hold there. Ah, you're no naga. Forgive me, friend; we're all a little jumpy since the wreck." },
-    { id = "g_pal", when = { class = "PALADIN" }, text = "A brother of the Light! Good. One more sword and one more prayer might be the difference out here." },
+    { id = "g_pal", when = { class = "PALADIN" }, text = "A {g:brother|sister} of the Light! Good. One more sword and one more prayer might be the difference out here." },
   },
   start = "hello",
   nodes = {
@@ -524,7 +524,7 @@ P:NPC {
     yteacher = {
       lines = { { id = "yteacher_x", text = "He stayed behind when Gnomeregan was flooded with radiation, trying to shut the valves. Nobody's seen him since. I'd go and look, if the troggs weren't so thick. Should I risk it, or stay with my job?" } },
       choices = {
-        { text = "Go. A friend is worth the risk.", next = "BACK", reply = "Aye. That's what I keep tellin' myself. One day, lad. One day.", fx = { align = { order = -1 } } },
+        { text = "Go. A friend is worth the risk.", next = "BACK", reply = "Aye. That's what I keep tellin' myself. One day, {g:lad|lass}. One day.", fx = { align = { order = -1 } } },
         { text = "Stay. The Explorers' League needs you here.", next = "BACK", reply = "Aye, that's the sensible answer. I'll keep flyin'.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -545,7 +545,7 @@ P:NPC {
         { text = "What brings a dwarf pilot this far?", next = "why" },
         { text = "Is flying that thing safe?", next = "safe" },
         { text = "You keep glancing at the trees, Xiggs.", next = "satyrs" },
-        { text = "A fellow son of Khaz Modan! How fares the mountain?", next = "kin", when = { race = "Dwarf" } },
+        { text = "A fellow {g:son|daughter} of Khaz Modan! How fares the mountain?", next = "kin", when = { race = "Dwarf" } },
         { text = "How did you learn to fly?", next = "ylearn" },
         { text = "What's the most dangerous thing you've seen here?", next = "ydanger" },
         { text = "What's the worst crash you've had?", next = "w_crash" },
@@ -584,11 +584,11 @@ P:NPC {
       choices = { { text = "I'll keep my distance. Something else.", next = "BACK" } },
     },
     kin = {
-      lines = { { id = "ki_default", text = "Ha! Loud and smoky as ever, lad, and the Thunder Brew still flows. I miss the forges something fierce out here, but don't tell anyone I said so." } },
+      lines = { { id = "ki_default", text = "Ha! Loud and smoky as ever, {g:lad|lass}, and the Thunderbrew still flows. I miss the forges something fierce out here, but don't tell anyone I said so." } },
       choices = { { text = "Your secret's safe. Something else.", next = "BACK" } },
     },
     safe = {
-      lines = { { id = "s_default", text = "Safer than walking through Azshara, lad, I'll promise you that much. The worst I've had is a fire in the engine and a soft landing in a lake." } },
+      lines = { { id = "s_default", text = "Safer than walking through Azshara, {g:lad|lass}, I'll promise you that much. The worst I've had is a fire in the engine and a soft landing in a lake." } },
       choices = { { text = "That's not as reassuring as you think.", next = "BACK" } },
     },
     w_crash = {
@@ -602,7 +602,7 @@ P:NPC {
     },
     w_crash2 = {
       lines = {
-        { id = "w_crash2_default", text = "Couldnae say, lad. Maybe it was laughing, if naga laugh. I've a theory it thought I was too daft to be worth the bother. I rebuilt the whole 'copter round that propeller, and I've never flown as well since." },
+        { id = "w_crash2_default", text = "Couldnae say, {g:lad|lass}. Maybe it was laughing, if naga laugh. I've a theory it thought I was too daft to be worth the bother. I rebuilt the whole 'copter round that propeller, and I've never flown as well since." },
         { id = "w_crash2_w1", when = { race = "Dwarf" }, text = "Ye'll understand, bein' from the mountain. A dwarf's gear is half his soul, and the other half's in his beard." },
       },
       choices = {

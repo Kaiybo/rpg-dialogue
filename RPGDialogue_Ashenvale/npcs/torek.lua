@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "Respect your enemy, and fight them fairly.", next = "BACK", reply = "Aye, and that's the orc way, the old way. Duriel would agree, I think, if she didn't want me dead.", fx = { align = { honor = 1 } } },
-        { text = "Respect gets you killed. Hit them while they sleep.", next = "BACK", reply = "It gets you killed slower than a sentinel's arrow, I'll grant. But I'd rather die knowing I fought well.", fx = { align = { honor = -1 } } },
+        { text = "Respect gets you killed. Hit them while they sleep.", next = "BACK", reply = "It gets you killed slower than a Sentinel's arrow, I'll grant. But I'd rather die knowing I fought well.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

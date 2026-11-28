@@ -535,7 +535,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Afraid? Sure I'm afraid, friend, every single lap, and that's what makes it worth doing. If I go out in a blaze on the Shimmering Flats, at least they'll talk about it in Booty Bay for a month, and most goblins only get talked about at their debt hearings." } },
       choices = {
-        { text = "No gossip's worth your neck. Race a little slower.", next = "BACK", reply = "The cliff path's the only fun part, pal, but I'll think about it, maybe, after I win a few more.", fx = { align = { light = 1 } } },
+        { text = "No gossip's worth your neck. Race a little slower.", next = "BACK", reply = "Slow's no fun at all, pal, but I'll think about it, maybe, after I win a few more.", fx = { align = { light = 1 } } },
         { text = "A blaze of glory beats a long, dull life.", next = "BACK", reply = "That's the spirit, buddy, and if I go, I'll make sure they hear it all the way to Booty Bay.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

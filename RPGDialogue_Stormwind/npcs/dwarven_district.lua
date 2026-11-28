@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Some o' the Quarter's lot have offered tae heat my iron wi' a spell, an' I've told every one o' them no. Arcane fire burns too even, an' steel needs a fire that argues wi' it a bit." } },
       choices = {
         { text = "Then the old way's best, and I'll keep my spells away.", next = "BACK", reply = "Good. Keep yer sparks in the Quarter, an' I'll keep my fire honest.", fx = { align = { order = 1 } } },
-        { text = "A good spell could teach the old forge a few tricks.", next = "BACK", reply = "Maybe it could, but this forge has seen three hundred years o' dwarves, an' it doesnae like surprises.", fx = { align = { order = -1 } } },
+        { text = "A good spell could teach the old forge a few tricks.", next = "BACK", reply = "Maybe it could, but this forge has seen thirty years o' dwarves, an' it doesnae like surprises.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -239,8 +239,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some o' the old-timers grumble about orc magic, but no' me. Ye're one o' ours, an' ye buy from the right shop, which matters more." } },
       choices = {
-        { text = "A fair price is what keeps a smith's customers comin' back.", next = "BACK", reply = "Aye, an' that's why I'm cheaper than the Bazaar, an' prouder of it besides.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sell cheap coal as good coal; most smiths cannae tell.", next = "BACK", reply = "Every smith can tell, the moment it fails tae take the heat, an' they'll come lookin' for ye.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A fair price is what keeps a smith's customers coming back.", next = "BACK", reply = "Aye, an' that's why I'm cheaper than the Bazaar, an' prouder of it besides.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Sell cheap coal as good coal; most smiths can't tell.", next = "BACK", reply = "Every smith can tell, the moment it fails tae take the heat, an' they'll come lookin' for ye.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll always buy honest dwarven goods, Kaita.", next = "BACK", reply = "That's the spirit! Ye'll find nae better goods west o' Dun Morogh.", fx = { align = { honor = 1 } } },
         { text = "The Trade District has bargains too. You're too proud.", next = "BACK", reply = "Bargains, aye, an' half o' them break in a month. Proud I am, an' rightly so.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
@@ -385,7 +385,7 @@ P:NPC {
       },
     },
     tram_middle = {
-      lines = { { id = "tm_default", text = "Water, all around, wi' fish lookin' in at ye, an' the whole sea leanin' on the glass. I'm a dwarf; I like rock over my head, no' a lake." } },
+      lines = { { id = "tm_default", text = "Water, all around, wi' fish lookin' in at ye, an' the whole sea leanin' on the glass. I'm a dwarf; I like rock over my head, no' a sea." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
   },
@@ -438,7 +438,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Everything can be measured, given enough instruments. If your spirits have rules, I'd like to know them. If they don't, I'd like to know why." } },
       choices = {
         { text = "Good engineering means checking every sum twice before you build.", next = "BACK", reply = "Three times, ideally, which is why I still have both my eyebrows.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If it works, who cares whose blueprint I copied?", next = "BACK", reply = "The fellow whose blueprint it was, and the fellow standing beside it when it explodes.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If it works, it doesn't matter whose blueprint I copied.", next = "BACK", reply = "It matters to the fellow whose blueprint it was, and to the fellow standing beside it when it explodes.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Measure what you can, Lilliam. Respect what you can't.", next = "BACK", reply = "Oh, that's very sensible, and very frustrating. I'll respect it, provisionally, until I find a better instrument.", fx = { align = { order = 1 } } },
         { text = "Spirits don't follow rules. Let some mysteries be.", next = "BACK", reply = "Mysteries are just measurements nobody's finished yet! But all right, I'll leave the spirits alone, for now.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
@@ -650,8 +650,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I miss it every day. I came tae help rebuild Stormwind an' teach miners, an' when I've taught enough I'll go home, where the rock has some backbone." } },
       choices = {
-        { text = "A miner earns his ore with honest sweat an' a sharp pick.", next = "BACK", reply = "Aye, an' every vein I ever worked in Dun Morogh taught me the same.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Why dig when ye can buy another miner's claim off him cheap?", next = "BACK", reply = "Because his claim'll run dry, an' ye'll have nae idea where tae dig next.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A miner earns his ore with honest sweat and a sharp pick.", next = "BACK", reply = "Aye, an' every vein I ever worked in Dun Morogh taught me the same.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Don't dig when you can buy another miner's claim cheap.", next = "BACK", reply = "An' when his claim runs dry, ye'll have nae idea where tae dig next.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Finish the work properly, Gelman, then go home with honour.", next = "BACK", reply = "Aye, that's the plan, an' I'll leave 'em a few good miners tae show for it.", fx = { align = { order = 1 } } },
         { text = "Go home now. Stormwind can dig its own mines.", next = "BACK", reply = "They'd collapse half the hills inside a year, an' I'd never hear the end o' it. I'll finish first.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },

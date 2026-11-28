@@ -325,7 +325,7 @@ P:NPC {
       },
     },
     leopard = {
-      lines = { { id = "le_default", text = "Bonny tae look at an' too thin tae be worth the stitchin'. A leopard pelt's fer a rich dwarf's floor, an' I sell coats fer folk who've work tae do in the cold." } },
+      lines = { { id = "le_default", text = "Most are bonny tae look at an' too thin tae be worth the stitchin', bar the rare one off the high peaks. A leopard pelt's fer a rich dwarf's floor, an' I sell coats fer folk who've work tae do in the cold." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     safe = {
@@ -485,7 +485,7 @@ P:NPC {
       lines = { { id = "xwinner_default", text = "Now that's the question every dwarf in Dun Morogh has an answer tae, an' none o' them agree. The Thunderbrews have the name an' the history, an' the Barleybrews have the better ale. Ye tell me." } },
       choices = {
         { text = "The Thunderbrew name has earned its place.", next = "BACK", reply = "Aye, it has, an' I'll no' argue wi' a thousand years o' ale. Just dinnae say it too loud in Brewnall.", fx = { align = { order = 1 } } },
-        { text = "The better ale should win, whatever the name.", next = "BACK", reply = "Ha! A dwarf after my own heart, even if ye're no' a dwarf. Have a Barleybrew, an' tell Rejold I sent ye.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "The better ale should win, whatever the name.", next = "BACK", reply = "Ha! Ye're after my own heart, whoever ye are. Have a Barleybrew, an' tell Rejold I sent ye.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
     patrons = {
@@ -583,7 +583,7 @@ P:NPC {
     },
     prints = {
       lines = { { id = "p_default", text = "Big ones, wi' claws, comin' down from the high ground toward the lake an' goin' back again. They're too broad fer a bear, tae my eye, an' the Ganters say somethin's been stealin' their catch off the ice." } },
-      choices = { { text = "That sounds like a wendigo. Something else.", next = "BACK", reply = "It's what I feared, an' I'm glad tae hear a hunter say it. I'll tell Gretta tae keep her fish indoors." } },
+      choices = { { text = "That sounds like a wendigo. Something else.", next = "BACK", reply = "It's what I feared, an' I'm glad tae hear someone else say it. I'll tell Gretta tae keep her fish indoors." } },
     },
     why = {
       lines = { { id = "xwhy_default", text = "My father was a mountaineer, an' he taught me tae watch a road the way other bairns are taught their letters. When his knees gave out, he moved down tae Kharanos, an' I stayed here wi' his habits." } },
@@ -721,7 +721,7 @@ P:NPC {
       },
     },
     giveway = {
-      lines = { { id = "gw_default", text = "No' in my lifetime, for Dun Morogh never thaws. It's what walks across the ice that worries me, for the Frostmane have a hold beyond the far shore an' the lake's nae barrier tae them.", fx = { learn = { "frostmane" } } } },
+      lines = { { id = "gw_default", text = "No' on its own, for Dun Morogh never thaws, an' only Paxton's ever found a soft spot. It's what walks across the ice that worries me, for the Frostmane have a hold beyond the far shore an' the lake's nae barrier tae them.", fx = { learn = { "frostmane" } } } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     thief = {

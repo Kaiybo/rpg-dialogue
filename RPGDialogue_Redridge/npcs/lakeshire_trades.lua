@@ -57,7 +57,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll clear the whelps so your birds can fly.", next = "BACK", reply = "That'd be the best news my birds have had all year. Go careful up by the falls; the whelps bite.", fx = { align = { honor = 1 } } },
-        { text = "Fly higher, then. Dragons aren't my problem.", next = "BACK", reply = "Higher, he says, as if the air had no ceiling. You fly a gryphon through that smoke and then tell me dragons aren't a problem.", fx = { align = { honor = -1 } } },
+        { text = "Fly higher, then. Dragons aren't my problem.", next = "BACK", reply = "Higher, {g:he|she} says, as if the air had no ceiling. You fly a gryphon through that smoke and then tell me dragons aren't a problem.", fx = { align = { honor = -1 } } },
         { text = "Something else, Ariena.", next = "BACK" },
       },
     },

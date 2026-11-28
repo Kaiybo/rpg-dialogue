@@ -427,7 +427,7 @@ P:NPC {
       },
     },
     hides3 = {
-      lines = { { id = "h3_default", text = "It does, and the apothecaries can't grow it back, which is why I'd like every skinner I train to bring in two good hides a week. Every pair of boots is a deathguard who'll still be standing on the wall next winter." } },
+      lines = { { id = "h3_default", text = "It does, and the apothecaries can't grow it back, which is why I'd like every skinner I train to bring in two good hides a week. Every pair of boots is a Deathguard who'll still be standing on the wall next winter." } },
       choices = {
         { text = "Two hides a week. I'll do my share.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },

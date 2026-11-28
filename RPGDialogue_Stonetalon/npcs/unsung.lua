@@ -37,7 +37,7 @@ P:NPC {
   nodes = {
     prej_teloren = {
       big = true,
-      lines = { { id = "prej_teloren_default", text = "I suppose I do. From up here I watch the Venture Company's shredders tear down trees that were old when Ashenvale was young, and the smoke goes up every morning. When I see a gnome with grease on his gloves, I see those machines, though I know you aren't the ones driving them." } },
+      lines = { { id = "prej_teloren_default", text = "I suppose I do. From up here I watch the Venture Company's shredders tear down trees that were old when Ashenvale was young, and the smoke goes up every morning. When I see a gnome with grease on {g:his|her} gloves, I see those machines, though I know you aren't the ones driving them." } },
       choices = {
         { text = "Machines aren't evil. The goblins who use them are the problem.", next = "BACK", reply = "Perhaps you're right, and I've no quarrel with you, only with the smoke. Forgive an old watcher his suspicions; they're the only thing that grows fast up here.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Some trees have to fall for progress. That's the world now.", next = "BACK", reply = "Then the world has grown poorer than I feared. Those trees were saplings when Elune's light first touched this mountain, and no progress will grow them back.", fx = { align = { order = -1 }, affinity = -1 } },

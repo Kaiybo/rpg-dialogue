@@ -10,7 +10,7 @@ P:NPC {
   notices = { "purse", "lock_soulstone" },
 
   impression = {
-    first = "He counts every coin twice, once for the Cartel and once himself.",
+    first = "He counts every coin twice, once for the Cartel and once for himself.",
     third = "{name} met Gimblethorn, the goblin who keeps the bank in Gadgetzan.",
   },
 
@@ -376,7 +376,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Not well, by my beard. They're mountain birds, built for snow, and every morning I comb a fistful of sand out of their feathers and listen to them sulk about it." } },
+      lines = { { id = "dq_default", text = "Not well, by my hammer. They're mountain birds, built for snow, and every morning I comb a fistful of sand out of their feathers and listen to them sulk about it." } },
       choices = {
         { text = "Send them home to the mountains. This is no place for them.", next = "BACK", reply = "I've asked the Explorers' League three times for a rotation, and three times they've told me the birds are needed here, so here we stay.", fx = { align = { light = 1 } } },
         { text = "They'll adapt. Everything out here does, or it dies.", next = "BACK", reply = "They're adapting, I'll grant ye, by sulking harder and biting more often, so I'm not sure it's the adaptation I'd hoped for.", fx = { align = { light = -1 } } },
@@ -450,7 +450,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "A paladin! My father fought beside your order in the Second War, and he swore he never saw a braver lot, though he also said they snored louder than dwarves." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" },
-          text = "A warrior of the Alliance! Good, I've a crate of dispatches for Theramore that keeps drawin' bandits, and by my beard they could stand to meet you." },
+          text = "A warrior of the Alliance! Good, I've a crate of dispatches for Theramore that keeps drawin' bandits, and by my hammer they could stand to meet you." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" },
           text = "A hunter, and one of ours! Mind your beast near my gryphons, though, because they're sick of the sand and in no mood to be sniffed." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Keep whatever ye've got in that satchel away from the roost, friend. My gryphons are jumpy enough in this heat, an' they've no love for anythin' that smells o' brimstone." },
@@ -585,8 +585,8 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "She'll know by tomorrow, because she knows everything that happens in this yard, and so do I. We nod at each other every morning, and I think she'll nod a little longer when she sees you, since her paladins never smelled like that." } },
       choices = {
-        { text = "Nod back to him. Gadgetzan's truce deserves respect.", next = "BACK", reply = "Good. The dwarf has never broken the truce, and I will not be the one to break it first.", fx = { align = { honor = 1 } } },
-        { text = "He's Alliance. I'd trust him with nothing.", next = "BACK", reply = "Then trust nothing, but keep your axe sheathed in this yard, because the Bruisers do not care whose blood started it.", fx = { align = { honor = -1 } } },
+        { text = "Nod back to her. Gadgetzan's truce deserves respect.", next = "BACK", reply = "Good. The dwarf has never broken the truce, and I will not be the one to break it first.", fx = { align = { honor = 1 } } },
+        { text = "She's Alliance. I'd trust her with nothing.", next = "BACK", reply = "Then trust nothing, but keep your axe sheathed in this yard, because the Bruisers do not care whose blood started it.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -594,7 +594,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They bite whoever they please, but they bite less if you sit straight and do not flinch. A wind rider smells fear the way a wolf does, and a warrior who has stood against the Wastewanderers should have none left to show it." } },
       choices = {
-        { text = "A warrior earns a beast's trust. He doesn't take it.", next = "BACK", reply = "You speak like a true warrior. My oldest wind rider took three seasons to let me near her, and now she will fly through a sandstorm on my word.", fx = { align = { honor = 1 } } },
+        { text = "A warrior earns a beast's trust rather than taking it.", next = "BACK", reply = "You speak like a true warrior. My oldest wind rider took three seasons to let me near her, and now she will fly through a sandstorm on my word.", fx = { align = { honor = 1 } } },
         { text = "A strong hand on the reins is all a beast needs.", next = "BACK", reply = "A strong hand, yes, but not a cruel one, because a wind rider remembers the rider who hurt it, and it has a long memory and longer claws.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -632,7 +632,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Badly, at first. The hot air rises off the dunes and throws them about, and the young ones fight it, so I teach them to ride it instead, the way an old shaman once taught me to ride my temper." } },
       choices = {
-        { text = "The wind needs a firm hand, like any beast.", next = "BACK", reply = "Spoken like a young orc, and I was one once, until the wind threw me on my back three times in one day and taught me better.", fx = { align = { order = 1 } } },
+        { text = "The wind needs a firm hand, like any beast.", next = "BACK", reply = "Spoken like a young rider, and I was one once, until the wind threw me on my back three times in one day and taught me better.", fx = { align = { order = 1 } } },
         { text = "Ride it, never rein it. The wind won't be owned.", next = "BACK", reply = "That is what the old shaman told me, word for word, and it took me ten years to understand it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -829,7 +829,7 @@ P:NPC {
       },
       choices = {
         { text = "My servant goes where I please.", next = "BACK", reply = "And my kitchen goes where I please, pal, which is to say, away from your little friend, so mind the stove.", fx = { align = { order = -1 } } },
-        { text = "I'll keep the imp out of your soup.", next = "BACK", reply = "Bless you, friend, and if you do, I'll toss the imp a scrap of something charred so it doesn't feel left out.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my demon out of your soup.", next = "BACK", reply = "Bless you, friend, and if you do, I'll toss it a scrap of something charred so it doesn't feel left out.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Something else, Dirge.", next = "BACK" },
       },
     },
@@ -883,7 +883,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE" },
           text = "A mage! Don't you dare conjure your little bread rolls in front of the greatest living chef in Azeroth, because I'll take it as a personal insult." },
         { id = "h_lockcl", when = { class = "WARLOCK" },
-          text = "Your imp keeps looking at my meat, friend, and I'll thank you to tell it that the greatest chef in Azeroth doesn't cook for demons." },
+          text = "Your demon keeps looking at my meat, friend, and I'll thank you to tell it that the greatest chef in Azeroth doesn't cook for demons." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest! You can bless my meat if you like, but I'll tell you now, it's already the finest in Azeroth, and no loa or Light could improve on it." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "A priest! Wonderful, you can tell everybody my meat is perfectly clean, because I swear on my cleaver it comes from honest beasts and not from anywhere a priest wouldn't like." },
@@ -909,7 +909,7 @@ P:NPC {
         { text = "Tell me about these chimaerok chops.", next = "chops", when = { minLevel = 55 } },
         { text = "Any tips for a fellow cook?", next = "cook", when = { profession = "Cooking" } },
         { text = "You seem to have no love for conjured food, Dirge.", next = "xmage", when = { class = "MAGE" } },
-        { text = "My imp only wants to admire your work. And your knives.", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "My demon only wants to admire your work. And your knives.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Do you ever cook for the hungry who can't pay?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Where does your meat come from in a drought, Dirge?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "What does the greatest living chef feed a warrior, Dirge?", next = "xwarcl", when = { class = "WARRIOR" } },
@@ -1017,7 +1017,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A barrel that doesn't warp in the sun and a stock that doesn't crack, and clean it every night. Keep {pet} well back when you test-fire, though, because a hunter's cat bolted into my workshop once and I lost a keg of powder and most of my eyebrows." },
       },
       choices = {
-        { text = "A clean rifle is a disciplined hunter's rifle. I tend mine daily.", next = "BACK", reply = "A customer who cleans his gun, friend, and I'll treasure you, because most of them bring them back full of sand and blame me.", fx = { align = { order = 1 } } },
+        { text = "A clean rifle is a disciplined hunter's rifle. I tend mine daily.", next = "BACK", reply = "A customer who cleans {g:his|her} gun, friend, and I'll treasure you, because most of them bring them back full of sand and blame me.", fx = { align = { order = 1 } } },
         { text = "I trust my eye, not my gear. Any gun will do.", next = "BACK", reply = "Then you'll be back with a jammed barrel inside a week, pal, and I'll sell you a proper one with a smile on my face.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1084,7 +1084,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep him well away. Your eyebrows have suffered enough.", next = "BACK", reply = "Much obliged, friend, because my eyebrows have only just grown back, and I'd hate for them to go again before the auction.", fx = { align = { order = 1 } } },
-        { text = "He does what he likes. Move the kegs.", next = "BACK", reply = "Move the kegs? Pal, I'd sooner move the shop, and if your imp so much as sneezes near them, you're paying for the roof.", fx = { align = { order = -1 } } },
+        { text = "He does what he likes. Move the kegs.", next = "BACK", reply = "Move the kegs? Pal, I'd sooner move the shop, and if your demon so much as sneezes near them, you're paying for the roof.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1502,7 +1502,7 @@ P:NPC {
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "The Soulflayer, mon, Hakkar, who the Gurubashi fed with blood and who some of the Sandfury still whisper to in Zul'Farrak. A priest who listens to the wrong voice out here can find himself serving a god who was meant to stay dead." } },
+      lines = { { id = "xhcast_default", text = "The Soulflayer, mon, Hakkar, who the Gurubashi fed with blood and who some of the Sandfury still whisper to in Zul'Farrak. A priest who listens to the wrong voice out here can find {g:himself|herself} serving a god who was meant to stay dead." } },
       choices = {
         { text = "Then I'll pray to the loa who guard us, not those who feed.", next = "BACK", reply = "Smart priest, mon, and Yeh'kinya will tell you which loa dose be, so you don't knock on de wrong door.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A dead god's voice might still teach me something worth hearing.", next = "BACK", reply = "It might, mon, and it might teach you to bleed for it, so listen from far away and don't answer.", fx = { align = { light = -1 } } },

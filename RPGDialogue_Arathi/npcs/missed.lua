@@ -921,7 +921,7 @@ P:NPC {
         { text = "You wear the Silver Hand's colours.", next = "light" },
         { text = "How did you come to the Silver Hand?", next = "yhand" },
         { text = "What do you think of Hammerfall?", next = "yhammerfall" },
-        { text = "Ride with me, then, a little way.", next = "BACK", when = { class = "PALADIN" }, reply = "Gladly. It's been long since I rode beside a brother of the Order. The Light shines a little brighter on the road today." },
+        { text = "Ride with me, then, a little way.", next = "BACK", when = { class = "PALADIN" }, reply = "Gladly. It's been long since I rode beside a {g:brother|sister} of the Order. The Light shines a little brighter on the road today." },
         { text = "What do the Dabyrie farmers make of your patrol?", next = "lv_farm" },
         { text = "Does Stromgarde still have a king?", next = "lv_king" },
         { text = "How do you keep the horses fit on this road?", next = "w2_horses" },

@@ -210,7 +210,7 @@ P:NPC {
     },
     ynoble = {
       lines = { { id = "yn_default", text = "Are you really? Then you must bow, because nobles bow to kings, but I'll bow back, because you're taller. That seems fair, and fair is the most important thing a king can be, Mother says." } },
-      choices = { { text = "Your Majesty. Something else.", next = "BACK", reply = "Thank you, my lord. You may go about your business.", fx = { affinity = 1 } } },
+      choices = { { text = "Your Majesty. Something else.", next = "BACK", reply = "Thank you, {g:my lord|my lady}. You may go about your business.", fx = { affinity = 1 } } },
     },
     e3_crown = {
       lines = {

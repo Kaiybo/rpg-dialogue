@@ -205,7 +205,7 @@ P:NPC {
       lines = { { id = "xl_default", text = "It would, and then I'd draw it again, and we'd both have wasted an afternoon. Your Light raised no hand when the plague came through these graves, so you'll forgive me if I trust a circle I drew myself." } },
       choices = {
         { text = "The Light still answers the Forsaken who seek it.", next = "BACK", reply = "Sarvis says much the same, and I've no quarrel with whatever answers him. My circle answers me, and that's the arrangement I prefer.", fx = { align = { light = 1 } } },
-        { text = "Fair. The Light did little enough for Lordaeron.", next = "BACK", reply = "There's a priest I could talk to. Don't let Sarvis hear you say it.", fx = { align = { light = -1 } } },
+        { text = "Fair. The Light did little enough for Lordaeron.", next = "BACK", reply = "There's someone I could talk to. Don't let Sarvis hear you say it.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },

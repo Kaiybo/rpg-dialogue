@@ -99,7 +99,7 @@ P:NPC {
     w7_stitch2 = {
       lines = {
         { id = "w7_stitch2_l1", text = "Over Krog's hut, with my seam across its middle like a scar. The grunts touch it when they go out on patrol, and they think I don't notice, and I do." },
-        { id = "w7_stitch2_l2", when = { race = "Orc" }, text = "Over Krog's hut, with a seam like a scar. You know what a banner means to us, brother. Touch it when you go out; every orc here does, and it has not failed them yet." },
+        { id = "w7_stitch2_l2", when = { race = "Orc" }, text = "Over Krog's hut, with a seam like a scar. You know what a banner means to us, {g:brother|sister}. Touch it when you go out; every orc here does, and it has not failed them yet." },
       },
       choices = {
         { text = "I'll touch it on my way out.", next = "BACK", reply = "Good. Throm-ka." },
@@ -528,7 +528,7 @@ P:NPC {
       big = true,
       lines = { { id = "ktj_default", text = "I think she's the reason I'm sleeping in a bog. Her father crossed an ocean to avenge Lordaeron, and she let the Warchief's orcs butcher him at her gates, and then she shook hands with the beasts over his body. Every marine who stayed in her colors is a saint or a fool, and I never met a saint." } },
       choices = {
-        { text = "She betrayed her father and her people.", next = "BACK", reply = "There, you see it too, and you never even wore the tabard. Say that in Theramore and see how long you keep your post.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
+        { text = "She betrayed her father and her people.", next = "BACK", reply = "There, you see it too, and you never even wore the tabard. Say that in Theramore and see how welcome you stay.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
         { text = "You deserted. Don't blame her for your choices.", next = "BACK", reply = "Easy for you to say with dry boots. Maybe you're right, but it changes nothing out here.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -546,7 +546,7 @@ P:NPC {
       choices = { { text = "Don't do that just yet. Something else.", next = "BACK" } },
     },
     ogres = {
-      lines = { { id = "og_default", text = "They've seen me, and they know what I took from their stores at Lost Point, and they'd like a word, I expect. The Stonemaul hold the south of the marsh at Brackenwall with the Horde now, so I keep well north of them and sleep lightly." } },
+      lines = { { id = "og_default", text = "They've seen me, and they know what I took from their stores at Brackenwall, and they'd like a word, I expect. The Stonemaul hold the south of the marsh at Brackenwall with the Horde now, so I keep well north of them and sleep lightly." } },
       choices = {
         { text = "Why did you raid their stores at all?", next = "ogres2" },
         { text = "Robbing ogres is a bold way to make enemies.", next = "ogres2" },
@@ -554,7 +554,7 @@ P:NPC {
       },
     },
     ogres2 = {
-      lines = { { id = "og2_default", text = "Because the men at Lost Point were hungry and Theramore had forgotten we existed. I'm not proud of it, and I'm not ashamed either. Balos called it a breach of the peace. I called it supper, and he called the Guard." } },
+      lines = { { id = "og2_default", text = "Because the men at Lost Point were hungry and Theramore had forgotten we existed. I'm not proud of it, and I'm not ashamed either. Balos called it a breach of the peace. I called it supper, and he showed me the door." } },
       choices = {
         { text = "I'm Horde. The Stonemaul may not forgive you easily.", next = "BACK", reply = "Then don't tell them where I am, and I'll not tell Theramore where you were. Fair?", when = { faction = "Horde" } },
         { text = "Something else, Reethe.", next = "BACK" },

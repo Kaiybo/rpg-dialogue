@@ -147,7 +147,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "A priest! You lot hardly ever sell anything, you just buy linen for bandages, which makes you my favourite customers, because you never haggle." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest! Bless the auction house if you like; it couldn't hurt the bidding, and Steamwheedle doesn't charge for prayers, yet." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! Do you know how many Winterspring frostsabre pelts go across this counter every week? You'd better not, because you'd want to lecture me about it." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! Do you know how many Winterspring frostsaber pelts go across this counter every week? You'd better not, because you'd want to lecture me about it." },
       },
       again = {
         { id = "h_again", text = "What else? Make it quick, pal, because the brazier's going out and coal ain't free." },
@@ -331,9 +331,9 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Sure do, and to the hunters who chase the hunters, too. The frostsabres up by Starfall have gotten bold, chasing travelers right down to the road, and I've sold more shot this winter than any I can remember. Your kind would say the cats are hungry, and I'd say so's everybody." } },
+      lines = { { id = "xdruid_default", text = "Sure do, and to the hunters who chase the hunters, too. The frostsabers up by Starfall have gotten bold, chasing travelers right down to the road, and I've sold more shot this winter than any I can remember. Your kind would say the cats are hungry, and I'd say so's everybody." } },
       choices = {
-        { text = "Thin the frostsabres if you must, but don't wipe them out.", next = "BACK", reply = "Thin 'em gently, friend, sure, and I don't want 'em gone either, since that'd hurt business. If the cats go, the hunters go, and then who buys my shot?", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Thin the frostsabers if you must, but don't wipe them out.", next = "BACK", reply = "Thin 'em gently, friend, sure, and I don't want 'em gone either, since that'd hurt business. If the cats go, the hunters go, and then who buys my shot?", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If they hunt travelers, they're fair game. Keep selling shot.", next = "BACK", reply = "You'll find no arguments here, pal, and I'll put your name on the regulars list. Every cat on that road is another box of shot sold, so I'm practically cheering for 'em.", fx = { align = { order = -1 } } },
         { text = "Something else, Wixxrak.", next = "BACK" },
       },
@@ -377,7 +377,7 @@ P:NPC {
         { text = "Do priests ever buy your guns, Wixxrak?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Why would a sword go brittle in the cold, Wixxrak?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Your gun oil must be something special.", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Do you sell to the hunters who chase the frostsabres?", next = "xdruid", when = { class = "DRUID" } },
+        { text = "Do you sell to the hunters who chase the frostsabers?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Why would I need one of your daggers, Wixxrak?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "You've got something against dwarves, Wixxrak?", next = "pj_wixx", when = { prejudiced = true } },
         { text = "Goodbye.", next = "END" },
@@ -469,7 +469,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It keeps in the sweat, which is the trouble, because the cold freezes it and Vizzie's fire thaws it, over and over until the padding rots. Every warrior who comes through Everlook smells of it, and I sell more heavy thread to your kind than to the tailors." } },
       choices = {
-        { text = "I'll mend it properly myself. A warrior keeps the kit in order.", next = "BACK", reply = "Glad to hear it, pal, and I'll sell you the thread at the usual rate. A warrior who mends his own kit lasts longer and smells a little better.", fx = { align = { order = 1 } } },
+        { text = "I'll mend it properly myself. A warrior keeps the kit in order.", next = "BACK", reply = "Glad to hear it, pal, and I'll sell you the thread at the usual rate. A warrior who mends {g:his|her} own kit lasts longer and smells a little better.", fx = { align = { order = 1 } } },
         { text = "I'll wear it till it falls apart and find new off a corpse.", next = "BACK", reply = "Your choice, pal, and the furbolgs aren't known for washing, so it won't smell any better. I'll be here when you need a proper patch.", fx = { align = { order = -1 } } },
         { text = "Something else, Qia.", next = "BACK" },
       },
@@ -521,13 +521,13 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Every one that passes through, Horde or Alliance, since the cold eats a robe faster than any battle does. A troll priest bought rune thread from me last month and told me her loa liked a neat hem, and I've thought better of the loa ever since." } },
       choices = {
         { text = "A neat robe shows a disciplined mind.", next = "BACK", reply = "That's what I tell every customer, pal, and none of them believe me. I've seen archmages with mud on their hems, and they still get the spells right.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My robes go ragged, and the loa don't mind.", next = "BACK", reply = "Ha! That's what the troll said too, and he bought more thread than anyone. The loa might not mind, but the wind up here goes straight through the holes.", fx = { align = { order = -1 } } },
+        { text = "My robes go ragged, and the loa don't mind.", next = "BACK", reply = "Ha! That's what the troll said too, and she bought more thread than anyone. The loa might not mind, but the wind up here goes straight through the holes.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Gadgetzan, Ratchet and Booty Bay, mostly, on the goblin caravans, and a few furs from the hunters who winter up here. I don't buy from anyone who skins frostsabre cubs, because there are lines even a goblin won't cross, and the Cartel's happy enough to let me draw them." } },
+      lines = { { id = "xdruid_default", text = "Gadgetzan, Ratchet and Booty Bay, mostly, on the goblin caravans, and a few furs from the hunters who winter up here. I don't buy from anyone who skins frostsaber cubs, because there are lines even a goblin won't cross, and the Cartel's happy enough to let me draw them." } },
       choices = {
         { text = "Good on you, Qia. More merchants should draw that line.", next = "BACK", reply = "It's not about goodness, it's about not having angry elves in my shop. But I'll take the compliment, pal, since nobody else is giving them out.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Lines are bad for business. Someone else will just sell cubs.", next = "BACK", reply = "Someone else can, and they'll answer to the Wintersaber Trainers, not me. Some lines are good business, pal, because they keep you breathing.", fx = { align = { honor = -1 } } },

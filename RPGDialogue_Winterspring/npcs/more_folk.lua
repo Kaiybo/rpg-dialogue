@@ -459,9 +459,9 @@ P:NPC {
     third = "{name} met Xizzer Fizzbolt, who sells engineering supplies in Everlook.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "The cartel says good things, and I say better things! For you, friend, a special deal!" },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The cartel's been saying things about you, pal. Not good things. Full price." },
-    { id = "g_rep1", when = { rep = { faction = "Everlook", min = "Honored" } }, text = "The cartel's been saying good things about you, and that means I can say good things about my prices." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "The Cartel says good things, and I say better things! For you, friend, a special deal!" },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The Cartel's been saying things about you, pal. Not good things. Full price." },
+    { id = "g_rep1", when = { rep = { faction = "Everlook", min = "Honored" } }, text = "The Cartel's been saying good things about you, and that means I can say good things about my prices." },
     { id = "g_default", text = "Welcome, welcome! Parts, powder, and the finest fuses north of anywhere. Stamp the snow off first, pal, because wet powder is sad powder." },
     { id = "g_2", when = { metBefore = true }, text = "You're back and you're in one piece! That's two for two, friend, and my customers don't always manage it." },
   },
@@ -539,7 +539,7 @@ P:NPC {
     },
     crate = {
       lines = {
-        { id = "crate_default", text = "Dense dynamite, for the miners, and it's sweating a little, which they tell me is normal. Lunnix Sprocketslip buys it by the case for the thorium seams, and he's still got most of his fingers." },
+        { id = "crate_default", text = "Dense dynamite, for the miners, and it's sweating a little, which they tell me is normal. Lunnix Sprocketslip buys it by the case for the thorium seams, and she's still got most of her fingers." },
       },
       choices = {
         { text = "Most of them?", next = "crate_most" },
@@ -548,7 +548,7 @@ P:NPC {
     },
     crate_most = {
       lines = {
-        { id = "crate_most_default", text = "Eight and a half, pal, which is above average for the mining trade. He says the half one's the most useful, on account of it fits in the blasting caps." },
+        { id = "crate_most_default", text = "Eight and a half, pal, which is above average for the mining trade. She says the half one's the most useful, on account of it fits in the blasting caps." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -1019,10 +1019,10 @@ P:NPC {
     },
     world_rivern = {
       lines = {
-        { id = "wr_default", text = "No, she hasn't, and she'll tell you about the cave and the cubs if you let her, and she's right to grieve it. But Jaron eats at my brazier every evening and toasts my broth as if it were Ironforge ale, and I can't make myself think of him as a fire waiting to happen." },
+        { id = "wr_default", text = "No, he hasn't, and he'll tell you about the cave and the cubs if you let him, and he's right to grieve it. But Jaron eats at my brazier every evening and toasts my broth as if it were Ironforge ale, and I can't make myself think of him as a fire waiting to happen." },
       },
       choices = {
-        { text = "Grief makes people judge whole races.", next = "BACK", reply = "It does, and I try not to blame her for it. I only bring her a bowl and talk about something else.", fx = { affinity = 1 } },
+        { text = "Grief makes people judge whole races.", next = "BACK", reply = "It does, and I try not to blame him for it. I only bring him a bowl and talk about something else.", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
       },
     },

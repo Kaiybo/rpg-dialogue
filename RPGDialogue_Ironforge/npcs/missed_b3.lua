@@ -178,7 +178,7 @@ P:NPC {
         { text = "How do you spot one?", next = "spot" },
         { text = "You've caught the same cutpurse four times?", next = "cutpurse" },
         { text = "What happens when you catch one?", next = "catch" },
-        { text = "I'm no thief, I'll have you know.", next = "BACK", when = { class = "ROGUE" }, reply = "Then ye'll no' mind me watchin' yer hands while we talk. An honest dwarf has naethin' tae fear from a look." },
+        { text = "I'm no thief, I'll have you know.", next = "BACK", when = { class = "ROGUE" }, reply = "Then ye'll no' mind me watchin' yer hands while we talk. An honest soul has naethin' tae fear from a look." },
         { text = "Do you watch gnomes closer than dwarves?", next = "gnomes", when = { race = "Gnome" } },
         { text = "What's the hardest part of your work?", next = "w2_hard" },
         { text = "Carry on, thief catcher.", next = "END" },
@@ -630,7 +630,7 @@ P:NPC {
     },
   },
   topics = {
-    tinker_town = { { id = "tp_xtinker_town", text = "I study in Tinker Town, at the Arcanery. It's the only place in Ironforge where my beard glows an' naebody stares." } },
+    tinker_town = { { id = "tp_xtinker_town", text = "I study by the Great Forge, at the Arcanery. It's the only place in Ironforge where my beard glows an' naebody stares." } },
     hall_of_mysteries = { { id = "tp_xhall_of_mysteries", text = "The priests in the Hall o' Mysteries dinnae trust enchanters much. I cannae blame them." } },
     background = { { id = "tp_bg", text = "Pillarstones are masons an' rune-cutters. I'm the first tae learn the gnomish way, an' the first whose beard lights up." } },
     _none = { { id = "tp_none", text = "I've no' got that far in the book. Ask Master Gimble, if ye can get him tae answer the door." } },
@@ -743,7 +743,7 @@ P:NPC {
       },
     },
     news = {
-      lines = { { id = "xnews_default", text = "Bolvar Fordragon still sits as regent for the young prince, and the nobles still whisper, and the taxes are still too high. Nothing ever changes in Stormwind except the price of bread." } },
+      lines = { { id = "xnews_default", text = "Bolvar Fordragon still sits as regent for the boy king, and the nobles still whisper, and the taxes are still too high. Nothing ever changes in Stormwind except the price of bread." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     contest = {

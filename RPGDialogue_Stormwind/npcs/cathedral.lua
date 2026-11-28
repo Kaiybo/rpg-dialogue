@@ -289,7 +289,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     cathedral = {
-      lines = { { id = "c_default", text = "Rebuilt after the second war, brighter than before. I carried stones for it when I was younger and had a back. The stonemasons did the rest, and I still pray for every one of them." } },
+      lines = { { id = "c_default", text = "Rebuilt after the Second War, brighter than before. I carried stones for it when I was younger and had a back. The stonemasons did the rest, and I still pray for every one of them." } },
       choices = {
         { text = "The stonemasons, you mean, the ones who were never paid.", next = "cathedral_masons" },
         { text = "Something else.", next = "BACK" },
@@ -417,7 +417,7 @@ P:NPC {
       lines = { { id = "warlock_l", text = "The Light doesn't turn anyone away, child, though I'll not lie to you: some of my brothers might. You're standing under this roof, and nobody has struck you down, which tells you something about whose house it is." } },
       choices = {
         { text = "And if I never give up what I've learned?", next = "warlock_keep" },
-        { text = "I've found warmer things than the Light's welcome, Your Grace.", next = "BACK", reply = "Perhaps not, child, but it's there all the same. It doesn't need you to need it.", fx = { align = { light = -1 } } },
+        { text = "I've found warmer things than the Light's welcome, Your Grace.", next = "BACK", reply = "Perhaps you have, child, but it's there all the same. It doesn't need you to need it.", fx = { align = { light = -1 } } },
         { text = "Then I'll come back, Your Grace.", next = "BACK", reply = "Do, child. The candles will be lit, and I'll be here.", fx = { affinity = 2, align = { light = 1 } } },
       },
     },
@@ -925,7 +925,7 @@ P:NPC {
           text = "A mage! Oh, the children would go wild for a few sparks, if you've a minute, so long as nothing sets the curtains alight." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. The boys will want to see your sword, and I'll thank you not to let them hold it, however nicely they ask." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! Please don't change into anything in front of the children, love, because I'll never get them to sleep again after a bear." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "There's a smell of struck matches about you, love, and something small keeping close. Keep that creature near you, please, the little ones will want to pet it." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "There's a smell of struck matches about you, love, and something small keeping close. Keep that creature near you, please, because the little ones will want to pet it." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Well, whatever you do, eat something first. Thirty children, and not one of them knows what a spirit is." },
       },
       again = {
@@ -1140,7 +1140,7 @@ P:NPC {
         { id = "h_default", text = "I'm Timmy, and this is my kitten. She needs a good home, and my dad says ours isn't one, for cats; he likes it fine for me." },
         { id = "h_rich", when = { money = { min = 10000 } },
           text = "You look like you've got a nice house, with a fire, and cats love fires. I'm just saying." },
-        { id = "h_bit", when = { metBefore = true }, text = "One of the kittens bit me today, but I still love him, and you should love him too." },
+        { id = "h_bit", when = { metBefore = true }, text = "One of the kittens bit me today, but I still love her, and you should love her too." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You're really quiet, like my kitten when she's stalking the mice behind the bakery, so I think you're a cat person." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
@@ -1520,7 +1520,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light's gifts must be earned through prayer and patience.", next = "BACK", reply = "So they are, friend, and the Light remembers every hour you spend on your knees.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If a prayer saves a life, who cares how I learned it?", next = "BACK", reply = "The Light cares, friend, and in time I think you will as well.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If a prayer saves a life, it doesn't matter how I learned it.", next = "BACK", reply = "The Light cares, friend, and in time I think you will as well.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Braver. Each death teaches me what's worth fighting for.", next = "dd_joshua_d2", fx = { align = { light = 1 } } },
         { text = "Careless, maybe. Death doesn't frighten me any more.", next = "dd_joshua_d2", fx = { align = { light = -1 } } },
       },
@@ -1869,8 +1869,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Whether they love you back, I suppose. The Light warms, but I've never heard it laugh, and I wonder whether your spirits do." } },
       choices = {
-        { text = "Faith grows by walking the long road, not by leaping ahead.", next = "BACK", reply = "Well said! I've worn a groove in this floor learning that very thing.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Whatever reaches the Light quickest is the right way to it.", next = "BACK", reply = "Quickest, perhaps, but I've seen men run to the Light and arrive with nothing in their hands.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Respect the spirits as they are, Brother, and they'll respect you.", next = "BACK", reply = "Well said! I'll try to remember that the next time I pester one with questions.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Spirits can be bargained with, Brother, like anything else.", next = "BACK", reply = "Bargained with? I'd sooner ask than haggle, but I suppose you know them better.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "They do, Brother, and so should we. Faith can be joyful.", next = "BACK", reply = "Then I'll take heart from that. A little joy wouldn't hurt this Cathedral.", fx = { align = { light = 1 } } },
         { text = "Spirits are wild things. Better to keep your faith quiet.", next = "BACK", reply = "Perhaps, but I'd like to hear one laugh before I die. Brother Joshua says I'm hopeless.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
@@ -2264,7 +2264,7 @@ P:NPC {
       { id = "tp_forsaken2", when = { race = "Scourge" }, text = "You dare walk in this Cathedral, corpse? The Crusade would put you to the torch on the steps, and I'd say the prayers myself." },
     },
     sylvanas = { { id = "tp_sylvanas", text = "Sylvanas Windrunner was a hero once, and the Scourge made her a monster, and now she calls herself a queen. The Crusade will see her crowned in fire, if the Light grants us strength." } },
-    stratholme = { { id = "tp_stratholme", text = "Stratholme was the first to fall to the plague, and its people died screaming while the prince did what he thought was right. The Crusade holds the city now, part of it, and we'll take the rest." } },
+    stratholme = { { id = "tp_stratholme", text = "Stratholme fell to the plague, and its people died screaming while the prince did what he thought was right. The Crusade holds the city now, part of it, and we'll take the rest." } },
     arthas = { { id = "tp_arthas", text = "Arthas Menethil killed his own father and led the dead against his own people, and I'll not speak his name in the Light's house again. He's gone north, they say, and I pray he never comes back." } },
     lordaeron = { { id = "tp_lordaeron", text = "Lordaeron was the greatest of the human kingdoms, and it's a graveyard now, ruled by the dead. The Crusade will take it back, one town at a time, and we'll bury every corpse properly." } },
     kelthuzad = { { id = "tp_kelthuzad", text = "Kel'Thuzad was a mage of Dalaran who sold his soul to the dead, and now he commands them from a floating citadel over the Plaguelands. The Crusade will drag him down from his tower, or die trying." } },

@@ -128,7 +128,7 @@ P:NPC {
         { id = "bd_default", text = "It's no' about the coin. We're happy mindin' our own business an' lettin' folk come as they may, an' the day I'm sellin' some Booty Bay rotgut tae make a merchant rich is the day I close the door." },
       },
       choices = {
-        { text = "Good. Keep it your own.", next = "BACK", reply = "Aye, that's the plan, an' it's held fine for longer than ye've been alive. Sit down an' have a pint, then, if ye're no' sellin' anythin'.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "Good. Keep it your own.", next = "BACK", reply = "Aye, that's the plan, an' it's held fine since the day we opened. Sit down an' have a pint, then, if ye're no' sellin' anythin'.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "A deal or two would keep you safe in hard times.", next = "BACK", reply = "Safe? I've a stone tower, a full cellar an' a stout door, an' that's all the safe a dwarf needs. Keep yer deals for the harbour folk.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -519,7 +519,7 @@ P:NPC {
         { id = "ds_default", text = "Dwarves are the Alliance's problem, and I'm not here to be anyone's nursemaid. Step over them or don't, but don't make noise doing it." },
       },
       choices = {
-        { text = "A dying man's a dying man, whatever his banner.", next = "BACK", reply = "Sentiment, from you of all creatures? I was a dying man once, and no one stepped over the Plague to help me. Do as you like, quietly.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "A dying man's a dying man, whatever his banner.", next = "BACK", reply = "Sentiment, from you of all creatures? I was a dying woman once, and no one stepped over the Plague to help me. Do as you like, quietly.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "Fewer dwarves, fewer problems.", next = "BACK", reply = "At last, someone who can do sums. Leave them to the mud, then, and keep your attention on the Dragonmaw, who are the problem that matters.", fx = { align = { light = -1 } } },
       },
     },

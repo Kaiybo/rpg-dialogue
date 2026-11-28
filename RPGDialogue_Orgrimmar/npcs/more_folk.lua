@@ -354,7 +354,7 @@ P:NPC {
       big = true,
       lines = { { id = "of_default", text = "Nothin' wrong with it, if all you want is to stop bein' hungry. Orcs cook like dey fight, fast and hot and no thinkin', but a little patience and a little spice and de same boar tastes like a feast." } },
       choices = {
-        { text = "Food is fuel. The orcs have it right.", next = "BACK", reply = "Fuel, he says! Then go eat de raw stuff and leave de good cookin' to people who taste it.", fx = { align = { order = 1 } } },
+        { text = "Food is fuel. The orcs have it right.", next = "BACK", reply = "Fuel, {g:he|she} says! Then go eat de raw stuff and leave de good cookin' to people who taste it.", fx = { align = { order = 1 } } },
         { text = "A meal should be savoured. Teach me the spices.", next = "BACK", reply = "Now dat be a student talkin'. Start with de peppers from de Barrens, and work your way up to de fire.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -960,7 +960,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     herb = {
-      lines = { { id = "he_default", text = "They're different in the one way that matters, which is that a herb you've mistaken leaves you with a bad poultice and a mushroom you've mistaken leaves you dead. Jandi up in the Drag knows her leaves. If you find anything with a cap, bring it to me before you taste it." } },
+      lines = { { id = "he_default", text = "They're different in the one way that matters, which is that a herb you've mistaken leaves you with a bad poultice and a mushroom you've mistaken leaves you dead. Jandi in the Valley of Spirits knows her leaves. If you find anything with a cap, bring it to me before you taste it." } },
       choices = { { text = "I'll bring it to you first. Something else.", next = "BACK" } },
     },
     forsaken = {
@@ -1811,7 +1811,7 @@ P:NPC {
       choices = { { text = "I'll ask from now on. Something else.", next = "BACK" } },
     },
     troll = {
-      lines = { { id = "tl_default", text = "Long before, cousin. My grandmother tipped her darts with frog-skin on de islands when de orcs were still on another world. De Horde calls it a rogue's trick, but for de Darkspear it be how a small tribe hunted big things, and I don't let de young ones forget it." } },
+      lines = { { id = "tl_default", text = "Long before, mon. My grandmother tipped her darts with frog-skin on de islands when de orcs were still on another world. De Horde calls it a rogue's trick, but for de Darkspear it be how a small tribe hunted big things, and I don't let de young ones forget it." } },
       choices = { { text = "Nor should they. Something else.", next = "BACK", fx = { learn = { "echo_isles" } } } },
     },
   },
@@ -1917,7 +1917,7 @@ P:NPC {
       },
     },
     valley = {
-      lines = { { id = "va_default", text = "It should. Saru Steelfury teaches the trade from first hammer to last, Snarl and Ug'thok take the beginners off her hands, and Orokk Omosh keeps the oldest patterns alive. Between us we arm the wall, the wolf riders and half the Barrens garrisons, and the fires have not gone out since the founding." } },
+      lines = { { id = "va_default", text = "It should. Saru Steelfury teaches the trade from first hammer to last, Snarl and Ug'thok take the beginners off his hands, and Orokk Omosh keeps the oldest patterns alive. Between us we arm the wall, the wolf riders and half the Barrens garrisons, and the fires have not gone out since the founding." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     master = {
@@ -3367,7 +3367,7 @@ P:NPC {
       big = true,
       lines = { { id = "ms_default", text = "I would, and I did, and I have de arm to show for it. But fire be not for everybody: frost be for de ones who like to choose where a fight happens, and arcane be for de ones who like to know why. Pick de one dat makes you grin, mon." } },
       choices = {
-        { text = "Fire. I want to grin.", next = "m_road", reply = "Ha! Den come stand where de floor be scorched, cousin, you belong dere.", fx = { align = { order = -1 } } },
+        { text = "Fire. I want to grin.", next = "m_road", reply = "Ha! Den come stand where de floor be scorched, mon, you belong dere.", fx = { align = { order = -1 } } },
         { text = "Frost. I'd rather choose the ground.", next = "m_road", reply = "Deino will be smug for a week. Fine, mon, frost be a good school, if a cold one.", fx = { align = { order = 1 } } },
         { text = "Back to the road.", next = "m_road" },
       },

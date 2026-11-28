@@ -679,14 +679,14 @@ P:NPC {
       },
     },
     w5_strange = {
-      lines = { { id = "w5_strange_l", text = "A Forsaken came up the rise last winter and bought candles, one for every year since she died. Eleven candles. She lit them in a row on my counter and watched them burn down, and then she paid for them and left without a word." } },
+      lines = { { id = "w5_strange_l", text = "A Forsaken came up the rise last winter and bought candles, one for every year since she died. Five candles. She lit them in a row on my counter and watched them burn down, and then she paid for them and left without a word." } },
       choices = {
         { text = "Did she ever come back?", next = "w5_strange2" },
         { text = "Something else.", next = "BACK" },
       },
     },
     w5_strange2 = {
-      lines = { { id = "w5_strange2_l", text = "Twice since. Twelve candles, then thirteen. I keep a box aside for her now, with one more each time. I do not ask what she is counting toward. Some customers want to be asked, and some want to be left in peace, and you learn which kind by the way they hold their coin." } },
+      lines = { { id = "w5_strange2_l", text = "Twice since. Six candles, then seven. I keep a box aside for her now, with one more each time. I do not ask what she is counting toward. Some customers want to be asked, and some want to be left in peace, and you learn which kind by the way they hold their coin." } },
       choices = {
         { text = "You give her the kindness of not asking.", next = "BACK", reply = "It is the only kindness I could think of. Flour I have, but she has no need of flour." },
         { text = "Something else.", next = "BACK" },
@@ -730,7 +730,7 @@ P:NPC {
     },
     neighbours = {
       lines = {
-        { id = "neighbours_d", text = "Tigor, Siln and Beram Skychaser teach the young shamans across the way, and Xanis Flameweaver frightens them a little, which I think she enjoys. Old Chesmu comes up from the bank on her rest days to complain about the stairs." },
+        { id = "neighbours_d", text = "Tigor, Siln and Beram Skychaser teach the young shamans across the way, and Xanis Flameweaver frightens them a little, which I think he enjoys. Old Chesmu comes up from the bank on her rest days to complain about the stairs." },
       },
       choices = {
         { text = "And Magatha's people?", next = "neighbours_grim" },
@@ -2289,7 +2289,7 @@ P:NPC {
     w5_hope2 = {
       lines = { { id = "w5_hope2_l", text = "Slowly, Atepa says, which is the one thing I am not good at. I have started counting everything twice, aloud, even when I already know the answer. The customers like it. I think they like seeing me be slow on purpose." } },
       choices = {
-        { text = "Patience can be learned, like sums.", next = "BACK", reply = "That is what Chesmu says. He also says it took him forty years, which does not help." },
+        { text = "Patience can be learned, like sums.", next = "BACK", reply = "That is what Chesmu says. She also says it took her forty years, which does not help." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -3119,7 +3119,7 @@ P:NPC {
       },
     },
     arrows = {
-      lines = { { id = "arrows_d", text = "In a proper quiver at the hip or the back, never loose in a pack where the fletching is crushed. Kuna Thunderhorn on the high rise makes the arrows, and she would weep to see how some of you carry them." } },
+      lines = { { id = "arrows_d", text = "In a proper quiver at the hip or the back, never loose in a pack where the fletching is crushed. Kuna Thunderhorn on Hunter Rise makes the arrows, and she would weep to see how some of you carry them." } },
       choices = {
         { text = "I'll treat them better.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
@@ -3850,7 +3850,7 @@ P:NPC {
       },
     },
     ore = {
-      lines = { { id = "ore_d", text = "Karn takes the best of it for the forge next door, and Thrag ruins a little of that learning. The rest goes to Gullem and Stampi at the auction, where orc smiths buy it by the stack." } },
+      lines = { { id = "ore_d", text = "Karn takes the best of it for the forge next door, and Thrag ruins a little of that while he learns. The rest goes to Gullem and Stampi at the auction, where orc smiths buy it by the stack." } },
       choices = {
         { text = "Something else.", next = "BACK" },
       },
@@ -6333,7 +6333,7 @@ P:NPC {
       },
       choices = {
         { text = "Learning to keep quiet through a seam is good discipline.", next = "BACK", reply = "It is, and I am nearly there! Tepa will be proud.", fx = { align = { order = 1 } } },
-        { text = "A tailor should talk while she works. It passes the time.", next = "BACK", reply = "Oh, I agree! But do not tell Tepa I said so.", fx = { align = { order = -1 } } },
+        { text = "A tailor should talk while working. It passes the time.", next = "BACK", reply = "Oh, I agree! But do not tell Tepa I said so.", fx = { align = { order = -1 } } },
         { text = "Teach me what you can of tailoring.", next = "BUSINESS" },
         { text = "Tepa says you talk while you count stitches.", next = "talk" },
         { text = "Why did you take up tailoring?", next = "why" },
@@ -6503,7 +6503,7 @@ P:NPC {
       },
     },
     news_half = {
-      lines = { { id = "news_half_d", text = "Is the half that would cause trouble, and so it stays with me. A merchant who repeats everything soon has no customers who trust him, and I would rather be trusted than interesting." } },
+      lines = { { id = "news_half_d", text = "It is the half that would cause trouble, and so it stays with me. A merchant who repeats everything soon has no customers who trust him, and I would rather be trusted than interesting." } },
       choices = {
         { text = "A sensible choice.", next = "BACK", reply = "It has kept me in business, and kept the peace between the tents." },
         { text = "Another question.", next = "BACK" },
@@ -6797,7 +6797,7 @@ P:NPC {
       },
     },
     w5_danger = {
-      lines = { { id = "w5_danger_l", text = "A spoon. Truly. I wanted to see whether a spoon could be made to stir by itself, and I put too much in it. It stirred the soup, then the pot, then tried to stir the table. Nata caught it with a tongs and buried it on the far side of the rise." } },
+      lines = { { id = "w5_danger_l", text = "A spoon. Truly. I wanted to see whether a spoon could be made to stir by itself, and I put too much in it. It stirred the soup, then the pot, then tried to stir the table. Nata caught it with a pair of tongs and buried it on the far side of the rise." } },
       choices = {
         { text = "Your father must have been furious.", next = "w5_danger2" },
         { text = "Something else.", next = "BACK" },
@@ -7154,7 +7154,7 @@ P:NPC {
     },
     worry_wrong = {
       big = true,
-      lines = { { id = "worry_wrong_d", text = "Once, early on. I gave a hunter a draught for swiftness that had steeped too long, and he ran halfway to Camp Narache before he could stop. He laughed about it afterward, and I have never laughed about it at all." } },
+      lines = { { id = "worry_wrong_d", text = "More than once. Early on, I gave a hunter a draught for swiftness that had steeped too long, and he ran halfway to Camp Narache before he could stop. He laughed about it afterward, and I have never laughed about it at all." } },
       choices = {
         { text = "Keep worrying. Care like that saves lives.", next = "BACK", reply = "Thank you. Most people tell me to stop, and I never know how to explain that I must not.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Nobody was hurt. You must learn to let it go.", next = "BACK", reply = "Bena says the same, and she is wiser than I am. I am trying, a little at a time.", fx = { align = { order = -1 } } },
@@ -7459,7 +7459,7 @@ P:NPC {
       },
     },
     portal_wrong = {
-      lines = { { id = "portal_wrong_d", text = "Then one arrives somewhere near the place, which on a bluff this high is a serious matter. I teach the lodge at the top of Spirit Rise as the anchor, and I insist that my students learn it with their eyes shut." } },
+      lines = { { id = "portal_wrong_d", text = "Then one arrives somewhere near the place, which on a bluff this high is a serious matter. I teach the lodge on the high rise as the anchor, and I insist that my students learn it with their eyes shut." } },
       choices = {
         { text = "Has a student ever missed?", next = "BACK", reply = "One of them arrived in the pond on the high rise. The tauren were very kind about it, and the fishing vendor has not forgiven me." },
         { text = "Something else.", next = "BACK" },
@@ -7907,7 +7907,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     cliff = {
-      lines = { { id = "c_default", text = "The south-facing cliff catches the winds that come up from the Barrens and carries them over all of Mulgore. You'll find a mat and incense already waiting at the ceremonial site, so you only need to bring your own and your prayer." } },
+      lines = { { id = "c_default", text = "The south-facing cliff catches the winds that come up from the Barrens and carries them over all of Mulgore. You'll find a mat and a brazier already waiting at the ceremonial site, so you only need to bring your own and your prayer." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     habit = {
@@ -8209,7 +8209,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     tailor = {
-      lines = { { id = "ta_default", text = "Measure twice and cut once, and never sew in the dark, whatever the hour. And go see Mahu on the middle rise; her thread is the best on the bluff, and she'll tell you which patterns are worth your coin better than I will." } },
+      lines = { { id = "ta_default", text = "Measure twice and cut once, and never sew in the dark, whatever the hour. And go see Mahu on the middle rise; his thread is the best on the bluff, and he'll tell you which patterns are worth your coin better than I will." } },
       choices = { { text = "I'll find Mahu. Something else.", next = "BACK" } },
     },
   },

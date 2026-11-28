@@ -547,7 +547,7 @@ P:NPC {
     },
     op_arc_danger = {
       lines = {
-        { id = "opad_default", text = "Locked away? Well, I suppose that's what Nethergarde is, really, a very large lock on a very large door. I don't agree with you, but I'll admit I sleep better knowing someone holds the key." },
+        { id = "opad_default", text = "Dangerous, you think? Well, I suppose that's what Nethergarde is, really, a very large lock on a very large door. I don't agree with you, but I'll admit I sleep better knowing someone holds the key." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -1042,7 +1042,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Both, like a good axe, an' it depends entirely on whose hand is on the haft. I've seen things in the chalk that I'd rather not have seen, an' I've found lost gryphons an' lost children, an' I'll not be ashamed o' the second for fear o' the first." } },
       choices = {
-        { text = "Then use it in the open, and I'll not judge it.", next = "BACK", reply = "Honestly, aye, an' that's all I ask o' anyone. Thank ye, paladin, ye're fairer than most o' yer order.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then use it in the open, and I'll not judge it.", next = "BACK", reply = "Openly, aye, an' that's all I ask o' anyone. Thank ye, paladin, ye're fairer than most o' yer order.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some doors should stay shut, whatever good comes through.", next = "BACK", reply = "Mebbe some should, an' I'll no' argue the point too hard. But this one's already open, an' I'd rather know what comes through.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1060,7 +1060,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "As real as yer fireballs, though it doesnae make as pretty a noise. The Watchers measure the Portal wi' crystals an' charts, an' I ask the smoke what it's seen, an' half the time we get the same answer, though I'll no' tell them that." } },
       choices = {
         { text = "Chants or charts, whatever works should be used.", next = "BACK", reply = "Aye, whatever works, an' I'm glad ye see it. Chants or charts, the Portal doesnae care.", fx = { align = { order = -1 } } },
-        { text = "Proper study beats chanting, Thadius. Respectfully.", next = "BACK", reply = "Respectfully, he says! Ye're a polite one for a mage, an' I'll grant ye study has its place. But so does a good chant.", fx = { align = { order = 1 } } },
+        { text = "Proper study beats chanting, Thadius. Respectfully.", next = "BACK", reply = "Respectfully, {g:he|she} says! Ye're a polite one for a mage, an' I'll grant ye study has its place. But so does a good chant.", fx = { align = { order = 1 } } },
         { text = "Something else, Thadius.", next = "BACK" },
       },
     },
@@ -1144,7 +1144,7 @@ P:NPC {
     why_shamans = {
       lines = { { id = "ws_default", text = "That some knowledge is better left alone, which is exactly what a man says when he's afraid o' it. I'm afraid o' it too, mind; I just read it anyway." } },
       choices = {
-        { text = "Some knowledge ought to stay buried.", next = "BACK", reply = "Mebbe it should, an' I've thought that myself. But I'm no' afraid o' it, an' that's the difference.", fx = { align = { light = 1 } } },
+        { text = "Some knowledge ought to stay buried.", next = "BACK", reply = "Mebbe it should, an' I've thought that myself. But fear's never stopped me readin' yet, an' that's the difference.", fx = { align = { light = 1 } } },
         { text = "Knowledge is knowledge. Fear is no reason to stop.", next = "BACK", reply = "Exactly, an' that's what I told the elders at Aerie Peak. They didnae like it, but they couldnae argue.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1677,7 +1677,7 @@ P:NPC {
         { id = "xlk_default", text = "I would use anyone who knows the enemy's face, and you know it better than the soldiers on this wall. Whether that makes you a weapon or a warning, I haven't decided, and I'm not certain you have either." },
       },
       choices = {
-        { text = "A weapon. Point me south.", next = "BACK", reply = "A weapon who points himself, then. Go south, and come back with the cult's names.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "A weapon. Point me south.", next = "BACK", reply = "A weapon who points {g:himself|herself}, then. Go south, and come back with the cult's names.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "A warning. I know what it costs.", next = "BACK", reply = "Then you understand the price better than most, and I'll trust you more for it. A warning carried wisely is worth an army.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Which enemy do you mean?", next = "legion" },
       },
@@ -2063,7 +2063,7 @@ P:NPC {
     },
     k_rogue = {
       lines = {
-        { id = "xro_default", text = "Steal it back! Now there's a lad or lass after my own heart, though I'd no' call it stealin' when it was mine tae begin wi'. The Dark Irons keep it in their camp like it's treasure, which, tae be fair, it is." },
+        { id = "xro_default", text = "Steal it back! Now there's a {g:lad|lass} after my own heart, though I'd no' call it stealin' when it was mine tae begin wi'. The Dark Irons keep it in their camp like it's treasure, which, tae be fair, it is." },
       },
       choices = {
         { text = "Consider it reclaimed, not stolen.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
@@ -2205,9 +2205,9 @@ P:NPC {
     dd_sharpbeak = {
       lines = {
         { id = "dd_sharpbeak_1",
-          text = "Every gryphon master between Aerie Peak and Nethergarde knows it. He was the Wildhammer's finest, and the Dark Irons took him for some foul purpose of their own, and the Aerie's been sending letters asking after him for longer than I'd like to say." },
+          text = "Every gryphon master between Aerie Peak and Nethergarde knows it. He's Swiftwind and Keenclaw's chick, the pride of the Aerie, and the Vilebranch took him for some foul purpose of their own, and the Aerie's been sending letters asking after him for longer than I'd like to say." },
         { id = "dd_sharpbeak_2",
-          text = "A gryphon that's been caged doesn't always fly right again, mind. But he'll be home, among his own kind, and that's more than most creatures get out of the Dark Irons." },
+          text = "A gryphon that's been caged doesn't always fly right again, mind. But he'll be home, among his own kind, and that's more than most creatures get out of the Vilebranch." },
       },
       choices = {
         { text = "He deserved to fly free. I'd do it again.", next = "BACK", fx = { align = { light = 1 } } },
@@ -2218,7 +2218,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_sharpbeak", tags = { "news" }, when = { questDone = TODO_QUEST("Saving Sharpbeak") },
-          text = "Thadius tells me you got Sharpbeak out of the Dark Iron cage and sent him home to the Hinterlands. I've had a bird in a cage once, and I cried for a week when I got her back, so you have my thanks for that one." },
+          text = "Thadius tells me you got Sharpbeak out of the Vilebranch cage and sent him home to the Hinterlands. I've had a bird in a cage once, and I cried for a week when I got her back, so you have my thanks for that one." },
         { id = "h_dd_fall", when = { deathCause = "falling" },
           text = "I hear you came down from a height somewhere without wings to break it. My birds have been flying in this wind for years, so next time, let one of them do the falling for you." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "A rogue. Stay clear of the roost if you can't help creeping, because a gryphon that hears someone sneak up behind it will bite first and think about it afterward." },
@@ -2575,7 +2575,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "More than ye'd think, because yer kind fights in the shape of beasts and comes back with leather torn in places no tailor would expect. The leather's no problem; it's the moss growin' in the seams I can't abide." } },
       choices = {
         { text = "Leave the moss, Strumner. It means the armour's still alive.", next = "BACK", reply = "Alive? Ha! I'll leave it, then, an' tell the next soldier it's a feature.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Scrape it out. A druid's armour should be as tidy as anyone's.", next = "BACK", reply = "Tidy, aye, an' I'll scrape it, though it'll grow back by the next fight. Druid armor's a whole trade unto itself.", fx = { align = { order = 1 } } },
+        { text = "Scrape it out. A druid's armour should be as tidy as anyone's.", next = "BACK", reply = "Tidy, aye, an' I'll scrape it, though it'll grow back by the next fight. Druid armour's a whole trade unto itself.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

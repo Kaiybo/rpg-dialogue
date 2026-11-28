@@ -421,7 +421,7 @@ P:NPC {
     },
     rats = {
       lines = {
-        { id = "ra_default", text = "Large ones! I had to report them to General Turalyon himself, four pages with diagrams, and I like to think he read them." },
+        { id = "ra_default", text = "Large ones! I had to report them to Highlord Fordragon himself, four pages with diagrams, and I like to think he read them." },
       },
       choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
@@ -1833,7 +1833,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, fine, but mind yer beast doesnae chew the maps, for they took me a winter tae draw." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid. The League's turned up a few kaldorei relics in the hills, an' I suppose ye'll want tae tell me they're no' mine." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The League's got opinions about ye, an' so have I, an' I'll keep mine tae myself today." },
-        { id = "h_dw_kin", when = { origin = "dwarf_stormpike" }, text = "Well, look at that: Alterac snow still on yer boots an' a Stormpike jaw under yer beard. Sit, then, kinsman, an' I'll even put the book down." },
+        { id = "h_dw_kin", when = { origin = "dwarf_stormpike" }, text = "Well, look at that: Alterac snow still on yer boots an' a Stormpike jaw on ye. Sit, then, {g:kinsman|kinswoman}, an' I'll even put the book down." },
       },
       again = {
         { id = "h_again", text = "What is it now, then?" },
@@ -2021,7 +2021,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_prej", when = { prejudiced = true }, text = "A night elf in the High Seat. Say your piece quickly, if you please; the senate sits within the hour, and I'll not keep it waiting on ten thousand years of manners." },
+    { id = "g_prej", when = { prejudiced = true }, text = "A night elf at my quarry. Say your piece quickly, if you please; the troggs come up within the hour, and I'll not keep them waiting on ten thousand years of manners." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, you. I've told the senate twice now that at least one Kaldorei knows how to pull their weight, and they look at me as though I've grown a second beard." },
     { id = "g_quarry", text = "Watch yer footing, for the troggs come up out o' the quarry like water from a cracked pipe." },
     { id = "g_back", when = { metBefore = true }, text = "There are fewer o' the troggs since ye were last here, I'll grant ye, though no' none, mind." },
@@ -2143,10 +2143,10 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Every government does, an' anyone who tells ye otherwise is either a fool or one o' them. Stormwind has its SI:7, an' we've our own ways, but I'll no' discuss them in a hall wi' this many echoes." } },
+      lines = { { id = "xrogue_default", text = "Every government does, an' anyone who tells ye otherwise is either a fool or one o' them. Stormwind has its SI:7, an' we've our own ways, but I'll no' discuss them in a quarry wi' this many echoes." } },
       choices = {
-        { text = "Unsung work in the King's service is still honourable.", next = "BACK", reply = "It is. I'll no' say more in a hallway, but the right people will know yer name if ye do it well.", fx = { align = { order = 1 } } },
-        { text = "Secret work pays best when it serves nobody's flag.", next = "BACK", reply = "It does pay best, I'll grant ye. But a dwarf who serves nobody's flag soon finds nobody's flag will shelter him either.", fx = { align = { order = -1 } } },
+        { text = "Unsung work in the King's service is still honourable.", next = "BACK", reply = "It is. I'll no' say more out here, but the right people will know yer name if ye do it well.", fx = { align = { order = 1 } } },
+        { text = "Secret work pays best when it serves nobody's flag.", next = "BACK", reply = "It does pay best, I'll grant ye. But anyone who serves nobody's flag soon finds nobody's flag will shelter them either.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2212,9 +2212,9 @@ P:NPC {
         { id = "h_campfire", when = { questActive = TODO_QUEST("A Visitor to Dun Morogh") },
           text = "A campfire on the ridge above my quarry? I saw it, an' I took it for troggs learnin' fire. Go an' look, then, for I'm busy." },
         { id = "h_druidcl", when = { class = "DRUID" },
-          text = "A druid in the Senate halls is a rare sight, so I'll be brief, friend: Ironforge wants timber rights in Ashenvale, an' Darnassus doesnae care tae grant them." },
+          text = "A druid at my quarry is a rare sight, so I'll be brief, friend: Ironforge wants timber rights in Ashenvale, an' Darnassus doesnae care tae grant them." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
-          text = "The Senate has its own sort o' quiet folk, an' I'd guess ye know a few o' them. Speak softly in this hall; the walls have long ears." },
+          text = "The Senate has its own sort o' quiet folk, an' I'd guess ye know a few o' them. Speak softly out here; the rocks have long ears." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage, an' I'll wager ye've an opinion about the Mystic Ward's funding. Everyone does, an' every one o' them comes tae me." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
@@ -2581,7 +2581,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, eh? The Stonefire's full o' fish stories, but a good bear story beats them all, if ye've got one." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Pull up a stool, an' tell that wee thing at yer heel there's no' a keg in this tavern it's allowed tae set alight, however much it begs." },
         { id = "dd_balloo", tags = { "news" }, when = { questDone = TODO_QUEST("A King's Tribute") },
-          text = "The whole tavern's heard ye carried Sara Balloo's plea all the way tae the King's own ear. That lass has been tryin' tae get word tae the throne since her brother fell, an' half o' Ironforge cheered when they heard." },
+          text = "The whole tavern's heard ye carried Sara Balloo's plea all the way tae the King's own ear. That lass has been tryin' tae get word tae the throne since her husband fell, an' half o' Ironforge cheered when they heard." },
         { id = "dd_exalted", when = { reputation = { faction = "Ironforge", min = "exalted" } },
           text = "There's no' a dwarf in this city who doesnae know yer name now, an' I've heard it toasted at my own bar more nights than I can count." },
       },

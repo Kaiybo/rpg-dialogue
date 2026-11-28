@@ -1424,13 +1424,13 @@ P:NPC {
     third = "{name} spoke with an Ancestral Spirit at Red Rocks in Mulgore.",
   },
   greetings = {
-    { id = "g_default", text = "Be welcome, child of the Earthmother. Few walk to the Red Rocks for anything but grief." },
+    { id = "g_default", text = "Be welcome, child of the Earth Mother. Few walk to the Red Rocks for anything but grief." },
     { id = "g_q", when = { questActive = TODO_QUEST("Rite of Wisdom") }, text = "You come walking the Rites of the Earthmother. Then stand still a moment and listen, for wisdom is mostly listening." },
   },
   start = "hello",
   nodes = {
     hello = {
-      lines = { { id = "h_default", text = "I was a hunter of the plains once, and I sleep now beneath these stones with my kin. The Earthmother does not let us wander far; we keep watch over the living who still remember us." } },
+      lines = { { id = "h_default", text = "I was a hunter of the plains once, and I sleep now beneath these stones with my kin. The Earth Mother does not let us wander far; we keep watch over the living who still remember us." } },
       again = { { id = "h_again", text = "The spirit waits, patient as stone. What else would you ask?" } },
       choices = {
         { text = "What is the wisdom of the Rites?", next = "wisdom" },

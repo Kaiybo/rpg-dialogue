@@ -124,7 +124,7 @@ P:NPC {
     },
   },
   topics = {
-    menethil = { { id = "tp_ymenethil", text = "The boat to Menethil Harbor goes south across the sea. My brother took it once." } },
+    menethil = { { id = "tp_ymenethil", text = "The boat to Menethil Harbor goes east across the sea. My brother took it once." } },
     murlocs = { { id = "tp_ymurlocs", text = "The murlocs build their huts nearer every year. They are noisy neighbours." } },
     background = { { id = "tp_bg", text = "I was born on this shore and have never wished to leave it for long. That is the whole of my story." } },
     furbolgs = { { id = "tp_fur", text = "The Blackwood were good neighbours when I was young. I do not know what changed them, and it grieves me." } },

@@ -66,10 +66,10 @@ P:NPC {
         { id = "dd_yeti_1",
           text = "Frightened? She went straight up like a rocket with a short fuse, and I've seen a few of those, believe me. Then she came down and started taking notes on the thing's joints, because she's a goblin first and a victim second." },
         { id = "dd_yeti_2",
-          text = "Now she wants one of her own to scare Legacki back, and I've got a bet running on who blows up first. You want in? The odds are terrible, which is the fun of it." },
+          text = "Now she wants one of her own to scare Umi back, and I've got a bet running on who blows up first. You want in? The odds are terrible, which is the fun of it." },
       },
       choices = {
-        { text = "Put me down for Legacki. She started it.", next = "BACK", fx = { align = { order = -1 } } },
+        { text = "Put me down for Umi. She started it.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "I'll pass. Somebody's going to get hurt.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Something else, Harlo.", next = "BACK" },
       },
@@ -77,7 +77,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_yeti", tags = { "news" }, when = { questDone = TODO_QUEST("Are We There, Yeti?") },
-          text = "Pal, I heard about the yeti! Legacki's mechanical monster walked right up to Umi's door, and the scream they heard from the bank was worth the price of the whole season, and word is you were the one holding the controls." },
+          text = "Pal, I heard about the yeti! Umi's mechanical monster walked right up to Legacki's door, and the scream they heard from the bank was worth the price of the whole season, and word is you were the one holding the controls." },
         { id = "o_dark_iron_hate", tags = { "news" }, when = { gossip = { topic = "dark_iron", stance = "hate" } },
           text = "Word round the inn is you told the Dark Iron smith what you think of his clan. Brave or daft, pal, I'm still decidin' which." },
         { id = "h_default", key = true, text = "Harlo Wigglesworth, pal, and I'm the one in Everlook who knows what's going on, mostly because I ask and partly because I never stop. I've just got back from a trip through Felwood, and I've got news that'd curl your toes and probably your boots too." },
@@ -93,7 +93,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, ask me anything, chum, as long as you trade me something back, because even I've got to turn a profit somewhere." },
       },
       choices = {
-        { text = "Was Umi really that frightened by the yeti?", next = "dd_yeti", when = { questDone = TODO_QUEST("Are We There, Yeti?") } },
+        { text = "Was Legacki really that frightened by the yeti?", next = "dd_yeti", when = { questDone = TODO_QUEST("Are We There, Yeti?") } },
         { text = "What did you see in Felwood?", next = "felwood" },
         { text = "Any news from out in the wilds?", next = "camp" },
         { text = "You seem to hear everything that goes on.", next = "ears" },

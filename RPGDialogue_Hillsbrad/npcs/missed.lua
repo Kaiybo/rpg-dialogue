@@ -66,7 +66,7 @@ P:NPC {
       },
       choices = {
         { text = "Then he'll come back for you too.", next = "BACK" },
-        { text = "Ask you something else, Drull.", next = "BACK" },
+        { text = "Let me ask you something else, Drull.", next = "BACK" },
       },
     },
     d2_synd = {
@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "Wait. Help is coming.", next = "BACK", reply = "Then I will wait, though I will keep counting. Counting is cheaper than hope." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_thrall = {
@@ -333,7 +333,7 @@ P:NPC {
       },
       choices = {
         { text = "Then nothing here is permanent.", next = "BACK", reply = "I pray you're right. I've prayed that every night for a year." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_window = {
@@ -490,7 +490,7 @@ P:NPC {
       },
       choices = {
         { text = "She'd want to know, I think.", next = "BACK", reply = "Maybe she would. You'll forgive me if I don't send you to tell her." },
-        { text = "Ask you something else.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
       },
     },
     d2_raven = {
@@ -742,7 +742,7 @@ P:NPC {
       },
       choices = {
         { text = "An honest goblin weighs his reagents fair, even up on this wall.", next = "BACK", reply = "Hey, I do! Mostly 'cause anybody who climbs past ogres to buy from me is the kind who comes back to complain.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Up here you can charge whatever you like. Who else is selling?", next = "BACK", reply = "Now that's thinkin', pal! Mind you, I already do, so it's nice to hear you agree with my pricin' model.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Up here you can charge whatever you like, since nobody else is selling.", next = "BACK", reply = "Now that's thinkin', pal! Mind you, I already do, so it's nice to hear you agree with my pricin' model.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Why set up shop above a city of ogres?", next = "why" },
         { text = "What do you sell that's worth the climb?", next = "stock" },
         { text = "Don't the ogres ever come up here?", next = "ogres" },
@@ -991,7 +991,7 @@ P:NPC {
       },
       choices = {
         { text = "It's... memorable. Something else.", next = "BACK" },
-        { text = "Best I've had since Ironforge.", next = "BACK", when = { race = "Dwarf" }, reply = "Ha! Ye're a liar an' a dwarf both, an' I'll drink tae that. Sit a while, kinsman." },
+        { text = "Best I've had since Ironforge.", next = "BACK", when = { race = "Dwarf" }, reply = "Ha! Ye're a liar an' a dwarf both, an' I'll drink tae that. Sit a while, {g:kinsman|kinswoman}." },
       },
     },
     hello = {
@@ -1134,7 +1134,7 @@ P:NPC {
       },
       choices = {
         { text = "A Stormpike's oath holds even after death.", next = "BACK", reply = "Aye, it does, an' that's why I'm still standin' here. I swore tae hold this hall, an' I've nae been relieved.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Your oath died with you. Nobody holds a ghost to her post.", next = "BACK", reply = "Mebbe nae one holds me, but I hold mysel', an' I'll nae hear Dun Garok called forsaken by me.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Your oath died with you. Nobody holds a ghost to her post.", next = "BACK", reply = "Mebbe nae one holds me, but I hold mysel', an' I'll nae leave Dun Garok forsaken.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How did you fall?", next = "fall" },
         { text = "Why do you stay?", next = "stay" },
         { text = "Tell me about your rifle.", next = "rifle" },
@@ -1179,7 +1179,7 @@ P:NPC {
     },
     yday = {
       lines = {
-        { id = "yyday_d", text = "The Syndicate came first, an' then the ogres, an' then the walls were burnin'. I held the inner door till my arm gave out. I remember the cold, an' then I remember nothin', an' then I was standin' here." },
+        { id = "yyday_d", text = "The dead came up out o' Tarren Mill by night, an' then the walls were burnin'. I held the inner door till my arm gave out. I remember the cold, an' then I remember nothin', an' then I was standin' here." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

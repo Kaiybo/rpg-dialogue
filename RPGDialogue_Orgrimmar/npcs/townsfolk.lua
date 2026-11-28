@@ -184,7 +184,7 @@ P:NPC {
       },
     },
     rob = {
-      lines = { { id = "r_default", text = "A rogue tried it once, all shadows and soft boots. He didn't count on the Grunts at the door, who aren't clever, but who are very, very large." } },
+      lines = { { id = "r_default", text = "A rogue tried it once, all shadows and soft boots. He didn't count on the grunts at the door, who aren't clever, but who are very, very large." } },
       choices = {
         { text = "What happened to him?", next = "rob_after" },
         { text = "I'd never try it.", next = "BACK", fx = { affinity = 1 } },
@@ -295,7 +295,7 @@ P:NPC {
       },
       choices = {
         { text = "The deposit is fair. Rules keep the house honest.", next = "BACK", reply = "Tell that to the mage who's been glaring at me all morning, would you? The deposit stays.", fx = { align = { order = 1 } } },
-        { text = "Your deposit is robbery with a gavel.", next = "BACK", reply = "Robbery, he says, while he takes the house's cut too. Pay the deposit, mage.", fx = { align = { order = -1 } } },
+        { text = "Your deposit is robbery with a gavel.", next = "BACK", reply = "Robbery, {g:he|she} says, from a mage who'll sell through the house all the same. Pay the deposit, mage.", fx = { align = { order = -1 } } },
         { text = "Why do I pay a deposit?", next = "deposit" },
       },
     },
@@ -359,7 +359,7 @@ P:NPC {
       },
     },
     deposit_tax = {
-      lines = { { id = "dt_default", text = "The house does, and it pays the Grunts at the door and the clerks who sort the mail with it. None of it goes into my pocket, before you ask, and I'd be a richer orc if it did." } },
+      lines = { { id = "dt_default", text = "The house does, and it pays the grunts at the door and the clerks who sort the mail with it. None of it goes into my pocket, before you ask, and I'd be a richer orc if it did." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     sells = {
@@ -827,7 +827,7 @@ P:NPC {
     warsong = { { id = "tp_warsong", text = "The Warsong are Grom's clan, and they're the pride of the Horde. If you want to found a guild with their kind of fire, I'll register it gladly." } },
     dragonmaw = { { id = "tp_dragonmaw", text = "The Dragonmaw chained red dragons for the old Horde, and some of them still hold the Wetlands around Grim Batol and answer to no one. They're a clan the Warchief would sooner forget, and I'd sooner not register." } },
     thrall = { { id = "tp_thrall", text = "The Warchief is chieftain of the Frostwolves by blood and warchief of all the clans by deed. That's the only charter that matters." } },
-    _none = { { id = "tp_none", text = "That's no clan's business I've recorded. Ask the Grunts; they hear everything on their walls." } },
+    _none = { { id = "tp_none", text = "That's no clan's business I've recorded. Ask the grunts; they hear everything on their walls." } },
   },
 }
 
@@ -1169,7 +1169,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Every one, and a stubborn one at that. The shamans say a wolf's spirit is part beast and part wind off the plains of Nagrand, and when one of mine dies I sit with it until the spirit has gone, because a wolf should never run alone." } },
+      lines = { { id = "xhsham_default", text = "Every one, and a stubborn one at that. The shamans say a wolf's spirit is part beast and part wind off the old plains of Draenor, and when one of mine dies I sit with it until the spirit has gone, because a wolf should never run alone." } },
       choices = {
         { text = "A wolf that served the Horde deserves that kindness.", next = "BACK", reply = "It does. I buried my first wolf out by the Southfury, and I still go and sit with her.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A wolf is a mount, and mourning it seems a waste.", next = "BACK", reply = "A waste? Then you'll never have a wolf that loves you, and that's your loss, not mine.", fx = { align = { light = -1 } } },
@@ -1293,7 +1293,7 @@ P:NPC {
   topics = {
     alterac ={ { id = "tp_alterac", text = "The Frostwolves' mountains. The wolves there are bigger than mine, and I'm not too proud to say so." } },
     thrall = { { id = "tp_thrall", text = "The Warchief rides a frost wolf from the mountains of Alterac. That beast is the finest I've ever seen, and I've seen a great many wolves." } },
-    forsaken = { { id = "tp_forsaken", text = "The Forsaken can't ride a wolf, because the wolf won't have them. I don't blame the wolf, and the Forsaken don't seem to mind." } },
+    forsaken = { { id = "tp_forsaken", text = "Few Forsaken ride my wolves, because most wolves won't have them until they've earned it. I don't blame the wolf, and the Forsaken don't seem to mind." } },
     darkspear = { { id = "tp_darkspear", text = "The trolls ride raptors, and they love them the way I love my wolves. I've never understood it, but I respect it." } },
     _none = { { id = "tp_none", text = "I know wolves, and that's about all. Ask the wolves; they're better company than half this city." } },
   },

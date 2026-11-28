@@ -1891,7 +1891,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back again! Good, I like a face that doesnae run from a duke." },
   },
   notice = {
-    { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "A fellow son o' Khaz Modan! Tell me ye've brought a decent ale, because the humans' stuff is watered swill." },
+    { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "A fellow {g:son|daughter} o' Khaz Modan! Tell me ye've brought a decent ale, because the humans' stuff is watered swill." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" }, text = "A warrior, an' by the look o' that grip, a proper one. We'll get on fine." },
   },
   start = "hello",
@@ -2284,7 +2284,7 @@ P:NPC {
     { id = "g_default", text = "Welcome to Stormwind, citizen. Mind the canals, keep the peace, and ask if you've lost your way." },
   },
   notice = {
-    { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "Good to see a son of Ironforge in the city. The tram to your folk runs from the Dwarven District, if you're homesick." },
+    { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "Good to see a {g:son|daughter} of Ironforge in the city. The tram to your folk runs from the Dwarven District, if you're homesick." },
     { id = "n_pal", cat = "class", when = { class = "PALADIN" }, text = "Light be with you, {class}. The Cathedral of Light is in the square to the north, but I expect you know that better than I do." },
   },
   start = "hello",

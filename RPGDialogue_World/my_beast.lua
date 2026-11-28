@@ -155,7 +155,7 @@ P:Pool {
         { id = "ib_default", text = "*{npc} doesn't seem to know what to do with an apology, so it does what beasts do: it presses its head into your chest and holds it there until you stop talking.*" },
       },
       choices = {
-        { text = "A hunter answers for every wound on his beast.", next = "BACK", reply = "*{npc} huffs warm breath into your shirt and stays exactly where it is.*", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "A hunter answers for every wound on their beast.", next = "BACK", reply = "*{npc} huffs warm breath into your shirt and stays exactly where it is.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Wounds heal. It's what you're for, in the end.", next = "BACK", reply = "*{npc} pulls back and looks at you a moment, then shakes itself from nose to tail and walks off a few paces.*", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -517,7 +517,7 @@ P:Pool {
         { id = "tpr_default", text = "*{npc} sinks down until its belly brushes the grass and seems to vanish into it, and you only know it's still there because the tip of its tail is twitching.*" },
       },
       choices = {
-        { text = "Our Sentinels would be jealous of you.", next = "BACK", reply = "*{npc} rises out of the grass a yard from where you were looking, and that's answer enough.*", fx = { trait = { witty = 1 } } },
+        { text = "A Sentinel would be jealous of you.", next = "BACK", reply = "*{npc} rises out of the grass a yard from where you were looking, and that's answer enough.*", fx = { trait = { witty = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -897,7 +897,7 @@ P:Pool {
         { id = "xdg_default", text = "*{npc} sits up very straight, as though it has understood the compliment, and gives a short, proud huff that fogs in the cold air.*" },
       },
       choices = {
-        { text = "A dwarf stands by his kin, and you're kin, beastie.", next = "BACK", reply = "*{npc} leans against you, warm and solid as a stone wall.*", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "A dwarf stands by {g:his|her} kin, and you're kin, beastie.", next = "BACK", reply = "*{npc} leans against you, warm and solid as a stone wall.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Mind ye, a good ram's worth two of you on a mountain.", next = "BACK", reply = "*{npc} turns its back on you and refuses to look round again until supper.*", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
         { text = "Something else.", next = "BACK" },
       },

@@ -49,7 +49,7 @@ P:NPC {
         { id = "h_paladin", when = { class = "PALADIN" }, text = "A paladin. You've the Light to lean on, so you'll want my scrolls less than most, but the Silver Hand used to buy Protection by the crate before the war." },
         { id = "h_druid", when = { class = "DRUID" }, text = "A druid. Your people keep their learning in trees and songs, I'm told. I keep mine on paper, and I envy you the trees on a damp day." },
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "A dwarf. Your Explorers' League sends me rubbings from Uldaman with notes like 'whit's this say?' and nothing else, and I love them for it." },
-        { id = "h_nelf", when = { race = "NightElf" }, text = "One of the Kaldorei. I'd give a year's takings for an hour in your libraries, if you keep any, and I'd give more to know how old your oldest book is." },
+        { id = "h_nelf", when = { race = "NightElf" }, text = "One of the kaldorei. I'd give a year's takings for an hour in your libraries, if you keep any, and I'd give more to know how old your oldest book is." },
         { id = "h_young", when = { maxLevel = 12 }, text = "You're new to the road, I think. Buy one scroll, not five, and learn what it feels like before you rely on it." },
         { id = "h_dalaran_word", tags = { "news" }, when = { minLevel = 30 },
           text = "There's talk Dalaran will open its gates again once the rebuilding's done. If it does, I'll close the shop for a month and go and stand in the Citadel's library till they throw me out." },

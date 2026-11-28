@@ -431,7 +431,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "I lost it to dwarves from Dun Garok, who crept into camp while I was on watch and took everything that wasn't strapped to me. A warrior without his blade is a scarecrow with a grudge, and the other Deathguards have started calling me exactly that." } },
+      lines = { { id = "xwarcl_default", text = "I lost it to dwarves from Dun Garok, who crept into camp while I was out on patrol and took everything that wasn't strapped to me. A warrior without his blade is a scarecrow with a grudge, and the other Deathguards have started calling me exactly that." } },
       choices = {
         { text = "Report it truthfully and take your punishment. That's a soldier's way.", next = "BACK", reply = "Easy for you to say. The High Executor would have me scrubbing cauldrons for Lydon until the Dark Lady's next birthday.", fx = { align = { order = 1 } } },
         { text = "Forget the report. Raid Dun Garok and take it back.", next = "BACK", reply = "Raid Dun Garok? On my own? I'd like to keep what's left of my head, thank you, though I appreciate the sentiment.", fx = { align = { order = -1 } } },

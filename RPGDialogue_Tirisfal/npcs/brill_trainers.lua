@@ -410,8 +410,8 @@ P:NPC {
     corner = {
       lines = { { id = "co_default", text = "I chose it with care. From here I can see the door, the stairs and the cellar hatch, and Renee's lamp doesn't reach me unless she trims the wick, which she does on purpose when she thinks I've been listening too long." } },
       choices = {
-        { text = "A rogue's word to her own guild should hold, whatever else she does.", next = "BACK", reply = "Good. The trade only works because we trust each other a little, and the little matters.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A rogue lies to everyone, her own guild most of all.", next = "BACK", reply = "Then the guild will find out, and we're very good at finding out. Think on it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A rogue's word to the guild should hold, whatever else happens.", next = "BACK", reply = "Good. The trade only works because we trust each other a little, and the little matters.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A rogue lies to everyone, the guild most of all.", next = "BACK", reply = "Then the guild will find out, and we're very good at finding out. Think on it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The innkeeper keeps an eye on you, then.", next = "corner2" },
         { text = "Something else.", next = "BACK" },
       },

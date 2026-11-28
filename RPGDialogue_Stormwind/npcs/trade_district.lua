@@ -92,7 +92,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Officers, mostly, because the privates can't afford a bottle, which I think is a terrible injustice. When a man's marching off to Redridge, he deserves something better than the Pig and Whistle's watered ale." } },
       choices = {
-        { text = "Then sell them a cheaper bottle, Renato. They've earned it.", next = "BACK", reply = "A man after my own heart! I'll do it, friend, and Suzetta will kill me for it.", fx = { align = { honor = 1 } } },
+        { text = "Then sell them a cheaper bottle, Renato. They've earned it.", next = "BACK", reply = "A friend after my own heart! I'll do it, and Suzetta will kill me for it.", fx = { align = { honor = 1 } } },
         { text = "Fine wine is for those who can pay. That's business.", next = "BACK", reply = "Business, yes, and cruel business at that. I'll find them something, friend, whatever Suzetta says.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1282,7 +1282,7 @@ P:NPC {
     },
 
     routes = {
-      lines = { { id = "r_default", text = "Because a gryphon always knows the way home to its capital, but it learns a new roost only once it's seen a rider land there. Fly to Thor in Westfall once, on foot or otherwise, and after that the birds know him too." } },
+      lines = { { id = "r_default", text = "Because a gryphon always knows the way home to its capital, but it learns a new roost only once it's seen a rider land there. Reach Thor in Westfall once, on foot or otherwise, and after that the birds know him too." } },
       choices = {
         { text = "So the walking's not wasted.", next = "routes_walk" },
         { text = "Something else.", next = "BACK" },

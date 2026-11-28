@@ -1326,7 +1326,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Not one, and I have the replies to prove it, all six of them politely declining. The Night Watch is shopkeepers and farmers, so one trained warrior here does more good than every letter the House of Nobles ever sealed." } },
       choices = {
         { text = "Then I'll fight under the council's banner, since Stormwind won't come.", next = "BACK", reply = "Thank you, and I'll write that in my next letter too. It might shame them.", fx = { align = { order = 1 } } },
-        { text = "Stormwind's failed you. I'll fight my own way, not the council's.", next = "BACK", reply = "Reasons, yes, very good reasons, I'm sure. I've read all six of them.", fx = { align = { order = -1 } } },
+        { text = "Stormwind's failed you. I'll fight my own way, not the council's.", next = "BACK", reply = "Your own way, then, so long as it's Darkshire's fight. Stormwind had its reasons too, and I've read all six of them.", fx = { align = { order = -1 } } },
         { text = "Something else, Councilman.", next = "BACK" },
       },
     },
@@ -1545,7 +1545,7 @@ P:NPC {
     stalvan = { { id = "tp_stalvan", text = "That was before my time on the Council, and the file is thin. I suspect someone wanted it that way." } },
     morbent_fel = { { id = "tp_morbent", text = "A necromancer who buys corpses and a grave robber who sold them, and Stormwind protects one of them. You can guess which." } },
     _none = { { id = "tp_none", text = "Write it down and submit it to the Council, and we'll lose it properly." } },
-    varian = { { id = "tp_varian", text = "The council has sent nineteen letters to the throne since the king went missing, and I drafted fourteen of them. Each was more polite than the last, and each went unanswered." } },
+    varian = { { id = "tp_varian", text = "The council has sent nineteen letters to the throne since the king went missing, and I drafted fourteen of them. Each was more polite than the last, and each came back refused." } },
     bolvar = { { id = "tp_bolvar", text = "Highlord Bolvar is an honorable man, and I've no doubt he'd act on our letters if they reached him. I'm beginning to doubt that they do." } },
     prestor = { { id = "tp_prestor", text = "Lady Prestor's name appears on every reply from the Keep, and every reply says no, very graciously. I've begun to admire her penmanship more than her policy." } },
     raven_hill = { { id = "tp_raven_hill", text = "Raven Hill was in the council's charge once, and we let it go. That's the sort of thing a councilman shouldn't say aloud, so please don't write it down." } },

@@ -1031,7 +1031,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Say what you came up here to say, and then take the stairs down. I've a coast to watch." },
     { id = "g_default", text = "You've a head for heights, climbing up here. Mind the edge; the wind comes off the sea without warning." },
     { id = "g_2", when = { metBefore = true }, text = "Back up the stairs again. I saw you on the road an hour ago, by the dust." },
-    { id = "g_3", when = { timeOfDay = "night" }, text = "Careful, there's no rail. At night I watch for fires, and there are always fires." },
+    { id = "g_3", when = { timeOfDay = "night" }, text = "Careful, the edge is hard to see at night. At night I watch for fires, and there are always fires." },
   },
   notice = {
     { id = "n_1", cat = "travel", when = { minLevel = 20 },

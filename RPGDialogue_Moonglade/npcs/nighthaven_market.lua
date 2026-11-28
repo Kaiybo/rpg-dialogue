@@ -75,7 +75,7 @@ P:NPC {
       },
     },
     cloth = {
-      lines = { { id = "cl_default", text = "Darnall brings in thread and cloth from Darnassus, and I buy wool from a Horde trader who'd rather I didn't say his name. The dyes I make myself, from moonglade flowers, and those are a secret, so don't ask." } },
+      lines = { { id = "cl_default", text = "Darnall brings in thread and cloth from Darnassus, and I buy wool from a Horde trader who'd rather I didn't say his name. The dyes I make myself, from Moonglade flowers, and those are a secret, so don't ask." } },
       choices = {
         { text = "I won't ask. Something else.", next = "BACK", fx = { trait = { discreet = 1 } } },
         { text = "Why would a Horde trader hide his name?", next = "cloth_trader" },

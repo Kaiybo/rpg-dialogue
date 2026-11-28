@@ -267,7 +267,7 @@ P:NPC {
       },
     },
     d0_papers = {
-      lines = { { id = "d0pa_default", text = "Four, if ye count the gnomish, for Xiggs left me his invoice. Elven for the runes, Common for my notes, an' Dwarven for the swearin' in the margins when a rune refuses tae make sense." } },
+      lines = { { id = "d0pa_default", text = "Four, if ye count the gnomish, for Xiggs's mechanic left me an invoice. Elven for the runes, Common for my notes, an' Dwarven for the swearin' in the margins when a rune refuses tae make sense." } },
       choices = {
         { text = "What does the swearing say?", next = "BACK", reply = "Nothin' I'd repeat under the same roof as the priests. Ask me again at the Stonefire." },
         { text = "I could read the elven ones for you.", next = "d0_papers_elf", when = { race = "NightElf" } },
@@ -316,7 +316,7 @@ P:NPC {
     },
 
     xiggs = {
-      lines = { { id = "xi_default", text = "Pilot Xiggs Fuselighter, a gnome who flies anywhere for a fee, an' lands nearly anywhere for a bigger one. He's waitin' off the coast o' Azshara for whoever I send, an' he's never once dropped a passenger, an' for a gnome pilot that's near a miracle." } },
+      lines = { { id = "xi_default", text = "Pilot Xiggs Fuselighter, a dwarf who flies anywhere for a fee, an' lands nearly anywhere for a bigger one. He's waitin' off the coast o' Azshara for whoever I send, an' he's never once dropped a passenger, an' for a pilot that's near a miracle." } },
       choices = {
         { text = "That's reassuring.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "Something else.", next = "BACK" },

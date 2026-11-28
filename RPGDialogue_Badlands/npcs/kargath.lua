@@ -226,8 +226,8 @@ P:NPC {
         { id = "dd_gt_rank1", text = "I know where it was earned. Against the Alliance, in valleys far from here, while the Dark Iron sits in his mountain and laughs at us both. I do not say the fighting there is wasted, but remember who our oldest enemy is when the horns stop." },
       },
       choices = {
-        { text = "The Alliance is the enemy that matters, Warlord.", next = "BACK", reply = "For now, perhaps. Thrall says otherwise, and so do I on most days.", fx = { align = { honor = -1 } } },
-        { text = "You're right. Blackrock is the real war.", next = "BACK", reply = "Then come back when you are ready to fight it. Kargath will have work for a Blood Guard.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The Alliance is the enemy that matters, Warlord.", next = "BACK", reply = "Today, perhaps. But the Dark Irons will still be in that mountain long after the Alliance has gone home.", fx = { align = { honor = -1 } } },
+        { text = "You're right. Blackrock is the real war.", next = "BACK", reply = "It is, and I'm glad you see it. When you're ready to fight it, Kargath will have work for a Blood Guard.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Something else, Warlord.", next = "BACK" },
       },
     },
@@ -309,7 +309,7 @@ P:NPC {
       },
       choices = {
         { text = "I pray for such a death too.", next = "dream_young", fx = { trait = { brave = 1 } } },
-        { text = "That's grim, Warlord.", next = "BACK", reply = "Then we're two of a kind, and I hope we both get our wish. Anything's better than dying in a bed.", fx = { align = { light = 1 } } },
+        { text = "That's grim, Warlord.", next = "BACK", reply = "Grim, maybe, but I'll not apologise for it. Anything's better than dying old in a bed.", fx = { align = { light = 1 } } },
         { text = "That's the only death worth dreaming of, Warlord.", next = "BACK", reply = "Spoken like an orc who knows what honor means. Lok'tar, friend, and may we both find it.", fx = { align = { light = -1 } } },
       },
     },
@@ -481,7 +481,7 @@ P:NPC {
     sylvanas = { { id = "tp_sylvanas", text = "The Forsaken came to us through the Warchief's word, and they've sent their best to Kargath. I don't understand them, but they fight, and that's enough." } },
     firegut = { { id = "tp_firegut", text = "The Firegut ogres on Dreadmaul Rock have been doing something with fire and chanting, and I sent a platoon to find out what. They haven't come back." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin's trolls are some of my best soldiers, and Thal'trak is the best of them. I'd say so to Vol'jin's face, if I ever met him." } },
-    internment = { { id = "tp_internment", text = "I wasn't in the camps, but I've commanded orcs who were, and I can tell. They don't break, because they've already been broken once." } },
+    internment = { { id = "tp_internment", text = "I was in the camps myself, and I've commanded orcs who were too, and I can tell. They don't break, because they've already been broken once." } },
     _none = { { id = "tp_none", text = "Never heard of it, but can I hit it?" } },
   },
 }
@@ -1095,7 +1095,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll send them as you say.", next = "BACK", reply = "Good, my dear, low and quick. I'll want to hear everything they see.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My beasts go where I decide, Shadowmage.", next = "BACK", reply = "Your beasts, your choice, Hunter. Just don't send them up the black dragons' noses, or I'll have nothing left to study.", fx = { align = { order = -1 } } },
+        { text = "My beasts go where I decide, Shadowmage.", next = "BACK", reply = "Your beasts, your choice, hunter. Just don't send them up the black dragons' noses, or I'll have nothing left to study.", fx = { align = { order = -1 } } },
       },
     },
     k_troll_report = {

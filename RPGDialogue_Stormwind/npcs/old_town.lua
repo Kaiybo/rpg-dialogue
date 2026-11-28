@@ -54,7 +54,7 @@ P:NPC {
       },
       choices = {
         { text = "I fight for Stormwind, Harry, not like the Horde.", next = "BACK", reply = "Aye, you do, and I'll give you that. Just keep the green fire away from my curtains.", fx = { align = { honor = 1 } } },
-        { text = "Dirty fighting wins wars, Harry. Ask any orc.", next = "BACK", reply = "Ask any orc in an internment camp how that went. Dirty wins battles, lad, but it doesn't win wars.", fx = { align = { honor = -1 } } },
+        { text = "Dirty fighting wins wars, Harry. Ask any orc.", next = "BACK", reply = "Ask any orc in an internment camp how that went. Dirty wins battles, {g:lad|lass}, but it doesn't win wars.", fx = { align = { honor = -1 } } },
         { text = "Something else, Harry.", next = "BACK" },
       },
     },
@@ -111,7 +111,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Loud, shining and very hard to kill, and the men fought better with one nearby. They never ran, and that was the trouble sometimes, because a soldier who won't run will stay when he ought to fall back." } },
       choices = {
         { text = "A paladin holds the line. That's what the oath means.", next = "BACK", reply = "That's the oath, and the good ones kept it to the last. Mind you keep it too.", fx = { align = { honor = 1 } } },
-        { text = "A wise paladin knows when to fall back and save his men.", next = "BACK", reply = "There's wisdom in that, and I saw it save men more than once. Keep both in your head.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A wise paladin knows when to fall back and save lives.", next = "BACK", reply = "There's wisdom in that, and I saw it save men more than once. Keep both in your head.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -256,7 +256,7 @@ P:NPC {
       lines = { { id = "bgm_default", text = "He carried it through the Second War, so he says, from Southshore to Blackrock and back, though I've heard three different stories about which battle. True or not, he'll fight for it harder than any gnoll will fight for a scrap of meat, and that's the lesson." } },
       choices = {
         { text = "Then I'll give it back to him after.", next = "BACK", reply = "You will, because I'll hand it back myself with a full pint in it. Off you go.", fx = { align = { light = 1 } } },
-        { text = "A mug's a mug. I'll take it and be done.", next = "BACK", reply = "That's what the gnolls think about Westfall's farms, lad. Mind who you sound like.", fx = { align = { light = -1 } } },
+        { text = "A mug's a mug. I'll take it and be done.", next = "BACK", reply = "That's what the gnolls think about Westfall's farms, {g:lad|lass}. Mind who you sound like.", fx = { align = { light = -1 } } },
         { text = "Something else, Harry.", next = "BACK" },
       },
     },
@@ -414,7 +414,7 @@ P:NPC {
       },
       choices = {
         { text = "Right, Bartleby. I'll keep my elbows off your end of the bar.", next = "BACK", reply = "Good. My end of the bar's sacred, and so's my ale.", fx = { align = { order = 1 } } },
-        { text = "My pet sits where it likes. It's a free tavern.", next = "BACK", reply = "Free tavern my foot! That dog's not getting so much as a sniff of my ale.", fx = { align = { order = -1 } } },
+        { text = "My pet sits where it likes. It's a free tavern.", next = "BACK", reply = "Free tavern my foot! That beast's not getting so much as a sniff of my ale.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -648,7 +648,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'll serve anyone who pays and doesn't set the curtains on fire, love, but I'll not pour for your {pet}, however hard it stares at the taps. The last one of yours ordered a drink for his imp, and Reese still hasn't forgiven me for pouring it." },
       },
       choices = {
-        { text = "I'll leave my companion outside. It's only polite.", next = "BACK", reply = "That's very kind, love. Rena will be glad not to serve one of those again.", fx = { align = { light = 1 } } },
+        { text = "I'll leave my companion outside. It's only polite.", next = "BACK", reply = "That's very kind, love. Reese will be glad not to see one of those again.", fx = { align = { light = 1 } } },
         { text = "My companions drink where I drink, and that's that.", next = "BACK", reply = "Then your companion pays its own way, love, and it sits at the back.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -768,7 +768,7 @@ P:NPC {
     regulars_si7 = {
       lines = { { id = "rs_default", text = "I don't ask, love, and they tip well for not asking. Old Town's like that; you learn which questions keep the tips coming." } },
       choices = {
-        { text = "Smart. Some questions aren't worth asking.", next = "BACK", reply = "Smart and profitable, love. You'd make a fine barmaid.", fx = { align = { order = 1 }, trait = { discreet = 1 } } },
+        { text = "Smart. Some questions aren't worth asking.", next = "BACK", reply = "Smart and profitable, love. You'd do well behind a bar.", fx = { align = { order = 1 }, trait = { discreet = 1 } } },
         { text = "Secrets in a city are never a good sign.", next = "BACK", reply = "Maybe not, love, but they're good for tips. I'll leave the worrying to the guards.", fx = { align = { order = -1 } } },
       },
     },

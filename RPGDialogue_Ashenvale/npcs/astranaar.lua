@@ -565,7 +565,7 @@ P:NPC {
     cenarion_circle = { { id = "tp_circle", text = "The druids could help here, if they'd look up from their arguments in Darnassus. A few have, but not nearly enough." } },
     thrall = { { id = "tp_thrall", text = "Thrall's a better warchief than the ones who burned this forest before him, and I've heard he means well. Meaning well doesn't stop the Warsong saws, so I'll judge him by his axes." } },
     blackfathom = {
-      { id = "tp_blackfathom", text = "Blackfathom Deeps is on the coast west of here, an old temple of Elune full of nagas and Twilight's Hammer cultists. Korra won't go near the place, and Korra isn't afraid of anything." },
+      { id = "tp_blackfathom", text = "Blackfathom Deeps is on the coast west of here, an old temple of Elune full of naga and Twilight's Hammer cultists. Korra won't go near the place, and Korra isn't afraid of anything." },
       { id = "tp_blackfathom2", when = { class = "HUNTER" }, text = "You're a hunter, so take my advice and leave your cat outside Blackfathom if it hates water. Korra does, and I've never heard the end of it." },
     },
     green_dragons = { { id = "tp_green_dragons", text = "There's a dragon's grove in the south of Ashenvale, under great trees where the mist never lifts. Lately the beasts there have gone strange, and I keep Korra and Dagri well away." } },
@@ -933,7 +933,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_tear", tags = { "news" }, when = { questDone = TODO_QUEST("Elune's Tear") }, text = "Pelturas tells me you went all the way to the isle in Iris Lake for Elune's Tear, and that Orendil's patients rest easier for it. I worry for everyone who goes east of the lake, so I am glad to see you come back whole." },
+        { id = "h_dd_tear", tags = { "news" }, when = { questDone = TODO_QUEST("Elune's Tear") }, text = "Papa says you went all the way to the island in Iris Lake for Elune's Tear, just for me! He worries about everyone who goes east of the lake, so I'm glad you came back." },
         { id = "h_default", text = "I'm Relara, and I'm sick, but Papa's fixing it. The dreams are bad, but you're not in them, so that's good." },
         { id = "h_better", when = { questDone = TODO_QUEST("Fallen Sky Lake") },
           text = "The bad dreams stopped, and now I just dream about honey cakes. Papa says that's normal, but I think it's the best dream there is." },

@@ -132,13 +132,13 @@ P:NPC {
         { id = "w_sail_default", text = "My father fished out of Menethil, and I swore I'd never touch a boat, and then I was sixteen and the Horizon Scout needed a deck hand. Twelve years later I was second mate, and the captain called me the stubbornest sailor on the Great Sea." },
       },
       choices = {
-        { text = "Was he right?", next = "w_sail2" },
+        { text = "Was she right?", next = "w_sail2" },
         { text = "Twelve years at sea.", next = "w_sail2" },
       },
     },
     w_sail2 = {
       lines = {
-        { id = "w_sail2_default", text = "He was, and it's why I'm still on this beach. I'll not leave a single one of my crew in that hull, not while there's breath in Roland and a chance in you. My father would have done the same, and he'd have told me so before I asked." },
+        { id = "w_sail2_default", text = "She was, and it's why I'm still on this beach. I'll not leave a single one of my crew in that hull, not while there's breath in Roland and a chance in you. My father would have done the same, and he'd have told me so before I asked." },
         { id = "w_sail2_w1", when = { race = "Human" }, text = "You're from the Eastern Kingdoms too. If you ever see a fishing boat out of Menethil with a blue stripe on the bow, that's my father's. Tell him I'm still stubborn." },
       },
       choices = {

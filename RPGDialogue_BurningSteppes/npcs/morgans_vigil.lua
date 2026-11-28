@@ -942,7 +942,7 @@ P:NPC {
       },
     },
     why_old = {
-      lines = { { id = "yo_default", text = "Tore it open, ten thousand years ago, or so our oldest tell it. I'm not so old as that, but I was raised on the story, and I don't like seeing black wings over any land." } },
+      lines = { { id = "yo_default", text = "Tore it open, ten thousand years ago, when I was young, and I remember it well enough. I don't like seeing black wings over any land." } },
       choices = {
         { text = "Should your people have stayed in their forests?", next = "op_kaldorei" },
         { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } },
@@ -950,7 +950,7 @@ P:NPC {
     },
 
     kaldorei = {
-      lines = { { id = "k_default", text = "Far from the forests and further still from Teldrassil. Tell me, sister or brother of the moon: does the new tree still smell of sap?" } },
+      lines = { { id = "k_default", text = "Far from the forests and further still from Teldrassil. Tell me, {g:brother|sister} of the moon: does the new tree still smell of sap?" } },
       choices = {
         { text = "It does. It smells like home to me.", next = "BACK", fx = { affinity = 2 } },
         { text = "It smells like ambition.", next = "BACK", fx = { affinity = 1, trait = { skeptical = 1 } } },
@@ -1882,7 +1882,7 @@ P:NPC {
   nodes = {
     dw_nerve = {
       lines = {
-        { id = "dw_nerve_default", text = "Nerve, or a short memory, kin. Every flight over the mountain, I look down at Blackrock and think of the Dark Irons inside, Thaurissan's folk, still sore about a war we won three hundred years ago." },
+        { id = "dw_nerve_default", text = "Nerve, or a short memory, kin. Every flight over the mountain, I look down at Blackrock and think of the Dark Irons inside, Thaurissan's folk, still sore about a war we won two hundred years ago." },
       },
       choices = {
         { text = "Let them be sore. We'll win the next war too.", next = "BACK", reply = "Aye, that's the spirit, and I'll fly ye to it. Just don't shout it while we're over their chimneys.", fx = { align = { light = -1 } } },

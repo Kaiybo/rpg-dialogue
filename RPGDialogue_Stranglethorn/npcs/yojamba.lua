@@ -607,7 +607,7 @@ P:NPC {
     },
 
     d6_only3 = {
-      lines = { { id = "d6_only3_a", text = "Falthir de Sightless sees to de rogues and druids, and he sees more blind dan Exzhal does with two eyes. Maywiki of Zuldazar sees to de hunters and shamans, and she talks to de spirits so much dat I have stopped trying to talk to her." } },
+      lines = { { id = "d6_only3_a", text = "Falthir de Sightless sees to de rogues and hunters, and he sees more blind dan Exzhal does with two eyes. Maywiki of Zuldazar sees to de druids and shamans, and she talks to de spirits so much dat I have stopped trying to talk to her." } },
       choices = {
         { text = "A blind servitor who sees more. Interesting.", next = "BACK" },
         { text = "Enough of them. Something else.", next = "BACK" },

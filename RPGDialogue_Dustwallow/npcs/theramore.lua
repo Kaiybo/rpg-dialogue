@@ -153,7 +153,7 @@ P:NPC {
     xcl_ony = {
       big = true,
       lines = {
-        { id = "xcl_ony_default", text = "Then the south marsh may be livable at last, though her brood won't vanish overnight. She was Deathwing's daughter and she had every bit of his cunning, and the black dragons have been sending their agents into human lands for years, though I've never been able to prove where half of them answered." },
+        { id = "xcl_ony_default", text = "Then the south marsh may be livable at last, though her brood won't vanish overnight. She was Deathwing's daughter and she had every bit of his cunning, and the black dragons have been sending their agents into human lands for years, though I've never been able to prove whom half of them answered to." },
       },
       choices = {
         { text = "The Horde suffered from her too. Tell Thrall, my lady.", next = "BACK", reply = "I will, and I'll make sure he knows who did it. The Horde paid dearly in this marsh too, and they deserve to hear it from us.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -1351,7 +1351,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "That whoever burned the inn wanted it found, and wanted Horde blamed. Orcs on a raid don't leave a Theramore badge in the cinders, and they don't hang a black shield over the hearth like a calling card." } },
       choices = {
         { text = "Then we follow the evidence, wherever it leads.", next = "BACK", reply = "Good, then we're of a mind. Whatever it says, I'll follow it.", fx = { align = { order = 1 } } },
-        { text = "Evidence can be argued. The Horde is still the Horde.", next = "BACK", reply = "It is, and they've kept their word so far. The evidence says otherwise, and I'll listen to it.", fx = { align = { order = -1 } } },
+        { text = "Evidence can be argued. The Horde is still the Horde.", next = "BACK", reply = "Maybe it is, but they've kept their word so far, and the evidence doesn't point their way. I'll listen to it.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1752,7 +1752,7 @@ P:NPC {
         { text = "I'd wager you have a file on me.", next = "file", when = { townStanding = { town = "theramore", min = 20 } } },
         { text = "Records on deserters? I'd be hard to find.", next = "x_rogue", when = { class = "ROGUE" } },
         { text = "What became of the Admiral's men?", next = "daelin", when = { any = { { questActive = TODO_QUEST("Daelin's Men") }, { questDone = TODO_QUEST("Daelin's Men") } } } },
-        { text = "A paladin keeps his oath. Do your deserters?", next = "x_paladin", when = { class = "PALADIN" } },
+        { text = "A paladin keeps faith. Do your deserters?", next = "x_paladin", when = { class = "PALADIN" } },
         { text = "Do you keep records on Theramore's mages too, Adjutant?", next = "xmage", when = { class = "MAGE" } },
         { text = "Must you record my companion too, Adjutant?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Plenty of soldiers seem to desert out here, Adjutant.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -1965,7 +1965,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Worse, love. They won't whistle aboard ship, they won't sail without a coin under the mast, and one of them wouldn't touch his stew last month because a gull looked at it funny. Your little fellow in the common room and I'd lose the lot of them to the docks." },
+        { id = "xlock_default", text = "Worse, love. They won't whistle aboard ship, they won't sail without a coin under the mast, and one of them wouldn't touch his stew last month because a gull looked at it funny. Let your little fellow into the common room and I'd lose the lot of them to the docks." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Worse, love, and with that one in my doorway I'm watching three of them reach for their hats already. They won't whistle aboard ship and won't sail without a coin under the mast, so a demon in the common room will empty it to the docks, which is why I'd like yours outside before they bolt." },
       },
       choices = {

@@ -1086,7 +1086,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "I confess I've never valeted for anyone with hooves, and I find myself wondering how one would black them. Don't let me detain you with it." },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN", race = "Scourge" },
-      text = "You'll be one of the gentlemen from the keep. Might I suggest a soft cloth for that breastplate, and a circular motion? One hates to see sand used on good steel." },
+      text = "You'll be one of the {g:gentlemen|ladies} from the keep. Might I suggest a soft cloth for that breastplate, and a circular motion? One hates to see sand used on good steel." },
   },
 
   start = "hello",
@@ -1384,7 +1384,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "What do you want? Can't you see there is a war to be won?" },
     { id = "g_back", when = { metBefore = true }, text = "You again. Any word of the Grand Marshal, or have you only come to waste my time?" },
-    { id = "g_human", when = { race = "Human" }, text = "A soldier of Lordaeron, or near enough! Stand straight, man, the Grand Marshal could return at any moment." },
+    { id = "g_human", when = { race = "Human" }, text = "A soldier of Lordaeron, or near enough! Stand straight, {g:man|woman}, the Grand Marshal could return at any moment." },
   },
   notice = {
     { id = "n_nonhuman", cat = "race", when = { race = { "Dwarf", "Gnome", "NightElf" } },

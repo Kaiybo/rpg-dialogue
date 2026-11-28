@@ -681,7 +681,7 @@ P:NPC {
       },
       choices = {
         { text = "That's theft, plainly.", next = "BACK", reply = "It is, and I know it, and I will carry that weight, though I wish I had another road to the Hoof.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
-        { text = "Knowledge has a price, I suppose.", next = "BACK", reply = "It does, and I pay it gladly, though Ashenvale may not see it that way. The Hoof must learn, and learning has never come cheaply to anyone.", fx = { trait = { curious = 1 }, align = { honor = -1 } } },
+        { text = "Knowledge has a price, I suppose.", next = "BACK", reply = "It does, and I pay it gladly, though Ashenvale may not see it that way. The Hoof must be understood, and learning has never come cheaply to anyone.", fx = { trait = { curious = 1 }, align = { honor = -1 } } },
       },
     },
     listen = {
@@ -1075,7 +1075,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "They say the land belongs to the tauren alone, and every other race is a weed to be pulled. Somewhere along that road, they started pulling tauren too." } },
       choices = {
         { text = "They can still be shown the way back.", next = "BACK", reply = "I hope you are right, and I hope someone shows them before there is nothing left of them to show.", fx = { align = { light = 1 } } },
-        { text = "They chose their road. Cut them down.", next = "BACK", reply = "Perhaps that is the only answer left, though it breaks my heart to hear it from someone who is not tauren.", fx = { align = { light = -1 } } },
+        { text = "They chose their road. Cut them down.", next = "BACK", reply = "Perhaps that is the only answer left, though it breaks my heart to hear it said so plainly.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

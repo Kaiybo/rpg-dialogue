@@ -53,7 +53,7 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "I hold it against the knights who carried it over the camps, and none of them were you. Cairne gave me Sun Rock to hold, and I hold it for the Horde. Hold it with me, and I won't care what you pray to." } },
+      lines = { { id = "xfpala_default", text = "I hold it against the knights who carried it over the orcs' camps, and none of them were you. Cairne gave me Sun Rock to hold, and I hold it for the Horde. Hold it with me, and I won't care what you pray to." } },
       choices = {
         { text = "Then I'll hold Sun Rock with you, Maggran.", next = "BACK", reply = "Then we'll hold it together, paladin, and the harpies can learn what a Forsaken with a hammer feels like.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I hold the Light, not your rock.", next = "BACK", reply = "Hold what you like, but you'll stand on my rock while you do it. The harpies won't ask what you pray to before they dive.", fx = { align = { order = -1 } } },
@@ -169,7 +169,7 @@ P:NPC {
           text = "Seereth says you've been cutting down the Venture Company's loggers in Windshear Crag. Good, because every goblin who falls there is one less saw in the forest and one less pair of eyes watching my walls." },
         { id = "h_dd_falling", when = { deathCause = "falling" },
           text = "You found the bottom of one of these cliffs the hard way, I see. Stonetalon is made of drops, and the ground at the end of them doesn't care how strong you are, so watch your feet as closely as you watch your enemies." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin at Sun Rock. I was gentle once. The Silver Hand's camps took some of that, and the wars took the rest." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin at Sun Rock. I was gentle once. The Grimtotem took some of that, and the wars took the rest." },
         { id = "h_default", key = true,
           text = "I'm Maggran Earthbinder. Cairne gave me Sun Rock to hold, and the wind and sun here to ease what the years and a spider's fang did to me. I was gentle once, but I'm not anymore." },
         { id = "h_harpies", tags = { "news" }, when = { questActive = TODO_QUEST("Harpies Threaten") },
@@ -1314,7 +1314,7 @@ P:NPC {
     },
     rokhan = {
       lines = {
-        { id = "r_default", text = "Harpies in da Barrens, mon, nasty ones. My friend Rokhan went with dat crazy mok'nathal Rexxar to kill da older sister, back in da day. Ah, to be young like you again." },
+        { id = "r_default", text = "Harpies in da Barrens, mon, nasty ones. My friend Rokhan went with dat crazy Mok'Nathal Rexxar to kill da older sister, back in da day. Ah, to be young like you again." },
       },
       choices = {
         { text = "Rexxar? The Champion of the Horde?", next = "BACK", fx = { trait = { curious = 1 } } },
@@ -1715,7 +1715,7 @@ P:NPC {
     xcl_mara = {
       big = true,
       lines = {
-        { id = "xcl_mara_default", text = "Then the earth to the south may begin, very slowly, to forgive us all. I sent Marandis and her sisters down from this peak to watch over Maraudon, and I have spent every season since listening for the day they would stop sending bad news, and that day may have come." },
+        { id = "xcl_mara_default", text = "Then the earth to the south may begin, very slowly, to forgive us all. I sent Marandis and his sisters down from this peak to watch over Maraudon, and I have spent every season since listening for the day they would stop sending bad news, and that day may have come." },
       },
       choices = {
         { text = "Let the earth heal in its own time. I only cleared the way.", next = "BACK", reply = "Then you've done a great thing, little one, and the earth will heal in its own time. Marandis would have thanked you.", fx = { affinity = 1, align = { light = 1 } } },

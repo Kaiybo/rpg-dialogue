@@ -405,7 +405,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back again! Sit yerself down, and don't lean on that crate, because it's the last one I've got." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were ye? The Bloodsail took two more crates while ye were off, so ye picked a fine time to come home." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh? Aye, well, the Bloodsail steal from us both, so I'll call it a truce if you will." },
-    { id = "g_dwarf", when = { race = "Dwarf" }, text = "A son of Khaz Modan, in this sweatbox! Come here and let me hear a proper accent before I forget what one sounds like." },
+    { id = "g_dwarf", when = { race = "Dwarf" }, text = "A {g:son|daughter} of Khaz Modan, in this sweatbox! Come here and let me hear a proper accent before I forget what one sounds like." },
   },
 
   notice = {
@@ -519,7 +519,7 @@ P:NPC {
       lines = { { id = "ths_default", text = "There's always a spy in the Bay, friend, because the Bloodsail keep a man in every tavern on this coast. I've my suspicions about a few of the faces in here, but I'll keep them to myself until I've proof, since a wrong accusation in this town gets ye thrown in the bay." } },
       choices = {
         { text = "Find him and hand him to the Bruisers.", next = "BACK", reply = "That's the honest way, and the Bruisers would thank ye for it. I'll not name names till I'm sure, mind, because a wrong guess ends in the harbour.", fx = { align = { order = 1 }, learn = { "bloodsail" } } },
-        { text = "Find him and feed him lies instead.", next = "BACK", reply = "Ha! Now there's a dwarf's trick if ever I heard one, and ye're not even a dwarf. Lies cost nothing to feed a spy, and they spoil the whole Bloodsail table.", fx = { align = { order = -1 }, learn = { "bloodsail" } } },
+        { text = "Find him and feed him lies instead.", next = "BACK", reply = "Ha! Now there's a sly trick if ever I heard one, and I wish I'd thought of it first. Lies cost nothing to feed a spy, and they spoil the whole Bloodsail table.", fx = { align = { order = -1 }, learn = { "bloodsail" } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -917,7 +917,7 @@ P:NPC {
       lines = { { id = "xpala_default", text = "It is, and I've never said otherwise. But the Bloodsail would burn this town to the waterline if the Blackwater didn't stop them, and the Blackwater fight a little better with my oil on their blades." } },
       choices = {
         { text = "Some trades can't be justified, whatever the cause.", next = "BACK", reply = "Some can't, and I'm not saying mine can. I'm saying the Bloodsail would burn this town, and I'd rather it was them who drank the poison.", fx = { align = { light = 1 } } },
-        { text = "If it keeps the Bay safe, I can live with it.", next = "BACK", reply = "That's the trade I made with myself too, paladin. You'd be surprised how many of your kind reach the same answer with their eyes closed.", fx = { align = { light = -1 } } },
+        { text = "If it keeps the Bay safe, I can live with it.", next = "BACK", reply = "That's the trade I made with myself too, {class}. You'd be surprised how many of your kind reach the same answer with their eyes closed.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

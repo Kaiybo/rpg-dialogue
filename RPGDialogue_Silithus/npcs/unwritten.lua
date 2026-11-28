@@ -108,7 +108,7 @@ P:NPC {
     y_why = {
       lines = {
         { id = "y_why_d", text = "Gnomeregan, if you must know. When the city fell I lost every record I had ever kept, forty years of them. I joined the Brigade because a quartermaster's ledger is the one place I can still put things in order." },
-        { id = "y_why_gn", when = { race = "Gnome" }, text = "Gnomeregan, of course, as for you. Forty years of records lost under the trogg. A quartermaster's ledger is the one place I can still keep things in proper order." },
+        { id = "y_why_gn", when = { race = "Gnome" }, text = "Gnomeregan, of course, same as you. Forty years of records lost under the troggs. A quartermaster's ledger is the one place I can still keep things in proper order." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -2198,7 +2198,7 @@ P:NPC {
     y_after = {
       lines = {
         { id = "y_after_d", text = "Go to Astranaar and plant a tree for my mother, beside the moonwell. She never came home from these sands, and I'd like something green to mark her. Then I'll sleep for a month." },
-        { id = "y_after_ne", when = { race = "NightElf" }, text = "Go to Astranaar and plant a tree for my mother by the moonwell, sister. You know our way with the dead. Then I'll sleep for a month." },
+        { id = "y_after_ne", when = { race = "NightElf" }, text = "Go to Astranaar and plant a tree for my mother by the moonwell, {g:brother|sister}. You know our way with the dead. Then I'll sleep for a month." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -2347,6 +2347,6 @@ P:NPC {
     thorium_brotherhood = { { id = "y_tp_tb", text = "The Thorium Brotherhood make fine lenses, whatever else folk say of them." } },
     stonefire_tavern = { { id = "y_tp_st", text = "The Stonefire Tavern in Ironforge. First round's on me when we're both home." } },
    
-    _none = { { id = "tp_none", text = "Ask the sergeant, lad." } },
+    _none = { { id = "tp_none", text = "Ask the sergeant, {g:lad|lass}." } },
   },
 }

@@ -324,7 +324,7 @@ P:NPC {
     op_arcane = {
       lines = {
         { id = "opa_q", text = "That's the question I ask myself every time Latronicus brings me another relic, and I'd like an outsider's answer for once. What do you think of arcane magic?" },
-        { id = "opa_q_mage", when = { class = "MAGE" }, text = "You're a mage, so you'll have weighed this longer than I have. I would hear what you think of the arcane, now that you've seen what it did to the highborne." },
+        { id = "opa_q_mage", when = { class = "MAGE" }, text = "You're a mage, so you'll have weighed this longer than I have. I would hear what you think of the arcane, now that you've seen what it did to the Highborne." },
       },
       choices = {
         { text = "It's a tool, Vestia. In careful hands it does great good.", next = "op_arcane_r1", fx = { align = { order = 1 }, opinion = { arcane_magic = "useful" } } },
@@ -417,14 +417,14 @@ P:NPC {
       },
     },
     study = {
-      lines = { { id = "s_default", text = "Whatever comes to hand, which out here means the ruins of Solarsal and the sea's leavings. The highborne built along this coast long ago, and the naga are digging up what's left of it." } },
+      lines = { { id = "s_default", text = "Whatever comes to hand, which out here means the ruins of Solarsal and the sea's leavings. The Highborne built along this coast long ago, and the naga are digging up what's left of it." } },
       choices = {
-        { text = "The highborne? Isn't that dangerous ground?", next = "study_high" },
+        { text = "The Highborne? Isn't that dangerous ground?", next = "study_high" },
         { text = "Something else.", next = "BACK" },
       },
     },
     study_high = {
-      lines = { { id = "sh_default", text = "It is, and I study it the way one studies a disease, carefully and without falling in love with it. The highborne's magic nearly ended our people once, and remembering that is half of why I read." } },
+      lines = { { id = "sh_default", text = "It is, and I study it the way one studies a disease, carefully and without falling in love with it. The Highborne's magic nearly ended our people once, and remembering that is half of why I read." } },
       choices = {
         { text = "What do you think of the arcane yourself?", next = "op_arcane" },
         { text = "A wise way to put it.", next = "BACK", fx = { affinity = 1 } },

@@ -147,7 +147,7 @@ P:NPC {
   topics = {
     night_watch = { { id = "tp_xnight_watch", text = "Darkshire's only real defence. We're thin, we're tired and we're still here." } },
     raven_hill = { { id = "tp_xraven_hill", text = "West of here. Don't go, and if you go, come back past me so I can mark the book." } },
-    background = { { id = "tp_bg", text = "I've served the Watch eleven years. Ten of them at this crossroads, and the first one I'd rather forget." } },
+    background = { { id = "tp_bg", text = "I've served the Watch thirteen years. Twelve of them at this crossroads, and the first one I'd rather forget." } },
     _none = { { id = "tp_none", text = "No idea. Ask in Darkshire, they've more time to think than I do." } },
   },
 }
@@ -465,7 +465,7 @@ P:NPC {
       },
       choices = {
         { text = "If you won't go to the grove, say so plainly.", next = "BACK", reply = "I say it every day, {class}, loud enough for the Commander to hear. I'm not ashamed of turning back, only of lying about it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Tell the Commander you patrolled the grove; who's going to check?", next = "BACK", reply = "The dragons, maybe, and I'd rather not meet the ones who'd tell him. No, I'll go as far as I go and say exactly where that is.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Tell the Commander you patrolled the grove; nobody's going to check.", next = "BACK", reply = "The dragons, maybe, and I'd rather not meet the ones who'd tell her. No, I'll go as far as I go and say exactly where that is.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's in the Twilight Grove?", next = "grove" },
         { text = "What else walks this road?", next = "road" },
         { text = "Have you ever seen the dragons?", next = "xseen" },

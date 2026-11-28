@@ -153,7 +153,7 @@ P:NPC {
     tirion3 = {
       big = true,
       lines = {
-        { id = "t3_default", text = "Exiled, last I heard, living alone somewhere in the plaguelands his kingdom became. I call him my brother, and I mean it as I mean nothing else, and some of my people will never forgive me for that." },
+        { id = "t3_default", text = "Exiled, last I heard, living alone somewhere in the Plaguelands his kingdom became. I call him my brother, and I mean it as I mean nothing else, and some of my people will never forgive me for that." },
       },
       choices = {
         { text = "Honor doesn't care what race it's born in.", next = "BACK", reply = "It doesn't, and Tirion proved it to me. I'm glad to hear a young orc say so.", fx = { affinity = 2, align = { honor = 1 } } },
@@ -306,7 +306,7 @@ P:NPC {
   confides = {
     { id = "cnf_1", text = "Blackrock grunts mark their patrol routes with scratched sigils at shoulder height, and anyone who knows the signs can read where the next sentry stands." },
     { id = "cnf_2", text = "The Warchief's guards in this hold change watch an hour before dawn, and that is when the bold ones bring Thrall their quiet business." },
-    { id = "cnf_3", text = "Tirion Fordring lives near Hearthglen in the Western Plaguelands, by the water at the edge of the woods, and he will speak with an orc who comes in peace." },
+    { id = "cnf_3", text = "Tirion Fordring lives in a hut by the water in the Eastern Plaguelands, at the edge of the woods, and he will speak with an orc who comes in peace." },
   },
   blurts = {
     { id = "bl1", text = "Rend keeps his throne in the upper halls of Blackrock Spire, behind his arena and his dragons. He calls himself Warchief because he could never bear that Thrall carries the name." },

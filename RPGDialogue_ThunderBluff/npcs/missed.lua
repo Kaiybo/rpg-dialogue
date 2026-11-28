@@ -107,7 +107,7 @@ P:NPC {
         { id = "xs1", text = "So the old ones said when the city was new, and then they found they liked Orgrimmar's iron and Undercity's cloth. A herd that only grazes one field grows thin, my friend." },
       },
       choices = {
-        { text = "Trade makes the tribes strong. You're right.", next = "BACK", reply = "Ha! Stamp for you, friend. Gullem will be pleased.", fx = { align = { order = -1 } } },
+        { text = "Trade makes the tribes strong. You're right.", next = "BACK", reply = "Ha! Sold, to you, friend. Gullem will be pleased.", fx = { align = { order = -1 } } },
         { text = "The old ways fed us long before markets.", next = "BACK", reply = "They did, and I honour them, though I still like the auctions.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -131,7 +131,7 @@ P:NPC {
   },
   topics = {
     earth_mother = { { id = "tp_em", text = "The Earth Mother gave me a big voice, and I use it for bidding. I hope she finds that funny." } },
-    background = { { id = "tp_bg", text = "I grew up on the long walk and never saw a shop until I was grown, so perhaps that is why I like them so much." } },
+    background = { { id = "tp_bg", text = "I was born just after the long walk ended, and the Bloodhoof market was the first shop I ever saw, so perhaps that is why I like them so much." } },
     _none = { { id = "tp_none", text = "I have never seen one come across the floor, {class}, though I would dearly like to." } },
   },
 }

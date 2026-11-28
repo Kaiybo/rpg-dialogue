@@ -408,7 +408,7 @@ P:NPC {
       },
       choices = {
         { text = "The troggs on that ridge should be hunted by proper orders.", next = "BACK", reply = "Aye, an' if the orders came faster, there'd be fewer o' them watchin' us right now.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "I'll hunt troggs when I please, not when a captain says.", next = "BACK", reply = "Then ye'll hunt them alone, an' troggs like nothin' better than a dwarf on his own.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "I'll hunt troggs when I please, not when a captain says.", next = "BACK", reply = "Then ye'll hunt them alone, an' troggs like nothin' better than a hunter on their own.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Why won't anyone listen to you?", next = "yfaz_listen" },
         { text = "Could a dwarf like me help you watch?", next = "yfaz_dwarf", when = { race = "Dwarf" } },
         { text = "What happened at the quarry?", next = "yfaz_quarry" },
@@ -1173,7 +1173,7 @@ P:NPC {
       },
       choices = {
         { text = "Keeping the town's rules is how we keep the children safe.", next = "BACK", reply = "That's it exactly. Every rule I enforce, I'm thinkin' o' the green door while I do it.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Children should run free, rules or no rules.", next = "BACK", reply = "Free tae run under a ram's hooves, ye mean? Ye've never been a father, I can tell.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Children should run free, rules or no rules.", next = "BACK", reply = "Free tae run under a ram's hooves, ye mean? Ye've never been a {g:father|mother}, I can tell.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What do you miss about masonry?", next = "yrog_mason" },
         { text = "My kin are still on the road from Gnomeregan.", next = "yrog_gnome", when = { race = "Gnome" } },
         { text = "Tell me about your eldest.", next = "yrog_ladle" },
@@ -1635,7 +1635,7 @@ P:NPC {
     },
     ywua_lina = {
       lines = {
-        { id = "yywua_lina_d", text = "Lina Hearthstove, Vidra's sister, an' the kindest hand wi' a ram I've ever seen. She knows every beast in her stable by name an' temper, an' she'd sooner lose a customer than sell a ram tae a bad rider." },
+        { id = "yywua_lina_d", text = "Lina Hearthstove, Vidra's aunt, an' the kindest hand wi' a ram I've ever seen. She knows every beast in her stable by name an' temper, an' she'd sooner lose a customer than sell a ram tae a bad rider." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -2018,7 +2018,7 @@ P:NPC {
       },
       choices = {
         { text = "You should tell her. She deserves the truth.", next = "BACK", reply = "Ye're right, an' I know it. I'll tell her tonight, over supper, an' bear the shoutin'.", fx = { align = { honor = 1 } } },
-        { text = "Keep it quiet. Why frighten her for nothing?", next = "BACK", reply = "Aye, that's what I thought. Still, it sits heavy on me when I walk in the door.", fx = { align = { honor = -1 } } },
+        { text = "Keep it quiet. There's no sense frightening her for nothing.", next = "BACK", reply = "Aye, that's what I thought. Still, it sits heavy on me when I walk in the door.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

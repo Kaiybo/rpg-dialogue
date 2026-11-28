@@ -449,7 +449,7 @@ P:NPC {
         { text = "What do you think of the orcs here?", next = "xorcs" },
         { text = "Have you killed many raiders?", next = "xraiders" },
         { text = "Tell me about Zalazane.", next = "xzala", when = { race = "Troll" } },
-        { text = "What do you do on the quiet nights, mon?", next = "w5_quiet" },
+        { text = "What do you do on the quiet nights?", next = "w5_quiet" },
         { text = "Stay sharp.", next = "END" },
       },
     },
@@ -528,7 +528,7 @@ P:NPC {
         { id = "x_xzala", text = "De mad witch doctor who took de Echo Isles and made our own kin into his puppets. One day Vol'jin gonna call de Darkspear home, and on dat day I be first in de boat." },
       },
       choices = {
-        { text = "I'll be in the boat beside you.", next = "BACK", reply = "Den we row together, brudda. De loa be watchin'.", fx = { affinity = 1 } },
+        { text = "I'll be in the boat beside you.", next = "BACK", reply = "Den we row together, cousin. De loa be watchin'.", fx = { affinity = 1 } },
       },
     },
   },
@@ -633,7 +633,7 @@ P:NPC {
     },
     yhero = {
       lines = {
-        { id = "yyhero_d", text = "A grunt named Gazrog who held the Crossroads gate alone against a Kolkar charge until the others came. He died at the gate, and I cried his name so loud they heard it in Orgrimmar." },
+        { id = "yyhero_d", text = "A grunt named Torvak who held the Crossroads gate alone against a Kolkar charge until the others came. He died at the gate, and I cried his name so loud they heard it in Orgrimmar." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -662,7 +662,7 @@ P:NPC {
       },
       choices = {
         { text = "I fight for glory. Let them hear my name.", next = "BACK", reply = "Then fight well, and I will be listening.", fx = { align = { honor = -1 } } },
-        { text = "I fight for the Horde, not for my name.", next = "BACK", reply = "Then you are the kind I cry the loudest.", fx = { align = { honor = 1 } } },
+        { text = "I fight for the Horde, not for my name.", next = "BACK", reply = "Then yours is the kind of name I cry the loudest.", fx = { align = { honor = 1 } } },
       },
     },
     yhonor = {
@@ -2015,7 +2015,7 @@ P:NPC {
     },
     yhere = {
       lines = {
-        { id = "yyhere_v0", when = { race = "NightElf" }, text = "You know why, child of the Kaldorei. These plains were forest once, and our grandmothers walked them. I stand where her feet stood, and I remember." },
+        { id = "yyhere_v0", when = { race = "NightElf" }, text = "You know why, child of the Kaldorei. These plains were forest once, and our grandmothers walked them. I stand where their feet stood, and I remember." },
         { id = "yyhere_d", text = "Because the dead are not bound by kingdoms. My grandmother walked these plains before there were Barrens, when the forest reached farther south. I stand where her feet stood, and I remember her." },
       },
       choices = {
@@ -2277,7 +2277,7 @@ P:NPC {
     xlord = {
       narr = "He wipes his sooty hands on his trousers, slowly, and does not look up.",
       lines = {
-        { id = "x_xlord", text = "Aye, from Southshore, before everything went to ash and plague. I came over with the Lady's fleet and I've not looked back, mostly because I can't bear to." },
+        { id = "x_xlord", text = "Aye, from a village outside Stratholme, before everything went to ash and plague. I came over with the Lady's fleet and I've not looked back, mostly because I can't bear to." },
       },
       choices = {
         { text = "I'm sorry for what you lost.", next = "BACK", reply = "Kind of you. Now let me get back to my gun before I get maudlin.", fx = { affinity = 1 } },
@@ -2504,8 +2504,8 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Aye? Somethin' else? Be quick, the foreman's countin' shovels." } },
       choices = {
-        { text = "Diggin' is honest work.", next = "BACK", reply = "Aye, it is.", fx = { align = { honor = 1 } } },
-        { text = "Diggin' is a waste of time.", next = "BACK", reply = "Then dinnae dig.", fx = { align = { honor = -1 } } },
+        { text = "Digging is honest work.", next = "BACK", reply = "Aye, it is.", fx = { align = { honor = 1 } } },
+        { text = "Digging is a waste of time.", next = "BACK", reply = "Then dinnae dig.", fx = { align = { honor = -1 } } },
         { text = "What are you digging for?", next = "dig" },
         { text = "The tauren don't seem happy you're here.", next = "tauren" },
         { text = "How long have you been digging out here?", next = "xlong" },
@@ -2953,7 +2953,7 @@ P:NPC {
       choices = { { text = "Stay sharp, then.", next = "BACK" } },
     },
     rifle = {
-      lines = { { id = "r_default", text = "Made in Ironforge, and it's been with me since Dun Morogh. I call her Bessie, for my mother, who had much the same temper." } },
+      lines = { { id = "r_default", text = "Made in Ironforge, and it's been with me since Dun Morogh. I call her Bessie, for my grandmother, who had much the same temper." } },
       choices = {
         { text = "Does Bessie ever miss?", next = "miss" },
         { text = "Something else.", next = "BACK" },
@@ -3077,8 +3077,8 @@ P:NPC {
       },
       again = { { id = "h_again", text = "What else you be wantin', mon?" } },
       choices = {
-        { text = "Watching de north keeps de Horde safe.", next = "BACK", reply = "It do, mon.", fx = { align = { order = 1 } } },
-        { text = "De Alliance won't come down here.", next = "BACK", reply = "Dey already do, mon.", fx = { align = { order = -1 } } },
+        { text = "Watching the north keeps the Horde safe.", next = "BACK", reply = "It do, mon.", fx = { align = { order = 1 } } },
+        { text = "The Alliance won't come down here.", next = "BACK", reply = "Dey already do, mon.", fx = { align = { order = -1 } } },
         { text = "What comes out of Ashenvale?", next = "north" },
         { text = "How good is your aim?", next = "aim" },
         { text = "How long have you held this post?", next = "xlong" },
@@ -3587,7 +3587,7 @@ P:NPC {
         { id = "x_xmiss", text = "A bit, but he says a grunt's son must be the strong one at home. So I catch the fish and I don't cry, mostly, unless it's at night." },
       },
       choices = {
-        { text = "Strength is keeping on when you're scared. You're doing well.", next = "BACK", reply = "I will be! Fang and me both.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Strength is keeping on when you're scared. You're doing well.", next = "BACK", reply = "I am! Fang and me both.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "It's fine to cry, Erk. Warriors weep too.", next = "BACK", reply = "Really? Even big ones? Don't tell Guard Kurall I asked.", fx = { align = { honor = -1 } } },
       },
     },

@@ -12,7 +12,7 @@ P:NPC {
   notices = { "soldier", "lock_soulstone" },
 
   impression = {
-    first = "She waits for news of her husband Sully and questions every traveler.",
+    first = "She waits for news of her husband Sully and questions every traveller.",
     third = "{name} met Sara Balloo of Ironforge, whose husband Sully was posted with the soldiers watching the Thandol Span.",
   },
 
@@ -262,7 +262,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I listen tae every traveler who'll stop, so I know more about the roads than I ever wanted tae. Ask me." } },
+    knows = { { id = "tp_knows", text = "I listen tae every traveller who'll stop, so I know more about the roads than I ever wanted tae. Ask me." } },
     background = { { id = "tp_bg", text = "I'm Sully Balloo's wife, an' that's all I've been for a long while. I don't mind it." } },
     advice = { { id = "tp_ad", text = "Write tae the ones who wait for ye, even if it's only a line. Ye'll never know how much a line weighs." } },
     thandol_span = { { id = "tp_span", text = "The bridge my Sully was sent tae hold. I'd rather ye asked me about somethin' else, but I'll tell ye what I know.", next = "span" } },
@@ -515,7 +515,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll fight that way and let them bleed.", next = "BACK", reply = "Ha! Now ye're talkin' like a dwarf o' the old wars. Mind ye come home.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "I'll keep it for the end of a fight, no sooner.", next = "BACK", reply = "Kelv's been at ye, I see. Fair enough, it's a wise man's answer, even if it's dull.", fx = { align = { order = 1 } } },
+        { text = "I'll keep it for the end of a fight, no sooner.", next = "BACK", reply = "Kelv's been at ye, I see. Fair enough, it's a wise answer, even if it's dull.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

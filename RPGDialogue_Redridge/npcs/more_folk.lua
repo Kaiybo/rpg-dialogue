@@ -456,7 +456,7 @@ P:NPC {
         { text = "You'd rather show me than tell me.", next = "show" },
         { text = "Who else is on the crew?", next = "crew" },
         { text = "Where does your stone come from?", next = "stone", when = { profession = { "Mining", "Engineering" } } },
-        { text = "Who cut that joint, Trent?", next = "e3_trent" },
+        { text = "Tell me about Trent, who cut that joint.", next = "e3_trent" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -520,7 +520,7 @@ P:NPC {
     },
     e3_trent = {
       lines = {
-        { id = "e3_trent_l0", text = "Trent, aye, the quiet one on the far scaffold with the chisel. He was a guild stonecutter in Stormwind until the guild went bad, and he came here rather than go west with the rest of them." },
+        { id = "e3_trent_l0", text = "Trent, aye, the big one on the far scaffold with the chisel. He was a guild stonecutter in Stormwind until the guild went bad, and he came here rather than go west with the rest of them." },
       },
       choices = {
         { text = "Went west? You mean to the Defias?", next = "e3_trent2" },
@@ -1326,7 +1326,7 @@ P:NPC {
         { id = "rations_1", text = "Have you eaten army rations, dear? I have. A soldier who's had a hot meal with a bit of pepper in it remembers what he's fighting for, and one who's had hard biscuit for a month remembers only the biscuit." },
       },
       choices = {
-        { text = "A good meal is worth a day's rest to a soldier.", next = "BACK", reply = "There, now. I knew you'd sense under that armour.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "A good meal is worth a day's rest to a soldier.", next = "BACK", reply = "There, now. I knew you had sense under that armour.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Comforts make soldiers soft. Let them eat biscuit.", next = "BACK", reply = "Then you can have the biscuit, and I'll keep my pepper for those who've earned it.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

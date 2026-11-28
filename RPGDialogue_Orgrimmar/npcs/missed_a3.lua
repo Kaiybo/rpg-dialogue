@@ -155,7 +155,7 @@ P:NPC {
   start = "hello",
   nodes = {
     mg_asoran = {
-      lines = { { id = "mg_asoran_l", text = "It does, and I have told him so, and he has never once offered me a loaf for the compliment. We share a roof because the rent in the Valley of Strength is high, and because a customer who forgets his reagents usually forgets his supper too." } },
+      lines = { { id = "mg_asoran_l", text = "It does, and I have told him so, and he has never once offered me a loaf for the compliment. We share a roof because the rent in the Drag is high, and because a customer who forgets his reagents usually forgets his supper too." } },
       choices = {
         { text = "So you send each other customers.", next = "mg_asoran2" },
         { text = "An odd pair, a baker and a powder-seller.", next = "mg_asoran2" },
@@ -571,7 +571,7 @@ P:NPC {
       choices = { { text = "You'll get there, Jhag.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
     },
     jh_kithas = {
-      lines = { { id = "jh_kithas_l", text = "He does, because every rune I botch means a rod he has to sell again. Kithas pretends to mind, but I think he likes it, since he makes his coin twice off my mistakes." } },
+      lines = { { id = "jh_kithas_l", text = "She does, because every rune I botch means a rod she has to sell again. Kithas pretends to mind, but I think she likes it, since she makes her coin twice off my mistakes." } },
       choices = {
         { text = "Do you botch many runes?", next = "jh_kithas2" },
         { text = "A shopkeeper who profits from failure.", next = "jh_kithas2" },

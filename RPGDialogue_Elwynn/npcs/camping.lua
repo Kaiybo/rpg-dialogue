@@ -55,7 +55,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Once, by Stone Cairn Lake, and I woke with a wolf sniffing my boots, so I've kept a fire ever since. I expect your people never needed one, but a man needs his comforts, and the wolf did leave eventually, with one of my socks." } },
       choices = {
-        { text = "A good camp has rules: a fire, a watch and a cleared ring.", next = "BACK", reply = "Proper camping rules, now there's a fellow after my own heart! I've always cleared a ring, mind, ever since that wolf.", fx = { align = { order = 1 } } },
+        { text = "A good camp has rules: a fire, a watch and a cleared ring.", next = "BACK", reply = "Proper camping rules, now there's somebody after my own heart! I've always cleared a ring, mind, ever since that wolf.", fx = { align = { order = 1 } } },
         { text = "Rules are for towns. Out here I sleep wherever I stop.", next = "BACK", reply = "That's how I lost my sock, friend, so you'll forgive me if I don't follow your example. Mind your boots.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Something else.", next = "BACK" },
       },

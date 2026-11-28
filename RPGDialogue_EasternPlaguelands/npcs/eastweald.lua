@@ -298,7 +298,7 @@ P:NPC {
       lines = {
         { id = "xf_default", text = "I defended an orc when my own people called him a monster, and I've had a long time by this river to wonder where mercy ought to end. You came here to talk with an old man instead of raising a hand to him, so I'll judge you by that, as I'd judge anyone." },
         { id = "xf_knight", when = { origin = "forsaken_risen_knight" }, text = "You were a knight once, before the plague; I can see it in the way you stand, even now. I may well have known your name, and I'm sorry that I can't recall it." },
-        { id = "xf_paladin", when = { race = "Scourge", class = "PALADIN" }, text = "The Light answers you, and you a dead man. I'd have called that impossible once, but I've been wrong about a great many things, so tell me, child: does it burn?" },
+        { id = "xf_paladin", when = { race = "Scourge", class = "PALADIN" }, text = "The Light answers you, and you a dead {g:man|woman}. I'd have called that impossible once, but I've been wrong about a great many things, so tell me, child: does it burn?" },
       },
       choices = {
         { text = "It burns. I carry it anyway.", next = "BACK", when = { class = "PALADIN" }, fx = { affinity = 3, trait = { brave = 1 } } },
@@ -387,7 +387,7 @@ P:NPC {
     friendship = {
       { id = "fr_1", text = "I count you a friend, and I've not had many since the trial. You've brought an old man more comfort than you know." },
       { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "After everything you've done for me? You're the truest friend I've had since Eitrigg, and I don't say that lightly, for he was the truest friend I ever had." },
-      { id = "fr_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "We walk the same Light, you and I, and you carry it with mercy. That makes you my friend, and more than that, my brother in the faith." },
+      { id = "fr_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "We walk the same Light, you and I, and you carry it with mercy. That makes you my friend, and more than that, my {g:brother|sister} in the faith." },
     },
     never_told = {
       { id = "nt_1", text = "On the day of my trial, I looked for Taelan in the crowd, and he wasn't there. I've told myself ever since that his mother kept him home, but I've never known for certain." },

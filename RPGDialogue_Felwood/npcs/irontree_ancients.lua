@@ -41,7 +41,7 @@ P:NPC {
       choices = {
         { text = "The truth, even if they hate me for it.", next = "kind_truth",
           fx = { thread = { id = "hun_rhokdelar", state = "resolved" }, align = { honor = 1 }, affinity = 1 },
-          journal = { first = "I told Vartrus I'd tell Winterspring the truth about its kindly strangers.", third = "{name} told Vartrus the Ancient that {name} would tell Winterspring the truth." } },
+          journal = { first = "I told Vartrus I'd tell Winterspring the truth about its kindly strangers.", third = "{name} promised Vartrus the Ancient to tell Winterspring the truth." } },
         { text = "Nothing. Let them keep their kind neighbour.", next = "kind_silence",
           fx = { thread = { id = "hun_rhokdelar", state = "soured" }, align = { honor = -1 } },
           journal = { first = "I told Vartrus I'd let Winterspring keep its kind memories.", third = "{name} told Vartrus the Ancient that Winterspring could keep its kind memories." } },

@@ -247,7 +247,7 @@ P:NPC {
       lines = { { id = "re_default", text = "Rend saw what Thrall never will, that a warchief who begs for peace is only a slave with a larger cage. I offered him a mountain and a title, and he accepted both before I finished asking." } },
       choices = {
         { text = "He's a puppet, and he'll die like one.", next = "BACK", reply = "Every servant dies eventually. The clever ones are useful first, and Rend has been very useful.", fx = { align = { light = 1 } } },
-        { text = "Thrall's peace is weakness. Rend saw that.", next = "BACK", reply = "Careful, little orc, or I may offer you a title of your own.", fx = { align = { light = -1 } } },
+        { text = "Thrall's peace is weakness. Rend saw that.", next = "BACK", reply = "Careful, little one, or I may offer you a title of your own.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

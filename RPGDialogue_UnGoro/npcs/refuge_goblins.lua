@@ -32,7 +32,7 @@ P:NPC {
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
       text = "An engineer! Oh, by my last copper, finally somebody who knows a rotor from a rolling pin. Don't look too close at my welds, though; I was in a hurry and the welds know it." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
-      text = "A gnome, huh? No offense, sweetheart, but if you so much as breathe on my flyer it'll probably grow a second propeller and explode. I've heard about you people." },
+      text = "A gnome, huh? No offense, pal, but if you so much as breathe on my flyer it'll probably grow a second propeller and explode. I've heard about you people." },
     { id = "n_high", cat = "level", when = { minLevel = 58 },
       text = "Whoa, look at you, all scarred up and confident. A pterrordax would take one look at you and fly the other way, and frankly I'd pay to see it." },
   },
@@ -192,7 +192,7 @@ P:NPC {
     },
     walk = {
       lines = {
-        { id = "w_default", text = "Walk, he says! Past the devilsaurs and the stegodons and the raptors and the big angry rock fellas at the volcano? The ramp to Tanaris is a long way off, friend, and I'd make it maybe halfway, which is the worst way to make it." },
+        { id = "w_default", text = "Walk, {g:he|she} says! Past the devilsaurs and the stegodons and the raptors and the big angry rock fellas at the volcano? The ramp to Tanaris is a long way off, friend, and I'd make it maybe halfway, which is the worst way to make it." },
       },
       choices = {
         { text = "I could escort you.", next = "escort" },
@@ -377,7 +377,7 @@ P:NPC {
       },
     },
     ramp = {
-      lines = { { id = "rp_default", text = "Up the ramp to the north, pal, on the back of a kodo with a nervous driver, and then across the Shimmering Flats to Gadgetzan. Every crate pays three tolls: the driver, the dinosaurs, and me, and only one of those three gives receipts." } },
+      lines = { { id = "rp_default", text = "Up the ramp to the north, pal, on the back of a kodo with a nervous driver, and then across the Tanaris dunes to Gadgetzan. Every crate pays three tolls: the driver, the dinosaurs, and me, and only one of those three gives receipts." } },
       choices = {
         { text = "The dinosaurs take a toll?", next = "ramp2" },
         { text = "And you give receipts? I doubt it.", next = "ramp2" },
@@ -397,7 +397,7 @@ P:NPC {
       },
     },
     williden2 = {
-      lines = { { id = "wd2_default", text = "Feel bad? Listen, listen, the Expedition eats because of me, the rope holds because of me, and the eggheads get their crystals because I know a fella. If somebody wants to tell him, go ahead, and then you go find rope in a crater full of raptors." } },
+      lines = { { id = "wd2_default", text = "Listen, listen, the Expedition eats because of me, the rope holds because of me, and the eggheads get their crystals because I know a fella. If somebody wants to tell him, go ahead, and then you go find rope in a crater full of raptors." } },
       choices = {
         { text = "I'm a rogue. I can see why you two get along.", next = "BACK", reply = "Ha! Takes one to know one, pal. Don't go pickin' my pockets, I already picked 'em myself.", when = { class = "ROGUE" } },
         { text = "Something else, Quixxil.", next = "BACK" },
@@ -438,7 +438,7 @@ P:NPC {
     { id = "n_warrior", cat = "class", when = { class = { "WARRIOR", "PALADIN" } },
       text = "Now there's a customer who knows the value of a heavy blade. You'll want two-handed, I'm guessing, because devilsaurs don't care about your shield." },
     { id = "n_mage", cat = "class", when = { class = { "MAGE", "WARLOCK", "PRIEST" } },
-      text = "A spellcaster, huh? I've got a staff or two, but between you and me, sweetheart, a fireball doesn't stop a stegodon like a mace does." },
+      text = "A spellcaster, huh? I've got a staff or two, but between you and me, pal, a fireball doesn't stop a stegodon like a mace does." },
   },
 
   start = "hello",
@@ -479,7 +479,7 @@ P:NPC {
     },
 
     w9_worst2 = {
-      lines = { { id = "w9_worst2_d", text = "Drop the price? On a quality spear? Friend, I'd sooner drop the spear on my foot. No, I wait, and sooner or later somebody comes back from the jungle missin' a chunk of shoulder, and that's the fella who buys a spear." } },
+      lines = { { id = "w9_worst2_d", text = "Sell axes, or drop the price on a quality spear? Friend, I'd sooner drop the spear on my foot. No, I wait, and sooner or later somebody comes back from the jungle missin' a chunk of shoulder, and that's the fella who buys a spear." } },
       choices = {
         { text = "That's dark, Gibbert.", next = "BACK", reply = "That's retail, pal. Same thing, mostly." },
         { text = "Something else.", next = "BACK" },

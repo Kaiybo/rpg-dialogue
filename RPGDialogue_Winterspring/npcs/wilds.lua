@@ -8,7 +8,7 @@ P:NPC {
   bible = "bibles/winterspring.md", role = "questgiver", tier = "quest",
   communities = { "frostsaber_rock" }, temper = { "reserved" }, values = { "patient", "proud" },
   impression = {
-    first = "She expects a rider to earn a frostsaber with seasons of work.",
+    first = "He expects a rider to earn a frostsaber with seasons of work.",
     third = "{name} met Rivern Frostwind of the Wintersaber Trainers in Winterspring.",
   },
 
@@ -1141,7 +1141,7 @@ P:NPC {
       choices = {
         { text = "No. Whatever it offered, no.", next = "BACK", reply = "Then say it every morning, out loud, and hope your voice doesn't change. I wish someone had made me practise.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd take it and turn it against them.", next = "BACK", reply = "That was my plan too, mortal, almost word for word. Look at me closely before you go, and remember the horns.", fx = { align = { light = -1 } } },
-        { text = "I'd rather not answer that.", next = "BACK", reply = "A wise silence, and a worrying one. Lorax will think about it for you." },
+        { text = "I'd rather not answer that.", next = "BACK", reply = "A wise silence, and a worrying one. I will think about it for you." },
       },
     },
     sorcerer = {

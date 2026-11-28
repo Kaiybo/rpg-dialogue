@@ -492,7 +492,7 @@ P:NPC {
       },
       choices = {
         { text = "That day will come. Keep hoping.", next = "BACK", reply = "I'll try, for the King's sake an' Merrin's. Bless ye for sayin' it.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "It won't. Fight for what's yours instead.", next = "BACK", reply = "Maybe ye're right, but I'm a miner, no' a soldier. I'll fight for Merrin, though, if it comes tae it.", fx = { align = { light = -1 } } },
+        { text = "It won't. Fight for what's yours instead.", next = "BACK", reply = "Maybe ye're right, but I'm a weaver, no' a soldier. I'll fight for Merrin, though, if it comes tae it.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -544,7 +544,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "He said he saw orcs in the internment camps who'd been shamans once, broken and quiet, and that he felt sorry for them, an unpopular thing tae say in Menethil. Then he went west with Lady Proudmoore. I like to think he'd be glad to see a dwarf take up the old ways and use them well." } },
+      lines = { { id = "xdsham_default", text = "He said he saw orcs in the internment camps who'd been shamans once, broken and quiet, and that he felt sorry for them, an unpopular thing to say in Menethil. Then he went west with Lady Proudmoore. I like to think he'd be glad to see a dwarf take up the old ways and use them well." } },
       choices = {
         { text = "Your brother was right. Pity is no weakness.", next = "BACK", reply = "That's what he said, word for word, and the whole tavern went quiet. I'm glad someone else sees it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Pity for orcs? They earned those camps.", next = "BACK", reply = "That's what the tavern said, too, and they nearly threw him out for it. I don't know who was right, honestly.", fx = { align = { light = -1 } } },
@@ -566,7 +566,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "We'd a pickpocket working the tables one winter, and James caught him by the collar and then gave him a job washing mugs. He was the best pot-boy we ever had, and he went west with James, so I suppose I lost two of them that day." } },
       choices = {
-        { text = "Your brother did right. Most thieves only need a chance.", next = "BACK", reply = "That's what James always said, and he was usually right. That pot-boy has his own tavern in Southshore now, if you can believe it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Your brother did right. Most thieves only need a chance.", next = "BACK", reply = "That's what James always said, and he was usually right. That pot-boy keeps his own tavern across the sea now, if you can believe it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A thief belongs in a cell, not a kitchen.", next = "BACK", reply = "A cell, maybe, but a cell never taught anyone to wash a mug. James's way worked, and I'll stand by it.", fx = { align = { order = 1 } } },
         { text = "Something else, Vincent.", next = "BACK" },
       },
@@ -755,7 +755,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "In Theramore, certainly, for Lady Proudmoore welcomes anyone useful. In the rest of it, that depends on who's holding the spear. The tauren are said to revere the earth as much as any dwarf, and the night elves have their druids, so you'd have plenty to talk about, if nobody shot you first." } },
       choices = {
-        { text = "I'd go as a guest, and earn my welcome.", next = "BACK", reply = "A guest who earns his welcome is the best kind, friend, and Theramore will love you for it. The tauren, too, I'd wager.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd go as a guest, and earn my welcome.", next = "BACK", reply = "A guest who earns a welcome is the best kind, friend, and Theramore will love you for it. The tauren, too, I'd wager.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd go where the earth leads, welcome or not.", next = "BACK", reply = "Bold talk! The earth may lead you, friend, but the spears won't care where it's leading. Mind your step over there.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1124,7 +1124,7 @@ P:NPC {
       },
     },
     xhunter = {
-      lines = { { id = "xhu_default", text = "Sniff it out? Those oozes smell like a privy in summer, so I'd not wish that on any beast, but I'll thank you for the thought. Just bring the bag back unopened, and don't let {pet} chew on it." } },
+      lines = { { id = "xhu_default", text = "Sniff it out? Those oozes smell like a privy in summer, so I'd no' wish that on any beast, but I'll thank ye for the thought. Just bring the bag back unopened, an' dinnae let {pet} chew on it." } },
       choices = {
         { text = "Unopened. I promise.", next = "BACK", reply = "Promise, is it? Then I'll trust ye, an' I'll have the kettle on when ye come back.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "No promises about the opening.", next = "BACK", reply = "No promises? Then I'll be countin' what's in it when ye bring it back, mind.", fx = { affinity = -1, align = { honor = -1 } } },
@@ -1473,7 +1473,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Ah, a dark one! I've a song about a sorcerer and his horned little servant, though nothing rhymes with servant but fervent, so it's mostly about a very keen goat." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! I've a song about Wildhammer shamans calling storms over the Hinterlands, but none about a Bronzebeard. Give me a week and I'll write one." },
         { id = "dd_halyndor", when = { questDone = TODO_QUEST("Lifting the Curse") },
-          text = "I'm writing a song about the Wave Mistress and her drowned captain, and you're in the third verse, if Fitzsimmons tells it true. I've still not found a rhyme for Halyndor." },
+          text = "I'm writing a song about the Intrepid and her drowned captain, and you're in the third verse, if Fitzsimmons tells it true. I've still not found a rhyme for Halyndor." },
       },
       again = {
         { id = "h_again", text = "Another question? I've a song for most things, and a joke for the rest." },
@@ -1685,7 +1685,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "My father's stock rode with the Alliance in the last war, and a few came back with scars and better manners than their riders. I breed for nerve now, because a horse that bolts at an orc's shout is worse than no horse at all." } },
       choices = {
-        { text = "Nerve comes from training. Discipline makes the warhorse.", next = "BACK", reply = "Training, aye, and discipline, and a rider who doesn't flinch. You've the makings of a cavalryman.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Nerve comes from training. Discipline makes the warhorse.", next = "BACK", reply = "Training, aye, and discipline, and a rider who doesn't flinch. You've the makings of a cavalry rider.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Nerve comes from spirit. Let them run a little wild.", next = "BACK", reply = "A little wild, eh? You'd be surprised how many of the best warhorses had a wild streak. Maybe you're right.", fx = { align = { order = -1 } } },
         { text = "Something else, Unger.", next = "BACK" },
       },

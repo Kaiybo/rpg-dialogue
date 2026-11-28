@@ -913,7 +913,7 @@ P:NPC {
     },
     druid_gw = {
       lines = {
-        { id = "dgw_default", text = "Then you've seen more of them than I have, for I can only kneel at the tideline. Did the water feel wrong out there, sister of the Circle, or brother? I have wondered whether it is the sea that's sick, or only what dies in it." },
+        { id = "dgw_default", text = "Then you've seen more of them than I have, for I can only kneel at the tideline. Did the water feel wrong out there, {g:brother|sister} of the Circle? I have wondered whether it is the sea that's sick, or only what dies in it." },
       },
       choices = {
         { text = "The water felt wrong, like the moss inland.", next = "BACK", fx = { affinity = 2, learn = { "fel_moss" } } },
@@ -1271,7 +1271,7 @@ P:NPC {
       },
       choices = {
         { text = "It was a fair bargain, and I'd make it again.", next = "BACK", reply = "It was, and I would make it again, though my sisters still grumble. The beach is safer for it.", fx = { align = { order = -1 } } },
-        { text = "I should have been caught. You did Auberdine no favors.", next = "BACK", reply = "Perhaps I should have been, and perhaps I will be yet. But Auberdine is still standing.", fx = { align = { order = 1 } } },
+        { text = "I should have been caught. You did Auberdine no favors.", next = "BACK", reply = "Perhaps you should have been, and perhaps I will answer for it yet. But Auberdine is still standing.", fx = { align = { order = 1 } } },
         { text = "Something else, Sentinel.", next = "BACK" },
       },
     },
@@ -1324,7 +1324,7 @@ P:NPC {
     },
     background = { { id = "tp_bg", text = "I am a Sentinel, and I report to Auberdine's council. That's all the story a Sentinel needs." } },
     advice = { { id = "tp_ad", text = "Never turn your back on the water along this coast, because the murlocs are counting on you doing it." } },
-    blackfathom = { { id = "tp_blackfathom", text = "Blackfathom is the cult's nest, and the nagas guard it for them. A Sentinel doesn't go in alone, and neither should you." } },
+    blackfathom = { { id = "tp_blackfathom", text = "Blackfathom is the cult's nest, and the naga guard it for them. A Sentinel doesn't go in alone, and neither should you." } },
     thrall = { { id = "tp_thrall", text = "The Horde's warchief is a long way from Auberdine, but his Warsong aren't far from Ashenvale. I watch the south road for any of them." } },
     theramore = { { id = "tp_theramore", text = "Theramore's ships carry Alliance soldiers, and they're welcome at our docks. I count them on and off, all the same." } },
     forsaken = { { id = "tp_forsaken", text = "Undead from the human lands, claiming to be free. If one comes to Auberdine, it'll find a Sentinel with an arrow nocked before it finds the inn." } },

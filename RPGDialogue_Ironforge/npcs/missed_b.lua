@@ -39,7 +39,7 @@ P:NPC {
     },
     w2_full_lost = {
       lines = {
-        { id = "w2_full_lost_l0", text = "My first apprentice years. Every mistake I ever made, with the date. Trixie says it's a mercy they're gone, but I'd give a great deal to know exactly how wrong I used to be. You can't measure progress without the starting point." },
+        { id = "w2_full_lost_l0", text = "My first apprentice days. Every mistake I ever made, with the date. Trixie says it's a mercy they're gone, but I'd give a great deal to know exactly how wrong I used to be. You can't measure progress without the starting point." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -216,7 +216,7 @@ P:NPC {
     },
     escape = {
       narr = "For a moment her hands stop moving on the bench.",
-      lines = { { id = "xescape_default", text = "We ran, mostly, along with everyone else when the alarms went and the troggs came up through the lower levels. Jemma had a map in her head and I had a lantern, and between us we found the Tinker Town tram before the gas did." } },
+      lines = { { id = "xescape_default", text = "We ran, mostly, along with everyone else when the alarms went and the troggs came up through the lower levels. Jemma had a map in her head and I had a lantern, and between us we found the road up to Ironforge before the gas did." } },
       choices = {
         { text = "Was it the radiation that drove you out?", next = "rad" },
         { text = "Something else.", next = "BACK" },
@@ -237,7 +237,7 @@ P:NPC {
       },
     },
     master = {
-      lines = { { id = "xmaster_default", text = "Springspindle Fizzlegear runs the shop, and she's brilliant and terrifying in about equal measure. She told me my last device had the structural integrity of a damp biscuit, and then she showed me how to fix it, which is the best kind of teacher." } },
+      lines = { { id = "xmaster_default", text = "Springspindle Fizzlegear runs the shop, and he's brilliant and terrifying in about equal measure. He told me my last device had the structural integrity of a damp biscuit, and then he showed me how to fix it, which is the best kind of teacher." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     help = {
@@ -246,7 +246,7 @@ P:NPC {
     },
   },
   topics = {
-    gnomeregan = { { id = "tp_xgnomeregan", text = "We came out through the Tinker Town tram, Jemma and I. I still dream about the alarms." } },
+    gnomeregan = { { id = "tp_xgnomeregan", text = "We came out of Gnomeregan together, Jemma and I. I still dream about the alarms." } },
     tinker_town = { { id = "tp_xtinker_town", text = "Tinker Town is home now, more or less. It smells of oil and burnt toast, and nobody minds an explosion." } },
     background = { { id = "tp_bg", text = "Jemma and I came out of Gnomeregan together, with one bag between us and most of it her notebooks." } },
     _none = { { id = "tp_none", text = "No idea! Ask Jemma, she's probably got it written down under a heading." } },

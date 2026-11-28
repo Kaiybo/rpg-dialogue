@@ -33,7 +33,7 @@ P:NPC {
       },
       choices = {
         { text = "Did your grandfather fight at Grim Batol?", next = "w2_horn2" },
-        { text = "Two of six is a fine count.", next = "BACK" },
+        { text = "A fine heirloom. Something else.", next = "BACK" },
       },
     },
     w2_horn2 = {
@@ -41,7 +41,7 @@ P:NPC {
         { id = "w2_horn2_l", text = "Aye, against the Red Dragonflight an' the orcs that rode them. He came home wi' a burn down his arm an' a story he never told the same way twice. I believe the burn, an' I keep the horn." },
       },
       choices = {
-        { text = "Two of six is a fine count.", next = "BACK" },
+        { text = "A fine heirloom. Something else.", next = "BACK" },
       },
     },
     hello = {
@@ -52,7 +52,7 @@ P:NPC {
       },
       choices = {
         { text = "Aerie Peak's rules keep the trolls out and the riders safe.", next = "BACK", reply = "Aye, they do, an' it's a rare stranger who says so tae a sentry's face.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "The Wildhammer never cared for rules, so why should I?", next = "BACK", reply = "We care for our own, stranger, an' if ye break one on my watch, ye'll learn how much.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "The Wildhammer never cared for rules, so I won't either.", next = "BACK", reply = "We care for our own, stranger, an' if ye break one on my watch, ye'll learn how much.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "How often do the trolls attack?", next = "trolls" },
         { text = "Why do Wildhammer live up here?", next = "why" },
         { text = "Your tattoos are striking.", next = "tattoos" },

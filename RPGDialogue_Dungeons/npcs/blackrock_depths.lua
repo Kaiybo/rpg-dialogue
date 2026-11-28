@@ -30,7 +30,7 @@ P:NPC {
     { id = "n_smith", cat = "craft", when = { profession = { "Blacksmithing" } },
       text = "A smith, eh? Then ye'll want what's in my ledger, and ye'll know it's worth every core of fire it costs." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "A Bronzebeard in the Guzzler. Mind yer beard, lad, because half the room would trade it for a round." },
+      text = "A Bronzebeard in the Guzzler. Mind yer beard, {g:lad|lass}, because half the room would trade it for a round." },
   },
 
   start = "hello",
@@ -444,7 +444,7 @@ P:NPC {
 
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "A brother of the Horde! Lok'tar, warrior, though I wish we met in better halls than these." },
+      text = "A {g:brother|sister} of the Horde! Lok'tar, warrior, though I wish we met in better halls than these." },
     { id = "n_ally", cat = "faction", when = { faction = "Alliance" },
       text = "Alliance, here? Then the Dark Irons have made enemies of everyone, and that, at least, pleases me." },
   },
@@ -524,10 +524,10 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     alliance = {
-      lines = { { id = "al_default", text = "Strange indeed, though I will not refuse an open door because of the hand that holds it. Tell your king that Gor'shak of the Horde pays his debts, even to humans." } },
+      lines = { { id = "al_default", text = "Strange indeed, though I will not refuse an open door because of the hand that holds it. Tell your king that Gor'shak of the Horde pays his debts, even to the Alliance." } },
       choices = {
         { text = "Our peoples have common enemies in this mountain.", next = "BACK", reply = "They do. Perhaps that is how the old wars end, one cell at a time.", fx = { align = { order = 1 } } },
-        { text = "Don't mistake this for friendship, orc.", next = "BACK", reply = "I would never, human. An honest enemy is worth more to me than a false friend.", fx = { align = { order = -1 } } },
+        { text = "Don't mistake this for friendship, orc.", next = "BACK", reply = "I would never, {class}. An honest enemy is worth more to me than a false friend.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -829,7 +829,7 @@ P:NPC {
   start = "hello",
   nodes = {
     w8_gry = {
-      lines = { { id = "w8_gry_a", text = "Thunderclaw, an' she's the best flier at Aerie Peak, whatever Falstad says about his own. She took a Dark Iron bolt for me on the slopes, an' I dinnae ken if she lived, for they dragged me off before I could see." } },
+      lines = { { id = "w8_gry_a", text = "Skyrender, an' she's the best flier at Aerie Peak, whatever Falstad says about his own. She took a Dark Iron bolt for me on the slopes, an' I dinnae ken if she lived, for they dragged me off before I could see." } },
       choices = {
         { text = "A gryphon is hard to kill.", next = "w8_gry2" },
         { text = "I'm sorry, Dughal.", next = "w8_gry2" },
