@@ -196,7 +196,7 @@ P:NPC {
       },
       choices = {
         { text = "They have a right to their anger.", next = "BACK", reply = "They do, and I will not deny it. But a right to anger is not a right to our heads.", fx = { align = { honor = 1 } } },
-        { text = "That was their war. This one is ours.", next = "BACK", reply = "Spoken like a young orc who never wore the chains. Perhaps that is a good thing.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "That was their war. This one is ours.", next = "BACK", reply = "Spoken like one who never wore the chains. Perhaps that is a good thing.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -414,7 +414,7 @@ P:NPC {
     siege_of_farholde = { { id = "tp_sf", text = "The old Horde's war, not ours. They say a human assassin killed the chieftains in one night, and the warband ran without them." } },
     sunnyglade = { { id = "tp_sg", text = "Ruins full of cultists, with a human tower still standing in the middle. Someone in Krol'dok wants that tower, and I want to know why." } },
     thrall = {
-      { id = "tp_thrall", text = "The Warchief freed us from the camps and gave us a land of our own, and I owe him my life many times over. He sent me here to hold the Riverglades, and I'll hold them until he tells me otherwise." },
+      { id = "tp_thrall", text = "The Warchief freed us from the camps and gave us a land of our own, and I owe him my life many times over. I hold the Riverglades in his name, and I'll hold them until he tells me otherwise." },
       { id = "tp_thrall2", when = { faction = "Horde" }, text = "You serve the Warchief, so serve him here. The cult is his enemy as much as ours, and Rog'mar is his blade in these glades." },
     },
     internment = { { id = "tp_internment", text = "I spent years in the human camps after the old war, and I came out of them hungry for something to fight. The cult gives me that, and I'm grateful." } },

@@ -1675,7 +1675,7 @@ P:NPC {
       },
       choices = {
         { text = "Winning matters. Strike however you can.", next = "BACK", reply = "Exactly, and you would make a fine strategist.", fx = { align = { honor = -1 } } },
-        { text = "Even in war, we should face our enemy.", next = "BACK", reply = "Spoken like a paladin. I'll keep that in mind, though I'll keep flying, too.", fx = { align = { honor = 1 } } },
+        { text = "Even in war, we should face our enemy.", next = "BACK", reply = "Spoken like a true knight. I'll keep that in mind, though I'll keep flying, too.", fx = { align = { honor = 1 } } },
         { text = "Something else, Wing Commander.", next = "BACK" },
       },
     },

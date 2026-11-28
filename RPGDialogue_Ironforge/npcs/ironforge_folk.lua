@@ -322,7 +322,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Afraid? No, they'd ask you a hundred questions and want to see you call lightning. A few of the older ones lost parents to the orcs, though, and I'd want to tell them first that not every shaman ends up a warlock in a wolf pelt. The Church would want that said gently." } },
       choices = {
         { text = "Tell them gently. I'd gladly visit and answer kindly.", next = "BACK", reply = "Thank you, truly, because they'd remember a gentle answer from you far longer than any lesson I could give them about the war.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They'll learn the difference themselves. I won't soften it.", next = "BACK", reply = "Perhaps they will, but some of them still wake shouting in the night, and I'd hoped you might be the one to show them that not every orc is the same.", fx = { align = { light = -1 } } },
+        { text = "They'll learn the difference themselves. I won't soften it.", next = "BACK", reply = "Perhaps they will, but some of them still wake shouting in the night, and I'd hoped you might be the one to show them that not every shaman is the same.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

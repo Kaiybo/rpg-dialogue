@@ -122,7 +122,7 @@ P:NPC {
     mills2 = {
       lines = { { id = "m2_default", text = "Full of the Agamand family and their servants, walking about as if there were still work to do. My father sends people there to put them down, and I don't ask him how he feels about it." } },
       choices = {
-        { text = "If you find any more letters there, I'd take them.", next = "BACK", reply = "There won't be any more. Thurman never wrote twice when once would do." },
+        { text = "If I find any more of his letters there, I'll bring them.", next = "BACK", reply = "There won't be any more. Thurman never wrote twice when once would do." },
         { text = "Something else.", next = "BACK" },
       },
     },

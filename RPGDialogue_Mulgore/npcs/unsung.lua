@@ -896,7 +896,7 @@ P:NPC {
         { id = "wsh_done", when = { questDone = TODO_QUEST("Path of Defense") }, text = "You've been to him already, I can see it in how you set your shield. Now learn to taunt and sunder from me, so the thing you are guarding against looks only at you." },
       },
       choices = {
-        { text = "A tauren needs no orc to teach him to stand.", next = "BACK", reply = "Pride, young one, and not the useful kind. Go, and come back humbler and harder to move.", fx = { align = { honor = -1 } } },
+        { text = "I need no orc in the Barrens to teach me to stand.", next = "BACK", reply = "Pride, young one, and not the useful kind. Go, and come back humbler and harder to move.", fx = { align = { honor = -1 } } },
         { text = "Then I'll go, and learn what he knows.", next = "BACK", reply = "Good. Walk with the Earth Mother, and keep your shield up near the thunder lizards.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },

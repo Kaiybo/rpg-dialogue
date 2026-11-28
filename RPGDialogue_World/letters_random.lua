@@ -326,7 +326,7 @@ P:Letter {
 P:Letter {
   id = "rand_lost_kodo_owner", from = "Tarhok", stranger = true, random = true, when = { faction = "Horde", minLevel = 15 },
   subject = "You are not my brother",
-  body = "Brother,\n\nI have heard that you are in the Barrens now, so I am sending this to the Crossroads, where the wind-rider master says every orc passes eventually. Mother wants to know why you have not written since the Horde left the camps, and whether you are still angry about the thing with the axe.\n\nI was told just now by the master that you are not my brother, and that you are, in fact, a {race} I have never met. I am leaving this letter in the satchel anyway, because I paid for it.\n\nTarhok of Durotar",
+  body = "Brother,\n\nI have heard that you are in the Barrens now, so I am sending this to the Crossroads, where the wind-rider master says every orc passes eventually. Mother wants to know why you have not written since the Horde left the camps, and whether you are still angry about the thing with the axe.\n\nI was told just now by the master that you are not my brother, and that you are, in fact, a stranger of the {race} folk whom I have never met. I am leaving this letter in the satchel anyway, because I paid for it.\n\nTarhok of Durotar",
   replies = {
     { id = "mother", text = "Tell your mother your brother is surely well, Tarhok." },
     { id = "watch", text = "I'm not your brother, but I'll watch for him at the Crossroads." },
@@ -449,7 +449,7 @@ P:Letter {
 P:Letter {
   id = "rand_shaussiy", npc = "shaussiy", random = true, when = { faction = "Alliance", minLevel = 12 },
   subject = "From the inn at Auberdine",
-  body = "Ishnu-alah, {name},\n\nThe boats from Menethil came in heavy this week, and the inn is full of dwarves who complain that our beds are too long and our wine too thin. I have told them that the beds are not too long, they are too short, and they have accepted this with less grace than I hoped.\n\nThe sea has been grey and restless, and the sentinels say the furbolgs in the north are not themselves. I do not know what that means, but I have learned to listen when the sentinels are worried.\n\nThere is a room by the window for you, whenever the tide brings you back to Darkshore. The moon is very beautiful from it.\n\nInnkeeper Shaussiy, Auberdine",
+  body = "Ishnu-alah, {name},\n\nThe boats from Menethil came in heavy this week, and the inn is full of dwarves who complain that our beds are too long and our wine too thin. I have told them that the beds are not too long, they are too short, and they have accepted this with less grace than I hoped.\n\nThe sea has been grey and restless, and the Sentinels say the furbolgs in the north are not themselves. I do not know what that means, but I have learned to listen when the Sentinels are worried.\n\nThere is a room by the window for you, whenever the tide brings you back to Darkshore. The moon is very beautiful from it.\n\nInnkeeper Shaussiy, Auberdine",
   replies = {
     { id = "beds", text = "Tell the dwarves the beds are fine and they should grow." },
     { id = "window", text = "Keep the room by the window. I'd like to see that moon.", fx = { affinity = 1 } },
@@ -530,7 +530,7 @@ P:Letter {
 P:Letter {
   id = "rand_vizzie", npc = "vizzie", random = true, when = { minLevel = 50 },
   subject = "Snowed in at Everlook",
-  body = "{name}!\n\nIt snowed for nine days straight, and Everlook is buried up to the second floor. The Yetis came down from the hills to look at us, and we looked back at them, and everyone agreed it was too cold to fight. I've never seen anything like it.\n\nThe inn's full of Horde and Alliance both, all of them stuck here, all of them sitting on opposite sides of the room glaring at each other over the same pot of soup. The bruisers had to stop a fistfight over who got the bread heel, and now I cut the loaf from the middle.\n\nIf you're coming north, wrap up, bring a spare pair of boots, and don't fall asleep in the snow, because the frostsabers out here aren't shy.\n\nInnkeeper Vizzie, Everlook",
+  body = "{name}!\n\nIt snowed for nine days straight, and Everlook is buried up to the second floor. The yetis came down from the hills to look at us, and we looked back at them, and everyone agreed it was too cold to fight. I've never seen anything like it.\n\nThe inn's full of Horde and Alliance both, all of them stuck here, all of them sitting on opposite sides of the room glaring at each other over the same pot of soup. The bruisers had to stop a fistfight over who got the bread heel, and now I cut the loaf from the middle.\n\nIf you're coming north, wrap up, bring a spare pair of boots, and don't fall asleep in the snow, because the frostsabers out here aren't shy.\n\nInnkeeper Vizzie, Everlook",
   replies = {
     { id = "loaf", text = "Cutting the loaf from the middle is genius, Vizzie.", fx = { affinity = 1 } },
     { id = "boots", text = "I'll bring spare boots and stay awake in the snow, I promise." },
@@ -577,7 +577,7 @@ P:Letter {
 P:Letter {
   id = "rand_gnome_cousin", from = "Bixie Sprocketwhistle", stranger = true, random = true, when = { race = "Gnome" },
   subject = "Are we related?",
-  body = "Dear {name},\n\nI am writing to every gnome whose name I can find on a mailbox in Ironforge, because since we left Gnomeregan I have lost track of my second cousin Nibbin, and someone in Tinker Town said a gnome who looks a bit like him has been seen wandering about with a weapon and a very determined expression.\n\nIf you are Nibbin, please write back, because Aunt Wizzle has kept your workbench exactly as you left it, including the thing that hums. If you are not Nibbin, please write back anyway and let me know, so I can cross you off. I have a list, and it is very long.\n\nWith hope and slightly ink-stained fingers,\n\nBixie Sprocketwhistle, Tinker Town",
+  body = "Dear {name},\n\nI am writing to every gnome whose name I can find on a mailbox in Ironforge, because since we left Gnomeregan I have lost track of my second cousin Nibbin, and someone in Tinker Town said a gnome who looks a bit like him has been seen wandering about with a weapon and a very determined expression.\n\nIf you are Nibbin, please write back, because Aunt Wizzle has kept your workbench exactly as you left it, including the thing that hums. If you are not Nibbin, please write back anyway and let me know, so I can cross you off. I have a list, and it is very long.\n\nWith hope and slightly ink-stained fingers,\nBixie Sprocketwhistle, Tinker Town",
   replies = {
     { id = "not", text = "I'm not Nibbin, Bixie, but I'll watch for him on my travels." },
     { id = "hum", text = "Tell Aunt Wizzle to keep the humming thing away from open flames." },
@@ -684,7 +684,7 @@ P:Letter {
 P:Letter {
   id = "rand_wrong_address_re_harold_re_found", from = "Agnes Feller", stranger = true, delay = 6000,
   subject = "He came home",
-  body = "To Harold's friend,\n\nHe came in on the cart from Goldshire on Tuesday with his hat in his hands and his purse empty, which I expected, and a sack of roofing nails, which I did not. He says a {race} with a hard look sat down at his card table and told him what I wrote, slowly, and he's been sober since, though it's only been four days, so I'm not counting my chickens.\n\nHis mother knew him straight away. She called him by his own name and told him he was late for supper, and he sat down and cried, and so did I, and the goat ate the tablecloth while nobody was watching.\n\nThe roof is mended. I thought you would want to know.\n\nAgnes Feller",
+  body = "To Harold's friend,\n\nHe came in on the cart from Goldshire on Tuesday with his hat in his hands and his purse empty, which I expected, and a sack of roofing nails, which I did not. He says a hard-looking {race} sat down at his card table and told him what I wrote, slowly, and he's been sober since, though it's only been four days, so I'm not counting my chickens.\n\nHis mother knew him straight away. She called him by his own name and told him he was late for supper, and he sat down and cried, and so did I, and the goat ate the tablecloth while nobody was watching.\n\nThe roof is mended. I thought you would want to know.\n\nAgnes Feller",
   replies = {
     { id = "start", text = "A mended roof is a good start, Agnes. Keep him at it." },
     { id = "mother", text = "Give his mother my best, and keep the goat outside." },

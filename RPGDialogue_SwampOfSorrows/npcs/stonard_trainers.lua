@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "Strict rules keep a warlock alive. I'd follow yours.", next = "BACK", reply = "Then you may live long enough to teach it yourself, so here is the first rule: never believe your demon likes you.", fx = { align = { order = 1 } } },
-        { text = "Rules are for the timid. A real warlock finds his own way.", next = "BACK", reply = "Every warlock in the old Horde found his own way, and I helped bury what was left of them. Come back and tell me that again when you've lost a finger.", fx = { align = { order = -1 } } },
+        { text = "Rules are for the timid. A real warlock finds their own way.", next = "BACK", reply = "Every warlock in the old Horde found their own way, and I helped bury what was left of them. Come back and tell me that again when you've lost a finger.", fx = { align = { order = -1 } } },
         { text = "Back to the lessons, then.", next = "BACK" },
       },
     },

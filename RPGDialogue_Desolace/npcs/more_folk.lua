@@ -1912,7 +1912,7 @@ P:NPC {
     },
     mine = {
       lines = {
-        { id = "mine_d", text = "Whoa, hey, easy, big fella! Look, I, uh, I only take the ones that already fell off, I don't dig, I swear. And they'd just be lyin' there. Right? ...You're doin' the starin' thing too. They all do the starin' thing." },
+        { id = "mine_d", text = "Whoa, hey, easy, {g:big fella|big lady}! Look, I, uh, I only take the ones that already fell off, I don't dig, I swear. And they'd just be lyin' there. Right? ...You're doin' the starin' thing too. They all do the starin' thing." },
       },
       choices = {
         { text = "Take no more, and we've no quarrel.", next = "BACK", reply = "Sure, sure, absolutely, I hear ya. I, uh, I got enough stock for now anyway.", fx = { trait = { stern = 1 } } },

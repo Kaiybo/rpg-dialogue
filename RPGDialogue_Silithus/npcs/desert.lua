@@ -169,7 +169,7 @@ P:NPC {
         { id = "h_object", tags = { "news" }, when = { questRecent = { TODO_QUEST("Hive in the Tower"), days = 5 } },
           text = "I keep turning that thing you found over in my hands. It's crusted with chitin like a beetle's shell, but there's a book underneath, I'd swear it, and a book from Southwind would be a window into the past." },
         { id = "h_warm", when = { disposition = { min = 70 } },
-          text = "It does me good to see you, {name}. Sit a while among the stones; they have kept their silence for ten thousand years, and I find that restful." },
+          text = "It does me good to see you, {name}. Sit a while among the stones; they have kept their silence for a thousand years, and I find that restful." },
         { id = "h_warcl", when = { class = "WARRIOR" },
           text = "A warrior. Many who rest here carried a blade as you do, {class}, and came to these wastes to stand against what lies beyond them." },
         { id = "h_huntcl", when = { class = "HUNTER" },
@@ -336,7 +336,7 @@ P:NPC {
     x_warlock_enemies = {
       lines = { { id = "xwe_default", text = "So the Twilight's Hammer would have said of the druids and sentinels they tortured at Southwind. I do not say you are like them, only that the reasoning sounds the same, and I hope you will think on it." } },
       choices = {
-        { text = "I'll think on it, Layo.", next = "BACK", reply = "That is all I ask of anyone, and more than most will give, so thank you for hearing an old watcher out.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll think on it, Layo.", next = "BACK", reply = "That is all I ask of anyone, and more than most will give, so thank you for hearing a tired watcher out.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their reasoning isn't my concern. My enemies are.", next = "BACK", reply = "Every cultist I have met said the same thing, and I hope with all my heart that you are different from them in the end.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

@@ -53,8 +53,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Swamp jaguars, if you're quick, and the big crocolisks along the shore if you're brave None of it tastes good, but Karakul will cook anything you bring him and never asks what it was." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Swamp jaguars, if you're quick, and the big crocolisks along the shore if you're brave None of it tastes good, but Karakul will cook anything you bring him and never asks what it was. Your {pet} looks like it would enjoy chasing a jaguar through the reeds, so let it, and bring back whatever's left." },
+        { id = "xhuntcl_default", text = "Swamp jaguars, if you're quick, and the big crocolisks along the shore if you're brave. None of it tastes good, but Karakul will cook anything you bring him and never asks what it was." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Swamp jaguars, if you're quick, and the big crocolisks along the shore if you're brave. None of it tastes good, but Karakul will cook anything you bring him and never asks what it was. Your {pet} looks like it would enjoy chasing a jaguar through the reeds, so let it, and bring back whatever's left." },
       },
       choices = {
         { text = "I hunt only what the town needs, no more.", next = "BACK", reply = "Good, and Karakul will thank you for it. Bring him jaguar if you can; the grunts are sick of crocolisk.", fx = { align = { light = 1 } } },
@@ -317,7 +317,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Dry them every day, check their feet for rot and keep the leeches off, because a swamp leech will drain a beast weaker than any wound. A hunter who skips it ends up with a sick animal and no idea why. Check {pet}'s paws tonight, because the mud gets between the pads and festers if you leave it." },
       },
       choices = {
-        { text = "Daily care is a hunter's first duty to his beast.", next = "BACK", reply = "It is, and you'll make a fine handler for knowing it. Dull work keeps beasts alive.", fx = { align = { order = 1 } } },
+        { text = "Daily care is a hunter's first duty to the beast.", next = "BACK", reply = "It is, and you'll make a fine handler for knowing it. Dull work keeps beasts alive.", fx = { align = { order = 1 } } },
         { text = "Beasts are tough. They'll manage without the fuss.", next = "BACK", reply = "Tough, aye, but leeches are tougher. Fuss over them, or lose them.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -463,7 +463,7 @@ P:NPC {
 
   notice = {
     { id = "n_lock", cat = "class", when = { class = "WARLOCK" },
-      text = "Your imp is looking at my books as if it can read them. It can't, so keep it on a short leash." },
+      text = "Your demon is looking at my books as if it can read them. It can't, so keep it on a short leash." },
   },
 
   start = "hello",

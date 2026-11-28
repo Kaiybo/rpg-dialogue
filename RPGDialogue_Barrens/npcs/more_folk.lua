@@ -510,7 +510,7 @@ P:NPC {
       lines = { { id = "w5_drinkers2_l", text = "A little, for the watch, and only the watch. A grunt who drinks my full grog at dusk is no use on a wall at midnight, and Thork knows exactly whose barrel to blame. The caravan drivers get it neat. They've earned it." } },
       choices = {
         { text = "Good. A drunk guard gets everyone killed.", next = "BACK", reply = "That's what Thork said, nearly word for word, and with his hand on his axe.", fx = { align = { order = 1 } } },
-        { text = "A grunt off duty should drink what he pays for.", next = "BACK", reply = "Tell him that, and I'll tell Thork who said it.", fx = { align = { order = -1 } } },
+        { text = "A grunt off duty should drink what he pays for.", next = "BACK", reply = "Say that to Thork, then, and I'll make sure he knows who said it.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -1566,7 +1566,7 @@ P:NPC {
     { id = "n_priest", cat = "class", place = "before", when = { class = "PRIEST" },
       text = "Another priest! Are ya the one doin' the stitchin' now? No? Then sit there an' don't poke, for I've been poked enough this week." },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN", race = "Dwarf" },
-      text = "A paladin wi' a proper beard, jus' like Narm. He'd like ya, an' he'd tell ya so, loudly." },
+      text = "A dwarf paladin, jus' like Narm. He'd like ya, an' he'd tell ya so, loudly." },
     { id = "n_lock_pact", cat = "lock_pact", when = { aura = { 6307, 7804, 7805, 11766, 11767 } },
       text = "*cough* Ye're givin' off heat like a stove, friend, an' it's no' honest heat, it's an imp's pact sittin' in yer blood. My wounds feel it, an' they ache, but I'll no' complain, for I've had worse company in the Dark Iron cells." },
   },

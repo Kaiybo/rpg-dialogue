@@ -1859,7 +1859,7 @@ P:NPC {
         { id = "proud_1", text = "I'm proud of the soldiers who went home because a charge broke forty yards short of them. I'm not proud of how I broke it. Those are separate ledgers, and a mage who lets them run together ends by enjoying his work." },
       },
       choices = {
-        { text = "Power should weigh on the one who uses it.", next = "BACK", reply = "It should. I'm glad to hear someone say it who isn't a mage.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Power should weigh on the one who uses it.", next = "BACK", reply = "It should. I'm glad to hear someone say it aloud, for once.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "In war you use what wins, and you don't apologise.", next = "BACK", reply = "I use it, and I've never refused. I only decline to be cheerful about it.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

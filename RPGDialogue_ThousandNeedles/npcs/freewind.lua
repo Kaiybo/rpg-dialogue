@@ -1075,7 +1075,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "They say the land belongs to the tauren alone, and every other race is a weed to be pulled. Somewhere along that road, they started pulling tauren too." } },
       choices = {
         { text = "They can still be shown the way back.", next = "BACK", reply = "I hope you are right, and I hope someone shows them before there is nothing left of them to show.", fx = { align = { light = 1 } } },
-        { text = "They chose their road. Cut them down.", next = "BACK", reply = "Perhaps that is the only answer left, though it breaks my heart to hear it from someone who is not tauren.", fx = { align = { light = -1 } } },
+        { text = "They chose their road. Cut them down.", next = "BACK", reply = "Perhaps that is the only answer left, though it breaks my heart to hear it said so plainly.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

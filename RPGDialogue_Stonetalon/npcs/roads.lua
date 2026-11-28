@@ -156,7 +156,7 @@ P:NPC {
       lines = { { id = "xhrogue_default", text = "More than they need and fewer than they think, pal, which is the Venture Company all over, cutting wages and cutting corners. The operators knock off for lunch at the same time every day like clockwork, so if you were a clever sort, that's when you'd go in." } },
       choices = {
         { text = "I'll take whatever else isn't nailed down too.", next = "BACK", reply = "Ha! A sticky-fingered partner, my favourite kind, pal. Just make sure the plans come back first, and the rest is your business.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I'll take the plans and leave the workers alone.", next = "BACK", reply = "A gentleman thief, pal, how refreshing. The workers will never know they were robbed, and that's the best kind of job.", fx = { align = { honor = 1 } } },
+        { text = "I'll take the plans and leave the workers alone.", next = "BACK", reply = "A {g:gentleman|lady} thief, pal, how refreshing. The workers will never know they were robbed, and that's the best kind of job.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
