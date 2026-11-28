@@ -614,7 +614,7 @@ P:NPC {
           text = "Margoz sent word that you went into Skull Rock and came back with a string of Searing Collars. That's good work, and it means fewer cultists to hunt on my roads." },
         { id = "h_dd_gazzuz", tags = { "news" }, when = { killed = { name = "Gazz'uz" } },
           text = "Gazz'uz is dead, they tell me, and I'm told it was your blade that did it. I've wanted that warlock's skull since he first set foot in Skull Rock, but I'll settle for knowing he's rotting in it." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead man with the Light in his hands. I hunt cultists who smile and hide what they serve, so forgive me for wanting a long look at you." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A {g:dead man|dead woman} with the Light in {g:his|her} hands. I hunt cultists who smile and hide what they serve, so forgive me for wanting a long look at you." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest. The Burning Blade fear the light more than they fear axes, and the shadow they don't fear at all, so I'm curious which you carry." },
         { id = "h_default", key = true,
           text = "I'm Orgnil Soulscar. The Burning Blade crawl through Durotar like lice in a pelt, and I find them, and I end them." },
@@ -961,7 +961,7 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "That the Light used to come to Durotar's people only on the armour of their jailers, and now it walks the roads with a dead man who fights for the Horde. I'd write that the world turns strange, and that I don't mind it as much as I thought." } },
+      lines = { { id = "xfpala_default", text = "That the Light used to come to Durotar's people only on the armour of their jailers, and now it walks the roads with a {g:dead man|dead woman} who fights for the Horde. I'd write that the world turns strange, and that I don't mind it as much as I thought." } },
       choices = {
         { text = "Write that I walk with the Horde. That's true.", next = "BACK", reply = "I'll write it, and gladly. The world does turn strange, and you're proof of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Write what you like. I'll not be your story.", next = "BACK", reply = "Then you'll be a footnote at most, and an interesting one at that. I'll be kind in the telling.", fx = { align = { honor = -1 } } },

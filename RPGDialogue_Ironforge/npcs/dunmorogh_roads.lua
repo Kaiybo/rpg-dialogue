@@ -454,7 +454,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Want it? I'd seat you in the cockpit right next to the altimeter! Though I should warn you, every pilot who's flown a dwarf over the peaks says his passengers go a bit green over the peaks, so you might have to talk to the wind with your head in a bucket." } },
+      lines = { { id = "xdsham_default", text = "Want it? I'd seat you in the cockpit right next to the altimeter! Though I should warn you, every pilot who's flown a dwarf says his passengers go a bit green over the peaks, so you might have to talk to the wind with your head in a bucket." } },
       choices = {
         { text = "The wind isn't a tool. I'd ask it, never command it.", next = "BACK", reply = "Oh, that's very poetic, and I respect it, though I'll keep my hand on the throttle in case the wind decides it doesn't want to be asked.", fx = { align = { honor = 1 } } },
         { text = "I'll tell it to blow eastward. Save me a seat.", next = "BACK", reply = "Splendid, I'll save you the seat by the altimeter, and if it blows west instead, we'll just call it a very scenic detour.", fx = { affinity = 1, align = { honor = -1 } } },

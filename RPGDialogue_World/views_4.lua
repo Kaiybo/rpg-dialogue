@@ -166,7 +166,7 @@ P:Views { topic = "ahn_qiraj", views = {
     { id = "b", when = { race = "NightElf" }, text = "Your people tried that once, in the War of the Shifting Sands. They won by walling it up, and even that nearly broke them.", fx = { affinity = -1 } },
   } },
   { id = "relics", text = "A city that old must be full of things worth finding.", fx = { opinion = { ahn_qiraj = "profit" }, trait = { curious = 1 } }, replies = {
-    { id = "a", when = { race = "Dwarf" }, text = "Aye, that's the Explorers' League in me talking too. Brann would sell his boots for a week inside those walls.", fx = { affinity = 1 } },
+    { id = "a", when = { race = "Dwarf" }, text = "Aye, that's the Explorers' League talking in you. Brann would sell his boots for a week inside those walls.", fx = { affinity = 1 } },
     { id = "b", text = "Full of things, aye, and most of them have more legs than you'd like. Ask the dig teams who came back from the hives." },
   } },
 } }
@@ -218,7 +218,7 @@ P:Views { topic = "natalia", views = {
 
 P:Views { topic = "southwind", views = {
   { id = "mourn", text = "A whole village lost to the hives. I'm sorry for those who lived there.", fx = { opinion = { southwind = "pity" }, trait = { kind = 1 } }, replies = {
-    { id = "a", text = "Thank you. The ones who died there have long memories, and some of them still walk its streets.", fx = { affinity = 1 } },
+    { id = "a", text = "Kindly said. The ones who died there have long memories, and some of them still walk its streets.", fx = { affinity = 1 } },
     { id = "b", when = { race = "NightElf" }, text = "Ishnu-alah. It was your people's, and the sands swallowed it, and still they go back to tend it. That is the kaldorei way." },
   } },
   { id = "retake", text = "Someone ought to clear the cult out and give those spirits peace.", fx = { align = { light = 1 }, opinion = { southwind = "respect" }, trait = { brave = 1 } }, replies = {
@@ -307,7 +307,7 @@ P:Views { topic = "scourge", views = {
     { id = "b", when = { race = "Scourge" }, text = "On that, the Dark Lady and the Light agree. The Lich King took everything from your people, and they mean to take it back with interest.", fx = { affinity = 1 } },
   } },
   { id = "freed", when = { race = "Scourge" }, text = "I was one of them once. I'll see the rest of them free or destroyed.", fx = { opinion = { scourge = "pity" }, trait = { honest = 1 }, align = { order = -1 } }, replies = {
-    { id = "a", text = "Free, if they can be, and destroyed if they can't. Most can't, and we tell ourselves that's mercy.", fx = { affinity = 1 } },
+    { id = "a", text = "Free, if they can be, and destroyed if they can't. Most can't, and your people tell themselves that's mercy.", fx = { affinity = 1 } },
     { id = "b", text = "Plenty were. Some woke up and the rest still march for the Lich King, and that's the only difference between the Forsaken and the Scourge." },
   } },
   { id = "victims", text = "Each of those ghouls was somebody's neighbor once, and that's horrible.", fx = { opinion = { scourge = "pity" }, trait = { kind = 1 }, align = { light = 1, order = -1 } }, replies = {
@@ -459,7 +459,7 @@ P:Views { topic = "second_war", views = {
     { id = "b", text = "Together, aye, until it was over. Then Gilneas built a wall and Stromgarde walked out, and here we are." },
   } },
   { id = "shame_h", when = { faction = "Horde" }, text = "The Horde fought that war for demons. I won't call it glory.", fx = { opinion = { second_war = "wrong" }, trait = { honest = 1 }, align = { honor = 1 } }, replies = {
-    { id = "a", text = "Nor should you. Gul'dan and his warlocks led us there, and Thrall will tell you we're still washing it off.", fx = { affinity = 1 } },
+    { id = "a", text = "Nor should you. Gul'dan and his warlocks led the orcs there, and Thrall will tell you they're still washing it off.", fx = { affinity = 1 } },
     { id = "b", when = { race = "Orc" }, text = "Speak softly, {class}. Some old warriors fought bravely in it, whatever the warlocks did with their courage.", fx = { affinity = -1 } },
   } },
   { id = "proud_h", when = { faction = "Horde" }, text = "We nearly took Lordaeron. The orcs fought like legends in that war.", fx = { opinion = { second_war = "admire" }, trait = { brave = 1 }, align = { honor = -1 } }, replies = {
@@ -645,7 +645,7 @@ P:Views { topic = "jaina", views = {
 P:Views { topic = "varian", views = {
   { id = "w2_alive", when = { faction = "Alliance" }, text = "The king's alive somewhere. Stormwind should be turning the sea over for him.", fx = { opinion = { varian = "search" }, trait = { brave = 1 }, align = { order = -1 } }, replies = {
     { id = "a", text = "Plenty in the Old Town say the same over their ale, and none of them say it near the Keep. Somebody up there is very content to let the sea keep its secret." },
-    { id = "b", when = { race = "Human" }, text = "I pray you're right, {class}. My father served in the king's guard, and he says Varian wouldn't drown quietly if the whole ocean tried." , fx = { affinity = 1 } },
+    { id = "b", when = { race = "Human" }, text = "I pray you're right, {class}. The old guardsmen say Varian wouldn't drown quietly if the whole ocean tried." , fx = { affinity = 1 } },
   } },
   { id = "w2_regent", when = { faction = "Alliance" }, text = "The regent keeps the throne steady. Chasing rumors at sea helps nobody.", fx = { opinion = { varian = "let_go" }, trait = { practical = 1 }, align = { order = 1 } }, replies = {
     { id = "a", text = "Steady, aye, and the boy king learns his letters in peace. It's a sensible thing to say, and I hate how sensible it sounds." },
@@ -663,8 +663,8 @@ P:Views { topic = "magni", views = {
     { id = "b", text = "Aye, though his brother Muradin was the one with the head for war, and we've had no word of Muradin since Northrend." },
   } },
   { id = "w2_digging", when = { race = "Dwarf" }, text = "He spends more gold on old titan stones than on the Thandol Span.", fx = { opinion = { magni = "doubt" }, trait = { skeptical = 1 }, align = { order = -1 } }, replies = {
-    { id = "a", text = "Say that quietly in the Hall of Explorers, {g:lad|lass}, for they love him there. Still, the Wetlands would agree with you, and so would every mountaineer at Dun Modr." },
-    { id = "b", text = "The king wants to know where our people came from, and I can't blame him for it. A dwarf who doesn't dig isn't much of a dwarf." },
+    { id = "a", text = "Say that quietly in the Hall of Explorers, {g:lad|lass}, for they love him there. Still, the Wetlands would agree with you, and so would every mountaineer at Dun Algaz." },
+    { id = "b", text = "The king wants to know where your people came from, and I can't blame him for it. A dwarf who doesn't dig isn't much of a dwarf." },
   } },
   { id = "w2_guns", when = { faction = "Horde" }, text = "Every dwarven rifle aimed at the Horde came from his forges.", fx = { opinion = { magni = "enemy" }, trait = { stern = 1 } }, replies = {
     { id = "a", text = "It did, and the forges are still hot. Respect the Bronzebeard as you'd respect a bear, {class}, from a long way off with your axe ready." },
@@ -689,7 +689,7 @@ P:Views { topic = "cairne", views = {
 
 P:Views { topic = "voljin", views = {
   { id = "w2_trust", when = { race = "Troll" }, text = "Vol'jin brought us out of Stranglethorn. Da Darkspear be his to the last.", fx = { opinion = { voljin = "loyal" }, trait = { proud = 1 }, align = { order = 1 } }, replies = {
-    { id = "a", text = "So say all of Sen'jin, mon, and the spirits nod along. A chieftain who chooses his people over the old blood gods earns that.", fx = { affinity = 1 } },
+    { id = "a", text = "So say all of Sen'jin, and the spirits nod along. A chieftain who chooses his people over the old blood gods earns that.", fx = { affinity = 1 } },
     { id = "b", text = "And Zalazane once said much the same, before his heart went sour on the Echo Isles. Loyalty's a good thing, so long as you keep your eyes open with it." },
   } },
   { id = "w2_isles", when = { race = "Troll" }, text = "We sit in Sen'jin while Zalazane holds our islands. Vol'jin waits too long.", fx = { opinion = { voljin = "impatient" }, trait = { brave = 1 }, align = { order = -1 } }, replies = {
@@ -723,11 +723,11 @@ P:Views { topic = "booty_bay", views = {
 
 P:Views { topic = "dark_iron", views = {
   { id = "w2_grudge", when = { race = "Dwarf" }, text = "Thaurissan's folk started the War of the Three Hammers. No forgiveness, ever.", fx = { opinion = { dark_iron = "hate" }, trait = { stern = 1 }, align = { light = -1 } }, replies = {
-    { id = "a", text = "Aye, an' then they called up the Firelord and burned their own city into a pit. I'll grant ye there's nae much left to forgive, {g:lad|lass}.", fx = { affinity = 1 } },
+    { id = "a", text = "Aye, and then they called up the Firelord and burned their own city into a pit. I'll grant you there's not much left to forgive, {g:lad|lass}.", fx = { affinity = 1 } },
     { id = "b", text = "Ever's a long time, even for a dwarf. But I'll not be the one to tell a Bronzebeard to let go of that one." },
   } },
   { id = "w2_slaves", when = { race = "Dwarf" }, text = "Most Dark Irons are slaves to Ragnaros now. I'd free them if I could.", fx = { opinion = { dark_iron = "pity" }, trait = { kind = 1 }, align = { light = 1 } }, replies = {
-    { id = "a", text = "That's a kinder thought than most in Ironforge would have, {g:lad|lass}, an' it may even be true. Mind they don't thank ye with a hammer." },
+    { id = "a", text = "That's a kinder thought than most in Ironforge would have, {g:lad|lass}, and it may even be true. Mind they don't thank you with a hammer." },
     { id = "b", text = "Free them? They'd sooner cut your beard off than take your hand. Still, it's a good heart that says it." },
   } },
 } }

@@ -732,7 +732,7 @@ P:NPC {
       },
       choices = {
         { text = "Honest iron, then. I'll keep the whispers from your forge.", next = "BACK", reply = "Thank you. Honest iron makes honest work, and that's my name on it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Whispering or not, metal holds an edge, Van Brunt.", next = "BACK", reply = "It isn't, and I'll not argue the point twice. Find another smith.", fx = { align = { order = -1 } } },
+        { text = "Whispering or not, metal holds an edge, Van Brunt.", next = "BACK", reply = "It doesn't, and I'll not argue the point twice. Find another smith.", fx = { align = { order = -1 } } },
         { text = "Is smithing different when you're dead?", next = "dead" },
       },
     },
