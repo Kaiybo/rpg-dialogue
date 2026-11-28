@@ -415,7 +415,7 @@ P:NPC {
         { text = "Where were you raised, Snarl?", next = "y_raised" },
         { text = "What do you dream of forging?", next = "y_dream" },
         { text = "Those are a lot of burns on your arms.", next = "y_burn" },
-        { text = "How is the horseshoe count now?", next = "y_sixtyone" },
+        { text = "How is the nail count now?", next = "y_sixtyone" },
         { text = "What does Saru do when he's pleased?", next = "w2pleased" },
         { text = "Back to the bellows, then.", next = "END" },
       },
@@ -915,7 +915,7 @@ P:NPC {
       },
     },
     miss = {
-      lines = { { id = "ms_default", text = "Then ya carry a second one, and a third, and ya learn to run backwards. My old uncle carried nine and never once needed the ninth, though I think the raptors just got tired." } },
+      lines = { { id = "ms_default", text = "Then ya carry a second one, and a third, and ya learn to run backwards. My old uncle carried nine, and he swore the ninth was only for luck." } },
       choices = { { text = "A patient hunter. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     shoma = {

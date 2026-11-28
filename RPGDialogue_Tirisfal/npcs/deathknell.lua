@@ -733,7 +733,7 @@ P:NPC {
       },
       choices = {
         { text = "Understood, Executor. Solliden burns on your order.", next = "BACK", reply = "Good, and don't waste your fire on the barns, because the Deathguard may want them later.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll pick my own targets, Executor.", next = "BACK", reply = "Pick them, then, but if you set fire to my scouts, the Society will hear about it. Results, rogue, not fireworks.", fx = { align = { order = -1 } } },
+        { text = "I'll pick my own targets, Executor.", next = "BACK", reply = "Pick them, then, but if you set fire to my scouts, the Society will hear about it. Results, mage, not fireworks.", fx = { align = { order = -1 } } },
         { text = "Why do the Crusaders hate us so?", next = "hate" },
       },
     },

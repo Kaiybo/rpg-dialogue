@@ -405,7 +405,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back again! Sit yerself down, and don't lean on that crate, because it's the last one I've got." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were ye? The Bloodsail took two more crates while ye were off, so ye picked a fine time to come home." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh? Aye, well, the Bloodsail steal from us both, so I'll call it a truce if you will." },
-    { id = "g_dwarf", when = { race = "Dwarf" }, text = "A son of Khaz Modan, in this sweatbox! Come here and let me hear a proper accent before I forget what one sounds like." },
+    { id = "g_dwarf", when = { race = "Dwarf" }, text = "A {g:son|daughter} of Khaz Modan, in this sweatbox! Come here and let me hear a proper accent before I forget what one sounds like." },
   },
 
   notice = {
@@ -917,7 +917,7 @@ P:NPC {
       lines = { { id = "xpala_default", text = "It is, and I've never said otherwise. But the Bloodsail would burn this town to the waterline if the Blackwater didn't stop them, and the Blackwater fight a little better with my oil on their blades." } },
       choices = {
         { text = "Some trades can't be justified, whatever the cause.", next = "BACK", reply = "Some can't, and I'm not saying mine can. I'm saying the Bloodsail would burn this town, and I'd rather it was them who drank the poison.", fx = { align = { light = 1 } } },
-        { text = "If it keeps the Bay safe, I can live with it.", next = "BACK", reply = "That's the trade I made with myself too, paladin. You'd be surprised how many of your kind reach the same answer with their eyes closed.", fx = { align = { light = -1 } } },
+        { text = "If it keeps the Bay safe, I can live with it.", next = "BACK", reply = "That's the trade I made with myself too, {class}. You'd be surprised how many of your kind reach the same answer with their eyes closed.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

@@ -234,7 +234,7 @@ P:NPC {
         { text = "What threatens Shadowglen, Conservator?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Does keeping the balance ever trouble you, Conservator?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Is there any evil in Shadowglen a paladin should face?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Do I upset the balance of Shadowglen, Mardant?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Do I upset the balance of Shadowglen, Conservator?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do the nightsaber cubs know the spirits, Conservator?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Why did we plant a new World Tree at all, Conservator?", next = "ne_why_tree", when = { race = "NightElf" } },
         { text = "Some days I can't believe we're mortal now.", next = "ne_mortal", when = { race = "NightElf" } },
