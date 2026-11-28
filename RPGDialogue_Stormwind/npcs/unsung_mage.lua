@@ -36,7 +36,7 @@ P:NPC {
     li_mana = {
       lines = { { id = "lim_default", text = "The ones you've brewed yourself, if you can, because then you'll know what's in the flask and what it will do to you. My sisters would be scandalised to hear me say it, but a mage who runs dry in Ashenvale is a mage the Sentinels must carry home, and I would rather you stood on your own feet." } },
       choices = {
-        { text = "A true alchemist learns her craft through patient study.", next = "BACK", reply = "Yes, as my mother learned hers, before the Legion came.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A true alchemist learns the craft through patient study.", next = "BACK", reply = "Yes, as my mother learned hers, before the Legion came.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Brew whatever sells; the old recipes are slow and dull.", next = "BACK", reply = "The old recipes kept my people alive through the War of the Ancients, and you would do well to respect them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do your sisters truly hate mages so much?", next = "li_mana2" },
         { text = "Then teach me to brew them.", next = "BUSINESS" },
@@ -670,7 +670,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The sensible ones do, because a torn tabard on the road is a torn tabard for a month. I've sold more thread to Barracks men than you'd guess, though they all say it's for their wives." } },
       choices = {
-        { text = "A warrior should know how to mend his own gear.", next = "BACK", reply = "The sensible ones do. Here, I'll sell you a needle and save you the walk back.", fx = { align = { order = 1 } } },
+        { text = "A warrior should know how to mend their own gear.", next = "BACK", reply = "The sensible ones do. Here, I'll sell you a needle and save you the walk back.", fx = { align = { order = 1 } } },
         { text = "I'll pay someone to sew. I've better things to do.", next = "BACK", reply = "Then Georgio will be glad of your coin. He'll lecture you for free.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -798,7 +798,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "That everything holds together if the threads are true. Your spirits must be threads of some kind too." } },
       choices = {
-        { text = "A tailor learns her craft one honest stitch at a time.", next = "BACK", reply = "Precisely, and each stitch is a thread in the great loom of the craft.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A tailor learns the craft one honest stitch at a time.", next = "BACK", reply = "Precisely, and each stitch is a thread in the great loom of the craft.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sew fast and sloppy; nobody looks inside a robe.", next = "BACK", reply = "I look inside every robe, my friend, and so does every master tailor in the city.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "True threads hold the world together. Well said, Lawrence.", next = "BACK", reply = "Thank you! I'll tell Master Bolero, though he'll only say I'm being sentimental again.", fx = { align = { order = 1 } } },
         { text = "Threads break. Don't trust them so much.", next = "BACK", reply = "They do break, and that's why you double the stitch. Master Bolero taught me that.", fx = { align = { order = -1 } } },

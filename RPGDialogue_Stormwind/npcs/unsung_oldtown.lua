@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Strength, mostly, and the sense to know when not to swing. I've sold greatswords to fools who cut down their own banners, so I look for buyers who think first." } },
       choices = {
         { text = "Strength without restraint is no strength at all.", next = "BACK", reply = "That's the wisest thing anyone's said in this shop all week. Pick something heavy.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "In battle there's no time to think. Swing hard and true.", next = "BACK", reply = "Spoken like a true greatsword man. Just mind your own banner.", fx = { align = { order = -1 } } },
+        { text = "In battle there's no time to think. Swing hard and true.", next = "BACK", reply = "Spoken like a true greatsword fighter. Just mind your own banner.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -377,7 +377,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every warrior who travels should, because a hide's worth coin and a carcass is worth nothing but flies. You'll be killing wolves and bears whether you mean to or not, so you may as well get something for it." } },
       choices = {
-        { text = "Waste nothing. I'll learn the trade.", next = "BACK", reply = "That's the way. A warrior who skins comes home from Redridge with coin in his pocket as well as scars.", fx = { align = { honor = 1 } } },
+        { text = "Waste nothing. I'll learn the trade.", next = "BACK", reply = "That's the way. A warrior who skins comes home from Redridge with coin in the pocket as well as scars.", fx = { align = { honor = 1 } } },
         { text = "I fight, I don't skin. Leave the hides for someone else.", next = "BACK", reply = "Then the flies will thank you, and so will I, for leaving the leather to my students.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

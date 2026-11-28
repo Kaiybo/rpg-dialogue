@@ -934,7 +934,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde should answer for that.", next = "BACK", reply = "They should, and the Sentinels make them answer every day. I would still rather they stopped cutting.", fx = { align = { honor = 1 }, learn = { "warsong" } } },
-        { text = "Every war has two sets of wounded.", next = "BACK", reply = "There are, and I know it, though I never see theirs. That does not make ours bleed any less.", fx = { align = { honor = -1 }, learn = { "warsong" } } },
+        { text = "Every war has two sets of wounded.", next = "BACK", reply = "It does, and I know it, though I never see theirs. That does not make ours bleed any less.", fx = { align = { honor = -1 }, learn = { "warsong" } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1515,7 +1515,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Trophies, mostly, claws and teeth and once a whole stuffed owl, wings slightly damaged. And your {pet} may not come behind the counter, however politely it asks, because the ledgers are very old and very chewable." },
       },
       choices = {
-        { text = "I keep only what I need from a hunt.", next = "BACK", reply = "That is the kaldorei way, and I am glad to hear it from an outsider. Your vault will stay light.", fx = { align = { honor = 1 } } },
+        { text = "I keep only what I need from a hunt.", next = "BACK", reply = "That is the kaldorei way, and I am glad to hear it said aloud. Your vault will stay light.", fx = { align = { honor = 1 } } },
         { text = "A good trophy is worth keeping forever.", next = "BACK", reply = "Then I will keep it properly listed and properly dusted. Please try not to bring me another owl.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
