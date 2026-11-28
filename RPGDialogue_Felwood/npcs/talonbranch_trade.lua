@@ -138,7 +138,7 @@ P:NPC {
     bloodvenom2 = {
       lines = { { id = "bv2_default", text = "Perhaps. Felwood doesn't care who's hungry, friend, it starves everyone the same. I keep my shelves for my own people and I don't apologise for it, but I don't wish the forest on anyone either." } },
       choices = {
-        { text = "I'm Horde. Bloodvenom eats no better, believe me.", next = "BACK", reply = "Then we share at least one misery. Buy what you need and go carefully past the Sentinels.", when = { faction = "Horde" } },
+        { text = "I'm Horde. Bloodvenom eats no better, believe me.", next = "BACK", when = { faction = "Horde" }, reply = "Then we share at least one misery. Buy what you need and go carefully past the Sentinels.", when = { faction = "Horde" } },
         { text = "Something else, Malygen.", next = "BACK" },
       },
     },
@@ -305,7 +305,7 @@ P:NPC {
     forge2 = {
       lines = { { id = "fg2_default", text = "They hold an edge, I'll give the dwarves that, but they rust like any other, and they're heavy as sin. A dwarf came through last season and laughed at my swords, and then he bought one, because his axe had gone green from haft to blade." } },
       choices = {
-        { text = "I'm a dwarf. Our axes don't go green.", next = "BACK", reply = "Give it a month in Felwood, and we'll see. Come back when it does, and I'll be gracious about it.", when = { race = "Dwarf" } },
+        { text = "I'm a dwarf. Our axes don't go green.", next = "BACK", when = { race = "Dwarf" }, reply = "Give it a month in Felwood, and we'll see. Come back when it does, and I'll be gracious about it.", when = { race = "Dwarf" } },
         { text = "Something else, Mylini.", next = "BACK" },
       },
     },

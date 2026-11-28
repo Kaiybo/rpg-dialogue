@@ -232,7 +232,7 @@ P:NPC {
         { text = "You remember Felwood green. What happened to it?", next = "before" },
         { text = "You speak of my people as if we poisoned this forest.", next = "xhuman", when = { race = "Human" } },
         { text = "You've softened toward humans, Golhine.", next = "xsoft", when = { npcFlagBefore = "golhine_soft" } },
-        { text = "What does a druid learn here that she can't at home?", next = "lesson", when = { class = "DRUID" } },
+        { text = "What does a druid learn here that can't be learned at home?", next = "lesson", when = { class = "DRUID" } },
         { text = "I mean the moonwell no harm. Why so wary?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Could the arcane help keep the moonwell clean?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Is the moonwell's water holy, the way a blessing is?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },

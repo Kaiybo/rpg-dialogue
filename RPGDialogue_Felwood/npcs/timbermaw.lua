@@ -166,7 +166,7 @@ P:NPC {
           text = "A priest of the Alliance, Grazle thinks, with a healer's hands. The Timbermaw have little use for your temples, but Grazle has seen what the Deadwood do to a body, and healers are welcome near our door." },
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "Grazle sees a paladin, shining like the sun on snow. Your kind are loud and bright, but Grazle hears that you do not lie, and that is worth more at this door than any armour." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde, at the Timbermaw door. I do not know your gods, but I know the look of someone who has tended the dying, and you have it." },
+        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde, at the Timbermaw door. Grazle does not know your gods, but Grazle knows the look of someone who has tended the dying, and you have it." },
       },
       again = {
         { id = "h_again1", text = "Grazle will hear another question, if it is a short one." },

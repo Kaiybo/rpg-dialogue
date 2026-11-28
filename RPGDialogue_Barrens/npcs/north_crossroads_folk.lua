@@ -224,7 +224,7 @@ P:NPC {
       },
     },
     respect = {
-      lines = { { id = "r_default", text = "The hunter thanks the beast's spirit, and uses all of it, and takes no more than the herd can spare. It's the Earthmother's way, and the orcs are learning it, slowly." } },
+      lines = { { id = "r_default", text = "The hunter thanks the beast's spirit, and uses all of it, and takes no more than the herd can spare. It's the Earth Mother's way, and the orcs are learning it, slowly." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
@@ -282,7 +282,7 @@ P:NPC {
       },
     },
     druid = {
-      lines = { { id = "dr_default", text = "Then you know better than any of us that a beast is not a coat to be taken off and hung up. The druids I've met wear leather gladly, though, so I think the Earthmother allows it, so long as we remember who wore it first." } },
+      lines = { { id = "dr_default", text = "Then you know better than any of us that a beast is not a coat to be taken off and hung up. The druids I've met wear leather gladly, though, so I think the Earth Mother allows it, so long as we remember who wore it first." } },
       choices = {
         { text = "We remember them, and that's what matters.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
