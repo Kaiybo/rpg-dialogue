@@ -406,7 +406,7 @@ P:NPC {
         { id = "dd_vharr_b_a", text = "Good, because the Bloodscalp raid our supply lines every week and take heads for their shrines. The Darkspear in this camp say they were kin once, long ago, but kin who takes your head is no kin of yours." },
       },
       choices = {
-        { text = "A warrior should win with the strength of his own arm.", next = "BACK", reply = "That is the orc way, and the steel only helps the arm. Trolls who poison their blades fight like cowards, and they die like them too.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A warrior should win with the strength of their own arm.", next = "BACK", reply = "That is the orc way, and the steel only helps the arm. Trolls who poison their blades fight like cowards, and they die like them too.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Poison your blade; honor won't help you against a troll.", next = "BACK", reply = "Then you fight like a Skullsplitter, and you would be welcome among them. Here, we leave poison to the shadows.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Kin or not, they chose blood. They get blood back.", next = "dd_vharr_b2", fx = { align = { light = -1 } } },
         { text = "If they were kin, maybe some could still be turned.", next = "dd_vharr_b2", fx = { align = { light = 1 } } },
