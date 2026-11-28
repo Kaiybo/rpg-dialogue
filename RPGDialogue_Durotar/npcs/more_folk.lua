@@ -1291,7 +1291,7 @@ P:NPC {
     { id = "n_hungry", cat = "hunger", when = { maxLevel = 6 },
       text = "You look half-starved, recruit. Training's no good on an empty stomach." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "You're a long way from Mulgore, bull. I've nothing on the block that ever pulled a cart, so buy without worrying." },
+      text = "You're a long way from Mulgore, {g:bull|cow}. I've nothing on the block that ever pulled a cart, so buy without worrying." },
     { id = "n_broke", cat = "purse", when = { money = { max = 30 } },
       text = "No coin, by the sound of that purse. Kill a few boars and bring me the flanks, and we'll call it even trade." },
   },
@@ -1449,7 +1449,7 @@ P:NPC {
       },
       choices = {
         { text = "Patrolling the road keeps Durotar safe.", next = "BACK", reply = "It does. Kerr and I see to that.", fx = { align = { order = 1 } } },
-        { text = "The road is safe enough without patrols.", next = "BACK", reply = "Not with the Kolkar about.", fx = { align = { order = -1 } } },
+        { text = "The road is safe enough without patrols.", next = "BACK", reply = "Not with the Razormane about.", fx = { align = { order = -1 } } },
         { text = "What sort of trouble do you see?", next = "trouble" },
         { text = "Do you ever get tired of the same road?", next = "road" },
         { text = "You and Kerr have ridden together a long while.", next = "kerr" },

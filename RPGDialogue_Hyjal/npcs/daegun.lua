@@ -34,7 +34,7 @@ P:NPC {
     { id = "n_warlock", cat = "class", place = "before", when = { class = "WARLOCK" },
       text = "Fel clings to you like ash to a burned hut. My people drank that poison once, and we are still paying for the cup." },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "Brother of the blood, up here among the trees. Our people fought on these slopes, and the mountain has not forgotten it." },
+      text = "{g:Brother|Sister} of the blood, up here among the trees. Our people fought on these slopes, and the mountain has not forgotten it." },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "A kaldorei, and you have not drawn on me. That is a better start than most of our meetings in Ashenvale." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },

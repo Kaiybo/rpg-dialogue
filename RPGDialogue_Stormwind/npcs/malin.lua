@@ -45,7 +45,7 @@ P:NPC {
   nodes = {
     ml_master = {
       big = true,
-      lines = { { id = "mlm_default", text = "Keep a master as long as you can stand one, and then keep their letters. Trelane taught me for thirty years and I disagreed with him for twenty-nine of them, and I've not had an original thought since he died that he didn't argue with in my head first." } },
+      lines = { { id = "mlm_default", text = "Keep a master as long as you can stand one, and then keep their letters. Trelane taught me for ten years and I disagreed with him for nine of them, and I've not had an original thought since he died that he didn't argue with in my head first." } },
       choices = {
         { text = "A master's voice is worth keeping, even when it argues.", next = "BACK", reply = "Especially when it argues, I'd say. Find yours, and write down everything they tell you, even the parts you're sure are wrong.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd rather find my own way, Archmage.", next = "BACK", reply = "Then you'll find it slower and own it more, which is a fair trade. Trelane would have called you insufferable and lent you his books anyway.", fx = { align = { order = -1 } } },

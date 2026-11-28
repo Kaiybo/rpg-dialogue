@@ -228,7 +228,7 @@ P:NPC {
     },
     w2_orcs = {
       lines = {
-        { id = "w2_orcs_l", text = "Gor'mul is loud and Drum Fel is louder, but they hold the fort, and they don't ask questions about what we keep in our crates. I can work with that. I can work with almost anything that doesn't breathe down my neck." },
+        { id = "w2_orcs_l", text = "Drum Fel is loud and his grunts are louder, but they hold the fort, and they don't ask questions about what we keep in our crates. I can work with that. I can work with almost anything that doesn't breathe down my neck." },
       },
       choices = {
         { text = "Do they trust you?", next = "w2_orcs2" },

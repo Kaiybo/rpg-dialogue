@@ -929,7 +929,7 @@ P:NPC {
     },
     x_dwarf = {
       lines = {
-        { id = "xd_default", text = "Now who told you that, sweetie? Never mind, I can see it in the beard, and I'll tell you what I tell Noggy: you can taste the hills in it all you like and still never guess the rest." },
+        { id = "xd_default", text = "Now who told you that, sweetie? Never mind, I can see it {g:in the beard|in your face}, and I'll tell you what I tell Noggy: you can taste the hills in it all you like and still never guess the rest." },
         { id = "xd_wild", when = { origin = "dwarf_wildhammer_kin" }, text = "Wildhammer, are you? Then you've eaten off those hillsides yourself, so you'll understand why I won't say another word about it, not even to family." },
       },
       choices = {
@@ -2684,7 +2684,7 @@ P:NPC {
     },
     x_dwarf = {
       lines = {
-        { id = "xd_default", text = "Go on, knock on it, bend it, breathe your beard all over it; I've had Ironforge smiths in here before, and not one of 'em walked out empty-handed. Dwarves complain the loudest and buy the most, so I keep a little extra on the rack for your lot." },
+        { id = "xd_default", text = "Go on, knock on it, bend it, {g:breathe your beard all over it|breathe on it all you like}; I've had Ironforge smiths in here before, and not one of 'em walked out empty-handed. Dwarves complain the loudest and buy the most, so I keep a little extra on the rack for your lot." },
       },
       choices = {
         { text = "Not bad, for goblin work.", next = "BACK", fx = { affinity = 1 } },

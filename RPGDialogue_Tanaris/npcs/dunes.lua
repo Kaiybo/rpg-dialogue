@@ -24,7 +24,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Bones, mostly, an' old troll stonework. But I'll say this tae a fellow dwarf: the ground here shifts like it's dreamin', an' I'd sooner ye asked it what it dreams than me." } },
       choices = {
-        { text = "Then I'll ask it, and respect what it tells me.", next = "BACK", reply = "Aye, that's the stone-speaker in ye, and I'm glad of it, because a dwarf who listens to the ground lives long enough to grow a proper beard.", fx = { align = { light = 1 } } },
+        { text = "Then I'll ask it, and respect what it tells me.", next = "BACK", reply = "Aye, that's the stone-speaker in ye, and I'm glad of it, because a dwarf who listens to the ground lives long enough to {g:grow a proper beard|go proper grey}.", fx = { align = { light = 1 } } },
         { text = "Dig deeper, Ironboot. The earth's dreams aren't our problem.", next = "BACK", reply = "Easy said by a shaman with clean hands, but I've felt the sand roll over in its sleep, and I'll not be the fool who kicks it awake.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

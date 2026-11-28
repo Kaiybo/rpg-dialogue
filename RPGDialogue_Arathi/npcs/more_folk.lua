@@ -637,7 +637,7 @@ P:NPC {
     },
     x_orc = {
       lines = {
-        { id = "xo_default", text = "Some of them do, and Gor'mul has said it to my face, which I respect. Then his grunts eat the grain we carry off, and he says rather less about it." },
+        { id = "xo_default", text = "Some of them do, and Drum Fel has said it to my face, which I respect. Then his grunts eat the grain we carry off, and he says rather less about it." },
       },
       choices = {
         { text = "A full belly quiets most objections.", next = "BACK" },
@@ -721,7 +721,7 @@ P:NPC {
 
     orcs = {
       lines = {
-        { id = "or_default", text = "Hammerfall was theirs before it was ours, and Gor'mul runs it as an orc would, which is loudly. They fight well and complain about our smell, and we tolerate both." },
+        { id = "or_default", text = "Hammerfall was theirs before it was ours, and Drum Fel runs it as an orc would, which is loudly. They fight well and complain about our smell, and we tolerate both." },
       },
       choices = {
         { text = "An uneasy alliance, then.", next = "BACK" },
@@ -978,7 +978,7 @@ P:NPC {
     },
     hammerfall = {
       lines = {
-        { id = "hf_default", text = "It is loud, it smells of buzzard, and the orcs sharpen their axes at all hours. Still, Gor'mul keeps his walls manned and Drum Fel keeps his people busy, and I have worked in worse-run places that had roofs." },
+        { id = "hf_default", text = "It is loud, it smells of buzzard, and the orcs sharpen their axes at all hours. Still, Drum Fel keeps his walls manned and his people busy, and I have worked in worse-run places that had roofs." },
       },
       choices = {
         { text = "The Defilers' rewards should go only to those who earned them.", next = "BACK", reply = "Quite. The ledger never lies, and neither do I, which is a rare thing among the dead.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1140,7 +1140,7 @@ P:NPC {
   nodes = {
     w2_feast = {
       lines = {
-        { id = "w2_feast_l", text = "Boar, roasted whole over a pit, with the fat basted back on every hour until the skin cracks. We did it once, when the first wind rider landed here, and Gor'mul ate until he had to sit down." },
+        { id = "w2_feast_l", text = "Boar, roasted whole over a pit, with the fat basted back on every hour until the skin cracks. We did it once, when the first wind rider landed here, and Drum Fel ate until he had to sit down." },
       },
       choices = {
         { text = "Why not do it more often?", next = "w2_feast2" },
@@ -1157,7 +1157,7 @@ P:NPC {
     },
     eaters = {
       lines = {
-        { id = "et_default", text = "Gor'mul's grunts, the wyvern riders who come through with Urda, and the dead ones from the Undercity who sit and do not eat. Innkeeper Adegwa sends his guests to me when his own pot runs low, and I send the thirsty ones back to him." },
+        { id = "et_default", text = "Drum Fel's grunts, the wyvern riders who come through with Urda, and the dead ones from the Undercity who sit and do not eat. Innkeeper Adegwa sends his guests to me when his own pot runs low, and I send the thirsty ones back to him." },
       },
       choices = {
         { text = "A cook should use only good, fresh meat for the warriors.", next = "BACK", reply = "Yes. A warrior fed on rotten meat fights like rotten meat, and the Horde deserves better.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1277,7 +1277,7 @@ P:NPC {
   },
   topics = {
     hammerfall = { { id = "tp_hf", text = "Doomhammer fell here, and the Warchief named the fort for him. I cook on that ground, so I do not cook badly." } },
-    _none = { { id = "tp_none", text = "I know meat and fire. Ask Gor'mul about the rest." } },
+    _none = { { id = "tp_none", text = "I know meat and fire. Ask Drum Fel about the rest." } },
   },
 }
 
@@ -1333,7 +1333,7 @@ P:NPC {
     },
     warriors = {
       lines = {
-        { id = "wr_default", text = "They eat like wolves, and Gor'mul's grunts eat most of all, because he drills them until they drop. A fort that is fed does not grumble, so I count my work as part of the watch." },
+        { id = "wr_default", text = "They eat like wolves, and Drum Fel's grunts eat most of all, because he drills them until they drop. A fort that is fed does not grumble, so I count my work as part of the watch." },
       },
       choices = {
         { text = "A butcher should sell honest meat at an honest price.", next = "BACK", reply = "Yes. Meat is meat, and I do not cheat my people. That is not the orc way.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1450,7 +1450,7 @@ P:NPC {
     },
   },
   topics = {
-    hammerfall = { { id = "tp_hf", text = "It is a fort, and forts eat. Gor'mul commands it, Drum Fel speaks for it, and I feed it." } },
+    hammerfall = { { id = "tp_hf", text = "It is a fort, and forts eat. Drum Fel commands it, Korin reads the bones for it, and I feed it." } },
     slagg = { { id = "tp_slagg", text = "He cooks well and he knows it, and he will tell you so until the meat is cold. Buy his sauce and leave before the speech." } },
     _none = { { id = "tp_none", text = "I sell meat. That is all I know, and it is enough." } },
   },
@@ -2252,7 +2252,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Graud. I sell the things a warrior needs and does not think of until he is two days from a fort, and I have sold them in more camps than this one." },
         { id = "h_alliance", when = { faction = "Alliance" },
-          text = "I am Graud, and I do not sell to the Alliance. Go back down the road while Gor'mul's guards are still only watching you." },
+          text = "I am Graud, and I do not sell to the Alliance. Go back down the road while Drum Fel's guards are still only watching you." },
       },
       again = {
         { id = "h_again", text = "What else? Speak." },
@@ -2499,7 +2499,7 @@ P:NPC {
     },
     wall = {
       lines = {
-        { id = "wl_default", text = "Twenty arrows at the old post by the gate, at first light, before the wind rises. If the bow throws left, I unstring it and begin again. Gor'mul's guards have learned not to stand near the post at dawn." },
+        { id = "wl_default", text = "Twenty arrows at the old post by the gate, at first light, before the wind rises. If the bow throws left, I unstring it and begin again. Drum Fel's guards have learned not to stand near the post at dawn." },
       },
       choices = {
         { text = "How many do you unstring?", next = "wall_fail" },
@@ -2574,7 +2574,7 @@ P:NPC {
   nodes = {
     w2_own = {
       lines = {
-        { id = "w2_own_l", text = "A cloak, a little at a time, in the evenings, from the scraps the banners leave. It has every colour the fort has ever flown in it, and some that Gor'mul made me take down." },
+        { id = "w2_own_l", text = "A cloak, a little at a time, in the evenings, from the scraps the banners leave. It has every colour the fort has ever flown in it, and some that Drum Fel made me take down." },
       },
       choices = {
         { text = "Which ones did he make you take down?", next = "w2_own2" },
@@ -2620,10 +2620,10 @@ P:NPC {
     },
     jh_banner = {
       lines = {
-        { id = "jh_banner_1", text = "The great one over the gate, for the wind comes off the hills and tears at it every night. I climbed up there myself once, to stitch the corner, and Gor'mul shouted at me for half an hour, and then thanked me for it the next day." },
+        { id = "jh_banner_1", text = "The great one over the gate, for the wind comes off the hills and tears at it every night. I climbed up there myself once, to stitch the corner, and Drum Fel shouted at me for half an hour, and then thanked me for it the next day." },
       },
       choices = {
-        { text = "Gor'mul cares about the banner.", next = "jh_gormul" },
+        { text = "Drum Fel cares about the banner.", next = "jh_gormul" },
         { text = "I'd not climb that gate in the wind.", next = "BACK", reply = "Nor would I again, but someone had to." },
       },
     },
@@ -2656,7 +2656,7 @@ P:NPC {
     },
     banners = {
       lines = {
-        { id = "bn_default", text = "Every one. The wind off the hills shreds them in a season, and Gor'mul will not have a ragged banner on his wall, so I have a new one cut before the old one comes down. The red is hard to keep, because the sun here drinks it." },
+        { id = "bn_default", text = "Every one. The wind off the hills shreds them in a season, and Drum Fel will not have a ragged banner on his wall, so I have a new one cut before the old one comes down. The red is hard to keep, because the sun here drinks it." },
       },
       choices = {
         { text = "A banner matters that much to him?", next = "banners_why" },
@@ -2777,7 +2777,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Tunkk! I sell what a leatherworker needs, and I tan a little myself behind the wall, where Gor'mul has asked me to keep the vats, because of the smell. He is a great warrior with a small nose." },
+          text = "Tunkk! I sell what a leatherworker needs, and I tan a little myself behind the wall, where Drum Fel has asked me to keep the vats, because of the smell. He is a great warrior with a small nose." },
         { id = "h_tauren", when = { race = "Tauren" },
           text = "Tunkk, friend tauren! Your people taught the Horde that every part of the kill has a use, and I have built my whole trade on it, so sit, you are welcome here." },
         { id = "h_alliance", when = { faction = "Alliance" },
@@ -2797,7 +2797,7 @@ P:NPC {
         { text = "Who do you trade with in the fort?", next = "fort" },
         { text = "What will you pay a skinner's eye for?", next = "x_skin", when = { profession = { "Skinning", "Leatherworking" } } },
         { text = "The Earth Mother honours a kill used whole.", next = "x_tauren", when = { race = "Tauren" } },
-        { text = "Gor'mul keeps your vats behind the wall?", next = "tk_vats" },
+        { text = "Drum Fel keeps your vats behind the wall?", next = "tk_vats" },
         { text = "What do you do with the scraps?", next = "tk_scraps" },
         { text = "How did you learn to tan hides?", next = "w2_learn" },
         { text = "Good tanning, Tunkk.", next = "END" },
@@ -2809,7 +2809,7 @@ P:NPC {
       },
       choices = {
         { text = "The smell must keep the enemy away too.", next = "tk_smell" },
-        { text = "A dirty trade but a needed one.", next = "BACK", reply = "Needed! Yes! That is the word I tell Gor'mul." },
+        { text = "A dirty trade but a needed one.", next = "BACK", reply = "Needed! Yes! That is the word I tell Drum Fel." },
       },
     },
     tk_smell = {
