@@ -813,7 +813,7 @@ P:NPC {
     regard = {
       { id = "rg_1", text = "I think you stand where you are needed, and you do not ask how many of you there are. The Brotherhood respects that above all things." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have brought me proof from the field more times than I can count, and you never once asked for a reward. That is how a soldier of the Light behaves." },
-      { id = "rg_paladin", when = { class = "PALADIN" }, text = "You are a brother of the Light, and you carry it as Mograine did, steadily and without fear. I am glad to have you in this chapel." },
+      { id = "rg_paladin", when = { class = "PALADIN" }, text = "You are a {g:brother|sister} of the Light, and you carry it as Mograine did, steadily and without fear. I am glad to have you in this chapel." },
       { id = "rg_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "The Light is strong in you, and it shows in how you fight and how you speak. The Brotherhood could use a hundred more like you." },
       { id = "rg_al_dark", when = { alignment = { axis = "light", max = -30 } }, text = "There is a shadow on you, and I will not pretend I do not see it. Still, you fight the Scourge, and the Brotherhood takes any blade that does." },
     },
@@ -1176,7 +1176,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Whitebeard, emissary for the Alliance. Me orders are simple: get our banners up on the old towers before the Horde does." },
-        { id = "yh_dwarf", when = { race = "Dwarf" }, text = "A son of Khaz Modan! Good. Ye'll know what a tower's worth, then. Stone holds, and so do dwarves." },
+        { id = "yh_dwarf", when = { race = "Dwarf" }, text = "A {g:son|daughter} of Khaz Modan! Good. Ye'll know what a tower's worth, then. Stone holds, and so do dwarves." },
       },
       again = { { id = "h_again", text = "Aye? What else, then? Out with it, before Gormok wanders over to listen." } },
       choices = {

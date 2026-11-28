@@ -281,7 +281,7 @@ P:NPC {
       lines = {
         { id = "kp_default", text = "Aye, an' many a paladin's walked away from this forge wi' a hammer they'll carry till they die. Bring me yours some day an' I'll tell ye straight whether it's worthy o' the Light ye put through it." },
         { id = "kp_dwarf", when = { race = "Dwarf" },
-          text = "Spoken like a son o' Ironforge. There's been a paladin's hammer on the Great Anvil every week since Uther's day, an' I've made a few that've seen more battles than their owners." },
+          text = "Spoken like a {g:son|daughter} o' Ironforge. There's been a paladin's hammer on the Great Anvil every week since Uther's day, an' I've made a few that've seen more battles than their owners." },
       },
       choices = {
         { text = "The Light matters more than the hammer.", next = "BACK", reply = "Maybe it does. Bring me the hammer anyway, for the Light likes a good edge as much as anybody.", fx = { align = { light = 1 } } },

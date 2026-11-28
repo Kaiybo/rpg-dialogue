@@ -539,7 +539,7 @@ P:NPC {
         { id = "xd1", text = "Orgrim Doomhammer was Warchief before Thrall, and he broke these camps open with his own hammer. He fell at the last of them, and Thrall took up his armor, and his hammer still goes to war in our Warchief's hands." },
       },
       choices = {
-        { text = "Lok'tar ogar.", next = "BACK", reply = "Lok'tar, brother. Hold your head high here." },
+        { text = "Lok'tar ogar.", next = "BACK", reply = "Lok'tar, {g:brother|sister}. Hold your head high here." },
       },
     },
   },

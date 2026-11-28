@@ -617,7 +617,7 @@ P:NPC {
       },
       choices = {
         { text = "The hounds aren't to blame. I'll spare them if I can.", next = "BACK", reply = "Good, then we think alike. A starved hound is only a slave with four legs, and I know how that feels.", fx = { align = { honor = 1 } } },
-        { text = "A guard dog is still a guard. I'll cut it down.", next = "BACK", reply = "Do what you must, brother. I would rather the dog lived, but I would rather I lived more.", fx = { align = { honor = -1 } } },
+        { text = "A guard dog is still a guard. I'll cut it down.", next = "BACK", reply = "Do what you must, {g:brother|sister}. I would rather the dog lived, but I would rather I lived more.", fx = { align = { honor = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -895,7 +895,7 @@ P:NPC {
     },
     brews = {
       lines = {
-        { id = "br_default", text = "Remedies for the deathguards, mostly, and tonics for the living Horde who pass through and catch every cold in Hillsbrad. The plagues and poisons I leave to Apothecary Lydon, who enjoys them more than I do." },
+        { id = "br_default", text = "Remedies for the Deathguards, mostly, and tonics for the living Horde who pass through and catch every cold in Hillsbrad. The plagues and poisons I leave to Apothecary Lydon, who enjoys them more than I do." },
       },
       choices = {
         { text = "Making weapons of sickness is beneath an alchemist.", next = "BACK", reply = "Beneath an alchemist, perhaps, but not beneath the Society, as Lydon would tell you happily. I'll stick to my tonics and leave the matter to him.", fx = { align = { light = 1 } } },

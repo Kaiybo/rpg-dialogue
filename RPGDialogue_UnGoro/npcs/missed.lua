@@ -256,7 +256,7 @@ P:NPC {
     },
   },
   topics = {
-    devilsaurs = { { id = "ytp_devilsaurs", text = "The devilsaurs are the oldest hunters. I would have liked to hunt one, in life." } },
+    devilsaurs = { { id = "ytp_devilsaurs", text = "The devilsaurs are the oldest hunters. I would never have hunted one, in life." } },
     thunderhorn = { { id = "ytp_thunderhorn", text = "The Thunderhorn tribe were great hunters. I was among the greatest, or so they sang." } },
     un_goro = { { id = "ytp_un_goro", text = "Un'Goro is young and old at once. It is the world as the titans first made it." } },
     _none = { { id = "tp_none", text = "I do not know that, little one." } },

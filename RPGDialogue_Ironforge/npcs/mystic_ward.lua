@@ -636,7 +636,7 @@ P:NPC {
     elune = { { id = "tp_elune", text = "The night elves pray tae their moon goddess wi' as much faith as any priest o' the Light. I've talked wi' their priestesses, an' I'll no' say they're wrong." } },
     _none = { { id = "tp_none", text = "That's beyond the Hall's walls an' my knowledge, I'm afraid. Ask in the Commons; somebody there always thinks they know." } },
     grievance = {
-      { id = "gv_1", text = "I'll pray for anyone, lad, but I've had a hard time prayin' for ye. That's my trouble." },
+      { id = "gv_1", text = "I'll pray for anyone, {g:lad|lass}, but I've had a hard time prayin' for ye. That's my trouble." },
       { id = "gv_val", when = { grudge = "values" }, text = "Ye've no' shown an ounce o' mercy since ye came tae this hall. The Light doesnae ask much, but it asks that." },
       { id = "gv_wr", when = { grudge = { worst = "wronged" } }, text = "Ye spoke harshly tae an old priest in his own hall. I forgive easily, but I'm still workin' on that one." },
     },

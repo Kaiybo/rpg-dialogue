@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light didn't fail Lordaeron. Men did.", next = "BACK", reply = "Men did, yes, and the Light let them, and I'd rather have a cellar that knows the enemy.", fx = { align = { light = 1 } } },
-        { text = "Perhaps. I'd rather know your notes than burn them.", next = "BACK", reply = "A paladin who'd read my notes? Now there's something I didn't expect, and perhaps we'll talk again.", fx = { align = { light = -1 } } },
+        { text = "Perhaps. I'd rather know your notes than burn them.", next = "BACK", reply = "One of the Light's own, reading my notes? Now there's something I didn't expect, and perhaps we'll talk again.", fx = { align = { light = -1 } } },
       },
     },
     xmage = {
@@ -1805,7 +1805,7 @@ P:NPC {
       },
       choices = {
         { text = "Without a second thought. That's the oath.", next = "BACK", reply = "Then the Light will honour it, and I'll pray you never have to. Bless you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Only if it wins the fight. A dead paladin heals no one.", next = "BACK", reply = "That's sensible, and very sad. I'll pray over your candle twice, as promised.", fx = { align = { honor = -1 } } },
+        { text = "Only if it wins the fight. A dead paladin heals no one.", next = "BACK", reply = "That's sensible, and very sad. I'll pray over your Symbol twice, as promised.", fx = { align = { honor = -1 } } },
       },
     },
     xdruid = {
@@ -2141,7 +2141,7 @@ P:NPC {
         { id = "gb_default", text = "A gun hits harder and a bow shoots faster, and a gun needs powder and a bow needs nothing but a tree. I sell guns because the world's changing, friend, and Frederick sells bows because he's afraid it is." },
       },
       choices = {
-        { text = "The old ways last. Give me a good bow.", next = "BACK", reply = "They do, and Frederick would kiss you for saying it. He's across the canal.", fx = { align = { order = 1 } } },
+        { text = "The old ways last. Give me a good bow.", next = "BACK", reply = "They do, and Frederick would kiss you for saying it. He's at the back of the shop.", fx = { align = { order = 1 } } },
         { text = "You're right. Powder's the future.", next = "BACK", reply = "Exactly, friend! You'll be the loudest hunter in Elwynn.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -2245,7 +2245,7 @@ P:NPC {
         { id = "xn_default", text = "So Frederick tells me, every time one of you buys a bow from him instead. Your people move so quietly I'd wonder you need either, though I'd hate to be the deer." },
       },
       choices = {
-        { text = "Guns are loud and crude. The forest hates them.", next = "BACK", reply = "I'll not argue that in front of a kaldorei. Frederick across the way sells bows, if you'd rather.", fx = { align = { order = 1 } } },
+        { text = "Guns are loud and crude. The forest hates them.", next = "BACK", reply = "I'll not argue that in front of a kaldorei. Frederick at the other counter sells bows, if you'd rather.", fx = { align = { order = 1 } } },
         { text = "Perhaps it's time my people learned new tools.", next = "BACK", reply = "Perhaps it is, friend, and I'd love to see the look on the Sentinels' faces.", fx = { align = { order = -1 } } },
       },
     },
@@ -2327,7 +2327,7 @@ P:NPC {
       },
       choices = {
         { text = "An axe should be sold for an honest price, as the Wildhammer do.", next = "BACK", reply = "Aye, the Aerie Peak way, an' I'll nae trade any other way, {g:lad|lass}.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sell soft iron axes tae the humans; they'll never know.", next = "BACK", reply = "They'll know when it bends on an orc's skull, an' then I'll have a crowd at my door.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Sell soft iron axes to the humans; they'll never know.", next = "BACK", reply = "They'll know when it bends on an orc's skull, an' then I'll have a crowd at my door.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Why axes, and not swords?", next = "axes" },
         { text = "Where do the Wildhammer live?", next = "aerie" },
         { text = "Wildhammer and Ironforge don't get along?", next = "hammers" },

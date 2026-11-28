@@ -1498,10 +1498,10 @@ P:NPC {
     },
     orc = {
       lines = {
-        { id = "or_default", text = "The Horde has thousands of young warriors, brother, and the Dawn has very few orcs. If the dead take Tirisfal, Undercity falls with it, so this is the Horde's fight too, whatever anyone in Orgrimmar says." },
+        { id = "or_default", text = "The Horde has thousands of young warriors, {g:brother|sister}, and the Dawn has very few orcs. If the dead take Tirisfal, Undercity falls with it, so this is the Horde's fight too, whatever anyone in Orgrimmar says." },
       },
       choices = {
-        { text = "Lok'tar, then.", next = "BACK", reply = "Lok'tar ogar, brother.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Lok'tar, then.", next = "BACK", reply = "Lok'tar ogar, {g:brother|sister}.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Orgrimmar's right, and the Forsaken can bury their own dead.", next = "BACK", reply = "Then Orgrimmar can bury Tirisfal, too, when it falls. I'll stay here and keep the dead out of it.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

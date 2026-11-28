@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The gates, always, because every wall I've drawn means nothing if the gate gives. The old city fell from the inside, though, so I check every street I lay out for where a mob could gather." } },
       choices = {
         { text = "A gate is only as good as the soldier standing in it.", next = "BACK", reply = "Aye, that's so, and the best gate in the world won't hold if the man behind it doesn't. Still, I'd rather give him good stone to stand behind.", fx = { align = { order = 1 } } },
-        { text = "Stone does the work. Soldiers just fill the gaps.", next = "BACK", reply = "Spoken like a mason's son, and I'll not argue. Just don't say it in front of the Stormwind Guard; they're touchy about it.", fx = { align = { order = -1 } } },
+        { text = "Stone does the work. Soldiers just fill the gaps.", next = "BACK", reply = "Spoken like a {g:mason's son|mason's daughter}, and I'll not argue. Just don't say it in front of the Stormwind Guard; they're touchy about it.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
