@@ -2531,7 +2531,7 @@ P:Pool {
     stratholme = { { id = "w_stratholme", text = "The city's east of here, full of the dead and the Scarlet zealots. If you go, take friends, and don't let the Crusade see you first." } },
     lordaeron = { { id = "w_lordaeron", text = "This was the greatest kingdom of men, and now we hold a single camp in its western lands. Someday, I hope, we'll take the rest back." } },
     knows = {
-      { id = "t_kn1", text = "The scouts bring word in from the plaguelands, and there's never a good word among it. Here's what I've heard." },
+      { id = "t_kn1", text = "The scouts bring word in from the Plaguelands, and there's never a good word among it. Here's what I've heard." },
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've fought beside us, so I'll tell you everything, even the parts that keep me awake at night." },
     },
     plague_cauldrons = { { id = "t_cauldrons", text = "Great iron pots bubbling with plague, set up all over the countryside like a farmer sets out scarecrows. The Argent Dawn wants them all smashed and the plague poured out where it can't spread." } },

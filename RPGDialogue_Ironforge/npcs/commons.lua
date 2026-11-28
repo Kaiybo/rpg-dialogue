@@ -1272,7 +1272,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Some do, an' some want only the name an' the battle, an' I carve whatever they ask, though the prayers take longer an' cost more in chisels. Sully Balloo's stone has his name, the Thandol Span, an' naught else, for his kin said he'd have hated fuss." } },
+      lines = { { id = "xapriest_default", text = "Some do, an' some want only the name an' the battle, an' I carve whatever they ask, though the prayers take longer an' cost more in chisels. Sully Balloo's stone has his name an' naught else, for his widow said he'd have hated fuss." } },
       choices = {
         { text = "Every soldier deserves a blessing in stone, whether they'd want fuss or not.", next = "BACK", reply = "Aye, they do, an' I'll carve a prayer on every one, fuss or no fuss, for the families can always ignore it if they like.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The family knows best. A name is enough to remember.", next = "BACK", reply = "Aye, they do, an' I'll carve what they ask, but I'll say a quiet word over every stone myself, for my own peace.", fx = { align = { light = -1 } } },
@@ -1625,7 +1625,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Hold on wi' yer knees, no' yer hands. Yer hands'll want tae wave." } },
     wildhammer = { { id = "tp_wildhammer", text = "The Wildhammer'll tell ye their gryphons are fiercer, an' maybe they are, but mine come home every time. I'll take a bird that comes home over a bird that bites." } },
     booty_bay = { { id = "tp_booty_bay", text = "Ye can fly from here tae the edge o' the Stranglethorn an' then ye're on yer own, for no gryphon o' mine roosts wi' pirates. Take a boat from there, an' check yer purse when ye land." } },
-    theramore = { { id = "tp_theramore", text = "Theramore's across the sea, an' my birds dinnae cross water that wide. Take the ship from Menethil an' send me a postcard." } },
+    theramore = { { id = "tp_theramore", text = "Theramore's across the sea, an' my birds dinnae cross water that wide. Take the ship from Menethil an' send me a letter." } },
     thandol_span = { { id = "tp_thandol_span", text = "The Span's down, but my gryphons dinnae care, so they're the best way intae Arathi just now. Ye'll pay a bit more, but ye'll no' fall in the gorge." } },
     _none = { { id = "tp_none", text = "Couldnae tell ye. Ask a gryphon, they've seen more o' the world than I have." } },
   },
@@ -1743,7 +1743,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, here? Keep yer voice down, matey, an' keep yer hammer on yer belt; we're all friends in the Forlorn Cavern, more or less." },
         { id = "h_default", text = "Hulfdan Blackbeard, an' this is the Hidden Circle, though if ye tell anyone it's here, it'll no' be hidden, will it? Speak up, but no' too loud." },
         { id = "h_salvation", tags = { "news" }, when = { questActive = TODO_QUEST("Road to Salvation") },
-          text = "Hogral sent ye, an' ye fancy yerself a proper rogue, one o' Blackbeard's own? Only a worthless scallywag would think so much o' himself, an' worthless scallywags are just wut the Circle needs." },
+          text = "Hogral sent ye, an' ye fancy yerself a proper rogue, one o' Blackbeard's own? Only a worthless scallywag would think so much o' {g:himself|herself}, an' worthless scallywags are just wut the Circle needs." },
         { id = "h_shakedown", tags = { "news" }, when = { questActive = TODO_QUEST("Kingly Shakedown") },
           text = "Magni's blockheads came bargin' in here talkin' about a heist, an' somehow yer name got blurted out. Take the first gryphon tae Stormwind an' find Renzik 'The Shiv' in Old Town, an' don't dawdle." },
         { id = "h_rogue", when = { class = "ROGUE" },
