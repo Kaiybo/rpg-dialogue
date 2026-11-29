@@ -243,6 +243,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_qiraji = {
+      lines = {
+        { id = "x6_qiraji_l0", text = "Insects, shaped and sharpened by the Old God beneath this temple, ruled by twin emperors who think themselves gods because they serve one. A thousand years ago they nearly swept Kalimdor clean, and they have been breeding ever since, waiting for the wall to fall." },
+      },
+      choices = {
+        { text = "Can they be beaten for good?", next = "x6_qiraji2" },
+        { text = "Twin emperors. That sounds like a quarrel waiting to happen.", next = "x6_qiraji2" },
+      },
+    },
+    x6_qiraji2 = {
+      lines = {
+        { id = "x6_qiraji2_l0", text = "Beaten, yes, as they were before. Ended, I do not know, for the thing beneath them keeps whispering new shapes into the swarm. That is why I tell you what kills, mortal, and not what wins, because I have seen winning and it is only killing that lasts longer." },
+      },
+      choices = {
+        { text = "A grim view, but an honest one.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_kin = {
+      lines = {
+        { id = "x6_kin_l0", text = "Andorgos is patient and talks too much about history, and he is usually right. Kandrostrasz is red, and kind, and will die defending you if you let him, which I wish you would not. They are better company than I am, and I am glad of them." },
+      },
+      choices = {
+        { text = "You care for them more than you show.", next = "x6_kin2" },
+        { text = "And what do they think of you?", next = "x6_kin2" },
+      },
+    },
+    x6_kin2 = {
+      lines = {
+        { id = "x6_kin2_l0", text = "They think I am sharp and tired, which is true, and they forgive me for it, which is more than I would do. When this is over, I will tell them so, in the Dream, where things like that are easier to say." },
+      },
+      choices = {
+        { text = "Tell them sooner.", next = "BACK", reply = "Perhaps. You mortals always say that, as if time were short. For you, it is." },
+        { text = "Something else, Vethsera.", next = "BACK" },
+      },
+    },
     w8_rest = {
       lines = { { id = "w8_rest_a", text = "I do not, mortal, not truly, because to dream here is to invite the Old God to share the dream. I close my eyes for a moment between your expeditions and open them before anything can find its way in." } },
       choices = {
@@ -278,6 +314,8 @@ P:NPC {
         { text = "Do you have work for me?", next = "BUSINESS" },
         { text = "What will you do when this war ends?", next = "yafter" },
         { text = "How do you rest in a place like this?", next = "w8_rest" },
+        { text = "What are the qiraji, truly?", next = "x6_qiraji" },
+        { text = "What do you think of Andorgos and Kandrostrasz?", next = "x6_kin" },
         { text = "I'll be going.", next = "END" },
       },
     },

@@ -24,6 +24,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_broken = {
+      lines = {
+        { id = "x8_broken_1", text = "I try not to think of them, and I fail. My grandfather's stories of Draenor were full of them, the draenei, and how the Horde burned their cities, and now they live in the swamp a day's walk from here, hiding from us the way we once hid from the humans." },
+        { id = "x8_broken_2", when = { race = "Orc" }, text = "I try not to think of them, and you will understand why, brother. Our grandfathers burned their cities on Draenor, and now the ones who are left hide in the swamp a day's walk from here, the way we hid from the humans." },
+      },
+      choices = {
+        { text = "Does Stonard trouble them?", next = "x8_broken2" },
+        { text = "The shame of the old Horde runs deep.", next = "x8_broken2" },
+        { text = "That's a heavy thing. Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x8_broken2 = {
+      lines = {
+        { id = "x8_broken2_1", text = "No, and we should not. Our orders are to leave them alone, and most of us are glad of the orders, because what would we say to them? I would not know how to begin an apology for a world." },
+      },
+      choices = {
+        { text = "Perhaps leaving them in peace is the apology.", next = "BACK", reply = "Perhaps. It is a poor one, but it is all we have to give." },
+      },
+    },
+    x8_news = {
+      lines = {
+        { id = "x8_news_1", text = "I want it like a dry bed. Nothing reaches Stonard but orders and rumours, and the rumours are always about the humans, never about home. So tell me something true, {class}, about Orgrimmar." },
+        { id = "x8_news_2", when = { race = "Orc" }, text = "I want it like a dry bed, brother. Nothing reaches Stonard but orders and rumours, so tell me something true about Orgrimmar, from one orc to another." },
+      },
+      choices = {
+        { text = "The Warchief holds strong, and the city grows every season.", next = "BACK", reply = "Good. Then the young ones may see it yet. Lok'tar!", fx = { affinity = 1 } },
+        { text = "It's dusty and crowded. You aren't missing much.", next = "BACK", reply = "Ha! Dusty sounds like paradise to an orc with mud in his boots.", fx = { trait = { witty = 1 } } },
+        { text = "I've never been. I'm sorry.", next = "x8_news2" },
+      },
+    },
+    x8_news2 = {
+      lines = {
+        { id = "x8_news2_1", text = "Then you and my young ones are the same, and that makes me feel a little better about them. Go there one day, {class}, and stand on the walls of Orgrimmar for me, so that someone from this swamp has seen it." },
+      },
+      choices = {
+        { text = "I'll stand there for you.", next = "BACK" },
+      },
+    },
+
     w8_duty = {
       lines = { { id = "w8_duty_a", text = "The wall on the Nethergarde side, at night, when the mist comes up and you cannot see your own axe. The humans' mages send lights over the trees sometimes, just to remind us they are there." } },
       choices = {
@@ -83,6 +122,8 @@ P:NPC {
         { text = "Do you have family in Stonard?", next = "yfamily" },
         { text = "What do you remember of the first Horde?", next = "yfirst" },
         { text = "What's the hardest duty in Stonard?", next = "w8_duty" },
+        { text = "What do you think of the Broken at the Harborage?", next = "x8_broken" },
+        { text = "You want news from Orgrimmar?", next = "x8_news" },
         { text = "Lok'tar.", next = "END" },
       },
     },
@@ -159,6 +200,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_track = {
+      lines = {
+        { id = "x8_track_1", text = "You don't track the beast, you track the water. Mud settles slowly after something passes, so the cloudy patches tell you where it went and how long ago, and the frogs go quiet around anything bigger than a man, which is the best warning you'll get." },
+      },
+      choices = {
+        { text = "And when the frogs go quiet near you?", next = "x8_track2" },
+        { text = "Listening to frogs. That's a hunter's trick.", next = "x8_track2" },
+        { text = "I'll listen for frogs. Something else.", next = "BACK" },
+      },
+    },
+    x8_track2 = {
+      lines = {
+        { id = "x8_track2_1", text = "Then you stand very still and wait for the water to tell you which way to run. Last spring the frogs went silent around me in the Sorrowmurk, and I stood there half a day until the wake of something huge slid past and away." },
+      },
+      choices = {
+        { text = "Sorrowmaw, perhaps?", next = "BACK", reply = "Perhaps. I didn't stay to ask its name." },
+      },
+    },
+    x8_tame = {
+      lines = {
+        { id = "x8_tame_1", text = "A swamp jaguar, once, a young female with a split ear who followed me for three days. I fed her and talked to her, and on the fourth day she took the meat from my hand and vanished into the reeds, and I have never seen her again." },
+        { id = "x8_tame_2", when = { class = "HUNTER" }, text = "A swamp jaguar, once, and you'll know what I felt, hunter: three days of following, a split-eared young female taking meat from my hand on the fourth, and then gone into the reeds. Not every beast that trusts you wants to stay." },
+      },
+      choices = {
+        { text = "Did you go after her?", next = "x8_tame2" },
+        { text = "She chose freedom. That's her right.", next = "x8_tame2" },
+      },
+    },
+    x8_tame2 = {
+      lines = {
+        { id = "x8_tame2_1", text = "No. A beast that leaves has decided, and you don't argue with that. I still leave a bit of frog on the stump by the east path, and something eats it every night, so I like to think it's her." },
+      },
+      choices = {
+        { text = "I hope it's her.", next = "BACK" },
+      },
+    },
+
     w8_str = {
       lines = { { id = "w8_str_a", text = "Wax, and a pouch of oiled leather from Thralosh, and I string the bow only when I see the beast. A wet string throws the arrow low, and a crocolisk does not give you a second chance." } },
       choices = {
@@ -222,6 +300,8 @@ P:NPC {
         { text = "Who taught you to hunt?", next = "ytaught" },
         { text = "What do you think of the trolls near the road?", next = "ytrolls" },
         { text = "How do you keep your bowstring dry out here?", next = "w8_str" },
+        { text = "How do you track anything in all this water?", next = "x8_track" },
+        { text = "Have you ever tried to tame a beast in the swamp?", next = "x8_tame" },
         { text = "Good hunting.", next = "END" },
       },
     },
@@ -298,6 +378,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_drag = {
+      lines = {
+        { id = "x8_drag_1", text = "I feel something old and sorrowful in the cave on the swamp's edge, and the trolls call it Itharius. The spirits go quiet near it, not in fear but the way you go quiet in a house where someone is mourning, and I do not go closer than that." },
+      },
+      choices = {
+        { text = "Mourning what?", next = "x8_drag2" },
+        { text = "A dragon in mourning. That's a strange neighbour.", next = "x8_drag2" },
+        { text = "Let the dragon grieve. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x8_drag2 = {
+      lines = {
+        { id = "x8_drag2_1", text = "The temple, I think, or what lies under it, for the green dragons watch the Atal'ai as we do. The spirits tell me only that it is waiting, and that whatever it waits for has not yet come." },
+      },
+      choices = {
+        { text = "Then we both keep watch on the temple.", next = "BACK" },
+      },
+    },
+    x8_rain = {
+      lines = {
+        { id = "x8_rain_1", text = "That the water is restless, as always, and that someone in the Sorrowmurk is singing who should not be. Stand with me a moment and listen, and tell me what you hear." },
+        { id = "x8_rain_2", when = { class = "SHAMAN" }, text = "That the water is restless, and that someone in the Sorrowmurk is singing who should not be. You walk with the spirits too, so stand with me and listen, and tell me what you hear." },
+      },
+      choices = {
+        { text = "I hear only rain, shaman.", next = "BACK", reply = "That is an honest answer, and most of what I hear is rain too.", fx = { trait = { skeptical = 1 } } },
+        { text = "I hear something low, under the rain.", next = "x8_rain2" },
+      },
+    },
+    x8_rain2 = {
+      lines = {
+        { id = "x8_rain2_1", text = "Then you hear what I hear, and I am less alone with it. It comes from the direction of the temple every few nights, and the water spirits shy from it, and I have sent word to the Warchief's shamans in Orgrimmar." },
+      },
+      choices = {
+        { text = "Has Orgrimmar answered?", next = "BACK", reply = "Not yet. In Orgrimmar they are busy, and the swamp is very far away." },
+      },
+    },
+
     w8_ask = {
       lines = { { id = "w8_ask_a", text = "Patience, and a little peace, which is hard to give in a fortress. Each dawn I pour out a bowl of clean rainwater by the Pool of Tears, and each dawn the water takes it, and some days I think it says thank you." } },
       choices = {
@@ -349,6 +466,8 @@ P:NPC {
         { text = "I am a shaman too. Teach me the waters here.", next = "BACK", when = { class = "SHAMAN" }, reply = "Listen first, speak later. The water here speaks in a low voice, and it is frightened. Do not frighten it more." },
         { text = "Who taught you the ways of the spirits?", next = "ytaught" },
         { text = "What do the water spirits ask of you?", next = "w8_ask" },
+        { text = "Do you feel the green dragon in the swamp?", next = "x8_drag" },
+        { text = "What are the rains saying tonight?", next = "x8_rain" },
         { text = "Farewell, shaman.", next = "END" },
       },
     },
@@ -710,6 +829,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_dead = {
+      lines = {
+        { id = "x8_dead_1", text = "Twice, and never again. The pass is quiet in a way no place should be, and the ravens follow you along the ridge, and there is an old tower at the heart of it where something still walks behind the windows. I left the travellers at the mouth of the pass and walked home without looking back." },
+      },
+      choices = {
+        { text = "Who were the travellers?", next = "x8_dead2" },
+        { text = "A silent pass and a watching tower. I'd turn back too.", next = "x8_dead2" },
+        { text = "I'll keep clear of the pass. Ask you something else.", next = "BACK" },
+      },
+    },
+    x8_dead2 = {
+      lines = {
+        { id = "x8_dead2_1", text = "Merchants, once, going toward Duskwood, and once a lone human in a long coat who paid in old gold and asked nothing about the road. He went straight toward the tower, and I hope for his sake he knew what he was doing." },
+      },
+      choices = {
+        { text = "Some people go looking for trouble.", next = "BACK" },
+      },
+    },
+    x8_season = {
+      lines = {
+        { id = "x8_season_1", text = "Never. The rains move the mud the way a river moves sand, and a path that held a kodo in spring can swallow a goblin in autumn. That is why I walk them every week and change the knots, and why I don't trust anyone else's marks." },
+        { id = "x8_season_2", when = { race = "Tauren" }, text = "Never, big one, and that matters most to you, since you weigh more than most. A path that held a kodo in spring can swallow a goblin in autumn, so I walk them every week and change the knots myself." },
+      },
+      choices = {
+        { text = "How do you know when a path has gone bad?", next = "x8_season2" },
+        { text = "So a map of the swamp is worthless.", next = "x8_season2" },
+      },
+    },
+    x8_season2 = {
+      lines = {
+        { id = "x8_season2_1", text = "The reeds lean, and the water darkens, and a stick pushed into the mud goes in too easily. My mother taught me the signs, and I will teach them to anyone who asks, though few ever ask before they are up to their knees." },
+      },
+      choices = {
+        { text = "I'll remember the leaning reeds.", next = "BACK" },
+      },
+    },
+
     w8_mark = {
       lines = { { id = "w8_mark_a", text = "Knots in the reeds, mostly, two for firm ground and three for a turn, and a red rag on a stick where the path goes under water at high tide. The trolls cut my rags down sometimes, and I tie them up again, and that's the whole war between us." } },
       choices = {
@@ -771,6 +927,8 @@ P:NPC {
         { text = "What's your mother like?", next = "ymother" },
         { text = "What's the strangest thing you've found in the swamp?", next = "ystrange" },
         { text = "What do you mark your paths with?", next = "w8_mark" },
+        { text = "Have you ever led anyone into Deadwind Pass?", next = "x8_dead" },
+        { text = "Do the paths stay the same from season to season?", next = "x8_season" },
         { text = "Thanks, wayfinder.", next = "END" },
       },
     },
@@ -843,6 +1001,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_lost = {
+      lines = {
+        { id = "x8_lost_1", text = "They are our kin who fell further than we did. The sickness that broke us twisted them in body and mind, and they live now at Fallow Sanctuary, where they rage at shadows and attack anyone who comes near, even us." },
+      },
+      choices = {
+        { text = "Can anything be done for them?", next = "x8_lost2" },
+        { text = "Your own kin, turned against you. That's cruel.", next = "x8_lost2" },
+        { text = "I'll go carefully near Fallow Sanctuary. Something else.", next = "BACK" },
+      },
+    },
+    x8_lost2 = {
+      lines = {
+        { id = "x8_lost2_1", text = "Magtoor believes so, and I try to believe him. When I see one of them through the trees, I remember that they were once a weaver, a farmer, a singer, and I do not let myself call them monsters, though they would kill me without knowing my face." },
+      },
+      choices = {
+        { text = "Then I'll remember that too.", next = "BACK" },
+      },
+    },
+    x8_kids = {
+      lines = {
+        { id = "x8_kids_1", text = "There are only a few, and they were born here, in the swamp, and have never seen Draenor except in my carvings. They think the world is grey water and grey trees, and when I tell them of crystal cities, they laugh as if I were telling them a story about the moon." },
+      },
+      choices = {
+        { text = "Does that sadden you?", next = "x8_kids2" },
+        { text = "At least they laugh. That's something.", next = "x8_kids2" },
+      },
+    },
+    x8_kids2 = {
+      lines = {
+        { id = "x8_kids2_1", text = "It saddens me and it comforts me, both. They do not remember what was lost, so they do not grieve it, and perhaps they will build something here that we could not. I only wish they had a kinder world to build it in." },
+      },
+      choices = {
+        { text = "Maybe they'll make it kinder.", next = "BACK" },
+      },
+    },
+
     w8_days = {
       lines = { { id = "w8_days_a", text = "I carve, stranger, small things in swamp wood, the shapes of animals I remember from Draenor. The talbuk, the great grey beasts of burden, the little birds of the high forests, and I give them to the children of the Harborage so they will know what was lost." } },
       choices = {
@@ -891,6 +1085,8 @@ P:NPC {
         { text = "Will you pray with me?", next = "BACK", when = { class = { "PRIEST", "PALADIN" } }, reply = "I would. It has been long since anyone asked. Kneel, and I will say the old words, if I still remember them." },
         { text = "What do you remember of the Dark Portal?", next = "yportal" },
         { text = "What do you do to pass the days here?", next = "w8_days" },
+        { text = "Tell me about the Lost Ones in the swamp.", next = "x8_lost" },
+        { text = "Tell me about the children at the Harborage.", next = "x8_kids" },
         { text = "I'll leave you in peace.", next = "END" },
       },
     },

@@ -35,6 +35,36 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_druids = {
+      lines = { { id = "x7_druids_l", text = "They do, and Hamuul Runetotem walks past our tents every morning on his way to the High Chieftain. He greets the Elder Crone by name each time, very warmly, and she answers him each time, very warmly, and neither means a word of it." } },
+      choices = {
+        { text = "What's between them?", next = "x7_druids2" },
+        { text = "I'd rather not hear the gossip.", next = "BACK" },
+      },
+    },
+    x7_druids2 = {
+      lines = { { id = "x7_druids2_l", text = "Hamuul went to the night elves to learn their druidry, and the Elder Crone thinks a tauren who kneels to outsiders' ways has already half forgotten his own. Hamuul thinks she has never forgiven Cairne for being chosen, and he is not entirely wrong." } },
+      choices = {
+        { text = "Hamuul learned from the night elves. That's strength.", next = "BACK", reply = "You would say so, if you stood with the Bloodhoof. The Elder Crone would call it borrowing.", fx = { align = { order = -1 } } },
+        { text = "Magatha is right to keep the old ways pure.", next = "BACK", reply = "I will tell her you said so. She does not hear it often from strangers.", fx = { align = { order = 1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_measure = {
+      lines = { { id = "x7_measure_l", text = "You are perceptive, which is useful. Very well: when you go into danger for someone else, do you do it because you were asked, or because you were paid?" } },
+      choices = {
+        { text = "Because I was asked. Coin comes second.", next = "x7_measure2", fx = { trait = { kind = 1 } } },
+        { text = "Because I was paid. Everyone has a price.", next = "x7_measure2", fx = { trait = { practical = 1 } } },
+        { text = "Because I chose to. Nobody sends me.", next = "x7_measure2", fx = { trait = { stern = 1 } } },
+      },
+    },
+    x7_measure2 = {
+      lines = { { id = "x7_measure2_l", text = "I will remember the answer, and so, I expect, will the Elder Crone. She does not care which you choose; she cares only that she knows which it is, so that she knows what to offer you next time." } },
+      choices = {
+        { text = "Then I'll be careful what she offers me.", next = "BACK", reply = "That would be wise, though few are." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Rahauro, and I attend the Elder Crone, Magatha Grimtotem. She has a great many burdens on behalf of all tauren, and I take the smaller ones from her shoulders so that she can bear the larger. The largest just now is the troggs beneath Orgrimmar, who killed her diplomats." },
@@ -59,6 +89,8 @@ P:NPC {
         { text = "What task do you have?", next = "BUSINESS" },
         { text = "I studied under the Elder Crone once, Rahauro.", next = "xorig_magatha", when = { origin = "tauren_magatha_acolyte" } },
         { text = "What does the Elder Crone ask of you each day?", next = "w5_daily" },
+        { text = "The druids keep their grove just across this rise.", next = "x7_druids" },
+        { text = "You're measuring me, Rahauro. What do you want to know?", next = "x7_measure" },
         { text = "Good day, Rahauro.", next = "END" },
       },
     },

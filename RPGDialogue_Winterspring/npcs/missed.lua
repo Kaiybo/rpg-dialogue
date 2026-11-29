@@ -26,6 +26,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_jack = {
+      lines = {
+        { id = "x8_jack_1", text = "Jack? Oh, hon, he's a sweetheart, and the worst card player in Winterspring. He lost his boots to a Bruiser last month and played the next three hands barefoot to win them back, and he did, which shows what a man can do when his toes are cold." },
+      },
+      choices = {
+        { text = "Is he ever going home?", next = "x8_jack2" },
+        { text = "A man playing cards for his boots. Everlook's finest.", next = "x8_jack2" },
+        { text = "Leave Jack to his cards. Something else, Gogo.", next = "BACK" },
+      },
+    },
+    x8_jack2 = {
+      lines = {
+        { id = "x8_jack2_1", text = "Not while his sister's letters keep coming, hon, because every one of them says \"I told you so,\" and a man can't go home to that. He'll stay till she stops writing, or till he wins something worth bringing back, whichever's first." },
+      },
+      choices = {
+        { text = "I hope he wins.", next = "BACK", reply = "Me too, hon. He tips well when he does." },
+      },
+    },
+    x8_me = {
+      lines = {
+        { id = "x8_me_1", text = "Oh, you, sugar? Let's see. You came in through the north gate, you looked at Vizzie's prices and winced, and you've been chatting to half the town, which makes you either very friendly or very nosy. Which is it?" },
+        { id = "x8_me_2", when = { race = "Goblin" }, text = "Oh, you, sugar? One of us, come up from the south, and you looked at Vizzie's prices like you were working out her margin, which I respect. You've been chatting to half the town, so tell me, friendly or nosy?" },
+      },
+      choices = {
+        { text = "Friendly, of course.", next = "BACK", reply = "Oh, hon, that's what the nosy ones always say. I like you anyway.", fx = { trait = { witty = 1 } } },
+        { text = "Nosy. Same as you.", next = "BACK", reply = "Ha! At last, an honest one. We'll get along beautifully.", fx = { affinity = 1 } },
+        { text = "Who's been talking about me?", next = "x8_me2" },
+      },
+    },
+    x8_me2 = {
+      lines = {
+        { id = "x8_me2_1", text = "Everybody, sugar, because there's nothing else to do in the snow. Don't worry, it's all good so far, mostly, and if it ever turns bad, come and see me first, and I'll tell you who started it, for a small consideration." },
+      },
+      choices = {
+        { text = "I'll keep that in mind.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I'm Gogo, and I don't sell a thing, which makes me the only honest goblin in Everlook. I keep folks company, I hear what's goin' on, and I pass it along to whoever asks nice." } },
       again = {
@@ -41,6 +79,8 @@ P:NPC {
         { text = "Do the Horde and Alliance get along here?", next = "yboth" },
         { text = "Got any gossip for a fellow goblin?", next = "ygob", when = { race = "Goblin" } },
         { text = "That coat's far too fine for this weather.", next = "w9_coat" },
+        { text = "What do you make of Jack Sterling?", next = "x8_jack" },
+        { text = "What's the gossip about me, then?", next = "x8_me" },
         { text = "Keep warm, Gogo.", next = "END" },
       },
     },
@@ -148,6 +188,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_timber = {
+      lines = {
+        { id = "x8_timber_1", text = "Honey, mostly, and furs, and a kind of root they swear cures chills, which it doesn't, though it does make you forget you're cold. They come in through the west gate a few at a time, very polite, and they always count their coins twice, which the goblins can't stand." },
+      },
+      choices = {
+        { text = "Do you trade with them?", next = "x8_timber2" },
+        { text = "Polite furbolgs counting coins. Everlook has it all.", next = "x8_timber2" },
+        { text = "I'll see them myself. Something else, Jack.", next = "BACK" },
+      },
+    },
+    x8_timber2 = {
+      lines = {
+        { id = "x8_timber2_1", text = "Now and then, for the honey, which is the best thing I've eaten since Lakeshire. One of them told me the Winterfall used to be their cousins, and he looked so sad saying it that I bought twice the honey I needed, just to give him something to do." },
+      },
+      choices = {
+        { text = "That was decent of you.", next = "BACK", reply = "Don't tell anyone. I've a reputation for being useless to keep up." },
+      },
+    },
+    x8_news = {
+      lines = {
+        { id = "x8_news_1", text = "Would I! Anything, friend, anything at all. The last news I had was a letter from my sister that was mostly about how foolish I am, so anything else would be a holiday." },
+        { id = "x8_news_2", when = { race = "Human" }, text = "Would I! You're a human, so you'll have been home more recently than me. Anything at all, friend, because the last news I had was my sister telling me how foolish I am." },
+      },
+      choices = {
+        { text = "Stormwind's still standing, and the harbour's busy.", next = "BACK", reply = "Good, good. Then the world hasn't ended while I wasn't looking.", fx = { affinity = 1 } },
+        { text = "Redridge is still fighting the Blackrock orcs.", next = "BACK", reply = "Then my sister's in the thick of it, and she'll be furious. I almost pity the orcs.", fx = { trait = { witty = 1 } } },
+        { text = "I haven't been back in a long while either.", next = "x8_news2" },
+      },
+    },
+    x8_news2 = {
+      lines = {
+        { id = "x8_news2_1", text = "Then we're two exiles in the snow, friend, and we might as well have a drink about it. I'll buy, which you should take as a great compliment, because I haven't bought anyone a drink since the cards turned against me." },
+      },
+      choices = {
+        { text = "I'll take you up on that.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "Jack Sterling. I came to Everlook on a goblin's promise that there was money to be made up here, and there is, only it all seems to be made by goblins." } },
       again = {
@@ -163,6 +241,8 @@ P:NPC {
         { text = "What do you do with your days?", next = "ydays" },
         { text = "A fellow human so far north. Where are you from?", next = "yfrom", when = { race = "Human" } },
         { text = "What do the bruisers play at cards?", next = "w9_cards" },
+        { text = "What do the Timbermaw traders bring to Everlook?", next = "x8_timber" },
+        { text = "Want news from the Eastern Kingdoms?", next = "x8_news" },
         { text = "Stay warm, Jack.", next = "END" },
       },
     },
@@ -269,6 +349,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_hunt = {
+      lines = {
+        { id = "x8_hunt_1", text = "Deer when they can find them, and the young chimaera when they cannot, which is a dangerous hunt even for a saber. The mothers teach the cubs on the hares first, and I have spent whole mornings lying in the snow watching a cub fail at a hare, and fail again, and then succeed." },
+        { id = "x8_hunt_2", when = { class = "HUNTER" }, text = "Deer, and young chimaera when deer are scarce, which is dangerous even for a saber. You would like to watch the mothers teach their cubs on hares, hunter: failure after failure in the snow, and then one clean leap." },
+      },
+      choices = {
+        { text = "Do the mothers ever lose cubs on a hunt?", next = "x8_hunt2" },
+        { text = "Watching a cub learn to hunt. That sounds worth the cold.", next = "x8_hunt2" },
+        { text = "Leave the sabers to their hunting. Something else.", next = "BACK" },
+      },
+    },
+    x8_hunt2 = {
+      lines = {
+        { id = "x8_hunt2_1", text = "Sometimes, to chimaera, and once to a poacher's snare, which I found and burned. A mother saber will mourn a cub for days, pacing where it fell, and I have learned not to come near her then, for grief makes even a gentle cat dangerous." },
+      },
+      choices = {
+        { text = "Grief does that to all of us.", next = "BACK" },
+      },
+    },
+    x8_neigh = {
+      lines = {
+        { id = "x8_neigh_1", text = "Sar Browneye and the dead one, Rilan Howard, yes. Rivern believes they are spies, and perhaps the dead one is, for he writes everything down. The tauren I do not fear, for she watches the sabers as I do, with respect, and she has never once raised a weapon toward them." },
+        { id = "x8_neigh_2", when = { faction = "Horde" }, text = "Your Sar Browneye and the dead one, Rilan Howard. Rivern believes they are spies, and the dead one may be, for he writes everything. The tauren I do not fear, for she watches the sabers with respect and has never raised a weapon toward them." },
+      },
+      choices = {
+        { text = "And the Forsaken?", next = "x8_neigh2" },
+        { text = "A tauren who respects the sabers. That's rare.", next = "x8_neigh2" },
+      },
+    },
+    x8_neigh2 = {
+      lines = {
+        { id = "x8_neigh2_1", text = "The sabers will not go near him, and I trust the sabers. But I have watched him stand very still in the snow when a mother passes with her cubs, as if he were remembering something, and I do not know what to make of that." },
+      },
+      choices = {
+        { text = "Maybe he remembers what it was to be alive.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I am Chal Fairwind, of the Wintersaber Trainers. Rivern Frostwind keeps the Rock, where the sabers are raised, and I keep this side of the hills, where the wild ones come down to hunt." } },
       again = {
@@ -284,6 +402,8 @@ P:NPC {
         { text = "What do you think of Everlook's goblins?", next = "ygob" },
         { text = "A daughter of Teldrassil, so far from home?", next = "yhome", when = { race = "NightElf" } },
         { text = "How do you tell one saber from another?", next = "w9_tell" },
+        { text = "What do the frostsabers hunt out here?", next = "x8_hunt" },
+        { text = "A tauren and a Forsaken camp near your saber ground.", next = "x8_neigh" },
         { text = "Elune watch your camp.", next = "END" },
       },
     },
@@ -399,6 +519,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_warm = {
+      lines = {
+        { id = "x8_warm_1", text = "With a thick hide and a thicker coat, little one, and a fire that I feed with dried moss and the dung of the elk, which burns hot and smells of home. For food, I fish through the ice and eat roots that Rilan digs for me, since he does not need them." },
+      },
+      choices = {
+        { text = "Rilan digs roots for you?", next = "x8_warm2" },
+        { text = "A tauren fishing through ice. I'd like to see that.", next = "x8_warm2" },
+        { text = "Stay warm, Sar. Let me ask something else.", next = "BACK" },
+      },
+    },
+    x8_warm2 = {
+      lines = {
+        { id = "x8_warm2_1", text = "He says it gives his hands something to do, and that the frozen ground is no harder to dig than a grave. I said that was a grim thing to say, and he said it was the only joke he knew, and I have laughed at it every day since to be kind." },
+      },
+      choices = {
+        { text = "That's a good friend.", next = "BACK", reply = "He is, though he would not say so, and I would not make him." },
+      },
+    },
+    x8_miss = {
+      lines = {
+        { id = "x8_miss_1", text = "Everyone who walks in the white country misses somewhere green, little one. I can see it in how you look at the snow, as if waiting for it to melt. Tell me, where is your green place?" },
+        { id = "x8_miss_2", when = { race = "Tauren" }, text = "You miss Mulgore, as I do, child of the plains; I can see it in how you look at the snow. But tell me, where in Mulgore? Which green place do you carry?" },
+      },
+      choices = {
+        { text = "The plains below Thunder Bluff, where the grass is gold.", next = "BACK", reply = "Then we carry the same place, and it is warmer for having two of us.", fx = { affinity = 1 } },
+        { text = "Somewhere far south. I'd rather not say.", next = "BACK", reply = "Then keep it close. A place held in silence stays greener.", fx = { trait = { discreet = 1 } } },
+        { text = "I don't have one anymore.", next = "x8_miss2" },
+      },
+    },
+    x8_miss2 = {
+      lines = {
+        { id = "x8_miss2_1", text = "Then let the white country be your green place for now, little one, until you find another. The Earth Mother made the snow as well as the grass, and she does not mind which one you love." },
+      },
+      choices = {
+        { text = "I'll try to love it, then.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I am Sar Browneye, of Thunder Bluff. I came north to see the great white cats that the night elves ride, because a hunter should know every beast the Earth Mother made, even the ones she hid in the snow." } },
       again = {
@@ -414,6 +572,8 @@ P:NPC {
         { text = "What do you think of the night elves?", next = "yelves" },
         { text = "A tauren hunter should see this. Show me.", next = "yshow", when = { class = "HUNTER" } },
         { text = "What do the Wintersaber trainers think of you?", next = "w9_train" },
+        { text = "How do you keep yourself warm and fed out here?", next = "x8_warm" },
+        { text = "What place do I miss, do you think?", next = "x8_miss" },
         { text = "Walk with the Earth Mother.", next = "END" },
       },
     },
@@ -520,6 +680,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_saber = {
+      lines = {
+        { id = "x8_saber_1", text = "Because they are the only creatures in Winterspring that look at me and know precisely what I am. A frostsaber's eyes are very honest, and what they say is \"dead meat that walks,\" and I find it unpleasant to be correctly identified." },
+        { id = "x8_saber_2", when = { race = "Scourge" }, text = "You'll know the feeling, I expect: they look at us and know precisely what we are. A frostsaber's eyes are very honest, and what they say is \"dead meat that walks,\" and it is unpleasant to be correctly identified." },
+      },
+      choices = {
+        { text = "Have they ever attacked you?", next = "x8_saber2" },
+        { text = "Honesty is rare. Even in a cat.", next = "x8_saber2" },
+        { text = "Leave the cats to Chal. Something else, Rilan.", next = "BACK" },
+      },
+    },
+    x8_saber2 = {
+      lines = {
+        { id = "x8_saber2_1", text = "Never, which is the strangest part. They circle me and sniff and then walk away, as if I were not worth the trouble of killing. I have been rejected by kings and by my own wife, but never before by a cat, and it stings a little." },
+      },
+      choices = {
+        { text = "Perhaps they're being kind.", next = "BACK", reply = "Kindness from a predator. I shall add it to the report, under \"inexplicable.\"" },
+      },
+    },
+    x8_town = {
+      lines = {
+        { id = "x8_town_1", text = "Once a month, for ink and paper, and the goblins sell to me without a flicker, because coin is coin and they have dealt with stranger customers. The bruisers watch me, and the barmaid makes the sign of the Light, and I buy my ink and walk back out into the clean cold." },
+      },
+      choices = {
+        { text = "The goblins don't mind you?", next = "x8_town2" },
+        { text = "A dead clerk buying ink. That must cause a stir.", next = "x8_town2" },
+      },
+    },
+    x8_town2 = {
+      lines = {
+        { id = "x8_town2_1", text = "Goblins mind nothing that pays, which is the most restful thing about them. I find Everlook almost charming, in the way that a well-run ledger is charming: everything is accounted for, and nothing is forgiven." },
+      },
+      choices = {
+        { text = "A ledger town. That suits it.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "Rilan Howard, late of Lordaeron and lately of the Undercity. I was sent to see what the night elves are about on that rock of theirs, and I have discovered that they are raising large cats, which I could have reported from a warmer distance." } },
       again = {
@@ -535,6 +732,8 @@ P:NPC {
         { text = "Is it lonely, being Forsaken?", next = "ylonely" },
         { text = "I'm Forsaken too. How do you bear it?", next = "ybear", when = { race = "Scourge" } },
         { text = "What do you write in your reports?", next = "w9_report" },
+        { text = "Why do the frostsabers frighten you?", next = "x8_saber" },
+        { text = "Do you ever go into Everlook?", next = "x8_town" },
         { text = "I'll leave you to the snow.", next = "END" },
       },
     },
@@ -639,6 +838,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_pay = {
+      lines = {
+        { id = "x8_pay_1", text = "Gold, preferably, though I'll take a favour from the right sort of warlock and a secret from the wrong sort. I once took a whole wheel of cheese, which I regret, because it went off in a week and the felhound upstairs has been following me ever since." },
+        { id = "x8_pay_2", when = { class = "MAGE" }, text = "Gold, preferably, and from a mage I'd take a well-made enchantment, because nobody down here can make one. I once took a wheel of cheese, which I regret, because it went off in a week and the felhound upstairs still follows me." },
+      },
+      choices = {
+        { text = "What does a secret buy?", next = "x8_pay2" },
+        { text = "An imp who takes cheese. You're not very demonic.", next = "x8_pay2" },
+        { text = "Keep your prices. I'll ask something else.", next = "BACK" },
+      },
+    },
+    x8_pay2 = {
+      lines = {
+        { id = "x8_pay2_1", text = "Depends on the secret, friend. A good one buys a jar of something rare; a great one buys the jar and a warning about which of the demons upstairs is in a mood. I sell the warnings cheap, because a dead customer doesn't come back." },
+      },
+      choices = {
+        { text = "A practical imp.", next = "BACK", reply = "The most practical in the gorge, and the only one who's still in business." },
+      },
+    },
+    x8_light = {
+      lines = {
+        { id = "x8_light_1", text = "Once, when my master summoned me up to the top of the gorge for an errand, and I hated every minute of it. Too bright, too clean, and full of birds that looked at me as if I were lunch. I came back down and lay in my favourite corner for a week." },
+      },
+      choices = {
+        { text = "You don't miss the sun at all?", next = "x8_light2" },
+        { text = "An imp who's afraid of birds. That's a new one.", next = "x8_light2" },
+      },
+    },
+    x8_light2 = {
+      lines = {
+        { id = "x8_light2_1", text = "Miss it? Friend, I'm from the Twisting Nether, where the closest thing to sunlight is a burning soul. The gorge is dark and foul and quiet, and I find it charming, and I'd thank you not to tell the warlocks I said so." },
+      },
+      choices = {
+        { text = "Your secret's safe.", next = "BACK", reply = "Excellent. That'll be one secret, paid in full." },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "Vi'el, exotic reagents, sole proprietor and, I regret to say, sole employee. I've got rods, runes and things in jars that would make your alchemist faint, and I can't stop myself buying whatever you put on the counter either, which is a curse I'd thank you not to abuse." } },
       again = {
@@ -655,6 +891,8 @@ P:NPC {
         { text = "Would you leave if you could?", next = "yleave" },
         { text = "A warlock could use an imp like you.", next = "ylock", when = { class = "WARLOCK" } },
         { text = "Who's the big fellow at the door?", next = "w9_door" },
+        { text = "What do you take as payment, down here?", next = "x8_pay" },
+        { text = "Do you ever see daylight?", next = "x8_light" },
         { text = "I'll be going.", next = "END" },
       },
     },

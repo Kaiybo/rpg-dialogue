@@ -30,6 +30,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_dare = {
+      lines = { { id = "x7_dare_l", text = "They do, and every year there is a new dare. This spring it is to touch the topmost rib at dusk and come down before Mu'sha rises, and I have chased six of them off the bones since the last new moon." } },
+      choices = {
+        { text = "Did you ever climb them as a calf?", next = "x7_dare2" },
+        { text = "Let them be. It's a small danger.", next = "x7_dare2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_dare2 = {
+      lines = { { id = "x7_dare2_l", text = "Once, and Brave Lightninghorn caught me at the top and made me stay there until I had named every star he pointed at. I came down at dawn knowing the sky, and I have never climbed anything since without thinking of it." } },
+      choices = {
+        { text = "Perhaps you should teach the calves the same way.", next = "BACK", reply = "Perhaps I will. The stars are a better reward than a dare." },
+        { text = "Something else, Greathoof.", next = "BACK" },
+      },
+    },
+    x7_visit = {
+      lines = { { id = "x7_visit_l", text = "The elders of Camp Narache, sometimes, who sit in the shade and say nothing for a whole afternoon. And the druids from the bluff come now and then, and lay their hands on the bones as if listening for something." } },
+      choices = {
+        { text = "What do the druids hear?", next = "x7_visit2" },
+        { text = "I'd listen too, if you'd let me.", next = "x7_visit2", when = { class = { "DRUID", "SHAMAN" } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_visit2 = {
+      lines = {
+        { id = "x7_visit2_l", text = "They will not tell a brave, and I do not ask. But they always leave a little sage burning beneath the skull when they go, and the cougars will not sleep there for a day afterward." },
+        { id = "x7_visit2_dr", when = { class = { "DRUID", "SHAMAN" } }, text = "Then go and lay your hand on the great skull, and I will keep the cougars away while you do. The druids always leave a little sage burning there when they go, and the cats will not sleep beneath it for a day afterward." },
+      },
+      choices = {
+        { text = "The old ones deserve that respect.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Brave Greathoof, and my watch is the south of Red Cloud Mesa, where the great bones lie. The plainstriders and the cougars keep me company, and neither is much for talk." },
@@ -47,6 +80,8 @@ P:NPC {
         { text = "Who taught you to keep a watch?", next = "ytaught" },
         { text = "I'm a druid. These bones feel old.", next = "BACK", when = { class = "DRUID" }, reply = "Older than any of us, the elders say. If you hear them, walk softly, and tell me what they say." },
         { text = "Do the cougars ever come close to the bones?", next = "w7_cougar" },
+        { text = "The young ones come up here to climb the ribs, you said.", next = "x7_dare" },
+        { text = "Does anyone come to the bones besides calves?", next = "x7_visit" },
         { text = "Walk with the Earth Mother, brave.", next = "END" },
       },
     },
@@ -173,6 +208,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_taught = {
+      lines = { { id = "x7_taught_l", text = "I did, though he likes to tell it better than it was. He was a restless calf, always climbing the great bones, so I made him watch the sky with me one night until he learned to be still." } },
+      choices = {
+        { text = "He seems still enough now.", next = "x7_taught2" },
+        { text = "Did you learn the watch the same way?", next = "x7_taught2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_taught2 = {
+      lines = { { id = "x7_taught2_l", text = "He is, and he is better at it than I am, which no teacher minds. I learned from Brave Dawneagle, who taught half the braves in Mulgore, and she made me walk this road a hundred times before I was allowed to stand on it." } },
+      choices = {
+        { text = "A good teacher is remembered on every post.", next = "BACK", reply = "Dawneagle would snort at that, but she would be pleased." },
+        { text = "Something else, Lightninghorn.", next = "BACK" },
+      },
+    },
+    x7_count = {
+      lines = { { id = "x7_count_l", text = "I count everyone. Tell me, then, so I know what to remember: where will you go once the road leaves the mesa?" } },
+      choices = {
+        { text = "Bloodhoof, then wherever the elders send me.", next = "x7_count2", fx = { trait = { practical = 1 } } },
+        { text = "As far as the road goes, and then farther.", next = "x7_count2", fx = { trait = { curious = 1 } } },
+        { text = "Wherever there's a fight worth having.", next = "x7_count2", fx = { trait = { brave = 1 } } },
+      },
+    },
+    x7_count2 = {
+      lines = {
+        { id = "x7_count2_l", text = "Then I will remember that, and your face with it. When you come back up this road, and I hope you will, I will know whether the plains gave you what you went looking for." },
+        { id = "x7_count2_t", when = { race = "Tauren" }, text = "Then I will remember it, and your face with it, as I remember every calf of Narache. When you come back up this road, the mesa will want to hear what the plains gave you." },
+      },
+      choices = {
+        { text = "I'll come back and tell you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask something else first.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Brave Lightninghorn, and this road is mine from the edge of the camp to the pass that leads down off the mesa. Everyone who leaves Camp Narache for Bloodhoof Village passes me, and I like to know their faces." },
@@ -189,6 +257,8 @@ P:NPC {
         { text = "Who was the last who didn't return?", next = "ylast" },
         { text = "Do you ever rest?", next = "yrest" },
         { text = "What do you say to the young ones leaving the mesa?", next = "w7_say" },
+        { text = "Brave Greathoof says you taught him to keep watch.", next = "x7_taught" },
+        { text = "Will you count me when I leave?", next = "x7_count" },
         { text = "I'll be on my way.", next = "END" },
       },
     },
@@ -313,6 +383,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_build = {
+      lines = { { id = "x7_build_l", text = "The family of the one who has died, with the braves to help lift. The poles come from the few trees on the mesa's rim, and the hides are from the hunt the family makes in the dead one's name." } },
+      choices = {
+        { text = "The wind must tear at them.", next = "x7_build2" },
+        { text = "A hunt in the dead one's name?", next = "x7_build2" },
+        { text = "Something else, Proudsnout.", next = "BACK" },
+      },
+    },
+    x7_build2 = {
+      lines = { { id = "x7_build2_l", text = "It does, and the hides must be bound again each spring, which is my work when the families cannot come. My grandmother's needed new lashings this year, and I tied them myself, very badly, and I think she laughed." } },
+      choices = {
+        { text = "She'd be glad you did it at all.", next = "BACK", reply = "I hope so. I tied them twice, to be safe.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_seer = {
+      lines = { { id = "x7_seer_l", text = "At dawn, after each young one passes the Rite of Strength. He stands among the scaffolds and tells the ancestors the calf's name, so that they know who has joined the tribe's defenders." } },
+      choices = {
+        { text = "Will he tell them mine?", next = "x7_seer2", when = { race = "Tauren" } },
+        { text = "And when a calf fails the Rite?", next = "x7_seer2" },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_seer2 = {
+      lines = {
+        { id = "x7_seer2_l", text = "Then he says nothing, and comes back the day they pass. The seer is hard, but he has never once let a calf be forgotten up here, and that is why the young fear him and love him both." },
+        { id = "x7_seer2_t", when = { race = "Tauren" }, text = "He will, if he has not already, and the ancestors will know you by it. The seer is hard, but he has never once let a calf be forgotten up here, and that is why the young fear him and love him both." },
+      },
+      choices = {
+        { text = "That's a fine custom.", next = "BACK" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Brave Proudsnout, and I stand watch over the burial ground. The ancestors do not need guarding from much, but the battleboars root where they please, and I will not have them rooting here." },
@@ -329,6 +432,8 @@ P:NPC {
         { text = "Have you seen a spirit linger?", next = "yseen" },
         { text = "Have the quilboar ever come near?", next = "yquil" },
         { text = "Do you speak to the ancestors yourself?", next = "w7_speak" },
+        { text = "Who builds the burial scaffolds?", next = "x7_build" },
+        { text = "Does Seer Graytongue ever come here?", next = "x7_seer" },
         { text = "May the ancestors rest well.", next = "END", fx = { affinity = 1 } },
       },
     },
@@ -451,6 +556,37 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_thorns = {
+      lines = { { id = "x7_thorns_l", text = "They are, and they are spreading. The Bristleback plant the brambles on purpose, the seer says, and each dawn there is another arm's length of them reaching toward the camp." } },
+      choices = {
+        { text = "Can they be cut back?", next = "x7_thorns2" },
+        { text = "I'll take an axe to them myself.", next = "x7_thorns2", when = { class = "WARRIOR" } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_thorns2 = {
+      lines = { { id = "x7_thorns2_l", text = "I cut them back every morning before my watch, and the chief lets me, because it is the closest I am allowed to the ravine. They grow back thicker each time, and the quilboar sit behind them laughing, and I would rather fight them than their thorns." } },
+      choices = {
+        { text = "Cutting thorns is still holding the line.", next = "BACK", reply = "My mother says the same. I think she is right, but I do not like it." },
+        { text = "Something else, Running Wolf.", next = "BACK" },
+      },
+    },
+    x7_others = {
+      lines = { { id = "x7_others_l", text = "Proudsnout does, and he says it kindly, which is worse. Greathoof says nothing at all, and only looks at me the way he looks at the calves who want to climb the bones." } },
+      choices = {
+        { text = "Are they wrong?", next = "x7_others2" },
+        { text = "They worry for you, that's all.", next = "x7_others2" },
+        { text = "Never mind the others.", next = "BACK" },
+      },
+    },
+    x7_others2 = {
+      lines = { { id = "x7_others2_l", text = "No, they are not wrong. But my father was a hothead too, and he held the ravine for a whole season before the Bristleback took him, and nobody called him a fool for it while he lived." } },
+      choices = {
+        { text = "A warrior's fire is nothing to be ashamed of.", next = "BACK", reply = "Thank you. I will try to keep it banked until it is needed.", fx = { align = { order = -1 } } },
+        { text = "Your father would want you to listen to the chief.", next = "BACK", reply = "Perhaps he would. He listened to nobody, but he would want me to.", fx = { align = { order = 1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Brave Running Wolf, and this corner of the camp is mine to hold. Brambleblade Ravine lies to the east of here, full of Bristleback quilboar, and I am the first horn they will meet if they ever come out of it.", fx = { learn = { "quilboar" } } },
@@ -469,6 +605,8 @@ P:NPC {
         { text = "Do you have family in the camp?", next = "yfam" },
         { text = "A warrior wants to stand with you.", next = "BACK", when = { class = "WARRIOR" }, reply = "Then stand here a while, and if the Bristleback come, we will meet them together." },
         { text = "What will you do if the chief lets you fight?", next = "w7_fight" },
+        { text = "Those thorns at the ravine's mouth look new.", next = "x7_thorns" },
+        { text = "Do the other braves call you a hothead?", next = "x7_others" },
         { text = "Hold your corner well, brave.", next = "END" },
       },
     },
@@ -597,6 +735,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_harn = {
+      lines = { { id = "x7_harn_l", text = "Every evening, when the stream runs slow, and he swears the fish here are bigger than in Stonebull Lake. He also swears I frighten them by talking, so I keep my voice down when he is casting." } },
+      choices = {
+        { text = "Are the fish bigger here?", next = "x7_harn2" },
+        { text = "I fish too. Is he worth learning from?", next = "x7_harn2", when = { profession = "Fishing" } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_harn2 = {
+      lines = {
+        { id = "x7_harn2_l", text = "No, but he catches more of them, because nobody else bothers to fish beneath a bridge. Harn says the shade of the planks draws them in at dusk, and I think he is right, though I would never tell him so." },
+        { id = "x7_harn2_f", when = { profession = "Fishing" }, text = "He is, if you can bear to be told you are holding the line wrong. Harn says the shade of the planks draws the fish in at dusk, and he has never once been wrong about that, though I would never tell him so." },
+      },
+      choices = {
+        { text = "I'll try my luck under the bridge some evening.", next = "BACK", reply = "Go after Harn has gone home, or he will tell you that you are standing in his spot." },
+        { text = "Something else, Cloudmane.", next = "BACK" },
+      },
+    },
+    x7_lightning = {
+      lines = { { id = "x7_lightning_l", text = "In the summer storms, yes, which is how the bluffs got their name long before there was a city on them. From this bridge I have counted a dozen strikes in one night, all on the high mesas, and never once on the village." } },
+      choices = {
+        { text = "The Earth Mother spares the village, then?", next = "x7_lightning2" },
+        { text = "A dozen strikes? Surely you exaggerate.", next = "x7_lightning2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_lightning2 = {
+      lines = { { id = "x7_lightning2_l", text = "The elders say so, and the shaman say the bluffs call the storm to them because they stand tallest. Either way the folk on the rises sleep badly in summer, and we down here sleep well, which is the only time Bloodhoof gets to feel sorry for the city." } },
+      choices = {
+        { text = "That's a fair trade for living low.", next = "BACK", reply = "It is. The bluff has the view, and we have the sleep." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Brave Cloudmane, and I keep the bridge on the north side of the village. If you are looking for someone in Bloodhoof, I can likely point you to the right tent." },
@@ -613,6 +784,8 @@ P:NPC {
         { text = "Do you get many strangers on the bridge?", next = "ystrangers" },
         { text = "What of the dwarves digging west of the bluffs?", next = "ydwarves" },
         { text = "Can you teach me to read the clouds?", next = "w7_clouds" },
+        { text = "Does Harn Longcast ever fish from this bridge?", next = "x7_harn" },
+        { text = "Does lightning often strike the bluffs?", next = "x7_lightning" },
         { text = "Winds guide you, brave.", next = "END" },
       },
     },
@@ -1027,6 +1200,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_east = {
+      lines = { { id = "x7_east_l", text = "I do, because the east side looks toward the Venture Company's camp, and their lights burn all night. Some nights I can hear their saws over the hills, and I count the hours by them." } },
+      choices = {
+        { text = "Have they ever come close to the village?", next = "x7_east2" },
+        { text = "That must wear on you.", next = "x7_east2" },
+        { text = "Something else, Ironhorn.", next = "BACK" },
+      },
+    },
+    x7_east2 = {
+      lines = { { id = "x7_east2_l", text = "Twice, a pair of goblins with lanterns and maps, looking for something in the ground. I walked them back to the road without a word, and Baine thanked me in the morning and told me to do it again if they came a third time." } },
+      choices = {
+        { text = "A quiet answer is still an answer.", next = "BACK", reply = "It is the answer Baine prefers, for now." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_inspect = {
+      lines = {
+        { id = "x7_inspect_l", text = "Hm. Stand still, then. Your stance is fair and your eyes move well, but tell me truly: when you are tired at the end of a long fight, what do you let slip first?" },
+        { id = "x7_inspect_hi", when = { minLevel = 20 }, text = "Hm. You have been in real fights; nobody stands like that from the lodges alone. Tell me truly, then: when you are tired at the end of a long fight, what do you let slip first?" },
+      },
+      choices = {
+        { text = "My guard. I start swinging wild.", next = "x7_inspect2", fx = { trait = { brave = 1 } } },
+        { text = "My temper. I get careless with words.", next = "x7_inspect2", fx = { trait = { stern = 1 } } },
+        { text = "Nothing. I don't get tired.", next = "x7_inspect2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x7_inspect2 = {
+      lines = { { id = "x7_inspect2_l", text = "Then you know your weakness, which puts you ahead of half the young ones in these lodges. Dawneagle taught me that every warrior has one thing that goes first, and the ones who live long are the ones who know which." } },
+      choices = {
+        { text = "I'll mind it, Ironhorn.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Fine advice. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Brave Ironhorn. My post is here by the lodges where the young are taught, and I see to it that what they learn inside is not forgotten the moment they step outside." },
@@ -1043,6 +1249,8 @@ P:NPC {
         { text = "What worries you about the young?", next = "yworry" },
         { text = "Have you fought the Venture Company?", next = "yventure" },
         { text = "Which of the young ones shows the most promise?", next = "w7_promise" },
+        { text = "Wildrunner says you take the east side at night.", next = "x7_east" },
+        { text = "Look me over, then. Would I pass your lodges?", next = "x7_inspect" },
         { text = "As you were, brave.", next = "END" },
       },
     },
@@ -1168,6 +1376,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_washed = {
+      lines = { { id = "x7_washed_l", text = "A goblin's boot, last autumn, with the foot still laced into it, which gave me a very bad morning. The elders said it must have come down the stream from the hills, and nobody ever claimed it." } },
+      choices = {
+        { text = "Just the boot? What did you do with it?", next = "x7_washed2" },
+        { text = "Something less grim, surely?", next = "x7_washed2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_washed2 = {
+      lines = { { id = "x7_washed2_l", text = "I buried it on the far shore and said the words, because even a goblin had a mother once. The happier find was a carved flute of bone, old as the tribes, and I gave it to Lorekeeper Raintotem, who nearly wept." } },
+      choices = {
+        { text = "You did right by both of them.", next = "BACK", reply = "I hope so. The lake gives what it gives, and someone has to take care of it.", fx = { affinity = 1 } },
+        { text = "Something else, Leaping Deer.", next = "BACK" },
+      },
+    },
+    x7_torn = {
+      lines = { { id = "x7_torn_l", text = "You see a lot, for a stranger. Tell me, then, since you have done both: is it better to guard one place well, or to go where you are needed?" } },
+      choices = {
+        { text = "Guard one place well. Someone must.", next = "x7_torn2", fx = { trait = { kind = 1 } } },
+        { text = "Go. You'll never know your strength otherwise.", next = "x7_torn3", fx = { trait = { brave = 1 } } },
+      },
+    },
+    x7_torn2 = {
+      lines = { { id = "x7_torn2_l", text = "That is what my mother says, and what Wildrunner says, and now you too. I suppose the swoops would be glad if I stayed, though they would never say so." } },
+      choices = {
+        { text = "The calves would be gladder still.", next = "BACK", reply = "Ha! That is true. They like to watch me chase the birds." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_torn3 = {
+      lines = {
+        { id = "x7_torn3_l", text = "That is what Yaw Sharpmane says, every time I pass his tent. Perhaps when another brave can take the shore, I will go and see the Barrens for myself, and come home with stories for the little ones." },
+        { id = "x7_torn3_h", when = { class = "HUNTER" }, text = "Spoken like a hunter, and Yaw Sharpmane would cheer you for it. Perhaps when another brave can take the shore, I will go to him and learn what you have learned, and come home with stories." },
+      },
+      choices = {
+        { text = "When you do, the plains will be lucky.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Brave Leaping Deer, and I have the lake shore, which the others call the easy post. They have never had to chase a swoop off a calf who only wanted to wade." },
@@ -1185,6 +1432,8 @@ P:NPC {
         { text = "What would you do if not a brave?", next = "yelse" },
         { text = "A hunter like you. Any advice for me?", next = "BACK", when = { class = "HUNTER" }, reply = "Watch the sky as well as the ground. The swoops will teach you that, whether you like it or not." },
         { text = "Do you swim in Stonebull Lake?", next = "w7_swim" },
+        { text = "What's the strangest thing the lake has washed up?", next = "x7_washed" },
+        { text = "You seem torn between this shore and the road.", next = "x7_torn" },
         { text = "Keep the shore safe.", next = "END" },
       },
     },
@@ -1310,6 +1559,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_steal = {
+      lines = { { id = "x7_steal_l", text = "Anything left out after dark: cookpots, hides drying on the racks, a hunter's spare knife. Last moon they took a whole kodo-hide drum from the elders' tent, and I followed its drag marks halfway to Palemane Rock before the trail went into the stones." } },
+      choices = {
+        { text = "What would gnolls want with a drum?", next = "x7_steal2" },
+        { text = "Did you get it back?", next = "x7_steal2" },
+        { text = "Something else, Rainchaser.", next = "BACK" },
+      },
+    },
+    x7_steal2 = {
+      lines = { { id = "x7_steal2_l", text = "Nothing, I think, except that it was ours. We heard it being beaten from the rock three nights running, very badly, and then it stopped; I expect they broke it. The elders laughed about it, but I have not forgiven them." } },
+      choices = {
+        { text = "A drum is a small loss.", next = "BACK", reply = "It is, but tomorrow it may be a calf left out after dark, and that is why I count the drum." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_test = {
+      lines = {
+        { id = "x7_test_l", text = "Look at this one, by the water trough: four toes, a deep heel, and the claw marks dragged at the front. What made it, do you think?" },
+        { id = "x7_test_h", when = { class = "HUNTER" }, text = "You are a hunter, so you will not need much help. Look at this one by the water trough: four toes, a deep heel, the claws dragged at the front. Tell me what made it." },
+      },
+      choices = {
+        { text = "A gnoll, walking upright and tired.", next = "x7_test2", fx = { trait = { curious = 1 } } },
+        { text = "A prairie wolf, running.", next = "x7_test3", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x7_test2 = {
+      lines = { { id = "x7_test2_l", text = "Yes, and tired is the right word; it was carrying something heavy, which is why the claws drag. You have good eyes, and with a few seasons of mud you would make a fair tracker." } },
+      choices = {
+        { text = "I had a good teacher just now.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_test3 = {
+      lines = { { id = "x7_test3_l", text = "No, though most guess that first. A running wolf leaves its weight on the toes, not the heel, and its prints come in pairs; this was a gnoll on two legs carrying something heavy, which is why the claws drag." } },
+      choices = {
+        { text = "Toes, not heels. I'll remember.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Brave Rainchaser, and I watch the west, where the Palemane gnolls keep their rock. They creep close to the village after dark to see what they might steal, and they leave me a tidy record of it in the mud." },
@@ -1326,6 +1614,8 @@ P:NPC {
         { text = "How do you get along with the other braves?", next = "yothers" },
         { text = "Any trouble from the Venture Company?", next = "yventure" },
         { text = "What do gnoll tracks tell you that others don't?", next = "w7_gnoll" },
+        { text = "What do the Palemane steal, when they creep in?", next = "x7_steal" },
+        { text = "Teach me to read one of these tracks.", next = "x7_test" },
         { text = "Good hunting, brave.", next = "END" },
       },
     },
@@ -1597,6 +1887,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_drink = {
+      lines = {
+        { id = "x7_drink_l", text = "Not much, and not strong. Kauth brews a mild honey ale that would not trouble a calf, and the orcs who come in from the Barrens taste it and then send to Orgrimmar for something that burns." },
+        { id = "x7_drink_d", when = { drunk = true }, text = "Less than you have, friend, by the smell of it. Kauth brews a mild honey ale that would not trouble a calf, and the orcs taste it and send to Orgrimmar for something that burns, which is when my work begins." },
+      },
+      choices = {
+        { text = "So the trouble comes in bottles from Orgrimmar.", next = "x7_drink2" },
+        { text = "Honey ale sounds fine to me.", next = "x7_drink2" },
+        { text = "Never mind the drink.", next = "BACK" },
+      },
+    },
+    x7_drink2 = {
+      lines = { { id = "x7_drink2_l", text = "What trouble there is, which is little enough. An orc grunt sang a war song on a table last spring and would not come down, so I lifted the table with him on it and carried both outside, and he finished the song on the grass." } },
+      choices = {
+        { text = "A gentle way to keep the peace.", next = "BACK", reply = "Kauth's way. Nobody is thrown at his inn, only carried." },
+        { text = "Something else, Strongbash.", next = "BACK" },
+      },
+    },
+    x7_story = {
+      lines = { { id = "x7_story_l", text = "I could, by the Earth Mother! Nothing happens at this door that I have not heard told three times. Give me something new, friend, and I will tell it at the fire tonight as if I had been there." } },
+      choices = {
+        { text = "I fought something huge and barely lived.", next = "x7_story2", fx = { trait = { brave = 1 } } },
+        { text = "I got lost for a day and found a hidden pool.", next = "x7_story2", fx = { trait = { curious = 1 } } },
+        { text = "I tricked a goblin out of a fair price.", next = "x7_story2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x7_story2 = {
+      lines = { { id = "x7_story2_l", text = "Ha! That will do very well, and by tonight it will be twice the size it is now, because Magrin will add something and so will the hunters. You may hear it told back to you one day, and you will not recognise yourself in it." } },
+      choices = {
+        { text = "Make me taller in it, at least.", next = "BACK", reply = "Taller, braver and better looking, friend. That is the custom." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Brave Strongbash, and I keep the peace at the inn, which is mostly a matter of standing where people can see me. Nobody has started a quarrel at Kauth's fire in three seasons, and I admit that I find it a little dull." },
@@ -1613,6 +1936,8 @@ P:NPC {
         { text = "Who would you most like to wrestle?", next = "ywho" },
         { text = "Who's the best story-teller in the inn?", next = "ystory" },
         { text = "Who's the best wrestler you've ever faced?", next = "w7_wrestle" },
+        { text = "Do tauren drink much at Kauth's fire?", next = "x7_drink" },
+        { text = "You look like you could use a story from the road.", next = "x7_story" },
         { text = "I'll go in to the fire.", next = "END" },
       },
     },
@@ -1738,6 +2063,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_cross = {
+      lines = { { id = "x7_cross_l", text = "The grass. In Mulgore it is green and soft to the hoof, and then over one rise it turns yellow and hard and sharp as a knife. The smell changes too, from rain and herds to dust and something burning far off." } },
+      choices = {
+        { text = "Do you mind running out there?", next = "x7_cross2" },
+        { text = "I came up that road from Durotar. Worse there.", next = "x7_cross2", when = { race = { "Orc", "Troll" } } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_cross2 = {
+      lines = {
+        { id = "x7_cross2_l", text = "I mind it less than the heat, and the heat less than the Kolkar. I run in the early morning, fill my skins at the Crossroads, and do not stop until I can smell the rain again." },
+        { id = "x7_cross2_o", when = { race = { "Orc", "Troll" } }, text = "So the orc caravans tell me, and I believe them, for they drink our streams as if they had never seen water. I run in the early morning, fill my skins at the Crossroads, and do not stop until I can smell the rain again." },
+      },
+      choices = {
+        { text = "Mulgore is a gift. I see that now.", next = "BACK", reply = "The Earth Mother's gift, and the Horde's, for helping us keep it.", fx = { affinity = 1 } },
+        { text = "Something else, Swiftwind.", next = "BACK" },
+      },
+    },
+    x7_carry = {
+      lines = { { id = "x7_carry_l", text = "A waterskin, a sling, and a pouch of messages tied to my belt where I can feel it bounce. Baine's letters go in the inside fold, and the traders' notes go on the outside, so if I lose one it is never the chieftain's." } },
+      choices = {
+        { text = "Have you ever lost a message?", next = "x7_carry2" },
+        { text = "Do you read what you carry?", next = "x7_carry2" },
+        { text = "Never mind your pouch.", next = "BACK" },
+      },
+    },
+    x7_carry2 = {
+      lines = { { id = "x7_carry2_l", text = "Never lost one, and never read one, though the traders' notes are folded so loosely that I could if I wished. A runner who reads the messages is a runner nobody trusts with the next one." } },
+      choices = {
+        { text = "A runner's word is all she has.", next = "BACK", reply = "It is, and I will not trade it for a trader's gossip." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Brave Swiftwind, and the eastern road is my watch. Everything that comes to Mulgore from the Barrens and from Orgrimmar comes along it, and so does every piece of news, good or ill." },
@@ -1754,6 +2112,8 @@ P:NPC {
         { text = "What did you find at the caravan?", next = "ycaravan" },
         { text = "Have you been to Orgrimmar?", next = "yorg" },
         { text = "What's the best news you ever carried?", next = "w7_best" },
+        { text = "What do you notice first when you cross into the Barrens?", next = "x7_cross" },
+        { text = "What do you carry on your runs?", next = "x7_carry" },
         { text = "Safe watch, brave.", next = "END" },
       },
     },

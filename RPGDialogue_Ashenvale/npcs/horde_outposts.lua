@@ -357,6 +357,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Den tell me, mon, you got anybody back home who be waitin' on you? Or you be like me, wit' all your kin gone ahead?" },
+      },
+      choices = {
+        { text = "I have family waiting for me.", next = "x5_ask2" },
+        { text = "No. My kin are gone too.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Den go home to dem when you can, or carry dem with you when you can't. Either way, you not be walkin' alone, and dat be all de loa ask." },
+      },
+      choices = {
+        { text = "Thank you, Mitsuwa.", next = "BACK" },
+        { text = "Dat helps, mon. I got more to ask.", next = "BACK" },
+      },
+    },
+    x5_zoram = {
+      lines = {
+        { id = "x5_zoram_default", text = "Better dan you t'ink, worse dan Karang say. De naga come up de beach some nights and de elves come down from Astranaar some days, and we fish in between." },
+      },
+      choices = {
+        { text = "Who's worse, the naga or the elves?", next = "x5_zoram2" },
+      },
+    },
+    x5_zoram2 = {
+      lines = {
+        { id = "x5_zoram2_default", text = "De naga, mon, because de elves at least fight for somethin' I understand. De naga just want us gone, and dey don't say why." },
+      },
+      choices = {
+        { text = "We'll hold the beach together.", next = "BACK", reply = "Dat be good to hear, mon.", fx = { align = { honor = 1 } } },
+        { text = "Maybe the elves have a point.", next = "BACK", reply = "Maybe, but dey still shoot at us.", fx = { align = { honor = -1 } } },
+        { text = "Tell me more about the post, then.", next = "BACK" },
+      },
+    },
     door = {
       lines = { { id = "dr_default", text = "Dat be a knot of sea-grass, mon, one strand for each of dem. It not be a proper charm, only a promise dat da proper ones be coming, so da spirits know where to wait." } },
       choices = {
@@ -406,6 +442,8 @@ P:NPC {
         { text = "Your sister sang. Tell me what she sang.", next = "sister", when = { race = "Troll" } },
         { text = "I can speak the rites for them, if you wish.", next = "xpriest", when = { class = { "PRIEST", "SHAMAN" } } },
         { text = "What will you do with the charms, once they're back?", next = "w_charms" },
+        { text = "Ask me anything, Mitsuwa.", next = "x5_ask" },
+        { text = "How is Zoram'gar holding up?", next = "x5_zoram" },
         { text = "I'll bring the charms back.", next = "END" },
       },
     },
@@ -636,6 +674,41 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Ha. Then tell me what you're good for. Can you carry a crate of blades through the elves' woods without dropping it, or are you only good for swinging an axe?" },
+      },
+      choices = {
+        { text = "I can carry and fight both.", next = "x5_ask2" },
+        { text = "I'm better with an axe.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then I'll put you down in my head under useful, which is a short list. When the next wagon goes missing, I'll know who to send." },
+      },
+      choices = {
+        { text = "I'll be ready.", next = "BACK" },
+        { text = "Fine. I've another question for you.", next = "BACK" },
+      },
+    },
+    x5_kurabin = {
+      lines = {
+        { id = "x5_kurabin_default", text = "Worried, always, and that's why he's good. A commander who isn't worried in this forest isn't paying attention, and Kuray'bin pays attention to every grunt and every log." },
+      },
+      choices = {
+        { text = "Does he ever rest?", next = "x5_kurabin2" },
+      },
+    },
+    x5_kurabin2 = {
+      lines = {
+        { id = "x5_kurabin2_default", text = "Not that I've seen. He sleeps on a stool by the gate with his axe across his knees, and he wakes at every owl. The Warsong laugh at him, but they don't laugh when he's right." },
+      },
+      choices = {
+        { text = "A good leader worries for his people.", next = "BACK" },
+        { text = "Enough about him. What else is there?", next = "BACK" },
+      },
+    },
     mastok = {
       lines = { { id = "mk_default", text = "That's the way of it. Mastok Wrilehiss keeps the tally for Orgrimmar and I keep the wagons rolling, and between us we know where every plank in Splintertree came from. Kuray'bin gives the orders, but he asks the two of us first whether there's rope enough to carry them out." } },
       choices = {
@@ -685,6 +758,8 @@ P:NPC {
         { text = "You were in the camps yourself.", next = "camps", when = { race = "Orc" } },
         { text = "I've hauled worse loads than a crate of axes.", next = "xwar", when = { class = { "WARRIOR", "SHAMAN" }, faction = "Horde" } },
         { text = "What's the worst thing you've lost on the road?", next = "w_worst" },
+        { text = "You count everything. Count me in.", next = "x5_ask" },
+        { text = "What's Kuray'bin like as a commander?", next = "x5_kurabin" },
         { text = "I'll find your supplies.", next = "END" },
       },
     },
@@ -955,6 +1030,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "All right. Where are you headed from here, the Barrens, Orgrimmar, or somewhere I'd have to look up on the map?" },
+      },
+      choices = {
+        { text = "Orgrimmar. I've business there.", next = "x5_ask2" },
+        { text = "The Barrens. Back to the Crossroads.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then I'll give you a steady bird, not a fast one, because the winds over the Barrens are rough and the steady ones don't panic. Thunder's too old for that run, but his daughter's ready." },
+      },
+      choices = {
+        { text = "Thank you, Vhulgra.", next = "BACK" },
+        { text = "Before I fly, one more thing.", next = "BACK" },
+      },
+    },
+    x5_kaylisk = {
+      lines = {
+        { id = "x5_kaylisk_default", text = "She does, and she spoils them, and they love her more than they love me. She brings them scraps from the inn and talks to them like children, and the old grey one follows her around the post." },
+      },
+      choices = {
+        { text = "Doesn't that make them soft?", next = "x5_kaylisk2" },
+      },
+    },
+    x5_kaylisk2 = {
+      lines = {
+        { id = "x5_kaylisk2_default", text = "It makes them loyal, which is better than tough. A bird that loves the post will fly back to it through anything, and that's what I need when I'm carrying the wounded." },
+      },
+      choices = {
+        { text = "Love makes a strong bond.", next = "BACK", reply = "It does, and don't tell Kaylisk I said so.", fx = { align = { light = 1 } } },
+        { text = "Discipline makes a better beast.", next = "BACK", reply = "Discipline makes a scared beast, and scared beasts drop riders.", fx = { align = { light = -1 } } },
+        { text = "Back to the birds. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_dd_fall", when = { deathCause = "falling" }, text = "You've fallen off something high and died for it, I can tell by the way you look at my wind riders. They don't drop riders who hold on, so hold on, and stop jumping off cliffs to save time." },
@@ -977,6 +1088,8 @@ P:NPC {
         { text = "Where did the Horde find wind riders?", next = "origin" },
         { text = "I've ridden wolves all my life. Birds are different.", next = "wolves", when = { race = "Orc" } },
         { text = "Do your wind riders have names?", next = "w_names" },
+        { text = "Ask me where I want to fly.", next = "x5_ask" },
+        { text = "Kaylisk feeds the wind riders too?", next = "x5_kaylisk" },
         { text = "Thanks.", next = "END" },
       },
     },

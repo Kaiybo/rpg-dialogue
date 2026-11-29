@@ -27,6 +27,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_thief = {
+      lines = {
+        { id = "x4_thief_1", text = "They try, and the young ones try hardest, because they come up out of the Cleft of Shadow wanting to show their trainers something. I keep the good stock behind the counter and the stale bread at the front." },
+      },
+      choices = {
+        { text = "What do you do when you catch one?", next = "x4_thief2" },
+        { text = "Stale bread as bait. That's clever.", next = "x4_thief2" },
+        { text = "I'll keep my purse close. Something else.", next = "BACK" },
+      },
+    },
+    x4_thief2 = {
+      lines = {
+        { id = "x4_thief2_1", text = "I take back what is mine and I make them carry crates for an hour, which hurts their pride more than a beating. Some grunts say I am too soft, and that a thief who keeps his fingers will be back next week." },
+      },
+      choices = {
+        { text = "Feed a hungry thief, and he stops being one.", next = "BACK", reply = "That is what my mother said in the camps. Half of them come back to buy, which proves her right.", fx = { align = { light = 1 } } },
+        { text = "A broken finger teaches faster than a crate.", next = "BACK", reply = "Maybe it does, but then he cannot carry my crates, so where is the profit?", fx = { align = { light = -1 } } },
+        { text = "Your stall, your rules.", next = "BACK" },
+      },
+    },
+    x4_pack = {
+      lines = {
+        { id = "x4_pack_1", text = "Old habit from the quartermaster's tent, I am afraid. Your straps are worn on the left, so you carry your weight badly, and your waterskin is near empty, which is how people get into trouble." },
+      },
+      choices = {
+        { text = "Where would you send me next, then?", next = "x4_pack2" },
+        { text = "You notice too much.", next = "x4_pack2" },
+        { text = "I'll trust you on the waterskin.", next = "BACK" },
+      },
+    },
+    x4_pack2 = {
+      lines = {
+        { id = "x4_pack2_1", text = "That depends on where you are going, and you have not told me. Where is the road taking you?" },
+      },
+      choices = {
+        { text = "South to the Barrens and the Crossroads.", next = "BACK", reply = "Then take two skins and keep one hidden, because the Barrens drinks the first one for you.", fx = { trait = { brave = 1 } } },
+        { text = "Wherever the Warchief needs a blade.", next = "BACK", reply = "A good answer for a grunt and a bad one for a pack. Fill the skin either way.", fx = { trait = { stern = 1 } } },
+        { text = "Nowhere you need to know about.", next = "BACK", reply = "Fair. Secrets weigh nothing, which is why I cannot sell them.", fx = { trait = { discreet = 1 } } },
+      },
+    },
     w2stock = {
       lines = {
         { id = "w2st_tauren", when = { race = "Tauren" }, text = "Your people's bread, if you want the truth. Mulgore spiced bread comes up the road from the Crossroads in a caravan, and half of it is eaten by the drivers and the other half by centaur, and what reaches me sells before I can unwrap it." },
@@ -58,6 +98,8 @@ P:NPC {
         { text = "Do goblins compete with you?", next = "xgoblins" },
         { text = "Any advice for a hunter on the road?", when = { class = "HUNTER" }, next = "xhunter" },
         { text = "What's the hardest thing to keep on your shelves?", next = "w2stock" },
+        { text = "Do the cutpurses of the Drag trouble your stalls?", next = "x4_thief" },
+        { text = "You look at my pack as if you're counting it.", next = "x4_pack" },
         { text = "Good trading, Asoran.", next = "END" },
       },
     },
@@ -695,6 +737,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_godan = {
+      lines = {
+        { id = "x4_godan_1", text = "A slow one, and I mean that as praise. Godan will sit an hour over a single rune before he touches the vellum, because he says a rune drawn twice is a rune drawn wrong." },
+      },
+      choices = {
+        { text = "Does he ever lose his temper?", next = "x4_godan2" },
+        { text = "He sounds like you with your scale.", next = "x4_godan2" },
+        { text = "Patience is wasted on me. Another thing.", next = "BACK" },
+      },
+    },
+    x4_godan2 = {
+      lines = {
+        { id = "x4_godan2_1", text = "Only over waste, and then the whole room hears it. Jhag spoiled three sheets in one morning last week, and Godan made him copy the same rune on slate until supper, which did more good than shouting would have." },
+      },
+      choices = {
+        { text = "Slate before vellum. I'll remember that.", next = "BACK", reply = "Good. Slate is cheap, and so are mistakes made on it." },
+        { text = "Poor Jhag.", next = "BACK", reply = "Poor Jhag will be a fine enchanter, and he knows it. Do not let him hear you pity him.", fx = { affinity = 1 } },
+      },
+    },
+    x4_young = {
+      lines = {
+        { id = "x4_young_1", text = "They are, because Jhag sends them over the moment they have learned to hold a rod. They buy one copper rod and a pouch of dust, and then they come back a day later having enchanted their own boots wrong." },
+      },
+      choices = {
+        { text = "What goes wrong with the boots?", next = "x4_young2" },
+        { text = "I'm an enchanter myself, and I remember those boots.", when = { profession = "Enchanting" }, next = "x4_young2" },
+        { text = "They have to learn somehow. Something else.", next = "BACK" },
+      },
+    },
+    x4_young2 = {
+      lines = {
+        { id = "x4_young2_1", text = "They rush the last line of the rune, so the magic leaks out by the second day and the boots are just boots again. I tell them to finish slowly, and they never listen, and then they buy more dust from me, so I am not complaining very loudly." },
+      },
+      choices = {
+        { text = "You profit from their haste.", next = "BACK", reply = "Everyone in this trade profits from someone's haste. At least I warn them first." },
+        { text = "I'll finish my next rune slowly.", next = "BACK", reply = "See that you do. A scale and a steady hand are the whole of the trade." },
+      },
+    },
     w2scale = {
       lines = { { id = "w2sc_default", text = "From a goblin trader who used it to cheat me, as it happens. His scale read light by a pinch on every weighing, and when I found the shim he had hidden under the pan, he paid me back with the scale itself and walked out a good deal lighter." } },
       choices = {
@@ -726,6 +806,8 @@ P:NPC {
         { text = "What is the strangest thing anyone sold you?", next = "xstrange" },
         { text = "Do mages buy from you?", when = { class = "MAGE" }, next = "xmage" },
         { text = "Where did you get that brass scale?", next = "w2scale" },
+        { text = "What sort of master is Godan?", next = "x4_godan" },
+        { text = "Most of your customers look very young.", next = "x4_young" },
         { text = "Farewell, Kithas.", next = "END" },
       },
     },

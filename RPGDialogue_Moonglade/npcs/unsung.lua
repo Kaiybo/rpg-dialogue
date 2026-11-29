@@ -732,6 +732,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_win = {
+      lines = {
+        { id = "x8_win_1", text = "Cold news, mostly, carried by people with frost still on their eyebrows. They speak of the goblins at Everlook selling every comfort at triple the price, of the furbolgs of the Timbermaw guarding their tunnels, and of the old night elf ruins up there, where something in the snow keeps the owlkin restless." },
+      },
+      choices = {
+        { text = "What do the goblins sell here?", next = "x8_win2" },
+        { text = "Frost on the eyebrows suggests they don't stay long.", next = "x8_win2" },
+        { text = "Enough of the snows. Let me ask another thing.", next = "BACK" },
+      },
+    },
+    x8_win2 = {
+      lines = {
+        { id = "x8_win2_1", text = "Nothing in the glade, for the wardens will not have a stall here, and the goblins seem to find that more offensive than any law. One tried to sell me a barrel of ale from Everlook at the tunnel's mouth, and I bought it, because it was very good ale." },
+      },
+      choices = {
+        { text = "Neutral in more ways than one, Dargon.", next = "BACK", reply = "The glade is neutral. I merely like ale. Was there anything else?" },
+      },
+    },
+    x8_serve = {
+      lines = {
+        { id = "x8_serve_1", text = "That depends on where you come from and what you miss about it, because nobody eats only to be fed. Tell me, {class}, what does home taste like to you?" },
+        { id = "x8_serve_2", when = { profession = "Cooking" }, text = "That depends, and since you cook yourself, I would rather ask you. Tell me, {class}, what does home taste like to you?" },
+      },
+      choices = {
+        { text = "Bread and smoke. Simple food, eaten together.", next = "BACK", reply = "Then you shall have the same here, and someone to eat it with. That is the best dish I know.", fx = { trait = { kind = 1 }, affinity = 1 } },
+        { text = "Whatever's fastest. I don't have time for a table.", next = "BACK", reply = "Then I shall wrap something, and you may eat it running. But I shall hope you sit one day.", fx = { trait = { practical = 1 } } },
+        { text = "I'm not sure anymore. Is that strange?", next = "x8_serve2" },
+      },
+    },
+    x8_serve2 = {
+      lines = {
+        { id = "x8_serve2_1", text = "Not strange at all, only sad, and it is common among those who travel as you do. Sit at my table now and then, and in time Nighthaven may taste a little like home, which is the whole of what I try to do here." },
+      },
+      choices = {
+        { text = "Then I'll come back to find out.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Dargon, and I keep the inn's table in Nighthaven. Druids come to the Glade from Darnassus and from Thunder Bluff, and here they eat the same bread. I only see to it that there is bread." },
@@ -751,6 +789,8 @@ P:NPC {
         { text = "In Thunder Bluff they still speak warily of elves.", next = "xtauren", when = { race = "Tauren" } },
         { text = "I'm no druid. Am I truly welcome here?", next = "xother", when = { race = { "Human", "Dwarf", "Gnome", "Orc", "Troll", "Scourge" } } },
         { text = "Has anyone ever started a fight at your table?", next = "w_fight" },
+        { text = "What news do the Winterspring travellers bring?", next = "x8_win" },
+        { text = "What would you serve someone like me?", next = "x8_serve" },
         { text = "Peace on your house, Dargon.", next = "END" },
       },
     },

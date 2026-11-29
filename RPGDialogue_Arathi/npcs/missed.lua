@@ -459,6 +459,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_pray = {
+      lines = { { id = "q7_pray_l", text = "For Lord Thoras's rest, every morning, and for Prince Galen's strength every night. He prays in the old Stromic way, standing, with his hand on the stone, because he says kneeling is for kings and the kings are all asleep." } },
+      choices = {
+        { text = "Does he pray for anyone else?", next = "q7_pray2" },
+        { text = "A faithful man. Something else.", next = "BACK" },
+      },
+    },
+    q7_pray2 = {
+      lines = { { id = "q7_pray2_l", text = "I once heard him pray for the Syndicate, for their souls, I mean, not their success. Nevlin was furious when I told him, but Alaric only said that the Light doesn't ask whose banner a man was born under before it judges him." } },
+      choices = {
+        { text = "Alaric sounds wiser than his years.", next = "BACK", reply = "He's very old, so that's saying a great deal. Don't tell him I said very old." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_food = {
+      lines = { { id = "q7_food_l", text = "The soldiers bring bread and soup down the stairs when they change the watch, and sometimes a bit of cheese if the runner got through. Mister Walker sends a tin of ointment for our chests, too, because the damp gets into everyone's lungs down here." } },
+      choices = {
+        { text = "Deneb Walker, the apothecary?", next = "q7_food2" },
+        { text = "Kind of them. Something else.", next = "BACK" },
+      },
+    },
+    q7_food2 = {
+      lines = { { id = "q7_food2_l", text = "Yes, him. He's never charged us a copper, and when I tried to pay him once he told me to light a candle for his runners instead. So I do, every evening, two little candles by the door, and I've never told anyone why until now." } },
+      choices = {
+        { text = "That's a fine way to repay him.", next = "BACK", reply = "I hope so. It's the only coin I have that he'd take." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     w2_carve = {
       lines = {
         { id = "w2_carve_l", text = "Lord Thoras at the Battle of Grim Batol, on the left, and with King Terenas at the founding of the Alliance on the right. Alaric says the masons worked a full year, and you can see it in the beards." },
@@ -538,6 +566,8 @@ P:NPC {
         { text = "Is the crypt haunted?", next = "yghosts" },
         { text = "What's your favourite part of the job?", next = "yfav" },
         { text = "What are the carvings on the tomb?", next = "w2_carve" },
+        { text = "What does Alaric pray for, down here?", next = "q7_pray" },
+        { text = "Who brings you food, this far below the city?", next = "q7_food" },
         { text = "Keep the candles lit, Weston.", next = "END" },
       },
     },
@@ -735,6 +765,35 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_chapel = {
+      lines = { { id = "q7_chapel_l", text = "It's the infirmary now, since it has the thickest walls and the fewest windows for a crossbow. The wounded lie on the pews, and there's no priest, so I do what the manuals tell me and pray where they leave off." } },
+      choices = {
+        { text = "Who keeps it in candles?", next = "q7_chapel2" },
+        { text = "Grim work. Something else.", next = "BACK" },
+      },
+    },
+    q7_chapel2 = {
+      lines = { { id = "q7_chapel2_l", text = "Young Weston comes up from the crypt and lights them, though nobody asked him to. He's a strange boy, kind in a way the city forgot how to be, and I've noticed he always lights two more by the door than anyone needs." } },
+      choices = {
+        { text = "Maybe they're for someone in particular.", next = "BACK", reply = "Maybe. I haven't asked. Some kindnesses wilt if you look straight at them." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_scroll = {
+      lines = { { id = "q7_scroll_l", text = "They are. Scrolls of Intellect, mostly, which the soldiers here regard with deep suspicion, as though thinking harder might be catching. A shield they understand; a scroll they look at as if it might ask them a question." } },
+      choices = {
+        { text = "Has anyone ever bought one?", next = "q7_scroll2" },
+        { text = "Soldiers. Something else.", next = "BACK" },
+      },
+    },
+    q7_scroll2 = {
+      lines = { { id = "q7_scroll2_l", text = "One sergeant, on a dare, and he read it on the wall and spent the whole watch asking why the Syndicate always attacked from the same street. Next day we put a barricade there, and the attacks stopped, and he's never bought another." } },
+      choices = {
+        { text = "A scroll well spent, I'd say.", next = "BACK", reply = "I said the same. He said once was enough to learn his lesson." },
+        { text = "I'll take a few off your hands.", next = "BACK", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, reply = "A customer who reads! Take your pick, and mind the dust." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     w2_price = {
       lines = {
         { id = "w2_price_l", text = "For the soldiers, at cost, and sometimes less. For anyone passing through with good boots and a full purse, at what the road cost my runner to bring it. I don't think that's unfair." },
@@ -805,6 +864,8 @@ P:NPC {
         { text = "I could help heal your soldiers.", next = "BACK", when = { class = { "PRIEST", "PALADIN" } }, reply = "Then go up to the wall and ask for the sergeant. He'll put you to work before you've put your bag down." },
         { text = "What do the soldiers buy most?", next = "ybuy" },
         { text = "How do you price things in a siege?", next = "w2_price" },
+        { text = "What's become of the chapel in your quarter?", next = "q7_chapel" },
+        { text = "Those scrolls on your shelf look untouched.", next = "q7_scroll" },
         { text = "Show me what you have.", next = "END" },
       },
     },

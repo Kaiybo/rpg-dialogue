@@ -34,6 +34,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_wind = {
+      lines = {
+        { id = "x8_wind_1", text = "Shredders, mostly, and a great deal of machinery for turning trees into lumber and mountains into money. They've got a lumber mill and storage sheds and a camp of goblins in overalls, and if my calculations are correct, which they generally are, they cut a tree every eleven minutes." },
+        { id = "x8_wind_2", when = { profession = "Engineering" }, text = "Shredders, mostly, and you'll appreciate the engineering, terrible as it is: steam-driven saws and lumber sleds, at roughly one tree every eleven minutes. Their pressure valves are badly maintained, which is useful information for a certain sort of sabotage." },
+      },
+      choices = {
+        { text = "Every eleven minutes?", next = "x8_wind2" },
+        { text = "Cutting a mountain on a schedule. That's very goblin.", next = "x8_wind2" },
+      },
+    },
+    x8_wind2 = {
+      lines = {
+        { id = "x8_wind2_1", text = "Give or take a minute, depending on how many shredders I've interrupted that week! I keep a tally on the inside of my hat, and the numbers are going the right way, slowly, which Kaela says is what she said about the last war." },
+      },
+      choices = {
+        { text = "Keep the numbers going the right way.", next = "BACK" },
+      },
+    },
+    x8_gnome = {
+      lines = {
+        { id = "x8_gnome_1", text = "Every day, though I try to think of it in the past tense, which is harder than any formula. I had a workshop near the Reactor District, with a window and a kettle and a very fine set of calipers, and I hope whoever's living there now is taking care of the calipers." },
+        { id = "x8_gnome_2", when = { race = "Gnome" }, text = "Every day, as you do, I'm sure. I had a workshop near the Reactor District, with a window and a kettle and very fine calipers, and I try not to think about whether the troggs have them now, because that line of thought ends badly." },
+      },
+      choices = {
+        { text = "Do you think you'll go back?", next = "x8_gnome2" },
+        { text = "A forest is a long way from a reactor.", next = "x8_gnome2" },
+      },
+    },
+    x8_gnome2 = {
+      lines = {
+        { id = "x8_gnome2_1", text = "When the High Tinker takes it back, I'll be first through the gate with a cleaning kit and a great deal of opinions. Until then, I'd rather blow up goblins in a forest than sit in Tinker Town counting my lost calipers." },
+      },
+      choices = {
+        { text = "That's a healthy way to grieve.", next = "BACK", reply = "Explosive grief is still grief. Lomac calls it therapy." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -63,6 +100,8 @@ P:NPC {
         { text = "Show me what you're building.", next = "eng_gx", when = { any = { { profession = "Engineering" }, { race = "Gnome" } } } },
         { text = "What do you need?", next = "BUSINESS" },
         { text = "What's the biggest explosion you've ever set off here?", next = "w5_boom" },
+        { text = "What is the Venture Company building up in Windshear?", next = "x8_wind" },
+        { text = "Do you ever miss Gnomeregan?", next = "x8_gnome" },
         { text = "Good luck, Gaxim.", next = "END" },
       },
     },

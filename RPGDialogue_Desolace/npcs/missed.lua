@@ -165,6 +165,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_cele = {
+      lines = {
+        { id = "x8_cele_1", text = "No, and I wish he were. His sons by Theradras are there too, and one of them, Celebras, was cursed for the sin of being born, though he is gentler than the others. Noxxion and the rest grew into the poison of the caverns and became something I cannot pity." },
+        { id = "x8_cele_2", when = { class = "DRUID" }, text = "No, and you of all people should know it before you go in. His son Celebras is there, cursed but gentle, and the others, Noxxion and his kind, grew into the poison of the caverns. You may find that Celebras remembers the Circle better than he remembers his mother." },
+      },
+      choices = {
+        { text = "Can Celebras be saved?", next = "x8_cele2" },
+        { text = "So the curse fell on the children too.", next = "x8_cele2" },
+        { text = "That's enough grief for now. Something else.", next = "BACK" },
+      },
+    },
+    x8_cele2 = {
+      lines = {
+        { id = "x8_cele2_1", text = "I believe so, if someone reaches him and helps him remember what his father was. The Circle would call it redemption, and I would call it bringing a lost child home, and I think they are the same thing said in two ways." },
+      },
+      choices = {
+        { text = "Then I'll look for him in the caverns.", next = "BACK", reply = "Thank you. Speak kindly to him, if you can, because I think nobody has in a very long time.", fx = { affinity = 1 } },
+        { text = "Redemption sounds like more than I can promise.", next = "BACK" },
+      },
+    },
+    x8_stone = {
+      lines = {
+        { id = "x8_stone_1", text = "Wounded, the last I saw it, and still wounded now I fear. The goblins of the Venture Company were cutting their way into the valleys with their machines, and a fire swept through the Charred Vale, and Mirkfallon Lake grew murky with the runoff from their works." },
+      },
+      choices = {
+        { text = "Why didn't the Circle drive them out?", next = "x8_stone2" },
+        { text = "Goblins with saws. I'm sorry for your home.", next = "x8_stone2" },
+      },
+    },
+    x8_stone2 = {
+      lines = {
+        { id = "x8_stone2_1", text = "The Circle is few, and the Venture Company is many, and every one of them is paid. My sisters and I could guard one grove or the whole mountain, never both, so I came here for my brother and left the trees to those who stayed." },
+      },
+      choices = {
+        { text = "Stonetalon will still be there when you go home.", next = "BACK" },
+        { text = "Perhaps someone will drive the Venture Company out yet.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Selendra, and I came down from the Stonetalon Mountains with my brother Marandis and my sisters. We seek one of our own who lies in the caverns of Maraudon, and we cannot reach him while the earth-princess lives.", fx = { learn = { "maraudon" } } },
@@ -182,6 +221,8 @@ P:NPC {
         { text = "What happened to this land?", next = "land" },
         { text = "Theradras is dead. I was there.", next = "dead", when = { cleared = "Maraudon" } },
         { text = "Your sisters guard you with spears. Are you safe here?", next = "w7_sisters" },
+        { text = "Is Zaetar the only one of his line in Maraudon?", next = "x8_cele" },
+        { text = "You came from Stonetalon. What's it like now?", next = "x8_stone" },
         { text = "I'll do what I can.", next = "END", fx = { affinity = 1 } },
       },
     },

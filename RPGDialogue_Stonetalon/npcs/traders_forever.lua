@@ -188,6 +188,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_tuu = {
+      lines = {
+        { id = "x8_tuu_1", text = "Tuu'li's my partner, pal, the Magnificent Mystic himself, my lookout and my very own fortune-teller, though don't tell him I said \"my.\" He sells the vials and the fancy wrapping paper, waves his hands at the harpies, and every time I quote a price he looks at me like the spirits just told him something terrible." },
+      },
+      choices = {
+        { text = "Does he disapprove of your prices?", next = "x8_tuu2" },
+        { text = "A troll partner who keeps you honest. Smart buy.", next = "x8_tuu2" },
+        { text = "Give Tuu'li my regards. Something else, Xaphod.", next = "BACK" },
+      },
+    },
+    x8_tuu2 = {
+      lines = {
+        { id = "x8_tuu2_1", text = "He disapproves of everything, pal, and he's still here, so either he likes me or I pay him too much. Personally I think it's the pay, but my mother always said a goblin with a friend is a goblin with an asset, so I'm callin' it an investment." },
+      },
+      choices = {
+        { text = "Your mother sounds very wise.", next = "BACK", reply = "Wise, pal, and very expensive. I'm still payin' off her advice." },
+      },
+    },
+    x8_ore = {
+      lines = {
+        { id = "x8_ore_1", text = "Copper and tin on the low slopes, silver if you're lucky, and iron up past the Crag where the Venture Company's dug half the mountain out. Every miner who wanders up here finds the good seams have already been claimed by somebody with a shredder." },
+        { id = "x8_ore_2", when = { profession = "Mining" }, text = "Copper and tin on the low slopes, silver if you're lucky, and iron past the Crag, pal, and you'll want to know the Venture Company's claimed the best seams with shredders. A miner like you does better on the cliffs nobody bothers to climb." },
+      },
+      choices = {
+        { text = "So the best ore's behind Venture lines?", next = "x8_ore2" },
+        { text = "Selling picks near someone else's mine. That's bold.", next = "x8_ore2" },
+      },
+    },
+    x8_ore2 = {
+      lines = {
+        { id = "x8_ore2_1", text = "Behind their lines and under their boots, pal, which is why I sell picks and not ore. A pick's a pick no matter who swings it, and if somebody wants to go steal a little iron from the Venture Company, well, I'm just a humble shopkeeper." },
+      },
+      choices = {
+        { text = "Very humble, I'm sure.", next = "BACK", reply = "The humblest, pal. Look at my prices if you don't believe me." },
+      },
+    },
+
     hello = {
       hub = true,
       lines = {
@@ -205,6 +242,8 @@ P:NPC {
         { text = "Are you with the Venture Company?", next = "venture" },
         { text = "Let's see what you've got.", next = "BUSINESS" },
         { text = "What's the best deal you ever made on this road?", next = "w5_deal" },
+        { text = "Tell me about Tuu'li.", next = "x8_tuu" },
+        { text = "What kind of ore do these mountains give?", next = "x8_ore" },
         { text = "Not today, Xaphod.", next = "END" },
       },
     },

@@ -167,6 +167,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_haul = {
+      lines = {
+        { id = "x8_haul_1", text = "Carefully, sweetheart, and in groups, if they've got any sense. The yetis don't care about ore, but the Winterfall furbolgs have gone strange and they'll jump anything with a full sack, so I rent out sledges and tell everybody to come back before dark." },
+      },
+      choices = {
+        { text = "Do they come back before dark?", next = "x8_haul2" },
+        { text = "Renting sledges as well as picks. You've cornered the market.", next = "x8_haul2" },
+        { text = "I'll take a sledge if I need one. Something else, Lunny.", next = "BACK" },
+      },
+    },
+    x8_haul2 = {
+      lines = {
+        { id = "x8_haul2_1", text = "Most of 'em, and the ones that don't, I charge for the sledge anyway, on account of the deposit. Sounds cold, sweetheart, I know, but a sledge is a sledge, and the Cartel don't care whose fault the furbolg was." },
+      },
+      choices = {
+        { text = "Cold, but fair.", next = "BACK", reply = "Cold's the house speciality, sweetheart. Fair, I try for." },
+      },
+    },
+    x8_vein = {
+      lines = {
+        { id = "x8_vein_1", text = "Oh, sweetheart, you're gonna love this. A dwarf came down from the hills last winter with a lump of thorium the size of his head and swore he'd found a seam a hand thick, and then he wouldn't tell anybody where. He's been back nine times since, and he still won't say." },
+        { id = "x8_vein_2", when = { profession = "Mining" }, text = "Oh, a miner, so you'll love this: a dwarf came down last winter with a thorium lump the size of his head and swore the seam was a hand thick. Nine trips since, and he still won't say where, and I've watched you lot try to follow him." },
+      },
+      choices = {
+        { text = "Have you tried following him?", next = "x8_vein2" },
+        { text = "A secret seam. Every miner's dream.", next = "x8_vein2" },
+      },
+    },
+    x8_vein2 = {
+      lines = {
+        { id = "x8_vein2_1", text = "Me? I sell the picks, I don't dig the holes. But I'll tell ya this much: he always comes back with frost on the north side of his beard, and he always buys rope. Draw your own map from that, sweetheart, for free." },
+      },
+      choices = {
+        { text = "North and rope. I'll remember.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -186,6 +223,8 @@ P:NPC {
         { text = "What's so special about thorium?", next = "thorium" },
         { text = "I've mined plenty. What's the trick in this cold?", next = "cold", when = { profession = "Mining" } },
         { text = "Have you been out to the mines yourself?", next = "w9_mine" },
+        { text = "How do miners get their ore back to town safely?", next = "x8_haul" },
+        { text = "What's the best vein you ever heard of hitting?", next = "x8_vein" },
         { text = "Goodbye, Lunny.", next = "END" },
       },
     },

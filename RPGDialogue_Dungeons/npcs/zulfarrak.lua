@@ -25,6 +25,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_share = {
+      lines = {
+        { id = "x6_share_l0", text = "Buy a boat, pal, a nice one with a sail and no sand on it, and take it somewhere wet. Raven wants a tavern, Oro wants a bigger axe, and Murta wants to come back here and burn the whole pyramid down, which I'm told is a hobby, not a plan." },
+      },
+      choices = {
+        { text = "And Weegli?", next = "x6_share2" },
+        { text = "A boat sounds peaceful. I'm surprised.", next = "x6_share2" },
+      },
+    },
+    x6_share2 = {
+      lines = {
+        { id = "x6_share2_l0", text = "Weegli wants more explosives, obviously, and then more explosives after that. Me, I just want to sit somewhere the trolls can't reach and count it twice, and if anybody tries to take my share, well, you'd be surprised how fast an old sergeant can move." },
+      },
+      choices = {
+        { text = "I'll keep that in mind.", next = "BACK", reply = "You do that, friend. No offence meant. Mostly." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_rank = {
+      lines = {
+        { id = "x6_rank_l0", text = "Ha! Of whatever company I'm in at the time, pal, and right now that's a company of five in a cage. I picked up the stripes in an army that doesn't exist anymore, and nobody's ever asked to see the paperwork." },
+      },
+      choices = {
+        { text = "So you made it up.", next = "x6_rank2" },
+        { text = "Which army was it?", next = "x6_rank2" },
+      },
+    },
+    x6_rank2 = {
+      lines = {
+        { id = "x6_rank2_l0", text = "Made it up, earned it, lost it, found it again in a dead man's kit, it's all the same in the desert. The point is, folks follow a sergeant, and when you're breaking into a troll temple you want folks following you, at least until the treasure room." },
+      },
+      choices = {
+        { text = "And after the treasure room?", next = "BACK", reply = "After that, it's every sergeant for himself. Kidding, pal. Mostly." },
+        { text = "I'll watch my back, then.", next = "BACK", fx = { trait = { cautious = 1 } } },
+      },
+    },
     w8_long = {
       lines = { { id = "w8_long_a", text = "Long enough that Murta's started naming the vultures, pal, and that's a bad sign for everybody's sanity. The trolls feed us just enough to keep us fresh for the sacrifice, which is very thoughtful of them, if you think about it." } },
       choices = {
@@ -54,6 +90,8 @@ P:NPC {
         { text = "You're a thief, Sergeant. I can tell.", next = "rogue", when = { class = "ROGUE" } },
         { text = "Gadgetzan's goblins know your name, I'll bet.", next = "gadgetzan", when = { race = { "Gnome", "Dwarf", "Human" } } },
         { text = "How long have you been stuck on this pyramid?", next = "w8_long" },
+        { text = "What'll you do with your share of the gold?", next = "x6_share" },
+        { text = "Sergeant of what, exactly?", next = "x6_rank" },
         { text = "I'll be back for you.", next = "END" },
       },
     },

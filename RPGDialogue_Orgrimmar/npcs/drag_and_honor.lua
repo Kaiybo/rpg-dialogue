@@ -181,6 +181,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_drae = {
+      lines = {
+        { id = "x4_drae_1", text = "Orokk remembers a red sky and the smell of the forge in his grandfather's tent, and little else, because Orokk was very small. What he remembers best is the hammer, which was the same then as now, and that is a comfort." },
+      },
+      choices = {
+        { text = "What did the forge look like?", next = "x4_drae2" },
+        { text = "A hammer is a strange thing to remember first.", next = "x4_drae2" },
+        { text = "Orokk has kept the best of it. Something else.", next = "BACK" },
+      },
+    },
+    x4_drae2 = {
+      lines = {
+        { id = "x4_drae2_1", text = "It was dug into a hillside, and the wolves of the chieftains came to it in a line to be shod, and they never once bit an Omosh. Orokk's grandfather said a wolf knows who cares for its feet, and Orokk has found this true of orcs as well." },
+      },
+      choices = {
+        { text = "That's a wise saying.", next = "BACK", reply = "It was his, and now it is yours. Keep it well." },
+        { text = "Orcs and wolves aren't so different.", next = "BACK", reply = "No, and the best of both bite only when they must." },
+      },
+    },
+    x4_name = {
+      lines = {
+        { id = "x4_name_1", text = "Because the Omosh are one now, and if Orokk does not say the name, no one will. When Orokk is gone, the name goes with him, unless someone else carries it." },
+      },
+      choices = {
+        { text = "Could someone carry it who is not Omosh?", next = "x4_name2" },
+        { text = "I'll remember the name, Orokk.", next = "x4_name2" },
+        { text = "That's a lonely thing. Something else.", next = "BACK" },
+      },
+    },
+    x4_name2 = {
+      lines = {
+        { id = "x4_name2_1", text = "Orokk has wondered this for many winters. A name is not blood, and a smith who learns the Omosh way might carry it as well as any son. What do you think, friend, would you carry a name not your own?" },
+      },
+      choices = {
+        { text = "I would, if I earned it with my hands.", next = "BACK", reply = "Then perhaps Orokk has found more than a student. Come and show Orokk your work.", fx = { trait = { kind = 1 } } },
+        { text = "A name should stay with its blood.", next = "BACK", reply = "That is what Orokk's father said. Orokk is no longer sure he was right.", fx = { trait = { stern = 1 } } },
+        { text = "I'm a blacksmith. I'll honour the Omosh at my anvil.", when = { profession = "Blacksmithing" }, next = "BACK", reply = "Then every bar you fold will say the name, and Orokk will be glad of it.", fx = { affinity = 1 } },
+      },
+    },
     w2hammer = {
       lines = { { id = "w2h_default", text = "This hammer came through the Dark Portal on the back of Orokk's grandfather, wrapped in a wolfskin, because he would not leave it on Draenor. When the humans put Orokk in the camps, Orokk buried it under the floor of his pen and slept on top of it for nine winters." } },
       choices = {
@@ -215,6 +254,8 @@ P:NPC {
         { text = "Who else works the forges here?", next = "neighbours" },
         { text = "I'm no smith. Could I learn?", next = "learn", when = { class = "WARRIOR" } },
         { text = "Tell Orokk the story of his hammer.", next = "w2hammer" },
+        { text = "Do you remember Draenor at all?", next = "x4_drae" },
+        { text = "You always speak of yourself by name.", next = "x4_name" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -300,6 +341,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_names = {
+      lines = {
+        { id = "x4_names_1", text = "All of them! That one's Stomp, because he walks on everybody, and the grey one's Rain, because she cried the whole first night, and the little one with one white paw is Grass, which my uncle says is a silly name but it isn't." },
+      },
+      choices = {
+        { text = "Why Grass?", next = "x4_names2" },
+        { text = "Those are good tauren names.", next = "x4_names2" },
+        { text = "I can't keep track of them all. Something else.", next = "BACK" },
+      },
+    },
+    x4_names2 = {
+      lines = {
+        { id = "x4_names2_1", text = "Because he likes to roll in it, and there isn't any grass here at all, so he has to roll in dust instead and he looks so sad about it. I promised him I'd take him home to Mulgore one day so he can roll in real grass." },
+      },
+      choices = {
+        { text = "He'll love that.", next = "BACK", reply = "I know! I tell him every night so he doesn't forget.", fx = { affinity = 1 } },
+        { text = "A wolf won't remember a promise.", next = "BACK", reply = "He will so! He's very smart. Smarter than Stomp, anyway." },
+      },
+    },
+    x4_home = {
+      lines = {
+        { id = "x4_home_1", text = "Every single day! There's no grass here and everything is red and loud, and the orcs shout even when they're happy. But my uncle says we're going home after he sells his hides, so I only have to be brave a little longer." },
+      },
+      choices = {
+        { text = "What do you miss most?", next = "x4_home2" },
+        { text = "You're very brave already.", next = "x4_home2" },
+        { text = "Then I hope he sells them quickly. Something else.", next = "BACK" },
+      },
+    },
+    x4_home2 = {
+      lines = {
+        { id = "x4_home2_1", text = "The smell after the rain, and my mother's cornbread, and lying in the grass at Bloodhoof watching the kodo walk past. Have you been to Mulgore? Did you like it?" },
+      },
+      choices = {
+        { text = "I have. It's the most peaceful place I've seen.", next = "BACK", reply = "It is! I'm going to tell my mother you said so.", fx = { trait = { kind = 1 } } },
+        { text = "I grew up there, little one.", when = { race = "Tauren" }, next = "BACK", reply = "Then you know about the rain smell! Nobody here believes me about it.", fx = { affinity = 1 } },
+        { text = "Not yet, but I'd like to go.", next = "BACK", reply = "You should! Go to Bloodhoof and say Mayhoa sent you, and they'll give you cornbread, probably." },
+      },
+    },
     w2feed = {
       lines = {
         { id = "w2f_tauren", when = { race = "Tauren" }, text = "Same as at home, plainstrider scraps and a little milk, only here I have to beg for the scraps. The cooks at the inn give me bones if I sweep for them, and the puppies think I'm the greatest hunter in Durotar." },
@@ -333,6 +413,8 @@ P:NPC {
         { text = "Orcs ride wolves, you know. Big ones.", next = "frostwolf", when = { race = "Orc" } },
         { text = "Let me see the puppies.", next = "BUSINESS" },
         { text = "What do you feed all these puppies?", next = "w2feed" },
+        { text = "Have you named all of them, or just Little Thunder?", next = "x4_names" },
+        { text = "Do you miss Mulgore?", next = "x4_home" },
         { text = "Good luck finding them homes.", next = "END" },
       },
     },

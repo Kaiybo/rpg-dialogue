@@ -180,6 +180,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_goldir = {
+      lines = { { id = "x7_goldir_l", text = "They carried him off the first night, north into the mountains, in chains heavier than mine. The Syndicate know he is the one Krusk would come for, and so they keep him where Krusk cannot reach." } },
+      choices = {
+        { text = "Then someone else must reach him.", next = "x7_goldir2" },
+        { text = "Why do they want Gol'dir so badly?", next = "x7_goldir2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_goldir2 = {
+      lines = { { id = "x7_goldir2_l", text = "He was in the camps longer than any of us, and he swore no human would cage him again, and they enjoy proving him wrong. If you go north, look for a camp where they set orcs digging; that is where they will have put him." } },
+      choices = {
+        { text = "I'll look for him in the hills.", next = "BACK", reply = "Then my chains are lighter already. Lok'tar, {class}.", fx = { affinity = 1 } },
+        { text = "Something else, Tog'thar.", next = "BACK" },
+      },
+    },
+    x7_cells = {
+      lines = { { id = "x7_cells_l", text = "A human farmer who sings to himself all night, the same song about a girl from Southshore, and a Forsaken who does not speak at all. The guards beat the farmer for singing and leave the dead one alone, because they are afraid of him." } },
+      choices = {
+        { text = "A human prisoner? Why?", next = "x7_cells2" },
+        { text = "The Forsaken might be useful to you.", next = "x7_cells2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_cells2 = {
+      lines = {
+        { id = "x7_cells2_l", text = "The farmer owed them money, I think; the Syndicate cage anyone they can sell. As for the dead one, he scratches the days on the wall with a fingernail, and he is the only one in here who is counting longer than I am." },
+        { id = "x7_cells2_s", when = { race = "Scourge" }, text = "The farmer owed them money, I think. The dead one is one of yours; he scratches the days on the wall with a fingernail, and if you can tell him that someone has come, it will be more than I have managed." },
+      },
+      choices = {
+        { text = "When you get out, take them with you.", next = "BACK", reply = "The farmer, yes, if he will stop singing. The dead one will go where he likes; nobody here stops him." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_miss = {
       lines = {
         { id = "w3_miss_1", text = "The heat. Durotar's sun in the afternoon, so strong it hums on the rocks, and the dust that gets into everything. These walls are cold and wet, and Blackmoore built them to make an orc feel like a beast in a pit, and they still do that well." },
@@ -264,6 +297,8 @@ P:NPC {
         { text = "This is where Thrall was raised.", next = "d2_thrall" },
         { text = "I can deal with their shadow casters.", next = "d2_caster", when = { class = { "MAGE", "WARLOCK", "PRIEST" } } },
         { text = "What do you miss most, chained up here?", next = "w3_miss" },
+        { text = "What became of Gol'dir?", next = "x7_goldir" },
+        { text = "Are there other prisoners in these cells?", next = "x7_cells" },
         { text = "Hold on, Tog'thar.", next = "END" },
       },
     },
@@ -592,6 +627,36 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_lake = {
+      lines = { { id = "x7_lake_l", text = "It does, which keeps the prisoners honest; nobody swims Lordamere in a hurry and lives. The water is cold enough to stop a heart, and there are things in it from Dalaran's fall that I would rather not catalogue." } },
+      choices = {
+        { text = "Things from Dalaran's fall?", next = "x7_lake2" },
+        { text = "So the lake is your wall.", next = "x7_lake2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_lake2 = {
+      lines = { { id = "x7_lake2_l", text = "Books, mostly, and some of them were not quite finished being written when the city fell. On still nights the surface glows where a spellbook has settled on the bottom, and the fishermen have learned to row round it." } },
+      choices = {
+        { text = "Someone should recover them.", next = "BACK", reply = "Someone will, when the Council can spare a mage who does not mind drowning." },
+        { text = "Something else, Warden.", next = "BACK" },
+      },
+    },
+    x7_judge = {
+      lines = { { id = "x7_judge_l", text = "By what they carried when we caught them, and what they meant to do with it. A Forsaken I hold now swears he only came back for his own spellbook, from his own room, in the city where he died; what would you do with him?" } },
+      choices = {
+        { text = "Let him go. It was his to take.", next = "BACK", reply = "Perhaps. But the Council would remind you that he was a mage of Dalaran, and a dead one, and that is a great deal of power to hand back on his word.", fx = { align = { order = -1 } } },
+        { text = "Keep him. Dalaran's law is clear.", next = "BACK", reply = "That is what I have done, and I think about it more than a warden ought to.", fx = { align = { order = 1 } } },
+        { text = "What did the book contain?", next = "x7_judge2" },
+      },
+    },
+    x7_judge2 = {
+      lines = { { id = "x7_judge2_l", text = "Notes on the weather over Lordamere for thirty years, and a pressed flower on every page. I have read every one of them twice, looking for the danger in it, and I have not found it yet." } },
+      choices = {
+        { text = "Then give him his book back.", next = "BACK", reply = "I have been thinking the same. The Council moves slowly, and so, it seems, do I." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_prisoner = {
       lines = {
         { id = "w3_prisoner_1", text = "A Syndicate scribe who forges Kirin Tor seals so well that I have had to change ours twice since his arrival. He sits in his cell and writes letters to the Council in my own hand, asking for his own release, and they are very convincing." },
@@ -627,6 +692,8 @@ P:NPC {
         { text = "Is Dalaran rebuilding well?", next = "ybuild" },
         { text = "A fellow mage. Any advice?", next = "ymage", when = { class = "MAGE" } },
         { text = "Who's your most troublesome prisoner?", next = "w3_prisoner" },
+        { text = "The camp sits right on Lordamere's shore.", next = "x7_lake" },
+        { text = "How do you decide who deserves a cell?", next = "x7_judge" },
         { text = "I'll not disturb your watch.", next = "END" },
       },
     },
@@ -716,6 +783,36 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_stock = {
+      lines = { { id = "x7_stock_l", text = "Rope and pulley, pal, and a cousin with strong arms and no sense of smell. He hauls the crates up the back of the wall every new moon, and I pay him in a share of the margin, which is a very small share of a very healthy margin." } },
+      choices = {
+        { text = "And the ogres never notice the crates?", next = "x7_stock2" },
+        { text = "Your cousin must love you.", next = "x7_stock2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_stock2 = {
+      lines = { { id = "x7_stock2_l", text = "They noticed once, and grabbed the rope, and the whole crate went down on the chieftain's tent. Turned out it was full of sneezing powder, so for a week every ogre in Alterac was sneezing, and nobody came up the ramp. Best quiet week I ever had." } },
+      choices = {
+        { text = "So it was an accident that paid off.", next = "BACK", reply = "In my line of work, pal, there's no such thing as an accident, only an unbudgeted opportunity." },
+        { text = "Something else, Bro'kin.", next = "BACK" },
+      },
+    },
+    x7_rizz = {
+      lines = { { id = "x7_rizz_l", text = "Loosebolt! Yeah, I heard. Captive market, zero rent, guaranteed foot traffic of anyone brave enough to visit an ogre camp; I gotta say, the little guy's got a better location than me, and he didn't even have to pay for it." } },
+      choices = {
+        { text = "He's in a cage, Bro'kin.", next = "x7_rizz2" },
+        { text = "You sound jealous.", next = "x7_rizz2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_rizz2 = {
+      lines = { { id = "x7_rizz2_l", text = "Details! Listen, if you see him, tell him Bro'kin'll sell him a crowbar at cost, and I mean real cost, not goblin cost. A competitor who escapes owes you a favour, and a favour's worth more than a crowbar any day of the week." } },
+      choices = {
+        { text = "That's almost generous of you.", next = "BACK", reply = "Almost is my favourite word, pal. It covers a lot of margin." },
+        { text = "I'll pass it on. Something else.", next = "BACK" },
+      },
+    },
     w3_deal = {
       lines = {
         { id = "w3_deal_1", text = "Sold an ogre a rope, pal, forty feet of good hemp, so he could climb up and rob me, and I charged him for the hooks too. He got halfway up, realised the rope was the only way down, and paid me double to sell him a second one." },
@@ -751,6 +848,8 @@ P:NPC {
         { text = "Did Alterac fall before you came?", next = "yruins" },
         { text = "Goblin to goblin, is this a smart location?", next = "ygob", when = { race = "Goblin" } },
         { text = "What's the best deal you ever made up here?", next = "w3_deal" },
+        { text = "How do you get fresh stock all the way up here?", next = "x7_stock" },
+        { text = "There's a gnome selling from a cage in Slaughter Hollow.", next = "x7_rizz" },
         { text = "Show me the goods.", next = "END" },
       },
     },
@@ -850,6 +949,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_brokin = {
+      lines = { { id = "x7_brokin_l", text = "Bro'kin? Oh, I know of him, everyone in the trade does; he charges a sixty percent mountain premium and calls it a delivery fee. If he's heard about me, he's already calculating whether I'm a rival or a customer." } },
+      choices = {
+        { text = "He offered you a crowbar at cost.", next = "x7_brokin2" },
+        { text = "Which are you?", next = "x7_brokin2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_brokin2 = {
+      lines = { { id = "x7_brokin2_l", text = "At cost? Goblin cost or real cost? Never mind, it's irrelevant, because a crowbar would need a lever ratio of roughly eight to one against these bars, and my arms are a gnome's arms, which is to say they are optimised for precision, not demolition." } },
+      choices = {
+        { text = "So a crowbar wouldn't help.", next = "BACK", reply = "Not on its own! With a fulcrum and a very patient ogre, perhaps." },
+        { text = "Something else, Rizz.", next = "BACK" },
+      },
+    },
+    x7_cage = {
+      lines = { { id = "x7_cage_l", text = "Ogre ironwork, which is to say about forty percent iron and sixty percent enthusiasm. The bars are uneven, the welds are mostly hammering, and the whole thing is held together by the fact that it's too heavy to fall apart." } },
+      choices = {
+        { text = "So there's a weak point?", next = "x7_cage2" },
+        { text = "I could take a look at it.", next = "x7_cage2", when = { profession = "Engineering" } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_cage2 = {
+      lines = {
+        { id = "x7_cage2_l", text = "The third bar from the left, at the bottom, has a crack I've been widening with a file for a month. I estimate another eleven weeks, unless it rains a lot, in which case rust will do the job for me in six, and I've been praying for rain, which is very unscientific." },
+        { id = "x7_cage2_e", when = { profession = "Engineering" }, text = "A fellow engineer! Then look at the third bar from the left, at the bottom, where I've been widening a crack with a file. I estimate eleven weeks, or six if it rains, and if you've any thoughts on accelerating rust I am entirely open to them." },
+      },
+      choices = {
+        { text = "Then I hope it rains, Rizz.", next = "BACK", reply = "So do I! Well, I hope for precipitation in the statistical sense." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_escape = {
       lines = {
         { id = "w3_escape_1", text = "A spring-loaded bar spreader with a ratchet, ninety-one percent chance of success if I had the steel, which I don't! Second choice is a rocket under the cage, which has a sixty-three percent chance of getting me out and a forty-one percent chance of getting me out in several places." },
@@ -885,6 +1017,8 @@ P:NPC {
         { text = "Were you in Gnomeregan when it fell?", next = "yfell", when = { race = "Gnome" } },
         { text = "How do you sell from in there?", next = "ysell" },
         { text = "What would you build to escape, if you could?", next = "w3_escape" },
+        { text = "There's a goblin selling alchemy on the Alterac wall.", next = "x7_brokin" },
+        { text = "What exactly is this cage made of?", next = "x7_cage" },
         { text = "I'll see your wares, Rizz.", next = "END" },
       },
     },
@@ -975,6 +1109,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_yeti = {
+      lines = { { id = "x7_yeti_l", text = "Aye, when the snow's deep up the mountain an' there's naught tae eat. They come down the gully past my fire, an' I let them by, for a hungry yeti's like a hungry dwarf: best fed or avoided." } },
+      choices = {
+        { text = "Do they ever come at you?", next = "x7_yeti2" },
+        { text = "Bartolo in Southshore pays well for yeti fur.", next = "x7_yeti2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_yeti2 = {
+      lines = { { id = "x7_yeti2_l", text = "Once, a young one that didnae know better, an' I gave it a fright wi' a burning branch. As for Bartolo, I've heard o' him, an' I'll nae sell him a single hair; a beast that leaves me be has earned the same from me." } },
+      choices = {
+        { text = "A fair rule for a quiet life.", next = "BACK", reply = "It's the only rule I keep, an' it's kept me breathin'." },
+        { text = "Something else, Rousch.", next = "BACK" },
+      },
+    },
+    x7_ghost = {
+      lines = { { id = "x7_ghost_l", text = "Tamra Stormpike. I knew her, a wee bit, before the fort fell; she drank at the same fire once an' beat me at knucklebones. I've seen her lamp in the inner hall at night since, an' I've nae gone tae look." } },
+      choices = {
+        { text = "Why not go and see her?", next = "x7_ghost2" },
+        { text = "You keep away from the dead, then.", next = "x7_ghost2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_ghost2 = {
+      lines = {
+        { id = "x7_ghost2_l", text = "Because she'd ask me why I wasnae there when it fell, an' I've nae good answer. A dwarf that keeps tae no side has tae live wi' the days the sides needed him." },
+        { id = "x7_ghost2_d", when = { race = "Dwarf" }, text = "Ye'll ken why, kinsman. She'd ask me why I wasnae there when it fell, an' I've nae good answer, an' a dwarf that keeps tae no side has tae live wi' the days the sides needed him." },
+      },
+      choices = {
+        { text = "Go anyway. She might be glad of a friend.", next = "BACK", reply = "Aye, maybe. Maybe I'll take a bottle an' a set o' knucklebones, an' let her win." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_eat = {
       lines = {
         { id = "w3_eat_1", text = "Trout from the stream below the fort, an' whatever the gnolls drop when they're runnin' from Dun Garok's lads. I brew my own ale in a cask in the rocks, an' it's the worst ale between here an' Ironforge, an' I'm proud o' every drop." },
@@ -1009,6 +1176,8 @@ P:NPC {
         { text = "Do the Forsaken ever trouble you?", next = "yforsaken" },
         { text = "A dwarf with no clan? Tell me, kinsman.", next = "yclan", when = { race = "Dwarf" } },
         { text = "What do you eat, out here alone?", next = "w3_eat" },
+        { text = "You mentioned yetis coming down from the cave.", next = "x7_yeti" },
+        { text = "They say a ghost stands in Dun Garok's hall.", next = "x7_ghost" },
         { text = "I'll leave you be.", next = "END" },
       },
     },
@@ -1108,6 +1277,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_rousch = {
+      lines = { { id = "x7_rousch_l", text = "Rousch! The wee hermit who cheated at knucklebones? Aye, I've seen his fire from the wall, an' he's never once come up tae say good day, the coward." } },
+      choices = {
+        { text = "He thinks you'd blame him for not being here.", next = "x7_rousch2" },
+        { text = "He says you beat him at knucklebones.", next = "x7_rousch2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_rousch2 = {
+      lines = { { id = "x7_rousch2_l", text = "Blame him? He'd have died wi' the rest of us, an' then there'd be two ghosts in this hall arguin' over the score. Tell him tae come up, an' bring his bones, for I've had nae decent game in years." } },
+      choices = {
+        { text = "I'll tell him, Tamra.", next = "BACK", reply = "Good. An' tell him I still say he cheated.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_clan = {
+      lines = { { id = "x7_clan_l", text = "Do they now? Then Vanndar's still stubborn, an' the Frostwolf are still there, an' nothing's changed but the year. A Stormpike will dig where there's iron, whatever the orcs say about whose valley it is." } },
+      choices = {
+        { text = "Should the Stormpike leave the valley be?", next = "x7_clan2" },
+        { text = "I've fought in that valley.", next = "x7_clan2", when = { minLevel = 51 } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_clan2 = {
+      lines = {
+        { id = "x7_clan2_l", text = "Ask a ghost that question an' ye'll get a ghost's answer: I held a fort tae the death an' I'm still holdin' it, so I'm nae the one tae tell my kin tae give ground. But I'll say I'd like them tae come home an' tell me how it went." },
+        { id = "x7_clan2_hi", when = { minLevel = 51 }, text = "Then ye ken better than I do how it goes. I held a fort tae the death an' I'm still holdin' it, so I'm nae the one tae tell my kin tae give ground, but I'd like them tae come home an' tell me about it someday." },
+      },
+      choices = {
+        { text = "Stand easy, Tamra. Your kin remember you.", next = "BACK", reply = "Do they? That's a kind lie or a kind truth, an' either'll do." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_full = {
       lines = {
         { id = "w3_full_1", text = "Loud, an' warm, an' smellin' o' roast mutton an' black powder, which is a fine smell, whatever ye've been told. We'd a feast every month in the great hall wi' the doors thrown open so the guards on the wall could hear the songs." },
@@ -1144,6 +1346,8 @@ P:NPC {
         { text = "Will you ever rest?", next = "yrest" },
         { text = "Does a dwarf ever forget her clan?", next = "ydwarf", when = { race = "Dwarf" } },
         { text = "What was the fort like when it was full?", next = "w3_full" },
+        { text = "There's a dwarf named Rousch living below the fort.", next = "x7_rousch" },
+        { text = "Your clan fights the Frostwolf in Alterac Valley now.", next = "x7_clan" },
         { text = "Stand easy, Tamra.", next = "END" },
       },
     },

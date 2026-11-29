@@ -410,6 +410,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "A {class} who could make it to Astranaar, if they're careful past the Blackwood camps. Tell me, have you fought furbolgs before, or will this be your first time?" },
+      },
+      choices = {
+        { text = "I've fought them. They're strong.", next = "x5_ask2" },
+        { text = "Not yet. I'm ready to learn.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then you'll do. Keep to the road, don't stop at the Master's Glaive, and when you reach Astranaar, tell Raene I sent you." },
+      },
+      choices = {
+        { text = "I'll tell her.", next = "BACK" },
+        { text = "I'll remember. Another question, Sentinel.", next = "BACK" },
+      },
+    },
+    x5_book = {
+      lines = {
+        { id = "x5_book_default", text = "I keep it under my cloak, the names of every traveller I've sent south who would tell me their name. Some come back and I put a mark by them, and some don't, and I leave their names as they are." },
+      },
+      choices = {
+        { text = "Why not strike out the ones who don't come back?", next = "x5_book2" },
+      },
+    },
+    x5_book2 = {
+      lines = {
+        { id = "x5_book2_default", text = "Because I don't know they're dead, only that they didn't come back this way. Some went on to Stonetalon or the Barrens, and some went home by sea. I'd rather think that." },
+      },
+      choices = {
+        { text = "Hope is a kindness.", next = "BACK", reply = "It's the only one I can give them.", fx = { align = { light = 1 } } },
+        { text = "Better to know the truth.", next = "BACK", reply = "Perhaps, but I don't, so I hope.", fx = { align = { light = -1 } } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_dd_raene", when = { questDone = TODO_QUEST("Raene's Cleansing") }, text = "Raene Wolfrunner writes from Astranaar that the {class} I sent south has been of real help to her. I am glad I pointed you down that road, and gladder still that you took it." },
@@ -434,6 +470,8 @@ P:NPC {
         { text = "I've seen orcs in Ashenvale. They'll never leave.", next = "xorcs", when = { faction = "Alliance", minLevel = 18 } },
         { text = "Cultists in Darkshore, now. The Legion's servants never truly left.", next = "kal_cult", when = { race = "NightElf" } },
         { text = "What do you hear from the travellers you send south?", next = "w_hear" },
+        { text = "You're judging me for the road south. What do you see?", next = "x5_ask" },
+        { text = "Tell me about the book of names.", next = "x5_book" },
         { text = "I'm on my way.", next = "END" },
       },
     },

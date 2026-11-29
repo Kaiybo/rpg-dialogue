@@ -84,7 +84,7 @@ Short on purpose: current state and next step only. History is in `CHANGELOG.md`
 - Whether the Forever NPCs added in 0.78.0-0.81.0 open our box. If one doesn't, capture the in-game name.
 
 ## Next step
-00. Next content pass: the 911 NPCs still at <=12 nodes; in-game look at a few new branches.
+00. Done (unreleased): depth pass 3: the 911 NPCs at <=12 nodes got two branches each (+3,700 nodes, 58.2k -> 61.9k; none left at <=12). Prefixes q4_/q7_ etc. Agents flagged: busy hubs (8-10 replies) may hide new ungated branches behind the 6-reply limit; Duke August Foehammer in Stormwind unwritten.lua placed at Cenarion Hold/AQ; Groum vs Rotgath Stonebeard and Balthus vs Bonnie Stoneflayer contradict; Bromiir Ormsen says orcs still in camps; Duncan Cullen hints at Prestor/Onyxia. Next: release when asked; in-game look at a few new branches.
 0a. Released in 0.114.0: the like/dislike topics, alignment weight pass and jokes. Next: in-game check.
 0. Done (unreleased): 205 same-pack TODO_NPC doubles removed, deeper copy kept (52 files); the cross-pack doubles are settled too (see State).
 1. The user's in-game test of 0.85.0 (and of 0.84.0), and their `/rpgd tts` output. Bottom bar crowding with disposition, tone, three persuasion buttons and "Ask about..." in the game look; DialogueUI rows.

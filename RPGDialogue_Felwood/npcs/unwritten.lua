@@ -21,6 +21,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_quench = {
+      lines = {
+        { id = "x8_quench_1", text = "Not in the river, young one, never in the river. The Bloodvenom falls run green, and a blade quenched in that water comes out pitted and weeps rust within a week, so I carry my quenching water up from the clean springs and guard every barrel of it like a kodo guards her calf." },
+        { id = "x8_quench_2", when = { profession = "Blacksmithing" }, text = "Not in the river, smith, and you of all people know why. The Bloodvenom falls run green, and a blade quenched there pits and weeps rust within a week, so I carry my water from the clean springs and guard each barrel like a kodo guards her calf." },
+      },
+      choices = {
+        { text = "How far are the clean springs?", next = "x8_quench2" },
+        { text = "Hauling water for your craft shows real care.", next = "x8_quench2" },
+        { text = "Keep your barrels safe. I'll ask of something else.", next = "BACK" },
+      },
+    },
+    x8_quench2 = {
+      lines = {
+        { id = "x8_quench2_1", text = "Far enough that a smith learns to waste nothing. The druids of the Circle told me where to find them, and I do not tell anyone else, for a clean spring in Felwood is worth more than any blade on my rack." },
+      },
+      choices = {
+        { text = "I won't ask you to tell me, then.", next = "BACK", reply = "Good. The Earth Mother keeps her secrets, and so do I.", fx = { affinity = 1 } },
+      },
+    },
+    x8_prowl = {
+      lines = {
+        { id = "x8_prowl_1", text = "The satyrs of Jadefire, at night, laughing in the trees beyond the fires, and the Deadwood furbolgs, who come close when the madness is strong in them. The satyrs I do not fear, for they are cowards, but the furbolgs were once a proud people, and I am sad each time one must be put down." },
+      },
+      choices = {
+        { text = "Do the satyrs ever attack?", next = "x8_prowl2" },
+        { text = "You grieve for an enemy. That's a rare thing.", next = "x8_prowl2" },
+      },
+    },
+    x8_prowl2 = {
+      lines = {
+        { id = "x8_prowl2_1", text = "Once, when the post was new, and they learned what a Ragetotem axe can do. Since then they only laugh and throw stones, and I let them, because a creature that only laughs at you has already decided it cannot win." },
+      },
+      choices = {
+        { text = "Spoken like a warrior.", next = "BACK" },
+      },
+    },
+
     xcame = {
       narr = "He runs a whetstone down a long blade without looking at it.",
       lines = { { id = "xcame_default", text = "The Horde needed a smith who would not run from the stink. My tribe does not run. So I walked north from Mulgore, past the Barrens and through Ashenvale, and set my anvil here." } },
@@ -74,6 +111,8 @@ P:NPC {
         { text = "The Ragetotem? I don't know that tribe.", next = "tribe" },
         { text = "Show me your weapons.", next = "BUSINESS" },
         { text = "What's the best blade you ever made?", next = "w_best" },
+        { text = "How do you quench steel here, with the water so foul?", next = "x8_quench" },
+        { text = "What comes prowling near Bloodvenom Post?", next = "x8_prowl" },
         { text = "Farewell, Altsoba.", next = "END" },
       },
     },
@@ -410,6 +449,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_sword = {
+      lines = {
+        { id = "x8_sword_1", text = "His sword lies an arm's length from his open hand, the edge notched in a dozen places and blackened near the hilt, as if it had struck something that burned. He kept hold of it, by the look of things, until the very end." },
+      },
+      choices = {
+        { text = "Look closer at the blackened steel.", next = "x8_sword2" },
+        { text = "Set the sword beside him, within reach.", next = "x8_sword2" },
+      },
+    },
+    x8_sword2 = {
+      lines = {
+        { id = "x8_sword2_1", text = "The black marks are not soot but a scorching that runs into the metal itself, the kind fel fire leaves behind. Whatever he faced here, Trey Lightforge met it with steel and the Light, and he did not go down easily." },
+      },
+      choices = {
+        { text = "He fought well. Turn back to the body.", next = "BACK" },
+      },
+    },
+    x8_listen = {
+      lines = {
+        { id = "x8_listen_1", text = "Beneath the drip of water, there is another sound, far back in the hold: low voices chanting, and the scrape of something heavy being dragged. The Shadow Council is still at work in the deeper caves, and they have not bothered to come back for the man they killed." },
+        { id = "x8_listen_2", when = { class = "PALADIN" }, text = "Beneath the drip of water, far back in the hold, voices chant and something heavy scrapes the stone. The Shadow Council is at work in the deeper caves, and you feel the Light in you draw tight, as it must have in him." },
+      },
+      choices = {
+        { text = "Hold your breath and keep listening.", next = "x8_listen2" },
+        { text = "Draw your weapon.", next = "x8_listen2" },
+      },
+    },
+    x8_listen2 = {
+      lines = {
+        { id = "x8_listen2_1", text = "The chanting rises and falls and goes on, unhurried, as if the cultists had all the time in the world. Nobody comes. Whatever Trey came here to stop, it did not stop with him, and the silence around his body suddenly feels like a charge left for you." },
+      },
+      choices = {
+        { text = "Step back to the body.", next = "BACK" },
+      },
+    },
+
     xcave = {
       narr = "Your eyes slowly adjust to the gloom.",
       lines = { { id = "xcave_default", text = "Scrapes on the stone show where something heavy was dragged deeper into the cave. Black ichor has dried on the rocks, and among it lies a broken arrow of jadefire make." } },
@@ -445,6 +520,8 @@ P:NPC {
         { text = "Search the body.", next = "search" },
         { text = "Say a prayer over him.", next = "pray" },
         { text = "Look at the ground around him.", next = "w_ground" },
+        { text = "Look at his sword.", next = "x8_sword" },
+        { text = "Listen to the cave.", next = "x8_listen" },
         { text = "Leave him for now.", next = "END" },
       },
     },

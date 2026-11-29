@@ -356,6 +356,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_scouts = {
+      lines = {
+        { id = "x4_scouts_1", text = "That the cult on Dreadmist Peak lights more fires every week, and that the Kolkar have started watching the peak too, which worries me more. When two enemies start watching the same thing, a third one usually comes out of it." },
+      },
+      choices = {
+        { text = "What do the Kolkar want with the peak?", next = "x4_scouts2" },
+        { text = "You hear more than you let on.", next = "x4_scouts2" },
+        { text = "I'll keep clear of the peak. Something else.", next = "BACK" },
+      },
+    },
+    x4_scouts2 = {
+      lines = {
+        { id = "x4_scouts2_1", text = "Nobody knows, and that's what worries me. Ak'Zeloth thinks the Blade may be buying them off, and Thun'grim thinks the Kolkar just want to burn the cultists out before the cultists burn them." },
+      },
+      choices = {
+        { text = "Let them fight each other.", next = "BACK", reply = "That's what the grunts at Far Watch say too. I hope they're right." },
+        { text = "Someone should warn the Crossroads.", next = "BACK", reply = "Someone has. Thork has too few grunts to do anything about it." },
+      },
+    },
+    x4_lion = {
+      lines = {
+        { id = "x4_lion_1", text = "Of course I will, when I can walk without leaning on a stick. That patriarch owes me a hide, and his mate owes me a leg, and I've never yet let a debt go unpaid." },
+      },
+      choices = {
+        { text = "Is it pride, or the hide?", next = "x4_lion2" },
+        { text = "I'm a hunter. I could help you track him.", when = { class = "HUNTER" }, next = "x4_lion2" },
+        { text = "Maybe let that one go. Something else.", next = "BACK" },
+      },
+    },
+    x4_lion2 = {
+      lines = {
+        { id = "x4_lion2_1", text = "A little of both, if I'm honest. A hunter who leaves a beast that bested him goes out every morning a little less sure of himself, and in the Barrens that will kill you faster than any lion. Some say I should let it lie." },
+      },
+      choices = {
+        { text = "Finish it. A debt left unpaid gnaws at you.", next = "BACK", reply = "That's how I see it. The lion would think the same, if lions thought.", fx = { align = { honor = 1 } } },
+        { text = "Let it go. Pride isn't worth another leg.", next = "BACK", reply = "Maybe. My leg agrees with you. My pride doesn't.", fx = { align = { honor = -1 } } },
+        { text = "That's your choice to make.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_tanner_done", when = { questDone = TODO_QUEST("The Hermit Tanner") },
@@ -374,6 +413,8 @@ P:NPC {
         { text = "Who are the lion hides for?", next = "tanner" },
         { text = "What steel would you put in a warrior's hand?", next = "steel", when = { class = "WARRIOR" } },
         { text = "Who buys arms out here, so far from any town?", next = "w5_buyers" },
+        { text = "What do the Far Watch scouts tell you when they come?", next = "x4_scouts" },
+        { text = "Will you hunt that lion again, once the leg heals?", next = "x4_lion" },
         { text = "Rest that leg, Vrang.", next = "END" },
       },
     },
@@ -467,6 +508,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_water = {
+      lines = {
+        { id = "x4_water_1", text = "From the Forgotten Pools, a long walk west with two buckets and a pig following me the whole way, because Grunta thinks the buckets are for her. The centaur water their horses there too, so I go before dawn and come back before they wake." },
+      },
+      choices = {
+        { text = "Have you ever met them there?", next = "x4_water2" },
+        { text = "A pig for an escort. That's something.", next = "x4_water2" },
+        { text = "I'll leave you to the walk. Something else.", next = "BACK" },
+      },
+    },
+    x4_water2 = {
+      lines = {
+        { id = "x4_water2_1", text = "Once, a young Kolkar watering his horse, and we looked at each other for a long time. Then he filled his skin and went, and I filled my buckets and went, and neither of us told anyone, until now." },
+      },
+      choices = {
+        { text = "That took courage, on both sides.", next = "BACK", reply = "Or tiredness. It was very early, and neither of us wanted to fight before breakfast." },
+        { text = "You should have warned Regthar.", next = "BACK", reply = "Warned him of what? A boy with a waterskin? He'd have charged the pools." },
+      },
+    },
+    x4_fight = {
+      lines = {
+        { id = "x4_fight_1", text = "I hold the door with a cleaver and shout, which is all a peon is good for and more than most do. Regthar kills them, and I make sure nothing gets past him while he's busy killing." },
+      },
+      choices = {
+        { text = "That's an important job.", next = "x4_fight2" },
+        { text = "A peon with a cleaver is still a fighter.", next = "x4_fight2" },
+        { text = "I'll leave the fighting to Regthar. Something else.", next = "BACK" },
+      },
+    },
+    x4_fight2 = {
+      lines = {
+        { id = "x4_fight2_1", text = "Tell that to the songs, which only ever name the warrior. Do you think a peon who holds the door deserves the same honour as the warrior who charges?" },
+      },
+      choices = {
+        { text = "He does. Every orc who stands is a warrior.", next = "BACK", reply = "That's what Regthar says too, when he's sober. Then he forgets my name again.", fx = { align = { honor = 1 } } },
+        { text = "No. The charge is where the danger is.", next = "BACK", reply = "Fair. Then I'll stay safe behind my door and outlive him.", fx = { align = { honor = -1 } } },
+        { text = "The songs don't matter. Doing it does.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I'm Lanti'gah, and I keep this hole in the ground standing while Regthar goes out and shouts at centaur. I mind the stores, I walk the line at night, and I feed those pigs, which nobody thanks me for." } },
       again = {
@@ -484,6 +564,8 @@ P:NPC {
         { text = "What do you think of the Kolkar khans?", next = "ykhans" },
         { text = "What do the Darkspear here do for fun?", next = "ytroll" },
         { text = "What's actually in the stores you guard?", next = "w5_stores" },
+        { text = "Where does the bunker get its water?", next = "x4_water" },
+        { text = "Do you fight, when the Kolkar come?", next = "x4_fight" },
         { text = "Keep the door shut, Lanti'gah.", next = "END" },
       },
     },
@@ -589,6 +671,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_cart = {
+      lines = {
+        { id = "x4_cart_1", text = "Jorb does not know. Little boss says it is merchandise, and Jorb is not to look, and it is very heavy on the hills. Sometimes it clinks, and sometimes it sloshes, and once it growled." },
+      },
+      choices = {
+        { text = "It growled?", next = "x4_cart2" },
+        { text = "Merchandise usually clinks.", next = "x4_cart2" },
+        { text = "Best not to look, Jorb. Something else.", next = "BACK" },
+      },
+    },
+    x4_cart2 = {
+      lines = {
+        { id = "x4_cart2_1", text = "Once. Little boss said it was the wheels, and then he fed the wheels a piece of meat. Jorb thinks little boss was not telling Jorb the whole truth, but Jorb did not ask, because Jorb likes the job." },
+      },
+      choices = {
+        { text = "Jorb is wise not to ask.", next = "BACK", reply = "Jorb thinks so. Jorb is paid to carry, not to wonder." },
+        { text = "Ask him next time, Jorb.", next = "BACK", reply = "Jorb will think about it. Jorb thinks slowly, so it will be a long time." },
+      },
+    },
+    x4_friends = {
+      lines = {
+        { id = "x4_friends_1", text = "There is a small orc who runs bread to the guard on the east road. Jorb waves at him, and the small orc waved back once, and now Jorb waves every time. Jorb thinks this makes them friends." },
+      },
+      choices = {
+        { text = "That's Gruk. He says you waved at him.", next = "x4_friends2" },
+        { text = "That's a good friend to have.", next = "x4_friends2" },
+        { text = "Waving is a fine start, Jorb. Something else.", next = "BACK" },
+      },
+    },
+    x4_friends2 = {
+      lines = {
+        { id = "x4_friends2_1", text = "Gruk. Jorb did not know the small one's name. Now Jorb can wave and say Gruk, and that will be better. Does the big traveller have friends on the road?" },
+      },
+      choices = {
+        { text = "A few, and I'm glad of them.", next = "BACK", reply = "Good. Friends make the road shorter. Jorb has counted.", fx = { trait = { kind = 1 } } },
+        { text = "None. I walk alone.", next = "BACK", reply = "Then Jorb will wave at you too, next time. Now you have one.", fx = { trait = { reserved = 1 } } },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Me Jorb. Little boss Lizzarik sells the swords, and Jorb makes sure nobody takes a sword without giving the shiny first. It is easy work, because Jorb only has to stand close." } },
       again = {
@@ -606,6 +726,8 @@ P:NPC {
         { text = "Does little boss ever cheat people?", next = "ycheat" },
         { text = "What do you do with thieves, Jorb?", next = "ysneaky" },
         { text = "What does Jorb think about, walking all day?", next = "w5_think" },
+        { text = "What is in the cart, Jorb?", next = "x4_cart" },
+        { text = "Does Jorb have any friends on the road?", next = "x4_friends" },
         { text = "Walk well, Jorb.", next = "END" },
       },
     },
@@ -709,6 +831,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_ratchet = {
+      lines = {
+        { id = "x4_ratchet_1", text = "Safe-ish, pal, as long as I stay where the bruisers can see me. Gazlowe don't love the Venture Company, but he don't love trouble neither, so he lets me sleep in the back of Sputtervalve's shop and pretends he don't know my name." },
+      },
+      choices = {
+        { text = "Will the Company come looking?", next = "x4_ratchet2" },
+        { text = "Gazlowe sounds like a fair boss.", next = "x4_ratchet2" },
+        { text = "Keep your head down, then. Something else.", next = "BACK" },
+      },
+    },
+    x4_ratchet2 = {
+      lines = {
+        { id = "x4_ratchet2_1", text = "They already did, pal, a fella in a nice coat askin' at the docks about a pilot with a bad hat. The bruisers told him nobody by that description ever came through, and charged him for the information. Ratchet's the only town where your enemies pay your rent." },
+      },
+      choices = {
+        { text = "I'll keep an eye out for the coat.", next = "BACK", reply = "You're a pal, pal. A real one, not the sales kind.", fx = { affinity = 1 } },
+        { text = "You'll have to keep running eventually.", next = "BACK", reply = "Sure, sure, but runnin's cheaper with a head start." },
+      },
+    },
+    x4_others = {
+      lines = {
+        { id = "x4_others_1", text = "A couple, sure, but they got families on Company payroll and debts with their names on 'em. If I make it out clean, maybe they'll try, and if I don't, well, they'll know not to." },
+      },
+      choices = {
+        { text = "Could you help them leave?", next = "x4_others2" },
+        { text = "Then you're their proof.", next = "x4_others2" },
+        { text = "That's their choice. Something else.", next = "BACK" },
+      },
+    },
+    x4_others2 = {
+      lines = {
+        { id = "x4_others2_1", text = "I'm a pilot, pal, not a hero. But Sputtervalve says the Union might find work for a goblin who knows how the Company's rigs work, and if there's work, there's a way out. Should I try and pull 'em out, you think?" },
+      },
+      choices = {
+        { text = "Yes. You know what the Company does to them.", next = "BACK", reply = "Yeah, yeah, my conscience says the same thing, and it's got a louder voice than I'd like.", fx = { align = { light = 1 } } },
+        { text = "No. Look after yourself first.", next = "BACK", reply = "Now that's goblin sense. I hate how right it sounds.", fx = { align = { light = -1 } } },
+        { text = "I'd ask them first.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Wizzlecrank's the name, formerly of the Venture Company, shredder division, and currently between employers. I walked out of the Sludge Fen with their shredder plans in my head, and that's the kind of severance package they send people after you for.", fx = { learn = { "venture_company" } } } },
       again = {
@@ -727,6 +888,8 @@ P:NPC {
         { text = "What will you do now?", next = "ynext" },
         { text = "Should I join the Venture Company?", next = "ygob" },
         { text = "Is there anything you miss about the Company?", next = "w5_miss" },
+        { text = "What's Ratchet like for a goblin who ran from the Company?", next = "x4_ratchet" },
+        { text = "Are there other pilots who want out?", next = "x4_others" },
         { text = "Good luck, pilot.", next = "END" },
       },
     },

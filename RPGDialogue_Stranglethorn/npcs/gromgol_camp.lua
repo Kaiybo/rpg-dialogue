@@ -221,6 +221,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_trolls = {
+      lines = { { id = "x7_trolls_l", text = "Every landing, pal! The Bloodscalp throw spears at the gas bag like it's a big angry fruit, and they never get within forty feet, but the pilot ducks every time, and ducking costs fuel." } },
+      choices = {
+        { text = "Has one ever hit?", next = "x7_trolls2" },
+        { text = "Ducking costs fuel?", next = "x7_trolls2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_trolls2 = {
+      lines = { { id = "x7_trolls2_l", text = "One, once, and it stuck in the cargo net and rode all the way to Tirisfal, and a Forsaken apothecary bought it off me at the tower for six silver as a curiosity. So on my books, pal, the Bloodscalp are technically suppliers." } },
+      choices = {
+        { text = "Only a goblin would profit from an attack.", next = "BACK", reply = "Only a goblin would think not to! Write that down, it's free advice, the only free thing on this tower." },
+        { text = "Something else, Squibby.", next = "BACK" },
+      },
+    },
+    x7_nerves = {
+      lines = {
+        { id = "x7_nerves_l", text = "Professional habit, friend! I can tell who's gonna be sick over the rail before they've paid. So level with me: how do you feel about flying, honestly?" },
+        { id = "x7_nerves_s", when = { race = "Scourge" }, text = "Professional habit, friend! The Forsaken never get sick over the rail, which I appreciate, but some of you fall to pieces in the wind, if you take my meaning. So level with me: how do you feel about flying?" },
+      },
+      choices = {
+        { text = "I love it. Best view in the world.", next = "x7_nerves2", fx = { trait = { brave = 1 } } },
+        { text = "I'll survive it, but I won't enjoy it.", next = "x7_nerves2", fx = { trait = { cautious = 1 } } },
+        { text = "I'd trust a wind rider before a goblin balloon.", next = "x7_nerves2", fx = { trait = { skeptical = 1 } } },
+      },
+    },
+    x7_nerves2 = {
+      lines = { { id = "x7_nerves2_l", text = "Whatever you say, stand amidships, keep one hand on the rope, and don't look at the patches on the gas bag; that's the advice I give everybody, and it's worth exactly what you paid for it, which is nothing." } },
+      choices = {
+        { text = "Amidships, hand on rope. Got it.", next = "BACK", reply = "Atta {g:boy|girl}. You'll be fine. Probably!" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     w8_crg = {
       lines = { { id = "w8_crg_a", text = "Oh, pal, don't get me started, but since you asked: forty sealed crates for the Royal Apothecary Society, all sloshing, all humming a little, and a label that said 'do not jostle' in three languages. We flew through a storm over Hillsbrad and I didn't breathe for six hours." } },
       choices = {
@@ -263,6 +296,8 @@ P:NPC {
         { text = "You and Nez'raz split the towers.", next = "nezraz" },
         { text = "I'd sooner march than fly in that thing.", next = "march", when = { race = "Orc", class = "WARRIOR" } },
         { text = "What's the worst cargo you've ever flown north?", next = "w8_crg" },
+        { text = "Do the jungle trolls ever take a shot at the zeppelin?", next = "x7_trolls" },
+        { text = "You look like you're sizing up my nerves.", next = "x7_nerves" },
         { text = "I'll go and wait for the zeppelin.", next = "END" },
       },
     },
@@ -552,6 +587,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_nargatt = {
+      lines = { { id = "x7_nargatt_l", text = "Ha! His bread is good bread, and I will say so to anyone except Nargatt. But bread is for walking, and stew is for coming home, and a grunt who comes back from the Mosh'Ogg mound wants my pot, not a heel of crust." } },
+      choices = {
+        { text = "So you both feed the camp.", next = "x7_nargatt2" },
+        { text = "His bread travels, though. Your pot doesn't.", next = "x7_nargatt2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_nargatt2 = {
+      lines = { { id = "x7_nargatt2_l", text = "That is true, and it is why I send him a bowl every night, and he sends me a loaf every morning, and we tell everyone we cannot stand each other. The grunts believe it, which keeps them entertained." } },
+      choices = {
+        { text = "Your secret's safe with me.", next = "BACK", reply = "Good. If Nargatt hears that I told you, I will deny everything and put more pepper in his bowl." },
+        { text = "Something else, Mudduk.", next = "BACK" },
+      },
+    },
+    x7_help = {
+      lines = { { id = "x7_help_l", text = "A peon called Grizz, who stirs and says nothing but zug zug, and a Darkspear boy who brings me roots and steals the raptor ribs. I pretend not to see the ribs, because he is growing, and because the roots are good." } },
+      choices = {
+        { text = "That's kind of you.", next = "x7_help2" },
+        { text = "A thief in the kitchen? You should stop him.", next = "x7_help2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_help2 = {
+      lines = {
+        { id = "x7_help2_l", text = "In the camps, I stole bread from the guards' kitchen, and the human cook pretended not to see me too. I have never forgotten him, so the boy can have his ribs, and one day perhaps he will remember an orc cook." },
+        { id = "x7_help2_tr", when = { race = "Troll" }, text = "He is one of your people, from Sen'jin, and he laughs like you do, mon. In the camps I stole bread from the guards' kitchen and the human cook pretended not to see, so the boy can have his ribs, and one day perhaps he will remember an orc cook." },
+      },
+      choices = {
+        { text = "Kindness given is kindness kept.", next = "BACK", reply = "That is what the pot teaches, if you stand over it long enough." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_dur = {
       lines = { { id = "w8_dur_a", text = "Scorpid, roasted in the shell on hot stones, and cactus apples split open with the juice running down your arm. Nothing in this jungle tastes of sun and dust, and an orc's belly remembers Durotar even when his feet have forgotten it." } },
       choices = {
@@ -597,6 +665,8 @@ P:NPC {
         { text = "Is there really no kodo in that pot?", next = "kodo", when = { race = "Tauren" } },
         { text = "That root you use, mon, I know it.", next = "troll", when = { race = "Troll" } },
         { text = "What do you miss cooking from Durotar?", next = "w8_dur" },
+        { text = "Nargatt says it's his bread that feeds the jungle.", next = "x7_nargatt" },
+        { text = "Who helps you at the fire?", next = "x7_help" },
         { text = "I'm not hungry, thanks.", next = "END" },
       },
     },
@@ -701,6 +771,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_squibby = {
+      lines = { { id = "x7_squibby_l", text = "Never lost, but sometimes delayed, and sometimes lighter than the ledger says. The goblin swears the weight is lost to the damp, and I tell him the damp does not drink rum, and we both smile and count it again." } },
+      choices = {
+        { text = "You think he skims.", next = "x7_squibby2" },
+        { text = "Damp can be expensive.", next = "x7_squibby2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_squibby2 = {
+      lines = { { id = "x7_squibby2_l", text = "I think every crate that passes through a goblin's hands comes out a little lighter, the way a river comes out of a mountain a little colder. I count what lands, I write down what is missing, and the commander reads it every month and sighs." } },
+      choices = {
+        { text = "Honest counting is its own victory.", next = "BACK", reply = "It is the only kind of victory a quartermaster gets, so I take it." },
+        { text = "Something else, Nerrist.", next = "BACK" },
+      },
+    },
+    x7_after = {
+      lines = { { id = "x7_after_l", text = "Open a stall in the Drag, in Orgrimmar, somewhere dry, where nothing grows a beard overnight. I would sell rope and salt and lamp oil to old grunts, and count my own coin, and nobody would count me." } },
+      choices = {
+        { text = "That sounds like a good life.", next = "x7_after2" },
+        { text = "Do you think the war will ever be done?", next = "x7_after2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_after2 = {
+      lines = {
+        { id = "x7_after2_l", text = "It would be. But there is always another camp somewhere that needs its stores counted, and I am good at it, so I expect I will be counting crates in some jungle when I am grey." },
+        { id = "x7_after2_o", when = { race = "Orc" }, text = "You remember the camps too, perhaps, and know why a dry stall in Orgrimmar sounds like paradise. But there is always another camp somewhere that needs its stores counted, and I expect I will be counting when I am grey." },
+      },
+      choices = {
+        { text = "Then save a corner of the Drag for yourself.", next = "BACK", reply = "I will. A small one, by a window." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_thf = {
       lines = { { id = "w8_thf_a", text = "The monkeys, the rats and the grunts, in that order, and the monkeys are the only ones honest enough to run when they are caught. A jungle monkey can untie a knot faster than any goblin, and it takes the salt, which nobody else would think to steal." } },
       choices = {
@@ -743,6 +846,8 @@ P:NPC {
         { text = "I came down on the zeppelin from the Undercity.", next = "undead", when = { race = "Scourge" } },
         { text = "How do you keep silk from rotting?", next = "silk", when = { profession = "Tailoring" } },
         { text = "Does anything in this camp steal from your stores?", next = "w8_thf" },
+        { text = "Does Squibby ever lose your crates?", next = "x7_squibby" },
+        { text = "What will you do when this war is done?", next = "x7_after" },
         { text = "Nothing today.", next = "END" },
       },
     },

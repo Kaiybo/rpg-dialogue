@@ -941,6 +941,42 @@ P:NPC {
   },
 
   nodes = {
+    x8_scan = {
+      lines = {
+        { id = "x8_scan_1", text = "*A thin red light sweeps from your boots to your head, and the drone hums thoughtfully.* Organic. Bipedal. Carrying weapons. Threat level: undetermined. Helpfulness level: calculating." },
+        { id = "x8_scan_2", when = { profession = "Engineering" }, text = "*A thin red light sweeps over you, lingers on your tools, and the rotors spin a little faster.* Organic. Bipedal. Carrying engineer's tools. Helpfulness level: high. Query: can organic repair rotor three?" },
+      },
+      choices = {
+        { text = "What's the verdict?", next = "x8_scan2" },
+        { text = "Wave at the light.", next = "x8_scan2" },
+      },
+    },
+    x8_scan2 = {
+      lines = {
+        { id = "x8_scan2_1", text = "*The light blinks green twice.* Calculation complete. Organic did not run. Organic did not throw rocks. Organic is classified: friend, provisional. *It does a small, wobbling loop in the air.*" },
+      },
+      choices = {
+        { text = "Provisional is a start.", next = "BACK" },
+      },
+    },
+    x8_follow = {
+      lines = {
+        { id = "x8_follow_1", text = "*The drone zips ahead, stops, and hovers over a half-buried shape in the sand: a twisted panel of bright metal, stamped with the same letters as its own casing.* Fragment located. Origin unit. Piece forty-one of unknown total." },
+      },
+      choices = {
+        { text = "Dig the fragment out.", next = "x8_follow2" },
+        { text = "Leave it. Ask the drone what it means.", next = "x8_follow2" },
+      },
+    },
+    x8_follow2 = {
+      lines = {
+        { id = "x8_follow2_1", text = "*It circles the fragment slowly, its lens dimming.* Origin unit is scattered. Unit is collecting pieces. Unit cannot lift pieces. Unit records locations and continues. *It turns back toward the south, buzzing insistently.*" },
+      },
+      choices = {
+        { text = "Then lead the way.", next = "BACK" },
+      },
+    },
+
     y_origin = {
       lines = {
         { id = "y_y_origin", text = "*The lens flickers through a sequence of lights.* Origin data corrupted. Last recorded location: sky. Second recorded location: sand. Third recorded location: here." },
@@ -993,6 +1029,8 @@ P:NPC {
         { text = "Do you have a name?", next = "y_name" },
         { text = "Let me look at your rotors.", next = "BACK", when = { race = "Gnome" }, reply = "*Whirr. The quadcopter holds still, rotors slowing.* Repair accepted. Gratitude subroutine activated." },
         { text = "What do you see from up there?", next = "w9_see" },
+        { text = "Hold still and let it scan you.", next = "x8_scan" },
+        { text = "Follow it a little way across the dunes.", next = "x8_follow" },
         { text = "Lead the way, little machine.", next = "END", reply = "*The rotors rise to a happy pitch, and it darts off toward the sea.* Affirmative. Follow." },
       },
     },

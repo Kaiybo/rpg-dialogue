@@ -291,6 +291,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_shore = {
+      lines = {
+        { id = "q4_shore_l", text = "Ya, mon, de snapjaws, an' dey bite worse than de Vilebranch on a bad day. Katoom de Angler send hunters down for dere shells, but de biggest of dem, old Gammerita, she just laugh at de spears an' go back to sleep in de surf." },
+      },
+      choices = {
+        { text = "What does Katoom want with all those shells?", next = "q4_shore2" },
+        { text = "A turtle that laughs at spears. I'd like to see that.", next = "q4_shore2" },
+        { text = "I'll keep clear of the surf. Something else.", next = "BACK" },
+      },
+    },
+    q4_shore2 = {
+      lines = {
+        { id = "q4_shore2_l", text = "Shields, bowls, an' drums, mon, an' Gammerita's shell be big enough to make a drum for de whole village. I tell Katoom dat when he bring her in, de first beat on it be mine, an' he just laugh at me de same way she laugh at him." },
+      },
+      choices = {
+        { text = "I'd come back just to hear that drum.", next = "BACK", reply = "Den you better hope somebody bring her in, mon, 'cause she don't come quiet.", fx = { affinity = 1 } },
+        { text = "Seems a shame to kill something that old.", next = "BACK", reply = "Maybe, but de sea don't waste nothin', an' neither do de Revantusk." },
+      },
+    },
+    q4_kin = {
+      lines = {
+        { id = "q4_kin_l", text = "Every people got a drum, mon, even de ones who forget it. De orcs got war drums dat shake de ground, an' de tauren got drums dat sound like de herd runnin', so tell me, what your people beat on?" },
+      },
+      choices = {
+        { text = "Orcish war drums, sounding for the charge.", next = "q4_kin2", when = { race = "Orc" }, fx = { affinity = 1 } },
+        { text = "Our drums follow the heartbeat of the Earth Mother.", next = "q4_kin2", when = { race = "Tauren" }, fx = { affinity = 1 } },
+        { text = "The Forsaken keep no drums. We prefer silence.", next = "q4_kin2", when = { race = "Scourge" } },
+        { text = "My people never had much rhythm, I'm afraid.", next = "q4_kin2" },
+      },
+    },
+    q4_kin2 = {
+      lines = {
+        { id = "q4_kin2_l", text = "Den listen to dis one, mon, it be de beat for de fishers comin' home, slow an' rollin' like de tide. When de boats be late, I play it faster, an' everybody in de village know to go down to de water an' look." },
+        { id = "q4_kin2_ud", when = { race = "Scourge" }, text = "Silence be a drum too, mon, if you listen right, but listen to dis one anyway, it be de beat for de fishers comin' home. When de boats be late, I play it faster, an' de whole village go down to de water to look." },
+      },
+      choices = {
+        { text = "That's a better watch than any horn.", next = "BACK", reply = "Ya, mon, a horn only scream, but a drum can tell you how worried to be." },
+        { text = "Play on. I've another question, though.", next = "BACK" },
+      },
+    },
     w2_drum = {
       lines = {
         { id = "w2_drum_l", text = "Turtle shell from de shore below, mon, an' de skin of a wolf from de hills. My grandmother's drum be stone an' bone, from Jintha'Alor, but I leave it behind when we come to de sea." },
@@ -325,6 +365,8 @@ P:NPC {
         { text = "Who taught you to drum?", next = "y_taught" },
         { text = "Does the drum ever go silent?", next = "y_silent" },
         { text = "What is your drum made from?", next = "w2_drum" },
+        { text = "Those turtles on the shore are bigger than I'd like.", next = "q4_shore" },
+        { text = "Do other peoples drum like this?", next = "q4_kin" },
         { text = "Keep drumming.", next = "END" },
       },
     },

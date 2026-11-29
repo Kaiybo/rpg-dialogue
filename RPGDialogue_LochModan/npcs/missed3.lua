@@ -25,6 +25,60 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_south = {
+      lines = {
+        { id = "x6_south_l0", text = "Southbound folk get a different question: what did ye see in there? A Dragonmaw fire that's moved, a side passage wi' fresh tracks, a body. I write it all down, an' Rockgar reads it at supper the way other dwarves read the Ironforge broadsheets." },
+      },
+      choices = {
+        { text = "Has anyone ever told you something that truly mattered?", next = "x6_south2" },
+        { text = "A guard who listens is worth two who shout.", next = "BACK", reply = "Aye, though dinnae tell Brokk, for he's the shoutin' sort an' proud of it." },
+      },
+    },
+    x6_south2 = {
+      lines = {
+        { id = "x6_south2_l0", text = "A tinker out o' Menethil, last autumn, swore she'd heard hammerin' deep in a side passage where nae orc has any call tae work a forge. Rockgar sent word tae Ironforge, an' Ironforge wrote back askin' whether the tinker had been drinkin'." },
+      },
+      choices = {
+        { text = "Dark Irons, maybe, digging under the hills?", next = "x6_south3" },
+        { text = "I'll keep my ears open in the tunnel for you.", next = "BACK", reply = "Do that, an' tell me first, before ye tell anybody in Thelsamar.", fx = { affinity = 1 } },
+      },
+    },
+    x6_south3 = {
+      lines = {
+        { id = "x6_south3_l0", text = "That's my fear an' Rockgar's both, for the Dark Irons took Dun Modr from the north an' they'd like nothin' better than tae take Algaz from beneath. If ever ye hear a hammer where there shouldnae be one, run south an' ring the bell." },
+      },
+      choices = {
+        { text = "Hammers in the dark, then a bell. Understood. Something else.", next = "BACK" },
+        { text = "That's grim. Tell me about the gate instead.", next = "BACK" },
+      },
+    },
+    x6_biz = {
+      lines = {
+        { id = "x6_biz_l0", text = "Ye're the first this week who's offered, so I'll ask it proper: what's yer business north, an' who should be told if ye dinnae come back through?" },
+        { id = "x6_biz_l1", when = { class = "PALADIN" }, text = "Ye're the first this week who's offered, so I'll ask it proper, Light-bearer: what's yer business north, an' is there a chapel I should write tae if ye dinnae come back through?" },
+      },
+      choices = {
+        { text = "I'm hunting Dragonmaw. Nobody needs telling.", next = "x6_biz_hunt", fx = { trait = { brave = 1 } } },
+        { text = "Write my name down. My kin will ask after me.", next = "x6_biz_kin", fx = { trait = { cautious = 1 } } },
+        { text = "That's my own affair, Mountaineer.", next = "BACK", reply = "Then I'll write ye down as 'kept their own counsel', an' that's what yer kin will read.", fx = { trait = { reserved = 1 } } },
+      },
+    },
+    x6_biz_hunt = {
+      lines = {
+        { id = "x6_biz_hunt_l0", text = "Then ye're braver or dafter than most, an' I'll write ye down as both. If ye find their camp in the second side tunnel, mark it in chalk on the wall at the turnin', for Brokk can read a chalk mark from the road." },
+      },
+      choices = {
+        { text = "A chalk mark at the turning. I'll do it.", next = "BACK" },
+      },
+    },
+    x6_biz_kin = {
+      lines = {
+        { id = "x6_biz_kin_l0", text = "There, it's in the ledger in my own hand, an' I'll no' rub it out. Most folk dinnae think on it until they're halfway through the dark, so ye've more sense than the average carter." },
+      },
+      choices = {
+        { text = "Good. Now, about the rest of the station...", next = "BACK" },
+      },
+    },
     w2_post = {
       lines = {
         { id = "w2_post_l0", text = "Ye ask for it, or ye anger someone who decides for ye. I asked, for my father held this gate in the Second War, an' I wanted tae stand where he stood when the orcs came down the tunnel." },
@@ -58,6 +112,8 @@ P:NPC {
         { text = "Hammerfall. Like the place in Arathi?", next = "name" },
         { text = "I'm bound for the Wetlands.", next = "bound" },
         { text = "How does a dwarf end up posted at Algaz?", next = "w2_post" },
+        { text = "What do you ask of folk coming south out of the tunnel?", next = "x6_south" },
+        { text = "Ask me my business, then. I've nothing to hide.", next = "x6_biz" },
         { text = "Carry on, Mountaineer.", next = "END" },
       },
     },
@@ -157,6 +213,50 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_rifle = {
+      lines = {
+        { id = "x6_rifle_l0", text = "It's older than my father. It was made at the Great Forge for a Bronzebeard sharpshooters' company an' rebored twice since, an' the damp in this pass would rust it through in a week, so I strip it every dusk while the others eat." },
+      },
+      choices = {
+        { text = "What do you clean it with, out here?", next = "x6_rifle_oil" },
+        { text = "I built my own gun. Engineers do.", next = "x6_rifle_eng", when = { profession = "Engineering" } },
+      },
+    },
+    x6_rifle_oil = {
+      lines = {
+        { id = "x6_rifle_oil_l0", text = "Mutton fat an' a rag, an' a drop o' Gothor's lamp oil on the lock. The gunsmiths in Ironforge sell a fancy grease in wee tins, but it stiffens in the cold up here, an' then ye've a rifle that'll no' fire when the Dragonmaw come over the rocks." },
+      },
+      choices = {
+        { text = "Fat and a rag. I'll remember. Ask you something else?", next = "BACK" },
+      },
+    },
+    x6_rifle_eng = {
+      lines = {
+        { id = "x6_rifle_eng_l0", text = "Did ye now? A tinker's gun shoots loud an' a smith's gun shoots straight, an' it's a rare piece that does both. Show it tae Gothor an' he'll tell ye which sort ye've made, whether ye want tae hear it or no'." },
+      },
+      choices = {
+        { text = "Mine shoots both, I'll have you know.", next = "BACK", reply = "Then ye'll no' mind provin' it on the pine, some quiet mornin'.", fx = { trait = { proud = 1 } } },
+        { text = "Loud has its uses too. Let's talk of something else.", next = "BACK" },
+      },
+    },
+    x6_watch = {
+      lines = {
+        { id = "x6_watch_l0", text = "Smoke, mostly. The Dragonmaw signal camp tae camp wi' wet-wood fires, one black column for 'gather' an' two thin ones for 'stay put', or so I've worked out from four years o' watchin' the ridge." },
+      },
+      choices = {
+        { text = "You've learned to read their signals? Does Rockgar know?", next = "x6_watch2" },
+        { text = "That's a sharp eye, to pick it out over four years.", next = "x6_watch2" },
+      },
+    },
+    x6_watch2 = {
+      lines = {
+        { id = "x6_watch2_l0", text = "He knows, an' he's written it up for Ironforge, an' Ironforge has filed it wherever they file things from Algaz. Two thin columns this mornin', so the tunnel's easier walkin' today than it was yesterday." },
+      },
+      choices = {
+        { text = "Then I'll go while they stay put.", next = "BACK" },
+        { text = "Ironforge should be listening. You've done their work for them.", next = "BACK", reply = "Ironforge listens tae generals. I'm a dwarf wi' a rifle on a rock." },
+      },
+    },
     w2_hard = {
       lines = {
         { id = "w2_hard_l0", text = "Across the tunnel mouth at dusk, at a Dragonmaw scout holdin' a knife at a carter's neck. Ninety paces, bad light, an' the carter twitchin'. I took the scout through the shoulder, an' the carter fainted." },
@@ -190,6 +290,8 @@ P:NPC {
         { text = "What do you shoot at, out here?", next = "shoot" },
         { text = "I'd call that pine two hundred and ten paces.", next = "pine", when = { class = "HUNTER" } },
         { text = "What's the hardest shot you've had to make here?", next = "w2_hard" },
+        { text = "That rifle looks older than you are.", next = "x6_rifle" },
+        { text = "What do you watch for when the road's empty?", next = "x6_watch" },
         { text = "Good shooting, Mountaineer.", next = "END" },
       },
     },
@@ -289,6 +391,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_pack = {
+      lines = {
+        { id = "x6_pack_l0", text = "Ye asked, so dinnae sulk. Ye've nae spare lamp oil that I can see, an' a traveller wi'out it in Dun Algaz is a traveller feelin' along the wall in the dark wi' the orcs listenin'." },
+        { id = "x6_pack_l1", when = { durability = { max = 0.25 } }, text = "Ye asked, so dinnae sulk: it's no' yer pack, it's yer armour, for it's hangin' off ye in strips. Gothor's anvil is round the back o' the station, an' I'd see him before ye see the tunnel." },
+      },
+      choices = {
+        { text = "You're right. I'll buy some before I go.", next = "x6_pack_oil", fx = { trait = { practical = 1 } } },
+        { text = "I've done fine without your advice so far.", next = "BACK", reply = "So did the last three on my second list, until they didnae.", fx = { trait = { proud = 1 } } },
+      },
+    },
+    x6_pack_oil = {
+      lines = {
+        { id = "x6_pack_oil_l0", text = "The innkeeper in Thelsamar sells it by the flask, an' Gothor will sell ye a cupful from his own stock if ye catch him in a good mood, which is after supper. Mind ye keep the flask stoppered, for the tunnel damp gets intae everythin'." },
+      },
+      choices = {
+        { text = "Thank you. That's worth knowing. What else?", next = "BACK" },
+      },
+    },
+    x6_supply = {
+      lines = {
+        { id = "x6_supply_l0", text = "A cart comes up from Thelsamar every sixth day wi' salt meat, meal an' whatever Vrok Blunderblast has spare in powder, an' the Magistrate signs for it at the far end. I sign for it at this end, an' it's a rare week the two lists agree." },
+      },
+      choices = {
+        { text = "Who takes the difference, do you think?", next = "x6_supply2" },
+        { text = "Six days between carts is a long time to wait.", next = "x6_supply2" },
+      },
+    },
+    x6_supply2 = {
+      lines = {
+        { id = "x6_supply2_l0", text = "Rats, damp, an' a carter wi' a thirst, in that order, an' nane o' them will own up. I've stopped writin' tae the Magistrate about it, for his clerk writes back the same polite letter every time an' I've three o' them pinned above my bunk." },
+      },
+      choices = {
+        { text = "Better a short cart than none at all.", next = "BACK", reply = "That's what the Magistrate's clerk says, near word for word." },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
     w2_stores = {
       lines = {
         { id = "w2_stores_l0", text = "Two crates o' shot last month, an' a barrel o' salt pork the month before, an' nae Dragonmaw ever got past the gate tae take them. Either my sums are wrong, an' they're never wrong, or somebody's hungry an' quiet about it." },
@@ -321,6 +459,8 @@ P:NPC {
         { text = "What goes up the road these days?", next = "goes" },
         { text = "And what comes back?", next = "back" },
         { text = "What's gone missing from the station's stores?", next = "w2_stores" },
+        { text = "Go on, then. What's my pack missing?", next = "x6_pack" },
+        { text = "Where does the station get its own supplies?", next = "x6_supply" },
         { text = "Mark me down as passing through.", next = "END" },
       },
     },
@@ -418,6 +558,50 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_how = {
+      lines = {
+        { id = "x6_how_l0", text = "Oh, now there's a thing, naebody's asked me that in a month! I'm well enough, though I miss the loch, for up here there's nothin' tae look at but rock an' Zwarn. An' ye, {g:lad|lass}: when did ye last sleep in a proper bed?" },
+      },
+      choices = {
+        { text = "Last night, at the Stoutlager. I'm well rested.", next = "x6_how_bed" },
+        { text = "I can't remember. A bedroll in the hills, I think.", next = "x6_how_roll", fx = { trait = { brave = 1 } } },
+        { text = "You worry about strangers too much, Yuttha.", next = "BACK", reply = "Maybe, but somebody's got tae, an' the others are busy watchin' the tunnel.", fx = { trait = { reserved = 1 } } },
+      },
+    },
+    x6_how_bed = {
+      lines = {
+        { id = "x6_how_bed_l0", text = "Good, an' did Innkeeper Hearthstove give ye the room over the kitchen? It's the warm one, an' ye can smell the breakfast before it's cooked, which is the best way tae wake there is." },
+      },
+      choices = {
+        { text = "It was warm, and the breakfast was better.", next = "BACK" },
+      },
+    },
+    x6_how_roll = {
+      lines = {
+        { id = "x6_how_roll_l0", text = "Then ye'll sit by the fire a minute before ye go anywhere, for the tunnel's cold an' ye look half frozen already. Hammerfall can glare at me if he likes; it's my fire as much as his." },
+      },
+      choices = {
+        { text = "A minute, then. Thank you, Yuttha.", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
+    x6_kettle = {
+      lines = {
+        { id = "x6_kettle_l0", text = "Black tea from the Thelsamar cart, stewed till a spoon would stand up in it, an' a dollop o' honey when the honey lasts. Every traveller out o' the Wetlands gets a cup, whether they want one or no', for half o' them are shiverin' when they reach us." },
+      },
+      choices = {
+        { text = "Does anyone ever turn it down?", next = "x6_kettle2" },
+        { text = "Tea that strong could strip rust off Luxst's rifle.", next = "x6_kettle2" },
+      },
+    },
+    x6_kettle2 = {
+      lines = {
+        { id = "x6_kettle2_l0", text = "Only Luxst, who drinks water an' says tea shakes the hand, an' one night elf who sniffed it an' asked if it was poison. She drank it in the end an' asked for a second cup, so I count her as converted." },
+      },
+      choices = {
+        { text = "Pour me one before I go, then.", next = "BACK" },
+        { text = "I'll pass on the tea, but thank you. Another question.", next = "BACK" },
+      },
+    },
     w2_news = {
       lines = {
         { id = "w2_news_l0", text = "That they're wet, mostly, an' I believe them, for they come out o' the tunnel steamin' like puddin's. After that it's raptors, an' crocolisks, an' the orcs at Grim Batol, an' then they ask where the ale is." },
@@ -450,6 +634,8 @@ P:NPC {
         { text = "Where should I go from here?", next = "where" },
         { text = "You seem happy, for such a grim post.", next = "happy" },
         { text = "What do travellers from the Wetlands usually tell you?", next = "w2_news" },
+        { text = "You always ask how folk are. How are you, then?", next = "x6_how" },
+        { text = "What's in the kettle by the gate?", next = "x6_kettle" },
         { text = "Thank you for the welcome.", next = "END" },
       },
     },
@@ -545,6 +731,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_wind = {
+      lines = {
+        { id = "x6_wind_l0", text = "It's comin' from the north-west, which means it's come straight up out o' the Wetlands past Grim Batol, an' there's ash in it. Ye cannae smell it, maybe, but I can, an' ash means the Dragonmaw are burnin' somethin' bigger than a cookfire." },
+      },
+      choices = {
+        { text = "What would they be burning?", next = "x6_wind2" },
+        { text = "Ash in the wind. You've a nose like a hound.", next = "x6_wind2" },
+      },
+    },
+    x6_wind2 = {
+      lines = {
+        { id = "x6_wind2_l0", text = "Wagons, if they've taken one off the marsh road, or the old dwarven timbers in the deep halls tae keep warm. Either way it's a fire that wasnae there yesterday, an' I'll be sayin' so tae Rockgar, an' Rockgar will be noddin' the way he does." },
+      },
+      choices = {
+        { text = "Tell him. Better a warning ignored than none given.", next = "BACK" },
+        { text = "Or it's someone's supper. Let's talk of something else.", next = "BACK", reply = "Somebody's supper, aye. That's what they said at Grim Batol too." },
+      },
+    },
+    x6_brokk = {
+      lines = {
+        { id = "x6_brokk_l0", text = "Brokk's a brave dwarf an' a daft one, an' those are the same thing if ye stand far enough back. He goes an' stands where the orcs can see him every day, an' one day they'll stop bein' impressed an' start bein' accurate." },
+      },
+      choices = {
+        { text = "His nerve keeps them cowed. That's worth the risk.", next = "BACK", reply = "Aye, it is, until the day it isnae. I'll be the one who carries him back.", fx = { align = { order = -1 } } },
+        { text = "Rockgar should forbid it. A patrol isn't a dare.", next = "BACK", reply = "I've told him so, an' he tells me Brokk's the only one the orcs fear. Maybe he's right.", fx = { align = { order = 1 } } },
+        { text = "Have you told Brokk this yourself?", next = "x6_brokk2" },
+      },
+    },
+    x6_brokk2 = {
+      lines = {
+        { id = "x6_brokk2_l0", text = "Every mornin', an' every mornin' he laughs an' slaps my back an' tells me I'll see him at supper. He always has, so far, an' I dinnae know whether that makes me a fool or him lucky." },
+      },
+      choices = {
+        { text = "Perhaps both. I'll ask you something else.", next = "BACK" },
+      },
+    },
     w2_plan = {
       lines = {
         { id = "w2_plan_l0", text = "I've thought on it every night for four years, so I've a plan. Ring the bell, fire once, run tae the powder store, an' hope Luxst has stopped enough o' them that I get there." },
@@ -578,6 +800,8 @@ P:NPC {
         { text = "What will be tonight?", next = "tonight" },
         { text = "You've said that before, I'd guess.", next = "before" },
         { text = "What would you do if the Dragonmaw really came?", next = "w2_plan" },
+        { text = "The wind's told you something today, hasn't it?", next = "x6_wind" },
+        { text = "What do you make of Brokk's walk to the tunnel?", next = "x6_brokk" },
         { text = "Keep your chin up, Zwarn.", next = "END" },
       },
     },
@@ -673,6 +897,50 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_news = {
+      lines = {
+        { id = "x6_news_l0", text = "Now that's the right spirit! Tell me where ye've come from last, an' what they're sayin' there, an' I'll have it at the North Gate by tomorrow noon." },
+      },
+      choices = {
+        { text = "Thelsamar. The Magistrate's worried about the troggs again.", next = "x6_news_trogg" },
+        { text = "From the Wetlands. Menethil's crowded and wet.", next = "x6_news_wet" },
+        { text = "Nowhere worth repeating, I'm afraid.", next = "BACK", reply = "Then I'll tell them a quiet traveller came by, which is news of a sort." },
+      },
+    },
+    x6_news_trogg = {
+      lines = {
+        { id = "x6_news_trogg_l0", text = "Again? He was worried last month, an' the month before, an' I'll say this for the troggs: they keep the Magistrate in work. I'll pass it on, an' the outpost will sigh, an' then they'll clean their rifles a wee bit harder." },
+      },
+      choices = {
+        { text = "That's how news goes. Something else, Ganin.", next = "BACK" },
+      },
+    },
+    x6_news_wet = {
+      lines = {
+        { id = "x6_news_wet_l0", text = "It always is, but it's good tae hear it still stands. The lads at the North Gate have cousins on the ships, an' they ask after Menethil the way some folk ask after the weather, hopin' it's no' worse." },
+      },
+      choices = {
+        { text = "It isn't worse. Tell them that.", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
+    x6_pass = {
+      lines = {
+        { id = "x6_pass_l0", text = "A great dwarven wall in a crack o' the mountain, wi' a gate ye could drive three wagons through side by side, an' on the far side of it the road west tae Dun Morogh an' home. It was sealed in the Second War, an' the stone still has the burn marks." },
+      },
+      choices = {
+        { text = "Burn marks? From dragons?", next = "x6_pass2" },
+        { text = "Sealing it must have saved Ironforge.", next = "x6_pass2" },
+      },
+    },
+    x6_pass2 = {
+      lines = {
+        { id = "x6_pass2_l0", text = "From the Horde's dragons, aye, when they came over the mountains instead o' through them. The gate held, an' the folk who built it are buried in the outpost yard, an' I touch the stone on the way past every day for luck." },
+      },
+      choices = {
+        { text = "Touching the stone for luck. I might do the same.", next = "BACK" },
+        { text = "A wall that held a dragon. Ask you something else.", next = "BACK" },
+      },
+    },
     w2_best = {
       lines = {
         { id = "w2_best_l0", text = "A wee bairn born tae the smith's wife at the North Gate, an' her husband up at Algaz on watch. I ran the whole road that day, an' he wept on my shoulder, an' Rockgar let him go home for a week." },
@@ -706,6 +974,8 @@ P:NPC {
         { text = "And from the North Gate?", next = "gate" },
         { text = "I've come from Ironforge, and it stands.", next = "ironforge", when = { race = { "Dwarf", "Gnome" } } },
         { text = "What's the best news you ever carried?", next = "w2_best" },
+        { text = "Ask me for news, then. I've walked a fair way.", next = "x6_news" },
+        { text = "What's the North Gate Pass like?", next = "x6_pass" },
         { text = "Safe walking, Ganin.", next = "END" },
       },
     },
@@ -806,6 +1076,51 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_kit = {
+      lines = {
+        { id = "x6_kit_l0", text = "My rifle, twenty shot, a flask that's mostly water, an' a brass whistle Hammerfall gave me so I can call the station if I'm in trouble. I've never blown it, an' the day I do, they'll know it's somethin' worth runnin' for." },
+      },
+      choices = {
+        { text = "Never once? Not even the day of the axe?", next = "x6_kit2" },
+        { text = "A whistle you're too proud to blow. Fitting.", next = "x6_kit2" },
+      },
+    },
+    x6_kit2 = {
+      lines = {
+        { id = "x6_kit2_l0", text = "No' even then, for I'd my breeches tae worry about an' my pride besides. Hammerfall says that whistle's the only part o' my kit that's still new, an' he's no' wrong." },
+      },
+      choices = {
+        { text = "Blow it next time. Pride won't carry you home.", next = "BACK", reply = "Aye, aye, ye sound like Zwarn. I'll think on it, which is more than I tell him." },
+        { text = "Ask you about something else?", next = "BACK" },
+      },
+    },
+    x6_stand = {
+      lines = {
+        { id = "x6_stand_l0", text = "Will ye, now? Then come at noon, when the light's in their eyes an' no' in ours, an' stand still, an' dinnae draw a blade unless they do. The trick's no' in fightin', it's in lookin' like ye'd enjoy it." },
+      },
+      choices = {
+        { text = "I would enjoy it. That's no trick.", next = "BACK", reply = "Ha! Then ye're my kind o' company. Noon, mind.", fx = { trait = { brave = 1 } } },
+        { text = "Standing still before an enemy is harder than fighting.", next = "BACK", reply = "Aye, it is. That's why so few do it.", fx = { trait = { patient = 1 } } },
+      },
+    },
+    x6_tunnels = {
+      lines = {
+        { id = "x6_tunnels_l0", text = "The second on the left as ye go north, where the walls are scorched an' the floor's swept clean. Orcs dinnae sweep for nothin', so there's somethin' down there they mean tae keep tidy." },
+      },
+      choices = {
+        { text = "Have you ever gone in to look?", next = "x6_tunnels2" },
+        { text = "A swept floor is a strange thing to fear.", next = "x6_tunnels2" },
+      },
+    },
+    x6_tunnels2 = {
+      lines = {
+        { id = "x6_tunnels2_l0", text = "Once, as far as the first bend, before Rockgar's orders an' my own good sense turned me round. There were cages, empty, an' fresh straw in them, an' I've no' slept so well since." },
+      },
+      choices = {
+        { text = "Cages with fresh straw means prisoners coming. Tell Rockgar.", next = "BACK" },
+        { text = "I'll keep clear of that one. Something else.", next = "BACK" },
+      },
+    },
     w2_close = {
       lines = {
         { id = "w2_close_l0", text = "Last spring, a Dragonmaw axe came out o' the side tunnel an' took the buckle off my belt, an' my breeches with it. I fought the rest o' that skirmish in my smalls, an' I won." },
@@ -838,6 +1153,9 @@ P:NPC {
         { text = "You stand there on purpose?", next = "stand" },
         { text = "What are the Dragonmaw doing in Dun Algaz?", next = "orcs" },
         { text = "What's the closest you've come to dying on this road?", next = "w2_close" },
+        { text = "What do you carry on that patrol?", next = "x6_kit" },
+        { text = "I'll stand at the tunnel mouth with you sometime.", next = "x6_stand", when = { class = { "WARRIOR", "PALADIN" } } },
+        { text = "Which side tunnel do you trust least?", next = "x6_tunnels" },
         { text = "Give them my regards.", next = "END" },
       },
     },
@@ -935,6 +1253,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_far = {
+      lines = {
+        { id = "x6_far_l0", text = "At the last arch, where the stone gives out an' the Wetlands begin, an' ye can smell the marsh before ye see the light. I stand there an' count the frogs, for when they go quiet it means somethin' bigger than me is movin' in the reeds." },
+      },
+      choices = {
+        { text = "What moves in the reeds, out there?", next = "x6_far2" },
+        { text = "Frogs as sentries. That's clever.", next = "x6_far2" },
+      },
+    },
+    x6_far2 = {
+      lines = {
+        { id = "x6_far2_l0", text = "Raptors, mostly, come up from the south marsh, an' crocolisks that think a dwarf looks like supper. The Dragonmaw keep tae the east toward Grim Batol, so it's the beasts ye watch for at that end an' the orcs at this one." },
+      },
+      choices = {
+        { text = "Beasts one end, orcs the other. Charming tunnel.", next = "BACK", reply = "Aye, an' I'm paid the same for both, which is no' much." },
+        { text = "Good to know before I cross. What else?", next = "BACK" },
+      },
+    },
+    x6_quiet = {
+      lines = {
+        { id = "x6_quiet_l0", text = "Well, walk ten paces for me, there, an' I'll listen. Heel down soft, mind, an' dinnae let yer kit swing." },
+        { id = "x6_quiet_l1", when = { class = "ROGUE" }, text = "Walk ten paces for me an' I'll listen, though I've a notion ye'll make less noise than I do, for ye've the look o' someone who's practised it somewhere they shouldnae have been." },
+      },
+      choices = {
+        { text = "I'll try, though I've never been light on my feet.", next = "x6_quiet2", fx = { trait = { honest = 1 } } },
+        { text = "Listen closely. You won't hear a thing.", next = "x6_quiet2", fx = { trait = { proud = 1 } } },
+      },
+    },
+    x6_quiet2 = {
+      lines = {
+        { id = "x6_quiet2_l0", text = "Yer buckles gave ye away at the fourth step, an' yer breath at the seventh, for ye hold it an' then let it go all at once. Tie the buckles down wi' cloth an' breathe like ye're asleep, an' ye'll pass most o' what lives in here." },
+        { id = "x6_quiet2_l1", when = { class = "ROGUE" }, text = "I heard nothin' till the ninth step, an' that only because a pebble moved. Ye'll pass anythin' in this tunnel, I reckon, though I'd still tie down that dagger hilt, for it chimes when ye turn." },
+      },
+      choices = {
+        { text = "Cloth on the buckles. I'll do that.", next = "BACK" },
+        { text = "I'll stick to walking loud and swinging hard.", next = "BACK", reply = "That works too, for a while. Mind the roof when ye swing." },
+      },
+    },
     w2_sound = {
       lines = {
         { id = "w2_sound_l0", text = "Singin', once, from somewhere below the main tunnel, where there's nae passage I know of. No' dwarf singin', nor orc. Low an' slow, like stone remembering a song." },
@@ -967,6 +1323,8 @@ P:NPC {
         { text = "What do you listen for?", next = "listen" },
         { text = "These tunnels are dwarven work.", next = "work" },
         { text = "What's the strangest sound you've heard in here?", next = "w2_sound" },
+        { text = "Where does your patrol end, at the far side?", next = "x6_far" },
+        { text = "Teach me to walk this tunnel quietly.", next = "x6_quiet" },
         { text = "I'll go quietly.", next = "END" },
       },
     },
@@ -1064,6 +1422,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_repair = {
+      lines = {
+        { id = "x6_repair_l0", text = "Masons from the Hall o' Explorers come every second spring wi' ladders an' brushes, an' scrub the moss out o' their beards. The rest o' the year it's me, wi' a stiff broom an' as high as I can reach, which is about tae Khardros's ankle." },
+      },
+      choices = {
+        { text = "Their ankles are spotless, then.", next = "x6_repair2" },
+        { text = "The masons should come more often.", next = "x6_repair2" },
+      },
+    },
+    x6_repair2 = {
+      lines = {
+        { id = "x6_repair2_l0", text = "Spotless, an' I'm proud of it. The masons tell me the stone's sound right through, for the old builders cut it from the heart o' the mountain, an' it'll stand when Thelsamar's forgotten an' Ironforge is a story." },
+      },
+      choices = {
+        { text = "Then your broom serves something lasting.", next = "BACK" },
+        { text = "Stone outlasting cities. A humbling thought. Ask you something else?", next = "BACK" },
+      },
+    },
+    x6_speak = {
+      narr = "He glances up at the nearer statue before he answers.",
+      lines = {
+        { id = "x6_speak_l0", text = "Aye, though I'll deny it if ye tell Tyraw. I tell them the troggs are held, the loch's full, an' the clans havenae come tae blows this year, which is what I'd want tae hear if I were a king made o' stone." },
+      },
+      choices = {
+        { text = "And do they answer?", next = "x6_speak2" },
+        { text = "That's a gentle thing to do for them.", next = "x6_speak2" },
+      },
+    },
+    x6_speak2 = {
+      lines = {
+        { id = "x6_speak2_l0", text = "No' in words. But on a still night the wind comes down off the hills an' through the gap between them, an' it makes a sound like two old dwarves breathin', an' I take that as near enough. Would ye bow tae them, passin'?" },
+      },
+      choices = {
+        { text = "I'd bow. Those who held the hills deserve it.", next = "BACK", reply = "Then ye're welcome here, an' they'd say the same.", fx = { align = { order = 1 } } },
+        { text = "I bow to living kings, not carved ones.", next = "BACK", reply = "Then pass on, an' they'll forgive ye. They've forgiven worse.", fx = { align = { order = -1 } } },
+      },
+    },
     w2_disrespect = {
       lines = {
         { id = "w2_disrespect_l0", text = "Some. A gnome tried tae fix a lantern tae a king's knee last year, for the light, he said, an' a human lad carved his name in the plinth. I spoke tae both of them, at some length." },
@@ -1098,6 +1493,8 @@ P:NPC {
         { text = "Who are the statues?", next = "who" },
         { text = "What do you guard them from?", next = "from" },
         { text = "Do travellers ever show the statues disrespect?", next = "w2_disrespect" },
+        { text = "Who keeps the statues in repair?", next = "x6_repair" },
+        { text = "Do you ever speak to the kings, alone at night?", next = "x6_speak" },
         { text = "I'll pay my respects.", next = "END" },
       },
     },
@@ -1196,6 +1593,49 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_ate = {
+      lines = {
+        { id = "x6_ate_l0", text = "Did ye? Tell me everythin', an' slowly, for I've had nothin' but Naarh's cookin' since the thaw. Was it the ram stew wi' the black bread, or the sausages, an' was the ale Thunderbrew or that thin stuff from the barrel by the door?" },
+      },
+      choices = {
+        { text = "Ram stew and Thunderbrew stout, both very good.", next = "x6_ate2" },
+        { text = "Honestly, the sausages were burnt.", next = "x6_ate2b" },
+      },
+    },
+    x6_ate2 = {
+      lines = {
+        { id = "x6_ate2_l0", text = "Ah, ye cruel creature, ye've made me hungry for a fortnight. When I'm home I'll have three bowls o' that stew an' a pint for each, an' Brenna will watch me an' laugh, an' I'll no' mind a bit." },
+      },
+      choices = {
+        { text = "Three bowls. I'll hold you to it.", next = "BACK" },
+      },
+    },
+    x6_ate2b = {
+      lines = {
+        { id = "x6_ate2b_l0", text = "Burnt? At the Stonefire? Then it must be the new cook, for old Firebrew wouldnae let a burnt sausage past the counter. I'm half glad, mind, for it means I'm no' missin' as much as I thought." },
+      },
+      choices = {
+        { text = "There. I've done you a kindness. Something else?", next = "BACK" },
+      },
+    },
+    x6_watch = {
+      lines = {
+        { id = "x6_watch_l0", text = "Naarh by the statues, who talks tae them, an' Kalmir out on the valley floor, who talks tae the mud, an' Captain Rugelfuss in the tower, who talks tae us when he must. It's a lively company, as ye can tell." },
+      },
+      choices = {
+        { text = "You're a hard man to please, Tyraw.", next = "x6_watch2" },
+        { text = "Is Rugelfuss a good captain, at least?", next = "x6_watch2" },
+      },
+    },
+    x6_watch2 = {
+      lines = {
+        { id = "x6_watch2_l0", text = "He's fair an' careful, an' he listens tae Kalmir when the rest o' us would laugh, which is why we've lost naebody tae the troggs this year. I'll grant him that, though I'd grant him more if he'd let me go home." },
+      },
+      choices = {
+        { text = "A careful captain is a gift. Be glad of him.", next = "BACK", reply = "I am, most days. The other days I'm hungry." },
+        { text = "Fair enough. Tell me about something else.", next = "BACK" },
+      },
+    },
     w2_hours = {
       lines = {
         { id = "w2_hours_l0", text = "I count the stones in the left king's beard, which is three hundred an' twelve, or three hundred an' fourteen, dependin' on the light. Then I count them again tae be sure, an' then it's lunch." },
@@ -1229,6 +1669,8 @@ P:NPC {
         { text = "Is the valley really so dull?", next = "dull" },
         { text = "The Great Forge was burning bright when I left.", next = "forge", when = { race = { "Dwarf", "Gnome" } } },
         { text = "How do you pass the hours on watch here?", next = "w2_hours" },
+        { text = "I ate at the Stonefire Tavern before I came.", next = "x6_ate" },
+        { text = "Who stands the watch with you here?", next = "x6_watch" },
         { text = "Bear up, Tyraw.", next = "END" },
       },
     },
@@ -1330,6 +1772,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_mine = {
+      narr = "She looks down at the ground behind you, not at your face.",
+      lines = {
+        { id = "x6_mine_l0", text = "That ye carry more on yer left side than yer right, an' ye favour it when ye stop, an' ye came up the road from Thelsamar at a walk an' no' a run. Ye're no' frightened, then, which is either sense or the lack of it." },
+        { id = "x6_mine_l1", when = { race = "NightElf" }, text = "Very little, which is the trouble wi' yer folk: ye walk on the edge o' the foot an' leave half a print. I can tell ye came from the north an' ye were in nae hurry, an' that's all I'd swear to." },
+        { id = "x6_mine_l2", when = { race = "Dwarf" }, text = "That ye're a dwarf, an' a solid one, for ye sink a thumb's depth deeper than a human o' yer height. Ye came from Thelsamar wi' a heavy pack, an' ye stopped twice tae look at the loch." },
+      },
+      choices = {
+        { text = "You're right. How did you see the pack?", next = "x6_mine2" },
+        { text = "I could have been walking that way to fool you.", next = "x6_mine2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_mine2 = {
+      lines = {
+        { id = "x6_mine2_l0", text = "The heel goes deeper than the toe when the weight's on yer back, an' the stride's short. As for foolin' me, a trogg once walked backwards for half a mile tae do it, an' he forgot tae turn his knuckles round." },
+      },
+      choices = {
+        { text = "Knuckles backwards. Even troggs try. Ask you something else?", next = "BACK" },
+        { text = "I'll never walk carelessly again.", next = "BACK" },
+      },
+    },
+    x6_rain = {
+      lines = {
+        { id = "x6_rain_l0", text = "Washes it away an' then gives it back better, for fresh mud keeps every print sharp till noon. After a night's rain I'm out before the dawn wi' my sketch book, an' that's when I learn the most." },
+      },
+      choices = {
+        { text = "What's the clearest reading you ever had?", next = "x6_rain2" },
+        { text = "Before dawn, every time it rains? That's devotion.", next = "x6_rain2" },
+      },
+    },
+    x6_rain2 = {
+      lines = {
+        { id = "x6_rain2_l0", text = "Last spring, after a storm off the loch, I found where twenty troggs had gathered in a ring on the west slope, all facin' the middle, an' one great print in the centre twice the size o' the rest. Rugelfuss says it was a boulder. Boulders dinnae have toes." },
+      },
+      choices = {
+        { text = "Something leads them. You were right to report it.", next = "BACK" },
+        { text = "Twice the size. I'd rather not meet that one.", next = "BACK" },
+      },
+    },
     w2_trogtrack = {
       lines = {
         { id = "w2_trogtrack_l0", text = "That they're comin' from the south, no' the dig, an' in bigger bands than last year. Three weeks ago I found a print bigger than any trogg I've seen, an' it wasnae alone." },
@@ -1363,6 +1844,8 @@ P:NPC {
         { text = "How do you tell a trogg's track?", next = "track" },
         { text = "Three troggs, one limping, heading west.", next = "read", when = { class = "HUNTER" } },
         { text = "What do the tracks tell you about the troggs lately?", next = "w2_trogtrack" },
+        { text = "What would my own tracks tell you?", next = "x6_mine" },
+        { text = "Rain must wash your work away.", next = "x6_rain" },
         { text = "Good hunting, Mountaineer.", next = "END" },
       },
     },
@@ -1462,6 +1945,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_times = {
+      lines = {
+        { id = "x6_times_l0", text = "There, from the bottom up, every best I've ever had, an' the top one I did in a hailstorm wi' the wind behind me, so it hardly counts. The wee cross beside that one is the day I fell in the ditch an' still beat my own time." },
+      },
+      choices = {
+        { text = "You fell in a ditch and still won?", next = "x6_times2" },
+        { text = "A rifle stock is a strange place for a diary.", next = "x6_times2" },
+      },
+    },
+    x6_times2 = {
+      lines = {
+        { id = "x6_times2_l0", text = "Won against myself, which is the only race I'm in! The rifle goes everywhere I go, so it's the one place the marks cannae get lost. Captain Rugelfuss says it's no' regulation, an' then he asks what my best is." },
+      },
+      choices = {
+        { text = "Then beat it again tomorrow.", next = "BACK" },
+        { text = "I'll let you get back to your race. One more thing first.", next = "BACK" },
+      },
+    },
+    x6_droken = {
+      lines = {
+        { id = "x6_droken_l0", text = "Droken stands the crossroad like he's grown roots there, an' every time I touch the signpost he looks at the sky an' says I'm early, or late, or daft. He's never once said I'm fast, an' I've decided he's savin' it for a special day." },
+      },
+      choices = {
+        { text = "He's proud of you. He just won't say it.", next = "x6_droken2" },
+        { text = "Perhaps he simply likes standing still.", next = "x6_droken2" },
+      },
+    },
+    x6_droken2 = {
+      lines = {
+        { id = "x6_droken2_l0", text = "He keeps a jug o' water by the post an' it's always full when I get there, an' he always says it's for him, an' I've never once seen him drink it. So aye, maybe ye're right about him." },
+      },
+      choices = {
+        { text = "There's your special day, then.", next = "BACK" },
+        { text = "That's a kindness worth noticing. Ask you something else?", next = "BACK" },
+      },
+    },
     w2_fast = {
       lines = {
         { id = "w2_fast_l0", text = "My grandmother, an' I'm no' jokin'. She ran messages between Ironforge an' Thelsamar in the Second War, an' she says she outran an orc wolf-rider once, though the rider was drunk an' so was the wolf." },
@@ -1494,6 +2013,8 @@ P:NPC {
         { text = "Why race your own patrol?", next = "race" },
         { text = "What's at the crossroad?", next = "cross" },
         { text = "Who's the fastest dwarf you know?", next = "w2_fast" },
+        { text = "Show me the times scratched on your rifle stock.", next = "x6_times" },
+        { text = "What does Droken make of your racing?", next = "x6_droken" },
         { text = "Don't let me slow you.", next = "END" },
       },
     },
@@ -1592,6 +2113,58 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_newcomer = {
+      lines = {
+        { id = "x6_newcomer_l0", text = "A gnome lass, three winters back, pullin' a handcart up out o' the pass wi' her granddad asleep on top o' all their scrap. They'd come out o' Gnomeregan with what they could carry, an' she'd pulled that cart from Ironforge on her own." },
+      },
+      choices = {
+        { text = "Where were they bound?", next = "x6_newcomer2" },
+        { text = "Refugees from the fall. That must have been hard to see.", next = "x6_newcomer2" },
+      },
+    },
+    x6_newcomer2 = {
+      lines = {
+        { id = "x6_newcomer2_l0", text = "Thelsamar, for she'd heard there was work mendin' things at the dam. I walked beside her as far as the valley an' carried the granddad's boots, an' I hear she's still out at Stonewrought, fixin' whatever the engineers break." },
+      },
+      choices = {
+        { text = "You carried his boots. That's a good memory.", next = "BACK" },
+        { text = "I might look her up at the dam. Something else?", next = "BACK" },
+      },
+    },
+    x6_me = {
+      lines = {
+        { id = "x6_me_l0", text = "Maybe, maybe no'. Is this yer first time up through the South Gate, or have ye walked it before?" },
+      },
+      choices = {
+        { text = "My first time. It's grander than I expected.", next = "x6_me_first", fx = { trait = { curious = 1 } } },
+        { text = "I've walked it often enough to know the stones.", next = "x6_me_often" },
+        { text = "I've seen worse roads than this one, old-timer.", next = "x6_me_vet", when = { minLevel = 30 } },
+      },
+    },
+    x6_me_first = {
+      lines = {
+        { id = "x6_me_first_l0", text = "Then ye're seein' it right, wi' new eyes, an' I envy ye. Mind ye look up at the kings when ye pass, an' dinnae let Naarh catch ye starin' at their boots." },
+      },
+      choices = {
+        { text = "Up at the kings. I'll remember.", next = "BACK" },
+      },
+    },
+    x6_me_often = {
+      lines = {
+        { id = "x6_me_often_l0", text = "Then ye know the third stone past the arch wobbles an' the spring by the west wall is sweeter than any in Thelsamar. I'll no' count ye as new, then, an' I'll save my wee speech for somebody who needs it." },
+      },
+      choices = {
+        { text = "Save it for them. Let's talk of other things.", next = "BACK" },
+      },
+    },
+    x6_me_vet = {
+      lines = {
+        { id = "x6_me_vet_l0", text = "Aye, I can see that in how ye carry yerself, an' in the scars. Ye'll forgive an old dwarf his speeches, then, for I dinnae often meet someone who's walked further than I have." },
+      },
+      choices = {
+        { text = "Forgiven. Your road's worth guarding.", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
     w2_changed = {
       lines = {
         { id = "w2_changed_l0", text = "When I was a lad, there was nae Thelsamar inn worth the name, an' the troggs were a story tae frighten bairns. Now the inn's the best on the loch an' the troggs are real, so the world's given an' taken about even." },
@@ -1625,6 +2198,8 @@ P:NPC {
         { text = "You must see everyone who comes through.", next = "everyone" },
         { text = "Is there trouble on this stretch?", next = "trouble" },
         { text = "What's changed on this road since you were young?", next = "w2_changed" },
+        { text = "Who's the newcomer you remember best?", next = "x6_newcomer" },
+        { text = "You'd say I'm one of the new ones, I suppose.", next = "x6_me" },
         { text = "Good day, Mountaineer.", next = "END" },
       },
     },

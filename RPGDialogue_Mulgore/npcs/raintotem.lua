@@ -30,6 +30,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_rite = {
+      lines = { { id = "x7_rite_l", text = "Facing the dawn, {class}, so that An'she is the first thing they see each morning, with their weapon at their side and a token from each of their kin. The lorekeeper speaks the name three times, and then the tribe does not speak it again until the next season's telling." } },
+      choices = {
+        { text = "Why not speak the name again?", next = "x7_rite2" },
+        { text = "A token from each kin? That's beautiful.", next = "x7_rite2" },
+        { text = "Let me ask about other things.", next = "BACK" },
+      },
+    },
+    x7_rite2 = {
+      lines = {
+        { id = "x7_rite2_l", text = "So that the spirit may rest without being called back to every fire. The lorekeeper carries the name in the meantime, and that is the weight I spoke of; it is not a burden I would give to the careless." },
+        { id = "x7_rite2_s", when = { race = "Scourge" }, text = "So that the spirit may rest without being called back to every fire. Forgive me, but you may understand better than any of us why a spirit should not be called back unless it wishes to come." },
+      },
+      choices = {
+        { text = "The dead deserve their rest.", next = "BACK", reply = "They do, and the Bristleback have given them precious little of it.", fx = { affinity = 1 } },
+        { text = "Something else, Lorekeeper.", next = "BACK" },
+      },
+    },
+    x7_eyahn = {
+      lines = { { id = "x7_eyahn_l", text = "Eyahn Eagletalon tends to the gathering for the great telling, when the names of the season's dead are added to the hill. It needs feathers and offerings and a great many hands, and young Eyahn has never learned to ask for help until it is almost too late." } },
+      choices = {
+        { text = "Then I'll offer before he asks.", next = "x7_eyahn2" },
+        { text = "A great many hands for a burial seems strange.", next = "x7_eyahn2" },
+        { text = "Let us talk of other things.", next = "BACK" },
+      },
+    },
+    x7_eyahn2 = {
+      lines = { { id = "x7_eyahn2_l", text = "The burial is quiet; the telling is not. Every family of Mulgore comes to Red Rocks for it, and they sing until An'she rises, and an old lorekeeper's voice needs a hundred others beneath it to carry so far." } },
+      choices = {
+        { text = "I'd like to hear that singing one day.", next = "BACK", reply = "Then come at the turn of the season, and stand at the back, and you will.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Lorekeeper Raintotem. Only the most valiant tauren are laid to rest at Red Rocks, the great warriors who founded and defended Thunder Bluff and those who gave their lives for their tribes, and I keep their names, though lately the Bristleback have been digging among them." },
@@ -53,6 +86,8 @@ P:NPC {
         { text = "How can I help the honored dead?", next = "BUSINESS" },
         { text = "Seer Graytongue says I have finished the Rites.", next = "dd_rites", when = { questDone = TODO_QUEST("Rites of the Earthmother") } },
         { text = "Who will keep the names after you?", next = "w7_heir" },
+        { text = "How are the honoured dead laid to rest here?", next = "x7_rite" },
+        { text = "Eyahn mentioned preparations for a ceremony.", next = "x7_eyahn" },
         { text = "Rest well, Lorekeeper.", next = "END" },
       },
     },

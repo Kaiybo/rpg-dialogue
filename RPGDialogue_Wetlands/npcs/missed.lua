@@ -27,6 +27,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_laugh = {
+      lines = {
+        { id = "x6_laugh_l0", text = "Does it? Good, for that's how Gimlok knows where I am, an' I'll tell ye a secret: it's also how Gruham knew he'd marry me, for he heard me laughin' across the market square at Dun Modr an' followed the sound." },
+      },
+      choices = {
+        { text = "That's a lovely story.", next = "x6_laugh2" },
+        { text = "And he's been following it ever since?", next = "x6_laugh2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_laugh2 = {
+      lines = {
+        { id = "x6_laugh2_l0", text = "Thirty years, an' through a war an' a lost home an' a cart wi' three wheels, an' he still says it's the best sound in the world. He's a soft-hearted lump, my Gruham, an' I'd no' change a whisker on him." },
+      },
+      choices = {
+        { text = "He's lucky. Ask you something else?", next = "BACK" },
+        { text = "I'll let you get back to the ledger. One more thing.", next = "BACK" },
+      },
+    },
+    x6_hallorans = {
+      lines = {
+        { id = "x6_hallorans_l0", text = "Jesse's the climber an' Regina's the clever one, an' between them they've taught my Gimlok every bad habit in the harbor. Andrea Halloran an' I take turns huntin' for the three of them, an' we've a system wi' a bell." },
+      },
+      choices = {
+        { text = "A bell? How does that work?", next = "x6_hallorans2" },
+        { text = "Children need some mischief.", next = "x6_hallorans2" },
+      },
+    },
+    x6_hallorans2 = {
+      lines = {
+        { id = "x6_hallorans2_l0", text = "One ring means come home for supper, two means come home now, an' three means yer mother's comin' tae find ye herself, which is the one they listen to. James Halloran says it's like ringin' for the ship's watch, an' he's no' wrong." },
+      },
+      choices = {
+        { text = "Three rings sounds terrifying.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     w8_led = {
       lines = { { id = "w8_led_a", text = "Wi' a sharp pencil an' a sharper tongue, {g:lad|lass}, for half the harbor buys on account an' the other half forgets they did. Gruham would give rope away tae anybody wi' a sad story, so I keep the book, an' I keep it shut." } },
       choices = {
@@ -57,6 +93,8 @@ P:NPC {
         { text = "What will Gimlok be when he's grown?", next = "yfuture" },
         { text = "Do you get trouble from the Dragonmaw here?", next = "ydmaw" },
         { text = "How do you keep the ledger balanced in a port like this?", next = "w8_led" },
+        { text = "Your laugh carries all the way to the docks.", next = "x6_laugh" },
+        { text = "The Halloran children seem a handful.", next = "x6_hallorans" },
         { text = "Good day, Derina.", next = "END" },
       },
     },
@@ -147,6 +185,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_crab = {
+      lines = {
+        { id = "x6_crab_l0", text = "This one's called Longbraid, because he's grim an' he never lets go, see, he's got my finger right now an' it doesnae even hurt much. He's the fastest crab on the pier, faster than Magni even, but dinnae tell Magni." },
+      },
+      choices = {
+        { text = "Longbraid's a fine name for a crab.", next = "x6_crab2" },
+        { text = "He's pinching you, Gimlok. Let him go.", next = "x6_crab2" },
+      },
+    },
+    x6_crab2 = {
+      lines = {
+        { id = "x6_crab2_l0", text = "He'll let go when he's ready, that's how it works wi' crabs. When I'm big I'm goin' tae find the real Longbraid an' show him, an' he'll laugh, Mam says he never laughs but I think he will if he sees a crab named after him." },
+      },
+      choices = {
+        { text = "I think he might. Something else?", next = "BACK" },
+        { text = "Bring the crab back to the water after.", next = "BACK", reply = "I always do! They've got families too, ye know." },
+      },
+    },
+    x6_ship = {
+      lines = {
+        { id = "x6_ship_l0", text = "No! Never, not even once, an' I've asked every sailor on the dock. Have ye? What's it like? Does it go up an' down?" },
+      },
+      choices = {
+        { text = "Up and down, and side to side. I was sick.", next = "x6_ship2", fx = { trait = { honest = 1 } } },
+        { text = "I came from Auberdine on the night elf ship.", next = "x6_ship2", when = { race = "NightElf" } },
+        { text = "It's wonderful. You'll love it someday.", next = "x6_ship2", fx = { trait = { kind = 1 } } },
+      },
+    },
+    x6_ship2 = {
+      lines = {
+        { id = "x6_ship2_l0", text = "I knew it! When I'm a sailor I'll go all the way tae Theramore an' Auberdine an' Booty Bay, an' I'll be sick off the side an' I'll no' care one bit. Dinnae tell Mam I said so; she thinks I'll be a shopkeeper." },
+      },
+      choices = {
+        { text = "I won't tell. Stay off the dock edge, though.", next = "BACK" },
+      },
+    },
     w8_murl = {
       lines = { { id = "w8_murl_a", text = "Once! It came up the beach at low tide an' went mrglglgl at me, an' I went mrglglgl back, an' then a guard shot at it an' it ran away. I think it wanted tae be friends, but Mam says murlocs only want tae eat ye." } },
       choices = {
@@ -177,6 +251,8 @@ P:NPC {
         { text = "Are you scared of anything?", next = "yscared" },
         { text = "What do you want to be when you're grown?", next = "ygrown" },
         { text = "Have you ever seen a murloc up close?", next = "w8_murl" },
+        { text = "Show me the crab in your pocket.", next = "x6_crab" },
+        { text = "Have you ever been on a ship, Gimlok?", next = "x6_ship" },
         { text = "Stay out of the water, Gimlok.", next = "END" },
       },
     },

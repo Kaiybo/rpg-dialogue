@@ -232,6 +232,35 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q7_ley = {
+      lines = { { id = "q7_ley_l", text = "Much louder. On Zephras the magic sang on the wind, high and thin, but here it hums up from the stones like a great bell that never quite stops ringing. My first week I couldn't sleep at all, and I thought the city was angry with me." } },
+      choices = {
+        { text = "How do you sleep now?", next = "q7_ley2" },
+        { text = "That sounds unsettling. Something else.", next = "BACK" },
+      },
+    },
+    q7_ley2 = {
+      lines = { { id = "q7_ley2_l", text = "With wool in my ears and my bed pushed against the outer wall, where the hum is softest. A Kirin Tor magus laughed when I told him, and then admitted he'd done the same thing his first year as an apprentice, which made me feel much better." } },
+      choices = {
+        { text = "So even the Kirin Tor had to get used to it.", next = "BACK", reply = "Everyone does, I think. The city just doesn't mention it to newcomers." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_idle = {
+      lines = { { id = "q7_idle_l", text = "I study Common from Stormwind broadsheets that travellers leave behind, though half the words are about taxes and the other half about the Defias. I've learned a great deal about the price of grain in Westfall and very little about how to order bread." } },
+      choices = {
+        { text = "I could teach you a useful phrase.", next = "q7_idle2" },
+        { text = "Taxes and bandits. Sounds right. Something else.", next = "BACK" },
+      },
+    },
+    q7_idle2 = {
+      lines = { { id = "q7_idle2_l", text = "Would you? Then tell me what a Stormwind person actually says in a shop, because the broadsheets are very formal, and I suspect nobody in the Trade District says hereby." } },
+      choices = {
+        { text = "Say 'Morning, love, what's fresh today?' Works every time.", next = "BACK", when = { race = "Human" }, reply = "Morning, love, what's fresh today? Oh, I like that. I'll try it on Belanaa first." },
+        { text = "Just smile and point. It works anywhere.", next = "BACK", reply = "Smile and point. That I can manage, winds willing." },
+        { text = "Maybe another time.", next = "BACK" },
+      },
+    },
     w8_who = {
       lines = { { id = "w8_who_a", text = "The young ones from the High Order, going to Stormwind to see the markets and coming back with their purses empty and their eyes full. And Belanaa, every week, to buy cloth, because she says Stormwind wool is the only thing that keeps out these mountains' cold." } },
       choices = {
@@ -276,6 +305,8 @@ P:NPC {
         { text = "I'm from Stormwind, as it happens.", next = "xhuman", when = { race = "Human" } },
         { text = "Evengale expects us to bring something useful home, Denaaris.", next = "xorig_enclave", when = { origin = "skyborne_sky_enclave_student" } },
         { text = "Who comes through the portal most often?", next = "w8_who" },
+        { text = "You said the ley lines here are louder than Zephras.", next = "q7_ley" },
+        { text = "What do you do when nobody needs the portal?", next = "q7_idle" },
         { text = "Winds be with you.", next = "END" },
       },
     },
@@ -565,6 +596,35 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q7_apprentice = {
+      lines = { { id = "q7_apprentice_l", text = "A few, out of curiosity, and one boy out of something closer to hunger. He came to me with a page of equations and asked which spell would turn him into a bear, and he was very disappointed when I laughed." } },
+      choices = {
+        { text = "What did you tell him?", next = "q7_apprentice2" },
+        { text = "Poor boy. Something else.", next = "BACK" },
+      },
+    },
+    q7_apprentice2 = {
+      lines = { { id = "q7_apprentice2_l", text = "That the shape is not cast, it is asked for, and the land decides whether to answer. He still comes by on his free days to water the seedlings, and I think he is waiting for the land to notice him, which may be the best lesson this city has to offer." } },
+      choices = {
+        { text = "Maybe it will, one day.", next = "BACK", reply = "Perhaps. The land is patient, and so, I am learning, is he." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_letters = {
+      lines = { { id = "q7_letters_l", text = "Every week, to the Circle, about what grows here and what refuses to. The letters go by gryphon to Ironforge and by ship from Menethil to Auberdine, and the answers take so long that I've usually answered my own questions by the time they come." } },
+      choices = {
+        { text = "What do you ask them about?", next = "q7_letters2" },
+        { text = "A long road for a letter. Something else.", next = "BACK" },
+      },
+    },
+    q7_letters2 = {
+      lines = { { id = "q7_letters2_l", text = "Lately, about the Dream, and why the green dragons' guardians have grown restless near the great trees. The Circle answers that they are watching it, which is what the Circle says when it does not know either." } },
+      choices = {
+        { text = "That doesn't sound reassuring.", next = "BACK", reply = "It isn't. But a druid who waits for reassurance waits forever, so I keep writing." },
+        { text = "I've felt it too, in the Dream's edges.", next = "BACK", when = { class = "DRUID" }, reply = "Then I'm not imagining it. Write to Moonglade yourself; two voices are harder to ignore." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     w8_grow = {
       lines = { { id = "w8_grow_a", text = "Peacebloom from Teldrassil, mageroyal from Elwynn, and a little silverleaf my Skyborne students brought down from Zephras, which has never once grown in the same direction twice. The Kirin Tor's ley lines pull everything slightly sideways, and the plants are learning to live with it." } },
       choices = {
@@ -636,6 +696,8 @@ P:NPC {
         { text = "How does a druid stay rooted in a city of mages?", next = "d_roots", when = { class = "DRUID" } },
         { text = "Moonglade felt like home. Dalaran doesn't.", next = "d_moon", when = { class = "DRUID", minLevel = 10 } },
         { text = "What are you growing in the Enclave?", next = "w8_grow" },
+        { text = "Do the Kirin Tor's apprentices ever ask about druidry?", next = "q7_apprentice" },
+        { text = "You write to Moonglade often, by the look of that desk.", next = "q7_letters" },
         { text = "Elune keep you.", next = "END" },
       },
     },
@@ -741,6 +803,32 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_ink = {
+      lines = { { id = "q7_ink_a", text = "*An open inkwell sits at the corner of the stack, and the very tip of Toby's grey tail is black, as though it has been dipped in it more than once.*" } },
+      choices = {
+        { text = "Look at the margins of the papers.", next = "q7_ink2" },
+        { text = "Move the inkwell out of reach.", next = "BACK" },
+      },
+    },
+    q7_ink2 = {
+      lines = { { id = "q7_ink2_a", text = "*Across the margin of the topmost sheet runs a neat line of small inky pawprints, and in one corner somebody has written, in a resigned hand, a note to recopy the page. Toby washes his paw and looks innocent.*" } },
+      choices = {
+        { text = "Your signature, I take it.", next = "BACK" },
+      },
+    },
+    q7_hour = {
+      lines = { { id = "q7_hour_a", text = "*Somewhere beyond the windows a bell begins to ring the hour. On the first stroke Toby opens his eyes; on the third he stands, stretches until his back trembles, and turns once in place on the papers.*" } },
+      choices = {
+        { text = "See what he does after.", next = "q7_hour2" },
+        { text = "Let him finish his turn.", next = "BACK" },
+      },
+    },
+    q7_hour2 = {
+      lines = { { id = "q7_hour2_a", text = "*On the last stroke he settles down again, facing the other way, and tucks his paws beneath him exactly as before. It looks remarkably like a guard taking up his post at the change of the watch.*" } },
+      choices = {
+        { text = "The watch is changed. Carry on, Toby.", next = "BACK" },
+      },
+    },
     w8_app = {
       lines = { { id = "w8_app_a", text = "*The robed apprentice climbs the stairs again with a fresh cup of tea, sets it carefully beside the stack, and waits. Toby looks at the tea, looks at the apprentice, and does not move a whisker.*" } },
       choices = {
@@ -798,6 +886,8 @@ P:NPC {
         { text = "I think somebody needs those papers, Toby.", next = "BACK", reply = "*Toby lies down on them more firmly, which settles the matter.*" },
         { text = "Pet his smooth grey head.", next = "BACK", reply = "*He pushes up into your hand with a small, rusty purr, still keeping one eye on the door.*" },
         { text = "Watch what he does when the apprentice comes back.", next = "w8_app" },
+        { text = "Notice the inkwell beside the papers.", next = "q7_ink" },
+        { text = "Wait for the Citadel bell to ring the hour.", next = "q7_hour" },
         { text = "Carry on, then. The papers are in good hands.", next = "END", reply = "*Toby gives you a slow blink, the nearest thing to a salute a cat will give.*" },
       },
     },
@@ -861,6 +951,32 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_scope = {
+      lines = { { id = "q7_scope_a", text = "*A brass telescope stands on its tripod beside the window, angled up at the sky. Tycho hops onto the desk beside it and presses his face to the eyepiece, whiskers flattened against the brass.*" } },
+      choices = {
+        { text = "Look at the notes on the desk beneath him.", next = "q7_scope2" },
+        { text = "Let him make his observations.", next = "BACK" },
+      },
+    },
+    q7_scope2 = {
+      lines = { { id = "q7_scope2_a", text = "*The page is covered in neat columns of figures, and beside one of them someone has written, in very small letters, that Tycho disagrees. Below it, in another hand, is the word noted.*" } },
+      choices = {
+        { text = "Even the astronomers take his opinion seriously.", next = "BACK" },
+      },
+    },
+    q7_cloud = {
+      lines = { { id = "q7_cloud_a", text = "*A bank of cloud slides over the mountains and swallows the stars one by one. Tycho stands up on the sill, paces from one end to the other, and makes a low, grumbling sound at the sky.*" } },
+      choices = {
+        { text = "Wait to see what he does.", next = "q7_cloud2" },
+        { text = "Tell him the clouds will pass.", next = "BACK" },
+      },
+    },
+    q7_cloud2 = {
+      lines = { { id = "q7_cloud2_a", text = "*Having made his complaint, he climbs down into the astronomer's empty chair and curls up to sleep. When a gap opens in the cloud, one ear turns toward the window, and a moment later he is back on the sill.*" } },
+      choices = {
+        { text = "Nothing gets past you, does it, Tycho?", next = "BACK" },
+      },
+    },
     w8_shoot = {
       lines = { { id = "w8_shoot_a", text = "*A streak of light runs across the dark above the Enclave. Tycho's tail snaps straight up, his whiskers spread, and he makes a tiny chattering sound at the sky, the way cats do at birds they cannot reach.*" } },
       choices = {
@@ -918,6 +1034,8 @@ P:NPC {
         { text = "What are you looking at up there?", next = "BACK", reply = "*You follow his gaze upward and see only clouds, though Tycho's ears are pricked as if something up there were moving.*" },
         { text = "Stroke his back while he watches.", next = "BACK", reply = "*He arches into your hand without once taking his eyes off the sky.*" },
         { text = "Follow his tail when a shooting star crosses the sky.", next = "w8_shoot" },
+        { text = "Look at the brass telescope behind him.", next = "q7_scope" },
+        { text = "Watch him when the clouds cover the stars.", next = "q7_cloud" },
         { text = "Don't fall out of the window, now.", next = "END", reply = "*Tycho shifts his weight back an inch, purely to humour you.*" },
       },
     },

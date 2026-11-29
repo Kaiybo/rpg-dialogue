@@ -157,6 +157,61 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_halls = {
+      lines = {
+        { id = "x8_halls_1", text = "Every corner, king, and every crack where a king can hide his best tribute from the next king. The elf stones in these halls are very old, and some of them still hum at night, so Mizzle sleeps far from the walls." },
+        { id = "x8_halls_2", when = { class = "MAGE" }, text = "Every corner, magic king, and you will like this: the elf stones in these halls still hum at night, and the ogre-mages put their ears on them and grin. Mizzle sleeps far from the walls, because humming stones are not for Mizzle." },
+      },
+      choices = {
+        { text = "Why do the stones hum?", next = "x8_halls2" },
+        { text = "Ogres living in an elf palace. Strange home.", next = "x8_halls2" },
+        { text = "Show me later. I've another question.", next = "BACK" },
+      },
+    },
+    x8_halls2 = {
+      lines = {
+        { id = "x8_halls2_1", text = "Mizzle thinks the elves left their magic running when they went away, like a fire nobody put out. The ogre-mages say the hum makes them clever, and maybe it does, because they are the only Gordok who can count past ten without help." },
+      },
+      choices = {
+        { text = "Clever ogre-mages sound like trouble for a king.", next = "x8_halls3" },
+        { text = "Then sleep far from the walls, Mizzle.", next = "BACK" },
+      },
+    },
+    x8_halls3 = {
+      lines = {
+        { id = "x8_halls3_1", text = "Big trouble, king, because a clever ogre thinks about the chair. Mizzle watches the mages more than the warriors, and when one of them starts smiling at the throne, Mizzle starts making friends with the next king early." },
+      },
+      choices = {
+        { text = "You're always one king ahead, aren't you?", next = "BACK", reply = "Two kings, on a good day! That is the whole craft, king." },
+      },
+    },
+    x8_capt = {
+      lines = {
+        { id = "x8_capt_1", text = "Captain Kromcrush is the biggest, and he guards the way to the throne, and if the king left him standing then Kromcrush bows now and brings the best tribute of all. The other captains are smaller and louder, and they bring Mizzle their tribute and their complaints." },
+      },
+      choices = {
+        { text = "What do the captains complain about?", next = "x8_capt2" },
+        { text = "The loud ones never lead for long.", next = "x8_capt2" },
+      },
+    },
+    x8_capt2 = {
+      lines = {
+        { id = "x8_capt2_1", text = "The elves, mostly, in the other wings, and the satyrs and the bad things in the woods outside, and who got the bigger bone at dinner. Mizzle listens to all of it and nods, because a nodding ogre gets told everything." },
+      },
+      choices = {
+        { text = "And what do you do with everything?", next = "x8_capt3" },
+        { text = "Spoken like a true advisor. I'll go back.", next = "BACK" },
+      },
+    },
+    x8_capt3 = {
+      lines = {
+        { id = "x8_capt3_1", text = "Mizzle keeps it, king, like tribute, and spends it only when it buys something. You want to know which captain is plotting, Mizzle tells you for nothing, because a king who lives longer pays better." },
+      },
+      choices = {
+        { text = "Keep me posted, then.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "This is Mizzle, called the Crafty, because Mizzle is the only Gordok who never wanted to be king. Kings come and kings get smashed, but somebody must remember the rules and count the tribute, and that somebody keeps his head." } },
       again = {
@@ -171,6 +226,8 @@ P:NPC {
         { text = "What happens to old kings?", next = "yold" },
         { text = "A rogue appreciates a crafty ogre.", next = "BACK", when = { class = "ROGUE" }, reply = "Mizzle sees you, sneaky one. Mizzle likes sneaky. Sneaky lives longer than smashy." },
         { text = "Does Mizzle have any friends among the Gordok?", next = "w9_friends" },
+        { text = "Mizzle must know every corner of Gordok's Seat.", next = "x8_halls" },
+        { text = "Tell me about the Gordok captains.", next = "x8_capt" },
         { text = "Carry on, Mizzle.", next = "END" },
       },
     },

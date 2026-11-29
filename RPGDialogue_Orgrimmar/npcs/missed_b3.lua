@@ -26,6 +26,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_catch = {
+      lines = {
+        { id = "x4_catch_1", text = "Most of it goes to the cook-fires, and the best of it goes to Bloodguard Rawtar in the Valley of Spirits, who feeds more grunts than anyone. She buys yellowtail and salmon by the basket now, because she says the army will need food that keeps once it marches south." },
+      },
+      choices = {
+        { text = "What does she want it for?", next = "x4_catch2" },
+        { text = "So your little shop feeds the war.", next = "x4_catch2" },
+        { text = "I'll leave the cooking to the cooks. Something else.", next = "BACK" },
+      },
+    },
+    x4_catch2 = {
+      lines = {
+        { id = "x4_catch2_1", text = "She smokes it and packs it in salt for the long road to Silithus, if the talk is true. I never thought a fishing pole would serve the Horde as well as an axe, but a hungry warrior does not fight long." },
+      },
+      choices = {
+        { text = "I'm a cook. I'll bring her something worth smoking.", when = { profession = "Cooking" }, next = "BACK", reply = "Then catch it here and cook it there, and you will have done the Horde two good turns.", fx = { affinity = 1 } },
+        { text = "A full belly wins more battles than glory.", next = "BACK", reply = "That is what I keep telling Lumak, and he keeps agreeing with his mouth full." },
+        { text = "I'd still rather carry the axe.", next = "BACK", reply = "Most do. Somebody still has to feed you." },
+      },
+    },
+    x4_sea = {
+      lines = {
+        { id = "x4_sea_1", text = "When the Southfury will not give me anything, I walk down to the coast past Sen'jin Village. The Darkspear go out in little boats at dawn, and they catch more in a morning than I do in a week, so I mostly watch and learn." },
+      },
+      choices = {
+        { text = "What do the trolls know that you don't?", next = "x4_sea2" },
+        { text = "An orc learning from trolls. Good.", next = "x4_sea2" },
+        { text = "I prefer the river myself. Let's talk of something else.", next = "BACK" },
+      },
+    },
+    x4_sea2 = {
+      lines = {
+        { id = "x4_sea2_1", text = "They read the birds, if you can believe it. Where the gulls dive, the fish are close to the top, and the trolls row straight for them without a word. Have you ever fished the open sea yourself?" },
+      },
+      choices = {
+        { text = "I have, and I lost the best one I ever hooked.", next = "BACK", reply = "Everyone has lost the best one. That is how you know you are a fisher.", fx = { trait = { witty = 1 } } },
+        { text = "Never. I don't trust deep water.", next = "BACK", reply = "Neither do the trolls, and they live on it. That is why they come home.", fx = { trait = { cautious = 1 } } },
+        { text = "Not yet, but I'd like to.", next = "BACK", reply = "Then watch the gulls. They know more than any of us." },
+      },
+    },
     w2river = {
       lines = {
         { id = "w2rv_fisher", when = { profession = "Fishing" }, text = "Every dawn before the shop opens, if you must know, and you'll understand why once you try it. The current runs muddy and fast below the city walls, and the fish that live in it fight like they have something to prove." },
@@ -57,6 +97,8 @@ P:NPC {
         { text = "Why did you choose a quiet life?", next = "y_quiet" },
         { text = "Who is Lumak to you?", next = "y_lumak" },
         { text = "Do you ever fish the Southfury River?", next = "w2river" },
+        { text = "What happens to all the fish caught in this city?", next = "x4_catch" },
+        { text = "The sea's not far from here. Do you ever fish it?", next = "x4_sea" },
         { text = "Good catching, Shankys.", next = "END" },
       },
     },
@@ -145,6 +187,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_warr = {
+      lines = {
+        { id = "x4_warr_1", text = "They had them, once. A young grunt kicked one of the roaches into the pond to make his friends laugh, and I took him by the collar and held him over the water until he apologised to the roach." },
+      },
+      choices = {
+        { text = "To the roach?", next = "x4_warr2" },
+        { text = "That seems a fair lesson.", next = "x4_warr2" },
+        { text = "I'll keep my boots to myself. Something else.", next = "BACK" },
+      },
+    },
+    x4_warr2 = {
+      lines = {
+        { id = "x4_warr2_1", text = "To the roach, aloud, with the whole valley watching. Nobody has kicked one since, and the grunt comes by now and then to see that it is still alive, which I did not expect. Some say I shamed him too much for a jest." },
+      },
+      choices = {
+        { text = "Cruelty to the small deserves shame.", next = "BACK", reply = "That is what I told his sergeant, who did not disagree.", fx = { align = { light = 1 } } },
+        { text = "You went too far over a roach.", next = "BACK", reply = "Perhaps. But the next one will think twice, and that is worth a grunt's pride.", fx = { align = { light = -1 } } },
+        { text = "I'd have laughed, I think.", next = "BACK" },
+      },
+    },
+    x4_die = {
+      lines = {
+        { id = "x4_die_1", text = "I bury them under the cliff wall beyond the pond, where the ground is soft. Zas'Tysh sings over the graves, badly, and I stand there with him because it would be rude to leave." },
+      },
+      choices = {
+        { text = "You grieve for a roach?", next = "x4_die2" },
+        { text = "That's a kindness few would show.", next = "x4_die2" },
+        { text = "Let's speak of the living.", next = "BACK" },
+      },
+    },
+    x4_die2 = {
+      lines = {
+        { id = "x4_die2_1", text = "I grieved for warriors in the Second War and had no time to bury them, and so now I bury roaches, and I do not think about it too closely. Do you bury the beasts that fall beside you, {class}?" },
+      },
+      choices = {
+        { text = "I do. {pet} will have a grave when the time comes.", when = { class = "HUNTER" }, next = "BACK", reply = "Good. A beast that bled for you has earned the soil.", fx = { affinity = 1 } },
+        { text = "I've never had the time.", next = "BACK", reply = "Nor had I, once. Make the time, when you can.", fx = { trait = { reserved = 1 } } },
+        { text = "The dead don't care where they lie.", next = "BACK", reply = "Perhaps not. The living do, and I am one of them.", fx = { trait = { stern = 1 } } },
+      },
+    },
     w2feed = {
       lines = { { id = "w2fd_default", text = "The roaches eat whatever the cooks of the Drag throw out, and the snakes eat the roaches, and the prairie dogs eat my bread when I am not watching. It is a small war, and I am the only one in it who goes hungry." } },
       choices = {
@@ -177,6 +259,8 @@ P:NPC {
         { text = "Do any of the beasts worry you?", next = "y_worry" },
         { text = "Tell me about Zas'Tysh.", next = "y_zastysh" },
         { text = "What do you feed all these creatures?", next = "w2feed" },
+        { text = "The warriors of this valley must have opinions about all this.", next = "x4_warr" },
+        { text = "What happens when one of your creatures dies?", next = "x4_die" },
         { text = "I'll step carefully. Farewell.", next = "END" },
       },
     },
@@ -259,6 +343,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_trouble = {
+      lines = {
+        { id = "x4_trouble_1", text = "A scorpid from the flats outside the gate, a little red one, that got out of its box and spent a whole night in the bank. The goblins would not open the vault until Tharl went in after it with a bucket." },
+      },
+      choices = {
+        { text = "Did he catch it?", next = "x4_trouble2" },
+        { text = "The bank must have loved that.", next = "x4_trouble2" },
+        { text = "I'll keep an eye out for scorpids. Something else.", next = "BACK" },
+      },
+    },
+    x4_trouble2 = {
+      lines = {
+        { id = "x4_trouble2_1", text = "He caught it, and it stung him twice, and he carried it out without a word and put it back in the box very gently. Then he did not speak to me for three days, which was fair, I think." },
+      },
+      choices = {
+        { text = "Tharl has more patience than he shows.", next = "BACK", reply = "He has more of everything than he shows. Do not tell him I said it." },
+        { text = "You should have caught it yourself.", next = "BACK", reply = "I should have, and I said so to him, many times, for three days." },
+      },
+    },
+    x4_dream = {
+      lines = {
+        { id = "x4_dream_1", text = "A wind serpent from the Barrens, a young one, so I could watch it learn to fly over the pond. I have seen them over the Stonetalon road, all feathers and lightning, and I have never seen anything so beautiful." },
+      },
+      choices = {
+        { text = "Would Tharl ever allow it?", next = "x4_dream2" },
+        { text = "A wind serpent would eat your roaches.", next = "x4_dream2" },
+        { text = "A fine dream. Something else.", next = "BACK" },
+      },
+    },
+    x4_dream2 = {
+      lines = {
+        { id = "x4_dream2_1", text = "Tharl says it would set fire to the Valley of Honor, and he is probably right, because they spit lightning when they are frightened. Still, a keeper must have something to hope for, or he only keeps." },
+      },
+      choices = {
+        { text = "Hope is worth keeping too.", next = "BACK", reply = "Ha! I will tell Tharl you said that, and he will grumble at both of us.", fx = { affinity = 1 } },
+        { text = "Some beasts belong in the wild.", next = "BACK", reply = "Most do. I only keep the ones who cannot go back." },
+        { text = "I'm a hunter. A serpent makes a fine companion.", when = { class = "HUNTER" }, next = "BACK", reply = "Then one day bring yours by the pond, so I can see one up close without being struck." },
+      },
+    },
     w2names = {
       lines = { { id = "w2nm_default", text = "Every one of them, and grand ones! That roach is Doomhammer, the prairie dog is Cairne, and the little snake that only likes Tharl is called Thrall, because she broke out of her crate on the very first night." } },
       choices = {
@@ -290,6 +413,8 @@ P:NPC {
         { text = "I'm a hunter. Could any of these become a companion?", when = { class = "HUNTER" }, next = "xhunter" },
         { text = "Some would say beasts belong in the wild.", next = "xwild" },
         { text = "Do your creatures have names?", next = "w2names" },
+        { text = "Which of your beasts gave you the most trouble?", next = "x4_trouble" },
+        { text = "If you could keep any creature at all, what would it be?", next = "x4_dream" },
         { text = "Take care of them, Zas'Tysh.", next = "END" },
       },
     },
@@ -511,6 +636,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_tharr = {
+      lines = {
+        { id = "x4_tharr_1", text = "He takes the Drag and the Cleft, because the merchants like him, and I take the valleys and the walls, because the walls do not need to like anyone. We meet at the gate at dusk and tell each other what we saw." },
+      },
+      choices = {
+        { text = "Do you trust his reports?", next = "x4_tharr2" },
+        { text = "He seems the friendlier of you.", next = "x4_tharr2" },
+        { text = "I'll leave your rounds to you. Something else.", next = "BACK" },
+      },
+    },
+    x4_tharr2 = {
+      lines = {
+        { id = "x4_tharr2_1", text = "I trust his eyes and I check his conclusions, and he does the same to me, and between us we miss very little. He thinks I see enemies in every shadow, and I think he sees friends in too many of them." },
+      },
+      choices = {
+        { text = "Better to see enemies than miss them.", next = "BACK", reply = "That is my whole trade in one breath. You would make a scout." },
+        { text = "Maybe he's right about the shadows.", next = "BACK", reply = "Maybe. Then I will have wasted a few nights, and nobody will have died." },
+      },
+    },
+    x4_zep = {
+      lines = {
+        { id = "x4_zep_1", text = "Faces I have not seen before, coming off the ship from the Undercity or from Grom'gol in the jungle. Most are traders and soldiers, but a disguise is easiest to wear when you arrive tired and in a crowd." },
+      },
+      choices = {
+        { text = "Have you caught anyone that way?", next = "x4_zep2" },
+        { text = "The Forsaken must make that hard.", next = "x4_zep2" },
+        { text = "I came that way myself. Something else.", next = "BACK" },
+      },
+    },
+    x4_zep2 = {
+      lines = {
+        { id = "x4_zep2_1", text = "A human with his face painted grey, once, who thought the Forsaken would not look at him closely. They looked, and they knew him at once by the smell of warm blood, and they were less gentle than I would have been. Should a spy be given mercy, {class}?" },
+      },
+      choices = {
+        { text = "Yes. Even a spy can be traded or turned.", next = "BACK", reply = "That is what the officers said, too late for that one.", fx = { align = { order = -1 } } },
+        { text = "No. A spy in our city chose his end.", next = "BACK", reply = "The Forsaken would agree with you, and they would show you how.", fx = { align = { order = 1 } } },
+        { text = "I'd want to hear his story first.", next = "BACK" },
+      },
+    },
     w2night = {
       lines = { { id = "w2nt_default", text = "Up on the walls above the Valley of Honor, where the torchlight ends and the cliffs begin. Anything that wants into this city quietly will come over the rock in the dark, not through the gate in daylight." } },
       choices = {
@@ -542,6 +706,8 @@ P:NPC {
         { text = "I move quietly too. Could I scout for the Horde?", when = { class = { "ROGUE", "HUNTER" } }, next = "xrogue" },
         { text = "Your feet must ache by nightfall.", next = "xfeet" },
         { text = "Where do you walk when night falls?", next = "w2night" },
+        { text = "How do you and Scout Tharr divide the city?", next = "x4_tharr" },
+        { text = "What do you watch for at the zeppelin tower?", next = "x4_zep" },
         { text = "I'll not slow you. Go well.", next = "END" },
       },
     },
@@ -630,6 +796,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_back = {
+      lines = {
+        { id = "x4_back_1", text = "There is a tunnel from the Drag down into the Cleft that the peons cut for the water carts, and a path behind the Valley of Spirits that comes out above the zeppelin road. I will tell you both, because the cutpurses know them already." },
+      },
+      choices = {
+        { text = "Who uses them besides cutpurses?", next = "x4_back2" },
+        { text = "You'd make a good thief yourself, scout.", next = "x4_back2" },
+        { text = "I'll stick to the main streets. Something else.", next = "BACK" },
+      },
+    },
+    x4_back2 = {
+      lines = {
+        { id = "x4_back2_1", text = "Couriers in a hurry, young rogues from the Cleft practising, and once an old shaman who said the main road was too noisy for his thoughts. I walk them every night, and I find something different each time." },
+      },
+      choices = {
+        { text = "A rogue should know every path in a city.", when = { class = "ROGUE" }, next = "BACK", reply = "So your trainers keep telling you, and so I keep finding your friends in the dark." },
+        { text = "Something different, like what?", next = "BACK", reply = "A lost dagger, a sleeping peon, and once a goblin counting money he swore was not his." },
+        { text = "I'll walk them with a torch.", next = "BACK", reply = "Then everyone will see you coming. Perhaps that is wise." },
+      },
+    },
+    x4_troll = {
+      lines = {
+        { id = "x4_troll_1", text = "Better than the grunts expected and worse than the trolls admit. The Darkspear in the Valley of Spirits keep their huts and their drums and their voodoo, and some of the orcs walk the long way round to avoid them." },
+      },
+      choices = {
+        { text = "Why do the orcs avoid them?", next = "x4_troll2" },
+        { text = "The trolls bled for this city too.", next = "x4_troll2" },
+        { text = "I'll pay them a visit. Something else.", next = "BACK" },
+      },
+    },
+    x4_troll2 = {
+      lines = {
+        { id = "x4_troll2_1", text = "Because the trolls hang shrunken heads over their doors and burn things that smell of swamp, and an orc does not like what he does not understand. Some of the grunts say the voodoo should be kept out of the city altogether." },
+      },
+      choices = {
+        { text = "The Darkspear are Horde. Their ways belong here.", next = "BACK", reply = "The Warchief would say the same, and he is the one who invited them.", fx = { align = { order = -1 } } },
+        { text = "A city needs one law, not every people's customs.", next = "BACK", reply = "Then you would have a quiet city and an angry ally. I do not envy whoever chooses.", fx = { align = { order = 1 } } },
+        { text = "I'll keep out of it.", next = "BACK" },
+      },
+    },
     w2odd = {
       lines = { { id = "w2od_default", text = "A goblin in the Cleft selling maps of Ragefire Chasm to young warriors, at five silver each. I bought one myself to see, and it showed a door and a smiling face and the words 'treasure here', and nothing else." } },
       choices = {
@@ -658,6 +864,8 @@ P:NPC {
         { text = "You don't seem to trust the Forsaken.", next = "xforsaken" },
         { text = "Which way should a newcomer walk first?", when = { maxLevel = 15 }, next = "xnew" },
         { text = "What's the strangest thing you've seen on your round?", next = "w2odd" },
+        { text = "Show me a back way through the city.", next = "x4_back" },
+        { text = "How do the trolls take to life in this city?", next = "x4_troll" },
         { text = "Keep to your round, scout.", next = "END" },
       },
     },

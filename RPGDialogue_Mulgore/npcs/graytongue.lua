@@ -33,6 +33,40 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_next = {
+      lines = { { id = "x7_next_l", text = "Vision, and then Wisdom. Zarlman Two-Moons in Bloodhoof will set you the Rite of Vision when you are ready, and the visions will take you where they must, which is not always where you would choose." } },
+      choices = {
+        { text = "What will the visions show me?", next = "x7_next2" },
+        { text = "I've already walked the Rite of Vision.", next = "x7_next2", when = { minLevel = 8 } },
+        { text = "Something else, Seer.", next = "BACK" },
+      },
+    },
+    x7_next2 = {
+      lines = {
+        { id = "x7_next2_l", text = "Only what the Earth Mother wants you to see, young one, and you would not believe me if I told you. Strength is the body, Vision is the spirit, and Wisdom is learning that the two must walk together." },
+        { id = "x7_next2_hi", when = { minLevel = 8 }, text = "Then you have seen what the Earth Mother wanted you to see, and you need not tell an old seer what it was. Strength is the body, Vision is the spirit, and Wisdom is learning that the two must walk together." },
+      },
+      choices = {
+        { text = "I'll keep that in mind on the road.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_hawk = {
+      lines = { { id = "x7_hawk_l", text = "Does he? We have argued for forty winters about how hard the Rite should be, and he still says I fail too many of his calves. Last spring I failed one who would not stop to bind a friend's wound, and Hawkwind came up the mesa himself to tell me I was a stubborn old fool." } },
+      choices = {
+        { text = "You failed a calf for helping a friend?", next = "x7_hawk2" },
+        { text = "So the chief is softer than the seer.", next = "x7_hawk2" },
+        { text = "Let us speak of other things.", next = "BACK" },
+      },
+    },
+    x7_hawk2 = {
+      lines = { { id = "x7_hawk2_l", text = "She did not finish the task, and a Rite must be finished. She came back the next moon, finished it and bound a wound on the way, and that is the whole of strength, young one: to do both, and complain of neither." } },
+      choices = {
+        { text = "A rite must be finished, whatever else happens.", next = "BACK", reply = "It must. A promise half kept is a promise broken, whatever the reason.", fx = { align = { honor = 1 } } },
+        { text = "A friend's wound comes before any rite.", next = "BACK", reply = "Hawkwind still says so, and he is chief of Narache, so perhaps we were both right.", fx = { align = { honor = -1 } } },
+        { text = "Something else, Seer.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Seer Graytongue. I set the young of Camp Narache their Rite of Strength, the first ceremony of a tauren brave, and I watch the land for what the Bristleback do to it." },
@@ -57,6 +91,8 @@ P:NPC {
         { text = "I'm not tauren. Will the Rites still count?", next = "outsider", when = { ["not"] = { race = "Tauren" } } },
         { text = "I'm ready for my task.", next = "BUSINESS" },
         { text = "You've seen quilboar ruin land before?", next = "w7_ruin" },
+        { text = "What comes after the Rite of Strength?", next = "x7_next" },
+        { text = "Chief Hawkwind speaks of you with great respect.", next = "x7_hawk" },
         { text = "Earth Mother guide you, Seer.", next = "END" },
       },
     },

@@ -32,6 +32,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q4_brohann = {
+      lines = {
+        { id = "q4_brohann_l", text = "Brohann Caskbelly hired me tae fly him over the Swamp o' Sorrows lookin' for that temple o' his, an' he paid in advance, which was his first mistake. He's in Stormwind now, I hear, wi' a desk an' a map an' a great many opinions about sunken trolls." },
+      },
+      choices = {
+        { text = "Does he blame you for the fall?", next = "q4_brohann2" },
+        { text = "Paying a drunk in advance does sound like a mistake.", next = "q4_brohann2" },
+        { text = "Ha. Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    q4_brohann2 = {
+      lines = {
+        { id = "q4_brohann2_l", text = "Blame me? He thanked me, hic! Said I'd found the temple faster than any surveyor in the League, just by fallin' on it, an' then he asked would I do it again, an' I told him tae find himself another drunk wi' a bird." },
+      },
+      choices = {
+        { text = "He sounds like a good friend, in his way.", next = "BACK", reply = "The best, an' a terrible judge o' pilots, which is why we get on.", fx = { affinity = 1 } },
+        { text = "I'd have told him the same, Rhapsody.", next = "BACK" },
+      },
+    },
+    q4_peak = {
+      lines = {
+        { id = "q4_peak_l", text = "War, mostly. Falstad has the riders over Jintha'Alor every day, for the Vilebranch keep raisin' their altars an' the Witherbark keep shootin' at anythin' wi' feathers, an' I hear it all from the riders who stop by for a cup, more often than Talonaxe would like." },
+      },
+      choices = {
+        { text = "Do the riders ever ask you to come back?", next = "q4_peak2" },
+        { text = "The trolls must hate the sight of those gryphons.", next = "q4_peak2" },
+        { text = "War talk can wait. Something cheerier?", next = "BACK" },
+      },
+    },
+    q4_peak2 = {
+      lines = {
+        { id = "q4_peak2_l", text = "They ask me tae come an' drink, which isnae the same thing, an' the trolls hate us right back, which is how the Hinterlands has always been. But ye've the look o' someone who's seen the Peak, friend, so what did ye make o' it?" },
+      },
+      choices = {
+        { text = "Finest sight in the Hinterlands, Rhapsody.", next = "BACK", reply = "Aye, it is, an' I'll drink tae that, which ye'll notice I was goin' tae do anyway.", fx = { affinity = 1 } },
+        { text = "Too windy, and far too many feathers.", next = "BACK", reply = "Too windy! Ye've the soul of a mole, friend, an' I mean that kindly, mostly.", fx = { affinity = -1 } },
+        { text = "It's home, and it still talks about you.", next = "BACK", when = { origin = "dwarf_wildhammer_kin" }, reply = "Does it now? Then I'll pretend they're sayin' nice things, an' ye'll no' correct me.", fx = { affinity = 2 } },
+        { text = "I've never been, I'm afraid.", next = "BACK", reply = "Then go, before ye're old an' grounded like me, an' look up when the riders come in." },
+      },
+    },
     w2_gryphon = {
       lines = {
         { id = "w2_gryphon_l", text = "She lived, bless her, which is more than I deserved. Swam out o' that swamp an' flew home tae the Peak on her own, an' Agnar says she still won't take another rider. Loyal as a hound, she is, an' twice as smart as me." },
@@ -75,6 +115,8 @@ P:NPC {
         { text = "What's the elf next door selling?", next = "gilveradin" },
         { text = "I ride gryphons too, Rhapsody.", next = "rider", when = { origin = "dwarf_wildhammer_kin" } },
         { text = "What happened to your gryphon?", next = "w2_gryphon" },
+        { text = "How did you and Brohann end up flying together?", next = "q4_brohann" },
+        { text = "What's the word from Aerie Peak these days?", next = "q4_peak" },
         { text = "Take care, Rhapsody.", next = "END" },
       },
     },

@@ -29,6 +29,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_teach = {
+      lines = { { id = "x7_teach_l", text = "Sark teaches the axe and Torm teaches the shield, and each of them thinks the other is teaching it wrong. They are both right, {class}, which is why the young ones need both of them." } },
+      choices = {
+        { text = "And what do you teach, if not the weapon?", next = "x7_teach2" },
+        { text = "Let's speak of something else, Henen.", next = "BACK" },
+      },
+    },
+    x7_teach2 = {
+      lines = { { id = "x7_teach2_l", text = "Nothing, aloud. When a teacher has missed something, I tell them after the young ones have gone, and Sark grumbles, and the next morning he corrects it without saying where he heard it. That is how the Ragetotem have always done it." } },
+      choices = {
+        { text = "A quiet word is worth more than a loud one.", next = "BACK", reply = "Among the Ragetotem it is the only word that gets listened to." },
+        { text = "I'll keep my ears open, then. Something else.", next = "BACK" },
+      },
+    },
+    x7_ring = {
+      lines = { { id = "x7_ring_l", text = "They will, and they should. The weapons in the ring are wood and blunted bone, so the worst they take home is a bruise and a lesson, and I would rather they learn here than in the Barrens." } },
+      choices = {
+        { text = "Has anyone ever been badly hurt?", next = "x7_ring2" },
+        { text = "Wood teaches nothing. Let them train with steel.", next = "x7_ring2" },
+        { text = "Leave them to it. Something else.", next = "BACK" },
+      },
+    },
+    x7_ring2 = {
+      lines = {
+        { id = "x7_ring2_l", text = "One brave broke his arm last spring, and Pand Stonebinder set it up on Spirit Rise and scolded all of us for an hour. Those who ask for steel early are the ones I watch most closely, {class}, because they want the danger more than the skill." },
+        { id = "x7_ring2_sh", when = { class = "SHAMAN" }, text = "One brave broke his arm last spring, and a shaman like you mended it faster than Pand could find his linen. Even so, I would rather the spirits were never needed in my ring." },
+      },
+      choices = {
+        { text = "Steel early makes warriors who fear nothing.", next = "BACK", reply = "Fearing nothing is how my brother died. I want warriors who fear the right things.", fx = { align = { order = -1 } } },
+        { text = "Wood first is the wise way.", next = "BACK", reply = "It is the Ragetotem way, and we are still here to argue about it.", fx = { align = { order = 1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Henen, of the Ragetotem. Sark and Torm do the teaching, and I do the watching, because a teacher stands too close to see what his students have truly learned." },
@@ -45,6 +78,8 @@ P:NPC {
         { text = "I'm a warrior. Would I impress you?", next = "x_wa", when = { class = "WARRIOR" } },
         { text = "Orcs and tauren fight differently.", next = "x_orc", when = { race = "Orc" } },
         { text = "Who is the most promising young one in that ring?", next = "w5_promise" },
+        { text = "What do you make of Sark and Torm as teachers?", next = "x7_teach" },
+        { text = "Those young ones will be black and blue by sundown.", next = "x7_ring" },
         { text = "I'll leave you to your watching.", next = "END" },
       },
     },
@@ -164,6 +199,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_down = {
+      lines = { { id = "x7_down_l", text = "Once each moon, to the Red Rocks, where the tribes lay their honoured dead and my grandmother sleeps among them. It is the one place in Mulgore where I stop watching, because the ancestors are doing it for me." } },
+      choices = {
+        { text = "Are the Red Rocks still safe?", next = "x7_down2" },
+        { text = "Let us talk of something else.", next = "BACK" },
+      },
+    },
+    x7_down2 = {
+      lines = { { id = "x7_down2_l", text = "Safer than they were. The Venture Company's machines came close enough last summer that I could hear them from her grave, and the braves of Bloodhoof drove them back toward the Rolling Plains, but the noise still comes on the wind some nights." } },
+      choices = {
+        { text = "The dead should rest in quiet. I'm sorry.", next = "BACK", reply = "Thank you. She would have said the dead are patient, and the goblins are not, and patience wins.", fx = { affinity = 1 } },
+        { text = "Something else, Kon.", next = "BACK" },
+      },
+    },
+    x7_road = {
+      lines = { { id = "x7_road_l", text = "Very well, {class}, I will ask, since you offer. What did you see on the road up to the bluff, and what did you notice first?" } },
+      choices = {
+        { text = "The herds. Kodo everywhere, grazing in peace.", next = "x7_road2", fx = { trait = { kind = 1 } } },
+        { text = "Quilboar tracks near the stream, heading north.", next = "x7_road3", fx = { trait = { curious = 1 } } },
+        { text = "Nothing much. I was watching my feet.", next = "x7_road2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x7_road2 = {
+      lines = { { id = "x7_road2_l", text = "Then you saw Mulgore as it wishes to be seen, which is a gift of a kind. Look again on your way down, and look at the edges of things; that is where the trouble always waits." } },
+      choices = {
+        { text = "I'll look at the edges next time.", next = "BACK" },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_road3 = {
+      lines = { { id = "x7_road3_l", text = "North? Then they are bolder than I thought, for the Bristleback seldom come so near the bluff. I will tell the Thunderhorn at the Hunter's Hall, and I thank you, {class}; you have a watcher's eyes." } },
+      choices = {
+        { text = "I hope they find them before they find anyone else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Glad to help. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Kon, and they call me Yelloweyes, which was my grandmother's name before it was mine. I come to this edge most days, because a hunter who stops looking soon forgets how." },
@@ -180,6 +251,8 @@ P:NPC {
         { text = "I'm a hunter. What should I watch for?", next = "x_hu", when = { class = "HUNTER" } },
         { text = "I'm a druid. Do you feel the land?", next = "x_dr", when = { class = "DRUID" } },
         { text = "What have you noticed about the city today?", next = "w5_today" },
+        { text = "Do you ever come down from the rise?", next = "x7_down" },
+        { text = "Ask me what I saw on the road up.", next = "x7_road" },
         { text = "Good watching, Kon.", next = "END" },
       },
     },
@@ -726,6 +799,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_walk = {
+      lines = { { id = "x7_walk_l", text = "The Bluffwatchers, who guard the lifts and the rises, and three other hunters of the Sagewind who take turns with me. Each of us walks a different bridge each day, so that no one grows so used to a path that they stop seeing it." } },
+      choices = {
+        { text = "A clever rule. Whose was it?", next = "x7_walk2" },
+        { text = "I'll keep to the bridges, then. Something else.", next = "BACK" },
+      },
+    },
+    x7_walk2 = {
+      lines = { { id = "x7_walk2_l", text = "My father's, and he took it from the herds, which never graze the same grass twice in a week. The Bluffwatchers laughed at it at first, and now they do the same with their posts." } },
+      choices = {
+        { text = "Your father sounds like he noticed everything.", next = "BACK", reply = "He did, and he said the wind did most of the noticing for him." },
+        { text = "Something else, hunter.", next = "BACK" },
+      },
+    },
+    x7_hunt = {
+      lines = { { id = "x7_hunt_l", text = "I do not give it up; I only wait my turn. When my days on the walkways are done, I go down to the Rolling Plains after swoops and plainstriders, and I come back up smelling of grass and very glad of the wind again." } },
+      choices = {
+        { text = "What makes a good hunt for you?", next = "x7_hunt2" },
+        { text = "I hunt the Rolling Plains too.", next = "x7_hunt2", when = { class = "HUNTER" } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_hunt2 = {
+      lines = {
+        { id = "x7_hunt2_l", text = "One that ends quickly and wastes nothing. I take the swoop's feathers to the fletchers and the meat to my mother's fire, and I leave the bones for the coyotes, because they have hunted there longer than I have." },
+        { id = "x7_hunt2_h", when = { class = "HUNTER" }, text = "Then you know the swoops always circle twice before they drop, and that the second circle is when you loose. I take the feathers to the fletchers and the meat to my mother's fire, and the bones I leave for the coyotes." },
+      },
+      choices = {
+        { text = "A hunt should waste nothing.", next = "BACK", reply = "That is the Sagewind way, and the Earth Mother's too, I think.", fx = { align = { light = 1 } } },
+        { text = "A hunter takes what he needs and leaves the rest.", next = "BACK", reply = "Taking only what you need is not the same as using all that you take, but perhaps you have not lived lean winters.", fx = { align = { light = -1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am a hunter of the Sagewind, taking my turn on the walkways. Up here the wind tells you most of what you need, if you have the patience to let it finish." },
@@ -742,6 +848,8 @@ P:NPC {
         { text = "I'm a shaman. The winds talk to me.", next = "x_sh", when = { class = "SHAMAN" } },
         { text = "I'm tauren. Teach me to listen.", next = "x_ta", when = { race = "Tauren" } },
         { text = "Has the wind ever warned you of something nobody else saw?", next = "w5_warned" },
+        { text = "Who else walks these bridges with you?", next = "x7_walk" },
+        { text = "You must miss the hunt, walking up here all day.", next = "x7_hunt" },
         { text = "Fair winds, hunter.", next = "END" },
       },
     },

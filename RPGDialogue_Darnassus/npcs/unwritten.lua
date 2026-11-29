@@ -23,6 +23,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "A fighter who has not yet stood on that field, or who has and keeps coming back for more. Tell me which, because I send those two kinds to very different posts." },
+      },
+      choices = {
+        { text = "I've never been to the gulch.", next = "x5_ask2" },
+        { text = "I've fought there. I'll fight there again.", next = "x5_ask2", when = {minLevel = 20} },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then I know where to put you. The new ones guard the flag room and learn the ground, and the old hands run the flag, because only those who have died in the gulch once know how not to do it twice." },
+      },
+      choices = {
+        { text = "I'll take whatever post you give me.", next = "BACK" },
+        { text = "Fair enough. Tell me something else.", next = "BACK" },
+      },
+    },
+    x5_horde = {
+      lines = {
+        { id = "x5_horde_default", text = "The trees, first, because Orgrimmar needs timber and the Barrens grow none. And the ground the trees stand on, so that the next lumber camp will be closer than the last, until Ashenvale is a field of stumps like the ones around Splintertree." },
+      },
+      choices = {
+        { text = "They need wood to live, same as anyone.", next = "x5_horde2" },
+        { text = "Then they must be driven out entirely.", next = "x5_horde2" },
+      },
+    },
+    x5_horde2 = {
+      lines = {
+        { id = "x5_horde2_default", text = "I've heard both said around our fires at Silverwing, and I can tell you the forest has no opinion on the orcs' needs. We will hold the gulch until they leave it, whatever they need." },
+      },
+      choices = {
+        { text = "No compromise, then. Good.", next = "BACK", reply = "None, while there is a tree left to cut.", fx = { align = { honor = 1 } } },
+        { text = "Someone should talk to them before it's all ash.", next = "BACK", reply = "Some have tried, and the orcs cut the trees down behind them. I'll fight.", fx = { align = { honor = -1 } } },
+        { text = "Enough of the Warsong. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Aethalas of the Silverwing Sentinels. I gather those willing to stand against the Warsong orcs in the gulch, where they fell our trees and call it lumber." },
@@ -43,6 +80,8 @@ P:NPC {
         { text = "I'm kaldorei, and I'll defend Ashenvale.", next = "x_ne", when = { race = "NightElf" } },
         { text = "What use is a hunter in the gulch?", next = "x_hu", when = { class = "HUNTER" } },
         { text = "How do you choose who goes to the gulch?", next = "w_choose" },
+        { text = "You're judging me. What do you see?", next = "x5_ask" },
+        { text = "What do the Warsong want with the gulch?", next = "x5_horde" },
         { text = "Farewell, Aethalas.", next = "END" },
       },
     },
@@ -303,6 +342,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_trollbane = {
+      lines = {
+        { id = "x5_trollbane_default", text = "Stromgarde's a ruin with a few stubborn soldiers in it, and Galen Trollbane sits there like a man waiting for a crown that's never coming. The League was formed because the Arathi couldn't wait on him any longer." },
+      },
+      choices = {
+        { text = "Is the League loyal to Stromgarde, then?", next = "x5_trollbane2" },
+      },
+    },
+    x5_trollbane2 = {
+      lines = {
+        { id = "x5_trollbane2_default", text = "To the land, friend, more than to the throne. We'd follow a Trollbane who led us, and since none has, we follow Field Marshal Oslight's officers at Refuge Pointe, and we try not to say it too loudly." },
+      },
+      choices = {
+        { text = "Land comes before kings.", next = "BACK", reply = "That's how a farmer sees it, and I'm a farmer first.", fx = { align = { order = -1 } } },
+        { text = "A soldier should follow his rightful lord.", next = "BACK", reply = "Then tell Galen to lead, and I'll be the first to cheer.", fx = { align = { order = 1 } } },
+        { text = "Fair enough. Let's talk of other things.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Do I ever! Tell me, have you been through Menethil lately? My sister keeps a boarding house on the docks, and she writes so seldom I sometimes wonder if the Wetlands have swallowed her up." },
+      },
+      choices = {
+        { text = "I passed through. The docks were busy enough.", next = "x5_ask2" },
+        { text = "Not yet. It's a long way from here.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Well, if you go, ask for Wenna Wolfheart, and tell her her brother's alive and sulking among the elves. She'll feed you for that, I promise." },
+      },
+      choices = {
+        { text = "I'll look for her if I sail that way.", next = "BACK", reply = "That's kind of you, friend. Truly.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Keras Wolfheart of the League of Arathor. We're fighting the Forsaken's Defilers for Arathi Basin, the farms, the mines and the mill that once fed all of Stromgarde." },
@@ -322,6 +397,8 @@ P:NPC {
         { text = "I'm from Stormwind. Why should I care?", next = "x_hm", when = { race = "Human" } },
         { text = "Ironforge remembers Stromgarde.", next = "x_ne", when = { race = "Dwarf" } },
         { text = "What did you do before the League?", next = "w_before" },
+        { text = "What do you think of Stromgarde now?", next = "x5_trollbane" },
+        { text = "Ask me something. You must miss news from home.", next = "x5_ask" },
         { text = "Farewell, Keras.", next = "END" },
       },
     },
@@ -437,6 +514,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_owls = {
+      lines = {
+        { id = "x5_owls_default", text = "They do, and they see more than I do at night, which is why I have learned to watch them. When the owls go quiet over a stretch of path, someone is walking it who should not be, and I go to look." },
+      },
+      choices = {
+        { text = "Has it ever led you to real trouble?", next = "x5_owls2" },
+      },
+    },
+    x5_owls2 = {
+      lines = {
+        { id = "x5_owls2_default", text = "Twice. Once it was a pair of young Sentinels sneaking back from a dare, and once it was a man in a dark cloak who said he was lost and was not, and whom the Sentinels walked to the portal. I have never learned what he wanted." },
+      },
+      choices = {
+        { text = "You should have held him for questioning.", next = "BACK", reply = "Perhaps, but the Sentinels made that choice, not I, and I trust them.", fx = { align = { order = 1 } } },
+        { text = "Some people do just get lost.", next = "BACK", reply = "Some do. He did not, but I hope I am wrong.", fx = { align = { order = -1 } } },
+        { text = "Good owls. Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x5_gnome = {
+      lines = {
+        { id = "x5_gnome_default", text = "Every month, and he still carries a lantern, though now it is an empty one with a moonstone in it. He showed it to me proudly, and I told him it was the first sensible thing I had seen a gnome build." },
+      },
+      choices = {
+        { text = "What's he doing in Darnassus anyway?", next = "x5_gnome2" },
+      },
+    },
+    x5_gnome2 = {
+      lines = {
+        { id = "x5_gnome2_default", text = "Studying the bark, he says, for a paper he means to send to Ironforge on the growth of trees that are older than mountains. I think he mostly likes the quiet, though he would never admit it." },
+      },
+      choices = {
+        { text = "Gnomes need quiet too, sometimes.", next = "BACK" },
+        { text = "I'll keep an eye out for him. Something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Huntress Leafrunner. I walk the paths of Darnassus from the Cenarion Enclave to the Temple Gardens and back, and I see who comes and goes." },
@@ -456,6 +568,8 @@ P:NPC {
         { text = "I'm a druid of the Enclave.", next = "x_dr", when = { class = "DRUID" } },
         { text = "I'm new to Darnassus.", next = "x_new", when = { race = "Human" } },
         { text = "What's the most common thing you find on the paths?", next = "w_find" },
+        { text = "The owls watch from the branches too.", next = "x5_owls" },
+        { text = "That gnome with the lantern. Has he been back?", next = "x5_gnome" },
         { text = "Farewell, huntress.", next = "END" },
       },
     },
@@ -852,6 +966,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_glaive = {
+      lines = {
+        { id = "x5_glaive_default", text = "We carried the moonglaive and the long bow, as the Sentinels still do, though our glaives were heavier then and our arrows tipped with moonstone. I trained a hundred young ones to throw so that the blade came back to the hand, and most of them cut their fingers learning it." },
+      },
+      choices = {
+        { text = "The Sentinels still throw them that way.", next = "x5_glaive2" },
+      },
+    },
+    x5_glaive2 = {
+      lines = {
+        { id = "x5_glaive2_default", text = "I know, for I watch them on the Warrior's Terrace from where I stand. They throw cleaner than we did, and that pleases an old warden more than any honour the festival can give." },
+      },
+      choices = {
+        { text = "They learned from you, in a way.", next = "BACK" },
+        { text = "Tell me something else, Elder.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Only this: that you remember us once a year, and then live your lives without looking back too often. The dead do not need you to grieve forever, only to guard what we gave you. Will you do that, {class}?" },
+      },
+      choices = {
+        { text = "I will. Your watch is mine now.", next = "BACK", reply = "Then I can stand a little easier. Thank you, {class}.", fx = { align = { honor = 1 } } },
+        { text = "I'll live my own life, not yours.", next = "BACK", reply = "That is what I asked, though you may not know it yet. Go well.", fx = { align = { honor = -1 } } },
+        { text = "What did you guard, when you lived?", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "The eastern passes of Hyjal, when the Legion came the first time, and a moonwell at the foot of the mountain for a thousand years after. The well is dry now and the passes are quiet, and still I find I am watching them." },
+      },
+      choices = {
+        { text = "Then the passes are still guarded, in a way.", next = "BACK", reply = "In a way, {class}. An old warden takes what comfort he can." },
+        { text = "Let me ask you something else, Elder.", next = "BACK" },
+      },
+    },
     yazshara = {
       lines = {
         { id = "ydarnelderbladeswift1", text = "I saw her once, from far away, on the steps of her palace. She was the most beautiful thing in the world, and I would have died for her. Many of us would have. That is the danger of beauty, {class}." },
@@ -892,6 +1042,8 @@ P:NPC {
         { text = "Do you remember Azshara?", next = "yazshara" },
         { text = "What would you say to the young Sentinels?", next = "yyoung" },
         { text = "What do you see, when you look at Darnassus now?", next = "w_see" },
+        { text = "Tell me of the weapons you fought with.", next = "x5_glaive" },
+        { text = "What would you ask of the living, Elder?", next = "x5_ask" },
         { text = "Rest well, Elder.", next = "END" },
       },
     },
@@ -1127,6 +1279,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_druid = {
+      lines = {
+        { id = "x5_druid_default", text = "Hroom. Fewer than once did. The young druids are busy with the Archdruid's tree, and they come to me only when they have forgotten a name. I give it to them, and they hurry off before I can tell them why it mattered." },
+      },
+      choices = {
+        { text = "What name did they last forget?", next = "x5_druid2" },
+      },
+    },
+    x5_druid2 = {
+      lines = {
+        { id = "x5_druid2_default", text = "Hmmm. Ursoc, the great bear, brother of Ursol, whom the druids of the claw follow. They knew his shape well enough but not his name, and I think that is the wrong way round." },
+      },
+      choices = {
+        { text = "Names matter more than shapes.", next = "BACK", reply = "Hroom. So I believe, little one, though shapes are easier to carry.", fx = { align = { order = 1 } } },
+        { text = "A shape is truer than a name.", next = "BACK", reply = "Hmmm. Perhaps, for a druid. I will ponder it a century or two.", fx = { align = { order = -1 } } },
+        { text = "Another question, Ancient?", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Hroom. Then hear of the first ancient I knew, an old oak called Gnarlbark who stood near the Well when the kaldorei were young. He was struck by the Legion's fire and did not fall, and the children used to climb his scorched side to look at the stars." },
+      },
+      choices = {
+        { text = "What became of Gnarlbark?", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Hmmm. He sleeps now, near Hyjal, rooted and dreaming, and I think he will not wake in your lifetime or mine. But the children who climbed him are grandmothers, and they remember." },
+      },
+      choices = {
+        { text = "Then he isn't gone while they remember.", next = "BACK", reply = "Hroom. Yes, that is the whole of my work, little one." },
+        { text = "I'll remember him too. Another question?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Hroom. I am an Ancient of Lore. I keep the old stories, the ones the kaldorei wrote before they wrote in ink. Ask, and I will remember, slowly." },
@@ -1142,6 +1329,8 @@ P:NPC {
         { text = "I am a druid. What should I learn?", next = "x_dr", when = { class = "DRUID" } },
         { text = "Teach a kaldorei some old story.", next = "x_ne", when = { race = "NightElf" } },
         { text = "Is there a story you've forgotten?", next = "w_forget" },
+        { text = "Do the druids still come to hear your stories?", next = "x5_druid" },
+        { text = "Tell me a story you'd want remembered.", next = "x5_ask" },
         { text = "Thank you, Ancient.", next = "END" },
       },
     },
@@ -1253,6 +1442,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_walk = {
+      lines = {
+        { id = "x5_walk_default", text = "Every one, and every loose plank on them, and the bough on the north bridge that sways when the wind is from the sea. Newcomers lose their way between the Tradesmen's Terrace and the Craftsmen's Terrace more than anywhere else." },
+      },
+      choices = {
+        { text = "Why there, of all places?", next = "x5_walk2" },
+      },
+    },
+    x5_walk2 = {
+      lines = {
+        { id = "x5_walk2_default", text = "Because the walkways curve with the bough, and an outlander walks straight and ends up at the bank three times. I send them to the left past the lake, and I see the same faces again within the hour." },
+      },
+      choices = {
+        { text = "I'll keep left. Thank you, Sentinel.", next = "BACK" },
+        { text = "I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x5_tyrande = {
+      lines = {
+        { id = "x5_tyrande_default", text = "Once, when I took my oath on the Temple steps, and she said my name and looked at me as though she knew me. I suppose, in ten thousand years, she has learned to know all of us." },
+      },
+      choices = {
+        { text = "What did she say to you?", next = "x5_tyrande2" },
+      },
+    },
+    x5_tyrande2 = {
+      lines = {
+        { id = "x5_tyrande2_default", text = "That a Sentinel's watch is a prayer, and that Elune hears every one of them. I think of it on the long nights when nothing happens, and it makes them easier." },
+      },
+      choices = {
+        { text = "Elune hears the faithful. I believe it.", next = "BACK", reply = "Then you know what I mean, and I need say no more.", fx = { align = { light = 1 } } },
+        { text = "A watch is a watch. Prayers don't hold a gate.", next = "BACK", reply = "They don't, but they hold the one who holds it.", fx = { align = { light = -1 } } },
+        { text = "Thank you. I'll ask something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am of the Sentinels, sworn to Priestess Tyrande Whisperwind. We keep the peace in Darnassus, and we keep it quietly." },
@@ -1268,6 +1492,8 @@ P:NPC {
         { text = "I'm kaldorei. Should I join?", next = "x_ne", when = { race = "NightElf" } },
         { text = "I'm a stranger here. What should I avoid?", next = "x_out", when = { faction = "Alliance" } },
         { text = "What's the hardest part of guarding a peaceful city?", next = "w_peace" },
+        { text = "You must know every walkway in this city.", next = "x5_walk" },
+        { text = "Have you ever spoken with Tyrande herself?", next = "x5_tyrande" },
         { text = "Farewell, Sentinel.", next = "END" },
       },
     },
@@ -1379,6 +1605,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_omen = {
+      lines = {
+        { id = "x5_omen_default", text = "He rises every year at the festival's height, and the druids and their friends beat him back down into Lake Elune'ara. The fireworks are partly to call him, so that he rises when we are ready for him and not some winter night when we are not." },
+      },
+      choices = {
+        { text = "Why not destroy him for good?", next = "x5_omen2" },
+      },
+    },
+    x5_omen2 = {
+      lines = {
+        { id = "x5_omen2_default", text = "Because he cannot be destroyed while the moon's light holds him, and the light holds him only while he is in the lake. So each year we beat him, and each year he sleeps again, and nobody pretends it is a perfect answer." },
+      },
+      choices = {
+        { text = "Some battles must be fought every year.", next = "BACK", reply = "So Remulos says, and he has fought this one longer than any of us." },
+        { text = "Long fight. Tell me more about the festival.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Every year since I was a girl, and every year I cry at the lighting of the elders' fires, which my teachers find very funny. Have you any elders of your own you would honour, if you went?" },
+      },
+      choices = {
+        { text = "My grandmother. She raised me.", next = "x5_ask2" },
+        { text = "None worth remembering, honestly.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then go and honour the ones the festival keeps, and think of yours while you do, whatever kind they were. The festival is not only for the good ones; it is for remembering that we come from somewhere." },
+      },
+      choices = {
+        { text = "I'll think on that. Something else?", next = "BACK" },
+        { text = "You make it sound almost worth the trip.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am an emissary of the Cenarion Circle. Each year, at the Lunar Festival, we call all peoples to Moonglade to honour their elders and remember the defeat of Omen." },
@@ -1395,6 +1656,8 @@ P:NPC {
         { text = "I'm a druid. Should I go?", next = "x_dr", when = { class = "DRUID" } },
         { text = "Do tauren come to the festival?", next = "x_ta", when = { faction = "Alliance" } },
         { text = "Who gave you that moonlight lantern?", next = "w_lantern" },
+        { text = "Has Omen ever stirred again?", next = "x5_omen" },
+        { text = "Have you ever been to the festival yourself?", next = "x5_ask" },
         { text = "I'll go to Moonglade.", next = "END" },
       },
     },
@@ -1505,6 +1768,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_where = {
+      lines = {
+        { id = "x5_where_default", text = "Back to Moonglade, mostly, to pack up, and then I winter in Auberdine where the rents are kind. I spend most of the year mending lanterns and arguing with the dwarf about his prices." },
+      },
+      choices = {
+        { text = "Why sell here in Darnassus at all?", next = "x5_where2" },
+      },
+    },
+    x5_where2 = {
+      lines = {
+        { id = "x5_where2_default", text = "Because the festival begins here for half the Alliance, and a pilgrim who has bought a lantern is a pilgrim who will make the journey. I like to think I send a few people to Moonglade who would never have gone." },
+      },
+      choices = {
+        { text = "That's a good reason to sell anything.", next = "BACK" },
+        { text = "Smart selling. What else have you got?", next = "BACK" },
+      },
+    },
+    x5_coin = {
+      lines = {
+        { id = "x5_coin_default", text = "The elders give them, one to each honoured visitor, and the elders get them from the moon, if you ask a druid, or from a very old purse, if you ask me. I've never seen an elder run short, so I don't ask." },
+      },
+      choices = {
+        { text = "Do you ever get offered coins you can't take?", next = "x5_coin2" },
+      },
+    },
+    x5_coin2 = {
+      lines = {
+        { id = "x5_coin2_default", text = "Once, a child tried to pay me with a copper painted silver, and I took it and gave her a lantern anyway. The festival is about generosity, and I'm told it's about ancestors too, but mostly I just like the children." },
+      },
+      choices = {
+        { text = "That was kind of you.", next = "BACK", reply = "Don't tell the dwarf. He'd charge me for it.", fx = { align = { light = 1 } } },
+        { text = "You'll go broke that way.", next = "BACK", reply = "Probably, friend, but not this year.", fx = { align = { light = -1 } } },
+        { text = "Let me see what else there is.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I sell for the festival: rockets, clusters of fireworks, lanterns and festive clothing. You pay in coins of ancestry for the good things, and coin of the realm for the rest." },
@@ -1521,6 +1819,8 @@ P:NPC {
         { text = "Got anything a gnome would love?", next = "x_gn", when = { race = "Gnome" } },
         { text = "Fireworks? I'm an engineer.", next = "x_en", when = { profession = "Engineering" } },
         { text = "What do the Darnassians buy from you?", next = "w_buy" },
+        { text = "Where do you go when the festival ends?", next = "x5_where" },
+        { text = "Coins of ancestry. Where do they actually come from?", next = "x5_coin" },
         { text = "Goodbye.", next = "END" },
       },
     },

@@ -275,6 +275,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_hand = {
+      lines = {
+        { id = "x6_hand_l0", text = "*The heat bites at your palm, and then the elemental's fire curls around your fingers without burning them, tasting you the way a hound tastes a stranger's scent.*" },
+      },
+      choices = {
+        { text = "Hold still and let it learn you.", next = "x6_hand2", fx = { trait = { brave = 1 } } },
+        { text = "Pull your hand back from the fire.", next = "BACK", reply = "*The flames hiss after your retreating hand and then settle, sullen, as though they had expected nothing better.*", fx = { trait = { cautious = 1 } } },
+      },
+    },
+    x6_hand2 = {
+      lines = {
+        { id = "x6_hand2_l0", text = "*Slowly the fire brightens from sullen red to gold, and the chains at its wrists glow and tick as they heat. It holds the warmth there for a long moment, like a held breath, and then lets you go.*" },
+        { id = "x6_hand2_l1", when = { class = "SHAMAN" }, text = "*The fire flows up your arm to the elbow, and through it you feel a vast and furious loneliness, a flame cut off from every other flame. Then it lets you go, and your hand tingles as if it has touched a living thing.*" },
+      },
+      choices = {
+        { text = "It trusts you a little more now. Step back.", next = "BACK" },
+      },
+    },
+    x6_shelter = {
+      lines = {
+        { id = "x6_shelter_l0", text = "*At the word Menethil the fire dims, and its flames lean away toward the north and the hills, away from the sea and the harbour and every drop of water you have brought into its presence.*" },
+      },
+      choices = {
+        { text = "It fears the sea, not the dwarves.", next = "x6_shelter2" },
+        { text = "Then tell it you'll take it to the hills.", next = "x6_shelter2" },
+      },
+    },
+    x6_shelter2 = {
+      lines = {
+        { id = "x6_shelter2_l0", text = "*The elemental flares toward the hills to the north-east, where the smoke of the Dark Iron forges rises, and then away from them, back and forth, as if it is showing you the only two places it knows: its prison, and its other prison.*" },
+      },
+      choices = {
+        { text = "It knows no home here at all.", next = "BACK" },
+        { text = "Free first. Shelter can wait.", next = "BACK" },
+      },
+    },
     w8_rune = {
       lines = { { id = "w8_rune_a", text = "*The chains are etched with Dark Iron runes, and where your eyes follow them the elemental's fire shrinks away, as though the marks themselves are cold against it.*" } },
       choices = {
@@ -308,6 +344,8 @@ P:NPC {
         { text = "Were you a forge fire before this?", next = "yforge" },
         { text = "Do you remember the Firelands?", next = "yhome" },
         { text = "Look at the runes carved into its chains.", next = "w8_rune" },
+        { text = "Hold your hand out toward its flames.", next = "x6_hand" },
+        { text = "Tell it Menethil's dwarves will shelter it.", next = "x6_shelter" },
         { text = "Stay close and follow me. We're leaving.", next = "END", reply = "*The elemental drifts after you, scorching the grass with every step it takes toward the marsh.*" },
       },
     },

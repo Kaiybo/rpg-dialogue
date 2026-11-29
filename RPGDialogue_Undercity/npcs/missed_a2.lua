@@ -166,6 +166,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_vantal = {
+      lines = {
+        { id = "x3_vantal_1", text = "Did I? Then you were listening, which I'll remember. Graham Van Talen teaches engineering by the far wall, and every so often a small part of the Rogues' Quarter goes up in smoke, and every rogue in it reaches for a dagger before remembering it's only a lesson." },
+      },
+      choices = {
+        { text = "Does anyone ever get hurt?", next = "x3_vantal2" },
+        { text = "Rogues and engineers. A lively quarter. Something else.", next = "BACK" },
+      },
+    },
+    x3_vantal2 = {
+      lines = {
+        { id = "x3_vantal2_1", text = "Hurt? Ask the eyebrows of half the quarter, which haven't grown back since spring. Nobody's died of it yet, which down here counts as a remarkable safety record, and the Deathstalkers like the noise, since it covers a great deal of quieter business." },
+      },
+      choices = {
+        { text = "Clever, using the noise. Something else, Cedric.", next = "BACK" },
+        { text = "So the explosions are on purpose?", next = "BACK", reply = "Did I say that? I don't believe I did. Why would you think I did?" },
+      },
+    },
+    x3_why = {
+      lines = {
+        { id = "x3_why_1", text = "Haven't I? I was waiting to see whether you'd tell me, since most do, eventually. Well, then: what brings you to the Rogues' Quarter, of all the corners of this city?" },
+      },
+      choices = {
+        { text = "I'm a rogue. Where else would I be?", next = "BACK", when = { class = "ROGUE" }, reply = "Somewhere you'd be noticed less, if you were a good one. Still, it's a fine place to be seen not being noticed." },
+        { text = "I got lost on the way to the bank.", next = "BACK", reply = "Did you? The bank's the other way, and you'd know that, since you walked past it. I like a liar with a sense of humour.", fx = { trait = { witty = 1 } } },
+        { text = "That's my business, not yours.", next = "BACK", reply = "Good answer. The quarter respects a closed mouth, and so do I, though I'll go on wondering.", fx = { trait = { discreet = 1 } } },
+        { text = "Would you believe me if I told you?", next = "x3_why2" },
+      },
+    },
+    x3_why2 = {
+      lines = {
+        { id = "x3_why2_1", text = "Probably not, friend, since a stranger who wanders in here for no reason is either a fool or a very good liar. Fools I can help and liars I can sell, so either way your being here is worth something to someone, which ought to comfort you." },
+      },
+      choices = {
+        { text = "Oddly, it doesn't. Something else.", next = "BACK" },
+        { text = "Mind how you go, Cedric.", next = "END" },
+      },
+    },
     w3_price = {
       lines = {
         { id = "w3_price_1", text = "Depends on the secret, friend, and on who you are. For a stranger, a silver, and I'll give you one that's worth about that much, which is that you're not the only one in this quarter who watches feet." },
@@ -225,6 +263,8 @@ P:NPC {
         { text = "What's the worst thing you've seen here?", next = "yworst" },
         { text = "Do you work for the Dark Lady's spies?", next = "yspies" },
         { text = "What would a secret of yours cost me?", next = "w3_price" },
+        { text = "You mentioned the Van Talens blowing things up.", next = "x3_vantal" },
+        { text = "You haven't asked why I'm here, Cedric.", next = "x3_why" },
         { text = "Mind how you go, Cedric.", next = "END" },
       },
     },
@@ -283,6 +323,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_learn = {
+      lines = {
+        { id = "x3_learn_1", text = "Where the feet go, never where the blade goes, because a blade only goes where the feet have already decided. Watch Tyler's left heel when the ghoul comes through the gate and you'll see the whole fight before it happens, and then you'll understand why Andrew loses money every week." },
+      },
+      choices = {
+        { text = "And Edward's feet?", next = "x3_learn2" },
+        { text = "Watch the heel. I'll remember that. Something else.", next = "BACK" },
+      },
+    },
+    x3_learn2 = {
+      lines = {
+        { id = "x3_learn2_1", text = "Planted like a fencepost, which is a fine thing when what's coming at you is slow and stupid, and a very bad thing when it isn't. I'll grant him this, though: nothing has ever knocked him over, and that includes the abomination, which knocked over the wall behind him." },
+      },
+      choices = {
+        { text = "A fencepost with a sword. Something else, Chloe.", next = "BACK" },
+        { text = "Angela would be proud of that eye.", next = "BACK", reply = "Angela would tell me to stop talking and pick up a sword. But thank you, all the same." },
+      },
+    },
+    x3_you = {
+      lines = {
+        { id = "x3_you_1", text = "Since you walked up, yes, and you'll not like all of it. You stand with your weight on your heels, which tells me you're used to stepping back before you step in, so which are you, a fighter who waits or one who rushes?" },
+      },
+      choices = {
+        { text = "I wait, then strike once.", next = "BACK", reply = "I thought so. Patient, like Edward, only lighter on your feet, and don't let anyone talk you out of it.", fx = { trait = { cautious = 1 } } },
+        { text = "I rush. Waiting gets you killed.", next = "BACK", reply = "Then fix your heels, because right now your body's arguing with your nerve, and your body is winning.", fx = { trait = { brave = 1 } } },
+        { text = "I'd rather you didn't read me like that.", next = "x3_you2" },
+      },
+    },
+    x3_you2 = {
+      lines = {
+        { id = "x3_you2_1", text = "Then don't stand at the rail of a fighting pit beside a woman who's done nothing but read fighters since she was a girl. Everyone here reads everyone, {class}; I'm only rude enough to say it aloud." },
+      },
+      choices = {
+        { text = "Fair enough. Read away. Something else.", next = "BACK" },
+        { text = "Enjoy the bout, Chloe.", next = "END" },
+      },
+    },
     w3_bets = {
       lines = {
         { id = "w3_bets_1", text = "Of course they do, and Andrew and Marla bet against each other every round and lose to each other in turns. I never wager a copper, because I know who'll win, and knowing takes all the fun out of losing money." },
@@ -345,6 +422,8 @@ P:NPC {
         { text = "Does Angela take you seriously?", next = "yangela" },
         { text = "Would you fight if Malach let you?", next = "ymalach" },
         { text = "Do people bet on these bouts?", next = "w3_bets" },
+        { text = "What should I learn from watching the pit?", next = "x3_learn" },
+        { text = "You've a sharp eye. Ever turned it on me?", next = "x3_you" },
         { text = "Enjoy the bout.", next = "END" },
       },
     },
@@ -403,6 +482,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_garden = {
+      lines = {
+        { id = "x3_garden_1", text = "Roses along the east wall, a fountain from King Terenas's grandfather's day that nobody liked, and a hedge maze in which I once lost a fiancée for an entire afternoon. She married someone with a better sense of direction in the end, and the maze is ash now, and I find I miss neither of them as much as the fountain." },
+      },
+      choices = {
+        { text = "Have you been back up to see the ruins?", next = "x3_garden2" },
+        { text = "You miss an ugly fountain. Very Forsaken. Something else.", next = "BACK" },
+      },
+    },
+    x3_garden2 = {
+      lines = {
+        { id = "x3_garden2_1", text = "Once, with Selina, who said it was vulgar to visit one's own past, and Reginald, who agreed with her and then wept quite openly by the gate. The fountain is still there, cracked through and full of rainwater, and I sat on its rim for an hour pretending to feed ducks that weren't there." },
+      },
+      choices = {
+        { text = "That's a strange kind of comfort. Something else.", next = "BACK" },
+        { text = "You should take Reginald again.", next = "BACK", reply = "Perhaps I should. He'd agree, of course, since I'd be the last to speak.", fx = { trait = { kind = 1 } } },
+      },
+    },
+    x3_leisure = {
+      lines = {
+        { id = "x3_leisure_1", text = "It is one, and harder than it looks, since one must be entertaining without ever appearing to try. And you, {class}, when you are not off killing things for the Horde, what do you do with an idle hour?" },
+      },
+      choices = {
+        { text = "Read, when I find something worth it.", next = "BACK", reply = "Then come and walk with us one day, and I'll lend you the only three books I own. Two of them are dreadful.", fx = { trait = { curious = 1 } } },
+        { text = "I don't have idle hours.", next = "BACK", reply = "How dreadful for you. I shall take one in your honour this afternoon and think of you working.", fx = { trait = { stern = 1 } } },
+        { text = "What would you suggest I try?", next = "x3_leisure2" },
+      },
+    },
+    x3_leisure2 = {
+      lines = {
+        { id = "x3_leisure2_1", text = "Find a bench in the Trade Quarter near the auction house, sit, and watch Bauhaus count other people's money, because it's better than any play. Selina says I have the attention of a moth, but even she admits the auctioneers are good theatre." },
+      },
+      choices = {
+        { text = "I'll try the auction house bench. Something else.", next = "BACK" },
+        { text = "Enjoy your walk, Davitt.", next = "END" },
+      },
+    },
     w3_gossip = {
       lines = {
         { id = "w3_gossip_1", text = "Royal Overseer Bauhaus fined a goblin from the zeppelin tower for spitting in the canal, and the goblin paid in copper pieces, one at a time, while singing. It took an hour and a half, and I've not enjoyed anything so much since I died." },
@@ -463,6 +579,8 @@ P:NPC {
         { text = "Does anything in the city worry you?", next = "yworry" },
         { text = "What do you think of the Royal Quarter?", next = "yroyal" },
         { text = "What's the talk on your round today?", next = "w3_gossip" },
+        { text = "What were the palace gardens like, before?", next = "x3_garden" },
+        { text = "You make idleness sound like a profession.", next = "x3_leisure" },
         { text = "Enjoy your walk.", next = "END" },
       },
     },
@@ -521,6 +639,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_deep = {
+      lines = {
+        { id = "x3_deep_1", text = "Plenty, if you know where the drafts come from, because a breath of cold air on your cheek always means a passage someone's bricked over. There's one behind the War Quarter's east wall that whistles in a north wind, and I'd wager it runs clear under the old palace to the river, though nobody's let me take a hammer to it." },
+      },
+      choices = {
+        { text = "Have you asked anyone about it?", next = "x3_deep2" },
+        { text = "Bricked-over passages. I'll leave those be. Something else.", next = "BACK" },
+      },
+    },
+    x3_deep2 = {
+      lines = {
+        { id = "x3_deep2_1", text = "I mentioned it to a Deathguard once, and he mentioned it to somebody else, and the next week there were two more bricks in the wall and a guard standing beside it. I've taken that as an answer, since a miner who digs where he's told not to doesn't stay a miner for long." },
+      },
+      choices = {
+        { text = "Wise of you. Something else, Edrick.", next = "BACK" },
+        { text = "Now I'm curious what's behind it.", next = "BACK", reply = "So am I, friend, so am I. Curiosity's a fine thing in the dark, until it isn't.", fx = { trait = { curious = 1 } } },
+      },
+    },
+    x3_light = {
+      lines = {
+        { id = "x3_light_1", text = "Never did, to tell the truth, since a miner spends his life below and only comes up to sleep and argue. Mattie misses it terribly, and she drags me up the lifts once a week to stand in the courtyard and complain about the clouds, so tell me, which are you, the sky or the stone?" },
+      },
+      choices = {
+        { text = "The stone. It doesn't change on you.", next = "BACK", reply = "Spoken like a Killian. Brom would hand you a pick on the spot.", fx = { trait = { reserved = 1 } } },
+        { text = "The sky, and the open plains beneath it.", next = "BACK", when = { race = "Tauren" }, reply = "Plains! I've never seen a horizon that wasn't a cave wall or a hedge. You'll have to describe one to Mattie sometime." },
+        { text = "The sky. I need air above me.", next = "BACK", reply = "Then you and Mattie would get on, and you can take her up the lifts next week instead of me." },
+        { text = "Does Mattie mind that you don't share it?", next = "x3_light2" },
+      },
+    },
+    x3_light2 = {
+      lines = {
+        { id = "x3_light2_1", text = "She minds that I don't pretend to, which is a different thing. I go up with her anyway, every week, and stand there with my hands in my pockets while she names the clouds, and she knows I'm there for her and not the sky, which I think is better." },
+      },
+      choices = {
+        { text = "It sounds like a good friendship. Something else.", next = "BACK" },
+        { text = "I'll let you walk, Edrick.", next = "END" },
+      },
+    },
     w3_lifts = {
       lines = {
         { id = "w3_lifts_1", text = "That whoever rigged them knew his pulleys and didn't trust his ropes, which is the right way round. I ride them every day and listen to the winch, and the day it changes its tune, I'll be taking the stairs with the living." },
@@ -581,6 +737,8 @@ P:NPC {
         { text = "What's Mattie Alred like?", next = "ymattie" },
         { text = "I'm a miner. Any advice?", next = "ymining", when = { profession = "Mining" } },
         { text = "What does an old miner make of the lifts?", next = "w3_lifts" },
+        { text = "Are there places down here nobody goes?", next = "x3_deep" },
+        { text = "Do you ever miss the daylight above?", next = "x3_light" },
         { text = "I'll let you walk.", next = "END" },
       },
     },
@@ -639,6 +797,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_malach = {
+      lines = {
+        { id = "x3_malach_1", text = "Fair, in his way, which is more than I expected of a priest who keeps abominations. He tells us what's coming before it comes, he heals us after with the Forgotten Shadow's blessing, and he's never once sent something through the gate we couldn't beat, though the crowd swears otherwise." },
+      },
+      choices = {
+        { text = "Why would a priest run a fighting pit?", next = "x3_malach2" },
+        { text = "Fair is rare down here. Something else, Edward.", next = "BACK" },
+      },
+    },
+    x3_malach2 = {
+      lines = {
+        { id = "x3_malach2_1", text = "He says the Forsaken must learn to fight the things they fear most, and the pit is cheaper than a battlefield for learning it. I think he also likes the crowd's coin, but I keep that to myself, since he's the one with the healing hands." },
+      },
+      choices = {
+        { text = "A sensible silence. Something else.", next = "BACK" },
+        { text = "You trust him, then?", next = "BACK", reply = "I trust him to heal me. Beyond that I trust the gate, and Tyler, and very little else." },
+      },
+    },
+    x3_after = {
+      lines = {
+        { id = "x3_after_1", text = "The Deathguard, I expect, and a posting at the Bulwark or out in Silverpine, wherever the Dark Lady needs men who don't freeze. Tyler wants to stay on the sand forever, because he likes the cheering, and I've not yet told him that I'll go when I'm sent, with him or without." },
+      },
+      choices = {
+        { text = "Will you tell him?", next = "x3_after2" },
+        { text = "The sand's no place to stay forever. Something else.", next = "BACK" },
+      },
+    },
+    x3_after2 = {
+      lines = {
+        { id = "x3_after2_1", text = "When the order comes, and not before, because he'll argue, and I'd rather have the argument once than every night until then. He ran from a post once, years ago, and I think he's afraid I'll make him choose between running again and staying with me." },
+      },
+      choices = {
+        { text = "He'll choose you, I'd guess. Something else.", next = "BACK" },
+        { text = "Watch the gate, Edward.", next = "END" },
+      },
+    },
     w3_lost = {
       lines = {
         { id = "w3_lost_1", text = "Once. A zombie went down and I turned to the next, and it wasn't as down as I thought, and it put its teeth through my calf to the bone. Tyler finished it, and Malach stitched me, and I walk a little stiff on that side now." },
@@ -700,6 +894,8 @@ P:NPC {
         { text = "Who were you before?", next = "ylife" },
         { text = "What do you fear most down there?", next = "yfear" },
         { text = "Have you ever lost a bout on the sand?", next = "w3_lost" },
+        { text = "What's Brother Malach like to fight for?", next = "x3_malach" },
+        { text = "What happens when Malach has finished training you?", next = "x3_after" },
         { text = "Watch the gate, Edward.", next = "END" },
       },
     },

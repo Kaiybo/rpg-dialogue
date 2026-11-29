@@ -173,6 +173,54 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_dread = {
+      lines = {
+        { id = "x8_dread_1", text = "They have the run of everything we don't stand on, which is most of it. Dreadmaul Hold sits up in the northwest, and they've taken the old garrison armory on the road as well, so every supply column from the Swamp of Sorrows has to pass under their noses." },
+        { id = "x8_dread_2", when = { minLevel = 50 }, text = "They have the run of everything we don't stand on, though a {class} of your seasoning could change that. Dreadmaul Hold sits in the northwest and they've taken the old garrison armory on the road, so every supply column has to pass under their noses." },
+      },
+      choices = {
+        { text = "Why not take the armory back?", next = "x8_dread2" },
+        { text = "Ogres in an armory. That's an expensive mistake.", next = "x8_dread2" },
+        { text = "Leave the ogres. I'd ask about something else.", next = "BACK" },
+      },
+    },
+    x8_dread2 = {
+      lines = {
+        { id = "x8_dread2_1", text = "With what, the men I have? I can hold walls or I can storm a fort, and Stormwind gave me enough for one of those. So we escort the wagons in strength and count it a good week when every driver comes home with both arms." },
+      },
+      choices = {
+        { text = "Then hire adventurers to thin them out.", next = "x8_dread3" },
+        { text = "A good week is still a war you aren't winning.", next = "x8_dread3" },
+      },
+    },
+    x8_dread3 = {
+      lines = {
+        { id = "x8_dread3_1", text = "I'd hire you myself if the paymaster let me, and plenty of your sort come through anyway for the bounties. Every ogre one of you puts down is one fewer my soldiers have to face, and I'm not too proud to say I'm grateful for it." },
+      },
+      choices = {
+        { text = "Glad to be useful, officer. Let's talk of something else.", next = "BACK" },
+      },
+    },
+    x8_size = {
+      big = true,
+      lines = {
+        { id = "x8_size_1", text = "Habit. Every stranger who comes through that gate is either a help or a problem, and I like to know which before they reach the barracks. So tell me plainly, {class}, what brings you to the edge of the world?" },
+      },
+      choices = {
+        { text = "I'm here to fight whatever comes out of that Portal.", next = "BACK", reply = "Then you're the kind I want on my walls, and I'll make sure the sergeants know your face.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Profit, mostly. There's coin in these wastes for the bold.", next = "BACK", reply = "Honest, at least. Spend it in the Keep and keep your blade out of my soldiers' backs, and we'll get along.", fx = { align = { honor = -1 } } },
+        { text = "Why do you need to know?", next = "x8_size2" },
+      },
+    },
+    x8_size2 = {
+      lines = {
+        { id = "x8_size2_1", text = "Because the last stranger who wouldn't say turned out to be selling our watch rotations to the Dreadmaul for a sack of trinkets. The mages found him out, and I hanged him, and I'd rather not do that twice in one year." },
+      },
+      choices = {
+        { text = "Fair enough. I'd have asked the same. Back to the rest.", next = "BACK" },
+      },
+    },
+
     yworst = {
       lines = {
         { id = "ybblanethergardeofficer1", text = "A patrol of six that went south toward the Tainted Scar and came back as one, raving about demons and fire. The mages took him away, and I never saw him again. I put his name in my report, and nothing else." },
@@ -216,6 +264,8 @@ P:NPC {
         { text = "Where are you from?", next = "yfrom" },
         { text = "What's the worst thing you've seen here?", next = "yworst" },
         { text = "What do you do with a soldier who breaks?", next = "w9_break" },
+        { text = "The Dreadmaul seem to have the run of these hills.", next = "x8_dread" },
+        { text = "You've been sizing me up since I walked in.", next = "x8_size" },
         { text = "I'll be on my way.", next = "END" },
       },
     },
@@ -605,6 +655,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_ore = {
+      lines = {
+        { id = "x8_ore_1", text = "To the smithy in the Keep, friend, every ingot of it, and from there into spearheads, rivets for the gate and shoes for the horses. Nethergarde can't wait on wagons from Stormwind for every nail, so whatever we dig is what the Keep fights with." },
+        { id = "x8_ore_2", when = { profession = "Blacksmithing" }, text = "To the smithy in the Keep, and you'd like the forge, being a smith yourself, though the coal's poor stuff and it burns sulphur-yellow. Whatever we dig turns into spearheads and gate rivets, because Nethergarde can't wait on wagons for every nail." },
+      },
+      choices = {
+        { text = "So the Keep's walls rest on your back.", next = "x8_ore2" },
+        { text = "Is the ore any good out here?", next = "x8_ore2" },
+        { text = "Good honest work. I'll let you get back to it.", next = "BACK" },
+      },
+    },
+    x8_ore2 = {
+      lines = {
+        { id = "x8_ore2_1", text = "Ha, don't let the officer hear you say that, he thinks they rest on his. The iron's good enough, though it comes up rust-red and stinks of the burnt land, and the smiths swear at it the whole time they're working it." },
+      },
+      choices = {
+        { text = "Swearing smiths make the strongest steel, I'm told.", next = "BACK" },
+      },
+    },
+    x8_waste = {
+      lines = {
+        { id = "x8_waste_1", text = "Hard on anyone, friend. Back home a field is green and a dog is a dog, and out here the boars have ash for bristles and the hyenas laugh at you from the ridges at night. Nothing grows that you'd want to eat, either." },
+      },
+      choices = {
+        { text = "What creatures should I watch for?", next = "x8_waste2" },
+        { text = "Ash-bristled boars sound like good bacon to me.", next = "x8_waste2" },
+      },
+    },
+    x8_waste2 = {
+      lines = {
+        { id = "x8_waste2_1", text = "The scorpids, mostly, the big red ones that come right up to the quarry, and the Snickerfang hyenas, which hunt in packs and never seem to sleep. The bloodmages in the Keep pay for bits of them, so you'll see adventurers dragging jowls and stingers back through the gate." },
+      },
+      choices = {
+        { text = "Then I'll keep an eye on the ridges. Something else, now.", next = "BACK" },
+      },
+    },
+
     yogres = {
       lines = {
         { id = "ybblanethergardeminer1", text = "Twice this season. The Dreadmaul come down from the hills for the ore carts, and the guards drive them off. Last time an ogre picked up a cart with a miner still in it. We got him back, mostly." },
@@ -648,6 +735,8 @@ P:NPC {
         { text = "Tell me about your wife and son.", next = "yfamily" },
         { text = "Do the ogres bother the mine?", next = "yogres" },
         { text = "What's the hardest part of the work?", next = "w9_hard" },
+        { text = "Where does all the ore you dig end up?", next = "x8_ore" },
+        { text = "These wastes must be hard on a man from Elwynn.", next = "x8_waste" },
         { text = "Back to work with you.", next = "END" },
       },
     },

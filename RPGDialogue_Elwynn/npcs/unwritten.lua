@@ -171,6 +171,8 @@ P:NPC {
         { text = "What troubles you most these days?", next = "ytrouble" },
         { text = "I'm a healer, if you ever need one.", next = "yhealer", when = { class = { "PRIEST", "PALADIN", "DRUID", "SHAMAN" } } },
         { text = "How many eggs do the hens give you?", next = "e3_hens" },
+        { text = "Did Rob haul stone for the masons?", next = "q7_rob" },
+        { text = "Do you take a side in the Stonefield feud?", next = "q7_feud" },
         { text = "I'll leave you to it.", next = "END" },
       },
     },
@@ -247,6 +249,42 @@ P:NPC {
         { text = "Rob has a point.", next = "BACK" },
       },
     },
+    q7_rob = {
+      lines = {
+        { id = "q7_rob_l0", text = "He did, the summer the Cathedral went up, and he came home with good pay and a cough. Some of the men he hauled for are wearing red masks now, and he won't say their names in the house." },
+      },
+      choices = {
+        { text = "Was Rob cheated too?", next = "q7_rob2" },
+        { text = "Hard to know someone, then see him in a mask.", next = "BACK" },
+      },
+    },
+    q7_rob2 = {
+      lines = {
+        { id = "q7_rob2_l0", text = "Out of his last month's wages, same as the masons, and he never got them. He shrugged and came home to the farm, and I think he's ashamed that he shrugged when other men didn't, though he'd never say it." },
+      },
+      choices = {
+        { text = "He chose his family over a grudge.", next = "BACK" },
+        { text = "Let's hope the shrug was the wiser road. I've another question.", next = "BACK" },
+      },
+    },
+    q7_feud = {
+      lines = {
+        { id = "q7_feud_l0", text = "Not a chance, love. I sell eggs to both farms, so Ma Stonefield asks me what Maybell Maclure wore to market, Maybell asks me what Ma Stonefield said, and I tell them both it was the weather." },
+      },
+      choices = {
+        { text = "Does Maybell have a secret, then?", next = "q7_feud2", fx = { learn = { "maybell_tommy" } } },
+        { text = "Neutral ground's the safest ground.", next = "BACK" },
+      },
+    },
+    q7_feud2 = {
+      lines = {
+        { id = "q7_feud2_l0", text = "She and Tommy Joe stopped at my gate last week, hand in hand, and asked me not to tell, and I won't. I gave them a jar of preserves for the road, because somebody ought to wish them well." },
+      },
+      choices = {
+        { text = "That was kind of you, Kim.", next = "BACK" },
+        { text = "Your gate's a good place to keep secrets. Something else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     stonefield = { { id = "yt_stone", text = "Ma Stonefield outsells me every market day, but she gave me my first jar of preserves, so I can't hold it against her." } },
@@ -294,6 +332,8 @@ P:NPC {
         { text = "What scares you, Ashley?", next = "yscare" },
         { text = "Want to see the Light, little knight?", next = "ylight", when = { class = "PALADIN" } },
         { text = "Show me how you guard with that wooden sword.", next = "e3_sword" },
+        { text = "What's the most important thing to guard here?", next = "q7_house" },
+        { text = "You're a fine guard, Ashley.", next = "q7_real" },
         { text = "Keep up the guard, Ashley.", next = "END" },
       },
     },
@@ -370,6 +410,43 @@ P:NPC {
         { text = "Running away is wise sometimes.", next = "BACK" },
       },
     },
+    q7_house = {
+      lines = {
+        { id = "q7_house_l0", text = "The bag by the door, because Mother checks it every night when she thinks we're asleep, so it must be treasure. I've looked inside, and it's only bread and a blanket and a paper, but I guard it anyway." },
+      },
+      choices = {
+        { text = "What do you think the paper is?", next = "q7_house2" },
+        { text = "Then guard it well, Sir Ashley.", next = "BACK" },
+      },
+    },
+    q7_house2 = {
+      lines = {
+        { id = "q7_house2_l0", text = "Bradford thinks it's a treasure map, but I think it's to do with the red-mask men, because Mother looks at the road when she touches it. So I keep my sword by my bed, and I'm going to be ready." },
+      },
+      choices = {
+        { text = "Your mother will keep you safe, Ashley.", next = "BACK" },
+        { text = "Ready is good. Ask me something, then?", next = "BACK" },
+      },
+    },
+    q7_real = {
+      lines = {
+        { id = "q7_real_l0", text = "Thank you! Are you a real knight, though? You look like one, a bit, or something like one." },
+      },
+      choices = {
+        { text = "Near enough. I fight for Stormwind.", next = "q7_real2", when = { class = { "WARRIOR", "PALADIN" } }, reply = "I knew it! Bradford said you were just a traveller, and now he owes me a worm." },
+        { text = "No, I'm a mage. Fire is my sword.", next = "q7_real2", when = { class = "MAGE" }, reply = "Fire! Can knights have fire? I'm going to have fire." },
+        { text = "Not a knight, just someone passing through.", next = "q7_real2", reply = "That's all right, you can be a knight later, like me." },
+      },
+    },
+    q7_real2 = {
+      lines = {
+        { id = "q7_real2_l0", text = "When I'm a knight, you can be in my company, and you'll have to call me Sir Ashley, but only on special days. On other days you can call me Ashley, because I'm not proud." },
+      },
+      choices = {
+        { text = "Sir Ashley, on special days.", next = "BACK" },
+        { text = "I'd be honoured to serve. One more question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     bradford = { { id = "yt_brad", text = "Bradford is my little brother. He digs for worms, and he says they're his soldiers, which is silly." } },
@@ -418,6 +495,8 @@ P:NPC {
         { text = "Does the farm have trouble with gnolls?", next = "ygnolls" },
         { text = "I know a thing or two about cooking.", next = "ycook", when = { profession = "Cooking" } },
         { text = "Where do you take the fruit cart to sell?", next = "e3_cart" },
+        { text = "What's Gramma knitting in there?", next = "q7_gramma" },
+        { text = "What's this about the Brackwells' sow?", next = "q7_pig" },
         { text = "Good day, Homer.", next = "END" },
       },
     },
@@ -489,6 +568,42 @@ P:NPC {
       choices = {
         { text = "I hope I'm invited. Something else.", next = "BACK" },
         { text = "The feud will outlast the wedding.", next = "BACK" },
+      },
+    },
+    q7_gramma = {
+      lines = {
+        { id = "q7_gramma_l0", text = "Socks, for the soldiers out in Westfall, a pair a week, and she sends them with the carter to Sentinel Hill with a note pinned to each telling the lad inside to change them. She says she's knitted for three wars and every one was won by dry feet." },
+      },
+      choices = {
+        { text = "Does anyone write back?", next = "q7_gramma2" },
+        { text = "She sounds like a general in a rocking chair.", next = "BACK", reply = "Don't let her hear you, or she'll want a general's pay." },
+      },
+    },
+    q7_gramma2 = {
+      lines = {
+        { id = "q7_gramma2_l0", text = "One lad did, from the militia, to say his feet were dry and his sergeant had stolen the second pair. Gramma's been knitting for the sergeant ever since, so he'll leave the boy's alone, and she calls it diplomacy." },
+      },
+      choices = {
+        { text = "Diplomacy by sock. I like it.", next = "BACK" },
+        { text = "A wise woman, your Gramma. Something else, Homer.", next = "BACK" },
+      },
+    },
+    q7_pig = {
+      lines = {
+        { id = "q7_pig_l0", text = "Princess, the Brackwells call her, and she's had half our cabbage patch twice this year. Old Brackwell says she's only being a pig, and Ma's talked about her like she was a bandit with a price on her head." },
+      },
+      choices = {
+        { text = "Do you agree with Ma?", next = "q7_pig2" },
+        { text = "A pig with a bounty. Only in Elwynn.", next = "BACK" },
+      },
+    },
+    q7_pig2 = {
+      lines = {
+        { id = "q7_pig2_l0", text = "Between you and me, she's a fine pig, the biggest in Elwynn, and I'd almost be sorry to see her go. Don't tell Ma that, though, or she'll make me eat my words with the bacon." },
+      },
+      choices = {
+        { text = "Your secret's safe from Ma.", next = "BACK" },
+        { text = "Almost sorry isn't sorry. Something else.", next = "BACK" },
       },
     },
   },
@@ -667,6 +782,8 @@ P:NPC {
         { text = "Who taught you to cook?", next = "ytaught" },
         { text = "Earth Mother's blessing, brother.", next = "ycousin", when = { race = "Tauren" } },
         { text = "You grill frogs for the crowd?", next = "e3_frogs" },
+        { text = "Who else travels with the Faire?", next = "q7_faire" },
+        { text = "What do your people's meals taste of, at home?", next = "q7_home" },
         { text = "May your fire burn steady.", next = "END" },
       },
     },
@@ -742,6 +859,45 @@ P:NPC {
         { text = "I'd rather have the kodo.", next = "BACK" },
       },
     },
+    q7_faire = {
+      lines = {
+        { id = "q7_faire_l0", text = "Silas Darkmoon, who owns it and smiles at everyone with all of his teeth, and Sayge, who tells fortunes I prefer not to hear. And a boy called Flik who races frogs, which is why there are always frogs near my grill." },
+      },
+      choices = {
+        { text = "Has Sayge ever read your fortune?", next = "q7_faire2" },
+        { text = "A frog-racing boy feeds a frog-grilling cook. Tidy.", next = "BACK", reply = "It is, though he does not know where the slow ones go, and I do not tell him." },
+      },
+    },
+    q7_faire2 = {
+      lines = {
+        { id = "q7_faire2_l0", text = "Once, when I first joined, and she said I would feed more strangers than kin. I thought it a sad fortune then, and now I think it is the best one she could have given me." },
+      },
+      choices = {
+        { text = "A good fortune, rightly understood.", next = "BACK" },
+        { text = "Strangers become kin, in time. I've another question.", next = "BACK" },
+      },
+    },
+    q7_home = {
+      lines = {
+        { id = "q7_home_l0", text = "Of smoke and grass, mostly, and the plainstrider's dark meat, and bread baked on hot stones. But I am curious, friend: what does a meal taste of where you come from?" },
+      },
+      choices = {
+        { text = "Bread, stew and a little ale.", next = "q7_home2", when = { race = "Human" }, reply = "Plain and warm, like the people of this forest. I would eat it gladly." },
+        { text = "Roast boar and a great deal of ale.", next = "q7_home2", when = { race = "Dwarf" }, reply = "Then your people and mine would get along, at least until the ale ran out." },
+        { text = "Fruit and fish, under the moon.", next = "q7_home2", when = { race = "NightElf" }, reply = "That sounds like a meal for a quiet heart, and I envy it." },
+        { text = "Mushrooms and machine oil, honestly.", next = "q7_home2", when = { race = "Gnome" }, reply = "Then I will not ask for the recipe, little one, but I am glad you are fed now." },
+        { text = "Whatever's in my pack.", next = "q7_home2", fx = { trait = { practical = 1 } }, reply = "The traveller's meal, and the Earth Mother blesses that one too." },
+      },
+    },
+    q7_home2 = {
+      lines = {
+        { id = "q7_home2_l0", text = "I keep a little book of such things, written in a hand my mother would scold, so that I might cook a stranger something that tastes of home. The Earth Mother made many lands, and a cook ought to know a little of each." },
+      },
+      choices = {
+        { text = "A fine book to keep.", next = "BACK" },
+        { text = "Write mine in it, then. One more question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     mulgore = { { id = "yt_mulgore", text = "The grass of Mulgore is gold at sunset, and the kodo graze to the horizon. I see it when I close my eyes." } },
@@ -789,6 +945,8 @@ P:NPC {
         { text = "What do you remember of Lordaeron's fall?", next = "yfall" },
         { text = "Do you ever wish you could forget?", next = "ywish" },
         { text = "What's the oldest entry in your ledger?", next = "e3_ledger" },
+        { text = "Where does the Faire travel, between seasons?", next = "q7_route" },
+        { text = "What will you remember of me?", next = "q7_mem" },
         { text = "Enjoy the Faire, Chronos.", next = "END" },
       },
     },
@@ -862,6 +1020,43 @@ P:NPC {
         { text = "Efficient suits you better.", next = "BACK" },
       },
     },
+    q7_route = {
+      lines = {
+        { id = "q7_route_l0", text = "From Goldshire to Mulgore and back again, a wagon's season apart, and the Faire asks no one's leave to cross from one to the other. How Silas manages it I have never been told, and it is the only gap in my books." },
+      },
+      choices = {
+        { text = "Doesn't that gap trouble you?", next = "q7_route2" },
+        { text = "Even Chronos has a blank page. Comforting.", next = "BACK", reply = "For you, perhaps. For me it is a draught under a door I cannot find." },
+      },
+    },
+    q7_route2 = {
+      lines = {
+        { id = "q7_route2_l0", text = "Every night, in a small way, like a pebble in a boot. I have decided it is Silas's one kindness to me, to leave me a thing I cannot remember because I was never told it." },
+      },
+      choices = {
+        { text = "An odd kindness, but a kindness.", next = "BACK" },
+        { text = "Some gaps are best left. I've another question.", next = "BACK" },
+      },
+    },
+    q7_mem = {
+      lines = {
+        { id = "q7_mem_l0", text = "Everything, of course, but I may choose what to write beside your name. So tell me, living one: what would you have me write?" },
+      },
+      choices = {
+        { text = "That I paid my debts.", next = "q7_mem2", fx = { trait = { stern = 1 } }, reply = "A rare entry. I shall underline it." },
+        { text = "That I was kind to a dead man.", next = "q7_mem2", fx = { trait = { kind = 1 } }, reply = "How very living of you. I shall write it, and pretend I was not touched." },
+        { text = "Nothing. Leave my page blank.", next = "q7_mem2", fx = { trait = { discreet = 1 } }, reply = "A blank page in my ledger. You have no idea how rare that is." },
+      },
+    },
+    q7_mem2 = {
+      lines = {
+        { id = "q7_mem2_l0", text = "It is written, and it will outlast us both, which is a small comfort to one of us. When the Faire comes back this way, I shall read it to you, and you may tell me whether you were honest." },
+      },
+      choices = {
+        { text = "I'll look forward to it, oddly.", next = "BACK" },
+        { text = "We'll see if it holds. Something else, Chronos.", next = "BACK" },
+      },
+    },
   },
   topics = {
     lordaeron = { { id = "yt_lord", text = "I counted grain in Lordaeron's granaries for twelve years. I remember every sack, and which ones killed us." } },
@@ -904,6 +1099,8 @@ P:NPC {
         { text = "I'm a mage too. May I see the library?", next = "BACK", when = { class = "MAGE" }, reply = "Oh, I'd love to say yes! But the archmage keeps the good books upstairs, and the stairs are warded. Perhaps if you ask him nicely?" },
         { text = "Did you come here straight from Gnomeregan?", next = "yflight" },
         { text = "What happens if the wards go hungry?", next = "e3_wards" },
+        { text = "What's in the third drawer, then?", next = "q7_drawer" },
+        { text = "You look as if you've lost count of something.", next = "q7_stairs" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -985,6 +1182,43 @@ P:NPC {
         { text = "Wards eating machines. Alarming.", next = "BACK" },
       },
     },
+    q7_drawer = {
+      lines = {
+        { id = "q7_drawer_l0", text = "I don't know! The archmage said under no circumstances in his serious voice, the one he uses about the Defias, so I've measured it instead. It's precisely four degrees colder than the other drawers, and it ticks, irregularly." },
+      },
+      choices = {
+        { text = "What do you think it is?", next = "q7_drawer2" },
+        { text = "Some drawers are better left shut.", next = "BACK" },
+      },
+    },
+    q7_drawer2 = {
+      lines = {
+        { id = "q7_drawer2_l0", text = "Either a clock, a captured elemental or his lunch, and by my figures the probabilities are about equal, which is the least satisfying result possible. I've stopped dusting near it, just in case it's the elemental." },
+      },
+      choices = {
+        { text = "Or just in case it's the lunch.", next = "BACK" },
+        { text = "Leave it shut. Ask me something else?", next = "BACK" },
+      },
+    },
+    q7_stairs = {
+      lines = {
+        { id = "q7_stairs_l0", text = "The stairs, actually, and I'm so glad you noticed. Would you count them on your way down for me? I keep getting different numbers, and I'd like a second opinion." },
+      },
+      choices = {
+        { text = "Happily. I'll count as I go.", next = "q7_stairs2", fx = { trait = { kind = 1 } }, reply = "Oh, thank you, a proper independent measurement at last." },
+        { text = "Count them yourself, little one.", next = "q7_stairs2", fx = { trait = { stern = 1 } }, reply = "I have, forty times, which is precisely the problem." },
+        { text = "It depends on the wards, I'd wager.", next = "q7_stairs2", when = { race = "Gnome" }, reply = "You think so too? Then it's not only me!" },
+      },
+    },
+    q7_stairs2 = {
+      lines = {
+        { id = "q7_stairs2_l0", text = "My working theory is that hungry wards add a step to trip you, and fed wards take it away again. If you count ninety-one, they're fed, and if you count ninety-two, please come back and tell me, because I'll be late with the dust." },
+      },
+      choices = {
+        { text = "Ninety-one, I hope.", next = "BACK" },
+        { text = "I'll come back if it's ninety-two. One more thing.", next = "BACK" },
+      },
+    },
   },
   topics = {
     tower = { { id = "yt_tower", text = "The Tower of Azora has a hundred and nine steps, and I've dropped something on every one of them." } },
@@ -1028,6 +1262,8 @@ P:NPC {
         { text = "I'm a paladin. Need help keeping the peace?", next = "BACK", when = { class = "PALADIN" }, reply = "Always glad of a paladin on the road. The Light makes the wolves think twice, and the Defias three times." },
         { text = "Do you have family in Elwynn?", next = "yfamily" },
         { text = "Is that spear the army's issue?", next = "e3_spear" },
+        { text = "How do you pass a long watch out here?", next = "q7_watch" },
+        { text = "Ask me what I've seen on the road.", next = "q7_seen" },
         { text = "Carry on, soldier.", next = "END" },
       },
     },
@@ -1107,6 +1343,44 @@ P:NPC {
       choices = {
         { text = "You've made the best of it. Something else.", next = "BACK" },
         { text = "The army should do better.", next = "BACK" },
+      },
+    },
+    q7_watch = {
+      lines = {
+        { id = "q7_watch_l0", text = "Counting carts, mostly, and guessing what's under the canvas. When the Lion's Pride lights its lamps in Goldshire I know it's two hours to the change, and I've learned to tell the time by which wolves start howling first." },
+      },
+      choices = {
+        { text = "Which wolves are those?", next = "q7_watch2" },
+        { text = "Counting carts sounds dull, but safe.", next = "BACK" },
+      },
+    },
+    q7_watch2 = {
+      lines = {
+        { id = "q7_watch2_l0", text = "There's an old grey one up toward the Jasperlode who starts every night, and the rest follow him down the hills. The nights he doesn't start, I keep my spear closer, because something's quieted him." },
+      },
+      choices = {
+        { text = "A wolf for a clock. Strange comfort.", next = "BACK" },
+        { text = "Keep that spear close, then. I've another question.", next = "BACK" },
+      },
+    },
+    q7_seen = {
+      lines = {
+        { id = "q7_seen_l0", text = "All right, citizen, I'm asking. What have you seen on the roads that the Army ought to know?" },
+      },
+      choices = {
+        { text = "Defias moving goods near the Fargodeep Mine.", next = "q7_seen2", fx = { learn = { "defias" } }, reply = "Fargodeep again. I'll pass it to the Marshal at Goldshire." },
+        { text = "Murlocs coming up from the lake.", next = "q7_seen2", fx = { learn = { "murlocs_east" } }, reply = "Further every week, the farmers say, and now you say it too." },
+        { text = "Kobolds in the mines, by the hundred.", next = "q7_seen2", fx = { learn = { "kobolds" } }, reply = "By the hundred, aye, and they breed faster than we can count." },
+        { text = "Nothing worth reporting, honestly.", next = "q7_seen2", reply = "Then you've been lucky, or you've not been looking." },
+      },
+    },
+    q7_seen2 = {
+      lines = {
+        { id = "q7_seen2_l0", text = "Thank you, citizen. A report from someone who's walked the road is worth three from the sergeant's map, and Marshal Dughan reads every one of them, even when the city doesn't." },
+      },
+      choices = {
+        { text = "Then I'll keep my eyes open.", next = "BACK" },
+        { text = "Glad to help the Army. Something else, soldier.", next = "BACK" },
       },
     },
   },

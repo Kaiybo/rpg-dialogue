@@ -551,6 +551,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_kord = {
+      lines = {
+        { id = "x8_kord_1", text = "He does, after a long look every single time, as if I might have become a goblin since yesterday. Kordurus takes his gate very seriously, and I have learned to stand still and let him look, because it costs me nothing and it means the world to him." },
+      },
+      choices = {
+        { text = "Is he right to be so careful?", next = "x8_kord2" },
+        { text = "Being looked at every day must be tiring.", next = "x8_kord2" },
+        { text = "Leave him his gate. Let me ask something else.", next = "BACK" },
+      },
+    },
+    x8_kord2 = {
+      lines = {
+        { id = "x8_kord2_1", text = "He is, I think. The Den holds the seeds I have saved and the druids who keep the peaks, and if he let one wrong visitor through, everything we have gathered could be lost in a night. A careful gate is a small price for that." },
+      },
+      choices = {
+        { text = "Then I'll stand still when he looks.", next = "BACK", reply = "Do. It pleases him more than he will ever say." },
+      },
+    },
+    x8_pouch = {
+      lines = {
+        { id = "x8_pouch_1", text = "Mountain silversage, in the oiled one, and earthroot from the lower slopes, and a handful of acorns from the last old oak of the Charred Vale before it burned. Each pouch is labelled, though the labels are mostly smudged, so I have had to learn the seeds by touch." },
+        { id = "x8_pouch_2", when = { profession = "Herbalism" }, text = "Silversage, earthroot and acorns from the last oak of the Charred Vale, and you'll know by the smell that the silversage is the precious one. The labels are smudged, so I have learned them all by touch, as you probably know your own herbs." },
+      },
+      choices = {
+        { text = "Will you plant the acorns?", next = "x8_pouch2" },
+        { text = "Seeds from a burned forest. That's a kind of memory.", next = "x8_pouch2" },
+      },
+    },
+    x8_pouch2 = {
+      lines = {
+        { id = "x8_pouch2_1", text = "When the Vale's soil stops tasting of ash, I will plant them where the old oak stood. That may be a hundred years from now, but I am patient, and acorns keep well if you are gentle with them." },
+      },
+      choices = {
+        { text = "I hope I live to see them sprout.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I study what grows on the peak for the Cenarion Circle, and what has stopped growing in the valleys below. The goblins of the Venture Company are cutting Stonetalon to the bone, and someone must remember what it was." } },
       again = { { id = "h_again", text = "Speak, if you wish. The roots will keep." }, { id = "h_again2", text = "What else would you know of the peak?" } },
@@ -563,6 +600,8 @@ P:NPC {
         { text = "Do you ever lose hope?", next = "yhope2" },
         { text = "A fellow druid. What can I do?", next = "ydruid", when = { class = "DRUID" } },
         { text = "Which plant on the peak worries you most?", next = "w5_worry" },
+        { text = "Does Gatekeeper Kordurus let you into the Talon Den?", next = "x8_kord" },
+        { text = "What's in those seed pouches?", next = "x8_pouch" },
         { text = "Elune keep you, botanist.", next = "END" },
       },
     },
@@ -809,6 +848,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_lake = {
+      lines = {
+        { id = "x8_lake_1", text = "It was clear once, so clear that I could see the stones at the bottom from the shore. Now the streams that feed it run down from the goblins' workings, carrying soot and oil and sawdust, and the lake drinks it all because it has no choice." },
+      },
+      choices = {
+        { text = "Can the lake heal?", next = "x8_lake2" },
+        { text = "A poisoned lake is a slow wound.", next = "x8_lake2" },
+        { text = "I'll leave the lake in your care. Something else.", next = "BACK" },
+      },
+    },
+    x8_lake2 = {
+      lines = {
+        { id = "x8_lake2_1", text = "If the streams run clean, yes, in time, for water forgets faster than trees do. Until then, I sing to the fish and the reeds and hope they hear me, though I think the fish only want me to stop." },
+      },
+      choices = {
+        { text = "Keep singing. Someone's listening.", next = "BACK" },
+      },
+    },
+    x8_tauren = {
+      lines = {
+        { id = "x8_tauren_1", text = "They walk softly, as the Earth Mother taught them, and they take little from my woods. I watch them as I watch all mortals, but I do not close the branches against them, and some of their druids have sat by my lake and listened with me." },
+        { id = "x8_tauren_2", when = { race = "Tauren" }, text = "Your people walk softly, child of the Earth Mother, and take little from my woods. Some of your druids have sat by my lake and listened with me, and I have not closed the branches against them." },
+      },
+      choices = {
+        { text = "Not all mortals are so welcome, then.", next = "x8_tauren2" },
+        { text = "The tauren honour the wild. That shows.", next = "x8_tauren2" },
+      },
+    },
+    x8_tauren2 = {
+      lines = {
+        { id = "x8_tauren2_1", text = "No. The goblins I drive back, and the orcs who come with axes I warn once. The tauren I watch, and listen to, and when they leave my woods, the trees are no poorer for their visit, which is the whole of what I ask of anyone." },
+      },
+      choices = {
+        { text = "That's a fair test for any traveller.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I am a daughter of Cenarius, and these woods by the lake are in my keeping. They are among the last green places left in Stonetalon, and I mean to keep them so." } },
       again = { { id = "h_again", text = "Say what you will, mortal, and quickly." } },
@@ -821,6 +897,8 @@ P:NPC {
         { text = "What do you do when the goblins come near?", next = "ygob" },
         { text = "Do you have sisters?", next = "ysisters" },
         { text = "What do you do when a mortal cuts one of your trees?", next = "w5_cut" },
+        { text = "Why is Mirkfallon Lake so murky?", next = "x8_lake" },
+        { text = "What do you think of the tauren at Sun Rock?", next = "x8_tauren" },
         { text = "I'll go gently through your woods.", next = "END" },
       },
     },

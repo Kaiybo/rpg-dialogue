@@ -34,6 +34,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_eat = {
+      lines = { { id = "x7_eat_l", text = "Fish, small one, and the occasional crocolisk who mistakes me for a log. I have eaten no traveller and no tree, whatever the soldiers on the walls whisper to each other at night." } },
+      choices = {
+        { text = "The soldiers think you eat people?", next = "x7_eat2" },
+        { text = "A crocolisk mistakes you for a log?", next = "x7_eat2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_eat2 = {
+      lines = { { id = "x7_eat2_l", text = "They think a great many things, and none of them are true, which I find restful. As for the crocolisks, I lie very still, and the marsh does the rest; patience is a better hunter than teeth." } },
+      choices = {
+        { text = "Patience is a good hunter. I'll remember.", next = "BACK", reply = "Few of your kind do. That is why you are always so hungry." },
+        { text = "Something else, Doraan.", next = "BACK" },
+      },
+    },
+    x7_beauty = {
+      lines = { { id = "x7_beauty_l", text = "The light on the water at the end of the day, when the herons stand in it. But you ask me, so I shall ask you in return, small one: what is the most beautiful thing you have seen?" } },
+      choices = {
+        { text = "A quiet sunrise, after a long fight.", next = "x7_beauty2", fx = { trait = { kind = 1 } } },
+        { text = "A city at night, full of lights.", next = "x7_beauty2", fx = { trait = { curious = 1 } } },
+        { text = "A beaten enemy running away.", next = "x7_beauty2", fx = { trait = { brave = 1 } } },
+      },
+    },
+    x7_beauty2 = {
+      lines = {
+        { id = "x7_beauty2_l", text = "Ah. Then you have looked at the world at least once instead of through it, which is more than most of your kind manage. Hold on to that, small one; it lasts longer than you do." },
+        { id = "x7_beauty2_dr", when = { class = "DRUID" }, text = "Ah. A druid's answer, or near enough; your Circle would be pleased. Hold on to it, small one, for it lasts longer than you do." },
+      },
+      choices = {
+        { text = "That's oddly kind, from a dragon.", next = "BACK", reply = "I am odd for a dragon. That is why I lie in this marsh." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -54,6 +87,8 @@ P:NPC {
         { text = "There's a dragon's lair to the south.", next = "lair" },
         { text = "It is a beautiful day.", next = "day" },
         { text = "Do you ever fly, or only lie in the sun?", next = "w7_fly" },
+        { text = "What does a dragon eat, out here in the reeds?", next = "x7_eat" },
+        { text = "What do you find beautiful, Doraan?", next = "x7_beauty" },
         { text = "I'll leave you to your sun.", next = "END" },
       },
     },

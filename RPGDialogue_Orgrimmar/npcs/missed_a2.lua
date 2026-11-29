@@ -314,6 +314,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_under = {
+      lines = {
+        { id = "x4_under_1", text = "Not if they want to come back up. The city sits over Ragefire Chasm, and the troggs and the Burning Blade fools down there would gladly put a pick through a miner's skull and keep the pick." },
+      },
+      choices = {
+        { text = "Is there ore down in the chasm?", next = "x4_under2" },
+        { text = "Strange place to build a capital.", next = "x4_under2" },
+        { text = "I'll dig elsewhere. Another matter.", next = "BACK" },
+      },
+    },
+    x4_under2 = {
+      lines = {
+        { id = "x4_under2_1", text = "There is ore everywhere fire has run, and that chasm is full of fire. But no vein is worth a cultist's knife in your back, {class}, and I sell picks to the living, not the dead." },
+      },
+      choices = {
+        { text = "A good vein is worth any risk.", next = "BACK", reply = "That is what every buried miner thought. Buy a spare pick at least.", fx = { trait = { brave = 1 } } },
+        { text = "I'll leave it to the warriors to clear first.", next = "BACK", reply = "Wise. Let them bleed for it, and then you can dig.", fx = { trait = { cautious = 1 } } },
+      },
+    },
+    x4_makaru = {
+      lines = {
+        { id = "x4_makaru_1", text = "He does, and he talks while he teaches, which I could never do. Makaru shows the young ones how to read a seam by its color, and then he sends them to me with their coin already in their hands." },
+      },
+      choices = {
+        { text = "Do you two ever disagree?", next = "x4_makaru2" },
+        { text = "A good partnership, then.", next = "x4_makaru2" },
+        { text = "I'll go see him. Something else.", next = "BACK" },
+      },
+    },
+    x4_makaru2 = {
+      lines = {
+        { id = "x4_makaru2_1", text = "Over picks, always. He tells beginners to buy a light one so their arms last the day, and I tell them a light pick breaks at the worst moment. What do you carry, {class}, a light one or a heavy one?" },
+      },
+      choices = {
+        { text = "A heavy one. It lasts.", next = "BACK", reply = "Good. Your arms will learn, and the pick will still be there when they do." },
+        { text = "A light one, and I like it.", next = "BACK", reply = "Then Makaru has won you over. Come back when it snaps." },
+        { text = "I'm a miner, and I carry whatever bites deepest.", when = { profession = "Mining" }, next = "BACK", reply = "A miner's answer. Show me the head some day, and I will tell you how long it has left.", fx = { affinity = 1 } },
+      },
+    },
     w2venture = {
       lines = { { id = "w2v_default", text = "Not near enough for my grunts to reach them, more's the pity. They're stripping the hills in Stonetalon and the Barrens, with machines that chew through a mountain faster than ten orcs with picks, and they pay nothing to anybody for what they take." } },
       choices = {
@@ -345,6 +384,8 @@ P:NPC {
         { text = "You were a miner yourself?", next = "xpast" },
         { text = "I'm a miner. Any rich veins nearby?", when = { profession = "Mining" }, next = "xveins" },
         { text = "Does the Venture Company dig near Orgrimmar?", next = "w2venture" },
+        { text = "Do miners dig under Orgrimmar itself?", next = "x4_under" },
+        { text = "Makaru teaches the digging beside you.", next = "x4_makaru" },
         { text = "Good trading, Gorina.", next = "END" },
       },
     },
@@ -441,6 +482,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_doom = {
+      lines = {
+        { id = "x4_doom_1", text = "He does, and it is the Doomhammer itself, which Orgrim carried before him. Every orc who laughs at my maces stops laughing when I remind him which weapon the Warchief chose." },
+      },
+      choices = {
+        { text = "How did Thrall come to carry it?", next = "x4_doom2" },
+        { text = "That must be good for your trade.", next = "x4_doom2" },
+        { text = "Let's leave the Warchief's hammer be.", next = "BACK" },
+      },
+    },
+    x4_doom2 = {
+      lines = {
+        { id = "x4_doom2_1", text = "Orgrim Doomhammer fell fighting the humans beside Thrall, and he gave the hammer and the black armor to the boy with his last breath. Some say a weapon like that carries the strength of every hand that held it. Do you believe that, {class}?" },
+      },
+      choices = {
+        { text = "I do. A weapon remembers its wielders.", next = "BACK", reply = "So did my father. Perhaps that is why he never let anyone else touch his mace.", fx = { align = { honor = 1 } } },
+        { text = "No. A weapon is iron, and nothing more.", next = "BACK", reply = "A smith's answer. I half agree, but I would not say it in Grommash Hold.", fx = { align = { honor = -1 } } },
+        { text = "I couldn't say.", next = "BACK" },
+      },
+    },
+    x4_care = {
+      lines = {
+        { id = "x4_care_1", text = "Less than an axe needs, which is the whole point of it. Wipe the blood off before it dries, oil the haft so the leather does not rot, and check the head for cracks after every fight that rang it hard." },
+      },
+      choices = {
+        { text = "How do I know when it's cracked?", next = "x4_care2" },
+        { text = "Easier than sharpening. I like that.", next = "x4_care2" },
+        { text = "I'll oil it tonight. Something else.", next = "BACK" },
+      },
+    },
+    x4_care2 = {
+      lines = {
+        { id = "x4_care2_1", text = "Strike it on stone and listen, because a sound head rings and a cracked one thuds. If it thuds, bring it to me before your next fight, not after, because I can fix a cracked head but I cannot fix a cracked skull." },
+      },
+      choices = {
+        { text = "I'll listen for the ring.", next = "BACK", reply = "Good. The ring will save your life one day, and you will not even know it." },
+        { text = "You make it sound simple.", next = "BACK", reply = "It is simple, and that is why so few do it." },
+      },
+    },
     w2staff = {
       lines = { { id = "w2s_default", text = "A length of black ironwood a troll brought me from Ashenvale, which I would not ask how she came by. I only shaped it and fitted the iron caps, and a witch doctor from Sen'jin bought it the same day for more than I make in a month of maces." } },
       choices = {
@@ -473,6 +553,8 @@ P:NPC {
         { text = "A paladin's mace is holy work.", when = { class = "PALADIN" }, next = "xpaladin" },
         { text = "I'm a druid. Staves suit me.", when = { class = "DRUID" }, next = "xdruid" },
         { text = "What is the finest staff you ever sold?", next = "w2staff" },
+        { text = "Thrall carries a hammer, not an axe.", next = "x4_doom" },
+        { text = "How should I care for a mace?", next = "x4_care" },
         { text = "Strength to you, Koru.", next = "END" },
       },
     },
@@ -572,6 +654,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_worst = {
+      lines = {
+        { id = "x4_worst_1", text = "One a wolf rider brought me with half the straps chewed through, because he had let his wolf sleep on it. He wanted his money back, and I told him to ask the wolf." },
+      },
+      choices = {
+        { text = "Did he ever pay for the repair?", next = "x4_worst2" },
+        { text = "That rider should have known better.", next = "x4_worst2" },
+        { text = "I'll keep mine away from beasts. Next.", next = "BACK" },
+      },
+    },
+    x4_worst2 = {
+      lines = {
+        { id = "x4_worst2_1", text = "He paid, and then he paid again a month later when the wolf did it a second time. I started rubbing the straps with bitterroot after that, which the wolves hate, and now half the riders in the city ask for it." },
+      },
+      choices = {
+        { text = "A hunter could use that trick for their pet.", when = { class = "HUNTER" }, next = "BACK", reply = "It works on {pet} as well as on any wolf, I promise you. Ask the herbalists for bitterroot." },
+        { text = "Clever. You turned a loss into trade.", next = "BACK", reply = "A harness maker learns from every chewed strap. That is the whole craft." },
+        { text = "Poor wolf.", next = "BACK", reply = "The wolf is fine. It was the rider who went hungry." },
+      },
+    },
+    x4_warsong = {
+      lines = {
+        { id = "x4_warsong_1", text = "They buy everything I make and ask for more, because a grunt cutting timber in that forest wants his arms free and his axe close. The night elves strike from the trees, and a warrior in heavy plate cannot turn fast enough to see them." },
+      },
+      choices = {
+        { text = "Then a harness is a death sentence there.", next = "x4_warsong2" },
+        { text = "What do the Warsong ask for most?", next = "x4_warsong2" },
+        { text = "I'll hear more of Ashenvale elsewhere.", next = "BACK" },
+      },
+    },
+    x4_warsong2 = {
+      lines = {
+        { id = "x4_warsong2_1", text = "Shoulder straps with an extra loop for a horn, so the camps can call each other when the Sentinels come. Some of the grunts say we have no right to that forest, and some say every tree is Horde timber now, and I make harnesses for both." },
+      },
+      choices = {
+        { text = "The Horde needs that timber to survive.", next = "BACK", reply = "That is what Grom's people say, and they are the ones bleeding for it.", fx = { align = { order = 1 } } },
+        { text = "We took that forest by force. That's no right.", next = "BACK", reply = "Maybe so, but the grunts cutting it still need straps, and I will not let them go without.", fx = { align = { order = -1 } } },
+        { text = "I make no judgment on it.", next = "BACK" },
+      },
+    },
     w2fit = {
       lines = {
         { id = "w2f_tauren", when = { race = "Tauren" }, text = "For your people I need two hides where an orc needs one, and a buckle the size of my fist. I made one for a tauren brave last spring, and when he flexed in it, three of my best stitches went across the shop like arrows." },
@@ -603,6 +725,8 @@ P:NPC {
         { text = "Do you make harnesses for wolves too?", next = "xwolves" },
         { text = "I'm a leatherworker. Any advice?", when = { profession = "Leatherworking" }, next = "xlw" },
         { text = "Do you fit harnesses for other races?", next = "w2fit" },
+        { text = "What's the worst harness anyone ever brought back?", next = "x4_worst" },
+        { text = "Does the Warsong buy harnesses for Ashenvale?", next = "x4_warsong" },
         { text = "Farewell, Kiro.", next = "END" },
       },
     },

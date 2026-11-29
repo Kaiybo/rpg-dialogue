@@ -31,6 +31,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_shen = {
+      lines = {
+        { id = "x4_shen_1", text = "He trains the rogues here in the Cleft, and he's the one I pass my names to. Shenthul doesn't ask how I know what I know, and I don't ask what he does with it, which suits two careful orcs very well." },
+      },
+      choices = {
+        { text = "What does he do with the names?", next = "x4_shen2" },
+        { text = "That's a dangerous arrangement.", next = "x4_shen2" },
+        { text = "I'll stay out of his ledger. Something else.", next = "BACK" },
+      },
+    },
+    x4_shen2 = {
+      lines = {
+        { id = "x4_shen2_1", text = "Watches them, mostly, and sends his students to follow them when they go down into Ragefire. Twice he's found something, and twice the city never heard about it. I think that's how the Warchief prefers it." },
+      },
+      choices = {
+        { text = "A quiet war is still a war.", next = "BACK", reply = "It is, and it's the kind I can stomach. Nobody gets a song, but nobody gets a grave either." },
+        { text = "The city should know what's below it.", next = "BACK", reply = "Maybe, but the city would panic, and panic is the Burning Blade's best friend." },
+      },
+    },
+    x4_lock = {
+      lines = {
+        { id = "x4_lock_1", text = "Frighten me? No. They worry me, which is different. Zevrost and his kind say they've tamed what the old Horde served, and maybe they have, but I remember what the old Horde said about itself too." },
+      },
+      choices = {
+        { text = "Do you think they should be driven out?", next = "x4_lock2" },
+        { text = "They serve the Horde now.", next = "x4_lock2" },
+        { text = "I'll keep my distance from them. Something else.", next = "BACK" },
+      },
+    },
+    x4_lock2 = {
+      lines = {
+        { id = "x4_lock2_1", text = "The Warchief lets them stay because he'd rather have them where he can see them. Some grunts say every warlock in the Cleft should be cast out with the Burning Blade, and some say they're the only ones who know how to fight what's coming." },
+      },
+      choices = {
+        { text = "Cast them out. The demons cost us everything.", next = "BACK", reply = "I'd not argue, though I'd not say it to Zevrost's face either.", fx = { align = { light = 1 } } },
+        { text = "Keep them close. Their knowledge is a weapon.", next = "BACK", reply = "That's the Warchief's thinking, near enough. I hope you're both right.", fx = { align = { light = -1 } } },
+        { text = "I trust the Warchief's judgment.", next = "BACK" },
+      },
+    },
     w2watch = {
       lines = {
         { id = "w2w_lock", when = { class = "WARLOCK" }, text = "Your sort, if I'm honest, though not you in particular. Every warlock in the Cleft walks past me sooner or later, and I keep note of the ones who go down toward Ragefire with nothing in their hands and come back up with ash on their boots." },
@@ -65,6 +104,8 @@ P:NPC {
         { text = "What goes on down here in the Cleft?", next = "cleft" },
         { text = "Do you miss the old Horde, Drok?", next = "oldhorde", when = { race = "Orc" } },
         { text = "Who are you watching for on this ramp?", next = "w2watch" },
+        { text = "Who is Shenthul to you?", next = "x4_shen" },
+        { text = "Do the warlocks of the Cleft frighten you?", next = "x4_lock" },
         { text = "I'll leave you to your walking.", next = "END" },
       },
     },
@@ -159,6 +200,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_deso = {
+      lines = {
+        { id = "x4_deso_1", text = "Thunder Axe Fortress, in the north of that dead country, where the Burning Blade have made themselves a home among the ruins. The satyrs come and go there freely, and the centaur clans fight each other close enough to hear the screams." },
+      },
+      choices = {
+        { text = "Why would the Blade choose such a place?", next = "x4_deso2" },
+        { text = "Takata will need more than one warrior.", next = "x4_deso2" },
+        { text = "I'll leave Desolace to Takata.", next = "BACK" },
+      },
+    },
+    x4_deso2 = {
+      lines = {
+        { id = "x4_deso2_1", text = "Because nobody goes there who has a choice, and because demons find the land easy to bend once it's already broken. If you go, take Maurin's advice over mine, since he knows how they think." },
+      },
+      choices = {
+        { text = "I'll go when I'm ready.", next = "BACK", reply = "Good. Go quietly, and come back with names, not trophies.", fx = { trait = { brave = 1 } } },
+        { text = "That sounds like a death trap.", next = "BACK", reply = "It is. That's why I send the careful ones, and only when they're ready.", fx = { trait = { cautious = 1 } } },
+      },
+    },
+    x4_ward = {
+      lines = {
+        { id = "x4_ward_1", text = "As much as anything can be, though I'd not trust my life to it. I set seals at the mouth of Ragefire Chasm myself, and every month I find one of them scratched or burned, which tells me someone below is testing it." },
+      },
+      choices = {
+        { text = "Who's testing them?", next = "x4_ward2" },
+        { text = "A ward that's tested is a ward that works.", next = "x4_ward2" },
+        { text = "I'll not go near the seals. Something else.", next = "BACK" },
+      },
+    },
+    x4_ward2 = {
+      lines = {
+        { id = "x4_ward2_1", text = "Cultists, most likely, and perhaps something older that they've woken. I can renew the seals, but I can't stop what's behind them from wanting out. A mage or warlock could tell you more than I can." },
+      },
+      choices = {
+        { text = "I'm a warlock. I've felt what stirs down there.", when = { class = "WARLOCK" }, next = "BACK", reply = "Then you know why I set them. Tell me if it ever feels stronger." },
+        { text = "I'll watch the seals when I pass.", next = "BACK", reply = "Do. Two pairs of eyes catch what one misses." },
+        { text = "Then the seals are only a delay.", next = "BACK", reply = "Everything is a delay, in this work. The trick is to make it a long one." },
+      },
+    },
     w2locks = {
       lines = {
         { id = "w2l_lock", when = { class = "WARLOCK" }, text = "You would know better than I what they say about me over their braziers. Zevrost thinks I'm a fool who studies the locks on a door he's already walked through, and I suspect he's half right." },
@@ -193,6 +273,8 @@ P:NPC {
         { text = "What sort of magic do you study?", next = "magic" },
         { text = "I hear a Forsaken warlock works for you. Who is Maurin?", next = "maurin", when = { race = "Scourge" } },
         { text = "Do the warlocks of the Cleft trust you?", next = "w2locks" },
+        { text = "What waits for Takata in Desolace?", next = "x4_deso" },
+        { text = "Is the Cleft itself warded?", next = "x4_ward" },
         { text = "I'll take my leave, Keldran.", next = "END" },
       },
     },

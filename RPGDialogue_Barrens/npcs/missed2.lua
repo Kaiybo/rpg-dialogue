@@ -28,6 +28,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_okla = {
+      lines = {
+        { id = "x4_okla_1", text = "Okla's a troll, {g:sir|ma'am}, from Sen'jin, and she can find a sharp rock anywhere. Her mother sells fetishes by the wall, and Okla says the loa talk to her, but I think she just makes it up so I'll be jealous." },
+      },
+      choices = {
+        { text = "Maybe the loa do talk to her.", next = "x4_okla2" },
+        { text = "She sounds like a good friend.", next = "x4_okla2" },
+        { text = "I'll leave you two your rocks. Something else.", next = "BACK" },
+      },
+    },
+    x4_okla2 = {
+      lines = {
+        { id = "x4_okla2_1", text = "Maybe. She did find the best rock ever last week, a black one with a sharp edge, and she says the loa told her where. If she gives it to me for my spear, I'll believe in the loa forever." },
+      },
+      choices = {
+        { text = "That's a fair trade.", next = "BACK", reply = "I think so too! I'm going to ask her nicely, and maybe give her my bread end.", fx = { affinity = 1 } },
+        { text = "Make your own point, Gruk.", next = "BACK", reply = "I tried, but I just broke two rocks and my thumb." },
+      },
+    },
+    x4_after = {
+      lines = {
+        { id = "x4_after_1", text = "I practise with my half a spear on the old fence post, and I pretend it's a quilboar. Then I go home and help my mother with the water, and then I practise again until she makes me stop." },
+      },
+      choices = {
+        { text = "That's a lot of practice.", next = "x4_after2" },
+        { text = "What do you pretend the post says?", next = "x4_after2" },
+        { text = "Practise well, Gruk. Something else.", next = "BACK" },
+      },
+    },
+    x4_after2 = {
+      lines = {
+        { id = "x4_after2_1", text = "It says 'Grunt grunt, I'm a quilboar', and then I hit it, and it doesn't say anything else. Did you practise like this when you were small, {g:sir|ma'am}?" },
+      },
+      choices = {
+        { text = "Every day, with a stick and a wall.", next = "BACK", reply = "I knew it! That's why you're so big and strong now.", fx = { trait = { brave = 1 } } },
+        { text = "No, I learned when I had to.", next = "BACK", reply = "Oh. Then I'm ahead of you, a little bit.", fx = { trait = { stern = 1 } } },
+        { text = "I'm an orc too. We all hit posts.", when = { race = "Orc" }, next = "BACK", reply = "Every orc! I'm going to tell my father that.", fx = { affinity = 1 } },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I'm Gruk, and I bring Guard Taruc his food, because a guard can't leave his post and somebody has to. He says I'm the best bread-runner in the Barrens, though I think I'm the only one." } },
       again = {
@@ -45,6 +84,8 @@ P:NPC {
         { text = "Will you be a warrior or a guard?", next = "yguard" },
         { text = "Did Taruc tell you about the camps?", next = "yorc", when = { race = "Orc" } },
         { text = "What's the best bread you've ever carried?", next = "w5_bread" },
+        { text = "Who's your friend Okla?", next = "x4_okla" },
+        { text = "What do you do after the bread run?", next = "x4_after" },
         { text = "Run along, Gruk.", next = "END" },
       },
     },
@@ -582,6 +623,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_supply = {
+      lines = {
+        { id = "x4_supply_1", text = "By air, when Heggin's flyers can get through, and by wagon from Theramore when they can't, which is slower and bloodier. Every crate that reaches this keep has had a rifle pointed out of it at somebody along the way." },
+      },
+      choices = {
+        { text = "What do you run short of most?", next = "x4_supply2" },
+        { text = "That sounds like a costly road.", next = "x4_supply2" },
+        { text = "I'll leave your supply lines alone. Something else.", next = "BACK" },
+      },
+    },
+    x4_supply2 = {
+      lines = {
+        { id = "x4_supply2_1", text = "Powder and patience, and the powder comes back first. The diggers burn through it faster than my riflemen do, and every time a flyer's late, I've Digger Flameforge on one side shouting not to blast and the crews on the other asking where the kegs went." },
+      },
+      choices = {
+        { text = "Then the dig costs more than it's worth.", next = "BACK", reply = "That's nae for me to say, though I've said it to my pillow." },
+        { text = "You keep it running anyway.", next = "BACK", reply = "Aye. That's what a captain's for, more's the pity." },
+      },
+    },
+    x4_malgin = {
+      lines = {
+        { id = "x4_malgin_1", text = "Ha! Malgin calls himself Morale Officer, and I let him, because a dwarf who's poured ale for every man here knows more of their hearts than I do. Half my reports come from what he tells me over a pint, and he's never once been wrong." },
+      },
+      choices = {
+        { text = "So you trust a barkeep's word?", next = "x4_malgin2" },
+        { text = "He's a good officer, then.", next = "x4_malgin2" },
+        { text = "I'll buy a round from him. Something else.", next = "BACK" },
+      },
+    },
+    x4_malgin2 = {
+      lines = {
+        { id = "x4_malgin2_1", text = "I trust the barkeep's word more than a sergeant's, for a sergeant tells ye what he thinks ye want to hear. Malgin tells ye what the lads are saying, and some nights I'd rather not have heard it. What do your own folk say about their officers, out of earshot?" },
+      },
+      choices = {
+        { text = "That they're too careful.", next = "BACK", reply = "Aye, I've heard that too. Careful's kept my lads breathing.", fx = { trait = { brave = 1 } } },
+        { text = "That they send others to die.", next = "BACK", reply = "Aye. That's the one that keeps me up at night.", fx = { trait = { skeptical = 1 } } },
+        { text = "I don't listen to gossip.", next = "BACK", reply = "Then ye'd make a poor Morale Officer and a fine captain.", fx = { trait = { discreet = 1 } } },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Captain Gerogg Hammertoe, Bael'dun guard. The Explorers' League digs and I keep the diggers alive, which is a harder job than anyone in Ironforge imagined when they sent us out here." } },
       again = {
@@ -599,6 +679,8 @@ P:NPC {
         { text = "Would you ever retreat from Bael'dun?", next = "yretreat" },
         { text = "I'll stand on your wall for an hour.", next = "ywall", when = { class = { "WARRIOR", "PALADIN", "HUNTER" } } },
         { text = "Have you ever spoken with the tauren of these hills?", next = "w5_tauren" },
+        { text = "How do supplies reach a keep this deep in Horde country?", next = "x4_supply" },
+        { text = "Your Morale Officer seems a busy dwarf.", next = "x4_malgin" },
         { text = "Hold the wall, Captain.", next = "END" },
       },
     },
@@ -703,6 +785,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_brush = {
+      lines = {
+        { id = "x4_brush_1", text = "For the last inch, {g:lad|lass}, always the last inch. The blasting crews take off the top, the diggers take off the middle, and then it's just me and a badger-hair brush and a great deal of patience, because the last inch is where the history is." },
+      },
+      choices = {
+        { text = "How long does the last inch take?", next = "x4_brush2" },
+        { text = "The blasting crews must hate you.", next = "x4_brush2" },
+        { text = "I'll leave you to your inch. Something else.", next = "BACK" },
+      },
+    },
+    x4_brush2 = {
+      lines = {
+        { id = "x4_brush2_1", text = "A day, a week, once nearly a season for a single carved stone. The crews call me the Badger and they think it's an insult, and I've never had the heart to tell them a badger's the best digger in the world." },
+      },
+      choices = {
+        { text = "A fine name, then.", next = "BACK", reply = "The finest. Don't tell them, or they'll stop using it." },
+        { text = "I'm a miner. I know the value of patience.", when = { profession = "Mining" }, next = "BACK", reply = "Then ye understand! Most miners want the ore and leave the stone. Ye're a rare one.", fx = { affinity = 1 } },
+      },
+    },
+    x4_feegly = {
+      lines = {
+        { id = "x4_feegly_1", text = "Feegly dug for us, the brightest trogg I ever saw, with ears that could hear a hollow in the stone through a yard of rock. Then he found a white gem in the deep cut and hid it in his cheek, and the foreman threw him out for a thief." },
+      },
+      choices = {
+        { text = "Was Feegly a thief?", next = "x4_feegly2" },
+        { text = "You sound like you miss him.", next = "x4_feegly2" },
+        { text = "I'll stay out of trogg business. Something else.", next = "BACK" },
+      },
+    },
+    x4_feegly2 = {
+      lines = {
+        { id = "x4_feegly2_1", text = "By the League's rules, aye, for everything we dig goes to Ironforge. But he dug it out himself, with his own hands, and I've often wondered whose it was by any better rule than ours." },
+      },
+      choices = {
+        { text = "Feegly found it. It was his.", next = "BACK", reply = "I'd not say it to the foreman, but I'd not argue with ye either.", fx = { align = { order = -1 } } },
+        { text = "The League's rules are the rules.", next = "BACK", reply = "Aye, they are. I just wish they felt better to keep.", fx = { align = { order = 1 } } },
+        { text = "I couldn't say.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "They call me Digger, and I'll answer to it. I'm the one who decides where the League's picks go in at Bael Modan and, more to the point, where they stop.", fx = { learn = { "explorers_league" } } } },
       again = {
@@ -719,6 +840,8 @@ P:NPC {
         { text = "What's the oddest find so far?", next = "yodd" },
         { text = "Who are you sending reports to?", next = "yreport" },
         { text = "How do you tell one layer of stone from the next?", next = "w5_layers" },
+        { text = "What's the brush behind your ear for?", next = "x4_brush" },
+        { text = "What do you know of Feegly, the exiled trogg?", next = "x4_feegly" },
         { text = "Good digging, Flameforge.", next = "END" },
       },
     },
@@ -824,6 +947,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_gnome = {
+      lines = {
+        { id = "x4_gnome_1", text = "Aye, a wee engineer called Fizzlebrass who built half the flying machines on this side of the sea. He lost his whole workshop when Gnomeregan fell, and he talks about it like a dwarf talks about a dead brother." },
+      },
+      choices = {
+        { text = "What happened to him?", next = "x4_gnome2" },
+        { text = "The gnomes lost everything there.", next = "x4_gnome2" },
+        { text = "I'll not pry into his grief. Something else.", next = "BACK" },
+      },
+    },
+    x4_gnome2 = {
+      lines = {
+        { id = "x4_gnome2_1", text = "He's in Ironforge with the other refugees, building things in Tinker Town and pretending he doesn't miss home. He sends me drawings of improvements to my crane, and every one of them would work, and every one of them would also explode." },
+      },
+      choices = {
+        { text = "Sounds like a gnome.", next = "BACK", reply = "Aye, to the bone. I keep every drawing in a box, just in case." },
+        { text = "Gnomeregan's fall was a tragedy.", next = "BACK", reply = "It was. And Thermaplugg's still down there, laughing, the traitor." },
+      },
+    },
+    x4_crane = {
+      lines = {
+        { id = "x4_crane_1", text = "Rock, mostly, out of the deep cuts, and now and then something the Explorers' League would rather nobody saw. When it lifts a stone that's been worked by hand, Digger Flameforge stands under it like a mother waiting for a bairn." },
+      },
+      choices = {
+        { text = "What's the heaviest thing it's lifted?", next = "x4_crane2" },
+        { text = "A crane like that could lift a siege engine.", next = "x4_crane2" },
+        { text = "I'll keep clear of the chain. Something else.", next = "BACK" },
+      },
+    },
+    x4_crane2 = {
+      lines = {
+        { id = "x4_crane2_1", text = "A carved block as big as a cottage, covered in runes nobody could read, and I swear the whole crane groaned like it knew what it was carrying. It's still sitting in a tent under a tarp, and the Captain's posted two guards on it." },
+      },
+      choices = {
+        { text = "What's on the runes?", next = "BACK", reply = "Ask Flameforge, and set aside a day. He'll tell ye every line.", fx = { trait = { curious = 1 } } },
+        { text = "Best left under a tarp.", next = "BACK", reply = "Aye, that's my thinking too. Some stones are heavier than they look.", fx = { trait = { cautious = 1 } } },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Heggin Stonewhisker, chief engineer, which means everything that breaks in Bael'dun is my fault by sundown. I keep the crane lifting and the flying machines flying, and I do it with whatever parts the last supply flight remembered to bring." } },
       again = {
@@ -841,6 +1002,8 @@ P:NPC {
         { text = "What would you build with unlimited resources?", next = "ydream" },
         { text = "You built siege engines once?", next = "ysiege" },
         { text = "Where do the supply flights come from?", next = "w5_flights" },
+        { text = "Did you know any gnomes from Gnomeregan?", next = "x4_gnome" },
+        { text = "What does that great crane lift?", next = "x4_crane" },
         { text = "Keep her lifting, Heggin.", next = "END" },
       },
     },
@@ -945,6 +1108,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_capt = {
+      lines = {
+        { id = "x4_capt_1", text = "One ale, standing up, every night at the change of the watch, and he never finishes it. I've worked out he only takes it so the lads see him drink, and then he pours the rest into the sand when he thinks I'm not looking." },
+      },
+      choices = {
+        { text = "Why does he do that?", next = "x4_capt2" },
+        { text = "A captain has to keep a clear head.", next = "x4_capt2" },
+        { text = "I'll not tell him you noticed. Something else.", next = "BACK" },
+      },
+    },
+    x4_capt2 = {
+      lines = {
+        { id = "x4_capt2_1", text = "Because a captain who drinks with his men is one of them, and a captain who gets drunk with them is no captain at all. He walks that line every night, and I keep pouring, because one ale's a fine thing for a tired dwarf to hold." },
+      },
+      choices = {
+        { text = "That's wisdom, from both of you.", next = "BACK", reply = "Aye, well, mine comes in a barrel. His comes harder." },
+        { text = "He should finish the ale.", next = "BACK", reply = "I've told him so. He says he'll finish it when the dig's done." },
+      },
+    },
+    x4_song = {
+      lines = {
+        { id = "x4_song_1", text = "The old mining songs from Dun Morogh, about the deep halls and the bonny lass at the bottom of the shaft, and lately a new one about the heat that I'll nae repeat in polite company. Do ye sing, {class}?" },
+      },
+      choices = {
+        { text = "Badly, and loudly.", next = "x4_song2", fx = { trait = { witty = 1 } } },
+        { text = "Never in front of strangers.", next = "x4_song2", fx = { trait = { reserved = 1 } } },
+        { text = "Only war songs.", next = "x4_song2", fx = { trait = { brave = 1 } } },
+      },
+    },
+    x4_song2 = {
+      lines = {
+        { id = "x4_song2_1", text = "Then ye'd fit in fine here, for nobody sings well at Bael Modan and nobody cares. A song's not for the ears, it's for the chest, and when the lads sing about home, the homesickness comes out with it and leaves a little room." },
+      },
+      choices = {
+        { text = "Then sing on, Malgin.", next = "BACK", reply = "Aye, I will, every night until the keg runs dry.", fx = { affinity = 1 } },
+        { text = "That's a barkeep's medicine.", next = "BACK", reply = "The oldest kind, and the cheapest." },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Malgin Barleybrew, Morale Officer, and aye, it's a real commission with a seal on it. A dig this far from home runs on powder and ale, and the General's wise enough to know which of the two runs out first." } },
       again = {
@@ -962,6 +1163,8 @@ P:NPC {
         { text = "Do the guard drink on duty?", next = "yduty" },
         { text = "What happens when the dig is done?", next = "ydig" },
         { text = "Who's the saddest drinker at your bar?", next = "w5_sad" },
+        { text = "Does Captain Hammertoe ever drink here?", next = "x4_capt" },
+        { text = "What songs do the diggers sing over their ale?", next = "x4_song" },
         { text = "Keep them cheerful, Malgin.", next = "END" },
       },
     },

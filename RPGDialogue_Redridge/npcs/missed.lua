@@ -29,6 +29,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_erin = {
+      lines = { { id = "q7_erin_l", text = "She does, from the bank, with her stick across her knees, and she's never once touched anything, which is better than some of the crew. Last week she asked me how I knew the stone was straight, so I showed her the plumb line." } },
+      choices = {
+        { text = "Did she understand it?", next = "q7_erin2" },
+        { text = "A keen apprentice. Something else.", next = "BACK" },
+      },
+    },
+    q7_erin2 = {
+      lines = { { id = "q7_erin2_l", text = "Better than I did at her age. I tied her a pebble on a bit of string so she'd have her own, and now she goes round the town checking whether the fence posts are true. Most of them aren't, and she tells their owners so." } },
+      choices = {
+        { text = "Lakeshire's going to have very straight fences.", next = "BACK", reply = "If she has her way, it will. I'd not bet against her." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_after = {
+      lines = { { id = "q7_after_l", text = "Stay, I think. The chapel steps are cracked through, and the inn's foundation leans toward the lake by a finger's breadth every year. A town that's been burned twice has more work in it than any mason could finish." } },
+      choices = {
+        { text = "You don't want to go back to Stormwind?", next = "q7_after2" },
+        { text = "Lakeshire's lucky. Something else.", next = "BACK" },
+      },
+    },
+    q7_after2 = {
+      lines = { { id = "q7_after2_l", text = "Stormwind has masons enough, and too many of them remember the guild. Here nobody asks what I did before; they only ask whether the wall will hold, and I can always answer that one." } },
+      choices = {
+        { text = "That's a good place to be.", next = "BACK", reply = "It is. It's taken me a while to see it." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I'm Daniel, and I lay stone for Foreman Oslow. Dmitri does the talking for the crew, so if it's news you're after you'd do better with him, but I'll answer what I can." } },
       again = {
@@ -42,6 +70,8 @@ P:NPC {
         { text = "Where did you learn to lay stone?", next = "ylearn" },
         { text = "Does anything about the work worry you?", next = "yworry" },
         { text = "Where did you get that plumb line?", next = "e3_plumb" },
+        { text = "The little girl Erin watches you work, I hear.", next = "q7_erin" },
+        { text = "What will you do when the bridge is finished?", next = "q7_after" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -296,6 +326,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_lot = {
+      lines = { { id = "q7_lot_l", text = "Oh, easy, pal: a gnoll chieftain's crown, which was a dented cookin' pot with three feathers stuck in the handle. A bounty hunter brought it in still warm, and I listed it as a rare tribal artefact, which, technically, it was." } },
+      choices = {
+        { text = "Who on earth bought it?", next = "q7_lot2" },
+        { text = "Technically. Right. Something else.", next = "BACK" },
+      },
+    },
+    q7_lot2 = {
+      lines = { { id = "q7_lot2_l", text = "A collector in Stormwind with more gold than sense, who paid triple my reserve and sent a thank-you letter. I've been lookin' for more gnoll chieftains ever since, purely for the profit margin, ya understand." } },
+      choices = {
+        { text = "Every pot's a crown to the right buyer.", next = "BACK", reply = "Now you're talkin' like a goblin, pal. I might have to charge you for the lesson." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_bidder = {
+      lines = { { id = "q7_bidder_l", text = "A clerk from the Lakeshire town hall who bids on every lot of iron that comes through, never haggles, and pays in exact silver. Took me a month to work out the Magistrate's buyin' nails for that bridge on the quiet." } },
+      choices = {
+        { text = "Why on the quiet?", next = "q7_bidder2" },
+        { text = "Nails for the bridge. Something else.", next = "BACK" },
+      },
+    },
+    q7_bidder2 = {
+      lines = { { id = "q7_bidder2_l", text = "On account of Stormwind won't send him the coin, so he's spendin' his own and doesn't want the town to know it. I'll tell ya a secret, pal: I shaved my fee on those lots, and if that ever gets out, I'll deny it to my last copper." } },
+      choices = {
+        { text = "Your secret's safe, Quickcoin.", next = "BACK", reply = "It better be. A soft goblin's a broke goblin." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -317,6 +375,8 @@ P:NPC {
         { text = "Lakeshire could use your gold more than you.", next = "lakeshire" },
         { text = "I'm from Stormwind. Do you pay the king's taxes?", next = "taxes", when = { race = "Human" } },
         { text = "Tell me about your two Bruisers.", next = "e3_bruisers" },
+        { text = "What's the strangest lot you've ever sold?", next = "q7_lot" },
+        { text = "Who wins the most bids out here?", next = "q7_bidder" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -410,6 +470,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_pay = {
+      lines = { { id = "q7_pay_l", text = "The Lakeshire Magistrate, pal, every time, on the nail, with a little extra for speed. He sends a letter to Stormwind every week, and every week I carry it, and every week nothin' comes back the other way." } },
+      choices = {
+        { text = "Nothing at all?", next = "q7_pay2" },
+        { text = "Good customer. Something else.", next = "BACK" },
+      },
+    },
+    q7_pay2 = {
+      lines = { { id = "q7_pay2_l", text = "Once, a little note sayin' his letter had been received, which is the kind of answer nobody needed to pay postage for. I'd charge the Keep for wastin' my time, if I thought they'd pay that either." } },
+      choices = {
+        { text = "Keep carrying them. Someone will read one.", next = "BACK", reply = "Oh, I'll carry 'em. A letter's a letter, and a fee's a fee." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_boots = {
+      lines = { { id = "q7_boots_l", text = "Four times, pal, by a cobbler in Goldshire who charges me half price on account of I bring him his sister's letters free. The Cartel issues a bag, a badge and a schedule, but boots, oh no, boots are the courier's overhead." } },
+      choices = {
+        { text = "That seems unfair.", next = "q7_boots2" },
+        { text = "Every job has its costs. Something else.", next = "BACK" },
+      },
+    },
+    q7_boots2 = {
+      lines = { { id = "q7_boots2_l", text = "Unfair's just another word for profitable, pal, dependin' on which side of the ledger you're standin'. I'm fixin' to get on the other side someday, with my own route and some other poor sap's boots wearin' out." } },
+      choices = {
+        { text = "Every goblin dreams of being the boss.", next = "BACK", reply = "And every boss was a courier once, sweetheart. That's the beauty of it." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -427,6 +515,8 @@ P:NPC {
         { text = "Ever delivered to Darkshire?", next = "darkshire" },
         { text = "Who's the strangest customer you've had?", next = "ystrange" },
         { text = "What's in the bag today?", next = "e3_bag" },
+        { text = "Who pays you best on your rounds?", next = "q7_pay" },
+        { text = "Your boots have been resoled more than once.", next = "q7_boots" },
         { text = "Never mind.", next = "END" },
       },
     },

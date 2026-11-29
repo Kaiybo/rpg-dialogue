@@ -33,6 +33,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q4_league = {
+      lines = {
+        { id = "q4_league_l", text = "Keeps every pick in Khaz Modan honest, that's what. We set the fair price for ore an' stone, settle the claims, an' make sure the Explorers' League doesnae dig up a perfectly good seam lookin' for some dead king's teacup." },
+      },
+      choices = {
+        { text = "You and the Explorers don't get along, then.", next = "q4_league2" },
+        { text = "I've worked a few seams myself.", next = "q4_league2", when = { profession = "Mining" } },
+        { text = "Teacups and seams. Something else, Foreman.", next = "BACK" },
+      },
+    },
+    q4_league2 = {
+      lines = {
+        { id = "q4_league2_l", text = "We get along fine, so long as they stay out o' my quarry, an' they stay out o' my quarry because I shout. The Explorers think the past is buried treasure, an' I think it's just rock somebody else got tired o' cuttin'." },
+        { id = "q4_league2_mn", when = { profession = "Mining" }, text = "Have ye, now? Then ye'll know a claim's worth fightin' for, an' ye'll know the Explorers' League would trade a whole copper seam for one carved pebble. We get along fine, so long as they stay out o' my quarry, because I shout." },
+      },
+      choices = {
+        { text = "The past is worth digging for too.", next = "BACK", reply = "Aye, maybe, as long as it's no' diggin' under my benches." },
+        { text = "Rock is rock. You're right.", next = "BACK", reply = "Finally, somebody wi' sense! Ye'd make a fine foreman, given forty years.", fx = { affinity = 1 } },
+      },
+    },
+    q4_after = {
+      lines = {
+        { id = "q4_after_l", text = "Light knows, for they gnaw the granite like it's bread an' leave the good ore lyin' where it fell. A scholar from the Explorers' League came an' looked at them once an' said they're older than the mountains themselves, an' then he ran, which told me more than his books did." },
+      },
+      choices = {
+        { text = "Older than the mountains? What did he mean?", next = "q4_after2" },
+        { text = "I'd have run too.", next = "q4_after2" },
+        { text = "Never mind the troggs' tastes. Something else.", next = "BACK" },
+      },
+    },
+    q4_after2 = {
+      lines = {
+        { id = "q4_after2_l", text = "Somethin' about the old stone halls down at Uldaman, an' carvin's that show troggs where there ought tae be dwarves. I didnae follow the half of it, an' I'll say plain I don't care where they came from so long as they go back there." },
+      },
+      choices = {
+        { text = "Wherever they came from, they're not welcome here.", next = "BACK", reply = "That's the spirit, an' the only history I need." },
+        { text = "I'd like to see those carvings someday.", next = "BACK", reply = "Then take a lantern an' a strong stomach, an' don't go askin' me tae come along." },
+      },
+    },
     w2_after = {
       lines = {
         { id = "w2_after_l0", text = "Take back every bench an' every barrel, an' then put a wall across that bottom seam so thick no trogg could dig through it in a hundred years. After that, I'll have a drink, an' then another, an' then I'll go back tae work." },
@@ -73,6 +112,8 @@ P:NPC {
         { text = "Gnomeregan's troggs came from below too, Foreman.", next = "gnome", when = { race = "Gnome" } },
         { text = "I've swung a pick in a quarry myself, Foreman.", next = "dw_pick", when = { race = "Dwarf" } },
         { text = "What will you do once the quarry's cleared?", next = "w2_after" },
+        { text = "What does the Miners' League actually do?", next = "q4_league" },
+        { text = "What are the troggs even after in your quarry?", next = "q4_after" },
         { text = "I'll go and hurt some troggs.", next = "END" },
       },
     },

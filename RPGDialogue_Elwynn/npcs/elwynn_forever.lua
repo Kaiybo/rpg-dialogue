@@ -690,6 +690,8 @@ P:NPC {
         { text = "What's this bigger job of yours?", next = "big", when = { questDone = TODO_QUEST("Mining Consultant") } },
         { text = "Teach me something about mining.", next = "BUSINESS" },
         { text = "What's the best seam you've ever found?", next = "e3_seam" },
+        { text = "What does the rock of Echo Ridge tell you?", next = "q7_rock" },
+        { text = "The Abbey sent me up here, I think.", next = "q7_rec" },
         { text = "Good luck with your kobolds.", next = "END" },
       },
     },
@@ -800,6 +802,43 @@ P:NPC {
       choices = {
         { text = "Three stones and a K. Something else.", next = "BACK" },
         { text = "I'll make no promises.", next = "BACK" },
+      },
+    },
+    q7_rock = {
+      lines = {
+        { id = "q7_rock_l0", text = "That it was laid down slowly, layer on layer, under water once, because there are little shell-prints in the grey bands if you look close. The copper comes up through it in green veins like roots, and wherever two veins cross you'll find tin." },
+      },
+      choices = {
+        { text = "Do the kobolds follow the veins?", next = "q7_rock2" },
+        { text = "Shells, this far from the sea?", next = "BACK", reply = "Long before there was a sea where the sea is now, or so the Explorers' League would tell you." },
+      },
+    },
+    q7_rock2 = {
+      lines = {
+        { id = "q7_rock2_l0", text = "Not a bit of it, which is how I know they're not miners, only burrowers with picks. They dig straight for wherever it's dark and warm, and they've passed by better ore than I've seen all year without so much as scratching it." },
+      },
+      choices = {
+        { text = "Then the good seams may still be there.", next = "BACK" },
+        { text = "Burrowers with picks. I'll remember that. Something else.", next = "BACK" },
+      },
+    },
+    q7_rec = {
+      lines = {
+        { id = "q7_rec_l0", text = "Did they? Then tell me true, are you one of Marshal McBride's new recruits, or only passing through Northshire?" },
+      },
+      choices = {
+        { text = "A recruit, fresh from the Abbey.", next = "q7_rec2", when = { maxLevel = 10 }, reply = "Then you'll be up and down that ridge all week, so you may as well learn it properly." },
+        { text = "A miner, looking for honest stone.", next = "q7_rec2", when = { profession = "Mining" }, reply = "A miner! Oh, thank the stone, somebody who knows which end of the pick goes in." },
+        { text = "Passing through, nothing more.", next = "q7_rec2", reply = "Nobody passes through Northshire, they only think they do." },
+      },
+    },
+    q7_rec2 = {
+      lines = {
+        { id = "q7_rec2_l0", text = "Either way, if you go into the ridge, count the bends as you go and chalk the walls, because the tunnels all look alike by candlelight. The kobolds move their candles about, and I'm certain they do it to fool us." },
+      },
+      choices = {
+        { text = "Chalk the walls and count the bends.", next = "BACK" },
+        { text = "Candles moved to fool us? Clever little rats. One more thing.", next = "BACK" },
       },
     },
   },
@@ -1417,6 +1456,8 @@ P:NPC {
         { text = "I'll find your supplies.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Downstream") } },
         { text = "I've brought back your tools.", next = "BUSINESS", when = { questActive = TODO_QUEST("Downstream") } },
         { text = "What's your horse called?", next = "e3_horse" },
+        { text = "Is there no bridge over the river?", next = "q7_ford" },
+        { text = "You apologise a great deal, Ormin.", next = "q7_sorry" },
         { text = "Good luck with the camp.", next = "END" },
       },
     },
@@ -1523,6 +1564,42 @@ P:NPC {
       choices = {
         { text = "Tell them the truth anyway. Something else.", next = "BACK" },
         { text = "The loggers would laugh, I'd wager.", next = "BACK" },
+      },
+    },
+    q7_ford = {
+      lines = {
+        { id = "q7_ford_l0", text = "There was a footbridge, but it washed out last spring, and a wagon wouldn't have fitted on it anyway. Stormwind keeps promising a stone bridge, and every year the clerk says the masons are wanted elsewhere." },
+      },
+      choices = {
+        { text = "Where have the masons gone?", next = "q7_ford2" },
+        { text = "A ford's a poor road for a heavy wagon.", next = "BACK", reply = "It is, and I've the wet boots to prove it." },
+      },
+    },
+    q7_ford2 = {
+      lines = {
+        { id = "q7_ford2_l0", text = "West, mostly, the ones who were never paid for the city, and they're not building anything there but trouble. So the ford it is, and I take it slow, and I've stopped asking the clerk." },
+      },
+      choices = {
+        { text = "The kingdom pays for what it cheated.", next = "BACK" },
+        { text = "Slow and steady at the ford, then. Something else.", next = "BACK" },
+      },
+    },
+    q7_sorry = {
+      lines = {
+        { id = "q7_sorry_l0", text = "Do I? Sorry. That is, I'm sorry for saying sorry; my mother says I came out of the cradle apologising to the midwife." },
+      },
+      choices = {
+        { text = "Does it ever help you?", next = "q7_sorry2" },
+        { text = "You've nothing to apologise for, really.", next = "BACK", reply = "That's kind of you, and I'm sorry I made you say it." },
+      },
+    },
+    q7_sorry2 = {
+      lines = {
+        { id = "q7_sorry2_l0", text = "The loggers say it's why they trust me with the saws, because a man who's sorry for the rain would never cheat you on a count. I'd rather be trusted than brave, I think, though I'd like to manage both one day." },
+      },
+      choices = {
+        { text = "You might manage both sooner than you think.", next = "BACK" },
+        { text = "Trusted is a good thing to be. I've another question.", next = "BACK" },
       },
     },
   },

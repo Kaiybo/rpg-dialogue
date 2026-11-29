@@ -31,6 +31,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_harp = {
+      lines = {
+        { id = "x4_harp_1", text = "De harpies of Razorwind Canyon, mon, who fly over de Kolkar at night an' steal from dem as much as from us. Dey scream when dey see me, an' den de Kolkar know I be close, so I hate dem more dan any centaur." },
+      },
+      choices = {
+        { text = "Have the harpies ever given you away?", next = "x4_harp2" },
+        { text = "The harpies might be useful.", next = "x4_harp2" },
+        { text = "I'll stay out of the canyon. Something else.", next = "BACK" },
+      },
+    },
+    x4_harp2 = {
+      lines = {
+        { id = "x4_harp2_1", text = "Twice, mon, an' twice I ran faster dan I ever knew I could. De second time I left my best knife in a centaur's tent, an' I still think about dat knife. If you go dat way, cover your head an' keep low." },
+      },
+      choices = {
+        { text = "I'll keep low.", next = "BACK", reply = "Low, an' quiet, an' never under open sky." },
+        { text = "I'll find your knife.", next = "BACK", reply = "Ha! Den you be a better scout dan me, mon.", fx = { affinity = 1 } },
+      },
+    },
+    x4_voljin = {
+      lines = {
+        { id = "x4_voljin_1", text = "He knows, mon. He told me to watch de Kolkar an' send word to Razor Hill when dey move, an' to burn what I can before de grunts have to bleed for it. Vol'jin don't want de Darkspear spending lives for nothin'." },
+      },
+      choices = {
+        { text = "Does Gar'Thok know?", next = "x4_voljin2" },
+        { text = "Vol'jin is wise.", next = "x4_voljin2" },
+        { text = "I'll leave that between you two. Something else.", next = "BACK" },
+      },
+    },
+    x4_voljin2 = {
+      lines = {
+        { id = "x4_voljin2_1", text = "Gar'Thok knows what I tell him, mon, an' dat be enough for an orc who likes a straight fight. What about you, you a straight fighter or a shadow one?" },
+      },
+      choices = {
+        { text = "A straight fighter. I want them to see me coming.", next = "BACK", reply = "Den you an' Gar'Thok be friends, mon. Just don't stand too close to de plans.", fx = { trait = { brave = 1 } } },
+        { text = "A shadow. Nobody sees me coming.", next = "BACK", reply = "Den come see me some night, mon, an' we'll find out.", fx = { trait = { discreet = 1 } } },
+        { text = "I'm a rogue. You know the answer.", when = { class = "ROGUE" }, next = "BACK", reply = "Ha! I do, mon. Go burn somethin' important.", fx = { affinity = 1 } },
+      },
+    },
     w2ration = {
       lines = { { id = "w2rt_default", text = "Dried fish from Sen'jin an' a little cactus fruit, mon, an' never a fire. De Kolkar can smell smoke from de Crag, an' a scout who wants a hot supper be a scout who gets an arrow for dessert." } },
       choices = {
@@ -68,6 +107,8 @@ P:NPC {
         { text = "I move unseen too. Let me scout the Crag.", next = "rogue", when = { class = "ROGUE" } },
         { text = "I'll see what needs doing.", next = "BUSINESS" },
         { text = "What do you eat, watching the ridge all night?", next = "w2ration" },
+        { text = "What else do you watch, besides the centaur?", next = "x4_harp" },
+        { text = "Does Vol'jin know about your work?", next = "x4_voljin" },
         { text = "I'll keep my voice down. Farewell.", next = "END" },
       },
     },

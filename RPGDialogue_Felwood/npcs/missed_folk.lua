@@ -29,6 +29,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_flow = {
+      lines = {
+        { id = "x8_flow_1", text = "Most of them sicken and spread the sickness, and a few do something stranger: they keep blooming, but the bloom turns green and bitter and seems to draw the fel into itself. The druids have learned to cleanse some of those with salve and patience, and a cleansed bloom is the loveliest thing in this wood." },
+        { id = "x8_flow_2", when = { profession = "Herbalism" }, text = "Most of them sicken, and you'll have seen the green bitterness in the petals if you've tried to gather here. A few keep blooming and seem to draw the fel into themselves, and the druids can cleanse those with salve and patience until they bloom clean again." },
+      },
+      choices = {
+        { text = "Lovelier than a healthy flower elsewhere?", next = "x8_flow2" },
+        { text = "So the sickness can be drawn out. That gives me hope.", next = "x8_flow2" },
+        { text = "I'll look closer at the flowers later. Something else.", next = "BACK" },
+      },
+    },
+    x8_flow2 = {
+      lines = {
+        { id = "x8_flow2_1", text = "Lovelier because it was lost and came back, I think, which is the same reason a recovered friend looks dearer than a stranger. If the druids can draw the poison from a flower, then one day, with enough of us, they may draw it from a tree." },
+      },
+      choices = {
+        { text = "I hope you live to see that tree.", next = "BACK", reply = "So do I, friend. I would plant the seed from it myself." },
+      },
+    },
+    x8_ten = {
+      lines = {
+        { id = "x8_ten_1", text = "He does, and he writes the numbers on a strip of bark he keeps in his belt, and he will not tell me how many have gone north and not returned. I know why he keeps them, but I wish he would let himself count the seedlings once in a while instead." },
+      },
+      choices = {
+        { text = "Someone must keep the hard count.", next = "x8_ten2" },
+        { text = "You two balance each other, I think.", next = "x8_ten2" },
+      },
+    },
+    x8_ten2 = {
+      lines = {
+        { id = "x8_ten2_1", text = "That is what our mother used to say: one of us to plant and one of us to watch the fence. She would be glad, I think, that we came to Felwood together, though she would scold us both for coming at all." },
+      },
+      choices = {
+        { text = "She raised you well, both of you.", next = "BACK", reply = "Thank you. I will tell Tenell you said so, and he will pretend not to be pleased.", fx = { affinity = 1 } },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "I am Ivy Leafrunner, of the Emerald Circle. We came here to cleanse what the Legion fouled, a leaf and a root at a time, and to learn whether a whole forest can be brought back from this." },
@@ -48,6 +85,8 @@ P:NPC {
         { text = "Is anything that grows here still safe to use?", next = "safe", when = { profession = { "Herbalism", "Alchemy" } } },
         { text = "Is there work for me?", next = "BUSINESS" },
         { text = "What's the first plant you ever saved here?", next = "w_first" },
+        { text = "What becomes of the tainted flowers in Felwood?", next = "x8_flow" },
+        { text = "Your brother Tenell counts every traveller who passes.", next = "x8_ten" },
         { text = "May your seedlings thrive, Ivy.", next = "END" },
       },
     },
@@ -180,6 +219,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_dead = {
+      lines = {
+        { id = "x8_dead_1", text = "Close enough that I hear their drums at night, south and west of here, in the village they have held since before the corruption. They were our neighbours once, and good ones, and now they foam at the mouth and kill anything that wanders into their trees." },
+        { id = "x8_dead_2", when = { race = "NightElf" }, text = "Close enough that I hear their drums at night, and you will know what that sound once meant to our people: a friendly village keeping the old rites. They were good neighbours to us once, and now they kill anything that wanders into their trees." },
+      },
+      choices = {
+        { text = "Can any of them be saved?", next = "x8_dead2" },
+        { text = "The corruption took them whole, then.", next = "x8_dead2" },
+        { text = "I'll steer clear of the drums. Something else.", next = "BACK" },
+      },
+    },
+    x8_dead2 = {
+      lines = {
+        { id = "x8_dead2_1", text = "The Timbermaw think not, and they know their own kin better than I do. They ask travellers to thin the Deadwood out, and I hate that it has come to that, but I have seen what the madness does, and I cannot call it cruel to end it." },
+      },
+      choices = {
+        { text = "Then I'll answer the Timbermaw if they ask.", next = "BACK" },
+      },
+    },
+    x8_count = {
+      lines = {
+        { id = "x8_count_1", text = "I count everyone, so yes, and I will count you when you come back, which is the number I care about. Before you go, tell me plainly: are you the kind who knows when to turn around?" },
+        { id = "x8_count_2", when = { class = { "HUNTER", "ROGUE" } }, text = "I count everyone, and the quiet ones like you are the hardest to count, because you slip past without a word. Before you go, tell me plainly: are you the kind who knows when to turn around?" },
+      },
+      choices = {
+        { text = "I'll come back. I always know when to retreat.", next = "BACK", reply = "Good. That is the only answer that keeps my count honest.", fx = { trait = { cautious = 1 } } },
+        { text = "I don't turn around. Whatever's out there, I'll face it.", next = "BACK", reply = "Then I will watch the road a little longer for you than for most.", fx = { trait = { brave = 1 } } },
+        { text = "What happens to the ones who don't come back?", next = "x8_count2" },
+      },
+    },
+    x8_count2 = {
+      lines = {
+        { id = "x8_count2_1", text = "Some I find, when I have the time to look, and I carry what is left of them to the edge of the clearing and bury them under clean soil. The rest I mark on the bark with a little notch, and I do not take the notches off." },
+      },
+      choices = {
+        { text = "I'd rather not be a notch, then.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "I am Tenell Leafrunner. My sister Ivy tends the seedlings, and I watch the road, because someone must, and because I am better with a bow than with a trowel." },
@@ -200,6 +278,8 @@ P:NPC {
         { text = "What should I fear most on the road north?", next = "fear", when = { class = { "HUNTER", "ROGUE", "WARRIOR" } } },
         { text = "Does Darnassus send you any aid?", next = "aid", when = { race = "NightElf" } },
         { text = "Who taught you the bow?", next = "w_bow" },
+        { text = "The Deadwood furbolgs are close to the Sanctuary.", next = "x8_dead" },
+        { text = "Will you count me when I go north?", next = "x8_count" },
         { text = "Keep a good watch, Tenell.", next = "END" },
       },
     },

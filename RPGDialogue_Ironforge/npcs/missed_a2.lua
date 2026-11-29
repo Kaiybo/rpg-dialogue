@@ -159,6 +159,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_wet = {
+      lines = {
+        { id = "q4_wet_l", text = "Bad, an' gettin' worse, by the letters the old lads send me. The Dark Irons still hold Dun Modr an' the Dragonmaw have come out o' Grim Batol bolder than I ever saw them, so Menethil's cut off by road more weeks than it's open." },
+      },
+      choices = {
+        { text = "Do you wish you were still out there?", next = "q4_wet2" },
+        { text = "The Wetlands sound like a lost cause.", next = "q4_wet2" },
+        { text = "Grim news. Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q4_wet2 = {
+      lines = {
+        { id = "q4_wet2_l", text = "Every mornin', an' then my knee reminds me. It's no' lost, mind, it's only slow, an' a swamp war's won by whoever's still standin' in the mud the longest, which has always been us. These recruits'll be the ones standin' in it next." },
+      },
+      choices = {
+        { text = "Then they're lucky to have you teaching them.", next = "BACK", reply = "Lucky's a strong word. Better off, maybe." },
+        { text = "I may end up in that mud myself.", next = "BACK", reply = "Then keep yer feet dry an' yer back tae a tree, an' ye'll come home." },
+      },
+    },
+    q4_stance = {
+      lines = {
+        { id = "q4_stance_l", text = "Stand there, then, as if somethin' ugly's comin' through that door. Hm. Yer weight's on yer heels, like every young one, an' if a trogg hits ye like that, ye'll be sittin' down before ye know ye've been struck." },
+        { id = "q4_stance_w", when = { class = { "WARRIOR", "PALADIN" } }, text = "Stand there as if somethin' ugly's comin' through that door. Hm, ye've had trainin', I can see, an' yer shield side's good, but ye drop yer guard when ye breathe out, an' a clever foe will learn that by the third swing." },
+      },
+      choices = {
+        { text = "How do I fix it?", next = "q4_stance2" },
+        { text = "I've done well enough so far.", next = "q4_stance2" },
+      },
+    },
+    q4_stance2 = {
+      lines = {
+        { id = "q4_stance2_l", text = "Stand in the Hall an hour a day, feet planted, an' let a recruit shove ye till ye stop movin'. It's dull, an' that's the point, for a body that's bored o' standin' still is a body that's learned how." },
+      },
+      choices = {
+        { text = "I'll practise. Thank you, Demnul.", next = "BACK", reply = "Dinnae thank me. Come back an' let me shove ye.", fx = { affinity = 1 } },
+        { text = "I'd rather learn by fighting.", next = "BACK", reply = "Plenty do, an' some o' them live long enough tae come back an' stand still." },
+      },
+    },
     w2_best = {
       lines = {
         { id = "w2_best_l0", text = "The wee lass at the far dummy, who strikes slower than the rest but never once in the wrong place. The fast ones get noticed first. The careful ones are still alive ten years later." },
@@ -193,6 +231,8 @@ P:NPC {
         { text = "Did you serve in the field yourself?", next = "xd_field" },
         { text = "I'm a warrior. Any advice from the old guard?", next = "xd_warr", when = { class = "WARRIOR" } },
         { text = "Which recruit here do you think will go furthest?", next = "w2_best" },
+        { text = "What's the word from the Wetlands now?", next = "q4_wet" },
+        { text = "Watch me, then. What's wrong with my stance?", next = "q4_stance" },
         { text = "I'll leave you to your watching.", next = "END" },
       },
     },
@@ -280,6 +320,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_lend = {
+      lines = {
+        { id = "q4_lend_l", text = "Never. The Vault keeps, it doesnae lend, an' that's why the old clans trust it with their grandfathers' hammers. If ye want a loan, take the boat tae Booty Bay an' ask the goblins, an' read every line o' what they give ye tae sign." },
+      },
+      choices = {
+        { text = "The goblins would lend to anyone, I suppose.", next = "q4_lend2" },
+        { text = "Why not lend? You'd earn more.", next = "q4_lend2" },
+        { text = "No loans, then. Another question, briefly.", next = "BACK" },
+      },
+    },
+    q4_lend2 = {
+      lines = {
+        { id = "q4_lend2_l", text = "Anyone, at a price that would make a Dark Iron blush. A bank that lends has tae guess who'll pay it back, an' a bank that guesses is a bank that's wrong now an' then, an' I'll no' have this Vault wrong by so much as two coppers." },
+      },
+      choices = {
+        { text = "Keeping, not lending. That's sound.", next = "BACK", reply = "It's the only sound there is in this hall, apart from the counting." },
+        { text = "Sounds like you'd rather be safe than rich.", next = "BACK", reply = "Safe is rich, in the long run. Ask any goblin who's been robbed." },
+      },
+    },
+    q4_strange = {
+      lines = {
+        { id = "q4_strange_l", text = "I'm no' supposed tae say, an' I'll no' name names. But there's a box in the third row that holds nothin' but a single braid of beard, tied wi' a gold ring, an' it's been paid for every season for ninety years." },
+      },
+      choices = {
+        { text = "Whose beard, do you think?", next = "q4_strange2" },
+        { text = "That's oddly touching.", next = "q4_strange2" },
+      },
+    },
+    q4_strange2 = {
+      lines = {
+        { id = "q4_strange2_l", text = "I've never looked at the name on the ledger line, an' I'll no' start now. A dwarf cuts a braid for somebody he means tae come back to, an' whoever pays for that box hasnae given up yet, which is their business an' no' mine." },
+      },
+      choices = {
+        { text = "You're kinder than your ledger suggests.", next = "BACK", reply = "Dinnae spread it about. The bankers would get ideas." },
+        { text = "I'd want to know.", next = "BACK", reply = "Then it's as well ye're no' a Vault Administrator." },
+      },
+    },
     w2_rob = {
       lines = {
         { id = "w2_rob_l0", text = "Three times in my years, an' none got further than the second door. The last was a gnome who tunnelled up from Tinker Town an' came through the floor of an empty box. He'd measured wrong by one row." },
@@ -314,6 +391,8 @@ P:NPC {
         { text = "Who holds the deepest boxes?", next = "ydeep" },
         { text = "Does the Vault serve gnomes as well?", next = "BACK", when = { race = "Gnome" }, reply = "It does, and it opened their boxes free the season Gnomeregan fell. I signed that order myself, and I'd sign it again." },
         { text = "Has anyone ever tried to rob the Vault?", next = "w2_rob" },
+        { text = "Does the Vault ever lend money?", next = "q4_lend" },
+        { text = "What's the strangest thing anyone keeps in a box?", next = "q4_strange" },
         { text = "I'll trouble the bankers instead.", next = "END" },
       },
     },
@@ -410,6 +489,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_wire = {
+      lines = {
+        { id = "q4_wire_l", text = "From wire, an' the wire from a bar, drawn through a plate o' hard steel wi' holes in it, each one smaller than the last. I wind it round a rod an' cut it into rings, an' I can tell ye that drawin' wire is the dullest job in the Military Ward, which is why I do it myself." },
+      },
+      choices = {
+        { text = "Why do the dullest job yourself?", next = "q4_wire2" },
+        { text = "Olthran never helps?", next = "q4_wire2" },
+        { text = "Wire, then rings, then shirts. Something else.", next = "BACK" },
+      },
+    },
+    q4_wire2 = {
+      lines = {
+        { id = "q4_wire2_l", text = "Because a wire drawn too fast goes brittle, an' a brittle ring fails, an' I'll no' trust that tae an apprentice in a hurry. Olthran offered once, an' his wire came out like a plate smith's, thick an' proud an' good for nothin' but fence." },
+      },
+      choices = {
+        { text = "Patience is the whole craft, then.", next = "BACK", reply = "Patience an' a good thumb, aye." },
+        { text = "Don't tell Olthran I laughed.", next = "BACK", reply = "Too late. He heard. He always hears." },
+      },
+    },
+    q4_wear = {
+      lines = {
+        { id = "q4_wear_l", text = "Hunters, who want tae move, an' young paladins from the Mystic Ward who havenae earned their plate yet, an' a good few mountaineers who'd rather swim the Loch than sink in it. Mail's for folk who walk a long way before they fight." },
+      },
+      choices = {
+        { text = "I'll wear mail until I'm ready for plate.", next = "q4_wear2", when = { class = "PALADIN" } },
+        { text = "Do the paladins ever come back for more mail?", next = "q4_wear2" },
+        { text = "I'd rather move than sink. Something else?", next = "BACK" },
+      },
+    },
+    q4_wear2 = {
+      lines = {
+        { id = "q4_wear2_l", text = "Some do, an' that pleases me more than I'd say. Once they've worn plate a season, a few come back an' tell me they miss sleepin' in their armour, an' I tell them that's what mail was for all along." },
+        { id = "q4_wear2_pa", when = { class = "PALADIN" }, text = "Then wear it well, an' when the day comes ye go across the shop tae Olthran, dinnae tell him I said ye'd miss the mail, for he'll never let me forget it. A few paladins come back, ye ken, missin' a good night's sleep." },
+      },
+      choices = {
+        { text = "Plate does sound uncomfortable to sleep in.", next = "BACK", reply = "Like sleepin' in a stove, they tell me. Wi' the lid on." },
+        { text = "I'll remember where to come back to.", next = "BACK", reply = "Good. The wall will still have a shirt on it.", fx = { affinity = 1 } },
+      },
+    },
     w2_long = {
       lines = {
         { id = "w2_long_l0", text = "A month, if I'm left alone, an' I'm never left alone. Ten thousand rings, an' I count them in fifties, an' every time Olthran asks me a question I lose the count an' start the fifty over." },
@@ -445,6 +563,8 @@ P:NPC {
         { text = "Which of you is the better smith, truly?", next = "xo_better" },
         { text = "I'm a hunter. How should mail sit for archery?", next = "xo_hunt", when = { class = "HUNTER" } },
         { text = "How long does one shirt of mail take you?", next = "w2_long" },
+        { text = "Where do all the rings come from?", next = "q4_wire" },
+        { text = "Who wears your mail, mostly?", next = "q4_wear" },
         { text = "I'll see the shirts.", next = "END" },
       },
     },
@@ -535,6 +655,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_pool = {
+      lines = {
+        { id = "q4_pool_l", text = "Water, fish, an' Grimnur Stonebrand, who teaches anglin' down here where it's quiet. The pool's deeper than it looks, an' cold enough tae stop yer heart, an' it's the only honest thing in the cavern, for a fish never pretends tae be somethin' else." },
+      },
+      choices = {
+        { text = "Do you ever fish yourself?", next = "q4_pool2" },
+        { text = "Odd place for a fishing trainer.", next = "q4_pool2" },
+      },
+    },
+    q4_pool2 = {
+      lines = {
+        { id = "q4_pool2_l", text = "Now an' then, when the tunnel's quiet. A dwarf wi' a rod in his hand is a dwarf nobody looks at twice, an' I've watched more meetings from the edge o' that pool than from this wall, if ye take my meanin'." },
+      },
+      choices = {
+        { text = "I take it. I'll fish here sometime.", next = "BACK", reply = "Do. Bring bait, an' bring nothin' else worth seein'." },
+        { text = "Clever. I'll remember that trick.", next = "BACK", reply = "Forget ye heard it from me, an' it's yours." },
+      },
+    },
+    q4_locks = {
+      lines = {
+        { id = "q4_locks_l", text = "No' the students, the imps. Every new apprentice o' Runes and Dooms loses hold o' one sooner or later, an' I've had a wee red devil set fire tae my boots an' laugh about it all the way back tae its master." },
+      },
+      choices = {
+        { text = "What did you do?", next = "q4_locks2" },
+        { text = "I'd have liked to see that.", next = "q4_locks2" },
+        { text = "I keep a tight hold on mine.", next = "q4_locks2", when = { class = "WARLOCK" } },
+      },
+    },
+    q4_locks2 = {
+      lines = {
+        { id = "q4_locks2_l", text = "Stamped my boots out an' walked the apprentice up tae the guards, very friendly-like, an' let them have a long talk about it. The warlocks keep their beasts on a shorter leash since, an' I keep a bucket by the wall." },
+      },
+      choices = {
+        { text = "A bucket is a wise precaution.", next = "BACK", reply = "Wisest thing in the cavern. Cheaper than boots." },
+        { text = "The guards must love that apprentice now.", next = "BACK", reply = "They love him less than they love me, an' they don't love me at all." },
+      },
+    },
     w2_unwanted = {
       lines = {
         { id = "w2_unwanted_l0", text = "I talk tae them. Friendly-like, for a long while, till they've forgotten why they came an' remembered somewhere else they'd rather be. It's surprisin' how few folk need more than that." },
@@ -568,6 +725,8 @@ P:NPC {
         { text = "Do you ever get bored, just watching?", next = "xr_bored" },
         { text = "I'm one of you. Any word from the Circle?", next = "xr_rogue", when = { class = "ROGUE" } },
         { text = "What do you do when someone comes down here who shouldn't?", next = "w2_unwanted" },
+        { text = "What's at Grimnur's pool?", next = "q4_pool" },
+        { text = "Do the warlocks' students worry you?", next = "q4_locks" },
         { text = "I was only passing.", next = "END" },
       },
     },
@@ -660,6 +819,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_wish = {
+      lines = {
+        { id = "q4_wish_l", text = "A sprite darter, from the forests o' Feralas, wee winged things like a dragon the size o' yer thumb, an' they say one'll sit on yer shoulder an' hum if it likes ye. I've never been further than Menethil, mind, so I've only got travellers' word for it." },
+      },
+      choices = {
+        { text = "Why not go to Feralas yourself?", next = "q4_wish2" },
+        { text = "I've seen them. They really do hum.", next = "q4_wish2", when = { minLevel = 40 } },
+      },
+    },
+    q4_wish2 = {
+      lines = {
+        { id = "q4_wish2_l", text = "It's a long road an' a longer sea, an' who'd mind the pool while I was gone? So I wait here for folk who've been, an' I ask them every question I can think of, an' I write the answers in a book I'll show ye one day." },
+      },
+      choices = {
+        { text = "I'd like to see that book.", next = "BACK", reply = "One day, when it's thick enough tae be worth the readin'.", fx = { affinity = 1 } },
+        { text = "Go anyway. The pool will keep.", next = "BACK", reply = "Ransin says the same, an' I think he only wants the quiet." },
+      },
+    },
+    q4_speak = {
+      lines = {
+        { id = "q4_speak_l", text = "Three sounds, an' I'll swear tae them. There's the one that means food, an' the one that means run, an' a wee bubblin' one the hatchlings make that I think means they're happy, though Ransin says it means they're about tae bite." },
+      },
+      choices = {
+        { text = "Which one did you hear most at Loch Modan?", next = "q4_speak2" },
+        { text = "Ransin's probably right.", next = "q4_speak2" },
+      },
+    },
+    q4_speak2 = {
+      lines = {
+        { id = "q4_speak2_l", text = "The one that means run, an' I did, wi' three grown ones after me an' a hatchling in my hat. The big ones are no' friends tae anyone, I'll grant, but I've never yet met a wee one that wasnae curious first an' cross second." },
+      },
+      choices = {
+        { text = "I'll watch for the curious ones.", next = "BACK", reply = "Do, an' come tell me what they did." },
+        { text = "I mostly meet the cross ones.", next = "BACK", reply = "Aye, most do. Ye've tae get there before the grown ones." },
+      },
+    },
     w2_start = {
       lines = {
         { id = "w2_start_l0", text = "A murloc hatchling washed up on the shore at Menethil when I was a lad, all eyes an' fins an' noise. Everyone else wanted tae stamp on it, an' I carried it back tae the water in my hat." },
@@ -692,6 +887,8 @@ P:NPC {
         { text = "Who exactly are you waiting for?", next = "xa_wait" },
         { text = "I've a pet of my own. Like it?", next = "xa_pet", when = { class = "HUNTER" } },
         { text = "Where did your love of strange creatures start?", next = "w2_start" },
+        { text = "Is there a creature you've always wanted to see?", next = "q4_wish" },
+        { text = "Can you actually understand murlocs?", next = "q4_speak" },
         { text = "Good day to you both.", next = "END" },
       },
     },

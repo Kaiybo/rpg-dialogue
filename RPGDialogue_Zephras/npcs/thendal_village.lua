@@ -1605,6 +1605,42 @@ Critter {
     { id = "g_back", when = { metBefore = true }, text = "*Peeps flutters up onto a fence post at your approach and fluffs out its feathers until it is very nearly a perfect ball.*" },
   },
   nodes = {
+    x8_bug = {
+      lines = {
+        { id = "x8_bug_1", text = "*Peeps freezes with one foot raised and its whole round body leaned toward a fat green beetle trundling through the grass. It stays like that for a long moment, perfectly still, which is clearly very difficult for it.*" },
+      },
+      choices = {
+        { text = "Stay still and let it hunt.", next = "x8_bug2" },
+        { text = "Nudge the beetle a little closer.", next = "x8_bug2" },
+      },
+    },
+    x8_bug2 = {
+      lines = {
+        { id = "x8_bug2_1", text = "*Peeps pounces, misses entirely, and lands beak-first in the grass. The beetle walks on, unbothered, and Peeps pretends very hard that it meant to be looking at that patch of dirt all along.*" },
+      },
+      choices = {
+        { text = "Better luck next time, little one.", next = "BACK" },
+        { text = "Pretend you didn't see that.", next = "BACK" },
+      },
+    },
+    x8_step = {
+      lines = {
+        { id = "x8_step_1", text = "*You settle onto a doorstep, and after some thought Peeps hops up beside you, then onto your knee, then onto your shoulder, where it sits so close to your ear that you can hear its tiny heart going like a drum.*" },
+      },
+      choices = {
+        { text = "Hold very still.", next = "x8_step2" },
+        { text = "Whisper something to it.", next = "x8_step2" },
+      },
+    },
+    x8_step2 = {
+      lines = {
+        { id = "x8_step2_1", text = "*Peeps tucks one foot up into its feathers and closes its eyes. For a while the whole of Thendal Village goes about its business around the two of you, and nobody, least of all Peeps, seems in any hurry for it to end.*" },
+      },
+      choices = {
+        { text = "Stand up very slowly and let it hop down.", next = "BACK" },
+      },
+    },
+
     w8_dust = {
       lines = { { id = "w8_dust_a", text = "*Peeps finds a patch of dry earth between two houses, settles into it, and begins to wriggle with enormous energy, flinging dust in every direction until it has nearly vanished in its own little cloud.*" } },
       choices = {
@@ -1680,6 +1716,8 @@ Critter {
         { text = "Notice the other pepes on the rooftops.", next = "pee_roof1" },
         { text = "Watch Peeps take a dust bath.", next = "w8_dust" },
         { text = "See what happens when the wind gusts.", next = "w8_gust" },
+        { text = "Watch Peeps eye a beetle in the grass.", next = "x8_bug" },
+        { text = "Sit down on the doorstep and see what Peeps does.", next = "x8_step" },
         { text = "Hold out a finger for it to perch on.", next = "END", reply = "*Peeps considers your finger, hops onto it for one wobbling moment, then takes off in a flurry of feathers toward the rooftops.*" },
       },
     },

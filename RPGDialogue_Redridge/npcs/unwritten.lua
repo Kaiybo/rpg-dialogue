@@ -27,6 +27,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_hard = {
+      lines = { { id = "q7_hard_l", text = "Old boar from the Redridge hills, tough as a cart tyre and twice as smelly. You soak it a week and beat it another, and if you rush it, the jerkin cracks the first time the wearer bends over to pick up a coin." } },
+      choices = {
+        { text = "Would you ever use gnoll hide?", next = "q7_hard2" },
+        { text = "Patience, then. Something else.", next = "BACK" },
+      },
+    },
+    q7_hard2 = {
+      lines = { { id = "q7_hard2_l", text = "A fellow offered me a stack once, and I sent him packing. Partly because it stinks past curing, and partly because a man who'd wear his enemy's skin into battle is a man I don't want to sell to." } },
+      choices = {
+        { text = "That's a line worth drawing.", next = "BACK", reply = "My father drew it before me. I'm only keeping it straight." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_climb = {
+      lines = { { id = "q7_climb_l", text = "Every one. The Marshal sends them up in fours and fives, young and loud and sure of themselves, and they stop to look at my gloves on the way and laugh at the price. On the way back down, they don't laugh." } },
+      choices = {
+        { text = "How many come back down?", next = "q7_climb2" },
+        { text = "Hard to watch. Something else.", next = "BACK" },
+      },
+    },
+    q7_climb2 = {
+      lines = { { id = "q7_climb2_l", text = "Most, these days, and that's more than it used to be. I keep a tally on the inside of my stall in charcoal, the ones up and the ones down, and when the numbers match at the end of the week, I treat myself to a pie from Lakeshire." } },
+      choices = {
+        { text = "I hope you eat a lot of pies.", next = "BACK", reply = "So do I, friend. Make sure you're counted on the way down." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Bernard Brubaker, leather armour for the bold and the unlucky. I set up out here because nobody fights the Redridge gnolls in their Sunday best, and they all come past this hill sooner or later." } },
       again = {
@@ -43,6 +71,8 @@ P:NPC {
         { text = "What did your father teach you?", next = "yfather" },
         { text = "I'm a hunter. Need any hides?", next = "yhides", when = { class = "HUNTER" } },
         { text = "How do you dodge the gnolls' rocks up here?", next = "e3_rocks" },
+        { text = "What's the hardest leather you've ever worked?", next = "q7_hard" },
+        { text = "You must see every fighter who climbs toward Stonewatch.", next = "q7_climb" },
         { text = "Good luck up here, Bernard.", next = "END" },
       },
     },
@@ -297,6 +327,35 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_hannah = {
+      lines = { { id = "q7_hannah_l", text = "Everything! She heard the man with the big nose say the Marshal snores, and she heard Darcy say a bad word when she dropped a plate, and once she heard somebody say there's a ghost in the tower across the lake." } },
+      choices = {
+        { text = "A ghost in the tower?", next = "q7_hannah2" },
+        { text = "Hannah's a good spy. Something else.", next = "BACK" },
+      },
+    },
+    q7_hannah2 = {
+      lines = { { id = "q7_hannah2_l", text = "A bad wizard, she said, who's dead but doesn't know it. Hannah says if you look at the tower at night you can see his candle, but Mama says not to look at it, so I only look a little bit." } },
+      choices = {
+        { text = "Listen to your mama on that one.", next = "BACK", reply = "I will. Mostly. Will you go and tell the wizard to stop?" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_join = {
+      lines = { { id = "q7_join_l", text = "You can, but you have to salute first, because I'm the captain. No, not like that, you have to put your hand flat, like the real guards do. That's better." } },
+      choices = {
+        { text = "What am I, then, Captain?", next = "q7_join2" },
+        { text = "I'll just watch for now.", next = "BACK" },
+      },
+    },
+    q7_join2 = {
+      lines = { { id = "q7_join2_l", text = "You can be the bridge, because the gnolls always want the bridge and somebody has to stand there. You just have to stand very still and say none shall pass when Hannah comes." } },
+      choices = {
+        { text = "None shall pass!", next = "BACK", reply = "Yes! Exactly like that! Hannah, come and try to get past the bridge!" },
+        { text = "A knight should be more than a bridge, Captain.", next = "BACK", when = { class = { "PALADIN", "WARRIOR" } }, reply = "Then you can be the bridge's knight. That's even better, and you get to have a sword." },
+        { text = "Perhaps someone else should be the bridge.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I'm Erin, and that's Hannah, and she's my best friend even though she always wants to be the gnoll. Are you a real hero? You look a bit like a real hero." } },
       again = { { id = "h_again", text = "What else? Hurry, Hannah's sneaking up on the bridge." } },
@@ -309,6 +368,8 @@ P:NPC {
         { text = "I'm a dwarf. Can I be a guard too?", next = "BACK", when = { race = "Dwarf" }, reply = "Yes! You can be the guard who's very strong and carries the big hammer. Hannah, we've got a dwarf now!" },
         { text = "Have you ever seen a real gnoll?", next = "yreal" },
         { text = "Is that stick your captain's sword?", next = "e3_stick" },
+        { text = "What does Hannah hear at the inn window?", next = "q7_hannah" },
+        { text = "Can I join your game?", next = "q7_join" },
         { text = "Off you go and play.", next = "END" },
       },
     },

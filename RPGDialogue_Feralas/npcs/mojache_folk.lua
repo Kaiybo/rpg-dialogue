@@ -32,6 +32,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_fight = {
+      lines = {
+        { id = "x8_fight_1", text = "Like tauren who've decided to stop being gentle, which is worse than it sounds. They hit hard and slow, and they don't stop when they should, and their shaman call the earth up under your feet while the braves come at your front." },
+        { id = "x8_fight_2", when = { class = "WARRIOR" }, text = "Like tauren who've stopped being gentle, warrior, which you'll feel the first time one hits your shield. They strike hard and slow and don't stop when they should, and their shaman call the earth up under your feet while you're busy." },
+      },
+      choices = {
+        { text = "How do you beat them?", next = "x8_fight2" },
+        { text = "Strength and earth together. That's a hard pairing.", next = "x8_fight2" },
+        { text = "I'll learn on my own. Ask you something else.", next = "BACK" },
+      },
+    },
+    x8_fight2 = {
+      lines = {
+        { id = "x8_fight2_1", text = "Kill the shaman first, always, and then the braves are only big. A tauren who has to come to you is slow, and a slow enemy is a dead one, so make them come. Don't stand still where the ground starts to shake." },
+      },
+      choices = {
+        { text = "Shaman first. I'll remember.", next = "BACK" },
+      },
+    },
+    x8_sleep = {
+      lines = {
+        { id = "x8_sleep_1", text = "Easier than they do among me, I think. The tauren here are polite, and they share their fire, but they look at the horns in my sack and then at their own, and I can't blame them for wondering where the line is." },
+        { id = "x8_sleep_2", when = { race = "Tauren" }, text = "Easier than your people do with me here, and you can tell me if I'm wrong. They look at the horns in my sack and then touch their own, and I can't blame them for wondering where the line is." },
+      },
+      choices = {
+        { text = "Where is the line, Krueg?", next = "x8_sleep2" },
+        { text = "They have reason to wonder.", next = "x8_sleep2" },
+      },
+    },
+    x8_sleep2 = {
+      lines = {
+        { id = "x8_sleep2_1", text = "The line is the Grimtotem, and only the Grimtotem, and I've told Hadoken that to his face. I hunt traitors, not tauren, and the day I forget the difference is the day Belgrom should send someone to hunt me." },
+      },
+      choices = {
+        { text = "That's a fair line, if you keep it.", next = "BACK", reply = "I'll keep it. A grunt without a line is just an axe." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -58,6 +96,8 @@ P:NPC {
         { text = "Give me the bounty.", next = "BUSINESS" },
         { text = "Rok Orhan has me fighting ogres. Is that a problem?", next = "dd_ogres", when = { questDone = TODO_QUEST("The Ogres of Feralas") } },
         { text = "How did you come to serve Belgrom?", next = "w7_belgrom" },
+        { text = "How do the Grimtotem fight?", next = "x8_fight" },
+        { text = "Do you sleep easy among the tauren of Mojache?", next = "x8_sleep" },
         { text = "I'll go.", next = "END" },
       },
     },

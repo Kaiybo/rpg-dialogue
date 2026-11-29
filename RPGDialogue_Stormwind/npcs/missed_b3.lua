@@ -44,6 +44,8 @@ P:NPC {
         { text = "Children shouldn't hear about the wars so young.", next = "x_stance" },
         { text = "I'm a priest. The Cathedral is a fine stop.", next = "x_priest", when = { class = "PRIEST" } },
         { text = "Have you ever lost a pupil on one of these walks?", next = "e3_lost" },
+        { text = "Where do you hold lessons on ordinary days?", next = "q7_room" },
+        { text = "Your pupils keep staring at me.", next = "q7_speak" },
         { text = "I won't keep your class, Miss Danna.", next = "END" },
       },
     },
@@ -130,6 +132,45 @@ P:NPC {
         { text = "Poor Twain never stood a chance.", next = "BACK" },
       },
     },
+    q7_room = {
+      lines = {
+        { id = "q7_room_l0", text = "In two rooms behind the Cathedral that the Church lends me, so long as the children are quiet during services, which they are, mostly. I have eleven slates, nine books and a map of the Eastern Kingdoms with Stormwind drawn rather larger than it truly is." },
+      },
+      choices = {
+        { text = "An old map, then?", next = "q7_room2" },
+        { text = "Nine books for a whole class is very few.", next = "BACK", reply = "It is, and the children share them in pairs, which teaches them patience as well as letters." },
+      },
+    },
+    q7_room2 = {
+      lines = {
+        { id = "q7_room2_l0", text = "Drawn before the Second War, so Lordaeron is still painted as a kingdom upon it. Pat asked me last week whether it still is one, and I found that I had to think a long while before I answered him." },
+      },
+      choices = {
+        { text = "What did you tell him?", next = "BACK", reply = "That the map shows what was, and that our part is to remember it honestly, which is not the same as pretending." },
+        { text = "A hard question from a small boy. I'll ask another.", next = "BACK" },
+      },
+    },
+    q7_speak = {
+      lines = {
+        { id = "q7_speak_l0", text = "They do, and you must forgive them, because you are more interesting than any statue. Would you tell them, in one sentence, where you come from? It would be worth a week of my lessons." },
+      },
+      choices = {
+        { text = "From Ironforge, under the mountain.", next = "q7_speak2", when = { race = "Dwarf" }, reply = "Look, children, a real dwarf of Ironforge, and you may close your mouths now." },
+        { text = "From Gnomeregan, once, before it fell.", next = "q7_speak2", when = { race = "Gnome" }, reply = "Thank you, that is a sentence they will remember longer than anything I say today." },
+        { text = "From Teldrassil, far across the sea.", next = "q7_speak2", when = { race = "NightElf" }, reply = "Across the sea, children, from a tree taller than the Cathedral, and that is not a story." },
+        { text = "From a farm in Elwynn, like many of you.", next = "q7_speak2", when = { race = "Human" }, reply = "Do you hear that? Heroes come from farms, and so may you." },
+        { text = "I'd rather not speak to a crowd.", next = "q7_speak2", fx = { trait = { reserved = 1 } }, reply = "Then a wave will do, and I shall tell them you are modest, which is a lesson in itself." },
+      },
+    },
+    q7_speak2 = {
+      lines = {
+        { id = "q7_speak2_l0", text = "Thank you. Twain will pretend he wasn't listening and then tell his mother every word of it at supper, and that is how I know a lesson has worked." },
+      },
+      choices = {
+        { text = "Then I'm glad to have helped.", next = "BACK" },
+        { text = "Twain hears more than he lets on. One more thing.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "I have taught Stormwind's children their letters and their history for many years, and I walk them round the city every season." } },
@@ -213,6 +254,8 @@ P:NPC {
         { text = "Who's your best friend in class?", next = "yfriend" },
         { text = "What will you be when you grow up?", next = "ygrow" },
         { text = "What's the best thing your dad sells?", next = "e3_candle" },
+        { text = "What would you eat, if you could?", next = "q7_food" },
+        { text = "Sore feet? Try carrying armour all day.", next = "q7_heavy" },
         { text = "Chin up, Mikey. It's nearly over.", next = "END" },
       },
     },
@@ -264,6 +307,43 @@ P:NPC {
       choices = {
         { text = "You could be both. Something else.", next = "BACK" },
         { text = "Use proper wick next time.", next = "BACK" },
+      },
+    },
+    q7_food = {
+      lines = {
+        { id = "q7_food_l0", text = "Pie, from the baker near the Trade District gate, the one with the gravy that runs out when you bite it. Miss Danna says we'll eat at the Cathedral, but the brothers only have bread, and it's the hard kind." },
+      },
+      choices = {
+        { text = "What's the best pie you've ever had?", next = "q7_food2" },
+        { text = "Hard bread is good for your teeth, Mikey.", next = "BACK", reply = "That's what the brothers say, and their teeth don't look that good." },
+      },
+    },
+    q7_food2 = {
+      lines = {
+        { id = "q7_food2_l0", text = "Pork and apple, on Dad's name day, and he bought me two and I was sick after the second one, but it was worth it. Mum says that's what Dad says about the tavern, and then they look at each other." },
+      },
+      choices = {
+        { text = "Worth it is worth it, Mikey.", next = "BACK" },
+        { text = "Maybe just the one pie next time.", next = "BACK" },
+      },
+    },
+    q7_heavy = {
+      lines = {
+        { id = "q7_heavy_l0", text = "Is it really heavy? Do guards carry armour as heavy as yours, and do you get tired, or do you get used to it?" },
+      },
+      choices = {
+        { text = "You get used to it, eventually.", next = "q7_heavy2", fx = { trait = { patient = 1 } }, reply = "Eventually is a long time, but I suppose I'll be big by then." },
+        { text = "Every single day, and I never complain.", next = "q7_heavy2", fx = { trait = { witty = 1 } }, reply = "You're complaining a bit now, though, aren't you?" },
+        { text = "I wear robes, so no.", next = "q7_heavy2", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, reply = "Robes! That's cheating, and I'm going to tell Steven." },
+      },
+    },
+    q7_heavy2 = {
+      lines = {
+        { id = "q7_heavy2_l0", text = "Then I'm going to carry my schoolbag like it's armour, and I won't complain about my feet, at least not until the statues. If I'm going to be a guard I should start now, shouldn't I?" },
+      },
+      choices = {
+        { text = "Start now. Stand tall, Mikey.", next = "BACK" },
+        { text = "Start after lunch, perhaps. What else?", next = "BACK" },
       },
     },
   },
@@ -492,6 +572,8 @@ P:NPC {
         { text = "What's your family like?", next = "yfamily" },
         { text = "Do you know any mages?", next = "yknow" },
         { text = "Have you tried any other spells besides the porridge?", next = "e3_spell" },
+        { text = "Has Miss Danna taught you about Dalaran?", next = "q7_dal" },
+        { text = "What's the best magic you've ever heard of?", next = "q7_fav" },
         { text = "I hope you see it one day, Steven.", next = "END" },
       },
     },
@@ -548,6 +630,45 @@ P:NPC {
       choices = {
         { text = "That's the right attitude. Something else.", next = "BACK" },
         { text = "There's always fire at the end, Steven.", next = "BACK" },
+      },
+    },
+    q7_dal = {
+      lines = {
+        { id = "q7_dal_l0", text = "She did, a bit! It's a whole city in the north that was only mages, and something terrible happened to it, and now there's a big shield over it like a soap bubble and nobody can get in." },
+      },
+      choices = {
+        { text = "What do you think is inside the bubble?", next = "q7_dal2", fx = { learn = { "dalaran" } } },
+        { text = "The north's no place for a boy just now.", next = "BACK", reply = "I know, Miss Danna says that too, and so does Mum, and so does everybody." },
+      },
+    },
+    q7_dal2 = {
+      lines = {
+        { id = "q7_dal2_l0", text = "Books, all the books in the world, and mages who've been reading them so long they've forgotten to come out. Jerod says the Kirin Tor are still in there, and one day I'm going to knock on the bubble and ask if they want an apprentice." },
+      },
+      choices = {
+        { text = "Knock politely, then.", next = "BACK" },
+        { text = "They'd be lucky to have you. Ask me something else.", next = "BACK" },
+      },
+    },
+    q7_fav = {
+      lines = {
+        { id = "q7_fav_l0", text = "No, you tell me! What's the best spell you've ever seen? Tell me properly, all of it, every bit." },
+      },
+      choices = {
+        { text = "Turning a man into a sheep.", next = "q7_fav2", when = { class = "MAGE" }, reply = "A sheep! Did he baa? Could he talk? I want to learn that one first, before the porridge." },
+        { text = "The Light closing a wound.", next = "q7_fav2", when = { class = { "PRIEST", "PALADIN" } }, reply = "That's not even fire, but it's better, I think, because nobody gets hurt." },
+        { text = "Turning myself into a bear.", next = "q7_fav2", when = { class = "DRUID" }, reply = "Yourself? Into a bear? Mikey will never believe me, so you'll have to show him." },
+        { text = "A gnome's rocket boots. Close enough.", next = "q7_fav2", reply = "Gnomes don't count, Jerod says, but I think rocket boots count a bit." },
+        { text = "A good stew on a cold night.", next = "q7_fav2", fx = { trait = { witty = 1 } }, reply = "That's not magic! Well, my mum's stew is, a little." },
+      },
+    },
+    q7_fav2 = {
+      lines = {
+        { id = "q7_fav2_l0", text = "I'm going to write that in my report instead of the statues. Miss Danna will say it isn't history, but it's happening now, so it'll be history later." },
+      },
+      choices = {
+        { text = "That's sound reasoning, Steven.", next = "BACK" },
+        { text = "Put the statues in too, to be safe.", next = "BACK" },
       },
     },
   },
@@ -626,6 +747,8 @@ P:NPC {
         { text = "What does your dad do?", next = "ydad" },
         { text = "What do you know about Booty Bay?", next = "ybooty" },
         { text = "Where did you find that stick?", next = "e3_stick" },
+        { text = "What do you really think of Miss Danna?", next = "q7_danna" },
+        { text = "You look like a boy spoiling for a fight.", next = "q7_fight" },
         { text = "Behave yourself, Twain.", next = "END" },
       },
     },
@@ -683,6 +806,43 @@ P:NPC {
         { text = "Good. Mikey will thank you.", next = "BACK" },
       },
     },
+    q7_danna = {
+      lines = {
+        { id = "q7_danna_l0", text = "She's all right, I suppose, for a teacher. She knows everybody's number and she never shouts, which is worse than shouting, because you can't tell when you're in trouble." },
+      },
+      choices = {
+        { text = "She likes you more than you think.", next = "q7_danna2" },
+        { text = "Not shouting is a teacher's best trick.", next = "BACK", reply = "It works on Pat. It doesn't work on me, mostly." },
+      },
+    },
+    q7_danna2 = {
+      lines = {
+        { id = "q7_danna2_l0", text = "She does not, she gave me number seven. Only once, when Dad's ship was late, she let me sit at the front and look at the map of the sea all morning, and she didn't make me write anything, so maybe she's a bit all right." },
+      },
+      choices = {
+        { text = "More than a bit, I'd say.", next = "BACK" },
+        { text = "Don't tell her I said so. What else?", next = "BACK" },
+      },
+    },
+    q7_fight = {
+      lines = {
+        { id = "q7_fight_l0", text = "I'm not! Well, a bit. Have you been in a real fight, with swords, and did you win?" },
+      },
+      choices = {
+        { text = "Plenty, and I lost some of them.", next = "q7_fight2", fx = { trait = { stern = 1 } }, reply = "You lost some? Grown-ups never say that." },
+        { text = "I always win, Twain.", next = "q7_fight2", fx = { trait = { witty = 1 } }, reply = "Nobody always wins. Dad says that about pirates." },
+        { text = "I've fought the Defias in their own mine.", next = "q7_fight2", when = { minLevel = 20 }, fx = { trait = { brave = 1 } }, reply = "In their mine? With the ships and everything? Justin's cousin says there's a whole ship in there." },
+      },
+    },
+    q7_fight2 = {
+      lines = {
+        { id = "q7_fight2_l0", text = "Dad says the ones who brag are the ones who lost, and the ones who say nothing are the ones to watch. You said something, so I'm still deciding about you." },
+      },
+      choices = {
+        { text = "Take your time deciding.", next = "BACK" },
+        { text = "Fair enough. Let me ask something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     booty_bay = { { id = "ytwainsw5", text = "A goblin town where you can buy a parrot that swears. I'm going one day." } },
@@ -730,6 +890,8 @@ P:NPC {
         { text = "Justin's stories are just harmless fun.", next = "x_stance" },
         { text = "Rangers like me know crocolisks. Want to know the signs?", next = "x_hunt", when = { class = "HUNTER" } },
         { text = "Tell me about the shadow you saw under the water.", next = "e3_shadow" },
+        { text = "What are you using for bait?", next = "q7_bait" },
+        { text = "Mind if I sit with you a while?", next = "q7_you" },
         { text = "Good luck with the fish.", next = "END" },
       },
     },
@@ -808,6 +970,43 @@ P:NPC {
         { text = "Clever thinking. Keep your secret.", next = "BACK" },
       },
     },
+    q7_bait = {
+      lines = {
+        { id = "q7_bait_l0", text = "Bread, mostly, rolled into little balls, only Brandon eats half of it. Justin says worms are better, but you have to dig for them in the Park, and the druids look at you." },
+      },
+      choices = {
+        { text = "The druids don't mind a few worms, surely.", next = "q7_bait2" },
+        { text = "Bait and lunch in one. Clever.", next = "BACK" },
+      },
+    },
+    q7_bait2 = {
+      lines = {
+        { id = "q7_bait2_l0", text = "One of them told me the worms are part of the soil's song, and then she showed me where the fat ones are, under the big tree, so I think she only minds if you don't say thank you. I said thank you three times to be safe." },
+      },
+      choices = {
+        { text = "Three times is plenty.", next = "BACK" },
+        { text = "Always thank a druid. I'll ask you something else.", next = "BACK" },
+      },
+    },
+    q7_you = {
+      lines = {
+        { id = "q7_you_l0", text = "You can, if you're quiet. Do you fish yourself, or do you only watch like everybody else does?" },
+      },
+      choices = {
+        { text = "I do. Patience is the whole trick.", next = "q7_you2", when = { profession = "Fishing" }, fx = { trait = { patient = 1 } }, reply = "That's what my grandad says, and he catches loads." },
+        { text = "Never. I haven't the patience.", next = "q7_you2", reply = "Me neither, really, I just like sitting." },
+        { text = "Only when I'm hungry.", next = "q7_you2", fx = { trait = { practical = 1 } }, reply = "Then you'd starve here, because the canal fish are very clever." },
+      },
+    },
+    q7_you2 = {
+      lines = {
+        { id = "q7_you2_l0", text = "My grandad says the fish come up to the top when it's about to rain, so I watch the sky as much as the water. Justin says that's why I never catch anything, but there's been no rain all week, so it isn't fair to judge." },
+      },
+      choices = {
+        { text = "Wait for the rain, then.", next = "BACK" },
+        { text = "Your grandad sounds like a wise man. What else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "I live near the canals, and I fish with Justin and Brandon whenever we're let out." } },
@@ -872,6 +1071,8 @@ P:NPC {
         { text = "Want a tip on running corners?", next = "BACK", when = { class = "ROGUE" }, reply = "Yes! Quick, tell me, before she catches up. Oh, that's clever. I'm using that." },
         { text = "What about your family?", next = "yfamily" },
         { text = "Which corner is your favourite for losing Donna?", next = "e3_corners" },
+        { text = "What's it like, living above the Pig and Whistle?", next = "q7_tav" },
+        { text = "I bet I could outrun you.", next = "q7_race" },
         { text = "Run, then. She's coming.", next = "END" },
       },
     },
@@ -932,6 +1133,43 @@ P:NPC {
         { text = "Donna might wait for you there.", next = "BACK" },
       },
     },
+    q7_tav = {
+      lines = {
+        { id = "q7_tav_l0", text = "Loud, every night till the ninth bell, and I can hear the soldiers singing through the floor. Jenn Langston gives me the heels of the bread, and David tells me the soldiers' stories again in the morning, only cleaner." },
+      },
+      choices = {
+        { text = "Do the soldiers ever talk to you?", next = "q7_tav2" },
+        { text = "Bread heels and stories. Not a bad bargain.", next = "BACK" },
+      },
+    },
+    q7_tav2 = {
+      lines = {
+        { id = "q7_tav2_l0", text = "Some of them knew my dad, and they always go quiet when Mum says so. One of them gave me his old regiment button, and I keep it in my shoe so Donna can't take it, because fair's fair." },
+      },
+      choices = {
+        { text = "Keep it safe, William.", next = "BACK" },
+        { text = "Your dad's friends look out for you. Something else.", next = "BACK" },
+      },
+    },
+    q7_race = {
+      lines = {
+        { id = "q7_race_l0", text = "You could not! All right, maybe you could, because you've got longer legs. Would you race me to the fountain and back, if Donna wasn't coming?" },
+      },
+      choices = {
+        { text = "Any time, and I'd win.", next = "q7_race2", fx = { trait = { brave = 1 } }, reply = "You wouldn't, because of the corners, but I like that you said it." },
+        { text = "I'd let you win, William.", next = "q7_race2", fx = { trait = { kind = 1 } }, reply = "That's not winning, that's just walking slowly, and Donna would know." },
+        { text = "I'd not race. I'd take a shortcut.", next = "q7_race2", when = { class = "ROGUE" }, fx = { trait = { witty = 1 } }, reply = "That's cheating! Show me the shortcut, though." },
+      },
+    },
+    q7_race2 = {
+      lines = {
+        { id = "q7_race2_l0", text = "Then when I've given Betsy back, which I will, we'll race properly, and Donna can be the judge. She's always fair, even when she's cross, which is most of the time." },
+      },
+      choices = {
+        { text = "A fair judge is hard to find.", next = "BACK" },
+        { text = "Give Betsy back first. One more question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     donna = { { id = "ywilliamsw4", text = "She runs like a horse, but I'm better at corners." } },
@@ -981,6 +1219,8 @@ P:NPC {
         { text = "Dwarves should arm the humans for free, as allies.", next = "x_stance" },
         { text = "Ironforge sends its best, eh?", next = "x_dwarf", when = { race = "Dwarf" } },
         { text = "Ye said the tram brings yer coal?", next = "e3_tram" },
+        { text = "What's the Stonefire Tavern like?", next = "q7_stone" },
+        { text = "I've never fired a rifle in my life.", next = "q7_rifle", when = { ["not"] = { race = "Dwarf" } } },
         { text = "Keep your fire hot, Morgg.", next = "END" },
       },
     },
@@ -1065,6 +1305,43 @@ P:NPC {
       choices = {
         { text = "Cursed horseshoes. Lucky cavalry. Something else.", next = "BACK" },
         { text = "Shouting at gnomes seldom helps.", next = "BACK" },
+      },
+    },
+    q7_stone = {
+      lines = {
+        { id = "q7_stone_l0", text = "Loud an' smoky, an' the only place in this city where the ale's poured by someone who kens what it is. The humans come in fer a look an' leave after one mug, which suits us fine, fer it leaves more room on the benches." },
+      },
+      choices = {
+        { text = "What do the dwarves talk about in there?", next = "q7_stone2" },
+        { text = "One mug is enough for most humans.", next = "BACK", reply = "Aye, an' that's no fault o' the humans, only their bellies." },
+      },
+    },
+    q7_stone2 = {
+      lines = {
+        { id = "q7_stone2_l0", text = "Home, mostly, an' the Dark Irons, an' there's a song about the War o' the Three Hammers that gets sung every night. It grows a verse longer every week, an' I've nae idea who keeps addin' them, but the Dark Irons come off worse in every one." },
+      },
+      choices = {
+        { text = "I'd like to hear that song.", next = "BACK" },
+        { text = "History's kinder to the singers. What else?", next = "BACK" },
+      },
+    },
+    q7_rifle = {
+      lines = {
+        { id = "q7_rifle_l0", text = "Never? Then ye've missed the finest noise a dwarf ever made on purpose. Tell me true, would ye trust a gun, or are ye one o' them that prefers a stick wi' a string on it?" },
+      },
+      choices = {
+        { text = "A gun's too loud for honest hunting.", next = "q7_rifle2", reply = "Too loud fer the deer, maybe, but the orcs never complain." },
+        { text = "I'd try one, gladly.", next = "q7_rifle2", fx = { trait = { brave = 1 } }, reply = "That's the spirit, an' stand well clear o' the smoke when ye do." },
+        { text = "My bow has never once jammed.", next = "q7_rifle2", when = { class = "HUNTER" }, reply = "Nor has it ever knocked an ogre flat at a hundred paces, I'd wager." },
+      },
+    },
+    q7_rifle2 = {
+      lines = {
+        { id = "q7_rifle2_l0", text = "A rifle's three parts: the barrel I make, the stock any carpenter can carve, an' the powder, which ye buy from a gnome an' keep far away from the forge. I learned that last part the loud way, an' my eyebrows have only lately grown back." },
+      },
+      choices = {
+        { text = "Powder far from the forge. Noted.", next = "BACK" },
+        { text = "Your eyebrows look fine, Morgg. Something else.", next = "BACK" },
       },
     },
   },

@@ -30,6 +30,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_ships = {
+      lines = { { id = "x7_ships_l", text = "Every few days, on their way into Booty Bay, and I wave at every one of them with the finest leaf I can find. The sailors wave back, which is very civil of them, and then they sail on, which is rather less so." } },
+      choices = {
+        { text = "Why don't they stop?", next = "x7_ships2" },
+        { text = "Perhaps they think you're a gorilla.", next = "x7_ships2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_ships2 = {
+      lines = { { id = "x7_ships2_l", text = "I suspect, at that distance, I look like a very large and very enthusiastic gorilla, and no sailor in his right mind rows toward one of those. It is a humbling thing for a princess to be mistaken for her own captor." } },
+      choices = {
+        { text = "You wave with far more grace than any gorilla.", next = "BACK", reply = "Thank you. I have been practising, and the young ones copy me, which does not help.", fx = { affinity = 1 } },
+        { text = "Something else, Princess.", next = "BACK" },
+      },
+    },
+    x7_free = {
+      lines = {
+        { id = "x7_free_l", text = "Bathe, in water that no gorilla has sat in, and eat something that is not a banana. And then, I think, I shall go home to Mulgore and tell the story so many times that everyone is heartily sick of it." },
+        { id = "x7_free_t", when = { race = "Tauren" }, text = "Bathe, in water no gorilla has sat in, and eat something that is not a banana. Then home to Mulgore, cousin, where I shall tell this story at every fire until the elders beg me to stop." },
+      },
+      choices = {
+        { text = "It's a story worth telling.", next = "x7_free2" },
+        { text = "Will you miss anything about the island?", next = "x7_free2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_free2 = {
+      lines = { { id = "x7_free2_l", text = "The young gorilla who learned to bow, I suppose, and the sunsets, which are very fine when one is not being shouted at. I shall leave him my best leaf, for waving at ships, so that someone carries on the custom." } },
+      choices = {
+        { text = "That's very gracious of you.", next = "BACK", reply = "A princess must be gracious, even in captivity. Especially in captivity, really." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_time = {
       lines = { { id = "w8_time_a", text = "I compose messages for my bottles, I correct King Mukla's table manners, which is hopeless, and I watch the ships go by and decide which ones I would sail home on. The black-sailed ones I would not, because I have had quite enough of pirates." } },
       choices = {
@@ -68,6 +101,8 @@ P:NPC {
         { text = "How did you throw bottles all the way to the shore?", next = "bottles" },
         { text = "Mulgore's a long way from here, Princess.", next = "xtauren", when = { race = "Tauren" } },
         { text = "How do you pass the time on this island?", next = "w8_time" },
+        { text = "Do ships ever pass close to this island?", next = "x7_ships" },
+        { text = "What will you do first, once you're free?", next = "x7_free" },
         { text = "I'll see what I can do.", next = "END" },
       },
     },

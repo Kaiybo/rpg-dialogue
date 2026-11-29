@@ -28,6 +28,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_worst = {
+      lines = {
+        { id = "x3_worst_1", text = "A bolt of linen so thoroughly soaked in murloc that the Deathguard on the door asked whether I had taken up fishing. I accepted it, naturally, since one does not refuse the Horde's generosity, and then I had it boiled three times and sent to the Apothecarium for their least particular patients." },
+      },
+      choices = {
+        { text = "And the best?", next = "x3_worst2" },
+        { text = "Charity is charity, murloc or not. Something else.", next = "BACK" },
+      },
+    },
+    x3_worst2 = {
+      lines = {
+        { id = "x3_worst2_1", text = "Twenty pieces of runecloth from an orc who said nothing at all, laid them on the table folded better than I fold them, and left before I could write her name. I have kept the top piece aside, unused, which is a sentiment I would deny to anyone but you." },
+      },
+      choices = {
+        { text = "Your secret's safe, quartermaster. Something else.", next = "BACK" },
+        { text = "I'll fold mine just as well.", next = "BACK", reply = "I shall hold you to that, and I shall check the corners.", fx = { affinity = 1 } },
+      },
+    },
+    x3_sewers = {
+      lines = {
+        { id = "x3_sewers_1", text = "Josef Gregorian's pupils, chiefly, who need the practice and are paid in thread. They stitch the Deathguard's tabards by the dozen, badly at first and then rather well, and I inspect every seam before anything leaves this table." },
+      },
+      choices = {
+        { text = "Do you ever send work back?", next = "x3_sewers2" },
+        { text = "I sew a little myself.", next = "BACK", when = { profession = "Tailoring" }, reply = "Then you know the difference between a seam and a promise. Show me a hem sometime, and I shall tell you which yours is." },
+        { text = "Inspected twice, I'd imagine. Something else.", next = "BACK" },
+      },
+    },
+    x3_sewers2 = {
+      lines = {
+        { id = "x3_sewers2_1", text = "Constantly, and the pupils have learned to dread the little chalk cross I put beside a bad seam. A Deathguard's tabard is the first thing the Scarlets see of us, and I will not have them think the Forsaken cannot sew a straight line." },
+      },
+      choices = {
+        { text = "Pride in a straight seam. I respect that. Something else.", next = "BACK" },
+        { text = "Good day, quartermaster.", next = "END" },
+      },
+    },
     w3_damp = {
       lines = {
         { id = "w3_damp_1", text = "With cedar, camphor and constant suspicion. The canal sweats into every stone of this city, and a bolt of silk left one night on the lower shelf comes up spotted green by morning, so nothing of mine ever touches the floor." },
@@ -64,6 +101,8 @@ P:NPC {
         { text = "Why keep cloth in the Magic Quarter?", next = "quarter" },
         { text = "Where did you keep cloth, in Lordaeron?", next = "rf_store" },
         { text = "How do you keep cloth from rotting down here?", next = "w3_damp" },
+        { text = "What's the worst donation anyone has brought you?", next = "x3_worst" },
+        { text = "Who actually sews all this cloth into uniforms?", next = "x3_sewers" },
         { text = "Good day, quartermaster.", next = "END" },
       },
     },

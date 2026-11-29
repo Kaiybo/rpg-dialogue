@@ -996,6 +996,35 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_lose = {
+      lines = { { id = "q7_lose_l", text = "I take the horses up the hill behind the barn and wait in the trees until the banner changes back. The League has never once come looking for us, because nobody thinks to search for a groom." } },
+      choices = {
+        { text = "And the stalls they leave behind?", next = "q7_lose2" },
+        { text = "Fine. Tell me something else, then.", next = "BACK" },
+      },
+    },
+    q7_lose2 = {
+      lines = { { id = "q7_lose2_l", text = "Full of fresh straw and the smell of living beasts, which is a cruelty I don't think they intend. Last time one of their grooms left a curry comb on the nail, and I've kept it, since it's a better comb than any the Defilers have sent me." } },
+      choices = {
+        { text = "Stealing from the League now?", next = "BACK", reply = "Finding, not stealing. The dead are very particular about the difference." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_noise = {
+      lines = { { id = "q7_noise_l", text = "Their ears rotted off before they ever came to me, most of them, so the mill's racket and the smithy's hammering mean nothing. A horse that can't hear the battle doesn't bolt from it, which is the one mercy the apothecaries ever showed them." } },
+      choices = {
+        { text = "What if we captured a living League horse?", next = "q7_noise2" },
+        { text = "I've heard enough about ears.", next = "BACK" },
+      },
+    },
+    q7_noise2 = {
+      lines = { { id = "q7_noise2_l", text = "Then I'd have a choice to make, and I'd rather you made it for me. Do I keep it breathing in a stall beside the dead, or hand it to the apothecaries so it can join the others?" } },
+      choices = {
+        { text = "Keep it breathing. Let something here stay alive.", next = "BACK", reply = "Then I'll find it hay, wherever hay comes from. I'd forgotten that sort of errand.", fx = { align = { light = 1 } } },
+        { text = "Give it to the apothecaries. A dead horse serves better.", next = "BACK", reply = "It does, and it won't grieve for anyone. I'll send word to the Society.", fx = { align = { light = -1 } } },
+        { text = "That's yours to decide, not mine.", next = "BACK" },
+      },
+    },
     w2_source = {
       lines = {
         { id = "w2_source_l", text = "Fallen League mounts, mostly, and the odd plough horse from the farms. The apothecaries raise them and send them to me with instructions I've learned not to read. A horse is a horse, alive or not." },
@@ -1058,6 +1087,8 @@ P:NPC {
         { text = "Do you envy the League's stables?", next = "y_league" },
         { text = "I rode horses once, in life.", next = "BACK", when = { race = "Scourge" }, reply = "So did I. Now I ride nothing, but I tend everything. It's a change." },
         { text = "Where do the dead horses come from?", next = "w2_source" },
+        { text = "What becomes of you when the League takes the Stables?", next = "q7_lose" },
+        { text = "Your horses never flinch at the noise of battle.", next = "q7_noise" },
         { text = "I'll leave you to it.", next = "END" },
       },
     },

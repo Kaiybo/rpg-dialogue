@@ -28,6 +28,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_keldamyr = {
+      lines = {
+        { id = "x5_keldamyr_default", text = "He brings me tea in the mornings and tells me I'm good for business, since travellers think the inn must be peaceful if an old man can doze outside it. I let him think it's my idea to sit there." },
+      },
+      choices = {
+        { text = "What does he talk about, when he brings the tea?", next = "x5_keldamyr2" },
+      },
+    },
+    x5_keldamyr2 = {
+      lines = {
+        { id = "x5_keldamyr2_default", text = "His beds, mostly, which he is proud of, and the travellers who complain about them, whom he remembers by name. He has a long memory for complaints and a short one for gratitude, but he is a good man." },
+      },
+      choices = {
+        { text = "A good innkeeper remembers everything.", next = "BACK" },
+        { text = "Good tea, I hope. Another question.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "I do. Tell me, when you go down from Teldrassil, will you come back, or is this tree only the first step on a road that leads away?" },
+      },
+      choices = {
+        { text = "I'll come back. This is home.", next = "x5_ask2" },
+        { text = "I don't know yet. The world is wide.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Either answer is a good one, if it's honest. I left my village below Hyjal thinking I would come back, and the Legion made certain I never could, so I'd only say this: if you mean to return, don't wait too long." },
+      },
+      choices = {
+        { text = "I won't wait too long, then.", next = "BACK" },
+        { text = "Something else, Melarith.", next = "BACK" },
+      },
+    },
     y_village = {
       lines = {
         { id = "y_y_village", text = "My village was called Saelanar, in the forests below Hyjal. It had a moonwell and a hundred houses and a grove of silver oaks. The Legion burned it in a single night, and I was one of nine who lived. I have never gone back." },
@@ -81,6 +116,8 @@ P:NPC {
         { text = "Should the young go to war?", next = "y_stance" },
         { text = "I'm kaldorei. Do you remember Hyjal?", next = "BACK", when = { race = "NightElf" }, reply = "I remember the fire. I try not to. Sit with me, kin, and let us talk of gentler things." },
         { text = "What do you do in Dolanaar all day?", next = "w_day" },
+        { text = "You sit outside Keldamyr's inn. Does he mind?", next = "x5_keldamyr" },
+        { text = "Ask me something. You must wonder about the young.", next = "x5_ask" },
         { text = "Rest well, Melarith.", next = "END" },
       },
     },
@@ -157,6 +194,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_tally = {
+      lines = {
+        { id = "x5_tally_default", text = "Four hundred and twelve this season, safely past the hollows and into Darnassus, and I scratch a mark on my bow for every ten. Nhemai says it is foolish, and then asks me how many we have saved this week." },
+      },
+      choices = {
+        { text = "And the ones who didn't make it?", next = "x5_tally2" },
+      },
+    },
+    x5_tally2 = {
+      lines = {
+        { id = "x5_tally2_default", text = "Those I keep on the inside of my bow, where nobody else can see them. There are two marks there, from before we rode the full length of the road, and I will not add a third." },
+      },
+      choices = {
+        { text = "Then I'll help keep the road clear.", next = "BACK" },
+        { text = "Not a third. Something else, huntress.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Then tell me, if the Gnarlpine came out of the hollow now, would you guard Amara, or chase them down?" },
+      },
+      choices = {
+        { text = "I'd guard Amara.", next = "x5_ask2" },
+        { text = "I'd chase them down.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then you'd make a good escort, or a good hunter, and I'm glad either way. Amara needs both, and she needs them to know which one they are before the ambush, not during it." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK" },
+        { text = "Something else, huntress.", next = "BACK" },
+      },
+    },
     y_amara = {
       lines = {
         { id = "y_y_amara", text = "Moon Priestess Amara has walked this road for longer than I have been alive. She stops at every shrine and every moonwell, and she speaks to each of them as though they were old friends. Perhaps they are." },
@@ -210,6 +282,8 @@ P:NPC {
         { text = "Tell me about your saber.", next = "y_saber" },
         { text = "Can the Gnarlpine be saved?", next = "y_stance" },
         { text = "What do you and Nhemai do when the road is quiet?", next = "w_quiet" },
+        { text = "You keep a tally of travellers. How many so far?", next = "x5_tally" },
+        { text = "Ride with you? Ask me what I'd do.", next = "x5_ask" },
         { text = "Safe riding, huntress.", next = "END" },
       },
     },
@@ -431,6 +505,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Anything that isn't furbolgs, honestly. Tell me the weather, or what Danlyia's baking, or whether Keldamyr has fixed that bed with the broken leg yet." },
+      },
+      choices = {
+        { text = "The weather's fine. Danlyia's baking moonberry bread.", next = "x5_ask2" },
+        { text = "Nothing much. Same as ever.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "That's better than any bandage. When I get out of here I'm going to eat a whole loaf of it, and sleep in that broken bed, and never come into a barrow again as long as I live." },
+      },
+      choices = {
+        { text = "You'll get your loaf. I'll see to it.", next = "BACK" },
+        { text = "Hold on to that. One more question.", next = "BACK" },
+      },
+    },
+    x5_kyra = {
+      lines = {
+        { id = "x5_kyra_default", text = "Sentinel Kyra Starsong, in Dolanaar, if I don't make it out of this hole myself. Tell her we found the moss and the furbolgs eating it, and tell her Ilthara died well, even if she didn't." },
+      },
+      choices = {
+        { text = "Even if she didn't?", next = "x5_kyra2" },
+      },
+    },
+    x5_kyra2 = {
+      lines = {
+        { id = "x5_kyra2_default", text = "She died fast and frightened, which is how most of us die, and that's no shame. But Kyra will need to tell Ilthara's mother something, and I'd rather it was a kind lie than an ugly truth." },
+      },
+      choices = {
+        { text = "Sometimes a kind lie is the right thing.", next = "BACK", reply = "I hope so, because I've told a few.", fx = { align = { honor = -1 } } },
+        { text = "Her mother deserves the truth.", next = "BACK", reply = "Maybe. You can tell her yourself, then.", fx = { align = { honor = 1 } } },
+        { text = "I'll pass it on. Something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -449,6 +559,8 @@ P:NPC {
         { text = "Your people don't often trust outsiders this far in.", next = "outsider", when = { ["not"] = { race = "NightElf" } } },
         { text = "I'll get you out of here.", next = "BUSINESS" },
         { text = "How do you keep joking at a time like this?", next = "w_joke" },
+        { text = "What do you want to hear from outside?", next = "x5_ask" },
+        { text = "Who should I tell you're here?", next = "x5_kyra" },
         { text = "Hold on a little longer.", next = "END" },
       },
     },

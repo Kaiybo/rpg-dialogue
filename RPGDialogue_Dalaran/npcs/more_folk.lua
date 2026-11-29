@@ -33,6 +33,35 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q7_league = {
+      lines = { { id = "q7_league_l", text = "Oh, they know, an' High Explorer Magellas thinks it's a fool's errand, for he says Alterac's been dug over by every king an' bandit since Perenolde. I told him a battlefield's the one place nobody's thought tae dig properly, an' he gave me a lantern an' a pat on the head." } },
+      choices = {
+        { text = "So you're out to prove him wrong.", next = "q7_league2" },
+        { text = "Fair enough. Something else, Prospector.", next = "BACK" },
+      },
+    },
+    q7_league2 = {
+      lines = { { id = "q7_league2_l", text = "Tae prove him wrong, an' tae see his face when I do, which I'll admit is half the reason I get up in the mornin'. The League's halls are full o' other dwarves' finds, an' I'd like one case wi' my name over it before my beard goes white." } },
+      choices = {
+        { text = "Then I'll help you fill that case.", next = "BACK", reply = "Good! Clear the orcs off my dig, an' I'll engrave yer name on the wee card beside it." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_shovels = {
+      lines = { { id = "q7_shovels_l", text = "Aye, an' a dozen picks an' a wheelbarrow wi' a squeaky wheel besides. I've hired diggers from Dun Baldar, but every one o' them would sooner swing an axe at an orc than a pick at the ground, so the shovels mostly wait." } },
+      choices = {
+        { text = "Would you hire me, once the fighting's done?", next = "q7_shovels2" },
+        { text = "Poor shovels. Something else.", next = "BACK" },
+      },
+    },
+    q7_shovels2 = {
+      lines = { { id = "q7_shovels2_l", text = "In a heartbeat, if ye can tell a titan rune from a trogg scratch, an' I'll teach ye the difference if ye cannae. The pay's poor an' the work's cold, but ye'd be the first tae see whatever's under that snow." } },
+      choices = {
+        { text = "I've an eye for old stone. Count me in.", next = "BACK", when = { race = { "Dwarf", "Gnome" } }, reply = "I knew it the moment I saw ye! Bring yer own lantern, mind." },
+        { text = "First to see it? That's tempting.", next = "BACK", reply = "Tempting's how every expedition starts, an' how most o' them end." },
+        { text = "I'll stick to fighting, thanks.", next = "BACK" },
+      },
+    },
     w8_find = {
       lines = { { id = "w8_find_a", text = "A carved stone tablet from the Badlands, wi' titan-marks on it nae dwarf had ever read, an' I carried it tae Ironforge on my own back. The League put it in a case wi' somebody else's name on the card, but I ken who found it." } },
       choices = {
@@ -73,6 +102,8 @@ P:NPC {
         { text = "The Frostwolves were here first.", next = "frostwolves" },
         { text = "I've heard you have treasure for heroes.", next = "hero", when = { reputation = { faction = "Stormpike Guard", min = "exalted" } } },
         { text = "What's the best find you've made in your career?", next = "w8_find" },
+        { text = "Does the League in Ironforge know you're out here?", next = "q7_league" },
+        { text = "That's a lot of shovels for one prospector.", next = "q7_shovels" },
         { text = "Good digging, Prospector.", next = "END" },
       },
     },
@@ -551,6 +582,34 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q7_ledger = {
+      lines = { { id = "q7_ledger_l", text = "Darnassian, at first, because my hand thinks in it. The dwarves found this deeply suspicious, and Sergeant Durgen informed me that a ledger nobody in the Guard can read is not a ledger but a diary." } },
+      choices = {
+        { text = "So what did you do?", next = "q7_ledger2" },
+        { text = "He has a point. Something else.", next = "BACK" },
+      },
+    },
+    q7_ledger2 = {
+      lines = { { id = "q7_ledger2_l", text = "I keep two now, one in Common for the sergeant and one in Darnassian for myself. They agree in every figure, but only the second records which dwarf asked for ale and when, and I find that the more useful of the two." } },
+      choices = {
+        { text = "Keep that second ledger safe.", next = "BACK", reply = "Always. A secret kept in a language nobody reads is the safest kind." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_dig = {
+      lines = { { id = "q7_dig_l", text = "I admire the patience, and I do not share the hope. The prospector believes something old lies under this valley, and I come from a people who remember a great deal of old, so I know how rarely the past wants to be found." } },
+      choices = {
+        { text = "You think the dig is pointless?", next = "q7_dig2" },
+        { text = "Wise words. Something else.", next = "BACK" },
+      },
+    },
+    q7_dig2 = {
+      lines = { { id = "q7_dig2_l", text = "Not pointless; only dangerous. What my people reached for, long ago, nearly ended the world. I record each of the prospector's recovered treasures in my ledger, though, and I confess I read the list more closely than I would admit." } },
+      choices = {
+        { text = "So you're curious after all.", next = "BACK", reply = "Ten thousand years have not cured my people of curiosity. They have only taught us to be afraid of it." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     w8_cold = {
       lines = { { id = "w8_cold_a", text = "Badly, friend. I wear three Stormpike cloaks over my own and still wake with frost in my hair, and the dwarves laugh and tell me a kaldorei was never meant for honest weather." } },
       choices = {
@@ -593,6 +652,8 @@ P:NPC {
         { text = "Who else stands at this gate with you?", next = "gate" },
         { text = "Elune-adore. What news from home?", next = "home", when = { race = "NightElf" } },
         { text = "How do you keep warm in these mountains?", next = "w8_cold" },
+        { text = "What script do you keep your ledgers in?", next = "q7_ledger" },
+        { text = "What do you make of Prospector Stonehewer's digging?", next = "q7_dig" },
         { text = "Not today.", next = "END" },
       },
     },

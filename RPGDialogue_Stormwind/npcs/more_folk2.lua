@@ -231,6 +231,8 @@ P:NPC {
         { text = "I make my own firearms.", next = "maker", when = { profession = "Engineering" } },
         { text = "What rifle would you carry yourself?", next = "carry", when = { class = "HUNTER" } },
         { text = "What about that blunderbuss you're dying to show someone?", next = "e3_blunder" },
+        { text = "Tell me about the noble who never fires his rifles.", next = "q7_noble" },
+        { text = "Do the gnomes make better guns than dwarves?", next = "q7_gnome" },
         { text = "Not today, Thulman.", next = "END" },
       },
     },
@@ -320,6 +322,42 @@ P:NPC {
         { text = "Farmers shouldn't need guns, Thulman.", next = "BACK" },
       },
     },
+    q7_noble = {
+      lines = {
+        { id = "q7_noble_l0", text = "A lord from up the Keep road, who buys one rifle every spring and hangs it over his hearth wi' the others. He's eleven now, all polished, an' not one o' them has ever smelt powder." },
+      },
+      choices = {
+        { text = "Have you offered him a lesson?", next = "q7_noble2" },
+        { text = "That's a waste of fine rifles.", next = "BACK", reply = "Aye, but it's a well-paid waste, an' I've a wife in Ironforge wi' opinions on money." },
+      },
+    },
+    q7_noble2 = {
+      lines = {
+        { id = "q7_noble2_l0", text = "I did, an' he said a gentleman doesnae shoot, he collects. So now I engrave his barrels wi' wee scenes o' Ironforge at a very gentlemanly price, an' this year's has the Great Forge on it, wi' me in the corner, wavin'." },
+      },
+      choices = {
+        { text = "You put yourself on his rifle?", next = "BACK", reply = "Only very small, {g:lad|lass}, an' he's never once looked closely enough tae notice." },
+        { text = "A clever bit of business. Something else.", next = "BACK" },
+      },
+    },
+    q7_gnome = {
+      lines = {
+        { id = "q7_gnome_l0", text = "Gnomes make cleverer guns, which isnae the same thing at all. A gnomish rifle has nine movin' parts where a dwarf's has three, an' every one o' the extra six is another way tae lose a finger." },
+      },
+      choices = {
+        { text = "A gnome would say the six are improvements.", next = "q7_gnome2", when = { race = "Gnome" }, reply = "Aye, an' every gnome who's said it tae me had all ten fingers, so I'll grant ye the argument's still open." },
+        { text = "So you'd never sell a gnomish gun?", next = "q7_gnome2" },
+      },
+    },
+    q7_gnome2 = {
+      lines = {
+        { id = "q7_gnome2_l0", text = "I'll grant them their sights, mind, for a gnomish scope sees further than any dwarf's eye. I fit one on a dwarven barrel for them that ask, an' that's the finest weapon in this shop, though I'd never say so in Tinker Town." },
+      },
+      choices = {
+        { text = "A dwarven barrel and a gnomish eye. Good pairing.", next = "BACK" },
+        { text = "Your secret's safe in Stormwind. Something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_x_rumors", text = "Word from the mountain is that the Dark Irons have been buying powder through go-betweens. I check who I sell to twice as carefully now." } },
@@ -380,6 +418,8 @@ P:NPC {
         { text = "What do mages drink?", next = "drink" },
         { text = "What does the Sanctum say when it's had a few?", next = "sanctum", when = { class = "MAGE" } },
         { text = "How many bottles of Dalaran Noir are left?", next = "e3_bottles" },
+        { text = "Erich keeps promising free drinks.", next = "q7_erich" },
+        { text = "Why are you always polishing glasses?", next = "q7_glass" },
         { text = "Good night, Joachim.", next = "END" },
       },
     },
@@ -458,6 +498,42 @@ P:NPC {
         { text = "Sell it to the highest bidder.", next = "BACK" },
       },
     },
+    q7_erich = {
+      lines = {
+        { id = "q7_erich_l0", text = "He does, and every evening some apprentice comes to my bar and asks for the free one. I pour him a glass of water with a slice of lemon, call it the house special, and most of them stay for a real drink afterwards." },
+      },
+      choices = {
+        { text = "So Erich earns his keep after all.", next = "q7_erich2" },
+        { text = "Water and lemon. That's cheeky.", next = "BACK", reply = "It's honest water, and honestly served, which is more than the Lamb could say." },
+      },
+    },
+    q7_erich2 = {
+      lines = {
+        { id = "q7_erich2_l0", text = "He does, though I'll never tell him so. The lemons cost more than you'd think, coming up from the south by ship, and I've asked Steven to take them out of Erich's wages, and Steven has said he'll consider it, which in that family means no." },
+      },
+      choices = {
+        { text = "Your secret's safe from Erich.", next = "BACK" },
+        { text = "Brothers will be brothers. One more question.", next = "BACK" },
+      },
+    },
+    q7_glass = {
+      lines = {
+        { id = "q7_glass_l0", text = "Because in this house a glass is never only a glass. Last winter an apprentice left a charm on one that turned any wine poured into it to vinegar, and I didn't find which glass it was until I'd served an archmage his vinegar." },
+      },
+      choices = {
+        { text = "What did the archmage do?", next = "q7_glass2" },
+        { text = "I'll check my glass before I drink, then.", next = "BACK" },
+      },
+    },
+    q7_glass2 = {
+      lines = {
+        { id = "q7_glass2_l0", text = "Drank it, every drop, and said it was a bold vintage, and then he went straight up to the Sanctum and had the apprentice scrubbing my floor by breakfast. Now I hold every glass to the lamp, and if it shimmers, it goes in a box for the Sanctum to collect." },
+      },
+      choices = {
+        { text = "A wise precaution.", next = "BACK" },
+        { text = "A bold vintage indeed. I've another question, Joachim.", next = "BACK" },
+      },
+    },
   },
   topics = {
     advice = { { id = "tp_x_advice", text = "Order the house red and tip the cook. Angus remembers who appreciates him, and his memory's reflected in the portions." } },
@@ -517,6 +593,8 @@ P:NPC {
         { text = "You must know everyone in the Mage Quarter.", next = "quarter" },
         { text = "What goes into a good hat?", next = "making", when = { profession = "Tailoring" } },
         { text = "Which hat are you proudest of?", next = "e3_hat" },
+        { text = "Where does your felt come from?", next = "q7_felt" },
+        { text = "What happens to hats left on your counter?", next = "q7_lost" },
         { text = "Good day.", next = "END" },
       },
     },
@@ -600,6 +678,42 @@ P:NPC {
         { text = "Sell the enchantment anyway.", next = "BACK" },
       },
     },
+    q7_felt = {
+      lines = {
+        { id = "q7_felt_l0", text = "From the Westfall flocks, once, the finest wool south of the Wetlands, but there are hardly any flocks left out there now that the farms have gone to the Defias and the dust. These days it comes down from Loch Modan on the tram, and it's good wool, but it's dwarven wool." },
+      },
+      choices = {
+        { text = "What's wrong with dwarven wool?", next = "q7_felt2" },
+        { text = "Westfall's losses reach a long way, it seems.", next = "BACK", reply = "Into every shop in this city, friend, if you know where to look." },
+      },
+    },
+    q7_felt2 = {
+      lines = {
+        { id = "q7_felt2_l0", text = "Nothing at all, except that it takes twice as long to block and then holds its shape twice as many years. I've decided that's a fair description of dwarves as well, and I've told one or two of them so, and they seemed pleased." },
+      },
+      choices = {
+        { text = "They would be.", next = "BACK" },
+        { text = "Stubborn and long-lasting. A compliment, then. Something else.", next = "BACK" },
+      },
+    },
+    q7_lost = {
+      lines = {
+        { id = "q7_lost_l0", text = "I hang them on a peg by the door for a month with a chalk date on the band. You'd be astonished how many respectable mages come creeping back for them at dawn, pretending they've only come in to browse." },
+      },
+      choices = {
+        { text = "Has anyone ever not come back?", next = "q7_lost2" },
+        { text = "Creeping mages. I'd pay to see that.", next = "BACK" },
+      },
+    },
+    q7_lost2 = {
+      lines = {
+        { id = "q7_lost2_l0", text = "One, a pointed blue thing with silver stars, which has been on the peg two years now, and I've grown fond of it. Wynne says I should sell it, and I say a hat that's waited this long for its owner deserves to be there when he finally remembers." },
+      },
+      choices = {
+        { text = "Keep it on the peg, Evan.", next = "BACK" },
+        { text = "He may never come back. What else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_x_rumors", text = "A gentleman bought a very deep hood from me last week and paid double not to be remembered. I've forgotten him entirely, as you can tell." } },
@@ -660,6 +774,8 @@ P:NPC {
         { text = "Do you sell anything shorter and quieter?", next = "short", when = { class = "ROGUE" } },
         { text = "I forge blades. Would you buy from me?", next = "buy", when = { profession = "Blacksmithing" } },
         { text = "What do you do with all the broken swords?", next = "e3_broken" },
+        { text = "Jenn Langston says you never touch a drop.", next = "q7_dry" },
+        { text = "How do you sharpen a blade properly?", next = "q7_wheel" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -746,6 +862,42 @@ P:NPC {
         { text = "You could charge for them.", next = "BACK" },
       },
     },
+    q7_dry = {
+      lines = {
+        { id = "q7_dry_l0", text = "I don't, and I won't, not since I sold a good sword to a recruit on a Friday and had it back on my counter on Monday, snapped across a tavern table. He'd been showing his mates how it would cut an orc in half." },
+      },
+      choices = {
+        { text = "And you blame the ale for it?", next = "q7_dry2" },
+        { text = "A sword and a tavern don't mix.", next = "BACK" },
+      },
+    },
+    q7_dry2 = {
+      lines = {
+        { id = "q7_dry2_l0", text = "I blame the lad, but the ale helped him. Now I won't sell a blade to anyone who smells of the Pig and Whistle, and Reese Langston and I have an understanding that he'll take a sword off a man at the door if he's had his fourth." },
+      },
+      choices = {
+        { text = "A sensible arrangement.", next = "BACK" },
+        { text = "Reese must have a whole rack of swords. Something else.", next = "BACK" },
+      },
+    },
+    q7_wheel = {
+      lines = {
+        { id = "q7_wheel_l0", text = "With the wheel wet and turning slow, and the blade laid at the angle it was born with, not the one you wish it had. Most soldiers grind their swords like they're peeling turnips, and then they wonder why the edge goes in a week." },
+      },
+      choices = {
+        { text = "And out on the road, with no wheel?", next = "q7_wheel2" },
+        { text = "I may have peeled a turnip or two.", next = "BACK", reply = "Most have, friend, and I've the thumbs to prove I've fixed their work." },
+      },
+    },
+    q7_wheel2 = {
+      lines = {
+        { id = "q7_wheel2_l0", text = "Carry a flat stone and a flask of oil, and stroke away from yourself, twenty a side, then count them again. The day you can do it in the dark without bleeding, you can call yourself a soldier, and not before." },
+      },
+      choices = {
+        { text = "Twenty a side, then.", next = "BACK" },
+        { text = "In the dark, without bleeding. I'll practise. Another question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_x_rumors", text = "The barracks have ordered twice the usual swords this season. Nobody's said why, and I'd sooner they had." } },
@@ -805,6 +957,8 @@ P:NPC {
         { text = "Which of these would you cook with?", next = "cook", when = { profession = "Cooking" } },
         { text = "I carried one of Renato's adverts.", next = "advert", when = { questDone = TODO_QUEST("Wine Shop Advert") } },
         { text = "Suzetta keeps the books. Is she as strict as they say?", next = "e3_suzetta" },
+        { text = "Does anyone ever trouble the shop?", next = "q7_fee" },
+        { text = "Red or white, Julia, which would you pick for me?", next = "q7_rw" },
         { text = "Good day.", next = "END" },
       },
     },
@@ -891,6 +1045,44 @@ P:NPC {
         { text = "It sounds like a lively family.", next = "BACK" },
       },
     },
+    q7_fee = {
+      lines = {
+        { id = "q7_fee_l0", text = "Only once, a polite young man who said the Trade District was dangerous and that a small fee each month would keep our windows whole. Suzetta wrote his name in the black ledger and asked him to spell it, and he left very quickly." },
+      },
+      choices = {
+        { text = "Did he come back?", next = "q7_fee2" },
+        { text = "Suzetta frightens even the Defias. Good.", next = "BACK" },
+      },
+    },
+    q7_fee2 = {
+      lines = {
+        { id = "q7_fee2_l0", text = "He hasn't, but our neighbour across the lane paid, and her windows are whole, and she won't meet my eye any more. I told Officer Jaxon, and he wrote it all down without looking the least bit surprised." },
+      },
+      choices = {
+        { text = "Then Jaxon knows more than he says.", next = "BACK" },
+        { text = "I'll keep my eyes open in the lane. Something else.", next = "BACK" },
+      },
+    },
+    q7_rw = {
+      lines = {
+        { id = "q7_rw_l0", text = "Oh, no, you choose, and I'll tell you what sort of person you are, which is a trick Roberto hates. Red or white?" },
+      },
+      choices = {
+        { text = "Red, always.", next = "q7_rw2", reply = "A red drinker! Then you've a long memory and a short temper, and I'm usually right." },
+        { text = "White, and well chilled.", next = "q7_rw2", reply = "White, chilled, so you're the patient one in your company, and the one who pays." },
+        { text = "Neither. Ale, if you've any.", next = "q7_rw2", when = { race = "Dwarf" }, reply = "Ale! In a winery! Roberto would lock himself in the cellar for a week." },
+        { text = "Whatever's cheapest.", next = "q7_rw2", fx = { trait = { practical = 1 } }, reply = "Then you're the only honest customer I've had today." },
+      },
+    },
+    q7_rw2 = {
+      lines = {
+        { id = "q7_rw2_l0", text = "Roberto says it's nonsense and that a wine tells you about itself and not about the drinker, but I've stood at this counter long enough to know better. People choose their bottle the way they choose their friends, and they seldom choose differently." },
+      },
+      choices = {
+        { text = "You may be right, Julia.", next = "BACK" },
+        { text = "Remind me never to play cards with you. What else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_x_rumors", text = "Lakeshire's barkeep hasn't sent for his cask in a month. Roberto worries for the wine, and I worry for the barkeep." } },
@@ -946,6 +1138,8 @@ P:NPC {
         { text = "My father was a mason. Did you know the guild?", next = "guild", when = { origin = "human_stonemason_child" } },
         { text = "You notice a lot for a man who says nothing.", next = "notice", when = { class = "ROGUE" } },
         { text = "How do you get through the winters out here?", next = "e3_cold" },
+        { text = "What's changed on this street since you came?", next = "q7_change" },
+        { text = "I've no coin to spare, I'm afraid.", next = "q7_spare" },
         { text = "Good luck to you.", next = "END" },
       },
     },
@@ -1030,6 +1224,44 @@ P:NPC {
       choices = {
         { text = "That's a generous choice. Something else.", next = "BACK" },
         { text = "Pride won't keep you warm, Beasley.", next = "BACK" },
+      },
+    },
+    q7_change = {
+      lines = {
+        { id = "q7_change_l0", text = "Fewer boots, mostly. The barracks used to empty onto this street every evening as loud as a fair, and now it's half the lads it was, and half of those have the look of men who've seen Redridge." },
+      },
+      choices = {
+        { text = "Who else walks here now?", next = "q7_change2" },
+        { text = "War thins every street eventually.", next = "BACK" },
+      },
+    },
+    q7_change2 = {
+      lines = {
+        { id = "q7_change2_l0", text = "A new sort, young men in good coats who belong to no regiment and give nothing, and they ask me about the guard rota as if I'd answer. I tell them I'm deaf, and they believe me, which tells you they've never watched me listen." },
+      },
+      choices = {
+        { text = "Good. Keep being deaf to them.", next = "BACK" },
+        { text = "The guard should hear about those coats. Something else.", next = "BACK" },
+      },
+    },
+    q7_spare = {
+      lines = {
+        { id = "q7_spare_l0", text = "That's all right, friend, I'll take a minute of your time instead, it spends just as well. Tell me, where are you bound when you leave this corner?" },
+      },
+      choices = {
+        { text = "Westfall, to help the militia.", next = "q7_spare2", fx = { trait = { brave = 1 } }, reply = "Westfall. Then you're bound where the masons went, and I hope you meet kinder folk than they've become." },
+        { text = "Duskwood, if I've the nerve.", next = "q7_spare2", when = { minLevel = 18 }, reply = "Mind the dark there, friend; it's not the kind a lamp fixes." },
+        { text = "Nowhere in particular.", next = "q7_spare2", reply = "Nowhere's where I've been these ten years, and it's crowded." },
+        { text = "To a bed, and a long sleep.", next = "q7_spare2", fx = { trait = { witty = 1 } }, reply = "Now that's a destination I remember fondly." },
+      },
+    },
+    q7_spare2 = {
+      lines = {
+        { id = "q7_spare2_l0", text = "Wherever it is, walk it like the soldiers do on their first pay, as if you know how things can go. An old man on a corner sees a great many folk pass, and it's the ones who look about them who come back this way." },
+      },
+      choices = {
+        { text = "I'll look about me, then.", next = "BACK" },
+        { text = "Thank you, Beasley. I've another question.", next = "BACK" },
       },
     },
   },
@@ -2318,6 +2550,8 @@ P:NPC {
         { text = "Why not go home to Ironforge?", next = "home", when = { race = "Dwarf" } },
         { text = "I brought back their union cards. Who were they?", next = "cards", when = { questDone = TODO_QUEST("Collecting Memories") } },
         { text = "This pub's very quiet for the Dwarven District.", next = "e3_pub" },
+        { text = "What dig did your brother want in the Badlands?", next = "q7_dig" },
+        { text = "I've lost people too, Wilder.", next = "q7_lost" },
         { text = "I'll leave you to your drink.", next = "END" },
       },
     },
@@ -2409,6 +2643,43 @@ P:NPC {
         { text = "Your brother would want you to drink both.", next = "BACK" },
       },
     },
+    q7_dig = {
+      lines = {
+        { id = "q7_dig_l0", text = "A place called Uldaman, an old titan vault the League's been scratchin' at for years. He had a drawin' o' its great door pinned over his bunk, an' he swore there was somethin' behind it that would tell us where dwarves came from." },
+      },
+      choices = {
+        { text = "Do you believe there is?", next = "q7_dig2", fx = { learn = { "uldaman" } } },
+        { text = "He sounds like a true League dwarf.", next = "BACK" },
+      },
+    },
+    q7_dig2 = {
+      lines = {
+        { id = "q7_dig2_l0", text = "I believe he believed it, an' that's near enough for me tonight. There's a dwarf called Hammertoe at a dig in the Badlands who knew him well, an' if ye're ever out that way, tell him Thistlenettle's brother made it out, even if the wrong one did." },
+      },
+      choices = {
+        { text = "I'll tell Hammertoe, if I find him.", next = "BACK" },
+        { text = "Not the wrong one, Wilder. Only the one who lived.", next = "BACK" },
+      },
+    },
+    q7_lost = {
+      lines = {
+        { id = "q7_lost_l0", text = "Have ye? Then ye'll know there's nae good answer, so I'll nae ask ye for one. Tell me only this, an' tell me straight: does it get quieter?" },
+      },
+      choices = {
+        { text = "It does, slowly.", next = "q7_lost2", fx = { trait = { kind = 1 } }, reply = "Slowly. Aye, I can do slowly." },
+        { text = "No. You learn to carry it.", next = "q7_lost2", fx = { trait = { stern = 1 } }, reply = "That's an honest answer, an' I'll thank ye for it." },
+        { text = "I don't know yet.", next = "q7_lost2", reply = "Then we're two of a kind, an' that's company of a sort." },
+      },
+    },
+    q7_lost2 = {
+      lines = {
+        { id = "q7_lost2_l0", text = "Ye've been kinder than the ones who tell me he's in a better place, for I ken where he is, an' it's under Moonbrook. Sit a minute, if ye like, an' then go on; I'll be here tomorrow, same bench." },
+      },
+      choices = {
+        { text = "I'll sit a minute.", next = "BACK" },
+        { text = "Same bench tomorrow, then. One more thing, Wilder.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_background", text = "A miner, of a mining family, from under the mountain. There's one of us left that I know of, and ye're looking at him." } },
@@ -2463,6 +2734,8 @@ P:NPC {
         { text = "There's no bait on that hook, is there?", next = "bait", when = { class = "ROGUE" } },
         { text = "What actually swims in this moat?", next = "moat", when = { profession = "Fishing" } },
         { text = "What did the boots tell you this week?", next = "e3_boots" },
+        { text = "What would my boots tell you?", next = "q7_myboots" },
+        { text = "Which of the guards brings you pies?", next = "q7_pie" },
         { text = "I'll leave you to your fishing.", next = "END" },
       },
     },
@@ -2551,6 +2824,45 @@ P:NPC {
       choices = {
         { text = "I'll not ask who the friend is. Something else.", next = "BACK" },
         { text = "That sounds like spying to me.", next = "BACK" },
+      },
+    },
+    q7_myboots = {
+      lines = {
+        { id = "q7_myboots_l0", text = "Road dust from more than one road, and a heel worn down on the left, which means you lead with your sword arm and turn in a hurry. You've been somewhere wet lately, too, and not by choice." },
+        { id = "q7_myboots_l1", when = { race = "Dwarf" }, text = "Dun Morogh grit still in the welts and tram grease on the toes, so you came down the long way and didn't stop to clean up. You've been somewhere wet lately as well, and a dwarf doesn't go near water by choice." },
+        { id = "q7_myboots_l2", when = { race = "NightElf" }, text = "Pale sand in the stitching, the Darkshore kind, and you walk on the front of your foot like you've never trusted a floor. You came off a boat and you've not yet stopped wishing you hadn't." },
+        { id = "q7_myboots_l3", when = { race = "Gnome" }, text = "Soot that isn't forge soot, ground deep in the leather, the sort that comes from below. You stand like somebody who's run from something once and keeps the road behind him in mind." },
+      },
+      choices = {
+        { text = "You're uncomfortably good at this.", next = "q7_myboots2" },
+        { text = "Wrong on every count, Jorgen.", next = "BACK", reply = "Then you've changed your boots lately, which tells me a good deal more." },
+      },
+    },
+    q7_myboots2 = {
+      lines = {
+        { id = "q7_myboots2_l0", text = "Comes of looking down all day. I'd tell you to keep a second pair and swap them before you go anywhere you'd rather not be remembered, but you'll not take that advice, because nobody does." },
+      },
+      choices = {
+        { text = "I might, now that you've said it.", next = "BACK" },
+        { text = "A second pair of boots. Noted. Something else.", next = "BACK" },
+      },
+    },
+    q7_pie = {
+      lines = {
+        { id = "q7_pie_l0", text = "A big lad on the second watch whose mother bakes for the barracks, and he thinks I'm a poor old fool. I eat the pie and tell him the fish'll bite tomorrow, and he goes off happy." },
+      },
+      choices = {
+        { text = "You don't mind him thinking you a fool?", next = "q7_pie2" },
+        { text = "Free pie for a lie about fish. Fair trade.", next = "BACK" },
+      },
+    },
+    q7_pie2 = {
+      lines = {
+        { id = "q7_pie2_l0", text = "He's the best guard on that gate, because he's kind, and kind men notice who's hungry, and hungry men are the ones who take coin from the Defias. I've told a friend to keep him on that post, and he'll never know why he's not been moved." },
+      },
+      choices = {
+        { text = "A good choice of guard.", next = "BACK" },
+        { text = "You look after this gate in more ways than one. Something else.", next = "BACK" },
       },
     },
   },
@@ -2787,6 +3099,8 @@ P:NPC {
         { text = "Would mail stop a Defias blade?", next = "defias", when = { maxLevel = 25 } },
         { text = "Where does your mail come from?", next = "source", when = { profession = "Blacksmithing" } },
         { text = "What's Harlan Bagley like to work for?", next = "e3_harlan" },
+        { text = "Has your mail ever saved a life you know of?", next = "q7_saved" },
+        { text = "How should a coat of mail fit?", next = "q7_fit" },
         { text = "Good day, Aldric.", next = "END" },
       },
     },
@@ -2887,6 +3201,43 @@ P:NPC {
         { text = "Sounds like Lara won fairly.", next = "BACK" },
       },
     },
+    q7_saved = {
+      lines = {
+        { id = "q7_saved_l0", text = "A Redridge sergeant came in last spring with a ring-shirt that had three gnoll arrows still hanging in it, and he asked for another just the same. I hung the old one behind the counter with the arrows left in." },
+      },
+      choices = {
+        { text = "What does Lara make of it?", next = "q7_saved2" },
+        { text = "A better sign than any painted board.", next = "BACK" },
+      },
+    },
+    q7_saved2 = {
+      lines = {
+        { id = "q7_saved2_l0", text = "She says it's the finest advertisement for leather she's ever seen, because the poor man had to buy a whole new coat. I've told her that's what a coat is for, and she's told me a leather one would have let him dodge." },
+      },
+      choices = {
+        { text = "She has a point, Aldric.", next = "BACK" },
+        { text = "You'll never win this argument. What else?", next = "BACK" },
+      },
+    },
+    q7_fit = {
+      lines = {
+        { id = "q7_fit_l0", text = "Snug at the waist so the belt takes the weight, loose in the shoulder so you can lift your arm over your head, and long enough to cover the thigh, because a short coat invites a low blow." },
+        { id = "q7_fit_l1", when = { class = { "WARRIOR", "PALADIN" } }, text = "You'll know most of it, but I'll say it anyway: snug at the waist so the belt takes the weight, loose in the shoulder so you can swing overhead, and long enough to cover the thigh, because a short coat invites a low blow." },
+      },
+      choices = {
+        { text = "I've always bought mine a size large.", next = "q7_fit2" },
+        { text = "Belt takes the weight. I'll remember.", next = "BACK" },
+      },
+    },
+    q7_fit2 = {
+      lines = {
+        { id = "q7_fit2_l0", text = "Most young soldiers do, thinking they'll grow into it, and they do eventually, if they live that long. I fit a customer for the body he's got, not the one he's hoping for, and the ones who listen come back to tell me so." },
+      },
+      choices = {
+        { text = "Then fit me for the body I've got.", next = "BACK" },
+        { text = "Sound advice. I've another question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "They say the Stonemasons who built this city never were paid, and that half the Defias are the same men. I sell to anyone with an honest face, so I try not to think on it." } },
@@ -2944,6 +3295,8 @@ P:NPC {
         { text = "Where do the hides come from?", next = "hides" },
         { text = "I skin my own. Would the tanners buy?", next = "skin", when = { profession = "Skinning" } },
         { text = "Can you really tell a hide by its smell?", next = "e3_smell" },
+        { text = "Who are the Elwynn scouts you dress?", next = "q7_scout" },
+        { text = "Aldric says nothing bigger than a cat has ever bitten you.", next = "q7_bite" },
         { text = "Good day, Lara.", next = "END" },
       },
     },
@@ -3034,6 +3387,44 @@ P:NPC {
         { text = "Trying them on sounds like good practice.", next = "BACK" },
       },
     },
+    q7_scout = {
+      lines = {
+        { id = "q7_scout_l0", text = "Rangers out of Goldshire and Eastvale, who answer to Marshal Dughan, and they come in once a season with their boots worn through at the toe from kneeling in the brush. I can tell you how bad a season was by how much of the boot is left." },
+      },
+      choices = {
+        { text = "And how bad was this season?", next = "q7_scout2" },
+        { text = "Worn toes mean careful scouts.", next = "BACK" },
+      },
+    },
+    q7_scout2 = {
+      lines = {
+        { id = "q7_scout2_l0", text = "Bad enough that one of them told me the gnolls by the Forest's Edge have started wearing stolen leather. So now I stamp a little lion inside every jerkin I sell, and if one of them ever comes back off a gnoll, I'll know whose it was." },
+      },
+      choices = {
+        { text = "A clever mark.", next = "BACK" },
+        { text = "Gnolls in stolen jerkins. Grim. Ask you something else?", next = "BACK" },
+      },
+    },
+    q7_bite = {
+      lines = {
+        { id = "q7_bite_l0", text = "Aldric would know, he was there for the cat. Well, then, what's the worst thing that's ever bitten you?" },
+      },
+      choices = {
+        { text = "A wolf in Elwynn, right through my boot.", next = "q7_bite2", reply = "Through the boot! Then the boot was rubbish, and you should have come here first." },
+        { text = "A murloc, and I'd rather not discuss it.", next = "q7_bite2", fx = { trait = { witty = 1 } }, reply = "Nobody ever would, and I respect your silence." },
+        { text = "A raptor in Stranglethorn.", next = "q7_bite2", when = { minLevel = 30 }, fx = { trait = { brave = 1 } }, reply = "A raptor, and you're still standing here with both legs? Show Aldric that." },
+        { text = "Nothing yet.", next = "q7_bite2", reply = "Yet is the word, friend, so let's keep it that way." },
+      },
+    },
+    q7_bite2 = {
+      lines = {
+        { id = "q7_bite2_l0", text = "Whatever it was, good boots and a stiff bracer would have spared you some of it, and that is the one point on which mail and leather have always agreed. Don't tell Aldric I said so." },
+      },
+      choices = {
+        { text = "Your secret's safe.", next = "BACK" },
+        { text = "Boots and bracers, then. Something else, Lara.", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "A scout told me the wolves in Duskwood have started walking on two legs. He paid for the best jerkin I had and didn't haggle, so I believe him." } },
@@ -3090,6 +3481,8 @@ P:NPC {
         { text = "Where do you get your cloth?", next = "where" },
         { text = "Is there a Granger in Old Town?", next = "maris", when = { profession = "Skinning" } },
         { text = "You mentioned mages sewing wards into robes.", next = "e3_ward" },
+        { text = "Do you make the padding that goes under the mail?", next = "q7_pad" },
+        { text = "Has your eye ever been wrong about a size?", next = "q7_wrong" },
         { text = "Good day, Carla.", next = "END" },
       },
     },
@@ -3191,6 +3584,43 @@ P:NPC {
         { text = "Mages should sew their own.", next = "BACK" },
       },
     },
+    q7_pad = {
+      lines = {
+        { id = "q7_pad_l0", text = "No, Rema Schneider sews it, down by the canals, and her husband Corbett carries it up by the crate. Harlan holds each piece to the window, and I'm the one who tells him where to look." },
+      },
+      choices = {
+        { text = "So you found the crooked crate?", next = "q7_pad2" },
+        { text = "Rema's work is said to be fine.", next = "BACK" },
+      },
+    },
+    q7_pad2 = {
+      lines = {
+        { id = "q7_pad2_l0", text = "I did, and I've never told her it was me. Rema is the better seamstress by a long way, and I only found the stitches because I'd been looking for an excuse to admire them." },
+      },
+      choices = {
+        { text = "Your secret's safe with me.", next = "BACK" },
+        { text = "That's a strange sort of compliment. One more question.", next = "BACK" },
+      },
+    },
+    q7_wrong = {
+      lines = {
+        { id = "q7_wrong_l0", text = "Once, badly, with a night elf woman whose shoulders I misjudged by a full hand's width, because her people stand straighter than anybody I'd ever measured. She was very gracious about it, which made it worse." },
+        { id = "q7_wrong_l1", when = { race = "NightElf" }, text = "Once, badly, with one of your own people, a woman whose shoulders I misjudged by a full hand, because the kaldorei stand straighter than anyone I'd ever measured. She was very gracious about it, which made it worse." },
+      },
+      choices = {
+        { text = "Do you measure them differently now?", next = "q7_wrong2" },
+        { text = "Even the best eye slips once.", next = "BACK" },
+      },
+    },
+    q7_wrong2 = {
+      lines = {
+        { id = "q7_wrong2_l0", text = "I measure the kaldorei twice and the dwarves three times, because nobody believes how broad a dwarf is until they've tried to fit a sleeve on one. The gnomes I measure once and then add an inch, because they always grow a little when they're proud of something." },
+      },
+      choices = {
+        { text = "An inch for pride. Sensible.", next = "BACK" },
+        { text = "I'll stand straight for the tape, then. Something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "The Cathedral has ordered twice the usual number of plain travelling robes. Priests are being sent somewhere, and nobody has said where." } },
@@ -3247,6 +3677,8 @@ P:NPC {
         { text = "I'm new to my craft. What do I need?", next = "new", when = { maxLevel = 15 } },
         { text = "Why does the dye cost so much?", next = "dye", when = { profession = "Tailoring" } },
         { text = "How do you know what every craft is short of?", next = "e3_ledger" },
+        { text = "Do you lose much stock to thieves?", next = "q7_thief" },
+        { text = "You've not asked what my own craft is.", next = "q7_craft" },
         { text = "Good day, Edna.", next = "END" },
       },
     },
@@ -3335,6 +3767,45 @@ P:NPC {
       choices = {
         { text = "A fair answer. Something else.", next = "BACK" },
         { text = "It still sounds like greed to me.", next = "BACK" },
+      },
+    },
+    q7_thief = {
+      lines = {
+        { id = "q7_thief_l0", text = "Thread, mostly, dear, because a spool fits up a sleeve, so I count them every hour. The canal children steal for the fences, and the fences try to sell my own thread back to me at the back door." },
+      },
+      choices = {
+        { text = "Do you ever buy it back?", next = "q7_thief2" },
+        { text = "Counting spools hourly sounds exhausting.", next = "BACK", reply = "It's less exhausting than being robbed, dear, and I'm quick at it." },
+      },
+    },
+    q7_thief2 = {
+      lines = {
+        { id = "q7_thief2_l0", text = "I bought back a whole drawer of my own silk last month from a man with a handcart, and then I sent word to Officer Jaxon. The man's cart hasn't been seen in the Trade District since, and Thurman felt sorry for him, of course." },
+      },
+      choices = {
+        { text = "Jaxon knows his round.", next = "BACK" },
+        { text = "Thurman's too soft for this trade. Something else.", next = "BACK" },
+      },
+    },
+    q7_craft = {
+      lines = {
+        { id = "q7_craft_l0", text = "No more I have, and that's careless of me. Go on, then, dear, what do you make, and I'll tell you which drawer you'll empty first." },
+      },
+      choices = {
+        { text = "I'm a blacksmith.", next = "q7_craft2", when = { profession = "Blacksmithing" }, reply = "Then it's flux, and coal if Thurman's got any, and you'll curse the price of both." },
+        { text = "I tailor.", next = "q7_craft2", when = { profession = "Tailoring" }, reply = "Thread and dye, dear, and don't you dare buy the red from anybody else." },
+        { text = "I brew potions.", next = "q7_craft2", when = { profession = "Alchemy" }, reply = "Vials, dear, and you'll break more than you fill until your hands learn." },
+        { text = "I work leather.", next = "q7_craft2", when = { profession = "Leatherworking" }, reply = "Salt and thread, and Simon Tanner will tell you to buy them from his wife, so I'll ask you to remember who's cheaper." },
+        { text = "Nothing, yet.", next = "q7_craft2", reply = "Nothing yet is the best customer of all, because you'll need everything." },
+      },
+    },
+    q7_craft2 = {
+      lines = {
+        { id = "q7_craft2_l0", text = "Whatever you make, buy the cheap grade until your hands know the work and the dear grade once they do, and never the other way round. I've watched a fortune in good silk go into the fire because an apprentice was too proud for linen." },
+      },
+      choices = {
+        { text = "Cheap first, dear later. Sound advice.", next = "BACK" },
+        { text = "I'll keep my pride out of it. Something else, Edna.", next = "BACK" },
       },
     },
   },
@@ -3897,6 +4368,8 @@ P:NPC {
         { text = "What's cooking in the city these days?", next = "city" },
         { text = "What would you put in a soldier's stew?", next = "stew", when = { profession = "Cooking" } },
         { text = "Who chalked up the prices on your slate?", next = "e3_slate" },
+        { text = "Why sell from a table by the hearth?", next = "q7_hearth" },
+        { text = "I've eaten worse than army stew out on the road.", next = "q7_meal" },
         { text = "Good day, Erika.", next = "END" },
       },
     },
@@ -3987,6 +4460,44 @@ P:NPC {
         { text = "That's bad business, Erika.", next = "BACK" },
       },
     },
+    q7_hearth = {
+      lines = {
+        { id = "q7_hearth_l0", text = "Because the warmth keeps the spices dry and the smoke keeps the moths off, and because Reese charges me no rent so long as the regulars can smell my pepper and order the ribs. It's the best bargain in Old Town, and both of us know it." },
+      },
+      choices = {
+        { text = "Do the regulars ever try to haggle anyway?", next = "q7_hearth2" },
+        { text = "Pepper smoke and ribs. I'm hungry already.", next = "BACK" },
+      },
+    },
+    q7_hearth2 = {
+      lines = {
+        { id = "q7_hearth2_l0", text = "New recruits, once each, usually on a dare from their sergeant. I point at the slate and say nothing, and the whole room says the price for me, and the lad pays it red to the ears and buys a round to recover." },
+      },
+      choices = {
+        { text = "The whole room enforces it?", next = "BACK", reply = "They do, friend, because every one of them was that red-eared lad once." },
+        { text = "A good lesson for a recruit. I've another question.", next = "BACK" },
+      },
+    },
+    q7_meal = {
+      lines = {
+        { id = "q7_meal_l0", text = "Have you? Then tell me the best thing you've eaten out there, and I'll tell you what was in it." },
+      },
+      choices = {
+        { text = "Roast boar over a fire in Elwynn.", next = "q7_meal2", reply = "Then it was the smoke and the hunger, mostly, with a little salt if you were wise." },
+        { text = "Westfall stew at Sentinel Hill.", next = "q7_meal2", reply = "Salma Saldean's, I'd wager, and she uses the same onions I'd tell you to." },
+        { text = "My own crab cakes, honestly.", next = "q7_meal2", when = { profession = "Cooking" }, reply = "A cook who praises her own crab cakes! Then you used too little pepper, and I'll not hear otherwise." },
+        { text = "Anything at all, after three days hungry.", next = "q7_meal2", fx = { trait = { practical = 1 } }, reply = "Now that's the honest answer." },
+      },
+    },
+    q7_meal2 = {
+      lines = {
+        { id = "q7_meal2_l0", text = "Hunger's the best spice there is, and it's the one I can't put on my slate. I tell Stephen that every time he blames my pepper for a dish that wasn't selling, and he tells me to go and starve some customers, then." },
+      },
+      choices = {
+        { text = "Stephen sounds a fine cook to argue with.", next = "BACK" },
+        { text = "Hunger can't be sold. True enough. What else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "The barracks quartermaster bought salt enough to cure a herd. You don't cure that much meat for men who are staying home." } },
@@ -4043,6 +4554,8 @@ P:NPC {
         { text = "Who buys leather in Old Town?", next = "oldtown" },
         { text = "What would you teach an apprentice first?", next = "first", when = { profession = "Leatherworking" } },
         { text = "What happened to the scout whose seam opened?", next = "e3_scout" },
+        { text = "Why do you leave the talking to Alyssa?", next = "q7_quiet" },
+        { text = "Would you look at my armour's seams?", next = "q7_seam" },
         { text = "Good day, Seoman.", next = "END" },
       },
     },
@@ -4133,6 +4646,43 @@ P:NPC {
         { text = "A good custom.", next = "BACK" },
       },
     },
+    q7_quiet = {
+      lines = {
+        { id = "q7_quiet_l0", text = "Because words come out of me crooked and stitches don't. I learned young that a man who talks while he sews ends up sewing his sleeve to the jerkin, and I did it twice before I believed it." },
+      },
+      choices = {
+        { text = "Do customers mind a quiet seller?", next = "q7_quiet2" },
+        { text = "A quiet man's work speaks for him.", next = "BACK" },
+      },
+    },
+    q7_quiet2 = {
+      lines = {
+        { id = "q7_quiet2_l0", text = "They trust a quiet man's work, I've found, because they suppose he's thinking about it. Mostly I am, and the rest of the time I'm counting stitches, which is much the same thing." },
+      },
+      choices = {
+        { text = "That's a fair trade.", next = "BACK" },
+        { text = "Counting stitches. I'll leave you to it soon. One more question.", next = "BACK" },
+      },
+    },
+    q7_seam = {
+      lines = {
+        { id = "q7_seam_l0", text = "Turn round, then. Your seams are tired at the shoulder and at the left hip, where something rides, and they'll hold a month or two before they go all at once on a bad day." },
+        { id = "q7_seam_l1", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "Cloth, so it's not my trade, but I'll look. The hem's been dragged through mud and caught on something with teeth, and the seam under the left arm is going, which you'll find out the first time you raise a hand in a hurry." },
+      },
+      choices = {
+        { text = "What should I do about them?", next = "q7_seam2" },
+        { text = "I'll take my chances.", next = "BACK", reply = "Most do, and I mend what's left of them afterwards." },
+      },
+    },
+    q7_seam2 = {
+      lines = {
+        { id = "q7_seam2_l0", text = "Have them gone over twice by an honest hand, and don't let a tavern seamstress do it with cotton thread. Cotton rots, and you won't know it has until the day you need it not to." },
+      },
+      choices = {
+        { text = "Waxed thread and an honest hand.", next = "BACK" },
+        { text = "Thank you, Seoman. I've another question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "One of the quiet customers ordered a harness with a great many small loops, for vials, I think. I made it and didn't ask what goes in them." } },
@@ -4189,6 +4739,8 @@ P:NPC {
         { text = "What should I wear for a long march?", next = "march" },
         { text = "My feet aren't shaped like yours.", next = "hooves", when = { race = { "NightElf", "Dwarf" } } },
         { text = "Have you ever fitted a soldier who'd marched barefoot?", next = "e3_barefoot" },
+        { text = "Jenn says you take a half-pint at closing.", next = "q7_pint" },
+        { text = "What's the hardest boot you've ever made?", next = "q7_hard" },
         { text = "Good day, Mayda.", next = "END" },
       },
     },
@@ -4277,6 +4829,42 @@ P:NPC {
       choices = {
         { text = "Good work, Mayda. Something else.", next = "BACK" },
         { text = "The army should buy proper boots.", next = "BACK" },
+      },
+    },
+    q7_pint = {
+      lines = {
+        { id = "q7_pint_l0", text = "I do, love, and I've earned it after a day bent over a last. Reese keeps my chair by the window where I can see the barracks door, because I like to watch which of my boots come home." },
+      },
+      choices = {
+        { text = "Are any due home soon?", next = "q7_pint2" },
+        { text = "A cobbler keeping watch. That's fitting.", next = "BACK" },
+      },
+    },
+    q7_pint2 = {
+      lines = {
+        { id = "q7_pint2_l0", text = "A lad with a pair of mine is due back from Redridge this week. If his boots walk in that door I'll buy the round, and if they don't, I'll drink alone and say nothing to anybody." },
+      },
+      choices = {
+        { text = "I hope you're buying the round.", next = "BACK" },
+        { text = "Then I hope they walk in. Something else, Mayda.", next = "BACK" },
+      },
+    },
+    q7_hard = {
+      lines = {
+        { id = "q7_hard_l0", text = "Riding boots for the knights at the Champions' Hall, because a horseman wants a heel that grips the stirrup and a shaft that won't chafe at the gallop. Get it wrong by a finger and he'll tell you about it for a year." },
+      },
+      choices = {
+        { text = "Have you ever got one exactly right?", next = "q7_hard2" },
+        { text = "Knights complain more than footsoldiers, then.", next = "BACK", reply = "Louder, love, though not more often." },
+      },
+    },
+    q7_hard2 = {
+      lines = {
+        { id = "q7_hard2_l0", text = "Once. A knight brought me a boot of his grandfather's to copy, sixty years old, and I took it apart stitch by stitch to learn how it was made. The old makers knew things we've half forgotten, and I've worked that way ever since." },
+      },
+      choices = {
+        { text = "What had they known?", next = "BACK", reply = "To set the heel a little forward, love, so a man leans into his walk. Nobody does it now, and everybody limps." },
+        { text = "Sixty years of craft, saved. Something else.", next = "BACK" },
       },
     },
   },
@@ -4511,6 +5099,8 @@ P:NPC {
         { text = "Where do your hides come from?", next = "hides" },
         { text = "I can skin. What makes a hide worth having?", next = "skin", when = { profession = "Skinning" } },
         { text = "Why do you check yourself in every buckle?", next = "e3_buckle" },
+        { text = "Your collar's crooked, Randal.", next = "q7_collar" },
+        { text = "Who chooses the dyes for your work?", next = "q7_dye" },
         { text = "Good day, Randal.", next = "END" },
       },
     },
@@ -4610,6 +5200,43 @@ P:NPC {
         { text = "You should frame that belt.", next = "BACK" },
       },
     },
+    q7_collar = {
+      lines = {
+        { id = "q7_collar_l0", text = "Crooked? Where? No, don't touch it, just tell me which side, because if I fix it the wrong way it's worse than leaving it." },
+      },
+      choices = {
+        { text = "The left side.", next = "q7_collar2", reply = "The left! I knew it, I felt it go when I bent over the bench." },
+        { text = "I'm only teasing you, Randal.", next = "q7_collar2", fx = { trait = { witty = 1 } }, reply = "That's cruel, that is, and very nearly funny." },
+        { text = "It's straight. You're just vain.", next = "q7_collar2", fx = { trait = { stern = 1 } }, reply = "Vain is a harsh word for a man who merely cares." },
+      },
+    },
+    q7_collar2 = {
+      lines = {
+        { id = "q7_collar2_l0", text = "Simon would say that's the trouble with a man who looks in buckles, that one word sends him to the mirror. He'd be right, and I'll never give him the satisfaction of telling him so." },
+      },
+      choices = {
+        { text = "Your secret's safe with me.", next = "BACK" },
+        { text = "One word, and off to the mirror. Ask you something else?", next = "BACK" },
+      },
+    },
+    q7_dye = {
+      lines = {
+        { id = "q7_dye_l0", text = "Jillian mixes them and I choose them, which she tolerates because a dyed piece sells for a third more. Simon thinks leather should be the colour of leather, and his work sells to men who agree with him." },
+      },
+      choices = {
+        { text = "Is there a colour you can't get?", next = "q7_dye2" },
+        { text = "Simon's customers sound like Simon.", next = "BACK" },
+      },
+    },
+    q7_dye2 = {
+      lines = {
+        { id = "q7_dye2_l0", text = "A deep Westfall red, from a root the farmers used to dig along the river, because nobody digs in Westfall now except the Defias. I hear they've found a use for the root themselves, for dyeing masks." },
+      },
+      choices = {
+        { text = "That's a grim use for a good dye.", next = "BACK" },
+        { text = "Red masks and red roots. I'll ask about something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "There's a tailor in the Mage Quarter working a black cloth nobody will talk about. I should very much like to see how it's cut." } },
@@ -4667,6 +5294,8 @@ P:NPC {
         { text = "Which wood holds an enchantment longest?", next = "enchant", when = { profession = "Enchanting" } },
         { text = "You must have traded with Dalaran once.", next = "dalaran", when = { origin = "human_dalaran_stray" } },
         { text = "What does a good staff sound like when you tap it?", next = "e3_note" },
+        { text = "Do the masters pay their apprentices' accounts?", next = "q7_acc" },
+        { text = "May I try tapping one of your staves?", next = "q7_tap" },
         { text = "Good day, Allan.", next = "END" },
       },
     },
@@ -4766,6 +5395,43 @@ P:NPC {
         { text = "Sounds dangerous.", next = "BACK" },
       },
     },
+    q7_acc = {
+      lines = {
+        { id = "q7_acc_l0", text = "Promptly, with a single exception. I shall not name the archmage, but his account has been open since the spring before last, and he says the Sanctum's purse is in arrears, while the Sanctum's purse is carrying a very fine new staff." },
+      },
+      choices = {
+        { text = "What will you do about it?", next = "q7_acc2" },
+        { text = "Even archmages forget their debts, it seems.", next = "BACK" },
+      },
+    },
+    q7_acc2 = {
+      lines = {
+        { id = "q7_acc2_l0", text = "I have stopped sending him reminders and begun sending copies of the bill to High Sorcerer Andromath, who takes a keen interest in the purchases of his colleagues. I expect payment before midsummer." },
+      },
+      choices = {
+        { text = "A clever move.", next = "BACK" },
+        { text = "Never cross a staff merchant. One more question.", next = "BACK" },
+      },
+    },
+    q7_tap = {
+      lines = {
+        { id = "q7_tap_l0", text = "You may, if you hold it by the middle and strike the foot square on the flagstone, so. Now listen, and tell me what you hear." },
+      },
+      choices = {
+        { text = "A low hum, fading slowly.", next = "q7_tap2", fx = { trait = { curious = 1 } }, reply = "That's a good one, then, and you've a good ear." },
+        { text = "Nothing. It sounds like a stick.", next = "q7_tap2", reply = "Everyone says that the first time, and some say it for life." },
+        { text = "It sounds as if it's waiting for something.", next = "q7_tap2", when = { class = "MAGE" }, reply = "Yes, quite so, and that's the best description I've ever heard of it." },
+      },
+    },
+    q7_tap2 = {
+      lines = {
+        { id = "q7_tap2_l0", text = "Most people take a year to hear the heart of a staff, and Ardwyn heard it in a week, though she has never cast a spell in her life. I've stopped trying to understand that and started sending her the difficult ones." },
+      },
+      choices = {
+        { text = "Ardwyn has a gift.", next = "BACK" },
+        { text = "A year to hear a stick sing. I'll ask about something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "An apprentice swears the wizard's tower hums at night when no one is casting. I told him that towers settle, and I've started listening for it myself." } },
@@ -4822,6 +5488,8 @@ P:NPC {
         { text = "A shop's good name is only vanity.", next = "name" },
         { text = "What should a tailor never sell?", next = "never", when = { profession = "Tailoring" } },
         { text = "You've your own name over the door.", next = "e3_sign" },
+        { text = "How is young Lawrence as a teacher?", next = "q7_law" },
+        { text = "You seem nervous, Master Cullen.", next = "q7_nerv" },
         { text = "Good day, Master Cullen.", next = "END" },
       },
     },
@@ -4910,6 +5578,42 @@ P:NPC {
       choices = {
         { text = "That's a good arrangement. Something else.", next = "BACK" },
         { text = "You should let Georgio do it from the start.", next = "BACK" },
+      },
+    },
+    q7_law = {
+      lines = {
+        { id = "q7_law_l0", text = "Better than I'd hoped, and quieter than his father. Corbett Schneider talks to every soul between here and the canals, and Lawrence speaks only when a pupil has threaded the needle wrong, which is often enough." },
+      },
+      choices = {
+        { text = "Where did he learn to sew so well?", next = "q7_law2" },
+        { text = "A quiet teacher suits beginners.", next = "BACK" },
+      },
+    },
+    q7_law2 = {
+      lines = {
+        { id = "q7_law2_l0", text = "From his mother, Rema, so his stitches are better than mine. Once a month she comes up to the Quarter on Corbett's arm to look over his pupils' work, and the pupils are a good deal more frightened of her than of Georgio." },
+      },
+      choices = {
+        { text = "Rema sounds formidable.", next = "BACK" },
+        { text = "A family of needles. Tell me something else.", next = "BACK" },
+      },
+    },
+    q7_nerv = {
+      lines = {
+        { id = "q7_nerv_l0", text = "Do I? There's a commission from the Keep on Georgio's cutting table, for the household of Lady Prestor, and a house like mine lives or dies by a commission like that one." },
+      },
+      choices = {
+        { text = "What did the lady order?", next = "q7_nerv2" },
+        { text = "The Keep will be pleased, I'm sure.", next = "BACK" },
+      },
+    },
+    q7_nerv2 = {
+      lines = {
+        { id = "q7_nerv2_l0", text = "Six gowns, all black, all paid for in advance, and not one fitting asked for. Georgio cut them from measurements written in a very elegant hand, and in twenty years I've never had a lady who didn't want to be fitted." },
+      },
+      choices = {
+        { text = "That's strange for a lady of the court.", next = "BACK" },
+        { text = "Paid in advance is paid. One more question, Master Cullen.", next = "BACK" },
       },
     },
   },
@@ -5144,6 +5848,8 @@ P:NPC {
         { text = "Do you stock anything for work done by candlelight, behind locked doors?", next = "stones", when = { class = "WARLOCK" } },
         { text = "The druids in the Park buy from you?", next = "seeds", when = { class = "DRUID" } },
         { text = "Read me the oddest order on your slate.", next = "e3_slate" },
+        { text = "Guess what I'll buy, then.", next = "q7_guess" },
+        { text = "Who grinds your powders?", next = "q7_grind" },
         { text = "Good day, Owen.", next = "END" },
       },
     },
@@ -5242,6 +5948,47 @@ P:NPC {
         { text = "You sold grave dust to a warlock?", next = "BACK" },
       },
     },
+    q7_guess = {
+      lines = {
+        { id = "q7_guess_l0", text = "You'll buy nothing at all, which makes you the most restful sort of customer, and you'll ask me what everything does before you leave." },
+        { id = "q7_guess_l1", when = { class = "MAGE" }, text = "Runes of teleportation, a pouch of arcane powder and a light feather, and you'll pretend the feather's for somebody else." },
+        { id = "q7_guess_l2", when = { class = "PRIEST" }, text = "Holy candles, a box of them, and you'll check each wick before you pay, the way your lot always do." },
+        { id = "q7_guess_l3", when = { class = "PALADIN" }, text = "A symbol of divinity, and you'll know what it's for, which already puts you ahead of the last paladin who came in." },
+        { id = "q7_guess_l4", when = { class = "DRUID" }, text = "Maple seeds and wild berries, and you'll sniff the pouch before you take it, as if I'd swap them for something worse." },
+        { id = "q7_guess_l5", when = { class = "ROGUE" }, text = "Flash powder, quietly, and you'll pay in exact coin and be gone before I've finished saying thank you." },
+      },
+      choices = {
+        { text = "You're right, curse you.", next = "q7_guess2" },
+        { text = "Wrong this time, Owen.", next = "BACK", reply = "Then you'll be the first entry on a new slate, friend." },
+      },
+    },
+    q7_guess2 = {
+      lines = {
+        { id = "q7_guess2_l0", text = "It's not a gift, it's only the slate. Do this for ten years and folk start to look like their shopping lists, which Maginor Dumas says is the least magical talent in the Quarter and the most useful." },
+      },
+      choices = {
+        { text = "Least magical, most useful. A good trade.", next = "BACK" },
+        { text = "I'll try to surprise you next time. Something else.", next = "BACK" },
+      },
+    },
+    q7_grind = {
+      lines = {
+        { id = "q7_grind_l0", text = "A quiet old fellow in the back room who's ground powder for thirty years and can't smell a thing any more, which is the only way to survive the work. He sneezes sparks in the spring, and I've asked him not to near the candles." },
+      },
+      choices = {
+        { text = "Where did you find him?", next = "q7_grind2" },
+        { text = "Sparks in a reagent shop sounds risky.", next = "BACK", reply = "It is, which is why the candles live on the far wall." },
+      },
+    },
+    q7_grind2 = {
+      lines = {
+        { id = "q7_grind2_l0", text = "He was a miller in Westfall before the farms went, and he came to the city with nothing but his hands. He says powder is only flour that's been to school, and I've never heard it better put, so I've stolen it for the sign." },
+      },
+      choices = {
+        { text = "Flour that's been to school. I like that.", next = "BACK" },
+        { text = "Westfall's loss is your gain. What else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "Portal runes for Darnassus are selling at three times last year's pace. The elves are coming or our people are going, and I can't tell which from a rune." } },
@@ -5299,6 +6046,8 @@ P:NPC {
         { text = "How was alchemy taught in Darnassus?", next = "darnassus", when = { race = "NightElf" } },
         { text = "What would you teach me first?", next = "first", when = { profession = "Alchemy" } },
         { text = "You spoke of a widow who buys sleeping draughts.", next = "e3_widow" },
+        { text = "What herb here surprised you most?", next = "q7_herb" },
+        { text = "You keep watching me, Tel'Athir.", next = "q7_ask" },
         { text = "Good day, Tel'Athir.", next = "END" },
       },
     },
@@ -5397,6 +6146,44 @@ P:NPC {
         { text = "Some things are better kept.", next = "BACK" },
       },
     },
+    q7_herb = {
+      lines = {
+        { id = "q7_herb_l0", text = "Earthroot, which grows by every road in Elwynn and which your farmers pull up as a weed. At home it would be tended by a druid, and here the children throw it at one another." },
+      },
+      choices = {
+        { text = "What did you do with it?", next = "q7_herb2" },
+        { text = "Humans waste what's plentiful.", next = "BACK", reply = "So I thought, until I saw how quickly you use what is scarce." },
+      },
+    },
+    q7_herb2 = {
+      lines = {
+        { id = "q7_herb2_l0", text = "I gathered a basket along the Goldshire road, and a farmer paid me a copper for clearing his ditch. So I was paid once to gather it and again to brew it, which Maria tells me is very good business indeed." },
+      },
+      choices = {
+        { text = "Maria is a good teacher in her own way.", next = "BACK" },
+        { text = "Paid twice for one root. Clever. I've another question.", next = "BACK" },
+      },
+    },
+    q7_ask = {
+      lines = {
+        { id = "q7_ask_l0", text = "Forgive me, it is a habit of my studies. May I ask you one question in return for all of mine: what would you do, if you knew you had only eighty years?" },
+      },
+      choices = {
+        { text = "Exactly what I'm doing now.", next = "q7_ask2", fx = { trait = { brave = 1 } }, reply = "Then you have already chosen, and that is rarer than you know." },
+        { text = "Spend them with those I love.", next = "q7_ask2", fx = { trait = { kind = 1 } }, reply = "Maria said very nearly the same, and then she would not speak for an hour." },
+        { text = "I would not know where to begin.", next = "q7_ask2", when = { race = "NightElf" }, reply = "Nor I, and I have thought of little else since I came here." },
+        { text = "Try not to waste a single one.", next = "q7_ask2", fx = { trait = { practical = 1 } }, reply = "And yet you stopped to answer an elf's question, which is generous of you." },
+      },
+    },
+    q7_ask2 = {
+      lines = {
+        { id = "q7_ask2_l0", text = "I will write that down. Maria says I collect human answers the way a child collects shells, and she is right, and I have not yet found two that are the same." },
+      },
+      choices = {
+        { text = "I'm glad to add to the collection.", next = "BACK" },
+        { text = "Keep collecting, Tel'Athir. One more thing.", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "A herb-gatherer says the plants in the wood your people call Duskwood are growing wrong, pale and too quickly. I would like to see one, and I would like more to know why." } },
@@ -5454,6 +6241,8 @@ P:NPC {
         { text = "What did the Sisters wear, in your youth?", next = "sisters", when = { race = "NightElf" } },
         { text = "What cloth should I learn on?", next = "learn", when = { profession = "Tailoring" } },
         { text = "Tell me more about the pocket.", next = "e3_pocket" },
+        { text = "Do you see the other kaldorei in the city?", next = "q7_kin" },
+        { text = "What do you make of the nobles' fashions?", next = "q7_sleeve" },
         { text = "Good day, Sellandus.", next = "END" },
       },
     },
@@ -5543,6 +6332,42 @@ P:NPC {
         { text = "Pockets should stay human, perhaps.", next = "BACK" },
       },
     },
+    q7_kin = {
+      lines = {
+        { id = "q7_kin_l0", text = "Sometimes, at dusk, beneath the oaks in the Park. Sylista speaks to her sabers and Elfarran speaks of war, and I sit and mend their cloaks while they talk, which they both pretend not to notice." },
+      },
+      choices = {
+        { text = "Do you speak of home together?", next = "q7_kin2" },
+        { text = "Mending in silence. That's very like you.", next = "BACK" },
+      },
+    },
+    q7_kin2 = {
+      lines = {
+        { id = "q7_kin2_l0", text = "Seldom. We are few enough in this city that we have stopped asking one another why we came, and it is enough that the moon finds us here as it found us at home." },
+      },
+      choices = {
+        { text = "Elune finds her children anywhere.", next = "BACK" },
+        { text = "That's a quiet comfort. I'll ask something else.", next = "BACK" },
+      },
+    },
+    q7_sleeve = {
+      lines = {
+        { id = "q7_sleeve_l0", text = "Your nobles wear their wealth in their sleeves, which are so wide this season that a small family could shelter in each. I was asked to line a pair for a lady of the Keep, and I could hardly look at so much cloth." },
+      },
+      choices = {
+        { text = "What did you line them with?", next = "q7_sleeve2" },
+        { text = "Wide sleeves are only vanity.", next = "BACK", reply = "Perhaps, but vanity has paid for a great deal of my bread." },
+      },
+    },
+    q7_sleeve2 = {
+      lines = {
+        { id = "q7_sleeve2_l0", text = "A little moonwoven silk, where nobody would see it, because I could not bear to have so much cloth and none of it beautiful. She has never mentioned it, and I believe she does not know, and that pleases me more than praise would." },
+      },
+      choices = {
+        { text = "A secret kindness, sewn in.", next = "BACK" },
+        { text = "Your secret's safe. Tell me something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     rumors = { { id = "tp_rumors", text = "Duncan frowns whenever a certain cloth is mentioned, one that is woven in a cellar. I have seen a scrap of it. It is beautiful work, and I did not like to touch it." } },
@@ -5600,6 +6425,8 @@ P:NPC {
         { text = "What's the dish you're proudest of?", next = "proud", when = { profession = "Cooking" } },
         { text = "I was raised in this quarter. Is the Recluse the same?", next = "same", when = { origin = "human_mage_quarter" } },
         { text = "Angus is planning a great feast?", next = "e3_feast" },
+        { text = "Who buys flour from the kitchen door?", next = "q7_door" },
+        { text = "That sauce smells wonderful.", next = "q7_sauce" },
         { text = "Good day, Connor.", next = "END" },
       },
     },
@@ -5687,6 +6514,43 @@ P:NPC {
       choices = {
         { text = "Keep chopping, Connor. Something else.", next = "BACK" },
         { text = "Angus works you too hard.", next = "BACK" },
+      },
+    },
+    q7_door = {
+      lines = {
+        { id = "q7_door_l0", text = "Apprentices who've been told to feed themselves for a term and can't find the Trade District without a map. Erich Lohan sends them round from the lawns, and I'm meant to pay him a copper a head, which I mostly forget." },
+      },
+      choices = {
+        { text = "Do the mages ever just conjure their bread?", next = "q7_door2" },
+        { text = "Erich will remember, sooner or later.", next = "BACK", reply = "He will, and he'll present me with a bill in verse." },
+      },
+    },
+    q7_door2 = {
+      lines = {
+        { id = "q7_door2_l0", text = "They try, and then they come down for flour after, red in the face, because conjured bread fills you up and tastes of nothing at all. You can't bake a proper birthday cake out of nothing, and every apprentice learns that eventually." },
+      },
+      choices = {
+        { text = "A lesson the tower doesn't teach.", next = "BACK" },
+        { text = "Real flour wins again. I've another question, Connor.", next = "BACK" },
+      },
+    },
+    q7_sauce = {
+      lines = {
+        { id = "q7_sauce_l0", text = "Does it? Here, quick, taste it before Chef turns round, and tell me honestly: more salt, or leave it be?" },
+      },
+      choices = {
+        { text = "More salt.", next = "q7_sauce2", reply = "I knew it! Only Chef said not, so I'll add it when he's at the bar." },
+        { text = "Leave it. It's perfect.", next = "q7_sauce2", fx = { trait = { kind = 1 } }, reply = "You're being kind, I can tell, but I'll take it." },
+        { text = "A pinch of pepper, at the very end.", next = "q7_sauce2", when = { profession = "Cooking" }, reply = "That's Erika Tate's trick, that is, and I'd never have thought of it." },
+      },
+    },
+    q7_sauce2 = {
+      lines = {
+        { id = "q7_sauce2_l0", text = "Chef says a cook who asks a customer has already lost his nerve. But Chef tastes everything twice, so I reckon that's two opinions, and you've made it three." },
+      },
+      choices = {
+        { text = "Three opinions make a good sauce.", next = "BACK" },
+        { text = "Your secret's safe from Chef. Something else?", next = "BACK" },
       },
     },
   },
