@@ -480,6 +480,8 @@ P:NPC {
         { id = "x_report_l0", text = "Go on, then, but tell me true, for I've had enough rumour pinned on this map tae choke a mule. A good report saves a flag goin' in the wrong place." },
       },
       choices = {
+        { text = "Gnolls are bolder in Redridge, and Defias camps sit along Westfall's coast.", next = "BACK", reply = "Aye, that matches the last courier, an' he was half dead when he said it. I'll move the Redridge flags east an' put two more along the coast. Thank ye, that's a proper report." },
+        { text = "Duskwood's road is worse after dark than your map admits.", next = "BACK", reply = "The map cannae show what comes out at night, more's the pity. I'll mark it in red, an' Darkshire can thank ye for it." },
         { text = "The roads are worse than your flags show. Something else.", next = "BACK" },
       },
     },

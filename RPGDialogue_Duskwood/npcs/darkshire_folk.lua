@@ -1733,7 +1733,10 @@ P:NPC {
       lines = {
         { id = "pr_default", text = "Would you? I'll take any help that keeps them shut, so bless the hinges too, because the hinges are where it all goes wrong." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2, standing = { darkshire = 1 } } } },
+      choices = {
+        { text = "[Bless the shutters] Light keep these closed and everyone behind them safe.", next = "BACK", reply = "And the hinges? Good. I'll sleep a little easier tonight, and so will the guests, if I tell them.", fx = { affinity = 2, standing = { darkshire = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
     },
   },
 
