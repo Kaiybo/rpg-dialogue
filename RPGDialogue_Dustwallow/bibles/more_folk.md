@@ -1,4 +1,4 @@
-# More of Dustwallow Marsh  (keys: stinky, balos, groy, macvince, michael_stable, zulrg, byron, evencane, karman, narett, jasperbloom, lillian, balai, krak, zanara)
+# More of Dustwallow Marsh  (keys: stinky, balos, groy, macvince, michael_stable, zulrg, byron, evencane, karman, narett, jasperbloom, lillian, balai, krak, zanara, dw_drazzit, dw_gizzix)
 
 ## Sources
 - https://warcraft.wiki.gg/wiki/%22Stinky%22_Ignatz (human, north of North Point Tower among raptors, gathering bogbean leaves for Morgan Stern)
@@ -56,3 +56,21 @@
 
 ### What they notice
 - Byron: priests, paladins, night elves. Evencane: warriors, rogues and hunters. Karman: paladins, priests, warlocks. Narett: alchemists, herbalists, mages. Jasperbloom: herbalists, the weary. Lillian: dwarves, rogues. Balai: shamans, priests, trolls. Krak: plate and mail wearers, orcs. Zanara: hunters, melee fighters.
+
+## Drazzit Dripvalve and Gizzix Grimegurgle (Forever)
+### Sources
+- https://warcraft.wiki.gg/wiki/Drazzit_Dripvalve, https://warcraft.wiki.gg/wiki/Gizzix_Grimegurgle (Forever: near the Stonemaul Ruins, looking to set up an outpost)
+- Quest pages (original 2.3 text, unconfirmed for Forever): Mission to Mudsprocket, Help Mudsprocket, Help for Mudsprocket, Delivery for Drazzit, WANTED: Goreclaw the Ravenous, Catch a Dragon by the Tail
+
+### Their quests
+- Drazzit: the three "help/mission" arrivals and Delivery for Drazzit end with him (Theramore wants trade; the supply zeppelin crashed; Moxie salvages it; dice with the ogre for food); WANTED: Goreclaw (Bloodfen Burrow, two Steamwheedle engineers killed; he thought of tripling the bounty).
+- Gizzix: Catch a Dragon by the Tail (no medicines or bandages since the crash; wyrmtail, coiled pulsing stalks, in the Dragonmurk and Wyrmbog).
+
+### Rules
+- Forever has them early: Mudsprocket is a plan and a name on a board, not a town. This overrides the "no Mudsprocket" lines elsewhere for these two only.
+- Steamwheedle neutral; sell to Theramore and Brackenwall. No Kezan, Gallywix or Bilgewater.
+- Authored, not canon: Drazzit ran stalls in Ratchet and a warehouse in Gadgetzan; Gizzix patched dock workers in Ratchet.
+
+### Voices
+- Drazzit: harried, chatty founder who prices everything, sells a town that isn't there; softens about the dead engineers. Stances: order (trading with both sides), honor (the bounty), light (building for promises).
+- Gizzix: blunt, overworked medic, "bill by the stitch". Stances: order (asking the neighbours), light (dragon-grown herbs), honor (free healing).
