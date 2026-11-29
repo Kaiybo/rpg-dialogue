@@ -42,6 +42,8 @@ P:NPC {
         { text = "Children should be told the truth, even hard truths.", next = "x_stance" },
         { text = "I know Charys's shop. Her reagents are good.", next = "x_mage", when = { class = "MAGE" } },
         { text = "Paige says you make medicines for the neighbours.", next = "e3_medicine" },
+        { text = "Paige hasn't let go of your hand once.", next = "q7_paige" },
+        { text = "I've just come in from the Westfall road.", next = "q7_road" },
         { text = "Enjoy your walk.", next = "END" },
       },
     },
@@ -124,6 +126,43 @@ P:NPC {
       choices = {
         { text = "Then keep doing it your way. Something else.", next = "BACK" },
         { text = "A licence would protect you, too.", next = "BACK" },
+      },
+    },
+    q7_paige = {
+      lines = {
+        { id = "q7_paige_l0", text = "She never does in the Trade District, because she lost me once by the auction house when she was four. Officer Jaxon found her and carried her round the square on his shoulders asking everyone whose she was, and she's been shy of crowds ever since." },
+      },
+      choices = {
+        { text = "Does she remember Jaxon?", next = "q7_paige2" },
+        { text = "A crowd can swallow a small child.", next = "BACK" },
+      },
+    },
+    q7_paige2 = {
+      lines = {
+        { id = "q7_paige2_l0", text = "She waves at him every time we pass the fountain, and he salutes her as if she were a captain. I bake him a loaf at midwinter, which he pretends is against regulations and eats all the same." },
+      },
+      choices = {
+        { text = "Jaxon sounds a good man.", next = "BACK" },
+        { text = "A loaf for a captain's salute. Fair trade. Something else.", next = "BACK" },
+      },
+    },
+    q7_road = {
+      lines = {
+        { id = "q7_road_l0", text = "Have you? Then tell me honestly, while the children are looking at the canal: how is it out there?" },
+      },
+      choices = {
+        { text = "Hard, but the militia holds Sentinel Hill.", next = "q7_road2", fx = { learn = { "people_militia" } }, reply = "Then he'll have somewhere to stop, at least, and that's something." },
+        { text = "Quiet enough, the day I came through.", next = "q7_road2", fx = { trait = { kind = 1 } }, reply = "You're kind to say so, and I'll choose to believe you." },
+        { text = "The Defias are bolder than I've ever seen.", next = "q7_road2", when = { minLevel = 15 }, fx = { trait = { stern = 1 } }, reply = "I thought as much from his letters, even with the jokes in them." },
+      },
+    },
+    q7_road2 = {
+      lines = {
+        { id = "q7_road2_l0", text = "His caravan stops at Sentinel Hill both ways, to water the horses and wait for an escort. If you're ever back there and see a grain wagon with Chaddis painted on the side, tell the driver his children are well and his wife wants him home." },
+      },
+      choices = {
+        { text = "I'll tell him, if I see the wagon.", next = "BACK" },
+        { text = "He'll be home soon enough. I've another question.", next = "BACK" },
       },
     },
   },
@@ -209,6 +248,8 @@ P:NPC {
         { text = "Do you want to see a gnome trick?", next = "BACK", when = { race = "Gnome" }, reply = "Yes, yes! Gil, look, the gnome's doing a trick! Do it again, slower, so Gil can see." },
         { text = "What rabbit would you have?", next = "yrabbit" },
         { text = "What will you bring Fizzles?", next = "e3_carrot" },
+        { text = "Do you like animals, Paige?", next = "q7_pet" },
+        { text = "Have you seen any fish from the bridges?", next = "q7_fish" },
         { text = "Be gentle with the rabbit, Paige.", next = "END" },
       },
     },
@@ -263,6 +304,43 @@ P:NPC {
         { text = "Maybe bring both, to be sure.", next = "BACK" },
       },
     },
+    q7_pet = {
+      lines = {
+        { id = "q7_pet_l0", text = "I love them, all of them except spiders! Have you got an animal? Tell me about it, please." },
+      },
+      choices = {
+        { text = "Yes, {pet} goes everywhere with me.", next = "q7_pet2", when = { class = "HUNTER" }, reply = "{pet}! That's a lovely name, and I'm going to tell Gil I met {pet}." },
+        { text = "A sort of imp. He isn't very nice.", next = "q7_pet2", when = { class = "WARLOCK" }, reply = "An imp? Mommy says imps are bad, so maybe keep him in your pocket." },
+        { text = "No, I've never had one.", next = "q7_pet2", reply = "Never? That's sad, so you can share mine, when I get one." },
+      },
+    },
+    q7_pet2 = {
+      lines = {
+        { id = "q7_pet2_l0", text = "Mommy says we can't have one because our rooms are too small, but the lady downstairs has a cat that sits on our step every morning. I've decided she's partly mine, and the cat hasn't said she isn't." },
+      },
+      choices = {
+        { text = "Then she's partly yours.", next = "BACK" },
+        { text = "Cats choose their people. Ask me something, Paige.", next = "BACK" },
+      },
+    },
+    q7_fish = {
+      lines = {
+        { id = "q7_fish_l0", text = "Little silver ones that all turn at once, like they're dancing, and a big brown one under the Cathedral bridge that never moves at all. Gil says it's a wizard too, but I think it's just very old." },
+      },
+      choices = {
+        { text = "Have you given it a name?", next = "q7_fish2" },
+        { text = "Old fish are wise fish.", next = "BACK" },
+      },
+    },
+    q7_fish2 = {
+      lines = {
+        { id = "q7_fish2_l0", text = "Grandpa, because it has whiskers and it doesn't like hurrying. I say good morning to it every time we cross, and once it moved its tail, so I think it knows me." },
+      },
+      choices = {
+        { text = "I'm sure it does.", next = "BACK" },
+        { text = "Say good morning from me, too. Something else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     fizzles = { { id = "ypaigechaddis6", text = "A soft rabbit at the shop. Gil says he's a wizard." } },
@@ -310,6 +388,8 @@ P:NPC {
         { text = "Rules slow magic down. You should experiment more.", next = "x_stance" },
         { text = "I've studied at the Sanctum too.", next = "x_mage", when = { class = "MAGE" } },
         { text = "Can I see one of your eleven pages of notes?", next = "e3_notes" },
+        { text = "I could settle your argument for you.", next = "q7_vote" },
+        { text = "What do you read in the Sanctum's library?", next = "q7_lib" },
         { text = "I'll leave you to your debate.", next = "END" },
       },
     },
@@ -393,6 +473,43 @@ P:NPC {
         { text = "Perhaps stop counting, Lisan.", next = "BACK" },
       },
     },
+    q7_vote = {
+      lines = {
+        { id = "q7_vote_l0", text = "Could you? Then go on, and I'll write it down exactly: is it a spell or a potion?" },
+      },
+      choices = {
+        { text = "A spell. Test it piece by piece.", next = "q7_vote2", reply = "Thank you! I'm writing that down with today's date and underlining it twice." },
+        { text = "A potion. Anyone can drink one.", next = "q7_vote2", reply = "Oh, Suzanne will be unbearable, and I'll have to write it down anyway." },
+        { text = "Both. Prove the spell, then bottle it.", next = "q7_vote2", fx = { trait = { witty = 1 } }, reply = "That's what Suzanne says, nearly word for word, and I hate that it's sensible." },
+      },
+    },
+    q7_vote2 = {
+      lines = {
+        { id = "q7_vote2_l0", text = "I'll put your verdict in the book under outside opinions, which until today was an empty page. Janey will say you don't count because you're not in the Sanctum, and I'll say that's precisely why you do." },
+      },
+      choices = {
+        { text = "I'm honoured to be on the page.", next = "BACK" },
+        { text = "Glad to be of use. Ask you something else?", next = "BACK" },
+      },
+    },
+    q7_lib = {
+      lines = {
+        { id = "q7_lib_l0", text = "Whatever Jennea will let us near, which is mostly old Dalaran primers copied out before the city was sealed. Half the margins are full of notes from students who must have died a hundred years ago, and some of them were wrong in ways I find very comforting." },
+      },
+      choices = {
+        { text = "What's the best note you've found?", next = "q7_lib2" },
+        { text = "Even Dalaran's students made mistakes. Good.", next = "BACK" },
+      },
+    },
+    q7_lib2 = {
+      lines = {
+        { id = "q7_lib2_l0", text = "Someone wrote this does not work beside a simple cantrip, in a tiny furious hand, and underneath, in different ink, someone else wrote it does if you stop shouting. I think about that more often than I should." },
+      },
+      choices = {
+        { text = "Wise advice, from a stranger's margin.", next = "BACK" },
+        { text = "I'll try to stop shouting, then. Another question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "I study at the Wizard's Sanctum, and I keep the notes for the three of us because nobody else will." } },
@@ -438,6 +555,8 @@ P:NPC {
         { text = "A useful thing should be given away freely.", next = "x_stance" },
         { text = "An alchemist might help with your potion.", next = "x_alch", when = { profession = "Alchemy" } },
         { text = "What does your father think of the project?", next = "e3_docks" },
+        { text = "What's Janey like, when she isn't arguing?", next = "q7_janey" },
+        { text = "You keep glancing toward the harbor.", next = "q7_water" },
         { text = "Good luck with it, Suzanne.", next = "END" },
       },
     },
@@ -519,6 +638,43 @@ P:NPC {
       choices = {
         { text = "There are worse names. Something else.", next = "BACK" },
         { text = "Then let him shout when it works.", next = "BACK" },
+      },
+    },
+    q7_janey = {
+      lines = {
+        { id = "q7_janey_l0", text = "Brilliant for about an hour a day, and for the rest of it she's thinking up names for things that don't exist yet. She spent a whole afternoon on the name of our project, and I let her, because she's always happier with a name to hold on to." },
+      },
+      choices = {
+        { text = "Is it true she burnt Lisan's theories by accident?", next = "q7_janey2" },
+        { text = "Every project needs someone to name it.", next = "BACK" },
+      },
+    },
+    q7_janey2 = {
+      lines = {
+        { id = "q7_janey2_l0", text = "I'm the only one who knows it wasn't, quite. The three she burnt were the wrong ones, and Lisan would never have let go of them otherwise, so Janey did her a kindness and took the blame for clumsiness." },
+      },
+      choices = {
+        { text = "That's a strange sort of kindness.", next = "BACK" },
+        { text = "Your secret's safe. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    q7_water = {
+      lines = {
+        { id = "q7_water_l0", text = "Do I? Lisan says I do it when I'm thinking. Can I ask you something odd: have you ever been in deep water and thought you wouldn't come up?" },
+      },
+      choices = {
+        { text = "Yes, once. It was terrifying.", next = "q7_water2", fx = { trait = { kind = 1 } }, reply = "I'm sorry. Thank you for telling me, truly." },
+        { text = "Never. I'm a strong swimmer.", next = "q7_water2", fx = { trait = { brave = 1 } }, reply = "Most of the men off the piers were strong swimmers too, my father says." },
+        { text = "I fish. The water and I get along.", next = "q7_water2", when = { profession = "Fishing" }, reply = "Then you'll know how quickly a friend can turn." },
+      },
+    },
+    q7_water2 = {
+      lines = {
+        { id = "q7_water2_l0", text = "That's what I need to understand, you see, because a draught you must drink beforehand is no good to someone who has already fallen in. I've started to think it should be a charm you wear, which Lisan will love and Janey will want to make prettier." },
+      },
+      choices = {
+        { text = "A charm makes good sense.", next = "BACK" },
+        { text = "Tell them about the charm soon. Something else?", next = "BACK" },
       },
     },
   },

@@ -30,6 +30,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_land = {
+      lines = {
+        { id = "x4_land_1", text = "Dey be thirsty spirits, mon, red and dry and short of temper, like de orcs who named de land. De earth here remembers a long time wit' nobody to listen, and now it got a whole Horde stampin' on it, so it be learnin' patience slow." },
+      },
+      choices = {
+        { text = "Can a land learn patience?", next = "x4_land2" },
+        { text = "It suits the orcs, then.", next = "x4_land2" },
+        { text = "I'll listen to it when I can. Something else.", next = "BACK" },
+      },
+    },
+    x4_land2 = {
+      lines = {
+        { id = "x4_land2_1", text = "Everything learns, mon, if you give it long enough. De Southfury feeds de land on its western edge, and de spirits dere be gentler, so when de young shaman get angry, I send dem to sit by de river a while." },
+      },
+      choices = {
+        { text = "I'll go and sit by the river.", next = "BACK", reply = "Good. Take no weapon, and stay till de water stops sounding like noise." },
+        { text = "Angry spirits suit angry orcs.", next = "BACK", reply = "Ha! Dey do, mon, and dat be exactly what worries me." },
+      },
+    },
+    x4_isles = {
+      lines = {
+        { id = "x4_isles_1", text = "Every time de wind blows from de east, mon. I can see de isles from de cliffs above Sen'jin, and I know Zalazane sits on dem wit' his hexed trolls, so de missin' be mixed wit' somethin' sharper." },
+      },
+      choices = {
+        { text = "What did Zalazane do to the spirits there?", next = "x4_isles2" },
+        { text = "One day the Darkspear will go home.", next = "x4_isles2" },
+        { text = "I'll leave you to your memories.", next = "BACK" },
+      },
+    },
+    x4_isles2 = {
+      lines = {
+        { id = "x4_isles2_1", text = "He bent dem, mon, de way a bad shaman bends de elements to his will instead of askin'. De spirits of de isles be cryin' out, and every Darkspear shaman hears it, which is why I teach de young ones to ask first, always." },
+      },
+      choices = {
+        { text = "Spirits forced to serve are a crime against them.", next = "BACK", reply = "Dat be de first lesson, mon, and Zalazane forgot it. Don't you forget it.", fx = { align = { light = 1 } } },
+        { text = "A shaman must be strong enough to command them.", next = "BACK", reply = "Dat be what Zalazane said too, mon, before de madness took him.", fx = { align = { light = -1 } } },
+        { text = "I'm Darkspear. I hear the isles too.", when = { race = "Troll" }, next = "BACK", reply = "Den we listen together, cousin, and one day we answer dem.", fx = { affinity = 1 } },
+      },
+    },
     w2read = {
       lines = {
         { id = "w2rd_shaman", when = { class = "SHAMAN" }, text = "Dat you walk like one who listens, young shaman, but you lean forward too much, always in a hurry to hear de next thing. Stand back on your heels a little, an' de earth will come to you." },
@@ -69,6 +108,8 @@ P:NPC {
         { text = "What's a sapta?", next = "sapta", when = { class = "SHAMAN" } },
         { text = "How do the trolls fare among orcs here?", next = "trolls" },
         { text = "What does the earth tell you about me?", next = "w2read" },
+        { text = "What do the spirits of Durotar say about this land?", next = "x4_land" },
+        { text = "Do you miss the Echo Isles, Canaga?", next = "x4_isles" },
         { text = "Farewell, Canaga.", next = "END" },
       },
     },

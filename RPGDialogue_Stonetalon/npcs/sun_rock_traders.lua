@@ -35,6 +35,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_neigh = {
+      lines = {
+        { id = "x8_neigh_1", text = "Tauren, mostly, and good ones, though they talk slower than a kodo walks. Maggran Earthbinder keeps the place, Tammra tends the herbs and tells me the land will heal, Kulwia does the leather, and Borand mends what you break, which in these mountains is everything." },
+        { id = "x8_neigh_2", when = { race = "Orc" }, text = "Tauren, mostly, and you'll find them patient with an orc who isn't. Maggran Earthbinder keeps the place, Tammra tends herbs and tells me the land will heal, Kulwia works leather, and Borand mends what you break up here, which is everything." },
+      },
+      choices = {
+        { text = "Do you get on with them?", next = "x8_neigh2" },
+        { text = "An orc sergeant among tauren. That must test your patience.", next = "x8_neigh2" },
+        { text = "I'll meet them myself. Something else, Grawnal.", next = "BACK" },
+      },
+    },
+    x8_neigh2 = {
+      lines = {
+        { id = "x8_neigh2_1", text = "Better than I expected. They don't shout, so I've had to learn not to, and Maggran doesn't hand out orders, he just looks at you until you work out what he wants. I've had worse commanders, and louder ones." },
+      },
+      choices = {
+        { text = "High praise from you.", next = "BACK", reply = "Don't spread it about. I've a reputation to keep." },
+      },
+    },
+    x8_boots = {
+      lines = {
+        { id = "x8_boots_1", text = "Because they tell me where you've been and where you're going, and yours have the Barrens' dust on them under the mountain mud. So where are you headed, {class}, up the switchbacks or down the road?" },
+        { id = "x8_boots_2", when = { minLevel = 30 }, text = "Because they tell me where you've been, and yours have seen more than these mountains. You'll be through here on the way somewhere worse, I expect, so where are you headed, {class}?" },
+      },
+      choices = {
+        { text = "Up the switchbacks, toward the peak.", next = "x8_boots2" },
+        { text = "Down to the Barrens and home.", next = "BACK", reply = "Then buy water before you go, because the springs down the pass taste of ash too.", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x8_boots2 = {
+      lines = {
+        { id = "x8_boots2_1", text = "Then keep clear of the Windshear Crag unless you mean to fight goblins, and don't sleep under the cliffs, because the harpies hunt at dusk. Buy rope here, too, because the shop at the top is a tree and a night elf, and neither sells rope." },
+      },
+      choices = {
+        { text = "Rope, then, and no sleeping under cliffs.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -57,6 +95,8 @@ P:NPC {
         { text = "How did an orc end up up here?", next = "why_here" },
         { text = "Let me see your goods.", next = "BUSINESS" },
         { text = "What did the last caravan lose on the road up?", next = "w5_lost" },
+        { text = "Who are your neighbours around Sun Rock?", next = "x8_neigh" },
+        { text = "You keep looking at my boots.", next = "x8_boots" },
         { text = "Farewell, Grawnal.", next = "END" },
       },
     },

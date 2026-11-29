@@ -370,6 +370,50 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_hurry = {
+      lines = {
+        { id = "x6_hurry_l0", text = "No, and the dwarves of this harbor find it maddening. I have watched these reeds grow and rot for forty seasons, and among my people forty seasons is a short conversation, so it is hard to feel that any one afternoon matters very much." },
+      },
+      choices = {
+        { text = "Doesn't it feel lonely, living so long among short lives?", next = "x6_hurry2" },
+        { text = "Forty seasons and still patient with the dwarves. Impressive.", next = "x6_hurry2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_hurry2 = {
+      lines = {
+        { id = "x6_hurry2_l0", text = "Sometimes. I have taught dwarves who are grandparents now, and their grandchildren come to me for lessons and do not know I taught their elders. But the marsh is like them, quick and brief and always renewing, and I have learned to love it for that." },
+      },
+      choices = {
+        { text = "Then the marsh suits you better than it seems.", next = "BACK" },
+        { text = "A gentle thought. Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_gather = {
+      lines = {
+        { id = "x6_gather_l0", text = "Do you? Then tell me truthfully, for I will know if you do not: when you find a stand of kingsblood, how much of it do you take?" },
+        { id = "x6_gather_l1", when = { profession = "Herbalism" }, text = "I see the stains on your gloves, so I believe you. Tell me truthfully, then, for I will know if you do not: when you find a stand of kingsblood, how much of it do you take?" },
+      },
+      choices = {
+        { text = "Half, and I leave the strongest plants.", next = "x6_gather2", fx = { trait = { patient = 1 } } },
+        { text = "All of it. Someone else would, otherwise.", next = "x6_gather3", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x6_gather2 = {
+      lines = {
+        { id = "x6_gather2_l0", text = "Then you have been taught well, or you have taught yourself well, which is rarer. Come back after the floods and walk the banks toward Thelgen Rock with me sometime, and I will show you where the old roots run." },
+      },
+      choices = {
+        { text = "I'd like that. Thank you, Telurinon.", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
+    x6_gather3 = {
+      lines = {
+        { id = "x6_gather3_l0", text = "That is what the gnolls say about the reeds, and look at the Bluegill shore now. I will not scold you, for you will learn it the way the marsh teaches everything, slowly and then all at once." },
+      },
+      choices = {
+        { text = "Maybe I will. Ask you something else?", next = "BACK" },
+      },
+    },
     w8_tch = {
       lines = { { id = "w8_tch_a", text = "To kneel and wait before they cut anything, and to look at the plant as if it might look back. The humans find it foolish, and the dwarves find it slow, and the ones who do it anyway become the best gatherers in the harbor." } },
       choices = {
@@ -411,6 +455,8 @@ P:NPC {
         { text = "Do you work with Dewin Shimmerdawn?", next = "tm_dewin" },
         { text = "What does the marsh need from those who gather here?", next = "tm_need" },
         { text = "What do you teach first to a new herbalist?", next = "w8_tch" },
+        { text = "You never seem to hurry, Telurinon.", next = "x6_hurry" },
+        { text = "I gather herbs myself, in my own way.", next = "x6_gather" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -525,6 +571,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_beast = {
+      lines = {
+        { id = "x6_beast_l0", text = "Yer own, if ye've brought one, an' I'll thank ye tae let me look at its feet before ye take it back out intae that marsh." },
+        { id = "x6_beast_l1", when = { pet = { type = "Beast" } }, text = "That one at yer heel, an' dinnae look so surprised. Its coat's damp tae the skin an' it's favourin' its right forepaw, so let me look at it before ye take it back out intae that marsh." },
+      },
+      choices = {
+        { text = "Look it over, then. I'll wait.", next = "x6_beast2", fx = { trait = { patient = 1 } } },
+        { text = "It's fine. I'll see to it myself.", next = "BACK", reply = "Aye, that's what the last one said about the cat.", fx = { trait = { proud = 1 } } },
+      },
+    },
+    x6_beast2 = {
+      lines = {
+        { id = "x6_beast2_l0", text = "There, it's only a burr in the pad an' a wee leech under the arm, an' both are out. Rub a bit o' fat intae the pads every night ye're in the Wetlands, an' it'll thank ye for it in ways ye'll never notice." },
+      },
+      choices = {
+        { text = "Fat in the pads every night. Thank you.", next = "BACK" },
+      },
+    },
+    x6_help = {
+      lines = {
+        { id = "x6_help_l0", text = "Nobody I pay. But Derina Rumdnul's lad sneaks in through the back near every day tae feed carrots tae the ponies, an' I've never once caught him, for he's quicker than he looks an' I'm slower than I'd like." },
+      },
+      choices = {
+        { text = "You've never caught him, or never tried?", next = "x6_help2" },
+        { text = "Gimlok, causing trouble again.", next = "x6_help2" },
+      },
+    },
+    x6_help2 = {
+      lines = {
+        { id = "x6_help2_l0", text = "Well, maybe I've no' tried very hard. The ponies like him, an' a beast that likes a bairn is a beast that's no' frightened, an' that's worth a few carrots. Dinnae tell Derina; she thinks he's at the docks, which is worse." },
+      },
+      choices = {
+        { text = "Your secret's safe with me.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     w8_lost = {
       lines = { { id = "w8_lost_a", text = "One, an' I'll no' forget it, a hunter's cat that slipped its stall in a storm an' went for the water. We found it by the dock in the mornin', drowned, an' I've had iron latches on every stall since." } },
       choices = {
@@ -558,6 +640,8 @@ P:NPC {
         { text = "What animals do you keep here?", next = "bf_keep" },
         { text = "You look at owners like suspects.", next = "bf_owners" },
         { text = "Have you ever lost a beast in your care?", next = "w8_lost" },
+        { text = "What beast are you keeping an eye on today?", next = "x6_beast" },
+        { text = "Does anyone help you at the stable?", next = "x6_help" },
         { text = "Good day, Bethaine.", next = "END" },
       },
     },
@@ -672,6 +756,49 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_bait = {
+      lines = {
+        { id = "x6_bait_l0", text = "Shiny for the snapper, smelly for the catfish up the river, and nothing at all for whatever's living out by the wreck, because you don't want what it wants. I sell all three kinds, and I'll tell you which to buy if you tell me where you're fishing." },
+      },
+      choices = {
+        { text = "I fish. Off the dock, at dawn.", next = "x6_bait2", when = { profession = "Fishing" } },
+        { text = "Nothing at all? That's ominous.", next = "x6_bait2" },
+      },
+    },
+    x6_bait2 = {
+      lines = {
+        { id = "x6_bait2_l0", text = "Then you want the bright spinners and a short line, and you want to be done before the gulls are, for they'll steal off your hook faster than any murloc. As for the wreck, you can laugh, but you'll not see me with a line in the water out there." },
+      },
+      choices = {
+        { text = "Bright spinners, short line, beat the gulls.", next = "BACK" },
+        { text = "I'll leave the wreck alone, then. Something else.", next = "BACK" },
+      },
+    },
+    x6_story = {
+      lines = {
+        { id = "x6_story_l0", text = "Have you, now? Go on, then, for I've told mine to every stranger on this dock and nobody ever tells one back. And mind, I'll know if you're lying." },
+      },
+      choices = {
+        { text = "I caught a fish so big it pulled me in.", next = "x6_story2", fx = { trait = { witty = 1 } } },
+        { text = "Honestly, I've never caught much at all.", next = "x6_story3", fx = { trait = { honest = 1 } } },
+      },
+    },
+    x6_story2 = {
+      lines = {
+        { id = "x6_story2_l0", text = "Did it now! And I'll bet it was bigger than the boat and it winked at you as it swam away. That's a lie, friend, but it's a proper fisherman's lie, so I'll allow it and tell it to the next stranger as yours." },
+      },
+      choices = {
+        { text = "Tell it well, then. What else?", next = "BACK" },
+      },
+    },
+    x6_story3 = {
+      lines = {
+        { id = "x6_story3_l0", text = "Then you're the only honest angler I've met in this harbor, and that's a stranger thing than any fish my father ever lost. Come out to the dock at dawn and I'll show you how to hold the rod, and we'll see if we can't get you a lie of your own." },
+      },
+      choices = {
+        { text = "A lie of my own. I'd like that.", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
     w8_mrl = {
       lines = { { id = "w8_mrl_a", text = "Steal it, eat it and once tried to sell it back to me, if you'll believe it, or that's how it looked with all the gurgling. I keep a club by the bait barrel now, and the gulls are more of a menace than the murlocs these days." } },
       choices = {
@@ -711,6 +838,8 @@ P:NPC {
         { text = "Who buys your fish?", next = "sf_buyers" },
         { text = "Tell me a fishing story.", next = "sf_story" },
         { text = "Do the murlocs ever steal your catch?", next = "w8_mrl" },
+        { text = "What bait works best in this bay?", next = "x6_bait" },
+        { text = "I've got a fishing story of my own, you know.", next = "x6_story" },
         { text = "So long, Stuart.", next = "END" },
       },
     },
@@ -827,6 +956,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_buckles = {
+      narr = "He looks at your belt and shoulders before he so much as glances at your face.",
+      lines = {
+        { id = "x6_buckles_l0", text = "That ye oiled them once, when they were new, an' no' since, for there's green comin' up at the pins. Another week in this marsh an' that left shoulder strap'll part when ye lift yer arm tae swing." },
+        { id = "x6_buckles_l1", when = { durability = { max = 0.25 } }, text = "That ye've been in a fight an' lost a good bit o' it, by the look o' what's left. Half yer straps are hangin' by a thread an' the rest are rusted tight, so dinnae go back out there till ye've had them seen to." },
+        { id = "x6_buckles_l2", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "Precious little, for ye've hardly any, an' that's the one sensible thing about cloth in the Wetlands. Mind the belt clasp, though; it's brass, an' brass goes green here quicker than a sailor." },
+      },
+      choices = {
+        { text = "Fair. Can you fix the strap?", next = "x6_buckles2" },
+        { text = "My gear has held well enough so far.", next = "x6_buckles2", fx = { trait = { proud = 1 } } },
+      },
+    },
+    x6_buckles2 = {
+      lines = {
+        { id = "x6_buckles2_l0", text = "I can, an' I can sell ye a new one, an' I'll tell ye the same thing I tell the Mountaineers: oil every night, an' check the pins when ye do. A strap's cheap; a dwarf wi' his breastplate round his ankles in a fight isnae." },
+      },
+      choices = {
+        { text = "Every night, then. Ask you something else?", next = "BACK" },
+      },
+    },
+    x6_steel = {
+      lines = {
+        { id = "x6_steel_l0", text = "Ingots from Ironforge, on the carts through Dun Algaz, an' they come late an' they come dear. Dun Modr had a mine o' its own that kept the whole harbor in iron, but the Dark Irons sit on it now." },
+      },
+      choices = {
+        { text = "So the Dark Irons have your mine as well?", next = "x6_steel2" },
+        { text = "Late and dear. That must sour your prices.", next = "x6_steel2" },
+      },
+    },
+    x6_steel2 = {
+      lines = {
+        { id = "x6_steel2_l0", text = "Aye, an' they're diggin' it for their own forges, which is a bitter thing tae think about when I'm payin' Ironforge prices for ore that should be comin' from up the road. Every shield I sell here is costin' somebody too much, an' I cannae help it." },
+      },
+      choices = {
+        { text = "Then win the mine back, and the prices fall.", next = "BACK", reply = "From yer lips tae Longbraid's ears, friend." },
+        { text = "Hard times for an honest smith. Something else?", next = "BACK" },
+      },
+    },
     w8_mtn = {
       lines = { { id = "w8_mtn_a", text = "New straps, every time, for the Wetlands eats leather faster than it eats steel. Thar an' his lads come down from Dun Algaz wi' their buckles hangin' by a thread, an' I tell them off like a grandmother an' they take it like grandsons." } },
       choices = {
@@ -866,6 +1033,8 @@ P:NPC {
         { text = "Do you work with Brak Durnad?", next = "bm_brak" },
         { text = "What's the hardest armour to keep in this weather?", next = "bm_hard" },
         { text = "What do the Mountaineers ask you for most?", next = "w8_mtn" },
+        { text = "What do my buckles tell you, then?", next = "x6_buckles" },
+        { text = "Where do you get your steel, out here?", next = "x6_steel" },
         { text = "Good day.", next = "END" },
       },
     },

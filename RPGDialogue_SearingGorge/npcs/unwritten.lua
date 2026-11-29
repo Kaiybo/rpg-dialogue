@@ -318,6 +318,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_thorium = {
+      lines = {
+        { id = "q4_thorium_l", text = "The Brotherhood up at Thorium Point say they've broken wi' Thaurissan, an' I'd like tae believe it, for I've heard they'll trade wi' anyone who brings them ore. But a dwarf in chains learns tae doubt anyone wi' a Dark Iron beard, whatever side o' the Gorge he stands on." },
+      },
+      choices = {
+        { text = "Have they ever come near the pit?", next = "q4_thorium2" },
+        { text = "Not every Dark Iron serves the Firelord.", next = "q4_thorium2" },
+        { text = "I'll judge them myself. Something else.", next = "BACK" },
+      },
+    },
+    q4_thorium2 = {
+      lines = {
+        { id = "q4_thorium2_l", text = "Once, a pair o' them watched from the ridge while the overseers worked us, an' they didnae lift a finger, but they didnae cheer either. If ye trade wi' them, ask whether they'd trade for a few tired diggers, an' watch their faces when ye do." },
+      },
+      choices = {
+        { text = "I'll ask them, and I'll watch closely.", next = "BACK", reply = "Bless ye. Even a no would tell me somethin'.", fx = { affinity = 1 } },
+        { text = "Hard to blame them for keeping out of it.", next = "BACK", reply = "Aye, it's hard. I manage it, mind, every day." },
+      },
+    },
+    q4_league = {
+      lines = {
+        { id = "q4_league_l", text = "I sent word wi' a runner the week before we were taken, so they'd know which ridge we'd gone over, an' then nothin'. Have ye been tae the Hall of Explorers lately? Did anyone say our names?" },
+      },
+      choices = {
+        { text = "Ironforge hasn't forgotten you. I'll make sure of it.", next = "q4_league2", fx = { affinity = 1 } },
+        { text = "I haven't heard your names, I'm sorry.", next = "q4_league2" },
+        { text = "I'm Horde. Nobody tells me the League's business.", next = "q4_league2", when = { faction = "Horde" } },
+      },
+    },
+    q4_league2 = {
+      lines = {
+        { id = "q4_league2_l", text = "Then tell the Hall yourself, if ye pass that way: the Slag Pit, an' the overseers' whips, an' how many of us are left. The League's slow tae move, but once it's movin', it digs right through a mountain." },
+        { id = "q4_league2_h", when = { faction = "Horde" }, text = "Horde, aye, I see it now, an' still ye stopped tae talk tae a chained dwarf. If ye ever cross paths wi' a League digger, tell them the Slag Pit, an' how many are left, for I'll take help from anyone." },
+      },
+      choices = {
+        { text = "I'll carry the message.", next = "BACK", reply = "Then I'll keep diggin' an' keep breathin' until it gets there." },
+        { text = "Keep your strength up. I have another question.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I came to the Gorge with the Explorers' League, and the Dark Irons caught us before we'd dug a single trench. Now we dig for them instead, and they're not kind employers." },
@@ -333,6 +372,8 @@ P:NPC {
         { text = "I'm a dwarf. I'll free you, cousin.", next = "BACK", when = { race = "Dwarf" }, reply = "Cousin! Bless ye. If ye can, find the overseer's keys, but don't get yerself chained beside me. One captive's enough for the family." },
         { text = "Who's waiting for you in Ironforge?", next = "yhome" },
         { text = "What do the overseers do to slow workers?", next = "w9_slow" },
+        { text = "The Thorium Brotherhood are Dark Irons too. Could they help?", next = "q4_thorium" },
+        { text = "Does the League know where you are?", next = "q4_league" },
         { text = "I'll find a way to help.", next = "END" },
       },
     },

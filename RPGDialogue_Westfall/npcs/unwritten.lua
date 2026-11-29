@@ -42,6 +42,8 @@ P:NPC {
         { text = "Do you know any Defias by name?", next = "y_names" },
         { text = "Who else walks your road?", next = "y_road" },
         { text = "Tell me about the Furlbrows' dog.", next = "e3_dog" },
+        { text = "How are the Furlbrows faring by the road?", next = "q7_furl" },
+        { text = "Do you think Westfall can be saved?", next = "q7_save" },
         { text = "Safe patrol, Protector.", next = "END" },
       },
     },
@@ -108,6 +110,43 @@ P:NPC {
       choices = {
         { text = "You both know. Something else.", next = "BACK" },
         { text = "Westfall will be farmed again, Dorana.", next = "BACK" },
+      },
+    },
+    q7_furl = {
+      lines = {
+        { id = "q7_furl_l0", text = "Badly, though they'd never say so. Old Furlbrow sits by the cart all day staring south toward their farm, and Verna mends the same blanket over and over to keep her hands busy." },
+      },
+      choices = {
+        { text = "What's he staring at?", next = "q7_furl2" },
+        { text = "Losing a farm breaks something in a man.", next = "BACK" },
+      },
+    },
+    q7_furl2 = {
+      lines = {
+        { id = "q7_furl2_l0", text = "His pocket watch, Verna says, or where he left it, in the old farmhouse when they ran. It was his father's, and he won't go back for it, because the Defias are in the fields, and he won't let anyone else go either." },
+      },
+      choices = {
+        { text = "Someone should fetch it for him.", next = "BACK" },
+        { text = "A watch is a small thing to lose.", next = "BACK", reply = "It is, until it's the last thing you had of your father." },
+      },
+    },
+    q7_save = {
+      lines = {
+        { id = "q7_save_l0", text = "You tell me, since you've seen more of it than most. Can it?" },
+      },
+      choices = {
+        { text = "Yes, with time and stubborn folk.", next = "q7_save2", fx = { trait = { kind = 1 } }, reply = "Stubborn we've got. Time's the thing we're short of." },
+        { text = "Only if Stormwind sends soldiers.", next = "q7_save2", fx = { trait = { stern = 1 } }, reply = "Then we'll be waiting a while, I fear." },
+        { text = "It's my home too. It will be.", next = "q7_save2", when = { origin = "human_westfall_farmhand" }, reply = "Westfall born. Then you'll walk this road with me some morning and see it the way I do." },
+      },
+    },
+    q7_save2 = {
+      lines = {
+        { id = "q7_save2_l0", text = "I walk this road every day because walking it is the only answer I've got. If the road stays open, the Saldeans stay, and if they stay, maybe somebody else comes back, and that's how you save a place, one farm at a time." },
+      },
+      choices = {
+        { text = "One farm at a time, then.", next = "BACK" },
+        { text = "Keep walking, Dorana. I've another question.", next = "BACK" },
       },
     },
   },

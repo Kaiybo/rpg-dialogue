@@ -289,6 +289,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_vial = {
+      lines = {
+        { id = "x4_vial_1", text = "A failed elixir, kept as a lesson. I tried to brew a draught of resistance against the desert heat, and it turned violet and sour and ate through the bottom of my best flask before I could note the temperature." },
+      },
+      choices = {
+        { text = "Why keep a failure?", next = "x4_vial2" },
+        { text = "Violet usually means something went wrong.", next = "x4_vial2" },
+        { text = "I'll keep my distance from it. Something else.", next = "BACK" },
+      },
+    },
+    x4_vial2 = {
+      lines = {
+        { id = "x4_vial2_1", text = "Because the Society only remembers successes, and so it repeats the same failures forever. You know alchemy yourself, I suspect, so you understand that a mistake recorded is worth more than one forgotten." },
+      },
+      choices = {
+        { text = "I'm an alchemist. I keep a book of my disasters too.", when = { profession = "Alchemy" }, next = "BACK", reply = "Then we are colleagues of a kind. Mine runs to four volumes, the latest in very small handwriting.", fx = { affinity = 1 } },
+        { text = "A wise habit for any craft.", next = "BACK", reply = "For any craft that wishes to improve. Most do not." },
+        { text = "Your Society sounds tiresome.", next = "BACK", reply = "It is a society of the dead who still compete for praise. Tiresome is a kind word." },
+      },
+    },
+    x4_troll = {
+      lines = {
+        { id = "x4_troll_1", text = "Politely, which is more than I can say for the orcs. Their witch doctors know remedies the Society has never catalogued, though they will not write a single one of them down, and they look at my ledger as if it were a curse." },
+      },
+      choices = {
+        { text = "What have they taught you?", next = "x4_troll2" },
+        { text = "Perhaps it is a curse, to them.", next = "x4_troll2" },
+        { text = "I'll leave you to your ledger. Something else.", next = "BACK" },
+      },
+    },
+    x4_troll2 = {
+      lines = {
+        { id = "x4_troll2_1", text = "A paste of swamp moss that closes a wound faster than any linen, and a way of drying peacebloom that keeps it strong for a season. They gave me both freely, and I would like to send them to the Undercity, but they asked me not to. Should I honour that?" },
+      },
+      choices = {
+        { text = "Honour it. A gift freely given has its terms.", next = "BACK", reply = "That is what I told myself. It is pleasant to hear someone else say it.", fx = { align = { honor = 1 } } },
+        { text = "Send it. Knowledge should belong to everyone.", next = "BACK", reply = "The Society would agree, and the trolls would never speak to me again.", fx = { align = { honor = -1 } } },
+        { text = "That's for you to decide.", next = "BACK" },
+      },
+    },
     w2fresh = {
       lines = { { id = "w2fr_default", text = "In packed salt, in sealed jars, out of the sun, as one would keep any specimen of value. The orcs laughed at the jars until a crate left in the open rotted to brown slime in two days, and now they carry the jars for me." } },
       choices = {
@@ -316,6 +356,8 @@ P:NPC {
         { text = "Who were you before the plague?", next = "y_past" },
         { text = "What worries you about this war?", next = "y_worry" },
         { text = "How do you keep the lotus fresh in this heat?", next = "w2fresh" },
+        { text = "What's in that cracked vial you keep turning over?", next = "x4_vial" },
+        { text = "How do the Darkspear herbalists treat you here?", next = "x4_troll" },
         { text = "Good day, Apothecary.", next = "END" },
       },
     },
@@ -401,6 +443,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_rank = {
+      lines = {
+        { id = "x4_rank_1", text = "The cook came after the Bloodguard, not before. The Warchief's officers gave me the rank in the Barrens campaign, when I held a centaur ford with eight grunts for two days, and the name stayed even when the leg didn't." },
+      },
+      choices = {
+        { text = "Tell me about the ford.", next = "x4_rank2" },
+        { text = "Eight grunts for two days. That's a deed.", next = "x4_rank2" },
+        { text = "I'll hear war stories another day.", next = "BACK" },
+      },
+    },
+    x4_rank2 = {
+      lines = {
+        { id = "x4_rank2_1", text = "It was a dry crossing south of the Crossroads, and the Kolkar wanted it for their herds. We ate nothing for two days but what we caught in the reeds, which is when I learned that hungry grunts fight worse than tired ones." },
+      },
+      choices = {
+        { text = "So that's why you took up the pot.", next = "BACK", reply = "That, and the leg. But mostly the hunger, if I am honest." },
+        { text = "Hunger makes a warrior fierce.", next = "BACK", reply = "For a day. After that it makes him stupid, and stupid gets you killed at a ford." },
+      },
+    },
+    x4_march = {
+      lines = {
+        { id = "x4_march_1", text = "Food that keeps in the heat, which means smoked, salted and dried. The war effort wants wolf steaks, spotted yellowtail and baked salmon by the crate, and I'm the one who has to see that none of it rots before it reaches the desert." },
+      },
+      choices = {
+        { text = "Can meat keep that long in a desert?", next = "x4_march2" },
+        { text = "Fish for a desert war. Strange.", next = "x4_march2" },
+        { text = "I'll leave the crates to you. Something else.", next = "BACK" },
+      },
+    },
+    x4_march2 = {
+      lines = {
+        { id = "x4_march2_1", text = "If it's packed right, it can keep a season, and if it isn't, the whole army spends a week squatting behind the dunes. You'd know about that yourself if you've cooked, I'd wager. Have you?" },
+      },
+      choices = {
+        { text = "I have. I'll bring the war effort what I can.", when = { profession = "Cooking" }, next = "BACK", reply = "Good. Bring it to the collectors in this valley, and salt it twice.", fx = { affinity = 1 } },
+        { text = "Never. I just eat what I'm given.", next = "BACK", reply = "Then you'll be eating my stew in Silithus, and you'll thank me for it.", fx = { trait = { witty = 1 } } },
+        { text = "No, but I can fight for those who do.", next = "BACK", reply = "A fair trade. Keep the bugs off my supply carts and we'll call it even.", fx = { trait = { brave = 1 } } },
+      },
+    },
     w2meal = {
       lines = { { id = "w2ml_default", text = "Boiled kodo, on my first week with the pot, before anyone told me that kodo wants a day of smoke and not an hour of water. The grunts ate it, because grunts eat anything, and they chewed it for the rest of the march." } },
       choices = {
@@ -428,6 +509,8 @@ P:NPC {
         { text = "Were you at Hyjal with Grom's Warsong?", next = "hyjal", when = { race = "Orc" } },
         { text = "I am a warrior. What should I eat before battle?", next = "warfood", when = { class = "WARRIOR" } },
         { text = "What's the worst meal you've ever served?", next = "w2meal" },
+        { text = "How did a cook come to be called Bloodguard?", next = "x4_rank" },
+        { text = "What will the army eat when it marches on Silithus?", next = "x4_march" },
         { text = "Farewell, Bloodguard.", next = "END" },
       },
     },
@@ -4059,6 +4142,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_omen = {
+      lines = {
+        { id = "x4_omen_1", text = "You have heard true, friend, though I wish you had not heard it from a grunt in a tavern. They call it Omen, an ancient beast that sleeps beneath the lake in Moonglade, and it rises when too many fireworks are set off above the water." },
+      },
+      choices = {
+        { text = "Why would anyone wake it on purpose?", next = "x4_omen2" },
+        { text = "So the festival has teeth.", next = "x4_omen2" },
+        { text = "I'll keep my fireworks dry. Something else.", next = "BACK" },
+      },
+    },
+    x4_omen2 = {
+      lines = {
+        { id = "x4_omen2_1", text = "Because the young ones would rather fight a legend than honour an elder, and because the druids say it must be put back to sleep each year in any case. I think the Earth Mother allows it so that even the reckless have a place at the festival." },
+      },
+      choices = {
+        { text = "I'll gather friends and go face it.", next = "BACK", reply = "Then go with a full moon and a full band, and come back to tell me of it.", fx = { trait = { brave = 1 } } },
+        { text = "Some legends should be left asleep.", next = "BACK", reply = "The elders would agree with you. They have seen enough of legends.", fx = { trait = { cautious = 1 } } },
+      },
+    },
+    x4_bank = {
+      lines = {
+        { id = "x4_bank_1", text = "Because every soul in Orgrimmar passes the bank sooner or later, friend, and most of them are thinking about coins and not about their ancestors. I think the elders would like to be remembered at least as often as gold." },
+      },
+      choices = {
+        { text = "Do the bankers mind your shouting?", next = "x4_bank2" },
+        { text = "People do forget the dead easily.", next = "x4_bank2" },
+        { text = "I'm thinking about gold, I admit. Something else.", next = "BACK" },
+      },
+    },
+    x4_bank2 = {
+      lines = {
+        { id = "x4_bank2_1", text = "The goblins grumble that I frighten their customers, and then they come out at night to watch the lanterns over the valley. Even a goblin has a grandmother, though they may not admit to it. Have you an ancestor you would greet, if one came?" },
+      },
+      choices = {
+        { text = "I do. I'd tell them I've kept their name.", next = "BACK", reply = "Then say it aloud at the festival, and the elders will carry it home.", fx = { affinity = 1 } },
+        { text = "My ancestors would not be proud of me.", next = "BACK", reply = "Then the festival is a good time to begin changing that. The dead are patient.", fx = { trait = { reserved = 1 } } },
+        { text = "I have no ancestors left to greet.", when = { race = "Undead" }, next = "BACK", reply = "Then perhaps you are an elder yourself, in a way. I will remember you all the same." },
+      },
+    },
     w2dress = {
       lines = { { id = "w2dr_default", text = "In your brightest colours, friend, and something that catches the moonlight! The elders say they see us better when we shine, and I have stitched little silver beads into my own mane for the purpose." } },
       choices = {
@@ -4083,6 +4205,8 @@ P:NPC {
         { text = "Do you ever wish the elders would stay?", next = "y_stay" },
         { text = "Do the orcs honour the elders?", next = "y_orcs2" },
         { text = "How should I dress for the festival?", next = "w2dress" },
+        { text = "I've heard a great beast rises in Moonglade during the festival.", next = "x4_omen" },
+        { text = "Why do you call out here, of all places?", next = "x4_bank" },
         { text = "I'll go to the valley.", next = "END" },
       },
     },
@@ -4166,6 +4290,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_sen = {
+      lines = {
+        { id = "x4_sen_1", text = "Ah, a grim one, but the trolls in the crowd always ask for it. When the sea witch's storm cast the Horde onto the Darkspear's island, the murlocs and the humans came for them both, and old Sen'jin died in a cage so that his tribe would follow the young Warchief to freedom." },
+      },
+      choices = {
+        { text = "Did Sen'jin know he would die?", next = "x4_sen2" },
+        { text = "A fine death, for a tale.", next = "x4_sen2" },
+        { text = "I'll hear a happier one another time.", next = "BACK" },
+      },
+    },
+    x4_sen2 = {
+      lines = {
+        { id = "x4_sen2_1", text = "The trolls say he saw it in a vision, and that he told Thrall to lead his people to a land of their own even as the knives came. I tell it that way because it is better, and because no one living was in that cage to correct me." },
+      },
+      choices = {
+        { text = "Then it's half invention.", next = "BACK", reply = "Half, perhaps. The other half is why the Darkspear followed a stranger across the sea." },
+        { text = "The trolls deserve that tale told well.", next = "BACK", reply = "They do, and I try. Vol'jin heard it once and did not object, which I count as a review.", fx = { affinity = 1 } },
+      },
+    },
+    x4_me = {
+      lines = {
+        { id = "x4_me_1", text = "Ah, a daring request, friend! I should need to know you better first, but every tale begins somewhere. Tell me, what would you want the crowd to remember about you when you are gone?" },
+      },
+      choices = {
+        { text = "That I never ran from a fight.", next = "x4_me2", fx = { trait = { brave = 1 } } },
+        { text = "That I made them laugh.", next = "x4_me2", fx = { trait = { witty = 1 } } },
+        { text = "Nothing. I'd rather be forgotten.", next = "x4_me2", fx = { trait = { reserved = 1 } } },
+      },
+    },
+    x4_me2 = {
+      lines = {
+        { id = "x4_me2_1", text = "Noted, and committed to memory, which in my case is a sturdier vault than flesh. The best tales are not about the hero's wishes, of course, but about the moment those wishes failed, so do try to fail somewhere interesting." },
+      },
+      choices = {
+        { text = "I'll do my best to fail grandly.", next = "BACK", reply = "That is all an audience asks. Well, that and a little blood." },
+        { text = "You're a strange sort of friend.", next = "BACK", reply = "I am dead and a performer, friend. Strange is the least of it." },
+      },
+    },
     w2city = {
       lines = { { id = "w2ct_default", text = "Gladly. When the young Warchief first stood in this canyon, he did not name the city for himself, as a human king would. He named it for his old master, Orgrim Doomhammer, who died freeing him, so that every orc who says the city's name says a dead friend's name too." } },
       choices = {
@@ -4192,6 +4354,8 @@ P:NPC {
         { text = "Who were you, before you died?", next = "y_life" },
         { text = "Do the orcs like your tales?", next = "y_orcs" },
         { text = "Tell me a tale of Orgrimmar itself.", next = "w2city" },
+        { text = "Tell me a tale of the Darkspear.", next = "x4_sen" },
+        { text = "What tale would you tell of me?", next = "x4_me" },
         { text = "Some other time.", next = "END" },
       },
     },
@@ -4665,6 +4829,45 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Lok'tar. Speak your business and move along, because I am watching you." }, { id = "g_default", text = "Lok'tar. Speak your business; the Warchief's city is busy." } },
   start = "hello",
   nodes = {
+    x4_raid = {
+      lines = {
+        { id = "x4_raid_1", text = "Once since I've stood here, a band of dwarves and night elves who came over the hills from Durotar's coast. They got as far as the Valley of Strength before every grunt and shopkeeper in the city came down on them." },
+      },
+      choices = {
+        { text = "Even the shopkeepers fought?", next = "x4_raid2" },
+        { text = "Bold of them to try.", next = "x4_raid2" },
+        { text = "I'll keep watch for the next ones. Next.", next = "BACK" },
+      },
+    },
+    x4_raid2 = {
+      lines = {
+        { id = "x4_raid2_1", text = "A goblin threw a firework at a dwarf and set the bank awning on fire, and the innkeeper hit a night elf with a chair. That's Orgrimmar for you, {class}: everyone's a soldier when the gate's in danger." },
+      },
+      choices = {
+        { text = "That's how a Horde city should be.", next = "BACK", reply = "Aye. Every orc, troll and tauren who lives here holds the wall." },
+        { text = "Sounds like chaos.", next = "BACK", reply = "It was chaos, and it worked. Don't tell the officers I said so." },
+      },
+    },
+    x4_scar = {
+      lines = {
+        { id = "x4_scar_1", text = "A grunt reads scars the way a shaman reads smoke. Those tell me you've been somewhere other than Durotar, and that whatever left them didn't finish the job. Where'd you earn them?" },
+      },
+      choices = {
+        { text = "And your own scars, grunt?", next = "x4_scar2" },
+        { text = "Against the Alliance, in the north.", next = "BACK", reply = "Good. Every scar from the Alliance is one they don't get to give the Warchief.", fx = { trait = { brave = 1 } } },
+        { text = "From a boar, honestly.", next = "BACK", reply = "Ha! Don't tell anyone else that, and they'll think it was a centaur.", fx = { trait = { witty = 1 } } },
+        { text = "That's my business, grunt.", next = "BACK", reply = "Fair enough. A closed mouth keeps its own scars.", fx = { trait = { reserved = 1 } } },
+      },
+    },
+    x4_scar2 = {
+      lines = {
+        { id = "x4_scar2_1", text = "This one on the jaw is from a centaur at the Crossroads, the year the walls went up, and this one on the arm is from a Burning Blade cultist in the Cleft who didn't want to be arrested. The arm hurt more, because the one holding the knife was an orc." },
+      },
+      choices = {
+        { text = "An orc's blade cuts deepest.", next = "BACK", reply = "It does. That's why the Warchief wants the Blade gone, every last one." },
+        { text = "Thanks for the story, grunt.", next = "BACK" },
+      },
+    },
     w2ogre = {
       lines = { { id = "w2og_default", text = "Wandered in from the Barrens with a caravan, drank three barrels of grog at the inn and tried to marry the bank. Took six of us to talk him out of it, and he cried the whole way to the gate." } },
       choices = {
@@ -4690,6 +4893,8 @@ P:NPC {
         { text = "What's the worst part of the job?", next = "y_worst" },
         { text = "What's the Drag like for a grunt?", next = "y_drag" },
         { text = "What did the drunk ogre do?", next = "w2ogre" },
+        { text = "Has the Alliance ever reached the gate?", next = "x4_raid" },
+        { text = "You keep looking at my scars, grunt.", next = "x4_scar" },
         { text = "For the Horde.", next = "END" },
       },
     },

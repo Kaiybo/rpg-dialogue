@@ -302,6 +302,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_sup = {
+      lines = {
+        { id = "x8_sup_1", text = "With great difficulty and a good deal of asking. The kaldorei share the fruit of the glade, the furbolgs trade a little through the tunnels, and Bessany carries a sack of cornmeal on her saddle from Thunder Bluff every so often, though she grumbles about the weight." },
+      },
+      choices = {
+        { text = "What is the hardest thing to come by?", next = "x8_sup2" },
+        { text = "Bessany sounds like a good friend to the lodge.", next = "x8_sup2" },
+        { text = "I'll leave you to your stores. Something else.", next = "BACK" },
+      },
+    },
+    x8_sup2 = {
+      lines = {
+        { id = "x8_sup2_1", text = "Salt, of all things, and good honey, because the kaldorei do not keep bees the way my mother did. In the worst winters I have made bread with ash and patience instead of salt, and Moren ate it without noticing, which tells you everything about Moren." },
+      },
+      choices = {
+        { text = "Moren would eat the table if you seasoned it.", next = "BACK", reply = "He very nearly has. Thank you for understanding my troubles, traveller." },
+      },
+    },
+    x8_feed = {
+      lines = {
+        { id = "x8_feed_1", text = "I would, and I will not pretend otherwise, because nobody comes through Nighthaven looking rested. Tell me truly, traveller, when did you last eat a meal that someone made for you?" },
+        { id = "x8_feed_2", when = { race = "Tauren" }, text = "I would, and you of all people should let me, for a tauren far from the plains always forgets to eat properly. Tell me truly, when did you last eat a meal that someone made for you?" },
+      },
+      choices = {
+        { text = "Too long ago. I'll gladly take a bowl.", next = "BACK", reply = "Then sit, and let it warm you. A guest who accepts a meal honours the house.", fx = { affinity = 1 } },
+        { text = "I live on trail rations and I'm fine.", next = "x8_feed2" },
+      },
+    },
+    x8_feed2 = {
+      lines = {
+        { id = "x8_feed2_1", text = "Trail rations are what a body eats to stay alive, not what it eats to remember it is a body. You need not stay long, but take this flatbread for the road at least, and think of the plains when you eat it." },
+      },
+      choices = {
+        { text = "Thank you, Mylentha. I'll think of them.", next = "BACK", reply = "Good. Now, was there anything else before you go hungry again?", fx = { trait = { kind = 1 } } },
+        { text = "You're very persistent.", next = "BACK", reply = "My mother was worse. Ask Moren someday about the winter she fed him nine times in a day." },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I am Mylentha Riverbend. My kinsman Moren came to study with the Circle, and I came to see that he did not starve while he did it, and somewhere along the way the glade became my home as well." } },
       again = {
@@ -316,6 +354,8 @@ P:NPC {
         { text = "Do Horde and Alliance ever quarrel here?", next = "yquarrel" },
         { text = "I'm of the Earth Mother's children too.", next = "ycousin", when = { race = "Tauren" } },
         { text = "What do you cook for the lodge?", next = "w_cook" },
+        { text = "How do you keep a lodge supplied this far north?", next = "x8_sup" },
+        { text = "You keep looking at me as though you'd like to feed me.", next = "x8_feed" },
         { text = "May the eternal sun shine on you.", next = "END" },
       },
     },

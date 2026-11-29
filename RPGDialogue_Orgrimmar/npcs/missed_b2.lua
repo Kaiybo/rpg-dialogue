@@ -25,6 +25,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_dent = {
+      lines = {
+        { id = "x4_dent_1", text = "Everything the warrior will not. A dent high on the left means a shield was dropped too soon, and a cut along the ribs means someone was fighting a taller foe, and a hole in the back means he ran or was abandoned." },
+      },
+      choices = {
+        { text = "Do you tell the warriors what you see?", next = "x4_dent2" },
+        { text = "Armor is a better witness than a soldier.", next = "x4_dent2" },
+        { text = "I'll keep my shield up. Something else.", next = "BACK" },
+      },
+    },
+    x4_dent2 = {
+      lines = {
+        { id = "x4_dent2_1", text = "I tell the ones who will listen. The rest I let learn it from the next blow, because a smith cannot fight for anyone. Your armor will come back to me one day, {class}, and I will read it the same way." },
+      },
+      choices = {
+        { text = "Then I'll give it something worth reading.", next = "BACK", reply = "Good. Bring me dents on the front.", fx = { trait = { brave = 1 } } },
+        { text = "I'd rather it came back clean.", next = "BACK", reply = "Then you are not fighting. Either way, bring it.", fx = { trait = { cautious = 1 } } },
+      },
+    },
+    x4_kiro = {
+      lines = {
+        { id = "x4_kiro_1", text = "She does, and she sends warriors into battle wearing straps and pride and very little else. Her leather is good and her stitching is better, I will grant her that, but a harness turns no blade." },
+      },
+      choices = {
+        { text = "Some say harness is the true orcish way.", next = "x4_kiro2" },
+        { text = "You two must argue often.", next = "x4_kiro2" },
+        { text = "I'll wear what keeps me alive. Something else.", next = "BACK" },
+      },
+    },
+    x4_kiro2 = {
+      lines = {
+        { id = "x4_kiro2_1", text = "Some say it, because our grandfathers marched in harness and nothing else. They also died young, {class}, which the songs leave out. Do you think a warrior shames his ancestors by wearing plate?" },
+      },
+      choices = {
+        { text = "No. The ancestors would want us alive.", next = "BACK", reply = "That is my whole craft in one breath. Tell it to Kiro, if you dare.", fx = { align = { honor = -1 } } },
+        { text = "Yes. Their way should be kept.", next = "BACK", reply = "Then go to Kiro, and come back to me when the first arrow finds you.", fx = { align = { honor = 1 } } },
+        { text = "Neither. It's a matter of the fight.", next = "BACK" },
+      },
+    },
     w2proud = {
       lines = { { id = "w2pr_default", text = "A breastplate I made for a Warsong outrider four winters past. She has worn it through every season in Ashenvale since, and it came back to me last month with eleven arrowheads in it and not one of them through." } },
       choices = {
@@ -57,6 +96,8 @@ P:NPC {
         { text = "A good axe ends the fight sooner.", next = "axe" },
         { text = "I am a smith. Will you teach me?", next = "teach", when = { profession = "Blacksmithing" } },
         { text = "Which piece of your work are you proudest of?", next = "w2proud" },
+        { text = "What do the dents tell you when armor comes back?", next = "x4_dent" },
+        { text = "Kiro sells harnesses just down the valley.", next = "x4_kiro" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -270,6 +311,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_tumi = {
+      lines = {
+        { id = "x4_tumi_1", text = "Some of it, along with her father's work and her sister's, so that every piece on her racks comes out of this one fire. Tumi tells me what the customers complain about, and I pretend not to listen, and then I change it." },
+      },
+      choices = {
+        { text = "What do they complain about most?", next = "x4_tumi2" },
+        { text = "You listen more than you admit.", next = "x4_tumi2" },
+        { text = "I'll go and see her racks. Something else.", next = "BACK" },
+      },
+    },
+    x4_tumi2 = {
+      lines = {
+        { id = "x4_tumi2_1", text = "The weight, always, and the straps rubbing at the neck. I used to think that was weakness, but a grunt who spends the march adjusting his collar is not watching the trees, so now I line every collar with felt." },
+      },
+      choices = {
+        { text = "That's a small thing that saves lives.", next = "BACK", reply = "Most things that save lives are small. The big ones only get songs." },
+        { text = "A grunt should bear a little discomfort.", next = "BACK", reply = "He should, and he will, but he should not have to bear it from my work." },
+      },
+    },
+    x4_ash = {
+      lines = {
+        { id = "x4_ash_1", text = "Arrows in the plate, cuts from those moon blades the Sentinels throw, and once a breastplate with an owl's talon marks across it. The night elves fight from above and behind, so I have started making the back plates as thick as the front." },
+      },
+      choices = {
+        { text = "Does that slow the warriors down?", next = "x4_ash2" },
+        { text = "The elves must fight dirty.", next = "x4_ash2" },
+        { text = "Let's leave Ashenvale to the Warsong.", next = "BACK" },
+      },
+    },
+    x4_ash2 = {
+      lines = {
+        { id = "x4_ash2_1", text = "A little, and they curse me for it on the march, and then they come home alive and curse me in person. Some grunts say we should not be fighting the elves at all, and some say the forest is ours by the blood we have spilled in it." },
+      },
+      choices = {
+        { text = "The Horde needs that timber, whatever it costs.", next = "BACK", reply = "The Warsong would cheer you. I only make sure they come back to say it.", fx = { align = { honor = -1 } } },
+        { text = "We wronged the elves there. We should make peace.", next = "BACK", reply = "Say that near the Warsong and you will need my thickest plate.", fx = { align = { honor = 1 } } },
+        { text = "I'll leave that to the Warchief.", next = "BACK" },
+      },
+    },
     w2arm = {
       lines = { { id = "w2ar_default", text = "I don't, so I swap hands. Saru made me strike left-handed for a whole summer when I was young, until I could set a rivet with either fist, and I cursed him for every day of it." } },
       choices = {
@@ -302,6 +382,8 @@ P:NPC {
         { text = "What do you fear at the forge?", next = "y_fear" },
         { text = "Who is Kelgruk to you?", next = "y_kelgruk" },
         { text = "How do you keep your arm from tiring?", next = "w2arm" },
+        { text = "Does Tumi sell what you make here?", next = "x4_tumi" },
+        { text = "What comes back to you from Ashenvale?", next = "x4_ash" },
         { text = "Strength and honor, Shayis.", next = "END" },
       },
     },
@@ -645,6 +727,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_mine = {
+      lines = {
+        { id = "x4_mine_1", text = "Honestly? It has seen more fighting than mending, and the straps at the shoulder are older than the rest of it. Somebody patched the left side who did not know what they were doing, and I would not trust that patch past one more battle." },
+      },
+      choices = {
+        { text = "Can it be saved?", next = "x4_mine2" },
+        { text = "I'm a warrior. Tell me straight what I need.", when = { class = "WARRIOR" }, next = "x4_mine2" },
+        { text = "I'll worry about it later. Something else.", next = "BACK" },
+      },
+    },
+    x4_mine2 = {
+      lines = {
+        { id = "x4_mine2_1", text = "Most of it can, if you take it to a smith before it fails and not after. Replace the straps first, because a breastplate that slips is worse than none, and then let my father look at that patch, if you can stand his opinion of it." },
+      },
+      choices = {
+        { text = "I'll bring it to Saru.", next = "BACK", reply = "Good. Bring patience, too, because he will tell you everything wrong with it." },
+        { text = "You're as blunt as your father.", next = "BACK", reply = "Blunter, he says, and he means it as praise." },
+      },
+    },
+    x4_dead = {
+      lines = {
+        { id = "x4_dead_1", text = "More than you would think, and they want it padded, because there is less of them inside it than there was when they were alive. A Forsaken warrior in orc plate rattles like a sack of tools unless I stuff the gaps with felt." },
+      },
+      choices = {
+        { text = "Do they mind being reminded of it?", next = "x4_dead2" },
+        { text = "That must be odd work.", next = "x4_dead2" },
+        { text = "I'll not ask more about rattling. Something else.", next = "BACK" },
+      },
+    },
+    x4_dead2 = {
+      lines = {
+        { id = "x4_dead2_1", text = "One of them laughed at me when I apologised, and told me he had stopped minding much of anything the day he died. He tips well, too, which my father says proves the dead have better manners than the living." },
+      },
+      choices = {
+        { text = "The Forsaken are good allies.", next = "BACK", reply = "They pay on time, they never complain about the heat, and they do not sweat into the leather. I have no complaints." },
+        { text = "I'd rather they kept their distance.", next = "BACK", reply = "Many orcs would, but their coin is the same colour as yours." },
+      },
+    },
     w2envy = {
       lines = { { id = "w2en_default", text = "Dwarven plate, though I'll deny I said so. The Warsong brought back a breastplate from Ashenvale made in Ironforge, and it was heavier than ours but sat on the body like it grew there, and my father spent a whole night taking it apart." } },
       choices = {
@@ -674,6 +794,8 @@ P:NPC {
         { text = "What's the worst sale you've made?", next = "y_worst" },
         { text = "How do you make buyers prove themselves?", next = "y_proof" },
         { text = "Is there any Alliance armor you envy?", next = "w2envy" },
+        { text = "What do you make of the armor I'm wearing?", next = "x4_mine" },
+        { text = "Do the Forsaken buy plate from you?", next = "x4_dead" },
         { text = "Good trading, Tumi.", next = "END" },
       },
     },
@@ -756,6 +878,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_pit = {
+      lines = {
+        { id = "x4_pit_1", text = "The guards built a ring of stakes behind the camp and made us fight there on feast days, and they shouted the odds while we bled. Thrall himself was trained for the arenas at Durnholde, they say, which is why every pit fighter followed him so gladly." },
+      },
+      choices = {
+        { text = "Did you ever lose a fight there?", next = "x4_pit2" },
+        { text = "The guards made beasts of you for sport.", next = "x4_pit2" },
+        { text = "I'll not ask you to remember more. Something else.", next = "BACK" },
+      },
+    },
+    x4_pit2 = {
+      lines = {
+        { id = "x4_pit2_1", text = "Twice, and I was beaten so badly they did not bother to put me back in the pens. What I learned there is why I sell weapons as I do, because a weapon in the wrong hand is a wager on someone's death, and I will not make that bet for anyone." },
+      },
+      choices = {
+        { text = "That's a hard lesson to carry.", next = "BACK", reply = "It is, but I would rather carry it than forget it." },
+        { text = "Then you choose who you arm well.", next = "BACK", reply = "I try. Some days I am wrong, and someone pays for it." },
+      },
+    },
+    x4_return = {
+      lines = {
+        { id = "x4_return_1", text = "More often than I would like, after Ashenvale and the Barrens. A mother brings back her son's axe and asks me to sell it to someone who will use it well, and I do not take coin for that sale." },
+      },
+      choices = {
+        { text = "Should a fallen warrior's weapon pass to another?", next = "x4_return2" },
+        { text = "That's a heavy duty for a merchant.", next = "x4_return2" },
+        { text = "Let's speak of lighter things.", next = "BACK" },
+      },
+    },
+    x4_return2 = {
+      lines = {
+        { id = "x4_return2_1", text = "Some clans bury the weapon with the warrior, and some pass it down, and they argue about it at every funeral. What do you say, {class}?" },
+      },
+      choices = {
+        { text = "Pass it on. Let it keep fighting for the Horde.", next = "BACK", reply = "That is my own choice, mostly. A good axe should not rust in the dirt.", fx = { align = { honor = -1 } } },
+        { text = "Bury it with them. It's theirs in death.", next = "BACK", reply = "The old way, and a proud one. I sell fewer axes for it, but I understand it.", fx = { align = { honor = 1 } } },
+        { text = "I'd let the family decide.", next = "BACK" },
+      },
+    },
     w2gift = {
       lines = { { id = "w2gf_default", text = "Once. A boy from Matron Battlewail's house came every day for a season to look at one plain axe on my rack, and when he was sent to the Valley of Trials, I gave it to him and told him the price was to come back alive." } },
       choices = {
@@ -785,6 +946,8 @@ P:NPC {
         { text = "Do you sell to anyone who asks?", next = "y_sell" },
         { text = "Tell me of Gorehowl.", next = "y_gorehowl" },
         { text = "Have you ever given a weapon away?", next = "w2gift" },
+        { text = "You fought in the pits for wagers. Tell me of it.", next = "x4_pit" },
+        { text = "Do warriors' families ever bring weapons back to you?", next = "x4_return" },
         { text = "Lok'tar, Shoma.", next = "END" },
       },
     },
@@ -872,6 +1035,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_spin = {
+      lines = {
+        { id = "x4_spin_1", text = "Ha! It be all in de balance, mon, and in not caring too much if you lose a finger. On de islands de young hunters spun axes at de fire to show off for de girls, and de ones who kept all ten fingers usually got the girl." },
+      },
+      choices = {
+        { text = "Did you keep all ten?", next = "x4_spin2" },
+        { text = "That's a strange way to court.", next = "x4_spin2" },
+        { text = "I'll keep my fingers, thanks. Something else.", next = "BACK" },
+      },
+    },
+    x4_spin2 = {
+      lines = {
+        { id = "x4_spin2_1", text = "Nine and a half, mon, and I still got no wife, so you see how dat worked out. Shoma says it be a fool's trick, but he tried it once behind de shop and I heard him swearin' for a good while after." },
+      },
+      choices = {
+        { text = "I'm a troll too, and I can spin one better.", when = { race = "Troll" }, next = "BACK", reply = "Den come back and show me, cousin, and we'll see who keeps more fingers.", fx = { affinity = 1 } },
+        { text = "Shoma swearing? I'd pay to see that.", next = "BACK", reply = "It be worth more dan anything on dis rack, mon, I promise ya." },
+        { text = "A fool's trick, but a fine one.", next = "BACK", reply = "Most good tricks be foolish, mon. Dat's what makes dem good." },
+      },
+    },
+    x4_isles = {
+      lines = {
+        { id = "x4_isles_1", text = "Vol'jin says so, mon, and he don't say things lightly. Zalazane still sits on de isles with his hexed trolls, and Vol'jin waits at Sen'jin Village gathering strength, and every Darkspear in dis city sends coin home to help." },
+      },
+      choices = {
+        { text = "Do you send coin home too?", next = "x4_isles2" },
+        { text = "Why doesn't the Horde help take them?", next = "x4_isles2" },
+        { text = "Let's leave the isles for now. Something else.", next = "BACK" },
+      },
+    },
+    x4_isles2 = {
+      lines = {
+        { id = "x4_isles2_1", text = "Every month, mon, a share of every axe I sell. De Horde got bigger troubles, and Vol'jin be too proud to ask, so it be de Darkspear's fight for now. Should de Warchief send grunts to help, you think?" },
+      },
+      choices = {
+        { text = "Yes. Thrall owes the Darkspear for the islands.", next = "BACK", reply = "Dat's what my uncle said. Den again, my uncle said a lot of things.", fx = { align = { honor = 1 } } },
+        { text = "No. The Darkspear should win back their own home.", next = "BACK", reply = "Vol'jin would agree wit' you, mon, and so would every proud troll on dis rack.", fx = { align = { honor = -1 } } },
+        { text = "That's for the Warchief and Vol'jin.", next = "BACK" },
+      },
+    },
     w2target = {
       lines = {
         { id = "w2tg_troll", when = { race = "Troll" }, text = "You know already, cousin, it be a murloc face painted on a post. I painted dis one behind de shop with Zalazane's hat on it, an' every axe dat lands in his eye be a little prayer for de Echo Isles." },
@@ -904,6 +1107,8 @@ P:NPC {
         { text = "What worries a Darkspear in this city?", next = "y_worry" },
         { text = "What happened to your uncle with nine axes?", next = "y_uncle" },
         { text = "What do you practise throwing at?", next = "w2target" },
+        { text = "Show me how you spin that axe on one finger.", next = "x4_spin" },
+        { text = "Will the Darkspear ever take back the Echo Isles?", next = "x4_isles" },
         { text = "Stay sharp, Zendo'jian.", next = "END" },
       },
     },

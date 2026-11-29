@@ -31,6 +31,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_wear = {
+      lines = {
+        { id = "x8_wear_1", text = "Never, sweetie, and I'm offended that you'd ask. A procurer does not wear the trend, she sells it, and the moment I put one on, everyone would think it was over. My own taste is far too refined for anything that's been on a pirate." },
+        { id = "x8_wear_2", when = { class = "ROGUE" }, text = "Never, sweetie, and from the look of your fingers you'd steal it off my head before I'd tied it. A procurer does not wear the trend, she sells it, and my own taste is far too refined for anything that's been on a pirate." },
+      },
+      choices = {
+        { text = "Then what do you wear?", next = "x8_wear2" },
+        { text = "Selling what you'd never wear. That's very honest of you.", next = "x8_wear2" },
+        { text = "I'll keep my hat to myself. Something else.", next = "BACK" },
+      },
+    },
+    x8_wear2 = {
+      lines = {
+        { id = "x8_wear2_1", text = "Whatever won't be in fashion for another two seasons, sweetie, so that by the time it is, everyone remembers that I wore it first. That is the whole secret of the trade, and I've just told it to you for nothing, which is very unlike me." },
+      },
+      choices = {
+        { text = "I'll keep the secret.", next = "BACK", reply = "Do, sweetie. It's worth more than anything in your bags." },
+      },
+    },
+    x8_silk = {
+      lines = {
+        { id = "x8_silk_1", text = "Booty Bay, by the Cartel's ships, and some from Ratchet when the captains have taste, which is rarely. The good silk comes from far across the sea, and I'll not tell you how, but it involves a captain who owes me a very large favour." },
+        { id = "x8_silk_2", when = { profession = "Tailoring" }, text = "Booty Bay, sweetie, on the Cartel's ships, and you'll want to know the real source, being a tailor. I'll not tell you, but it involves a captain who owes me a very large favour and a cargo hold nobody inspects." },
+      },
+      choices = {
+        { text = "What favour does he owe you?", next = "x8_silk2" },
+        { text = "Silk and secrets. That's your trade, isn't it?", next = "x8_silk2" },
+      },
+    },
+    x8_silk2 = {
+      lines = {
+        { id = "x8_silk2_1", text = "I dressed his wife for a duke's ball, sweetie, and she looked better than the duchess, and the duke noticed. The captain says I saved his marriage, which I didn't, but I did save his reputation, and in my trade that is much more valuable." },
+      },
+      choices = {
+        { text = "Reputation is everything, then.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am a procurer of fashionable apparel for the elite of Azerothian society. Kings and queens and warchiefs all wear what I decide is in style, and they pay through the nose for it, which is the best part." },
@@ -57,6 +95,8 @@ P:NPC {
         { text = "As a tailor, what's your secret?", next = "tailor", when = { profession = "Tailoring" } },
         { text = "Let me see what you sell.", next = "BUSINESS" },
         { text = "Surely you have rivals in this trade.", next = "w9_rival" },
+        { text = "Do you ever wear a pirate hat yourself?", next = "x8_wear" },
+        { text = "Where do you get your silks, sweetie?", next = "x8_silk" },
         { text = "I'll be going.", next = "END" },
       },
     },

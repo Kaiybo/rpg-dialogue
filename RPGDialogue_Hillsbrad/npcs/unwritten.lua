@@ -313,6 +313,40 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_report = {
+      lines = { { id = "x7_report_l", text = "By bat, from Zarise's roost, folded small and tied to a leg. I write them at dusk and the bat is back by midnight, which is faster than any courier and far less likely to be bribed." } },
+      choices = {
+        { text = "You trust a bat with secrets?", next = "x7_report2" },
+        { text = "And if the bat is shot down?", next = "x7_report2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_report2 = {
+      lines = { { id = "x7_report2_l", text = "I trust nothing, which is why I write them in the Deathstalkers' cipher. If the militia shoot one down, they'll find a list of turnips and a complaint about the weather, and they'll be right about the weather." } },
+      choices = {
+        { text = "A cipher about turnips. Clever.", next = "BACK", reply = "Darthalia thought so. She asked for the turnips to be real ones, for the kitchen." },
+        { text = "Something else, Lesh.", next = "BACK" },
+      },
+    },
+    x7_orcs = {
+      lines = { { id = "x7_orcs_l", text = "Krusk is loud and Gol'dir's lot walked into a trap at Durnholde with their eyes open, which tells you most of it. But they don't flinch at us any more, and in Hillsbrad that's worth a great deal." } },
+      choices = {
+        { text = "The orcs are good allies.", next = "x7_orcs2" },
+        { text = "They walked into Durnholde? That's foolish.", next = "x7_orcs2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_orcs2 = {
+      lines = {
+        { id = "x7_orcs2_l", text = "Foolish and brave look the same from a distance, and I watch everything from a distance. I'll say this: when the militia came over the ridge last spring, Krusk was the first through the gate, and none of my people had to ask him twice." },
+        { id = "x7_orcs2_o", when = { race = "Orc" }, text = "Your people are foolish and brave in about equal measure, and from a distance the two look alike. I'll say this: when the militia came over the ridge last spring, Krusk was first through the gate, and none of us had to ask him twice." },
+      },
+      choices = {
+        { text = "The Horde stands together, living or dead.", next = "BACK", reply = "It stands together when it suits both halves. Today, it suits.", fx = { align = { honor = 1 } } },
+        { text = "Use them while they're useful.", next = "BACK", reply = "Now you sound like the Executor. That's not entirely a compliment.", fx = { align = { honor = -1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_spare = {
       lines = {
         { id = "w3_spare_1", text = "The old woman at the end of the orchard who leaves a bowl of milk out every evening for the barn cats. She's no soldier and no spy, and she sings while she does it, and I've written her down in every report as \"no threat,\" which is truer than most of what I write." },
@@ -342,6 +376,8 @@ P:NPC {
         { text = "You've been here a long time.", next = "long" },
         { text = "Is it time to strike?", next = "strike", when = { questActive = TODO_QUEST("Time To Strike") } },
         { text = "Is there one farmer below you'd spare?", next = "w3_spare" },
+        { text = "How do your reports reach Tarren Mill?", next = "x7_report" },
+        { text = "What do you make of the orcs in Tarren Mill?", next = "x7_orcs" },
         { text = "I'll leave you to watch.", next = "END" },
       },
     },
@@ -1960,6 +1996,40 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_supply = {
+      lines = { { id = "x7_supply_l", text = "Badly. Everything comes up the pass on mule-back from Southshore, and the snow closes it for days at a time. We eat what the dwarves brought in last autumn, which is mostly salt pork and a cheese that could stop an arrow." } },
+      choices = {
+        { text = "Does the snow keep the Horde out too?", next = "x7_supply2" },
+        { text = "Dwarven cheese? You poor man.", next = "x7_supply2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_supply2 = {
+      lines = { { id = "x7_supply2_l", text = "It keeps everyone in, which is worse. The Stormpike lads sing through the snowed-in weeks, and I've learned every verse of every drinking song in Dun Morogh, whether I wanted to or not." } },
+      choices = {
+        { text = "Better songs than silence.", next = "BACK", reply = "You haven't heard the Stormpike sing." },
+        { text = "Something else, Captain.", next = "BACK" },
+      },
+    },
+    x7_wolf = {
+      lines = {
+        { id = "x7_wolf_l", text = "Once, during a truce to collect the dead. A grey old orc with a wolf at his heel, who looked at me as if I were weather, and asked whether we buried ours or burned them." },
+        { id = "x7_wolf_d", when = { race = "Dwarf" }, text = "Once, under a truce to collect the dead, which your kin will tell you never happened. A grey old orc with a wolf at his heel asked whether we buried ours or burned them, and looked at me as if I were weather." },
+      },
+      choices = {
+        { text = "What did you tell him?", next = "x7_wolf2" },
+        { text = "A strange question from an enemy.", next = "x7_wolf2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_wolf2 = {
+      lines = { { id = "x7_wolf2_l", text = "That we buried them, deep, under stone. He said that was good, because the snow would keep them, and then he walked back to his own lines. I still don't know whether he was being kind or telling me how long the war would last." } },
+      choices = {
+        { text = "Even enemies can share respect for the dead.", next = "BACK", reply = "They can. I'd not say so in front of Vanndar.", fx = { align = { honor = 1 } } },
+        { text = "He was measuring you. Nothing more.", next = "BACK", reply = "Maybe so. If he was, he took the measure well.", fx = { align = { honor = -1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_dwarves = {
       lines = {
         { id = "w3_dwarves_1", text = "They call me \"Beanpole,\" to my face, and they mean it kindly, I think. I'm half a head taller than the tallest of them and twice as cold, and they've decided that makes me a sort of mascot, which I've chosen to take as a promotion." },
@@ -1990,6 +2060,8 @@ P:NPC {
         { text = "What's happening in the valley?", next = "valley" },
         { text = "Why is a human with the Stormpike?", next = "human" },
         { text = "What do the dwarves make of a human captain?", next = "w3_dwarves" },
+        { text = "How do you keep a cave supplied up here?", next = "x7_supply" },
+        { text = "Have you ever met a Frostwolf face to face?", next = "x7_wolf" },
         { text = "Carry on, Captain.", next = "END" },
       },
     },

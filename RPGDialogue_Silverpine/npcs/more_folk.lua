@@ -30,6 +30,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_murloc = {
+      lines = {
+        { id = "x3_murloc_1", text = "Dey watch everybody, {g:brotha|sista}, but dey watch Tiev most, 'cause Tiev fish de same water dey fish and Tiev be better at it. Dey got an oracle up de shore who shout at de waves all night, and Tiev think maybe de sick water got into dem too." },
+      },
+      choices = {
+        { text = "You think the poison changed them?", next = "x3_murloc2" },
+        { text = "Murlocs are murlocs, sick or not. Something else.", next = "BACK", reply = "Ha! Maybe so, but even a murloc deserve clean water, ya? Tiev not gonna tell dem dat, though." },
+      },
+    },
+    x3_murloc2 = {
+      lines = {
+        { id = "x3_murloc2_1", text = "Tiev think dey was always loud, but now dey bite deir own nets, and dat not be de murloc way. When de water spirit went bad, de murlocs went bad wit' it, and since it been calmed dey a little quieter, so maybe somebody did dem a kindness too." },
+      },
+      choices = {
+        { text = "A kindness to murlocs. I'll tell no one. What else?", next = "BACK", reply = "Tiev keep your secret, mon, and de murlocs never gonna thank you anyway.", fx = { trait = { witty = 1 } } },
+        { text = "So the water and the shore are tied together. Go on.", next = "BACK" },
+      },
+    },
+    x3_wall = {
+      lines = {
+        { id = "x3_wall_1", text = "De Greymane Wall, ya, Tiev walk down to look at it once, and de stones be taller dan de trees. De Forsaken say de humans behind it shut de gate on deir own kin when de plague come north, and Tiev think dat be a hard thing for any people to choose." },
+      },
+      choices = {
+        { text = "Would you have shut the gate, in their place?", next = "x3_wall2" },
+        { text = "I've seen it. It's an ugly thing.", next = "BACK", reply = "Ugly, and old, and dey still keep it standin', so it must mean somethin' to dem dat Tiev don't understand." },
+      },
+    },
+    x3_wall2 = {
+      lines = {
+        { id = "x3_wall2_1", text = "Tiev? Never, 'cause de Darkspear know what it be to have no home, and Thrall open his hand to us when nobody else would. But you tell Tiev true, {g:brotha|sista}: be a wall like dat wise, or be it cowardly?" },
+      },
+      choices = {
+        { text = "Wise. A people has to survive first.", next = "BACK", reply = "Hm. Maybe dat be how humans think, and maybe de wall kept dem breathin'. Tiev won't say it didn't.", fx = { align = { honor = -1 } } },
+        { text = "Cowardly. You don't shut the door on your neighbours.", next = "BACK", reply = "Dat be what Tiev think too, and de loa think it, Tiev bet. A door dat never open be just a wall wit' hinges.", fx = { align = { honor = 1 } } },
+        { text = "I can't judge what I didn't live through. Something else.", next = "BACK" },
+      },
+    },
     w3_isles = {
       lines = {
         { id = "w3_isles_1", text = "Every mornin', mon, when de fog come in off de lake instead of de sun off de sea. Silverpine be cold and grey and full of wolves, and Tiev's toes never warm up, but de water here need help, and de loa don't send you where it be comfortable." },
@@ -69,6 +106,8 @@ P:NPC {
         { text = "A troll, alone among the Forsaken.", next = "forsaken" },
         { text = "Why do you talk about yourself like that?", next = "name" },
         { text = "Do you miss the Echo Isles, out here?", next = "w3_isles" },
+        { text = "The murlocs on this shore keep watching you.", next = "x3_murloc" },
+        { text = "Have you seen the great wall to the south?", next = "x3_wall" },
         { text = "Walk with the spirits, Tiev.", next = "END" },
       },
     },

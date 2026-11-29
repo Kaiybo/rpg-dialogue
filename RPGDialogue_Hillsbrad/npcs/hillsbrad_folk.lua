@@ -36,6 +36,37 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_found = {
+      lines = { { id = "x7_found_l", text = "He found me. I woke in a pit outside Brill with no idea what I was, and three nights later a cart came up the road with my husband on the box, as grey as I was and grinning like a fool." } },
+      choices = {
+        { text = "How did he know where to look?", next = "x7_found2" },
+        { text = "That's a rare thing, among the Forsaken.", next = "x7_found2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_found2 = {
+      lines = { { id = "x7_found2_l", text = "He didn't; he drove every road in Tirisfal asking after a woman with a crooked front tooth. The others laughed at us, two corpses still pretending to be married, and we let them laugh, because we were the only ones who weren't alone." } },
+      choices = {
+        { text = "Then he'll drive every road to get back to you.", next = "BACK", reply = "I hope so. I tell myself so every night, and some nights I believe it.", fx = { affinity = 1 } },
+        { text = "Something else, Monika.", next = "BACK" },
+      },
+    },
+    x7_dstalk = {
+      lines = { { id = "x7_dstalk_l", text = "They say they do. A Deathstalker came through once and asked me to describe him, and wrote it down very neatly, and I haven't heard a word since. They have a great many missing couriers, I'm told, and only so many stalkers." } },
+      choices = {
+        { text = "They should do more for their own.", next = "x7_dstalk2" },
+        { text = "A neat note is better than nothing.", next = "x7_dstalk2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_dstalk2 = {
+      lines = { { id = "x7_dstalk2_l", text = "Vorrel would say they're doing what they can, because he always defended his masters. I'm less forgiving than he is, and dead long enough to know that a note in a ledger is where the missing go to be forgotten." } },
+      choices = {
+        { text = "The Dark Lady keeps faith with her servants.", next = "BACK", reply = "You sound like Vorrel. I hope you're both right.", fx = { align = { order = 1 } } },
+        { text = "Don't wait on them. Ask travellers instead.", next = "BACK", reply = "I've started to, as it happens. You're the eleventh I've asked, and the first who sounded like you meant it.", fx = { align = { order = -1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_camp = {
       lines = {
         { id = "w3_camp_1", text = "I mend the Deathguard's cloaks, because my fingers still remember a needle, and because a woman with work in her hands looks less like she's waiting. Vorrel used to tease me that I'd darn the moon if it came down low enough." },
@@ -76,6 +107,8 @@ P:NPC {
         { text = "Vorrel asked me to bring you this ring.", next = "ring", when = { questActive = Q_VORREL } },
         { text = "Who was Nancy Vishas?", next = "nancy", when = { questDone = Q_VORREL } },
         { text = "What do you do in camp while you wait?", next = "w3_camp" },
+        { text = "How did you and Vorrel find each other again, after?", next = "x7_found" },
+        { text = "Do the Deathstalkers help you look for him?", next = "x7_dstalk" },
         { text = "I'll leave you be.", next = "END" },
       },
     },
@@ -333,6 +366,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_krusk = {
+      lines = { { id = "x7_krusk_l", text = "Krusk breaks an axe a month and blames the axe. Since his warband walked into Durnholde, he comes every morning to have his edge looked at, and I think he only wants an orc to talk to who is not dead." } },
+      choices = {
+        { text = "He feels he left them behind.", next = "x7_krusk2" },
+        { text = "And do you talk with him?", next = "x7_krusk2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_krusk2 = {
+      lines = { { id = "x7_krusk2_l", text = "He does, and he did not, and I tell him so each morning while I sharpen. He listens to the stone more than to me, but by the time the edge is done his shoulders have come down a little." } },
+      choices = {
+        { text = "That's a good thing you do for him.", next = "BACK", reply = "It is only sharpening. The rest he does himself." },
+        { text = "Something else, Ott.", next = "BACK" },
+      },
+    },
+    x7_name = {
+      lines = {
+        { id = "x7_name_l", text = "The old ones did, and some still do, though the young grunts think it is foolish. Tell me, {class}, does your weapon have a name?" },
+        { id = "x7_name_o", when = { race = "Orc" }, text = "Every orc of my clan named his blade, and I still name every one I make before it leaves this forge. Tell me, then, as one orc to another: what is your weapon called?" },
+      },
+      choices = {
+        { text = "Yes, and I won't tell you what it is.", next = "x7_name2", fx = { trait = { discreet = 1 } } },
+        { text = "No. A weapon is a tool, nothing more.", next = "x7_name2", fx = { trait = { practical = 1 } } },
+        { text = "Not yet. It hasn't earned one.", next = "x7_name2", fx = { trait = { stern = 1 } } },
+      },
+    },
+    x7_name2 = {
+      lines = { { id = "x7_name2_l", text = "Whatever you say, the blade will remember how you treated it. I named the axe above my anvil Patience, because it took me three winters to make, and it has never once been used in anger." } },
+      choices = {
+        { text = "Patience, for an orc's axe. I like it.", next = "BACK", reply = "Most orcs laugh. The wise ones stop laughing after a moment." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_taught = {
       lines = {
         { id = "w3_taught_1", text = "A smith in the internment camps, an old orc called Grukh, who was made to forge chains for the humans and taught me in the hours they didn't watch. My first axe was made from a broken shackle, and I still have it, though it's a poor axe." },
@@ -427,6 +493,8 @@ P:NPC {
         { text = "Where does your steel come from?", next = "d2_steel" },
         { text = "Show me the heaviest axe you've got.", next = "d2_axe", when = { class = "WARRIOR" } },
         { text = "Who taught you to make blades?", next = "w3_taught" },
+        { text = "Krusk must bring you plenty of work.", next = "x7_krusk" },
+        { text = "Do orcs still name their weapons?", next = "x7_name" },
         { text = "Farewell, Ott.", next = "END" },
       },
     },
@@ -654,6 +722,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_gryphon = {
+      lines = { { id = "x7_gryphon_l", text = "Every time one lands, they all try to climb into the hayloft. The gryphons don't mean any harm, but they smell like eagles and look like lions, and a horse doesn't know which of those to be frightened of first." } },
+      choices = {
+        { text = "So what do you do?", next = "x7_gryphon2" },
+        { text = "Are you frightened of them yourself?", next = "x7_gryphon2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_gryphon2 = {
+      lines = { { id = "x7_gryphon2_l", text = "I sing to them, very badly, so they're more worried about me than the gryphons. And yes, I'm frightened of the gryphons, a bit, though I'd never say so to their master; she already thinks I'm a boy who jumps at shadows, and she's right." } },
+      choices = {
+        { text = "Jumping at shadows keeps you alive out here.", next = "BACK", reply = "That's what I keep telling myself! It's nice to hear somebody else say it." },
+        { text = "Something else, Wesley.", next = "BACK" },
+      },
+    },
+    x7_fav = {
+      lines = {
+        { id = "x7_fav_l", text = "Old Bramble, the grey mare at the end, who belonged to the stable master before me. She's half blind and she bites strangers, but she's never once spooked when the dead come down the road at night, and I sleep better knowing she's there." },
+        { id = "x7_fav_p", when = { pet = true }, text = "Old Bramble, the grey mare at the end, though don't let {pet} near her, because she bites strangers. She's half blind, and she's never once spooked when the dead come down the road at night, and I sleep better knowing she's there." },
+      },
+      choices = {
+        { text = "Why doesn't she spook?", next = "x7_fav2" },
+        { text = "A blind horse is your guard?", next = "x7_fav2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_fav2 = {
+      lines = { { id = "x7_fav2_l", text = "I think she can't see them well enough to be scared, which is a lesson, maybe. When she does stamp, I know something's out there, and I ring the bell for the militia, and she's been right twice." } },
+      choices = {
+        { text = "Then Bramble's earned her oats.", next = "BACK", reply = "Double oats! I give her double, and don't tell the Magistrate.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_attack = {
       lines = {
         { id = "w3_attack_1", text = "Hide, honestly, in the hay at the back, with the horses. No, wait, I'd open the stalls first, so the horses could run, and then I'd hide, and then I'd probably come out to look and hide again." },
@@ -746,6 +847,8 @@ P:NPC {
         { text = "Has anyone ever tried to steal from you?", next = "d2_thief" },
         { text = "I'm not here to hurt anything, Wesley.", next = "d2_horde", when = { faction = "Horde" } },
         { text = "What would you do if the Forsaken attacked?", next = "w3_attack" },
+        { text = "Do the gryphons bother your horses?", next = "x7_gryphon" },
+        { text = "Which horse here is your favourite?", next = "x7_fav" },
         { text = "Goodbye, Wesley.", next = "END" },
       },
     },
@@ -805,6 +908,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_rooms = {
+      lines = { { id = "x7_rooms_l", text = "A Kirin Tor mage who stares at the lake all day and tips in silver, two dwarves on their way up to the Stormpike in Alterac, and a man who says he sells wool but has never once mentioned a sheep." } },
+      choices = {
+        { text = "The wool seller sounds suspicious.", next = "x7_rooms2" },
+        { text = "Why does the mage watch the lake?", next = "x7_rooms2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_rooms2 = {
+      lines = { { id = "x7_rooms2_l", text = "I've told the Marshal about the wool man, and he says half of Southshore is suspicious these days. The mage told me he watches the lake because Dalaran used to be on the other side of it, and he's waiting to see it again; I didn't have the heart to ask what he meant." } },
+      choices = {
+        { text = "You notice a great deal, Neema.", next = "BACK", reply = "A barmaid who doesn't notice things doesn't stay a barmaid long, love." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_from = {
+      lines = {
+        { id = "x7_from_l", text = "It's a game I play with myself, love, and I'm usually right. I'd say you're a long way from home and you don't talk about it much; am I close?" },
+        { id = "x7_from_d", when = { race = { "Dwarf", "Gnome" } }, text = "It's a game I play, love. Ironforge, I'd say, by the boots, though you've been on the road too long to smell of the forge any more. Am I close?" },
+      },
+      choices = {
+        { text = "Close enough. Home's far behind me.", next = "x7_from2", fx = { trait = { stern = 1 } } },
+        { text = "Not at all. I talk about home constantly.", next = "x7_from2", fx = { trait = { witty = 1 } } },
+        { text = "I'd rather keep that to myself.", next = "x7_from2", fx = { trait = { discreet = 1 } } },
+      },
+    },
+    x7_from2 = {
+      lines = { { id = "x7_from2_l", text = "Well, whatever it is, Southshore's a fine place to miss it from. Half the folk at these tables are from somewhere else, and the other half wish they were, so you'll fit right in." } },
+      choices = {
+        { text = "Then I'll take a seat and stop missing it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     w3_kelly = {
       lines = {
         { id = "w3_kelly_1", text = "And he takes the credit for every good night in this house, love. I make the food, I carry the trays, I remember who wants what, and Kelly stands behind the bar polishing the same mug and accepting everyone's thanks." },
@@ -899,6 +1035,8 @@ P:NPC {
         { text = "The soldiers tip in stories, you said.", next = "d2_stories" },
         { text = "Any decent ale in this house?", next = "d2_ale", when = { race = "Dwarf" } },
         { text = "Barkeep Kelly only pours, you said.", next = "w3_kelly" },
+        { text = "Who's staying in the rooms upstairs?", next = "x7_rooms" },
+        { text = "You keep trying to guess where I'm from.", next = "x7_from" },
         { text = "Thanks, Neema.", next = "END" },
       },
     },

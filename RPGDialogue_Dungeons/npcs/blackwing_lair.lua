@@ -31,6 +31,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_nefarian = {
+      lines = {
+        { id = "x6_nefarian_l0", text = "Charming, mortal, which is the most dangerous thing a black dragon can be. He wears a man's face as Lord Victor Nefarius and speaks softly, like a scholar showing a guest his collection, and all the while he is deciding which part of you to keep." },
+      },
+      choices = {
+        { text = "He spoke to you, while he corrupted you?", next = "x6_nefarian2" },
+        { text = "A scholar's manners on a butcher.", next = "x6_nefarian2" },
+      },
+    },
+    x6_nefarian2 = {
+      lines = {
+        { id = "x6_nefarian2_l0", text = "He explained everything, patiently, as though I were his student, and he seemed pleased when I screamed, as a teacher is pleased by a correct answer. Do not let him speak to you for long when you reach him. His words are a kind of chain." },
+      },
+      choices = {
+        { text = "I'll not listen to him.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_before = {
+      lines = {
+        { id = "x6_before_l0", text = "Consort to Alexstrasza, the Lifebinder, and a guardian of her brood for longer than your kingdoms have kept records. I walked among the young races in their own shapes now and then, and I found them foolish and short-lived and more precious than I can tell you." },
+      },
+      choices = {
+        { text = "Precious? We seem so small to you.", next = "x6_before2" },
+        { text = "You loved them, then. Even then.", next = "x6_before2" },
+      },
+    },
+    x6_before2 = {
+      lines = {
+        { id = "x6_before2_l0", text = "Small, and bright, like sparks from a forge, and the forge would be cold without them. That is why I came here alone, and why I will give you what strength I have left. Remember that a red dragon died loving you, mortal, and do better than he did." },
+      },
+      choices = {
+        { text = "I'll remember you, Vaelastrasz.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, while there's time.", next = "BACK" },
+      },
+    },
     w8_how = {
       lines = { { id = "w8_how_a", text = "I came alone, mortals, because I thought one red dragon could do what an army could not. He let me reach this hall, and then the chains rose from the floor, and I understood that he had been waiting for me." } },
       choices = {
@@ -63,6 +99,8 @@ P:NPC {
         { text = "Tell me of the red flight, while you can.", next = "yred" },
         { text = "What message should I carry to Alexstrasza?", next = "ymessage" },
         { text = "How did Nefarian take you, Vaelastrasz?", next = "w8_how" },
+        { text = "What is Nefarian like, face to face?", next = "x6_nefarian" },
+        { text = "Who were you, before he took you?", next = "x6_before" },
       },
     },
     work = {

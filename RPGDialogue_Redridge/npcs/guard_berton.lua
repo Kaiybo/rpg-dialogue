@@ -36,6 +36,34 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q7_raid = {
+      lines = { { id = "q7_raid_l", text = "The night they burned the bridge. They came over the water in the dark, and by the time the bell rang the whole span was alight, and the folk on the far bank had nowhere to go but the lake." } },
+      choices = {
+        { text = "What did you do?", next = "q7_raid2" },
+        { text = "I'm sorry. Something else.", next = "BACK" },
+      },
+    },
+    q7_raid2 = {
+      lines = { { id = "q7_raid2_l", text = "Waded in to my chest and pulled out who I could reach. Seven, by the Magistrate's count, though I only remember the little ones. Targorr was on the far bank that night, laughing, and that's why I want to see his head and not a trial." } },
+      choices = {
+        { text = "Now I understand.", next = "BACK", reply = "Good. Most don't, and I've stopped explaining it." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_thrall = {
+      lines = { { id = "q7_thrall_l", text = "So they say in Stormwind, where nobody's had a Blackrock come over their wall. Thrall's orcs are across the sea in their red desert, and the ones up this valley never heard of him or don't care." } },
+      choices = {
+        { text = "So the Blackrock answer to someone else?", next = "q7_thrall2" },
+        { text = "Fair enough. Something else.", next = "BACK" },
+      },
+    },
+    q7_thrall2 = {
+      lines = { { id = "q7_thrall2_l", text = "To whatever's sitting in Blackrock Spire, the Marshal says, and it isn't a warchief who talks of peace. If Thrall wants to prove something, he can come and drag his cousins out of Stonewatch himself, and I'll hold the gate open for him." } },
+      choices = {
+        { text = "That would be something to see.", next = "BACK", reply = "It would. I'll not hold my breath, mind." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     dd_berton_f = {
       lines = {
         { id = "dd_berton_f_a", text = "No trial, and no waiting for letters from Stormwind, and no clever talk about who's paying whom. That's the kind of justice I understand, and I'll not pretend I'm sorry about it." },
@@ -80,6 +108,8 @@ P:NPC {
         { text = "I've been in the Stockade. I know the cells.", next = "stockade", when = { questDone = TODO_QUEST("What Comes Around...") } },
         { text = "I'll deal with him.", next = "BUSINESS" },
         { text = "The sergeant owes you four silver?", next = "e3_sergeant" },
+        { text = "What's the worst raid you've stood through?", next = "q7_raid" },
+        { text = "They say this Thrall wants peace with the humans.", next = "q7_thrall" },
         { text = "Carry on, Guard.", next = "END" },
       },
     },

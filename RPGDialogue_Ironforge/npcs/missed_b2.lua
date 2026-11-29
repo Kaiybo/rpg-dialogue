@@ -28,6 +28,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_channels = {
+      lines = {
+        { id = "q4_channels_l", text = "By night crews, wi' long iron rakes an' faces wrapped in wet cloth, for the slag gathers in the bends while the city sleeps. Ye'll never see them work, an' that's as it should be, for the ring belongs tae the smiths by day an' tae the rakers by night." },
+      },
+      choices = {
+        { text = "That sounds like dangerous work.", next = "q4_channels2" },
+        { text = "Who are the rakers?", next = "q4_channels2" },
+      },
+    },
+    q4_channels2 = {
+      lines = {
+        { id = "q4_channels2_l", text = "Old miners, mostly, who know heat an' stone an' dinnae flinch at either. It's the hardest work under the mountain an' the least thanked, so I thank them myself, every mornin', by name, before the first hammer falls." },
+      },
+      choices = {
+        { text = "That's a fine habit.", next = "BACK", reply = "It's the least the Forge owes them, an' the most I can give." },
+        { text = "I'd never have thought of them.", next = "BACK", reply = "Few do. Now ye will, every time ye see the fire run clean." },
+      },
+    },
+    q4_black = {
+      lines = {
+        { id = "q4_black_l", text = "They have, under Blackrock Mountain, an' I've heard it called the Black Anvil, fed by a fire that answers tae Ragnaros an' no' tae any dwarf. Our fire was found, an' theirs was summoned, an' that's the whole difference between Ironforge an' the Shadowforge in one breath." },
+      },
+      choices = {
+        { text = "Does their steel compare?", next = "q4_black2" },
+        { text = "A summoned fire can't be trusted.", next = "q4_black2" },
+      },
+    },
+    q4_black2 = {
+      lines = {
+        { id = "q4_black2_l", text = "Their steel is good, I'll no' lie, an' some o' it's better than ours, for a fire wi' a will behind it burns hotter. But every blade they make costs them a wee bit more o' themselves, an' ours only costs us coal an' sweat, an' I know which I'd rather pay." },
+        { id = "q4_black2_bs", when = { profession = "Blacksmithing" }, text = "Their steel is good, as ye'll know if ye've ever held a Dark Iron blade, an' some o' it's better than ours. But every piece costs them a wee bit more o' themselves, an' ours costs only coal an' sweat, an' I know which a smith should pay." },
+      },
+      choices = {
+        { text = "Coal and sweat, then.", next = "BACK", reply = "Aye. Honest prices for honest work." },
+        { text = "Hotter fire, better steel. Tempting.", next = "BACK", reply = "Aye, it tempted Thaurissan too. Look where it got him." },
+      },
+    },
     w2_out = {
       lines = {
         { id = "w2_out_l0", text = "Once, in my grandfather's time, when the mountain shook an' the deep channels cracked. The fire sank low for three days, an' the whole city held its breath. The smiths worked the channels wi' their bare hands till it rose again." },
@@ -59,6 +96,8 @@ P:NPC {
         { text = "Where does the fire come from?", next = "fire" },
         { text = "I want to master my craft.", next = "master", when = { profession = "Blacksmithing" } },
         { text = "Has the Forge ever nearly gone out?", next = "w2_out" },
+        { text = "How are the Forge's channels kept clear?", next = "q4_channels" },
+        { text = "Do the Dark Irons have a forge to match this one?", next = "q4_black" },
         { text = "I'll leave you to the fire.", next = "END" },
       },
     },
@@ -137,6 +176,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_wire = {
+      lines = {
+        { id = "q4_wire_l", text = "Did he now! It was good wire, strong an' thick, an' if he wanted it thin as a hair, he should've said so instead o' lettin' me draw it. A plate smith doesnae do dainty, an' I'll no' apologise for it." },
+      },
+      choices = {
+        { text = "So you two argue about everything?", next = "q4_wire2" },
+        { text = "He sounded fond of you, really.", next = "q4_wire2" },
+      },
+    },
+    q4_wire2 = {
+      lines = {
+        { id = "q4_wire2_l", text = "Everythin' but the shop. On the shop we've never once disagreed, which is why our name's still over the door after all these years. Dolkin's the cleverer one, I'll grant ye, an' I'm the louder, an' a shop needs both." },
+      },
+      choices = {
+        { text = "A shop needs both, aye.", next = "BACK", reply = "Aye, an' a third, which is somebody tae buy the stock. That's ye, I hope." },
+        { text = "I'll tell him you said he's cleverer.", next = "BACK", reply = "Dinnae! He'll never let me forget it." },
+      },
+    },
+    q4_plate = {
+      lines = {
+        { id = "q4_plate_l", text = "When they're strong enough tae carry it an' wise enough tae know when tae stand still, which is later than they think. They come over from Dolkin's side o' the shop lookin' proud, an' they leave mine walkin' like a ram that's been shod for the first time." },
+      },
+      choices = {
+        { text = "I'm ready for plate, I think.", next = "q4_plate2", when = { class = { "PALADIN", "WARRIOR" } } },
+        { text = "Is plate really so hard to get used to?", next = "q4_plate2" },
+      },
+    },
+    q4_plate2 = {
+      lines = {
+        { id = "q4_plate2_l", text = "A week o' sore shoulders, an' then ye forget it's there, an' then one day an axe comes down on ye an' ye remember why ye bought it. Walk the Commons in it for a day before ye fight in it, an' come back tae me if anythin' pinches." },
+        { id = "q4_plate2_pl", when = { class = { "PALADIN", "WARRIOR" } }, text = "Then knock on this breastplate an' listen, for that's what ye'll be wearin'. Walk the Commons in it a day before ye fight in it, expect sore shoulders for a week, an' come back tae me if anythin' pinches, {class}." },
+      },
+      choices = {
+        { text = "A week of sore shoulders. Fair.", next = "BACK", reply = "Fair, an' cheap, compared tae the alternative." },
+        { text = "I'll walk it in first.", next = "BACK", reply = "Good. The recruits who don't are the ones who fall over in the Hall of Arms." },
+      },
+    },
     w2_blow = {
       narr = "He thumps the plate on his chest, and there is a faint, straight scar across it.",
       lines = {
@@ -175,6 +251,8 @@ P:NPC {
         { text = "What gorget would you recommend?", next = "gorget", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Do you make plate for gnomes?", next = "BACK", when = { race = "Gnome" }, reply = "I've made a few pieces, an' they were the hardest work I've ever done. Everything's half the size an' twice as fiddly." },
         { text = "Has your own breastplate ever stopped a blow?", next = "w2_blow" },
+        { text = "Dolkin says your wire was only good for fencing.", next = "q4_wire" },
+        { text = "When do paladins move from mail to your plate?", next = "q4_plate" },
         { text = "Good day, Olthran.", next = "END" },
       },
     },
@@ -255,6 +333,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_step = {
+      lines = {
+        { id = "q4_step_l", text = "The third stair into the cavern is cracked on the left, and it ticks when anyone heavier than a cat stands on it. I sit where I can hear it, and I count, and by now I can tell a guard's boot from a dwarf's from a gnome's by the tick alone." },
+      },
+      choices = {
+        { text = "And which was mine?", next = "q4_step2" },
+        { text = "That's a useful habit.", next = "q4_step2" },
+      },
+    },
+    q4_step2 = {
+      lines = {
+        { id = "q4_step2_l", text = "Yours was careful, but you still put your heel down first, which most people do. Step on the right side of the stair, toe first, and nobody in this cavern will know you've arrived, except me, because I'll be watching the right side." },
+        { id = "q4_step2_rg", when = { class = "ROGUE" }, text = "Yours was careful, as I'd expect from your trade, but you still put your heel down first. Toe first, right side of the stair, and nobody will know you've arrived except me, because I'll be watching the right side." },
+      },
+      choices = {
+        { text = "Toe first, right side. Thanks.", next = "BACK", reply = "Don't thank me. Just don't tell the guards." },
+        { text = "You give away your secrets easily.", next = "BACK", reply = "That one's only half a secret. I keep the other half." },
+      },
+    },
+    q4_binny = {
+      lines = {
+        { id = "q4_binny_l", text = "She balances them, which is better than making them. Hjoldir forges the blades, and Binny files the tang and moves the weight a hair toward the tip, and the knife turns the same every throw, which is all I've ever wanted from anything." },
+      },
+      choices = {
+        { text = "Do you two talk much?", next = "q4_binny2" },
+        { text = "A hair toward the tip makes a difference?", next = "q4_binny2" },
+      },
+    },
+    q4_binny2 = {
+      lines = {
+        { id = "q4_binny2_l", text = "She talks, and I listen, and that suits us both. She's never once asked me what I did in Gnomeregan, and I've never once told her that her spring-loaded hilt is a bad idea, so we're even, and we're friends, in our way." },
+      },
+      choices = {
+        { text = "That's a good kind of friendship.", next = "BACK", reply = "It's the only kind I trust." },
+        { text = "Is the spring-loaded hilt a bad idea?", next = "BACK", reply = "Only when it goes backwards. Which is one time in twelve." },
+      },
+    },
     w2_miss = {
       narr = "The knife stops turning for a moment.",
       lines = {
@@ -291,6 +406,8 @@ P:NPC {
         { text = "Who runs the rogues in this city?", next = "rogues", when = { class = "ROGUE" } },
         { text = "Did we ever cross paths in Gnomeregan?", next = "BACK", when = { race = "Gnome" }, reply = "If we had, you'd remember, and I wouldn't. That's how I liked it then, and how I like it now." },
         { text = "Have you ever missed a throw?", next = "w2_miss" },
+        { text = "How did you hear me on the step?", next = "q4_step" },
+        { text = "Does Binny make your knives?", next = "q4_binny" },
         { text = "I'll get out of your light.", next = "END" },
       },
     },
@@ -376,6 +493,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_garel = {
+      lines = {
+        { id = "q4_garel_l", text = "He came down the stair the week after Murky hatched, havin' heard there was a dwarf wi' a murloc, an' he stood there starin' at us for an hour wi' his mouth open. Then he asked could he come back tomorrow, an' he's come back every day since." },
+      },
+      choices = {
+        { text = "He loves murlocs even more than you, I think.", next = "q4_garel2" },
+        { text = "So you're partners now.", next = "q4_garel2" },
+      },
+    },
+    q4_garel2 = {
+      lines = {
+        { id = "q4_garel2_l", text = "He loves the idea o' them, an' I love this one, an' that's the difference between us. Garel's got a book o' every beast he's ever heard tell of, an' I've got Murky, an' between the two of us we've the oddest corner in Ironforge." },
+      },
+      choices = {
+        { text = "It's a fine corner.", next = "BACK", reply = "It is, an' Murky agrees. Listen, he's gurglin'." },
+        { text = "And the smelliest.", next = "BACK", reply = "Aye, that too. Ye get used tae it, or ye leave." },
+      },
+    },
+    q4_tricks = {
+      lines = {
+        { id = "q4_tricks_l", text = "Two, an' he chose them himself. He'll fetch a fish if ye throw it in the pool, an' then he'll eat it instead o' bringin' it back, which isnae fetchin' exactly, but he does it with such joy I count it." },
+      },
+      choices = {
+        { text = "And the second trick?", next = "q4_tricks2" },
+        { text = "That's not a trick, Ransin.", next = "q4_tricks2" },
+      },
+    },
+    q4_tricks2 = {
+      lines = {
+        { id = "q4_tricks2_l", text = "He knows when Gremlock's comin' down the stair wi' sausages, a full minute before anybody else, an' he starts dancin'. Gremlock pretends he's annoyed, but he's come down that stair more often since Murky learned it." },
+      },
+      choices = {
+        { text = "So Murky's trained Gremlock.", next = "BACK", reply = "Aye, that's about the size of it. Clever wee thing." },
+        { text = "He's spoiled, but happy.", next = "BACK", reply = "The best way tae be, for a murloc or a dwarf.", fx = { affinity = 1 } },
+      },
+    },
     w2_eat = {
       lines = {
         { id = "w2_eat_l0", text = "Fish, mostly, an' anythin' that wriggles. He's taken a likin' tae Gremlock's spiced sausage, which I'm sure isnae good for him. I give him one on his name day, an' he dances." },
@@ -411,6 +564,8 @@ P:NPC {
         { text = "What other beasts do you keep?", next = "others" },
         { text = "My pet would like to meet Murky.", next = "pet", when = { class = "HUNTER" } },
         { text = "What does Murky eat?", next = "w2_eat" },
+        { text = "How did you and Garel end up by the pool together?", next = "q4_garel" },
+        { text = "Have you taught Murky any tricks?", next = "q4_tricks" },
         { text = "Goodbye, Ransin. Goodbye, Murky.", next = "END" },
       },
     },
@@ -493,6 +648,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_ore = {
+      lines = {
+        { id = "q4_ore_l", text = "Most days, aye, by the colour o' the bar an' the way it takes the heat. Loch Modan iron's a wee bit redder, an' Dun Morogh's grey an' stubborn, an' now an' then a bar comes through that I'd swear came out o' a seam I worked myself." },
+      },
+      choices = {
+        { text = "Does that feel strange?", next = "q4_ore2" },
+        { text = "A miner's eye is useful at the anvil.", next = "q4_ore2" },
+      },
+    },
+    q4_ore2 = {
+      lines = {
+        { id = "q4_ore2_l", text = "Strange an' fine, both. I spent forty years diggin' it out an' never once saw what it became, an' now I hold the end o' its story in my tongs. It makes me hit it a wee bit gentler, which Bengus says is the first good habit I've shown." },
+      },
+      choices = {
+        { text = "That's a good way to see it.", next = "BACK", reply = "Aye. Old miners make sentimental smiths, it turns out." },
+        { text = "Gentler might help those nails.", next = "BACK", reply = "Ha! That's what Bengus said, near enough word for word." },
+      },
+    },
+    q4_young = {
+      lines = {
+        { id = "q4_young_l", text = "They call me Grandda, every one o' them, an' they ask me about the deep seams while we wait for the iron tae heat. I tell them about troggs an' cave-ins an' the tin vein that shone like silver, an' they forget tae laugh at my nails." },
+      },
+      choices = {
+        { text = "So they learn from you too.", next = "q4_young2" },
+        { text = "Do you mind being called Grandda?", next = "q4_young2" },
+      },
+    },
+    q4_young2 = {
+      lines = {
+        { id = "q4_young2_l", text = "I'd mind if they meant it badly, an' they dinnae. A forge needs somebody who's seen a thing or two, an' a lad who knows where his iron came from swings his hammer different, so I reckon we trade lessons fairly." },
+      },
+      choices = {
+        { text = "A fair trade.", next = "BACK", reply = "The fairest on the ring, an' I didnae even have tae haggle." },
+        { text = "Keep telling them the stories.", next = "BACK", reply = "Oh, I will. Some o' them are even true.", fx = { affinity = 1 } },
+      },
+    },
     w2_why = {
       lines = {
         { id = "w2_why_l0", text = "The troggs took my seam at Gol'Bolar, an' I was too old tae start fresh in another quarry. Groum said, \"Come an' work the bellows, Da,\" an' I did, an' one day I picked up his hammer while he wasnae lookin'." },
@@ -527,6 +718,8 @@ P:NPC {
         { text = "Hold the tongs closer to the jaw.", next = "BACK", when = { profession = "Blacksmithing" }, reply = "Like this? Aye, that's better, the iron's no' slippin'. Thank ye, an' dinnae tell Groum ye had tae show me.", fx = { affinity = 1 } },
         { text = "What's the best seam you ever worked?", next = "best", when = { profession = "Mining" } },
         { text = "What made you put down the pick for the hammer?", next = "w2_why" },
+        { text = "Can you tell where the ore you're working was dug?", next = "q4_ore" },
+        { text = "How do the young apprentices treat you?", next = "q4_young" },
         { text = "Good luck with the nails.", next = "END" },
       },
     },

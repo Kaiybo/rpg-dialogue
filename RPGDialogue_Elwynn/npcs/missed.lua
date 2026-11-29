@@ -40,6 +40,8 @@ P:NPC {
         { text = "Do the six of you ever quarrel?", next = "yquarrel" },
         { text = "I served in the real guard once.", next = "yguard", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "How many steps is it from Goldshire to Stormwind?", next = "e3_steps" },
+        { text = "Tell me about Brother Neals' grapes.", next = "q7_neals" },
+        { text = "You'd like a real guard's rule, I'll bet.", next = "q7_rule" },
         { text = "March on, guardsman.", next = "END" },
       },
     },
@@ -113,6 +115,44 @@ P:NPC {
         { text = "You might be a little fussy, Aaron.", next = "BACK" },
       },
     },
+    q7_neals = {
+      lines = {
+        { id = "q7_neals_l0", text = "Brother Neals keeps the vines behind the abbey, and he gives us one grape each if nobody's sulking, which is the only time all six of us agree on anything. He says the grapes are for the abbey's wine and we're stealing from the Light, but he says it while he's handing them out." },
+      },
+      choices = {
+        { text = "Has anything happened at the vineyard lately?", next = "q7_neals2" },
+        { text = "One grape each is a fair ration.", next = "BACK" },
+      },
+    },
+    q7_neals2 = {
+      lines = {
+        { id = "q7_neals2_l0", text = "Last week there were men in red masks in the rows, and Milly Osworth had to leave her baskets and run. Brother Neals gave us raisins instead, and nobody sulked about it, because we were all a bit frightened." },
+      },
+      choices = {
+        { text = "Stay out of the vineyard for now, Aaron.", next = "BACK", fx = { learn = { "defias" } } },
+        { text = "Raisins in a crisis. Sensible. Something else.", next = "BACK" },
+      },
+    },
+    q7_rule = {
+      lines = {
+        { id = "q7_rule_l0", text = "Yes! What's the most important rule a real guard has? Tell me, and I'll add it to the slate." },
+      },
+      choices = {
+        { text = "Never leave your post.", next = "q7_rule2", reply = "I knew it! That's my rule already, so I was right all along." },
+        { text = "Look out for the guard beside you.", next = "q7_rule2", fx = { trait = { kind = 1 } }, reply = "Oh. That's a good one, and I hadn't thought of it, which is annoying." },
+        { text = "Keep your shield up, always.", next = "q7_rule2", when = { class = { "WARRIOR", "PALADIN" } }, reply = "We haven't got shields, but I'll use the lid off Missus Hargrove's pot." },
+        { text = "Know when to run.", next = "q7_rule2", fx = { trait = { cautious = 1 } }, reply = "That's Dana's rule, and now she'll say a real soldier agreed with her." },
+      },
+    },
+    q7_rule2 = {
+      lines = {
+        { id = "q7_rule2_l0", text = "I'll write it under number four, and then Jose will rub it off with his sleeve, and I'll write it again. That's how you know a rule's important, when you have to keep writing it." },
+      },
+      choices = {
+        { text = "Keep writing it, Aaron.", next = "BACK" },
+        { text = "A good test of a rule. I've another question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     dughan = { { id = "yt_dughan", text = "Marshal Dughan is the most important man in Goldshire, and he never slouches, not even when he sits down." } },
@@ -157,6 +197,8 @@ P:NPC {
         { text = "What laws has the king made?", next = "ylaws" },
         { text = "I'm a noble of Stormwind, you know.", next = "ynoble", when = { race = "Human" } },
         { text = "Does the king have a crown?", next = "e3_crown" },
+        { text = "Does the king collect taxes?", next = "q7_tax" },
+        { text = "Your guard looks a little thin, Majesty.", next = "q7_join" },
         { text = "By your leave, Majesty.", next = "END" },
       },
     },
@@ -230,6 +272,43 @@ P:NPC {
         { text = "Or she'll want the leaf crown too.", next = "BACK" },
       },
     },
+    q7_tax = {
+      lines = {
+        { id = "q7_tax_l0", text = "One pebble a day from each guard, and I keep them in a sock, and on market days I give them all back so everybody can buy a sweet. Lisa says that isn't how real taxes work, because real taxes never come back." },
+      },
+      choices = {
+        { text = "What does your mother say about taxes?", next = "q7_tax2" },
+        { text = "A king who returns his taxes is a rare king.", next = "BACK" },
+      },
+    },
+    q7_tax2 = {
+      lines = {
+        { id = "q7_tax2_l0", text = "She says the real king's taxes go to build walls and pay soldiers, and that the nobles take some on the way, but she says it very quietly. So I've made a law that nobody in my kingdom is allowed to take pebbles on the way." },
+      },
+      choices = {
+        { text = "A wise law, Majesty.", next = "BACK" },
+        { text = "The House of Nobles won't like it. Something else.", next = "BACK" },
+      },
+    },
+    q7_join = {
+      lines = {
+        { id = "q7_join_l0", text = "It is, now that Bo won't play any more. Would you join the royal guard? You'd have to take the back corner, because all the others are taken." },
+      },
+      choices = {
+        { text = "I'd be honoured, Majesty.", next = "q7_join2", fx = { trait = { kind = 1 } }, reply = "Then kneel, but not in the puddle, and I'll do the sword part with a stick." },
+        { text = "Only if I can be king on Tuesdays.", next = "q7_join2", fx = { trait = { witty = 1 } }, reply = "Tuesdays! Dana will want Wednesdays, and then there'll be no king left at all." },
+        { text = "I've a king of my own to serve, Majesty.", next = "q7_join2", when = { race = { "Dwarf", "Gnome", "NightElf" } }, reply = "Oh, a foreign ambassador! That's even better, so you may stand wherever you like." },
+      },
+    },
+    q7_join2 = {
+      lines = {
+        { id = "q7_join2_l0", text = "The pay is one sweet on market days, and you'll have to fight Jose for it, because Jose thinks sweets are his right. You may also be asked to guard the crown when Lisa's making a new one, which is a very great honour." },
+      },
+      choices = {
+        { text = "I accept the honour.", next = "BACK" },
+        { text = "One sweet and a crown to guard. Generous. Something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     anduin = { { id = "yt_anduin", text = "King Anduin is only a boy, like me. I think we'd get on, if he ever came to Goldshire." } },
@@ -274,6 +353,8 @@ P:NPC {
         { text = "What will you be when you grow up?", next = "ygrow" },
         { text = "I'm an elf of Teldrassil, little lookout.", next = "yelf", when = { race = "NightElf" } },
         { text = "Tell me about the nine gryphons you counted.", next = "e3_gryphons" },
+        { text = "Who would you make king instead of Cameron?", next = "q7_cand" },
+        { text = "What do you see by that stump, Dana?", next = "q7_look" },
         { text = "Keep watching, Dana.", next = "END" },
       },
     },
@@ -347,6 +428,43 @@ P:NPC {
         { text = "It might have been an Ironforge dwarf.", next = "BACK" },
       },
     },
+    q7_cand = {
+      lines = {
+        { id = "q7_cand_l0", text = "Lisa, because she makes the crowns, and anyone who makes the crowns ought to get to wear one. She'd let everybody have a turn in the middle, too, because she's nice to everyone." },
+      },
+      choices = {
+        { text = "Does Lisa want to be king?", next = "q7_cand2" },
+        { text = "A crown-maker king. Sound reasoning.", next = "BACK" },
+      },
+    },
+    q7_cand2 = {
+      lines = {
+        { id = "q7_cand2_l0", text = "She says not, she says a crown-maker shouldn't wear her own crowns or she'd never stop fiddling with the leaves. I'm going to ask the others at the Northshire gate, while everybody's eating grapes and too busy to argue." },
+      },
+      choices = {
+        { text = "Clever timing, lookout.", next = "BACK" },
+        { text = "Cameron won't like it. Something else, Dana.", next = "BACK" },
+      },
+    },
+    q7_look = {
+      lines = {
+        { id = "q7_look_l0", text = "I asked you first! You've got grown-up eyes, so you look and tell me what's there, and then I'll tell you if you're right." },
+      },
+      choices = {
+        { text = "A rabbit, I think.", next = "q7_look2", reply = "That's what I thought, but rabbits don't usually sit that still." },
+        { text = "Wolf tracks, an hour old.", next = "q7_look2", when = { class = "HUNTER" }, fx = { trait = { curious = 1 } }, reply = "An hour old? How do you know? I want to know everything about how you know." },
+        { text = "Nothing at all. Just a stump.", next = "q7_look2", reply = "That's what John always says, and John's always wrong." },
+      },
+    },
+    q7_look2 = {
+      lines = {
+        { id = "q7_look2_l0", text = "Mother says the trick to watching is to look at the edges of things and not the middle, because things that hide always hide at the edges. I've been practising on the trees, and I'm getting good, but you're still better." },
+      },
+      choices = {
+        { text = "Keep practising, Dana.", next = "BACK" },
+        { text = "Look at the edges. I'll remember. Something else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     hogger = { { id = "yt_hogger", text = "Hogger lives past the Stonefield farm. I've never seen him, but I've seen where the gnolls dragged things." } },
@@ -391,6 +509,8 @@ P:NPC {
         { text = "What would you rather do than walk?", next = "yrather" },
         { text = "Want some food, lad? I'm a cook.", next = "ycook", when = { profession = "Cooking" } },
         { text = "Are your shoes the trouble, John?", next = "e3_shoes" },
+        { text = "Why don't you play in the square, like Bo?", next = "q7_bo" },
+        { text = "If you could bake anything, what would it be?", next = "q7_bake" },
         { text = "Keep your chin up, John.", next = "END" },
       },
     },
@@ -461,6 +581,42 @@ P:NPC {
         { text = "Don't tell Aaron. He'll count the straws.", next = "BACK" },
       },
     },
+    q7_bo = {
+      lines = {
+        { id = "q7_bo_l0", text = "Because Aaron would never let me hear the end of it, and because Bo's mother can see the square from her window. Bo and his friends play knucklebones by the well and never walk anywhere, and they think we're mad." },
+      },
+      choices = {
+        { text = "And are you mad?", next = "q7_bo2" },
+        { text = "Knucklebones sounds very restful.", next = "BACK" },
+      },
+    },
+    q7_bo2 = {
+      lines = {
+        { id = "q7_bo2_l0", text = "A bit, but my mother's at the inn washing sheets and can't see anything but sheets, so I may as well walk. When I'm grown I'm going to live right by the square and never walk to Northshire again in my life." },
+      },
+      choices = {
+        { text = "That's a fine ambition, John.", next = "BACK" },
+        { text = "I'll hold you to that. Something else?", next = "BACK" },
+      },
+    },
+    q7_bake = {
+      lines = {
+        { id = "q7_bake_l0", text = "Honey bread, the kind the inn's cook makes on feast days, only more of it, so everybody gets the crust. Nobody should have to share a crust, because it's the best bit." },
+      },
+      choices = {
+        { text = "Have you asked the cook to teach you?", next = "q7_bake2" },
+        { text = "A crust for everyone. Sensible baking.", next = "BACK" },
+      },
+    },
+    q7_bake2 = {
+      lines = {
+        { id = "q7_bake2_l0", text = "She said when I'm tall enough to reach the big table, so I stand on a crate in the doorway to watch, and she pretends she hasn't seen me. Yesterday she left a bowl of dough where I could reach it, and she didn't say anything at all." },
+      },
+      choices = {
+        { text = "She's teaching you already.", next = "BACK" },
+        { text = "Mind you don't eat all the dough. Something else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     hogger = { { id = "yt_hogger", text = "I don't want to meet Hogger, ever, and I've told Dana that if she goes looking for him, she's going without me." } },
@@ -506,6 +662,8 @@ P:NPC {
         { text = "Do your parents mind the collection?", next = "yparents" },
         { text = "I'm a gnome. We collect things too.", next = "ygnome", when = { race = "Gnome" } },
         { text = "Show me the green and purple beetle.", next = "e3_beetle" },
+        { text = "Where's the best place to find things?", next = "q7_spot" },
+        { text = "What's in my pockets, do you think?", next = "q7_pock" },
         { text = "Mind the beetles, Jose.", next = "END" },
       },
     },
@@ -576,6 +734,44 @@ P:NPC {
         { text = "Beetles rarely stay put.", next = "BACK" },
       },
     },
+    q7_spot = {
+      lines = {
+        { id = "q7_spot_l0", text = "The ditches by the Goldshire road, right after it rains, because the rain washes everything up from underneath. I've found three arrowheads that way, black iron ones, and they're nothing like the ones the hunters use." },
+      },
+      choices = {
+        { text = "Do you know whose they were?", next = "q7_spot2" },
+        { text = "Mind your fingers on those, Jose.", next = "BACK" },
+      },
+    },
+    q7_spot2 = {
+      lines = {
+        { id = "q7_spot2_l0", text = "Aaron says they're from the First War, when the orcs came through Elwynn and burned everything, and that I shouldn't keep them. I do, though, only in a different box, a quiet one, because they feel sad." },
+      },
+      choices = {
+        { text = "A quiet box sounds right for them.", next = "BACK" },
+        { text = "They're history, Jose. Ask me something else?", next = "BACK" },
+      },
+    },
+    q7_pock = {
+      lines = {
+        { id = "q7_pock_l0", text = "Ooh, let me guess! Something heavy, something that smells, and something you've forgotten you had, because everybody's got one of those. Go on, tell me if I'm right!" },
+      },
+      choices = {
+        { text = "Copper ore from the Fargodeep, mostly.", next = "q7_pock2", when = { profession = "Mining" }, reply = "Ore! Real ore! That's the heavy one, so I was right about the first part." },
+        { text = "Herbs, and they do smell.", next = "q7_pock2", when = { profession = "Herbalism" }, reply = "I knew it, I could smell you from the road, in a nice way." },
+        { text = "Nothing but crumbs, I'm afraid.", next = "q7_pock2", reply = "Crumbs count! Crumbs are what you forgot you had." },
+        { text = "That's my business, little magpie.", next = "q7_pock2", when = { class = "ROGUE" }, fx = { trait = { witty = 1 } }, reply = "A magpie! I like that, I'm going to be called Magpie now." },
+      },
+    },
+    q7_pock2 = {
+      lines = {
+        { id = "q7_pock2_l0", text = "Everybody's pockets are a sort of collection, only most people don't look after theirs properly. If you ever find a beetle that goes blue in the light, you'll know where to bring it." },
+      },
+      choices = {
+        { text = "I'll keep an eye out.", next = "BACK" },
+        { text = "Your collection is safe from me. One more thing?", next = "BACK" },
+      },
+    },
   },
   topics = {
     hogger = { { id = "yt_hogger", text = "If somebody killed Hogger, I'd like one of his teeth for the box. Just a small one, I'm not greedy." } },
@@ -623,6 +819,8 @@ P:NPC {
         { text = "Who looks after you all?", next = "ywho" },
         { text = "I came over the sea from Darnassus.", next = "ydarn", when = { race = "NightElf" } },
         { text = "What's Guard Thomas like?", next = "e3_thomas" },
+        { text = "You make Cameron's crown every morning, I hear.", next = "q7_crown" },
+        { text = "You haven't asked where I'm going.", next = "q7_hello" },
         { text = "Goodbye, Lisa.", next = "END" },
       },
     },
@@ -693,6 +891,44 @@ P:NPC {
         { text = "Listen to Guard Thomas, Lisa.", next = "BACK" },
       },
     },
+    q7_crown = {
+      lines = {
+        { id = "q7_crown_l0", text = "Every morning, from the oak by the pump, before anyone's awake. I put one acorn in it for luck, and Cameron never notices, so the luck's working." },
+      },
+      choices = {
+        { text = "Dana thinks you should be king yourself.", next = "q7_crown2" },
+        { text = "An acorn for luck. That's sweet of you.", next = "BACK" },
+      },
+    },
+    q7_crown2 = {
+      lines = {
+        { id = "q7_crown2_l0", text = "She says that every week, and every week I say no, because if I wore the crowns I'd never stop fiddling with the leaves. I'd rather make the king than be one, and that's a secret, so don't tell Cameron." },
+      },
+      choices = {
+        { text = "A kingmaker, then.", next = "BACK" },
+        { text = "Your secret's safe. Something else, Lisa?", next = "BACK" },
+      },
+    },
+    q7_hello = {
+      lines = {
+        { id = "q7_hello_l0", text = "No, I haven't, and I always ask, so I can say hello properly next time. Where are you going?" },
+      },
+      choices = {
+        { text = "To Westfall, to help the farmers.", next = "q7_hello2", fx = { trait = { kind = 1 } }, reply = "Westfall! Then you can say hello to the wagon man's farm for him, if it's still there." },
+        { text = "Up to the abbey, to train.", next = "q7_hello2", when = { maxLevel = 10 }, reply = "Brother Neals is there! Tell him Lisa says hello, and he'll know who you mean." },
+        { text = "Home to Ironforge, someday.", next = "q7_hello2", when = { race = "Dwarf" }, reply = "Under a mountain! Say hello to the mountain from Goldshire." },
+        { text = "Wherever the road goes.", next = "q7_hello2", reply = "That's everywhere, so you'll need a lot of hellos." },
+      },
+    },
+    q7_hello2 = {
+      lines = {
+        { id = "q7_hello2_l0", text = "I'll tell Guard Thomas, so he'll look out for you on the bridge. He says I'm the best messenger in Elwynn because I never forget a name, and I never do, except Jose's beetles, because there are too many." },
+      },
+      choices = {
+        { text = "Thank you, Lisa.", next = "BACK" },
+        { text = "The best messenger in Elwynn. I've another question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     stormwind = { { id = "yt_sw", text = "The gate guards at Stormwind always ask for our report, and I always give it properly." } },
@@ -737,6 +973,8 @@ P:NPC {
         { text = "Have you ever seen a real Defias?", next = "ydefias" },
         { text = "I'm a dwarf, lad, and quite real.", next = "ydwarf", when = { race = "Dwarf" } },
         { text = "Have you ever seen the big library in Stormwind?", next = "e3_library" },
+        { text = "What's Smith Argus like, up close?", next = "q7_argus" },
+        { text = "You said you had questions for me.", next = "q7_q" },
         { text = "Stay out of the smith's way.", next = "END" },
       },
     },
@@ -807,6 +1045,43 @@ P:NPC {
         { text = "Grow a little first, Joshua.", next = "BACK" },
       },
     },
+    q7_argus = {
+      lines = {
+        { id = "q7_argus_l0", text = "Grumpy, but he lets us stand by the forge in winter if we work the bellows, and he only throws water when somebody touches the coal. He says his best apprentice went to the dwarves in Stormwind, and he says it like it hurts." },
+      },
+      choices = {
+        { text = "That would be Dane Lindgren.", next = "q7_argus2" },
+        { text = "Grumpy smiths are the warm ones.", next = "BACK" },
+      },
+    },
+    q7_argus2 = {
+      lines = {
+        { id = "q7_argus2_l0", text = "That's him! Dane writes to Argus every month, and Argus reads the letters out loud to the horses in the stable when he thinks nobody's there. I've heard him, and I've never told, and I'm only telling you because you already knew Dane." },
+      },
+      choices = {
+        { text = "Your secret's safe.", next = "BACK" },
+        { text = "Argus is prouder than he lets on. Something else?", next = "BACK" },
+      },
+    },
+    q7_q = {
+      lines = {
+        { id = "q7_q_l0", text = "I do. Have you actually seen Hogger? Bo says he's as tall as the inn, and I need to know which shelf to put it on." },
+      },
+      choices = {
+        { text = "I've fought him. He's big, but not inn-big.", next = "q7_q2", when = { minLevel = 10 }, fx = { trait = { brave = 1 } }, reply = "Not inn-big! I knew it, I knew Bo was making it bigger." },
+        { text = "Never, and I'd rather not.", next = "q7_q2", fx = { trait = { cautious = 1 } }, reply = "That's the most sensible thing a grown-up's said to me all week." },
+        { text = "Taller than the inn, and he breathes fire.", next = "q7_q2", fx = { trait = { witty = 1 } }, reply = "He does not! You're as bad as Bo, you are." },
+      },
+    },
+    q7_q2 = {
+      lines = {
+        { id = "q7_q2_l0", text = "Now I have to decide which shelf, and that's the hardest part of being a scholar, because people look so honest when they say things. I'm putting it on a third shelf, for things I'm still deciding about." },
+      },
+      choices = {
+        { text = "A third shelf is wise.", next = "BACK" },
+        { text = "The deciding shelf. I like it. One more thing?", next = "BACK" },
+      },
+    },
   },
   topics = {
     argus = { { id = "yt_argus", text = "Smith Argus pretends he doesn't see us behind the forge, but he leaves the side door open in winter so we're warm." } },
@@ -851,6 +1126,8 @@ P:NPC {
         { text = "What are you afraid of?", next = "yafraid" },
         { text = "I'm a rogue. I know about running.", next = "yrogue", when = { class = "ROGUE" } },
         { text = "You said the gnolls took the Maclure sheep.", next = "e3_sheep" },
+        { text = "Where did you get that red kerchief?", next = "q7_kerch" },
+        { text = "Where's the best hiding place in Goldshire?", next = "q7_hide" },
         { text = "Run along, Mark.", next = "END" },
       },
     },
@@ -924,6 +1201,42 @@ P:NPC {
         { text = "Be fast for other reasons, Mark.", next = "BACK" },
       },
     },
+    q7_kerch = {
+      lines = {
+        { id = "q7_kerch_l0", text = "I found it caught on a bramble by the Jasperlode road, and Joshua says it's a real one, a proper Defias one. That's why nobody wants to wear it, and why we draw straws." },
+      },
+      choices = {
+        { text = "You should hand it in, Mark.", next = "q7_kerch2", fx = { learn = { "defias" } } },
+        { text = "A real bandana makes a better game.", next = "BACK", reply = "That's what I said! Joshua says it's bad luck." },
+      },
+    },
+    q7_kerch2 = {
+      lines = {
+        { id = "q7_kerch2_l0", text = "There's a lady at the Eastvale camp who pays for them, Sara Timberlain, because she sews things out of the red cloth. Only I'd have to walk to Eastvale again, and you know what happened last time I did that." },
+      },
+      choices = {
+        { text = "Maybe ask an adventurer to take it.", next = "BACK" },
+        { text = "Your mother would want you home. Something else?", next = "BACK" },
+      },
+    },
+    q7_hide = {
+      lines = {
+        { id = "q7_hide_l0", text = "Not the cellar under the Lion's Pride, because there are people down there in robes who light purple candles and tell me to go away. So now it's the hayloft over the stable, where you can see the whole square and nobody looks up." },
+      },
+      choices = {
+        { text = "Robed people with purple candles?", next = "q7_hide2" },
+        { text = "Nobody ever looks up. Good spot.", next = "BACK" },
+      },
+    },
+    q7_hide2 = {
+      lines = {
+        { id = "q7_hide2_l0", text = "Innkeeper Farley says they're scholars and they pay their rent, but scholars don't smell like burnt hair, do they? I've stopped going down there even on dares, and I'm the bravest one." },
+      },
+      choices = {
+        { text = "Stay out of that cellar, Mark.", next = "BACK" },
+        { text = "They're my own sort. They'll do you no harm.", next = "BACK", when = { class = "WARLOCK" }, reply = "Your sort? Then why do they look at me like I'm a candle?" },
+      },
+    },
   },
   topics = {
     argus = { { id = "yt_argus", text = "Argus shouts the loudest of anyone in Goldshire, but he's never actually caught me." } },
@@ -968,6 +1281,8 @@ P:NPC {
         { text = "Where are your parents, Markus?", next = "yparents" },
         { text = "I'm a miner. Want a tip?", next = "ytip", when = { profession = "Mining" } },
         { text = "Why are you digging with a spoon?", next = "e3_spoon" },
+        { text = "Do the gnolls bother Clara's farm?", next = "q7_fence" },
+        { text = "I've dug up a thing or two in my time.", next = "q7_mine" },
         { text = "Good digging, Markus.", next = "END" },
       },
     },
@@ -1041,6 +1356,43 @@ P:NPC {
         { text = "Clara might still say no.", next = "BACK" },
       },
     },
+    q7_fence = {
+      lines = {
+        { id = "q7_fence_l0", text = "They come to the edge of the wheat at dusk and sniff, and then they go back into the trees, and Clara keeps a lamp lit in the window all night. She says they're Hogger's lot, and that the Marshal has a poster up in Goldshire with a price on him." },
+      },
+      choices = {
+        { text = "Do you know what the poster says?", next = "q7_fence2", fx = { learn = { "hogger" } } },
+        { text = "A lamp in the window helps.", next = "BACK" },
+      },
+    },
+    q7_fence2 = {
+      lines = {
+        { id = "q7_fence2_l0", text = "Wanted, in great big letters, and a drawing that Clara says doesn't look a bit like him, because he's uglier. If an adventurer collects it, I'm going to ask them to spend some on Clara's fence." },
+      },
+      choices = {
+        { text = "A fine use for a bounty.", next = "BACK" },
+        { text = "I'll mention it to whoever collects. Something else?", next = "BACK" },
+      },
+    },
+    q7_mine = {
+      lines = {
+        { id = "q7_mine_l0", text = "Have you? Real treasure? What was it, and where?" },
+      },
+      choices = {
+        { text = "Copper ore, out of the Fargodeep.", next = "q7_mine2", when = { profession = "Mining" }, reply = "Copper! That's nearly gold, if you squint." },
+        { text = "A bandit's purse, off a bandit.", next = "q7_mine2", fx = { trait = { witty = 1 } }, reply = "That's not digging, that's fighting, but I suppose it counts." },
+        { text = "Only roots and worms, like you.", next = "q7_mine2", fx = { trait = { kind = 1 } }, reply = "Then we're the same sort of treasure hunter, and that's nice." },
+      },
+    },
+    q7_mine2 = {
+      lines = {
+        { id = "q7_mine2_l0", text = "Then I'm doing it right, because treasure hunters always find rubbish first and treasure last. Clara says that's true of most things, and then she sighs and goes inside." },
+      },
+      choices = {
+        { text = "Rubbish first, treasure last. Keep at it.", next = "BACK" },
+        { text = "Clara sounds wise. Ask me something else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     clara = { { id = "yt_clara", text = "Clara pretends to be cross about the cabbages, but she saves me the burnt ends of the bread, which are the best bits." } },
@@ -1088,6 +1440,8 @@ P:NPC {
         { text = "Does anything about the valley worry you?", next = "yworry" },
         { text = "I'm not from Elwynn at all.", next = "yfar", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = "Do the recruits write to you, after they leave?", next = "e3_letters" },
+        { text = "What's Brother Sammuel like?", next = "q7_sam" },
+        { text = "Were you frightened, your first day here?", next = "q7_fear" },
         { text = "Thank you for the welcome.", next = "END" },
       },
     },
@@ -1159,6 +1513,43 @@ P:NPC {
       choices = {
         { text = "That's a kindness. Something else.", next = "BACK" },
         { text = "They should write home instead.", next = "BACK" },
+      },
+    },
+    q7_sam = {
+      lines = {
+        { id = "q7_sam_l0", text = "Gentle in the chapel and stern on the training ground, as if the Light had given him two faces and told him to use both. He lifts each recruit's sword to feel the balance, and tells them which ones to trade in at Goldshire." },
+      },
+      choices = {
+        { text = "Was he always a priest?", next = "q7_sam2" },
+        { text = "Two faces, both honest. A good teacher.", next = "BACK" },
+      },
+    },
+    q7_sam2 = {
+      lines = {
+        { id = "q7_sam2_l0", text = "He was a soldier first, before the Light found him, and he still stands like one. When the kobolds came down out of Echo Ridge one night last month, he was on the abbey steps in his nightshirt with a mace before the bell had finished ringing." },
+      },
+      choices = {
+        { text = "A soldier's habits die hard.", next = "BACK" },
+        { text = "I'd have liked to see that. Something else, Merissa?", next = "BACK" },
+      },
+    },
+    q7_fear = {
+      lines = {
+        { id = "q7_fear_l0", text = "Terribly, though I'd been a teacher and thought nothing could frighten me after a room of nine-year-olds. And you, when you came up this road, were you frightened?" },
+      },
+      choices = {
+        { text = "Yes. I still am, a little.", next = "q7_fear2", fx = { trait = { kind = 1 } }, reply = "Thank you for saying so. Most of them won't, and I can see it anyway." },
+        { text = "Not at all.", next = "q7_fear2", fx = { trait = { brave = 1 } }, reply = "Then you're either very brave or very new, and I hope it's the first." },
+        { text = "I was too tired to be frightened.", next = "q7_fear2", when = { race = { "Dwarf", "Gnome", "NightElf" } }, reply = "A long road behind you, then, and a strange one. You've done well to get here." },
+      },
+    },
+    q7_fear2 = {
+      lines = {
+        { id = "q7_fear2_l0", text = "I tell every recruit that the fear is only the body paying attention, and that a soldier who isn't frightened at all is one I worry about. Keep a little of it with you; it's kept more of my letter-writers alive than courage has." },
+      },
+      choices = {
+        { text = "I'll keep a little of it.", next = "BACK" },
+        { text = "Good advice, Merissa. I've another question.", next = "BACK" },
       },
     },
   },

@@ -31,6 +31,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_gallows = {
+      lines = {
+        { id = "x3_gallows_1", text = "It's well named, since everyone at its tables passed through a grave on the way to a seat, and the living who stop in think it a joke until they see it isn't. I find it suits us well enough, my father and me, because we reached the end of something too before we arrived." },
+      },
+      choices = {
+        { text = "Do the living who stop in trouble you?", next = "x3_gallows2" },
+        { text = "Well named, then. Something else, Yvette.", next = "BACK" },
+      },
+    },
+    x3_gallows2 = {
+      lines = {
+        { id = "x3_gallows2_1", text = "Not the orcs, who drink and leave, but now and again a traveller looks at me the way the Agamands' guests used to, as though I'd been left out with the flour sacks. I look back until they stop, which never takes long." },
+      },
+      choices = {
+        { text = "Good. Let them look away first. Something else?", next = "BACK" },
+        { text = "Some people never learn their manners. What else, Yvette?", next = "BACK" },
+      },
+    },
+    x3_work = {
+      lines = {
+        { id = "x3_work_1", text = "I keep my father's accounts, since he pays strangers to do his killing and someone must see the coin goes where it ought. Renee lets us keep the back table in exchange for my reckoning her ledgers too, and I'm better at sums now than I ever was alive, perhaps because nothing distracts me." },
+      },
+      choices = {
+        { text = "Do the accounts ever trouble you?", next = "x3_work2" },
+        { text = "Sums are a good refuge. Ask you something else?", next = "BACK" },
+      },
+    },
+    x3_work2 = {
+      lines = {
+        { id = "x3_work2_1", text = "Only the line where my father writes \"Agamand\" and a figure, because I know each one is a member of that family put down at last. I write it in neatly all the same, since it would shame him if my hand shook, and I've no intention of shaming anyone again." },
+      },
+      choices = {
+        { text = "You're stronger than you let on. Let's speak of other things.", next = "BACK" },
+        { text = "Good evening, Yvette. I'll leave you to your ledgers.", next = "END" },
+      },
+    },
     w3_family = {
       lines = {
         { id = "w3_family_1", text = "Gregor Agamand thought a miller's daughter was very well in her place, and her place was behind a flour sack. Thurman's brothers laughed at us, and his mother was civil, and Thurman didn't care, which was the whole of why I loved him and the whole of why he stayed behind." },
@@ -67,6 +103,8 @@ P:NPC {
         { text = "You came from Agamand Mills?", next = "mills" },
         { text = "Your father looks like he carries a heavy load.", next = "father" },
         { text = "What did Thurman's family make of you?", next = "w3_family" },
+        { text = "The Gallows' End is a grim name for a tavern.", next = "x3_gallows" },
+        { text = "How do you keep yourself busy in Brill?", next = "x3_work" },
         { text = "Nothing more. Good evening.", next = "END" },
       },
     },
@@ -665,6 +703,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_goblins = {
+      lines = {
+        { id = "x3_goblins_1", text = "They keep no records that I can find, and they charge for passage in a currency of their own invention called \"surcharge\", which I have yet to see defined. Still, the airships leave on time, which is more than I can say of Deathguard Lawrence, and I have noted that in their favour." },
+      },
+      choices = {
+        { text = "Have you ever flown on one?", next = "x3_goblins2" },
+        { text = "Punctual and unaccountable. Something else, Deathguard.", next = "BACK" },
+      },
+    },
+    x3_goblins2 = {
+      lines = {
+        { id = "x3_goblins2_1", text = "Once, to Orgrimmar, with a satchel of dispatches for the Warchief's clerks, and I spent the crossing reading the notice nailed to the wall. It was written in Goblin, so I understood none of it, but I could tell from the pictures that it was mostly about fire." },
+      },
+      choices = {
+        { text = "That sounds like a goblin notice. What else?", next = "BACK" },
+        { text = "I'd have read it too, honestly.", next = "BACK", reply = "Then you're a sensible traveller, and I'd let you into Brill without a second question, though I'd still ask the first.", fx = { trait = { cautious = 1 } } },
+      },
+    },
+    x3_log = {
+      lines = {
+        { id = "x3_log_1", text = "Every one, with the hour and the direction and anything notable, such as a limp or a stolen chicken. You're in it already, as it happens, so tell me, for the record: what is your business in Brill?" },
+      },
+      choices = {
+        { text = "The Dark Lady's business, Deathguard.", next = "BACK", when = { race = "Scourge" }, reply = "That is what everyone says, but I'll write it in full, because I happen to believe you." },
+        { text = "Passing through. Nothing worth the ink.", next = "BACK", reply = "Nothing is always worth the ink, because nothing is what spies say. I'll write \"passing through\", though, and underline it.", fx = { trait = { reserved = 1 } } },
+        { text = "What would you write if I said nothing?", next = "x3_log2" },
+      },
+    },
+    x3_log2 = {
+      lines = {
+        { id = "x3_log2_1", text = "\"Declined to state,\" with the hour, which the Executor reads more closely than anything else in the book. Those are the entries he asks after, so most visitors find it simpler to tell me a dull truth than to let me write down an interesting silence." },
+      },
+      choices = {
+        { text = "A dull truth, then: I'm here for work. Something else.", next = "BACK" },
+        { text = "That's all, Deathguard. Log me as leaving.", next = "END" },
+      },
+    },
     w3_before = {
       lines = {
         { id = "w3_before_1", text = "A clerk of some sort, I believe, since I dream of forms in triplicate and wake reaching for a quill. The Executor says it shows, and he does not intend it kindly, though I've chosen to take it that way." },
@@ -743,6 +818,8 @@ P:NPC {
         { text = "You keep a close eye on the other guards.", next = "others" },
         { text = "How does Brill look to one of the living?", next = "living", when = { race = { "Orc", "Troll", "Tauren" } } },
         { text = "What were you before the Deathguard?", next = "w3_before" },
+        { text = "What do you make of the goblins at the zeppelin tower?", next = "x3_goblins" },
+        { text = "Do you log every visitor who passes you?", next = "x3_log" },
         { text = "That's all, Deathguard.", next = "END" },
       },
     },
@@ -815,6 +892,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_sleep = {
+      lines = {
+        { id = "x3_sleep_1", text = "The dead don't sleep, more's the pity, so no, though I've perfected a look that suggests I might. What I do is let my mind wander off down the Deathknell road while my eyes stay here, and so far my eyes have always called it back in time." },
+      },
+      choices = {
+        { text = "Where does your mind wander off to?", next = "x3_sleep2" },
+        { text = "A useful skill, in a guard. Something else, Lawrence.", next = "BACK" },
+      },
+    },
+    x3_sleep2 = {
+      lines = {
+        { id = "x3_sleep2_1", text = "The market, mostly, as it was on a Thursday, with the cheese wagons in from the farms and the miller's boy shouting prices he'd made up. It's a poor sort of daydream for a dead man, cheese he can't taste, but it's mine and the Executor can't put it in his ledger." },
+      },
+      choices = {
+        { text = "Keep it, then. Let's talk of something else.", next = "BACK" },
+        { text = "Cyrus would find a way to log it.", next = "BACK", reply = "He'd try. He'd write \"Lawrence, thinking about cheese again,\" and Zygand would read it twice." },
+      },
+    },
+    x3_stop = {
+      lines = {
+        { id = "x3_stop_1", text = "It would drive you mad, I expect, since you've the look of someone who's never stood still a full hour in your life. Go on, be honest: when did you last stop and simply look at a place?" },
+      },
+      choices = {
+        { text = "Never. There's always somewhere else to be.", next = "BACK", reply = "Then you'll see the whole world and none of it properly. Stand here a minute, and I'll show you Brill.", fx = { trait = { curious = 1 } } },
+        { text = "Just now, listening to you.", next = "BACK", reply = "Flattery, and from a traveller! I'll lean a little straighter for that, but only a little.", fx = { affinity = 1 } },
+        { text = "What would I see, if I did?", next = "x3_stop2" },
+      },
+    },
+    x3_stop2 = {
+      lines = {
+        { id = "x3_stop2_1", text = "That the Executor turns his back to the Deathknell road at the same hour every morning, that Renee sweeps the step twice when she's angry, and that the bats come down from the hills a minute after dusk. Nobody notices any of that by walking about, {class}, and every bit of it has kept Brill standing at one time or another." },
+      },
+      choices = {
+        { text = "Point taken. I'll stand still sometime. Something else.", next = "BACK" },
+        { text = "Carry on leaning, Lawrence.", next = "END" },
+      },
+    },
     w3_lean = {
       lines = {
         { id = "w3_lean_1", text = "Right here, against the post by the well, where the wall keeps the wind off and you can see both ends of the street. I've tried them all, mind, and the one by the stable smells of Morganus's hounds, and the one by the inn has Cyrus." },
@@ -888,6 +1002,8 @@ P:NPC {
         { text = "What do the other guards make of you?", next = "guards" },
         { text = "I stood watches myself, once.", next = "soldier", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Where's the best leaning spot in Brill?", next = "w3_lean" },
+        { text = "Do you ever doze off, leaning like that?", next = "x3_sleep" },
+        { text = "Doesn't standing in one spot drive you mad?", next = "x3_stop" },
         { text = "Carry on, Lawrence.", next = "END" },
       },
     },
@@ -960,6 +1076,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_room = {
+      lines = {
+        { id = "x3_room_1", text = "Nobody's, as far as I can tell, since the bed was gone and the walls were bare when I came up. Renee says it was let to travellers once, and that a peddler died in it the first winter of the plague, so I like to think I'm keeping the window for him." },
+      },
+      choices = {
+        { text = "Does it bother you, sitting where he died?", next = "x3_room2" },
+        { text = "Then you're in good company. Something else.", next = "BACK" },
+      },
+    },
+    x3_room2 = {
+      lines = {
+        { id = "x3_room2_1", text = "No, because I've sat in worse places, and he isn't here; I've listened. What bothers me is that nobody remembers his name, Renee included, and that I could go the same way up here without anyone downstairs noticing for a week." },
+      },
+      choices = {
+        { text = "I'd notice, Mort. I'll come up again.", next = "BACK", reply = "Would you? Then I'll keep the glass clean, in case.", fx = { affinity = 1 } },
+        { text = "Then go downstairs now and then. Something else.", next = "BACK" },
+      },
+    },
+    x3_ask = {
+      lines = {
+        { id = "x3_ask_1", text = "I see all of them, and I can usually tell from the window which way they'll turn at the fork. You came in along the west road, I think, with the light behind you, so tell me, was I right about where you'd been?" },
+      },
+      choices = {
+        { text = "You were. I came up from Deathknell.", next = "BACK", when = { race = "Scourge" }, reply = "I thought so, from the way you looked up at the sky. They all do that, the first week." },
+        { text = "You weren't. I came off the zeppelin.", next = "BACK", reply = "Then I'm losing my touch, or the zeppelins are getting quieter. I'll watch the tower more closely." },
+        { text = "Why does it matter where I've been?", next = "x3_ask2" },
+      },
+    },
+    x3_ask2 = {
+      lines = {
+        { id = "x3_ask2_1", text = "It doesn't, except to me, since guessing is the only game a man can play alone at a window. I keep a tally on the sill, guesses on one side and hits on the other, and the hits are winning, though not by as much as I'd like." },
+      },
+      choices = {
+        { text = "Then mark me down however you like. Something else.", next = "BACK" },
+        { text = "I'll leave you to your tally.", next = "END" },
+      },
+    },
     w3_step = {
       lines = {
         { id = "w3_step_1", text = "An abomination came up to fetch me for the Executor, a year past, and the step went under it like a biscuit. Nobody's mended it, and I've never asked, because now I hear anyone coming a good while before they arrive." },
@@ -1035,6 +1188,8 @@ P:NPC {
         { text = "Why did the Executor move you up here?", next = "moved" },
         { text = "I've been out to Garren's Haunt myself.", next = "beenthere", when = { minLevel = 8 } },
         { text = "What happened to the third step?", next = "w3_step" },
+        { text = "Whose room was this, before you took the window?", next = "x3_room" },
+        { text = "You must see every traveller come and go from up here.", next = "x3_ask" },
         { text = "I'll leave you to your window.", next = "END" },
       },
     },
@@ -1107,6 +1262,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_renee = {
+      lines = {
+        { id = "x3_renee_1", text = "Loud, quick and never wrong about money, and she counts her casks through the floor by the sound they make when somebody knocks one. She'd have made a fine sergeant and she knows it, which is why the Executor lets her run the tavern however she pleases." },
+      },
+      choices = {
+        { text = "Do you and Renee ever clash?", next = "x3_renee2" },
+        { text = "A sergeant with a ladle. Something else, Royann.", next = "BACK" },
+      },
+    },
+    x3_renee2 = {
+      lines = {
+        { id = "x3_renee2_1", text = "Once, over whether the Deathguard should pay for drink they can't taste and mostly pour on the floor. She won, of course, and now there's a slate behind the bar with half the watch's names on it, mine among them." },
+      },
+      choices = {
+        { text = "Even a guard pays her tab. What else?", next = "BACK" },
+        { text = "I'd settle that slate, if I were you.", next = "BACK", reply = "I would if I knew what I owed. Renee won't tell me, and I suspect that's the point of it." },
+      },
+    },
+    x3_cold = {
+      lines = {
+        { id = "x3_cold_1", text = "It's dug into the hillside, deeper than any cellar in Brill, so the old innkeepers could keep their beer through summer. The cold's no trouble to the dead, but the living guests come down to fetch a cask and go back up blue, and I've stopped warning them, because watching them shiver is the only entertainment these stairs give me." },
+      },
+      choices = {
+        { text = "Is anything else kept cold down here?", next = "x3_cold2" },
+        { text = "I'll keep my visit short, then. Something else.", next = "BACK" },
+      },
+    },
+    x3_cold2 = {
+      lines = {
+        { id = "x3_cold2_1", text = "The apothecaries ask to rent the back corner from time to time, for things that keep better chilled, and Renee always says no. I've never asked her why, since it's the one time I've heard her turn down money, and that's enough to tell me she's right." },
+      },
+      choices = {
+        { text = "Wise woman. Something else, Royann.", next = "BACK" },
+        { text = "I'll go back up, then.", next = "END" },
+      },
+    },
     w3_rat = {
       lines = {
         { id = "w3_rat_1", text = "He comes out from behind the third cask at closing and sits on the bottom stair, and he never touches a barrel, which is more than I can say for the Deathguard. I've named him Sergeant, because he outranks half the town in discipline." },
@@ -1182,6 +1373,8 @@ P:NPC {
         { text = "You hear the whole tavern through that ceiling.", next = "ceiling" },
         { text = "Ageron's shelf upstairs is full of fire. Does that worry you?", next = "ageron", when = { class = "WARLOCK" } },
         { text = "Tell me about the rat with good manners.", next = "w3_rat" },
+        { text = "What's Renee like to work beneath?", next = "x3_renee" },
+        { text = "It's cold down here, even for a cellar.", next = "x3_cold" },
         { text = "I'll go back up.", next = "END" },
       },
     },
@@ -1254,6 +1447,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_fog = {
+      lines = {
+        { id = "x3_fog_1", text = "Dubbin, and plenty of it, worked in warm by the fire at night, and never let a jerkin dry on you in the wind, which stiffens it like bark. The Glades are wetter than they were, or else the dead feel the damp less and forget to look after their things, and I make half my living off the second." },
+      },
+      choices = {
+        { text = "Where do you get dubbin in Brill?", next = "x3_fog2" },
+        { text = "Dubbin and a fire. I'll manage. Something else.", next = "BACK" },
+      },
+    },
+    x3_fog2 = {
+      lines = {
+        { id = "x3_fog2_1", text = "I render it myself from boar fat and beeswax, when I can get the wax, which is seldom, since there aren't many bees left in Tirisfal. Hamlin trades me a basket of mushrooms for a pot of it now and then, and neither of us has asked what the other does with it." },
+      },
+      choices = {
+        { text = "A fair trade, I'd say. Something else, Eliza.", next = "BACK" },
+        { text = "Boar fat and beeswax. I could make that myself.", next = "BACK", when = { profession = "Leatherworking" }, reply = "You could, and you'd do it worse than me the first five times. Come back and tell me about the sixth." },
+      },
+    },
+    x3_living = {
+      lines = {
+        { id = "x3_living_1", text = "They pay the same, but they buy more often, because a living body sweats into its leather and wears through the knees kneeling to drink from streams. The dead buy once and complain for a year, so I'll take an orc with a torn jerkin over a Deathguard with a grievance any day." },
+      },
+      choices = {
+        { text = "What do the dead complain about?", next = "x3_living2" },
+        { text = "Spoken like a merchant. Something else.", next = "BACK" },
+      },
+    },
+    x3_living2 = {
+      lines = {
+        { id = "x3_living2_1", text = "That the boots don't feel right, which they can't, since half the feeling went into the grave with them. I tell them a boot that pinches is a boot that fits, and the ones who believe me walk away happy, and the ones who don't buy a second pair anyway." },
+      },
+      choices = {
+        { text = "A clever answer. Let me ask you something else.", next = "BACK" },
+        { text = "Not today, Eliza. Good day.", next = "END" },
+      },
+    },
     w3_mend = {
       lines = {
         { id = "w3_mend_1", text = "When it's worth mending, which most of it isn't by the time it reaches me. There's a Deathguard whose belt I've restitched three times, because it was his father's, and I've told him the fourth time it goes in the brazier and he'll have to grieve like the rest of us." },
@@ -1331,6 +1560,8 @@ P:NPC {
         { text = "Who else in Brill works leather?", next = "trade" },
         { text = "I skin my own kills, Eliza.", next = "skinner", when = { profession = "Skinning" } },
         { text = "Do you mend old leather as well?", next = "w3_mend" },
+        { text = "How do I keep leather from rotting in this fog?", next = "x3_fog" },
+        { text = "Do the living pay better than the dead?", next = "x3_living" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -1397,6 +1628,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_fuel = {
+      lines = {
+        { id = "x3_fuel_1", text = "From the burners out by the Brightwater, who still cut the dead pines and stack them under turf the old way, and sell to whoever pays. The pines burn quick and dirty since the blight got into them, so I use twice what my master did, and the Undercity's quartermaster sends me a letter about it every month." },
+      },
+      choices = {
+        { text = "Is the blighted wood bad for the blades?", next = "x3_fuel2" },
+        { text = "Twice the charcoal. Costly work. Something else.", next = "BACK" },
+      },
+    },
+    x3_fuel2 = {
+      lines = {
+        { id = "x3_fuel2_1", text = "Not the blades, but the fire, which jumps about like a nervous horse and never holds a steady heat. That's half my trouble with the quench, if you ask me, though I've no proof, and the War Quarter smiths only laugh when I say it." },
+      },
+      choices = {
+        { text = "Keep testing it. You may be right. Something else?", next = "BACK" },
+        { text = "Ask the Undercity for coal instead.", next = "BACK", when = { profession = "Blacksmithing" }, reply = "I've asked twice, and twice been told the Dark Lady's army needs it more. You're right, though, and I'll ask a third time." },
+      },
+    },
+    x3_burns = {
+      lines = {
+        { id = "x3_burns_1", text = "Why would I? The heat doesn't trouble me now, so I can hold a bar in the coals longer than any living smith would dare. The trouble is I can't feel when I've burned myself either, so I check my hands every evening, and once I found a blister on my thumb I'd had for a week." },
+      },
+      choices = {
+        { text = "Does that make you a better smith, or worse?", next = "x3_burns2" },
+        { text = "Check them twice, then. Something else, Oliver.", next = "BACK" },
+      },
+    },
+    x3_burns2 = {
+      lines = {
+        { id = "x3_burns2_1", text = "Better at holding, worse at judging, because my master used to say a smith learns the heat with his skin before he learns it with his eyes. So I've had to learn it all by colour, cherry and orange and straw, and I keep a little chart nailed up beside the anvil." },
+      },
+      choices = {
+        { text = "A chart's a fine teacher. Something else?", next = "BACK" },
+        { text = "Not today, Oliver. Good luck with the quench.", next = "END" },
+      },
+    },
     w3_master = {
       lines = {
         { id = "w3_master_1", text = "He'd swear at the temper of every blade and then hang one on the wall without telling me, which is what he did with the first knife I ever made. I keep a half-finished sword of his under the bench, and I've never had the nerve to finish it." },
@@ -1472,6 +1739,8 @@ P:NPC {
         { text = "What do people in Brill ask you for most?", next = "custom" },
         { text = "I work a forge myself, Oliver.", next = "shop", when = { profession = "Blacksmithing" } },
         { text = "What would your master make of your work?", next = "w3_master" },
+        { text = "Where does a Brill smith get his charcoal?", next = "x3_fuel" },
+        { text = "You don't flinch at the forge, I notice.", next = "x3_burns" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -1538,6 +1807,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_dead = {
+      lines = {
+        { id = "x3_dead_1", text = "Some do, for the chewing, which is a comfort the dead don't talk about but miss more than flavour. The rest buy them for the Deathguard's stew pot, which feeds the living who come through on the Warchief's business, and the stew's mostly mushrooms because nobody in Brill can spare meat." },
+      },
+      choices = {
+        { text = "Do you chew them yourself?", next = "x3_dead2" },
+        { text = "Chewing for comfort. I understand that. Something else.", next = "BACK" },
+      },
+    },
+    x3_dead2 = {
+      lines = {
+        { id = "x3_dead2_1", text = "Every evening, a brown cap, sitting on the cellar step while the beds settle. It tastes of nothing, but my jaw remembers supper at the farm, and on a good night I can almost hear the kettle." },
+      },
+      choices = {
+        { text = "Then that's worth growing for. Something else, Hamlin.", next = "BACK" },
+        { text = "You ought to share supper with someone.", next = "BACK", reply = "Maybe I should. The orc who ate the purple one keeps coming back, so maybe I've already found him.", fx = { trait = { kind = 1 } } },
+      },
+    },
+    x3_grow = {
+      lines = {
+        { id = "x3_grow_1", text = "I would, and I don't get to ask often, since the dead mostly farm what I farm. Tell me, where you come from, what grows well in the ground?" },
+      },
+      choices = {
+        { text = "In Mulgore, corn and grain, and the plains go on forever.", next = "BACK", when = { race = "Tauren" }, reply = "Forever? I'd give my good arm to see a field like that, just once, with the wind going over it." },
+        { text = "In Durotar, almost nothing. Cactus and stubbornness.", next = "BACK", when = { race = "Orc" }, reply = "Then your people would make fine mushroom farmers, because the mushroom's the most stubborn thing I know." },
+        { text = "Nothing. I was buried in this same sour soil.", next = "BACK", when = { race = "Scourge" }, reply = "Then we're neighbours in it, friend, and you know as well as I do what it's good for now." },
+        { text = "Wheat, where I'm from, when the war allows.", next = "BACK", reply = "Wheat! I'd forgotten the smell of a wheat field in the sun. Thank you for that, truly." },
+        { text = "I'm no farmer. Why do you ask?", next = "x3_grow2" },
+      },
+    },
+    x3_grow2 = {
+      lines = {
+        { id = "x3_grow2_1", text = "Because a man who grew barley twenty years can't stop wondering about soil, even dead, even in a cellar. I'll likely never see another field, so I collect other folks' fields instead, and keep them in my head where the blight can't get at them." },
+      },
+      choices = {
+        { text = "Then I'll bring you more fields. Something else.", next = "BACK" },
+        { text = "Not today, Hamlin. Good luck with the beds.", next = "END" },
+      },
+    },
     w3_tasty = {
       lines = {
         { id = "w3_tasty_1", text = "The brown caps, friend, fried in a little fat, which is what my old neighbours swore by, though I can't taste a thing now and have to take their word. The pale ones are better for broth, and the ones with the purple gills are for the apothecaries and nobody else." },
@@ -1615,6 +1923,8 @@ P:NPC {
         { text = "Tell me about this cellar of yours.", next = "cellar" },
         { text = "Half the farms out there still have farmers on them.", next = "farmers", when = { minLevel = 5 } },
         { text = "Which of these would a living person enjoy most?", next = "w3_tasty" },
+        { text = "Do the Forsaken buy mushrooms, if they can't taste them?", next = "x3_dead" },
+        { text = "You'd like to hear about other folks' farming, I'd guess.", next = "x3_grow" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -1681,6 +1991,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_before = {
+      lines = {
+        { id = "x3_before_1", text = "A farrier, shoeing plough horses for the farms around Deathknell, which is near enough to armour if you squint, since both are iron bent to fit something that won't hold still. The plough horses are gone and the risen kick less, so I'd call it a promotion, though nobody's asked my opinion." },
+      },
+      choices = {
+        { text = "Do you miss the horses?", next = "x3_before2" },
+        { text = "Iron is iron, then. Something else.", next = "BACK" },
+      },
+    },
+    x3_before2 = {
+      lines = {
+        { id = "x3_before2_1", text = "The big ones, the draught greys with feet like dinner plates, that would lean on you while you worked just to see if you'd notice. Ephram up at Bandarion Keep has a few dead chargers, I hear, and I've thought of walking up there just to hold a hoof again." },
+      },
+      choices = {
+        { text = "You should go. Something else, Rand.", next = "BACK" },
+        { text = "Dead horses bite, I'm told.", next = "BACK", reply = "So did the living ones. A horse that never bit you never trusted you, my father used to say." },
+      },
+    },
+    x3_worst = {
+      lines = {
+        { id = "x3_worst_1", text = "Because the armour tells me what my customers won't, which bits of themselves they forgot to protect. So tell me, where's yours taken the worst of it, out there in the Glades?" },
+      },
+      choices = {
+        { text = "My shield arm. It's always the shield arm.", next = "BACK", when = { class = { "WARRIOR", "PALADIN", "SHAMAN" } }, reply = "Then you're using the shield right, and it's doing its job, which is to suffer so you don't." },
+        { text = "My back, mostly, from running.", next = "BACK", reply = "Honest! Most won't admit it. I'll put a strap across the back for you, and you'll run all the faster.", fx = { trait = { witty = 1 } } },
+        { text = "Nowhere yet. Should I be worried?", next = "x3_worst2" },
+      },
+    },
+    x3_worst2 = {
+      lines = {
+        { id = "x3_worst2_1", text = "Worried, no, but suspicious, because armour that's never been hit has usually never been worn where it matters. Go and get it scratched somewhere sensible, and bring it back so I can tell you what it says." },
+      },
+      choices = {
+        { text = "I'll bring it back scratched. Something else.", next = "BACK" },
+        { text = "Not now, Rand. Thanks.", next = "END" },
+      },
+    },
     w3_dannal = {
       lines = {
         { id = "w3_dannal_1", text = "The warrior trainer at Deathknell, who takes the newly risen and teaches them which end of the sword to hold. He sends them to me afterwards, still blinking, and I fit them out while they ask me whether it's normal to have forgotten their own names." },
@@ -1756,6 +2103,8 @@ P:NPC {
         { text = "Who else keeps shop in Deathknell?", next = "shops" },
         { text = "Was any of this Scarlet iron once paladin's plate?", next = "plate", when = { class = "PALADIN" } },
         { text = "Who's this Dannal Stern?", next = "w3_dannal" },
+        { text = "Were you a smith before the plague?", next = "x3_before" },
+        { text = "You check returning armour like a physician.", next = "x3_worst" },
         { text = "Not now.", next = "END" },
       },
     },
@@ -1822,6 +2171,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_gretchen = {
+      lines = {
+        { id = "x3_gretchen_1", text = "She sits by the hearth at the Gallows' End wrapped in shawls, forever complaining of the cold, and she says the dead have no business pretending at marriage. The missus says Gretchen's only jealous, and I say nothing at all, because I've learned that much in two lifetimes." },
+      },
+      choices = {
+        { text = "Is she jealous, do you think?", next = "x3_gretchen2" },
+        { text = "Wise of you to stay out of it. Something else.", next = "BACK" },
+      },
+    },
+    x3_gretchen2 = {
+      lines = {
+        { id = "x3_gretchen2_1", text = "I think she's cold, which is a different thing, and that she sits as close to the fire as she can because nobody sits close to her. The missus takes her a bowl of the pumpkin stew some evenings, for all their quarrelling, and Gretchen eats it and says it needs salt." },
+      },
+      choices = {
+        { text = "That sounds like friendship, of a sort. Something else.", next = "BACK" },
+        { text = "Your wife is kinder than she lets on.", next = "BACK", reply = "She is, and she'd box my ears for telling you so, so let's keep it between us." },
+      },
+    },
+    x3_waiting = {
+      lines = {
+        { id = "x3_waiting_1", text = "It is, and I didn't expect it to be, not after the grave. What about you, {class}: is there someone waiting for you somewhere, or do you travel alone?" },
+      },
+      choices = {
+        { text = "There's someone, far from here.", next = "BACK", reply = "Then write to them if you can, because I'd have given a great deal for a letter those first weeks after I rose.", fx = { trait = { kind = 1 } } },
+        { text = "I travel alone, and I like it.", next = "BACK", reply = "Fair enough. Not everybody's made for a bench and a bowl of stew, and the road needs folk too.", fx = { trait = { reserved = 1 } } },
+        { text = "No one now. Is it the same marriage, after death?", next = "x3_waiting2" },
+      },
+    },
+    x3_waiting2 = {
+      lines = {
+        { id = "x3_waiting2_1", text = "Not the same, no, and we've stopped pretending it is. We're two people who woke up with each other's names in our mouths and decided to keep them, and some days I think that's a better reason to be married than the first one was." },
+      },
+      choices = {
+        { text = "A fine reason. Something else, Abe.", next = "BACK" },
+        { text = "Not today, Abe. Give the missus my regards.", next = "END" },
+      },
+    },
     w3_missus = {
       lines = {
         { id = "w3_missus_1", text = "Every noon, with a bowl of her pumpkin stew, which neither of us can taste and both of us pretend to enjoy. We sit on the bench out front and look at the street, and she tells me who's bought what, and I nod, and that's the best hour of my day." },
@@ -1905,6 +2291,8 @@ P:NPC {
         { text = "Brill's shopkeepers seem to stand together.", next = "street" },
         { text = "I work metal too, Abe. Show me your rivets.", next = "rivets", when = { profession = "Blacksmithing" } },
         { text = "Does Mrs. Winters ever visit the shop?", next = "w3_missus" },
+        { text = "Who is Gretchen Dedmar, to scold your wife?", next = "x3_gretchen" },
+        { text = "It must be good, having someone to come home to.", next = "x3_waiting" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -2312,6 +2700,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_glass = {
+      lines = {
+        { id = "x3_glass_1", text = "Because a dirty vial is the deadliest thing in Brill, and I include the Scarlets. A trace of last week's poison in the bottom of this week's healing draught, and some poor Deathguard drinks the both of them together, so I wash every vial I sell in boiled water and vinegar, three times." },
+      },
+      choices = {
+        { text = "Which apothecary is the worst offender?", next = "x3_glass2" },
+        { text = "Three times. I'll take your word for it. Something else.", next = "BACK" },
+      },
+    },
+    x3_glass2 = {
+      lines = {
+        { id = "x3_glass2_1", text = "I'll not name the Society's own out loud, {class}, since I'd like to keep selling to them. Let us say only that there is a man in a corner of this town who rinses his flasks in the horse trough, and that the horses have opinions about it." },
+      },
+      choices = {
+        { text = "Your secret's safe. What else, Selina?", next = "BACK" },
+        { text = "I wash mine twice. Is that enough?", next = "BACK", when = { profession = "Alchemy" }, reply = "Twice is how accidents happen, so make it three, and boil the water first, or don't come complaining to me." },
+      },
+    },
+    x3_faruza = {
+      lines = {
+        { id = "x3_faruza_1", text = "Faruza is out in the fields before the Deathguard change the watch and comes back with her apron full, and she has never once bought a dried leaf from me, which I respect. She thinks my stall is a crutch for lazy pickers, and she is mostly right, but lazy pickers are most of my trade." },
+      },
+      choices = {
+        { text = "Do the two of you get along?", next = "x3_faruza2" },
+        { text = "Crutches have their uses. Something else.", next = "BACK" },
+      },
+    },
+    x3_faruza2 = {
+      lines = {
+        { id = "x3_faruza2_1", text = "We argue over whether earthroot should be picked before the frost or after, which we have done every week since we rose. She says after and I say before, and the apothecaries buy from both of us without noticing any difference, which annoys us both equally." },
+      },
+      choices = {
+        { text = "Shared annoyance is a kind of friendship. Something else?", next = "BACK" },
+        { text = "Not today, Selina.", next = "END" },
+      },
+    },
     w3_carolai = {
       lines = {
         { id = "w3_carolai_1", text = "Exacting, which I approve of, and impatient, which I don't. She sends her pupils to me with a list, and they come back an hour later to change half of it, because she's looked at what they bought and sighed at them." },
@@ -2365,6 +2789,8 @@ P:NPC {
         { text = "What sells to a working alchemist, Selina?", next = "working", when = { profession = "Alchemy" } },
         { text = "Dried or fresh, your sign says. Which is better?", next = "dried" },
         { text = "What's Carolai Anise like as a teacher?", next = "w3_carolai" },
+        { text = "You've strong views on unwashed glassware, I hear.", next = "x3_glass" },
+        { text = "What about Faruza, the herbalist?", next = "x3_faruza" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -2450,6 +2876,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_lamp = {
+      lines = {
+        { id = "x3_lamp_1", text = "It burns no oil at all, which Innkeeper Renee finds suspicious, so she charges me for oil anyway. I set a small rune of light in the wick some months ago, an apprentice's exercise, and it has refused to go out since, which is either a triumph of the craft or a flaw I have not yet found." },
+      },
+      choices = {
+        { text = "What would happen if you unmade it?", next = "x3_lamp2" },
+        { text = "A light that won't go out. Useful. Something else.", next = "BACK" },
+      },
+    },
+    x3_lamp2 = {
+      lines = {
+        { id = "x3_lamp2_1", text = "I would have a pinch of very ordinary dust and a dark room, and I would have to buy oil after all, which would please Renee enormously. I have considered it on several occasions and decided each time that I prefer the mystery to the dust." },
+      },
+      choices = {
+        { text = "Some puzzles are better left whole. Something else, Vance.", next = "BACK" },
+        { text = "Spoken like a man who won't pay for oil.", next = "BACK", reply = "Spoken like someone who has met Renee. I shall take that as understanding, and say no more." },
+      },
+    },
+    x3_look = {
+      lines = {
+        { id = "x3_look_1", text = "Forgive me, it is a habit I find hard to break. That piece you're wearing has a faint pull to it, a little magic caught in the weave or the metal, so would you let me look closer, or are you the sort who'd rather not know what you carry?" },
+      },
+      choices = {
+        { text = "Look all you like, Vance.", next = "BACK", reply = "Thank you. A modest charm, honestly set, and rather better than its maker was paid for, I suspect, so keep it and don't let anyone talk you into unmaking it.", fx = { affinity = 1 } },
+        { text = "I'd rather keep my things to myself.", next = "BACK", reply = "Quite right, and I'd think less of you if you handed your gear to every stranger in a tavern who asked politely.", fx = { trait = { reserved = 1 } } },
+        { text = "Can you tell what a thing is just by looking?", next = "x3_look2" },
+      },
+    },
+    x3_look2 = {
+      lines = {
+        { id = "x3_look2_1", text = "Not what, only how much, rather as a miner knows a heavy stone from a light one before he breaks it. The rest I learn by unmaking, which is why I prefer to look at other people's things, since my own would not survive my curiosity." },
+      },
+      choices = {
+        { text = "Then I'll keep mine away from your table. Something else.", next = "BACK" },
+        { text = "I'll let you work, Vance.", next = "END" },
+      },
+    },
     w3_rune = {
       lines = {
         { id = "w3_rune_1", text = "A ward for a Deathguard's shield that would not close, however I drew it, because the shield had been a Scarlet's and some part of the old blessing still lived in the iron. I worked on it for nine nights before I understood that the iron was refusing me." },
@@ -2503,6 +2966,8 @@ P:NPC {
         { text = "What's the first thing you'd have me enchant?", next = "first", when = { profession = "Enchanting" } },
         { text = "Do many in Brill come to you to learn?", next = "pupils" },
         { text = "What's the hardest rune you've ever set?", next = "w3_rune" },
+        { text = "Your lamp burns an odd colour.", next = "x3_lamp" },
+        { text = "You keep eyeing my gear like a jeweller.", next = "x3_look" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -2592,6 +3057,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_fog = {
+      lines = {
+        { id = "x3_fog_1", text = "It does most mornings now, and the fish like it, because they can't see the line and I can't see the fish, so we're even. The old fishermen used to say fog meant a good catch and a bad day for everything else, and in Tirisfal that's held truer than most sayings." },
+      },
+      choices = {
+        { text = "How do you know where to cast, if you can't see?", next = "x3_fog2" },
+        { text = "Even with the fish, then. Something else, Clyde.", next = "BACK" },
+      },
+    },
+    x3_fog2 = {
+      lines = {
+        { id = "x3_fog2_1", text = "By the sound, mostly, the little rings the smallfish make when they rise, and by the birds, who know better than I do. There's a heron who works the reeds on the east bank, and wherever he's standing, I cast twenty yards to the left of him, out of courtesy." },
+      },
+      choices = {
+        { text = "Courtesy to a heron. I like that. Something else.", next = "BACK" },
+        { text = "I'll listen for the rings next time.", next = "BACK", when = { profession = "Fishing" }, reply = "Do, and don't shuffle your boots while you listen, because the fish hear better than you'd think." },
+      },
+    },
+    x3_think = {
+      lines = {
+        { id = "x3_think_1", text = "Nothing, if I'm lucky, and that's the gift of it. But I'll ask you the same, since you've stood here long enough: when you get a quiet moment, friend, which isn't often by the look of you, where does your mind go?" },
+      },
+      choices = {
+        { text = "Home, and the people there.", next = "BACK", reply = "That's a good place for it to go. Let it stay there a while; the float won't mind.", fx = { trait = { kind = 1 } } },
+        { text = "The next fight. Always the next fight.", next = "BACK", reply = "Then you'd make a poor fisherman and a good soldier, and I'll not hold either against you.", fx = { trait = { stern = 1 } } },
+        { text = "I can't stand still long enough to wonder.", next = "x3_think2" },
+      },
+    },
+    x3_think2 = {
+      lines = {
+        { id = "x3_think2_1", text = "Then stand here a while and let the lake do it for you, because the water's patient with people like you. Martine can't manage it either, and she's never once sat down beside me, but she stands behind me sometimes when she thinks I don't know, and I let her." },
+      },
+      choices = {
+        { text = "Maybe I'll try it. Something else, Clyde.", next = "BACK" },
+        { text = "I'll leave you to the water.", next = "END" },
+      },
+    },
     w3_strange = {
       lines = {
         { id = "w3_strange_1", text = "A Scarlet helmet, polished bright, with a little fish living inside it as snug as you please. I hung it on the post by my stool, fish and all, and it's still in there, and I've named it the Crusader." },
@@ -2631,6 +3133,8 @@ P:NPC {
         { text = "What does a camp need from a fisherman?", next = "camp", when = { questActive = TODO_QUEST("Camping 101: Fishing") } },
         { text = "What's biting in Brightwater, Clyde?", next = "biting", when = { profession = "Fishing" } },
         { text = "What's the strangest thing you've pulled from the lake?", next = "w3_strange" },
+        { text = "The fog sits heavy on the water this morning.", next = "x3_fog" },
+        { text = "What do you think about, watching the float?", next = "x3_think" },
         { text = "I'll leave you to the water.", next = "END" },
       },
     },
@@ -2729,6 +3233,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_murlocs = {
+      lines = {
+        { id = "x3_murlocs_1", text = "Twice, and both times they took the shiny lures and left the worms, which tells you what murlocs think of my worms. The Vile Fin come down the north bank on foggy nights, so I lock the lures in a strongbox and leave a bucket of worms out by the door as a sort of tax." },
+      },
+      choices = {
+        { text = "Does the tax work?", next = "x3_murlocs2" },
+        { text = "A worm tax. Very fair of you. Something else.", next = "BACK" },
+      },
+    },
+    x3_murlocs2 = {
+      lines = {
+        { id = "x3_murlocs2_1", text = "Better than the Deathguard ever did, which isn't saying much. They eat the worms and go home, and once one of them left a fish on the step, a big ugly thing with too many teeth, so I've decided to call that payment and say no more." },
+      },
+      choices = {
+        { text = "Trading with murlocs. Clyde would be proud. Something else?", next = "BACK" },
+        { text = "Sell the fish to Johaan, then.", next = "BACK", reply = "I did, that same afternoon, and he paid double for the teeth. You've the makings of a merchant, friend.", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x3_plans = {
+      lines = {
+        { id = "x3_plans_1", text = "Oh, don't start me, because I'll never stop. A proper jetty, rowboats for hire to the living off the zeppelin, a smokehouse for the catch, and a sign on the Brill road saying \"Brightwater Fisheries\" in red paint, so you could read it in the fog." },
+      },
+      choices = {
+        { text = "Why doesn't Clyde want any of that?", next = "x3_plans2" },
+        { text = "You'd need a great deal of coin.", next = "BACK", reply = "I would, and I've half of it saved already in a jar behind the old boathouse posts, which you never heard me say." },
+      },
+    },
+    x3_plans2 = {
+      lines = {
+        { id = "x3_plans2_1", text = "Because he says a lake with a sign on it stops being a lake and starts being a shop, and he'd rather fish a lake. He's wrong, of course, but he's wrong so quietly that I can never win the argument, so here we both stand, him with his float and me with a sign that isn't painted yet." },
+      },
+      choices = {
+        { text = "Maybe you each need the other. Something else, Martine.", next = "BACK" },
+        { text = "Not today, Martine. Good luck with the sign.", next = "END" },
+      },
+    },
     w3_fish = {
       lines = {
         { id = "w3_fish_1", text = "Never, and I'll tell you why: I can't abide the waiting. Clyde can sit for a whole afternoon watching a float bob and call it peace, and I'd sooner talk to a murloc, which at least answers back." },
@@ -2782,6 +3322,8 @@ P:NPC {
         { text = "What line holds a Brightwater bass, Martine?", next = "line", when = { profession = "Fishing" } },
         { text = "You remember this shore from before, I think.", next = "shore" },
         { text = "Do you ever fish yourself?", next = "w3_fish" },
+        { text = "Do the murlocs ever raid your stock?", next = "x3_murlocs" },
+        { text = "What would you do with the lake, if Clyde let you?", next = "x3_plans" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -3217,6 +3759,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_worst = {
+      lines = {
+        { id = "x3_worst_1", text = "Oh, the tauren, no contest, and I say that with love, because they're polite as anythin' but every one of 'em weighs as much as the cargo hold. Second place goes to the Forsaken, who don't get airsick but keep droppin' bits over the rail, and the orcs are fine so long as nobody tells 'em the ship's mostly gas." },
+      },
+      choices = {
+        { text = "What happens if somebody tells the orcs?", next = "x3_worst2" },
+        { text = "Tauren, then Forsaken. Noted. Something else.", next = "BACK" },
+      },
+    },
+    x3_worst2 = {
+      lines = {
+        { id = "x3_worst2_1", text = "They try to get off, pal, usually halfway across the sea, and I gotta talk 'em down with free grog and a lecture on buoyancy I make up on the spot. Now I just tell 'em she's held up by the Warchief's goodwill, which is technically true, since he signs the contract." },
+      },
+      choices = {
+        { text = "The Warchief's goodwill. A fine sales pitch. Something else.", next = "BACK" },
+        { text = "You lie to your passengers, Zapetta?", next = "BACK", reply = "Lie? Nah, I market. There's a difference, and it's about fifteen percent." },
+      },
+    },
+    x3_nervous = {
+      lines = {
+        { id = "x3_nervous_1", text = "A first-timer! Sweetheart, you're gonna love it, and if you don't, you're gonna love the ground at the other end, so it's a winner both ways. Lemme guess, though, you're the nervous type, huh?" },
+      },
+      choices = {
+        { text = "Not at all. I'm looking forward to it.", next = "BACK", reply = "That's the spirit! Stand by the rail, look down once, and then don't, and you'll have a great time.", fx = { trait = { brave = 1 } } },
+        { text = "Terrified. Is that normal?", next = "BACK", reply = "Totally normal, pal, and I'll let you in on somethin': I was terrified my first ten flights, and I built half of her.", fx = { trait = { honest = 1 } } },
+        { text = "Will she carry a tauren, Zapetta?", next = "BACK", when = { race = "Tauren" }, reply = "Will she carry ya? Big fella, she'll carry ya, I just gotta move a few crates and maybe a gnome. Stand amidships, though, please." },
+        { text = "What should I do if something goes wrong?", next = "x3_nervous2" },
+      },
+    },
+    x3_nervous2 = {
+      lines = {
+        { id = "x3_nervous2_1", text = "Hold on to somethin' that's bolted down, and if it ain't bolted down, hold on to me, because I always know where the bolts are. Listen, listen, in all my years on this route I've lost a few crates and one very nice hat, and not a single passenger, and I mean to keep it that way." },
+      },
+      choices = {
+        { text = "One very nice hat. Reassuring. Something else.", next = "BACK" },
+        { text = "I'll wait for the ship.", next = "END" },
+      },
+    },
     w3_lost = {
       lines = {
         { id = "w3_lost_1", text = "Oh, everything, pal, hats, swords, a whole roast boar once, and a Forsaken left a finger, which I'm still holdin' for him at no charge, out of the goodness of my heart. The rest goes in the lost and found, and after a month the lost and found goes on sale." },
@@ -3252,6 +3832,8 @@ P:NPC {
         { text = "That other goblin runs the Stranglethorn ship?", next = "hin" },
         { text = "What's holding your engine together, Zapetta?", next = "engine", when = { profession = "Engineering" } },
         { text = "What do passengers leave behind on the ship?", next = "w3_lost" },
+        { text = "Who makes the worst passengers, Zapetta?", next = "x3_worst" },
+        { text = "I've never flown on a zeppelin before.", next = "x3_nervous" },
         { text = "I'll wait for the ship.", next = "END" },
       },
     },
@@ -3360,6 +3942,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_jungle = {
+      lines = {
+        { id = "x3_jungle_1", text = "The panthers, the raptors, the trolls, the fevers, the pirates and the humans at Rebel Camp, and that's just what fits on the warnin' sheet, pal. The real killer's the heat, because folks from up here pack for fog and get off my ship in wool, and by the end of the first day they're cookin' like a sausage in a can." },
+      },
+      choices = {
+        { text = "What should I pack, then?", next = "x3_jungle2" },
+        { text = "I'm a troll, mon. The heat is home.", next = "BACK", when = { race = "Troll" }, reply = "Then you're the only one aboard who'll be happy when we land, and I'll put ya by the door so you can lead the way." },
+        { text = "Heat and teeth. I'll be careful. Something else.", next = "BACK" },
+      },
+    },
+    x3_jungle2 = {
+      lines = {
+        { id = "x3_jungle2_1", text = "Light cloth, lots of water, somethin' for the bites, and a fistful of coin for Booty Bay, where everything costs double and the double's negotiable. And keep the heavy armour stowed till you're off the beach, because I seen a Forsaken in full plate sink straight into the mud at Grom'gol, and we had to haul him out with a winch." },
+      },
+      choices = {
+        { text = "A winch. I'll remember that. Something else, Hin.", next = "BACK" },
+        { text = "I'll wait for the ship, then.", next = "END" },
+      },
+    },
+    x3_audit = {
+      lines = {
+        { id = "x3_audit_1", text = "Short, quiet and terrifyin', with ledgers they carry chained to their wrists, and they don't laugh, ever, not even at Zapetta, which tells you somethin'. They come up on the ship twice a year, and I swear they can smell a missin' copper through a closed strongbox." },
+      },
+      choices = {
+        { text = "Has Zapetta ever had trouble with them?", next = "x3_audit2" },
+        { text = "You must love audit days. Something else.", next = "BACK" },
+      },
+    },
+    x3_audit2 = {
+      lines = {
+        { id = "x3_audit2_1", text = "Every time, pal, and every time he talks his way out of it with a story about wind resistance and fuel efficiency. I just hand 'em the clipboard and stand there, and they nod at me like I'm the only sensible goblin in Tirisfal, which, between you and me, I am." },
+      },
+      choices = {
+        { text = "The sensible goblin. I'll tell everyone. Something else?", next = "BACK" },
+        { text = "Sensible doesn't buy a ship, Hin.", next = "BACK", reply = "No, but it don't sink one either, and I'd rather be the goblin still flyin' in ten years than the one with the flashy hat." },
+      },
+    },
     w3_saving = {
       lines = {
         { id = "w3_saving_1", text = "My own ship, pal, with my name on the bag and no Cartel middleman takin' his slice off every fare. Another six years on this tower, maybe five if the Warchief keeps payin' the bonus, and I'm a captain with my own route." },
@@ -3395,6 +4014,8 @@ P:NPC {
         { text = "Cold work for a goblin, this tower.", next = "cold" },
         { text = "I'm from those jungles, mon. What do you warn them about?", next = "troll", when = { race = "Troll" } },
         { text = "What are you saving all that coin for, Hin?", next = "w3_saving" },
+        { text = "What should a traveller fear most in Stranglethorn?", next = "x3_jungle" },
+        { text = "What are the Cartel's auditors like?", next = "x3_audit" },
         { text = "I'll wait for the ship.", next = "END" },
       },
     },

@@ -190,6 +190,8 @@ P:NPC {
         { text = "Am I in your records?", next = "me" },
         { text = "You must know everyone's secrets.", next = "secrets" },
         { text = "Has a record of yours ever been wrong?", next = "e3_errors" },
+        { text = "Do your records go back before the old city fell?", next = "q7_dead" },
+        { text = "Counting dwarves must be a trial.", next = "q7_dw" },
         { text = "Good day, Factor.", next = "END" },
       },
     },
@@ -272,6 +274,43 @@ P:NPC {
         { text = "That poor clerk.", next = "BACK" },
       },
     },
+    q7_dead = {
+      lines = {
+        { id = "q7_dead_l0", text = "Only as far as I could rebuild them, because the orcs burned the old archive along with everything else in the First War. I have spent five years piecing it back together from parish books, headstones and the memories of widows, and the gaps are still wider than the entries." },
+      },
+      choices = {
+        { text = "Could you find my own family's names in it?", next = "q7_dead2", when = { race = "Human" }, reply = "Perhaps, with a parish and a surname, and a great deal of patience on both our parts." },
+        { text = "Who comes asking after the old names?", next = "q7_dead2" },
+        { text = "That's a ledger of ghosts, Factor.", next = "BACK" },
+      },
+    },
+    q7_dead2 = {
+      lines = {
+        { id = "q7_dead2_l0", text = "Grandchildren, mostly, wanting to know whether a grandfather who marched with Lothar is written anywhere. I find him perhaps one time in three, and the look on their faces when I do is the only payment the crown has never thought to tax." },
+      },
+      choices = {
+        { text = "That's worthy work. I'll let you get back to it shortly.", next = "BACK" },
+        { text = "And the other two times in three?", next = "BACK", reply = "I write their name in the margin myself, so that at least the asking is on record." },
+      },
+    },
+    q7_dw = {
+      lines = {
+        { id = "q7_dw_l0", text = "A trial is a polite word for it. A dwarf of the Dwarven District will give you his name, his father's, his clan's and the name of the mountain they quarrelled over, and he will stand and watch to be sure you write every word of it." },
+      },
+      choices = {
+        { text = "Ye'll write the lot, or it's no record at all.", next = "BACK", when = { race = "Dwarf" }, reply = "So I have been told, at length, by several of your countrymen. I write the lot." },
+        { text = "And the gnomes in that district?", next = "q7_dw2" },
+      },
+    },
+    q7_dw2 = {
+      lines = {
+        { id = "q7_dw2_l0", text = "The gnomes are harder, through no fault of their own. Half of them give their address as Gnomeregan, which I am obliged to enter as uninhabitable, and every time I write the word one of them corrects it to temporarily irradiated." },
+      },
+      choices = {
+        { text = "Write it their way. It costs you nothing.", next = "BACK" },
+        { text = "They'll be wanting it changed back one day, I'd think.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "A clerk who was very good at counting, and was punished for it by promotion." } },
@@ -320,6 +359,8 @@ P:NPC {
         { text = "Fellow gnome. Do you miss Gnomeregan?", next = "gnomeregan", when = { race = "Gnome" } },
         { text = "What's in the green flask?", next = "green" },
         { text = "Who else comes down here for treatment?", next = "e3_patients" },
+        { text = "Occasional ratcatcher, you said?", next = "q7_rat" },
+        { text = "You're looking at me like a patient, Doc.", next = "q7_exam" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -395,6 +436,44 @@ P:NPC {
       choices = {
         { text = "I'll not ask what's in the jar. Something else.", next = "BACK" },
         { text = "I'd trust the squirrel on that one.", next = "BACK" },
+      },
+    },
+    q7_rat = {
+      lines = {
+        { id = "q7_rat_l0", text = "The barracks above breeds them and the canals feed them, and the ones down here have eaten enough of my spilled reagents to grow ambitious. One opened a drawer last week, and I've been treating him as a colleague ever since." },
+      },
+      choices = {
+        { text = "A rat that opens drawers is worrying.", next = "q7_rat2" },
+        { text = "Does your squirrel approve of the colleague?", next = "BACK", reply = "He does not, and they have reached an arrangement involving the top shelf that I don't interfere with." },
+      },
+    },
+    q7_rat2 = {
+      lines = {
+        { id = "q7_rat2_l0", text = "Fascinating is my word for it, and worrying was Shaw's. I've laced the corners with a tincture of my own devising, nine parts in ten harmless to gnomes, so mind where you step and don't lick the walls." },
+      },
+      choices = {
+        { text = "I had no plans to lick the walls, Doc.", next = "BACK" },
+        { text = "Nine in ten? I'll ask about something safer.", next = "BACK" },
+      },
+    },
+    q7_exam = {
+      lines = {
+        { id = "q7_exam_l0", text = "Professional habit, I'm afraid, and you've a colour about you I'd like to write down. Tell me honestly, how do you feel at the end of a long day's adventuring?" },
+      },
+      choices = {
+        { text = "Aching in every joint, Doc.", next = "q7_exam2", reply = "Joints! Of course, everyone forgets the joints until they're sixty and creaking like a lift cable." },
+        { text = "Never better, thanks.", next = "q7_exam2", fx = { trait = { brave = 1 } }, reply = "That's what my last three patients said, right before they fell over." },
+        { text = "I bind my own wounds with linen as I go.", next = "q7_exam2", when = { profession = "First Aid" }, reply = "A bandager! Splendid, then you'll know that half of healing is clean hands and the other half is not panicking." },
+        { text = "I brew my own potions, thank you.", next = "q7_exam2", when = { profession = "Alchemy" }, reply = "A colleague! Then you'll forgive me if I don't drink anything you offer me, and I'll extend you the same courtesy." },
+      },
+    },
+    q7_exam2 = {
+      lines = {
+        { id = "q7_exam2_l0", text = "Here's some free advice, which is the only kind they let me give: drink water before ale, wash a wound before you bind it, and never eat anything offered to you in Stranglethorn by someone who smiles too much. That last one would have saved me eleven patients this year." },
+      },
+      choices = {
+        { text = "Sound advice. I'll try to follow it.", next = "BACK" },
+        { text = "The smiling ones are always the worst, aren't they?", next = "BACK" },
       },
     },
   },

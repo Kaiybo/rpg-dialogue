@@ -26,6 +26,47 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_path = {
+      lines = {
+        { id = "q4_path_l", text = "Proof first, and talk after. Bring me armour of tough scorpid, a breastplate and a pair of gloves made with your own hands, and I will see whether those hands are steady enough for a dragon's hide." },
+        { id = "q4_path_lw", when = { profession = "Leatherworking" }, text = "You already have the salt in your hands, so you know what I will ask. Tough scorpid armour, a breastplate and gloves of your own making, and then we will see whether a dragon's hide will forgive your knife." },
+      },
+      choices = {
+        { text = "Why scorpid? It's nothing like dragon hide.", next = "q4_path2" },
+        { text = "There are other schools of leather, surely.", next = "q4_path2" },
+        { text = "Scorpids, then. Let me ask something else.", next = "BACK" },
+      },
+    },
+    q4_path2 = {
+      lines = {
+        { id = "q4_path2_l", text = "Scorpid plate is the hardest hide a beginner can cut, and a crafter who ruins it will ruin a whelp's scale twice as fast. There are other paths, yes, elemental and tribal, but you walk one of them to the end or none at all, because a tanner with three masters serves none of them well." },
+      },
+      choices = {
+        { text = "One path, walked to the end, is the only way to master anything.", next = "BACK", reply = "Spoken like a crafter, and a stubborn one. Good. Stubborn hands make good armour.", fx = { align = { order = 1 } } },
+        { text = "I'd rather know a little of everything.", next = "BACK", reply = "Then you will know a little, and wear armour that fits a little. That is your choice, not mine.", fx = { align = { order = -1 } } },
+        { text = "I'll think on it while we talk.", next = "BACK" },
+      },
+    },
+    q4_racks = {
+      lines = {
+        { id = "q4_racks_l", text = "Coyotes, mostly, and once a Dustbelcher ogre who wandered down from the hills and tried to eat a hide still stiff with salt. He spat it out and broke my best rack doing it, and I sent him back up the gulch with my knife in his shoulder." },
+      },
+      choices = {
+        { text = "How do you keep them away now?", next = "q4_racks2" },
+        { text = "An ogre eating raw hide. That I'd pay to see.", next = "q4_racks2" },
+        { text = "I'll leave you to your racks. Another question.", next = "BACK" },
+      },
+    },
+    q4_racks2 = {
+      lines = {
+        { id = "q4_racks2_l", text = "I hang a black whelp's skull on a pole at the mouth of the gulch. The ogres fear dragons more than they fear orcs, which is foolish of them, but I will take any fear that keeps my hides whole." },
+      },
+      choices = {
+        { text = "I could thin out the coyotes for you.", next = "BACK", when = { class = "HUNTER" }, reply = "A hunter's offer. Bring me their pelts as well, then, and the gulch will be quieter for both of us.", fx = { affinity = 1 } },
+        { text = "A skull on a pole. Simple, and it works.", next = "BACK", reply = "Most good things are simple. The hard part is killing the whelp first." },
+        { text = "Clever. What else can I ask?", next = "BACK" },
+      },
+    },
     ycamps = {
       lines = { { id = "ycamps_x", text = "Grey. Everything was grey, the walls, the food, our skin. The humans gave us knives only to tan the hides of cattle we were not allowed to eat. I learned the work there. I hated every hide. Now I love it. Strange." } },
       choices = {
@@ -68,6 +109,8 @@ P:NPC {
         { text = "Have you ever met a grown dragon?", next = "ygrown" },
         { text = "Do you have any family?", next = "yfamily" },
         { text = "What do you do with the whelp bones?", next = "w9_bones" },
+        { text = "What does it take to learn dragonscale from you?", next = "q4_path" },
+        { text = "Something's been clawing at your drying racks.", next = "q4_racks" },
         { text = "Teach me what you know.", next = "END" },
       },
     },
@@ -135,6 +178,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_vivian = {
+      lines = {
+        { id = "q4_vivian_l", text = "The Forsaken woman serves the Warchief, and so I serve beside her, but I do not have to like the smell of her magic. She studies the Spire as I study a prisoner, coldly and for a long time, and I think she enjoys it more than I do." },
+      },
+      choices = {
+        { text = "Does Goretooth trust her?", next = "q4_vivian2" },
+        { text = "You don't trust the Forsaken.", next = "q4_vivian2" },
+        { text = "Fair enough. Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q4_vivian2 = {
+      lines = {
+        { id = "q4_vivian2_l", text = "Goretooth trusts what she learns, which is not the same thing as trusting her. The Dark Lady keeps her own counsel, {class}, and if her shadowmage ever plots against the Horde, she will meet my block like any orc would." },
+        { id = "q4_vivian2_ud", when = { race = "Scourge" }, text = "Goretooth trusts what she learns, which is not the same as trusting her, and you will understand that better than most of your kind. If she ever plots against the Horde, she will meet my block like any orc would, and so would you." },
+      },
+      choices = {
+        { text = "That's fair. The law should fall on everyone alike.", next = "BACK", reply = "It is the only kind of law worth keeping." },
+        { text = "I'll keep that in mind.", next = "BACK" },
+      },
+    },
+    q4_angor = {
+      lines = {
+        { id = "q4_angor_l", text = "They do, and they send patrols from it to scout Kargath's walls. When our grunts catch one alive, he comes to me before he comes to the block, because a Dark Iron who talks is worth more than one who bleeds." },
+      },
+      choices = {
+        { text = "Do they ever talk?", next = "q4_angor2" },
+        { text = "I'd have thought you'd prefer them bleeding.", next = "q4_angor2" },
+        { text = "Dwarves can wait. Something else, Nuzrak.", next = "BACK" },
+      },
+    },
+    q4_angor2 = {
+      lines = {
+        { id = "q4_angor2_l", text = "Some do, about the fortress cellars and the old bindings their smiths keep down there, and then they ask for mercy. The warlord leaves the choice with me, {class}, so tell me what you would do with a dwarf who has told you everything he knows." },
+      },
+      choices = {
+        { text = "Keep your bargain and let him go. Your word matters.", next = "BACK", reply = "My word. Yes, it does, even given to a Dark Iron. That is a hard thing to hear from a stranger.", fx = { align = { honor = 1 } } },
+        { text = "He's an enemy. Take his head anyway.", next = "BACK", reply = "That is what most grunts would say, and most grunts never have to look the dwarf in the eye.", fx = { align = { honor = -1 } } },
+        { text = "I'd ask him a few more questions first.", next = "BACK", reply = "So would I. They always remember one more thing when the axe is close." },
+      },
+    },
     yold = {
       lines = { { id = "yold_x", text = "I was a grunt under Kargath Bladefist himself, in the days of the Second War. He wore a blade where his hand had been. We named this place for him. Some say he went back through the Dark Portal before it closed, and no word has come since. His name on our gate reminds us who we were." } },
       choices = {
@@ -181,6 +264,8 @@ P:NPC {
         { text = "Does the work weigh on you?", next = "yweigh" },
         { text = "Lok'tar.", next = "END", when = { faction = "Horde" } },
         { text = "How do you remember all the names?", next = "w9_names" },
+        { text = "What do you make of Shadowmage Vivian Lagrave?", next = "q4_vivian" },
+        { text = "The Dark Irons hold Angor Fortress out in these wastes.", next = "q4_angor" },
         { text = "I'll be going.", next = "END" },
       },
     },

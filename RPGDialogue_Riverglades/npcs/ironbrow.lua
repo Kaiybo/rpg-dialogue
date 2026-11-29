@@ -32,6 +32,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_stone = {
+      lines = {
+        { id = "x8_stone_1", text = "Up the river, where the bank turns tae grey rock, an' it's no' bad stone, either, for a country that's mostly mud an' opinions. The Brotherhood's horses haul it down on sledges, which they hate, an' I walk beside 'em tellin' 'em they're bein' useful, which they also hate." },
+        { id = "x8_stone_2", when = { profession = "Mining" }, text = "Up the river, where the bank turns tae grey rock, an' ye'd like it, bein' a miner: a decent granite, wi' a seam o' something darker I've no' had time tae follow. The Brotherhood's horses haul it down on sledges, an' they complain the whole way." },
+      },
+      choices = {
+        { text = "Do the cultists bother the quarry?", next = "x8_stone2" },
+        { text = "Mud and opinions. That's Farholde in four words.", next = "x8_stone2" },
+        { text = "Enough about rocks. I'll ask ye something else.", next = "BACK" },
+      },
+    },
+    x8_stone2 = {
+      lines = {
+        { id = "x8_stone2_1", text = "They've tried, an' I lost a sledge an' a good cart tae the Hammer last spring. Now I don't cut a block without two riders sittin' on the ridge above me, an' Demar grumbles about the cost of it every time he signs the order." },
+      },
+      choices = {
+        { text = "A cut block is worth two riders.", next = "BACK", reply = "That's what I told him, near enough, though I used louder words." },
+      },
+    },
+    x8_build = {
+      lines = {
+        { id = "x8_build_1", text = "A proper seawall, first, along the water side where the keep's weakest, an' then a tower ye could see from the port, wi' a beacon on top so the riders could find their way home in the rain. An' a roof that doesnae leak, which in Farholde would be a wonder of the world." },
+        { id = "x8_build_2", when = { race = "Dwarf" }, text = "A proper seawall, first, an' ye'll understand that, bein' one of us, because a dwarf knows the water's always the first enemy. Then a beacon tower, an' a roof that doesnae leak, which in this country would be counted a miracle." },
+      },
+      choices = {
+        { text = "Why a beacon, of all things?", next = "x8_build2" },
+        { text = "A dry roof sounds like the real prize.", next = "x8_build2" },
+      },
+    },
+    x8_build2 = {
+      lines = {
+        { id = "x8_build2_1", text = "Because I've watched riders come back in the dark wi' wounded across their saddles, an' lose the road in the rain a hundred yards from the gate. A light on a tower would save more lives than any wall I'll ever lay, an' that's the truth of it." },
+      },
+      choices = {
+        { text = "That's a mason with a soldier's heart.", next = "BACK", reply = "Don't tell the Brotherhood. They'll want me tae ride next.", fx = { affinity = 1 } },
+      },
+    },
+
     -- Deeds pass: the player has been thinning out the Twilight's Hammer.
     dd_quiet = {
       lines = { { id = "dq_default", text = "Noticed? I've had time tae point the mortar on the east wall properly, which I've been meanin' tae do for six years. It won't last, mind; the Hammer always comes back, so I'm buildin' while I can." } },
@@ -66,6 +104,8 @@ P:NPC {
         { text = "What happened during the siege?", next = "siege" },
         { text = "Ironforge would build it differently, wouldn't it?", next = "dwarf", when = { race = "Dwarf" } },
         { text = "Who helps you build all this?", next = "w9_help" },
+        { text = "Where does a mason find good stone in this wet country?", next = "x8_stone" },
+        { text = "If you had the coin, what would you build here?", next = "x8_build" },
         { text = "I'll let you work.", next = "END" },
       },
     },

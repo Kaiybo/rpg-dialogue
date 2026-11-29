@@ -164,6 +164,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_speak = {
+      lines = {
+        { id = "x8_speak_1", text = "Once each day, when I bring his bread, and I say only one thing: \"Eat.\" He answers with many words, about his family and his innocence and the weather, and I listen to all of them, for a man who talks to be pitied often says more than he means." },
+      },
+      choices = {
+        { text = "What has he said that he didn't mean to?", next = "x8_speak2" },
+        { text = "One word a day. That's very like you, Zuul.", next = "x8_speak2" },
+        { text = "Keep your word a day. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x8_speak2 = {
+      lines = {
+        { id = "x8_speak2_1", text = "That his family lives in Darkshire, and that he has not seen them in two winters, and that he counts the days. A man who counts the days expects a rescue, so now I watch the west road even more closely than before." },
+      },
+      choices = {
+        { text = "Sharp thinking.", next = "BACK", reply = "It is only watching. Anyone could do it, if they kept their mouth shut long enough." },
+      },
+    },
+    x8_quest = {
+      lines = {
+        { id = "x8_quest_1", text = "Dispatch Commander Ruag sends someone at night, with a lamp and a list of questions, and I stand outside the door. I do not hear what is asked, and I do not wish to, for what a guard does not know he cannot be made to tell." },
+        { id = "x8_quest_2", when = { class = "ROGUE" }, text = "Dispatch Commander Ruag sends someone at night, with a lamp and a list, and I stand outside the door. You would want to listen, I think, being what you are, but what a guard does not know he cannot be made to tell." },
+      },
+      choices = {
+        { text = "Does the prisoner fear the questioning?", next = "x8_quest2" },
+        { text = "A guard who chooses not to know. That's discipline.", next = "x8_quest2" },
+      },
+    },
+    x8_quest2 = {
+      lines = {
+        { id = "x8_quest2_1", text = "Less than he should, for they have not yet hurt him, and he believes they will not. I do not know whether he is right, and I do not let my face tell him either way." },
+      },
+      choices = {
+        { text = "Keep your face still, then.", next = "BACK" },
+      },
+    },
+
     w8_mom = {
       lines = { { id = "w8_mom_a", text = "By making me sit in the reeds until the frogs forgot I was there, and then until the herons forgot. When the human patrols came by, I counted their footsteps, and if I spoke, we did not eat that day." } },
       choices = {
@@ -224,6 +261,8 @@ P:NPC {
         { text = "What will become of the prisoner?", next = "ybecome" },
         { text = "Were you in the internment camps?", next = "BACK", when = { race = "Orc" }, reply = "No. I was born after, in the swamp, to those who hid. I have never worn a chain, and I do not intend to." },
         { text = "How did your mother teach you to watch?", next = "w8_mom" },
+        { text = "Do you ever speak to the prisoner?", next = "x8_speak" },
+        { text = "Who comes to question him?", next = "x8_quest" },
         { text = "Keep your watch, Zuul.", next = "END" },
       },
     },

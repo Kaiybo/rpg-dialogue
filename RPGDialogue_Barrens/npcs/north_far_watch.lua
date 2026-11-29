@@ -237,6 +237,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_hold = {
+      lines = {
+        { id = "x4_hold_1", text = "By watching, as the name says, and by being too small to tempt the Blade into an open fight. The Kolkar test the post from the east, and the cultists send imps over the ridge at night to see who's awake." },
+      },
+      choices = {
+        { text = "Imps, here?", next = "x4_hold2" },
+        { text = "Small posts survive by being overlooked.", next = "x4_hold2" },
+        { text = "I'll keep my eyes open. Something else.", next = "BACK" },
+      },
+    },
+    x4_hold2 = {
+      lines = {
+        { id = "x4_hold2_1", text = "Small ones, for spying, and they burn the grass where they land, which is how we know. I've taught the grunts to throw sand on them instead of swinging at them, because a dead imp tells its master where it died." },
+      },
+      choices = {
+        { text = "Clever. Sand instead of steel.", next = "BACK", reply = "An old warlock's trick, used against warlocks. I take a little pleasure in it." },
+        { text = "The grunts must hate that.", next = "BACK", reply = "They do. They also hate being burned, so they throw the sand." },
+      },
+    },
+    x4_thun = {
+      lines = {
+        { id = "x4_thun_1", text = "He does, and he knows what I was, and I know what he forged for the warlocks who led us. We don't speak of it often, but we drink together when the wind is too loud for sleep." },
+      },
+      choices = {
+        { text = "Do you blame each other?", next = "x4_thun2" },
+        { text = "Two old orcs with the same shadow.", next = "x4_thun2" },
+        { text = "I'll leave you two your quiet. Something else.", next = "BACK" },
+      },
+    },
+    x4_thun2 = {
+      lines = {
+        { id = "x4_thun2_1", text = "No, though some do, both of us. Some grunts say old warlocks and fel smiths should never have been forgiven. What do you say, {class}?" },
+      },
+      choices = {
+        { text = "Thrall forgave you. That should be enough.", next = "BACK", reply = "It's enough for me, most days. Some days it isn't, and Thun'grim pours another cup.", fx = { align = { order = 1 } } },
+        { text = "Forgiveness is earned, not given by decree.", next = "BACK", reply = "Then we're still earning it, both of us, and we'll keep at it.", fx = { align = { order = -1 } } },
+        { text = "I'd judge by what you do now.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Ak'Zeloth. I watch the Burning Blade on Dreadmist Peak, I count their fires, and I know more about what they're feeding than any honest orc should." },
@@ -255,6 +294,8 @@ P:NPC {
         { text = "I have dealings with demons myself. Hungry ones.", next = "lock", when = { class = "WARLOCK" } },
         { text = "Give me the task.", next = "BUSINESS" },
         { text = "Does anyone at the post heed your warnings?", next = "w5_heed" },
+        { text = "How does Far Watch hold, with the cult so close?", next = "x4_hold" },
+        { text = "Thun'grim forges just up the hill from you.", next = "x4_thun" },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -375,6 +416,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_eyes = {
+      lines = {
+        { id = "x4_eyes_1", text = "It did, slowly, over years at the fel forges, until the world went grey and then went dark. The warlocks said it was a small price for the steel we made, and I believed them until I could no longer see what that steel was doing." },
+      },
+      choices = {
+        { text = "Do you regret it?", next = "x4_eyes2" },
+        { text = "You see more without them, I think.", next = "x4_eyes2" },
+        { text = "I'm sorry, Thun'grim. Something else.", next = "BACK" },
+      },
+    },
+    x4_eyes2 = {
+      lines = {
+        { id = "x4_eyes2_1", text = "I regret the steel, not the eyes. My ears do the work now, and they don't lie to me the way my eyes did when the fire was green and beautiful. Tell me, young one, can you hear the difference between a good blade and a bad one?" },
+      },
+      choices = {
+        { text = "Not yet, but I'd like to learn.", next = "BACK", reply = "Then strike two blades together some quiet evening and listen. The good one sings.", fx = { trait = { curious = 1 } } },
+        { text = "I trust my eyes.", next = "BACK", reply = "Then I hope they are better than mine were.", fx = { trait = { stern = 1 } } },
+        { text = "I'm a blacksmith. I hear it every time.", when = { profession = "Blacksmithing" }, next = "BACK", reply = "Then bring me your work, and we will listen to it together.", fx = { affinity = 1 } },
+      },
+    },
+    x4_uzzek = {
+      lines = {
+        { id = "x4_uzzek_1", text = "An old warrior who teaches the young ones how to stand, near Far Watch on his own hill. He was in the camps and in the wars before that, and he says that a warrior who can't stand still will never stand firm." },
+      },
+      choices = {
+        { text = "Is he hard on his students?", next = "x4_uzzek2" },
+        { text = "Standing still is an odd lesson.", next = "x4_uzzek2" },
+        { text = "I'll go and see him. Something else.", next = "BACK" },
+      },
+    },
+    x4_uzzek2 = {
+      lines = {
+        { id = "x4_uzzek2_1", text = "As hard as the rock under his feet, and as patient. He's knocked down more young warriors than the Kolkar have, and every one of them got up better for it." },
+      },
+      choices = {
+        { text = "Then I'll get up too.", next = "BACK", reply = "Good. Bring me what you learn, and I'll forge you something to stand behind." },
+        { text = "I'd rather not be knocked down.", next = "BACK", reply = "Nobody would, which is why he's needed." },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Thun'grim Firegaze, and I keep a forge on this mountain where nobody bothers me but the wind. My eyes dried out long ago from staring into the flame, so I work by the sound of the hammer now, and the steel has never once complained." },
@@ -397,6 +477,8 @@ P:NPC {
         { text = "What do you think of the Burning Blade?", next = "blade" },
         { text = "I have business with you.", next = "BUSINESS" },
         { text = "What do you hear from up here, besides the hammer?", next = "w5_hear" },
+        { text = "Did the green fire take your eyes?", next = "x4_eyes" },
+        { text = "Who is Uzzek, the trainer you send me to?", next = "x4_uzzek" },
         { text = "Keep your forge hot, Thun'grim.", next = "END" },
       },
     },

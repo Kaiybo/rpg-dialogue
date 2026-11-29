@@ -523,6 +523,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_three = {
+      lines = {
+        { id = "x8_three_1", text = "Similar, but not identical, which is the most exciting sentence a researcher can say! Ashi hums at forty-one cycles, Zora at thirty-eight and Regal at a deep, grumbling thirty-three, and each one stands over a hive of the same name, which I am increasingly certain is not a coincidence." },
+        { id = "x8_three_2", when = { profession = "Engineering" }, text = "Similar but not identical, and you'll love this: Ashi hums at forty-one cycles, Zora at thirty-eight, Regal at thirty-three, each over a hive of the same name. Plot those against hive size and the curve is almost too neat." },
+      },
+      choices = {
+        { text = "So the hives and the colossi are connected?", next = "x8_three2" },
+        { text = "Three humming giants over three hives. That's unsettling.", next = "x8_three2" },
+        { text = "Leave the colossi humming. Something else, Nestor.", next = "BACK" },
+      },
+    },
+    x8_three2 = {
+      lines = {
+        { id = "x8_three2_1", text = "Connected, or the colossi are listening to the hives, or the hives are listening to the colossi, and I have gauges for all three possibilities. Sophia says I should pick one, but a good scientist never chooses before the data does." },
+      },
+      choices = {
+        { text = "Then let the data choose.", next = "BACK" },
+      },
+    },
+    x8_need = {
+      lines = {
+        { id = "x8_need_1", text = "Time, mostly, and a resonator that doesn't smoke, and an assistant who won't run away when it hums too loudly. The last one ran all the way to Cenarion Hold and asked Windcaller Kaldon for a transfer to the latrine detail, which he received." },
+      },
+      choices = {
+        { text = "Could I help with anything?", next = "x8_need2" },
+        { text = "Latrine duty sounds safer, honestly.", next = "x8_need2" },
+      },
+    },
+    x8_need2 = {
+      lines = {
+        { id = "x8_need2_1", text = "If you see any loose silithid chitin on your travels, bring a scrap by, because I want to know whether it resonates with the colossus. Please don't bring me a live silithid, however; that experiment has already been done, briefly." },
+      },
+      choices = {
+        { text = "Dead chitin only. Understood.", next = "BACK", reply = "Excellent! You're already a better assistant than the last one." },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I study the Colossus of Ashi, the north one, with gauges and resonators and a great deal of patience. The stone hums at night, and I'm nearly certain it's not my imagination." } },
       again = { { id = "h_again", text = "What else? My resonator's warming up." } },
@@ -536,6 +573,8 @@ P:NPC {
         { text = "What did you lose in Gnomeregan?", next = "y_lost" },
         { text = "What if the Colossus woke?", next = "y_woke" },
         { text = "Sophia's measurements disagree with yours, I hear.", next = "w9_soph" },
+        { text = "Are the other two colossi the same as this one?", next = "x8_three" },
+        { text = "What would you need to finish this study?", next = "x8_need" },
         { text = "Carry on.", next = "END" },
       },
     },
@@ -1767,6 +1806,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_drag = {
+      lines = {
+        { id = "x8_drag_1", text = "They did, at the end, when we had nearly nothing left. The children of the great Aspects came down from the sky, and the bronze one, Anachronos, led them, and together with the druids they raised the wall and sealed the qiraji behind it." },
+        { id = "x8_drag_2", when = { race = "NightElf" }, text = "They did, child, at the end, when we had little left. The children of the Aspects came down, the bronze Anachronos at their head, and with the druids they raised the wall. Your people's songs still remember the night the sky burned bronze." },
+      },
+      choices = {
+        { text = "Why did the dragons wait so long?", next = "x8_drag2" },
+        { text = "Dragons and druids together. That must have been a sight.", next = "x8_drag2" },
+        { text = "That's enough of the war for now. Something else, Elder.", next = "BACK" },
+      },
+    },
+    x8_drag2 = {
+      lines = {
+        { id = "x8_drag2_1", text = "Dragons count time differently, and they had their own wars to weigh. When they came, they did not stay to be thanked, and I think the bronze one regretted the price of the wall more than any of us did." },
+      },
+      choices = {
+        { text = "Then the wall cost everyone something.", next = "BACK" },
+      },
+    },
+    x8_lost = {
+      lines = {
+        { id = "x8_lost_1", text = "Too many to name, but one name everyone remembers is Valstann, the son of the Arch Druid Fandral Staghelm, who led our forces against the qiraji and fell before the wall was raised. They killed him before his father's eyes, and I do not think his father ever came back from that day." },
+      },
+      choices = {
+        { text = "I'm sorry. Did you know him?", next = "x8_lost2" },
+        { text = "A father watching his son die. That's a terrible wound.", next = "x8_lost2" },
+      },
+    },
+    x8_lost2 = {
+      lines = {
+        { id = "x8_lost2_1", text = "I knew him as a soldier knows a commander: from a distance, and with trust. He was young and brave and he believed the war could be won outright, and the qiraji used that belief against him." },
+      },
+      choices = {
+        { text = "Courage and youth are a dangerous pair.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I am Bladesing, an elder of the Kaldorei. In life I fought on these sands; at the festival, I return to remember it." } },
       again = { { id = "h_again", text = "Ask, child. The desert wind has plenty of time." } },
@@ -1779,6 +1855,8 @@ P:NPC {
         { text = "Do you regret the wall?", next = "y_regret" },
         { text = "What was here before Cenarion Hold?", next = "y_hold" },
         { text = "The Hold's druids must seem very young to you.", next = "w9_young" },
+        { text = "Did the dragons fight with you in that war?", next = "x8_drag" },
+        { text = "Who did your people lose on these sands?", next = "x8_lost" },
         { text = "Farewell, Elder.", next = "END" },
       },
     },
@@ -2000,6 +2078,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_legion = {
+      lines = {
+        { id = "x8_legion_1", text = "Krug Skullsplit and the Orgrimmar Legion, camped outside Cenarion Hold within sight of the hives. Krug is a hard orc and a good one, and he takes whatever I send him and asks for more, which is how I know he is fighting." },
+        { id = "x8_legion_2", when = { faction = "Alliance" }, text = "Krug Skullsplit and the Orgrimmar Legion, camped outside the Hold beside your dwarves, and I hear they quarrel over every waterhole. Krug is a hard orc and a good one, and he takes everything I send and asks for more." },
+      },
+      choices = {
+        { text = "Do the Legion and the Brigade fight each other?", next = "x8_legion2" },
+        { text = "An orc who always asks for more is a fighting orc.", next = "x8_legion2" },
+        { text = "Krug can manage. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x8_legion2 = {
+      lines = {
+        { id = "x8_legion2_1", text = "With words, and with fists when the windcaller is not watching. The bugs do not care whose banner they kill, and Krug knows it, so his grunts and the dwarves hold the same dunes even while they hate each other." },
+      },
+      choices = {
+        { text = "Hate can wait while the bugs are coming.", next = "BACK", reply = "It can. It always comes back after, but it can wait." },
+      },
+    },
+    x8_after = {
+      lines = {
+        { id = "x8_after_1", text = "Win it first, and then ask me. But if you want an answer, I will go back to the Valley of Strength and drink with the grunts who carried the crates, because they are the reason any of us will still be standing." },
+        { id = "x8_after_2", when = { race = "Orc" }, text = "Win it first, warrior, and then ask me. But I will go back to the Valley of Strength and drink with the grunts who carried the crates, because they are the reason any of us are still standing, and you will drink with us." },
+      },
+      choices = {
+        { text = "The crate-carriers deserve that honour.", next = "BACK", reply = "They do, and they never ask for it, which is why I will give it.", fx = { affinity = 1 } },
+        { text = "The warriors at the gate deserve it more.", next = "x8_after2" },
+      },
+    },
+    x8_after2 = {
+      lines = {
+        { id = "x8_after2_1", text = "The warriors at the gate will have their songs. The grunts who carried copper through Durotar in the heat will have nothing unless someone remembers them, and I have decided that someone will be me." },
+      },
+      choices = {
+        { text = "Then remember them well, Warlord.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I am Gorchuk, warlord of the Horde's war effort. Every crate, every blade and every warrior that leaves Orgrimmar for Silithus goes through me." } },
       again = { { id = "h_again", text = "Speak, then, and make it worth my time. The gates do not wait for talk." } },
@@ -2011,6 +2127,8 @@ P:NPC {
         { text = "Who fights beside the Horde against the bugs?", next = "xallies" },
         { text = "I am an orc warrior. Point me at the enemy.", next = "xorc", when = { race = "Orc" } },
         { text = "Those scars weren't all from bugs.", next = "w9_scars" },
+        { text = "Who leads the Horde's soldiers in Silithus itself?", next = "x8_legion" },
+        { text = "What will you do when this war is won?", next = "x8_after" },
         { text = "I'll go.", next = "END" },
       },
     },
@@ -2245,6 +2363,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_capt = {
+      lines = {
+        { id = "x8_capt_1", text = "Hard as Dun Morogh granite an' twice as stubborn, which is exactly what ye want in a captain this far from home. He inspects every rifle every mornin', an' if he finds sand in yer lock he makes ye clean the whole squad's guns, so nobody finds sand in their lock twice." },
+      },
+      choices = {
+        { text = "Do the soldiers like her?", next = "x8_capt2" },
+        { text = "Cleaning the whole squad's guns. That's a lesson that sticks.", next = "x8_capt2" },
+        { text = "I'll stay clear of her inspections. Something else.", next = "BACK" },
+      },
+    },
+    x8_capt2 = {
+      lines = {
+        { id = "x8_capt2_1", text = "Like him? We'd follow him intae the hive wi' our bare hands. He lost half his old company at Blackrock Spire an' he's sworn he'll no' lose half o' this one, an' every dwarf here can see him countin' us at night." },
+      },
+      choices = {
+        { text = "A captain who counts her soldiers. That's rare.", next = "BACK" },
+      },
+    },
+    x8_teach = {
+      lines = {
+        { id = "x8_teach_1", text = "Teach ye? Aye, gladly, if ye'll stand still an' listen, which most cannae. First lesson, an' the only one that matters: breathe out, then squeeze, an' never pull. Now tell me, have ye ever fired a gun before?" },
+        { id = "x8_teach_2", when = { race = "Dwarf" }, text = "Teach ye? Ha, a dwarf who cannae shoot is like a dwarf who cannae drink, so aye. Breathe out, then squeeze, an' never pull. Now tell me honestly, have ye ever fired a gun before?" },
+      },
+      choices = {
+        { text = "Never. I've always used a blade.", next = "BACK", reply = "Then stay wi' the blade for now, an' leave the bugs at range tae me.", fx = { trait = { practical = 1 } } },
+        { text = "Plenty. I could teach you a thing or two.", next = "BACK", reply = "Ha! Cheek. I like it. Meet me at the range after supper, an' bring yer own powder.", fx = { trait = { witty = 1 } } },
+        { text = "Why never pull?", next = "x8_teach2" },
+      },
+    },
+    x8_teach2 = {
+      lines = {
+        { id = "x8_teach2_1", text = "Because pullin' drags the barrel, an' a barrel that's moved a hair here misses by a yard at three hundred paces. My grandfather used tae say a rifle's a stubborn beast that only obeys a gentle hand." },
+      },
+      choices = {
+        { text = "A gentle hand on a stubborn beast. I'll remember.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "Rifleman of the Ironforge Brigade, at yer service. We're here to shoot bugs, and there's no shortage of bugs." } },
       again = { { id = "h_again", text = "Aye? Speak up, {g:lad|lass}, I'm halfway through this barrel." } },
@@ -2258,6 +2414,8 @@ P:NPC {
         { text = "Who taught you to shoot?", next = "y_taught" },
         { text = "Any trouble with the Horde out here?", next = "y_horde" },
         { text = "What's that drinking song you're humming?", next = "w9_song" },
+        { text = "What's Captain Blackanvil like to serve under?", next = "x8_capt" },
+        { text = "Have ye ever thought of teaching me to shoot?", next = "x8_teach" },
         { text = "Good hunting.", next = "END" },
       },
     },

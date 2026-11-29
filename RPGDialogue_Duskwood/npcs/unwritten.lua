@@ -332,6 +332,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_families = {
+      lines = {
+        { id = "x6_families_l0", text = "The Ebonlockes, of course, and the Carevins, who are too stubborn to leave and too many to count. The Wilkins family on their farm, what's left of it since Stitches took the boy, and a few others who've buried more than they've raised." },
+      },
+      choices = {
+        { text = "And the ones who left?", next = "x6_families2" },
+        { text = "The Carevins seem to be everywhere.", next = "x6_families2" },
+      },
+    },
+    x6_families2 = {
+      lines = {
+        { id = "x6_families2_l0", text = "Gone to Stormwind or Elwynn, mostly, with their houses nailed shut behind them, and one or two to Lakeshire. Then there are the Mistmantles, who didn't leave so much as come to a bad end, and nobody in Darkshire says that name above a whisper." },
+      },
+      choices = {
+        { text = "Why not? What happened to them?", next = "BACK", reply = "Ask Madame Eva, if you must. Not me, and not after dark." },
+        { text = "I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x6_faces = {
+      lines = {
+        { id = "x6_faces_l0", text = "One thing each, that's the trick my grandfather taught me. You don't remember a whole face; you remember the one thing in it that's different, and you hang the rest on that like a coat on a peg." },
+        { id = "x6_faces_l1", when = { race = "Dwarf" }, text = "One thing each, that's the trick my grandfather taught me. With you it'll be the beard, I'm afraid, and the braid on the left side that's tied tighter than the right." },
+        { id = "x6_faces_l2", when = { race = "NightElf" }, text = "One thing each, that's the trick my grandfather taught me. With you it'll be the eyes, for they catch the lamplight like a cat's, and I've only seen that on a few of your people." },
+      },
+      choices = {
+        { text = "And what's my one thing?", next = "x6_faces2" },
+        { text = "That's a clever trick.", next = "x6_faces2" },
+      },
+    },
+    x6_faces2 = {
+      lines = {
+        { id = "x6_faces2_l0", text = "The way you stand, a little turned to the road, as if you're half expecting something to come up it. Most strangers stand facing the town. The ones who face the road are the ones who've learned what comes out of the woods." },
+      },
+      choices = {
+        { text = "Learned it the hard way, too.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Watcher Corwin. I keep the streets of Darkshire, which means I see every face that comes in and remember most of them." } },
       again = {
@@ -348,6 +386,8 @@ P:NPC {
         { text = "Do you ever leave Darkshire?", next = "xleave" },
         { text = "I'm a paladin. Can I help the town?", next = "BACK", when = { class = "PALADIN" }, reply = "Bless you, aye. Go and see Commander Ebonlocke, and maybe stand a while by the church door. Folk sleep better seeing the Light about." },
         { text = "You said your grandfather cut the town hall beams.", next = "e3_beams" },
+        { text = "Who's left of the old Grand Hamlet families?", next = "x6_families" },
+        { text = "How do you remember so many faces?", next = "x6_faces" },
         { text = "Good night, Watcher.", next = "END" },
       },
     },
@@ -457,6 +497,50 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_ogres = {
+      lines = {
+        { id = "x6_ogres_l0", text = "Vul'Gol, the mound in the hills south of the road, where a whole tribe of them squats in caves and argues. They come down when they're hungry or bored, and an ogre that's bored is worse, because it doesn't stop when it's full." },
+      },
+      choices = {
+        { text = "Has the Watch tried to clear them?", next = "x6_ogres2" },
+        { text = "Bored ogres. I'd not thought of that.", next = "x6_ogres2" },
+      },
+    },
+    x6_ogres2 = {
+      lines = {
+        { id = "x6_ogres2_l0", text = "Once, before my time, and they lost six men and the ogres didn't notice. Now we leave Vul'Gol be and they mostly leave us be, and when one wanders down I ring the bell and everyone in earshot stays indoors till it's gone." },
+      },
+      choices = {
+        { text = "Sensible. Something else, Cutford.", next = "BACK" },
+        { text = "I might pay those ogres a visit.", next = "BACK", reply = "Then go with friends, and come back with all of them.", fx = { trait = { brave = 1 } } },
+      },
+    },
+    x6_grove = {
+      lines = {
+        { id = "x6_grove_l0", text = "Have you, then? Into the Twilight Grove itself, past the silver trees?" },
+      },
+      choices = {
+        { text = "Yes. I heard the singing too.", next = "x6_grove2", fx = { trait = { brave = 1 } } },
+        { text = "No. And after your story, I won't.", next = "x6_grove3", fx = { trait = { cautious = 1 } } },
+        { text = "The grove is sacred to my people. I went.", next = "x6_grove2", when = { race = "NightElf" } },
+      },
+    },
+    x6_grove2 = {
+      lines = {
+        { id = "x6_grove2_l0", text = "Then you know it isn't a thing you can tell anyone, not properly. Did you come out with leaves in your hair as well? Don't answer that. I'd rather think it was only me." },
+      },
+      choices = {
+        { text = "It wasn't only you. Ask you something else?", next = "BACK" },
+      },
+    },
+    x6_grove3 = {
+      lines = {
+        { id = "x6_grove3_l0", text = "Good, and I'll sleep better knowing one more person's sensible. The night elves can keep their grove, and whatever's sleeping in it can keep on sleeping." },
+      },
+      choices = {
+        { text = "Let it sleep. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Watcher Cutford. I walk the road from Darkshire toward the Twilight Grove, and I turn back before I reach it, because I'm not a fool." } },
       again = {
@@ -475,6 +559,8 @@ P:NPC {
         { text = "What happened when you walked into the grove?", next = "y_inside" },
         { text = "Do you have family in Darkshire?", next = "y_family" },
         { text = "You woke with leaves in your hair after the grove.", next = "e3_leaves" },
+        { text = "Ogres on this road? Where do they come from?", next = "x6_ogres" },
+        { text = "Ask me whether I've been into the grove.", next = "x6_grove" },
         { text = "Safe walking, Cutford.", next = "END" },
       },
     },
@@ -726,6 +812,49 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_afraid = {
+      lines = {
+        { id = "x6_afraid_l0", text = "I don't pretend I'm not, for a start, because pretending takes more out of a man than the fear does. Then I count the lamps back toward town, all eleven of them, and I think about the Wilkins bread, and by the time I've done both, I've stood another hour." },
+      },
+      choices = {
+        { text = "That's braver than pretending.", next = "x6_afraid2" },
+        { text = "Eleven lamps. You know them by heart.", next = "x6_afraid2" },
+      },
+    },
+    x6_afraid2 = {
+      lines = {
+        { id = "x6_afraid2_l0", text = "I know which ones gutter in the wind and which ones Brownell trims too short. If one goes out, I know before I look, and that's the only kind of warning that comes faster than the horn." },
+      },
+      choices = {
+        { text = "Then the lamps are your sentries.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_line = {
+      lines = {
+        { id = "x6_line_l0", text = "Want you? Light, yes, I'd want anyone who'd stand. But tell me true, because it matters: if it came up the road, would you hold, or would you run?" },
+      },
+      choices = {
+        { text = "I'd hold. Someone has to.", next = "x6_line2", fx = { trait = { brave = 1 } } },
+        { text = "I'd run, and fetch help. That's smarter.", next = "x6_line3", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x6_line2 = {
+      lines = {
+        { id = "x6_line2_l0", text = "Then stand beside me, not in front, and wait for my horn before you swing. Thayer would tell you to charge it, but Thayer has a grudge, and a grudge isn't a plan." },
+      },
+      choices = {
+        { text = "Beside you, then. Not in front.", next = "BACK" },
+      },
+    },
+    x6_line3 = {
+      lines = {
+        { id = "x6_line3_l0", text = "That's not running, that's sense, and it's what the horn's for. Fetch the others, and fetch them fast, and I'll be standing right here when you get back, one way or another." },
+      },
+      choices = {
+        { text = "I'd be fast. I promise.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Watcher Gelwin. The commander posted a line of us along this road north of the Rotting Orchard, so if Stitches comes this way, it has to go through all of us first." } },
       again = { { id = "h_again", text = "What else? Keep your voice down; sound carries." } },
@@ -739,6 +868,8 @@ P:NPC {
         { text = "I'm a priest. Should I pray for the line?", next = "BACK", when = { class = "PRIEST" }, reply = "Pray loud, then, and pray close. Light knows we need it more than the cathedral does." },
         { text = "Did you know the Wilkins boy?", next = "y_wilkins" },
         { text = "What do you do if Stitches comes up the road?", next = "e3_horn" },
+        { text = "How do you keep from running, when you're this afraid?", next = "x6_afraid" },
+        { text = "Would you want me on this line one night?", next = "x6_line" },
         { text = "Stand fast, Gelwin.", next = "END" },
       },
     },
@@ -856,6 +987,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_eat = {
+      lines = {
+        { id = "x6_eat_l0", text = "Cold bread and colder sausage from the barracks, wrapped in a cloth that's seen better years. Tommy Wilkins used to bring us hot loaves from his mother's oven every night, and since Stitches took him, nobody's had the heart to bring anything warm." },
+      },
+      choices = {
+        { text = "I'm sorry. He sounds like a good lad.", next = "x6_eat2" },
+        { text = "Someone should bring you hot food.", next = "x6_eat2" },
+      },
+    },
+    x6_eat2 = {
+      lines = {
+        { id = "x6_eat2_l0", text = "He was, and he whistled the whole way up the road so we'd know it was him coming. Now when the road's quiet I find myself listening for that whistle, and it never comes, and I eat my cold bread." },
+      },
+      choices = {
+        { text = "Then whistle it yourself. For him.", next = "BACK", reply = "Maybe I will. Thayer will hate it, which is a point in its favour.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_straw = {
+      narr = "He holds out a fist with two straws poking from it, and grins.",
+      lines = {
+        { id = "x6_straw_l0", text = "Go on, then. Long one goes home to Darkshire, short one stands here all night, and I'll warn you now, I've a gift for losing." },
+      },
+      choices = {
+        { text = "The left one.", next = "x6_straw2" },
+        { text = "The right one.", next = "x6_straw2" },
+      },
+    },
+    x6_straw2 = {
+      lines = {
+        { id = "x6_straw2_l0", text = "Short. Of course it's short, they're both short, I broke the long one off this morning out of spite. Now you see how it feels, and you can tell Thayer I've worked out his trick." },
+      },
+      choices = {
+        { text = "You rigged your own straws.", next = "BACK", reply = "I'm learning. Three times running teaches a man." },
+        { text = "Better luck to us both. Something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Watcher Merant. We draw straws in the barracks to see who stands on this road, and I've drawn short three times running, so I'm starting to think somebody's cheating." } },
       again = { { id = "h_again", text = "Anything else? I've nothing to do but watch and worry." } },
@@ -871,6 +1039,8 @@ P:NPC {
         { text = "Why do you really stay in the Watch?", next = "y_stay" },
         { text = "Has the post ever gone quiet?", next = "y_quiet" },
         { text = "You sing to keep the dark away?", next = "e3_song" },
+        { text = "What do you eat out here on the line?", next = "x6_eat" },
+        { text = "Hold out your straws. Let me draw one.", next = "x6_straw" },
         { text = "Better luck next draw.", next = "END" },
       },
     },
@@ -1115,6 +1285,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_land = {
+      lines = {
+        { id = "x6_land_l0", text = "South of town, past the Tranquil Gardens, forty acres of black soil that grows nothing but toadstools and grief. Father paid a Stormwind land agent for it sight unseen, and the agent called it quiet, which it is, between the howls." },
+      },
+      choices = {
+        { text = "Does your father still farm it?", next = "x6_land2" },
+        { text = "Forty acres of toadstools. Scott Carevin would love it.", next = "x6_land2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_land2 = {
+      lines = {
+        { id = "x6_land2_l0", text = "He tries, every spring, and every spring the rot gets the seed before the frost does. Mother keeps the house and won't go past the fence after dark, and I come home on my rest days and mend whatever the night broke." },
+      },
+      choices = {
+        { text = "You carry a great deal for one watcher.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_read = {
+      narr = "He hesitates, then draws a folded page from inside his coat and hands it to you.",
+      lines = {
+        { id = "x6_read_l0", text = "It says the Watch is brave and the town is kind and the nights are long, and that I miss her pie. Then it says I'm frightened, and then it says it again, smaller, at the bottom where the ink ran." },
+      },
+      choices = {
+        { text = "Send it. She'd want the truth.", next = "x6_read2", fx = { trait = { honest = 1 } } },
+        { text = "Keep it. Some fears belong to you alone.", next = "x6_read2", fx = { trait = { discreet = 1 } } },
+      },
+    },
+    x6_read2 = {
+      lines = {
+        { id = "x6_read2_l0", text = "Maybe you're right. I'll put it with the others, in the box under my bunk, and I'll decide on my next rest day. That's what I always say, and I've a box that's nearly full." },
+      },
+      choices = {
+        { text = "Decide soon, Selkin.", next = "BACK" },
+        { text = "It's your choice. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Watcher Selkin. I came to Darkshire from Elwynn when my family moved here for cheap land, and I joined the Watch when I learned why it was cheap." } },
       again = { { id = "h_again", text = "What else? I'm glad of the conversation." } },
@@ -1130,6 +1337,8 @@ P:NPC {
         { text = "Why don't you send the letters?", next = "y_why" },
         { text = "Have you heard the worgen?", next = "y_worgen" },
         { text = "What would you tell Maryanne, if you sent the true letter?", next = "e3_maryanne" },
+        { text = "Where's your family's land, then?", next = "x6_land" },
+        { text = "Let me read one of the letters you won't send.", next = "x6_read" },
         { text = "Take care, Selkin.", next = "END" },
       },
     },
@@ -1250,6 +1459,50 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_train = {
+      lines = {
+        { id = "x6_train_l0", text = "Every morning, against a straw man I stitched together out of sacking with a bucket for a head. Merant laughs every time, and then he stops laughing when he sees how much is left of it after I'm done." },
+      },
+      choices = {
+        { text = "You stitched your own Stitches?", next = "x6_train2" },
+        { text = "A sackcloth enemy won't swing back.", next = "x6_train2" },
+      },
+    },
+    x6_train2 = {
+      lines = {
+        { id = "x6_train2_l0", text = "Aye, and I put a cleaver in its hand, an old one from the butcher, so I'd learn to watch the arm. It won't swing back, you're right, but it reminds me which arm took Rowan's, and that's what I'm training for." },
+      },
+      choices = {
+        { text = "Then train well.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_faced = {
+      lines = {
+        { id = "x6_faced_l0", text = "Have you? Then tell me, and don't spare it: have you ever stood in front of a thing made of dead men and lived?" },
+      },
+      choices = {
+        { text = "I killed Stitches myself. It's done.", next = "x6_faced2", when = { killed = { name = "Stitches" } } },
+        { text = "Not yet. But I've seen enough of the dead.", next = "x6_faced3", fx = { trait = { honest = 1 } } },
+      },
+    },
+    x6_faced2 = {
+      narr = "For a long moment he says nothing at all, and his hand tightens on the hilt.",
+      lines = {
+        { id = "x6_faced2_l0", text = "You did. And I was standing on this road with Rowan's blade, waiting for it. I don't know whether to thank you or curse you, so I'll do the first, because Rowan would have, and I'll find the one who made it before I'm done." },
+      },
+      choices = {
+        { text = "Then hunt the maker. That's what's left.", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
+    x6_faced3 = {
+      lines = {
+        { id = "x6_faced3_l0", text = "Then you've seen enough to know what I mean to do. When it comes, stand back and let me have the first swing, and after that you're welcome to whatever's left." },
+      },
+      choices = {
+        { text = "The first swing is yours.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Watcher Thayer. The others on this line hope Stitches never comes, and I hope it does, so I can put an end to it." } },
       again = { { id = "h_again", text = "What else? Ask, and be quick; I'm listening for the road, not for you." } },
@@ -1266,6 +1519,8 @@ P:NPC {
         { text = "Has the commander warned you?", next = "y_warned" },
         { text = "Tell me about that blade.", next = "y_blade" },
         { text = "Does the silver in your blade help at all?", next = "e3_silver" },
+        { text = "Do you train out here, on the line?", next = "x6_train" },
+        { text = "I've faced worse than you'd imagine.", next = "x6_faced" },
         { text = "Good luck, Thayer.", next = "END" },
       },
     },

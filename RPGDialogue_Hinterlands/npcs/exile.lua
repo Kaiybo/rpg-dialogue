@@ -32,6 +32,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q4_shadra = {
+      lines = {
+        { id = "q4_shadra_l", text = "Shadra the spider loa is the Witherbark's mother of venom, and her altar is older than their quarrel with the Wildhammer. She tolerates me the way a spider tolerates a fly that has not yet touched the web, which is to say, for now." },
+      },
+      choices = {
+        { text = "What do the Witherbark ask of her?", next = "q4_shadra2" },
+        { text = "I saw the webs on the stairs. They looked fresh.", next = "q4_shadra2" },
+        { text = "Spiders I can do without. Let me ask another thing.", next = "BACK" },
+      },
+    },
+    q4_shadra2 = {
+      lines = {
+        { id = "q4_shadra2_l", text = "Poison for their arrows and quiet for their hunts, and lately something more, because priests from Zul'Gurub whisper that Shadra should bow to the Soulflayer. I tell the witch doctors that a loa who bows to Hakkar is eaten by him, and they do not thank me for it." },
+      },
+      choices = {
+        { text = "Keep warning them. Even the Witherbark deserve the truth.", next = "BACK", reply = "Then I will keep warning them, and they will keep scowling, and one day perhaps one of them will listen before the blood priests come.", fx = { align = { light = 1 } } },
+        { text = "Let them be eaten, then. They chose their god.", next = "BACK", reply = "You speak as Jammal'an did of those who doubted him. I hope you never learn how quickly a choice like that comes back for you.", fx = { align = { light = -1 } } },
+        { text = "Hakkar again. I've heard enough of him for now.", next = "BACK" },
+      },
+    },
+    q4_dragons = {
+      lines = {
+        { id = "q4_dragons_l", text = "The green dragons who drowned it never truly left, stranger. They sleep in the flooded halls to keep watch over the Atal'ai, and my people whisper that their sleep has gone sour, and that something worse than dreams now rises out of the water." },
+      },
+      choices = {
+        { text = "Sour how? I didn't know dragons dreamed aloud.", next = "q4_dragons2" },
+        { text = "I'll leave the dragons to their sleep.", next = "BACK" },
+      },
+    },
+    q4_dragons2 = {
+      lines = {
+        { id = "q4_dragons2_l", text = "I do not know, and I am a priest who knows a great deal about bad gods, so that frightens me more than Jammal'an ever did. Will you go down there yourself, before the end?" },
+        { id = "q4_dragons2_tr", when = { race = "Troll" }, text = "I do not know, cousin, and the loa go quiet when I ask, which frightens me more than Jammal'an ever did. Will you go down there yourself, before the end?" },
+      },
+      choices = {
+        { text = "I'll go, and I'll remember your warning.", next = "BACK", reply = "Then remember this too: strike the sleeper only if you know who is dreaming through it.", fx = { affinity = 1 } },
+        { text = "I'm strong enough to go in now.", next = "BACK", when = { minLevel = 50 }, reply = "You may be. Strength is not what the temple tests, but it is a good thing to bring along.", fx = { affinity = 1 } },
+        { text = "Not if I can help it.", next = "BACK", reply = "A sensible answer, and a rare one. I wish more of my people had given it." },
+      },
+    },
     w2_temple = {
       lines = {
         { id = "w2_temple_l", text = "We kept the flames of the Temple of Atal'Hakkar and we read the old texts, the ones written before the Gurubashi broke apart. I was a reader. I knew the texts better than Jammal'an, and that was my crime." },
@@ -78,6 +118,8 @@ P:NPC {
         { text = "Living among the Witherbark can't be easy.", next = "witherbark" },
         { text = "I'd guess the loa still answer you.", next = "loa", when = { race = "Troll" } },
         { text = "What did a priest of the Atal'ai do, day to day?", next = "w2_temple" },
+        { text = "This is Shadra's temple, not Hakkar's. Does she tolerate you?", next = "q4_shadra" },
+        { text = "What guards the drowned temple now?", next = "q4_dragons" },
         { text = "I'll leave you in peace.", next = "END" },
       },
     },

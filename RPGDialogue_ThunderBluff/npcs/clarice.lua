@@ -31,6 +31,37 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_pools = {
+      lines = { { id = "x7_pools_l", text = "There are, and I visit them about as often as I visited my in-laws. Apothecary Zamah keeps asking whether I'd like to be useful, and Birgitte Cranston keeps offering to open a portal home, as if I had one." } },
+      choices = {
+        { text = "They might only be trying to be kind.", next = "x7_pools2" },
+        { text = "Why don't you want to be useful?", next = "x7_pools2" },
+        { text = "Never mind the Pools.", next = "BACK" },
+      },
+    },
+    x7_pools2 = {
+      lines = { { id = "x7_pools2_l", text = "Because useful is what the Royal Apothecary Society calls you right before it hands you a vial. I spent one life being useful to a man who wanted to save the world, and I'd like to spend this one being useless to everyone, thank you." } },
+      choices = {
+        { text = "The Dark Lady needs every one of us.", next = "BACK", reply = "Then she can come to Thunder Bluff and ask me herself. I'll put the kettle on, out of habit.", fx = { align = { order = 1 } } },
+        { text = "Your unlife is yours to waste as you please.", next = "BACK", reply = "Finally, someone who understands. Don't tell Zamah you said so.", fx = { align = { order = -1 } } },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
+    x7_why = {
+      lines = { { id = "x7_why_l", text = "Of course I do; everyone leaves eventually, and the living leave quickest. So tell me, since you're still here: why does someone like you waste an afternoon on a dead woman's complaints?" } },
+      choices = {
+        { text = "Because nobody else listens to you.", next = "x7_why2", fx = { trait = { kind = 1 } } },
+        { text = "Your complaints are more interesting than most people's praise.", next = "x7_why2", fx = { trait = { witty = 1 } } },
+        { text = "I'm Forsaken too. Who else would I talk to?", next = "x7_why2", when = { race = "Scourge" }, fx = { trait = { practical = 1 } } },
+      },
+    },
+    x7_why2 = {
+      lines = { { id = "x7_why2_l", text = "Hm. That's a better answer than Yuriv ever gave me, and he had eleven years to think of one. Stay a while longer, then, if you must, but don't expect me to be grateful about it." } },
+      choices = {
+        { text = "I wouldn't dream of it.", next = "BACK", reply = "Good. Dreams are another thing the grave took, and I don't miss them." },
+        { text = "Then let me ask you something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Clarice Foster. I came to Thunder Bluff because it was as far from Lordaeron as the zeppelin and my own two feet would take me, and I stay because the tauren don't ask about my husband." },
@@ -53,6 +84,8 @@ P:NPC {
         { text = "I serve the Light. Your husband might have been right.", next = "light", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "What do you need?", next = "BUSINESS" },
         { text = "What do you do with your days, up here?", next = "w5_days" },
+        { text = "There are other Forsaken down in the Pools of Vision.", next = "x7_pools" },
+        { text = "You keep waiting for me to leave.", next = "x7_why" },
         { text = "Goodbye, Clarice.", next = "END" },
       },
     },

@@ -27,6 +27,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_price = {
+      lines = { { id = "x7_price_l", text = "I don't, friend, that's the beauty of it! I set a starting bid I would not be ashamed of and let the crowd tell me what it is worth, and the crowd is always cleverer than I am, though they are not always kinder." } },
+      choices = {
+        { text = "And when the crowd won't bid at all?", next = "x7_price2" },
+        { text = "I'd have priced that brass bird higher.", next = "x7_price2" },
+        { text = "Something else, Stampi.", next = "BACK" },
+      },
+    },
+    x7_price2 = {
+      lines = {
+        { id = "x7_price2_l", text = "Then I take it to Gullem, and he sells it in a week for half of what I hoped, and says nothing about it for the rest of the season. That silence is the most expensive lesson on the Lower Rise." },
+      },
+      choices = {
+        { text = "Patience is worth more than shouting, then.", next = "BACK", reply = "Don't tell Gullem you said that! He would be unbearable." },
+        { text = "I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x7_regular = {
+      lines = {
+        { id = "x7_regular_l", text = "There is an old Forsaken apothecary from the Pools of Vision who buys every glass thing I call, cracked or not. And there is a Bloodhoof grandmother who buys every musical thing, drums and flutes and once a goblin's whistle, and gives them all away to the calves." },
+        { id = "x7_regular_e", when = { profession = "Engineering" }, text = "Engineers, mostly, like you, who buy the goblin junk for the parts inside. And there is a Bloodhoof grandmother who buys every musical thing, drums and flutes and once a goblin's whistle, and gives them all away to the calves." },
+      },
+      choices = {
+        { text = "The grandmother sounds like a treasure.", next = "x7_regular2" },
+        { text = "What does the apothecary do with the glass?", next = "x7_regular2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_regular2 = {
+      lines = { { id = "x7_regular2_l", text = "I never ask the apothecary, and he never tells. The grandmother I have asked, and she says a calf with a whistle is a calf who can be found when it wanders, which is wiser than anything I have ever said at the block." } },
+      choices = {
+        { text = "That's the best reason to buy anything.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, Stampi.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Stampi, and I take the lots Gullem has no patience for, which is anything that glows, ticks or came off a ship. He says I shout too much, but nobody has ever missed a bid of mine." },
@@ -44,6 +79,8 @@ P:NPC {
         { text = "I'm a goblin, and I know a good deal.", next = "x_gb", when = { race = "Goblin" } },
         { text = "Do Forsaken trade with you?", next = "x_fs", when = { race = "Scourge" } },
         { text = "What would you most like to see come across the floor?", next = "w5_wish" },
+        { text = "How do you price a thing nobody has seen before?", next = "x7_price" },
+        { text = "Some of your buyers must come back again and again.", next = "x7_regular" },
         { text = "Good trading, Stampi.", next = "END" },
       },
     },

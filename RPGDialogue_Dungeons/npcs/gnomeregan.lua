@@ -296,6 +296,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_buyers = {
+      lines = {
+        { id = "x6_buyers_l0", text = "Adventurers, mostly, who come down the elevator with shiny boots and a list from Ozzie Togglevolt, and they account for two of the three percent. The last one percent is the holdouts, who buy on credit, which I write in a separate ledger labelled Optimism." },
+      },
+      choices = {
+        { text = "Optimism. How deep in it are they?", next = "x6_buyers2" },
+        { text = "Credit in a city full of troggs. Bold.", next = "x6_buyers2" },
+      },
+    },
+    x6_buyers2 = {
+      lines = {
+        { id = "x6_buyers2_l0", text = "Four hundred and twelve gold, nine silver and a promissory note for one cinnamon bun, the day Mrs. Gearlock reopens her bakery. I've decided that last item is the only one I'll actually collect, and I'm saving room for it." },
+      },
+      choices = {
+        { text = "I hope you collect it soon.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_tick = {
+      lines = {
+        { id = "x6_tick_l0", text = "Oh, that! It's a glow-counter I built from a mechanostrider's odometer and a sliver of irradiated copper, and it clicks once for every unit of radiation in the room. Right now it's clicking at about eleven a minute, which is perfectly safe, provided you don't stay longer than a week." },
+      },
+      choices = {
+        { text = "It's clicking faster now, Tink.", next = "x6_tick2" },
+        { text = "I'll keep my visit under a week.", next = "x6_tick2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_tick2 = {
+      lines = {
+        { id = "x6_tick2_l0", text = "Faster? Then one of the leper gnomes is wandering near the north duct again, poor thing, and the turrets will sort it out in about forty seconds. I use the counter as a doorbell, really, though it's the only doorbell I know that tells you how sick your visitor is." },
+      },
+      choices = {
+        { text = "That's both clever and grim.", next = "BACK" },
+        { text = "I'll get out of the way of the turrets. One more question.", next = "BACK" },
+      },
+    },
     w8_stk = {
       lines = { { id = "w8_stk_a", text = "A volunteer brings a crate down from Tinker Town once a fortnight, and I check every item with a gauge for glow before it goes on the shelf! Anything that glows a little I sell at a discount, and anything that glows a lot I put in the decontamination puddle and hope." } },
       choices = {
@@ -334,6 +370,8 @@ P:NPC {
         { text = "I'm an engineer. What's worth buying here?", next = "xeng", when = { profession = "Engineering" } },
         { text = "I grew up in Gnomeregan too.", next = "xgnome", when = { race = "Gnome" } },
         { text = "How do you get stock down into the city?", next = "w8_stk" },
+        { text = "Who still buys from you, at three percent?", next = "x6_buyers" },
+        { text = "What's that ticking under your counter?", next = "x6_tick" },
         { text = "Good luck, Tink.", next = "END" },
       },
     },
@@ -397,6 +435,50 @@ P:NPC {
   greetings = { { id = "g_default", text = "Are you hurt? Irradiated? Both? Hold still and let me have a look at you." } },
   start = "hello",
   nodes = {
+    x6_stubborn = {
+      lines = {
+        { id = "x6_stubborn_l0", text = "The Technician, without question, who comes in twice a day with burns from the scrubbers and leaves before I've finished the second turn of the bandage. I've started tying the knots first and wrapping second, which is backwards but effective." },
+      },
+      choices = {
+        { text = "Does the Technician ever rest?", next = "x6_stubborn2" },
+        { text = "Knots first, wrapping second. Inventive medicine.", next = "x6_stubborn2" },
+      },
+    },
+    x6_stubborn2 = {
+      lines = {
+        { id = "x6_stubborn2_l0", text = "Not that I've ever seen, and I've been watching closely, because exhaustion is a symptom of radiation sickness and also of being the Technician. I'd prescribe a week in Ironforge, but someone would have to keep the scrubbers running, and that someone is the patient." },
+      },
+      choices = {
+        { text = "Then keep tying the knots.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_check = {
+      lines = {
+        { id = "x6_check_l0", text = "Yes, and I'm glad you asked, because most visitors don't until they start to glow. Hold still, look at the lamp, and tell me: any headaches, metallic taste, or a sense that your teeth are humming?" },
+        { id = "x6_check_l1", when = { race = "Gnome" }, text = "Yes, and you of all people should know better than to wait. Hold still, look at the lamp, and tell me honestly: any headaches, metallic taste, or a sense that your teeth are humming?" },
+      },
+      choices = {
+        { text = "A little humming, now that you mention it.", next = "x6_check2", fx = { trait = { honest = 1 } } },
+        { text = "None at all. I feel fine.", next = "x6_check3" },
+      },
+    },
+    x6_check2 = {
+      lines = {
+        { id = "x6_check2_l0", text = "Then you've had a light dose, which is normal if you've been past the second airlock, and nothing a hot bath and a week away won't scrub out. Drink plenty of clean water and avoid anything that clicks." },
+      },
+      choices = {
+        { text = "Clean water, nothing that clicks. Thank you.", next = "BACK" },
+      },
+    },
+    x6_check3 = {
+      lines = {
+        { id = "x6_check3_l0", text = "Good, though I'll point out that the gnomes who serve Thermaplugg said the same thing for quite a while. Your pupils look normal and you're not glowing, so I'll let you go, but come back if your teeth start to hum." },
+      },
+      choices = {
+        { text = "I'll come back if they hum.", next = "BACK" },
+      },
+    },
     w8_safe = {
       lines = { { id = "w8_safe_a", text = "A lead apron, a mask with three filters and a strict rule about washing my hands every hour, which my patients find very tedious. I've a little glow in my fingertips anyway, and I've decided to call it a useful reading light." } },
       choices = {
@@ -432,6 +514,8 @@ P:NPC {
         { text = "I'm a priest. Can I help with the wounded?", next = "xheal", when = { class = { "PRIEST", "PALADIN", "DRUID", "SHAMAN" } } },
         { text = "I'm a gnome too. Gnomeregan was my home.", next = "xgnome", when = { race = "Gnome" } },
         { text = "How do you keep yourself safe from the radiation?", next = "w8_safe" },
+        { text = "Who's your most stubborn patient?", next = "x6_stubborn" },
+        { text = "Should you check me for radiation?", next = "x6_check" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -500,6 +584,42 @@ P:NPC {
   greetings = { { id = "g_default", text = "Careful where you step, that cable carries enough current to curl your eyebrows permanently." } },
   start = "hello",
   nodes = {
+    x6_cables = {
+      lines = {
+        { id = "x6_cables_l0", text = "I have three hypotheses! One, they like the taste of the rubber insulation. Two, they've learned that cutting cables turns off the turrets. Three, they're doing it purely out of spite, which I consider the least scientific and most likely." },
+      },
+      choices = {
+        { text = "Have you tested any of them?", next = "x6_cables2" },
+        { text = "Spite seems very trogg-like.", next = "x6_cables2" },
+      },
+    },
+    x6_cables2 = {
+      lines = {
+        { id = "x6_cables2_l0", text = "I coated a cable in pepper paste, and they chewed it twice as fast, so the first hypothesis is either wrong or troggs enjoy pepper. Then I left a cable that powered nothing at all, and they ignored it, which means they know, and that worries me more than anything else down here." },
+      },
+      choices = {
+        { text = "So they're learning. That's dangerous.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_bandage = {
+      lines = {
+        { id = "x6_bandage_l0", text = "The Medic exaggerates, which is not a very medical thing to do. I finish about seventy percent of each bandage, and the remaining thirty percent is time I can spend keeping the air breathable, which is a better use of thirty percent." },
+      },
+      choices = {
+        { text = "You're burning yourself out.", next = "x6_bandage2", fx = { trait = { kind = 1 } } },
+        { text = "That arithmetic is very gnomish.", next = "x6_bandage2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_bandage2 = {
+      lines = {
+        { id = "x6_bandage2_l0", text = "Probably, and I know it, and I'll keep doing it until Gnomeregan is ours again or the scrubbers win. Tell the Medic I said thank you, though, would you? I never stay long enough to say it myself." },
+      },
+      choices = {
+        { text = "I'll tell the Medic.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Tell her yourself. Something else.", next = "BACK" },
+      },
+    },
     w8_bld = {
       lines = { { id = "w8_bld_a", text = "A proper air plant on the fourth level, with real filters and a backup that doesn't depend on a single relay older than I am. And a memorial in the tram station, with every name on it, including Pindle's, spelled correctly for once." } },
       choices = {
@@ -531,6 +651,8 @@ P:NPC {
         { text = "I'm an engineer. Can I lend a hand?", next = "xeng", when = { profession = "Engineering" } },
         { text = "Did you lose anyone when the city fell?", next = "ylost" },
         { text = "What would you build if Gnomeregan were yours again?", next = "w8_bld" },
+        { text = "Why do the troggs chew through your cables?", next = "x6_cables" },
+        { text = "The Medic says you never finish a bandage.", next = "x6_bandage" },
         { text = "Carry on.", next = "END" },
       },
     },

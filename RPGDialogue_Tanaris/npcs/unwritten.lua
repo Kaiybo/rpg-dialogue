@@ -832,6 +832,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_stat = {
+      lines = {
+        { id = "x8_stat_1", text = "Watchers. Constructs set to guard the approach to Uldum, each one tasked to observe and to wait. They stand as they were placed, and they will stand until they are commanded otherwise, or until the world itself is unmade." },
+        { id = "x8_stat_2", when = { race = "Dwarf" }, text = "Watchers. Constructs of the same lineage as those your earthen-derived kin found in Uldaman. They guard the approach to Uldum and will stand until commanded otherwise, or until the world itself is unmade." },
+      },
+      choices = {
+        { text = "Do they see us?", next = "x8_stat2" },
+        { text = "Guardians who never sleep. That's an unsettling thought.", next = "x8_stat2" },
+        { text = "Let them watch. I have another question.", next = "BACK" },
+      },
+    },
+    x8_stat2 = {
+      lines = {
+        { id = "x8_stat2_1", text = "They observe. Observation is not judgment. The Watchers record what passes before them, and that record is preserved, though no one has requested it in a very long time." },
+      },
+      choices = {
+        { text = "Then someone should read it one day.", next = "BACK" },
+      },
+    },
+    x8_name = {
+      lines = {
+        { id = "x8_name_1", text = "Query accepted. State your designation." },
+      },
+      choices = {
+        { text = "Record that I came here of my own will.", next = "x8_name2" },
+        { text = "Just call me a traveller.", next = "x8_name2" },
+      },
+    },
+    x8_name2 = {
+      lines = {
+        { id = "x8_name2_1", text = "Designation recorded. Purpose of visit: inquiry. This record now contains one additional entry among many thousands. Your entry will persist as long as this construct persists, which is longer than you will." },
+      },
+      choices = {
+        { text = "That's oddly comforting.", next = "BACK", reply = "Comfort is not a parameter of this record. Acknowledgment logged nonetheless." },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "This record was placed by Norgannon, keeper of lore. It speaks of the titans, of the shaping of this world and of those who were made to guard it." } },
       again = { { id = "h_again", text = "Further inquiry permitted." } },
@@ -843,6 +880,8 @@ P:NPC {
         { text = "Are you alive?", next = "xalive" },
         { text = "I'm a mage. What do the Keepers say of magic?", next = "xmage", when = { class = "MAGE" } },
         { text = "Uldaman holds a record like you.", next = "w9_uld" },
+        { text = "What are the great statues in this valley?", next = "x8_stat" },
+        { text = "Can you record my name?", next = "x8_name" },
         { text = "End the record.", next = "END" },
       },
     },
@@ -946,6 +985,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_drag = {
+      lines = {
+        { id = "x8_drag_1", text = "From a distance, child, as the wise see dragons. The bronze ones keep the caverns at the edge of the sand, and they come and go in ways that confuse the eye, as if they were walking in more than one day at once. The goblins say they guard time itself, and for once I think the goblins are right." },
+      },
+      choices = {
+        { text = "Do they ever speak with you?", next = "x8_drag2" },
+        { text = "Dragons who guard time. That's beyond me.", next = "x8_drag2" },
+        { text = "Leave them their caverns. Something else, Elder.", next = "BACK" },
+      },
+    },
+    x8_drag2 = {
+      lines = {
+        { id = "x8_drag2_1", text = "Once, a young bronze came to watch me as I stood here, and I asked what he was waiting for. He said that he was not waiting, he was remembering, and then he was gone, and I have never been sure which of us was the elder." },
+      },
+      choices = {
+        { text = "A strange meeting.", next = "BACK" },
+      },
+    },
+    x8_young = {
+      lines = {
+        { id = "x8_young_1", text = "That they learn to walk slowly. The young run everywhere, toward the fight and toward the next horizon, and they miss everything the land is trying to tell them. Tell me, child, do you walk or do you run?" },
+        { id = "x8_young_2", when = { race = "Tauren" }, text = "That they learn to walk slowly, as our grandmothers did across the plains. The young run toward the fight and the next horizon and miss what the Earth Mother says. Tell me, child of the herds, do you walk or do you run?" },
+      },
+      choices = {
+        { text = "I walk. The land has much to say.", next = "BACK", reply = "Then you are already wiser than I was at your age.", fx = { trait = { kind = 1 } } },
+        { text = "I run. There's too much to do.", next = "BACK", reply = "Then run, child, but stop now and then, or you will arrive with nothing.", fx = { trait = { brave = 1 } } },
+        { text = "Which did you do, Elder?", next = "x8_young2" },
+      },
+    },
+    x8_young2 = {
+      lines = {
+        { id = "x8_young2_1", text = "I ran, child, and fought, and earned my name, and only learned to walk when my legs would not let me run any more. That is why I tell the young to walk: not because I did, but because I wish I had." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK" },
+      },
+    },
+
     y_hist = {
       lines = {
         { id = "y_y_hist", text = "I was a hunter of the Ragetotem tribe, long ago, before Cairne gathered the tribes at Thunder Bluff. My tribe wandered the Barrens and the edge of these deserts, and I learned the sand's moods as a young bull." },
@@ -994,6 +1071,8 @@ P:NPC {
         { text = "What of the goblins digging in the ruins?", next = "y_goblins" },
         { text = "The Earth Mother walks with you.", next = "BACK", when = { race = "Tauren" }, reply = "And with you, child. Even here, where the sand hides her face." },
         { text = "How does a tauren bear heat like this?", next = "w9_heat" },
+        { text = "Have you seen the dragons in the caverns to the east?", next = "x8_drag" },
+        { text = "What would you ask of a young tauren, Elder?", next = "x8_young" },
         { text = "May the eternal sun shine on you.", next = "END" },
       },
     },
@@ -1081,6 +1160,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_watch = {
+      lines = {
+        { id = "x8_watch_1", text = "Seen it? Lad, I've talked tae it more than I've talked tae any livin' soul this season. It speaks only when ye bring the right discs, an' even then it answers like a book that's decided ye're no' worth readin'. Still, it's the closest thing tae a titan I'll ever meet." },
+        { id = "x8_watch_2", when = { race = "Dwarf" }, text = "Seen it? Aye, an' it called me \"earthen-derived,\" which near brought a tear tae me eye, for it means the titans' records know our line. It speaks only with the right discs, an' answers like a book, but it's the closest thing tae a titan I'll meet." },
+      },
+      choices = {
+        { text = "What did it tell you?", next = "x8_watch2" },
+        { text = "A titan record that won't talk. Frustrating.", next = "x8_watch2" },
+        { text = "Leave it tae its silence. Something else.", next = "BACK" },
+      },
+    },
+    x8_watch2 = {
+      lines = {
+        { id = "x8_watch2_1", text = "That the gates are sealed an' that it cannae open them, an' that it'll relay my judgment tae the Keepers, whoever they are. I asked it what my judgment was worth, an' it said \"insufficient data,\" which my old foreman used tae say about my reports too." },
+      },
+      choices = {
+        { text = "Insufficient data. Story of a scholar's life.", next = "BACK", reply = "Aye, an' I'll keep collectin' it till the day they bury me in it." },
+      },
+    },
+    x8_food = {
+      lines = {
+        { id = "x8_food_1", text = "Gadgetzan, once a fortnight, wi' every copper I've got for water an' whatever the cook there has that hasnae gone off. In between, it's hardtack, dried mutton an' the odd lizard, which tastes like a boot that's been told a sad story." },
+      },
+      choices = {
+        { text = "Lizard?", next = "x8_food2" },
+        { text = "A boot told a sad story. Very precise.", next = "x8_food2" },
+      },
+    },
+    x8_food2 = {
+      lines = {
+        { id = "x8_food2_1", text = "Aye, lizard, roasted on a stone in the noon sun, because a dwarf'll eat anythin' if he's far enough from home. I miss Ironforge bread most, the dark loaf wi' the crust that breaks yer teeth, an' I've promised meself one the day I get back." },
+      },
+      choices = {
+        { text = "I hope that day comes soon.", next = "BACK" },
+      },
+    },
+
     y_hist = {
       lines = {
         { id = "y_y_hist", text = "I was a tunnel surveyor in Loch Modan before the League took me on. My first dig was Uldaman, under old Ironband. When the League sent word they wanted someone tae watch these gates, I put my hand up before I thought it through." },
@@ -1130,6 +1246,8 @@ P:NPC {
         { text = "If you could open the gates, would you?", next = "y_open" },
         { text = "I know Uldaman's stonework.", next = "BACK", when = { race = "Dwarf" }, reply = "Do ye now? Then ye'll see it too, the same lines, the same old hands. I'm nae mad after all!" },
         { text = "That notebook of yours looks well thumbed.", next = "w9_book" },
+        { text = "Have you seen the Stone Watcher at the pedestal?", next = "x8_watch" },
+        { text = "How do you keep yourself fed out here?", next = "x8_food" },
         { text = "Good luck with your digging.", next = "END" },
       },
     },

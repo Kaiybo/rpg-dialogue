@@ -30,6 +30,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_life = {
+      lines = {
+        { id = "x8_life_1", text = "Like a sack of grain, whelp: they feed it, they guard it, and they open it when they need something. I sleep behind three doors in the Stronghold, and I eat what the Blackrock eat, which is more than Kargath's grunts ever saw on their plates." },
+        { id = "x8_life_2", when = { race = "Orc" }, text = "Like a sack of grain, and you know the way of it, orc, since you've been a sack of grain for Thrall. I sleep behind three doors in the Stronghold and eat what the Blackrock eat, which is more meat than Kargath ever saw." },
+      },
+      choices = {
+        { text = "Behind three doors sounds like a prison.", next = "x8_life2" },
+        { text = "You traded a fort for a cell, then.", next = "x8_life2" },
+        { text = "I've heard enough of your comforts. Something else.", next = "BACK" },
+      },
+    },
+    x8_life2 = {
+      lines = {
+        { id = "x8_life2_1", text = "A prison where they give you meat and a blade on your belt is called an army, whelp. The day they stop needing what's in my head, maybe they'll throw me to the worgs, but that day is far off, and Kargath will be ash before it comes." },
+      },
+      choices = {
+        { text = "You're betting your life on being useful.", next = "BACK", reply = "Every orc does. I just chose a buyer who pays." },
+      },
+    },
+    x8_gore = {
+      lines = {
+        { id = "x8_gore_1", text = "Goretooth is a good warrior and a poor thinker, and he holds Kargath because Thrall told him to hold it, not because he knows what it's for. He sits in that fort watching the Badlands as if the Blackrock would come at him over open ground like humans." },
+      },
+      choices = {
+        { text = "And how would the Blackrock come?", next = "x8_gore2" },
+        { text = "A good warrior is worth more than a clever traitor.", next = "x8_gore2" },
+      },
+    },
+    x8_gore2 = {
+      lines = {
+        { id = "x8_gore2_1", text = "Quietly, from underneath, through every scout he trusts and every patrol he thinks is safe, the way I did it. If you take me back to him, tell him that, whelp. It's the only gift I'll ever give the Warlord, and it's a true one." },
+      },
+      choices = {
+        { text = "I'll pass it on, though he won't thank you.", next = "BACK" },
+        { text = "I'll tell him nothing from a traitor's mouth.", next = "BACK", reply = "Then he'll learn it the hard way, and you'll remember I offered." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -50,6 +88,8 @@ P:NPC {
         { text = "I'm Horde. You betrayed my people.", next = "xhorde", when = { faction = "Horde" } },
         { text = "The Blackrock will use you and discard you.", next = "xorc", when = { race = "Orc" } },
         { text = "Who in Kargath trusted you most?", next = "w9_trust" },
+        { text = "How do the Blackrock treat their new friend?", next = "x8_life" },
+        { text = "What do you make of Warlord Goretooth?", next = "x8_gore" },
         { text = "Enough talk.", next = "END" },
       },
     },

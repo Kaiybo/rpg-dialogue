@@ -25,6 +25,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_inn = {
+      lines = {
+        { id = "x4_inn_1", text = "Warm, crowded and loud, which is what an inn should be. Grosk keeps the beds and the grog, and the grunts off duty sit in there telling the same three stories about Tiragarde until somebody throws a cup." },
+      },
+      choices = {
+        { text = "Which three stories?", next = "x4_inn2" },
+        { text = "You don't sound fond of it.", next = "x4_inn2" },
+        { text = "I'll find out for myself. Something else.", next = "BACK" },
+      },
+    },
+    x4_inn2 = {
+      lines = {
+        { id = "x4_inn2_1", text = "The one about the human captain who fell off his own wall, the one about the boar that walked into the barracks, and the one about Gar'Thok smiling, which nobody believes. I have heard them so often I could tell them better than the grunts do." },
+      },
+      choices = {
+        { text = "Tell me the one about Gar'Thok.", next = "BACK", reply = "He smiled once, when the first wall stood. Then he saw a crooked log and stopped.", fx = { trait = { curious = 1 } } },
+        { text = "The inn sounds like home.", next = "BACK", reply = "Home with a lot of shouting. That is what Razor Hill is." },
+      },
+    },
+    x4_tar = {
+      lines = {
+        { id = "x4_tar_1", text = "How to caulk a barge so it never leaks, which I hated then and use now. Every roof in Razor Hill is sealed with tar I mixed myself, because the rain here comes rarely and all at once, and a roof that leaks once leaks forever." },
+      },
+      choices = {
+        { text = "So the humans made you useful.", next = "x4_tar2" },
+        { text = "That's turning a curse into a craft.", next = "x4_tar2" },
+        { text = "I'll leave the roofs to you. Something else.", next = "BACK" },
+      },
+    },
+    x4_tar2 = {
+      lines = {
+        { id = "x4_tar2_1", text = "They made me tired, and I made myself useful afterwards. Some orcs say anything learned in the camps should be thrown away with the chains. What do you say?" },
+      },
+      choices = {
+        { text = "Keep what's useful. The chains are gone.", next = "BACK", reply = "That is my view. A tool doesn't remember who handed it to you.", fx = { align = { order = 1 } } },
+        { text = "Throw it all away. Build something new.", next = "BACK", reply = "Then you'll have a lot of leaky roofs, but I understand the feeling.", fx = { align = { order = -1 } } },
+        { text = "I'd have to think on it.", next = "BACK" },
+      },
+    },
     w2odd = {
       lines = { { id = "w2od_default", text = "Forty pairs of boots, all for the left foot, sent down from Orgrimmar for the garrison. I counted them twice, wrote it down, sent them back, and the next wagon brought forty more, all for the right." } },
       choices = {
@@ -55,6 +94,8 @@ P:NPC {
         { text = "What about the humans at Tiragarde Keep?", next = "ytiragarde" },
         { text = "Why count everything so carefully?", next = "ycamp" },
         { text = "What's the oddest thing you've ever counted?", next = "w2odd" },
+        { text = "What's the inn like, behind you?", next = "x4_inn" },
+        { text = "Did the camps teach you anything worth keeping?", next = "x4_tar" },
         { text = "Farewell, Yelnagi.", next = "END" },
       },
     },
@@ -152,6 +193,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_watch = {
+      lines = {
+        { id = "x4_watch_1", text = "Murlocs on de shore, mon, an' human ships from Tiragarde on de horizon, an' sometimes de sea itself, when de tide comes in higher dan it should. De sea took a lot of Darkspear before de orcs came, an' I don't trust it." },
+      },
+      choices = {
+        { text = "Have the Kul Tirans ever landed here?", next = "x4_watch2" },
+        { text = "The sea is no enemy you can spear.", next = "x4_watch2" },
+        { text = "I'll keep an eye on the tide too. Something else.", next = "BACK" },
+      },
+    },
+    x4_watch2 = {
+      lines = {
+        { id = "x4_watch2_1", text = "Once, a boat of sailors who thought de village was empty. We showed dem it wasn't, an' dey rowed back to Tiragarde faster dan dey came. Some of de young trolls wanted to chase dem into de keep." },
+      },
+      choices = {
+        { text = "They should have. Strike while they flee.", next = "BACK", reply = "Dat be what de young ones said, mon. Vol'jin said otherwise.", fx = { align = { honor = -1 } } },
+        { text = "Let them go. You proved the point.", next = "BACK", reply = "Dat be what I said too. A troll who chases into a keep don't come back.", fx = { align = { honor = 1 } } },
+        { text = "I'd want to know what they were after.", next = "BACK" },
+      },
+    },
+    x4_spear = {
+      lines = {
+        { id = "x4_spear_1", text = "It be my father's, mon, made on de Echo Isles from black wood an' a point of bone, wit' Bwonsamdi carved on de haft so de loa knows whose hand holds it. It killed more murlocs dan I can count." },
+      },
+      choices = {
+        { text = "Why carve Bwonsamdi on it?", next = "x4_spear2" },
+        { text = "A spear with a story. That's rare.", next = "x4_spear2" },
+        { text = "I'll leave you to your watch. Something else.", next = "BACK" },
+      },
+    },
+    x4_spear2 = {
+      lines = {
+        { id = "x4_spear2_1", text = "So dat when I fall, he knows to come for me, mon, an' don't let me wander lost. Every Darkspear warrior carries somethin' for de loa. What do you carry, friend?" },
+      },
+      choices = {
+        { text = "My people's blessing, and that's enough.", next = "BACK", reply = "Dat be a good thing to carry, mon. It weighs nothin' an' it never breaks.", fx = { trait = { reserved = 1 } } },
+        { text = "Only my weapon.", next = "BACK", reply = "Den I hope it be a good one, mon, because it be all you got.", fx = { trait = { stern = 1 } } },
+        { text = "A fetish from the Echo Isles, cousin.", when = { race = "Troll" }, next = "BACK", reply = "Den we both carry de isles wit' us, mon, until we go home.", fx = { affinity = 1 } },
+      },
+    },
     w2offwatch = {
       lines = { { id = "w2ow_default", text = "Sleep, mon, wit' de sound of de surf, an' den I mend my spear an' teach my little nephew to throw at coconuts. He be bad at it, an' he laughs every time he misses, so I don't mind." } },
       choices = {
@@ -179,6 +260,8 @@ P:NPC {
         { text = "What do you see at night?", next = "ynight" },
         { text = "What do you think of the orcs?", next = "yorcs" },
         { text = "What do you do when your watch ends?", next = "w2offwatch" },
+        { text = "What else do you watch for, besides Zalazane?", next = "x4_watch" },
+        { text = "That spear has seen some use.", next = "x4_spear" },
         { text = "Keep watching, then.", next = "END" },
       },
     },
@@ -1095,6 +1178,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_thrall = {
+      lines = {
+        { id = "x4_thrall_1", text = "We are proud of him, child, prouder than he knows. He led the orcs out of the camps without the demons' fire, and he did what we could not, which was to choose freedom over fury." },
+      },
+      choices = {
+        { text = "Do the dead ever speak to him?", next = "x4_thrall2" },
+        { text = "Not all the living are proud of him.", next = "x4_thrall2" },
+        { text = "I'll honour him in my own way. Something else.", next = "BACK" },
+      },
+    },
+    x4_thrall2 = {
+      lines = {
+        { id = "x4_thrall2_1", text = "The shamans say he hears us, sometimes, when the wind blows from the old graves. I do not know if he listens. But I know that every orc who died in the demon's service would weep to see what he has built." },
+      },
+      choices = {
+        { text = "Then I'll build something worthy too.", next = "BACK", reply = "Build it well, and the dead will see it." },
+        { text = "Weeping won't change what was done.", next = "BACK", reply = "No, child. But it changes those who weep, even the dead." },
+      },
+    },
+    x4_offer = {
+      lines = {
+        { id = "x4_offer_1", text = "Food, at the harvest, shared with the living at the same fire. The dead do not eat, child, but we remember hunger, and a meal set out for us reminds the living that we were once as hungry as they are." },
+      },
+      choices = {
+        { text = "What did you eat, in life?", next = "x4_offer2" },
+        { text = "A strange gift for a ghost.", next = "x4_offer2" },
+        { text = "I'll leave you something, then. Something else.", next = "BACK" },
+      },
+    },
+    x4_offer2 = {
+      lines = {
+        { id = "x4_offer2_1", text = "Talbuk, roasted over a fire on Draenor, and later whatever the war left us. I would not ask for talbuk now. What would you offer, if you set a meal out for your own dead?" },
+      },
+      choices = {
+        { text = "Something from the hunt, cooked as they liked it.", next = "BACK", reply = "Then they will know you remember them, and that is all they want.", fx = { trait = { kind = 1 } } },
+        { text = "I don't set meals out for ghosts.", next = "BACK", reply = "Then perhaps the harvest will change your mind. The dead are patient.", fx = { trait = { skeptical = 1 } } },
+        { text = "My dead are with the Earth Mother, ancestor.", when = { race = "Tauren" }, next = "BACK", reply = "Then she feeds them better than any of us could. Remember them at her fire.", fx = { affinity = 1 } },
+      },
+    },
     w2memory = {
       lines = {
         { id = "w2mm_orc", when = { race = "Orc" }, text = "The smell of rain on red stone, child of my blood, the way it smelled on Draenor before the demons came. You may have smelled it in Durotar after a storm; it is the one thing of home our people carried here without knowing." },
@@ -1126,6 +1248,8 @@ P:NPC {
         { text = "Do the dead watch the Horde?", next = "ywatch" },
         { text = "Do troll ancestors walk with you?", next = "ytroll", when = { race = "Troll" } },
         { text = "What do you remember best of the living world?", next = "w2memory" },
+        { text = "What do the dead think of the Warchief?", next = "x4_thrall" },
+        { text = "What offering pleases the dead?", next = "x4_offer" },
         { text = "Rest well, ancestor.", next = "END" },
       },
     },

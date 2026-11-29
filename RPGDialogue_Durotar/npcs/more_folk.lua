@@ -185,6 +185,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_colour = {
+      lines = {
+        { id = "x4_colour_1", text = "De young ones want de violet, mon, 'cause it look fierce in de firelight, and de old hunters want de emerald, 'cause it vanish in de jungle. De turquoise be for anybody who wants de whole village to see 'em comin'." },
+      },
+      choices = {
+        { text = "Which colour would you choose?", next = "x4_colour2" },
+        { text = "So colour matters more than temper.", next = "x4_colour2" },
+        { text = "I'll pick when I'm ready. Something else.", next = "BACK" },
+      },
+    },
+    x4_colour2 = {
+      lines = {
+        { id = "x4_colour2_1", text = "None of dem, mon, I'd take de grey one wit' de torn crest, every time. But I already told you, don't pick by colour, pick de one dat looks at you first, an' if dat be a violet one, den you be lucky twice." },
+      },
+      choices = {
+        { text = "I'll let the raptor choose me.", next = "BACK", reply = "Dat be de only way it works, mon." },
+        { text = "I'd still want the emerald.", next = "BACK", reply = "Den I hope an emerald one looks at you, cousin." },
+      },
+    },
+    x4_steal = {
+      lines = {
+        { id = "x4_steal_1", text = "Once, a goblin from de coast wit' a rope an' a sack of fish, who thought a raptor be a dog. De raptor ate de fish an' de rope an' some of de sack, an' de goblin ran all de way to Razor Hill shoutin'." },
+      },
+      choices = {
+        { text = "What happened to him?", next = "x4_steal2" },
+        { text = "A raptor guards itself, then.", next = "x4_steal2" },
+        { text = "Serves him right. Something else.", next = "BACK" },
+      },
+    },
+    x4_steal2 = {
+      lines = {
+        { id = "x4_steal2_1", text = "De grunts at Razor Hill sent him back to me, an' I made him clean de pens for a week to pay for de rope. Some trolls wanted to hang him by his ears from de huts, mon, an' I said no." },
+      },
+      choices = {
+        { text = "A thief should face the tribe's law.", next = "BACK", reply = "He did, mon, an' de law said shovel. I think he'd have chosen de ears.", fx = { align = { order = 1 } } },
+        { text = "A week of shovelling is mercy enough.", next = "BACK", reply = "Dat be what I thought too. De raptors already punished him plenty.", fx = { align = { order = -1 } } },
+        { text = "I'm glad the raptor was unharmed.", next = "BACK" },
+      },
+    },
     w2fav = {
       lines = { { id = "w2fv_default", text = "De old grey one in de corner pen, wit' de torn crest. She came over from de Echo Isles in a basket on my lap, de only egg we saved, an' she bit me de day she hatched an' every day since." } },
       choices = {
@@ -221,6 +260,8 @@ P:NPC {
         { text = "I'm a hunter. Would one of these take to me?", next = "hunterpet", when = { class = "HUNTER" } },
         { text = "A troll should choose a raptor carefully, I think.", next = "choose", when = { race = "Troll" } },
         { text = "Which of your raptors is your favourite?", next = "w2fav" },
+        { text = "Which colours of raptor do the riders favour?", next = "x4_colour" },
+        { text = "Does anyone ever try to steal a raptor?", next = "x4_steal" },
         { text = "Farewell, Zjolnir.", next = "END" },
       },
     },
@@ -321,6 +362,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_ready = {
+      lines = {
+        { id = "x4_ready_1", text = "Years, mon, and a heavy purse. A raptor be a great expense to feed an' train, so I wait till a rider has seen enough of de world to know where they be ridin' to, an' enough coin to pay for de journey." },
+      },
+      choices = {
+        { text = "Am I ready yet?", when = { minLevel = 40 }, next = "x4_ready2" },
+        { text = "What's the hardest part of learning?", next = "x4_ready2" },
+        { text = "I'll come back when I'm older. Something else.", next = "BACK" },
+      },
+    },
+    x4_ready2 = {
+      lines = {
+        { id = "x4_ready2_1", text = "De hardest part be de first gallop, mon, because de raptor stops thinkin' about you an' starts thinkin' about runnin'. If you got de years an' de coin, an' de tribe's word, den come to de beach at low tide an' we see how you fall." },
+      },
+      choices = {
+        { text = "I'll come ready to fall.", next = "BACK", reply = "Good. Dat be de only kind of rider I teach." },
+        { text = "I'd rather not fall at all.", next = "BACK", reply = "Den you'd rather not ride, mon. Dey be de same thing." },
+      },
+    },
+    x4_race = {
+      lines = {
+        { id = "x4_race_1", text = "Every full moon, mon, along de shore from Sen'jin to de cliffs an' back. Vol'jin pretends he don't approve, an' den he stands on de rocks an' shouts for his favourite louder dan anybody." },
+      },
+      choices = {
+        { text = "Who usually wins?", next = "x4_race2" },
+        { text = "Racing at night sounds dangerous.", next = "x4_race2" },
+        { text = "I'll come watch some moon. Something else.", next = "BACK" },
+      },
+    },
+    x4_race2 = {
+      lines = {
+        { id = "x4_race2_1", text = "A girl named Tazji on a blue hen, three moons runnin', an' de boys be furious. What about you, mon, you de kind who races or de kind who watches?" },
+      },
+      choices = {
+        { text = "I race, and I win.", next = "BACK", reply = "Ha! Den come back when you got a raptor, an' Tazji will teach you otherwise.", fx = { trait = { brave = 1 } } },
+        { text = "I watch, and I bet on the winner.", next = "BACK", reply = "A smart one! Bet on Tazji, mon, an' you never lose.", fx = { trait = { witty = 1 } } },
+        { text = "Neither. I keep my feet on the ground.", next = "BACK", reply = "Dat be fine, mon. Somebody got to carry de falling ones home.", fx = { trait = { cautious = 1 } } },
+      },
+    },
     w2mount = {
       lines = { { id = "w2mt_default", text = "A blue hen called Sulk, mon, because she does. She threw me off on de beach my first ten rides an' den decided I was worth keepin', an' she's never thrown me since, though she still thinks about it." } },
       choices = {
@@ -354,6 +434,8 @@ P:NPC {
         { text = "The orcs say a wolf is the steadier mount.", next = "wolves" },
         { text = "I'm no troll. Would you ever teach an outsider?", next = "outsider", when = { ["not"] = { race = "Troll" } } },
         { text = "Do you have a raptor of your own?", next = "w2mount" },
+        { text = "How long before a rider is ready for a raptor of their own?", next = "x4_ready" },
+        { text = "Do the young trolls race their raptors?", next = "x4_race" },
         { text = "Farewell, Xar'Ti.", next = "END" },
       },
     },
@@ -588,6 +670,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_pepper = {
+      lines = {
+        { id = "x4_pepper_1", text = "From de jungles of Stranglethorn, mon, where de hottest peppers grow, carried up by goblin ships from Booty Bay an' by de grunts who come back from Grom'gol. It cost more dan de meat, an' it be worth every copper." },
+      },
+      choices = {
+        { text = "Why not grow it here?", next = "x4_pepper2" },
+        { text = "A cook who spends more on pepper than meat.", next = "x4_pepper2" },
+        { text = "I'll trust you on the pepper. Something else.", next = "BACK" },
+      },
+    },
+    x4_pepper2 = {
+      lines = {
+        { id = "x4_pepper2_1", text = "I tried, mon, in a little pot behind de hut, an' de sun of Durotar burned it to a crisp before it flowered. De jungle pepper needs rain an' shade an' a little bit of danger, like a good troll." },
+      },
+      choices = {
+        { text = "I'm a cook. I'll bring you some from the jungle.", when = { profession = "Cooking" }, next = "BACK", reply = "Den you be my favourite customer, mon, an' I'll teach you what to do wit' it.", fx = { affinity = 1 } },
+        { text = "Rain, shade and danger. I'll remember that.", next = "BACK", reply = "Dat be de recipe for most good things, mon." },
+      },
+    },
+    x4_loa = {
+      lines = {
+        { id = "x4_loa_1", text = "Somethin' simple, mon, because de loa don't want fancy, dey want honest. A fish caught dat mornin', roasted whole on de fire wit' salt an' nothin' else, an' de first bite left on de stones for de spirits." },
+      },
+      choices = {
+        { text = "Do the loa eat it?", next = "x4_loa2" },
+        { text = "Simple food for powerful spirits.", next = "x4_loa2" },
+        { text = "I'll leave the spirits their fish. Something else.", next = "BACK" },
+      },
+    },
+    x4_loa2 = {
+      lines = {
+        { id = "x4_loa2_1", text = "De gulls eat it, mostly, an' Master Gadrin says de gulls be carryin' it up to de loa, so dat be fine. Some young trolls say it be a waste of a good fish." },
+      },
+      choices = {
+        { text = "An offering is never wasted.", next = "BACK", reply = "Dat be what my grandmother said, mon, an' she lived a long time.", fx = { align = { light = 1 } } },
+        { text = "The young ones are right. Feed the living.", next = "BACK", reply = "Ha! Den you can tell de gulls dey goin' hungry, mon.", fx = { align = { light = -1 } } },
+        { text = "I'll leave that between you and the gulls.", next = "BACK" },
+      },
+    },
     w2best = {
       lines = { { id = "w2bs_default", text = "Bom'bay, mon, an' not for eatin'! He buys every live crab I got to practise his hexes on, an' half of dem come back to my block wit' extra legs or no shells, an' I sell dem again." } },
       choices = {
@@ -623,6 +744,8 @@ P:NPC {
         { text = "The hunters here bring you their kills, I take it.", next = "hunters" },
         { text = "I cook. Tell me what goes into the jerky.", next = "recipe", when = { profession = "Cooking" } },
         { text = "Who's your best customer in Sen'jin?", next = "w2best" },
+        { text = "Where does all that pepper come from?", next = "x4_pepper" },
+        { text = "What do you cook for the loa?", next = "x4_loa" },
         { text = "Farewell, Hai'zan.", next = "END" },
       },
     },
@@ -723,6 +846,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_tira = {
+      lines = {
+        { id = "x4_tira_1", text = "They sit in their keep on the coast like they own the land, and now and then they send riders to burn a peon camp. The grunts go down there to thin them out, and they come back with stories and wounds and an appetite." },
+      },
+      choices = {
+        { text = "Why don't we take the keep?", next = "x4_tira2" },
+        { text = "Stubborn of them, to stay.", next = "x4_tira2" },
+        { text = "I'll pay them a visit. Something else.", next = "BACK" },
+      },
+    },
+    x4_tira2 = {
+      lines = {
+        { id = "x4_tira2_1", text = "Because it's stone, and stone takes more than a garrison to break. Gar'Thok sends the recruits to bleed them a little at a time, which keeps the humans busy and the recruits sharp. Some say that's a waste of young orcs." },
+      },
+      choices = {
+        { text = "A siege now would end it for good.", next = "BACK", reply = "Maybe, if the Warchief gave us the grunts. He doesn't, so we bleed them slow.", fx = { align = { order = -1 } } },
+        { text = "Gar'Thok knows what he's doing.", next = "BACK", reply = "He usually does. I'd still like fewer wounds to stitch.", fx = { align = { order = 1 } } },
+        { text = "I'll leave the strategy to Gar'Thok.", next = "BACK" },
+      },
+    },
+    x4_garthok = {
+      lines = {
+        { id = "x4_garthok_1", text = "Hard as a scorpid shell and about as warm. He fought in the old wars and never let himself forget them, so he runs Razor Hill like a camp on the edge of battle, even when nothing's happening." },
+      },
+      choices = {
+        { text = "Do the grunts like him?", next = "x4_garthok2" },
+        { text = "That sounds like a good commander.", next = "x4_garthok2" },
+        { text = "I'll mind my step around him. Something else.", next = "BACK" },
+      },
+    },
+    x4_garthok2 = {
+      lines = {
+        { id = "x4_garthok2_1", text = "They respect him, which is better, and they eat well, which helps. What about you, {class}, you looking to serve under him?" },
+      },
+      choices = {
+        { text = "I'd serve under any commander that strong.", next = "BACK", reply = "Then go and see him, and don't salute badly. He notices.", fx = { trait = { brave = 1 } } },
+        { text = "I serve the Warchief, not Gar'Thok.", next = "BACK", reply = "Say that where he can't hear it, and you'll live longer.", fx = { trait = { stern = 1 } } },
+        { text = "I just came for the ribs.", next = "BACK", reply = "Ha! Now that's an orc who knows his priorities.", fx = { trait = { witty = 1 } } },
+      },
+    },
     w2drink = {
       lines = { { id = "w2dk_default", text = "Water, these days, since the night with the cleaver. I sell the grog and I pour the grog, and I watch the recruits learn the same lesson I did, only most of them keep their fingers." } },
       choices = {
@@ -755,6 +918,8 @@ P:NPC {
         { text = "Razor Hill looks a hard town to keep fed.", next = "town" },
         { text = "I skin my own kills. Do you buy carcasses?", next = "skinner", when = { profession = "Skinning" } },
         { text = "What do you drink yourself, Grimtak?", next = "w2drink" },
+        { text = "Do the Kul Tiras men at Tiragarde trouble Razor Hill?", next = "x4_tira" },
+        { text = "What's Gar'Thok like as a commander?", next = "x4_garthok" },
         { text = "I'll see you, Grimtak.", next = "END" },
       },
     },
@@ -855,6 +1020,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_quiver = {
+      lines = {
+        { id = "x4_quiver_1", text = "Quivers, mostly, and ammo pouches, because a hunter who runs out of arrows in the Barrens is just a slow orc with a bow. I make them from boar hide with a stiff lip so the arrows don't spill when you're running." },
+      },
+      choices = {
+        { text = "What makes a good quiver?", next = "x4_quiver2" },
+        { text = "I'm a hunter. My quiver's seen better days.", when = { class = "HUNTER" }, next = "x4_quiver2" },
+        { text = "I'll keep my arrows close. Something else.", next = "BACK" },
+      },
+    },
+    x4_quiver2 = {
+      lines = {
+        { id = "x4_quiver2_1", text = "One that sits high enough that you can draw without looking, and low enough that it doesn't hit your head when you crouch. Most young hunters get it wrong and wear it too low, and then they wonder why they're slow." },
+      },
+      choices = {
+        { text = "I'll check how mine sits.", next = "BACK", reply = "Do. And bring it to me if the stitches are splitting, before they split on you." },
+        { text = "I'll draw faster, then.", next = "BACK", reply = "You'll draw faster and live longer. That's the whole trade." },
+      },
+    },
+    x4_croc = {
+      lines = {
+        { id = "x4_croc_1", text = "When the hunters bring it up from the Southfury, and they don't often, because the crocolisks there bite back. Croc leather is tough and it doesn't crack, so I keep it for boots that'll go into the Barrens' water holes." },
+      },
+      choices = {
+        { text = "Is croc better than boar?", next = "x4_croc2" },
+        { text = "The Southfury's dangerous for hunters, then.", next = "x4_croc2" },
+        { text = "I'll leave the crocs alone. Something else.", next = "BACK" },
+      },
+    },
+    x4_croc2 = {
+      lines = {
+        { id = "x4_croc2_1", text = "Better for wet, worse for weight. You'd know this if you work leather yourself, {class}, but most travellers just want something that keeps their feet dry." },
+      },
+      choices = {
+        { text = "I'm a leatherworker. Croc is worth the bite.", when = { profession = "Leatherworking" }, next = "BACK", reply = "Then bring me a hide and I'll show you how I cure it.", fx = { affinity = 1 } },
+        { text = "Dry feet are all I ask.", next = "BACK", reply = "Then you're wiser than most recruits." },
+      },
+    },
     w2proud = {
       lines = { { id = "w2pr_default", text = "These boots, with the scorpid plate sewn over the toe. A recruit kicks a scorpid in the valley and the stinger comes down on his foot, every time, so I made boots that let him kick it twice." } },
       choices = {
@@ -888,6 +1091,8 @@ P:NPC {
         { text = "Which of this would suit someone who works unseen?", next = "rogue", when = { class = "ROGUE" } },
         { text = "I work leather myself. Who tans your hides?", next = "lw", when = { profession = "Leatherworking" } },
         { text = "What piece on your stall are you proudest of?", next = "w2proud" },
+        { text = "What do you make for the hunters who pass through?", next = "x4_quiver" },
+        { text = "Do you ever work crocolisk hide?", next = "x4_croc" },
         { text = "Farewell, Cutac.", next = "END" },
       },
     },
@@ -1297,6 +1502,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_parts = {
+      lines = {
+        { id = "x4_parts_1", text = "Nothing goes to waste in this valley. The tusks go to the shamans for their fetishes, the bones go to the raptor pens at Sen'jin, and the fat goes into the pot for the peons, who'll eat anything warm." },
+      },
+      choices = {
+        { text = "The shamans use boar tusks?", next = "x4_parts2" },
+        { text = "You run a tight stall.", next = "x4_parts2" },
+        { text = "I'll leave the boar to you. Something else.", next = "BACK" },
+      },
+    },
+    x4_parts2 = {
+      lines = {
+        { id = "x4_parts2_1", text = "They do, and they're fussy about it, so I keep the best tusks for Canaga. He says the boar of Durotar have strong spirits because they live hard, and I don't argue with a troll who talks to rocks." },
+      },
+      choices = {
+        { text = "A boar's spirit seems a strange thing to keep.", next = "BACK", reply = "Strange or not, he pays well for it, and I'm not one to question coin." },
+        { text = "I'd believe Canaga.", next = "BACK", reply = "So would I, if he paid me to." },
+      },
+    },
+    x4_heat = {
+      lines = {
+        { id = "x4_heat_1", text = "Smoke and salt, the old way. The salt comes up from the coast in sacks, and I smoke the meat over cactus wood until it's tough enough to break a tooth. Where are you headed when you leave the valley?" },
+      },
+      choices = {
+        { text = "Where does all that salt come from?", next = "x4_heat2" },
+        { text = "Razor Hill, and then wherever the Horde needs me.", next = "BACK", reply = "Take some smoked boar for the road. Grimtak will charge you twice as much.", fx = { trait = { brave = 1 } } },
+        { text = "Orgrimmar, to see the city.", next = "BACK", reply = "Then you'll eat better than this. Just don't let them overcharge you in the Drag.", fx = { trait = { curious = 1 } } },
+        { text = "I'll go where I go.", next = "BACK", reply = "Fine. Eat well before you do.", fx = { trait = { reserved = 1 } } },
+      },
+    },
+    x4_heat2 = {
+      lines = {
+        { id = "x4_heat2_1", text = "From the flats by the shore south of Sen'jin, where the trolls rake it out of the drying pools. They trade it to me for boar, and I've never been sure who gets the better of the deal, which with trolls usually means they do." },
+      },
+      choices = {
+        { text = "The trolls are sharp traders.", next = "BACK", reply = "Sharp and smiling, which is the worst kind." },
+        { text = "Salt for boar seems fair enough.", next = "BACK", reply = "It does, until you count the sacks." },
+      },
+    },
     w2own = {
       lines = { { id = "w2ow_default", text = "Scorpid, roasted in the shell, because I've cut so much boar that I can't stand the smell of it by sundown. Galgar laughs at me, and then he steals the claws." } },
       choices = {
@@ -1330,6 +1574,8 @@ P:NPC {
         { text = "I can cook what I kill. Any advice?", next = "cook", when = { profession = "Cooking" } },
         { text = "A troll could teach you a thing about seasoning.", next = "troll", when = { race = "Troll" } },
         { text = "What do you eat yourself, after all that boar?", next = "w2own" },
+        { text = "What do you do with the parts of the boar nobody eats?", next = "x4_parts" },
+        { text = "How do you keep meat from spoiling in this heat?", next = "x4_heat" },
         { text = "I'll see you, Zlagk.", next = "END" },
       },
     },
@@ -1557,6 +1803,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_talk = {
+      lines = {
+        { id = "x4_talk_1", text = "Mostly that their backs hurt and their foremen shout. In the valley, they say Thazz'ril hits the lazy ones with a blackjack to wake them up, and some of the peons say it's the only rest they get all day." },
+      },
+      choices = {
+        { text = "Do you think the foreman's cruel?", next = "x4_talk2" },
+        { text = "A lazy peon slows the whole Horde.", next = "x4_talk2" },
+        { text = "I'll leave the foremen to it. Something else.", next = "BACK" },
+      },
+    },
+    x4_talk2 = {
+      lines = {
+        { id = "x4_talk2_1", text = "I don't know, friend. I've never been hit, because I've never stopped working, but the peons who sleep under the trees are tired, not wicked. Some say a foreman should be harder, and some say kinder." },
+      },
+      choices = {
+        { text = "A tired peon needs rest, not a blackjack.", next = "BACK", reply = "That's what I'd say, if anyone asked a peon.", fx = { align = { light = 1 } } },
+        { text = "The work must be done. Discipline is fair.", next = "BACK", reply = "Maybe. The walls do go up faster when someone's shouting.", fx = { align = { light = -1 } } },
+        { text = "I'd have to see it myself.", next = "BACK" },
+      },
+    },
+    x4_bundle = {
+      lines = {
+        { id = "x4_bundle_1", text = "Hard bread, dried boar and a jar of cactus apple jam that Grosk's mate made for the recruits. I've carried it so long that I know the shape of every lump, and I'll be sorry to put it down." },
+      },
+      choices = {
+        { text = "Who will you give it to?", next = "x4_bundle2" },
+        { text = "You've carried it well.", next = "x4_bundle2" },
+        { text = "I'll not keep you from your load. Next.", next = "BACK" },
+      },
+    },
+    x4_bundle2 = {
+      lines = {
+        { id = "x4_bundle2_1", text = "To whoever needs it most, I think, now that the valley's fed. Maybe the peons in the trees, if the foreman will let me. Have you ever carried something for someone else, friend?" },
+      },
+      choices = {
+        { text = "I have, and I'd do it again.", next = "BACK", reply = "Then you know how it feels when you finally set it down.", fx = { trait = { kind = 1 } } },
+        { text = "I carry my own load. That's enough.", next = "BACK", reply = "That's fair. Some loads are heavy enough alone.", fx = { trait = { stern = 1 } } },
+        { text = "Only my own weapons.", next = "BACK", reply = "Then you're carrying more than you think." },
+      },
+    },
     w2next = {
       lines = { { id = "w2nx_default", text = "Carry stones for the new wall at Razor Hill, if Gar'Thok will have me. A peon is only useful while he carries something, and I'd rather carry stones for a wall than food for nobody." } },
       choices = {
@@ -1598,6 +1884,8 @@ P:NPC {
         { text = "I'm an orc too. Why didn't you become a grunt?", next = "grunt", when = { race = "Orc" } },
         { text = "I'll see what needs doing.", next = "BUSINESS" },
         { text = "What will you do, now your legs have rested?", next = "w2next" },
+        { text = "What do the peons say among themselves?", next = "x4_talk" },
+        { text = "That bundle must be heavy. What's in it?", next = "x4_bundle" },
         { text = "Rest well, Ukor.", next = "END" },
       },
     },
@@ -1692,6 +1980,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_clan = {
+      lines = {
+        { id = "x4_clan_1", text = "A clan, and a proud one, before the demon blood. In the old Horde they fought like madmen, half drunk on fel power, and when the blood left us, some of them could not bear the silence it left behind." },
+      },
+      choices = {
+        { text = "And so they went looking for it again.", next = "x4_clan2" },
+        { text = "Did you fight beside them?", next = "x4_clan2" },
+        { text = "I'll leave the past where it lies. Something else.", next = "BACK" },
+      },
+    },
+    x4_clan2 = {
+      lines = {
+        { id = "x4_clan2_1", text = "They did, and they found the Burning Legion's agents waiting, as patient as ever. I fought near them once, and I remember they laughed while they burned. That laughter is the sound I listen for in my students." },
+      },
+      choices = {
+        { text = "Then you teach to keep them from that laughter.", next = "BACK", reply = "I teach so that when they hear it in themselves, they recognise it." },
+        { text = "Power always laughs.", next = "BACK", reply = "Only the wrong kind. The right kind is quiet and very cold." },
+      },
+    },
+    x4_shaman = {
+      lines = {
+        { id = "x4_shaman_1", text = "Canaga thinks I teach a dangerous art, and he is right, though he is polite about it. He believes the elements should be asked, and I believe demons should be commanded, and both of us agree that neither should be trusted." },
+      },
+      choices = {
+        { text = "Should warlocks train beside shaman at all?", next = "x4_shaman2" },
+        { text = "You agree more than you disagree.", next = "x4_shaman2" },
+        { text = "I'll leave you two to it. Something else.", next = "BACK" },
+      },
+    },
+    x4_shaman2 = {
+      lines = {
+        { id = "x4_shaman2_1", text = "Gornek thinks so, because it keeps us where he can see us. What do you think, {class}? Should the Horde keep its warlocks close, or cast them out?" },
+      },
+      choices = {
+        { text = "Keep them close. Watched power is safer.", next = "BACK", reply = "That is the Warchief's own view, more or less, and mine as well.", fx = { align = { light = -1 } } },
+        { text = "Cast them out. The demons cost the orcs too much.", next = "BACK", reply = "Then you will not like me, and I will not blame you for it.", fx = { align = { light = 1 } } },
+        { text = "I'm a warlock. I'd rather be watched than hunted.", when = { class = "WARLOCK" }, next = "BACK", reply = "Wise. Hunted warlocks make bad choices, and the Blade is waiting for every one of them.", fx = { affinity = 1 } },
+      },
+    },
     w2imp = {
       lines = { { id = "w2im_default", text = "An imp, the first I ever bound, and I have never given it a name. It sits on the shelf behind me and offers me terrible advice every morning, and I listen, so that I remember what the voice sounds like." } },
       choices = {
@@ -1733,6 +2060,8 @@ P:NPC {
         { text = "I felt the pull you spoke of. It wants something. What?", next = "pull", when = { class = "WARLOCK" } },
         { text = "I'll see what needs doing.", next = "BUSINESS" },
         { text = "Do you keep a demon of your own?", next = "w2imp" },
+        { text = "What was the Burning Blade before it became a cult?", next = "x4_clan" },
+        { text = "What do the shaman of the valley think of you?", next = "x4_shaman" },
         { text = "I'll leave you to your shadows.", next = "END" },
       },
     },
@@ -2403,6 +2732,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_room = {
+      lines = {
+        { id = "x4_room_1", text = "Everyone does, recruit, they just stop listening. A boot on stone, a breath held a little too long, the way a lantern flickers when someone passes it, and the room tells you where everyone is without your turning round." },
+      },
+      choices = {
+        { text = "Can that be taught?", next = "x4_room2" },
+        { text = "That sounds like a guard's trick, not a thief's.", next = "x4_room2" },
+        { text = "I'll try listening more. Something else.", next = "BACK" },
+      },
+    },
+    x4_room2 = {
+      lines = {
+        { id = "x4_room2_1", text = "It can be learned, which is not quite the same. I make the recruits sit in the dark with their eyes shut and tell me who just came in, and the ones who get it right three times running are the ones I keep watching. Shall I tell you who just walked past behind you?" },
+      },
+      choices = {
+        { text = "Go on, then.", next = "BACK", reply = "Duokna, with a sack of flour on her left shoulder. You didn't hear her at all, did you?", fx = { trait = { curious = 1 } } },
+        { text = "I already know.", next = "BACK", reply = "Do you? Then you have the start of it. Or you are lying very well, which is also the start of it.", fx = { trait = { witty = 1 } } },
+        { text = "I'm a rogue. I counted her steps myself.", when = { class = "ROGUE" }, next = "BACK", reply = "Then Kaplak will be pleased with you, and Shenthul after him.", fx = { affinity = 1 } },
+      },
+    },
+    x4_den = {
+      lines = {
+        { id = "x4_den_1", text = "Dice, mostly, and boasting about scorpids, and some recruit trying to sneak an extra helping from the pot. Gornek turns a blind eye as long as they're up at dawn, and most of them are, because the Den is too cold to sleep in late." },
+      },
+      choices = {
+        { text = "Do you join them?", next = "x4_den2" },
+        { text = "It sounds like a good place to make friends.", next = "x4_den2" },
+        { text = "I'll keep my dice to myself. Something else.", next = "BACK" },
+      },
+    },
+    x4_den2 = {
+      lines = {
+        { id = "x4_den2_1", text = "I sit in the corner and watch who cheats at dice. A recruit who cheats badly is a fool, a recruit who cheats well is mine, and a recruit who never cheats is probably a shaman." },
+      },
+      choices = {
+        { text = "Cheating isn't something to reward.", next = "BACK", reply = "I don't reward it. I recruit it, which is different, and then I teach it some manners.", fx = { align = { honor = 1 } } },
+        { text = "A good cheat has the makings of a rogue.", next = "BACK", reply = "Now you sound like Kaplak. He'll be glad to hear it.", fx = { align = { honor = -1 } } },
+        { text = "I'd just watch the dice.", next = "BACK" },
+      },
+    },
     w2learn = {
       lines = { { id = "w2lr_default", text = "From the Shattered Hand in the Cleft of Shadow, when the city was half built and the Cleft was only a hole full of peons. Shenthul taught me to stand where the lamplight doesn't reach, and I've never stood anywhere else since." } },
       choices = {
@@ -2439,6 +2808,8 @@ P:NPC {
         { text = "Somebody must lift things from Duokna's shelves.", next = "duokna" },
         { text = "A troll learns to stalk before he can walk.", next = "troll", when = { race = "Troll" } },
         { text = "Where did you learn your trade?", next = "w2learn" },
+        { text = "You always seem to know where everyone in the room is.", next = "x4_room" },
+        { text = "What goes on in the Den after dark?", next = "x4_den" },
         { text = "I'll go quietly, Rwag.", next = "END" },
       },
     },
@@ -2530,6 +2901,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_troll = {
+      lines = {
+        { id = "x4_troll_1", text = "Lamp oil, mostly, and fishing line, and every pot I can get, because they cook everything in one big pot and break three a season. They pay in fish and dried fruit when they're short on coin, and I let them, since the grunts will eat anything." },
+      },
+      choices = {
+        { text = "Do you trust their trade?", next = "x4_troll2" },
+        { text = "Fish for pots. That's a fair exchange.", next = "x4_troll2" },
+        { text = "I'll leave the trolls their pots. Something else.", next = "BACK" },
+      },
+    },
+    x4_troll2 = {
+      lines = {
+        { id = "x4_troll2_1", text = "More than I trust Ratchet's, if you want the truth. A troll tells you what a thing's worth and then laughs when you argue, and a goblin tells you a price and then charges you for the argument." },
+      },
+      choices = {
+        { text = "Then trade with the trolls more.", next = "BACK", reply = "I would, if they sold lamp oil instead of buying it." },
+        { text = "The goblins just know their prices better.", next = "BACK", reply = "They know my prices better, which is the trouble." },
+      },
+    },
+    x4_complain = {
+      lines = {
+        { id = "x4_complain_1", text = "Of course they are. Complaining is half of trade, friend; a customer who grumbles with me about goblins is a customer who feels like we're on the same side, and that customer comes back." },
+      },
+      choices = {
+        { text = "That's shrewd of you.", next = "x4_complain2" },
+        { text = "So you don't really mind the goblins?", next = "x4_complain2" },
+        { text = "I'll keep my grumbling to myself. Something else.", next = "BACK" },
+      },
+    },
+    x4_complain2 = {
+      lines = {
+        { id = "x4_complain2_1", text = "I mind them, I just mind them profitably. Go on, then, what's your grievance today? Everyone in Razor Hill has one." },
+      },
+      choices = {
+        { text = "The road from the valley's too long.", next = "BACK", reply = "It is, and it gets no shorter for complaining, but I'll sell you a waterskin for it.", fx = { trait = { witty = 1 } } },
+        { text = "I don't complain. I fix things.", next = "BACK", reply = "Then you'll never make a merchant, but you might make a grunt.", fx = { trait = { stern = 1 } } },
+        { text = "The prices in this town.", next = "BACK", reply = "Ha! Fair. Blame the goblins, and we'll both feel better.", fx = { trait = { charming = 1 } } },
+      },
+    },
     w2cart = {
       lines = { { id = "w2ct_default", text = "Nine days, two winters ago. The quilboar had it off the road south of here, and when the grunts found it, the driver was sitting on top of the crates with a shovel, and every sack of grain was still there." } },
       choices = {
@@ -2561,6 +2971,8 @@ P:NPC {
         { text = "A crossroads town must hear all the news.", next = "news" },
         { text = "I work a trade. Do you stock thread and flux?", next = "trade", when = { profession = { "Tailoring", "Blacksmithing", "Leatherworking", "Engineering" } } },
         { text = "What's the latest the supply cart has ever been?", next = "w2cart" },
+        { text = "What do the Sen'jin trolls buy from you?", next = "x4_troll" },
+        { text = "Your complaints about goblins sound well practised.", next = "x4_complain" },
         { text = "That's all, Jark.", next = "END" },
       },
     },
@@ -2795,6 +3207,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_makrura = {
+      lines = {
+        { id = "x4_makrura_1", text = "Makrura, mon, crab-folk dat crawl up from de deep water to sun deir shells on de rocks. Dey be stupid an' angry, mostly, an' dey pinch anybody who walks too close to de tide pools." },
+      },
+      choices = {
+        { text = "Are they dangerous?", next = "x4_makrura2" },
+        { text = "They sound like big crabs with grudges.", next = "x4_makrura2" },
+        { text = "I'll keep away from the tide pools. Something else.", next = "BACK" },
+      },
+    },
+    x4_makrura2 = {
+      lines = {
+        { id = "x4_makrura2_1", text = "To a fisher, yes, because dey cut de nets for de fish caught in dem. To a hunter wit' a spear, not so much, an' Hai'zan pays good coin for deir claws, which be sweeter dan any crab you ever ate." },
+      },
+      choices = {
+        { text = "I'll hunt a few for Hai'zan.", next = "BACK", reply = "Den watch de big ones, mon. Dey pinch slow, but dey pinch hard.", fx = { trait = { brave = 1 } } },
+        { text = "Leave them their rocks.", next = "BACK", reply = "Dat be kind, mon. Dey still gonna cut my nets, but dat be kind.", fx = { trait = { kind = 1 } } },
+      },
+    },
+    x4_read = {
+      lines = {
+        { id = "x4_read_1", text = "Look at de colour first, mon. Dark water be deep, an' de big fish wait dere, but de light green water over de sand be where de small ones feed, so you cast where de colour changes, between de two." },
+      },
+      choices = {
+        { text = "What else tells you where they are?", next = "x4_read2" },
+        { text = "I'm a fisher. I've always cast at the edge.", when = { profession = "Fishing" }, next = "x4_read2" },
+        { text = "That's enough lessons for one day.", next = "BACK" },
+      },
+    },
+    x4_read2 = {
+      lines = {
+        { id = "x4_read2_1", text = "De birds, de wind, an' de smell. When de wind comes off de sea an' smells of salt an' rot, de fish be close in, an' when it smells of de land, dey gone out. You learn it in a season, mon, if you stand still long enough." },
+      },
+      choices = {
+        { text = "A season of standing still. That's the hard part.", next = "BACK", reply = "For orcs, mon. For a troll it be de easy part." },
+        { text = "I'll learn it, if it takes all season.", next = "BACK", reply = "Den come stand beside me some mornin', an' we'll see.", fx = { affinity = 1 } },
+      },
+    },
     w2catch = {
       lines = { { id = "w2cc_default", text = "Half go to Hai'zan for de village pot, mon, an' half go on de drying racks above de tideline, where de gulls fight me for dem every mornin'. Whatever be left over, I give to de raptor pens, an' Zjolnir pretends he don't need it." } },
       choices = {
@@ -2829,6 +3279,8 @@ P:NPC {
         { text = "Fishing takes more patience than I have.", next = "patience" },
         { text = "I can call the water. Does that count as cheating?", next = "shaman", when = { class = "SHAMAN" } },
         { text = "What happens to the fish you catch?", next = "w2catch" },
+        { text = "What are those crab-men on the shore?", next = "x4_makrura" },
+        { text = "Teach me to read the water.", next = "x4_read" },
         { text = "Tight lines, Lau'Tiki.", next = "END" },
       },
     },
@@ -4740,6 +5192,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_kitha = {
+      lines = {
+        { id = "x4_kitha_1", text = "Kitha teaches the binding of new demons and sells the grimoires that hold the words. She is as careful as I am and less patient, so the young ones fear her more and listen to her better." },
+      },
+      choices = {
+        { text = "Should I fear her?", next = "x4_kitha2" },
+        { text = "Fear makes good students.", next = "x4_kitha2" },
+        { text = "I'll visit her when I'm ready. Something else.", next = "BACK" },
+      },
+    },
+    x4_kitha2 = {
+      lines = {
+        { id = "x4_kitha2_1", text = "Fear her a little, and respect her a great deal. She has seen what a careless binding does to a warlock, and she will not sell you the words for a demon you cannot hold. Some say that is caution, and some say it is cowardice." },
+      },
+      choices = {
+        { text = "Caution keeps us alive. She does right.", next = "BACK", reply = "That is my view as well. The Blade has no such caution, and it shows.", fx = { align = { order = 1 } } },
+        { text = "A warlock should be free to reach for power.", next = "BACK", reply = "Then you will find Kitha a wall, and the Blade a door. Choose carefully.", fx = { align = { order = -1 } } },
+        { text = "I'll judge her for myself.", next = "BACK" },
+      },
+    },
+    x4_skull = {
+      lines = {
+        { id = "x4_skull_1", text = "It is a cave in the rocks north of here, near the road to Orgrimmar's gate, and the Burning Blade have made it a nest. Their cultists keep demon-bound servants there and practise rites that the Warchief forbade." },
+      },
+      choices = {
+        { text = "How close is it to the city?", next = "x4_skull2" },
+        { text = "Then it should be cleared.", next = "x4_skull2" },
+        { text = "I'll stay clear of it for now. Something else.", next = "BACK" },
+      },
+    },
+    x4_skull2 = {
+      lines = {
+        { id = "x4_skull2_1", text = "Close enough that the guards at the gate can see its mouth on a clear evening. That is the Blade's insolence, and their strength, because they hide their worst under the Warchief's very nose. You may be sent there one day, warlock or not." },
+      },
+      choices = {
+        { text = "Then I'll be ready when I'm sent.", next = "BACK", reply = "Good. Go armed, and come back alone if you must.", fx = { trait = { brave = 1 } } },
+        { text = "Why does the city allow it?", next = "BACK", reply = "It does not allow it. It simply hasn't yet found every one of them.", fx = { trait = { skeptical = 1 } } },
+      },
+    },
     w2question = {
       lines = { { id = "w2qn_default", text = "One question, as he asks everyone: what would you give up to keep your demon obedient. I answered sleep, and he looked at me a long while and said that was the first honest answer he had heard in a month." } },
       choices = {
@@ -4777,6 +5268,8 @@ P:NPC {
         { text = "Why does Razor Hill suffer warlocks at all?", next = "suffer" },
         { text = "I have stood before Gan'rul. He was not gentle.", next = "after", when = { questDone = TODO_QUEST("Gan'rul's Summons") } },
         { text = "What did Gan'rul ask you, when you stood before him?", next = "w2question" },
+        { text = "Who is Kitha, who sells to young warlocks?", next = "x4_kitha" },
+        { text = "What happens at Skull Rock?", next = "x4_skull" },
         { text = "I'll go, Ophek.", next = "END" },
       },
     },
@@ -4865,6 +5358,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_night = {
+      lines = {
+        { id = "x4_night_1", text = "More than I should admit. On clear nights I can see the cookfires of the Razormane Grounds to the west and the harpies' smoke from Drygulch Ravine, and nothing moves on the road but scorpids." },
+      },
+      choices = {
+        { text = "What's the worst night you've had up here?", next = "x4_night2" },
+        { text = "That sounds peaceful.", next = "x4_night2" },
+        { text = "I'll leave you your quiet. Something else.", next = "BACK" },
+      },
+    },
+    x4_night2 = {
+      lines = {
+        { id = "x4_night2_1", text = "A night the quilboar came up the road with torches, and I blew the horn until my lungs ached. The grunts drove them back before dawn, and I sewed for three days after just to stop my hands shaking." },
+      },
+      choices = {
+        { text = "Fear's nothing to be ashamed of.", next = "BACK", reply = "Maybe not. I'd still rather nobody knew about the shaking." },
+        { text = "You did your duty well.", next = "BACK", reply = "I did, and I've been waiting ever since for the next night like it.", fx = { affinity = 1 } },
+      },
+    },
+    x4_sew = {
+      lines = {
+        { id = "x4_sew_1", text = "They know, and they laugh, and then they come to me when their packs split. Still, I'd rather they thought I was bored than that I'd found something I liked better than standing watch. Do you have a quiet craft yourself?" },
+      },
+      choices = {
+        { text = "I'm a tailor. There's no shame in a needle.", when = { profession = "Tailoring" }, next = "x4_sew2", fx = { affinity = 1 } },
+        { text = "No. My craft is fighting.", next = "x4_sew2", fx = { trait = { stern = 1 } } },
+        { text = "I cook, a little.", next = "x4_sew2", fx = { trait = { kind = 1 } } },
+      },
+    },
+    x4_sew2 = {
+      lines = {
+        { id = "x4_sew2_1", text = "Then you know that a quiet hour does a warrior more good than it seems. I think the old Horde would have lasted longer if more of us had learned to make something as well as break it." },
+      },
+      choices = {
+        { text = "Making things is a kind of strength too.", next = "BACK", reply = "It is. It's only that nobody sings about bags." },
+        { text = "The old Horde had no time for crafts.", next = "BACK", reply = "No, and look where that got it." },
+      },
+    },
     w2bag = {
       lines = { { id = "w2bg_default", text = "A great canvas pack for a tauren brave passing through to the Barrens, big enough to hold a whelp. I sewed three nights straight, and when he put it on, he picked me up as well and carried me round the tower for joy." } },
       choices = {
@@ -4899,6 +5430,8 @@ P:NPC {
         { text = "Why canvas from the Kul Tiras men?", next = "canvas", when = { questActive = TODO_QUEST("Carry Your Weight") } },
         { text = "I sew as well. Sailcloth is hard on a needle.", next = "needle", when = { profession = "Tailoring" } },
         { text = "What's the best bag you ever sewed?", next = "w2bag" },
+        { text = "Do you ever sleep up here in the tower?", next = "x4_night" },
+        { text = "What would the garrison say if they knew you enjoy sewing?", next = "x4_sew" },
         { text = "Keep watching, Furl.", next = "END" },
       },
     },
@@ -5723,6 +6256,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_never = {
+      lines = {
+        { id = "x4_never_1", text = "Lie to it, mon. A beast knows when you be afraid an' pretendin' not to be, an' it learns dat you be false, an' after dat it never quite trusts you. Better to be afraid an' honest dan brave an' lyin'." },
+      },
+      choices = {
+        { text = "How do you show a beast you're honest?", next = "x4_never2" },
+        { text = "That sounds like advice for people too.", next = "x4_never2" },
+        { text = "I'll remember not to lie to it. Something else.", next = "BACK" },
+      },
+    },
+    x4_never2 = {
+      lines = {
+        { id = "x4_never2_1", text = "You feed it yourself, every time, an' you never strike it in anger, an' you let it see your face when you be hurt. You got {pet} already, hunter, so you know dis, but some young ones forget it de first time dey be scared." },
+      },
+      choices = {
+        { text = "I've never lied to {pet}.", when = { class = "HUNTER" }, next = "BACK", reply = "Den {pet} will follow you anywhere, mon. Dat be worth more dan any bow.", fx = { affinity = 1 } },
+        { text = "People are harder to read than beasts.", next = "BACK", reply = "Dey are, mon, which is why I like beasts better." },
+      },
+    },
+    x4_velrin = {
+      lines = {
+        { id = "x4_velrin_1", text = "He leads de village hunters, mon, an' he be older dan de sea an' twice as stubborn. He keeps de murlocs off de shore an' de raptors fed, an' when de young hunters come home wit' nothin', he sends dem out again before dey eat." },
+      },
+      choices = {
+        { text = "Is he a good leader?", next = "x4_velrin2" },
+        { text = "Hungry hunters hunt harder.", next = "x4_velrin2" },
+        { text = "I'll stay out of his way. Something else.", next = "BACK" },
+      },
+    },
+    x4_velrin2 = {
+      lines = {
+        { id = "x4_velrin2_1", text = "He be fair, mon, an' hard, an' de young ones hate him till dey be good, an' den dey love him. Some say he be too hard on de little ones, sendin' dem out hungry." },
+      },
+      choices = {
+        { text = "Hardship makes a hunter. He's right.", next = "BACK", reply = "Dat be what he says too, mon, every time.", fx = { align = { order = 1 } } },
+        { text = "Hungry children shouldn't be sent out.", next = "BACK", reply = "Dat be what I say, mon, an' we argue every season.", fx = { align = { order = -1 } } },
+        { text = "I'll leave that to the village.", next = "BACK" },
+      },
+    },
     w2first = {
       lines = { { id = "w2ft_default", text = "A crab, mon, if you can believe it. I was six, on de Echo Isles, an' I fed it fish heads for a month until it followed me up de beach. My mother laughed till she cried, an' den she sent me to de raptor pens." } },
       choices = {
@@ -5760,6 +6332,8 @@ P:NPC {
         { text = "Which beast should I tame first?", next = "first", when = { class = "HUNTER" } },
         { text = "I've tamed my first. It was harder than I thought.", next = "tamed", when = { pet = { type = "Beast" } } },
         { text = "What was the first beast you tamed?", next = "w2first" },
+        { text = "What should a hunter never do to a beast?", next = "x4_never" },
+        { text = "Who is Vel'rin Fang, whose hunters keep the shore?", next = "x4_velrin" },
         { text = "I'll walk quieter, Kali.", next = "END" },
       },
     },
@@ -5850,6 +6424,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_ship = {
+      lines = {
+        { id = "x4_ship_1", text = "Crates, pal, sealed with wax and stamped by the Royal Apothecary Society, and I don't open 'em and I don't ask. Liability's a beautiful thing when it's somebody else's." },
+      },
+      choices = {
+        { text = "What do you think is inside?", next = "x4_ship2" },
+        { text = "You must be a little curious.", next = "x4_ship2" },
+        { text = "I'll not ask either. Something else.", next = "BACK" },
+      },
+    },
+    x4_ship2 = {
+      lines = {
+        { id = "x4_ship2_1", text = "Medicine, they say, and maybe it is, but one of 'em hissed at me once, and another one was warm, and I'm not a doctor, friend. Some folks think a pilot should know what he's carrying." },
+      },
+      choices = {
+        { text = "You should open them. It's your ship.", next = "BACK", reply = "Sure, and lose the contract, the ship and maybe my face. Hard pass, pal.", fx = { align = { order = -1 } } },
+        { text = "Don't. A sealed crate is a promise kept.", next = "BACK", reply = "That's how I see it. Sealed crates, open hands, steady pay.", fx = { align = { order = 1 } } },
+        { text = "I'd rather not know.", next = "BACK" },
+      },
+    },
+    x4_contract = {
+      lines = {
+        { id = "x4_contract_1", text = "Bid low, delivered fast, and outlasted the other fella, who had a little trouble with a flock of gulls and a very large hole. The Cartel likes results, the Horde likes punctuality, and I like both, as long as they're paying." },
+      },
+      choices = {
+        { text = "What happened to the other pilot?", next = "x4_contract2" },
+        { text = "A hard way to win a job.", next = "x4_contract2" },
+        { text = "I'll leave you to your bids. Something else.", next = "BACK" },
+      },
+    },
+    x4_contract2 = {
+      lines = {
+        { id = "x4_contract2_1", text = "He's fine, pal, he's selling insurance in Ratchet now, which is a lot like flying except nobody falls out. So what about you, you a flier or a walker?" },
+      },
+      choices = {
+        { text = "A flier. I like the view.", next = "BACK", reply = "Good, good. Keep your hands inside and enjoy it.", fx = { trait = { brave = 1 } } },
+        { text = "A walker. I like solid ground.", next = "BACK", reply = "Smart. The ground's never once caught fire on me.", fx = { trait = { cautious = 1 } } },
+        { text = "Whatever gets me there fastest.", next = "BACK", reply = "Spoken like a true customer, friend. Time is money.", fx = { trait = { witty = 1 } } },
+      },
+    },
     w2cross = {
       lines = { { id = "w2cr_default", text = "Count gulls, pal, and play cards with the crew, and check the gasbag every hour whether it needs it or not. The sea's real pretty for the first day, and after that it's mostly sea." } },
       choices = {
@@ -5883,6 +6497,8 @@ P:NPC {
         { text = "The other zeppelin master has your nose.", next = "sister" },
         { text = "Do the living make the crossing easily?", next = "forsaken", when = { race = "Scourge" } },
         { text = "What do you do on the long crossing?", next = "w2cross" },
+        { text = "What do the Forsaken ship to Orgrimmar?", next = "x4_ship" },
+        { text = "How did you land the zeppelin contract?", next = "x4_contract" },
         { text = "I'll wait for the ship.", next = "END" },
       },
     },
@@ -5977,6 +6593,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_storm = {
+      lines = {
+        { id = "x4_storm_1", text = "We go up, sweetheart, above it, and the gasbag groans and the crew swears and I smile at the passengers like it's a lovely day. The jungle storms come fast and hit hard, and the only thing worse than flyin' through one is landin' in one." },
+      },
+      choices = {
+        { text = "Have you ever had to land in one?", next = "x4_storm2" },
+        { text = "You smile through all of that?", next = "x4_storm2" },
+        { text = "I'll hope for clear skies. Something else.", next = "BACK" },
+      },
+    },
+    x4_storm2 = {
+      lines = {
+        { id = "x4_storm2_1", text = "Once, at Grom'gol, with the wind sideways and a raptor loose on the platform. We tied up on the third try, and the trolls on the tower cheered like it was a festival. I tipped them that time, which tells ya how scared I was." },
+      },
+      choices = {
+        { text = "That's a story worth telling.", next = "BACK", reply = "It is, and it gets better every time I tell it, hon." },
+        { text = "You were lucky.", next = "BACK", reply = "Lucky's just good maintenance with a better name, sweetheart." },
+      },
+    },
+    x4_return = {
+      lines = {
+        { id = "x4_return_1", text = "Sunburnt grunts with jungle fever, trolls carryin' tiger pelts, and now and then somebody with a look on their face like they saw somethin' in the ruins they shouldn't have. So what's it gonna be for you, sweetheart, the tigers or the gold?" },
+      },
+      choices = {
+        { text = "What did they see in the ruins?", next = "x4_return2" },
+        { text = "The tigers. I want a real hunt.", next = "BACK", reply = "Then pack bandages, hon, the tigers there fight dirty.", fx = { trait = { brave = 1 } } },
+        { text = "The gold. Booty Bay pays well.", next = "BACK", reply = "Now you're talkin' my language. Bring me some.", fx = { trait = { charming = 1 } } },
+        { text = "Neither. Just orders.", next = "BACK", reply = "Orders, sure. I'll still bet you come back with a pelt.", fx = { trait = { reserved = 1 } } },
+      },
+    },
+    x4_return2 = {
+      lines = {
+        { id = "x4_return2_1", text = "They don't say, hon, and I don't charge for asking. The old troll cities in the vale go back further than anybody's ledger, and the jungle trolls who still live in them don't take kindly to visitors with shovels." },
+      },
+      choices = {
+        { text = "I'd like to see those ruins myself.", next = "BACK", reply = "Then pack bandages, sweetheart, and a fast pair of boots." },
+        { text = "Some places should stay lost.", next = "BACK", reply = "Tell that to the Venture Company, hon. They're out there with a map and a saw." },
+      },
+    },
     w2cargo = {
       lines = { { id = "w2cg_default", text = "A tiger cub, sweetheart, in a basket, for some hunter in Orgrimmar who'd ordered it from Grom'gol. It got out over the sea and spent the whole trip sleeping on my lap, and I almost didn't hand it over." } },
       choices = {
@@ -6007,6 +6662,8 @@ P:NPC {
         { text = "What sells in the jungle that I should carry?", next = "trade" },
         { text = "Do you say that to every man on this platform?", next = "flirt", when = { gender = "male" } },
         { text = "What's the strangest cargo you've ever carried?", next = "w2cargo" },
+        { text = "What happens when a storm catches you over the jungle?", next = "x4_storm" },
+        { text = "What sort of passengers come back from Grom'gol?", next = "x4_return" },
         { text = "I'll wait for the zeppelin.", next = "END" },
       },
     },

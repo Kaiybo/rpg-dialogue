@@ -28,6 +28,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_path = {
+      lines = {
+        { id = "x5_path_default", text = "From the Temple steps along the lake to the gardens, then past the moonwell and up to the bridges, and back again before dawn. The novices know my round and wait for me where the path bends, because they forget their candles every night without fail." },
+      },
+      choices = {
+        { text = "Doesn't the walking tire you?", next = "x5_path2" },
+        { text = "A good round. I'll look for you on it.", next = "BACK" },
+      },
+    },
+    x5_path2 = {
+      lines = {
+        { id = "x5_path2_default", text = "It tires my legs and rests my heart, and that seems a fair trade. The priestesses who stand at the moonwell all night are more tired than I am, and they never complain, so I do not either." },
+      },
+      choices = {
+        { text = "Walking as prayer. I understand that.", next = "BACK", reply = "Then you will find the Temple a kind place.", fx = { align = { light = 1 } } },
+        { text = "I'd sooner pray sitting down.", next = "BACK", reply = "Many do, and Elune hears them too. My feet are only my own way.", fx = { align = { light = -1 } } },
+        { text = "Let me ask after something else.", next = "BACK" },
+      },
+    },
+    x5_seed = {
+      lines = {
+        { id = "x5_seed_default", text = "It goes into the druids' oldest gift, the calling back of a fallen friend before the spirit has gone too far. The seed is from the maples of the old forest, and the druid plants it in their own heart for a moment, as I understand it, though no druid has ever explained it to me in words I could repeat." },
+        { id = "x5_seed_c1", when = {class = "DRUID"}, text = "You will know it better than I, since you have carried the seed yourself. I only sell it, and I keep it dry, which is the one thing I know for certain it needs." },
+      },
+      choices = {
+        { text = "Where do you find the old maples?", next = "x5_seed2" },
+      },
+    },
+    x5_seed2 = {
+      lines = {
+        { id = "x5_seed2_default", text = "There are a few still growing in Ashenvale near Raynewood Retreat, and the druids there gather the seed each autumn and send it up the coast to me. They write that the Warsong axes come closer to the grove every year, which frightens me more than I can say." },
+      },
+      choices = {
+        { text = "Then I'll keep the Warsong from that grove.", next = "BACK" },
+        { text = "I'll ask the druids at Raynewood when I pass.", next = "BACK" },
+        { text = "Something else, before you walk on.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Alaindia. I sell the small things that prayers and spells consume, and I walk while I do it, because a priestess who finds herself short of a candle should not have to cross the whole city for one." } },
       again = { { id = "h_again_x", text = "I am still walking, but I am listening." },
@@ -45,6 +83,8 @@ P:NPC {
         { text = "I've come to pray at the Temple.", next = "x_pr", when = { class = "PRIEST" } },
         { text = "Do mages buy from you?", next = "x_mg", when = { class = "MAGE" } },
         { text = "What do you carry in the satchel?", next = "w_satchel" },
+        { text = "Which path do you walk each night?", next = "x5_path" },
+        { text = "What is maple seed used for, exactly?", next = "x5_seed" },
         { text = "Goddess go with you.", next = "END" },
       },
     },
@@ -165,6 +205,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_read = {
+      lines = {
+        { id = "x5_read_default", text = "You stepped off the bridge lightly and then planted your heel hard, as if you had remembered you were in a hurry. You favour your right foot a little, so either you were hurt not long ago or your right boot is new." },
+      },
+      choices = {
+        { text = "You're right. I was hurt in the woods.", next = "x5_read2" },
+        { text = "Wrong. I just walk that way.", next = "x5_read2" },
+      },
+    },
+    x5_read2 = {
+      lines = {
+        { id = "x5_read2_default", text = "Then I've learned something either way, since a good tracker is wrong often and admits it. Rest the leg, or buy boots that fit, and I'll not mistake you again." },
+      },
+      choices = {
+        { text = "Impressive. Let me ask something else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "That's guessing dressed up as skill.", next = "BACK" },
+      },
+    },
+    x5_cats = {
+      lines = {
+        { id = "x5_cats_default", text = "They do, every spring, as a game. One of the young druids takes cat form and crosses the Enclave by a route she chooses, and I must say by noon where she went in and where she came out." },
+      },
+      choices = {
+        { text = "And do you ever get it right?", next = "x5_cats2" },
+      },
+    },
+    x5_cats2 = {
+      lines = {
+        { id = "x5_cats2_default", text = "Three springs in four, and the fourth year she cheated by climbing the bark of a moonwell tree, which leaves no print at all. I told Mathrengyl that it should not count, and he laughed at me for most of an afternoon." },
+      },
+      choices = {
+        { text = "It should count. Cleverness is fair.", next = "BACK", reply = "Mathrengyl said the same, which is why he laughed." },
+        { text = "You were robbed. I'd have said so too.", next = "BACK" },
+        { text = "Tell me something else, Corand.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "My name is Corand. I track, which means only that I pay attention to what everybody else steps over, and the Enclave is a good place to practise, since so many who pass through it have four feet for half the day." } },
       again = { { id = "h_again_x", text = "I am still watching the ground. Ask away." },
@@ -181,6 +257,8 @@ P:NPC {
         { text = "My pet leaves tracks too. What do they say?", next = "x_hu", when = { class = "HUNTER" } },
         { text = "You'd hate following my paws.", next = "x_dr", when = { class = "DRUID" } },
         { text = "Whose tracks pass here most often?", next = "w_tracks" },
+        { text = "Read my tracks, then. What do they say?", next = "x5_read" },
+        { text = "Do the druids of the claw ever test you?", next = "x5_cats" },
         { text = "I'll leave you to your watching.", next = "END" },
       },
     },
@@ -304,6 +382,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_tree = {
+      lines = {
+        { id = "x5_tree_default", text = "I think so, though I am no druid to feel it in the roots. The leaves are green and the birds nest where they always have, and the only change I have seen is that the druids walk faster than they used to, and look at the bark more." },
+      },
+      choices = {
+        { text = "Why would the druids look at the bark?", next = "x5_tree2" },
+        { text = "If the birds are content, so am I.", next = "BACK" },
+      },
+    },
+    x5_tree2 = {
+      lines = {
+        { id = "x5_tree2_default", text = "I asked one, and he told me it was nothing to trouble an old walker. That is usually the answer when it is something, but I have lived long enough to know that most worries pass, and I let him keep his." },
+      },
+      choices = {
+        { text = "Some worries shouldn't be left to pass.", next = "BACK", reply = "Perhaps you're right, and perhaps you'll ask him yourself. I'll keep walking.", fx = { align = { order = -1 } } },
+        { text = "You're wise not to pry.", next = "BACK", reply = "Prying never made a tree grow faster, friend.", fx = { align = { order = 1 } } },
+        { text = "Let's speak of gentler things.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "A heron took a fish from the shallows near the bridges, and a novice dropped her candles in the water trying to watch it, and a hippogryph from the Enclave landed so close to me that I could have touched it. It was a full afternoon." },
+      },
+      choices = {
+        { text = "A full afternoon? That sounds like nothing happened.", next = "x5_ask2" },
+        { text = "It sounds like a fine afternoon.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Everything happened, friend, only slowly. I have spent nights in the war when everything happened at once, and I promise you this pace is better." },
+      },
+      choices = {
+        { text = "I'll try sitting by the lake myself.", next = "BACK" },
+        { text = "I'll take your word for it. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Crildor. I walk from the Enclave to the gardens and back again, and when my legs have had enough I sit by the water and watch people go past, which is a finer occupation than it sounds." } },
       again = { { id = "h_again_x", text = "Sit a while if you like, and ask." },
@@ -320,6 +435,8 @@ P:NPC {
         { text = "I've walked a long way from Stormwind.", next = "x_hm", when = { race = "Human" } },
         { text = "Teldrassil is home to me too.", next = "x_ne", when = { race = "NightElf" } },
         { text = "Who else walks your path with you?", next = "w_others" },
+        { text = "You walk this tree every day. Is it well?", next = "x5_tree" },
+        { text = "Tell me what you saw, sitting by the lake today.", next = "x5_ask" },
         { text = "Rest well, Crildor.", next = "END" },
       },
     },
@@ -439,6 +556,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ledger = {
+      lines = {
+        { id = "x5_ledger_default", text = "What its owner fears. A heavy lock on a light box means the owner fears for something small and precious, and a cheap lock on a great chest means the owner fears nothing, or wants you to think so." },
+      },
+      choices = {
+        { text = "And what do the locks of Darnassus say?", next = "x5_ledger2" },
+      },
+    },
+    x5_ledger2 = {
+      lines = {
+        { id = "x5_ledger2_default", text = "That we fear very little from one another and a great deal from strangers. Every new lock I have seen in this city was bought since the Alliance came, and most of them were fitted by people who will not say why." },
+      },
+      choices = {
+        { text = "Then strangers should earn your trust.", next = "BACK", reply = "They should, and some do. You might, if you stop glaring at my hands.", fx = { align = { order = 1 } } },
+        { text = "Fear of strangers is the real danger here.", next = "BACK", reply = "Now that is an interesting thing to hear from a stranger. I don't disagree.", fx = { align = { order = -1 } } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    x5_my = {
+      lines = {
+        { id = "x5_my_default", text = "I did, and I apologise, though only a little. It is a dwarven clasp with a sliding catch, and I have only seen two of them, and the other belonged to a dwarf in Auberdine who would not let me near it." },
+      },
+      choices = {
+        { text = "You could have just asked to see it.", next = "x5_my2" },
+        { text = "Keep your fingers away from it.", next = "BACK", reply = "I will. Looking costs nothing, and I do so like looking." },
+      },
+    },
+    x5_my2 = {
+      lines = {
+        { id = "x5_my2_default", text = "Most people refuse, and so I have stopped asking, which I see now was rude of me. If you ever wish to know how it works, I will show you how to open it without the key, so that you know how a thief would." },
+      },
+      choices = {
+        { text = "That might be worth knowing someday.", next = "BACK", reply = "Then come back when you have a quiet hour." },
+        { text = "I'll pass, thank you. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Faelyssa. I have no stall and no students, only an interest in the things people fasten shut and what they believe that fastening is worth." } },
       again = { { id = "h_again_x", text = "Ask, and keep your pack closed." },
@@ -455,6 +608,8 @@ P:NPC {
         { text = "Show me a trick of the trade.", next = "x_ro", when = { class = "ROGUE" } },
         { text = "Gnomish locks must vex you.", next = "x_gn", when = { race = "Gnome" } },
         { text = "What's the hardest lock in Darnassus?", next = "w_hard" },
+        { text = "What do you learn from a lock you open?", next = "x5_ledger" },
+        { text = "You looked at my pack's clasp a long time.", next = "x5_my" },
         { text = "I'll keep a hand on my pack.", next = "END" },
       },
     },
@@ -579,6 +734,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_aerith = {
+      lines = {
+        { id = "x5_aerith_default", text = "I am, and I worry for them, because they come to this terrace sure they will never be hurt and leave for Ashenvale still believing it. I watch them go down to the boats with a loaf in each hand and I pray they come back to eat a third." },
+      },
+      choices = {
+        { text = "Do most of them come back?", next = "x5_aerith2" },
+      },
+    },
+    x5_aerith2 = {
+      lines = {
+        { id = "x5_aerith2_default", text = "Most, yes, but not all, and I keep their bowls on a shelf behind my stall. Sildanair knows what the shelf is for and never asks me to clear it." },
+      },
+      choices = {
+        { text = "That's a kind thing to do.", next = "BACK", reply = "It's the only thing I can do, so I do it well." },
+        { text = "I'll try to come back and eat a third loaf.", next = "BACK" },
+        { text = "Let's talk about something lighter.", next = "BACK" },
+      },
+    },
+    x5_cook = {
+      lines = {
+        { id = "x5_cook_default", text = "I do, before the warriors wake, in the ovens under the terrace where the bark is thick enough that a fire does no harm. The druids inspected the ovens three times before they let me light them, and they still come down and sniff about once a season." },
+      },
+      choices = {
+        { text = "Fire in Darnassus? They allow that?", next = "x5_cook2" },
+      },
+    },
+    x5_cook2 = {
+      lines = {
+        { id = "x5_cook2_default", text = "A small, careful one, deep in the wood, and only because a Sentinel cannot fight on cold porridge. I have never let a spark escape in all my years, and I mean to keep it that way." },
+      },
+      choices = {
+        { text = "A warrior needs a hot meal. The druids are right to allow it.", next = "BACK", reply = "So I tell them every time they sniff.", fx = { align = { order = -1 } } },
+        { text = "I'd keep fire out of the tree altogether.", next = "BACK", reply = "Then you would feed my warriors cold food, and they would thank you very little.", fx = { align = { order = 1 } } },
+        { text = "Good to know. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Fyrenna. The warriors train here from moonrise until they drop, and I see to it that they drop onto a full stomach, because nobody ever swung a blade well on an empty one." } },
       again = { { id = "h_again_x", text = "Ask, and then eat something." },
@@ -596,6 +787,8 @@ P:NPC {
         { text = "You'll like a warrior with a good appetite.", next = "x_wa", when = { class = "WARRIOR" } },
         { text = "Do you have anything for a dwarf?", next = "x_dw", when = { race = "Dwarf" } },
         { text = "Which warrior eats the most?", next = "w_eater" },
+        { text = "You seem fond of the young Sentinels.", next = "x5_aerith" },
+        { text = "Who cooks all this for you?", next = "x5_cook" },
         { text = "My thanks, Fyrenna.", next = "END" },
       },
     },
@@ -1006,6 +1199,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_train = {
+      lines = {
+        { id = "x5_train_default", text = "The bow, on the Warrior's Terrace, though I am not the best of my year by any count. I can hit the mark from fifty paces if nobody is watching, and from thirty if somebody is." },
+      },
+      choices = {
+        { text = "Nerves are normal. They pass with practice.", next = "x5_train2" },
+        { text = "Thirty paces is close enough for an orc.", next = "BACK" },
+      },
+    },
+    x5_train2 = {
+      lines = {
+        { id = "x5_train2_default", text = "That is what the instructor says, and she has been saying it for three years now. I think she means it kindly, but I also think she will not send me to Ashenvale until it passes." },
+      },
+      choices = {
+        { text = "She's right not to send you yet.", next = "BACK" },
+        { text = "You'll get there. Talk of something else?", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Truly? Then what is the strangest thing you have seen on the road since you left this tree, or came to it? Do not tell me something sensible." },
+      },
+      choices = {
+        { text = "A gnome flying a machine over the Wetlands.", next = "x5_ask2" },
+        { text = "A dwarf who drank a whole keg alone.", next = "x5_ask2" },
+        { text = "Darkshore's dead trees. They still haunt me.", next = "x5_ask2", when = { race = "NightElf" } },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "I shall remember that until I die, which may be a very long time, so thank you for it. You see, this is why I must go, because nobody on this tree has ever told me anything like it." },
+      },
+      choices = {
+        { text = "The world is worth seeing. Go when you're ready.", next = "BACK", reply = "I will, and I'll remember you said so.", fx = { align = { order = -1 } } },
+        { text = "Stories are safer than the road itself.", next = "BACK", reply = "Safer, yes, and much smaller. But I'll listen to you a while longer.", fx = { align = { order = 1 } } },
+        { text = "Let me ask you something else now.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Jareth Wildwoods, and I know what you are thinking, which is that the name suits somebody who lives in a forest and not in a city. I think so as well, and I remind my family of it often." } },
       again = { { id = "h_again_x", text = "Go on. You've seen more of the world than I have." },
@@ -1022,6 +1253,8 @@ P:NPC {
         { text = "I came here through Ashenvale.", next = "x_ash", when = { race = "NightElf" } },
         { text = "What would you see in Stormwind?", next = "x_sw", when = { race = "Human" } },
         { text = "What will you do first, when you leave?", next = "w_first" },
+        { text = "What training are you finishing?", next = "x5_train" },
+        { text = "Ask me anything about the road. I'll answer.", next = "x5_ask" },
         { text = "Good luck to you, Jareth.", next = "END" },
       },
     },
@@ -1147,6 +1380,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_family = {
+      lines = {
+        { id = "x5_family_default", text = "My mother keeps the house near the Temple, and my sister rides with the Sentinels at Silverwing Grove in Ashenvale. They both think my sky-watching quaint, and they are both too kind to say so to my face." },
+      },
+      choices = {
+        { text = "Does your sister write to you?", next = "x5_family2" },
+        { text = "Quaint or not, someone should watch the sky.", next = "BACK" },
+      },
+    },
+    x5_family2 = {
+      lines = {
+        { id = "x5_family2_default", text = "Every month, and I read her letters for the weather in them. When she writes that the nights at Silverwing are clear and still, I sleep, and when she writes nothing of the sky at all, I know the orcs have been close." },
+      },
+      choices = {
+        { text = "That's a clever way to read her letters.", next = "BACK" },
+        { text = "Let me ask after something else.", next = "BACK" },
+      },
+    },
+    x5_night = {
+      lines = {
+        { id = "x5_night_default", text = "Come to the edge of the bridge after moonrise and look past the third bough, where the leaves part. You will see the White Lady, and below her, a little to the south, a band of faint stars my people called the Sentinels' Road." },
+      },
+      choices = {
+        { text = "Why call it the Sentinels' Road?", next = "x5_night2" },
+      },
+    },
+    x5_night2 = {
+      lines = {
+        { id = "x5_night2_default", text = "Because it points toward Ashenvale, and in the old days a scout lost in the forest could find her way home by it. Few remember the name now, but I think it is a good one to keep." },
+      },
+      choices = {
+        { text = "Old names are worth saving.", next = "BACK", reply = "I have always thought so, though the young find it dull.", fx = { align = { order = 1 } } },
+        { text = "Better to give the stars new names.", next = "BACK", reply = "Perhaps the young will, in time, and I'll not stop them. But I'll keep mine.", fx = { align = { order = -1 } } },
+        { text = "I'll look tonight. Something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Sarin, of the Starlight family. I keep the old habit of watching the heavens, which my people did long before we had a tree to stand in, and I dress for the occasion, as you see." } },
       again = { { id = "h_again_x", text = "The sky is still there. Ask what you will." },
@@ -1163,6 +1432,8 @@ P:NPC {
         { text = "Do the stars speak of Elune?", next = "x_pr", when = { class = "PRIEST" } },
         { text = "Mages chart the stars too.", next = "x_mg", when = { class = "MAGE" } },
         { text = "Which star do you watch most closely?", next = "w_star" },
+        { text = "What became of the rest of your family?", next = "x5_family" },
+        { text = "Show me where to look tonight.", next = "x5_night" },
         { text = "Clear skies, Sarin.", next = "END" },
       },
     },
@@ -1288,6 +1559,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_hurt = {
+      lines = {
+        { id = "x5_hurt_default", text = "You have a good eye. A Warsong axe found my shoulder at Astranaar, and the priestesses mended it as well as they could, but I cannot raise a glaive above my head for long. So I guard a door instead of a bridge, and I do it as well as I did the other." },
+      },
+      choices = {
+        { text = "Does it shame you, guarding a door?", next = "x5_hurt2" },
+        { text = "A door to the Temple matters as much as any bridge.", next = "BACK" },
+      },
+    },
+    x5_hurt2 = {
+      lines = {
+        { id = "x5_hurt2_default", text = "It did, for the first year. Then I saw how many pilgrims come up these steps grieving, and how many need someone to tell them the High Priestess will see them, and I stopped thinking of it as a lesser post." },
+      },
+      choices = {
+        { text = "Honest work, whatever the post.", next = "BACK", reply = "So my captain told me, and I did not believe her until I had stood here a while." },
+        { text = "I'll speak of something else.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Word of the Blackwood furbolgs in Darkshore, if you have any. They were friends to Auberdine not long ago, and the reports that reach me now say they attack anyone on the road, which makes no sense to me." },
+        { id = "x5_ask_c1", when = {questDone = TODO_QUEST("Eyes of the Sentinels")}, text = "You have brought me true reports before, so I will tell you plainly what I need next: anything at all about the Blackwood furbolgs of Darkshore." },
+      },
+      choices = {
+        { text = "They've gone mad. Something has poisoned them.", next = "x5_ask2" },
+        { text = "I haven't been to Darkshore yet.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then go, or go again, and look at what they eat and drink, because a whole tribe does not turn savage overnight without a cause. The Sentinels at Auberdine will tell you more, if you say Dalia sent you." },
+      },
+      choices = {
+        { text = "Furbolgs were our allies. They deserve our help.", next = "BACK", reply = "They were, and some of them may yet be saved. Thank you for seeing it.", fx = { align = { light = 1 } } },
+        { text = "A mad tribe is a danger. Put them down.", next = "BACK", reply = "If it comes to that, it will, but I'll not give the order before I know why.", fx = { align = { light = -1 } } },
+        { text = "I'll look into it. Anything else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_done", when = { questDone = TODO_QUEST("Eyes of the Sentinels") }, text = "You have served as our eyes once already, and served well. The watch does not end, and I will always hear what you have seen on your travels." },
@@ -1305,6 +1614,8 @@ P:NPC {
         { text = "I am kaldorei. How may I serve?", next = "serve", when = { race = "NightElf" } },
         { text = "What does a Sentinel gather word about?", next = "ne_word", when = { race = "NightElf" } },
         { text = "How did you come to this post?", next = "w_post" },
+        { text = "You stand like someone carrying an old wound.", next = "x5_hurt" },
+        { text = "What news would be most useful to you now?", next = "x5_ask" },
         { text = "Elune keep your watch.", next = "END" },
       },
     },

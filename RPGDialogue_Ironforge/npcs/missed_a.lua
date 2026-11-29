@@ -27,6 +27,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_deposit = {
+      lines = {
+        { id = "q4_deposit_l", text = "Tae keep the hall honest an' the counters clear! A seller who has tae put down a wee bit o' coin thinks twice before he lists a rusty spoon for fifty gold, an' if it sells, he gets his deposit back, so the only one who pays is the dreamer." },
+      },
+      choices = {
+        { text = "And the hall takes a cut as well?", next = "q4_deposit2" },
+        { text = "So the deposit's a tax on daftness.", next = "q4_deposit2" },
+      },
+    },
+    q4_deposit2 = {
+      lines = {
+        { id = "q4_deposit2_l", text = "A small cut, aye, for the hall, the ledgers an' Lympkin's sums, an' every copper of it's written down for the Senate tae read. Redmuse calls the deposit a tax on daftness too, an' she's collected more of it than anyone in Ironforge." },
+      },
+      choices = {
+        { text = "Fair enough, for a fair hall.", next = "BACK", reply = "The fairest under the mountain, an' I'll shout that tae anyone." },
+        { text = "I'll price my goods sensibly, then.", next = "BACK", reply = "Good! The hall loves a sensible seller almost as much as a stubborn buyer." },
+      },
+    },
+    q4_brawl = {
+      lines = {
+        { id = "q4_brawl_l", text = "Twice, an' both times over the same thing: a stack o' thorium bars, when the smiths were short an' two o' them had orders from the Military Ward. One threw a mug, the other threw the first one, an' I called the lot closed at the top o' my voice before either landed." },
+      },
+      choices = {
+        { text = "Who got the bars?", next = "q4_brawl2" },
+        { text = "Your voice must be useful in a fight.", next = "q4_brawl2" },
+      },
+    },
+    q4_brawl2 = {
+      lines = {
+        { id = "q4_brawl2_l", text = "Neither! I gave the bars back tae the seller an' told him tae list them again in the mornin', split in two, one stack for each smith. They both bought their half an' then went for an ale together, which is the most dwarven endin' tae a fight I've ever seen." },
+      },
+      choices = {
+        { text = "That was wise of you.", next = "BACK", reply = "Wise, an' loud. In this hall, ye need both." },
+        { text = "The seller must have been pleased.", next = "BACK", reply = "Pleased? He made more than he would have, an' he's never let me forget it." },
+      },
+    },
     w2_odd = {
       lines = {
         { id = "w2_odd_l0", text = "A single left boot, enchanted, the seller swore, tae make the wearer run faster. No right boot. It went for thirty silver tae a gnome who said he'd build the other one himself." },
@@ -63,6 +99,8 @@ P:NPC {
         { text = "Does cloth sell well here?", next = "cloth", when = { profession = "Tailoring" } },
         { text = "Is Lympkin a gnome from Gnomeregan too?", next = "BACK", when = { race = "Gnome" }, reply = "Aye, came up wi' the first refugees and walked straight to the counter. She's the quickest pair of hands in the hall, and she knows it." },
         { text = "What's the oddest thing you've ever called a lot for?", next = "w2_odd" },
+        { text = "Why does the hall take a deposit from sellers?", next = "q4_deposit" },
+        { text = "Have you ever had to stop a bidding war turning into a brawl?", next = "q4_brawl" },
         { text = "I'll look over the lots.", next = "END" },
       },
     },
@@ -146,6 +184,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_soleil = {
+      lines = {
+        { id = "q4_soleil_l", text = "Quiet as a cat an' twice as watchful, an' she can tell ye a coin's weight just by hearin' it land. Barnum's careful, an' I'm cheerful, an' Soleil's the one who notices the customer who's about tae cry over his last copper an' gives him a minute." },
+      },
+      choices = {
+        { text = "Does that happen often?", next = "q4_soleil2" },
+        { text = "Sounds like the kindest of you.", next = "q4_soleil2" },
+      },
+    },
+    q4_soleil2 = {
+      lines = {
+        { id = "q4_soleil2_l", text = "More since the refugees came, an' more since the war effort started takin' every spare coin in the city. Soleil keeps a wee tin o' honeycakes under her counter for those days, an' Dinita pretends she's never seen it." },
+      },
+      choices = {
+        { text = "That's good of both of them.", next = "BACK", reply = "Aye, it is. Stonemantles are softer than they look, except Barnum." },
+        { text = "I'll be sure not to cry, then.", next = "BACK", reply = "Ye'd get a honeycake if ye did, mind. Just sayin'." },
+      },
+    },
+    q4_brombar = {
+      lines = {
+        { id = "q4_brombar_l", text = "The one dwarf in Ironforge Barnum's afraid of, which tells ye a good deal. Brombar cut every lock on the inner doors, an' he carries the keys on a ring by the Great Forge, an' nae door below opens without him or Dinita standin' beside it." },
+      },
+      choices = {
+        { text = "What if he fell ill?", next = "q4_brombar2" },
+        { text = "That's a lot of trust in one dwarf.", next = "q4_brombar2" },
+      },
+    },
+    q4_brombar2 = {
+      lines = {
+        { id = "q4_brombar2_l", text = "Then the deep doors stay shut till he's well, an' the Vault waits, as it's waited for kings an' wars before. Brombar says a door that can open wi'out the Keymaster is a door that can open wi'out anyone, an' I've never thought of a good answer tae that." },
+      },
+      choices = {
+        { text = "There isn't one, really.", next = "BACK", reply = "No, there isnae. That's what makes him good at his job." },
+        { text = "I'd hate to need my box that week.", next = "BACK", reply = "Ha! So would I, an' I'd be the one tellin' ye." },
+      },
+    },
     w2_barnum = {
       lines = {
         { id = "w2_barnum_l0", text = "He counts my till after I've counted it, every night, an' he's never once found a mistake. Twenty years o' that. I've started leavin' him wee notes in the coin bags, just tae see his face." },
@@ -178,6 +252,8 @@ P:NPC {
         { text = "What's the strangest thing anyone's deposited?", next = "xb_odd" },
         { text = "Do you trust gnomes with ledgers?", next = "xb_gnome", when = { race = "Gnome" } },
         { text = "What's the hardest part of working beside Barnum?", next = "w2_barnum" },
+        { text = "What's Soleil like, at the other counter?", next = "q4_soleil" },
+        { text = "Who is Brombar the Keymaster to the Vault?", next = "q4_brombar" },
         { text = "Just my box, thank you.", next = "END" },
       },
     },
@@ -267,6 +343,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_twice = {
+      lines = {
+        { id = "q4_twice_l", text = "Because the first count tells ye what's there, an' the second tells ye whether ye were payin' attention the first time. In forty years they've never disagreed, which means the second count has never been needed, an' I'll never stop doin' it." },
+      },
+      choices = {
+        { text = "That seems a waste of time.", next = "q4_twice2" },
+        { text = "So the second count is for your peace of mind.", next = "q4_twice2" },
+      },
+    },
+    q4_twice2 = {
+      lines = {
+        { id = "q4_twice2_l", text = "It's for the customer's, an' the Vault's, an' aye, mine. The day I skip it is the day the first count goes wrong, for that's how the world works, an' I'll no' give it the chance." },
+      },
+      choices = {
+        { text = "Careful habits keep the world honest.", next = "BACK", reply = "They do. Bailey calls it superstition. Bailey is wrong." },
+        { text = "I'll trust your second count, then.", next = "BACK", reply = "Trust the first. The second only makes sure ye can." },
+      },
+    },
+    q4_box = {
+      lines = {
+        { id = "q4_box_l", text = "I dinnae ask what customers keep, as I've said, but I'll ask ye this once, as it's yer own question: what's the thing ye'd most hate tae lose on the road?" },
+      },
+      choices = {
+        { text = "Something from home, from my family.", next = "q4_box2", fx = { affinity = 1 } },
+        { text = "My coin, plainly.", next = "q4_box2" },
+        { text = "Nothing. I travel light.", next = "q4_box2" },
+      },
+    },
+    q4_box2 = {
+      lines = {
+        { id = "q4_box2_l", text = "Then put that in the box an' leave it here, whatever it is, an' the road can do its worst tae the rest of ye. Most folk who come in wi' that look on their face leave lighter, an' I like tae think the Vault keeps a wee bit o' their worry along wi' their things." },
+      },
+      choices = {
+        { text = "That's very nearly warm, Barnum.", next = "BACK", reply = "Dinnae tell Bailey. He'd never let me hear the end of it." },
+        { text = "I'll think on it.", next = "BACK", reply = "Do. The box will be here when ye've decided." },
+      },
+    },
     w2_missing = {
       lines = {
         { id = "w2_missing_l0", text = "Find it. However long it took. I'd search every box an' every ledger an' every crack in the floor, an' I'd no' sleep till it was back. That's what my father would've done, an' his mother before him." },
@@ -301,6 +414,8 @@ P:NPC {
         { text = "How does a family keep a trust so long?", next = "xn_trust" },
         { text = "A dwarf should know how the Vault was built.", next = "xn_dwarf", when = { race = "Dwarf" } },
         { text = "What would you do if a coin ever went missing?", next = "w2_missing" },
+        { text = "Why count everything twice?", next = "q4_twice" },
+        { text = "What would I keep in a box, do you think?", next = "q4_box" },
         { text = "My box, please.", next = "END" },
       },
     },
@@ -391,6 +506,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_prize = {
+      lines = {
+        { id = "q4_prize_l", text = "A fishin' pole o' pure arcanite, if ye can believe it, from the goblin who judges the thing in Booty Bay, an' the right tae say ye beat every angler from Ironforge tae Orgrimmar. I'd want the boastin' more than the pole, mind, though the pole's very shiny." },
+      },
+      choices = {
+        { text = "An arcanite pole? That's worth a fortune.", next = "q4_prize2" },
+        { text = "The boasting does sound better.", next = "q4_prize2" },
+      },
+    },
+    q4_prize2 = {
+      lines = {
+        { id = "q4_prize2_l", text = "A fortune, aye, an' that's why every goblin, pirate an' Horde angler on the coast turns up for it. The one who wins is never the one wi' the best pole, but the one who knew where the shoals would be before the horn blew." },
+      },
+      choices = {
+        { text = "Then I'll study the shore first.", next = "BACK", reply = "Spoken like a winner, or at least like someone who'll come second." },
+        { text = "I'll leave it to the goblins.", next = "BACK", reply = "Never! Ironforge sends its best, an' ye might be it." },
+      },
+    },
+    q4_lure = {
+      lines = {
+        { id = "q4_lure_l", text = "Anythin' that flashes in warm water, for tastyfish are vain wee things an' they'll bite at their own reflection. The engineers sell a fish attractor that hums an' glows, an' I'll no' say it's cheatin', for the goblins sell them on the beach." },
+      },
+      choices = {
+        { text = "I fish. Any other tricks?", next = "q4_lure2", when = { profession = "Fishing" } },
+        { text = "A humming lure. Of course there is.", next = "q4_lure2" },
+      },
+    },
+    q4_lure2 = {
+      lines = {
+        { id = "q4_lure2_l", text = "Cast long an' reel slow, an' dinnae stand where the Horde are standin', for their splashin' scares the shoal. If ye've ever fished Loch Modan at dawn, ye'll ken patience already, an' that's worth more than any glowin' lure." },
+        { id = "q4_lure2_fi", when = { profession = "Fishing" }, text = "A fellow angler, grand! Cast long an' reel slow, keep yer line out o' the Horde's splashin', an' take two poles, for somebody always snaps one in the rush. Patience is the rest, an' ye'll have that already." },
+      },
+      choices = {
+        { text = "Thanks, Barrus. I'll try it.", next = "BACK", reply = "Do! An' bring me back a story, win or lose." },
+        { text = "I'd rather fish in peace.", next = "BACK", reply = "Then go the day after, when it's just you an' the waves. Still grand." },
+      },
+    },
     w2_won = {
       lines = {
         { id = "w2_won_l0", text = "Nae, an' I've entered every year. I came second once, by a single tastyfish, tae a goblin wi' a net he said was a rod. The judges didnae look too close, for he'd paid their bar tab in advance." },
@@ -432,6 +584,8 @@ P:NPC {
         { text = "My kin fish Loch Modan every summer.", next = "ba_dwarf", when = { race = "Dwarf" } },
         { text = "A gnome could build a better fishing pole.", next = "ba_gnome", when = { race = "Gnome" } },
         { text = "Have you ever won the Extravaganza yourself?", next = "w2_won" },
+        { text = "What does the winner of the Extravaganza get?", next = "q4_prize" },
+        { text = "What lure works best on tastyfish?", next = "q4_lure" },
         { text = "Not for me. Good day.", next = "END" },
       },
     },
@@ -496,6 +650,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_wood = {
+      lines = {
+        { id = "q4_wood_l", text = "For balance, a close-grained hardwood from somewhere warm and wet, because the trees grow slowly there and the grain stays straight. The best I've ever handled came from Ashenvale, which the night elves were very unhappy to hear I'd been sold." },
+      },
+      choices = {
+        { text = "Why would they be unhappy?", next = "q4_wood2" },
+        { text = "And the worst?", next = "q4_wood2" },
+      },
+    },
+    q4_wood2 = {
+      lines = {
+        { id = "q4_wood2_l", text = "They don't care for axes in their forests, and someone had obviously used one. As for the worst, it's pine, every time, which bends under its own crystal and snaps in the cold, and I've sold exactly one pine staff, to a human who refused to listen." },
+      },
+      choices = {
+        { text = "What happened to it?", next = "BACK", reply = "It snapped, in Dun Morogh, in the cold. He came back, I sold him a better one, and we're friends now." },
+        { text = "No pine. Noted.", next = "BACK", reply = "Excellent. You've already made the right choice by not making the wrong one." },
+      },
+    },
+    q4_measure = {
+      lines = {
+        { id = "q4_measure_l", text = "Oh, would I! Stand straight, arms at your sides, and look at that dummy over there while I hold this up. Hmm, yes, interesting, interesting. What do you mostly cast?" },
+      },
+      choices = {
+        { text = "Fire, and as much of it as possible.", next = "q4_measure2", when = { class = "MAGE" } },
+        { text = "Healing, mostly, and the occasional smite.", next = "q4_measure2", when = { class = "PRIEST" } },
+        { text = "Shadow, and things you'd rather not ask about.", next = "q4_measure2", when = { class = "WARLOCK" } },
+        { text = "I don't cast at all, actually.", next = "q4_measure2" },
+      },
+    },
+    q4_measure2 = {
+      lines = {
+        { id = "q4_measure2_l", text = "Then you want a staff about two hands taller than you, with the weight a little lower than the grand ones, so you can swing it when the spell runs dry. I'd put the balance point eight fingers below your grip, which I've written down, and I'll remember it." },
+      },
+      choices = {
+        { text = "Eight fingers below. I'll look for that.", next = "BACK", reply = "Bring it to me first and I'll check it. Most of them are lying." },
+        { text = "You've written down my measurements?", next = "BACK", reply = "Of course! I write down everyone's. There are nine notebooks.", fx = { affinity = 1 } },
+      },
+    },
     w2_worst = {
       lines = {
         { id = "w2_worst_l0", text = "A staff carved by a human in Goldshire, with a crystal on top the size of my head. It tipped forward so badly that the mage carrying it kept bowing to people. He thought it was very polite of him." },
@@ -530,6 +722,8 @@ P:NPC {
         { text = "Which wand pairs best with a staff?", next = "xg_pair" },
         { text = "I'm a mage. What should I carry?", next = "xg_mage", when = { class = "MAGE" } },
         { text = "What's the worst-balanced weapon you've ever seen?", next = "w2_worst" },
+        { text = "What wood makes the best staff?", next = "q4_wood" },
+        { text = "Would you measure me for a staff?", next = "q4_measure" },
         { text = "I'll browse the wall.", next = "END" },
       },
     },
@@ -619,6 +813,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_gerrig = {
+      lines = {
+        { id = "q4_gerrig_l", text = "The skulls are very well arranged, I'll give him that, in a perfect descending order of size, which I find oddly soothing. I went in once to ask whether he needed any small mechanisms, and he asked whether I had any small mechanisms that could hold a door shut from the inside." },
+      },
+      choices = {
+        { text = "Did you make him one?", next = "q4_gerrig2" },
+        { text = "That's not an encouraging question.", next = "q4_gerrig2" },
+      },
+    },
+    q4_gerrig2 = {
+      lines = {
+        { id = "q4_gerrig2_l", text = "I did, a lovely little bolt with a counterweight, and I didn't ask what it was for. He pays promptly and never haggles, which makes him the best customer in the Forlorn Cavern, though I do try not to look at the back shelf when I deliver." },
+      },
+      choices = {
+        { text = "Wise not to look.", next = "BACK", reply = "That's the cavern's whole philosophy, really. I fit right in." },
+        { text = "I'd want to know what it's for.", next = "BACK", reply = "Then you'd never sell anything down here!" },
+      },
+    },
+    q4_own = {
+      lines = {
+        { id = "q4_own_l", text = "Just one, and it's much plainer than you'd think. A little folding knife with one spring in it, the best one I ever wound, that I use for opening crates and cutting string. Every other blade I make is a question, and that one is the answer." },
+      },
+      choices = {
+        { text = "What's the answer, then?", next = "q4_own2" },
+        { text = "So Hjoldir's plainness rubbed off on you.", next = "q4_own2" },
+      },
+    },
+    q4_own2 = {
+      lines = {
+        { id = "q4_own2_l", text = "That one spring done perfectly beats twelve done cleverly, which Hjoldir has been telling me for years and which I'll never admit to him. Don't you dare repeat that, or he'll be insufferable for a month." },
+      },
+      choices = {
+        { text = "Not a word, I promise.", next = "BACK", reply = "Good. Now hand me that pin, would you? No, the tiny one." },
+        { text = "He'll guess eventually.", next = "BACK", reply = "Not if I keep putting springs in his hilts. He'll be too busy grumbling." },
+      },
+    },
     w2_cavern = {
       lines = {
         { id = "w2_cavern_l0", text = "The rent, mostly! Tinker Town was too full after the fall, and Hjoldir needed someone to help with the fiddly bits. Nobody here asks what I'm building, which is nice, because half the time I don't know either." },
@@ -651,6 +881,8 @@ P:NPC {
         { text = "What's your best invention so far?", next = "xy_best" },
         { text = "Could you improve my lockpicks too?", next = "xy_picks", when = { class = "ROGUE" } },
         { text = "What brought you down to the Forlorn Cavern?", next = "w2_cavern" },
+        { text = "What do you make of Gerrig Bonegrip's shop nearby?", next = "q4_gerrig" },
+        { text = "Have you made any blade for yourself?", next = "q4_own" },
         { text = "I'll speak with Hjoldir.", next = "END" },
       },
     },
@@ -740,6 +972,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_apprentice = {
+      lines = {
+        { id = "q4_apprentice_l", text = "One, an' I test her the way Thorgas tested me, a key slipped intae her coat while she sleeps. She's found it every mornin' for two years, an' she's started hidin' one in mine, which I didnae teach her." },
+      },
+      choices = {
+        { text = "Has she ever caught you out?", next = "q4_apprentice2" },
+        { text = "She sounds ready.", next = "q4_apprentice2" },
+      },
+    },
+    q4_apprentice2 = {
+      lines = {
+        { id = "q4_apprentice2_l", text = "Once. I found the key at noon instead o' breakfast, an' I've never been so proud or so ashamed in the same hour. She'll carry the ring when I'm gone, an' I'll no' say her name tae a stranger, for that's part o' the trust as well." },
+      },
+      choices = {
+        { text = "The keys will be in good hands.", next = "BACK", reply = "Aye, they will. Better than mine, maybe, which is as it should be." },
+        { text = "Keep testing her.", next = "BACK", reply = "Till the day I die, as Thorgas did me." },
+      },
+    },
+    q4_rogues = {
+      lines = {
+        { id = "q4_rogues_l", text = "Every year or so some clever-fingered lad from the Forlorn Cavern tries one o' the outer locks, just tae see. I can tell by the scratches, an' I file the next lock a wee bit meaner, an' I leave the old one on the door so he can feel himself fail at it." },
+        { id = "q4_rogues_rg", when = { class = "ROGUE" }, text = "Ye'd know, wouldn't ye? Every year or so one o' your sort tries an outer lock, just tae see. I can tell by the scratches, an' I file the next lock meaner, an' leave the old one so he can feel himself fail at it." },
+      },
+      choices = {
+        { text = "Has anyone ever succeeded?", next = "q4_rogues2" },
+        { text = "That's almost cruel.", next = "q4_rogues2" },
+      },
+    },
+    q4_rogues2 = {
+      lines = {
+        { id = "q4_rogues2_l", text = "One got through a store-room door under the Military Ward, years back, an' found nothin' inside but a note in my hand sayin' 'Well done, now go home.' He came tae me the next day an' asked tae be my apprentice, an' I said no, for a keymaster cannae be a dwarf who wants tae see what's behind every door." },
+      },
+      choices = {
+        { text = "A fair reason to refuse him.", next = "BACK", reply = "The only reason. Curiosity's a thief's virtue, no' a keymaster's." },
+        { text = "I'd have taken him on.", next = "BACK", reply = "Then ye'd have a very clever apprentice an' nae locks left." },
+      },
+    },
     w2_lost = {
       narr = "His hand tightens on the ring.",
       lines = {
@@ -773,6 +1042,8 @@ P:NPC {
         { text = "How did you become Keymaster?", next = "xk_how" },
         { text = "I'm a smith. Who cast your best lock?", next = "xk_smith", when = { profession = "Blacksmithing" } },
         { text = "Have you ever lost a key?", next = "w2_lost" },
+        { text = "Do you have an apprentice of your own?", next = "q4_apprentice" },
+        { text = "Do rogues ever test your locks?", next = "q4_rogues" },
         { text = "I'll keep my hands to myself.", next = "END" },
       },
     },
@@ -869,6 +1140,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_thorgrum = {
+      lines = {
+        { id = "q4_thorgrum_l", text = "The finest armourer o' the Great Forge in his day, an' the smith who taught me tae listen tae steel. He made every piece for our shield wall at the Thandol Span, an' when he heard how many of us came back, he went tae the Forge the next mornin' an' worked twice as hard." },
+      },
+      choices = {
+        { text = "Is he still at the Forge?", next = "q4_thorgrum2" },
+        { text = "He must have been proud.", next = "q4_thorgrum2" },
+      },
+    },
+    q4_thorgrum2 = {
+      lines = {
+        { id = "q4_thorgrum2_l", text = "He's long gone, an' his anvil went tae his best apprentice, who wasnae me. I sell what I sell because o' him, an' I knock on every plate because he used tae knock on mine an' say 'Hear that? That's a life ye're holdin'.'" },
+      },
+      choices = {
+        { text = "That's a good thing to remember.", next = "BACK", reply = "It's the only thing worth rememberin' in my trade." },
+        { text = "I'll listen next time you knock.", next = "BACK", reply = "Good. Most folk only hear noise.", fx = { affinity = 1 } },
+      },
+    },
+    q4_care = {
+      lines = {
+        { id = "q4_care_l", text = "Oil the joints every night, dry the inside every mornin', an' wear a padded doublet under it or ye'll have bruises in the shape o' my rivets. Most rust starts where the plates rub, so look there first, an' never pack it away wet." },
+      },
+      choices = {
+        { text = "What if I can't dry it?", next = "q4_care2" },
+        { text = "I wear plate already.", next = "q4_care2", when = { class = { "WARRIOR", "PALADIN" } } },
+      },
+    },
+    q4_care2 = {
+      lines = {
+        { id = "q4_care2_l", text = "Then sleep in it by the fire, an' let yer own heat dry it, for a cold dwarf is better than a rusty breastplate. Bring it back tae me after a long campaign, an' I'll tell ye where ye were careless, an' ye'll no' like hearin' it." },
+        { id = "q4_care2_pl", when = { class = { "WARRIOR", "PALADIN" } }, text = "Then ye'll ken half of it already, an' the other half ye'll learn when somethin' seizes at the elbow in the middle of a fight. Bring it back tae me after a long campaign, an' I'll show ye where ye were careless." },
+      },
+      choices = {
+        { text = "I'll bring it back.", next = "BACK", reply = "Good. Stand straight when ye do." },
+        { text = "I'll take my chances with the rust.", next = "BACK", reply = "Then take them somewhere I cannae hear it creak." },
+      },
+    },
     w2_proud = {
       narr = "He raps a dull grey breastplate at the back of the rack, and it rings like a bell.",
       lines = {
@@ -904,6 +1212,8 @@ P:NPC {
         { text = "What was the Second War like?", next = "xm_war" },
         { text = "I'm a paladin. Will your plate take a blessing?", next = "xm_pal", when = { class = "PALADIN" } },
         { text = "Which piece in your shop are you proudest of?", next = "w2_proud" },
+        { text = "Who was Thorgrum Flintbeard?", next = "q4_thorgrum" },
+        { text = "How should I care for plate on the road?", next = "q4_care" },
         { text = "I'll look it over.", next = "END" },
       },
     },

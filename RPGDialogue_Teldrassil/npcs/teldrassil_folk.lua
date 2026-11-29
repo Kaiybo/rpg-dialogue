@@ -38,6 +38,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_danlyia = {
+      lines = {
+        { id = "x5_danlyia_default", text = "Danlyia says a great many things, and some of them are even true. I buy my bread from her because it is good, and I listen to her talk because half of what she says is nonsense and the other half is what I need to know before anyone else does." },
+      },
+      choices = {
+        { text = "So her gossip is useful to you.", next = "x5_danlyia2" },
+      },
+    },
+    x5_danlyia2 = {
+      lines = {
+        { id = "x5_danlyia2_default", text = "Very. She told me Zenn Foulhoof was asking after the young of Dolanaar a full week before any Sentinel noticed him. I have never told her so, and I would thank you not to either." },
+      },
+      choices = {
+        { text = "Your secret's safe with me.", next = "BACK", reply = "Good. The Council has enough to do without Danlyia being insufferable.", fx = { affinity = 1 } },
+        { text = "I'll keep quiet. Another question, Sentinel.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Very well, and be exact. When you passed the Ban'ethil Hollow, how many Gnarlpine did you see outside the barrow, and were they carrying anything?" },
+      },
+      choices = {
+        { text = "A handful, carrying green moss.", next = "x5_ask2" },
+        { text = "I didn't count. I just fought.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then you saw what my scouts have seen, and the Council will hear it again from me tonight. The moss comes from the Fel Rock, and as long as they carry it home, the barrow will keep breeding madness." },
+      },
+      choices = {
+        { text = "Then burn the moss at its source.", next = "BACK", reply = "The Council would agree, if it could spare the Sentinels to do it.", fx = { align = { order = -1 } } },
+        { text = "The Council should decide how to act.", next = "BACK", reply = "It will, slowly, and I will carry your report to it.", fx = { align = { order = 1 } } },
+        { text = "Report given. Something else.", next = "BACK" },
+      },
+    },
     dd_tally = {
       lines = {
         { id = "ddt_default", text = "The Council keeps account of everyone who walks beneath Teldrassil, and Priestess Amara's report on the northern road now stands in yours. Keep giving them reasons to write such things, and you will find the forest's laws sit lightly on you." },
@@ -71,6 +107,8 @@ P:NPC {
         { text = "I didn't know he was a satyr.", next = "excuse", when = { questDone = TODO_QUEST("Zenn's Bidding") } },
         { text = "How does one become a Sentinel?", next = "ne_sentinel", when = { race = "NightElf" } },
         { text = "How do you know so much about Zenn?", next = "w_zenn" },
+        { text = "Danlyia says you're her best customer.", next = "x5_danlyia" },
+        { text = "Ask me what I've seen on the road.", next = "x5_ask" },
         { text = "I'll be on my way.", next = "END" },
       },
     },
@@ -895,6 +933,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_keepers = {
+      lines = {
+        { id = "x5_keepers_default", text = "We keep what the druids learn, so that when a druid sleeps for a thousand years in the Dream, the knowledge isn't asleep with them. I copy and file and cross-reference, and I write to Troyas Moonbreeze in Feralas and Wynd Nightchaser in Winterspring when I need to know something I can't learn from a book." },
+      },
+      choices = {
+        { text = "Do they write back?", next = "x5_keepers2" },
+      },
+    },
+    x5_keepers2 = {
+      lines = {
+        { id = "x5_keepers2_default", text = "Troyas does, at length, and Wynd sends a single line every few months that says the snow is cold and the ruins are old. I treasure both kinds of letter, though only one of them is useful." },
+      },
+      choices = {
+        { text = "Short letters can be useful too.", next = "BACK" },
+        { text = "Happy to share. Another question.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Oh, wonderful! Tell me, where is the furthest place you've ever been, and what did it smell like? I've read about a hundred places and smelled none of them." },
+      },
+      choices = {
+        { text = "The Barrens. Dust, mostly.", next = "x5_ask2" },
+        { text = "Westfall. Wheat and burning barns.", next = "x5_ask2" },
+        { text = "I haven't left Teldrassil yet.", next = "x5_ask2", when = {maxLevel = 12} },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "I'm writing that down, and I shall add it to the margins of every book that mentions the place. Nobody ever writes down what places smell like, and I think it's a terrible loss." },
+      },
+      choices = {
+        { text = "You should travel, and smell them yourself.", next = "BACK", reply = "Perhaps, if someone invents a boat that doesn't rock." },
+        { text = "Glad to help. Something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -918,6 +992,8 @@ P:NPC {
         { text = "What do the lore keepers record of the Highborne remnants?", next = "ne_shen", when = { race = "NightElf" } },
         { text = "Is it true the Archdruid lost a son in Silithus?", next = "ne_valstann", when = { race = "NightElf" } },
         { text = "What book are you reading now?", next = "w_book" },
+        { text = "What does a Cenarion lore keeper actually do?", next = "x5_keepers" },
+        { text = "You love questions. Ask me one.", next = "x5_ask" },
         { text = "I'll let you read.", next = "END" },
       },
     },

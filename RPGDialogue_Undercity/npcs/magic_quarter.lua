@@ -1239,6 +1239,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_trolls = {
+      lines = {
+        { id = "x3_trolls_1", text = "Share them, love? They've got more than I have, and better ones, and a Darkspear woman once sold me a little bone charm for my table that I'm not allowed to look at directly. I've stopped tapping three times since I got it, because she said the charm would take offence, and I'm not about to offend a thing I can't look at." },
+        { id = "x3_trolls_2", when = { race = "Troll" }, text = "Share them, love? Your lot have more than I have, and better ones, and one of your women sold me a little bone charm I'm not allowed to look at directly. I've stopped tapping three times since, because she said it would take offence, and I'm not about to offend a thing I can't look at." },
+      },
+      choices = {
+        { text = "Has the bone charm worked?", next = "x3_trolls2" },
+        { text = "Wise not to offend it. Something else, Hannah.", next = "BACK" },
+      },
+    },
+    x3_trolls2 = {
+      lines = {
+        { id = "x3_trolls2_1", text = "Not a single candle's caught fire since, and Thomas Mordan across the way had two go up last month, so you tell me. He wants to buy one off her the next time she passes, and I've told him she'll know he laughed at my horseshoe, so he'd best bring her something nice." },
+      },
+      choices = {
+        { text = "Luck's a trade like any other. Something else.", next = "BACK" },
+        { text = "Maybe it's just careful candle-keeping.", next = "BACK", reply = "Maybe it is, love, and maybe the charm makes me careful. Either way, nothing's burning, and I'll not argue with that.", fx = { trait = { skeptical = 1 } } },
+      },
+    },
+    x3_canal = {
+      lines = {
+        { id = "x3_canal_1", text = "Never look at your reflection in the green water, dear, because it isn't your face that looks back, it's whatever you'd have been if you'd stayed dead. Half the city thinks that's foolishness, but I notice the Deathguard on the bridges keep their eyes on the far bank." },
+      },
+      choices = {
+        { text = "Have you ever looked?", next = "x3_canal2" },
+        { text = "I'll keep my eyes up, then. Something else.", next = "BACK" },
+      },
+    },
+    x3_canal2 = {
+      lines = {
+        { id = "x3_canal2_1", text = "Once, my first week, before anyone warned me, and I saw a woman lying very still in a field outside Brill with her eyes open. I've not looked since, and I don't care to know whether it was the canal playing tricks or just my memory, because I'd rather not have either." },
+      },
+      choices = {
+        { text = "I'm sorry, Hannah. Let's speak of something lighter.", next = "BACK" },
+        { text = "Goodbye, Hannah. Mind the canal.", next = "END" },
+      },
+    },
     w3_luck = {
       lines = {
         { id = "w3_luck_1", text = "Whistling indoors, a green candle burned to the end, and anyone saying \"it can't get worse,\" since it always does, love. Thomas Mordan across the way taps his counter before every sale, and I'll tell you a secret: he started doing it after he watched me." },
@@ -1276,6 +1313,8 @@ P:NPC {
         { text = "I'll need an ankh or two, Hannah.", next = "ankh", when = { class = "SHAMAN" } },
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "What counts as bad luck in the Undercity?", next = "w3_luck" },
+        { text = "Do the trolls who come through share your superstitions?", next = "x3_trolls" },
+        { text = "Do you have any superstitions about the canals?", next = "x3_canal" },
         { text = "Goodbye, Hannah.", next = "END" },
       },
     },

@@ -32,6 +32,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_pass = {
+      lines = {
+        { id = "x8_pass_1", text = "Fewer than have tried, and more than you might think. Some came back years later to tell me what they had become, and some I never saw again, and I have learned not to decide which of those was the better ending." },
+        { id = "x8_pass_2", when = { minLevel = 30 }, text = "Fewer than have tried, and you are further along the road than most who come here, {class}. Some came back years later to tell me what they had become, and some I never saw again, and I do not decide which was the better ending." },
+      },
+      choices = {
+        { text = "What did they become?", next = "x8_pass2" },
+        { text = "Not knowing must be hard.", next = "x8_pass2" },
+        { text = "The tests can speak for themselves. Something else.", next = "BACK" },
+      },
+    },
+    x8_pass2 = {
+      lines = {
+        { id = "x8_pass2_1", text = "Healers, some of them, and chieftains, and one a wanderer who walked so far that the Earth Mother's name meant nothing where she went. Each of them carried the same three answers in a different shape, which is what the tests are for." },
+      },
+      choices = {
+        { text = "Then I'll find my own shape.", next = "BACK" },
+      },
+    },
+    x8_facet = {
+      lines = {
+        { id = "x8_facet_1", text = "Worry is too strong a word, but I will answer the question you meant to ask. Every traveller trusts one part of themselves more than the others, so tell me: which do you trust least, your spirit, your body or your mind?" },
+      },
+      choices = {
+        { text = "My spirit. I'm never sure what I believe.", next = "BACK", reply = "Then the leap will teach you more than the other tests. Step lightly.", fx = { trait = { skeptical = 1 } } },
+        { text = "My mind. I act before I think.", next = "BACK", reply = "Then lore will be your hardest trial, and your most useful.", fx = { trait = { brave = 1 } } },
+        { text = "I trust all three equally.", next = "x8_facet2" },
+      },
+    },
+    x8_facet2 = {
+      lines = {
+        { id = "x8_facet2_1", text = "Then you are either very wise or very young, and the Needles will tell us which. Come back when one of them has failed you, {class}, and we will talk again, more honestly." },
+      },
+      choices = {
+        { text = "I'll come back when I'm humbler.", next = "BACK" },
+      },
+    },
+
     dd_falling = {
       lines = {
         { id = "dd_fa_default", text = "It means you found the edge of the world and stepped over it, as we all must sometime. Some fall because they trusted too little, and some because they trusted too much, and the Nether waits patiently for both. Which were you?" },
@@ -69,6 +107,8 @@ P:NPC {
         { text = "I took the leap. Why did I live?", next = "lived", when = { questDone = TODO_QUEST("Test of Faith") } },
         { text = "I'm ready to be tested.", next = "BUSINESS" },
         { text = "Why do you live out here in the Nook, alone?", next = "w7_nook" },
+        { text = "Have many passed all your tests?", next = "x8_pass" },
+        { text = "Which facet of me worries you most?", next = "x8_facet" },
         { text = "Farewell, Dorn.", next = "END" },
       },
     },

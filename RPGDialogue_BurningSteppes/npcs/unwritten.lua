@@ -24,6 +24,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_draco = {
+      lines = {
+        { id = "x8_draco_1", text = "Black dragonkin, more's the pity, an' their whelps an' their nesting caves, so we camp close enough tae watch an' far enough tae run. The League wants tae know what the black flight's breeding out here, an' somebody has tae count the eggs an' live tae report it." },
+      },
+      choices = {
+        { text = "Counting dragon eggs sounds like a fine way to die.", next = "x8_draco2" },
+        { text = "What have you learned so far?", next = "x8_draco2" },
+        { text = "Leave the dragons be. Ask ye something else.", next = "BACK" },
+      },
+    },
+    x8_draco2 = {
+      lines = {
+        { id = "x8_draco2_1", text = "That there's more of 'em every season, an' that they're no' just wild beasts. Somebody organises them, the way a captain drills soldiers, an' the scholars back in Ironforge didnae like it one bit when I wrote that in my last letter." },
+      },
+      choices = {
+        { text = "Someone in the mountain gives them orders, then.", next = "BACK", reply = "Aye, an' I'll leave it tae braver dwarves than me tae find out who." },
+      },
+    },
+    x8_burn = {
+      lines = {
+        { id = "x8_burn_1", text = "Cold water first, if we've any, then a salve o' silverleaf an' goose grease, then a prayer, an' I'll no' tell ye which does the most good, because I've never been sure. The fire here burns deeper than an ordinary forge burn, so it takes all three." },
+        { id = "x8_burn_2", when = { class = "PRIEST" }, text = "Cold water, silverleaf salve, then the Light, an' ye'll have felt how it pulls against the fire in these wounds, being a priest yerself. The Steppes' fire burns deeper than a forge's, so I use all three an' trust none alone." },
+      },
+      choices = {
+        { text = "The Light can't do it alone?", next = "x8_burn2" },
+        { text = "Salve and prayer together. That's honest work.", next = "x8_burn2" },
+      },
+    },
+    x8_burn2 = {
+      lines = {
+        { id = "x8_burn2_1", text = "The Light does what it does, but a man wi' a clean, cool burn mends faster than one wi' a dirty one, prayer or no. My old teacher in Ironforge used tae say the Light helps them that wash their hands, an' I've never once found her wrong." },
+      },
+      choices = {
+        { text = "Wise words. I'll wash my hands.", next = "BACK", reply = "Do. The Light'll thank ye for it, an' so will I." },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "We're the expedition's priests, sent from Ironforge to keep the diggers whole an' their spirits up. The Steppes burn day an' night, an' between the Blackrock orcs an' the black dragons, there's always someone in need o' mendin'." } },
       again = { { id = "h_again", text = "Aye, what else? Speak up over the diggers; they sing louder the deeper they go." } },
@@ -40,6 +77,8 @@ P:NPC {
         { text = "Have you lost anyone out here?", next = "ylost" },
         { text = "Who do you pray for?", next = "ypray" },
         { text = "What do the diggers do of an evening?", next = "w9_eve" },
+        { text = "What lies at Draco'dar, that you camp beside it?", next = "x8_draco" },
+        { text = "How do you treat the burns the diggers get?", next = "x8_burn" },
         { text = "Light keep you.", next = "END" },
       },
     },
@@ -162,6 +201,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_crest = {
+      lines = {
+        { id = "x8_crest_1", text = "The mountain, first, black and smoking, where the orcs who would not follow Thrall still beat their drums. Then the little camp here, where the Horde keeps watch on them, and beyond it the ash plains stretching to the Redridge peaks, which were once the colour of dawn." },
+        { id = "x8_crest_2", when = { faction = "Horde" }, text = "The mountain, first, where the orcs who would not follow your Warchief still beat their drums. Then this little camp of yours, keeping watch on them, and beyond it ash to the Redridge peaks, which were once the colour of dawn." },
+      },
+      choices = {
+        { text = "Does it grieve you, looking at it?", next = "x8_crest2" },
+        { text = "The Horde watches its lost brothers. That's fitting.", next = "x8_crest2" },
+        { text = "I'll look for myself later. Let me ask another thing.", next = "BACK" },
+      },
+    },
+    x8_crest2 = {
+      lines = {
+        { id = "x8_crest2_1", text = "It grieves me and it teaches me, as old roads do. A walker learns that no land stays the same, {class}, and the ones who love a place best are the ones who keep visiting it when it has nothing pretty left to show them." },
+      },
+      choices = {
+        { text = "Then I'll keep visiting the places I love.", next = "BACK" },
+      },
+    },
+    x8_road = {
+      big = true,
+      lines = {
+        { id = "x8_road_1", text = "That is not for an elder to say, though I will tell you what I see: a walker who has come far through fire to honour the dead. Tell me, when you reach the end of a road, do you look back, or forward?" },
+      },
+      choices = {
+        { text = "Back. The road behind teaches me where I am.", next = "BACK", reply = "Then you walk as the elders walked, and the old ways will guide you.", fx = { align = { order = 1 } } },
+        { text = "Forward. What's behind me is already done.", next = "BACK", reply = "Then you walk as the young walk, and you will find roads that I never did.", fx = { align = { order = -1 } } },
+        { text = "Which did you do?", next = "x8_road2" },
+      },
+    },
+    x8_road2 = {
+      lines = {
+        { id = "x8_road2_1", text = "Both, and neither well, which is why my staff has so many notches. I looked back too long at Mulgore and forward too long at the next horizon, and the only time I stood still was the night I finally lay down." },
+      },
+      choices = {
+        { text = "Perhaps standing still is its own road.", next = "BACK" },
+      },
+    },
+
     hello = {
       narr = "She looks out over the blackened Steppes, and the ash does not settle on her.",
       lines = { { id = "h_default", text = "I am Elder Dawnstrider, and in life I walked every road a tauren could find, from the Barrens to the far mountains. The Lunar Festival honours me, and it seems my wandering did not stop when my heart did." } },
@@ -174,6 +252,8 @@ P:NPC {
         { text = "What was the strangest road you walked?", next = "yroad" },
         { text = "Why see this place, of all places?", next = "ywhy" },
         { text = "What do you carry with you, walker?", next = "w9_staff" },
+        { text = "What do you see from Flame Crest, Elder?", next = "x8_crest" },
+        { text = "Where do you think my road leads, Elder?", next = "x8_road" },
         { text = "Rest well, Elder.", next = "END" },
       },
     },

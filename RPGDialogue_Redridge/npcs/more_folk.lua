@@ -31,6 +31,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_darcy = {
+      lines = { { id = "q7_darcy_l", text = "She is, every night, and she never drops a tray, which is more than I could do. When the inn shuts I walk her home along the lake road, because the fishermen get brave after their fourth ale and the gnolls get brave after dark." } },
+      choices = {
+        { text = "Does she mind the escort?", next = "q7_darcy2" },
+        { text = "Good of you. Something else.", next = "BACK" },
+      },
+    },
+    q7_darcy2 = {
+      lines = { { id = "q7_darcy2_l", text = "She says she doesn't need it, and then she waits on the step until I come round. Chef Breanna packs a heel of bread for each of us, and that's the best part of my whole watch, if I'm honest." } },
+      choices = {
+        { text = "Every watch needs something to look forward to.", next = "BACK", reply = "It does. Mine's bread and a quiet road, and I'll take it." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_howe = {
+      lines = { { id = "q7_howe_l", text = "Howe's been in the watch since before I could walk, and he thinks two years is about long enough to learn which end of a spear is sharp. He says it to my face, which I'll give him; most of the old hands only say it behind my back." } },
+      choices = {
+        { text = "Do you respect him?", next = "q7_howe2" },
+        { text = "Old guards. Something else.", next = "BACK" },
+      },
+    },
+    q7_howe2 = {
+      lines = { { id = "q7_howe2_l", text = "More than I'd tell him. The night the Blackrock came over the north wall, he held the lane alone till the rest of us got there, and he's never once mentioned it. Someday I'll have a story like that, and I'll not mention it either." } },
+      choices = {
+        { text = "You'll have one sooner than you think.", next = "BACK", reply = "That's what worries me, {class}. Still, I'll be ready for it." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Guard Adams, Lakeshire watch. I walk the inn and the road around it, and I'd sooner be up at the barricades, but somebody has to keep the fishermen from drowning each other in ale." },
@@ -50,6 +78,8 @@ P:NPC {
         { text = "Two years isn't long in a watch.", next = "twoyears" },
         { text = "I've fought at your barricades. They need you there.", next = "fought", when = { class = { "WARRIOR", "PALADIN" }, minLevel = 20 } },
         { text = "Brianna seems to keep that inn running.", next = "e3_brianna" },
+        { text = "Darcy looks run off her feet in there.", next = "q7_darcy" },
+        { text = "Guard Howe gives you a hard time, then?", next = "q7_howe" },
         { text = "Carry on, guard.", next = "END" },
       },
     },
@@ -167,6 +197,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_smoke = {
+      lines = { { id = "q7_smoke_l", text = "Three columns, at dusk, every few days, and always from the same notch in the ridge. A cookfire doesn't come in threes, so somebody up there is talking to somebody further off." } },
+      choices = {
+        { text = "Who would they be signalling?", next = "q7_smoke2" },
+        { text = "I'll keep an eye on the ridge. Something else.", next = "BACK" },
+      },
+    },
+    q7_smoke2 = {
+      lines = { { id = "q7_smoke2_l", text = "The Marshal thinks it's the Blackrock in Render's Valley, and I think it goes further, toward the Burning Steppes. Either way, three fires means something's coming, and twice now it's been a raid within the week." } },
+      choices = {
+        { text = "Then watch for the fires and warn the town.", next = "BACK", reply = "I do. I just wish the town would listen sooner." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_family = {
+      lines = { { id = "q7_family_l", text = "My great-grandfather cut the stone for them from the quarry by Stonewatch, back when nobody thought orcs were anything but a story. Every house on the front has his mark on the cornerstone, a little fish with a hook through it." } },
+      choices = {
+        { text = "Is your own house one of them?", next = "q7_family2" },
+        { text = "A lasting mark. Something else.", next = "BACK" },
+      },
+    },
+    q7_family2 = {
+      lines = { { id = "q7_family2_l", text = "It was, until the First War burned it to the stones. The cornerstone survived, so we built the new house on top of it, and the fish is still there by my door. That's why I'll not be the one who leaves." } },
+      choices = {
+        { text = "Then the fish is in good hands.", next = "BACK", reply = "Good hands and a sharp sword. My great-grandfather would approve of both." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Guard Clarke. I walk the streets of Lakeshire, and I make sure everyone who's supposed to be here is here, and everyone who isn't, isn't. It's a smaller town than it was, and that makes it easier and harder at once." },
@@ -186,6 +244,8 @@ P:NPC {
         { text = "You notice the rooftops as you walk.", next = "rooftops" },
         { text = "I've thinned the Blackrock orcs for the Marshal.", next = "thinned", when = { questDone = TODO_QUEST("Blackrock Menace") } },
         { text = "What's on the east lane that needs walking?", next = "e3_east" },
+        { text = "You've seen smoke on the ridge above Stonewatch yourself?", next = "q7_smoke" },
+        { text = "Your family built half the lakefront, you said.", next = "q7_family" },
         { text = "Good day.", next = "END" },
       },
     },
@@ -303,6 +363,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_strangers = {
+      lines = { { id = "q7_strangers_l", text = "A pair of young men in good boots, carrying shovels and a map they kept folded small. They asked me the road to the old tower across the lake, the one the townsfolk call Ilgalar, and I told them nobody sensible goes there." } },
+      choices = {
+        { text = "What's at the tower?", next = "q7_strangers2" },
+        { text = "Treasure hunters. Something else.", next = "BACK" },
+      },
+    },
+    q7_strangers2 = {
+      lines = { { id = "q7_strangers2_l", text = "A sorcerer, the old folk say, a man called Morganth who was put down years ago and doesn't seem to have stayed down. Lights in the windows, and voices on the water at night. I've told the Magistrate, and he wrote it down, and that's the end of what I can do." } },
+      choices = {
+        { text = "Then I'll go and see for myself.", next = "BACK", reply = "Cross back over this bridge when you're done, so I've one fewer name to wonder about." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_ariena = {
+      lines = { { id = "q7_ariena_l", text = "Ariena Stormfeather, and she talks to her gryphons more than she talks to people, which I can't fault her for. She buys fish off the docks every morning to feed them, a whole barrow of it, and I've learned to stand upwind when she crosses." } },
+      choices = {
+        { text = "Do the gryphons ever cause trouble?", next = "q7_ariena2" },
+        { text = "Fishy business. Something else.", next = "BACK" },
+      },
+    },
+    q7_ariena2 = {
+      lines = { { id = "q7_ariena2_l", text = "One took my helmet off my head last spring and carried it to the roof of the town hall. Ariena got it down and said he only wanted a closer look at me, which I'd have found flattering if he hadn't dropped it on the Magistrate's step." } },
+      choices = {
+        { text = "That gryphon has opinions.", next = "BACK", reply = "He does, and they're mostly about me, I think." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Guard Pearce, bridge watch. Every traveller who comes into Lakeshire from the gryphon post crosses this bridge, and I watch them all. Most are honest, and some are not." },
@@ -322,6 +410,8 @@ P:NPC {
         { text = "What do the gryphon riders bring?", next = "riders" },
         { text = "I looked at your keys first. Did you notice?", next = "keys", when = { class = "ROGUE" } },
         { text = "Do you read the letters travellers carry?", next = "e3_letter" },
+        { text = "Tell me about those two strangers who never crossed back.", next = "q7_strangers" },
+        { text = "What's the gryphon master like?", next = "q7_ariena" },
         { text = "Good day.", next = "END" },
       },
     },
@@ -439,6 +529,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_dmitri = {
+      lines = { { id = "q7_dmitri_l", text = "Everything the rest of us are thinking and wouldn't say, mostly. He tells Oslow the iron's short, the Magistrate the money's short, and Verner Osgood that his nails are crooked, which they aren't, but it gets us a better price." } },
+      choices = {
+        { text = "So he's your haggler.", next = "q7_dmitri2" },
+        { text = "Useful man. Something else.", next = "BACK" },
+      },
+    },
+    q7_dmitri2 = {
+      lines = { { id = "q7_dmitri2_l", text = "Haggler, herald and mule, and he does all three badly enough that nobody suspects he's clever. I've watched him talk a whole cart of iron out of a Stormwind trader by complaining about the weather until the man paid him to stop." } },
+      choices = {
+        { text = "That's a gift of its own kind.", next = "BACK", reply = "It is. I'd not trade him for two quiet men, though I'd like to some days." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_rain = {
+      lines = { { id = "q7_rain_l", text = "We go under the arches and mend the scaffold, because the rain gets into the lashings and rots them. Matthew sits with the mortar under canvas and stares at the sky as though it owes him money." } },
+      choices = {
+        { text = "And you?", next = "q7_rain2" },
+        { text = "Wet work. Something else.", next = "BACK" },
+      },
+    },
+    q7_rain2 = {
+      lines = { { id = "q7_rain2_l", text = "I sort the stones the gnolls didn't take, biggest to smallest, and mark the faces for the next course. It's dull, but when the sun comes back we can start the moment it does, and Oslow notices that, even if he never says so." } },
+      choices = {
+        { text = "Good work is good work, rain or shine.", next = "BACK", reply = "Aye. A bridge doesn't care what the weather was when you built it." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Alex, bridge worker. I carry stone, and I put it where Oslow tells me, and I don't talk much while I do it. Dmitri does the talking for us all." },
@@ -457,6 +575,8 @@ P:NPC {
         { text = "Who else is on the crew?", next = "crew" },
         { text = "Where does your stone come from?", next = "stone", when = { profession = { "Mining", "Engineering" } } },
         { text = "Tell me about Trent, who cut that joint.", next = "e3_trent" },
+        { text = "What does Dmitri say, when he does all that talking?", next = "q7_dmitri" },
+        { text = "What does the crew do when rain stops the work?", next = "q7_rain" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -574,6 +694,35 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_red = {
+      lines = { { id = "q7_red_l", text = "Because half the time it's sunset, and the other half it's the Blackrock burning something. The night the old bridge went, the sky over Stonewatch was red as a forge, and every fool in town said it'd be fine weather tomorrow." } },
+      choices = {
+        { text = "You were there when it burned?", next = "q7_red2" },
+        { text = "A grim omen. Something else.", next = "BACK" },
+      },
+    },
+    q7_red2 = {
+      lines = { { id = "q7_red2_l", text = "On the shore, with a bucket, like the whole town. You can't put out a bridge with buckets, it turns out, and you can't save mortar that's already burning. I've watched the sky ever since, and I'll not stop." } },
+      choices = {
+        { text = "Then keep watching. Someone should.", next = "BACK", reply = "Someone does. It's just that it's always me." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_smell = {
+      lines = { { id = "q7_smell_l", text = "The lake goes green-smelling a day before, like cut reeds, and the swallows come down low over the water to feed. My mother taught me that on the shore when I was small, and she was right more often than the almanac." } },
+      choices = {
+        { text = "Does it ever fail you?", next = "q7_smell2" },
+        { text = "Swallows and reeds. Something else.", next = "BACK" },
+      },
+    },
+    q7_smell2 = {
+      lines = { { id = "q7_smell2_l", text = "When the wind's from the Steppes, because then everything smells of ash and you can't tell rain from ruin. Those are the weeks I put canvas over everything and let Dmitri laugh." } },
+      choices = {
+        { text = "Better safe and laughed at.", next = "BACK", reply = "That's the whole of my trade in four words." },
+        { text = "I can feel the storm coming too.", next = "BACK", when = { class = { "SHAMAN", "DRUID" } }, reply = "Can you? Then for pity's sake, tell me when, and save my mortar." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Matthew. I mix the mortar, and I watch the sky, because rain on wet mortar undoes a week's work in an hour. Oslow says I worry too much, and I say he doesn't worry enough." },
@@ -591,6 +740,8 @@ P:NPC {
         { text = "Have you been wrong about the weather?", next = "wrong" },
         { text = "I've some sway over the weather myself.", next = "sway", when = { class = { "MAGE", "SHAMAN", "DRUID" } } },
         { text = "You mentioned working under canvas.", next = "e3_canvas" },
+        { text = "Why never trust a red sky over Stonewatch?", next = "q7_red" },
+        { text = "How exactly do you smell rain on the lake?", next = "q7_smell" },
         { text = "Good day.", next = "END" },
       },
     },

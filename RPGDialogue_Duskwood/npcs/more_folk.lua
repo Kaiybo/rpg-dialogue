@@ -32,6 +32,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_nobles = {
+      lines = {
+        { id = "x6_nobles_l0", text = "Twice a year, {g:sir|madam}, in my best coat and my second-best boots, and I wait in an anteroom off the Keep for most of a day while gentlemen from Elwynn are shown in ahead of me. When I am finally heard, I am heard for about as long as it takes to read a grocer's bill." },
+      },
+      choices = {
+        { text = "What do they say, when they hear you?", next = "x6_nobles2" },
+        { text = "A whole day waiting? That's an insult to Darkshire.", next = "x6_nobles2" },
+      },
+    },
+    x6_nobles2 = {
+      lines = {
+        { id = "x6_nobles2_l0", text = "That the realm is stretched, that the Defias are a nearer threat, and that Darkshire is a sturdy town with a fine Watch. All of which is true, and none of which buries our dead, and I say so as politely as a man can through his teeth." },
+      },
+      choices = {
+        { text = "Keep saying it. Someone will listen.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_home = {
+      lines = {
+        { id = "x6_home_l0", text = "Forgive me, it's the town hall habit of talking at people. Tell me, then, where you hail from, and whether your own town is faring any better than ours." },
+        { id = "x6_home_l1", when = { race = "Human" }, text = "Forgive me, it's the town hall habit of talking at people. You've the look of Elwynn or Westfall about you; tell me, then, whether your home is faring any better than ours." },
+      },
+      choices = {
+        { text = "Better than Darkshire, I'm sorry to say.", next = "x6_home2", fx = { trait = { honest = 1 } } },
+        { text = "No better. The whole kingdom is hurting.", next = "x6_home2", fx = { trait = { kind = 1 } } },
+        { text = "I'd rather not compare troubles.", next = "BACK", reply = "Very wise. A councilman never wins at that game either.", fx = { trait = { reserved = 1 } } },
+      },
+    },
+    x6_home2 = {
+      lines = {
+        { id = "x6_home2_l0", text = "Then you'll understand why I write so many letters. Every town in the kingdom has a man like me in a coat like this one, and every one of us is writing to the same tired clerks, and I do sometimes wonder who reads them all." },
+      },
+      choices = {
+        { text = "Someone must. Ask you something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Ambassador Berrybuck, of the Council of Darkshire. My office is to speak for this town to the House of Nobles, which I do, often and at length, and which they ignore with equal diligence." },
@@ -49,6 +86,8 @@ P:NPC {
         { text = "What does the town hall do, day to day?", next = "hall" },
         { text = "I've stood before the nobles. I could carry your letter.", next = "carry", when = { faction = "Alliance", minLevel = 25 } },
         { text = "Why the fine coat, in a town like this?", next = "e3_coat" },
+        { text = "Have you stood before the House of Nobles yourself?", next = "x6_nobles" },
+        { text = "You've not asked where I come from, Ambassador.", next = "x6_home" },
         { text = "Good day, Ambassador.", next = "END" },
       },
     },
@@ -168,6 +207,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_deadly = {
+      lines = {
+        { id = "x6_deadly_l0", text = "Mostly by being told by somebody who learned it the hard way, which in my family was my uncle, who lived but never quite tasted anything again. The safe ones bruise brown and smell of earth, and the deadly ones bruise blue and smell of almost nothing, which is what makes them so dangerous." },
+      },
+      choices = {
+        { text = "Bruise brown and smell of earth. I'll remember.", next = "x6_deadly2" },
+        { text = "And your uncle never tasted anything again?", next = "x6_deadly2" },
+      },
+    },
+    x6_deadly2 = {
+      lines = {
+        { id = "x6_deadly2_l0", text = "Not a thing, and he said it was the finest blessing of his life, living in Duskwood, because Grual's stew tasted no worse to him than a roast pheasant. There's a lesson in that somewhere, but I've never been sure what it is." },
+      },
+      choices = {
+        { text = "Perhaps there's no lesson. Just stew.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_strange = {
+      lines = {
+        { id = "x6_strange_l0", text = "Madame Eva, by a long way. She buys a little black cap from me that grows only in the cellar of the old schoolhouse, and she dries it on a string by her window and burns it with her candles, and she's never once told me why." },
+      },
+      choices = {
+        { text = "Have you ever asked her?", next = "x6_strange2" },
+        { text = "A fortune teller burning mushrooms. That's no surprise.", next = "x6_strange2" },
+      },
+    },
+    x6_strange2 = {
+      lines = {
+        { id = "x6_strange2_l0", text = "Once, and she looked at me for a long while and said I'd live to be very old if I stopped asking, so I stopped asking. Whatever she does with them, the smoke smells like a wet forest after rain, which in Duskwood is not much of a change." },
+      },
+      choices = {
+        { text = "Good advice from Eva. Something else, Scott.", next = "BACK" },
+        { text = "I'll not ask her either.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Scott Carevin, and I sell the only thing that grows well in Duskwood, which is mushrooms. The forest's dark and it's wet, and the mushrooms love it." },
@@ -188,6 +263,8 @@ P:NPC {
         { text = "You're the first cheerful face I've seen in this town.", next = "face" },
         { text = "What would you cook with these?", next = "cook", when = { profession = "Cooking" } },
         { text = "What are the pale mushrooms you keep in the dark corner?", next = "e3_pale" },
+        { text = "How do you tell a good mushroom from a deadly one?", next = "x6_deadly" },
+        { text = "Who in Darkshire buys the strangest mushrooms?", next = "x6_strange" },
         { text = "Good day.", next = "END" },
       },
     },
@@ -478,6 +555,49 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_sword = {
+      lines = {
+        { id = "x6_sword_l0", text = "Watcher Hartin, in the yard behind the town hall, every morning before the lamps go out. He says I hold the blade like a lantern, too high and too careful, and that the worgen don't care how pretty my guard is." },
+      },
+      choices = {
+        { text = "Is he right?", next = "x6_sword2" },
+        { text = "Hartin sounds like a hard teacher.", next = "x6_sword2" },
+      },
+    },
+    x6_sword2 = {
+      lines = {
+        { id = "x6_sword2_l0", text = "He's right, which is the worst part. I've been dropping my guard a hand's width every week, and yesterday I knocked his blade aside for the first time, and he grinned, which I didn't know he could do." },
+      },
+      choices = {
+        { text = "Then you're getting there.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_road = {
+      lines = {
+        { id = "x6_road_l0", text = "Have you really? Then tell me honestly, please, because everyone in the Watch either frightens me or spares me. Is it as bad as they say out there?" },
+      },
+      choices = {
+        { text = "Worse. Stay in town while you can.", next = "x6_road2", fx = { trait = { honest = 1 } } },
+        { text = "It's dark, but it can be walked. You'll manage.", next = "x6_road3", fx = { trait = { kind = 1 } } },
+      },
+    },
+    x6_road2 = {
+      lines = {
+        { id = "x6_road2_l0", text = "I thought you'd say that, and I think you mean it kindly. I'll stay, then, for now, and I'll trim my lamps, and I'll keep asking the Commander, because somebody has to go out there someday." },
+      },
+      choices = {
+        { text = "Someday, yes. Not yet.", next = "BACK" },
+      },
+    },
+    x6_road3 = {
+      lines = {
+        { id = "x6_road3_l0", text = "Thank you. I needed to hear somebody say it who's walked it and come back. I'll keep practising with Hartin, and when the Commander finally says yes, I'll remember you said I'd manage." },
+      },
+      choices = {
+        { text = "Remember to come home at dawn, too.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Watcher Brownell, of the Night Watch. I keep watch in town, though I've asked to be posted on the western road, and the Commander says I'm not ready yet." },
@@ -498,6 +618,8 @@ P:NPC {
         { text = "I'm fighting for the Watch now, out at the cemeteries.", next = "recruit", when = { questActive = TODO_QUEST("The Night Watch") } },
         { text = "I've done the Commander's work at the cemeteries.", next = "recruit", when = { questDone = TODO_QUEST("The Night Watch") } },
         { text = "How many lamps do you trim on your round?", next = "e3_lamps" },
+        { text = "Who teaches you your swordwork?", next = "x6_sword" },
+        { text = "I've walked the western road, if you want to know.", next = "x6_road" },
         { text = "Good evening.", next = "END" },
       },
     },
@@ -953,6 +1075,49 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_worgen = {
+      lines = {
+        { id = "x6_worgen_l0", text = "Never, and that's the one rule I've got. I'll joke about the dead, and the Defias, and the council's letters, because they're all ridiculous in their way, but a worgen took Watcher Keefer's brother on the north road, and there's nothing funny in that." },
+      },
+      choices = {
+        { text = "That's a good rule to have.", next = "x6_worgen2" },
+        { text = "So even you have limits.", next = "x6_worgen2" },
+      },
+    },
+    x6_worgen2 = {
+      lines = {
+        { id = "x6_worgen2_l0", text = "Everyone does, if they're honest. A joke's meant to make the dark a bit smaller, and some things are too big to fit inside one, so I leave them alone and tell another about Morbent Fel's hat instead." },
+      },
+      choices = {
+        { text = "Tell me about the hat, then.", next = "BACK", reply = "Next time. It takes a running start, that one." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_mine = {
+      lines = {
+        { id = "x6_mine_l0", text = "Oh, now this I want to hear. Go on, then, and I'll be honest about it, because comedians never are." },
+      },
+      choices = {
+        { text = "Why did the ghoul cross the road? It was dead set on it.", next = "x6_mine2", fx = { trait = { witty = 1 } } },
+        { text = "I don't know any jokes. Sorry, Royce.", next = "x6_mine3", fx = { trait = { honest = 1 } } },
+      },
+    },
+    x6_mine2 = {
+      lines = {
+        { id = "x6_mine2_l0", text = "Dead set! Oh, that's awful, that's truly dreadful, and I'm stealing it for Mocarski tonight. You'll get no credit, mind, for that's how comedy works." },
+      },
+      choices = {
+        { text = "Steal away. What else?", next = "BACK" },
+      },
+    },
+    x6_mine3 = {
+      lines = {
+        { id = "x6_mine3_l0", text = "Then you've a clean conscience and a long life ahead of you. I'll lend you one: tell Keefer the council's letter came back answered, and watch her face." },
+      },
+      choices = {
+        { text = "I'll try it on Keefer.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Watcher Royce, at your service, and the Night Watch's only comedian, by default. Somebody's got to keep spirits up around here, and it certainly isn't the spirits." },
@@ -972,6 +1137,8 @@ P:NPC {
         { text = "I'd wager the Commander doesn't laugh.", next = "commander" },
         { text = "The Light could use a jester, Royce.", next = "jester", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "What's the worst joke you've ever told on watch?", next = "e3_worst" },
+        { text = "Do you ever joke about the worgen?", next = "x6_worgen" },
+        { text = "My turn. Let me tell you a joke.", next = "x6_mine" },
         { text = "Good day.", next = "END" },
       },
     },
@@ -1246,6 +1413,35 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_south = {
+      lines = {
+        { id = "x6_south_l0", text = "Stranglethorn, past the hills, where the road gets hot and green and full of things with teeth that aren't dead, which some days sounds like a holiday. There's a rebel camp at the edge of it, I'm told, and hunters who come back through here with tiger skins and very few fingers." },
+      },
+      choices = {
+        { text = "Do many go south from here?", next = "x6_south2" },
+        { text = "Things with teeth that aren't dead. A fine change.", next = "x6_south2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_south2 = {
+      lines = {
+        { id = "x6_south2_l0", text = "Fewer than go west, and more of them come back, which tells you what I think of Raven Hill. The ones from the south look sunburnt and pleased with themselves, and the ones from the west look like they've seen their own graves." },
+      },
+      choices = {
+        { text = "I'll take sunburnt, if I have the choice.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_mine = {
+      narr = "She looks you over in the lamplight with the quill in her hand, unhurried.",
+      lines = {
+        { id = "x6_mine_l0", text = "Charcoal, I'm afraid, and don't take it personally. You've a fresh look about you, and the fresh ones are the ones the west road likes best." },
+        { id = "x6_mine_l1", when = { minLevel = 30 }, text = "Ink, without a doubt. You've the look of someone who's walked worse roads than mine and come back from all of them, and I'd bet my lamp oil on you coming back from this one." },
+      },
+      choices = {
+        { text = "Then I'll come back and earn the ink.", next = "BACK", reply = "I hope so. I like writing names over.", fx = { trait = { brave = 1 } } },
+        { text = "Fair enough. Write me in whatever you like.", next = "BACK", reply = "I will. And I'll look for you coming the other way." },
+      },
+    },
     hello = {
       lines = {
         { id = "hello_1", text = "Watcher Paige, Night Watch. Darkshire is east along this road, Raven Hill is west, the river and Elwynn are north, and south is the jungle, and I write down everyone who goes any of those ways." },
@@ -1266,6 +1462,8 @@ P:NPC {
         { text = "The tracks on your west road aren't all boots.", next = "tracks", when = { class = "HUNTER" } },
         { text = "Do you ever get relieved out here?", next = "relief" },
         { text = "You keep the tally in ink and charcoal?", next = "e3_ink" },
+        { text = "What lies south, toward the jungle?", next = "x6_south" },
+        { text = "Which would I get in your tally, ink or charcoal?", next = "x6_mine" },
         { text = "I'll be on my way.", next = "END" },
       },
     },

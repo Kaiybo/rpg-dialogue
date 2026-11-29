@@ -27,6 +27,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Then tell me, when you leave Auberdine, will you go south to Ashenvale or west across the sea? I like to guess where people are going, and I'm usually wrong." },
+      },
+      choices = {
+        { text = "South, to Ashenvale.", next = "x5_ask2" },
+        { text = "West, across the sea.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then I was right, for once, and I shall tell Fiora so. She thinks I'm a poor judge of travellers, and she's usually right, but not today." },
+      },
+      choices = {
+        { text = "Glad to prove you right.", next = "BACK" },
+        { text = "Lucky guess. Tell me something else.", next = "BACK" },
+      },
+    },
+    x5_fiora = {
+      lines = {
+        { id = "x5_fiora_default", text = "Fiora, yes. She's waiting for something too, though she won't say what. We sit on the pier and say nothing, and it's the best company I have." },
+      },
+      choices = {
+        { text = "Why is she waiting?", next = "x5_fiora2" },
+      },
+    },
+    x5_fiora2 = {
+      lines = {
+        { id = "x5_fiora2_default", text = "I've never asked. She knows about my brother, and I think she's waiting for someone from Quel'Thalas, and that's enough to know. Some things don't need asking." },
+      },
+      choices = {
+        { text = "Some things are better left unasked.", next = "BACK" },
+        { text = "I won't pry. Something else, Yalda.", next = "BACK" },
+      },
+    },
     y_watch = {
       lines = {
         { id = "y_y_watch", text = "I watch the boats, mostly. Who comes and who goes, and who never comes back. My mother did the same, and her mother before her. We have no trade, but we have a long memory, and someone in Auberdine must keep it." },
@@ -82,6 +117,8 @@ P:NPC {
         { text = "Should the dock stay open to outlanders?", next = "y_stance" },
         { text = "I'm kaldorei too.", next = "BACK", when = { race = "NightElf" }, reply = "Then you know the grey of this place hides more than it shows. Welcome home, or near enough." },
         { text = "What did Auberdine look like before?", next = "w_before" },
+        { text = "Ask me something, Yalda. You watch everyone.", next = "x5_ask" },
+        { text = "The high elf on the pier sits with you.", next = "x5_fiora" },
         { text = "Fair evenings to you, Yalda.", next = "END" },
       },
     },
@@ -155,6 +192,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Because he's listening, always, even when he seems asleep. Have you ever stood beside something older than your whole people and felt small?" },
+      },
+      choices = {
+        { text = "Yes. It's humbling.", next = "x5_ask2" },
+        { text = "No. I've never felt small.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then you know, or you will, someday. Onu makes me feel like a seedling, and I've learned to like it, because a seedling has a great deal of growing still to do." },
+      },
+      choices = {
+        { text = "That's a gentle way to see it.", next = "BACK" },
+        { text = "Good for Onu. What else is there?", next = "BACK" },
+      },
+    },
+    x5_shop = {
+      lines = {
+        { id = "x5_shop_default", text = "Herbalists, mostly, on their way to Ashenvale, and the odd druid who wants a vial for something they've found in the grove. And once, a goblin, who wanted to buy Onu's bark, and left very quickly." },
+      },
+      choices = {
+        { text = "A goblin wanted Onu's bark?", next = "x5_shop2" },
+      },
+    },
+    x5_shop2 = {
+      lines = {
+        { id = "x5_shop2_default", text = "He said it would sell for a fortune in Booty Bay. Onu didn't move, but the grove went very quiet, and the goblin decided he had somewhere else to be." },
+      },
+      choices = {
+        { text = "Good for Onu.", next = "BACK" },
+        { text = "Something else, Ullanna.", next = "BACK" },
+      },
+    },
     y_hist = {
       lines = {
         { id = "y_y_hist", text = "I was a weaver in Darnassus, once, and a good one. Then I came south to rest, and Onu asked me to stay. I opened a shop because I could not sit idle, and I have been here a hundred years. It does not feel like it." },
@@ -212,6 +284,8 @@ P:NPC {
         { text = "Should the grove be closed?", next = "y_stance" },
         { text = "I'm a druid. How is Onu?", next = "BACK", when = { class = "DRUID" }, reply = "Troubled, as you would expect. Speak to him. He will be glad of a druid's ear." },
         { text = "What do you weave in the evenings?", next = "w_weave" },
+        { text = "You lower your voice when Onu stirs. Why?", next = "x5_ask" },
+        { text = "Who buys trade supplies out here?", next = "x5_shop" },
         { text = "Peace to you and the grove.", next = "END" },
       },
     },

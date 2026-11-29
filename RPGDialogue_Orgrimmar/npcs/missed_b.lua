@@ -152,6 +152,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_hard = {
+      lines = {
+        { id = "x4_hard_1", text = "A ceremonial robe for an old tauren shaman who stood a head taller than any orc in this city. I sewed two bolts of linen together and still had to let out the shoulders, and he wore it out the door without a word, which from a tauren is high praise." },
+      },
+      choices = {
+        { text = "Did he ever come back?", next = "x4_hard2" },
+        { text = "You must have been proud of it.", next = "x4_hard2" },
+        { text = "Tall customers, tall bills. Something else.", next = "BACK" },
+      },
+    },
+    x4_hard2 = {
+      lines = {
+        { id = "x4_hard2_1", text = "Once, a year later, to have the hem mended where his hooves had worn it through. He told me the robe had walked to the Barrens and back, and that it smelled of rain, and that was enough to make the whole commission worthwhile." },
+      },
+      choices = {
+        { text = "That's a good reason to do the work.", next = "BACK", reply = "It is the only reason, really. The coin is only what lets me keep doing it." },
+        { text = "I'd have charged him for the mending.", next = "BACK", reply = "I did, a little. He paid in Mulgore wool, which was better." },
+      },
+    },
+    x4_cloth = {
+      lines = {
+        { id = "x4_cloth_1", text = "Linen from the Forsaken, who weave it in Brill and sell it cheap, and wool from the tauren herds in Mulgore. The finer stuff, silk and mageweave, comes in by zeppelin, and then the price goes up and so does my temper." },
+      },
+      choices = {
+        { text = "Why not weave your own?", next = "x4_cloth2" },
+        { text = "Forsaken linen. That's a strange thought.", next = "x4_cloth2" },
+        { text = "I'll leave the weaving to the weavers. Next.", next = "BACK" },
+      },
+    },
+    x4_cloth2 = {
+      lines = {
+        { id = "x4_cloth2_1", text = "I tried, once, and my loom ate three days and a sleeve. You sew yourself, perhaps, {class}, or you would not ask?" },
+      },
+      choices = {
+        { text = "I'm a tailor, and I'd never weave my own either.", when = { profession = "Tailoring" }, next = "BACK", reply = "Then we understand each other. Buy cloth, and spend your patience on the seams.", fx = { affinity = 1 } },
+        { text = "Not me. I just wear what I'm sold.", next = "BACK", reply = "That is how I prefer my customers." },
+        { text = "I was just curious.", next = "BACK", reply = "Curiosity is free. The robes are not, mind." },
+      },
+    },
     w2dye = {
       lines = {
         { id = "w2d_shaman", when = { class = "SHAMAN" }, text = "Your colours, shaman, the browns and greens of the earth and the deep blue of rain. The warlocks want black and red, as you might guess, and the trolls want everything at once, as loud as I can make it." },
@@ -184,6 +223,8 @@ P:NPC {
         { text = "Does anything worry you, Ollanus?", next = "y_worry" },
         { text = "I wear cloth myself. Why do orcs mock it?", next = "y_mock", when = { class = { "MAGE", "PRIEST", "WARLOCK" } } },
         { text = "Which colours sell best on your wall?", next = "w2dye" },
+        { text = "What was the hardest robe you ever made?", next = "x4_hard" },
+        { text = "Where does your cloth come from?", next = "x4_cloth" },
         { text = "Be well, Ollanus.", next = "END" },
       },
     },
@@ -269,6 +310,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_old = {
+      lines = {
+        { id = "x4_old_1", text = "That cleaver at the end, with the notched edge, which came out of the Second War on the back of an orc who carried it from Blackrock to the camps. He sold it to me for bread when he was too old to lift it, and I have never been able to sell it on." },
+      },
+      choices = {
+        { text = "Why has nobody bought it?", next = "x4_old2" },
+        { text = "It should be in a hall, not a rack.", next = "x4_old2" },
+        { text = "Old steel has its own stories. Something else.", next = "BACK" },
+      },
+    },
+    x4_old2 = {
+      lines = {
+        { id = "x4_old2_1", text = "Because the young ones see the notches and think it is worn out, and the old ones see the notches and know exactly what made them. I keep it there so that every new arrival walks past something older than their own grandfathers." },
+      },
+      choices = {
+        { text = "I'd buy it, if only to honour him.", next = "BACK", reply = "Then come back when your arm can carry it, and we will talk.", fx = { affinity = 1 } },
+        { text = "A worn blade is no use to anyone.", next = "BACK", reply = "That is what the young ones say. The old ones keep walking past it slowly." },
+      },
+    },
+    x4_alliance = {
+      lines = {
+        { id = "x4_alliance_1", text = "Now and then, when a goblin brings me a sack of dwarf axes from the hills and swears he found them lying in a field. Good steel is good steel, though some grunts spit when they see a dwarven rune on the head." },
+      },
+      choices = {
+        { text = "Where do the goblins really find them?", next = "x4_alliance2" },
+        { text = "A captured blade is a trophy. Sell it proudly.", next = "BACK", reply = "That is what I tell the ones who spit. Most of them buy it anyway.", fx = { align = { honor = 1 } } },
+        { text = "Goblins looting the dead is not honest trade.", next = "BACK", reply = "Maybe not, but the dead dwarf has no use for it, and the living grunt does.", fx = { align = { honor = -1 } } },
+        { text = "I'd want to see the steel first.", next = "BACK" },
+      },
+    },
+    x4_alliance2 = {
+      lines = {
+        { id = "x4_alliance2_1", text = "In the hills between here and the Barrens, where Alliance scouts fall to the centaur, and on the Hillsbrad fields across the sea. A goblin never finds anything lying in a field that was not dropped by someone who is now dead." },
+      },
+      choices = {
+        { text = "Then every one of those blades has a ghost.", next = "BACK", reply = "Most of them, yes. I sell them cheap for that reason, and nobody has complained of being haunted yet." },
+        { text = "I'll take one anyway.", next = "BACK", reply = "Good. The dwarf would rather it killed a boar than rusted in a ditch, I think." },
+      },
+    },
     w2maker = {
       lines = { { id = "w2m_default", text = "The axes come from Kelgruk and Borgosh in the Valley of Honor, the spears from Darkspear smiths in Sen'jin, and the daggers from whoever is hungry enough to sell me a box of them cheap. I put my own edge on every one before it goes on the rack." } },
       choices = {
@@ -301,6 +381,8 @@ P:NPC {
         { text = "Do you ever refuse a buyer?", next = "y_refuse" },
         { text = "Tell me about the trainers.", next = "y_sayoc" },
         { text = "Who makes the weapons on your racks?", next = "w2maker" },
+        { text = "What's the oldest weapon on your rack?", next = "x4_old" },
+        { text = "Do you ever sell captured Alliance steel?", next = "x4_alliance" },
         { text = "Lok'tar, Urtharo.", next = "END" },
       },
     },
@@ -504,6 +586,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_korg = {
+      lines = {
+        { id = "x4_korg_1", text = "Kor'geld sells the potions and the vials, and he thinks every apprentice in Orgrimmar is a disaster waiting to happen. He is usually right, but he says it so cheerfully that I cannot stay angry with him." },
+      },
+      choices = {
+        { text = "Has he ever caught you at a mistake?", next = "x4_korg2" },
+        { text = "He sounds like a good neighbour.", next = "x4_korg2" },
+        { text = "I'll not trouble him with my questions. Next.", next = "BACK" },
+      },
+    },
+    x4_korg2 = {
+      lines = {
+        { id = "x4_korg2_1", text = "Once, with the eyebrow, and he laughed for a full minute before he brought me salve. Now he keeps a jar of it on his counter labelled for Whuut, which everyone who comes into the shop can read." },
+      },
+      choices = {
+        { text = "That's kindness in disguise.", next = "BACK", reply = "I think so too, though I would never tell him." },
+        { text = "I'd have taken the jar down.", next = "BACK", reply = "I tried, and he put up a bigger one." },
+      },
+    },
+    x4_herb = {
+      lines = {
+        { id = "x4_herb_1", text = "Earthroot and peacebloom from the hills outside the city, which I pick myself before the shop opens, and silverleaf when the scorpids leave me alone long enough to find it. The rarer things come up from the Barrens with the caravans." },
+      },
+      choices = {
+        { text = "Do you ever go out to the Barrens yourself?", next = "x4_herb2" },
+        { text = "I've picked those hills myself.", when = { profession = "Herbalism" }, next = "x4_herb2" },
+        { text = "Early mornings and scorpids. Rather you than me.", next = "BACK" },
+      },
+    },
+    x4_herb2 = {
+      lines = {
+        { id = "x4_herb2_1", text = "Not yet, though Master Yelmak says I may go when I can brew a healing potion without spoiling it. If you go before I do, look for mageroyal near the water holes, because it grows where the ground stays damp." },
+      },
+      choices = {
+        { text = "I'll look for mageroyal.", next = "BACK", reply = "Good. Bring it fresh, and wrap it in cloth, not leather." },
+        { text = "You'll get there soon enough.", next = "BACK", reply = "I hope so. My eyebrow hopes so too.", fx = { affinity = 1 } },
+      },
+    },
     w2away = {
       lines = { { id = "w2a_default", text = "I try the recipes he will not let me try, of course! Last time I made an elixir of giant growth, or something close to it, and the rat that drank it is still living under the bench and is now the size of a small boar." } },
       choices = {
@@ -537,6 +657,8 @@ P:NPC {
         { text = "What use is alchemy on the march?", next = "camp" },
         { text = "I brew potions too. What are you learning?", next = "fellow", when = { profession = "Alchemy" } },
         { text = "What do you do when Yelmak is away?", next = "w2away" },
+        { text = "What's Kor'geld like, across the way?", next = "x4_korg" },
+        { text = "Where do your herbs come from?", next = "x4_herb" },
         { text = "I'll leave you to your flasks.", next = "END" },
       },
     },
@@ -887,6 +1009,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_sarlek = {
+      lines = {
+        { id = "x4_sarlek_1", text = "The heat, the goblins, the young, the old, and me, in no particular order. On a good day he shouts about the Second War, and I nod in the right places, and he forgets to shout about me." },
+      },
+      choices = {
+        { text = "Why do you put up with it?", next = "x4_sarlek2" },
+        { text = "He sounds tiresome.", next = "x4_sarlek2" },
+        { text = "I'll leave you two to it. Something else.", next = "BACK" },
+      },
+    },
+    x4_sarlek2 = {
+      lines = {
+        { id = "x4_sarlek2_1", text = "Because once a year, on the night we left the camps, he stops shouting and sits beside me in the dark without a word. He does not need to say anything then, and neither do I, and that night pays for all the rest." },
+      },
+      choices = {
+        { text = "Some friendships don't need words.", next = "BACK", reply = "Most of the good ones don't. He talks enough for both of us anyway." },
+        { text = "That's worth a year of shouting.", next = "BACK", reply = "It is. Do not tell him I said so, or he will shout about it.", fx = { affinity = 1 } },
+      },
+    },
+    x4_walls = {
+      lines = {
+        { id = "x4_walls_1", text = "We did, with peons beside us and the Warchief himself hauling rope on the worst days. Nobody had built a city in a generation, so we learned how by doing it wrong first, and the first wall of the Valley of Strength fell down twice." },
+      },
+      choices = {
+        { text = "What was it like, building something?", next = "x4_walls2" },
+        { text = "That wall is standing now.", next = "x4_walls2" },
+        { text = "I'll take your word for the falling.", next = "BACK" },
+      },
+    },
+    x4_walls2 = {
+      lines = {
+        { id = "x4_walls2_1", text = "Strange, after a life of tearing things down. My hands knew how to break stone and had to learn to stack it, and that took longer than I would like to admit. Some of the young ones think the walls were always here, and I let them think so." },
+      },
+      choices = {
+        { text = "They should know who raised them.", next = "BACK", reply = "Perhaps. But a wall that seems eternal is a wall nobody thinks to attack.", fx = { align = { honor = 1 } } },
+        { text = "Let them forget. That's what walls are for.", next = "BACK", reply = "That is how I see it, though Sarlek would shout at us both.", fx = { align = { honor = -1 } } },
+        { text = "I won't forget, anyway.", next = "BACK" },
+      },
+    },
     w2game = {
       lines = { { id = "w2g_default", text = "We play knucklebones, with a set of bones we carved in the camps from the guards' leftover dinner. Sarlek cheats, and I let him, because a game he wins keeps him quiet for almost half an hour." } },
       choices = {
@@ -915,6 +1076,8 @@ P:NPC {
         { text = "What do you see from up here?", next = "xview" },
         { text = "A shaman values quiet. What do the spirits say here?", when = { class = "SHAMAN" }, next = "xspirits" },
         { text = "What else do you two do, besides argue?", next = "w2game" },
+        { text = "What does Sarlek shout about, mostly?", next = "x4_sarlek" },
+        { text = "You carried stone for these walls.", next = "x4_walls" },
         { text = "Rest well, Tamaro.", next = "END" },
       },
     },
@@ -1015,6 +1178,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_food = {
+      lines = {
+        { id = "x4_food_1", text = "With the Drag's help, mostly. Morag sends over what the inn does not sell, the tanners give us scraps of leather for the little ones to stitch, and even the goblins leave a sack of flour by the door when they think nobody is watching." },
+      },
+      choices = {
+        { text = "Even the goblins?", next = "x4_food2" },
+        { text = "The Drag looks after its own.", next = "x4_food2" },
+        { text = "I'm glad they don't go hungry. Something else.", next = "BACK" },
+      },
+    },
+    x4_food2 = {
+      lines = {
+        { id = "x4_food2_1", text = "Even the goblins, though they would deny it to your face and charge you for the insult. I think every merchant in the Drag has lost someone to these wars, and a sack of flour is easier to give than to talk about." },
+      },
+      choices = {
+        { text = "Then I'll say nothing and leave them to it.", next = "BACK", reply = "That is the kindest thing anyone can do for a goblin's pride." },
+        { text = "Grief makes generous neighbours.", next = "BACK", reply = "It does, here. I have seen it make cruel ones elsewhere." },
+      },
+    },
+    x4_week = {
+      lines = {
+        { id = "x4_week_1", text = "Once a year, when Matron Battlewail lets them, an adventurer takes one of the little ones by the hand and shows them something of the world. They come back sunburnt and boasting, and some of them come back with a new idea of what they want to be." },
+      },
+      choices = {
+        { text = "What do they want to see most?", next = "x4_week2" },
+        { text = "That must frighten you, letting them go.", next = "x4_week2" },
+        { text = "I'll leave that to braver souls. Something else.", next = "BACK" },
+      },
+    },
+    x4_week2 = {
+      lines = {
+        { id = "x4_week2_1", text = "The Warchief, every one of them, and then the sea, and then anything with teeth. A grunt took one to see the zeppelin last year, and the boy talked of nothing else for a month. Would you take one, {class}, when the time comes?" },
+      },
+      choices = {
+        { text = "I would, gladly. They deserve to see the world.", next = "BACK", reply = "Then speak to the Matron when the season comes, and bring them back with all their fingers.", fx = { trait = { kind = 1 } } },
+        { text = "I'm no nursemaid.", next = "BACK", reply = "Neither am I, most days. The children do not seem to notice.", fx = { trait = { stern = 1 } } },
+        { text = "I was an orphan myself. I'd want someone to.", when = { race = "Orc" }, next = "BACK", reply = "So were half the orcs in this city. Then you know what one good day can mean.", fx = { affinity = 1 } },
+      },
+    },
     w2play = {
       lines = { { id = "w2p_default", text = "Warchief and humans, mostly, where one child is Thrall breaking out of Durnholde and the rest are the guards. The trouble is that nobody ever wants to be a human, so I end up playing the whole garrison myself and losing every time." } },
       choices = {
@@ -1047,6 +1249,8 @@ P:NPC {
         { text = "What worries you about the children?", next = "y_worry" },
         { text = "Tell me about Matron Battlewail.", next = "y_matron" },
         { text = "What games do the children play?", next = "w2play" },
+        { text = "How does the orphanage keep so many fed?", next = "x4_food" },
+        { text = "Do adventurers ever take the children out?", next = "x4_week" },
         { text = "I won't wake them. Farewell.", next = "END" },
       },
     },

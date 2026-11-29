@@ -234,6 +234,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_maz = {
+      lines = {
+        { id = "x8_maz_1", text = "From the ridge, sweetie, never closer, and oh, they're beautiful in a way that makes your knees go soft! Blue as ice and twice as cold, gliding in and out of the caves up there. Everyone in town says they'd eat a goblin in two bites, and I believe them, but I still go up to watch." },
+      },
+      choices = {
+        { text = "What do they do in the caves?", next = "x8_maz2" },
+        { text = "Watching dragons for fun. You're braver than most goblins.", next = "x8_maz2" },
+        { text = "Admire them from afar. Ask you something else, Meggi.", next = "BACK" },
+      },
+    },
+    x8_maz2 = {
+      lines = {
+        { id = "x8_maz2_1", text = "Nobody knows, sweetie, and nobody comes back to tell! There's talk of magic up there, crystals and old elf things, and the dragons guard it as if it were their own eggs. I just like to see them fly at sunset, when the snow goes pink." },
+      },
+      choices = {
+        { text = "That sounds worth the walk.", next = "BACK" },
+      },
+    },
+    x8_fav = {
+      lines = {
+        { id = "x8_fav_1", text = "Oh, so many! But tell me yours first, sweetie, because I can see you've been out there. Where's the place you'd go back to?" },
+        { id = "x8_fav_2", when = { class = { "HUNTER", "DRUID" } }, text = "Oh, so many! But you've walked the wild yourself, sweetie, so tell me yours first. Where's the one place you'd go back to?" },
+      },
+      choices = {
+        { text = "The high ridge, just to see the whole valley.", next = "BACK", reply = "Oh, sweetie, that's mine too! We'll have to meet up there one day.", fx = { affinity = 1 } },
+        { text = "Nowhere out there. I prefer the inn.", next = "BACK", reply = "The inn! Oh, you're as bad as the rest of them. I forgive you, though.", fx = { trait = { practical = 1 } } },
+        { text = "I haven't found one yet.", next = "x8_fav2" },
+      },
+    },
+    x8_fav2 = {
+      lines = {
+        { id = "x8_fav2_1", text = "Then you haven't stopped long enough, sweetie! Next time you're out, find a rock with a view and sit on it until your feet go cold, and then sit a little longer. That's where the golden hours start." },
+      },
+      choices = {
+        { text = "I'll try that.", next = "BACK" },
+      },
+    },
+
     dd_seril = {
       lines = {
         { id = "dd_seril_1",
@@ -268,6 +306,8 @@ P:NPC {
         { text = "I never thought I'd meet a goblin who likes the outdoors.", next = "goblin" },
         { text = "I know the wilds too. I'm a hunter.", next = "xhunter", when = { class = "HUNTER" } },
         { text = "Does anyone in Everlook share your love of the wilds?", next = "w9_share" },
+        { text = "Have you seen the blue dragons at Mazthoril?", next = "x8_maz" },
+        { text = "Where's your favourite place out in the hills?", next = "x8_fav" },
         { text = "I'll let you get on, Meggi.", next = "END" },
       },
     },

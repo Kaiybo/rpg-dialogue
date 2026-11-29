@@ -1032,6 +1032,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_lake = {
+      lines = {
+        { id = "x3_lake_1", text = "Only when Rory's there, because Mother says the lake's deep enough to swallow a cart and she's not having me swallowed. Rory lets us hold the net if we're quiet, and once he caught a fish as long as my arm, and Sammy said it looked at him." },
+      },
+      choices = {
+        { text = "Has Rory caught anything lately?", next = "x3_lake2" },
+        { text = "That sounds like a wonderful fish. What else?", next = "BACK" },
+      },
+    },
+    x3_lake2 = {
+      lines = {
+        { id = "x3_lake2_1", text = "No, and he says the fish have all gone down deep where it's cold, so he just sits there now with the net on his knees. I asked if he was sad and he said fishermen aren't sad, they're patient, but he looked sad to me." },
+      },
+      choices = {
+        { text = "Patient and sad can look the same. Let's talk of something else.", next = "BACK" },
+        { text = "Maybe he's waiting for the ferry, like everyone.", next = "BACK", reply = "Everybody's waiting for the ferry! Sammy's counting the days till it comes, only he keeps losing count and starting again." },
+      },
+    },
+    x3_stare = {
+      lines = {
+        { id = "x3_stare_1", text = "I'm not staring, I'm looking, and that's different. Did you come across on the ferry? Nobody's come across in ages, and the man who rows it has a beard you could hide a cat in." },
+      },
+      choices = {
+        { text = "I came on the ferry, yes.", next = "BACK", reply = "Then it's still going! I'll tell Sammy, because he's been worried it sank, and he'll pretend he wasn't.", fx = { affinity = 1 } },
+        { text = "No, I came another way. Is the ferryman nice?", next = "x3_stare2" },
+        { text = "I'm a gnome. I swam across.", next = "BACK", when = { race = "Gnome" }, reply = "You never did! You're not even wet. Sammy, the little grown-up says they swam the whole lake!", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x3_stare2 = {
+      lines = {
+        { id = "x3_stare2_1", text = "He's grumpy in the mornings and nice after his dinner, and he lets us ride across for nothing if we sit very still. Only he went over to the other side a long time ago and hasn't come back, and Father said not to ask about it, so I'm asking you instead." },
+      },
+      choices = {
+        { text = "I don't know, Melia. Shall we talk about something else?", next = "BACK" },
+        { text = "Go and finish your race, Melia.", next = "END" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Melia. That's Sammy, and he's my best friend, but he cheats. We're racing round the fountain, best two out of three, and I'm winning." },
@@ -1050,6 +1087,8 @@ P:NPC {
         { text = "I'll race you. I'm your size.", next = "race", when = { race = { "Gnome", "Dwarf" } } },
         { text = "Have a sweet, Melia.", next = "sweet", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "What do you get if you win?", next = "w9_prize" },
+        { text = "Do you ever play down by the lake?", next = "x3_lake" },
+        { text = "You're staring at my armour, Melia.", next = "x3_stare" },
         { text = "Go and play, Melia.", next = "END" },
       },
     },
@@ -1173,6 +1212,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_mag = {
+      lines = {
+        { id = "x3_mag_1", text = "He has, and that's the strangest thing of all, because he used to shout at us every single day about the square not being a racetrack. Now he just stands by the well with his book open, and the page never turns, because I've watched it." },
+      },
+      choices = {
+        { text = "Have you tried talking to him?", next = "x3_mag2" },
+        { text = "Maybe he's just tired of shouting. Something else?", next = "BACK", reply = "Maybe, but grown-ups don't get tired of shouting. They get tired of listening, Uncle says." },
+      },
+    },
+    x3_mag2 = {
+      lines = {
+        { id = "x3_mag2_1", text = "Once, and he looked at me like he was trying to remember my name, and then he said \"the square is not a racetrack\" very quietly, like it was a prayer. I didn't like it, so I went back to racing, because racing's better than thinking." },
+      },
+      choices = {
+        { text = "Racing is a good way not to think. Ask me something else.", next = "BACK" },
+        { text = "You're braver than you know, Sammy.", next = "BACK", reply = "Uncle says brave is when you're scared and you do it anyway, so I suppose I'm brave quite a lot lately.", fx = { trait = { kind = 1 } } },
+      },
+    },
+    x3_fought = {
+      lines = {
+        { id = "x3_fought_1", text = "Do you think so? Uncle says you have to be brave and keep your boots clean, and I'm very good at boots. Have you ever fought something real, not pretend, like a bear or a bandit or a proper knight?" },
+      },
+      choices = {
+        { text = "Bears, bandits and worse. It's mostly mud and fear.", next = "BACK", reply = "Mud and fear? Uncle never told me about the fear, so I think he didn't want me to know.", fx = { trait = { honest = 1 } } },
+        { text = "A few things. What would you fight, if you could?", next = "x3_fought2" },
+        { text = "Only dragons, and I always win.", next = "BACK", reply = "You're making that up, I can tell, because your mouth went funny. That's all right, Uncle makes things up too.", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x3_fought2 = {
+      lines = {
+        { id = "x3_fought2_1", text = "Whatever comes off the tall thin man at the school, the cold thing, I mean. I'd stand at the door with Uncle's cannon and tell it to go back where it came from, and it would have to, because a guardsman said so." },
+      },
+      choices = {
+        { text = "I'd stand there with you. What else is on your mind?", next = "BACK" },
+        { text = "Go on, Sammy, the race is waiting.", next = "END" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Sammy. I'm racing Melia, and she always says go when she's already going. I'm not cross. I just think there should be rules." },
@@ -1191,6 +1267,8 @@ P:NPC {
         { text = "Here. Hold the hilt, carefully.", next = "sword", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "I'm not ill, Sammy. I'm only different.", next = "ill", when = { race = "Scourge" } },
         { text = "What will you do when the race is done?", next = "w9_after" },
+        { text = "Melia says the magistrate has stopped shouting at you.", next = "x3_mag" },
+        { text = "You'll make a fine guardsman one day, Sammy.", next = "x3_fought" },
         { text = "Good luck in the race, Sammy.", next = "END" },
       },
     },

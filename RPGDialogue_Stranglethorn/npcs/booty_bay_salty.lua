@@ -794,6 +794,40 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_cure = {
+      lines = { { id = "x7_cure_l", text = "Antivenom for the jungle spiders and the snakes, and it sells nearly as well as the poison, which tells you something about Booty Bay. A man who buys one often buys the other, and I don't ask which he's planning to use first." } },
+      choices = {
+        { text = "So you profit from both sides of the bite.", next = "x7_cure2" },
+        { text = "Who makes the better antivenom around here?", next = "x7_cure2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_cure2 = {
+      lines = { { id = "x7_cure2_l", text = "I do, and I sleep fine. If you want better, there's a troll at Grom'gol called Kin'weelay who knows the jungle venoms better than any apothecary in Lordaeron ever did, though you'll have to walk past the Horde to ask him." } },
+      choices = {
+        { text = "Selling both is just good sense.", next = "BACK", reply = "That's what Skindle says. I'd rather it were said by someone who doesn't own the building.", fx = { align = { order = -1 } } },
+        { text = "A man who sells cures shouldn't sell the sickness.", next = "BACK", reply = "Maybe so, but if I stopped, the goblins on the docks would sell worse of both.", fx = { align = { order = 1 } } },
+        { text = "Something else, Garrett.", next = "BACK" },
+      },
+    },
+    x7_hills = {
+      lines = {
+        { id = "x7_hills_l", text = "Have you? Then tell me straight, because nobody down here can: are the orchards near Southshore still bearing, or has it all gone to the dead?" },
+        { id = "x7_hills_s", when = { race = "Scourge" }, text = "Have you? You'd know it from the other side, then, from Tarren Mill. Tell me straight: are the orchards near Southshore still bearing, or has it all gone to the dead?" },
+      },
+      choices = {
+        { text = "Still bearing. Farmer Ray's trees were heavy with fruit.", next = "x7_hills2", fx = { trait = { kind = 1 } } },
+        { text = "Half burned. The raids have taken their toll.", next = "x7_hills2", fx = { trait = { stern = 1 } } },
+        { text = "I didn't stop to look at trees.", next = "x7_hills2", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x7_hills2 = {
+      lines = { { id = "x7_hills2_l", text = "Whatever you saw, it's more than I've heard in three years. I used to pick those orchards for my master's tonics every autumn, and I still smell apples in my sleep, which is a strange thing for a poisoner to admit." } },
+      choices = {
+        { text = "Maybe you'll go back one day.", next = "BACK", reply = "Maybe. When the dead and the living stop fighting over the hills, which is to say not soon." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     w8_ing = {
       lines = { { id = "w8_ing_a", text = "The jungle, mostly, through hunters who don't ask what I want with spider glands and snake venom. A good half of it comes from the river crocolisks and the coastal jellyfish, and the other half I'd rather not name in a tavern." } },
       choices = {
@@ -845,6 +879,8 @@ P:NPC {
         { text = "Strom says never buy from goblins on the docks.", next = "rogue_strom", when = { class = "ROGUE", any = { { heardLine = "ianstrom.trp_default" }, { heardLine = "ianstrom.trp_vet" } } } },
         { text = "Selling poison is a vile trade.", next = "xpala", when = { class = { "PALADIN", "PRIEST" } } },
         { text = "Where do you get your ingredients?", next = "w8_ing" },
+        { text = "Do you sell cures as well as poisons?", next = "x7_cure" },
+        { text = "I've been through Hillsbrad lately.", next = "x7_hills" },
         { text = "I'll be on my way.", next = "END" },
       },
     },

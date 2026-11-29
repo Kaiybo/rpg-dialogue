@@ -482,6 +482,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_storm = {
+      lines = {
+        { id = "x8_storm_1", text = "Badly, friend, with the shutters nailed and a wet cloth over my face, waiting for it to blow itself out. A big storm comes up from the south without much warning, and afterwards I spend a day digging the sand out of every crate, sack and boot in the shop." },
+      },
+      choices = {
+        { text = "Do the storms come often?", next = "x8_storm2" },
+        { text = "Digging out the shop sounds like a full day's work.", next = "x8_storm2" },
+        { text = "Stay sheltered, Garon. I'll ask something else.", next = "BACK" },
+      },
+    },
+    x8_storm2 = {
+      lines = {
+        { id = "x8_storm2_1", text = "Every week or two in the hot season. The druids say the storms come off the walls of Ahn'Qiraj, which sounds like a story to me, but I'll admit I've never once seen one blow toward the walls, only away from them." },
+      },
+      choices = {
+        { text = "I'll watch the southern sky.", next = "BACK", reply = "Do, and buy a cloth for your face before you go. I sell good ones." },
+      },
+    },
+    x8_buy = {
+      lines = {
+        { id = "x8_buy_1", text = "The dwarves buy more, and the orcs pay faster, and I'll not say which I prefer, because I sell to both and I mean to keep doing it. The Circle asked for neutral merchants, and neutral means my rope ties a Horde pack as well as an Alliance one." },
+        { id = "x8_buy_2", when = { faction = "Horde" }, text = "The dwarves buy more, friend, but your Legion pays faster and argues less, and I'll leave it at that. The Circle asked for neutral merchants, and neutral means my rope ties a Horde pack the same as an Alliance one." },
+      },
+      choices = {
+        { text = "Doesn't that ever cause trouble?", next = "x8_buy2" },
+        { text = "Neutral trade in a war zone takes a steady nerve.", next = "x8_buy2" },
+      },
+    },
+    x8_buy2 = {
+      lines = {
+        { id = "x8_buy2_1", text = "Once, when a dwarf and an orc reached for the last waterskin at the same moment. I sold them each half, cut down the middle, and they both stormed out without paying, so I lost a skin, but I kept the shop." },
+      },
+      choices = {
+        { text = "A fair price for peace.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "Garon Hutchins, general goods. I'm no druid and no soldier, friend, only a shopkeeper who followed the work, and the work turned out to be at the far end of the world." },
@@ -500,6 +537,8 @@ P:NPC {
         { text = "Do you miss the eastern kingdoms?", next = "home", when = { race = "Human" } },
         { text = "Does anything out here sell well back east?", next = "sell", when = { profession = { "Skinning", "Mining", "Herbalism" } } },
         { text = "The cultists must need rope and lamp oil too.", next = "w9_cult" },
+        { text = "How do you weather the sandstorms out here?", next = "x8_storm" },
+        { text = "Who buys more from you, the Brigade or the Legion?", next = "x8_buy" },
         { text = "Keep well, Garon.", next = "END" },
       },
     },

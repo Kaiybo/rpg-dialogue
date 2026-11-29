@@ -204,6 +204,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_nes = {
+      lines = { { id = "x7_nes_l", text = "Now and then, friend, to trade a bit of tobacco for a bit of meat. Old Hemet's men shoot everything with stripes or spots, and they've more raptor steaks than they can eat, so it's a fair walk for a good supper." } },
+      choices = {
+        { text = "Who do you talk to there?", next = "x7_nes2" },
+        { text = "The Lieutenant lets you wander off?", next = "x7_nes2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_nes2 = {
+      lines = { { id = "x7_nes2_l", text = "Oh, whoever's at the fire, the hunters, the porters, it doesn't matter much. The Lieutenant doesn't mind, friend, or he doesn't know, and either way you needn't trouble him about it." } },
+      choices = {
+        { text = "I'll keep it to myself, Merle.", next = "BACK", reply = "Good man. Or good woman. Good friend, anyhow." },
+        { text = "Maybe I will trouble him.", next = "BACK", reply = "Suit yourself, friend. He'll only tell you I'm too fond of raptor steak." },
+      },
+    },
+    x7_where = {
+      lines = { { id = "x7_where_l", text = "Do I? Habit, friend, only habit, from standing watch. So where are you off to, after the camp, if you don't mind me asking again?" } },
+      choices = {
+        { text = "North, toward the Kurzen compound.", next = "x7_where2", fx = { trait = { brave = 1 } } },
+        { text = "Booty Bay, then somewhere with a bed.", next = "x7_where3", fx = { trait = { practical = 1 } } },
+        { text = "That's my business, Merle.", next = "x7_where3", fx = { trait = { discreet = 1 } } },
+      },
+    },
+    x7_where2 = {
+      lines = { { id = "x7_where2_l", text = "Toward the Colonel's? Well, well. Mind the north path by the falls, friend, they watch that one, so I'd go round by the river if I were you. Or so I've heard, anyway." } },
+      choices = {
+        { text = "You seem to know a lot about their watch.", next = "BACK", reply = "Everyone in camp knows that much, friend. Ask anyone. Well, don't ask anyone." },
+        { text = "Thanks for the advice.", next = "BACK" },
+      },
+    },
+    x7_where3 = {
+      lines = { { id = "x7_where3_l", text = "Fair enough, fair enough, a man likes to know who's coming and going, that's all. Safe roads, friend, whichever way they run." } },
+      choices = {
+        { text = "And who wants to know, Merle?", next = "BACK", reply = "Only me, friend. Only ever me." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     w8_watch = {
       lines = { { id = "w8_watch_a", text = "Count the stars, mostly, and whittle, and listen to the drums from the Colonel's hills, friend. You get so you can tell the drums apart, which ones mean a patrol and which ones mean nothing at all." } },
       choices = {
@@ -244,6 +281,8 @@ P:NPC {
         { text = "What do you think of the Lieutenant?", next = "doren" },
         { text = "That isn't river mud on your boots, Merle.", next = "boots", when = { class = { "ROGUE", "HUNTER" } } },
         { text = "What do you do on watch to pass the hours?", next = "w8_watch" },
+        { text = "Do you ever go over to Nesingwary's camp?", next = "x7_nes" },
+        { text = "You keep asking where I'm headed.", next = "x7_where" },
         { text = "Good night, Merle.", next = "END" },
       },
     },
@@ -352,6 +391,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_raid = {
+      lines = { { id = "x7_raid_l", text = "Not often, because there's nothing here worth the climb, {class}, except my stores. They came once in the wet season, at night, and made off with three sacks of biscuit and a crate of nails." } },
+      choices = {
+        { text = "What would trolls want with nails?", next = "x7_raid2" },
+        { text = "Biscuit? They must have been hungry.", next = "x7_raid2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_raid2 = {
+      lines = { { id = "x7_raid2_l", text = "I found the nails a month later, hammered into a troll idol by the river, every one of them, in a spiral. As for the biscuit, they left two sacks of it at the edge of the camp the next week, and I like to think they'd tried it." } },
+      choices = {
+        { text = "Even trolls won't eat Stormwind biscuit.", next = "BACK", reply = "Now you know why the men are so thin, {class}." },
+        { text = "Something else, Bluth.", next = "BACK" },
+      },
+    },
+    x7_home = {
+      lines = {
+        { id = "x7_home_l", text = "The Crown knows the Colonel went bad, because Sethman's told them every week. Whether they know we're the ones who didn't, I couldn't say, and I've stopped asking." },
+        { id = "x7_home_h", when = { race = "Human" }, text = "You'd know better than me what Stormwind thinks of us, if you've been home lately. The Crown knows the Colonel went bad, because Sethman's told them every week; whether they know we're the ones who didn't, I couldn't say." },
+      },
+      choices = {
+        { text = "Do you want to go back?", next = "x7_home2" },
+        { text = "Someone should tell them.", next = "x7_home2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_home2 = {
+      lines = { { id = "x7_home2_l", text = "Some days. I've a sister in Goldshire who thinks I'm a hero or a deserter, depending on her mood. When the Colonel's finished, the Lieutenant says we'll all march home together, and I'll show her which." } },
+      choices = {
+        { text = "You'll be a hero, Bluth.", next = "BACK", reply = "From your mouth to the Light's ear. I'd settle for not being thin." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_bb = {
       lines = { { id = "w8_bb_a", text = "Medicine, first and always, and arrows second, and the goblins know it, so they charge us like we're buying gold. I send a man down the road once a month with whatever Stormwind silver we've got left, and he comes back lighter and grumpier." } },
       choices = {
@@ -397,6 +469,8 @@ P:NPC {
         { text = "Your powder's damp. Let me show ye how to keep it.", next = "powder", when = { race = "Dwarf" } },
         { text = "Does Brother Nimetz have help with the wounded?", next = "nimetz", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "What do you trade with Booty Bay for?", next = "w8_bb" },
+        { text = "Do the Bloodscalp trolls raid the camp?", next = "x7_raid" },
+        { text = "Does Stormwind even know you're out here?", next = "x7_home" },
         { text = "Nothing for now.", next = "END" },
       },
     },

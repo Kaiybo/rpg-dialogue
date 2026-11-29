@@ -30,6 +30,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_curse = {
+      lines = {
+        { id = "x8_curse_1", text = "One, on a lizard I caught on the stairs. It was meant to make the creature fall asleep, and instead it turned bright blue and ran up the wall, and it's been living in the rafters ever since, glowing a little at night." },
+        { id = "x8_curse_2", when = { class = { "WARLOCK", "SHAMAN" } }, text = "One, on a lizard from the stairs, and you'll laugh, because you know how these things go wrong: it was meant to sleep, and instead it turned bright blue and ran up the wall. It lives in the rafters now, glowing a little at night." },
+      },
+      choices = {
+        { text = "Is it still blue?", next = "x8_curse2" },
+        { text = "A glowing lizard. Your first familiar.", next = "x8_curse2" },
+        { text = "Leave the lizard be. Something else, Jeeda.", next = "BACK" },
+      },
+    },
+    x8_curse2 = {
+      lines = {
+        { id = "x8_curse2_1", text = "Bluer every week, which I think means the curse is still working on it, though I don't know what it's working toward. I've named him Zil, after Jin'Zil, so the witch doctor will know I've been practising when I finally get to meet him." },
+      },
+      choices = {
+        { text = "Jin'Zil will be flattered, I'm sure.", next = "BACK", reply = "Or furious. Either way he'll remember me." },
+      },
+    },
+    x8_hex = {
+      lines = {
+        { id = "x8_hex_1", text = "The goblins in the Windshear Crag, all of them at once, with a curse that makes their saws bloom into flowers. I'd need a master and ten years for that, but a girl can plan. Who would you hex, if you could?" },
+      },
+      choices = {
+        { text = "Nobody. Curses rebound on those who cast them.", next = "BACK", reply = "Spoken like a shaman, or someone's grandmother. I'll be careful.", fx = { trait = { cautious = 1 } } },
+        { text = "The Venture Company, starting with the foremen.", next = "BACK", reply = "Ha! Then we're allies, and when I'm a witch doctor, you'll get a discount on the hexes.", fx = { trait = { brave = 1 } } },
+        { text = "What would flowering saws even do?", next = "x8_hex2" },
+      },
+    },
+    x8_hex2 = {
+      lines = {
+        { id = "x8_hex2_1", text = "Stop the cutting, first, and make the goblins look ridiculous, second, which they'd hate more. A witch doctor's best curse is the one people laugh about for years, and I want to be remembered for laughter and terror both." },
+      },
+      choices = {
+        { text = "An ambitious goal for a reagent seller.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -51,6 +89,8 @@ P:NPC {
         { text = "You don't think much of shaman, then?", next = "shaman", when = { class = "SHAMAN" } },
         { text = "Where did an orc learn troll magic?", next = "home", when = { race = "Troll" } },
         { text = "What would you do with a master, if you found one?", next = "w5_master" },
+        { text = "Have you tried any curses yourself yet?", next = "x8_curse" },
+        { text = "Who would you hex first, if you could?", next = "x8_hex" },
         { text = "I'll leave you to your jars.", next = "END" },
       },
     },

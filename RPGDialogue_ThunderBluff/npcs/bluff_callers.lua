@@ -176,6 +176,40 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_deso = {
+      lines = { { id = "x7_deso_l", text = "Grim news, hero! The centaur clans of Desolace are at war with each other, the Kolkar against the Gelkis against the Magram, and Shadowprey Village on the coast sends word that the Horde could use the quarrel, if anyone is bold enough." } },
+      choices = {
+        { text = "Use it? Play one clan against the other?", next = "x7_deso2" },
+        { text = "I've been to Shadowprey. It's as bleak as they say.", next = "x7_deso2", when = { minLevel = 30 } },
+        { text = "Something else, Windstrider.", next = "BACK" },
+      },
+    },
+    x7_deso2 = {
+      lines = {
+        { id = "x7_deso2_l", text = "That's what the traders say, though the elders don't like the sound of it. Centaur killed half the tribes' grandparents, so there's no love lost, but setting them on each other sits ill with some." },
+        { id = "x7_deso2_hi", when = { minLevel = 30 }, text = "Then you've seen the grey dust and the dead trees for yourself, and the clans circling each other. The traders say the Horde should set them at each other's throats, and the elders don't like the sound of it." },
+      },
+      choices = {
+        { text = "Let the centaur bleed each other dry.", next = "BACK", reply = "Plenty on the bluff agree with you! I'll keep shouting the news, and someone else can decide.", fx = { align = { light = -1 } } },
+        { text = "The Horde should fight its own battles.", next = "BACK", reply = "The old warriors on Hunter Rise say the same. Honour won't win Desolace, they're told, and they say it'll keep it.", fx = { align = { light = 1 } } },
+        { text = "Let me hear about something else.", next = "BACK" },
+      },
+    },
+    x7_source = {
+      lines = { { id = "x7_source_l", text = "From Tal's wind riders, mostly, who carry the letters in from the Crossroads and Orgrimmar. I meet every flight at the High Rise, and the riders have learned that if they tell me first, they won't be asked the same thing a hundred times on the way to the inn." } },
+      choices = {
+        { text = "Do you ever get the news wrong?", next = "x7_source2" },
+        { text = "So you're the riders' shield against questions.", next = "x7_source2" },
+        { text = "Never mind where it comes from.", next = "BACK" },
+      },
+    },
+    x7_source2 = {
+      lines = { { id = "x7_source2_l", text = "Once! A rider said the Crossroads had been overrun, and I ran every rise with it before the next flight came in to say it was only a quilboar raid on the watering hole. The elders made me run them all again with the truth, slower, which was the worst part." } },
+      choices = {
+        { text = "Wait for the second rider next time.", next = "BACK", reply = "Now I always do, hero! Well, nearly always." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Bluff Runner Windstrider, and I carry word from the lifts to the rises and back again faster than anyone on the bluff. The Horde is pushing outward on every side, and every outpost wants strong hands." },
@@ -199,6 +233,8 @@ P:NPC {
         { text = "Is there any word out of Orgrimmar?", next = "org", when = { race = { "Orc", "Troll" } } },
         { text = "Do you carry news down to the Pools of Vision?", next = "pools", when = { race = "Scourge" } },
         { text = "How fast have you run the rises, at your best?", next = "w5_fast" },
+        { text = "Any news out of Desolace?", next = "x7_deso" },
+        { text = "Where does all your news come from?", next = "x7_source" },
         { text = "Thanks for the news.", next = "END" },
       },
     },

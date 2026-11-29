@@ -33,6 +33,41 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Oh, I'd love to! What draws you most, making things with your hands or finding things out in the wild?" },
+      },
+      choices = {
+        { text = "Making things. I like to build.", next = "x5_ask2" },
+        { text = "Finding things. I like to wander.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then you'll want to talk to Fanorran or Eleyna, depending on which, and I'll walk you over myself if you like. Most people don't know what they want until someone asks them." },
+      },
+      choices = {
+        { text = "Thank you, Sylassa. That helps.", next = "BACK" },
+        { text = "I'll go and find them. Another question.", next = "BACK" },
+      },
+    },
+    x5_pressed = {
+      lines = {
+        { id = "x5_pressed_default", text = "Silverleaf, I think, because it's so plain and so useful. It's the first herb most herbalists ever pick, and they forget it as soon as they find something rarer, but I never do." },
+      },
+      choices = {
+        { text = "Why not?", next = "x5_pressed2" },
+      },
+    },
+    x5_pressed2 = {
+      lines = {
+        { id = "x5_pressed2_default", text = "Because it was the first one I ever picked, and I still have it, pressed in the front of my book. It's almost grey now, but I can still see the silver in it if I hold it to the light." },
+      },
+      choices = {
+        { text = "Simple things are worth remembering.", next = "BACK" },
+        { text = "Something else, Sylassa.", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -49,6 +84,8 @@ P:NPC {
         { text = "Which craft would you choose?", next = "choose" },
         { text = "Which crafts suit a druid?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Do you have a craft of your own?", next = "w_mine" },
+        { text = "Ask me what I want to learn.", next = "x5_ask" },
+        { text = "Which flower do you love most?", next = "x5_pressed" },
         { text = "Thank you, Sylassa.", next = "END" },
       },
     },

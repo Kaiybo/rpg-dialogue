@@ -210,6 +210,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q4_tinker = {
+      lines = {
+        { id = "q4_tinker_l", text = "Tinker Town is full, positively full, with families sleeping three to a workbench and the air down there tasting of solder and worry. The High Tinker does his best for everyone, but I'd only be one more pair of cold feet under the city, and Grund has a spare chair." },
+      },
+      choices = {
+        { text = "Do you know anyone down there?", next = "q4_tinker2" },
+        { text = "A spare chair is better than a workbench.", next = "q4_tinker2" },
+        { text = "Grund's chair it is. Something else, then.", next = "BACK" },
+      },
+    },
+    q4_tinker2 = {
+      lines = {
+        { id = "q4_tinker2_l", text = "A few names from my old street, if they made it, and I've written them all on a list I keep meaning to take there. Grund says I'm putting it off because I'm frightened of who isn't on it, and Grund is annoyingly perceptive for someone who snores like that." },
+        { id = "q4_tinker2_gn", when = { race = "Gnome" }, text = "A few names from my old street, if they made it, and you'll know the feeling, I'm sure. Grund says I keep putting off the trip because I'm frightened of who won't be there, and he's annoyingly perceptive for someone who snores like that." },
+      },
+      choices = {
+        { text = "Go anyway. Some of them will be waiting.", next = "BACK", reply = "You're right, of course, and I'll go when my feet work. Possibly sooner, if Grund pushes.", fx = { affinity = 1 } },
+        { text = "There's no hurry. Heal first.", next = "BACK", reply = "That's what I keep telling myself, and it's lovely to hear someone else say it." },
+      },
+    },
+    q4_dwarves = {
+      lines = {
+        { id = "q4_dwarves_l", text = "They're very loud and very warm, both literally and otherwise, and they feed you until you can't stand. I've learned to like their ale, more or less, though I still measure it in percentages, which Grund finds hilarious." },
+      },
+      choices = {
+        { text = "What percentage is Thunder Ale, then?", next = "q4_dwarves2" },
+        { text = "You've gone a bit dwarvish yourself.", next = "q4_dwarves2" },
+        { text = "Glad they're treating you well. Another thing?", next = "BACK" },
+      },
+    },
+    q4_dwarves2 = {
+      lines = {
+        { id = "q4_dwarves2_l", text = "Nobody will tell me, and I've tried to distil a sample twice, and both times Grund drank the sample. He says some numbers aren't meant to be known, which is the most dwarven sentence I've ever heard and also scientifically indefensible." },
+      },
+      choices = {
+        { text = "Some numbers really aren't meant to be known.", next = "BACK", reply = "Now you sound like Grund, and I can't tell whether that's an insult or a compliment." },
+        { text = "Try a third time. Hide it from him.", next = "BACK", reply = "Under the floorboards, yes! Next to the shotgun plans. He'll never think to look there.", fx = { affinity = 1 } },
+      },
+    },
     w2_miss = {
       lines = {
         { id = "w2_miss_l0", text = "The warmth, of course, but more than that, the sound. A whole city of gears and pistons, all humming in key, and you'd fall asleep to it like a lullaby. Out here, the only sound at night is the wind and Grund snoring." },
@@ -244,6 +283,8 @@ P:NPC {
         { text = "What do you think of Grund?", next = "grund" },
         { text = "Can I help with your shotgun's barrel problem?", next = "xeng", when = { profession = { "Engineering" } } },
         { text = "What do you miss most about Gnomeregan?", next = "w2_miss" },
+        { text = "Why not live in Tinker Town with the other gnomes?", next = "q4_tinker" },
+        { text = "How are you finding life among the dwarves?", next = "q4_dwarves" },
         { text = "Rest well, Gozwin.", next = "END" },
       },
     },

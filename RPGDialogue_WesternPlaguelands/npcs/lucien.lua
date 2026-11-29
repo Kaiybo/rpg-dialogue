@@ -32,6 +32,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_town = {
+      lines = {
+        { id = "x3_town_1", text = "They do, poor souls, and I see them from the keep's steps when the fog thins: the guardsman on his rounds, Rory at his nets, and the two children racing round the fountain as if the supper bell were about to ring. I used to send the kitchen's spare rolls down to that square." },
+      },
+      choices = {
+        { text = "Do they know what happened to them?", next = "x3_town2" },
+        { text = "You still care for them, I think. Something else.", next = "BACK", reply = "A butler cares for whoever is in the house, {g:sir|madam}, and the town was always half in the house. Old habits keep longer than flesh does." },
+      },
+    },
+    x3_town2 = {
+      lines = {
+        { id = "x3_town2_1", text = "Some of them half know, and the boy Sammy more than most, for he was always a watchful child. I cannot bring myself to tell them, since it was this house that let the dark in, and it seems a poor sort of service to deliver the news as well." },
+      },
+      choices = {
+        { text = "They deserve the truth, Lucien, even from this house.", next = "BACK", reply = "You may be right, and I suspect Eva would agree with you. I will think on it, which is as far as a butler goes without instruction.", fx = { align = { honor = 1 } } },
+        { text = "Let them race. Not knowing is a mercy.", next = "BACK", reply = "Thank you. I had hoped someone would say it, so that I need not say it to myself every evening.", fx = { align = { honor = -1 } } },
+        { text = "It isn't my place to say. Tell me something else.", next = "BACK" },
+      },
+    },
+    x3_bell = {
+      lines = {
+        { id = "x3_bell_1", text = "Do I? Forgive me, it's the service bell from the study, and I still hear it at odd hours, though nobody has rung for me since Master Alexei took the Cult's bargain. A butler who lets a bell ring twice is no butler at all, so I listen for it even now." },
+      },
+      choices = {
+        { text = "What would you do, if it rang?", next = "x3_bell2" },
+        { text = "Old habits outlive us all, it seems. Something else.", next = "BACK" },
+      },
+    },
+    x3_bell2 = {
+      lines = {
+        { id = "x3_bell2_1", text = "Go up, I suppose, and find out at last who was ringing for me all those years after the house fell. Eva says that is exactly the sort of thought that keeps a spirit from resting, and she is generally right, so I have promised her I'll stop listening once our bones are seen to." },
+      },
+      choices = {
+        { text = "Then let's get them seen to. Something else, Lucien.", next = "BACK" },
+        { text = "Good day, Lucien. I'll let you keep your post.", next = "END" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Lucien Sarkhoff, at your service, or at the service of whoever is left to serve. I was butler to House Barov, and my wife Eva was head maid, and we kept the house until it was no longer a house." },
@@ -58,6 +95,8 @@ P:NPC {
         { text = "I was raised in a house like this one.", next = "noble", when = { origin = "human_minor_noble" } },
         { text = "How can I help you?", next = "BUSINESS" },
         { text = "You still carry the keys to the house.", next = "w9_keys" },
+        { text = "The ghosts in the town square still go about their day.", next = "x3_town" },
+        { text = "You keep glancing at the door, as if for a bell.", next = "x3_bell" },
         { text = "Good day, Lucien.", next = "END" },
       },
     },

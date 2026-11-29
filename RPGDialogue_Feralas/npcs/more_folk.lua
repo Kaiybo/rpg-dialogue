@@ -1735,6 +1735,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_name = {
+      lines = {
+        { id = "x8_name_1", text = "Because when Rockbiter was young, which was a very long time ago, Rockbiter bit a rock to see what it tasted like. It tasted of old rain and iron, and Rockbiter liked it, and the other giants laughed, and the name stayed." },
+      },
+      choices = {
+        { text = "Do you still eat rocks?", next = "x8_name2" },
+        { text = "A name earned by curiosity. That's a good name.", next = "x8_name2" },
+        { text = "Keep your name proudly. I'll ask something else.", next = "BACK" },
+      },
+    },
+    x8_name2 = {
+      lines = {
+        { id = "x8_name2_1", text = "Only small ones, on special days, and never the stones near Shay, because she says it is rude to eat the furniture. The rocks of Feralas taste of rain more than iron now, and Rockbiter thinks that is because the land is sad." },
+      },
+      choices = {
+        { text = "Rain is a sad taste, I suppose.", next = "BACK" },
+      },
+    },
+    x8_small = {
+      lines = {
+        { id = "x8_small_1", text = "Rockbiter thinks small ones hurry very much. You come and go like birds, and you are gone before Rockbiter finishes saying hello. Why do small ones always hurry?" },
+        { id = "x8_small_2", when = { race = { "Gnome", "Dwarf" } }, text = "Rockbiter thinks the very small ones hurry most of all, and you are very small, even for a small one. You come and go like birds. Why do small ones always hurry?" },
+      },
+      choices = {
+        { text = "Because our lives are short. We can't waste them.", next = "BACK", reply = "Then Rockbiter will speak faster for you, though it will still be slow.", fx = { trait = { kind = 1 } } },
+        { text = "We don't all hurry. Some of us sit and listen.", next = "x8_small2" },
+      },
+    },
+    x8_small2 = {
+      lines = {
+        { id = "x8_small2_1", text = "Then sit, and listen with Rockbiter. The wind is in the tall trees, and Shay is humming somewhere to the south, and a stone is cracking very slowly in the cold. That is enough for one afternoon, Rockbiter thinks." },
+      },
+      choices = {
+        { text = "It is. Thank you, Rockbiter.", next = "BACK", reply = "Rockbiter thanks you too. Few small ones stay for the stone.", fx = { affinity = 1 } },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "I am Rockbiter. The elves asked Rockbiter to watch over Shay Leafrunner, because Shay wanders and does not look where she is going. Rockbiter watches, but Shay is small and quick, and Rockbiter is neither." },
@@ -1753,6 +1790,8 @@ P:NPC {
         { text = "The stone of you is very old.", next = "old", when = { class = { "DRUID", "SHAMAN" } } },
         { text = "How can I help you?", next = "BUSINESS" },
         { text = "Do you ever sleep, Rockbiter?", next = "w7_sleep" },
+        { text = "Why are you called Rockbiter?", next = "x8_name" },
+        { text = "What does Rockbiter think of small ones?", next = "x8_small" },
         { text = "Farewell, Rockbiter.", next = "END" },
       },
     },

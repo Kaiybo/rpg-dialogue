@@ -37,6 +37,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_terrace = {
+      lines = {
+        { id = "x5_terrace_default", text = "It is a ring of old wood above the lake where Sentinels and warriors train from moonrise until they drop, and Fyrenna feeds them so they don't. Sildanair trains the Sentinels on one side and I train the rest on the other, and we pretend we aren't watching each other's students." },
+      },
+      choices = {
+        { text = "Are you?", next = "x5_terrace2" },
+      },
+    },
+    x5_terrace2 = {
+      lines = {
+        { id = "x5_terrace2_default", text = "Constantly. Her archers have the best eyes in Kalimdor and mine have the best feet, and every so often we swap one each for a month so they learn what the other side knows." },
+      },
+      choices = {
+        { text = "A warrior should learn the bow as well.", next = "BACK", reply = "So I tell them, and they groan, and they learn it anyway." },
+        { text = "Something else, Bladesinger.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Then raise your blade and show me, here, where the floor is even. Your feet first, and then your shoulders, and say what you think you are guarding against." },
+      },
+      choices = {
+        { text = "An orc's axe, coming down hard.", next = "x5_ask2" },
+        { text = "A shield wall, then a counter. As I was taught.", next = "x5_ask2", when = {class = "WARRIOR"} },
+        { text = "Whatever comes. I don't plan ahead.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "You've told me more by how you stand than by what you said. Your weight is too far forward, and a Warsong axe would take you off your feet before you felt it, so plant the back heel and let them come." },
+      },
+      choices = {
+        { text = "I'll fix my footing, then.", next = "BACK" },
+        { text = "My stance has served me well enough.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -62,6 +98,8 @@ P:NPC {
         { text = "I'm ready for one of your far trials.", next = "trials", when = { class = "WARRIOR", minLevel = 30 } },
         { text = "What do you think of human warriors?", next = "humans", when = { race = "Human" } },
         { text = "What do your students bring back from the trials?", next = "w_back" },
+        { text = "Tell me of the Warrior's Terrace.", next = "x5_terrace" },
+        { text = "Ask me what my guard looks like.", next = "x5_ask" },
         { text = "Farewell.", next = "END" },
       },
     },

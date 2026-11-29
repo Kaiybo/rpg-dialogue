@@ -18,6 +18,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_go = {
+      lines = {
+        { id = "x3_go_1", text = "Out past the beaches and into the cold sea, where the currents meet and remember one another. Whatever I carried down from the land goes with me, so the poison here is not only a sickness of this shore but a gift I give to every tide that follows." },
+      },
+      choices = {
+        { text = "Can the sea cleanse what you carry?", next = "x3_go2" },
+        { text = "Then the whole sea is at stake. Let me ask something else.", next = "BACK" },
+      },
+    },
+    x3_go2 = {
+      lines = {
+        { id = "x3_go2_1", text = "In time, as stone is cleansed by grinding it to sand. The sea is patient and very large, but it is not endless, and the deep currents have begun to taste of the land's dead, which they did not before the plague came." },
+      },
+      choices = {
+        { text = "I'll remember that, the next time I fill a waterskin.", next = "BACK" },
+        { text = "Mortals rarely think past the shore. Something else.", next = "BACK" },
+      },
+    },
+    x3_you = {
+      lines = {
+        { id = "x3_you_1", text = "I am the same as they were, until they were bent, as I was bent. Water does not choose to drown a sailor or to rot a field, it only goes where it is pushed. Tell me, little walker, when you strike down a raging spirit, is it an enemy to you, or something sick?" },
+        { id = "x3_you_2", when = { class = "SHAMAN" }, text = "I am the same as they were, until they were bent, as you know better than most, shaman. Water does not choose to drown a sailor; it goes where it is pushed. So tell me, when you strike down a raging spirit, is it an enemy to you, or something sick?" },
+      },
+      choices = {
+        { text = "Something sick. I'd rather heal it than destroy it.", next = "BACK", reply = "Then you listen as the shaman listen, whether or not you carry their totems. The water will remember that of you.", fx = { align = { light = 1 } } },
+        { text = "An enemy. It strikes at me, so I strike back.", next = "BACK", reply = "That is honest, and the stone and the fire would agree with you. Water forgives more slowly, but it does forgive.", fx = { align = { light = -1 } } },
+        { text = "What does it matter, if it's trying to kill me?", next = "x3_you2" },
+      },
+    },
+    x3_you2 = {
+      lines = {
+        { id = "x3_you2_1", text = "To you, very little, in the moment of the blow. Afterwards the enemy is gone but the sickness is still in the stream, and it bends the next spirit and the next, so those who only fight are always fighting." },
+      },
+      choices = {
+        { text = "Then I'll look to the source. Something else.", next = "BACK" },
+        { text = "I'll think on that. Farewell.", next = "END" },
+      },
+    },
     w3_bent = {
       lines = {
         { id = "w3_bent_1", text = "Like a current running the wrong way, mortal, pulling against the slope of the land. I knew the shore and the fish and the reeds, and I struck at them all, and I could not tell why, only that I was too heavy with something that was not mine." },
@@ -88,6 +126,8 @@ P:NPC {
         { text = "What do you see in the lake?", next = "ysee" },
         { text = "Do you remember the war?", next = "ywar" },
         { text = "What was it like, to be bent by the poison?", next = "w3_bent" },
+        { text = "Where does your water go, once it leaves this shore?", next = "x3_go" },
+        { text = "You're not like the elementals I've had to fight.", next = "x3_you" },
         { text = "I'll leave you to the tide.", next = "END" },
       },
     },

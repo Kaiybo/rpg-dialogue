@@ -28,6 +28,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_rep = {
+      lines = {
+        { id = "x4_rep_1", text = "That they are loud, brave, wasteful and loyal, in roughly that order. I try to be fair, since the Dark Lady reads them herself, and she has little patience for flattery or for spite." },
+      },
+      choices = {
+        { text = "Do you ever soften what you write?", next = "x4_rep2" },
+        { text = "Wasteful seems unkind.", next = "x4_rep2" },
+        { text = "I'll let you keep your secrets. Another matter.", next = "BACK" },
+      },
+    },
+    x4_rep2 = {
+      lines = {
+        { id = "x4_rep2_1", text = "Never the numbers, only the adjectives. When a warlord throws away fifty grunts on a charge, I report the fifty and call the charge spirited. Should I call it what it was, do you think?" },
+      },
+      choices = {
+        { text = "Write the truth. Our allies deserve it plainly.", next = "BACK", reply = "That is the Forsaken view, certainly. It is also how one makes enemies in a hall full of warlords.", fx = { align = { order = -1 } } },
+        { text = "Keep the peace. Soft words hold alliances together.", next = "BACK", reply = "Spoken like a diplomat. I shall continue to call slaughter spirited, then.", fx = { align = { order = 1 } } },
+        { text = "I'd rather not write it at all.", next = "BACK" },
+      },
+    },
+    x4_hills = {
+      lines = {
+        { id = "x4_hills_1", text = "Badly and constantly, which is how all fighting in Hillsbrad goes. The Deathguard hold Tarren Mill, the Alliance hold Southshore, and the farmers between them have mostly stopped being farmers and started being casualties." },
+      },
+      choices = {
+        { text = "What does the Horde gain there?", next = "x4_hills2" },
+        { text = "Southshore has always been a stubborn town.", next = "x4_hills2" },
+        { text = "Let's hope it ends soon. Something else.", next = "BACK" },
+      },
+    },
+    x4_hills2 = {
+      lines = {
+        { id = "x4_hills2_1", text = "A road north to Alterac and a road south to the Arathi Highlands, and the satisfaction of keeping the living out of what was once our kingdom. You know that country, I take it, having walked out of its graves yourself?" },
+      },
+      choices = {
+        { text = "I do. I remember Hillsbrad before the plague.", when = { race = "Undead" }, next = "BACK", reply = "So do I, and I try not to. The apples were very good there, once.", fx = { affinity = 1 } },
+        { text = "I've only heard of it.", next = "BACK", reply = "Then you have heard the better version. Go and see it, if you must, but go armed." },
+        { text = "It sounds like a waste of lives.", next = "BACK", reply = "It is. That is the sentence I would write, if anyone let me." },
+      },
+    },
     w2post = {
       lines = {
         { id = "w2p_scourge", when = { race = "Scourge" }, text = "By zeppelin from the tower outside Brill, as you will know if you came that way yourself. The goblin crews treat a Forsaken mailbag much as they treat a Forsaken passenger, with a great deal of suspicion and a strong urge to stand upwind." },
@@ -60,6 +100,8 @@ P:NPC {
         { text = "Do the orcs truly trust the Forsaken?", next = "xtrust" },
         { text = "We of the Dark Lady endure, Advisor.", when = { race = "Scourge" }, next = "xkin" },
         { text = "How do your despatches reach you from Lordaeron?", next = "w2post" },
+        { text = "What do your reports to the Undercity say about the orcs?", next = "x4_rep" },
+        { text = "How goes the fighting in Hillsbrad?", next = "x4_hills" },
         { text = "I'll leave you to your despatches.", next = "END" },
       },
     },
@@ -165,6 +207,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_head = {
+      lines = {
+        { id = "x4_head_1", text = "I was, mon, on the Echo Isles before Zalazane went mad, and I was good at it. A headhunter learns where a body is soft, which is why I know where armor fails better than any smith in this city." },
+      },
+      choices = {
+        { text = "Do the Darkspear still hunt heads?", next = "x4_head2" },
+        { text = "That's a grim way to learn tailoring.", next = "x4_head2" },
+        { text = "I'll keep my head, thanks. Something else.", next = "BACK" },
+      },
+    },
+    x4_head2 = {
+      lines = {
+        { id = "x4_head2_1", text = "Some do, out in the Barrens and the jungles, and the orcs pretend not to notice. The Warchief asked us to keep it to our enemies and away from his city, and we keep that promise because he kept his to us." },
+      },
+      choices = {
+        { text = "Old ways deserve respect, even grim ones.", next = "BACK", reply = "Ha! You talk like my grandmother, mon. She'd have liked you.", fx = { align = { light = -1 } } },
+        { text = "Better those customs stay in the past.", next = "BACK", reply = "Maybe, cousin, but de past be a long way back, and some trolls be walkin' slow.", fx = { align = { light = 1 } } },
+        { text = "I'm Darkspear too. We keep that promise.", when = { race = "Troll" }, next = "BACK", reply = "We do, cousin. The loa watch dat promise more closely dan the Warchief does.", fx = { affinity = 1 } },
+      },
+    },
+    x4_names = {
+      lines = {
+        { id = "x4_names_1", text = "The soldiers who wore them first, mon, and most of them be dead now. When a set comes back to me, I stitch the name of the one who died in it under the collar, so the next one knows whose luck he be carryin'." },
+      },
+      choices = {
+        { text = "Doesn't that frighten the new wearer?", next = "x4_names2" },
+        { text = "That's a fine way to honour them.", next = "x4_names2" },
+        { text = "I'll not ask whose luck I wear. Something else.", next = "BACK" },
+      },
+    },
+    x4_names2 = {
+      lines = {
+        { id = "x4_names2_1", text = "Some, de young ones, until they read the names and find a hero they heard of in a song. Then they want dat set and no other, and they fight harder in it, so I call it good tailoring." },
+      },
+      choices = {
+        { text = "I'd want to know who wore mine.", next = "BACK", reply = "Earn the rank, mon, and I'll tell you before I hand it over." },
+        { text = "Superstition, but a useful one.", next = "BACK", reply = "Everything useful be a little superstition, cousin. Ask any shaman." },
+      },
+    },
     w2bribe = {
       lines = {
         { id = "w2b_troll", when = { race = "Troll" }, text = "You gonna laugh, cousin, but it was a voodoo doll of me, carved by some young Darkspear who thought I'd be scared of it. I kept the doll, an' I sent him back to Warsong Gulch with nothin' but his old shirt." },
@@ -196,6 +277,8 @@ P:NPC {
         { text = "Can gold not buy armor here?", next = "xgold" },
         { text = "Your armor wouldn't fit a tauren, would it?", when = { race = "Tauren" }, next = "xtauren" },
         { text = "What's the strangest thing anyone's offered you for armor?", next = "w2bribe" },
+        { text = "You said you were a headhunter once.", next = "x4_head" },
+        { text = "Whose names are stitched inside the armor?", next = "x4_names" },
         { text = "Farewell, Sergeant.", next = "END" },
       },
     },

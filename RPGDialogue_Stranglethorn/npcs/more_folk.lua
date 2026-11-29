@@ -34,6 +34,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_patch = {
+      lines = { { id = "x7_patch_l", text = "A small patch behind the tents, where the wall keeps off the raptors. Peacebloom and a little silverleaf, carried here in a sack of Durotar dirt, because nothing I plant in the jungle soil comes up the way it should." } },
+      choices = {
+        { text = "Durotar dirt? You carried it here?", next = "x7_patch2" },
+        { text = "Why doesn't jungle soil suit them?", next = "x7_patch2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_patch2 = {
+      lines = { { id = "x7_patch2_l", text = "On the zeppelin, in a sack Squibby charged me double for, because he said dirt was cargo. The jungle soil is too rich; everything I plant grows tall and weak and rots before it flowers, like a warrior who has never been hungry." } },
+      choices = {
+        { text = "Hard ground makes strong roots.", next = "BACK", reply = "It does. Durotar taught every orc that, and the peacebloom too." },
+        { text = "Something else, Angrun.", next = "BACK" },
+      },
+    },
+    x7_kin = {
+      lines = { { id = "x7_kin_l", text = "They work, and that is more than I can say for most cures. Kin'weelay knows things about the jungle venoms that no orc will ever learn, because the Darkspear have been bitten by them for longer than we have been on this world." } },
+      choices = {
+        { text = "You said his favours take a long time.", next = "x7_kin2" },
+        { text = "Then you should learn from him.", next = "x7_kin2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_kin2 = {
+      lines = {
+        { id = "x7_kin2_l", text = "They do, and they are never what you expect; he once asked me for a single feather from a jungle bird, and laughed for a week when I brought it. I trade him herbs for knowledge now, which suits us both, though he always wins the trade." },
+        { id = "x7_kin2_tr", when = { race = "Troll" }, text = "You know your own people's ways, so you will not be surprised: he once asked me for a single feather from a jungle bird, and laughed for a week when I brought it. I trade him herbs for knowledge now, and he always wins the trade." },
+      },
+      choices = {
+        { text = "Then the trade is worth it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_nt = {
       lines = { { id = "w8_nt_a", text = "Only near the walls, and only with a grunt beside me holding a torch and a spear. Some leaves only open after dark, but so do the eyes of the shadowmaw panthers, and they do not care that I am only kneeling." } },
       choices = {
@@ -76,6 +109,8 @@ P:NPC {
         { text = "The camp must depend on your herbs.", next = "depend" },
         { text = "Where should a skilled herbalist look here?", next = "skilled", when = { profession = "Herbalism" } },
         { text = "Do you ever pick herbs at night?", next = "w8_nt" },
+        { text = "Do you grow anything here in camp?", next = "x7_patch" },
+        { text = "What do you make of Kin'weelay's cures?", next = "x7_kin" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -182,6 +217,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_dark = {
+      lines = { { id = "x7_dark_l", text = "Beads and bone, sewn into every seam, and holes left for feathers, because they say the loa should see them coming. I thought it was foolishness until a Darkspear scout told me the beads rattle when a seam is about to split." } },
+      choices = {
+        { text = "So the beads are a warning.", next = "x7_dark2" },
+        { text = "Do you sew them in yourself?", next = "x7_dark2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_dark2 = {
+      lines = {
+        { id = "x7_dark2_l", text = "A warning, a prayer and a decoration, all at once, which is very like a troll. I sew them in myself now, for anyone who asks, and the grunts who laughed at it have started asking quietly." },
+        { id = "x7_dark2_tr", when = { race = "Troll" }, text = "You would know better than I do, mon; I only sew them where your people tell me to. The grunts who laughed at it have started asking for beads quietly, and I sew them without saying a word." },
+      },
+      choices = {
+        { text = "Old ways often hide good sense.", next = "BACK", reply = "They do. The trolls were here before us, and the jungle has taught them a great deal." },
+        { text = "Something else, Hragran.", next = "BACK" },
+      },
+    },
+    x7_bay = {
+      lines = { { id = "x7_bay_l", text = "Once, and never again. A goblin bought a dozen jerkins, haggled me down to the bone, and I saw them in a Booty Bay window the next week priced at three times what I asked." } },
+      choices = {
+        { text = "That's just goblin trade.", next = "x7_bay2" },
+        { text = "Did you go and complain?", next = "x7_bay2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_bay2 = {
+      lines = { { id = "x7_bay2_l", text = "I went, and the goblin thanked me for my fine work and offered me a discount on my own jerkins. I walked out, and I have kept my leather on this side of the jungle ever since." } },
+      choices = {
+        { text = "You should have charged more to begin with.", next = "BACK", reply = "Perhaps. An orc's price is a promise, and a goblin's price is a guess." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_who = {
       lines = { { id = "w8_who_a", text = "The Darkspear and the shaman, because they want to move and to feel the wind, and the grunts who come back from the Mosh'Ogg mound with their mail torn open. A ripped mail shirt and a leather one beneath it is better than a ripped mail shirt alone." } },
       choices = {
@@ -224,6 +292,8 @@ P:NPC {
         { text = "You fight mould the way grunts fight trolls.", next = "fight" },
         { text = "How would you cure a hide in this damp?", next = "cure", when = { profession = { "Leatherworking", "Tailoring" } } },
         { text = "Who buys the most from you here?", next = "w8_who" },
+        { text = "Do the Darkspear ask for anything special in their leather?", next = "x7_dark" },
+        { text = "Do you ever sell to the goblins at Booty Bay?", next = "x7_bay" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -326,6 +396,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_fruit = {
+      lines = { { id = "x7_fruit_l", text = "The yellow ones with thick skins, if a monkey has already bitten one; monkeys know. The red ones that grow by the river will turn your belly inside out for two days, and every new grunt eats one anyway." } },
+      choices = {
+        { text = "Why do they eat them, if they're warned?", next = "x7_fruit2" },
+        { text = "Monkeys as tasters. Clever.", next = "x7_fruit2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_fruit2 = {
+      lines = { { id = "x7_fruit2_l", text = "Because they are young and they think a warning is a challenge. I sell more bread the week after a zeppelin brings new grunts than in any other week, because none of them can keep anything else down." } },
+      choices = {
+        { text = "So the red fruit is good for business.", next = "BACK", reply = "Do not say that near Squibby, or he will start selling them." },
+        { text = "Something else, Nargatt.", next = "BACK" },
+      },
+    },
+    x7_dead = {
+      lines = {
+        { id = "x7_dead_l", text = "Water, sometimes, and salt, but never bread. I asked one why, and she told me she only wanted to remember what it felt like to buy bread, and then she paid and gave it back." },
+        { id = "x7_dead_s", when = { race = "Scourge" }, text = "You would know better than me why your people buy water and salt and never bread. I asked one once, and she said she only wanted to remember what it felt like to buy bread, and then she paid and gave it back." },
+      },
+      choices = {
+        { text = "That's a sad sort of custom.", next = "x7_dead2" },
+        { text = "What did you do with the bread?", next = "x7_dead2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_dead2 = {
+      lines = { { id = "x7_dead2_l", text = "I gave it to the next scout going south, and told him it was from the Undercity. He did not believe me, but he ate it, and he came back, so perhaps it was lucky bread." } },
+      choices = {
+        { text = "Lucky bread from the dead. I like that.", next = "BACK", reply = "So do I. I keep a loaf aside now whenever the zeppelin comes in." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_sc = {
       lines = { { id = "w8_sc_a", text = "Bread, salt and a waterskin each, and a little extra for the scout who goes as far as the Booty Bay road. The ones who go south to the Mosh'Ogg mound take nothing heavy, because a scout who has to run cannot carry dinner." } },
       choices = {
@@ -364,6 +467,8 @@ P:NPC {
         { text = "You feed a whole camp from one stall.", next = "camp" },
         { text = "What would you carry for a week's march?", next = "march", when = { profession = "Cooking" } },
         { text = "What do the scouts take when they head south?", next = "w8_sc" },
+        { text = "Which jungle fruit is safe to eat?", next = "x7_fruit" },
+        { text = "Do the Forsaken off the zeppelin buy from you?", next = "x7_dead" },
         { text = "Farewell.", next = "END" },
       },
     },

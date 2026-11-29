@@ -33,6 +33,37 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_darth = {
+      lines = { { id = "x7_darth_l", text = "She is a soldier who has learned to be patient, which is a rare thing among the risen. Darthalia holds Tarren Mill, and I hunt beyond it, and we do not tread on each other's work." } },
+      choices = {
+        { text = "Does she resent a banshee among her deathguards?", next = "x7_darth2" },
+        { text = "Two commanders in one small town?", next = "x7_darth2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_darth2 = {
+      lines = { { id = "x7_darth2_l", text = "She resents nothing she can use, and she uses me. When I find a Syndicate camp in Alterac, it is Darthalia's deathguards who burn it, and the credit is shared out in the Undercity as Sharlindra pleases." } },
+      choices = {
+        { text = "Then it's a good arrangement.", next = "BACK", reply = "It is an arrangement. Among the Forsaken, that is the warmest word we have." },
+        { text = "Something else, Melisara.", next = "BACK" },
+      },
+    },
+    x7_dalaran = {
+      lines = { { id = "x7_dalaran_l", text = "On a clear night, a violet shimmer over the lake, like a bruise on the sky. The Kirin Tor sit beneath it rebuilding their city, and they will not let the Dark Lady's servants within a mile of the shore." } },
+      choices = {
+        { text = "Do you blame them?", next = "x7_dalaran2" },
+        { text = "What would the Dark Lady want from Dalaran?", next = "x7_dalaran2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_dalaran2 = {
+      lines = { { id = "x7_dalaran2_l", text = "I blame them for nothing; I would keep us out too, if I were alive and frightened. What the Dark Lady wants is her own affair, but I have noticed that whatever is locked away is always worth more than whatever is left out." } },
+      choices = {
+        { text = "Then the Kirin Tor are wise to lock it.", next = "BACK", reply = "Wise, perhaps. But the Scourge learned long ago that locks only tell you where to dig.", fx = { align = { order = 1 } } },
+        { text = "The Forsaken deserve whatever Dalaran hides.", next = "BACK", reply = "You speak like one of us. The Dark Lady would approve, I think, though she would not say so.", fx = { align = { order = -1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_pikes = {
       lines = {
         { id = "w3_pikes_1", text = "So that the Crushridge see them every morning from their caves and count how many chieftains they have left. An ogre understands very little, {class}, but it understands a head on a stick, and that is a lesson that needs no translating." },
@@ -79,6 +110,8 @@ P:NPC {
         { text = "I can't imagine what it's like, being a banshee.", next = "banshee" },
         { text = "I know what it is to be bound.", next = "bound", when = { race = "Scourge" } },
         { text = "Why put the ogres' heads on pikes?", next = "w3_pikes" },
+        { text = "What do you make of High Executor Darthalia?", next = "x7_darth" },
+        { text = "Can you see Dalaran's barrier from the mountains?", next = "x7_dalaran" },
         { text = "I'll take my leave, Melisara.", next = "END" },
       },
     },

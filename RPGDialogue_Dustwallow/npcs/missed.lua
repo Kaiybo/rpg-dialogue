@@ -618,6 +618,36 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_smile = {
+      lines = { { id = "x7_smile_l", text = "Because I never stop, friend! Lynn told me on the day we opened that a frown never paid for a single bed, so I've smiled at every traveller since, the rude ones twice." } },
+      choices = {
+        { text = "Even the rude ones?", next = "x7_smile2" },
+        { text = "It must be hard, smiling all the time.", next = "x7_smile2" },
+        { text = "Let me ask about something else, Jim.", next = "BACK" },
+      },
+    },
+    x7_smile2 = {
+      lines = { { id = "x7_smile2_l", text = "The rude ones most of all, because they're the ones who need it. Lynn says I'd smile at a crocolisk if it came in asking for a room, and, well, I suppose I would, if it paid in advance." } },
+      choices = {
+        { text = "The world could use more smiles like yours.", next = "BACK", reply = "Oh, you're very kind. Lynn will want to hear you said so.", fx = { affinity = 1 } },
+        { text = "Something else, Jim.", next = "BACK" },
+      },
+    },
+    x7_road = {
+      lines = { { id = "x7_road_l", text = "Busy, always busy! Carts coming up from Theramore with flour, Horde traders going down toward Brackenwall who think nobody notices them, and soldiers on patrol who stop for a bowl and swear they're not allowed to." } },
+      choices = {
+        { text = "Jim, the road's empty now.", next = "x7_road2" },
+        { text = "And the Horde traders cause no trouble?", next = "x7_road2" },
+        { text = "Never mind the road.", next = "BACK" },
+      },
+    },
+    x7_road2 = {
+      lines = { { id = "x7_road2_l", text = "Empty? No, no, it only goes quiet of an evening, friend, that's all. Everyone pays the same at my door, Horde or Alliance, and nobody starts a quarrel under Lynn's roof, because she wouldn't stand for it and neither would I." } },
+      choices = {
+        { text = "Of course, Jim. My mistake.", next = "BACK", reply = "No harm done! The marsh plays tricks on the ears, especially at dusk." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     yfav = {
       lines = {
         { id = "ybsmilingjim1", text = "The evening, when the hearth is warm and the travellers tell their stories. A soldier's tale, a trader's lie, a song from the Barrens. I could listen all night, and some nights I do." },
@@ -673,6 +703,8 @@ P:NPC {
         { text = "Jim, you can rest now. Go to the Light.", next = "BACK", when = { class = { "PRIEST", "PALADIN" } }, reply = "Rest? I can't rest, friend, not with the hearth to keep. Lynn will be home soon, and someone must have the kettle on." },
         { text = "What's your favourite part of the job?", next = "yfav" },
         { text = "What's on your menu tonight, Jim?", next = "w7_menu" },
+        { text = "Why do they call you Smiling Jim?", next = "x7_smile" },
+        { text = "What's the road like outside your door?", next = "x7_road" },
         { text = "Rest easy, Jim.", next = "END" },
       },
     },
@@ -760,6 +792,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_trip = {
+      lines = { { id = "x7_trip_l", text = "Down through the Wetlands to Menethil Harbor, and then the ship to Theramore, which I'll never do again if I can help it. A dwarf's stomach is made for the solid stone, {g:lad|lass}, nae for a deck that wants to go three directions at once." } },
+      choices = {
+        { text = "Then how will you get home?", next = "x7_trip2" },
+        { text = "Decedra on the docks said a dwarf's ram was sick the whole way.", next = "x7_trip2" },
+        { text = "Let me ask something else, Ingo.", next = "BACK" },
+      },
+    },
+    x7_trip2 = {
+      lines = { { id = "x7_trip2_l", text = "Ach, that was nae my ram, whatever she tells ye, though I was sick right beside it. As for home, I'll go when the League sends for me, and nae a day before, and I'll take a barrel of Lillian's ale aboard for courage." } },
+      choices = {
+        { text = "Courage in a barrel. Very dwarven.", next = "BACK", reply = "It's the only kind that floats, {g:lad|lass}." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_murloc = {
+      lines = { { id = "x7_murloc_l", text = "Bother it? The wee green beasties steal my trowels! The Mirefin along the coast come up in the night and carry off anything shiny, and I've lost three good picks and a brass compass this season alone." } },
+      choices = {
+        { text = "What would a murloc want with a compass?", next = "x7_murloc2" },
+        { text = "I'll keep an eye out for your tools.", next = "x7_murloc2", when = { race = { "Dwarf", "Gnome" } } },
+        { text = "Never mind the murlocs.", next = "BACK" },
+      },
+    },
+    x7_murloc2 = {
+      lines = {
+        { id = "x7_murloc2_l", text = "Heaven knows, but I spied one wearing it round its neck at low tide, pointing at things very proudly. I could nae bring myself to take it back, and now I navigate by the sun like my grandfather did." },
+        { id = "x7_murloc2_d", when = { race = { "Dwarf", "Gnome" } }, text = "Bless ye for it! If ye see a murloc wearing a brass compass round its neck, pointing at things very proudly, that's mine, and ye may tell it so from me. I navigate by the sun now, like my grandfather did." },
+      },
+      choices = {
+        { text = "Let it keep the compass. It's happy.", next = "BACK", reply = "Aye, that's what I decided. The League will dock my pay, mind." },
+        { text = "Something else, Ingo.", next = "BACK" },
+      },
+    },
     yvaluable = {
       lines = {
         { id = "ybingowoolybush1", text = "A gold coin from the old ogre ruins, stamped with a face I cannae name. The League will want it, and the Lady might want it too. I've kept it in my boot until I know who has the better claim." },
@@ -815,6 +880,8 @@ P:NPC {
         { text = "Tell me about Lillian at the inn.", next = "ylillian" },
         { text = "Have you found anything valuable?", next = "yvaluable" },
         { text = "What does the League think of your findings?", next = "w7_league" },
+        { text = "How did you get all the way out here from Ironforge?", next = "x7_trip" },
+        { text = "Do the murlocs bother your digging?", next = "x7_murloc" },
         { text = "I'll mind the maps. Farewell.", next = "END" },
       },
     },
@@ -898,6 +965,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_feather = {
+      lines = { { id = "x7_feather_l", text = "Gulls off the harbour, mostly, which the guard's lads shoot for me off the wall for a copper apiece. They're poor feathers, if I'm honest, and they make an arrow that wanders, so the good shafts get goose instead." } },
+      choices = {
+        { text = "Goose? On an island in a swamp?", next = "x7_feather2" },
+        { text = "Wandering arrows can't please the guard.", next = "x7_feather2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_feather2 = {
+      lines = { { id = "x7_feather2_l", text = "There's a woman who keeps geese behind the barracks, and she sells me the moulted ones in spring. Lasiter's arrows all get goose, and the recruits get gull, and they'll be happier about it once they can hit the straw." } },
+      choices = {
+        { text = "Good feathers for good archers. That's fair.", next = "BACK", reply = "That's how my father ran it, and his father before." },
+        { text = "Something else, Jensen.", next = "BACK" },
+      },
+    },
+    x7_gun = {
+      lines = {
+        { id = "x7_gun_l", text = "Opinions? I've a whole sermon. Before I start, though: what do you trust most when it counts, a bow, a gun, or a crossbow?" },
+        { id = "x7_gun_d", when = { race = "Dwarf" }, text = "Don't tell me, you'll say a gun, and you'll say it loudly. But go on, humour a bowyer: bow, gun or crossbow, which do you trust most when it counts?" },
+      },
+      choices = {
+        { text = "A bow. Quiet, and it never jams.", next = "x7_gun2", fx = { trait = { cautious = 1 } } },
+        { text = "A gun. Nothing argues with a dwarven barrel.", next = "x7_gun3", fx = { trait = { brave = 1 } } },
+        { text = "A crossbow. Any fool can aim one.", next = "x7_gun3", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x7_gun2 = {
+      lines = { { id = "x7_gun2_l", text = "There, you see, someone talks sense at last. A wet bow still shoots, if you've waxed it, but powder in this marsh turns to paste by midday, and I've seen dwarves weep over it." } },
+      choices = {
+        { text = "Waxed strings and dry arrows. I'll remember.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, Jensen.", next = "BACK" },
+      },
+    },
+    x7_gun3 = {
+      lines = { { id = "x7_gun3_l", text = "Well, I'll not say you're wrong to your face. But try keeping powder dry in Dustwallow for a week, and then come back and tell me how loudly it argues." } },
+      choices = {
+        { text = "Fair point. The marsh is your country.", next = "BACK", reply = "It is, for my sins. Keep a bow handy, just in case." },
+        { text = "I'll take my chances. Something else.", next = "BACK" },
+      },
+    },
     yfamily = {
       lines = {
         { id = "ybjensenfarran1", text = "A son, ten summers old, who'd rather fish than fletch. I don't push him. A boy who's made to learn his father's trade will hate it, and I'd rather he loved something else than hated my workbench." },
@@ -945,6 +1052,8 @@ P:NPC {
         { text = "What wood do you use here?", next = "ywood" },
         { text = "Do you have family on the island?", next = "yfamily" },
         { text = "What's the hardest bow you ever made?", next = "w7_hard" },
+        { text = "Where do you get feathers for your fletching?", next = "x7_feather" },
+        { text = "You must have opinions on bows against guns.", next = "x7_gun" },
         { text = "Straight shooting, Jensen.", next = "END" },
       },
     },
@@ -1038,6 +1147,40 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_storm = {
+      lines = { { id = "x7_storm_l", text = "The ship stays in harbour and I stay on the pier, counting heads, because there's always someone who wants to sail anyway. I've sent home more than one officer who swore the Lady herself had ordered him across." } },
+      choices = {
+        { text = "Had she?", next = "x7_storm2" },
+        { text = "You're braver than the officers, then.", next = "x7_storm2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_storm2 = {
+      lines = { { id = "x7_storm2_l", text = "Not once. The Lady knows the sea better than any of them; she's a Proudmoore, whatever the old quay families say. The captain and I have an understanding: if the gulls come inland, nobody boards, and I don't care whose dispatches they're carrying." } },
+      choices = {
+        { text = "The gulls know best.", next = "BACK", reply = "They always do. Watch them, and you'll never drown." },
+        { text = "Something else, Decedra.", next = "BACK" },
+      },
+    },
+    x7_ships = {
+      lines = {
+        { id = "x7_ships_l", text = "Not often, these days. The Kul Tiran ships used to come in from Boralus every month, until the Admiral fell, and now we see one in a season, flying its colours very stiffly as it passes." },
+        { id = "x7_ships_h", when = { race = "Human" }, text = "Not often, these days. You'll know the old Kul Tiras ships, perhaps, with their grey sails; they used to come every month, until the Admiral fell, and now we see one in a season, flying its colours very stiffly." },
+      },
+      choices = {
+        { text = "Do they ever stop here?", next = "x7_ships2" },
+        { text = "Kul Tiras has every right to be angry.", next = "x7_ships2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_ships2 = {
+      lines = { { id = "x7_ships2_l", text = "Once, for water, and the sailors wouldn't come further than the end of the pier. One of them asked me whether I was ashamed to be living here, and I told him the tide doesn't care whose daughter I am." } },
+      choices = {
+        { text = "Kul Tiras should forgive Theramore.", next = "BACK", reply = "Perhaps one day, though not this year, and perhaps not in my lifetime.", fx = { align = { order = -1 } } },
+        { text = "A daughter of Kul Tiras owes her loyalty there.", next = "BACK", reply = "You sound like the sailor. I'll give you the same answer I gave him.", fx = { align = { order = 1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     ymenethil = {
       lines = {
         { id = "ydecedrawillham1", text = "Damp, much like here, but older and greyer, with dwarves on the docks and a keep that's half sunk into the bog. I've only seen it from the rail, mind, because I never get off the boat at the far end." },
@@ -1084,6 +1227,8 @@ P:NPC {
         { text = "Has anyone missed the ship badly?", next = "ymissed" },
         { text = "Any news of Ironforge off the boat?", next = "BACK", when = { race = "Dwarf" }, reply = "Only that the Menethil road's still bad and the dwarves at the Thandol Span are complaining about it. Same as last season, so I suppose that's good news." },
         { text = "What's the strangest passenger you've seen board?", next = "w7_odd" },
+        { text = "What happens on the pier when a storm rolls in?", next = "x7_storm" },
+        { text = "Do ships come in from anywhere besides Menethil?", next = "x7_ships" },
         { text = "Thank you. Fair tides.", next = "END" },
       },
     },
@@ -1177,6 +1322,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_peel = {
+      lines = { { id = "x7_peel_l", text = "Whoever Captain Vimes is cross with that week. A recruit who sleeps on watch or loses his helmet in the marsh comes to me for three days, and I've never had to ask for a sharper knife, because the captain is cross with someone always." } },
+      choices = {
+        { text = "Do they learn anything?", next = "x7_peel2" },
+        { text = "Kitchen duty seems a soft punishment.", next = "x7_peel2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_peel2 = {
+      lines = { { id = "x7_peel2_l", text = "Soft? Ask any of them after a sack of onions in this heat. Half go back to their posts swearing never to sleep again, and one or two ask to stay, and those I keep, because a soldier who likes a kitchen is rarer than a dry boot." } },
+      choices = {
+        { text = "So the punishment finds you your best help.", next = "BACK", reply = "It does, and don't you tell the captain, or he'll stop sending them." },
+        { text = "Something else, Dwane.", next = "BACK" },
+      },
+    },
+    x7_cook = {
+      lines = {
+        { id = "x7_cook_l", text = "Depends what you've been doing. Tell me what you ate last, and I'll tell you what you need." },
+        { id = "x7_cook_c", when = { profession = "Cooking" }, text = "A fellow cook? Then I'll ask you plainly, the way I'd ask Morgan Stern if he ever let me: what did you last cook for yourself out there, and was it any good?" },
+      },
+      choices = {
+        { text = "Jerky and stale bread, two days running.", next = "x7_cook2", fx = { trait = { practical = 1 } } },
+        { text = "Something I caught and roasted myself.", next = "x7_cook2", fx = { trait = { brave = 1 } } },
+        { text = "I honestly can't remember.", next = "x7_cook2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x7_cook2 = {
+      lines = { { id = "x7_cook2_l", text = "Then you need a bowl of my chowder and a heel of fresh bread, sat down, with nobody shooting at you. The marsh takes more out of a body than people think, and the ones who eat badly are the ones the fever finds first." } },
+      choices = {
+        { text = "I'll sit down and eat properly, then.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     yfeast = {
       lines = {
         { id = "ybdwanewertle1", text = "Roast boar from the Barrens, when the traders bring it, and a fish stew with every herb Uma will sell me. On the Lady's name day I bake a honey cake, and the whole garrison pretends it's not their favourite." },
@@ -1222,6 +1400,8 @@ P:NPC {
         { text = "I'll eat anything. What's your spiciest?", next = "BACK", when = { race = "Troll" }, reply = "A pepper stew that made a marine weep in front of the whole mess hall. I'll make you a bowl and watch." },
         { text = "What do you cook on feast days?", next = "yfeast" },
         { text = "What did you cook for the Admiral's crew?", next = "w7_crew" },
+        { text = "Who peels all your potatoes?", next = "x7_peel" },
+        { text = "What would you cook for someone like me?", next = "x7_cook" },
         { text = "I'll get out of your doorway.", next = "END" },
       },
     },
@@ -1314,6 +1494,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_dry = {
+      lines = { { id = "x7_dry_l", text = "With great difficulty and a good deal of wax. Every ledger lives in a sealed chest when I'm not writing in it, and the Lady's apprentices were kind enough to put a small charm on the cellar to keep the damp out." } },
+      choices = {
+        { text = "A charm for paper? That's a strange use of magic.", next = "x7_dry2" },
+        { text = "And when the charm fails?", next = "x7_dry2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_dry2 = {
+      lines = {
+        { id = "x7_dry2_l", text = "The Lady doesn't think it strange; she says a town is only as good as its memory. When the charm fails, as it did last spring, I copy everything that's gone soft, by candlelight, and I lose a week and very nearly my temper." },
+        { id = "x7_dry2_m", when = { class = "MAGE" }, text = "You'll know better than I do why it fails every spring, if you care to look at it. The Lady says a town is only as good as its memory, and when the charm goes soft I copy everything by candlelight, and lose a week and very nearly my temper." },
+      },
+      choices = {
+        { text = "A town's memory is worth the trouble.", next = "BACK", reply = "I think so. Few others do, until they need a deed found." },
+        { text = "Something else, Clerk.", next = "BACK" },
+      },
+    },
+    x7_entry = {
+      lines = { { id = "x7_entry_l", text = "Only as a traveller, under the day you landed. If you'd like a proper line, I'll need to write down what you are. How should I put it?" } },
+      choices = {
+        { text = "Write me down as a soldier.", next = "x7_entry2", fx = { trait = { stern = 1 } } },
+        { text = "A wanderer. Nothing more.", next = "x7_entry2", fx = { trait = { discreet = 1 } } },
+        { text = "Hero of Theramore, in large letters.", next = "x7_entry2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x7_entry2 = {
+      lines = { { id = "x7_entry2_l", text = "Noted, and in my ordinary hand, whatever you'd like. A ledger is not a song, friend; it records what happened, and the songs can argue about it afterward." } },
+      choices = {
+        { text = "Then I'll give you something to record.", next = "BACK", reply = "Please do, but give it to me legibly, with dates." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Clerk Lendry, keeper of the rolls. Births, deaths, enlistments, deeds and debts all pass over this desk, and if a thing happened in Theramore and isn't in my ledgers, I'd like to be told of it." },
@@ -1332,6 +1545,8 @@ P:NPC {
         { text = "You must know everyone on the island.", next = "everyone" },
         { text = "Do the records say who burned the inn?", next = "inn" },
         { text = "What's the oldest entry in your ledgers?", next = "w7_first" },
+        { text = "How do you keep paper dry in a swamp?", next = "x7_dry" },
+        { text = "Am I in your ledgers yet?", next = "x7_entry" },
         { text = "That's all, Clerk.", next = "END" },
       },
     },

@@ -405,6 +405,50 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_eat = {
+      lines = {
+        { id = "x6_eat_l0", text = "Neither, which is the chief reason the Dark Lady sends us and not the living. The only thing this marsh can do to me is rot, and I carry a tincture from the Apothecarium for that, which smells worse than the swamp and works rather better." },
+      },
+      choices = {
+        { text = "Does the damp truly harm you?", next = "x6_eat2" },
+        { text = "A corpse that worries about rot. That's rich.", next = "x6_eat2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_eat2 = {
+      lines = {
+        { id = "x6_eat2_l0", text = "Everything harms us, slowly, the way it harms a coffin lid. The living heal and forget; we mend and remember, and I've had to stitch my own wrist twice since I came to this ditch. Spare me your sympathy and keep your voice down." },
+      },
+      choices = {
+        { text = "Your secrets are safe. What else should I know?", next = "BACK" },
+        { text = "I'll keep my voice down. Something else.", next = "BACK" },
+      },
+    },
+    x6_why = {
+      lines = {
+        { id = "x6_why_l0", text = "I hadn't, because I assumed it was something loud. But go on, then, since you're plainly dying to tell me." },
+        { id = "x6_why_l1", when = { race = "Scourge" }, text = "I hadn't, because one of our own needs no reason to be where the Dark Lady's enemies are. But go on, since you seem eager to be useful." },
+      },
+      choices = {
+        { text = "Hunting Dragonmaw. They're no friends of Thrall.", next = "x6_why2", fx = { trait = { brave = 1 } } },
+        { text = "Coin, mostly. There's work all over this marsh.", next = "x6_why3", fx = { trait = { greedy = 1 } } },
+      },
+    },
+    x6_why2 = {
+      lines = {
+        { id = "x6_why2_l0", text = "Good. Then kill quietly and count what you see, and you'll be doing my work for me without my having to thank you. The camp to the east has more of them than anyone in Orgrimmar believes." },
+      },
+      choices = {
+        { text = "Kill quietly, count carefully. Understood.", next = "BACK" },
+      },
+    },
+    x6_why3 = {
+      lines = {
+        { id = "x6_why3_l0", text = "Honest, at least, which is rarer than courage out here. Coin will get you killed in the Wetlands as surely as loyalty, so you might as well spend your life on something the Dark Lady will remember." },
+      },
+      choices = {
+        { text = "I'll think on it. Ask you something else?", next = "BACK" },
+      },
+    },
     w8_wat = {
       lines = { { id = "w8_wat_a", text = "Eleven days, lying in reeds that would rot a living man's skin off his legs. One of the advantages of my condition, though the leeches are disappointed in me." } },
       choices = {
@@ -449,6 +493,8 @@ P:NPC {
         { text = "The Dragonmaw are orcs. Thrall would want to know.", next = "xorc", when = { race = "Orc" } },
         { text = "What do you need?", next = "BUSINESS" },
         { text = "How long have you been watching this dig?", next = "w8_wat" },
+        { text = "You don't eat or sleep out here, I suppose.", next = "x6_eat" },
+        { text = "You haven't asked what brings me to the Wetlands.", next = "x6_why" },
         { text = "I'll go.", next = "END" },
       },
     },

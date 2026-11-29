@@ -1262,6 +1262,37 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_lair = {
+      lines = { { id = "x7_lair_l", text = "It is, and that is no accident, mortal. Whoever would come before my mistress must pass through the Wyrmbog first, and the Wyrmbog belongs to me, my whelps and my dragonspawn." } },
+      choices = {
+        { text = "So you are her gatekeeper.", next = "x7_lair2" },
+        { text = "And what lies beyond your den?", next = "x7_lair2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_lair2 = {
+      lines = { { id = "x7_lair2_l", text = "Her lair, and her brood, and her temper, which is older than your kingdoms. I am the door, mortal, and a door decides who is worth the trouble of opening it for; most of your kind are not." } },
+      choices = {
+        { text = "Then I'll prove I'm worth the trouble.", next = "BACK", reply = "Many have said so. Some of their skulls are in the corner." },
+        { text = "Something else, dragon.", next = "BACK" },
+      },
+    },
+    x7_rise = {
+      lines = { { id = "x7_rise_l", text = "You ask a drake about ambition? Every black drake would sit nearer to the throne, mortal, and every one of us knows how little space there is beside it." } },
+      choices = {
+        { text = "What stands in your way?", next = "x7_rise2" },
+        { text = "Then you are only a servant with wings.", next = "x7_rise2" },
+        { text = "Let us speak of something else.", next = "BACK" },
+      },
+    },
+    x7_rise2 = {
+      lines = { { id = "x7_rise2_l", text = "Patience, mostly, and my mistress's favour, which is given rarely and taken back quickly. A drake who reaches too far is eaten by his betters, so I test your kind, and I wait, and I am very, very good at waiting." } },
+      choices = {
+        { text = "Ambition should be earned, not seized.", next = "BACK", reply = "So my mistress says. She does not always say it to herself.", fx = { align = { order = 1 } } },
+        { text = "Seize what you can, while you can.", next = "BACK", reply = "Spoken like a mortal with too few years. I have time, and I will use all of it.", fx = { align = { order = -1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
     ymortals = {
       lines = {
         { id = "ybdwemberstrife1", text = "You are fleeting, and you are numerous, and you mistake both for strength. Some of you walk in here wearing our amulets and lie to me with every breath. I let you, because I enjoy the show." },
@@ -1302,6 +1333,8 @@ P:NPC {
         { text = "How long have you served Onyxia?", next = "yserved" },
         { text = "What do you make of mortals who come here?", next = "ymortals" },
         { text = "What do you do with those who fail your test?", next = "w7_fail" },
+        { text = "Your den is close to Onyxia's own lair.", next = "x7_lair" },
+        { text = "Do you mean to rise higher in her service?", next = "x7_rise" },
         { text = "I'll leave you to your den.", next = "END" },
       },
     },

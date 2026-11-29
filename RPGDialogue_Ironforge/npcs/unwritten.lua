@@ -21,6 +21,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_vials = {
+      lines = {
+        { id = "q4_vials_l", text = "Holy water for the carts that come down from the north, and for the hands of those who unload them, and a tincture the Dawn's alchemists make against the early fevers. It is not a cure, child, but it buys a sick man a few days, and a few days is often enough to reach a priest." },
+      },
+      choices = {
+        { text = "Does the holy water truly work against plague?", next = "q4_vials2" },
+        { text = "So you're the mountain's first line of defence.", next = "q4_vials2" },
+      },
+    },
+    q4_vials2 = {
+      lines = {
+        { id = "q4_vials2_l", text = "Against the taint on a cart or a coat, yes, if it is blessed by someone who believes. Against the plague in a man's blood, only the Light and good fortune serve, and I have seen both fail. I keep the table here anyway, for a frightened traveller is comforted by a vial, and comfort is not nothing." },
+      },
+      choices = {
+        { text = "Comfort matters, Father.", next = "BACK", reply = "It does. More than the Dawn's scholars like to admit." },
+        { text = "False comfort might get someone killed.", next = "BACK", reply = "I never call it a cure, and I never let a cough pass the pass unexamined. That is as honest as I can make it." },
+      },
+    },
+    q4_north = {
+      lines = {
+        { id = "q4_north_l", text = "The Dawn wants anyone with a strong arm and a clean heart, and it asks nothing about where you were born. Our officers take the scourgestones that the dead carry, as proof of the work, and they keep an honest count. Have you ever walked the Plaguelands yourself?" },
+      },
+      choices = {
+        { text = "I have. I've seen what's left of Lordaeron.", next = "q4_north2", when = { minLevel = 50 }, fx = { affinity = 1 } },
+        { text = "Not yet, Father.", next = "q4_north2" },
+        { text = "And I hope I never have to.", next = "q4_north2" },
+      },
+    },
+    q4_north2 = {
+      lines = {
+        { id = "q4_north2_l", text = "Then you know, or you will, that the dead there outnumber the living by a hundred to one, and that every stone we bring back is one less of them on the road south. If you go, go to Light's Hope Chapel in the east, and tell them Gavin of Misty Pine still keeps his watch." },
+      },
+      choices = {
+        { text = "I'll tell them, Father.", next = "BACK", reply = "Thank you. They will be glad to hear one of us is still sane.", fx = { affinity = 1 } },
+        { text = "I'll go when I'm ready.", next = "BACK", reply = "Wisely said. The dead will wait. They always do." },
+      },
+    },
     w2_seen = {
       lines = {
         { id = "w2_seen_l0", text = "In Lordaeron, before the Dawn was formed. I stood in a village chapel while the dead walked past the windows, men I had married and baptised, and they did not know me. That is why I serve." },
@@ -54,6 +91,8 @@ P:NPC {
         { text = "Do the dwarves trust the Dawn?", next = "ytrust" },
         { text = "A dwarf priest, me. Can I help the Dawn?", next = "BACK", when = { race = "Dwarf" }, reply = "You can. Your people know these hills, and the Dawn needs eyes that see a sick wanderer as more than a stranger." },
         { text = "Have you seen the Scourge with your own eyes?", next = "w2_seen" },
+        { text = "What are the vials and holy water for?", next = "q4_vials" },
+        { text = "Would the Dawn want someone like me in the north?", next = "q4_north" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -143,6 +182,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_foreman = {
+      lines = {
+        { id = "q4_foreman_l", text = "That I'm a League busybody who'd stop a whole quarry for one pretty pebble, an' he's no' entirely wrong. He shouts, I take notes, an' when the troggs came up, I was the one who held the door while his lads ran, so we've an understandin' now." },
+      },
+      choices = {
+        { text = "You held the door? That was brave.", next = "q4_foreman2" },
+        { text = "An understanding sounds better than shouting.", next = "q4_foreman2" },
+      },
+    },
+    q4_foreman2 = {
+      lines = {
+        { id = "q4_foreman2_l", text = "Brave or slow, I couldnae tell ye which. Stonebrow sends me a jug o' Thunder Ale on feast days now, an' I let him have the first look at anythin' I find wi' copper in it. That's how the Miners' League an' the Explorers' League get on, when they're honest." },
+      },
+      choices = {
+        { text = "Then the two leagues can work together.", next = "BACK", reply = "Aye, when there's troggs about. Funny how that works." },
+        { text = "I'll tell him you said so.", next = "BACK", reply = "Dinnae. He'd stop sendin' the ale." },
+      },
+    },
+    q4_sketch = {
+      lines = {
+        { id = "q4_sketch_l", text = "Here, mind the charcoal. Those wavy bands are the old layers, an' this line runnin' straight across them, see it, that's no' natural, for stone doesnae make a line that straight on its own. Somethin' cut that, long before there was a quarry here." },
+      },
+      choices = {
+        { text = "It does look deliberate.", next = "q4_sketch2" },
+        { text = "Could the troggs have made it?", next = "q4_sketch2" },
+      },
+    },
+    q4_sketch2 = {
+      lines = {
+        { id = "q4_sketch2_l", text = "Troggs scratch, they dinnae measure, an' this was measured. I've sent a copy tae the Hall of Explorers, an' they've filed it wi' the others from Uldaman, an' one day somebody wi' more learnin' than me will lay them side by side an' see what I see." },
+        { id = "q4_sketch2_dw", when = { origin = "dwarf_explorers_league" }, text = "Troggs scratch, they dinnae measure, an' ye'll ken that as well as I do. I've sent a copy tae the Hall, an' they've filed it wi' the ones from Uldaman, so next time ye're there, ask tae see the drawer marked Gol'Bolar." },
+      },
+      choices = {
+        { text = "I hope you're the one who sees it.", next = "BACK", reply = "So do I, friend. So do I.", fx = { affinity = 1 } },
+        { text = "It's just a line, Gehn.", next = "BACK", reply = "Aye, an' a coin's just a circle. Depends who's lookin'." },
+      },
+    },
     w2_lost = {
       lines = {
         { id = "w2_lost_l0", text = "Copy every wall before the troggs ruin it. I've three notebooks full already, an' if they push us off the ridge for good, those notebooks are all anyone will have of what's down there." },
@@ -170,6 +246,8 @@ P:NPC {
         { text = "What's the best find you've made here?", next = "xp_find" },
         { text = "I'm an archaeologist of sorts myself.", next = "xp_dwarf", when = { race = "Dwarf" } },
         { text = "What will the League do if the quarry is lost to troggs?", next = "w2_lost" },
+        { text = "What does Foreman Stonebrow think of you here?", next = "q4_foreman" },
+        { text = "May I see your sketch of the north wall?", next = "q4_sketch" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -261,6 +339,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_miners = {
+      lines = {
+        { id = "q4_miners_l", text = "More every week. At first they thought a paladin would preach at them, and they kept their distance, but now they share their bread at noon and ask me to bless their picks before they go into the cut." },
+      },
+      choices = {
+        { text = "Do you bless the picks?", next = "q4_miners2" },
+        { text = "They trust you now.", next = "q4_miners2" },
+      },
+    },
+    q4_miners2 = {
+      lines = {
+        { id = "q4_miners2_l", text = "Every one, though I doubt the Light cares much for picks. It is the hands that hold them I pray for, and I think the miners know it, for they've started teaching me their songs in return, which are mostly about ale and very few about the Light." },
+      },
+      choices = {
+        { text = "That's a fair trade.", next = "BACK", reply = "The fairest I've made since I took the vows." },
+        { text = "Sing me one.", next = "BACK", reply = "Not on watch, friend. The troggs might take it as a challenge." },
+      },
+    },
+    q4_titans = {
+      lines = {
+        { id = "q4_titans_l", text = "No. The titans shaped stone, and the Light shapes hearts, and I see no quarrel between them. Gehn reads the walls and I watch the ridge, and if the titans carved this mountain, then the Light set me here to guard what they made." },
+      },
+      choices = {
+        { text = "Some priests would call that heresy.", next = "q4_titans2" },
+        { text = "That's a generous way to see it.", next = "q4_titans2" },
+      },
+    },
+    q4_titans2 = {
+      lines = {
+        { id = "q4_titans2_l", text = "Some would, in the cathedral in Stormwind, where the walls are made by men. Up here, with the mountain all around, it's harder to believe that the Light is the only hand that ever built anything worth keeping." },
+        { id = "q4_titans2_pa", when = { class = "PALADIN" }, text = "Some would, and you'll have heard them, {class}, in the chapels. Up here, with the mountain all around, it's harder to believe the Light is the only hand that ever built anything worth keeping." },
+      },
+      choices = {
+        { text = "The mountain has its own sermon.", next = "BACK", reply = "It does, and it never runs long." },
+        { text = "I'll think on that.", next = "BACK", reply = "Do. Thinking is half of faith, whatever they tell you." },
+      },
+    },
     w2_pray = {
       lines = {
         { id = "w2_pray_l0", text = "For the miners, first, by name. Then for the Silver Hand, that it might be whole again. And last, for the patience to stand here another day when my heart tells me there are bigger battles elsewhere." },
@@ -288,6 +403,8 @@ P:NPC {
         { text = "Why guard miners instead of a city?", next = "xv_why" },
         { text = "I'm a dwarf. My kin need protecting too.", next = "xv_dwarf", when = { race = "Dwarf" } },
         { text = "What do you pray for, standing watch here?", next = "w2_pray" },
+        { text = "Do the miners talk to you much?", next = "q4_miners" },
+        { text = "Gehn says titans shaped this quarry. Does that trouble your faith?", next = "q4_titans" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -816,6 +933,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_cloak = {
+      lines = {
+        { id = "q4_cloak_l", text = "Two sizes, if I'm honest! It's Thalos's old one, an' he gave it me the day I was sent out, an' said I'd grow intae it or freeze tryin'. It's white on the inside, so if I turn it round an' lie flat in the snow, the trolls walk right past me." },
+      },
+      choices = {
+        { text = "Has it worked?", next = "q4_cloak2" },
+        { text = "That's a clever trick.", next = "q4_cloak2" },
+      },
+    },
+    q4_cloak2 = {
+      lines = {
+        { id = "q4_cloak2_l", text = "Twice, an' the second time a troll stood on my hand an' never noticed. I didnae make a sound, though I bit my own beard tae manage it, such as my beard is. Thalos says that's the day I became a scout." },
+      },
+      choices = {
+        { text = "Thalos is right.", next = "BACK", reply = "Dinnae tell him I told ye about the beard." },
+        { text = "Next time, move your hand.", next = "BACK", reply = "Aye, I've thought o' that, every night since." },
+      },
+    },
+    q4_leader = {
+      lines = {
+        { id = "q4_leader_l", text = "Grik'nir the Cold, they call him, an' he's the one who stole Grelin Whitebeard's journal, so he's clever enough tae know what we write about him. He keeps tae the back o' the cave where it's coldest, an' the others bring him whatever they take." },
+      },
+      choices = {
+        { text = "Have you seen him yourself?", next = "q4_leader2" },
+        { text = "A troll who steals journals. Interesting.", next = "q4_leader2" },
+      },
+    },
+    q4_leader2 = {
+      lines = {
+        { id = "q4_leader2_l", text = "Once, from the cave mouth, an' that was close enough. He's bigger than the rest an' he moves slow, like the cold doesnae touch him at all, an' I've a feelin' that if he wanted the valley badly enough, he'd have it. I'm glad he seems tae want only the cave." },
+      },
+      choices = {
+        { text = "Let's keep it that way.", next = "BACK", reply = "Aye. That's what the watch is for." },
+        { text = "I'll deal with him, Soren.", next = "BACK", reply = "Ye will? Then take friends, an' bring back Grelin's journal if ye can.", fx = { affinity = 1 } },
+      },
+    },
     w2_rather = {
       lines = {
         { id = "w2_rather_l0", text = "Truthfully? Mapmakin'. I've been drawin' the valley in the margins o' my reports, every rock an' path, an' Senir told me the reports were meant tae be about trolls, no' about rocks." },
@@ -846,6 +999,8 @@ P:NPC {
         { text = "Who trains you at Anvilmar?", next = "ytrain" },
         { text = "Want a hunter's advice on watching?", next = "BACK", when = { class = "HUNTER" }, reply = "Aye, please! I'll take any advice that doesnae involve standin' still in the snow for longer." },
         { text = "What would you rather be doing than watching trolls?", next = "w2_rather" },
+        { text = "Your cloak looks a size too big.", next = "q4_cloak" },
+        { text = "Who leads the trolls in the cave?", next = "q4_leader" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -943,6 +1098,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_still = {
+      lines = {
+        { id = "q4_still_l", text = "The stills! There's a copper pipe that runs along this wall from the boilers, and it stays at a lovely forty degrees all day, which makes it the warmest seat in Kharanos that isn't in front of Belm's fire. Also it's pneumatics, of a sort, and it hums." },
+      },
+      choices = {
+        { text = "Have you offered to improve it?", next = "q4_still2" },
+        { text = "So you're sitting on a pipe for warmth.", next = "q4_still2" },
+      },
+    },
+    q4_still2 = {
+      lines = {
+        { id = "q4_still2_l", text = "Once, very politely, with diagrams. Ragnar Thunderbrew looked at my diagrams for a long time, then said his grandfather's pipe had worked for a hundred years and would work for a hundred more, and gave me a free ale, which I took as a no." },
+      },
+      choices = {
+        { text = "Dwarves don't like change.", next = "BACK", reply = "They like it very slowly, which is a kind of change, I suppose." },
+        { text = "A free ale isn't a bad outcome.", next = "BACK", reply = "No, it isn't, and the pipe's still warm." },
+      },
+    },
+    q4_air = {
+      lines = {
+        { id = "q4_air_l", text = "New seals on every pump in the lower levels, for a start, and the pumps run forwards this time. Then a filter fine enough to catch the fallout, which nobody has invented yet, and a great many brave gnomes with spanners and very thick boots." },
+      },
+      choices = {
+        { text = "Has anyone tried a filter?", next = "q4_air2" },
+        { text = "I could help design the seals.", next = "q4_air2", when = { profession = "Engineering" } },
+      },
+    },
+    q4_air2 = {
+      lines = {
+        { id = "q4_air2_l", text = "Ozzie Togglevolt has a compound that soaks it up, they tell me, but it only works in a jar so far. I've drawn eleven filters, and seven of them would work if radiation had the decency to be bigger, so I keep drawing." },
+        { id = "q4_air2_en", when = { profession = "Engineering" }, text = "Would you? Then you'll know the problem, which is that the seals must hold against both pressure and fallout. I've drawn eleven designs, seven of which would work if radiation were larger, and I'd welcome a fresh pair of eyes on number twelve." },
+      },
+      choices = {
+        { text = "Number twelve will be the one.", next = "BACK", reply = "That's what I said about six, but thank you.", fx = { affinity = 1 } },
+        { text = "Maybe the city's beyond saving.", next = "BACK", reply = "Maybe. But someone has to draw the filter, in case it isn't." },
+      },
+    },
     w2_dwarves = {
       lines = {
         { id = "w2_dwarves_l0", text = "They're very kind and very loud, and they put ale in everything, including, once, my tea. I like them more than I expected to. But I miss being the tallest one in a room, which only happened about twice, but still." },
@@ -970,6 +1162,8 @@ P:NPC {
         { text = "What did the third pneumatics division do?", next = "xt_div" },
         { text = "I'm an engineer. Need a hand?", next = "xt_eng", when = { profession = "Engineering" } },
         { text = "Do you like living among the dwarves?", next = "w2_dwarves" },
+        { text = "Why sit here by the distillery, of all places?", next = "q4_still" },
+        { text = "What would it take to clear Gnomeregan's air?", next = "q4_air" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -1061,6 +1255,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_kinds = {
+      lines = {
+        { id = "q4_kinds_l", text = "Oh, very much so, and I have a table! Wool and silk are common, so they count for least, then mageweave, which comes from further off, and then runecloth, which only comes from places I'd prefer not to imagine, and which I accept with both hands and a very grateful entry." },
+      },
+      choices = {
+        { text = "Why does the far-off cloth matter more?", next = "q4_kinds2" },
+        { text = "So the grateful entry gets bigger with distance.", next = "q4_kinds2" },
+      },
+    },
+    q4_kinds2 = {
+      lines = {
+        { id = "q4_kinds2_l", text = "Because whoever brings it has gone a long way and risked a great deal, and the Exiles remember that. A bolt of runecloth means someone stood in the Plaguelands or Winterspring and thought of a cold gnome child, and I write their name very neatly for it." },
+      },
+      choices = {
+        { text = "That's a kind way to keep a ledger.", next = "BACK", reply = "Every ledger is a kind of kindness, if you keep it honestly.", fx = { affinity = 1 } },
+        { text = "I'll bring what I find.", next = "BACK", reply = "Thank you. I'll have the ink ready." },
+      },
+    },
+    q4_life = {
+      lines = {
+        { id = "q4_life_l", text = "Crowded, noisy and terribly inventive, which is exactly how gnomes cope with grief. The High Tinker holds counsel near the tram, families share workshops in shifts, and somebody is always building something that whistles at three in the morning." },
+        { id = "q4_life_gn", when = { race = "Gnome" }, text = "You'll know already: crowded, noisy and terribly inventive, which is how we cope with grief. The High Tinker holds counsel near the tram, families share workshops in shifts, and someone is always building something that whistles at three in the morning." },
+      },
+      choices = {
+        { text = "Does anyone sleep down there?", next = "q4_life2" },
+        { text = "It sounds like a hard place to live.", next = "q4_life2" },
+      },
+    },
+    q4_life2 = {
+      lines = {
+        { id = "q4_life2_l", text = "In shifts, like the workshops, and with wool in their ears, which is another use for wool I hadn't anticipated. It is hard, but it's ours, and the dwarves have never once asked us to leave, which I've written in the ledger too, in a special column." },
+      },
+      choices = {
+        { text = "What do you call that column?", next = "BACK", reply = "Debts of the heart. It's the longest column I keep." },
+        { text = "The dwarves have been good to you.", next = "BACK", reply = "Better than good. One day we'll repay them, with interest, in gears." },
+      },
+    },
     w2_make = {
       lines = {
         { id = "w2_make_l0", text = "Blankets first, then clothes for the children, then bandages for the ones who keep going back into the city. Every bolt has a label saying where it went, and I can tell you the name of the gnome who's wearing it now." },
@@ -1090,6 +1321,8 @@ P:NPC {
         { text = "Who gets cloth first?", next = "yfirst" },
         { text = "Do you have mage robes to spare?", next = "BACK", when = { class = "MAGE" }, reply = "Spare? Goodness, no, but the tailors will happily take an apprentice's order if you bring the cloth yourself." },
         { text = "What do you make with all this cloth?", next = "w2_make" },
+        { text = "Is one kind of cloth worth more to you than another?", next = "q4_kinds" },
+        { text = "What's daily life in Tinker Town like now?", next = "q4_life" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -1331,6 +1564,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_snowfall = {
+      lines = {
+        { id = "q4_snowfall_l", text = "Exacting, and fair, and he doesn't raise his voice, which is more frightening than any sergeant I ever had in Stormwind. He reads Fizzlebolt's board every morning, says one word, and walks off, and the whole ward works harder all day trying to guess what the word meant." },
+      },
+      choices = {
+        { text = "What word does he usually say?", next = "q4_snowfall2" },
+        { text = "Sounds like he knows his soldiers.", next = "q4_snowfall2" },
+      },
+    },
+    q4_snowfall2 = {
+      lines = {
+        { id = "q4_snowfall2_l", text = "\"More,\" most days, and once \"Good,\" and the whole ward talked about it for a week. I'd follow him south to the gates without a second thought, and I think he knows that, which is why he never needs to say very much." },
+      },
+      choices = {
+        { text = "A leader worth following, then.", next = "BACK", reply = "The best kind. The quiet kind." },
+        { text = "I'll try to earn a 'good' myself.", next = "BACK", reply = "Bring me a stack of bars, and I'll tell him you did.", fx = { affinity = 1 } },
+      },
+    },
+    q4_check = {
+      lines = {
+        { id = "q4_check_l", text = "Every single one, the dwarves made sure of that. I tap each bar with this little hammer, and a good bar rings and a cracked one thuds, and if it thuds, it goes back to whoever smelted it with a polite note." },
+      },
+      choices = {
+        { text = "Who taught you that?", next = "q4_check2" },
+        { text = "I hope none of mine have thudded.", next = "q4_check2" },
+      },
+    },
+    q4_check2 = {
+      lines = {
+        { id = "q4_check2_l", text = "An old smith from the Great Forge, who watched me for a day and then took the hammer from me and showed me properly. He said a human could learn to listen to iron if he was humble about it, and I've been humble about it ever since." },
+      },
+      choices = {
+        { text = "Good advice for anyone.", next = "BACK", reply = "It is. I've started tapping my breakfast, which worries the cook." },
+        { text = "Dwarves don't give praise lightly.", next = "BACK", reply = "No, and that's why I've kept the hammer." },
+      },
+    },
     w2_miss = {
       lines = {
         { id = "w2_miss_l0", text = "The harbour, mostly. The smell of the sea and the gulls shouting at the fishermen. In Ironforge it smells of iron and ale, and the only thing that shouts is the forge. It's a good place, but it's not home." },
@@ -1360,6 +1629,8 @@ P:NPC {
         { text = "What worries you most?", next = "yworry" },
         { text = "Can a warrior join the march south?", next = "BACK", when = { class = "WARRIOR" }, reply = "They'll take every warrior who can lift a shield. Speak to the Field Marshal, and tell him Carnes sent you." },
         { text = "What do you miss about Stormwind?", next = "w2_miss" },
+        { text = "What's Field Marshal Snowfall like to serve under?", next = "q4_snowfall" },
+        { text = "Do you check every bar that comes in?", next = "q4_check" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -1457,6 +1728,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_folk = {
+      lines = {
+        { id = "q4_folk_l", text = "Oh, a grand crew! Flik an' his frogs, which race if ye can believe it, an' Kerri Hicks the strongwoman, who arm-wrestles dwarves for fun an' wins, an' Sayge in his tent, askin' his strange questions. An' Yebb Neblegear, who'll buy any wee gear ye bring him." },
+      },
+      choices = {
+        { text = "Kerri Hicks beats dwarves?", next = "q4_folk2" },
+        { text = "Racing frogs. That I'd pay to see.", next = "q4_folk2" },
+      },
+    },
+    q4_folk2 = {
+      lines = {
+        { id = "q4_folk2_l", text = "Every one who's tried, myself included, an' I've hauled ore carts up a mine shaft wi' one arm. As for Flik's frogs, I've seen grown warriors weep over a frog that came second, an' I've learned never tae wager on the green one." },
+      },
+      choices = {
+        { text = "Why not the green one?", next = "BACK", reply = "It stops tae eat flies. Every time. Every single time." },
+        { text = "I'll avoid Kerri, then.", next = "BACK", reply = "Wise! Ye keep yer pride, an' I'll keep shoutin'." },
+      },
+    },
+    q4_bark = {
+      lines = {
+        { id = "q4_bark_l", text = "Ha! Right, fill yer chest, an' shout from the belly, no' the throat, for the throat gives out by noon an' the belly never does. Now try it: Wonders an' prizes, step this way!" },
+      },
+      choices = {
+        { text = "Wonders and prizes, step this way!", next = "q4_bark2" },
+        { text = "I'd rather not shout in the Commons.", next = "q4_bark2" },
+      },
+    },
+    q4_bark2 = {
+      lines = {
+        { id = "q4_bark2_l", text = "No' bad for a first try, though the guard by the bank just jumped, so I'd say ye've talent. A good barker makes every passer-by think the Faire's been waitin' for them in particular, an' the trick is that it has." },
+      },
+      choices = {
+        { text = "I'll leave the shouting to you.", next = "BACK", reply = "Aye, it's a calling, no' a hobby. Mind yer ears." },
+        { text = "Maybe I'll come work for Silas.", next = "BACK", reply = "Ha! He'd have ye, I'm sure, though ye'd have tae learn tae juggle." },
+      },
+    },
     w2_how = {
       lines = {
         { id = "w2_how_l0", text = "I was a foreman in the mines o' Dun Morogh, shoutin' over drills for thirty years. The Faire came through Kharanos, an' Silas heard me call a shift change from across the valley, an' hired me on the spot." },
@@ -1484,6 +1791,8 @@ P:NPC {
         { text = "A gnome running a faire? I've never heard of him.", next = "gnome", when = { race = "Gnome" } },
         { text = "Fortune tellers at a faire? I trust only the Light.", next = "fortune", when = { class = { "PALADIN", "PRIEST" } } },
         { text = "How did a dwarf end up barking for the Faire?", next = "w2_how" },
+        { text = "Who else works the Faire?", next = "q4_folk" },
+        { text = "Teach me to bark like you do.", next = "q4_bark" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -1566,6 +1875,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_fish = {
+      lines = {
+        { id = "q4_fish_l", text = "Because a soldier marches on his stomach, and a soldier in a desert marches on it twice as hard! Spotted yellowtail, roast raptor and baked salmon, by the crate, cooked and salted to keep in the heat, and I calculate we need roughly one fish per soldier per day, plus eleven percent for the gnomes, who are always peckish." },
+      },
+      choices = {
+        { text = "I can cook. What's needed most?", next = "q4_fish2", when = { profession = "Cooking" } },
+        { text = "Eleven percent for the gnomes?", next = "q4_fish2" },
+      },
+    },
+    q4_fish2 = {
+      lines = {
+        { id = "q4_fish2_l", text = "Salmon, at present, as the Alterac rivers are slow this season and the board's showing a worrying shortfall. The eleven percent is a well-documented figure, I assure you, based on careful observation of the mess tent and one very embarrassing incident with a pie." },
+        { id = "q4_fish2_ck", when = { profession = "Cooking" }, text = "Salmon, at present, baked if you can manage it, as the board's showing a worrying shortfall and the dwarves keep eating the samples. Bring them to the Military Ward, and I'll add them to the tally myself, twice." },
+      },
+      choices = {
+        { text = "I'll bring what I can.", next = "BACK", reply = "Excellent. I'll prepare a fresh column.", fx = { affinity = 1 } },
+        { text = "What happened with the pie?", next = "BACK", reply = "Classified. The pie has been entered as a loss." },
+      },
+    },
+    q4_aq = {
+      lines = {
+        { id = "q4_aq_l", text = "A walled city in the south of Silithus, sealed behind the Scarab Wall a thousand years ago by the night elves and the dragons, after a war they still call the Shifting Sands. Whatever was inside then is apparently still inside now, and growing restless, which is the worst kind of inventory." },
+      },
+      choices = {
+        { text = "Sealed by dragons? Who told you that?", next = "q4_aq2" },
+        { text = "A thousand years is a long time to wait.", next = "q4_aq2" },
+      },
+    },
+    q4_aq2 = {
+      lines = {
+        { id = "q4_aq2_l", text = "The Cenarion Circle's dispatches, read aloud at the Field Marshal's briefing, which I took notes on. The Circle says the wall can be opened again, but only once an army is ready to meet what comes out, which is why my board exists and why I've stopped sleeping." },
+      },
+      choices = {
+        { text = "Then the board matters more than anything.", next = "BACK", reply = "Thank you! I've been saying that to everyone, and very few listen." },
+        { text = "Sleep, Fizzlebolt. The numbers will keep.", next = "BACK", reply = "They won't, that's precisely the problem, but it's kind of you to say." },
+      },
+    },
     w2_worry = {
       lines = {
         { id = "w2_worry_l0", text = "The bandages, frankly. Iron and copper come in by the cartload because the dwarves love to mine, but runecloth takes patience and silk takes time, and the figures show a deficit of eleven point three percent." },
@@ -1595,6 +1941,8 @@ P:NPC {
         { text = "How did you come to logistics?", next = "ylog" },
         { text = "Gnome to gnome, how's morale in Tinker Town?", next = "BACK", when = { race = "Gnome" }, reply = "Up three points since the call went out. We've something to build for again, and that's worth more than any pay." },
         { text = "Which collection worries you most?", next = "w2_worry" },
+        { text = "Why does an army need so much fish?", next = "q4_fish" },
+        { text = "What do we actually know about Ahn'Qiraj?", next = "q4_aq" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -1838,6 +2186,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_sells = {
+      lines = {
+        { id = "q4_sells_l", text = "Cookies, pal, gingerbread, by the barrel, an' egg nog, an' hot apple cider for the ones who've had too much egg nog. Then the holiday spices for the cooks, an' snowballs, which I'm still amazed people pay for when there's a whole mountain of snow outside, but who am I to argue with a margin like that?" },
+      },
+      choices = {
+        { text = "You sell snowballs. In Dun Morogh.", next = "q4_sells2" },
+        { text = "I'd buy the spices, for cooking.", next = "q4_sells2", when = { profession = "Cooking" } },
+      },
+    },
+    q4_sells2 = {
+      lines = {
+        { id = "q4_sells2_l", text = "Premium snowballs, friend, packed by professionals, guaranteed to hold together all the way to somebody's ear. The dwarves buy them by the dozen an' throw them at each other in the Commons, an' then they buy more, an' that's what I call a renewable resource." },
+        { id = "q4_sells2_ck", when = { profession = "Cooking" }, text = "A cook! Now you're talkin', sweetheart, the holiday spices go in the gingerbread an' the cider both, an' I'll sell you the recipe for the cookies too, at a festive price. Then you won't need me, which is bad for business, so don't tell anybody." },
+      },
+      choices = {
+        { text = "That's shameless, Wulmort.", next = "BACK", reply = "Shameless is a strong word. I prefer seasonal." },
+        { text = "I'll take a dozen.", next = "BACK", reply = "Atta pal! Aim for the guards, they love it. Probably.", fx = { affinity = 1 } },
+      },
+    },
+    q4_gifts = {
+      lines = {
+        { id = "q4_gifts_l", text = "Ahh, now that's the question my accountant asks me every year. Smokywood puts up the wrapping, Greatfather Winter puts up the magic, an' somehow on the day there's a present under the tree for every kid in Ironforge, an' the numbers never add up." },
+      },
+      choices = {
+        { text = "Maybe that's the magic.", next = "q4_gifts2" },
+        { text = "You don't know who pays?", next = "q4_gifts2" },
+      },
+    },
+    q4_gifts2 = {
+      lines = {
+        { id = "q4_gifts2_l", text = "I've looked, believe me, I've gone through every ledger, an' there's a column every year that just says 'Winter' in handwriting nobody at the company has. I've stopped askin', an' I've started leavin' a cookie out, just in case." },
+      },
+      choices = {
+        { text = "So even a goblin believes.", next = "BACK", reply = "Believe is a strong word. Let's call it hedging." },
+        { text = "That's a little unsettling.", next = "BACK", reply = "Tell me about it, buddy. It's the only line I can't audit." },
+      },
+    },
     w2_helper = {
       lines = {
         { id = "w2_helper_l0", text = "He doesn't, really. He keeps telling me Winter Veil isn't about sales, and I keep telling him it is now. We've had this argument every year for six years, and I think he's starting to enjoy it." },
@@ -1865,6 +2250,8 @@ P:NPC {
         { text = "Ironforge celebrates Winter Veil louder than anywhere.", next = "dwarves", when = { race = "Dwarf" } },
         { text = "Do the Horde get Greatfather Winter too?", next = "horde", when = { faction = "Alliance" } },
         { text = "How does Greatfather Winter's helper put up with you?", next = "w2_helper" },
+        { text = "What actually sells best at Winter Veil?", next = "q4_sells" },
+        { text = "Who pays for the presents under the tree?", next = "q4_gifts" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -2085,6 +2472,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_hold = {
+      lines = {
+        { id = "q4_hold_l", text = "The Cenarion Circle, at Cenarion Hold, a small fortress of druids and their guardians in the middle of a hungry desert. They watch the wall and the cultists of the Twilight's Hammer who have come there to worship whatever stirs beneath it, and they send word north whenever they can spare a rider." },
+      },
+      choices = {
+        { text = "Cultists, worshipping the qiraji?", next = "q4_hold2" },
+        { text = "The druids must be stretched thin.", next = "q4_hold2" },
+      },
+    },
+    q4_hold2 = {
+      lines = {
+        { id = "q4_hold2_l", text = "Worshipping what the qiraji serve, which is older and worse, and I will not name it in this hall. The Circle is stretched thinner than any wall I have known, and that is why these bandages matter, for the first to bleed in Silithus will be my own kin at the Hold." },
+        { id = "q4_hold2_dr", when = { class = "DRUID" }, text = "Worshipping what the qiraji serve, which is older and worse, and you will feel its wrongness yourself if you walk the sands, {class}. The Circle is stretched thinner than any wall I have known, and the first to bleed will be our own kin at the Hold." },
+      },
+      choices = {
+        { text = "Then I'll bring bandages for them.", next = "BACK", reply = "Then you bring them hope as well, and that is no small thing to carry south.", fx = { affinity = 1 } },
+        { text = "I'll ask no more about the old thing.", next = "BACK", reply = "Wise. Some names grow stronger for being spoken." },
+      },
+    },
+    q4_forest = {
+      lines = {
+        { id = "q4_forest_l", text = "Every hour, though I would not say so to the dwarves, who have been nothing but gracious. Here the light is red and comes from below, and in Moonglade it is silver and comes from above, and my eyes have not yet decided which is real." },
+      },
+      choices = {
+        { text = "Tell me about Moonglade.", next = "q4_forest2" },
+        { text = "The forge light has its own beauty.", next = "q4_forest2" },
+      },
+    },
+    q4_forest2 = {
+      lines = {
+        { id = "q4_forest2_l", text = "A quiet vale where the druids of every race may meet in peace, beneath a lake that holds the moon. I have spent more centuries there than I have years here, and still I find that I sleep better in Ironforge, for the hammers never let me hear the buzzing I remember." },
+      },
+      choices = {
+        { text = "Then Ironforge has given you something.", next = "BACK", reply = "It has. I will tell the dwarves, one day, when I can say it without sounding strange." },
+        { text = "I hope you see Moonglade again.", next = "BACK", reply = "I will. The moon is patient, and so am I." },
+      },
+    },
     w2_after = {
       lines = {
         { id = "w2_after_l0", text = "Go south with them, to Silithus. I will not let them go without me. Some of these hands that wrap the wounded have done it before, against the same foe, and I would not leave them to learn it alone." },
@@ -2114,6 +2538,8 @@ P:NPC {
         { text = "What do you remember of the old war?", next = "ywar" },
         { text = "I'm a druid. What do the Keepers do?", next = "BACK", when = { class = "DRUID" }, reply = "We remember, and we teach, and we watch. Moonglade would welcome you, young one, if you have not yet been." },
         { text = "What will you do when the bandages are all gathered?", next = "w2_after" },
+        { text = "Who waits for the army in Silithus?", next = "q4_hold" },
+        { text = "Do you miss the forests, here among the forges?", next = "q4_forest" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -2210,6 +2636,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_dry = {
+      lines = {
+        { id = "q4_dry_l", text = "In shade, on a cord, with air moving past but never wind, for three nights and no sun at all. The dwarves offered me a room beside the forge to hurry it, and I thanked them and hung my flowers in the coldest corner of the ward instead." },
+      },
+      choices = {
+        { text = "Why not the forge's heat?", next = "q4_dry2" },
+        { text = "Three nights for one flower seems slow.", next = "q4_dry2" },
+      },
+    },
+    q4_dry2 = {
+      lines = {
+        { id = "q4_dry2_l", text = "Heat drives out the oil with the water, and you are left with a pretty purple paper that does nothing in a potion. The dwarves understand this better than they pretend, I think, for their ale also refuses to be hurried." },
+      },
+      choices = {
+        { text = "Patience serves both lotus and ale.", next = "BACK", reply = "Just so. I said as much to the Sergeant, and he gave me a very odd look." },
+        { text = "I'll remember that when I gather it.", next = "BACK", reply = "Good. A careful gatherer is worth three fast ones." },
+      },
+    },
+    q4_brewers = {
+      lines = {
+        { id = "q4_brewers_l", text = "The army's alchemists, gathered from every city, and here in Ironforge a gnome named Tally Berryfizz, who measures more precisely than anyone I have met in three thousand years. She brews the healing draughts, and the elixirs of strength go to the dwarves, who insist on tasting every batch." },
+      },
+      choices = {
+        { text = "I brew potions myself.", next = "q4_brewers2", when = { profession = "Alchemy" } },
+        { text = "High praise, from someone so old.", next = "q4_brewers2" },
+      },
+    },
+    q4_brewers2 = {
+      lines = {
+        { id = "q4_brewers2_l", text = "It is meant to be. The young races rush, but the best of them rush precisely, and that is a skill my people forget we never had. When this war is done, I mean to sit in her shop for a season and learn what she knows." },
+        { id = "q4_brewers2_al", when = { profession = "Alchemy" }, text = "Then you will know how rare a steady hand is. If you have lotus to spare, bring it to me rather than the auction house, for the army needs it more than any buyer, and I will show you how the oil should look when it is pressed." },
+      },
+      choices = {
+        { text = "That would be something to see.", next = "BACK", reply = "An elf learning from a gnome. Perhaps the war will change more than we know." },
+        { text = "I'll bring you what I find.", next = "BACK", reply = "Thank you. Handle it gently.", fx = { affinity = 1 } },
+      },
+    },
     w2_matter = {
       lines = {
         { id = "w2_matter_l0", text = "Every potion of healing, every elixir of strength, needs it in some measure. An army that marches with good potions comes home. An army without them comes home in fewer carts." },
@@ -2239,6 +2702,8 @@ P:NPC {
         { text = "What would you do after the war?", next = "yafter" },
         { text = "Brother, how fares Darnassus?", next = "BACK", when = { race = "NightElf" }, reply = "Growing, slowly. The great tree is young, and so are its people, in their way." },
         { text = "Why does lotus matter so much to the war?", next = "w2_matter" },
+        { text = "How do you dry the lotus without spoiling it?", next = "q4_dry" },
+        { text = "Which alchemists will brew with your lotus?", next = "q4_brewers" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -2480,6 +2945,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_corporal = {
+      lines = {
+        { id = "q4_corporal_l", text = "Corporal Carnes? He's all right, honestly, better than most. He taps every iron bar with a little hammer and says things like 'Every hide's a saddle', and he means it, which is the strange part. He actually believes all of this matters." },
+      },
+      choices = {
+        { text = "Maybe he's right.", next = "q4_corporal2" },
+        { text = "You sound like you envy him.", next = "q4_corporal2" },
+      },
+    },
+    q4_corporal2 = {
+      lines = {
+        { id = "q4_corporal2_l", text = "Maybe I do. He found something to care about up here, and I'm still waiting to. He told me last week that the leather I counted would end up on the horse that carries a healer to someone bleeding in the sand, and I couldn't stop thinking about it." },
+      },
+      choices = {
+        { text = "That's worth counting for.", next = "BACK", reply = "Yeah. Yeah, I suppose it is. Don't tell him I said so." },
+        { text = "It's still just leather.", next = "BACK", reply = "That's what I keep telling myself, and it keeps not working." },
+      },
+    },
+    q4_letters = {
+      lines = {
+        { id = "q4_letters_l", text = "Every month, and she writes back twice as often, mostly asking whether I'm eating and whether the dwarves are feeding me properly. I tell her they feed me better than she ever did, and she sends me a recipe for stew to prove me wrong. Where's home for you?" },
+      },
+      choices = {
+        { text = "Stormwind, like you.", next = "q4_letters2", when = { race = "Human" } },
+        { text = "Right here, in Ironforge.", next = "q4_letters2", when = { race = "Dwarf" } },
+        { text = "Somewhere far from here.", next = "q4_letters2" },
+      },
+    },
+    q4_letters2 = {
+      lines = {
+        { id = "q4_letters2_l", text = "Wherever it is, write to someone there, that's my advice. It's a strange thing, but a letter home makes a cold post feel shorter, and a letter back makes you feel like somebody's counting on you to come back in one piece." },
+      },
+      choices = {
+        { text = "That's good advice, Porter.", next = "BACK", reply = "My mother's, really. She'll be pleased it's spreading." },
+        { text = "I've no one to write to.", next = "BACK", reply = "Then write to me, friend. I'll write back, I promise.", fx = { affinity = 1 } },
+      },
+    },
     w2_rather = {
       lines = {
         { id = "w2_rather_l0", text = "Guarding something, honestly. Something that matters, like a gate or a bridge. Instead I'm counting leather and smelling like a tannery. My mother would be proud if she didn't know." },
@@ -2509,6 +3011,8 @@ P:NPC {
         { text = "What do you miss about home?", next = "ymiss" },
         { text = "Human to human, how's the Stormwind Guard?", next = "BACK", when = { race = "Human" }, reply = "Stretched thin and grumbling, same as ever. The Stockade's full again, so somebody's busy." },
         { text = "What would you rather be doing?", next = "w2_rather" },
+        { text = "What's the Corporal like to work for?", next = "q4_corporal" },
+        { text = "Do you write home to your mother?", next = "q4_letters" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -2605,6 +3109,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_complain = {
+      lines = {
+        { id = "q4_complain_l", text = "Salt, dear, always salt! Too much for the humans, too little for the dwarves, and the night elves ask whether we have anything that isn't meat, which we don't, not in a war. I've started marking the parcels with little letters so each lot knows which is theirs." },
+      },
+      choices = {
+        { text = "What do the letters say?", next = "q4_complain2" },
+        { text = "You can't please everyone.", next = "q4_complain2" },
+      },
+    },
+    q4_complain2 = {
+      lines = {
+        { id = "q4_complain2_l", text = "S for salty, M for mild, and a little drawing of a leaf for the elves, which is a fib, but they seem to find it comforting. I fed engineers for eleven years, and I promise you, a gnome who's forgotten to eat complains far more than any soldier." },
+      },
+      choices = {
+        { text = "A fib for comfort is forgivable.", next = "BACK", reply = "I think so too. The leaf is drawn very nicely, at least." },
+        { text = "You'll have them all spoiled.", next = "BACK", reply = "Spoiled soldiers march further, dear, that's science." },
+      },
+    },
+    q4_fizzle = {
+      lines = {
+        { id = "q4_fizzle_l", text = "Twice, personally, and then he asks me for the weight, which I've already written on the label, and then he weighs it again anyway. He's also decided gnomes need eleven percent more food than anyone else, which I'm told is based on an incident with a pie." },
+      },
+      choices = {
+        { text = "Do you know what happened with the pie?", next = "q4_fizzle2" },
+        { text = "Eleven percent sounds about right.", next = "q4_fizzle2" },
+      },
+    },
+    q4_fizzle2 = {
+      lines = {
+        { id = "q4_fizzle2_l", text = "I do, dear, because it was my pie, and he ate the whole thing at his board while doing sums, and then entered it as a loss. I've forgiven him, for he's a lovely fellow, but I've started bringing two pies, and one of them is for him." },
+      },
+      choices = {
+        { text = "That's very kind of you.", next = "BACK", reply = "Somebody has to feed the people who forget to eat. It's what I do.", fx = { affinity = 1 } },
+        { text = "I won't tell anyone.", next = "BACK", reply = "Oh, everyone knows. He's just the only one who thinks it's a secret." },
+      },
+    },
     w2_worst = {
       lines = {
         { id = "w2_worst_l0", text = "A raptor someone had roasted with its feathers still on. Feathers, dear! The smell filled the whole ward, and the Field Marshal came out to see if the Horde had attacked. I sent it to the guards' kennels." },
@@ -2634,6 +3174,8 @@ P:NPC {
         { text = "Who are your best suppliers?", next = "ysuppliers" },
         { text = "A hunter could bring you fresh raptor.", next = "BACK", when = { class = "HUNTER" }, reply = "Fresh is lovely, dear, but cooked is what I need. Find a cook to roast it, and bring me both of you." },
         { text = "What's the worst parcel anyone's brought you?", next = "w2_worst" },
+        { text = "What do the soldiers complain about most?", next = "q4_complain" },
+        { text = "Does Fizzlebolt count your parcels too?", next = "q4_fizzle" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -2873,6 +3415,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_rings = {
+      lines = {
+        { id = "q4_rings_l", text = "One for every campaign I've fed, an' there's eleven of them, an' I've never once braided one in for a battle I fought wi' my own hammer. A quartermaster's war is counted in supply trains that arrived, an' I wear the ones that did." },
+      },
+      choices = {
+        { text = "Which one matters most to you?", next = "q4_rings2" },
+        { text = "Eleven campaigns is a long career.", next = "q4_rings2" },
+      },
+    },
+    q4_rings2 = {
+      lines = {
+        { id = "q4_rings2_l", text = "The plain one at the bottom, from the Second War, the first train I ever got through on time after Grim Batol. It's the worst made of the lot, for I hammered it myself, an' I'll be buried wi' it before I trade it for a better." },
+      },
+      choices = {
+        { text = "A fine reason to keep it.", next = "BACK", reply = "Aye. The twelfth ring will be for Silithus, if we get it right." },
+        { text = "Then let's earn you a twelfth.", next = "BACK", reply = "That's the spirit, soldier. Get tae the collectors.", fx = { affinity = 1 } },
+      },
+    },
+    q4_help = {
+      lines = {
+        { id = "q4_help_l", text = "Wherever the board's shortest, which is lotus an' bandages this week. If ye've a trade, use it; if ye've no trade, ye've two legs an' a pack, an' every carter on the road south counts as much as any soldier. What can ye do, then?" },
+      },
+      choices = {
+        { text = "I mine. Copper and iron.", next = "q4_help2", when = { profession = "Mining" } },
+        { text = "I gather herbs.", next = "q4_help2", when = { profession = "Herbalism" } },
+        { text = "I can fight, mostly.", next = "q4_help2" },
+      },
+    },
+    q4_help2 = {
+      lines = {
+        { id = "q4_help2_l", text = "Then do it, an' bring what ye gather here, an' let the collectors count it. Ye may think a stack o' bars or a bundle o' flowers is a small thing, but I've watched armies fall for want of small things, an' I'll no' watch it again." },
+      },
+      choices = {
+        { text = "Understood, Field Marshal.", next = "BACK", reply = "Good. Off ye go, then." },
+        { text = "Small things win wars.", next = "BACK", reply = "Aye, that they do. Remember it when ye're tired o' carryin'." },
+      },
+    },
     w2_march = {
       lines = {
         { id = "w2_march_l0", text = "Every day. But a Field Marshal who marches leaves the supply line tae someone who doesnae understand it, an' an army wi'out supplies is a graveyard on the march. I'll go when my work here is done, an' no' a day before." },
@@ -2902,6 +3481,8 @@ P:NPC {
         { text = "How did you earn your rank?", next = "yrank" },
         { text = "Can a hunter serve in this war?", next = "BACK", when = { class = "HUNTER" }, reply = "Aye, the scouts will want ye first. Report to Swiftriver if ye can tolerate the fish." },
         { text = "Do you ever wish you were marching south yourself?", next = "w2_march" },
+        { text = "What are the steel rings in your beard?", next = "q4_rings" },
+        { text = "Where can a volunteer help most?", next = "q4_help" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -3143,6 +3724,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_thel = {
+      lines = {
+        { id = "q4_thel_l", text = "That the walls are holdin' an' the troggs are no', which is better than when I left. The Mountaineers have the Silver Stream Mine half cleared, they say, an' the folk who fled to Ironforge with me are startin' tae talk about goin' home." },
+      },
+      choices = {
+        { text = "Will you go back?", next = "q4_thel2" },
+        { text = "That's good news, at last.", next = "q4_thel2" },
+      },
+    },
+    q4_thel2 = {
+      lines = {
+        { id = "q4_thel2_l", text = "I've thought about it, every spring. But there's a stall here by the Great Forge that keeps half the city warm, an' a seamstress who goes home leaves a lot o' cold miners behind her. Maybe when the war's done, an' maybe no' even then." },
+      },
+      choices = {
+        { text = "The city needs you here.", next = "BACK", reply = "Aye, so the Thane's office keeps tellin' me, usually right before they ask for more." },
+        { text = "Home will wait for you.", next = "BACK", reply = "It has so far. The loch's patient, like me." },
+      },
+    },
+    q4_twice = {
+      lines = {
+        { id = "q4_twice_l", text = "Because cloth lies, {g:lad|lass}. Wool stretches when it's warm an' shrinks when it's wet, an' a bandage that's a hand short o' the wound is no bandage at all, so I measure once by the forge an' once by the door, where it's cold." },
+      },
+      choices = {
+        { text = "And if the two measures disagree?", next = "q4_twice2" },
+        { text = "I'd never have thought of that.", next = "q4_twice2" },
+      },
+    },
+    q4_twice2 = {
+      lines = {
+        { id = "q4_twice2_l", text = "Then I cut tae the cold one, for that's where it'll be used, out on some ridge in the snow. My mother taught me that in Thelsamar, an' she learned it from her mother, an' none of us ever sent a short bandage out the door." },
+        { id = "q4_twice2_tl", when = { profession = "Tailoring" }, text = "Then I cut tae the cold one, for that's where it'll be used, as ye'll know yerself if ye've ever sewn for travellers. My mother taught me that in Thelsamar, an' none of us ever sent a short bandage out the door." },
+      },
+      choices = {
+        { text = "Cut to the cold. Good rule.", next = "BACK", reply = "The best rule in my trade. Write it on yer thimble." },
+        { text = "Your family sounds very thorough.", next = "BACK", reply = "Thorough's a polite word. My father had another, but he wore our scarves." },
+      },
+    },
     w2_finest = {
       lines = {
         { id = "w2_finest_l0", text = "A bolt o' Darnassian silk, brought by a night elf who'd carried it all the way from Teldrassil. It was so fine I couldnae bring myself tae cut it for months. In the end it became a hundred bandages." },
@@ -3172,6 +3790,8 @@ P:NPC {
         { text = "Who gives the most?", next = "ygive" },
         { text = "Do the priests need cloth for the sick?", next = "BACK", when = { class = "PRIEST" }, reply = "Aye, always. I set aside a bolt a week for the Mystic Ward, and they never thank me, which is how I know they need it." },
         { text = "What's the finest cloth anyone's donated?", next = "w2_finest" },
+        { text = "What news do you hear from Thelsamar?", next = "q4_thel" },
+        { text = "Why measure everything twice?", next = "q4_twice" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -3269,6 +3889,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_tea = {
+      lines = {
+        { id = "q4_tea_l", text = "Who told ye that? Ach, never mind, the whole ward knows. Aye, I do, for the elf works in the coldest corner o' the hall wi' his wee flowers an' never once complains, an' a dwarf can respect that even while he's gloatin' over a copper pile." },
+      },
+      choices = {
+        { text = "So the gloating is just for show?", next = "q4_tea2" },
+        { text = "That's decent of you, Sergeant.", next = "q4_tea2" },
+      },
+    },
+    q4_tea2 = {
+      lines = {
+        { id = "q4_tea2_l", text = "Half for show an' half for real, like most dwarven insults. He knows it, an' I know he knows it, an' the copper pile's still taller, so everyone's content. Dinnae tell the Field Marshal, he thinks the rivalry's good for production." },
+      },
+      choices = {
+        { text = "Your secret's safe.", next = "BACK", reply = "It isnae, but thank ye for sayin' so." },
+        { text = "He's probably right.", next = "BACK", reply = "Aye, he usually is. That's what makes him unbearable." },
+      },
+    },
+    q4_kin = {
+      lines = {
+        { id = "q4_kin_l", text = "None at all, an' I've been asked a hundred times, an' so has he. There's a cloth-seller in the Mystic Ward too, Ingrys, an' no' a drop o' shared blood among the three o' us, though we've all been mistaken for each other's cousin at feasts." },
+      },
+      choices = {
+        { text = "Have you ever met him?", next = "q4_kin2" },
+        { text = "Stonebrow must be a common name.", next = "q4_kin2" },
+      },
+    },
+    q4_kin2 = {
+      lines = {
+        { id = "q4_kin2_l", text = "Once, at a feast, where we spent an hour provin' we werenae related an' then agreed we'd both rather be kin than argue more. He shouts about troggs an' I shout about copper, so maybe we're cousins in spirit, if no' in blood." },
+      },
+      choices = {
+        { text = "Cousins in shouting, at least.", next = "BACK", reply = "Ha! Aye, ye've got us there." },
+        { text = "I'll tell him you said so.", next = "BACK", reply = "Do, an' tell him the copper pile's taller than his quarry." },
+      },
+    },
     w2_pile = {
       lines = {
         { id = "w2_pile_l0", text = "Because copper's the dwarven contribution, an' I'll no' have the elves' lotus beat it. A tall pile says Ironforge pulled its weight, an' I'll have every soldier in the Alliance see it when they pass." },
@@ -3298,6 +3954,8 @@ P:NPC {
         { text = "Have you ever been to war?", next = "ywar" },
         { text = "Got any copper advice for a fellow dwarf?", next = "BACK", when = { race = "Dwarf" }, reply = "Smelt in the Great Forge, nae in Kharanos. The heat's purer, and the bars come out cleaner. That's dwarf wisdom, that." },
         { text = "Why does the tallest pile matter so much to you?", next = "w2_pile" },
+        { text = "I hear you leave Master Nightsong tea every evening.", next = "q4_tea" },
+        { text = "Any kin to Foreman Stonebrow at Gol'Bolar?", next = "q4_kin" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -3394,6 +4052,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_wounds = {
+      lines = {
+        { id = "q4_wounds_l", text = "Stings, dear, from what the Cenarion reports say, and venom that festers in the heat. I've been reading everything they send, and I've asked for extra silk for that reason, because a sting wound must be cleaned and wrapped twice a day or it turns." },
+      },
+      choices = {
+        { text = "Have you treated venom before?", next = "q4_wounds2" },
+        { text = "You've done your homework.", next = "q4_wounds2" },
+      },
+    },
+    q4_wounds2 = {
+      lines = {
+        { id = "q4_wounds2_l", text = "Spider bites from Duskwood, scorpid stings from the Barrens, brought back by soldiers who should have known better. Venom is venom, mostly, and the trick is to keep the wound open long enough to drain, and the soldier calm enough not to fight you while you do it." },
+      },
+      choices = {
+        { text = "The calm part sounds hardest.", next = "BACK", reply = "It always is, dear. A frightened man is a strong man, and I'm only small." },
+        { text = "I'll remember that, if I'm stung.", next = "BACK", reply = "Better yet, don't get stung. But yes, remember it." },
+      },
+    },
+    q4_pray = {
+      lines = {
+        { id = "q4_pray_l", text = "Not in words, not anymore. I used to, in the Second War, a prayer for every bandage, but there were too many bandages and not enough breath. Now I think the folding is the prayer, if the Light is listening at all." },
+        { id = "q4_pray_pr", when = { class = "PRIEST" }, text = "Not in words, not anymore, though you'll do it better than I ever could, dear. There were too many bandages and not enough breath, and now I think the folding is the prayer, if the Light is listening." },
+      },
+      choices = {
+        { text = "The Light is listening.", next = "q4_pray2" },
+        { text = "Maybe the folding is enough.", next = "q4_pray2" },
+      },
+    },
+    q4_pray2 = {
+      lines = {
+        { id = "q4_pray2_l", text = "I'd like to think so. There was a priest at Andorhal who sat with me every night and said the prayers I'd stopped saying, so I could keep my hands busy, and I've never forgotten her. She died of the plague that winter, and I still fold a bandage for her every morning." },
+      },
+      choices = {
+        { text = "That's a beautiful way to remember her.", next = "BACK", reply = "It's the only way I know how. Thank you, dear.", fx = { affinity = 1 } },
+        { text = "I'm sorry for your loss.", next = "BACK", reply = "Thank you. It was a long time ago, and yesterday." },
+      },
+    },
     w2_going = {
       lines = {
         { id = "w2_going_l0", text = "Tea, mostly, and stubbornness. And I remember the ones who walked out of my tent, not the ones who didn't. There are far more of the first than the second, though the second are louder in my dreams." },
@@ -3423,6 +4118,8 @@ P:NPC {
         { text = "Do you have family in Stormwind?", next = "yfam" },
         { text = "Gnomes heal differently. Curious?", next = "BACK", when = { race = "Gnome" }, reply = "Oh, dear, I've seen gnomish medicine. Lovely gadgets. I'll stick to silk and sense, if you don't mind." },
         { text = "How do you keep going, after so many wars?", next = "w2_going" },
+        { text = "What wounds do you expect from Silithus?", next = "q4_wounds" },
+        { text = "Do you pray while you work?", next = "q4_pray" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -3520,6 +4217,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_cure = {
+      lines = {
+        { id = "q4_cure_l", text = "Salt, an' a lot of it, rubbed in on the flesh side the same day ye take it. Then ye roll it, flesh in, an' keep it somewhere cold but no' frozen, for a frozen hide cracks when it thaws an' a warm one rots, an' Dun Morogh's very good at both." },
+      },
+      choices = {
+        { text = "What happens after the salt?", next = "q4_cure2" },
+        { text = "I skin, but I've never cured a hide.", next = "q4_cure2", when = { profession = "Skinning" } },
+      },
+    },
+    q4_cure2 = {
+      lines = {
+        { id = "q4_cure2_l", text = "Scrape it, soak it, an' tan it, which is a week's work an' a smell that'll follow ye home. Leatherworkers do that part, an' they'll pay ye more for a hide ye've salted right than one ye've just thrown in a sack, so salt it, whatever else ye do." },
+        { id = "q4_cure2_sk", when = { profession = "Skinning" }, text = "Then start salting, today, for a skinner who salts gets a better price from every leatherworker in the city. Scrapin' an' tannin' is their trade, an' a week's smelly work, but a clean salted hide's half their job done for them." },
+      },
+      choices = {
+        { text = "Salt first. Got it.", next = "BACK", reply = "Good. An' wash yer hands after, or ye'll taste it for days." },
+        { text = "I'll leave the smell to the tanners.", next = "BACK", reply = "Wise. Balthus says the smell's the only thing his wife never got used to." },
+      },
+    },
+    q4_fav = {
+      lines = {
+        { id = "q4_fav_l", text = "The huntress, Swiftriver, wi' her fish. She's got a cat the size o' a pony an' she talks tae it in elvish, an' when I told her I'd skinned a few big cats in my day, she looked at me like I'd confessed tae murder. We're friends now, though." },
+      },
+      choices = {
+        { text = "How did you make up?", next = "q4_fav2" },
+        { text = "That's not the best way to start a friendship.", next = "q4_fav2" },
+      },
+    },
+    q4_fav2 = {
+      lines = {
+        { id = "q4_fav2_l", text = "I brought her cat a bone from the kitchens an' told it, very seriously, that I'd never skinned anythin' half so handsome. The cat purred, an' Swiftriver laughed, an' now we drink cider together when the ward closes." },
+      },
+      choices = {
+        { text = "Flattery works on cats too.", next = "BACK", reply = "Flattery works on everythin' wi' fur, {g:lad|lass}. Dwarves included." },
+        { text = "I'm glad you're friends.", next = "BACK", reply = "So am I. It's a cold ward wi'out friends." },
+      },
+    },
     w2_tell = {
       lines = {
         { id = "w2_tell_l0", text = "Bend it. Good leather folds soft an' springs back; bad leather cracks along the bend like old bread. An' smell it, for a hide that wasnae cured right smells o' the beast still, an' no amount o' oil will hide it." },
@@ -3549,6 +4283,8 @@ P:NPC {
         { text = "Do you hunt your own hides?", next = "yhunt" },
         { text = "A hunter's hides should help. What do you need?", next = "BACK", when = { class = "HUNTER" }, reply = "Clean ones, cut along the belly. Bring me a stack and I'll stand ye a pint at the Stonefire." },
         { text = "How can you tell good leather from bad at a glance?", next = "w2_tell" },
+        { text = "How do you cure a hide properly in this cold?", next = "q4_cure" },
+        { text = "Who's your favourite among the other collectors?", next = "q4_fav" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -3646,6 +4382,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_bow = {
+      lines = {
+        { id = "q4_bow_l", text = "Because a Sentinel who lays down her bow has laid down her vow, or so we are taught from our first watch. The dwarves think I expect to be attacked by a barrel, and I have stopped explaining, for they seem to enjoy the joke." },
+      },
+      choices = {
+        { text = "What is the vow?", next = "q4_bow2" },
+        { text = "It's a reasonable joke.", next = "q4_bow2" },
+      },
+    },
+    q4_bow2 = {
+      lines = {
+        { id = "q4_bow2_l", text = "To stand between the night and those who sleep, in Elune's name, wherever we are sent. It does not say where the night will be, and so I keep my bow near, even among the fish, for the night is not always outside the walls." },
+      },
+      choices = {
+        { text = "A good vow to keep.", next = "BACK", reply = "It is. And a heavy one, some evenings. Thank you." },
+        { text = "I'll guard against the barrels with you.", next = "BACK", reply = "Then you have the makings of a Sentinel, or a dwarf. I am not sure which." },
+      },
+    },
+    q4_catch = {
+      lines = {
+        { id = "q4_catch_l", text = "Fishers of the south coast, mostly, and my sisters at Feathermoon Stronghold off the shore of Feralas, who cast their nets between watches. The fish come north in salted barrels by ship and wagon, and every barrel smells a little more of the sea than the one before." },
+      },
+      choices = {
+        { text = "I fish. Could I bring some myself?", next = "q4_catch2", when = { profession = "Fishing" } },
+        { text = "A long way for a fish to travel.", next = "q4_catch2" },
+      },
+    },
+    q4_catch2 = {
+      lines = {
+        { id = "q4_catch2_l", text = "It is, and it reminds me that this war reaches from the southern sea to the northern mountains, and that a fisher on Feathermoon is part of it as much as any warrior. That is why I do not mind counting, mostly." },
+        { id = "q4_catch2_fi", when = { profession = "Fishing" }, text = "Gladly, and cook it before you bring it, for raw fish travels badly and my nose has suffered enough. The yellowtail run off the coasts of Feralas and Tanaris, and a patient fisher there feeds more soldiers than any single blade." },
+      },
+      choices = {
+        { text = "Every hand matters.", next = "BACK", reply = "Every hand, and every net. Even yours." },
+        { text = "I'll keep that in mind.", next = "BACK" },
+      },
+    },
     w2_hunt = {
       lines = {
         { id = "w2_hunt_l0", text = "Every day. But the hunt will be waiting when this is done, and the army will not. My nightsaber reminds me of it every evening, when she paces by the door and looks at me as if I had forgotten what I am." },
@@ -3675,6 +4448,8 @@ P:NPC {
         { text = "What do you think of the dwarves?", next = "ydwarves" },
         { text = "Sister, how are the Sentinels faring?", next = "BACK", when = { race = "NightElf" }, reply = "Stretched thin, from Ashenvale to Feralas. But we hold, as we have always held." },
         { text = "Do you miss hunting while you count fish?", next = "w2_hunt" },
+        { text = "Why carry your bow even here, in the ward?", next = "q4_bow" },
+        { text = "Who catches all this yellowtail?", next = "q4_catch" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -3910,6 +4685,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_book = {
+      lines = {
+        { id = "q4_book_l", text = "Every fire tale I've ever been told, written down before the teller forgot it. There's a night elf one about the moon an' the flame bein' sisters, an' a human one about a farmer who kept his hearth lit through a whole winter for a son at war, an' a good many dwarven ones about beards catchin' alight." },
+      },
+      choices = {
+        { text = "Which tale is your favourite?", next = "q4_book2" },
+        { text = "That's a lot of singed beards.", next = "q4_book2" },
+      },
+    },
+    q4_book2 = {
+      lines = {
+        { id = "q4_book2_l", text = "The farmer's, if I'm honest, for it's the one that ends with the son walkin' home toward the light in the window. Every people's fire tales come round tae the same thing in the end, {g:lad|lass}: a flame lit so somebody can find their way back." },
+      },
+      choices = {
+        { text = "That's a fine thing to keep in a book.", next = "BACK", reply = "Aye, it is. Bring me one o' yours sometime, an' I'll write it in.", fx = { affinity = 1 } },
+        { text = "I'd have guessed a beard story.", next = "BACK", reply = "Ha! Those are a close second, I'll admit." },
+      },
+    },
+    q4_grudge = {
+      lines = {
+        { id = "q4_grudge_l", text = "Ye could, an' ye should, for that's what the fire's for. Write it small, fold it twice, an' throw it in without lookin' back, for a grudge ye watch burn has a way o' crawlin' out again. So, is there someone ye'd be rid o' holdin' a grudge against?" },
+      },
+      choices = {
+        { text = "Aye. An old friend I wronged, or who wronged me.", next = "q4_grudge2", fx = { affinity = 1 } },
+        { text = "Plenty, but I'll keep them, thanks.", next = "q4_grudge2" },
+        { text = "A Dark Iron or two, but those stay with me.", next = "q4_grudge2", when = { race = "Dwarf" } },
+      },
+    },
+    q4_grudge2 = {
+      lines = {
+        { id = "q4_grudge2_l", text = "Then do as yer heart tells ye, for the fire doesnae force anybody. I'll only say that every Midsummer I burn one of my own, an' every year I walk home a wee bit lighter, an' there's still plenty left for next year." },
+      },
+      choices = {
+        { text = "Maybe I'll burn one next year.", next = "BACK", reply = "The fire will wait for ye. It always comes back round." },
+        { text = "A lighter walk home sounds good.", next = "BACK", reply = "It is, {g:lad|lass}. Try it an' see." },
+      },
+    },
     w2_oldest = {
       lines = {
         { id = "w2_oldest_l0", text = "That the first flame was a gift tae the world from somethin' greater, before dwarves or elves or men, an' that every fire since is a wee piece o' that first one. Midsummer's when we remember it, an' feed it, so it doesnae forget us." },
@@ -3937,6 +4749,8 @@ P:NPC {
         { text = "Do dwarves have their own fire tales?", next = "xf_dwarf" },
         { text = "I'm a shaman. The flame speaks to me too.", next = "xf_shaman", when = { class = "SHAMAN" } },
         { text = "What's the oldest fire tale you know?", next = "w2_oldest" },
+        { text = "What's in the book under your arm?", next = "q4_book" },
+        { text = "Could I burn a grudge in the fire tonight?", next = "q4_grudge" },
         { text = "A good festival to you.", next = "END" },
       },
     },
@@ -4178,6 +4992,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_helpers = {
+      lines = {
+        { id = "q4_helpers_l", text = "Ho ho, the hardest-working folk of the whole season, little one! They carry messages and sort the gifts and remind me which children have been patient, and they never once complain about the cold, which is more than I can say for myself." },
+      },
+      choices = {
+        { text = "Where do they come from?", next = "q4_helpers2" },
+        { text = "They must be tired by the end of it.", next = "q4_helpers2" },
+      },
+    },
+    q4_helpers2 = {
+      lines = {
+        { id = "q4_helpers2_l", text = "From wherever there's someone willing to help, which is everywhere, if you look. Some of them are goblins from Smokywood, though they'd rather you didn't tell their accountants they enjoy it." },
+      },
+      choices = {
+        { text = "Even goblins have a soft side.", next = "BACK", reply = "Everyone does, at Winter Veil. It's the easiest time of year to find it." },
+        { text = "I'll help too, if I can.", next = "BACK", reply = "Then you're one of my helpers already, and I'll remember it.", fx = { affinity = 1 } },
+      },
+    },
+    q4_tree = {
+      lines = {
+        { id = "q4_tree_l", text = "It is a fine tree, isn't it? The dwarves haul it down from the high slopes of Dun Morogh every year and argue for a week about how to stand it up, and then the gnomes hang it with little lights that hum, and somehow it becomes the warmest thing in the whole mountain." },
+      },
+      choices = {
+        { text = "Why do the gnomes' lights hum?", next = "q4_tree2" },
+        { text = "It's a long way to drag a tree.", next = "q4_tree2" },
+      },
+    },
+    q4_tree2 = {
+      lines = {
+        { id = "q4_tree2_l", text = "The gnomes say it's the clockwork, and the children say it's the tree singing, and I've never decided which is truer. On the morning of the Feast there are gifts beneath it for everyone who comes, and that is the best sound of all, ho ho, the sound of paper." },
+      },
+      choices = {
+        { text = "I'll be there that morning.", next = "BACK", reply = "Then I'll be sure there's something for you, little one." },
+        { text = "I think the tree sings too.", next = "BACK", reply = "Then you and the children are right, and the gnomes may keep their clockwork." },
+      },
+    },
     w2_gift = {
       lines = {
         { id = "w2_gift_l0", text = "Ho ho, so many! But there was a little dwarf girl, many winters ago, who asked for nothing for herself and only a warm coat for her grandfather. I brought her both, of course. I always bring two when someone asks for one." },
@@ -4211,6 +5061,8 @@ P:NPC {
         { text = "What do you wish for, Greatfather?", next = "ywish" },
         { text = "Do dwarves keep Winter Veil differently?", next = "BACK", when = { race = "Dwarf" }, reply = "Oh, louder, little one! More ale, more song, and a roast boar the size of a ram. Ironforge does the Feast properly." },
         { text = "Which gift do you remember best from all your years?", next = "w2_gift" },
+        { text = "Who are your little helpers?", next = "q4_helpers" },
+        { text = "Tell me about the great tree in the Commons.", next = "q4_tree" },
         { text = "Merry Winter Veil, Greatfather.", next = "END" },
       },
     },
@@ -4306,6 +5158,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_tram = {
+      lines = {
+        { id = "q4_tram_l", text = "Aye, the platform's in Tinker Town, an' there's always a pair of us standin' where the cars come in from Stormwind. The gnomes run the tram itself, an' they'll tell ye it's perfectly safe, which is what a gnome says about everythin' just before it explodes." },
+      },
+      choices = {
+        { text = "Has it ever exploded?", next = "q4_tram2" },
+        { text = "What do you watch for on the platform?", next = "q4_tram2" },
+      },
+    },
+    q4_tram2 = {
+      lines = {
+        { id = "q4_tram2_l", text = "No' yet, I'll grant them that. We watch for folk who shouldnae be comin' up from the south, an' for cutpurses who think the crowd on the platform is a gift. An' the odd sheep, for some daft farmer once sent a whole flock up from Elwynn by tram." },
+      },
+      choices = {
+        { text = "A flock of sheep, by tram?", next = "BACK", reply = "Aye, an' the gnomes counted them twice an' still came up three short." },
+        { text = "Sounds like steady work.", next = "BACK", reply = "Steady, aye, an' loud. The cars rattle my teeth." },
+      },
+    },
+    q4_ward = {
+      lines = {
+        { id = "q4_ward_l", text = "The Military Ward, for there's always somebody drillin' an' the ale at Bruuk's is cheap. The Mystic Ward's too quiet, all priests an' mages whisperin', an' the Commons is too loud, wi' the auctioneers bellowin' over each other like rams in spring." },
+      },
+      choices = {
+        { text = "And the Great Forge?", next = "q4_ward2" },
+        { text = "And Tinker Town?", next = "q4_ward2" },
+      },
+    },
+    q4_ward2 = {
+      lines = {
+        { id = "q4_ward2_l", text = "The Forge is the heart o' the place, an' it's too hot for anybody but smiths an' the Guard on winter duty, who fight for that post. Tinker Town I'll leave tae the gnomes, for every time I walk through, somethin' whistles at me, an' I've never once found out what." },
+      },
+      choices = {
+        { text = "Probably a kettle.", next = "BACK", reply = "Maybe. Or somethin' that only looks like one." },
+        { text = "Thanks for the tour.", next = "BACK", reply = "Any time. Follow the ring, an' ye'll come back round." },
+      },
+    },
     w2_common = {
       lines = {
         { id = "w2_common_l0", text = "Drunks in the Commons an' cutpurses in the crowds, mostly. An' recruits who get lost between the Military Ward an' the Mystic Ward an' end up askin' us where the mountain went." },
@@ -4338,6 +5226,8 @@ P:NPC {
         { text = "Who's your captain?", next = "ycaptain" },
         { text = "I'm a paladin. Is there a chapel in Ironforge?", next = "BACK", when = { class = "PALADIN" }, reply = "Aye, the Mystic Ward has the priests and the High Seat has the King. Ye'll find Light enough in both." },
         { text = "What's the city's most common trouble?", next = "w2_common" },
+        { text = "Do the guards watch the Deeprun Tram too?", next = "q4_tram" },
+        { text = "Which ward do you like best?", next = "q4_ward" },
         { text = "Thank you, guard.", next = "END" },
       },
     },
@@ -4443,6 +5333,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_signal = {
+      lines = {
+        { id = "q4_signal_l", text = "Horns, for the near posts, an' a flare from a gnomish tube when it's bad. One long blast means all's well, three short means come quick, an' a red flare means don't bother comin' quick, for it's already too late, so come wi' everyone." },
+      },
+      choices = {
+        { text = "Have you ever sent up a red flare?", next = "q4_signal2" },
+        { text = "Gnomish flares? Are they reliable?", next = "q4_signal2" },
+      },
+    },
+    q4_signal2 = {
+      lines = {
+        { id = "q4_signal2_l", text = "Once, when a wendigo pack came down on a caravan near the Grizzled Den. Half the company was there by dark, an' we saved the carts an' most o' the drivers. The flare worked fine, mind, it's the gnome who built it who's still short an eyebrow." },
+      },
+      choices = {
+        { text = "Good to know help comes.", next = "BACK", reply = "It always comes. That's the whole point o' the Mountaineers." },
+        { text = "I'll listen for the horns.", next = "BACK", reply = "Do. Three short, an' run toward it if ye're brave, or away if ye're wise." },
+      },
+    },
+    q4_pass = {
+      lines = {
+        { id = "q4_pass_l", text = "East along the road past Kharanos an' through the tunnel at South Gate Pass, an' then ye're out above the loch, which is a sight worth the walk. Stay on the road, for the troggs have taken tae the hills there, an' Thelsamar's the first place wi' a roof." },
+      },
+      choices = {
+        { text = "Is the tunnel guarded?", next = "q4_pass2" },
+        { text = "I'll stay on the road.", next = "q4_pass2" },
+      },
+    },
+    q4_pass2 = {
+      lines = {
+        { id = "q4_pass2_l", text = "Both ends, by us, an' we've had a quiet season inside it, which I'll no' say twice in case the troggs hear me. Beyond the loch the road climbs tae Dun Algaz an' the Wetlands, an' that's where the real trouble starts these days." },
+      },
+      choices = {
+        { text = "Thanks for the warning.", next = "BACK", reply = "That's what we're for. Mind yer toes in the tunnel, it's colder than ye'd think." },
+        { text = "I'll be ready for it.", next = "BACK", reply = "Good. The Wetlands eat the unready." },
+      },
+    },
     w2_road = {
       lines = {
         { id = "w2_road_l0", text = "The climb up past the Gates in winter, when the snow comes sideways an' ye cannae see yer own rifle. Many's the night we've dug a traveller out o' a drift an' carried them up tae the gates on our backs." },
@@ -4475,6 +5401,8 @@ P:NPC {
         { text = "Any word from Loch Modan?", next = "yloch" },
         { text = "I'm a dwarf too. Who's your clan?", next = "BACK", when = { race = "Dwarf" }, reply = "Stoneshield, out of Kharanos. If ye're ever in the Thunderbrew, ask for my uncle, and he'll stand ye an ale." },
         { text = "What's the hardest stretch of road you patrol?", next = "w2_road" },
+        { text = "How do the Mountaineers signal each other out here?", next = "q4_signal" },
+        { text = "What's the road to Loch Modan like?", next = "q4_pass" },
         { text = "Stay warm.", next = "END" },
       },
     },
@@ -4579,6 +5507,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_snow = {
+      lines = {
+        { id = "q4_snow_l", text = "Proximity! Every device has to be tested near the fallout to see whether it works, and Tinker Town is a very long walk from the nearest radiation. Also, the dwarves asked us very nicely to stop testing things indoors, after the sprocket incident." },
+      },
+      choices = {
+        { text = "What was the sprocket incident?", next = "q4_snow2" },
+        { text = "Isn't it dangerous this close?", next = "q4_snow2" },
+      },
+    },
+    q4_snow2 = {
+      lines = {
+        { id = "q4_snow2_l", text = "A sprocket left a device at roughly the speed of a crossbow bolt and lodged itself in a dwarven door, which the dwarves have now framed. As for danger, it's measurably less dangerous out here than in there, and that, sadly, is how we measure safety these days." },
+      },
+      choices = {
+        { text = "That's a bleak standard.", next = "BACK", reply = "It is. We're working on a better one, after the scrubber." },
+        { text = "I'd like to see that door.", next = "BACK", reply = "Ask any dwarf about it over an ale. They tell it better than I do, with more shouting." },
+      },
+    },
+    q4_useful = {
+      lines = {
+        { id = "q4_useful_l", text = "Honestly? A mitten with a little heating coil in the palm, which I made in an afternoon out of spite, after my fingers went numb for the third time. Everything else I've built is more important, but that's the one every gnome in the camp has asked me to make for them." },
+      },
+      choices = {
+        { text = "Could I have a pair?", next = "q4_useful2" },
+        { text = "Sometimes small things matter most.", next = "q4_useful2" },
+      },
+    },
+    q4_useful2 = {
+      lines = {
+        { id = "q4_useful2_l", text = "I've only made eleven, and they're all spoken for, I'm afraid, but there's a waiting list and I'll add your name. It's a strange thing: we're trying to reclaim a whole city, and what keeps the team going is warm hands." },
+        { id = "q4_useful2_en", when = { profession = "Engineering" }, text = "You could make your own, as an engineer: a copper coil, a small cell, and a lining that won't scorch, which is the part I got wrong twice. It's a strange thing, but what keeps the whole team going is warm hands." },
+      },
+      choices = {
+        { text = "Warm hands, steady work.", next = "BACK", reply = "Exactly. Put that on a banner, and I'll hang it over the crates." },
+        { text = "Add me to the list, then.", next = "BACK", reply = "Done. You're number thirty-four.", fx = { affinity = 1 } },
+      },
+    },
     w2_device = {
       lines = {
         { id = "w2_device_l0", text = "Filter the radiation from Gnomeregan's water, eventually. At present it filters about thirty percent of the radiation and seventy percent of the water, which is the wrong way round, and I'm working on it." },
@@ -4608,6 +5573,8 @@ P:NPC {
         { text = "Do you know the Tinker Town engineers?", next = "ytinker" },
         { text = "Can a warrior help in the reclamation?", next = "BACK", when = { class = "WARRIOR" }, reply = "Help? You'd be indispensable! Somebody has to stand at the front while we fiddle with the valves." },
         { text = "What's your contraption meant to do?", next = "w2_device" },
+        { text = "Why work out here in the snow, of all places?", next = "q4_snow" },
+        { text = "What's the most useful thing you've built?", next = "q4_useful" },
         { text = "I'll leave you to your valve.", next = "END" },
       },
     },

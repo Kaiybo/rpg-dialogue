@@ -30,6 +30,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_scout = {
+      lines = {
+        { id = "x8_scout_1", text = "Went where de grunts couldn't, mon, and came back before anybody knew I'd gone. I crawled the ridges of the Badlands lookin' for Dark Iron patrols and the Blackrock's runners, and I could count a camp's fires from a mile off and tell you how many were sleepin'." },
+        { id = "x8_scout_2", when = { race = "Troll" }, text = "Went where de grunts couldn't, cousin, same as any Darkspear worth her tusks. I crawled the ridges of the Badlands countin' Dark Iron patrols and Blackrock runners, and I could tell a camp's numbers from its fires at a mile." },
+      },
+      choices = {
+        { text = "And yet the ogres caught you.", next = "x8_scout2" },
+        { text = "Counting fires at a mile is a fine skill.", next = "x8_scout2" },
+        { text = "Rest from scouting now. I'll ask something else.", next = "BACK" },
+      },
+    },
+    x8_scout2 = {
+      lines = {
+        { id = "x8_scout2_1", text = "Because I got proud, mon, and proud scouts get close. The chanting up here was so strange dat I wanted to see it with my own eyes and not just tell Kargath I'd heard it, and dat be de last mistake I made in dis body." },
+      },
+      choices = {
+        { text = "A scout's curiosity cost you dearly.", next = "BACK", reply = "It did, mon, so you learn from me and stay a little farther back." },
+      },
+    },
+    x8_ring = {
+      lines = {
+        { id = "x8_ring_1", text = "My wedding ring, mon, a nose-ring of bone and silver dat Thal'trak carved himself, badly, because he be a soldier and not a carver. It be crooked and too heavy and it pinched, and I'd give anything to have it back on my face where it belongs." },
+      },
+      choices = {
+        { text = "Why does the ogre wear it?", next = "x8_ring2" },
+        { text = "A crooked ring carved with love. That's the best kind.", next = "x8_ring2" },
+      },
+    },
+    x8_ring2 = {
+      lines = {
+        { id = "x8_ring2_1", text = "Because ogres take what shines from de dead and wear it to look important, mon, and Krom'Grul be very fond of looking important. When you take it back, give it to Thal'trak, not to me, 'cause I can't wear nothin' now, and he needs somethin' to hold." },
+      },
+      choices = {
+        { text = "I'll put it in his hand myself.", next = "BACK", reply = "Den I can rest easier, mon, knowin' dat.", fx = { affinity = 1 } },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -52,6 +89,8 @@ P:NPC {
         { text = "What were the ogres doing up here?", next = "ritual" },
         { text = "I can feel the spirits restless here.", next = "xspirit", when = { class = { "SHAMAN", "PRIEST" } } },
         { text = "How did you meet Thal'trak?", next = "w9_met" },
+        { text = "What did a scout of Kargath do, in life?", next = "x8_scout" },
+        { text = "Tell me about the ring Krom'Grul took.", next = "x8_ring" },
         { text = "Rest easy, Sha'ni.", next = "END" },
       },
     },

@@ -30,6 +30,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_outsiders = {
+      lines = { { id = "x7_outsiders_l", text = "Twice a year the great herds come down past the village toward the water, and for three days nobody in Bloodhoof sleeps. Every brave is out with a torch, turning the kodo around the tents and the gardens, because a herd that size does not step around anything." } },
+      choices = {
+        { text = "Has a herd ever come through the village itself?", next = "x7_outsiders2" },
+        { text = "Why not build a fence?", next = "x7_outsiders2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_outsiders2 = {
+      lines = {
+        { id = "x7_outsiders2_l", text = "Once, when I was a calf, and it flattened Kauth's first inn to the ground. The elders would not build a fence after that either, because the herds were walking this land before the tribes ever did, and it is we who must step around them." },
+        { id = "x7_outsiders2_t", when = { race = "Tauren" }, text = "Once, when I was a calf, and it flattened Kauth's first inn; you may have heard your own elders tell it. They would not build a fence even then, because the herds walked this land before the tribes did, and it is we who must step around them." },
+      },
+      choices = {
+        { text = "The herds were here first. That's only fair.", next = "BACK", reply = "So the Earth Mother would say. Kauth says it too, now, though it took him a few seasons." },
+        { text = "Something else, Wildrunner.", next = "BACK" },
+      },
+    },
+    x7_watch = {
+      lines = { { id = "x7_watch_l", text = "Always, though the braves would never admit it. If Baine asked you to stand a night on the south post, with the gnolls about and nothing to do but listen, would you do it?" } },
+      choices = {
+        { text = "Gladly. Someone has to.", next = "x7_watch2", fx = { trait = { kind = 1 } } },
+        { text = "Only if I could go after the gnolls myself.", next = "x7_watch3", fx = { trait = { brave = 1 } } },
+        { text = "A whole night of listening? I'd fall asleep.", next = "x7_watch3", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x7_watch2 = {
+      lines = { { id = "x7_watch2_l", text = "Then you have the heart for it, and that is rarer than a strong arm. The secret is to keep your eyes moving and your hooves still, and never to look into the fire, or you will be blind when you look away." } },
+      choices = {
+        { text = "Eyes moving, hooves still. I'll remember.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Good advice. Something else.", next = "BACK" },
+      },
+    },
+    x7_watch3 = {
+      lines = { { id = "x7_watch3_l", text = "Ha! You sound like I did before Baine put me on the gate. A brave who chases the first noise into the dark leaves the village open to the second, and the Palemane are clever enough to make the first noise on purpose." } },
+      choices = {
+        { text = "Then the gate is harder than it looks.", next = "BACK", reply = "It is, friend. Most of what I do is decide not to move." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Brave Wildrunner, and I keep watch over Bloodhoof. The innkeeper, the trainers, the road to Thunder Bluff; ask me where anything is, and I will tell you." },
@@ -48,6 +88,8 @@ P:NPC {
         { text = "I trained at Camp Narache, Wildrunner.", next = "narache", when = { race = "Tauren" } },
         { text = "You must stand here all day.", next = "duty" },
         { text = "Who stands watch with you at night?", next = "w7_night" },
+        { text = "What happens when the great herds pass the village?", next = "x7_outsiders" },
+        { text = "You look like you could use another pair of eyes.", next = "x7_watch" },
         { text = "Earth Mother watch over you.", next = "END" },
       },
     },
