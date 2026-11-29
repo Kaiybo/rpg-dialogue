@@ -1,5 +1,5 @@
 -- The children who play behind Grommash Hold in the Valley of Wisdom (Forever):
--- Migi (Thatog's son), Mogra and Puk. Thra and Brog play with them.
+-- Migi (Thatog's son), Mogra, Puk, Brog and Thra.
 -- Quests: Meal Appeal (Thatog), Favorite Food (Migi's turn-in), Rocks to Rests (Thra).
 -- Voice: bibles/valley_of_wisdom_kids.md
 local P = RPGDialogueAPI:Pack("rpgd.orgrimmar")
@@ -508,5 +508,347 @@ P:NPC {
     thrall = { { id = "tp_thrall", next = "grandma_camps", text = "The Warchief is a shaman, like I'm going to be. My grandmother says he remembered what everybody else forgot." } },
     internment = { { id = "tp_intern", text = "My grandmother was in the camps. She doesn't like talking about it, except at night, and only a little." } },
     _none = { { id = "tp_none", text = "I don't know about that. Maybe the shamans in the valley know." } },
+  },
+}
+
+---------------------------------------------------------------------------
+-- Brog: the boy who plays the night elves because nobody else will.
+---------------------------------------------------------------------------
+P:NPC {
+  key = "brog_kid", id = TODO_NPC("Brog"), name = "Brog",
+  bible = "bibles/valley_of_wisdom_kids.md", role = "child", tier = "service",
+  communities = { "orgrimmar" }, temper = { "stubborn", "earnest" }, values = { "fair", "honest" },
+  notices = { "class", "wonder" },
+
+  impression = {
+    first = "He argues for the losing side of every game on purpose.",
+    third = "{name} met Brog, the orc boy who plays the night elves in the children's game behind Grommash Hold.",
+  },
+
+  barks = {
+    { id = "br_b_tree", text = "My tree can move one space, Migi, Mogra said so yesterday, and you can't say it can't just because it's eating your wolves!" },
+  },
+
+  greetings = {
+    { id = "br_g_default", text = "Careful, that pebble's a night elf, and she's hiding, so you're not supposed to see her." },
+    { id = "br_g_back", when = { metBefore = true }, text = "You came back! Good, because I still say the war chief's rock is too tall, and nobody else will agree with me." },
+    { id = "br_g_rocks", when = { questActive = TODO_QUEST("Rocks to Rests") }, text = "Are you getting rocks for Thra? Get some low ones, please, because the tall ones fall over when Migi leans on them." },
+    { id = "br_g_done", when = { questDone = TODO_QUEST("Rocks to Rests") }, text = "You're the one who carried all the rocks! I got the one with the crack in it, but I don't mind, because it's where my tree stands." },
+  },
+
+  notice = {
+    { id = "br_n_druid", cat = "class", when = { class = "DRUID" },
+      text = "Are you a druid? The night elves have druids, my uncle says, so you must know whether trees can really walk, and if they can, you have to tell Mogra." },
+    { id = "br_n_sky", cat = "wonder", when = { race = "Skyborne" },
+      text = "Oh, so Mogra didn't make you up after all, and now I have to say sorry to her, which I hate doing." },
+  },
+
+  start = "br_hello",
+  nodes = {
+    br_hello = {
+      hub = true,
+      lines = {
+        { id = "br_h_default", key = true,
+          text = "I'm Brog, and I play the night elves, because somebody has to, and everybody else wants to be the Horde. They're losing right now, but that's only because Mogra keeps changing the rules about trees." },
+        { id = "br_h_rocks", tags = { "news" }, when = { questDone = TODO_QUEST("Rocks to Rests") },
+          text = "We've got real seats now, and a table for the figures, so nobody can kick the board over by accident, which Migi did twice. Thra said you carried every one of them yourself, and I believe her, because you look strong enough." },
+        { id = "br_h_tauren", when = { race = "Tauren" },
+          text = "I'm Brog, and I play the night elves. Are you a tauren? My uncle says your people are friends with the trees too, so you'd probably be on my side if you played." },
+      },
+      again = {
+        { id = "br_h_again", text = "What else? My elves are hiding, so I've got time." },
+        { id = "br_h_again2", text = "Go on, ask, nobody's moving till Migi finishes arguing." },
+      },
+      choices = {
+        { text = "Why play the night elves?", next = "br_elves" },
+        { text = "Migi says you and Thra argue about the rocks.", next = "br_rocks" },
+        { text = "Do trees really walk, Brog?", next = "br_trees" },
+        { text = "Puk says the wind talks to him.", next = "br_wind" },
+        { text = "Is that a bracelet you're braiding?", next = "br_bracelet" },
+        { text = "I'm a druid. Some trees do walk.", next = "br_druid", when = { class = "DRUID" } },
+        { text = "I've fought night elves in Ashenvale myself.", next = "br_fought", when = { faction = "Horde", minLevel = 20 } },
+        { text = "Play fair, Brog.", next = "END" },
+      },
+    },
+    br_elves = {
+      lines = { { id = "br_el_l", text = "Because nobody else would, and a war's no good if there's only one side, so I said I'd do it. And then I started to like them, because they hide in the trees and wait, and they're cleverer than Migi's wolves, which isn't hard." } },
+      choices = {
+        { text = "Don't the others tease you for it?", next = "br_elves2" },
+        { text = "Somebody has to be the enemy.", next = "br_elves2" },
+        { text = "Something else, Brog.", next = "BACK" },
+      },
+    },
+    br_elves2 = {
+      lines = { { id = "br_el2_l", text = "Migi calls me a tree-hugger, and Mogra says I'm a traitor when she's losing, but she gave me a walking tree, so she can't mean it. Is it wrong, do you think, for an orc to play the other side?" } },
+      choices = {
+        { text = "An orc should fight for the Horde, even in games.", next = "br_elves3", reply = "That's what Migi says, and he's not usually right about things, but you sound like you mean it.", fx = { align = { order = 1 } } },
+        { text = "It's your game. Play whoever you like.", next = "br_elves3", reply = "That's what I said! I'm going to tell Mogra a real grown-up agrees with me.", fx = { align = { order = -1 } } },
+        { text = "Why does it matter so much to you?", next = "br_elves3" },
+      },
+    },
+    br_elves3 = {
+      lines = { { id = "br_el3_l", text = "Because Mogra's uncle and my uncle are both in Ashenvale, and they tell it differently, and I want to know which one's true. My uncle says the night elves were only protecting their trees, and that the forest was theirs first, and he says it very quietly, so I think he means it." } },
+      choices = {
+        { text = "Your uncle sounds like a thoughtful orc.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    br_rocks = {
+      lines = { { id = "br_ro_l", text = "Thra wants the war chief's rock to be the tallest, so the war chief can see the whole board, but I say the night elves need a rock too, for their moon pool. She says the night elves don't get furniture, and I say that's not fair, and then we argue till Mogra shouts." } },
+      choices = {
+        { text = "A moon pool?", next = "br_rocks2" },
+        { text = "The night elves deserve a rock too.", next = "br_rocks2", fx = { affinity = 1 } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    br_rocks2 = {
+      lines = {
+        { id = "br_ro2_l", text = "My uncle says they have pools of water that shine at night, and they pray to the moon in them, so I use a puddle when it rains and a flat stone when it doesn't. Thra says flat stones are for the war chief, so we need more rocks, and that's the whole argument." },
+        { id = "br_ro2_done", when = { questDone = TODO_QUEST("Rocks to Rests") }, text = "My uncle says they have pools that shine at night, so I used a puddle, but now I've got one of your flat rocks with a dip in the top, and it holds water. Thra says it's a waste of a good seat, but she let me keep it anyway." },
+      },
+      choices = {
+        { text = "Thra seems to win most arguments.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "Something else, Brog.", next = "BACK" },
+      },
+    },
+    br_trees = {
+      lines = { { id = "br_tr_l", text = "My uncle says he saw one in Ashenvale, a tree as big as Grommash Hold that pulled its roots up and walked off, and three grunts ran away. Mogra doesn't believe it, but I do, because my uncle never tells stories, he hardly even talks." } },
+      choices = {
+        { text = "Does your uncle come home often?", next = "br_trees2" },
+        { text = "Some things are true even if nobody believes them.", next = "br_trees2" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    br_trees2 = {
+      lines = { { id = "br_tr2_l", text = "Only when the Warsong send him back for a rest, and then he sleeps a lot and doesn't want to play. He made me a little tree out of bark, though, and that's the one in the game that ate all Migi's wolves." } },
+      choices = {
+        { text = "A gift from Ashenvale. Keep it safe.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    br_wind = {
+      lines = { { id = "br_wi_l", text = "Puk says that, but I've stood behind the Hold all afternoon and the wind only ever says whoosh. I don't tell him so too often, though, because he gets quiet and then he heals everybody but me." } },
+      choices = {
+        { text = "The shamans say the elements do speak.", next = "br_wind2" },
+        { text = "You're right not to believe everything.", next = "br_wind2" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    br_wind2 = {
+      lines = {
+        { id = "br_wi2_l", text = "Maybe they do, for shamans, but I'm not a shaman, so it's only wind to me, and that's all right. Puk can listen to the wind and I'll listen to my uncle, and we'll see which one's more use." },
+        { id = "br_wi2_sh", when = { class = "SHAMAN" }, text = "You're a shaman, so you'd know, wouldn't you? Don't tell Puk I asked, but does it really talk, or does it just sort of feel like it does?" },
+      },
+      choices = {
+        { text = "Be kind to Puk about it.", next = "BACK", fx = { trait = { kind = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    br_bracelet = {
+      lines = {
+        { id = "br_bc_l", text = "It's a friendship bracelet, and I'm not telling who it's for, so you can stop looking. Thra says everybody should make one, and mine's got the best knots, because Mogra's come undone if you breathe on them." },
+        { id = "br_bc_done", when = { questDone = TODO_QUEST("Rocks to Rests") }, text = "Thra said we should each make one for whoever carried the rocks, so we did. Whose did you pick? You don't have to say if it wasn't mine, but mine had the best knots." },
+      },
+      choices = {
+        { text = "Who taught you to braid?", next = "br_bracelet2" },
+        { text = "The knots do look strong.", next = "br_bracelet2", fx = { affinity = 1 } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    br_bracelet2 = {
+      lines = { { id = "br_bc2_l", text = "My mother, with the leftover leather from her mending, but you mustn't tell Migi, because he says braiding is for babies. He's got one on his own arm that Thra made him, and he never takes it off, so he can't really mean it." } },
+      choices = {
+        { text = "Your secret's safe, Brog.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    br_druid = {
+      lines = { { id = "br_dr_l", text = "I knew it, I knew they did! Would you tell Mogra, please, so she stops saying my uncle made it up? She'll believe you, because you're a druid and you're big." } },
+      choices = {
+        { text = "I'll tell her. The ancients are real.", next = "BACK", fx = { affinity = 2 } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    br_fought = {
+      lines = { { id = "br_fo_l", text = "You did? Did they hide in the trees and wait, like I do with mine? My uncle says they come out of nowhere, and you never see them till it's too late, and then they're gone again." } },
+      choices = {
+        { text = "They do. They fight hard for their forest.", next = "BACK", fx = { trait = { honest = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+  },
+
+  topics = {
+    background = { { id = "br_tp_bg", text = "I'm Brog, I live in the Valley of Wisdom with my mother, and my uncle's in Ashenvale with the Warsong." } },
+    advice = { { id = "br_tp_ad", text = "Hide your figures and wait, because the ones who charge first always lose first. Migi never learns that." } },
+    warsong = { { id = "br_tp_ws", next = "br_trees", text = "My uncle's with the Warsong, same as Mogra's, but he tells it quieter than she does." } },
+    _none = { { id = "br_tp_none", text = "I don't know about that, and I'm not going to pretend I do, like Mogra." } },
+  },
+}
+
+---------------------------------------------------------------------------
+-- Thra: the girl with the ideas, who wants rocks to sit on (Rocks to Rests).
+---------------------------------------------------------------------------
+P:NPC {
+  key = "thra", id = TODO_NPC("Thra"), name = "Thra",
+  bible = "bibles/valley_of_wisdom_kids.md", role = "child", tier = "quest",
+  communities = { "orgrimmar" }, temper = { "cheerful", "eager" }, values = { "clever", "generous" },
+  notices = { "class", "race" },
+
+  impression = {
+    first = "She had a job ready for me before I'd finished smiling at the game.",
+    third = "{name} met Thra, the orc girl who thought up the children's war game behind Grommash Hold.",
+  },
+
+  barks = {
+    { id = "th_b_rock", text = "Brog, the night elves don't get a rock, they've got the whole forest to sit in!" },
+  },
+
+  greetings = {
+    { id = "th_g_default", text = "Hey, you! I saw you smile at our game, so you've got time, I can tell." },
+    { id = "th_g_back", when = { metBefore = true }, text = "You're back! I had another idea while you were gone, and it's a good one, honest." },
+    { id = "th_g_active", when = { questActive = TODO_QUEST("Rocks to Rests") }, text = "Did you find the smooth ones out the front of the Hold? Flat on one side is best, if you can." },
+    { id = "th_g_ready", when = { questReady = TODO_QUEST("Rocks to Rests") }, text = "How are you even holding all of those? Put them down, put them down, before you drop one on Puk!" },
+    { id = "th_g_done", when = { questDone = TODO_QUEST("Rocks to Rests") }, text = "It's so nice not to sit in the dirt all day! Come and see where we put them." },
+  },
+
+  notice = {
+    { id = "th_n_tauren", cat = "race", when = { race = "Tauren" },
+      text = "You're a tauren, so you could carry three rocks at once, probably, or four, or one really big one for a table." },
+    { id = "th_n_warrior", cat = "class", when = { class = "WARRIOR" },
+      text = "You've got the arms for carrying, haven't you? Warriors always do, Mogra says, though she's never carried anything heavier than an opinion." },
+  },
+
+  start = "th_hello",
+  nodes = {
+    th_hello = {
+      hub = true,
+      lines = {
+        { id = "th_h_default", key = true,
+          text = "I'm Thra, and I made up the war, mostly, and the rules, and where the Barrens go, though Mogra says she did. This spot behind the Hold is perfect for the figures, but we've nothing to sit on except the dirt, and that's what stinks." },
+        { id = "th_h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Rocks to Rests") },
+          text = "The rocks are out the front of Grommash Hold, the smooth ones, and medium-sized, so we can push them about ourselves once they're here. Don't bring any with sharp bits, because Migi will sit on one and cry, and then pretend he didn't." },
+        { id = "th_h_done", tags = { "news" }, when = { questDone = TODO_QUEST("Rocks to Rests") },
+          text = "Look at it now! We scooted the rocks round right where we wanted them, and the war chief's throne is at the top, and the flat one in the middle is the table for the figures. It's the best war camp in all of Orgrimmar, and you built it." },
+        { id = "th_h_orc", when = { race = "Orc" },
+          text = "I'm Thra, and I made up the war, mostly, and you're an orc, so you'd be good at it. We've a perfect spot behind the Hold for the figures, but nothing to sit on except the dirt, and it's horrible." },
+      },
+      again = {
+        { id = "th_h_again", text = "Anything else? I've got lots more ideas if you want one." },
+        { id = "th_h_again2", text = "What is it? Quick, before Mogra changes something." },
+      },
+      choices = {
+        { text = "What do you need?", next = "th_need", when = { questBefore = TODO_QUEST("Rocks to Rests") } },
+        { text = "I'll find you some rocks.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Rocks to Rests") } },
+        { text = "Here are your rocks, Thra.", next = "BUSINESS", when = { questReady = TODO_QUEST("Rocks to Rests") } },
+        { text = "Migi says you found the war chief's throne.", next = "th_throne" },
+        { text = "Mogra says you play whatever she tells you.", next = "th_mogra" },
+        { text = "How did you think up the game?", next = "th_game" },
+        { text = "Whose idea were the bracelets?", next = "th_bracelet", when = { questDone = TODO_QUEST("Rocks to Rests") } },
+        { text = "I could carry more than any of you.", next = "th_strong", when = { race = { "Tauren", "Orc" } } },
+        { text = "Good luck with your war, Thra.", next = "END" },
+      },
+    },
+    th_need = {
+      lines = { { id = "th_ne_l", text = "Rocks! Medium ones, smooth enough to sit on when we need a rest, and maybe a flat one for a table, so the figures don't get trodden into the Barrens. There are lots out the front of Grommash Hold, but they're too heavy for us, and Puk tried and nearly squashed his foot." },
+      },
+      choices = {
+        { text = "Why not just sit in the dirt?", next = "th_need2" },
+        { text = "How many rocks do you need?", next = "th_need2" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    th_need2 = {
+      lines = { { id = "th_ne2_l", text = "Because the dirt's cold in the morning and hot in the afternoon, and Mogra sits on the map by accident and rubs out Ashenvale. Eight would do it, I think, one each and a table and the throne, and a spare, because Brog will want one for his night elves." } },
+      choices = {
+        { text = "Children ought to learn to make do.", next = "th_need3", reply = "Making do is what we've been doing, and look at Migi's knees.", fx = { align = { order = 1 } } },
+        { text = "A good camp needs good seats. Fair enough.", next = "th_need3", reply = "That's exactly what I said! You understand war camps.", fx = { align = { order = -1 } } },
+        { text = "Why a spare for Brog?", next = "th_need3" },
+      },
+    },
+    th_need3 = {
+      lines = { { id = "th_ne3_l", text = "He says the night elves need a rock for their moon pool, and I say they've got a whole forest, but he won't stop, and he's nice really, so he can have the spare. Just don't tell him I said he's nice, because then he'll want two." } },
+      choices = {
+        { text = "I'll fetch your rocks.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Rocks to Rests") } },
+        { text = "Something else, Thra.", next = "BACK" },
+      },
+    },
+    th_throne = {
+      lines = { { id = "th_th_l", text = "I did! It was round the back of the Hold under some old crates, and it's got a flat top like a real seat, so I said that's the war chief's, and everybody had to help carry it. Migi said he found it first, but he was eating at the time, so he can't have." } },
+      choices = {
+        { text = "Who gets to sit on it?", next = "th_throne2" },
+        { text = "A throne for a war chief. Very proper.", next = "th_throne2" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    th_throne2 = {
+      lines = { { id = "th_th2_l", text = "Whoever's war chief that day, and that's meant to take turns, but Migi sits on it whenever nobody's looking, so we made a rule that you have to be sitting there when the game starts. Now he comes really early, which is the only time he's ever early for anything." } },
+      choices = {
+        { text = "Does the real Warchief share his seat?", next = "th_throne3" },
+        { text = "Something else, Thra.", next = "BACK" },
+      },
+    },
+    th_throne3 = {
+      lines = { { id = "th_th3_l", text = "I don't think anybody else sits in it, but Thrall listens to everybody, my father says, even peons, so it's sort of like sharing. That's why I made the throne rock low enough that you can talk to whoever's on it without shouting." } },
+      choices = {
+        { text = "That's wiser than you know.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    th_mogra = {
+      lines = { { id = "th_mo_l", text = "She says that, but I make up the rules and she just remembers them and shouts them louder, which isn't the same thing at all. I let her be general because she likes it so much, and because somebody has to stop Migi charging." } },
+      choices = {
+        { text = "Shouldn't the one who made the game lead it?", next = "th_mogra2" },
+        { text = "You let her? Clever.", next = "th_mogra2", fx = { trait = { witty = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    th_mogra2 = {
+      big = true,
+      lines = { { id = "th_mo2_l", text = "Brog says that too, and he says I should make a rule that the one with the ideas is in charge. But Mogra's better at telling people what to do, and I'm better at thinking of things, so isn't it best if we both do what we're good at?" } },
+      choices = {
+        { text = "Yes. Each to their own strength, like a good warband.", next = "BACK", reply = "That's what I think! Mogra can shout, and I'll think, and Migi can charge, and Puk can heal everybody.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "No. Whoever has the ideas should hold the reins.", next = "BACK", reply = "Maybe, but if I said so, Mogra would shout for a week. I'll keep it as a secret rule.", fx = { align = { order = -1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    th_game = {
+      lines = { { id = "th_ga_l", text = "From listening to the grunts by the Hold, when they talk about the Barrens and Ashenvale and the Crossroads, and I drew it all in the dirt so we'd know where everything goes. Migi did the wolves and Brog wanted night elves, so I made up hiding, and then it just kept growing." } },
+      choices = {
+        { text = "What happens when somebody wins?", next = "th_game2" },
+        { text = "You should be a strategist one day.", next = "th_game2" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    th_game2 = {
+      lines = { { id = "th_ga2_l", text = "Then we stop and eat, because that's Migi's favourite rule, and then we start again with the sides swapped, which is my rule, so nobody's always the Alliance. Except Brog, because Brog always wants the night elves no matter what." } },
+      choices = {
+        { text = "Swapping sides is a fair rule.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    th_bracelet = {
+      lines = { { id = "th_bc_l", text = "Mine, of course! You carried all those rocks, so I said we should each make you something, and a bracelet was all we could think of that didn't cost anything. Brog's has the best knots, but don't tell him I said so, because he'll be insufferable." } },
+      choices = {
+        { text = "I'll wear it gladly, Thra.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    th_strong = {
+      lines = {
+        { id = "th_st_l", text = "I knew it, I could tell the minute I saw you! Grunts always carry things two at a time just to show off, and I bet you could do it with rocks." },
+        { id = "th_st_tauren", when = { race = "Tauren" }, text = "I knew it, you're the biggest person who's ever stopped to watch our game! You could carry the whole throne rock under one arm, I bet, and Migi on the other." },
+      },
+      choices = {
+        { text = "Show me where you want them.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Rocks to Rests") } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+  },
+
+  topics = {
+    background = { { id = "th_tp_bg", text = "I'm Thra, I live in the Valley of Wisdom, and I make up games, and I'm the best at it, whatever Mogra says." } },
+    advice = { { id = "th_tp_ad", text = "If you want people to do something, make it a rule and give it a good name, and then they'll do it." } },
+    _none = { { id = "th_tp_none", text = "I don't know about that, but I could make up a game about it, if you want." } },
   },
 }
