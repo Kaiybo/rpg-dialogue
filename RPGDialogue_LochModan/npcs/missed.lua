@@ -174,6 +174,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_lodge = {
+      lines = {
+        { id = "x6_lodge_l0", text = "Marek Ironheart, who runs it, an' keeps the smokehouse full an' the hunters honest, an' I've never heard him raise his voice tae man or beast. Then there's Daryl, the human lad who calls himself the Bold, an' he's bold the way a puppy's bold, all noise till the bear turns round." },
+      },
+      choices = {
+        { text = "Daryl the Bold? Has he tamed anything?", next = "x6_lodge2" },
+        { text = "Marek sounds like a good master.", next = "x6_lodge2" },
+      },
+    },
+    x6_lodge2 = {
+      lines = {
+        { id = "x6_lodge2_l0", text = "Daryl tried tae tame a crocolisk on the shore last month an' it tried tae tame him back, an' I had tae go out wi' a fish on a stick. Marek let him sit by the fire an' shake for an hour, an' then sent him out again, for that's how a hunter's made." },
+      },
+      choices = {
+        { text = "A fish on a stick. Your favourite tool.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "Back out again. That's how you learn.", next = "BACK" },
+      },
+    },
+    x6_anyone = {
+      lines = {
+        { id = "x6_anyone_l0", text = "Keep one, aye, a farm dog or a ram that comes when ye call. But a wild beast that'll follow ye intae a fight an' come back bleedin' tae lie at yer feet, that takes a hunter's way wi' it, an' I've never seen it taught tae anyone else." },
+        { id = "x6_anyone_l1", when = { class = "HUNTER" }, text = "Ye're askin' for a friend, are ye? Keep one, aye, a farm dog or a ram. But a wild beast that'll follow intae a fight takes what ye've got an' they havenae, an' I couldnae tell ye what it is, only that I can see it in ye." },
+      },
+      choices = {
+        { text = "What is it a hunter has that others don't?", next = "x6_anyone2" },
+        { text = "Then beasts have better judgement than most.", next = "x6_anyone2" },
+      },
+    },
+    x6_anyone2 = {
+      lines = {
+        { id = "x6_anyone2_l0", text = "Stillness, I think, an' patience, an' a way o' lookin' at a beast that isnae lookin' down. A warrior looks at a bear an' sees a fight, an' a hunter sees somethin' that might sit by the fire wi' him, an' the bear knows the difference." },
+      },
+      choices = {
+        { text = "That's a fine way to put it, Claude.", next = "BACK" },
+        { text = "I'll stick to looking at bears from far away.", next = "BACK", reply = "Wise, {g:lad|lass}. Most o' my scars come from close up." },
+      },
+    },
     w2_bench = {
       narr = "He crouches, peers, and straightens with a grunt.",
       lines = {
@@ -210,6 +247,8 @@ P:NPC {
         { text = "Train my companion, Claude.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Does a dwarf's beast differ from anyone else's?", next = "hp_dwarf", when = { race = "Dwarf", class = "HUNTER" } },
         { text = "What's asleep under the bench right now?", next = "w2_bench" },
+        { text = "Who else is worth knowing at the lodge?", next = "x6_lodge" },
+        { text = "Could anyone who isn't a hunter keep a beast?", next = "x6_anyone" },
         { text = "Good day, Claude.", next = "END" },
       },
     },

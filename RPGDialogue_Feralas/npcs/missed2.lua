@@ -28,6 +28,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_hide = {
+      lines = {
+        { id = "x8_hide_1", text = "The great cats, for suppleness, and the yeti from the highlands, for warmth, though yeti hide is very hard to clean and smells for a season. The ape hides are tough but coarse, and I use them only for straps and boots." },
+        { id = "x8_hide_2", when = { profession = { "Leatherworking", "Skinning" } }, text = "The great cats for suppleness and yeti for warmth, as you will know if you have tried to scrape a yeti hide. It smells for a season. Ape hide is tough but coarse, good only for straps and boots." },
+      },
+      choices = {
+        { text = "Which do the braves prefer?", next = "x8_hide2" },
+        { text = "A tauren tanner who knows his hides. Good.", next = "x8_hide2" },
+        { text = "I'll leave the hides to you. Something else, Worb.", next = "BACK" },
+      },
+    },
+    x8_hide2 = {
+      lines = {
+        { id = "x8_hide2_1", text = "The young braves want the cat, because it looks fine, and the old braves want the yeti, because they have been cold. I sell the young ones the cat and give them a yeti undercoat for the winter, and they thank me when the snow comes." },
+      },
+      choices = {
+        { text = "Wise of you to look ahead for them.", next = "BACK" },
+      },
+    },
+    x8_orik = {
+      lines = {
+        { id = "x8_orik_1", text = "He is a good neighbour, and a strange one, and he watches everything I sell as if he were learning a trade. He brings me fish from the river and tells me stories of the islands in exchange for my mending his sandals, which he wears through very quickly." },
+      },
+      choices = {
+        { text = "Why does he wear through his sandals?", next = "x8_orik2" },
+        { text = "A troll and a tauren trading stories. That's a fine camp.", next = "x8_orik2" },
+      },
+    },
+    x8_orik2 = {
+      lines = {
+        { id = "x8_orik2_1", text = "Because he walks everywhere, every day, around the camp and down to the river and back, watching. I asked him why once, and he said a troll who stops walking starts thinking, and that thinking is bad for his sleep." },
+      },
+      choices = {
+        { text = "I suspect he thinks a great deal anyway.", next = "BACK", reply = "So do I. He only hides it better than most." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Worb Strongstitch, and the name was my mother's before it was mine. I sell armor for those who must move quickly, and I pull every seam myself before it goes on the rack." },
@@ -45,6 +82,8 @@ P:NPC {
         { text = "What wears armor out fastest here?", next = "wear" },
         { text = "Light armor seems a risk against ogres.", next = "ogres" },
         { text = "What's the hardest repair you've ever done?", next = "w7_repair" },
+        { text = "Which hides make the best leather in Feralas?", next = "x8_hide" },
+        { text = "What do you make of Orik'ando?", next = "x8_orik" },
         { text = "Winds be at your back, Worb.", next = "END" },
       },
     },
@@ -310,6 +349,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_fear = {
+      lines = {
+        { id = "x8_fear_1", text = "De gnolls of de Woodpaw, first, 'cause dey come in packs and dey never stop yappin', and de big Groddoc apes in de hills, 'cause dey throw things. And de ogres, mon, always de ogres, Gordunni in de highlands with dem big clubs." },
+        { id = "x8_fear_2", when = { class = "HUNTER" }, text = "De Woodpaw gnolls, mon, in packs, and de apes who throw things, and de Gordunni ogres in de highlands. A hunter like you will want to watch de gnolls most, 'cause dey go for de beast first." },
+      },
+      choices = {
+        { text = "Which is the worst?", next = "x8_fear2" },
+        { text = "Throwing apes. Feralas has a sense of humour.", next = "x8_fear2" },
+        { text = "I'll watch the jungle. Something else, Orik'ando.", next = "BACK" },
+      },
+    },
+    x8_fear2 = {
+      lines = {
+        { id = "x8_fear2_1", text = "De ogres, mon, every time. A gnoll be quick and an ape be loud, but an ogre be patient, and a patient thing in de jungle be de worst thing you can meet. I seen one wait a whole day by de river for a brave who never came." },
+      },
+      choices = {
+        { text = "Then I'll stay away from the river.", next = "BACK" },
+      },
+    },
+    x8_why = {
+      lines = {
+        { id = "x8_why_1", text = "'Cause a troll learns more from listenin' dan talkin', mon, and 'cause you be interestin'. So tell me, since you caught me at it: why you come all de way to Feralas?" },
+        { id = "x8_why_2", when = { race = "Troll" }, text = "'Cause a Darkspear learns more from listenin', cousin, and you know dat as well as me. So tell me, since you caught me at it: why you come all de way to Feralas?" },
+      },
+      choices = {
+        { text = "To fight the ogres and the Grimtotem.", next = "BACK", reply = "Den you be a busy one, and I wish you luck, mon.", fx = { trait = { brave = 1 } } },
+        { text = "To see the jungle, like you did.", next = "BACK", reply = "Ha! Den we be the same kind of troll, even if you not be a troll.", fx = { affinity = 1 } },
+        { text = "Why does it matter to you?", next = "x8_why2" },
+      },
+    },
+    x8_why2 = {
+      lines = {
+        { id = "x8_why2_1", text = "'Cause everybody come here for somethin', mon, and if I know what you want, I know what you gonna do. Dat be how a troll stays alive in a strange camp: know everybody's reasons before dey know yours." },
+      },
+      choices = {
+        { text = "And what are your reasons?", next = "BACK", reply = "Ha! Dat be de trick, mon. You don't get to know mine." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I be Orik'ando, of de Darkspear. I came down from Durotar to see dis jungle everyone talks about, and I been here longer dan I planned, because it reminds me of a home we don't have no more." },
@@ -327,6 +405,8 @@ P:NPC {
         { text = "How do you find living among tauren?", next = "tauren" },
         { text = "You watch people closely.", next = "watch" },
         { text = "What do you do all day in Mojache?", next = "w7_day" },
+        { text = "What's out in the jungle that I should fear?", next = "x8_fear" },
+        { text = "You ask a lot about me, mon. Why?", next = "x8_why" },
         { text = "Stay sharp, Orik'ando.", next = "END" },
       },
     },

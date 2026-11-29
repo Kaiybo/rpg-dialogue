@@ -36,6 +36,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_drag = {
+      lines = {
+        { id = "x8_drag_1", text = "Not down, thank the Light, only over, and that's bad enough. They pass high up on their way to the mountain, and when one turns its head toward us the whole Vigil goes quiet, and I've learned to keep pouring drinks as if nothing were happening, because it calms the soldiers." },
+      },
+      choices = {
+        { text = "Has one ever turned toward you?", next = "x8_drag2" },
+        { text = "Pouring drinks under a dragon takes nerve.", next = "x8_drag2" },
+        { text = "I'll keep an eye on the sky. Something else, Gabrielle.", next = "BACK" },
+      },
+    },
+    x8_drag2 = {
+      lines = {
+        { id = "x8_drag2_1", text = "Once, last summer, low enough that the tents flapped, and I dropped a whole wheel of cheese down the hill. It didn't land, and it didn't burn us, and Oralius said afterward that it was only looking, which I've decided to believe for my own sake." },
+      },
+      choices = {
+        { text = "Only looking. Let's both believe that.", next = "BACK", reply = "Good. Two of us believing it makes it nearly true, love." },
+      },
+    },
+    x8_feld = {
+      lines = {
+        { id = "x8_feld_1", text = "We do, in our way. He mends the soldiers' kit and I mend the soldiers, which mostly means feeding them and telling them they look well when they don't. Felder eats at my counter every evening and complains about the cheese, and if he ever stopped complaining I'd worry he was ill." },
+        { id = "x8_feld_2", when = { race = "Dwarf" }, text = "We do, in our way, though he'd sooner you didn't know, being so proud of his gruffness. You'll get on with him, being a dwarf; he says dwarves are the only folk who look at his forge properly before they insult it." },
+      },
+      choices = {
+        { text = "What does he complain about, exactly?", next = "x8_feld2" },
+        { text = "Every outpost needs a pair like you two.", next = "x8_feld2" },
+      },
+    },
+    x8_feld2 = {
+      lines = {
+        { id = "x8_feld2_1", text = "That it's smoked, which it is on purpose, and that it isn't Redridge cheese, which it is, and that there isn't enough of it, which is true of everything up here. He's the one who sharpened my bread knife without being asked, so I let him grumble." },
+      },
+      choices = {
+        { text = "A sharp knife is a kind of love letter, out here.", next = "BACK", reply = "Don't you dare tell him you said that. He'd never come back to the counter." },
+      },
+    },
+
     dd_gc_party = {
       lines = {
         { id = "dd_gc_party1", text = "A Firegut helmet, and he swears it improves the flavour. The whole Vigil had the first proper night off since I got here, singing and burning ogre banners, and Marshal Maxwell even pretended not to notice. You ought to have stayed for it." },
@@ -75,6 +112,8 @@ P:NPC {
         { text = "Who comes through the Vigil these days?", next = "folk" },
         { text = "Do you know anything about Marshal Windsor?", next = "windsor", when = { questBefore = Q_JAILBREAK } },
         { text = "Where does a cheese come from, up here?", next = "w9_cheese" },
+        { text = "Do the black dragons ever come down on the Vigil?", next = "x8_drag" },
+        { text = "You and Felder look after each other, I think.", next = "x8_feld" },
         { text = "I'll be on my way.", next = "END" },
       },
     },

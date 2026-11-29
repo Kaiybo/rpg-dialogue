@@ -34,6 +34,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_audit = {
+      lines = {
+        { id = "x3_audit_1", text = "Everyone who'll hold still, and a few who won't. Apothecary Renferrel signs for more bone meal than any three men could use, and when I asked him why, he said \"for the hearts\", so I've decided not to follow that thread any further." },
+      },
+      choices = {
+        { text = "And the High Executor? Does he keep tidy books?", next = "x3_audit2" },
+        { text = "Leave the apothecary his secrets. What else, Podrig?", next = "BACK" },
+      },
+    },
+    x3_audit2 = {
+      lines = {
+        { id = "x3_audit2_1", text = "Hadrec keeps no books at all, which is either the mark of a great commander or of a terrible one, and he's kind enough to let me keep them for him. Between us, I think he likes knowing that someone has counted the Sepulcher, so that he can stop thinking about it and think about Pyrewood instead." },
+      },
+      choices = {
+        { text = "A good commander knows whom to trust. Something else.", next = "BACK" },
+        { text = "So you're the one who really runs the place.", next = "BACK", reply = "Don't say that where he can hear it, please. I'd have to write myself up, and I'd do it in triplicate.", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x3_kit = {
+      lines = {
+        { id = "x3_kit_1", text = "Write it all down the night you get it, and check it against the list each morning, which nobody ever does until something's missing. Tell me honestly, do you know what's in your pack right now without looking?" },
+      },
+      choices = {
+        { text = "Every item, down to the last copper.", next = "BACK", reply = "Then you're either lying or a quartermaster in hiding, and I'd like to recruit you in either case.", fx = { trait = { practical = 1 } } },
+        { text = "Not a chance. Is that so bad?", next = "x3_kit2" },
+        { text = "I'm a rogue. Other people's packs are my inventory.", next = "BACK", when = { class = "ROGUE" }, reply = "I'll pretend I didn't hear that, and I'll count the Sepulcher's spoons again once you've gone." },
+      },
+    },
+    x3_kit2 = {
+      lines = {
+        { id = "x3_kit2_1", text = "It's how most of my losses begin, so yes, a little. A Deathguard who knows he has three bandages fights differently from one who only hopes he has some, and the ones who know tend to come home with the bandages unused." },
+      },
+      choices = {
+        { text = "Fair. I'll start a list tonight. Something else, then.", next = "BACK" },
+        { text = "I'll go and count my bandages.", next = "END" },
+      },
+    },
     w3_weapon = {
       lines = {
         { id = "w3_weapon_1", text = "A sword from the Undercity's armoury, issued with my uniform, and I've never once drawn it outside of inspection. It's the only blade in the Sepulcher that I can guarantee is accounted for, because it's never been anywhere." },
@@ -86,6 +123,8 @@ P:NPC {
         { text = "Do you have a list of your losses?", next = "list", when = { class = { "ROGUE", "WARRIOR", "HUNTER" } } },
         { text = "Any work for me?", next = "BUSINESS" },
         { text = "What weapon do you carry, Podrig?", next = "w3_weapon" },
+        { text = "I'd wager you've audited everyone at the Sepulcher by now.", next = "x3_audit" },
+        { text = "How should a traveller keep track of their own gear?", next = "x3_kit" },
         { text = "I'll let you count.", next = "END" },
         { text = "Were the gnolls taking your Deathguard's weapons, Podrig?", next = "dd_rothide", when = { killed = { name = "Rot Hide", min = 25 } } },
       },

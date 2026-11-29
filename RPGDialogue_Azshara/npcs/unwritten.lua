@@ -23,6 +23,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_water = {
+      lines = {
+        { id = "x8_water_1", text = "Barely, if I'm honest. There's a trickle of sweet water among the old elven stones up the slope, and the sailors take turns filling the casks at dawn, when the naga sleep or whatever it is they do instead. Food is fish, mostly, and whatever the tide leaves behind." },
+      },
+      choices = {
+        { text = "Who decides who gets the water?", next = "x8_water2" },
+        { text = "Fish and rainwater. It's a hard life on this beach.", next = "x8_water2" },
+        { text = "That's grim. Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x8_water2 = {
+      lines = {
+        { id = "x8_water2_1", text = "I do, because nobody else wanted to, and because the sick need it first. Patrick backs me when the bosun grumbles, and Lindros takes his share without a word of thanks, which I've decided to count as a small mercy rather than an insult." },
+      },
+      choices = {
+        { text = "Fair rationing is its own kind of healing.", next = "BACK", reply = "I hadn't thought of it that way, but I'll hold on to it tonight. Thank you." },
+        { text = "Someone will resent you for it eventually.", next = "BACK", reply = "They already do, I expect, and I'll bear it. Better they resent me than bury each other." },
+      },
+    },
+    x8_hills = {
+      lines = {
+        { id = "x8_hills_1", text = "Horned shapes at the edge of the firelight, twice now, watching the camp from the ridge and gone before anyone could draw a blade. The sailors say they're satyrs, and from the way the shapes walked, I'm afraid the sailors are right." },
+        { id = "x8_hills_2", when = { class = { "PRIEST", "PALADIN" } }, text = "Horned shapes at the edge of the firelight, twice now, and you'll understand why my prayers came harder those nights. The sailors say they're satyrs, and there was something in the air afterwards that the Light didn't like at all." },
+      },
+      choices = {
+        { text = "What did you do when you saw them?", next = "x8_hills2" },
+        { text = "Satyrs on one side and naga on the other. You're boxed in.", next = "x8_hills2" },
+      },
+    },
+    x8_hills2 = {
+      lines = {
+        { id = "x8_hills2_1", text = "I built up the fire and prayed out loud, which is not a strategy the Cathedral ever taught me but seemed to do some good. We've kept a second fire burning on the slope since, and nobody sleeps on that side of the camp anymore." },
+      },
+      choices = {
+        { text = "Keep the fires high. I'll ask about something else.", next = "BACK" },
+      },
+    },
+
     xsurvive = {
       narr = "She looks down at her hands; they are still raw from rope and salt.",
       lines = { { id = "xsurvive_default", text = "Patrick pulled me out of the water by my collar. I don't remember much after that, only the singing in the dark and the cold. I woke on the sand with a sailor's head in my lap, and I started praying." } },
@@ -70,6 +108,8 @@ P:NPC {
         { text = "Why did you come to Azshara?", next = "why" },
         { text = "How are the wounded?", next = "wounded" },
         { text = "What keeps you going, out here?", next = "w_going" },
+        { text = "How are you keeping everyone fed and watered?", next = "x8_water" },
+        { text = "Have you seen anything in the hills behind the beach?", next = "x8_hills" },
         { text = "Rest, Alexandra. I'll keep watch.", next = "END" },
       },
     },
@@ -402,6 +442,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_raven = {
+      lines = {
+        { id = "x8_raven_1", text = "Lord Kur'talos Ravencrest, yes, though not as a friend, for he was a great lord and I counted stars. He served the Queen until he saw what her Highborne had become, and then he turned his house and his soldiers against them, and few lords of that court found such courage." },
+        { id = "x8_raven_2", when = { race = "NightElf" }, text = "Lord Kur'talos Ravencrest, yes, and your line may owe him more than you know, child. He served the Queen until he saw what her Highborne had become, and then he turned his house against them when few lords had the courage." },
+      },
+      choices = {
+        { text = "What became of him?", next = "x8_raven2" },
+        { text = "A lord who turned on his queen. Bold, or treason?", next = "x8_raven2" },
+        { text = "His story can wait. Let me ask another thing.", next = "BACK" },
+      },
+    },
+    x8_raven2 = {
+      lines = {
+        { id = "x8_raven2_1", text = "He fell in that war, betrayed by one who stood close beside him, and the resistance had to go on without him. This monument was raised long after, by those who remembered, and I come here in the festival season because so few remain who do." },
+      },
+      choices = {
+        { text = "Then I'm glad someone remembers.", next = "BACK" },
+      },
+    },
+    x8_forget = {
+      big = true,
+      lines = {
+        { id = "x8_forget_1", text = "That the stones were warm once, child, and that the people who lived among them were not so different from you. The young see ruins and think of treasure or of ghosts, but these were kitchens and gardens and nurseries before they were ruins. Tell me, what will you remember of this place?" },
+      },
+      choices = {
+        { text = "That even the proudest empire fell. Pride must be watched.", next = "BACK", reply = "A sober lesson, and a true one. Carry it gently, and it will serve you.", fx = { align = { order = 1 } } },
+        { text = "That it was beautiful. Ambition built it, after all.", next = "BACK", reply = "It did, and it was. I only ask that you remember the price alongside the beauty.", fx = { align = { order = -1 } } },
+        { text = "Why does it matter what I remember?", next = "x8_forget2" },
+      },
+    },
+    x8_forget2 = {
+      lines = {
+        { id = "x8_forget2_1", text = "Because memory is all that the elders carry back to the living each year, and one day I will not come. When the last of us who walked these streets is gone, the city will exist only in what people like you chose to keep." },
+      },
+      choices = {
+        { text = "Then I'll keep what I can.", next = "BACK" },
+      },
+    },
+
     ylife = {
       lines = { { id = "ylife_x", text = "A star-reader in the temple of Elune at Eldarath. I mapped the heavens for the priestesses and warned them of omens. On the last night, the stars went wrong, and no one listened. Then the sea came in." } },
       choices = {
@@ -440,6 +519,8 @@ P:NPC {
         { text = "Who were you in the old empire?", next = "ylife" },
         { text = "Did you know the Highborne?", next = "yhighborne" },
         { text = "Did you ever see the Queen?", next = "w_queen" },
+        { text = "This monument bears the name Ravencrest. Did you know him?", next = "x8_raven" },
+        { text = "What do the young forget, Elder?", next = "x8_forget" },
         { text = "Elune-adore, Elder.", next = "END" },
       },
     },

@@ -35,6 +35,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_test = {
+      lines = {
+        { id = "x3_test_1", text = "I ask them to wait, and I don't tell them for how long. The impatient ones come back to ask, the clever ones go about their business and return when it suits them, and the very best I find already watching me from somewhere I didn't expect." },
+      },
+      choices = {
+        { text = "Which am I, then?", next = "x3_test2" },
+        { text = "A test of patience. Cruelly simple. Something else.", next = "BACK" },
+      },
+    },
+    x3_test2 = {
+      lines = {
+        { id = "x3_test2_1", text = "You came back to ask, which isn't a mark against you, since you asked a different question than the impatient ones do. Ask me again in a month, after I've watched you do something you think nobody saw, and I'll have a better answer." },
+      },
+      choices = {
+        { text = "I'll give you something worth watching. Something else.", next = "BACK" },
+        { text = "You'll never see me coming, Mennet.", next = "BACK", when = { class = "ROGUE" }, reply = "Confidence. I'll enjoy proving you wrong, and I'll enjoy it even more if I can't.", fx = { trait = { proud = 1 } } },
+      },
+    },
+    x3_friend = {
+      lines = {
+        { id = "x3_friend_1", text = "Always, and it's the part of the work I like least, though nobody believes me when I say so. Here's a question for you, then, since you've been talking to Andron's sort: if you learned a friend was selling secrets to the Syndicate, what would you do?" },
+      },
+      choices = {
+        { text = "Report them. The Forsaken come before friends.", next = "BACK", reply = "A correct answer, and a cold one. I'd trust you with a great deal, and I'd never turn my back on you.", fx = { align = { order = 1 } } },
+        { text = "Warn them first, and give them a chance.", next = "BACK", reply = "Loyal, and dangerous. I'd want you watched and I'd want you as a friend, which is an uncomfortable pairing.", fx = { align = { order = -1 } } },
+        { text = "What would you do, Mennet?", next = "x3_friend2" },
+      },
+    },
+    x3_friend2 = {
+      lines = {
+        { id = "x3_friend2_1", text = "Nothing at all, for a while, except watch what they sold and to whom, and learn more from their treachery than I ever would from their friendship. Then I'd decide, and you wouldn't hear about it until it was done." },
+      },
+      choices = {
+        { text = "That's chilling, and probably wise. Something else.", next = "BACK" },
+        { text = "I'll be going, Mennet.", next = "END" },
+      },
+    },
     w3_eyes = {
       lines = {
         { id = "w3_eyes_1", text = "People you'd never look at twice, which is what makes them eyes. A man who walks the quarter all night and nods at you, a bat handler who remembers who flew where, a woman selling bags who chats to everybody, and a few you've never noticed at all." },
@@ -84,6 +121,8 @@ P:NPC {
         { text = "Teach me something, Mennet.", next = "lesson", when = { class = "ROGUE" } },
         { text = "What do you need from me?", next = "BUSINESS" },
         { text = "Who's been keeping an eye on me, then?", next = "w3_eyes" },
+        { text = "What's the first test you give a recruit?", next = "x3_test" },
+        { text = "Do you ever have to watch your own people?", next = "x3_friend" },
         { text = "I'll be going.", next = "END" },
       },
     },

@@ -26,6 +26,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_longbraid = {
+      lines = {
+        { id = "x6_longbraid_l0", text = "Grim, as the name says, an' the name's earned. He's no' laughed since the Span went down, an' he sleeps in his armour, but he knows every dwarf in this camp by name an' how many bairns they've got at home." },
+      },
+      choices = {
+        { text = "A grim leader for a grim post.", next = "x6_longbraid2" },
+        { text = "Does he blame himself for the Span?", next = "x6_longbraid2" },
+      },
+    },
+    x6_longbraid2 = {
+      lines = {
+        { id = "x6_longbraid2_l0", text = "He blames the Dark Irons, out loud, an' himself, in private, an' I've heard him through the tent wall at night goin' over what he might have done different. That's why naebody here would leave him, for all his frownin'." },
+      },
+      choices = {
+        { text = "That's a captain worth staying for.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_darkiron = {
+      lines = {
+        { id = "x6_darkiron_l0", text = "Blunderbusses an' long rifles from the forges under Blackrock, an' they're good work, I'll say it though it sticks in my throat. I took one off a dead sapper last month an' stripped it down, an' the barrel's better forged than mine." },
+      },
+      choices = {
+        { text = "Better than yours? You admit it?", next = "x6_darkiron2" },
+        { text = "Then use their guns against them.", next = "x6_darkiron2" },
+      },
+    },
+    x6_darkiron2 = {
+      lines = {
+        { id = "x6_darkiron2_l0", text = "Better forged, I said, no' better made, for the lock's clumsy an' the sight's set for a dwarf who's half blind from the forge smoke. I've fitted it wi' a proper lock an' given it tae Roggo, an' he's been grinnin' at the Dark Irons wi' it ever since." },
+      },
+      choices = {
+        { text = "Their steel, your craft. That's justice.", next = "BACK", fx = { affinity = 1 } },
+        { text = "A fine trade. Ask you something else?", next = "BACK" },
+      },
+    },
     w8_shot = {
       lines = { { id = "w8_shot_a", text = "Roggo Harlbarrow, an' he'll no' thank me for sayin' it. He's got eyes like a hawk an' a temper tae match, an' he hasnae missed a Dark Iron on that wall since the Span fell." } },
       choices = {
@@ -62,6 +98,8 @@ P:NPC {
         { text = "What worries you most in camp?", next = "yworry" },
         { text = "I'm a hunter. Can you look at my rifle?", next = "BACK", when = { class = "HUNTER" }, reply = "Hand it over. Aye, the marsh has been at yer lock. Oil it nightly or it'll rust shut by the week's end." },
         { text = "Who's the best shot in the garrison?", next = "w8_shot" },
+        { text = "What's Longbraid like to serve under?", next = "x6_longbraid" },
+        { text = "What do the Dark Irons use for guns?", next = "x6_darkiron" },
         { text = "Keep them firing, Ashlan.", next = "END" },
       },
     },

@@ -551,6 +551,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_enemy = {
+      lines = {
+        { id = "x3_enemy_1", text = "Tell that to my sister's ashes, {class}. Oh, I know the Scourge are worse in any honest reckoning, and I stand the Bulwark wall against them most nights, but the Scourge never pretended to be anything but monsters, and the Crusade burned her with a prayer." },
+      },
+      choices = {
+        { text = "So it's the betrayal you can't forgive?", next = "x3_enemy2" },
+        { text = "Fair enough. A grudge can keep you standing. Something else.", next = "BACK" },
+      },
+    },
+    x3_enemy2 = {
+      lines = {
+        { id = "x3_enemy2_1", text = "The betrayal and the smugness of it, both. The Scourge want me dead, but the Crusade want me dead and grateful, so you tell me, since you're the one carrying the barrel: is this revenge, or is it war?" },
+      },
+      choices = {
+        { text = "It's war. Their timber feeds their pyres.", next = "BACK", reply = "Spoken like a soldier, and I'll tell Garush you said so. He likes it when the living sound like they mean it.", fx = { align = { honor = 1 } } },
+        { text = "It's revenge, and that suits me fine.", next = "BACK", reply = "Honest, at least. I don't need it dressed up in banners any more than you do.", fx = { align = { honor = -1 } } },
+        { text = "I'd rather not choose. Let's talk of other things.", next = "BACK" },
+      },
+    },
+    x3_mill = {
+      lines = {
+        { id = "x3_mill_1", text = "Lumberjacks with axes, mostly, who look at every Forsaken as a log they haven't split yet. Get the barrel up high, in the rafters if you can, because termites work downward and the main beams are where the weight sits." },
+      },
+      choices = {
+        { text = "Why not just burn the mill down instead?", next = "x3_mill2" },
+        { text = "Rafters are a rogue's home. Leave it to me.", next = "BACK", when = { class = "ROGUE" }, reply = "That's what I hoped to hear, and if you're quiet about it, they'll never know who to blame." },
+        { text = "Rafters, not cellars. I'll remember. Anything else?", next = "BACK" },
+      },
+    },
+    x3_mill2 = {
+      lines = {
+        { id = "x3_mill2_1", text = "Because a fire is seen from Hearthglen within the hour, and they'd have the mill rebuilt in a week with the Abbey's gold. Termites don't smoke, and by the time the Crusade notices the sag in the roof, every plank they've cut this season is already hollow." },
+      },
+      choices = {
+        { text = "Slow and quiet. I like it. Something else.", next = "BACK" },
+        { text = "I'll be off to Northridge, then.", next = "END" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Mickey Levine. I've a grudge against the Scarlet Crusade, a plan to settle it, and a jar of insects to do the work for me, if you've the stomach for termites." },
@@ -571,6 +609,8 @@ P:NPC {
         { text = "What's it like, living at the Bulwark?", next = "bulwark" },
         { text = "Termites, Mickey? I'd rather just shoot them.", next = "xhunt", when = { class = "HUNTER" } },
         { text = "How do you keep the termites alive?", next = "w9_keep" },
+        { text = "The Scourge are the bigger threat, not the Crusade.", next = "x3_enemy" },
+        { text = "What should I watch for at Northridge?", next = "x3_mill" },
         { text = "I'll leave you to your insects.", next = "END" },
       },
     },

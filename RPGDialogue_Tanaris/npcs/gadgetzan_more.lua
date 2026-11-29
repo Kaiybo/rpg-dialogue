@@ -370,6 +370,60 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_point = {
+      lines = {
+        { id = "x8_point_1", text = "Safer than Shadowforge City, which ain't sayin' much. Thorium Point sits up in the Searing Gorge wi' the Dark Irons on one side and the slag pits on the other, and the Brotherhood keeps it 'cause both kings'd rather buy our goods than burn our forges, fer now." },
+      },
+      choices = {
+        { text = "For now?", next = "x8_point2" },
+        { text = "A camp between two enemies. That's bold.", next = "x8_point2" },
+        { text = "Keep your camp. I'll ask ya something else.", next = "BACK" },
+      },
+    },
+    x8_point2 = {
+      lines = {
+        { id = "x8_point2_1", text = "Fer now, 'cause the Emperor's got bigger fires to tend, and the Brotherhood's useful to everybody who hates him. The day he turns his eyes on Thorium Point is the day I'm glad I set up shop in a goblin town, heat and all." },
+      },
+      choices = {
+        { text = "Then Gadgetzan's lucky to have you.", next = "BACK", reply = "Gadgetzan's lucky to have my prices, ya mean. Same thing, near enough." },
+      },
+    },
+    x8_iron = {
+      lines = {
+        { id = "x8_iron_1", text = "Ya mean, besides the beards bein' the wrong colour? Ya dig deep and ya forge well and ya never once let us forget that Thaurissan's lot started the war, which is fair, 'cause they did. Just don't look at me like I'm the one that summoned the fire lord." },
+      },
+      choices = {
+        { text = "Some of us can't help it.", next = "x8_iron2" },
+        { text = "You're not Thaurissan. I know that.", next = "x8_iron2" },
+      },
+    },
+    x8_iron2 = {
+      lines = {
+        { id = "x8_iron2_1", text = "Aye, well, I'd look at me sideways too, if I was you. The War of the Three Hammers was a long time ago, and every dwarf in the Brotherhood is payin' fer it in sideways looks. Buy the plans and we'll call it even." },
+      },
+      choices = {
+        { text = "The plans first, then the peace.", next = "BACK", reply = "Ha! Now yer talkin' like a proper Thorium customer." },
+      },
+    },
+    x8_thor = {
+      lines = {
+        { id = "x8_thor_1", text = "Slow, hot an' patient, which most smiths ain't. Ya bring it up past white heat, ya hold it there longer than feels right, an' ya never quench it in a hurry, 'cause thorium cracks if ya rush it, and it cracks right when ya're wearin' it." },
+        { id = "x8_thor_2", when = { profession = "Blacksmithing" }, text = "Slow, hot an' patient, an' ya'll know the feel of it if ya've worked mithril. Bring it past white, hold it longer than feels right, an' never quench in a hurry, 'cause thorium cracks if ya rush it, right when ya're wearin' it." },
+      },
+      choices = {
+        { text = "How long is longer than feels right?", next = "x8_thor2" },
+        { text = "Patience in a forge. Not what I expected from you.", next = "x8_thor2" },
+      },
+    },
+    x8_thor2 = {
+      lines = {
+        { id = "x8_thor2_1", text = "Count to a hundred, then do it again, then curse fer a bit, then count to fifty. That's the Brotherhood way, and it ain't written down anywhere, so ya didn't hear it from me." },
+      },
+      choices = {
+        { text = "I didn't hear a thing.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -389,6 +443,9 @@ P:NPC {
         { text = "What's the Thorium Brotherhood?", next = "brotherhood" },
         { text = "That's a lot of thorium for one chestpiece.", next = "chest", when = { profession = "Blacksmithing" } },
         { text = "How does a Dark Iron stand forging in this heat?", next = "w9_heat" },
+        { text = "Is the Brotherhood's camp at Thorium Point any safer?", next = "x8_point" },
+        { text = "What do you make of us Ironforge dwarves?", next = "x8_iron", when = { race = "Dwarf" } },
+        { text = "What's the trick to working thorium properly?", next = "x8_thor" },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -811,6 +868,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_bruis = {
+      lines = {
+        { id = "x8_bruis_1", text = "Every one of 'em, pal, on the Baron's account, which is the best account in Tanaris because it always pays and never haggles. The Bruisers stand between Gadgetzan and every bandit, troll and sandworm in the desert, so they buy the heavy stuff and they buy it often." },
+      },
+      choices = {
+        { text = "The Baron pays for all of it?", next = "x8_bruis2" },
+        { text = "An armorer with the town guard as customers. Smart.", next = "x8_bruis2" },
+        { text = "Leave the Bruisers to you. Something else, Wrinkle.", next = "BACK" },
+      },
+    },
+    x8_bruis2 = {
+      lines = {
+        { id = "x8_bruis2_1", text = "Baron Noggenfogger pays, and the Cartel pays him back in taxes, and the Bruisers stay shiny, and nobody robs the bank. It's the most beautiful circle in Kalimdor, pal, and I'm the one who sells the circle its helmets." },
+      },
+      choices = {
+        { text = "A very profitable circle.", next = "BACK", reply = "The most profitable, friend. Don't tell Krinkle I said beautiful." },
+      },
+    },
+    x8_hit = {
+      lines = {
+        { id = "x8_hit_1", text = "Let me look at ya. Dents on the left, scratches on the back, and a nice little scorch mark on the shoulder, so I'd say bandits, from behind, and somethin' that breathes fire. Am I right, pal?" },
+        { id = "x8_hit_2", when = { class = { "WARRIOR", "PALADIN" } }, text = "Let me look: shield arm's taken a beating, scratches up the back, and a scorch on the shoulder, so bandits from behind and somethin' that breathes fire. Ya stand in front of things, pal, so ya need the good stuff. Am I right?" },
+      },
+      choices = {
+        { text = "Close enough. The trolls hit hard, too.", next = "BACK", reply = "Trolls, sure, I'll add a neck guard to the estimate. Free of charge, the estimate.", fx = { trait = { practical = 1 } } },
+        { text = "Wrong on every count.", next = "BACK", reply = "Then ya've been lucky, pal, and luck don't come with a warranty.", fx = { trait = { skeptical = 1 } } },
+        { text = "How can you tell from a scorch mark?", next = "x8_hit2" },
+      },
+    },
+    x8_hit2 = {
+      lines = {
+        { id = "x8_hit2_1", text = "Twenty years of readin' armor, friend. A dent tells ya the weapon, a scratch tells ya the direction, and a scorch tells ya somebody's gonna need a new pauldron real soon. I could tell ya your whole life story from your breastplate." },
+      },
+      choices = {
+        { text = "Please don't.", next = "BACK", reply = "Ha! Smart customer. The life story costs extra anyway." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "Wrinkle Goodsteel, pal, superior armor at superior prices, and I mean that both ways. Out here the sun cooks ya, the basilisks chew ya and the Wastewanderers stab ya, and I've got a plate for every one of 'em." },
@@ -829,6 +924,8 @@ P:NPC {
         { text = "What would you wear into Zul'Farrak?", next = "zf", when = { class = { "WARRIOR", "PALADIN", "SHAMAN" } } },
         { text = "Do you buy from outside smiths?", next = "smiths", when = { profession = "Blacksmithing" } },
         { text = "What's the worst return you've ever had?", next = "w9_ret" },
+        { text = "Do the Gadgetzan Bruisers buy from you?", next = "x8_bruis" },
+        { text = "What do you think I get hit by most, then?", next = "x8_hit" },
         { text = "Good trading, Wrinkle.", next = "END" },
       },
     },
@@ -963,6 +1060,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_rich = {
+      lines = {
+        { id = "x8_rich_1", text = "Oh, pal, ya know I can't say, on account of client confidentiality and the very large Bruiser standing behind me. But I'll tell ya this much: the Baron's account is the reason we bought a second ledger, and maybe a third." },
+      },
+      choices = {
+        { text = "Baron Noggenfogger is that rich?", next = "x8_rich2" },
+        { text = "The Baron keeps a lot of secrets, then.", next = "x8_rich2" },
+        { text = "Keep your secrets. Something else, Qizzik.", next = "BACK" },
+      },
+    },
+    x8_rich2 = {
+      lines = {
+        { id = "x8_rich2_1", text = "The Baron owns the water, pal, and in a desert the water is the gold. Every goblin in Gadgetzan pays him to drink, and some of that comes back here to sit in his vault, earning interest, which is my favourite word in any language." },
+      },
+      choices = {
+        { text = "Interest is a fine word.", next = "BACK", reply = "The finest, valued customer. Ask me about compound interest sometime, if ya've got a week." },
+      },
+    },
+    x8_count = {
+      lines = {
+        { id = "x8_count_1", text = "I count everybody twice, pal: once when they walk in, and once when they walk out, to make sure the number of customers and the amount of gold both come out right. Now tell me, purely for the ledger, what would ya say you're worth?" },
+        { id = "x8_count_2", when = { class = "ROGUE" }, text = "I count everybody twice, and you, pal, I'll count three times, no offence. Once in, once out, once more to check the vault. Now tell me, purely for the ledger, what would ya say you're worth?" },
+      },
+      choices = {
+        { text = "More than any gold in that vault.", next = "BACK", reply = "That's what they all say, pal. I'll put ya down as \"priceless, unverified.\"", fx = { trait = { brave = 1 } } },
+        { text = "Not much, honestly.", next = "BACK", reply = "Then I'll put ya down as \"growth potential,\" which is the nicest thing a banker can say.", fx = { trait = { kind = 1 } } },
+        { text = "Why do you need to know?", next = "x8_count2" },
+      },
+    },
+    x8_count2 = {
+      lines = {
+        { id = "x8_count2_1", text = "Because a banker who knows what his customers think they're worth knows what loans to offer 'em. You'd be surprised, pal, how many folks walk in here thinkin' they're worth a fortune and walk out owin' one." },
+      },
+      choices = {
+        { text = "I'll keep my own count, thanks.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "Qizzik, pal, of the Bank of Gadgetzan, licensed and bonded by the Steamwheedle Cartel. Your goods go in, your goods stay in, and nobody touches 'em but you and a small handling fee." },
@@ -981,6 +1116,8 @@ P:NPC {
         { text = "Has anyone ever robbed this place?", next = "robbed", when = { class = "ROGUE" } },
         { text = "What do preferred customers get?", next = "preferred", when = { reputation = { faction = "Gadgetzan", min = "honored" } } },
         { text = "What's the strangest thing anyone's deposited here?", next = "w9_odd" },
+        { text = "Who keeps the most gold in this vault?", next = "x8_rich" },
+        { text = "You count your customers twice, I hear.", next = "x8_count" },
         { text = "Keep it safe, Qizzik.", next = "END" },
       },
     },
@@ -1112,6 +1249,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_pile = {
+      lines = {
+        { id = "x8_pile_1", text = "Ah, so ya heard. Every few nights, pal, right around high tide, somethin' big brushes the pilings under the dock, and the whole platform shivers like a wet dog. I've never seen it, and I've decided I don't want to." },
+      },
+      choices = {
+        { text = "Have you thought about baiting it?", next = "x8_pile2" },
+        { text = "Something under the dock. That's a fisherman's nightmare.", next = "x8_pile2" },
+        { text = "Leave it be, then. I'll ask something else.", next = "BACK" },
+      },
+    },
+    x8_pile2 = {
+      lines = {
+        { id = "x8_pile2_1", text = "Bait it? Friend, the whole point of a dock is that you're on top of the water and the big things are under it. Stoley thinks it's a turtle and Jabbey thinks it's a shark, and I've got money on Jabbey, which is the only bet I ever hope to lose." },
+      },
+      choices = {
+        { text = "I hope you lose too.", next = "BACK", reply = "Thanks, pal. Nobody ever says that to a goblin." },
+      },
+    },
+    x8_boat = {
+      lines = {
+        { id = "x8_boat_1", text = "Never, pal, and I'll tell ya why. A boat is work: rowin', bailin', mendin' nets, watchin' for pirates. A dock is a chair that happens to be over the sea, and the fish come to me if I wait long enough, which I always do." },
+        { id = "x8_boat_2", when = { profession = "Fishing" }, text = "Never, pal, and you'll understand, bein' a fisher. A boat is rowin' and bailin' and pirates, and a dock is a chair over the sea. The fish come to the patient man, and I'm the most patient goblin from here to Booty Bay." },
+      },
+      choices = {
+        { text = "And when they don't come?", next = "x8_boat2" },
+        { text = "A chair over the sea. That's a philosophy.", next = "x8_boat2" },
+      },
+    },
+    x8_boat2 = {
+      lines = {
+        { id = "x8_boat2_1", text = "Then I sell somebody else's fish at a markup and call it a good day. Patience don't mean stupid, buddy, it just means I don't panic about it." },
+      },
+      choices = {
+        { text = "Spoken like a true dock goblin.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "Name's Gikkix, and I catch 'em, cook 'em and sell 'em, right here off the dock. Everybody else in this port is running around making deals, pal, and I'm sitting down making a living, so you tell me who's smarter." },
@@ -1130,6 +1304,8 @@ P:NPC {
         { text = "Where do the stonescale eels run?", next = "eels", when = { profession = { "Fishing", "Cooking" } } },
         { text = "Who else lives at this port?", next = "port" },
         { text = "What do you use for bait out here?", next = "w9_bait" },
+        { text = "What's this I hear about something bumping the pilings?", next = "x8_pile" },
+        { text = "Do you ever take a boat out yourself?", next = "x8_boat" },
         { text = "Tight lines, Gikkix.", next = "END" },
       },
     },
@@ -1273,6 +1449,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_work = {
+      lines = {
+        { id = "x8_work_1", text = "Books, pal. I keep the ledgers for half the stalls on this dock, 'cause I'm good with numbers and I need to know who's got money, in case one of 'em ever turns out to be Ribbly in a hat. Jabbey pays me in supplies, Stoley pays me in rum, and the Modiste pays me in insults." },
+      },
+      choices = {
+        { text = "What does the Modiste's ledger look like?", next = "x8_work2" },
+        { text = "Keeping books and watching for your brother. Clever.", next = "x8_work2" },
+        { text = "Keep your ledgers. Let me ask something else.", next = "BACK" },
+      },
+    },
+    x8_work2 = {
+      lines = {
+        { id = "x8_work2_1", text = "Gorgeous, pal, and completely made up. She charges what she likes and writes down what she wants, and every time I find a mistake she tells me it's fashion. I've stopped arguin', because she's makin' more than the rest of the dock put together." },
+      },
+      choices = {
+        { text = "Fashion wins again.", next = "BACK", reply = "Fashion always wins, pal. I'm just here to count it." },
+      },
+    },
+    x8_owe = {
+      lines = {
+        { id = "x8_owe_1", text = "Ha! Everybody's owed somethin', friend, that's the first rule of the world. Question is, do you go collectin', or do ya let it slide and sleep easy?" },
+      },
+      choices = {
+        { text = "I collect. Every copper, every time.", next = "BACK", reply = "Now that's the Screwspigot spirit! Ya'd fit right in at family dinners.", fx = { trait = { stern = 1 } } },
+        { text = "I let it slide. Life's too short.", next = "BACK", reply = "Ya'd be a terrible goblin, pal, but maybe a happier one.", fx = { trait = { kind = 1 } } },
+        { text = "Which do you do?", next = "x8_owe2" },
+      },
+    },
+    x8_owe2 = {
+      lines = {
+        { id = "x8_owe2_1", text = "Both, pal, depending on who it is. Strangers I collect from, and family I just keep a list for, which I read out loud at every wedding and funeral. Ribbly's got his own page, and it's double-sided." },
+      },
+      choices = {
+        { text = "Double-sided. That's commitment.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "Yorba Screwspigot, and before ya ask, yes, those Screwspigots. My brother Ribbly's run off with a lot of other people's money, pal, and the whole family's been chasing him from one end of the world to the other." },
@@ -1293,6 +1506,8 @@ P:NPC {
         { text = "Some debts get collected the hard way.", next = "hardway", when = { class = { "ROGUE", "WARLOCK" } } },
         { when = { ["not"] = { questDone = TODO_QUEST("Yuka Screwspigot") } }, text = "I'll look for your sister.", next = "BUSINESS" },
         { text = "Who keeps knocking on your door?", next = "w9_cred" },
+        { text = "What do you do for money while you wait?", next = "x8_work" },
+        { text = "You've got family, I've got family. Anybody owe me?", next = "x8_owe" },
         { text = "Good luck with the creditors.", next = "END" },
       },
     },

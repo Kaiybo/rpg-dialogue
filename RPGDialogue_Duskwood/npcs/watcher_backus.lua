@@ -36,6 +36,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_brownell = {
+      lines = {
+        { id = "x6_brownell_l0", text = "Does she? She's a good girl, and she wants my post, and the Commander's right not to give it her yet. I'd rather she wanted it for ten more years and stayed in town with the lamps than got it next month and learned what this road does to people." },
+      },
+      choices = {
+        { text = "She admires you, Backus. You know that.", next = "x6_brownell2" },
+        { text = "Perhaps she's readier than you think.", next = "x6_brownell2" },
+      },
+    },
+    x6_brownell2 = {
+      lines = {
+        { id = "x6_brownell2_l0", text = "I know, and it worries me more than the worgen do. Tell her, if you see her, that the bravest thing on this road is coming home at dawn, and that I'd like her to be good at that before she's good at anything else." },
+      },
+      choices = {
+        { text = "I'll tell her.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Tell her yourself. She'd listen.", next = "BACK", reply = "Maybe I will, next time I'm in town. If I'm in town." },
+      },
+    },
+    x6_neighbours = {
+      lines = {
+        { id = "x6_neighbours_l0", text = "A hermit called Abercrombie in a shack off the road, for one, who keeps to himself and buys more lamp oil and twine than any hermit has a use for. Then the Yorgens' old farm, and a few cottages with the shutters nailed down, and after that only crows." },
+      },
+      choices = {
+        { text = "What does a hermit want with all that twine?", next = "x6_neighbours2" },
+        { text = "A hermit with a shopping list. Odd.", next = "x6_neighbours2" },
+      },
+    },
+    x6_neighbours2 = {
+      lines = {
+        { id = "x6_neighbours2_l0", text = "I've asked him, and he told me he mends nets, and there's no water within a mile of his door. I've no proof of anything and no time to look, but I walk a little faster past his window, and I'd do the same, if I were you." },
+      },
+      choices = {
+        { text = "I'll keep an eye on that shack.", next = "BACK" },
+        { text = "Let me ask about something else, Backus.", next = "BACK" },
+      },
+    },
     dd_backus_s = {
       lines = {
         { id = "dd_backus_s_a", text = "No, and I'll walk it a little slower for that. Mind, the Watch is stretched so thin that the Commander had to beg for help to stop one dead thing, and that ought to worry anyone who's thinking about what comes next." },
@@ -78,6 +114,8 @@ P:NPC {
         { text = "What was in that Defias docket?", next = "docket", when = { questDone = TODO_QUEST("The Missing Diplomat") } },
         { text = "What do you need?", next = "BUSINESS" },
         { text = "What's at the old manor at the end of your road?", next = "e3_manor" },
+        { text = "Watcher Brownell asks after you a great deal.", next = "x6_brownell" },
+        { text = "Who lives along your road, besides the dead?", next = "x6_neighbours" },
         { text = "Watch yourself, Backus.", next = "END" },
       },
     },

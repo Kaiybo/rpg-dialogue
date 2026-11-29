@@ -33,6 +33,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_ah = {
+      lines = {
+        { id = "x4_ah_1", text = "Cut into it? Pal, it carved it up and served it with gravy. Every kid in this city sells his junk to the auctioneers now, and the house takes its cut, and old Dran has to stand here and smile at people who already know what things are worth." },
+      },
+      choices = {
+        { text = "So how do you still turn a profit?", next = "x4_ah2" },
+        { text = "Sounds like fair competition to me.", next = "x4_ah2" },
+        { text = "I'll leave you to your grudge. Something else.", next = "BACK" },
+      },
+    },
+    x4_ah2 = {
+      lines = {
+        { id = "x4_ah2_1", text = "I buy the stuff nobody can be bothered to list, the broken, the weird and the slightly cursed, and then I tell a story about it. The auction house can't tell a story, kid, and a story's worth twice the item, ask any tourist." },
+      },
+      choices = {
+        { text = "Then you're selling stories, not salvage.", next = "BACK", reply = "Now you're gettin' it! I'd hire you, if you worked for free." },
+        { text = "That's a polite word for lying.", next = "BACK", reply = "It's a polite word for marketing, pal, and marketing's never been a crime in Orgrimmar." },
+      },
+    },
+    x4_uld = {
+      lines = {
+        { id = "x4_uld_1", text = "History, they say, which is what dwarves call anything that's old and heavy and can't be sold yet. The Explorers' League has half the Badlands staked out around the place, and the troggs keep crawlin' out of it like ants out of a kicked hill." },
+      },
+      choices = {
+        { text = "Is there real treasure down there?", next = "x4_uld2" },
+        { text = "You'd love to get in there yourself.", next = "x4_uld2" },
+        { text = "I'll leave the dwarves to their digging.", next = "BACK" },
+      },
+    },
+    x4_uld2 = {
+      lines = {
+        { id = "x4_uld2_1", text = "Real treasure, sure, stone discs and old platinum and statues of who knows what, and Jarkal over in Kargath buys it all. You headin' that way, pal? Because if you are, you got a buyer standing right here." },
+      },
+      choices = {
+        { text = "I might be, and I'll remember you.", next = "BACK", reply = "That's what I like to hear! Bring it here first, before that troll gets his claws on it.", fx = { trait = { charming = 1 } } },
+        { text = "Old relics should stay where they lie.", next = "BACK", reply = "Sure, and so should gold, and so should ore, and then where would we all be? Poor, that's where.", fx = { trait = { cautious = 1 } } },
+        { text = "Not a chance, Dran.", next = "BACK", reply = "Your loss, kid. Mine too, but mostly yours." },
+      },
+    },
     w2deal = {
       lines = { { id = "w2dl_default", text = "A little stone dwarf statue out of Uldaman, pal, old as dirt and covered in runes nobody can read. I paid two silver for it to a troll who wanted beer money, and a scholar in Ratchet would've paid me fifty gold." } },
       choices = {
@@ -70,6 +109,8 @@ P:NPC {
         { text = "Show me what you've got.", next = "BUSINESS" },
         { text = "You know me, Dran. I ran knives through the Drag.", next = "xorig_drag", when = { origin = "orc_drag_runner" } },
         { text = "What's the best thing you ever bought?", next = "w2deal" },
+        { text = "Doesn't the auction house cut into your trade?", next = "x4_ah" },
+        { text = "What are the dwarves digging for in Uldaman?", next = "x4_uld" },
         { text = "Not today, Dran.", next = "END" },
       },
     },

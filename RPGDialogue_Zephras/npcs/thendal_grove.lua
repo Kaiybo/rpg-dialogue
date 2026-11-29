@@ -38,6 +38,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_log = {
+      lines = {
+        { id = "x8_log_1", text = "I do, though Rorian calls it a journal of my handwriting more than of the winds. Every dawn I mark which way the air moves through the stones, how hard, and whether the sprites came with it, and lately the pages read like a fever chart." },
+      },
+      choices = {
+        { text = "Show me the worst of the pages.", next = "x8_log2" },
+        { text = "A fever chart means something's sick, then.", next = "x8_log2" },
+        { text = "Keep writing. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x8_log2 = {
+      lines = {
+        { id = "x8_log2_1", text = "Here, the day the Al'Aketh held their shouting on the ridge: the wind turned three times before noon and the sprites came down on the grove like hail. The day after, nothing at all, not even a breeze, which frightened me more." },
+        { id = "x8_log2_2", when = { race = "Skyborne" }, text = "You'll know this feeling, I think: the day the Al'Aketh shouted on the ridge, the wind turned three times before noon, and the day after there was nothing at all. A dead calm feels wrong to anyone with feathers in their hair, doesn't it?" },
+      },
+      choices = {
+        { text = "The calm after is the wind holding its breath.", next = "x8_log3" },
+        { text = "Bring those pages to Rorian. He'll want proof.", next = "BACK", reply = "He has copies, but he'll want to hear it said aloud by someone who isn't his apprentice. I'll tell him you saw them.", fx = { affinity = 1 } },
+      },
+    },
+    x8_log3 = {
+      lines = {
+        { id = "x8_log3_1", text = "That's what my grandmother used to say about storms, and I'd forgotten it until now. If it's holding its breath, then something is going to come out of it, and I'd rather be here with the journal open than asleep when it does." },
+      },
+      choices = {
+        { text = "Then I'll leave you to your watch, Yala.", next = "BACK" },
+      },
+    },
+    x8_alone = {
+      big = true,
+      lines = {
+        { id = "x8_alone_1", text = "He trusts me to sit still, which isn't the same thing, though I'll take the kindness. Truthfully, some nights I wonder whether an apprentice should be out here at all while the cult walks these hills. What would you do in my place, stay or go back to the village?" },
+      },
+      choices = {
+        { text = "Stay. Someone has to watch, and you're the one who listens.", next = "BACK", reply = "Then I'll stay, and I'll listen harder for knowing someone thought it mattered. Thank you.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Go back. No stone is worth an apprentice's life.", next = "BACK", reply = "Maybe you're right, and Rorian would never say it himself. I'll think on it, though I suspect the wind will keep me here.", fx = { align = { order = -1 } } },
+        { text = "Who would watch if you didn't?", next = "x8_alone2" },
+      },
+    },
+    x8_alone2 = {
+      lines = {
+        { id = "x8_alone2_1", text = "Nobody, and that's the trouble. Dalia counts the windstones and Rorian reads the old texts, but the stones themselves would sit here unwatched, and the first anyone would know of a change is when the sprites came through the village." },
+      },
+      choices = {
+        { text = "Then you're the village's early warning. That's no small thing.", next = "BACK" },
+      },
+    },
+
     w8_lis = {
       lines = { { id = "w8_lis_a", text = "Mostly the sprites, which sound like a kettle that never quite boils. Once in a long while there's something deeper underneath them, like a breath held in a very large chest, and then it's gone before I'm sure I heard it." } },
       choices = {
@@ -81,6 +129,8 @@ P:NPC {
         { text = "Do you think the true spirits will return?", next = "spirits" },
         { text = "The spirits still answer me, Yala.", next = "xshaman", when = { class = "SHAMAN", ["not"] = { race = "Skyborne" } } },
         { text = "What do you hear when you listen to the stones?", next = "w8_lis" },
+        { text = "You keep a journal of the winds, don't you?", next = "x8_log" },
+        { text = "Rorian trusts you with the stones alone. That says something.", next = "x8_alone" },
         { text = "Winds guide you, Yala.", next = "END" },
       },
     },

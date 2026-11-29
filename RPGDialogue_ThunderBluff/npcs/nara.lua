@@ -31,6 +31,40 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_moon = {
+      lines = { { id = "x7_moon_l", text = "Once, when Turak Runetotem sent me to the Great Bear Spirit, as he sends every young druid of the tribes. The night elves there were polite to me the way you are polite to a calf that has wandered into your tent." } },
+      choices = {
+        { text = "What did the Bear Spirit teach you?", next = "x7_moon2" },
+        { text = "I knelt before the Great Bear Spirit too.", next = "x7_moon2", when = { class = "DRUID" } },
+        { text = "Let's leave Moonglade to the night elves.", next = "BACK" },
+      },
+    },
+    x7_moon2 = {
+      lines = {
+        { id = "x7_moon2_l", text = "That a bear's strength is in its patience, not its claws, and that the heart has to be as steady as the body. I think of that when the dream gets loud, though I don't always manage it." },
+        { id = "x7_moon2_dr", when = { class = "DRUID" }, text = "Then you heard it too, that the heart must be as steady as the body. I think of it when the dream gets loud, and I hope you will, out in the Barrens." },
+      },
+      choices = {
+        { text = "Patience never came easily to me either.", next = "BACK", reply = "Then we'll both keep practising. Hamuul says he's been at it for a hundred winters and still hasn't finished.", fx = { affinity = 1 } },
+        { text = "Tell me about something else, Nara.", next = "BACK" },
+      },
+    },
+    x7_zamah = {
+      lines = { { id = "x7_zamah_l", text = "Does she? She keeps her pots by the Pools of Vision under Spirit Rise, and she knows more about the serpentbloom than anyone I've met. I was frightened of her the first week, I'll admit it, and now I take her my questions." } },
+      choices = {
+        { text = "Why were you frightened of her?", next = "x7_zamah2" },
+        { text = "A Forsaken in the Pools of Vision seems wrong to me.", next = "x7_zamah2" },
+        { text = "I'd rather hear something else.", next = "BACK" },
+      },
+    },
+    x7_zamah2 = {
+      lines = { { id = "x7_zamah2_l", text = "Because she's dead, and she doesn't pretend not to be, and she smells of the Undercity's alchemy. But the serpentbloom grows only in the caverns where the nightmare is strongest, and she's the one who sees what it does to living things." } },
+      choices = {
+        { text = "The tribes are right to welcome her learning.", next = "BACK", reply = "I think so too. The Earth Mother didn't ask whether the hands that study her are warm.", fx = { align = { light = -1 } } },
+        { text = "She should study her poisons in her own city.", next = "BACK", reply = "Some of the elders would say the same. I only know she has never once lied to me, which is more than the Druids of the Fang can claim.", fx = { align = { light = 1 } } },
+        { text = "Let's talk of other things.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Leaders of the Fang") } }, key = true, text = "I'm Nara Wildmane, and I study with the druids of the Hall of Elders. Lately I dream of the Barrens every night, and in every dream the Druids of the Fang are watching me." },
@@ -59,6 +93,8 @@ P:NPC {
         { text = "I've seen the caverns. Naralex still sleeps.", next = "naralex", when = { cleared = "Wailing Caverns" } },
         { text = "What can I do?", next = "BUSINESS" },
         { text = "What do you do, the moment you wake from those dreams?", next = "w5_wake" },
+        { text = "Have you ever been to Moonglade?", next = "x7_moon" },
+        { text = "Apothecary Zamah seems to think highly of you.", next = "x7_zamah" },
         { text = "Sleep well, Nara.", next = "END" },
       },
     },

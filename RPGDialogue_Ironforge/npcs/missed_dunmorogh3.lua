@@ -281,6 +281,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_refuse = {
+      lines = {
+        { id = "q4_refuse_l", text = "Now an' then, an' I dinnae take it personal. There's an old mountaineer who's walked past me every week for a year without a word, an' I greet him every time, for one day he'll be cold enough tae say hello back." },
+      },
+      choices = {
+        { text = "That's stubborn of you, Yori.", next = "q4_refuse2" },
+        { text = "Maybe he simply wants to be left alone.", next = "q4_refuse2" },
+      },
+    },
+    q4_refuse2 = {
+      lines = {
+        { id = "q4_refuse2_l", text = "Stubborn's the dwarven word for patient, an' maybe he does want leavin' alone. But Belm told me he lost his whole patrol at Dun Algaz, so I reckon a man like that's had enough o' nobody sayin' his name." },
+      },
+      choices = {
+        { text = "Keep greeting him, then.", next = "BACK", reply = "I will, every week, until one of us gives up, an' it'll no' be me." },
+        { text = "That's a heavy thing to carry.", next = "BACK", reply = "Aye, it is, an' that's why I'll no' make him carry it in silence." },
+      },
+    },
+    q4_next = {
+      lines = {
+        { id = "q4_next_l", text = "Depends where ye're goin', an' I'll ask ye that: where are ye bound, once ye've warmed up?" },
+      },
+      choices = {
+        { text = "East, to Loch Modan.", next = "q4_next2" },
+        { text = "Up the road to Ironforge.", next = "q4_next2" },
+        { text = "I don't know yet.", next = "q4_next2" },
+      },
+    },
+    q4_next2 = {
+      lines = {
+        { id = "q4_next2_l", text = "Then here's what I tell everyone: Ironforge is up the road tae the northwest, an' from there the tram runs under the mountains tae Stormwind. East through the tunnel lies Loch Modan, an' past that the Wetlands, but mind the troggs on the way, an' take a hot meal from Belm before ye go, wherever it is." },
+      },
+      choices = {
+        { text = "Thanks, Yori. That's a good start.", next = "BACK", reply = "Ye're welcome, an' ye'll be welcome again when ye come back through." },
+        { text = "I'll take that meal first.", next = "BACK", reply = "The best decision anyone makes in Kharanos." },
+      },
+    },
     w2_strange = {
       lines = {
         { id = "w2_strange_l0", text = "A night elf druid who came in as a cat, sat by the fire, an' only changed back when Belm brought out the stew. I'd been scratchin' her behind the ears for an hour, an' I've never been so embarrassed." },
@@ -316,6 +353,8 @@ P:NPC {
         { text = "Thank you for welcoming my people.", next = "BACK", when = { race = "Gnome" }, reply = "Och, nae thanks needed. Ye'd have done the same fer us, an' ye still might, if we ever lose a city.", fx = { affinity = 1 } },
         { text = "It's far colder here than Stormwind.", next = "BACK", when = { race = "Human" }, reply = "Ha! Every human says that on their first day. Stand by the fire, an' have a stout, an' ye'll stop noticin' in a week." },
         { text = "Who's the strangest traveller you've ever welcomed?", next = "w2_strange" },
+        { text = "Does anyone ever refuse your welcome?", next = "q4_refuse" },
+        { text = "Where would you send a traveller next, from here?", next = "q4_next" },
         { text = "Thank you for the welcome.", next = "END" },
       },
     },

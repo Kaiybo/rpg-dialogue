@@ -602,6 +602,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_lucky = {
+      lines = {
+        { id = "x3_lucky_1", text = "Lucky isn't the word I'd choose, though I take your meaning. They meant to keep me for their lieutenant, who wanted to ask his questions first and burn me after, since he says a ghoul that talks can be made to talk about Brill." },
+      },
+      choices = {
+        { text = "Did you tell them anything?", next = "x3_lucky2" },
+        { text = "Then their patience saved you. Something else.", next = "BACK" },
+      },
+    },
+    x3_lucky2 = {
+      lines = {
+        { id = "x3_lucky2_1", text = "I told them my name, my rank, and that the Executor sends his regards, which they didn't enjoy. The rest I kept, and I'd like to think I'd have kept it through the fire, though I'm glad I never had to find out." },
+      },
+      choices = {
+        { text = "You kept faith with Brill. That counts. Ask you something else?", next = "BACK" },
+        { text = "Everyone talks in the end, Falgan.", next = "BACK", reply = "Maybe so, but the end hadn't come yet, and that's all I needed it to do." },
+      },
+    },
+    x3_why = {
+      lines = {
+        { id = "x3_why_1", text = "I'll admit I've been wondering since you walked up, since most folk in this vale are either spiders or trying to set me alight. So tell me straight, why did you come?" },
+      },
+      choices = {
+        { text = "Billmuth asked, and I said yes.", next = "BACK", reply = "Then I owe Billmuth a drink he can't taste, and you one I can't pour. We'll work something out in Brill.", fx = { trait = { kind = 1 } } },
+        { text = "Someone's paying. Don't make it sentimental.", next = "BACK", reply = "Fair enough. Coin's honest work, and this vale's no place for sentiment anyway.", fx = { trait = { practical = 1 } } },
+        { text = "I was passing. Does it matter why?", next = "x3_why2" },
+      },
+    },
+    x3_why2 = {
+      lines = {
+        { id = "x3_why2_1", text = "Maybe not, but it matters to me, because the Forsaken don't get rescued often and I'd like to tell it right when I'm back in Brill. \"Somebody passing through\" will have to do, then, and it's a better story than most of mine." },
+      },
+      choices = {
+        { text = "Tell it however you like. Something else?", next = "BACK" },
+        { text = "Keep your head down, Falgan.", next = "END" },
+      },
+    },
     w3_spiders = {
       lines = {
         { id = "w3_spiders_1", text = "Big as a dog and twice as patient, and they hang their webs across the paths at head height, which is a bad joke to play on a scout. I've walked into three of them in a week, and the third had its owner at home." },
@@ -640,6 +677,8 @@ P:NPC {
         { text = "What is this place?", next = "vale" },
         { text = "Is Billmuth all right?", next = "billmuth" },
         { text = "What are the spiders in this vale like?", next = "w3_spiders" },
+        { text = "You're lucky they didn't burn you on the spot.", next = "x3_lucky" },
+        { text = "You must wonder why a stranger came for you.", next = "x3_why" },
         { text = "Stay safe, Falgan.", next = "END" },
       },
     },

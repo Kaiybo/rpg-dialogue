@@ -495,6 +495,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_track = {
+      lines = {
+        { id = "x8_track_1", text = "Everything, if you read them slowly. Boar and coyote at the water, gnoll feet in twos and threes along the ridges, and lately the heavy boots of the Hammer's cultists, walking in step as if they were soldiers, which they are not." },
+        { id = "x8_track_2", when = { class = "HUNTER" }, text = "Everything, as you know, hunter. Boar and coyote at the water, gnoll feet along the ridges, and lately the heavy boots of the Hammer's cultists, walking in step. Your beast can smell them before you see them, so let it lead." },
+      },
+      choices = {
+        { text = "What does walking in step tell you?", next = "x8_track2" },
+        { text = "Cultists who march like soldiers. That's new.", next = "x8_track2" },
+        { text = "I'll leave the tracks to you. Something else.", next = "BACK" },
+      },
+    },
+    x8_track2 = {
+      lines = {
+        { id = "x8_track2_1", text = "That someone is drilling them, and drilling takes a leader who means to fight a war, not just raid a camp. I've told Krom'rosh, and he grunted, which means he heard me and doesn't want the grunts to know yet." },
+      },
+      choices = {
+        { text = "Then we'd best hunt that leader first.", next = "BACK", reply = "Good. That's the kind of thinking that keeps a camp alive." },
+      },
+    },
+    x8_camp = {
+      lines = {
+        { id = "x8_camp_1", text = "Because the river is here and the game is here, and the humans came for the same reasons. Krom'rosh says a camp that runs from every wall it sees will end up camping in the sea, and I agree with him, though I'd rather the walls were farther off." },
+      },
+      choices = {
+        { text = "Doesn't that risk a war with Farholde?", next = "x8_camp2" },
+        { text = "Holding ground against walls is the orc way.", next = "x8_camp2" },
+      },
+    },
+    x8_camp2 = {
+      lines = {
+        { id = "x8_camp2_1", text = "It risks one every day, and so far neither side wants it badly enough, not with the Hammer in the hills between us. When the cult is gone, perhaps we fight, and perhaps we don't, and I'll worry about that when the cult is gone." },
+      },
+      choices = {
+        { text = "One enemy at a time, then.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_dd_fletch", when = { questDone = TODO_QUEST("Fetch 'n' Fletch") },
@@ -528,6 +565,8 @@ P:NPC {
         { text = "How does my beast measure up?", next = "xpet", when = { class = "HUNTER" } },
         { text = "My poisons kill faster than yours.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What do you make of the humans at Farholde?", next = "w9_humans" },
+        { text = "What do the tracks around Rog'mar tell you?", next = "x8_track" },
+        { text = "Why does Rog'mar camp so close to the humans?", next = "x8_camp" },
         { text = "Good hunting.", next = "END" },
       },
     },
@@ -666,6 +705,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_loa = {
+      lines = {
+        { id = "x8_loa_1", text = "Every time, mon, quiet, so de grunts don't laugh. I ask de spirits to make my arm true and de target slow, and if dey listen, I leave a bit of meat by de fire for dem dat night. If dey don't listen, well, I miss, and den I eat all de meat myself." },
+        { id = "x8_loa_2", when = { race = "Troll" }, text = "Every time, cousin, same as you, I bet. I ask de spirits to make my arm true and de target slow, and if dey listen I leave some meat by de fire. Bwonsamdi gets nothin', though, 'cause I ain't plannin' to visit him soon." },
+      },
+      choices = {
+        { text = "Which loa do you ask?", next = "x8_loa2" },
+        { text = "Feeding the spirits sounds like a fair trade.", next = "x8_loa2" },
+        { text = "Keep the loa happy. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x8_loa2 = {
+      lines = {
+        { id = "x8_loa2_1", text = "Whatever spirit be listenin', mon, out here so far from home. De big loa be busy wit' de big trolls, so I talk to de little ones of de river and de trees, and dey seem happy enough to get some attention from a headhunter." },
+      },
+      choices = {
+        { text = "Little spirits for a long way from home.", next = "BACK", reply = "Ya, mon, and dey be friendlier dan de big ones too." },
+      },
+    },
+    x8_kreza = {
+      lines = {
+        { id = "x8_kreza_1", text = "She makes 'em, mon, and she complains de whole time dat my spears come back bent. I tell her dey come back bent 'cause dey hit somethin', and dat be de point, and she tells me a spear dat hits somethin' properly don't bend." },
+      },
+      choices = {
+        { text = "Is she right?", next = "x8_kreza2" },
+        { text = "Sounds like the two of you enjoy arguing.", next = "x8_kreza2" },
+      },
+    },
+    x8_kreza2 = {
+      lines = {
+        { id = "x8_kreza2_1", text = "She be right, mon, but don't tell her I said so. Kreza looks at a spearhead like it be a riddle somebody left for her, and she makes de best points in de camp, so I let her win de argument every other time." },
+      },
+      choices = {
+        { text = "Every other time is generous of you.", next = "BACK", reply = "Heh, she don't know dat, mon, so keep it quiet." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_dd_poison", when = { questDone = TODO_QUEST("Poison Tips") },
@@ -698,6 +774,8 @@ P:NPC {
         { text = "You must miss the Echo Isles.", next = "xhome", when = { race = "Troll" } },
         { text = "Those loggers aren't soldiers, Tan'jani.", next = "xloggers", when = { faction = "Alliance" } },
         { text = "What's the best spear you ever threw?", next = "w9_best" },
+        { text = "Do you say a word to the loa before you throw?", next = "x8_loa" },
+        { text = "Does Kreza make your spearheads?", next = "x8_kreza" },
         { text = "Later, Tan'jani.", next = "END" },
       },
     },
@@ -826,6 +904,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_tan = {
+      lines = {
+        { id = "x8_tan_1", text = "He says that to my face when he wants something sharpened before supper. His spears come back bent because he throws them at rocks for practice, which is foolish, but his arm is good, so I keep making them and he keeps bending them." },
+      },
+      choices = {
+        { text = "Why not make them sturdier?", next = "x8_tan2" },
+        { text = "A good arm deserves a good point.", next = "x8_tan2" },
+        { text = "Leave the troll to his rocks. Ask you something else.", next = "BACK" },
+      },
+    },
+    x8_tan2 = {
+      lines = {
+        { id = "x8_tan2_1", text = "Sturdier is heavier, and heavier flies short, and short is what Neza would call a stick with ideas. There's a balance in it, and finding the balance is the part of the work I like, so I suppose I should thank him for bending them." },
+      },
+      choices = {
+        { text = "Thank him, then. He'd be insufferable.", next = "BACK", reply = "He would. I'll keep quiet and keep forging." },
+      },
+    },
+    x8_cult = {
+      lines = {
+        { id = "x8_cult_1", text = "One dagger, taken off a cultist the grunts brought down near the river. The blade's ordinary, but the hilt is wrapped in a wire that's warm to the touch even when the forge is cold, and I've no idea what metal it is, which annoys me more than anything has in years." },
+        { id = "x8_cult_2", when = { profession = "Blacksmithing" }, text = "One dagger, off a cultist by the river, and you'll want to see this as a smith: the hilt is wrapped in a wire that's warm even when the forge is cold. I can't name the metal, and that annoys me more than anything has in years." },
+      },
+      choices = {
+        { text = "Could it be some kind of enchantment?", next = "x8_cult2" },
+        { text = "A puzzle you can't solve. That must sting.", next = "x8_cult2" },
+      },
+    },
+    x8_cult2 = {
+      lines = {
+        { id = "x8_cult2_1", text = "Maybe, though I'm no shaman to say so. I've buried it in a box of sand at the back of the forge until someone who knows more comes through, because whatever's in that wire, I don't want it near the grunts' blades." },
+      },
+      choices = {
+        { text = "Keep it buried. Some things shouldn't be studied.", next = "BACK", reply = "That's not my way, but in this case I'll grant it.", fx = { align = { light = 1 } } },
+        { text = "Study it. Knowing the enemy's craft is power.", next = "BACK", reply = "My thinking too. Bring me any more you find.", fx = { align = { light = -1 } } },
+      },
+    },
+
     -- Deeds pass: Mugg's death, heard from Krom'rosh.
     dd_mugg = {
       lines = { { id = "dm_default", text = "The same as before, I'd wager. Ogres don't forge well; somebody in those caves does it for them, and that smells of the Twilight. With Mugg gone the cult has lost its biggest fist, but it still has its smiths, and the smiths are what I'd go after." } },
@@ -866,6 +982,8 @@ P:NPC {
         { text = "Will this key really open Krol'dok?", next = "key_after", when = { questDone = TODO_QUEST("Key Ingredients") } },
         { text = "I've worked a forge myself.", next = "xsmith", when = { profession = { name = "Blacksmithing", min = 1 } } },
         { text = "What's the worst blade a grunt's ever handed you?", next = "w9_worst" },
+        { text = "Tan'jani says your spearheads are the best in the camp.", next = "x8_tan" },
+        { text = "Have you studied any of the cultists' weapons?", next = "x8_cult" },
         { text = "Keep the fire hot, Kreza.", next = "END" },
       },
     },

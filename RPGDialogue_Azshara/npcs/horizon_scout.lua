@@ -184,6 +184,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_cat = {
+      lines = {
+        { id = "x8_cat_1", text = "Biscuit! The most unimpressed creature in all of Azeroth, I promise you. She slept through the sinking, slept through me casting the ward, and woke up only to sit precisely in the middle of the lattice, where she has stayed ever since, as if the whole bubble were made for her." },
+      },
+      choices = {
+        { text = "Is she in the way of the ward?", next = "x8_cat2" },
+        { text = "A cat in the middle of a ward. Of course she is.", next = "x8_cat2" },
+        { text = "Give Biscuit my regards. Something else, Roland.", next = "BACK" },
+      },
+    },
+    x8_cat2 = {
+      lines = {
+        { id = "x8_cat2_1", text = "No, oddly, she steadies it! I measured it, well, estimated it, and the lattice is a good four percent more stable with her lying on the focus point, which I can't explain. The bosun says cats are lucky at sea, and I'm beginning to think the bosun is right." },
+      },
+      choices = {
+        { text = "Four percent of luck is better than none.", next = "BACK", reply = "Exactly what I wrote in my notes! Well, I wrote \"unexplained feline variable,\" but it means the same thing." },
+      },
+    },
+    x8_tink = {
+      lines = {
+        { id = "x8_tink_1", text = "A pocket barometer that rang a little bell when a storm was coming, which seemed very useful on a sea voyage. It worked beautifully, too, right up until the night the ship sank, and I'm afraid the bell was drowned out by the naga." },
+        { id = "x8_tink_2", when = { profession = "Engineering" }, text = "A pocket barometer with a little alarm bell, and you'll appreciate the spring housing, which I'm still rather proud of. It worked beautifully until the night the ship sank, when the bell was drowned out by the naga, which is a design flaw I hadn't considered." },
+      },
+      choices = {
+        { text = "Did it at least ring?", next = "x8_tink2" },
+        { text = "A storm bell that couldn't warn of naga.", next = "x8_tink2" },
+      },
+    },
+    x8_tink2 = {
+      lines = {
+        { id = "x8_tink2_1", text = "It rang the whole way down, actually, which was very annoying for everyone. When I get out of here, I'm going to add a second bell for sea monsters, and probably a third for passengers who never come to dinner." },
+      },
+      choices = {
+        { text = "I'd buy one of those.", next = "BACK", reply = "Wonderful! You're my first customer, and also the only one who's dry." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -202,6 +239,8 @@ P:NPC {
         { text = "Who's down here with you?", next = "crew" },
         { text = "Can't Gnomeregan's engineers do something?", next = "gnomer", when = { race = "Gnome" } },
         { text = "What will you do first when you're out?", next = "w_out" },
+        { text = "Tell me about Biscuit the ship's cat.", next = "x8_cat" },
+        { text = "What were you tinkering on before the wreck?", next = "x8_tink" },
         { text = "Hold on, Roland. I'll go.", next = "END" },
       },
     },

@@ -1113,6 +1113,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_dye = {
+      lines = {
+        { id = "x4_dye_1", text = "From de land itself, mon, if you know where to look. De red comes from de Barrens dust boiled wit' salt, de blue from a root de tauren dig near de oases, an' de black from burnt thorn bark, which stains your hands for a week." },
+      },
+      choices = {
+        { text = "Which is the hardest to make?", next = "x4_dye2" },
+        { text = "Dust into dye. That's clever.", next = "x4_dye2" },
+        { text = "I'll leave the dyeing to you. Something else.", next = "BACK" },
+      },
+    },
+    x4_dye2 = {
+      lines = {
+        { id = "x4_dye2_1", text = "De blue, mon, every time, because de root grows thinner every season wit' de oases failing. De tauren say de druids in de caverns be dreamin' wrong, an' I say I just want my blue back." },
+      },
+      choices = {
+        { text = "I'm a tailor. I'd pay well for that blue.", when = { profession = "Tailoring" }, next = "BACK", reply = "Den you an' me be rivals for de same root, mon. I like you already.", fx = { affinity = 1 } },
+        { text = "The oases matter more than dye.", next = "BACK", reply = "Dey do, mon, but I be a tailor, so forgive me my blue." },
+        { text = "Use the red more, then.", next = "BACK", reply = "Everybody in de Barrens wear red already, mon. Dat be de whole problem." },
+      },
+    },
+    x4_haggle = {
+      lines = {
+        { id = "x4_haggle_1", text = "Every goblin who walks past, mon, an' Quickcoin at de auction counter tried once to sell my own robes back to me for twice what he paid. I laughed so hard I gave him a discount, which be de only time a goblin ever beat me." },
+      },
+      choices = {
+        { text = "Did he really try that?", next = "x4_haggle2" },
+        { text = "You let a goblin win?", next = "x4_haggle2" },
+        { text = "I'll pay what you ask. Something else.", next = "BACK" },
+      },
+    },
+    x4_haggle2 = {
+      lines = {
+        { id = "x4_haggle2_1", text = "He did, mon, an' he wasn't even ashamed. So tell me, when you buy somethin', do you haggle or do you pay what de man asks?" },
+      },
+      choices = {
+        { text = "I haggle. Every copper counts.", next = "BACK", reply = "Den you an' Quickcoin should have dinner, mon. Leave me out of it.", fx = { trait = { witty = 1 } } },
+        { text = "I pay what's asked. Good work deserves it.", next = "BACK", reply = "Ahh, mon, you be my favourite kind of customer.", fx = { trait = { kind = 1 } } },
+        { text = "I don't buy what I can't afford.", next = "BACK", reply = "Wise. Most of my customers learn dat too late.", fx = { trait = { cautious = 1 } } },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -1132,6 +1172,8 @@ P:NPC {
         { text = "I'm a mage. Show me what your shadow weave does.", next = "mage", when = { class = { "MAGE", "WARLOCK", "PRIEST" } } },
         { text = "I've heard trolls make poor tailors.", next = "insult" },
         { text = "What would you sew for Thrall, if he stopped by?", next = "w5_thrall" },
+        { text = "Where do your colours come from, out here in the dust?", next = "x4_dye" },
+        { text = "Does anyone ever haggle with you?", next = "x4_haggle" },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -1370,6 +1412,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_oka = {
+      lines = {
+        { id = "x4_oka_1", text = "Okamache is the kodo master here, and he loves his beasts more than his drivers, which the drivers know and do not mind. He walks the Gold Road more than any tauren I know, and he has worn through four pairs of my boots this year alone." },
+      },
+      choices = {
+        { text = "Is he a good master?", next = "x4_oka2" },
+        { text = "He must know every mile of the road.", next = "x4_oka2" },
+        { text = "I'll look for him by the pens. Something else.", next = "BACK" },
+      },
+    },
+    x4_oka2 = {
+      lines = {
+        { id = "x4_oka2_1", text = "He is, because the kodo trust him, and a kodo does not trust easily. When one of his beasts went lame last season, he walked beside it the whole way to Taurajo so it would not be alone, and his drivers carried the packs themselves." },
+      },
+      choices = {
+        { text = "That's a good master.", next = "BACK", reply = "It is the tauren way. The kodo carry us, and so we carry them when they cannot." },
+        { text = "His drivers must have grumbled.", next = "BACK", reply = "They did. They also stopped mending their own boots for a month." },
+      },
+    },
+    x4_mine = {
+      lines = {
+        { id = "x4_mine_1", text = "Let me see. These have walked a long way, and the left heel is worn more than the right, which tells me you favour one side when you fight. The stitching is good, but someone mended this seam with the wrong thread." },
+      },
+      choices = {
+        { text = "Can you fix them?", next = "x4_mine2" },
+        { text = "I'm a leatherworker. I stitched that seam myself.", when = { profession = "Leatherworking" }, next = "x4_mine2" },
+        { text = "They'll do for now. Something else.", next = "BACK" },
+      },
+    },
+    x4_mine2 = {
+      lines = {
+        { id = "x4_mine2_1", text = "I can, but I will not today, because these boots have a few more miles in them yet. Bring them to me when the sole splits, and I will make them new for you, and tell the leather where you have taken it." },
+      },
+      choices = {
+        { text = "I'll bring them when they split.", next = "BACK", reply = "Good. Walk with the Earth Mother until then." },
+        { text = "You talk to the leather too?", next = "BACK", reply = "Every good leatherworker does. Krulmoo at Taurajo talks to his louder than I do." },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -1389,6 +1469,8 @@ P:NPC {
         { text = "I skin what I hunt, too.", next = "skinner", when = { profession = { "Skinning", "Leatherworking" } } },
         { text = "Are you from Thunder Bluff?", next = "home", when = { race = "Tauren" } },
         { text = "The kodo drivers must wear out their boots quickly.", next = "w5_boots" },
+        { text = "Who is Okamache, whose drivers wear out your boots?", next = "x4_oka" },
+        { text = "What do you think of my boots?", next = "x4_mine" },
         { text = "Earth Mother keep you.", next = "END" },
       },
     },
@@ -1478,6 +1560,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_breathe = {
+      lines = {
+        { id = "x4_breathe_1", text = "The kodo's side rises and falls under your shoulder like a slow tide, and somewhere deep inside it a low rumble starts and stops and starts again. It might be digestion, or it might be a kodo's idea of a song." },
+      },
+      choices = {
+        { text = "Hum along with the rumble.", next = "x4_breathe2" },
+        { text = "Stay very still and keep listening.", next = "x4_breathe2" },
+        { text = "Step back before you fall asleep.", next = "BACK" },
+      },
+    },
+    x4_breathe2 = {
+      lines = {
+        { id = "x4_breathe2_1", text = "The rumble deepens, and the kodo's great head lowers until its chin rests on the dust. For a long moment you can feel nothing but the warmth of it and hear nothing but that sound, and the Crossroads seems very far away." },
+      },
+      choices = {
+        { text = "Thank you, old one.", next = "BACK", reply = "The kodo's ear twitches once, which you decide means you are welcome.", fx = { affinity = 1 } },
+        { text = "Rest well. I'll leave you to it.", next = "BACK", reply = "The kodo does not stir as you go. It may already be asleep." },
+      },
+    },
+    x4_harness = {
+      lines = {
+        { id = "x4_harness_1", text = "The harness is heavy leather, cracked at the buckles and darkened with years of sweat. One strap has been mended so many times that it is more stitches than hide, and a little tag of bone hangs from it, carved with a tauren mark you cannot read." },
+      },
+      choices = {
+        { text = "Run a finger over the carved bone tag.", next = "x4_harness2" },
+        { text = "Check the worn strap more closely.", next = "x4_harness2" },
+        { text = "Set the harness back down.", next = "BACK" },
+      },
+    },
+    x4_harness2 = {
+      lines = {
+        { id = "x4_harness2_1", text = "The kodo lifts its head at once and watches you, and when you set the harness down carefully, it lowers its head again and huffs. Whatever the mark means, the kodo seems to know it, and to care that you treated it gently." },
+      },
+      choices = {
+        { text = "I'll tell Pawani the strap needs mending.", next = "BACK", reply = "The kodo lets out a sigh that sounds very much like agreement.", fx = { trait = { kind = 1 } } },
+        { text = "It's only a harness.", next = "BACK", reply = "The kodo turns its back to you, slowly and with great dignity." },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "The kodo lets out a long, rumbling sigh and shifts its weight off one sore foot. There are pale marks on its back where the pack straps sit, and it clearly has no plans to wear them today." },
@@ -1494,6 +1614,8 @@ P:NPC {
         { text = "Offer it a handful of the dry grass by the fence.", next = "grass" },
         { text = "Check the pale marks on its back.", next = "w5_marks" },
         { text = "Sit down in the shade beside it for a while.", next = "w5_shade" },
+        { text = "Lean against the kodo and listen to it breathe.", next = "x4_breathe" },
+        { text = "Look over the pack harness lying beside it.", next = "x4_harness" },
         { text = "Leave it to its rest.", next = "END" },
       },
     },
@@ -1588,6 +1710,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_strange = {
+      lines = {
+        { id = "x4_strange_1", text = "A jar of kodo dung, pal, labelled 'ancestral', with a very serious tauren standing behind it insistin' it was sacred. I listed it, because a goblin lists anything with a deposit, and it sold in an hour to a gnome alchemist who paid in cash." },
+      },
+      choices = {
+        { text = "What did the gnome want with it?", next = "x4_strange2" },
+        { text = "Sacred dung. Only in the Barrens.", next = "x4_strange2" },
+        { text = "I'll keep my dung to myself. Something else.", next = "BACK" },
+      },
+    },
+    x4_strange2 = {
+      lines = {
+        { id = "x4_strange2_1", text = "I didn't ask and he didn't say, pal, which is the foundation of every good transaction. The tauren used the money to buy a kodo calf, so as far as I'm concerned, the whole thing came full circle." },
+      },
+      choices = {
+        { text = "Everyone went home happy, then.", next = "BACK", reply = "Everyone except the kodo, and nobody asked the kodo." },
+        { text = "That's a terrible story.", next = "BACK", reply = "It's a profitable story, which is better." },
+      },
+    },
+    x4_track = {
+      lines = {
+        { id = "x4_track_1", text = "Up here, pal, and in a ledger the Cartel audits twice a season, so if I forget, the auditors don't. A goblin with a bad memory don't stay an auctioneer long, and a goblin with a good one don't stay poor." },
+      },
+      choices = {
+        { text = "What happens if the books don't balance?", next = "x4_track2" },
+        { text = "You must remember every face, too.", next = "x4_track2" },
+        { text = "I'll leave you to your numbers. Something else.", next = "BACK" },
+      },
+    },
+    x4_track2 = {
+      lines = {
+        { id = "x4_track2_1", text = "Then a fella in a nice suit comes up from Booty Bay and asks me very politely where the money went, and I tell him, very quickly. So what about you, pal, you a buyer or a seller?" },
+      },
+      choices = {
+        { text = "A seller. I've got goods to move.", next = "BACK", reply = "Now we're talkin'! List early, price low, and let the bidding do the work.", fx = { trait = { charming = 1 } } },
+        { text = "A buyer, when the price is right.", next = "BACK", reply = "The price is always right, pal. That's the beauty of it.", fx = { trait = { cautious = 1 } } },
+        { text = "Neither. I just like watching you sweat.", next = "BACK", reply = "Ha! Pal, I don't sweat. I perspire, professionally.", fx = { trait = { witty = 1 } } },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -1607,6 +1768,8 @@ P:NPC {
         { text = "You must be skimming off the top.", next = "skim" },
         { text = "Any tips for a fellow goblin?", next = "goblin", when = { race = "Goblin" } },
         { text = "What's the biggest bid you've ever seen?", next = "w5_bid" },
+        { text = "What's the strangest thing anyone ever listed with you?", next = "x4_strange" },
+        { text = "How do you keep track of every bid?", next = "x4_track" },
         { text = "Not today.", next = "END" },
       },
     },

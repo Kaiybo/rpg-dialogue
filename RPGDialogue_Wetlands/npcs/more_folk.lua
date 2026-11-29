@@ -169,6 +169,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_look = {
+      lines = {
+        { id = "x6_look_l0", text = "Would you? She's small, with dark hair she wears in a braid down her back, and a green shawl her mother made, and she'll be singing, for she always sings when she's walking. If you hear someone singing badly on a marsh road, that will be her." },
+      },
+      choices = {
+        { text = "I'll listen for her singing. I promise.", next = "x6_look2", fx = { trait = { kind = 1 } } },
+        { text = "Comar, has anyone seen her in all this time?", next = "x6_look2" },
+      },
+    },
+    x6_look2 = {
+      lines = {
+        { id = "x6_look2_l0", text = "No one, and I've asked every driver and every dwarf between Menethil and the Span. But you're the first who's asked what she looks like, and somehow that makes her seem nearer than she's been in a long while." },
+      },
+      choices = {
+        { text = "Then I'll keep asking.", next = "BACK" },
+        { text = "I'll leave you to your road for a moment.", next = "BACK" },
+      },
+    },
+    x6_sleep = {
+      lines = {
+        { id = "x6_sleep_l0", text = "By the old waystone at the crossroads, mostly, where there's a hollow out of the wind. I don't sleep much, if I'm honest, for whenever I close my eyes I hear her singing from somewhere down the road, and I'm up and walking before I'm awake." },
+      },
+      choices = {
+        { text = "You need rest, Comar. You'll wear yourself away.", next = "x6_sleep2", fx = { trait = { kind = 1 } } },
+        { text = "The singing might mean she's close.", next = "x6_sleep2" },
+      },
+    },
+    x6_sleep2 = {
+      lines = {
+        { id = "x6_sleep2_l0", text = "The dwarves at Dun Modr say the same, and they mean it kindly, but how can I rest when she might be one more road away? You may be right, though. I feel thinner than I used to, as if the wind could blow straight through me." },
+      },
+      choices = {
+        { text = "Then sit a while with me now.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
     w8_last = {
       lines = { { id = "w8_last_a", text = "That she'd be back before the rain, and to mind the fire. It rained that night, and I minded the fire until it went out, and then I came looking." } },
       choices = {
@@ -202,6 +238,8 @@ P:NPC {
         { text = "You don't look as though you've eaten.", next = "eaten" },
         { text = "Let me say a prayer for her.", next = "prayer", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "What was the last thing she said to you?", next = "w8_last" },
+        { text = "Tell me what she looks like, so I can watch for her.", next = "x6_look" },
+        { text = "Where do you sleep, out on these roads?", next = "x6_sleep" },
         { text = "Farewell, Comar.", next = "END" },
       },
     },

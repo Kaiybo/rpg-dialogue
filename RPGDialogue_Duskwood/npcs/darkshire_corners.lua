@@ -347,6 +347,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_shelf = {
+      lines = {
+        { id = "x6_shelf_l0", text = "The little green bottle at the back, which I don't sell to anyone, at any price. It's a distillation my teacher left half finished, and I've never learned what it was meant to do, only that a drop of it killed a rat so fast the rat didn't seem to notice." },
+      },
+      choices = {
+        { text = "Why keep it, if you won't sell it?", next = "x6_shelf2" },
+        { text = "That sounds like something to pour away.", next = "x6_shelf2" },
+      },
+    },
+    x6_shelf2 = {
+      lines = {
+        { id = "x6_shelf2_l0", text = "Because it's his, and because if I poured it away I'd never learn what he was making. I take it out on the anniversary of the night he went into the Brightwood and look at it, and then I put it back, and that's all the mourning I've ever done for him." },
+      },
+      choices = {
+        { text = "That's a strange way to remember someone.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_ask = {
+      lines = {
+        { id = "x6_ask_l0", text = "No, and I'll tell you why, since you've asked. I asked once, years back, and a man told me, and two weeks later the Watch carried a body past my corner, and I knew whose it was before they lifted the sheet." },
+      },
+      choices = {
+        { text = "Then you'd rather not know.", next = "x6_ask2" },
+        { text = "So you sold to a murderer.", next = "x6_ask2" },
+      },
+    },
+    x6_ask2 = {
+      lines = {
+        { id = "x6_ask2_l0", text = "I'd rather not carry it. A vial's a vial, and what a buyer does with it is on their soul, not mine, and I've found that's the only way to sleep in this trade. You can think less of me for it, friend; plenty do." },
+      },
+      choices = {
+        { text = "I don't think less of you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Plenty are right to. Something else.", next = "BACK", reply = "Maybe. You'll still buy from me, I notice." },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -371,6 +407,8 @@ P:NPC {
         { text = "Teach me something the trainers in Stormwind don't.", next = "trick", when = { class = "ROGUE" } },
         { text = "You must find me a strange customer.", next = "strange", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = "You keep your old teacher's scales?", next = "e3_scales" },
+        { text = "What's the most dangerous thing on your shelf?", next = "x6_shelf" },
+        { text = "Don't you want to know what I'll use it for?", next = "x6_ask" },
         { text = "Goodbye, Malissa.", next = "END" },
       },
     },

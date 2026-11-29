@@ -365,6 +365,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_tan = {
+      lines = {
+        { id = "x3_tan_1", text = "Salt first, and plenty of it, then a scraping on the beam until every scrap of fat is off, and then it goes to Arthur Moore's people for tanning. The damp down here gets into an unsalted hide within a day, so a skinner who dawdles on the way back from Tirisfal brings home nothing but stink." },
+      },
+      choices = {
+        { text = "Where does the salt come from?", next = "x3_tan2" },
+        { text = "Salt, scrape, tan. I'll remember. Something else.", next = "BACK" },
+      },
+    },
+    x3_tan2 = {
+      lines = {
+        { id = "x3_tan2_1", text = "The goblins bring it up on the zeppelin from Durotar, where they boil it out of the sea, and charge as if they'd dug it out of the moon. I buy it by the barrel anyway, because a hide is only as good as the salt you put on it in the first hour." },
+      },
+      choices = {
+        { text = "Goblin salt. Costly but needed. Something else.", next = "BACK" },
+        { text = "I skin, but I've never salted a hide.", next = "BACK", when = { profession = "Skinning" }, reply = "Then you've been selling ruined hides without knowing it. Salt them in the field and watch the price go up." },
+      },
+    },
+    x3_hone = {
+      lines = {
+        { id = "x3_hone_1", text = "An hour every evening by the lamp, whether I've used them or not, because a blade dulls in this damp just sitting in the roll. My students think it excessive until they try skinning a darkhound with a knife that's been left a week, and then they come asking to borrow my stone." },
+      },
+      choices = {
+        { text = "Do you lend them the stone?", next = "x3_hone2" },
+        { text = "An hour a night. That's devotion. Something else.", next = "BACK" },
+      },
+    },
+    x3_hone2 = {
+      lines = {
+        { id = "x3_hone2_1", text = "Once, and only once, and I stand over them while they use it. A whetstone wears to the hand that holds it, and I've had this one since I rose, so a stranger's stroke on it is like a stranger wearing my boots." },
+      },
+      choices = {
+        { text = "A fair rule. Something else, Killian.", next = "BACK" },
+        { text = "Not now, Killian. Good day.", next = "END" },
+      },
+    },
     w3_student = {
       lines = {
         { id = "w3_student_1", text = "A Darkspear troll from Sen'jin who skinned faster than anyone I've seen and talked to every beast the whole while he did it. He thanked them, one by one, and I thought it was nonsense until I noticed his hides never tore." },
@@ -404,6 +440,8 @@ P:NPC {
         { text = "What's worth skinning around here?", next = "beasts" },
         { text = "The plagued hides in the east are worthless.", next = "plague", when = { profession = "Skinning" } },
         { text = "Who's the best student you've ever had?", next = "w3_student" },
+        { text = "What happens to a hide after you've skinned it?", next = "x3_tan" },
+        { text = "How long do you spend honing those knives?", next = "x3_hone" },
         { text = "Not now.", next = "END" },
       },
     },
@@ -516,6 +554,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_counting = {
+      lines = {
+        { id = "x3_counting_1", text = "Twice going in and twice coming out, and once more at the end of the day for my own peace of mind, which I no longer have but continue to pursue. A copper miscounted in this vault is a copper some Forsaken will come asking after in ten years, and he'll be right, because we don't forget." },
+      },
+      choices = {
+        { text = "Have you ever come up short?", next = "x3_counting2" },
+        { text = "Five counts a day. Thorough. Something else.", next = "BACK" },
+      },
+    },
+    x3_counting2 = {
+      lines = {
+        { id = "x3_counting2_1", text = "Once, by a single silver, and I stayed at the counter until morning before I found it wedged in the hinge of box four hundred and twelve. The owner never knew, and I've never told him, and I've never once since closed a box without running my thumb along the hinge." },
+      },
+      choices = {
+        { text = "A lesson learned. Something else, Mortimer.", next = "BACK" },
+        { text = "You might have simply let it go.", next = "BACK", reply = "Let it go? I'd sooner let go of my other hand. A banker who forgives a silver forgives a gold next." },
+      },
+    },
+    x3_save = {
+      lines = {
+        { id = "x3_save_1", text = "Less coin than you'd think and more keepsakes: letters, a ring that no longer fits a finger, the deed to a farm nobody will ever farm again. And you, {class}, if your box were opened tomorrow, what would I find in it that you couldn't bear to lose?" },
+      },
+      choices = {
+        { text = "Letters from home.", next = "BACK", reply = "Then they're the safest letters in Azeroth, and I'll count them with the same care as the gold.", fx = { trait = { kind = 1 } } },
+        { text = "Gold. Nothing sentimental.", next = "BACK", reply = "A refreshing answer. Gold, at least, never asks to be read aloud on a quiet evening.", fx = { trait = { practical = 1 } } },
+        { text = "Should a banker be asking that?", next = "x3_save2" },
+      },
+    },
+    x3_save2 = {
+      lines = {
+        { id = "x3_save2_1", text = "Certainly not, and I withdraw it, since a banker who knows what's in your box is a banker tempted to worry about it. I asked only because I spend all day guarding things for people, and I wonder sometimes whether they know why they keep them." },
+      },
+      choices = {
+        { text = "Fair enough. Something else, Mortimer.", next = "BACK" },
+        { text = "Not today, Mortimer.", next = "END" },
+      },
+    },
     w3_odd = {
       lines = {
         { id = "w3_odd_1", text = "A heart in a jar, still beating, which its owner insisted was his own and wished to keep somewhere safe until he decided what to do with it. The box is sealed, the fee is paid to the end of the year, and I'm told I'm not to mention it rattles." },
@@ -552,6 +627,8 @@ P:NPC {
         { text = "How does the bank stand with the other cities?", next = "cities" },
         { text = "I banked in Lordaeron, before all this.", next = "old", when = { race = "Scourge" } },
         { text = "What's the oddest thing anyone's deposited?", next = "w3_odd" },
+        { text = "Do you really count everything twice?", next = "x3_counting" },
+        { text = "What do the dead even bother to save?", next = "x3_save" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -663,6 +740,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_sizes = {
+      lines = {
+        { id = "x3_sizes_1", text = "One jerkin, which took two whole boar hides and most of a week, and it's hung on that hook so long the Deathstalkers use it as a landmark. The tauren who come through prefer their own leathers from the plains, and I can't blame them, since Mulgore's kodo hide beats anything that walks in Tirisfal." },
+        { id = "x3_sizes_2", when = { race = "Tauren" }, text = "One, on the far hook, and I'd be glad to see it go to someone it fits, since it took two whole boar hides and most of a week. Your people mostly prefer your own leathers from the plains, and I can't blame you, since kodo hide beats anything that walks in Tirisfal." },
+      },
+      choices = {
+        { text = "Why make it at all, then?", next = "x3_sizes2" },
+        { text = "A jerkin for a landmark. Something else, Gillian.", next = "BACK" },
+      },
+    },
+    x3_sizes2 = {
+      lines = {
+        { id = "x3_sizes2_1", text = "Because a merchant who can't fit every customer who walks in isn't a merchant, she's a hobbyist. One day a tauren will come down those stairs in a hurry with his own leathers cut to ribbons by a Scarlet blade, and I'll have it ready." },
+      },
+      choices = {
+        { text = "Prepared for anything. Something else.", next = "BACK" },
+        { text = "Not today, Gillian.", next = "END" },
+      },
+    },
+    x3_steps = {
+      lines = {
+        { id = "x3_steps_1", text = "I was, because in this quarter everyone does, and yours told me more than you'd like. You walk heel first, like someone who's never needed to arrive unheard, so tell me, have you ever had to?" },
+      },
+      choices = {
+        { text = "Often. I just don't bother here.", next = "BACK", when = { class = { "ROGUE", "DRUID" } }, reply = "Then you're either very confident or very careless, and in the Rogues' Quarter I'd choose to be neither." },
+        { text = "Never. I'd rather be heard coming.", next = "BACK", reply = "An honest walk for an honest face. You'll be the only one in this quarter, but that's a kind of disguise too.", fx = { trait = { honest = 1 } } },
+        { text = "How would I learn to walk quietly?", next = "x3_steps2" },
+      },
+    },
+    x3_steps2 = {
+      lines = {
+        { id = "x3_steps2_1", text = "Toe first, knees soft, and never on the middle of a stair, where the old boards bend. Soft boots help, which is the part I sell, but the walking you'll have to learn yourself, and it takes about a month of feeling foolish." },
+      },
+      choices = {
+        { text = "A month of feeling foolish. I'll start tomorrow.", next = "BACK" },
+        { text = "Not today, Gillian. Good day.", next = "END" },
+      },
+    },
     w3_tan = {
       lines = {
         { id = "w3_tan_1", text = "Because the Deathstalkers in Silverpine wear it, and every young rogue in this quarter wants to look like a Deathstalker before they've earned it. I dye it in the back with walnut and something from the Apothecarium I'm not to name, and it fades less than it did when I used soot." },
@@ -701,6 +816,8 @@ P:NPC {
         { text = "Your armor doesn't creak at all.", next = "creak" },
         { text = "I need something for close, quiet work.", next = "work", when = { class = "ROGUE" } },
         { text = "Why is the dark tan so popular?", next = "w3_tan" },
+        { text = "Do you have anything that would fit a tauren?", next = "x3_sizes" },
+        { text = "You were listening to my footsteps just now.", next = "x3_steps" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -811,6 +928,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_dull = {
+      lines = {
+        { id = "x3_dull_1", text = "I am, because in the Rogues' Quarter dull is the safest thing a man can be. Nobody robs the salt seller, nobody poisons him, and nobody asks him to carry a message that gets him killed, so I sell my salt and thread and outlive everyone more interesting." },
+      },
+      choices = {
+        { text = "Has anyone tried to make you interesting?", next = "x3_dull2" },
+        { text = "Dull and alive. Wise. Something else.", next = "BACK" },
+      },
+    },
+    x3_dull2 = {
+      lines = {
+        { id = "x3_dull2_1", text = "Mennet Carkad's people, once, who wanted me to keep a second list of who bought what. I told them my first list was very boring and they'd hate it, and I showed them three pages of salt, and they went away and haven't come back." },
+      },
+      choices = {
+        { text = "Death by boredom. A fine defence. Something else.", next = "BACK" },
+        { text = "So you do keep secrets, Joseph.", next = "BACK", reply = "I keep a list of salt. If that's a secret, it's the dullest one in the city, and I'm proud of it." },
+      },
+    },
+    x3_making = {
+      lines = {
+        { id = "x3_making_1", text = "Armour kits, mostly, and quivers, and the odd saddle for a Forsaken's skeletal horse. And you, {class}, what are you making, since you're standing at my counter and not Gillian's?" },
+      },
+      choices = {
+        { text = "Leather armour. I'm learning the craft.", next = "BACK", when = { profession = "Leatherworking" }, reply = "Then buy twice the salt you think you'll need and three times the thread, and come back when you run out, which will be Thursday." },
+        { text = "Nothing. I'm only curious.", next = "BACK", reply = "Curious about salt and thread. You might be the dullest customer I've had all week, and I mean that kindly.", fx = { trait = { curious = 1 } } },
+        { text = "Skeletal horses wear saddles?", next = "x3_making2" },
+      },
+    },
+    x3_making2 = {
+      lines = {
+        { id = "x3_making2_1", text = "They do, and they need them more than living ones, since a saddle on bare bone rubs through the stitching in a fortnight. The horse-seller in Brill orders a dozen girth straps a season, and every one comes back worn to a thread where the ribs stick out." },
+      },
+      choices = {
+        { text = "I'd never have thought of that. Something else.", next = "BACK" },
+        { text = "Not now, Joseph.", next = "END" },
+      },
+    },
     w3_short = {
       lines = {
         { id = "w3_short_1", text = "Salt, every time, and always on the day they've a hide half-scraped and going off on the bench. I've had grown leatherworkers come down that stair at a run, and I keep a sack by the door for them, priced a copper dearer for the hurry." },
@@ -849,6 +1003,8 @@ P:NPC {
         { text = "Tell me about the leatherworkers here.", next = "workers" },
         { text = "Which dye holds best on heavy hide?", next = "dye", when = { profession = "Leatherworking" } },
         { text = "What runs out first, for most of your customers?", next = "w3_short" },
+        { text = "You seem proud of being the dull one here.", next = "x3_dull" },
+        { text = "What do most people make with your supplies?", next = "x3_making" },
         { text = "Not now.", next = "END" },
       },
     },
@@ -959,6 +1115,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_finest = {
+      lines = {
+        { id = "x3_finest_1", text = "A runecloth bag with more pockets than I could count, sewn by Josephine Lister herself, which a Deathstalker bought and then brought back, complaining he kept forgetting which pocket held the poison. I sold him a smaller one and kept his, and now it hangs over my stall where everyone can admire it." },
+      },
+      choices = {
+        { text = "Is it for sale?", next = "x3_finest2" },
+        { text = "Too many pockets. A rogue's problem. Something else.", next = "BACK" },
+      },
+    },
+    x3_finest2 = {
+      lines = {
+        { id = "x3_finest2_1", text = "For the right price, which is more than you've got and less than it's worth, which is how I know it's the right price. Really, though, I keep it because it reminds me that somebody in this city once made something beautiful just because they could." },
+      },
+      choices = {
+        { text = "A good reason to keep it. Something else.", next = "BACK" },
+        { text = "Not today, Jonathan.", next = "END" },
+      },
+    },
+    x3_talk = {
+      lines = {
+        { id = "x3_talk_1", text = "Of course I do! A bag seller who doesn't talk sells half as many bags, and besides, everyone in this city has something to carry and somewhere to take it. You'd be amazed what people say about their errands while they're choosing between leather and linen." },
+      },
+      choices = {
+        { text = "What do they tell you?", next = "x3_talk2" },
+        { text = "A friendly trade. Something else, Jonathan.", next = "BACK" },
+      },
+    },
+    x3_talk2 = {
+      lines = {
+        { id = "x3_talk2_1", text = "Oh, nothing much, where they're headed and what they found, the usual sort of thing. I couldn't tell you a word of it now, honestly, since it goes in one ear and out the other, and anyway I'm only a bag seller with a big mouth, ask anyone." },
+      },
+      choices = {
+        { text = "Of course you are, Jonathan.", next = "BACK", reply = "Of course I am! Now, are you sure you wouldn't like a bigger bag? You look like someone with a great deal to carry.", fx = { trait = { skeptical = 1 } } },
+        { text = "Then I'll mind what I say. Something else.", next = "BACK" },
+      },
+    },
     w3_lost = {
       lines = {
         { id = "w3_lost_1", text = "Lost one? I've lost dozens, to the canal mostly, and one to a rat the size of a dog who ran off with a satchel of cheese meant for a troll customer. The cheese was gone in a moment, but I found the satchel a week later by the Apothecarium drain, and it was still perfectly sound!" },
@@ -998,6 +1190,8 @@ P:NPC {
         { text = "You seem to know everyone on this canal.", next = "canal" },
         { text = "My herbs keep getting crushed.", next = "herbs", when = { profession = { "Herbalism", "Alchemy" } } },
         { text = "Have you ever lost a bag down here?", next = "w3_lost" },
+        { text = "What's the finest bag you've ever sold?", next = "x3_finest" },
+        { text = "You chat with everyone who passes, I notice.", next = "x3_talk" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -1108,6 +1302,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_trolls = {
+      lines = {
+        { id = "x3_trolls_1", text = "The troll mages do, dear, and they're my favourite customers, because they want everything brighter than I'm allowed to sell. The orc warlocks buy black and then complain it shows the ash, which I've told them is rather the point." },
+      },
+      choices = {
+        { text = "What would a troll mage ask for, if you'd sell it?", next = "x3_trolls2" },
+        { text = "Bright robes in a dark city. Something else.", next = "BACK" },
+      },
+    },
+    x3_trolls2 = {
+      lines = {
+        { id = "x3_trolls2_1", text = "Green and gold, with beads at the hem and a hood big enough to keep the tusks out of the rain. I've sewn two such robes under the counter, against the Royal Overseer's taste, and sold them to customers who swore not to say where they got them." },
+      },
+      choices = {
+        { text = "Your secret's safe, Lucille. Something else.", next = "BACK" },
+        { text = "I'd like one of those.", next = "BACK", when = { race = "Troll" }, reply = "Would you, dear? Then come back at closing, and don't tell Sheldon, because he thinks beads are vulgar." },
+      },
+    },
+    x3_colour = {
+      lines = {
+        { id = "x3_colour_1", text = "Let me look at you properly, then, and stand still. You've the colouring for a deep blue, dear, though in this city I can offer you black, purple or a green that flatters nobody, so tell me, do you want to be seen or not seen?" },
+      },
+      choices = {
+        { text = "Seen. Let them know who's coming.", next = "BACK", reply = "Then purple, with a silver cord, and walk slowly so they have time to admire it.", fx = { trait = { proud = 1 } } },
+        { text = "Not seen. I'd rather slip past.", next = "BACK", reply = "Then black, cut plain, and I'll take the shine off the buttons so they don't catch the lamps.", fx = { trait = { discreet = 1 } } },
+        { text = "Does it matter, so long as it fits?", next = "x3_colour2" },
+      },
+    },
+    x3_colour2 = {
+      lines = {
+        { id = "x3_colour2_1", text = "It matters more than the fit, dear, because nobody sees the fit; they see the colour from across the canal. A good colour tells the world who you mean to be before you've said a word, and in a city of the dead that's the only first impression left to us." },
+      },
+      choices = {
+        { text = "Colour first, then. Something else.", next = "BACK" },
+        { text = "Not today, Lucille.", next = "END" },
+      },
+    },
     w3_worst = {
       lines = {
         { id = "w3_worst_1", text = "A warlock in a robe the colour of a ripe plum, dear, with orange trim and a fur collar, wearing it to a summoning. The imp laughed at him, and I didn't blame the creature in the least." },
@@ -1147,6 +1378,8 @@ P:NPC {
         { text = "You've an opinion on every hem that passes.", next = "hems" },
         { text = "What should a caster of my sort wear?", next = "wear", when = { class = { "MAGE", "PRIEST", "WARLOCK" } } },
         { text = "What's the worst thing you've seen someone wear in here?", next = "w3_worst" },
+        { text = "Do the living casters buy your robes?", next = "x3_trolls" },
+        { text = "What colour would you put me in, Lucille?", next = "x3_colour" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -1260,6 +1493,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_orcs = {
+      lines = {
+        { id = "x3_orcs_1", text = "Direct, which is a quality I admired in my grandfather and find bracing in a customer. An orc once tried on six caps, told me exactly what was wrong with each, and bought the seventh, and I confess it was the most honest transaction I've conducted since Lordaeron fell." },
+      },
+      choices = {
+        { text = "Would your family have approved of them?", next = "x3_orcs2" },
+        { text = "Bracing honesty. Something else, Sheldon.", next = "BACK" },
+      },
+    },
+    x3_orcs2 = {
+      lines = {
+        { id = "x3_orcs2_1", text = "My father would have called for the dogs and my mother would have asked them to stay for supper, so the family was rather divided on most things. I find I take after my mother now, though I'd not have admitted it while she lived." },
+      },
+      choices = {
+        { text = "Your mother sounds wise. Something else.", next = "BACK" },
+        { text = "Your father had a point.", next = "BACK", reply = "He usually did, and he usually ruined it by shouting. I'll keep my own counsel on the matter, thank you." },
+      },
+    },
+    x3_gloves = {
+      lines = {
+        { id = "x3_gloves_1", text = "Because a gentleman notices hands and heads before anything else, and I know what a good glove should feel like on the inside. Let me see yours, {class}, and tell me honestly: were those bought, made, or taken from someone who no longer needed them?" },
+      },
+      choices = {
+        { text = "Bought, honestly, from a merchant.", next = "BACK", reply = "Then the merchant cut the thumb too short, which merchants do, and you've been wearing his error with great patience." },
+        { text = "Taken. He didn't need them any more.", next = "BACK", reply = "Then they've had at least two owners, and they fit the second rather better than the first, I suspect.", fx = { trait = { practical = 1 } } },
+        { text = "Can you really tell from looking?", next = "x3_gloves2" },
+      },
+    },
+    x3_gloves2 = {
+      lines = {
+        { id = "x3_gloves2_1", text = "A glove wears to its owner like a boot, at the knuckles and the palm, and a stolen one wears in two shapes at once. I learned it from my mother's maid, who could tell which footman had borrowed his master's gloves by the way the fingers creased." },
+      },
+      choices = {
+        { text = "A useful eye for a merchant. Something else.", next = "BACK" },
+        { text = "Not today, Sheldon.", next = "END" },
+      },
+    },
     w3_refuse = {
       lines = {
         { id = "w3_refuse_1", text = "Once, a gentleman of the Syndicate who came down with a forged permit and the manners of a stable hand. I couldn't prove the permit was false, so I simply told him that nothing in my stock would fit a man of his shape, which was true and not at all the point." },
@@ -1299,6 +1569,8 @@ P:NPC {
         { text = "Cloth doesn't sound like much armor.", next = "cloth" },
         { text = "I remember the Von Croy name, I think.", next = "name", when = { race = "Scourge" } },
         { text = "Have you ever had a customer you refused to serve?", next = "w3_refuse" },
+        { text = "How do you find the orcs who shop here?", next = "x3_orcs" },
+        { text = "Why gloves and caps, of all things?", next = "x3_gloves" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -1411,6 +1683,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_brows = {
+      lines = {
+        { id = "x3_brows_1", text = "Haven't I? I suppose I haven't, not since a fire wand from the Magic Quarter's third-year class went off backwards. The apothecaries offered to stitch on a pair from their spares, but they couldn't promise they'd match, and I'd rather have none than one grey and one red." },
+      },
+      choices = {
+        { text = "Do you ever wish you'd chosen a safer trade?", next = "x3_brows2" },
+        { text = "None is better than mismatched. Something else.", next = "BACK" },
+      },
+    },
+    x3_brows2 = {
+      lines = {
+        { id = "x3_brows2_1", text = "I don't know what I was before, honestly, but my hands never shake when a wand goes off, so it can't have been anything gentle. Sydney next door says I was probably a blacksmith or a madman, and I've told him the two aren't so different." },
+      },
+      choices = {
+        { text = "A blacksmith or a madman. Fair. Something else.", next = "BACK" },
+        { text = "Not today, Zane.", next = "END" },
+      },
+    },
+    x3_try = {
+      lines = {
+        { id = "x3_try_1", text = "Of course! Here, this little shadow wand's been very well behaved all week, so point it at the target and not at Lucille, whatever she said about your hem. Before you do, though, tell me, have you ever used a wand before?" },
+      },
+      choices = {
+        { text = "Many times. I know what I'm doing.", next = "BACK", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, reply = "Then you'll know to keep your thumb off the end. Lovely, lovely, look at that, right on the mark." },
+        { text = "Never. Is that a problem?", next = "BACK", reply = "Not a bit! Everybody's first time is exciting, and I've got sand right here if it gets too exciting.", fx = { trait = { brave = 1 } } },
+        { text = "What happens if it goes off wrong?", next = "x3_try2" },
+      },
+    },
+    x3_try2 = {
+      lines = {
+        { id = "x3_try2_1", text = "Then you'll smell like my coat for a week and we'll both laugh about it later. Nothing in this case has ever done worse than singe somebody, except the one in the bucket, which isn't for trying, so put that idea right out of your head." },
+      },
+      choices = {
+        { text = "Singed, not dead. Reassuring. Something else.", next = "BACK" },
+        { text = "Maybe another day, Zane.", next = "END" },
+      },
+    },
     w3_danger = {
       lines = {
         { id = "w3_danger_1", text = "A frost wand from a dead mage's estate that froze my fingers to it, and I couldn't put it down for a whole afternoon, so I sold three caps and a staff with it stuck to my hand! Sydney Upton had to pry it off with a wedge in the end, and he didn't say one word the whole time." },
@@ -1449,6 +1758,8 @@ P:NPC {
         { text = "What do the trainers here think of your wands?", next = "trainers" },
         { text = "I make wands myself, now and then.", next = "ench", when = { profession = "Enchanting" } },
         { text = "What's the most dangerous wand you've ever had?", next = "w3_danger" },
+        { text = "You haven't got any eyebrows, Zane.", next = "x3_brows" },
+        { text = "Could I try one of the wands myself?", next = "x3_try" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -1559,6 +1870,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_oil = {
+      lines = {
+        { id = "x3_oil_1", text = "Linseed, three coats, rubbed in by hand over three days, because a staff takes oil the way a man takes advice, slowly and only so much at a time. The casters want them glossy and I make them matt, and every one who's had a glossy staff slip in a sweating palm comes back to me in the end." },
+      },
+      choices = {
+        { text = "Where do you get linseed down here?", next = "x3_oil2" },
+        { text = "Matt, not glossy. Sensible. Something else.", next = "BACK" },
+      },
+    },
+    x3_oil2 = {
+      lines = {
+        { id = "x3_oil2_1", text = "From Joseph Moore, who gets it from the Brill spinners, who grow a little flax by the Brightwater for the oil and the thread both. It's the only crop I know of in Tirisfal that the plague didn't spoil, and I like to think that's because flax doesn't care whether anyone's watching." },
+      },
+      choices = {
+        { text = "A crop that doesn't care. Something else, Sydney.", next = "BACK" },
+        { text = "Not now, Sydney.", next = "END" },
+      },
+    },
+    x3_tools = {
+      lines = {
+        { id = "x3_tools_1", text = "The spokeshave, without a thought, because it was the first thing I found when I came up out of the ground, lying in the mud by a cart with nobody to claim it. I'd no idea what it was for and spent a month finding out, and I think that month is the reason I'm a staff maker and not a ghoul." },
+      },
+      choices = {
+        { text = "Did you ever find out whose it was?", next = "x3_tools2" },
+        { text = "A spokeshave saved you. Something else.", next = "BACK" },
+      },
+    },
+    x3_tools2 = {
+      lines = {
+        { id = "x3_tools2_1", text = "No, and I stopped asking, since whoever owned it was likely walking the same road I was, only without their wits. I carved a little leaf on the handle, so that if anyone ever comes asking after a spokeshave with a nick in the blade, they'll know it's been cared for." },
+      },
+      choices = {
+        { text = "A kind thought. Something else, Sydney.", next = "BACK" },
+        { text = "Maybe they'll come for it someday.", next = "BACK", reply = "Maybe. I'd hand it back, and then I'd have to find something else to hold, which frightens me more than I'd say." },
+      },
+    },
     w3_bad = {
       lines = {
         { id = "w3_bad_1", text = "Damp, mostly, which this city has plenty of, and a crack you didn't see when you cut it. A staff splits the way a man does, along a line that was there all along, and usually at the worst moment." },
@@ -1597,6 +1944,8 @@ P:NPC {
         { text = "You don't say much about your neighbours.", next = "neighbours" },
         { text = "The yew here is grieving, not twisted.", next = "druid", when = { class = { "DRUID", "SHAMAN" } } },
         { text = "What makes a staff go bad?", next = "w3_bad" },
+        { text = "What do you finish a staff with?", next = "x3_oil" },
+        { text = "Which of your tools would you save from a fire?", next = "x3_tools" },
         { text = "Not now.", next = "END" },
       },
     },
@@ -1710,6 +2059,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_water = {
+      lines = {
+        { id = "x3_water_1", text = "Not the canal, whatever some of my competitors would have you believe. The living buy water the goblins bring down from the zeppelin in barrels with a seal I check every time, and I sell it at a fair mark-up, because a living customer sick on bad water is a customer I won't see again." },
+      },
+      choices = {
+        { text = "Do the dead drink at all?", next = "x3_water2" },
+        { text = "Sealed barrels. Good practice. Something else.", next = "BACK" },
+      },
+    },
+    x3_water2 = {
+      lines = {
+        { id = "x3_water2_1", text = "Some, to keep the throat from cracking, and the apothecaries say a cup a week does no harm. Most of us drink to have something in the hand when we talk, the way we used to in the tavern, and a cup of water serves as well as wine for that." },
+      },
+      choices = {
+        { text = "A cup in the hand. I understand. Something else.", next = "BACK" },
+        { text = "Not now, Morley.", next = "END" },
+      },
+    },
+    x3_taste = {
+      lines = {
+        { id = "x3_taste_1", text = "Bread, warm, with salt butter, from the bakery that stood by the river gate, and I remember it so well I'm not sure I ever ate it. What about you, friend? If you could taste one thing tonight, what would it be?" },
+      },
+      choices = {
+        { text = "Roast boar, straight off the fire.", next = "BACK", when = { race = { "Orc", "Troll", "Tauren" } }, reply = "Ha! Boar. Every one of you says boar. Norman's table at the inn does a passable one, if you don't ask where it came from." },
+        { text = "Bread, like yours. Nothing fancy.", next = "BACK", reply = "Then we'd have been friends at the river gate, you and I, and shared a loaf and argued about the butter.", fx = { trait = { kind = 1 } } },
+        { text = "I don't remember tastes. I'm Forsaken too.", next = "BACK", when = { race = "Scourge" }, reply = "Then you're luckier than me, friend, because remembering is the worst of it. Have a mushroom anyway; it passes the evening." },
+        { text = "Does remembering make it worse?", next = "x3_taste2" },
+      },
+    },
+    x3_taste2 = {
+      lines = {
+        { id = "x3_taste2_1", text = "Some days, when the smell of the canal reminds me of the bakery's drain, which is a cruel trick of the nose. Most days it's a kindness, because a man who remembers bread knows he was once a man who ate it, and in this city that's worth something." },
+      },
+      choices = {
+        { text = "Then hold on to the bread. Something else.", next = "BACK" },
+        { text = "Not now, Morley.", next = "END" },
+      },
+    },
     w3_eat = {
       lines = {
         { id = "w3_eat_1", text = "Every evening, one pale cap, out of a habit I can't shake from the days I could still taste them. It does me no good and no harm, and I sit on this stool and chew it slowly, and for a moment it's a kitchen in Brill and someone's cooking eggs." },
@@ -1749,6 +2136,8 @@ P:NPC {
         { text = "You've a stall among mages and warlocks.", next = "quarter" },
         { text = "Which of these can the living eat safely?", next = "living", when = { race = { "Orc", "Troll", "Tauren" } } },
         { text = "Do you ever eat your own mushrooms?", next = "w3_eat" },
+        { text = "Where does clean water come from, in the Undercity?", next = "x3_water" },
+        { text = "Is there any food you still remember the taste of?", next = "x3_taste" },
         { text = "Not now.", next = "END" },
       },
     },
@@ -1859,6 +2248,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_husband = {
+      lines = {
+        { id = "x3_husband_1", text = "He went to Andorhal with the stores when the plague broke, because somebody had to count the grain, and I never saw him again. I've asked at every Deathguard post for a quartermaster named Tremayne, and found a great many quartermasters and no Tremaynes, which I've decided is a kind of answer." },
+      },
+      choices = {
+        { text = "Do you still look for him?", next = "x3_husband2" },
+        { text = "I'm sorry, Mirelle. Something else.", next = "BACK" },
+      },
+    },
+    x3_husband2 = {
+      lines = {
+        { id = "x3_husband2_1", text = "Not looking, exactly, only listening, which costs nothing and fits in around the selling. If he rose, he'll have taken up a ledger somewhere, because he couldn't walk past a crate without counting it, and one day a Deathguard will mention a fussy quartermaster and I'll know." },
+      },
+      choices = {
+        { text = "I hope you hear of him. Something else.", next = "BACK" },
+        { text = "Not today, Mirelle.", next = "END" },
+      },
+    },
+    x3_mace = {
+      lines = {
+        { id = "x3_mace_1", text = "Because the Scarlets carry maces, mostly, since the Light's crusaders like to think they're crushing the unholy rather than cutting it. A sword tests the edge of a plate and a mace tests the whole of it, the rivets and the straps and the man inside, and it's the man inside I'm selling to." },
+      },
+      choices = {
+        { text = "Do the Scourge hit differently?", next = "x3_mace2" },
+        { text = "Test against what you'll face. Sensible. Something else.", next = "BACK" },
+      },
+    },
+    x3_mace2 = {
+      lines = {
+        { id = "x3_mace2_1", text = "The Scourge claw and bite and pull, which wants mail at the joints and leather beneath, not plate. So a Deathguard bound for the Bulwark gets a different kit from one bound for the Scarlet side of Tirisfal, and if he tells me where he's posted, I can tell him how he'll die if he buys the wrong one." },
+      },
+      choices = {
+        { text = "Kit for the enemy. Something else, Mirelle.", next = "BACK" },
+        { text = "I'm headed for the Plaguelands next.", next = "BACK", when = { minLevel = 50 }, reply = "Then mail at the shoulders and knees, and something to keep your neck from being pulled, because that's what the ghouls go for." },
+      },
+    },
     w3_failed = {
       lines = {
         { id = "w3_failed_1", text = "It goes back to Van Brunt's forge with a note telling him exactly where it gave, and he swears at me through the smoke and puts it back on the anvil. The dents that can't be beaten out go to the Deathguard's training yard, where recruits can ruin them further." },
@@ -1899,6 +2324,8 @@ P:NPC {
         { text = "You size people up like a sergeant.", next = "sergeant" },
         { text = "What would you put on me?", next = "fit", when = { class = { "WARRIOR", "PALADIN", "SHAMAN", "HUNTER" } } },
         { text = "What do you do with the armour that fails your test?", next = "w3_failed" },
+        { text = "You were a quartermaster's wife. What became of him?", next = "x3_husband" },
+        { text = "Why test your plate with a mace, not a sword?", next = "x3_mace" },
         { text = "Not today.", next = "END" },
       },
     },
@@ -2163,6 +2590,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_deathguard = {
+      lines = {
+        { id = "x3_deathguard_1", text = "They don't break, which is the first thing I ask of anyone who stands beside me, and they don't boast, which is rarer. But they fight without fury, {class}, and an orc who fights without fury is already dead, so I watch them the way I'd watch a blade I hadn't forged." },
+      },
+      choices = {
+        { text = "Is fury so necessary in a fight?", next = "x3_deathguard2" },
+        { text = "Soldiers who don't break. High praise from an orc. Something else.", next = "BACK" },
+      },
+    },
+    x3_deathguard2 = {
+      lines = {
+        { id = "x3_deathguard2_1", text = "My people paid for our fury with demon blood, and Thrall has taught us to hold it on a short chain, not to cast it off. A warrior who feels nothing when he kills will one day feel nothing about whom he kills, and that is the thing I watch for in this city." },
+      },
+      choices = {
+        { text = "A fair thing to watch for. Something else, Bragor.", next = "BACK" },
+        { text = "The Forsaken feel plenty, Bragor.", next = "BACK", when = { race = "Scourge" }, reply = "Then show me, Forsaken, and I'll tell the Warchief I was wrong, and gladly. Lok'tar." },
+      },
+    },
+    x3_tell = {
+      lines = {
+        { id = "x3_tell_1", text = "That's my question to answer, not yours, but I'll turn it round, since you walk these halls and see what I see. If the Warchief stood here and asked you about the Forsaken, {class}, what would you tell him?" },
+      },
+      choices = {
+        { text = "Trust them. They've bled for the Horde.", next = "BACK", reply = "Spoken like someone who's fought beside them. I'll add your word to mine, and he'll weigh both.", fx = { align = { order = 1 } } },
+        { text = "Watch them. They answer to the Dark Lady first.", next = "BACK", reply = "As I do. But say it quietly in this room, because the walls here have ears, and some of them are stitched on.", fx = { align = { order = -1 } } },
+        { text = "What do you tell him, Bragor?", next = "x3_tell2" },
+      },
+    },
+    x3_tell2 = {
+      lines = {
+        { id = "x3_tell2_1", text = "The truth, which is that the Forsaken are the fiercest allies the Horde has against the Scourge, and that I have no idea what they'll want once the Scourge is gone. The Warchief reads it and sends me back, which tells me he has no idea either, and that he'd rather know." },
+      },
+      choices = {
+        { text = "An honest report. Something else.", next = "BACK" },
+        { text = "Strength and honor, Bragor.", next = "END" },
+      },
+    },
     w3_word = {
       lines = {
         { id = "w3_word_1", text = "By the zeppelin from the tower outside the city, in a sealed case that the goblins carry and swear they never open. I write in the old runes of my clan, so if they do open it, they'll learn only that orcs have bad handwriting." },
@@ -2202,6 +2666,8 @@ P:NPC {
         { text = "How does an orc bear this place?", next = "orc", when = { race = "Orc" } },
         { text = "Do you trust us at all?", next = "trust", when = { race = "Scourge" } },
         { text = "How does your word get back to Orgrimmar?", next = "w3_word" },
+        { text = "What do you make of the Deathguard as soldiers?", next = "x3_deathguard" },
+        { text = "If you could send Thrall one word, what would it be?", next = "x3_tell" },
         { text = "Strength and honor, Bragor.", next = "END" },
       },
     },
@@ -2308,6 +2774,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_mother = {
+      lines = {
+        { id = "x3_mother_1", text = "Because she's the one who would have known what to do, and the only one who'd be ashamed of me now, which I find I can bear. She kept the house accounts in a small green book and wore the locket every day of her life, and Kenata Dabyrie curtsied to it as much as to her." },
+      },
+      choices = {
+        { text = "Would she want this vengeance?", next = "x3_mother2" },
+        { text = "She sounds formidable. Something else.", next = "BACK" },
+      },
+    },
+    x3_mother2 = {
+      lines = {
+        { id = "x3_mother2_1", text = "No, she'd want me to forgive them and go to chapel, which is why I don't ask her opinion. She died of the plague in her own bed with the locket on, and it was gone from her neck before she was cold, so you'll forgive me if I settle that account without her blessing." },
+      },
+      choices = {
+        { text = "Some debts can't be forgiven. Something else.", next = "BACK" },
+        { text = "I'd still think twice, Genavie.", next = "BACK", reply = "I've thought a hundred times, {class}, and every time I arrive at the same farmhouse." },
+      },
+    },
+    x3_refuge = {
+      lines = {
+        { id = "x3_refuge_1", text = "For me, yes, which is why I'm sending you and not going myself. Hammerfall's orcs will give you a bed on the eastern side of the highlands, and the Stromgarde men at Refuge Point will see a traveller and think nothing of it, so long as you don't stop to talk." },
+      },
+      choices = {
+        { text = "What if Stromgarde protects the Dabyries?", next = "x3_refuge2" },
+        { text = "Hammerfall for a bed, then. Something else.", next = "BACK" },
+      },
+    },
+    x3_refuge2 = {
+      lines = {
+        { id = "x3_refuge2_1", text = "Stromgarde protects whoever pays its tithe and keeps their fences mended, and the Dabyries do both, with my mother's silver. The soldiers won't ride out for one farmhouse in time, and by the time they hear of it, you'll be back at Hammerfall drinking with the orcs." },
+      },
+      choices = {
+        { text = "You've planned this carefully. Something else.", next = "BACK" },
+        { text = "I'll leave you to your grievances, Genavie.", next = "END" },
+      },
+    },
     w3_living = {
       lines = {
         { id = "w3_living_1", text = "I hate them for living well on my mother's silver, which is a distinction you might bother to make. Half the farmers of Lordaeron fled east with nothing, and I wish them all good harvests, but Kenata climbed over my sickbed to reach the jewellery box." },
@@ -2344,6 +2846,8 @@ P:NPC {
         { text = "Where is this farmstead?", next = "where" },
         { text = "I've lost a house and a name myself.", next = "noble", when = { origin = "human_minor_noble" } },
         { text = "You hate the Dabyries for living well.", next = "w3_living" },
+        { text = "You speak often of your mother.", next = "x3_mother" },
+        { text = "Isn't Refuge Point dangerous ground for the Horde?", next = "x3_refuge" },
         { text = "I'll leave you to your grievances.", next = "END" },
       },
     },
@@ -2450,6 +2954,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_rival = {
+      lines = {
+        { id = "x3_rival_1", text = "One, a dwarf of the Explorers' League at Aerie Peak who writes about the Witherbark as if they were a quaint local custom. I've read every report of his I could buy through the goblins, and I correct them in the margins in red, which I find very soothing." },
+      },
+      choices = {
+        { text = "Does he know you exist?", next = "x3_rival2" },
+        { text = "Red ink as a comfort. Something else.", next = "BACK" },
+      },
+    },
+    x3_rival2 = {
+      lines = {
+        { id = "x3_rival2_1", text = "He does now, since I sent him a copy of his own report with my corrections, by way of a Booty Bay courier who owed me a favour. He hasn't replied, which I choose to take as a concession, though I suspect the courier may simply have eaten it." },
+      },
+      choices = {
+        { text = "A scholar's war. Something else, Oran.", next = "BACK" },
+        { text = "Sharing with the enemy? You?", next = "BACK", reply = "Correcting the enemy is not sharing, {class}. It's a public service, and he'll learn nothing from it he can use." },
+      },
+    },
+    x3_ask = {
+      lines = {
+        { id = "x3_ask_1", text = "Their reckoning of time, if I'm honest, because their carvings count the seasons in threes, which no other tribe does, and I can't work out what the third season is. Have you any guess, from your own travels?" },
+      },
+      choices = {
+        { text = "The rains, perhaps. The Hinterlands are wet.", next = "BACK", reply = "The rains. Hm. That's plausible and dull, which usually means it's true, so I'll test it against the tablets tonight." },
+        { text = "The season of war, I'd guess.", next = "BACK", reply = "War as a season, not an event. That's rather chilling, and rather Amani, and I wish I'd thought of it myself.", fx = { trait = { stern = 1 } } },
+        { text = "Ask the Revantusk, not me.", next = "BACK", reply = "I have, and they laughed, which tells me they know and won't say. Still, you're right.", fx = { trait = { practical = 1 } } },
+        { text = "Why does their calendar matter?", next = "x3_ask2" },
+      },
+    },
+    x3_ask2 = {
+      lines = {
+        { id = "x3_ask2_1", text = "Because a people's calendar tells you when they'll do what they do: harvest, mourn and attack. If the Witherbark march in the third season and I know when it falls, the Horde knows when to watch the passes, and that's worth more than any number of rubbings." },
+      },
+      choices = {
+        { text = "Scholarship with a blade in it. Something else.", next = "BACK" },
+        { text = "I'll leave you to your notes, Oran.", next = "END" },
+      },
+    },
     w3_belief = {
       lines = {
         { id = "w3_belief_1", text = "Their own loa, chiefly, and the old glory of the Amani, which they speak of as if it were last week. Their priests keep shrunken heads as witnesses to oaths, and a broken oath, I am told, sets the head to talking, though no reliable witness has yet heard one." },
@@ -2487,6 +3029,8 @@ P:NPC {
         { text = "I can read some of those marks for you.", next = "troll", when = { race = "Troll" } },
         { text = "I've been among the Witherbark. They aren't what you think.", next = "been", when = { minLevel = 42 } },
         { text = "What do the Witherbark believe in?", next = "w3_belief" },
+        { text = "Do you have rivals in your field?", next = "x3_rival" },
+        { text = "What would you most like to know about the Witherbark?", next = "x3_ask" },
         { text = "I'll leave you to your notes.", next = "END" },
       },
     },
@@ -2592,6 +3136,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_speak = {
+      lines = {
+        { id = "x3_speak_1", text = "The zealots pray, mostly, very loudly and to no one in particular, and Keever has learned to work through it as a miller works through the noise of his wheel. One of them asked Keever's name, once, and Keever told him, and he wept, and Keever has not been able to decide why." },
+      },
+      choices = {
+        { text = "Does that trouble Keever?", next = "x3_speak2" },
+        { text = "Prayers as mill noise. Something else.", next = "BACK" },
+      },
+    },
+    x3_speak2 = {
+      lines = {
+        { id = "x3_speak2_1", text = "The one who thinks says it should not, since the zealot would have burned Keever and called it charity. Keever who does the work is less certain, and Keever has noticed that the two of them have been arguing about it rather more since that day." },
+      },
+      choices = {
+        { text = "Listen to the one who's less certain.", next = "BACK", reply = "Keever will pass that along, though Keever cannot say whether the other one will hear it.", fx = { trait = { kind = 1 } } },
+        { text = "Better not to ask. Something else.", next = "BACK" },
+      },
+    },
+    x3_suggest = {
+      lines = {
+        { id = "x3_suggest_1", text = "If Keever knew, Keever would have a weapon and not a frog. But the visitor has travelled and Keever has not, so Keever will ask: what is the fiercest beast the visitor has ever faced?" },
+      },
+      choices = {
+        { text = "A raptor, in the Barrens. All teeth and speed.", next = "BACK", reply = "A raptor! Keever has read of them, and wonders whether its blood would make a prisoner into a raptor, or only into a very fast frog." },
+        { text = "A bear. Nothing hits harder.", next = "BACK", reply = "A bear. Strength without cunning. Keever could use a bear, if Master Faranell would let Keever have one.", fx = { trait = { brave = 1 } } },
+        { text = "Why ask me, and not Faranell?", next = "x3_suggest2" },
+      },
+    },
+    x3_suggest2 = {
+      lines = {
+        { id = "x3_suggest2_1", text = "Because Master Faranell would tell Keever to read, and Keever has read everything, and still there are frogs. A traveller has seen the beasts with eyes, and sometimes the answer is in a thing someone saw and never thought to write down." },
+      },
+      choices = {
+        { text = "I'll keep my eyes open for you. Something else.", next = "BACK" },
+        { text = "I'll leave Keever to his work.", next = "END" },
+      },
+    },
     w3_failed = {
       lines = {
         { id = "w3_failed_1", text = "The frog lives in a jar on Keever's shelf and is called Third Batch. The others go to the canal drains, or to Master Faranell's tables for the dissection, and Keever is not consulted about which." },
@@ -2627,6 +3208,8 @@ P:NPC {
         { text = "You work under Master Faranell.", next = "master" },
         { text = "You've added too much earthroot.", next = "earth", when = { profession = { "Alchemy", "Herbalism" } } },
         { text = "What becomes of the failed subjects?", next = "w3_failed" },
+        { text = "Do the subjects ever speak to you?", next = "x3_speak" },
+        { text = "What would make your serum work, do you think?", next = "x3_suggest" },
         { text = "I'll leave Keever to his work.", next = "END" },
       },
     },
@@ -3244,6 +3827,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_recipe = {
+      lines = {
+        { id = "x3_recipe_1", text = "Spiced bat broth, dear, which sounds like a joke until you've had a bowl on a cold night in Brill. I worked it out by the clock and the scale and a dozen orc volunteers, and it's the first dish of mine the living ask for by name rather than by pointing." },
+      },
+      choices = {
+        { text = "How did you choose the spices?", next = "x3_recipe2" },
+        { text = "Bat broth by popular demand. Something else.", next = "BACK" },
+      },
+    },
+    x3_recipe2 = {
+      lines = {
+        { id = "x3_recipe2_1", text = "By my tasters' faces, since I couldn't trust my own tongue, and I learned that an orc's face tells you exactly when there's too much pepper. A troll's tells you nothing at all, so I stopped asking the trolls, which hurt their feelings until I gave them seconds." },
+      },
+      choices = {
+        { text = "Faces as a measure. Clever. Something else.", next = "BACK" },
+        { text = "I'd taste it for you anytime.", next = "BACK", when = { race = { "Orc", "Troll", "Tauren" } }, reply = "I'll hold you to that, dear, and I'll watch your face very closely, so don't you dare be polite." },
+      },
+    },
+    x3_home = {
+      lines = {
+        { id = "x3_home_1", text = "That's my favourite question to turn round, so I shall: what dish do you remember from home, dear, the one you'd cook first if I handed you this stove?" },
+      },
+      choices = {
+        { text = "Kodo stew, with plains roots.", next = "BACK", when = { race = "Tauren" }, reply = "Kodo! I've never had kodo. Bring me a haunch one day and I'll make it to your directions, and you'll tell me if I've got it right." },
+        { text = "Fish, roasted on a stick over the fire.", next = "BACK", when = { race = "Troll" }, reply = "On a stick! There's no shame in simple, dear. Half my students overcook a fish because nobody told them to leave it alone." },
+        { text = "Boar ribs, seared hard.", next = "BACK", when = { race = "Orc" }, reply = "Seared hard, yes, I've watched your people do it, and I'll admit it's the right way with boar." },
+        { text = "Nothing. I've never cooked a thing.", next = "BACK", reply = "Never! Then you'll start with porridge and a sand-glass, and we'll go on from there.", fx = { trait = { honest = 1 } } },
+        { text = "Why does it matter what I'd cook?", next = "x3_home2" },
+      },
+    },
+    x3_home2 = {
+      lines = {
+        { id = "x3_home2_1", text = "Because what a person cooks first is what they miss most, and I can tell more about a stranger from that than from their armour. My students cook their mothers' suppers for months before they cook anything of mine, and I let them, because they need to." },
+      },
+      choices = {
+        { text = "Then I'd cook what I miss. Something else.", next = "BACK" },
+        { text = "I'll leave you to your stove, Eunice.", next = "END" },
+      },
+    },
     w3_worst = {
       lines = {
         { id = "w3_worst_1", text = "A young mage who thought a fireball would boil water faster than a stove, and he was quite right about that, though he was wrong about the pot. We had stew on the ceiling for a week, and the Magic Quarter still teases him about it, I'm happy to say." },
@@ -3284,6 +3906,8 @@ P:NPC {
         { text = "Raleigh Andrean was a chef. Does he help you?", next = "raleigh", when = { heardLine = "uc_raleigh.h_default" } },
         { text = "Let me taste the pot for you.", next = "tastes", when = { race = { "Orc", "Troll", "Tauren" } } },
         { text = "Who's the worst student you've ever had?", next = "w3_worst" },
+        { text = "Which recipe are you proudest of?", next = "x3_recipe" },
+        { text = "What would you cook, if I had your kitchen?", next = "x3_home" },
         { text = "I'll leave you to your stove.", next = "END" },
       },
     },
@@ -3554,6 +4178,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_angela = {
+      lines = {
+        { id = "x3_angela_1", text = "Like being sixteen again, dear, which is to say she tells me I'm doing it wrong and I hum louder. Angela always had the eye for a pattern and I had the patience to sew it, and thirty years at the palace didn't change that, and neither did dying." },
+      },
+      choices = {
+        { text = "Do you ever quarrel?", next = "x3_angela2" },
+        { text = "Sixteen again. Something else, Victor.", next = "BACK" },
+      },
+    },
+    x3_angela2 = {
+      lines = {
+        { id = "x3_angela2_1", text = "Weekly, and always over the same thing, whether a pattern should be cut to the fashion or to the wearer. She's right about the fashion and I'm right about the wearer, and our customers end up with something in between, which they seem to like." },
+      },
+      choices = {
+        { text = "Something in between works. Something else.", next = "BACK" },
+        { text = "The wearer, always. You're right.", next = "BACK", reply = "Thank you, dear! Don't tell Angela you said so, or she'll double her prices on you out of spite.", fx = { affinity = 1 } },
+      },
+    },
+    x3_needle = {
+      lines = {
+        { id = "x3_needle_1", text = "Bone, from a Tirisfal stag, and older than the Undercity, since I carried it out of the palace sewing room in my apron pocket the day the city fell. It's worn so smooth it slides through silk like a fish through water, and I've never let a student touch it, not once." },
+      },
+      choices = {
+        { text = "Why not let a student use it?", next = "x3_needle2" },
+        { text = "A needle from the palace. Something else.", next = "BACK" },
+      },
+    },
+    x3_needle2 = {
+      lines = {
+        { id = "x3_needle2_1", text = "Because a good needle learns your hand, and a student's hand would unteach it in an afternoon. Besides, it's the last thing in this world I sewed the prince's liveries with, and I'd rather it went into the ground with me than into a beginner's hem." },
+      },
+      choices = {
+        { text = "Some tools are memories. Something else, Victor.", next = "BACK" },
+        { text = "I'll leave you to your hem, Victor.", next = "END" },
+      },
+    },
     w3_horde = {
       lines = {
         { id = "w3_horde_1", text = "Oh, now and then, when an orc comes down from the zeppelin with a tear in his jerkin, and they're a joy to sew for because they never complain about the price. The tauren are the trial, because I haven't a pattern in the shop broad enough across the shoulder, and I have to cut one fresh on the floor." },
@@ -3593,6 +4253,8 @@ P:NPC {
         { text = "Angela says you sewed the pages' liveries.", next = "livery", when = { heardLine = "uc_angela_ward.cl_default" } },
         { text = "How do I get past plain linen?", next = "learn", when = { profession = "Tailoring" } },
         { text = "Do you ever sew for the living Horde?", next = "w3_horde" },
+        { text = "What's it like, working beside your sister?", next = "x3_angela" },
+        { text = "You've a favourite needle, I'd guess.", next = "x3_needle" },
         { text = "I'll leave you to your hem.", next = "END" },
       },
     },

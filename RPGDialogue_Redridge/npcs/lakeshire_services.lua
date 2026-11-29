@@ -190,6 +190,34 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q7_girl = {
+      lines = { { id = "q7_girl_l", text = "Oh, lovely, dear. There were dances on the lakefront at harvest, and the old wooden bridge was hung with lanterns all the way across, so you could see it from the hills like a string of pearls." } },
+      choices = {
+        { text = "Is that where you met your husband?", next = "q7_girl2" },
+        { text = "It sounds beautiful. Something else.", next = "BACK" },
+      },
+    },
+    q7_girl2 = {
+      lines = { { id = "q7_girl2_l", text = "It is! He stepped on my foot three times in one dance and apologised every time, very seriously, and I thought anyone that sorry about a foot would make a good husband. I was right, though his dancing never improved." } },
+      choices = {
+        { text = "Maybe there'll be dances again when the bridge is done.", next = "BACK", reply = "I hope so, dear. I've already told him to practise." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_erin = {
+      lines = { { id = "q7_erin_l", text = "Erin does, every week, with her stick held up like a banner. Last time she wanted red ribbon so her flag would look like Stormwind's, and she'd saved two coppers for it in a twist of cloth." } },
+      choices = {
+        { text = "Did she get her ribbon?", next = "q7_erin2" },
+        { text = "A determined little captain. Something else.", next = "BACK" },
+      },
+    },
+    q7_erin2 = {
+      lines = { { id = "q7_erin2_l", text = "She did, and I found I'd somehow cut too much of it, so she has enough for a sash as well. Her mother came by after to scold me for spoiling her, and then bought thread for a whole new dress, so I think we're even." } },
+      choices = {
+        { text = "You've a soft heart, Lindsay.", next = "BACK", reply = "Don't tell the watch, dear. They'll all be in asking for ribbon." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "dd_bridge_lindsay", when = { questDone = TODO_QUEST("The Everstill Bridge") },
@@ -215,6 +243,8 @@ P:NPC {
         { text = "Do you carry any reagents for spellwork?", next = "reagents", when = { class = { "MAGE", "WARLOCK", "PRIEST", "SHAMAN", "DRUID" } } },
         { text = "I'm a long way from home, Lindsay.", next = "far", when = { race = { "NightElf", "Gnome", "Dwarf" } } },
         { text = "What do you pack in Ashlock's lunch?", next = "e3_lunch" },
+        { text = "What was Lakeshire like when you were a girl?", next = "q7_girl" },
+        { text = "Do the little ones playing guards and gnolls come by?", next = "q7_erin" },
         { text = "Goodbye, Lindsay.", next = "END" },
       },
     },

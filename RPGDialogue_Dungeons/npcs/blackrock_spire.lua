@@ -30,6 +30,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_trust = {
+      lines = {
+        { id = "x6_trust_l0", text = "Trust is too generous a word, mortal. I have watched you cut your way through halls that would have stopped a hundred others, and I need hands that can do what mine, at present, cannot." },
+      },
+      choices = {
+        { text = "And what if I fail you?", next = "x6_trust2" },
+        { text = "Hands for hire. I've been called worse.", next = "x6_trust2" },
+      },
+    },
+    x6_trust2 = {
+      lines = {
+        { id = "x6_trust2_l0", text = "Then you will die here, as many have, and I will wait for the next pair of hands, as I have waited before. I do not say it to be cruel. I have learned patience in a way you would not wish to learn it." },
+      },
+      choices = {
+        { text = "Then I'll try not to fail.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_halls = {
+      lines = {
+        { id = "x6_halls_l0", text = "The Dark Iron dwarves, long ago, before their sorcerer-king's folly brought fire down on this mountain. Then the orcs of the Blackrock clan came out of the Dark Portal's wars and made it their fortress under Blackhand, and now his son keeps the lower halls for Nefarian." },
+      },
+      choices = {
+        { text = "So the orcs serve where they once ruled.", next = "x6_halls2" },
+        { text = "Three masters for one mountain.", next = "x6_halls2" },
+      },
+    },
+    x6_halls2 = {
+      lines = {
+        { id = "x6_halls2_l0", text = "And each believed it would be the last. The dwarves are below, in their burning city; the orcs are here, wearing the dragon's leash and calling it a crown. Remember that, when you think yourself the mountain's master after you have cleared a hall." },
+      },
+      choices = {
+        { text = "I'll not mistake a cleared hall for victory.", next = "BACK" },
+        { text = "Something else, Vaelan.", next = "BACK" },
+      },
+    },
     w8_move = {
       lines = { { id = "w8_move_a", text = "Carefully, mortal, and as something smaller than I am, and never in the same hall twice in a day. The orcs see only another stranger, and the dragonspawn do not look at strangers at all." } },
       choices = {
@@ -63,6 +99,8 @@ P:NPC {
         { text = "What do you need from me?", next = "BUSINESS" },
         { text = "What did the black flight do to yours?", next = "ywrong" },
         { text = "How do you move through the Spire unseen?", next = "w8_move" },
+        { text = "Why would one like you trust a mortal like me?", next = "x6_trust" },
+        { text = "Who carved these halls, before the dragons came?", next = "x6_halls" },
         { text = "I'll be on my way.", next = "END" },
       },
     },
@@ -168,6 +206,41 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_stomach = {
+      lines = {
+        { id = "x6_stomach_l0", text = "Oh, a treasure trove, my friend! Three orc helmets, a ring I suspect belonged to an ogre's finger, the better part of a saddle, and a boot with a foot still in it that I very politely didn't introduce myself to." },
+      },
+      choices = {
+        { text = "Did you keep the ring?", next = "x6_stomach2" },
+        { text = "A saddle? It ate a mount?", next = "x6_stomach2" },
+      },
+    },
+    x6_stomach2 = {
+      lines = {
+        { id = "x6_stomach2_l0", text = "I did, because a man who's been swallowed is owed a souvenir, and the saddle I used as a pillow for the better part of a week. You'd be amazed what you can get used to when the alternative is being dissolved." },
+      },
+      choices = {
+        { text = "I'd rather not find out.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_tale = {
+      lines = {
+        { id = "x6_tale_l0", text = "The truth, of course, with improvements. The Beast will be twice the size, the orcs it ate will be three times as many, and I'll have fought my way out with a skinning knife instead of waiting politely for you to cut me free." },
+      },
+      choices = {
+        { text = "That's not quite how it went.", next = "x6_tale2", fx = { trait = { honest = 1 } } },
+        { text = "Make me twice as heroic, then.", next = "x6_tale2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_tale2 = {
+      lines = {
+        { id = "x6_tale2_l0", text = "Fair, fair, you'll be in it too, and I'll make you very tall. Every skinner in the Eastern Kingdoms will hear how Finkle Einhorn went into the Beast and came out again, and if a few details drift in the telling, well, that's what taverns are for." },
+      },
+      choices = {
+        { text = "Tell it well, Finkle.", next = "BACK" },
+      },
+    },
     w8_hide = {
       lines = { { id = "w8_hide_a", text = "None, my friend, none for at least a month, because the very smell of leather now makes me think of being digested. I'll sit by a window and look at the sky and eat something that hasn't been inside a Beast." } },
       choices = {
@@ -204,6 +277,8 @@ P:NPC {
         { text = "A hunter knows when prey's too big to take.", next = "hunter", when = { class = "HUNTER" } },
         { text = "Can you teach me something?", next = "BUSINESS", when = { profession = { "Skinning", "Leatherworking" } } },
         { text = "What's the first hide you'll work when you get home?", next = "w8_hide" },
+        { text = "What else did you find in the Beast's stomach?", next = "x6_stomach" },
+        { text = "What will you tell people back home?", next = "x6_tale" },
         { text = "Glad you're alive. Farewell.", next = "END" },
       },
     },

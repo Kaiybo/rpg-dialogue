@@ -27,6 +27,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_gerard = {
+      lines = {
+        { id = "x3_gerard_1", text = "A pleased one, which is the most tiresome sort, and he talks of Theresa the way other men talk of a good horse. He feeds her, dresses her warmly and never once raises his voice to her, which Leona finds sinister and I find merely sensible, since one doesn't kick a good mule." },
+      },
+      choices = {
+        { text = "Do you think Theresa minds?", next = "x3_gerard2" },
+        { text = "A good mule, then. Something else, Joanna.", next = "BACK" },
+      },
+    },
+    x3_gerard2 = {
+      lines = {
+        { id = "x3_gerard2_1", text = "I think minding takes a mind, and Gerard's apothecary friends saw to hers. Leona says there's someone still in there behind the eyes, and I tell her that if there is, it's no business of ours, though I'll confess I've stopped meeting the girl's eyes on the bridge." },
+      },
+      choices = {
+        { text = "That tells me you're less sure than you sound.", next = "BACK", reply = "Perhaps. Don't tell Leona, or I'll never hear the end of it.", fx = { trait = { skeptical = 1 } } },
+        { text = "Let's leave Theresa be. Something else.", next = "BACK" },
+      },
+    },
+    x3_dog = {
+      lines = {
+        { id = "x3_dog_1", text = "Every evening, in the yard, and the dog learned \"present arms\" before Reuben did, which I never let him forget. It was a great grey wolfhound called Captain, and when Reuben marched for the last time, Captain sat at the gate for a month and wouldn't come in for his supper." },
+      },
+      choices = {
+        { text = "What became of Captain?", next = "x3_dog2" },
+        { text = "A dog with better drill than his master. Something else.", next = "BACK" },
+      },
+    },
+    x3_dog2 = {
+      lines = {
+        { id = "x3_dog2_1", text = "He was still at the gate when the plague came up the road, and I don't know what came after, since I wasn't myself for a while. I hope he went to the hills and was a dog again, because he deserved better than either of us gave him." },
+      },
+      choices = {
+        { text = "I hope so too. Something else, Joanna.", next = "BACK" },
+        { text = "I'll leave you to your talk, Joanna.", next = "END" },
+      },
+    },
     w3_own = {
       lines = {
         { id = "w3_own_1", text = "Gerard says a great deal when he's pleased with himself, which is always. I'll admit I've thought about it, and I'll admit Leona hasn't spoken to me for a day each time I've said so aloud." },
@@ -60,6 +96,8 @@ P:NPC {
         { text = "Who were you, before the plague?", next = "before" },
         { text = "Does the War Quarter suit a soldier's widow?", next = "jw_quarter" },
         { text = "Gerard says you'd like a Theresa of your own.", next = "w3_own" },
+        { text = "What sort of man is Gerard Abernathy?", next = "x3_gerard" },
+        { text = "Reuben practised his drill shouts on the dog?", next = "x3_dog" },
         { text = "I'll leave you to your talk.", next = "END" },
       },
     },
@@ -146,6 +184,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_work = {
+      lines = {
+        { id = "x3_work_1", text = "I mend tabards for the Deathguard in the back of the armoury, which is quiet work and keeps my hands busy and my head mostly empty. Joanna says I could do better, but I find I like a task with an end to it, since my season in the Scourge had none." },
+      },
+      choices = {
+        { text = "Do the Deathguard ever talk to you?", next = "x3_work2" },
+        { text = "A task with an end. That's worth something. Something else.", next = "BACK" },
+      },
+    },
+    x3_work2 = {
+      lines = {
+        { id = "x3_work2_1", text = "Some do, when they come to collect, and one told me last week that he'd been in the same column as me on the Tirisfal road. He didn't remember my face and I didn't remember his, but we stood there a long minute anyway, being glad of it." },
+      },
+      choices = {
+        { text = "Shared freedom is a bond. Something else, Leona.", next = "BACK" },
+        { text = "You should find more from that column.", next = "BACK", reply = "Perhaps I should. It would be something, to know who else was walking beside me." },
+      },
+    },
+    x3_ask = {
+      lines = {
+        { id = "x3_ask_1", text = "Because hiding it made it worse, and because someone ought to say it aloud for the ones who can't. May I ask you something in turn: have you ever been made to act against your own will, and watched yourself do it?" },
+      },
+      choices = {
+        { text = "Yes. I know that feeling, and I hate it.", next = "BACK", when = { race = "Scourge" }, reply = "Then you know why I watch Theresa. We're the ones who remember what the back of the mind feels like." },
+        { text = "Never. I can't imagine it.", next = "BACK", reply = "Good. I hope you never have to, and I hope you remember it happens to people who never imagined it either.", fx = { trait = { honest = 1 } } },
+        { text = "Once, in a way, under orders I hated.", next = "BACK", reply = "That's a smaller thing, but it's the same shape. You'll know the small part at the back, then, that keeps watching.", fx = { trait = { reserved = 1 } } },
+        { text = "Why does it matter how I answer?", next = "x3_ask2" },
+      },
+    },
+    x3_ask2 = {
+      lines = {
+        { id = "x3_ask2_1", text = "Because the people who've never felt it are the ones who say Theresa doesn't mind. I'm not asking you to agree with me, only to know which sort you are when you walk past her on the bridge." },
+      },
+      choices = {
+        { text = "Fair. I'll think on it. Something else.", next = "BACK" },
+        { text = "Good day, Leona.", next = "END" },
+      },
+    },
     w3_free = {
       lines = {
         { id = "w3_free_1", text = "All at once, on a road in Tirisfal, when the voice in my head simply stopped speaking. I'd been walking toward Brill with a hundred others, and I stopped in the mud and heard birds, and I stood there until the Dark Lady's people found me, perhaps three days later." },
@@ -179,6 +255,8 @@ P:NPC {
         { text = "What does a priest do to a mind like hers?", next = "priest", when = { class = "PRIEST" } },
         { text = "Have you ever spoken to Theresa yourself?", next = "lt_spoke" },
         { text = "How did you come back to yourself, after the Scourge?", next = "w3_free" },
+        { text = "What do you do with your days, now you're free?", next = "x3_work" },
+        { text = "You speak of it more openly than most Forsaken.", next = "x3_ask" },
         { text = "Good day, Leona.", next = "END" },
       },
     },
@@ -260,6 +338,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_bank = {
+      lines = {
+        { id = "x3_bank_1", text = "Goblin work, I'm told, which means the locks are clever, loud and overpriced, and I'd love an hour alone with one just to see how it thinks. I don't, of course, because the bankers keep abominations in the back, and abominations have no sense of humour about professional curiosity." },
+      },
+      choices = {
+        { text = "Could you open one, if you had to?", next = "x3_bank2" },
+        { text = "Abominations have no humour. Noted. Something else.", next = "BACK" },
+      },
+    },
+    x3_bank2 = {
+      lines = {
+        { id = "x3_bank2_1", text = "In my prime, with good light and a quiet night, probably, and I'd have charged the bank to show them how afterwards, which is the honest half of the trade. Now, with these fingers, I'd want a week and an apprentice, and neither of us would live to collect the fee." },
+      },
+      choices = {
+        { text = "Better to admire it from afar. Something else.", next = "BACK" },
+        { text = "I'd be your apprentice.", next = "BACK", when = { class = "ROGUE" }, reply = "Would you? Then come back with steadier hands than mine and a reason the abomination should look the other way." },
+      },
+    },
+    x3_buckle = {
+      lines = {
+        { id = "x3_buckle_1", text = "Forgive me, it's the trade, and the trade never quite dies. That buckle on the left strap would open to a hairpin in the time it takes to sneeze, so tell me, do you keep anything worth stealing in there, or is it all rations and regret?" },
+      },
+      choices = {
+        { text = "Nothing worth your time, Lucian.", next = "BACK", reply = "Which is exactly what someone with something worth my time would say. I like you better for it.", fx = { trait = { discreet = 1 } } },
+        { text = "Mostly rations and regret, honestly.", next = "BACK", reply = "Then you're like every adventurer who's ever passed through this quarter, and your buckle is the least of your troubles.", fx = { trait = { witty = 1 } } },
+        { text = "How should I secure it, then?", next = "x3_buckle2" },
+      },
+    },
+    x3_buckle2 = {
+      lines = {
+        { id = "x3_buckle2_1", text = "A second strap, crossed, with a knot only you know, because a knot can't be picked, only cut, and a cut strap tells you someone's been at it. The best lock I ever met was a farmer's wife's knot on a grain sack, and I gave up on it after an hour and went home ashamed." },
+      },
+      choices = {
+        { text = "A knot it is. Thank you. Something else.", next = "BACK" },
+        { text = "I'll be on my way, Lucian.", next = "END" },
+      },
+    },
     w3_boxes = {
       lines = {
         { id = "w3_boxes_1", text = "Cheap tin and cheaper locks, friend, made in their hundreds for merchants who can't afford a proper strongbox. Half the rogues in this quarter learned their trade on them, and the other half learned it on the merchants." },
@@ -294,6 +409,8 @@ P:NPC {
         { text = "Any advice for someone learning locks?", next = "advice", when = { class = "ROGUE" } },
         { text = "Did you ever get caught, back in Capital City?", next = "lf_caught" },
         { text = "What do you make of the lockboxes adventurers find?", next = "w3_boxes" },
+        { text = "What do you make of the bank's vaults?", next = "x3_bank" },
+        { text = "You keep looking at my pack's buckles.", next = "x3_buckle" },
         { text = "I'll be on my way.", next = "END" },
       },
     },
@@ -377,6 +494,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_voice = {
+      lines = {
+        { id = "x3_voice_1", text = "From the belly, love, never the throat, which is what my mother taught me when I was waiting tables at six. A Fowler can call last orders across a dockside brawl without spilling a drop, and when I shout at Tyler to keep his shoulder up, he can hear me, he just pretends he can't." },
+      },
+      choices = {
+        { text = "Has he ever actually listened?", next = "x3_voice2" },
+        { text = "From the belly. I'll try it. Something else.", next = "BACK" },
+      },
+    },
+    x3_voice2 = {
+      lines = {
+        { id = "x3_voice2_1", text = "Once, and he dropped the shoulder anyway and took a ghoul's claw across the ribs, and then he looked straight up at me and grinned. I've decided that grin means he heard me and was too proud to admit it, which is the most a woman can expect from any man in a fight." },
+      },
+      choices = {
+        { text = "Proud and grinning. Typical. Something else, Marla.", next = "BACK" },
+        { text = "Enjoy the bout, Marla.", next = "END" },
+      },
+    },
+    x3_shout = {
+      lines = {
+        { id = "x3_shout_1", text = "Could you, now? Go on, then, let's hear it, and none of your polite clapping, because Tyler can't hear clapping through a helmet." },
+      },
+      choices = {
+        { text = "\"Keep your shoulder up, Tyler!\"", next = "BACK", reply = "That's it, from the belly! He heard that, look, he's pretending he didn't. You've the lungs of a Fowler.", fx = { affinity = 1 } },
+        { text = "I'd rather shout for Edward.", next = "BACK", reply = "Edward! Well, somebody has to, I suppose, and Andrew can't do it alone, so go on, louder than him." },
+        { text = "On second thought, I'll just watch.", next = "BACK", reply = "Suit yourself, but you're missing half the fun, and the half that's free.", fx = { trait = { reserved = 1 } } },
+        { text = "Does the shouting help them at all?", next = "x3_shout2" },
+      },
+    },
+    x3_shout2 = {
+      lines = {
+        { id = "x3_shout2_1", text = "Not one bit, and they'd tell you so, but it helps us, and that's what a crowd is for. Every soul at this rail spent a season in the Lich King's ranks with no voice of their own, so we shout now because we can, and nobody's going to tell us to hush." },
+      },
+      choices = {
+        { text = "Then shout for all of us. Something else.", next = "BACK" },
+        { text = "Enjoy the bout, Marla.", next = "END" },
+      },
+    },
     w3_andrew = {
       lines = {
         { id = "w3_andrew_1", text = "Does he! Well, he's been saying it since the first bout of the season, love, and he's lost as much coin to me as I have to him, so he can say it till his jaw falls off. He backs Edward because Edward is sensible, and that's all you need to know about Andrew." },
@@ -410,6 +565,8 @@ P:NPC {
         { text = "Who else is in the crowd?", next = "crowd" },
         { text = "Who were you before you came to the fights?", next = "mf_before" },
         { text = "Andrew Hartwell says you're always wrong.", next = "w3_andrew" },
+        { text = "How do you make yourself heard over the whole crowd?", next = "x3_voice" },
+        { text = "I could shout for Tyler with you.", next = "x3_shout" },
         { text = "Enjoy the bout.", next = "END" },
       },
     },
@@ -493,6 +650,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_inn = {
+      lines = {
+        { id = "x3_inn_1", text = "I did, a little place at the ford where the Andorhal carters watered their horses and the Stratholme coaches stopped for the night. I counted every bed and every barrel there for twenty years, and Edrick says I count the niches in these walls the same way, which I suppose I do." },
+      },
+      choices = {
+        { text = "Is the inn still standing?", next = "x3_inn2" },
+        { text = "Old habits of a landlady. Something else.", next = "BACK" },
+      },
+    },
+    x3_inn2 = {
+      lines = {
+        { id = "x3_inn2_1", text = "The Deathguard back from the Bulwark say the roof's gone and the ford is full of Scourge going east and west, so no, not as an inn. I'd still like to see the sign, if it's hung on, since I painted it myself, a lantern on a blue board, and badly." },
+      },
+      choices = {
+        { text = "Maybe you'll see it someday. Something else, Mattie.", next = "BACK" },
+        { text = "I'll look for it, if I pass the ford.", next = "BACK", reply = "Would you? A lantern on a blue board, crooked. Tell me if it's still there, even if it's only the nail.", fx = { affinity = 1 } },
+      },
+    },
+    x3_feet = {
+      lines = {
+        { id = "x3_feet_1", text = "I did, and I meant it, for I'd not call the Undercity mine until I could walk the ring with my eyes shut. What about you, then: which place do your feet know best, wherever you've come from?" },
+      },
+      choices = {
+        { text = "Orgrimmar. I could walk the Drag in my sleep.", next = "BACK", when = { race = { "Orc", "Troll" } }, reply = "The Drag! Edrick's heard of it from the zeppelin folk and says it sounds like a mine shaft with stalls. Is it all red rock, truly?" },
+        { text = "Thunder Bluff, and the bridges between the rises.", next = "BACK", when = { race = "Tauren" }, reply = "Bridges in the sky? I'd never dare. Edrick would love it, mind, because he'd want to know what holds them up." },
+        { text = "This city. I learned it the way you did.", next = "BACK", when = { race = "Scourge" }, reply = "Then we're neighbours on the same stones, and I'll nod to you on the ring from now on." },
+        { text = "None. I never stay anywhere long enough.", next = "BACK", reply = "Then you've a long way to walk yet, and I hope you find a place worth wearing your boots down for.", fx = { trait = { curious = 1 } } },
+        { text = "How long did it take you to learn the ring?", next = "x3_feet2" },
+      },
+    },
+    x3_feet2 = {
+      lines = {
+        { id = "x3_feet2_1", text = "A month of walking with Edrick before I stopped counting the turns, and another before I stopped getting lost by the Apothecarium, where the walls all look alike. Now I know it by the smells as much as the stones, and I'd tell you which, only you'd never come back down here if I did." },
+      },
+      choices = {
+        { text = "Then I'll learn it by the smells too. Something else.", next = "BACK" },
+        { text = "I'll let you walk on, Mattie.", next = "END" },
+      },
+    },
     w3_weather = {
       lines = {
         { id = "w3_weather_1", text = "I do, and he thinks I'm daft, since I can't feel cold any more. But my knees still ache before rain, or I imagine they do, and I'd sooner trust an imagined ache than nothing at all." },
@@ -526,6 +722,8 @@ P:NPC {
         { text = "I'm lost. Which way to the quarters?", next = "lost" },
         { text = "Do your feet remember any other city?", next = "ma_other" },
         { text = "Edrick says you complain about the weather above.", next = "w3_weather" },
+        { text = "Edrick says you kept an inn by the Thondroril.", next = "x3_inn" },
+        { text = "You said a city is yours once your feet know it.", next = "x3_feet" },
         { text = "I'll let you walk on.", next = "END" },
       },
     },

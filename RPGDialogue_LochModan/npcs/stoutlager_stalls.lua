@@ -31,6 +31,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_prices = {
+      lines = {
+        { id = "x6_prices_l0", text = "I buy by the crate from a wholesaler on the Commons in Ironforge an' have it carted through the North Gate wi' the Mountaineers' supply, so I pay the carter half what anyone else would. Then I take a thin margin an' a lot o' customers, which is the only sum a shopkeeper needs tae know." },
+      },
+      choices = {
+        { text = "Half price for the carter? How did you manage that?", next = "x6_prices2" },
+        { text = "Thin margins and loyal customers. That's sound.", next = "x6_prices2" },
+      },
+    },
+    x6_prices2 = {
+      lines = {
+        { id = "x6_prices2_l0", text = "I sew the carters' torn sleeves for nothin', every trip, an' a carter wi' warm arms is a carter who finds room for my crates. Some call that a bribe, an' I call it bein' neighbourly wi' a needle." },
+      },
+      choices = {
+        { text = "I'd call it clever. Ask you something else?", next = "BACK" },
+        { text = "Neighbourly with a needle. I'll remember that.", next = "BACK" },
+      },
+    },
+    x6_rann = {
+      lines = {
+        { id = "x6_rann_l0", text = "Rann Flamespinner, on my other side, wi' bolts o' cloth an' spools o' every colour. He's quiet an' fussy an' he'll talk tae ye for an hour about the weave o' linen if ye let him, so dinnae let him unless ye've an hour." },
+      },
+      choices = {
+        { text = "I tailor. Is his thread any good?", next = "x6_rann2", when = { profession = "Tailoring" } },
+        { text = "A fussy man with thread sounds harmless enough.", next = "x6_rann2" },
+      },
+    },
+    x6_rann2 = {
+      lines = {
+        { id = "x6_rann2_l0", text = "It's the best between here an' Ironforge, an' he knows it, which is why he charges what he does. He buys up every spool Drac brings in, an' Drac grumbles, but Rann's the only one in town who can mend a Mountaineer's coat so ye cannae see the tear." },
+      },
+      choices = {
+        { text = "Then I'll pay his prices gladly.", next = "BACK" },
+        { text = "The best costs. Let's talk of something else.", next = "BACK" },
+      },
+    },
     w2_odd = {
       lines = {
         { id = "w2_odd_l0", text = "Forty candles an' a ball o' twine, by a gnome who wouldnae say why. Two days later the inn smelled o' scorched wax for a week, an' there was a burn on the ceilin' shaped like a gear." },
@@ -71,6 +107,8 @@ P:NPC {
         { text = "Who are your neighbours at the stalls?", next = "ys_neigh" },
         { text = "Has the trogg trouble touched Thelsamar?", next = "ys_troggs" },
         { text = "What's the oddest thing anyone's bought from you?", next = "w2_odd" },
+        { text = "How do you keep your prices so low out here?", next = "x6_prices" },
+        { text = "Tell me about Rann and his thread.", next = "x6_rann" },
         { text = "Good day, Yanni.", next = "END" },
       },
     },
@@ -195,6 +233,50 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_serious = {
+      lines = {
+        { id = "x6_serious_l0", text = "Knowin' what they need before they reach the counter. A serious customer asks for flux by the weight an' vials by the dozen, an' the rest pick things up an' put them down an' ask what they're for. So, what do ye make?" },
+      },
+      choices = {
+        { text = "I work the forge. Flux, mostly.", next = "x6_serious2", when = { profession = { "Blacksmithing", "Engineering" } } },
+        { text = "I brew potions. I'll need vials.", next = "x6_serious2", when = { profession = "Alchemy" } },
+        { text = "Nothing yet. I'm only looking.", next = "x6_serious3", fx = { trait = { honest = 1 } } },
+      },
+    },
+    x6_serious2 = {
+      lines = {
+        { id = "x6_serious2_l0", text = "Then ye're serious, an' I'll speak tae ye like it. Buy yer stock here before ye head north, for once ye're past Algaz there's nae supplier this side o' Menethil, an' Menethil's prices would make a goblin blush." },
+      },
+      choices = {
+        { text = "Stock up before Algaz. Good advice.", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
+    x6_serious3 = {
+      lines = {
+        { id = "x6_serious3_l0", text = "Then ye're honest, which I'll take over serious most days. Come back when ye've a trade, an' I'll show ye the difference between good flux an' bad, which is a thing worth seein' before ye buy either." },
+      },
+      choices = {
+        { text = "I'll come back with a trade. What else?", next = "BACK" },
+      },
+    },
+    x6_best = {
+      lines = {
+        { id = "x6_best_l0", text = "Morhan Coppertongue at the forge, an' I'll say it though he haggles like a Booty Bay goblin. He's never once wasted a bar o' my flux, an' his blades come out straight, which is more than I can say for the smiths in Menethil." },
+      },
+      choices = {
+        { text = "And the worst?", next = "x6_best2" },
+        { text = "High praise from a gruff dwarf.", next = "x6_best2" },
+      },
+    },
+    x6_best2 = {
+      lines = {
+        { id = "x6_best2_l0", text = "Ghak, for he's a fine alchemist an' a terrible customer, wi' more broken vials than finished potions. Mind, his salve grows eyebrows back, an' half this town owes him their faces, so I keep sellin' tae him." },
+      },
+      choices = {
+        { text = "Eyebrows are worth a few broken vials.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     w2_hard = {
       lines = {
         { id = "w2_hard_l0", text = "Good thread, believe it or no'. Flux an' vials come up from Ironforge by the cartload, but Rann Flamespinner buys every spool o' fine thread before it's off the cart, an' then the rest o' Thelsamar sews wi' twine." },
@@ -234,6 +316,8 @@ P:NPC {
         { text = "You run a stall inside an inn.", next = "inn" },
         { text = "I mine my own ore. What do smiths run short of?", next = "miner", when = { profession = { "Mining", "Blacksmithing" } } },
         { text = "What's hardest to get hold of out here?", next = "w2_hard" },
+        { text = "What makes a customer serious, to your mind?", next = "x6_serious" },
+        { text = "Which crafter in Thelsamar does the best work?", next = "x6_best" },
         { text = "Good day, Drac.", next = "END" },
       },
     },
@@ -340,6 +424,59 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_test = {
+      lines = {
+        { id = "x6_test_l0", text = "Properly, ye mean, or the way the Magistrate thinks I do it? Properly, I take it down tae the loch shore an' fire at a barrel on a raft, an' when the barrel sinks, the gun's sold." },
+      },
+      choices = {
+        { text = "And the way the Magistrate thinks?", next = "x6_test2" },
+        { text = "A barrel on a raft. Very scientific.", next = "x6_test2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_test2 = {
+      lines = {
+        { id = "x6_test2_l0", text = "Behind the stall, at midnight, wi' the windows open, which I've done only twice, an' both times on a wager. The fishermen complain the raft scares the fish, an' I tell them a gun that doesnae scare fish is a gun that'll no' scare a trogg." },
+      },
+      choices = {
+        { text = "That's a terrible argument, Vrok.", next = "BACK", reply = "Terrible, aye, but loud, an' loud wins arguments in Thelsamar." },
+        { text = "Fair enough. Ask you something else.", next = "BACK" },
+      },
+    },
+    x6_carry = {
+      lines = {
+        { id = "x6_carry_l0", text = "Ha! Go on, then. Do ye carry a gun, friend, or are ye one o' those bow-an'-arrow folk?" },
+      },
+      choices = {
+        { text = "Of course I carry a gun. I'm a dwarf.", next = "x6_carry2", when = { race = "Dwarf" } },
+        { text = "I'm a hunter. I've a rifle on my back.", next = "x6_carry2", when = { class = "HUNTER" } },
+        { text = "I built mine myself, at the bench.", next = "x6_carry3", when = { profession = "Engineering" } },
+        { text = "No gun. A good blade does me fine.", next = "x6_carry4", fx = { trait = { blunt = 1 } } },
+      },
+    },
+    x6_carry2 = {
+      lines = {
+        { id = "x6_carry2_l0", text = "Then ye're my kind o' customer, an' I'll sell ye shot by the pouch an' tell ye stories while I do it. Let me see the barrel. Aye, it's grimy, but grime's honest, an' a quick scour will see it right." },
+      },
+      choices = {
+        { text = "I'll buy a pouch before I go.", next = "BACK" },
+      },
+    },
+    x6_carry3 = {
+      lines = {
+        { id = "x6_carry3_l0", text = "Did ye now? Then I'll no' sell ye a gun, I'll sell ye shot an' sympathy, for a tinker's gun eats both. Bring it by when it jams, an' it will, an' I'll show ye where ye went wrong, for a fee an' a laugh." },
+      },
+      choices = {
+        { text = "It won't jam. But thank you.", next = "BACK", fx = { trait = { proud = 1 } } },
+      },
+    },
+    x6_carry4 = {
+      lines = {
+        { id = "x6_carry4_l0", text = "A blade, is it? Well, a blade's quiet, an' there's some as like that. Come back when a trogg's thrown a rock at ye from forty paces, an' we'll talk again about the virtues o' a loud noise." },
+      },
+      choices = {
+        { text = "Maybe I will. Something else, Vrok.", next = "BACK" },
+      },
+    },
     w2_boom = {
       lines = {
         { id = "w2_boom_l0", text = "Twice! Once was a bad barrel from a supplier I'll no' name, an' once was me tryin' tae see how much powder a blunderbuss would take. The answer's less than I put in, an' I've a bald patch tae prove it." },
@@ -380,6 +517,8 @@ P:NPC {
         { text = "What's the loudest gun you've made?", next = "vb_loud" },
         { text = "What's Dakk's trouble with the woods?", next = "vb_dakk" },
         { text = "Has a gun ever blown up in your shop?", next = "w2_boom" },
+        { text = "How do you test a new gun?", next = "x6_test" },
+        { text = "Ask me if I carry a gun myself.", next = "x6_carry" },
         { text = "Good day, Vrok.", next = "END" },
       },
     },

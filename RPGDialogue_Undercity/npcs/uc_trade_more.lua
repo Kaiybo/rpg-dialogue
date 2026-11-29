@@ -346,6 +346,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_mirelle = {
+      lines = {
+        { id = "x3_mirelle_1", text = "She does, and she puts a mace through it, and she's the only critic I've ever had who's honest with a mace instead of her mouth. My pieces come back with a dent where others' break, so I've decided to take that as a compliment, though she'd never say it out loud." },
+      },
+      choices = {
+        { text = "Has any of yours ever failed?", next = "x3_mirelle2" },
+        { text = "Criticism by mace. Something else, Velora.", next = "BACK" },
+      },
+    },
+    x3_mirelle2 = {
+      lines = {
+        { id = "x3_mirelle2_1", text = "One pauldron, my first month down here, before I'd learned a dead hand can't feel a bad weld. Mirelle sent it back with a note that said \"funny\", which I've decided was her one attempt at a joke, and the only one in this city that's ever landed." },
+      },
+      choices = {
+        { text = "Then the two of you are even. Something else.", next = "BACK" },
+        { text = "I'll let you work, Velora.", next = "END" },
+      },
+    },
+    x3_best = {
+      lines = {
+        { id = "x3_best_1", text = "I was the best the lords could afford, which isn't the same thing, and they told me so while asking for discounts. The real best was an old dwarf in the capital's foundry who took no commissions from anyone under a duke, and I spent ten years trying to make a seam as clean as his and never quite managed." },
+      },
+      choices = {
+        { text = "What became of him?", next = "x3_best2" },
+        { text = "The best the lords could afford. Something else.", next = "BACK" },
+      },
+    },
+    x3_best2 = {
+      lines = {
+        { id = "x3_best2_1", text = "He went home to Ironforge before the plague, the lucky beard, and I'd guess he's still at an anvil there, laughing at human work. I'd send him a piece of mine to see what he'd say, only he'd take one look at the dead hand that made it and melt it down, and I'm not sure he'd be wrong." },
+      },
+      choices = {
+        { text = "Maybe he'd be impressed. Something else.", next = "BACK" },
+        { text = "Your work stands on its own, Velora.", next = "BACK", reply = "That's kind, and I'll pretend it wasn't, so I don't have to make a joke about it.", fx = { affinity = 1 } },
+      },
+    },
     w3_engrave = {
       lines = {
         { id = "w3_engrave_1", text = "No, and it used to be covered in it, lilies and lions for the Silver Hand, and a little hammer hidden in every piece where only the wearer would find it. I stopped when I came back, because I couldn't remember why anyone would bother." },
@@ -384,6 +420,8 @@ P:NPC {
         { text = "What makes armour brutal?", next = "brutal" },
         { text = "Can you show a smith your methods?", next = "methods", when = { profession = "Blacksmithing" } },
         { text = "Your work has no engraving on it at all.", next = "w3_engrave" },
+        { text = "Mirelle Tremayne hangs your work on her test post.", next = "x3_mirelle" },
+        { text = "Were you really the best smith in Lordaeron?", next = "x3_best" },
         { text = "I'll let you work.", next = "END" },
       },
     },

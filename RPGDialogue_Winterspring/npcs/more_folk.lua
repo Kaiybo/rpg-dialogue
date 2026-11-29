@@ -176,6 +176,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_big = {
+      lines = {
+        { id = "x8_big_1", text = "A tauren warrior, pal, from the Bluff, who walked in with his horns through the doorframe and asked for a full set. I had to rivet two breastplates together and charge him for three, and he paid without blinking, which is the most beautiful thing a customer has ever done." },
+      },
+      choices = {
+        { text = "Did the armour fit?", next = "x8_big2" },
+        { text = "Charging for three breastplates. That's very goblin of you.", next = "x8_big2" },
+        { text = "Fine work. Ask ya something else, Nixxrak.", next = "BACK" },
+      },
+    },
+    x8_big2 = {
+      lines = {
+        { id = "x8_big2_1", text = "Like a glove, friend, a very large iron glove. He came back a year later with the front caved in by a frost giant and said it saved his life, and then he bought another one, so I'm callin' that the best review I ever got." },
+      },
+      choices = {
+        { text = "A giant-tested breastplate. Good advertising.", next = "BACK", reply = "I put it on the sign, pal! \"Frost giant approved.\" Sales doubled." },
+      },
+    },
+    x8_size = {
+      lines = {
+        { id = "x8_size_1", text = "Hold still, buddy, let me look. Shoulders, chest, the way ya stand when ya think nobody's watchin'. I'd put ya in a medium, with room for wool, and I'd bet my last copper ya've been wearin' the wrong size for years." },
+        { id = "x8_size_2", when = { class = { "WARRIOR", "PALADIN" } }, text = "Hold still, pal. Shoulders made for plate, a chest that's taken a hit or two, and you stand like you're waitin' to take another. A large, I'd say, with room for wool, and I'd bet you've been wearin' a size too small." },
+      },
+      choices = {
+        { text = "You're right. My armour pinches.", next = "BACK", reply = "Course I'm right, friend! Come over to the rack and let's fix that, for a modest fee.", fx = { trait = { practical = 1 } } },
+        { text = "My armour fits fine, thanks.", next = "BACK", reply = "Sure it does, pal. Come back when the yetis disagree.", fx = { trait = { skeptical = 1 } } },
+        { text = "How can you tell all that by looking?", next = "x8_size2" },
+      },
+    },
+    x8_size2 = {
+      lines = {
+        { id = "x8_size2_1", text = "Years in the trade, buddy, and a cousin who sells light armour across the street and tells me everything he sees. Between us, Blixxrak and me can size anybody in Everlook from the doorway, and we've got a bet runnin' on who's more accurate." },
+      },
+      choices = {
+        { text = "Who's winning?", next = "BACK", reply = "Me, pal, obviously. Don't ask him, he'll lie." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "Nixxrak, heavy armor, the heaviest north of Felwood! Everything that lives up here has claws, pal, the bears and the owlkin and the big blue dragonkin, and I'm the fella standing between you and all of 'em, for a price." },
@@ -194,6 +232,8 @@ P:NPC {
         { text = "What's out there that can crack plate?", next = "crack", when = { class = { "WARRIOR", "PALADIN", "SHAMAN" } } },
         { text = "Who forges your stock?", next = "forges", when = { profession = "Blacksmithing" } },
         { text = "What do the yetis do to armor?", next = "w9_yeti" },
+        { text = "Who's the biggest customer you ever fitted?", next = "x8_big" },
+        { text = "What size do you reckon I am?", next = "x8_size" },
         { text = "Stay warm, Nixxrak.", next = "END" },
       },
     },
@@ -326,6 +366,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_fur = {
+      lines = {
+        { id = "x8_fur_1", text = "Hunters, mostly, who bring in frostsaber and bear and the odd chimaera hide, which is gorgeous but smells like a thunderstorm. The night elves at the Rock get upset about the frostsaber, so I keep those under the counter and only sell 'em to folks who don't ask." },
+        { id = "x8_fur_2", when = { race = "NightElf" }, text = "Hunters, pal, bear and chimaera mostly, and, uh, I'll be honest, a frostsaber or two, which I keep under the counter on account of folks like you. No offence, friend, I don't send anybody out to hunt 'em. I just buy what walks in." },
+      },
+      choices = {
+        { text = "Does selling frostsaber get you in trouble?", next = "x8_fur2" },
+        { text = "Chimaera that smells like a thunderstorm?", next = "x8_fur2" },
+        { text = "Keep your furs. Something else, Blixxrak.", next = "BACK" },
+      },
+    },
+    x8_fur2 = {
+      lines = {
+        { id = "x8_fur2_1", text = "Rivern Frostwind came in once and looked at my stock for a long time without sayin' anythin', and I've never been so frightened of a customer in my life. Since then I don't buy frostsaber from anybody who can't prove it died of old age, which is surprisingly hard to prove." },
+      },
+      choices = {
+        { text = "Wise choice.", next = "BACK", reply = "Wise, pal, or at least alive. Same thing up here." },
+      },
+    },
+    x8_cold = {
+      lines = {
+        { id = "x8_cold_1", text = "My first winter, friend, when I came up from Ratchet in a silk shirt because nobody told me. I spent three days wrapped in a horse blanket in Vizzie's inn, and that's how I learned the first rule of Everlook: everything's layers." },
+      },
+      choices = {
+        { text = "Is that why you sell light armour?", next = "x8_cold2" },
+        { text = "A goblin in silk in Winterspring. I'd pay to see that.", next = "x8_cold2" },
+      },
+    },
+    x8_cold2 = {
+      lines = {
+        { id = "x8_cold2_1", text = "Exactly why, pal! I swore that nobody who walked through my door would ever freeze like I did, and that's a promise I keep, at very reasonable prices. Now tell me honestly, is that lined?" },
+      },
+      choices = {
+        { text = "It's lined.", next = "BACK", reply = "Good! I can sleep tonight, then.", fx = { affinity = 1 } },
+        { text = "It's not.", next = "BACK", reply = "Oh, pal. Oh, no. Come over here right now before you catch your death." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "Blixxrak, light armor, cloth and leather for the discerning and the freezing. My cousin Nixxrak thinks everybody ought to wear half a ton of plate, pal, but some folks need to move, and some folks need to cast, and all of 'em need to stay warm." },
@@ -344,6 +422,8 @@ P:NPC {
         { text = "What would you put on a spellcaster up here?", next = "caster", when = { class = { "MAGE", "PRIEST", "WARLOCK", "DRUID" } } },
         { text = "Do you buy from crafters?", next = "crafters", when = { profession = { "Tailoring", "Leatherworking" } } },
         { text = "Do the Timbermaw ever buy from you?", next = "w9_timber" },
+        { text = "Where do your furs come from?", next = "x8_fur" },
+        { text = "What's the coldest you've ever been, Blixxrak?", next = "x8_cold" },
         { text = "Thanks, Blixxrak.", next = "END" },
       },
     },
@@ -473,6 +553,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_build = {
+      lines = {
+        { id = "x8_build_1", text = "When the shop's quiet, pal, sure. Right now I'm workin' on a coat with little heated coils sewn into the lining, powered by a clockwork battery, so ya can walk around Winterspring feelin' like you're in Tanaris. It's ninety percent there." },
+        { id = "x8_build_2", when = { profession = "Engineering" }, text = "Sure, pal, and you'll appreciate this: a coat with heated coils in the lining, running off a clockwork battery. The trick's insulation, so the wearer don't catch fire. I'm ninety percent there, which in engineering is about halfway." },
+      },
+      choices = {
+        { text = "What's the other ten percent?", next = "x8_build2" },
+        { text = "A heated coat. That'd sell in this town.", next = "x8_build2" },
+      },
+    },
+    x8_build2 = {
+      lines = {
+        { id = "x8_build2_1", text = "The part where it don't catch fire, friend. The prototype got real cosy for about ten minutes and then started smokin', and I had to roll in the snow outside Vizzie's while the Bruisers laughed. I call that a successful test, with notes." },
+      },
+      choices = {
+        { text = "Successful, with notes. Very goblin.", next = "BACK", reply = "Very engineer, pal. The goblin part's the price I'll charge for it." },
+        { text = "Leave the coat for now. Ask you something else.", next = "BACK" },
+      },
+    },
+    x8_bruis = {
+      lines = {
+        { id = "x8_bruis_1", text = "They hate 'em, pal, and they're right to. The big fella on the gate makes me store the red crate outside the walls now, after the time it started sweatin' near the inn, and I gotta pay him a little extra to watch it, which he calls a safety fee and I call extortion." },
+      },
+      choices = {
+        { text = "Is it extortion if he's right?", next = "x8_bruis2" },
+        { text = "Paying a guard to watch your dynamite. Sensible.", next = "x8_bruis2" },
+      },
+    },
+    x8_bruis2 = {
+      lines = {
+        { id = "x8_bruis2_1", text = "In Everlook, pal, everythin's extortion, and everybody's right. That's what makes it a Cartel town. I pay my fee, he watches my crate, and nobody blows up, and if you can find a better deal than that up here, I'll buy it off ya." },
+      },
+      choices = {
+        { text = "I'll let you know.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "Xizzer Fizzbolt, engineering supplies, wholesale and retail and occasionally airborne. Everything seizes up in this cold, pal, gears and fuses and fingers, and I've got the fix for all three, at a real reasonable markup." },
@@ -491,6 +608,8 @@ P:NPC {
         { text = "Anything special under the counter?", next = "special", when = { profession = "Engineering" } },
         { text = "Do you sell much to Alliance tinkers?", next = "alliance", when = { race = { "Gnome", "Dwarf" } } },
         { text = "Who's your biggest customer?", next = "w9_cust" },
+        { text = "Do you ever build anything yourself?", next = "x8_build" },
+        { text = "What do the Everlook Bruisers think of your crates?", next = "x8_bruis" },
         { text = "Keep your powder dry, Xizzer.", next = "END" },
       },
     },
@@ -621,6 +740,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_star = {
+      lines = {
+        { id = "x8_star_1", text = "Very little, and I take care to make less. They buy from me when the goblins' prices offend them, and they are courteous in the way that a blade is courteous in its sheath. Our peoples remember different versions of the same sorrow, and neither of us wishes to hear the other's." },
+        { id = "x8_star_2", when = { race = "NightElf" }, text = "Very little, kaldorei, and I suspect you make little of me. They buy from me when the goblins offend them, and they are courteous as a sheathed blade is courteous. Our peoples remember different versions of the same sorrow, and neither wishes to hear the other's." },
+      },
+      choices = {
+        { text = "Different versions of what sorrow?", next = "x8_star2" },
+        { text = "Old grudges keep well in the cold.", next = "x8_star2" },
+        { text = "Leave old sorrows be. I'll ask something else.", next = "BACK" },
+      },
+    },
+    x8_star2 = {
+      lines = {
+        { id = "x8_star2_1", text = "The Highborne, and the exile that followed, and who was to blame. My ancestors crossed the sea because the kaldorei drove them out, and the kaldorei say they drove them out for good reason. I have read both accounts and found them equally certain, which tells me something about history." },
+      },
+      choices = {
+        { text = "History favours whoever writes it.", next = "BACK" },
+      },
+    },
+    x8_home = {
+      lines = {
+        { id = "x8_home_1", text = "Nowhere, and I have made my peace with that, mostly. Quel'Thalas is ash and Lordaeron is a graveyard, and Everlook is a cold room above a goblin's shop. If I must answer, I would say that home is wherever the scale balances honestly." },
+      },
+      choices = {
+        { text = "Have you thought of going south again?", next = "x8_home2" },
+        { text = "An honest scale is a fine sort of home.", next = "x8_home2" },
+      },
+    },
+    x8_home2 = {
+      lines = {
+        { id = "x8_home2_1", text = "Every winter, and every winter I decide against it. There is nothing to go back to that I could bear to see, and there are smiths here who need flux, and I find that being needed is a better reason to stay than any reason I had to leave." },
+      },
+      choices = {
+        { text = "Then Everlook's lucky you stayed.", next = "BACK", reply = "The goblins would disagree, but thank you." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "I am Daleohm. I supply the smiths of Everlook with what their forges consume, and there are more forges in this little town than in many cities, for the thorium of Winterspring draws masters from everywhere." },
@@ -639,6 +795,8 @@ P:NPC {
         { text = "What's the secret to working thorium?", next = "thorium", when = { profession = { "Blacksmithing", "Mining" } } },
         { text = "Did you know Lordaeron before the plague?", next = "lordaeron", when = { race = "Human" } },
         { text = "Your stall is tidier than anything in Everlook.", next = "w9_tidy" },
+        { text = "What do you make of the kaldorei at Starfall?", next = "x8_star" },
+        { text = "Where do you call home now, Daleohm?", next = "x8_home" },
         { text = "Good trading, Daleohm.", next = "END" },
       },
     },
@@ -767,6 +925,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_don = {
+      lines = {
+        { id = "x8_don_1", text = "A little, for she comes up the hill sometimes for thread and salt and stays to talk about the furbolgs. Donova Snowden studies the springs and the beasts around them, and she frets over the Winterfall the way a healer frets over a fever that will not break." },
+      },
+      choices = {
+        { text = "What does she say about the Winterfall?", next = "x8_don2" },
+        { text = "A dwarf at the hot springs. She must be warm, at least.", next = "x8_don2" },
+        { text = "I'll go see her. Something else, Syurana.", next = "BACK" },
+      },
+    },
+    x8_don2 = {
+      lines = {
+        { id = "x8_don2_1", text = "That something is poisoning them from inside, and that it is not the cold or the hunger, but a sickness carried into their camps on purpose. She wants proof before she says more, and she is gathering it carefully, which is why she spends so long by the springs." },
+      },
+      choices = {
+        { text = "Then I'll keep an eye out for her proof.", next = "BACK" },
+      },
+    },
+    x8_dye = {
+      lines = {
+        { id = "x8_dye_1", text = "Little that grows, so mostly what I carry up from Ashenvale and Darkshore, and a deep blue that I make from a lichen on the north side of the rocks. It fades if you look at it wrongly, but the Sentinels love it for their cloaks." },
+        { id = "x8_dye_2", when = { profession = "Tailoring" }, text = "Little that grows, so mostly what I carry from Ashenvale, and a deep blue from a lichen on the rocks' north faces, which you'll want to try, being a tailor. It fades if you look at it wrongly, but the Sentinels love it." },
+      },
+      choices = {
+        { text = "How do you fix the colour?", next = "x8_dye2" },
+        { text = "Lichen blue for Sentinel cloaks. That's lovely.", next = "x8_dye2" },
+      },
+    },
+    x8_dye2 = {
+      lines = {
+        { id = "x8_dye2_1", text = "Snowmelt and salt and a great deal of patience, and even then it softens to grey within a year. I tell the Sentinels that a grey cloak is a sign of a long watch, and some of them have started to wear them proudly." },
+      },
+      choices = {
+        { text = "A grey cloak for a long watch.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "I am Syurana, and I keep Starfall's small store of thread, vials, dyes and tools. The village is a watch-post more than a town, but those who watch must mend their cloaks like anyone else." },
@@ -785,6 +980,8 @@ P:NPC {
         { text = "What do crafters ask you for most?", next = "ask", when = { profession = { "Tailoring", "Leatherworking", "Skinning" } } },
         { text = "Do you miss the green of Ashenvale?", next = "green", when = { race = "NightElf" } },
         { text = "Who are your few customers?", next = "w9_cust" },
+        { text = "Do you know the dwarf at the hot springs, Donova Snowden?", next = "x8_don" },
+        { text = "What do you use for dye this far north?", next = "x8_dye" },
         { text = "Elune keep you warm, Syurana.", next = "END" },
       },
     },

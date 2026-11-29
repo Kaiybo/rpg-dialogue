@@ -35,6 +35,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_wind = {
+      lines = {
+        { id = "x8_wind_1", text = "Breyk keeps them, and he'd bite my hand off if I tried to take them from him, but I mend their feet when they come down lame. A wind rider lands hard in this mud, and the swamp gets into the cracks of their claws faster than you'd believe." },
+      },
+      choices = {
+        { text = "Are wind riders hard to handle?", next = "x8_wind2" },
+        { text = "So you and Breyk share the beasts between you.", next = "x8_wind2" },
+        { text = "I'll leave the wind riders to Breyk. Something else.", next = "BACK" },
+      },
+    },
+    x8_wind2 = {
+      lines = {
+        { id = "x8_wind2_1", text = "Hard as any beast that knows it's stronger than you. You don't command a wind rider, you come to an understanding with it, and the understanding is mostly that you bring the meat and it decides not to eat you." },
+      },
+      choices = {
+        { text = "That sounds like most understandings in the Horde.", next = "BACK", reply = "Ha! Don't let Breyk hear you say it, or he'll make you muck out the roost." },
+      },
+    },
+    x8_hurt = {
+      lines = {
+        { id = "x8_hurt_1", text = "Clean the wound before anything else, even before you get yourself out of the mud, because the swamp's rot gets into a cut within the hour. Then keep it moving a little, not too much, so it doesn't stiffen, and feed it something it likes." },
+        { id = "x8_hurt_2", when = { class = "HUNTER" }, text = "Clean the wound first, before you tend yourself, because swamp rot gets in within the hour, and you know your {pet} trusts you to do it. Then keep it moving a little so it doesn't stiffen, and feed it something it likes." },
+      },
+      choices = {
+        { text = "What if it won't let me near the wound?", next = "x8_hurt2" },
+        { text = "Beasts first, then yourself. That's sound.", next = "x8_hurt2" },
+      },
+    },
+    x8_hurt2 = {
+      lines = {
+        { id = "x8_hurt2_1", text = "Then sit with it and say nothing until it does. A hurt beast is frightened, and a frightened beast needs to know you're not going anywhere, which takes longer than most people have patience for. I've sat a whole night beside a wolf before." },
+      },
+      choices = {
+        { text = "I'd sit the night too.", next = "BACK", reply = "Then you've the makings of a stable master, whatever else you are.", fx = { trait = { kind = 1 } } },
+        { text = "A whole night is too long for me.", next = "BACK", reply = "Then hope your beast never needs it, because one day it will." },
+      },
+    },
+
     w8_trbl = {
       lines = { { id = "w8_trbl_a", text = "A wolf from the Frostwolf lands, brought down by a hunter who went south into the Blasted Lands and hasn't come back for it. He hates the wet, he hates the frogs, and he howls every night at a moon he can't see through the mist." } },
       choices = {
@@ -80,6 +118,8 @@ P:NPC {
         { text = "Why do tauren calm the beasts, do you think?", next = "xtauren", when = { race = "Tauren" } },
         { text = "My beast has never been ill a day in its life.", next = "xhunter", when = { class = "HUNTER" } },
         { text = "Which beast in your stables gives you the most trouble?", next = "w8_trbl" },
+        { text = "Do you tend Breyk's wind riders as well?", next = "x8_wind" },
+        { text = "How should I care for a beast that's been hurt?", next = "x8_hurt" },
         { text = "I'll leave you to the pens.", next = "END" },
       },
     },

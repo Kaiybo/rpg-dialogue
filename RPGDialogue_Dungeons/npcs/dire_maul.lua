@@ -168,6 +168,49 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_dream = {
+      lines = {
+        { id = "x6_dream_l0", text = "Hmm. A treant's dream is slow, little one, a season to a thought. I dream of rain on the high canopy, and of the Highborne children who climbed my grandfathers, and lately of fire, which I do not like, and which I think is a satyr's dream leaking into mine." },
+      },
+      choices = {
+        { text = "Can the satyrs reach into your dreams?", next = "x6_dream2" },
+        { text = "A season to a thought. I envy that patience.", next = "x6_dream2" },
+      },
+    },
+    x6_dream2 = {
+      lines = {
+        { id = "x6_dream2_l0", text = "They reach into everything here, as water reaches into wood. When Zevrim is gone, my dreams will clear, I think, the way the forest floor clears after the leaves have rotted. Hmm. That is a hopeful thought, and I will grow it slowly." },
+      },
+      choices = {
+        { text = "Grow it, then. I'll help.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_outside = {
+      lines = {
+        { id = "x6_outside_l0", text = "Hmm, yes. Tell me, little one, for I have not seen it in a long while. Is the forest beyond the walls still green?" },
+      },
+      choices = {
+        { text = "Green and wild. The trees there are huge.", next = "x6_outside2", fx = { trait = { kind = 1 } } },
+        { text = "Ogres and gnolls are everywhere out there.", next = "x6_outside3", fx = { trait = { honest = 1 } } },
+      },
+    },
+    x6_outside2 = {
+      lines = {
+        { id = "x6_outside2_l0", text = "Good, good. The great trees of Feralas were saplings when I was young, and I am glad they have grown tall without me. Tell them, if you pass, that Ironbark remembers them, though they will not understand you, and that is fine." },
+      },
+      choices = {
+        { text = "I'll tell them. Something else, old one.", next = "BACK" },
+      },
+    },
+    x6_outside3 = {
+      lines = {
+        { id = "x6_outside3_l0", text = "Hmm. Then the forest has guests it did not invite, as I do. Guests leave, in time, or become soil. The forest is patient, and so am I." },
+      },
+      choices = {
+        { text = "Patience, then. Let me ask something else.", next = "BACK" },
+      },
+    },
     w8_see = {
       lines = { { id = "w8_see_a", text = "Hmm. Stone, where there was garden, and satyr dung, where there were flowers. A little sky, through the broken roof, and sometimes a bird, and the bird is the best part of the day." } },
       choices = {
@@ -200,6 +243,8 @@ P:NPC {
         { text = "Cenarius's children have not forgotten you, Ironbark.", next = "cenarius", when = { class = "DRUID" } },
         { text = "What do you remember of the Highborne?", next = "yhigh" },
         { text = "What do you see from where you stand?", next = "w8_see" },
+        { text = "Do you dream, Ironbark, standing so long?", next = "x6_dream" },
+        { text = "Ask me about the forest outside these walls.", next = "x6_outside" },
         { text = "Rest well, old one.", next = "END" },
       },
     },
@@ -290,6 +335,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_azshara = {
+      lines = {
+        { id = "x6_azshara_l0", text = "Beautiful beyond any word your language owns, and it knew it. Every hall was a mirror, every feast a contest to be seen, and the queen sat at the heart of it like a flame that every moth in the empire wished to burn in." },
+      },
+      choices = {
+        { text = "And you were one of the moths?", next = "x6_azshara2" },
+        { text = "Beauty like that sounds dangerous.", next = "x6_azshara2" },
+      },
+    },
+    x6_azshara2 = {
+      lines = {
+        { id = "x6_azshara2_l0", text = "I charted stars for her, and once she asked me which star was hers, and I lied and named the brightest, and she smiled. I have thought about that smile for ten thousand years, stranger, and I still cannot tell you whether I was proud or ashamed." },
+      },
+      choices = {
+        { text = "Perhaps both.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_immol = {
+      lines = {
+        { id = "x6_immol_l0", text = "Not in words. It speaks in hunger, which you will feel as a pressure behind your eyes when you near its prison, and in the faces of those it has fed upon, who walk the halls afterward with nothing behind their eyes at all." },
+      },
+      choices = {
+        { text = "Is there anything left of them?", next = "x6_immol2" },
+        { text = "That's a cruel way to keep a city alive.", next = "x6_immol2" },
+      },
+    },
+    x6_immol2 = {
+      lines = {
+        { id = "x6_immol2_l0", text = "A little, I think, the way a cup holds the smell of wine long after the wine is gone. When the demon dies, I hope that little will be free to leave, and I hope I will be free to go with it." },
+      },
+      choices = {
+        { text = "Then it will die.", next = "BACK" },
+        { text = "Something else, ancient one.", next = "BACK" },
+      },
+    },
     w8_star = {
       lines = { { id = "w8_star_a", text = "The courses of the Wanderers and the slow turning of the great wheel, and once, a star that rose green over Zin-Azshari and was never seen again. The court thought it an omen of their glory, and I wrote it down as such, to my long shame." } },
       choices = {
@@ -323,6 +404,8 @@ P:NPC {
         { text = "What were you, in life?", next = "ylife" },
         { text = "Do you remember the Well of Eternity?", next = "ywell" },
         { text = "What stars did you chart in Azshara's court?", next = "w8_star" },
+        { text = "What was Queen Azshara's court like?", next = "x6_azshara" },
+        { text = "Does the demon Immol'thar speak?", next = "x6_immol" },
         { text = "Rest easy, ancient one.", next = "END" },
       },
     },
@@ -528,6 +611,44 @@ P:NPC {
   greetings = { { id = "g_default", text = "Quietly, please. The books here are older than your kingdoms, and they do not care for shouting." } },
   start = "hello",
   nodes = {
+    x6_lydros = {
+      lines = {
+        { id = "x6_lydros_l0", text = "Everything, outsider, but chiefly the druids. I shelve them beside the shamans, for both speak to the world as if it might answer, and Lydros moves them back beside the priests every morning, because he says both pray and are disappointed." },
+      },
+      choices = {
+        { text = "Who's right, do you think?", next = "x6_lydros2" },
+        { text = "A ten-thousand-year argument about shelving.", next = "x6_lydros2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_lydros2 = {
+      lines = {
+        { id = "x6_lydros2_l0", text = "Both of us, and neither, which is why the argument has lasted so long. In a library this old, the shelving is the last place an elf may still have an opinion without being fed to the pylons for it." },
+      },
+      choices = {
+        { text = "Then keep moving the druids.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_teach = {
+      lines = {
+        { id = "x6_teach_l0", text = "Very well, and I will give you the lesson I give every student: what you believe about a power matters less than how often you return to it. A priest who prays once in a crisis is weaker than one who prays every morning about nothing." },
+        { id = "x6_teach_l1", when = { class = "SHAMAN" }, text = "Very well. The spirits of the elements, says the orcish manual on my shelf, will answer a shaman who asks politely and listens to the reply, which is advice the Highborne might have used before they drowned." },
+        { id = "x6_teach_l2", when = { class = "DRUID" }, text = "Very well, and you will forgive a Highborne for teaching a druid. The Dream, our oldest texts say, keeps whatever is brought into it, so bring nothing into it you would not want kept forever." },
+      },
+      choices = {
+        { text = "That's sound advice. Thank you.", next = "x6_teach2" },
+        { text = "Every morning, even about nothing?", next = "x6_teach2" },
+      },
+    },
+    x6_teach2 = {
+      lines = {
+        { id = "x6_teach2_l0", text = "Especially about nothing, for the practice is the power, outsider, and the crisis only proves it. We forgot that, my people, when the Well made power easy, and look where it brought us." },
+      },
+      choices = {
+        { text = "I'll remember that, Lorekeeper.", next = "BACK" },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_read = {
       lines = { { id = "w8_read_a", text = "Mykos, who reads everything and remembers too much of it, and Lydros, who corrects my shelving in a voice he believes is quiet. The prince's court have not opened a book in a century, and the zealots read only the faces of strangers." } },
       choices = {
@@ -560,6 +681,8 @@ P:NPC {
         { text = "I'm a shaman. What's Frost Shock and You?", next = "xshaman", when = { class = "SHAMAN" } },
         { text = "Which tome do you love most?", next = "ylove" },
         { text = "Who reads these books, besides you?", next = "w8_read" },
+        { text = "What does Lydros correct in your shelving?", next = "x6_lydros" },
+        { text = "Teach me one thing from your shelves.", next = "x6_teach" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -634,6 +757,42 @@ P:NPC {
   greetings = { { id = "g_default", text = "Ah, a visitor. Come in, come in, and do mind the shelves on the left, they are older than they look." } },
   start = "hello",
   nodes = {
+    x6_outsiders = {
+      lines = {
+        { id = "x6_outsiders_l0", text = "Now and then, when an adventurer leaves something behind in exchange for a favour, and I treasure every one. Last season a dwarf gave me a book of Ironforge drinking songs, and I have read it eleven times, and I understand one song in three." },
+      },
+      choices = {
+        { text = "Which song do you understand?", next = "x6_outsiders2" },
+        { text = "Eleven times? You must be starved for new books.", next = "x6_outsiders2" },
+      },
+    },
+    x6_outsiders2 = {
+      lines = {
+        { id = "x6_outsiders2_l0", text = "One about a miner who loved a mountain so much he married it, which I am told is a joke and which I find rather moving. I have catalogued it under history, for I cannot bring myself to file it as fiction." },
+      },
+      choices = {
+        { text = "That's a kind way to shelve it.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_gordok = {
+      lines = {
+        { id = "x6_gordok_l0", text = "Loud neighbours, outsider, who live in the north wing and argue over a crown that was never theirs. They believe whoever kills the king becomes the king, which is a simpler system than ours, and I sometimes wonder whether it is a worse one." },
+      },
+      choices = {
+        { text = "Simpler, at least.", next = "x6_gordok2" },
+        { text = "Surely a prince is better than an ogre.", next = "x6_gordok2" },
+      },
+    },
+    x6_gordok2 = {
+      lines = {
+        { id = "x6_gordok2_l0", text = "A prince feeds his people to a demon, and an ogre king is only fed to the next ogre. I would not say so in Tortheldrin's hearing, but I have read every history on these shelves, and I am not sure the Highborne ever did better than the Gordok." },
+      },
+      choices = {
+        { text = "Your secret's safe in this aisle.", next = "BACK" },
+        { text = "Something else, Mykos.", next = "BACK" },
+      },
+    },
     w8_cat = {
       lines = { { id = "w8_cat_a", text = "A shelf of hunting journals, written by a Highborne lord who kept a pet bear and wrote about it with more feeling than he ever wrote about his wife. It is the most charming thing in this library, and it is filed under zoology, which is wrong." } },
       choices = {
@@ -670,6 +829,8 @@ P:NPC {
         { text = "I'm a hunter. Which race does the book favour?", next = "xhunter", when = { class = "HUNTER" } },
         { text = "Have you ever read a book that frightened you?", next = "yfright" },
         { text = "What are you cataloguing at the moment?", next = "w8_cat" },
+        { text = "Do you ever get books from outsiders?", next = "x6_outsiders" },
+        { text = "What do you make of the Gordok ogres?", next = "x6_gordok" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -745,6 +906,42 @@ P:NPC {
   greetings = { { id = "g_default", text = "You are an outsider, but your coin is not. What do you require?" } },
   start = "hello",
   nodes = {
+    x6_precious = {
+      lines = {
+        { id = "x6_precious_l0", text = "A sealed jar of sea salt from the shore of Zin-Azshari, gathered the summer before the Well was lost. Nothing in it has value except that it cannot be replaced, and I have never once opened it." },
+      },
+      choices = {
+        { text = "Why keep salt for ten thousand years?", next = "x6_precious2" },
+        { text = "Some things are worth more unopened.", next = "x6_precious2" },
+      },
+    },
+    x6_precious2 = {
+      lines = {
+        { id = "x6_precious2_l0", text = "Because the sea it came from no longer exists, outsider, and the city on its shore lies at the bottom of a different sea. When I hold the jar, I can almost remember the smell, and that is worth more to me than any feast." },
+      },
+      choices = {
+        { text = "Then keep it sealed.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_eat = {
+      lines = {
+        { id = "x6_eat_l0", text = "I would, in fact. The Shen'dralar have eaten from the same gardens for longer than your kingdoms have stood. What do your people put on their tables, outsider?" },
+      },
+      choices = {
+        { text = "Bread, cheese, roast meat, and ale.", next = "x6_eat2", fx = { trait = { honest = 1 } } },
+        { text = "I cook. Spiced boar, mostly, on the road.", next = "x6_eat2", when = { profession = "Cooking" } },
+      },
+    },
+    x6_eat2 = {
+      lines = {
+        { id = "x6_eat2_l0", text = "How very earthy. I confess I envy you, for there is something to be said for food that does not remember being better. Bring a little of it next time, if you are passing, and I will judge it fairly." },
+      },
+      choices = {
+        { text = "I'll bring you something next time.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, provisioner.", next = "BACK" },
+      },
+    },
     w8_tab = {
       lines = { { id = "w8_tab_a", text = "Moonberry wine from the vineyards of Eldre'Thalas, which no longer exist, and honeyed bread baked in arcane ovens that no longer burn. I serve the survivors dried fruit and water, and they eat it as if it were a feast, which is worse." } },
       choices = {
@@ -777,6 +974,8 @@ P:NPC {
         { text = "I'm a night elf. We were one people, once.", next = "xkaldorei", when = { race = "NightElf" } },
         { text = "Who were you, before the stores?", next = "ywho" },
         { text = "What do you miss from the prince's old table?", next = "w8_tab" },
+        { text = "What's the most precious thing in your stores?", next = "x6_precious" },
+        { text = "What do outsiders eat, you'd like to know?", next = "x6_eat" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -854,6 +1053,49 @@ P:NPC {
   greetings = { { id = "g_default", text = "You are permitted in the Athenaeum because the lorekeepers will it. Do not mistake that for welcome." } },
   start = "hello",
   nodes = {
+    x6_athenaeum = {
+      lines = {
+        { id = "x6_athenaeum_l0", text = "The heart of the library, where the oldest works of the Highborne are kept and the prince takes his counsel. Every book in Eldre'Thalas was copied there once, by hand, and the scribes who did it are dust, and the books are not." },
+      },
+      choices = {
+        { text = "And the prince is inside?", next = "x6_athenaeum2" },
+        { text = "You guard books more than people, then.", next = "x6_athenaeum2" },
+      },
+    },
+    x6_athenaeum2 = {
+      lines = {
+        { id = "x6_athenaeum2_l0", text = "I guard what remains of my people, which is books and the prince and a few of us. Outsiders see a door; I see the last place in this world where a Highborne can still be what we were." },
+      },
+      choices = {
+        { text = "I'll respect the door.", next = "BACK" },
+        { text = "Something else, Zealot.", next = "BACK" },
+      },
+    },
+    x6_why = {
+      lines = {
+        { id = "x6_why_l0", text = "Very well. Why have you come into Eldre'Thalas, outsider, and do not tell me it is for the scenery." },
+      },
+      choices = {
+        { text = "For the library. I want to learn.", next = "x6_why2", fx = { trait = { curious = 1 } } },
+        { text = "For treasure, if I'm honest.", next = "x6_why3", fx = { trait = { greedy = 1 } } },
+      },
+    },
+    x6_why2 = {
+      lines = {
+        { id = "x6_why2_l0", text = "Then you are rarer than you know, and Lydros will like you. Keep your hands off the shelves without his leave, and I will not have to show you how quickly a Zealot can cross a hall." },
+      },
+      choices = {
+        { text = "Understood.", next = "BACK" },
+      },
+    },
+    x6_why3 = {
+      lines = {
+        { id = "x6_why3_l0", text = "Honest, at least, which is more than most. Take what the lorekeepers give you and nothing more, and you will leave with your hands still attached." },
+      },
+      choices = {
+        { text = "Fair warning. Something else.", next = "BACK" },
+      },
+    },
     w8_pyl = {
       lines = { { id = "w8_pyl_a", text = "Stand at this door until the end, outsider, and see who comes through it. If the demon is loosed, the prince will need guards, and if the prince falls, the library will need guards, and I will be both." } },
       choices = {
@@ -885,6 +1127,8 @@ P:NPC {
         { text = "A kaldorei standing guard for exiles.", next = "xkaldorei", when = { race = "NightElf" } },
         { text = "Have you lost anyone to the demon?", next = "ylost" },
         { text = "What would you do if the pylons failed?", next = "w8_pyl" },
+        { text = "What exactly is the Athenaeum you guard?", next = "x6_athenaeum" },
+        { text = "Ask me why I've come here, then.", next = "x6_why" },
         { text = "I'll go.", next = "END" },
       },
     },
@@ -960,6 +1204,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_shendralar = {
+      lines = {
+        { id = "x6_shendralar_l0", text = "Polite, ancient and very hungry for books, and I'd not turn my back on any of them in a dark corridor. They let me read because I bring them news of the world outside, and I let them think I don't notice when the lorekeepers copy my notes." },
+      },
+      choices = {
+        { text = "You trade with them, then.", next = "x6_shendralar2" },
+        { text = "Do you trust any of them?", next = "x6_shendralar2" },
+      },
+    },
+    x6_shendralar2 = {
+      lines = {
+        { id = "x6_shendralar2_l0", text = "Mykos, a little, because he laughs at the right moments. The rest are a people who decided ten thousand years ago that survival was worth any price, and I've met enough of those in the human kingdoms to recognise the look." },
+      },
+      choices = {
+        { text = "That's a sharp eye for an enchanter.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_meet = {
+      lines = {
+        { id = "x6_meet_l0", text = "In Stratholme, years before the plague, at a market stall where I was selling charms and he was trying to buy one for his wife. He wanted a ring that would keep her safe, and I told him no charm could promise that, and he bought it anyway." },
+      },
+      choices = {
+        { text = "Did the charm work?", next = "x6_meet2" },
+        { text = "Ysida still has that ring, I think.", next = "x6_meet2" },
+      },
+    },
+    x6_meet2 = {
+      lines = {
+        { id = "x6_meet2_l0", text = "She's alive, I hear, so perhaps it did, or perhaps the Light did, or perhaps she's simply stubborn. I've never been sure which of the three is strongest, and in my trade it's best not to ask." },
+      },
+      choices = {
+        { text = "Perhaps all three.", next = "BACK" },
+        { text = "Something else, Falrin.", next = "BACK" },
+      },
+    },
     w8_chm = {
       lines = { { id = "w8_chm_a", text = "Highborne enchantments for binding a spell into cloth and leather, the old way, before your trainers in the cities simplified everything into dust and runes. Half of it is nonsense and the other half could kill a man, and I am working out which half is which." } },
       choices = {
@@ -994,6 +1274,8 @@ P:NPC {
         { text = "Tell me about your brother.", next = "ybrother" },
         { text = "How do you live here among ogres?", next = "ylive" },
         { text = "What charms are you studying here?", next = "w8_chm" },
+        { text = "What do you think of the Shen'dralar?", next = "x6_shendralar" },
+        { text = "Where did you and Anthion meet?", next = "x6_meet" },
         { text = "Goodbye.", next = "END" },
       },
     },
@@ -1080,6 +1362,36 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_visitors = {
+      lines = {
+        { id = "x6_visitors_l0", text = "Very few, young one, and most of them lost. A troll seeking the Gordok's treasure came once and stayed an hour talking of his grandmother, and once, an ogre stood in the doorway a long while, and I think he wanted to ask me something, but he never did." },
+      },
+      choices = {
+        { text = "An ogre honouring the ancestors?", next = "x6_visitors2" },
+        { text = "You've had strange company.", next = "x6_visitors2" },
+      },
+    },
+    x6_visitors2 = {
+      lines = {
+        { id = "x6_visitors2_l0", text = "Why not? Ogres have mothers, and mothers die, and the grief is the same shape in every people. He left a bone on the step when he went, which I have kept, for I believe it was the only gift he knew how to give." },
+      },
+      choices = {
+        { text = "Then it was a true gift.", next = "BACK" },
+        { text = "Let me ask you something else, elder.", next = "BACK" },
+      },
+    },
+    x6_luck = {
+      narr = "The elder looks at you for a long moment while the mist curls slowly through the doorway.",
+      lines = {
+        { id = "x6_luck_l0", text = "A long road, and a heavy pack, and someone who waits for you at the end of it whom you have not yet met. That is all I see, and it is more than most are given." },
+        { id = "x6_luck_l1", when = { race = "Tauren" }, text = "A long road across the plains, and a herd that remembers you, and a fire waiting at the end of it. The Earth Mother keeps your name, young one, even when you forget to say it." },
+        { id = "x6_luck_l2", when = { minLevel = 50 }, text = "Fewer roads than before, and harder ones, and a darkness at the end that you will walk into with your eyes open. Take the luck I give you and spend it there, for you will need it more than most." },
+      },
+      choices = {
+        { text = "Thank you, elder. I'll carry it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I make my own luck.", next = "BACK", reply = "So does everyone, young one, until they don't.", fx = { trait = { independent = 1 } } },
+      },
+    },
     w8_mist = {
       lines = { { id = "w8_mist_a", text = "The shapes of the Highborne walking their old avenues, child, which only the dead can see, and they walk without knowing they are gone. They do not see me either, and I think that is a mercy for both of us." } },
       choices = {
@@ -1110,6 +1422,8 @@ P:NPC {
         { text = "Who were you, before you were an elder?", next = "ywho" },
         { text = "Do the ogres trouble you here?", next = "yogres" },
         { text = "What do you see in the mists of this place?", next = "w8_mist" },
+        { text = "Who else comes to the festival this deep in the ruins?", next = "x6_visitors" },
+        { text = "What luck do you see for me this year, elder?", next = "x6_luck" },
         { text = "Farewell, elder.", next = "END" },
       },
     },

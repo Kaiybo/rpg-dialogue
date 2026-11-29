@@ -1624,6 +1624,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Are you? Show me your axe. Hmm, it's sharp, and you hold it well. But have you ever fought an elf in the trees, where you can't see her until the arrow hits?" },
+      },
+      choices = {
+        { text = "I have. They're quick.", next = "x5_ask2" },
+        { text = "Not yet. I'll learn.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then keep your head low and your shield high, and listen for the bowstring, not the footsteps. An elf's footsteps you'll never hear, but the string sings before it kills." },
+      },
+      choices = {
+        { text = "I'll listen for the string.", next = "BACK" },
+        { text = "I'll keep my head low. What else?", next = "BACK" },
+      },
+    },
+    x5_silverwing = {
+      lines = {
+        { id = "x5_silverwing_default", text = "It sits on the edge of the gulch, with walls of living wood and archers in every tree. Torek says if we take it, the Sentinels will have to pull back from half the forest." },
+      },
+      choices = {
+        { text = "And if we don't take it?", next = "x5_silverwing2" },
+      },
+    },
+    x5_silverwing2 = {
+      lines = {
+        { id = "x5_silverwing2_default", text = "Then we come back next week, and the week after, until we do. That's the Warsong way, and it's the only way I know." },
+      },
+      choices = {
+        { text = "Then we'll take it. Lok'tar!", next = "BACK", reply = "Lok'tar ogar!", fx = { align = { honor = 1 } } },
+        { text = "Maybe there's a better way than endless raids.", next = "BACK", reply = "Maybe, but nobody's found it yet.", fx = { align = { honor = -1 } } },
+        { text = "Next week, then. Another question.", next = "BACK" },
+      },
+    },
     xlong = {
       narr = "He spits to one side and grins without much humour.",
       lines = { { id = "xlong_default", text = "Three winters, though there is no winter in this cursed wood, only rain. I came with the first lumber teams, and of those I came with, five are left. I count them every morning." } },
@@ -1676,6 +1712,8 @@ P:NPC {
         { text = "Who is Torek?", next = "torek" },
         { text = "Why attack the outpost?", next = "why" },
         { text = "What will you do after the raid?", next = "w_after" },
+        { text = "You look ready. Ask me if I'm ready too.", next = "x5_ask" },
+        { text = "What do you know of the Silverwing Outpost?", next = "x5_silverwing" },
         { text = "Lok'tar. I'll be ready.", next = "END" },
       },
     },

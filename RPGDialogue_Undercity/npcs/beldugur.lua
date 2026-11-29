@@ -32,6 +32,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_source = {
+      lines = {
+        { id = "x3_source_1", text = "In the hands of people who no longer need them, which is a polite way of saying the dead and the careless. Some come from the rubble outside the wizards' dome in Alterac, some from the Dalaran mages behind their wall at Ambermill, and one notebook came out of Shadowfang Keep on the body of a deathstalker who did not live to deliver it." },
+      },
+      choices = {
+        { text = "You sent a deathstalker into Shadowfang for a book?", next = "x3_source2" },
+        { text = "The careless make good libraries. Something else.", next = "BACK" },
+      },
+    },
+    x3_source2 = {
+      lines = {
+        { id = "x3_source2_1", text = "I sent no one; I merely mentioned that the book existed in the hearing of someone ambitious. He chose to go and the book chose to come back without him, and I have written his name inside the cover, which is more remembrance than most of us are given." },
+      },
+      choices = {
+        { text = "A cold way to honour him. Something else, Keeper.", next = "BACK" },
+        { text = "Ambition carries its own risk.", next = "BACK", reply = "Exactly so, and he understood that better than his friends do, who blame me for it still.", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x3_dust = {
+      lines = {
+        { id = "x3_dust_1", text = "Because I read them, which is the only thing that keeps dust off a book, and because the Apothecarium lends me a boy who sweeps on the condition that he never opens anything. He has swept for a year without once asking what's on the shelves, which is the most valuable quality I have ever found in an assistant." },
+      },
+      choices = {
+        { text = "What would you do if he opened one?", next = "x3_dust2" },
+        { text = "Incurious help is rare. Something else, Keeper.", next = "BACK" },
+      },
+    },
+    x3_dust2 = {
+      lines = {
+        { id = "x3_dust2_1", text = "Find out which one, first, and then decide whether he had become a danger or a student. I would prefer the second, frankly, since the Forsaken have more need of people who can read Ur than of boys who sweep, though rather less need of boys who'd try it alone." },
+      },
+      choices = {
+        { text = "A fine line to walk. Something else.", next = "BACK" },
+        { text = "I'll leave you to your books.", next = "END" },
+      },
+    },
     w3_burned = {
       lines = {
         { id = "w3_burned_1", text = "One, a single page of Ur's on how to keep a door to the Nether open after the caster has died. I read it twice, and understood it the second time, and then I put it in the brazier, because I could think of nobody in this city I would trust to read it a third." },
@@ -74,6 +110,8 @@ P:NPC {
         { text = "Some knowledge is forbidden for a reason.", next = "forbidden", when = { class = { "PRIEST", "PALADIN", "MAGE" } } },
         { text = "Do you have work for me?", next = "BUSINESS" },
         { text = "Have you ever burned a book?", next = "w3_burned" },
+        { text = "Where do you find Ur's writings now?", next = "x3_source" },
+        { text = "Your shelves are oddly free of dust.", next = "x3_dust" },
         { text = "I'll leave you to your books.", next = "END" },
       },
     },

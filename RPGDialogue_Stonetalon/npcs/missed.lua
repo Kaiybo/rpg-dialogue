@@ -29,6 +29,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_axe = {
+      lines = {
+        { id = "x8_axe_1", text = "It needs it. Every time I look north toward the webs, the edge feels dull to me, and the stone gives my hands something to do besides shake. Xen'Zilla laughs at me for it and says the axe will be a needle by the time I use it." },
+      },
+      choices = {
+        { text = "Your hands shake?", next = "x8_axe2" },
+        { text = "An axe sharpened by grief cuts true.", next = "x8_axe2" },
+        { text = "Keep the edge keen. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x8_axe2 = {
+      lines = {
+        { id = "x8_axe2_1", text = "Only when I stop. A warrior should not admit it, but you asked plainly, so I answer plainly. When the axe is moving, I am a warrior, and when it rests, I am only a man whose mate is in a spider's den." },
+      },
+      choices = {
+        { text = "Then keep the axe moving until the day comes.", next = "BACK" },
+      },
+    },
+    x8_speak = {
+      lines = {
+        { id = "x8_speak_1", text = "Every night, when the trolls are asleep and nobody can hear. I tell her what the scouts saw that day and which spider I will kill first, and sometimes I tell her that I am a fool for waiting, and the canyon never answers." },
+        { id = "x8_speak_2", when = { race = "Orc" }, text = "Every night, brother, as our fathers spoke to the dead in the old days before the demon blood. I tell her what the scouts saw and which spider I will kill first, and the canyon never answers." },
+      },
+      choices = {
+        { text = "Does it help you?", next = "x8_speak2" },
+        { text = "She hears you, I think.", next = "x8_speak2" },
+      },
+    },
+    x8_speak2 = {
+      lines = {
+        { id = "x8_speak2_1", text = "I do not know. But when I stop speaking, the silence afterward is easier to sleep in, and that is enough. Kerga always said I never talked enough when she was alive, so perhaps I am making up for it." },
+      },
+      choices = {
+        { text = "She'd laugh at that.", next = "BACK", reply = "She would, loudest of anyone. Thank you for reminding me of it." },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I am Darn Talongrip. I came to these mountains with my mate to scout for the Warchief, and the spiders of Sishir Canyon took her from me, so now I stand here and wait for the day I am strong enough to go in after them." } },
       again = {
@@ -44,6 +81,8 @@ P:NPC {
         { text = "What will you do after?", next = "yafter" },
         { text = "An orc should not grieve alone. Let me help.", next = "yhelp", when = { race = "Orc" } },
         { text = "What did you and your mate do, before the canyon?", next = "w5_before" },
+        { text = "You sharpen that axe more than it needs.", next = "x8_axe" },
+        { text = "Do you speak to Kerga, at the canyon's edge?", next = "x8_speak" },
         { text = "Strength and honor, Darn.", next = "END" },
       },
     },
@@ -147,6 +186,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_talon = {
+      lines = {
+        { id = "x8_talon_1", text = "The Druids of the Talon, who take the shape of the great birds and ride the winds above these peaks. They keep the mountain's high places as other druids keep the groves, and they have watched the felling from above with grief that I cannot share, for I do not leave the ground." },
+        { id = "x8_talon_2", when = { class = "DRUID" }, text = "The Druids of the Talon, who take the bird's shape and keep the peaks as you keep the groves. You may one day learn their ways yourself, child of the Dream, for they teach those who come to the Den with patience." },
+      },
+      choices = {
+        { text = "Why do they not drive the goblins out?", next = "x8_talon2" },
+        { text = "Watching from above must be its own kind of torment.", next = "x8_talon2" },
+      },
+    },
+    x8_talon2 = {
+      lines = {
+        { id = "x8_talon2_1", text = "They are scholars of the wind, not soldiers, and a druid who goes to war comes back changed. They send what they see to the council, and the council counsels patience, and the patience goes on while the trees go down." },
+      },
+      choices = {
+        { text = "Patience has a cost too.", next = "BACK", reply = "It does, and I count it every day at this gate." },
+      },
+    },
+    x8_look = {
+      lines = {
+        { id = "x8_look_1", text = "A traveller who carries the scent of somewhere else, and wears it lightly or heavily as their deeds have earned. Tell me, what have you taken from the forests you walked through to come here?" },
+        { id = "x8_look_2", when = { profession = { "Herbalism", "Skinning" } }, text = "Someone who takes from the wild for their trade, for the green of herbs or the blood of beasts is on your hands. Tell me honestly, what have you taken from the forests you walked through to come here?" },
+      },
+      choices = {
+        { text = "Only what I needed, and no more.", next = "BACK", reply = "Then you are welcome here, for that is the whole of what the forest asks.", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "Whatever I wanted. The wild is vast.", next = "BACK", reply = "It was vast, once. Ask the Charred Vale how vast it remains.", fx = { trait = { skeptical = 1 } } },
+        { text = "Why do you ask?", next = "x8_look2" },
+      },
+    },
+    x8_look2 = {
+      lines = {
+        { id = "x8_look2_1", text = "Because every traveller who stands at this gate has taken something to reach it, even if only a path through the trees. I do not judge the taking, only the thought that comes with it, and you have given me yours." },
+      },
+      choices = {
+        { text = "Then I hope I've answered well.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I am Kordurus, a son of the forest lord's line, and the keeping of this gate was given to me. Behind me the druids of the peak take their counsel, and before me lies a mountain that is being cut and burned a little more with every moon." } },
       again = {
@@ -162,6 +239,8 @@ P:NPC {
         { text = "Should the keepers make war on the goblins?", next = "ywar" },
         { text = "A druid of the Circle greets you, Gatekeeper.", next = "ydruid", when = { class = "DRUID" } },
         { text = "What do the druids say behind your gate?", next = "w5_druids" },
+        { text = "Who are the druids who gather in the Talon Den?", next = "x8_talon" },
+        { text = "What do you see when you look at me, Gatekeeper?", next = "x8_look" },
         { text = "I come in peace, Gatekeeper.", next = "END" },
       },
     },

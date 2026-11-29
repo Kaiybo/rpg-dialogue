@@ -31,6 +31,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_fish = {
+      lines = {
+        { id = "x8_fish_1", text = "Never. Tok'Kar cooks fish for the grunts, and I eat boar from the hills or I eat nothing. I will not take a gift from the sea, because the sea gives nothing without taking something back later." },
+      },
+      choices = {
+        { text = "Isn't that a little superstitious?", next = "x8_fish2" },
+        { text = "A grudge you keep even at the cookpot. That's dedication.", next = "x8_fish2" },
+        { text = "Boar it is, then. Let me ask something else.", next = "BACK" },
+      },
+    },
+    x8_fish2 = {
+      lines = {
+        { id = "x8_fish2_1", text = "Call it what you like. The grunts laughed once and stopped laughing when I took the night watch three weeks running and never once lost a man. A warrior chooses what he will not do, and I chose this." },
+      },
+      choices = {
+        { text = "Then I won't laugh.", next = "BACK", reply = "Good. You may yet last on this beach." },
+      },
+    },
+    x8_me = {
+      lines = {
+        { id = "x8_me_1", text = "You came to a beach that stinks of fish men and you have not run back to Stonard, which puts you ahead of half the grunts I'm sent. Tell me, {class}, do you fight the murlocs because you hate them, or because you were asked?" },
+        { id = "x8_me_2", when = { class = { "WARRIOR", "SHAMAN" } }, text = "You came to this stinking beach in good kit and you have not flinched at the tide, which puts you ahead of half the grunts I'm sent. Tell me, {class}, do you fight the murlocs because you hate them, or because you were asked?" },
+      },
+      choices = {
+        { text = "Because they threaten the Horde. That's reason enough.", next = "BACK", reply = "It is, and a better one than mine, though mine will do.", fx = { trait = { stern = 1 } } },
+        { text = "Because you asked, and the pay is fair.", next = "BACK", reply = "Honest. I can work with honest. Go, and come back with their blood." },
+        { text = "Why does it matter to you?", next = "x8_me2" },
+      },
+    },
+    x8_me2 = {
+      lines = {
+        { id = "x8_me2_1", text = "Because hate keeps a fighter on the beach after the pay runs out, and duty keeps him there after the hate burns down. I want to know which will keep you, because one day the tide will turn and I will need to know who stays." },
+      },
+      choices = {
+        { text = "I'll stay, Katar.", next = "BACK" },
+      },
+    },
+
     w8_rest = {
       lines = { { id = "w8_rest_a", text = "I sleep with my back to the hill and my face to the water, and I wake when the tide turns, every time. Rest is for those who trust the sea, and I have never trusted it." } },
       choices = {
@@ -73,6 +111,8 @@ P:NPC {
         { text = "The water spirits aren't cruel, Katar.", next = "xshaman", when = { class = "SHAMAN" } },
         { text = "The dead know the sea doesn't care, Katar.", next = "xforsaken", when = { race = "Scourge" } },
         { text = "Do you ever rest from the patrols?", next = "w8_rest" },
+        { text = "Do you ever eat what the sea gives?", next = "x8_fish" },
+        { text = "What do you make of me, Katar?", next = "x8_me" },
         { text = "I'll go hunting.", next = "END" },
       },
     },

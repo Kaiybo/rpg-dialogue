@@ -35,6 +35,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_naga = {
+      lines = {
+        { id = "x6_naga_l0", text = "Serpent-folk out of the deep sea, with scales and many arms and a hatred for my people that is older than I am. The old songs say they were Highborne once, who drowned when the Well was destroyed and did not die, and I have never wanted to believe it less than when I hear them hiss our tongue." },
+      },
+      choices = {
+        { text = "They speak Darnassian?", next = "x6_naga2" },
+        { text = "Highborne, twisted by the sea. That's a dark tale.", next = "x6_naga2" },
+      },
+    },
+    x6_naga2 = {
+      lines = {
+        { id = "x6_naga2_l0", text = "An old, cruel form of it, like a voice from the bottom of a well. They have no love for the Twilight's Hammer, but they share these waters with them, and I think each means to use the other until one of them is food." },
+      },
+      choices = {
+        { text = "Then let them weaken each other.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_ashenvale = {
+      lines = {
+        { id = "x6_ashenvale_l0", text = "Poorly. The orcs of the Warsong cut the forest by the shore and further in, and the Sentinels at Astranaar are stretched across too many miles of trees. Every time I come up for air, the axes are louder." },
+        { id = "x6_ashenvale_l1", when = { faction = "Horde" }, text = "Poorly, as your own people could tell you. The Warsong cut the forest by the shore and further in, and I will not pretend I do not grieve each tree, though I will stand beside you against what lies in this water." },
+      },
+      choices = {
+        { text = "The Horde needs lumber to survive.", next = "x6_ashenvale2" },
+        { text = "The Sentinels will hold. They always have.", next = "x6_ashenvale2" },
+      },
+    },
+    x6_ashenvale2 = {
+      lines = {
+        { id = "x6_ashenvale2_l0", text = "Perhaps, on both counts. But the forest remembers every cut, and so do the ancients who sleep in it, and I fear what will wake there one day if the axes do not stop. That fear is for another day; today, my fear is under the water." },
+      },
+      choices = {
+        { text = "Then let's deal with today's fear.", next = "BACK" },
+        { text = "Something else, Thaelrid.", next = "BACK" },
+      },
+    },
     w8_alone = {
       lines = { { id = "w8_alone_a", text = "Since the last new moon, and before that with two companions who went deeper and did not return. I keep their packs beside my own, in case they find their way back, though I know in my heart they will not." } },
       choices = {
@@ -67,6 +104,8 @@ P:NPC {
         { text = "I can feel Elune's light lingering in these old temples.", next = "elune", when = { class = "PRIEST" } },
         { text = "What do you need from me?", next = "BUSINESS" },
         { text = "How long have you watched these waters alone?", next = "w8_alone" },
+        { text = "What are the naga in these waters?", next = "x6_naga" },
+        { text = "How does Ashenvale fare, above these ruins?", next = "x6_ashenvale" },
         { text = "I'll go on.", next = "END" },
       },
     },

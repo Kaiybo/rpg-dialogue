@@ -32,6 +32,41 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_rut = {
+      lines = {
+        { id = "x5_rut_default", text = "Some of them do, once they're grown and gentle enough to carry a rider. Vesprystus keeps the flight in Rut'theran Village, and he takes my calmest birds when they come of age, though he always complains they're too friendly." },
+      },
+      choices = {
+        { text = "Too friendly? Is that a problem?", next = "x5_rut2" },
+      },
+    },
+    x5_rut2 = {
+      lines = {
+        { id = "x5_rut2_default", text = "For a flight master, yes. A friendly hippogryph stops to greet everyone it knows, and mine know half of Darkshore. One of them landed in Auberdine's market and refused to leave until someone gave it a fish." },
+      },
+      choices = {
+        { text = "That sounds like a fine hippogryph.", next = "BACK" },
+        { text = "A friendly bird. Something else, Erelas.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Forgive me, I was wondering whether you'd ever ridden one of them. Have you? Most people are frightened the first time, and I always like to know how they found it." },
+      },
+      choices = {
+        { text = "I have. It was wonderful.", next = "x5_ask2" },
+        { text = "Not yet, and I'm not sure I want to.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then you must, or you must again, because there's nothing like seeing Teldrassil from above. The tree looks small from the air, which I find very comforting, though I couldn't tell you why." },
+      },
+      choices = {
+        { text = "I'll take a flight when I can.", next = "BACK" },
+        { text = "Something else, Erelas.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -66,6 +101,8 @@ P:NPC {
         { text = "How does a moonkin form compare?", next = "druid_e", when = { class = "DRUID" } },
         { text = "Have you any work for me?", next = "BUSINESS" },
         { text = "How do the hippogryphs learn to fly?", next = "w_fly" },
+        { text = "Do your hippogryphs carry travellers from Rut'theran?", next = "x5_rut" },
+        { text = "You keep looking at me. What is it?", next = "x5_ask" },
         { text = "Goodbye, Erelas.", next = "END" },
       },
     },

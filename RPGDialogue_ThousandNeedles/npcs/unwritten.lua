@@ -176,6 +176,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_fletch = {
+      lines = {
+        { id = "x8_fletch_1", text = "Harpy feathers, when I can get them, which is often, because the harpies of the high ledges come to me. They are stiff and long and they fly true, and it pleases me that the creatures who scream at our camp each dawn end up carrying my arrows into their sisters." },
+        { id = "x8_fletch_2", when = { class = "HUNTER" }, text = "Harpy feathers, as you'll know if you've shot in these canyons: stiff, long and true in the wind off the mesas. There is a justice in it I enjoy, since the harpies who scream at our camp each dawn end up flying my arrows into their sisters." },
+      },
+      choices = {
+        { text = "Do vulture feathers not serve?", next = "x8_fletch2" },
+        { text = "Arrows made from your enemies. That's a hunter's joke.", next = "x8_fletch2" },
+        { text = "Keep your fletching. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x8_fletch2 = {
+      lines = {
+        { id = "x8_fletch2_1", text = "Vulture feathers are soft and they smell of the dead, and the arrow wobbles. I tried them once, when the harpies stayed away for a moon, and I missed a wind serpent from close enough to see its eyes." },
+      },
+      choices = {
+        { text = "Harpy feathers, then.", next = "BACK" },
+      },
+    },
+    x8_tark = {
+      lines = {
+        { id = "x8_tark_1", text = "He is never not in the shadows. He sits at the edge of the fire with his back to a rock and his blades across his knees, and he eats when we are asleep. Bor'zehn says he is rude, and I say he is a rogue, which is the same thing done with more skill." },
+        { id = "x8_tark_2", when = { class = "ROGUE" }, text = "He is never not in the shadows, and you will understand him better than my brother does. He sits at the fire's edge with his back to a rock and his blades across his knees, and he eats when we sleep." },
+      },
+      choices = {
+        { text = "Do you trust him?", next = "x8_tark2" },
+        { text = "A rogue at the edge of the fire. Every camp has one.", next = "x8_tark2" },
+      },
+    },
+    x8_tark2 = {
+      lines = {
+        { id = "x8_tark2_1", text = "I trust him to be where nobody expects him, and that has saved this camp twice from Grimtotem scouts. Trust like a friend's, no, but I do not need a friend at my back, only a blade, and his is always there." },
+      },
+      choices = {
+        { text = "A blade at your back is worth a dozen friends.", next = "BACK", reply = "Do not say that near my brother. He thinks I have too few friends already." },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "Nag'zehn. My brother Bor'zehn guards the fire, Tarkreu guards the shadows, and I watch the sky. Between us, nothing reaches Moktar unseen." } },
       again = { { id = "h_again", text = "Anything else? Low, stranger, low. Sound climbs these cliffs faster than any orc." } },
@@ -187,6 +225,8 @@ P:NPC {
         { text = "A hunter's advice for a fellow hunter?", next = "xhunt", when = { class = "HUNTER" } },
         { text = "What do you see at night from the cliffs?", next = "ynight" },
         { text = "How do you tell a harpy from a serpent at a distance?", next = "w7_tell" },
+        { text = "What do you fletch your arrows with out here?", next = "x8_fletch" },
+        { text = "What's Tarkreu like, when he's not in the shadows?", next = "x8_tark" },
         { text = "I'll keep quiet.", next = "END" },
       },
     },
@@ -449,6 +489,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_pouch = {
+      lines = {
+        { id = "x8_pouch_1", text = "Three, and one of them is a bundle of feathers and beads that a grandmother at Freewind is sending to her granddaughter on the Bluff for her naming day. The other two are for Cliffwatcher Longhorn and the elders, and those I will not open even for you." },
+      },
+      choices = {
+        { text = "What do the feathers say?", next = "x8_pouch2" },
+        { text = "A naming gift. That's a light load to carry.", next = "x8_pouch2" },
+        { text = "Keep your messages safe. Ask you something else.", next = "BACK" },
+      },
+    },
+    x8_pouch2 = {
+      lines = {
+        { id = "x8_pouch2_1", text = "That she is loved, and that the old woman is too tired to make the climb herself. A runner carries many kinds of message, and those are the ones I run fastest with, because nobody waits on war news the way a child waits for a gift." },
+      },
+      choices = {
+        { text = "Then run fast, Grish.", next = "BACK", reply = "I always do. That one, I will run a little faster.", fx = { affinity = 1 } },
+      },
+    },
+    x8_sleep = {
+      lines = {
+        { id = "x8_sleep_1", text = "In the open, under a rock, with my back to the wind and my spear in my hand. Camp Taurajo is a good rest on the Barrens side, and on this side I sleep wherever the Galak are not, which changes from night to night." },
+        { id = "x8_sleep_2", when = { race = "Tauren" }, text = "In the open, as our runners always have, with the stars for a roof and the Earth Mother underneath. Camp Taurajo is a good rest on the Barrens side, and down here I sleep wherever the Galak are not, which changes nightly." },
+      },
+      choices = {
+        { text = "Do you ever sleep well?", next = "x8_sleep2" },
+        { text = "Sleeping with a spear in hand sounds restless.", next = "x8_sleep2" },
+      },
+    },
+    x8_sleep2 = {
+      lines = {
+        { id = "x8_sleep2_1", text = "Not since I was a calf. But a runner learns to rest in pieces, an hour here and an hour there, and to wake at the sound of a hoof that is not his own. My mate says I sleep like a hare when I am home, and she is not wrong." },
+      },
+      choices = {
+        { text = "One day you'll sleep a whole night.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Grish Longrunner. I carry messages between Thunder Bluff and Freewind Post, and between them the Great Lift is the only easy road. The quilboar and the centaur have noticed that too." },
@@ -466,6 +543,8 @@ P:NPC {
         { text = "Has the road ever nearly taken you?", next = "ynear" },
         { text = "Who waits for you at home?", next = "yhome" },
         { text = "What message do you dread carrying?", next = "w7_dread" },
+        { text = "What messages are you carrying today?", next = "x8_pouch" },
+        { text = "Where does a runner sleep on the road?", next = "x8_sleep" },
         { text = "Safe running.", next = "END" },
       },
     },
@@ -707,6 +786,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_fuel = {
+      lines = {
+        { id = "x8_fuel_1", text = "Ah, yes, Quentin, very polite, very elf, keeps leaving notes on the car. He's right, technically, because the exhaust leaves a residue, and the residue does seem to kill the little grey sprouts he's so fond of, which I didn't know were even there." },
+      },
+      choices = {
+        { text = "Can you change the fuel?", next = "x8_fuel2" },
+        { text = "An honest answer from an engineer. Rare.", next = "x8_fuel2" },
+        { text = "Leave the salt to Quentin. Something else, Rizzle.", next = "BACK" },
+      },
+    },
+    x8_fuel2 = {
+      lines = {
+        { id = "x8_fuel2_1", text = "I'm working on it! A cleaner blend would cost me four percent of top speed, which Pozzik would notice instantly, but I've started running the cleaner stuff on practice days. Quentin hasn't thanked me, but he's stopped leaving notes, which I'm choosing to read as gratitude." },
+      },
+      choices = {
+        { text = "That's a fair trade for a race car.", next = "BACK", reply = "Four percent for a forest, or a sprout, anyway. I'll take it." },
+      },
+    },
+    x8_zuzu = {
+      lines = {
+        { id = "x8_zuzu_1", text = "Completely, utterly and loudly! He's the best thing that ever happened to our team, and he can lift the whole car by himself, which saves me a jack. The goblins tried to bribe him with a bigger hat once, and he said no, which I'm told is unheard of for an ogre." },
+        { id = "x8_zuzu_2", when = { race = "Gnome" }, text = "Completely, utterly and loudly, as any gnome on this team will tell you! He lifts the whole car by himself, which saves me a jack, and when the goblins offered him a bigger hat, he said no, which is unheard of for an ogre." },
+      },
+      choices = {
+        { text = "Why did he turn down the hat?", next = "x8_zuzu2" },
+        { text = "An ogre loyal to gnomes. Now I've seen everything.", next = "x8_zuzu2" },
+      },
+    },
+    x8_zuzu2 = {
+      lines = {
+        { id = "x8_zuzu2_1", text = "He said his hat was made by friends and the new hat was made by goblins, and he didn't want to wear a goblin on his head. I nearly cried, honestly, and then I gave him a pastry, which he ate whole, wrapper and all." },
+      },
+      choices = {
+        { text = "Keep him in pastries, Rizzle.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "Rizzle Brassbolts, engineer extraordinaire, and brother to Fizzle and Wizzle. We build the fastest car on the flats, and we'll prove it as soon as the goblins stop cheating." },
@@ -721,6 +837,8 @@ P:NPC {
         { text = "Fellow gnome! Can I help the team?", next = "xhelp", when = { race = "Gnome" } },
         { text = "What would you build, with unlimited funds?", next = "ydream" },
         { text = "What about Zamek? He seems to get around.", next = "w7_zamek" },
+        { text = "Quentin says your fuel is poisoning the salt.", next = "x8_fuel" },
+        { text = "Is Zuzubee really on the gnomes' side?", next = "x8_zuzu" },
         { text = "Good luck in the race.", next = "END" },
       },
     },
@@ -844,6 +962,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_heat = {
+      lines = {
+        { id = "x8_heat_1", text = "Not the timing itself, which is clockwork and indifferent to weather, but it does affect the eyes. The mirage makes the finish line seem to move about a hand's width in the afternoon, so I take all my readings before noon, and I write the hour beside every result." },
+      },
+      choices = {
+        { text = "Do the goblins know that?", next = "x8_heat2" },
+        { text = "A clock that doesn't care about mirages. Reassuring.", next = "x8_heat2" },
+        { text = "Keep timing in the mornings. I'll ask something else.", next = "BACK" },
+      },
+    },
+    x8_heat2 = {
+      lines = {
+        { id = "x8_heat2_1", text = "They know it and they schedule their best runs for the late afternoon, when nobody can see the line properly. Kronkrider says the schedule is open to all teams, which is true, and also exactly how the goblins want it." },
+      },
+      choices = {
+        { text = "Then run yours at dawn.", next = "BACK", reply = "We already do. Dawn is when honest gnomes and very confused lizards are awake." },
+      },
+    },
+    x8_poz = {
+      lines = {
+        { id = "x8_poz_1", text = "An excellent driver, regrettably, and an atrocious record keeper. Pozzik once told me his car had broken the sound barrier, and when I asked which sound, he said \"the loud one,\" and drove away before I could write that down." },
+        { id = "x8_poz_2", when = { profession = "Engineering" }, text = "An excellent driver and an atrocious engineer, and you'll see it if you look at his welds. Pozzik once told me his car broke the sound barrier, and when I asked which sound, he said \"the loud one\" and drove off." },
+      },
+      choices = {
+        { text = "Is he a good driver, though?", next = "x8_poz2" },
+        { text = "At least he's entertaining.", next = "x8_poz2" },
+      },
+    },
+    x8_poz2 = {
+      lines = {
+        { id = "x8_poz2_1", text = "The best on the flats, I'll admit, which is why his times are so maddening: half of them are probably real. If he ever kept proper records, he'd be insufferable, and I'd be out of a job." },
+      },
+      choices = {
+        { text = "Then let's hope he never learns to count.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "Drag Master Miglen. I time the runs, I keep the records, and I make sure the goblins' numbers are as fake as I think they are." } },
       again = { { id = "h_again", text = "Quickly now, the clock is running, and I've already lost four seconds to your hesitation." } },
@@ -855,6 +1010,8 @@ P:NPC {
         { text = "I'm a gnome. Are we winning?", next = "xgnome", when = { race = "Gnome" } },
         { text = "What happened to you in Gnomeregan?", next = "ygnomer" },
         { text = "What's the fastest run you ever timed?", next = "w7_fast" },
+        { text = "Does the heat shimmer on the flats affect your timing?", next = "x8_heat" },
+        { text = "What do you make of Pozzik?", next = "x8_poz" },
         { text = "I'll clear the track.", next = "END" },
       },
     },
@@ -1266,6 +1423,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_paint = {
+      lines = {
+        { id = "x8_paint_1", text = "Little gnome Wizzle paint it, with big brush and yellow paint! Zuzubee hold very still, because tickles. Wizzle say now everybody know which side Zuzubee is on, even from far away, even Fobeed." },
+      },
+      choices = {
+        { text = "Can you read what it says?", next = "x8_paint2" },
+        { text = "It suits you, Zuzubee.", next = "x8_paint2" },
+        { text = "Keep it bright. Ask Zuzubee something else.", next = "BACK" },
+      },
+    },
+    x8_paint2 = {
+      lines = {
+        { id = "x8_paint2_1", text = "Zuzubee learning! Gnomes teach Zuzubee letters, one each day, and Zuzubee know G and O already. Zuzubee read half of belly now, and soon Zuzubee read all of belly, and then maybe Zuzubee read hat." },
+      },
+      choices = {
+        { text = "That's a fine start, Zuzubee.", next = "BACK", reply = "Zuzubee think so too! Gnomes say Zuzubee clever ogre.", fx = { affinity = 1 } },
+      },
+    },
+    x8_hot = {
+      lines = {
+        { id = "x8_hot_1", text = "Very hot! Zuzubee skin go red like goblin car. Gnomes make Zuzubee big hat for sun, and big jug of water, and Zuzubee sit in shade of gnome pit when no race. In Feralas, trees make shade, but here, only gnomes make shade." },
+      },
+      choices = {
+        { text = "Do the gnomes look after you well?", next = "x8_hot2" },
+        { text = "Gnomes making shade for an ogre. That's a sight.", next = "x8_hot2" },
+      },
+    },
+    x8_hot2 = {
+      lines = {
+        { id = "x8_hot2_1", text = "Gnomes very careful. Gnome Fizzle measure how red Zuzubee get, with little paper, and write it in book. Zuzubee not know why, but Fizzle look happy, so Zuzubee happy too." },
+      },
+      choices = {
+        { text = "Science, Zuzubee.", next = "BACK", reply = "Zuzubee like science! Science give water." },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "Zuzubee shout for gnomes. Gnomes give Zuzubee shiny hat that makes voice big. Zuzubee likes shiny hat very much." } },
       again = { { id = "h_again", text = "More talk? Good, good, Zuzubee likes talk almost as much as Zuzubee likes shiny hat!" } },
@@ -1278,6 +1471,8 @@ P:NPC {
         { text = "Do you ever miss Feralas?", next = "ymiss" },
         { text = "What's the best race you ever saw?", next = "ybest" },
         { text = "What do you do when there's no race?", next = "w7_rest" },
+        { text = "Who painted \"GO GNOMES\" across your belly?", next = "x8_paint" },
+        { text = "Is it too hot for an ogre out on the flats?", next = "x8_hot" },
         { text = "Go gnomes.", next = "END" },
       },
     },
@@ -1678,6 +1873,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_sell = {
+      lines = {
+        { id = "x8_sell_1", text = "Because they would put it in a glass case and charge people to look at it, and it would die there, being looked at. A thing that grows out of salt deserves to grow where it chose, even if I am the only one who ever notices it." },
+      },
+      choices = {
+        { text = "How much did they offer?", next = "x8_sell2" },
+        { text = "A seed in a case is just a curiosity.", next = "x8_sell2" },
+        { text = "Keep it safe, Quentin. Something else.", next = "BACK" },
+      },
+    },
+    x8_sell2 = {
+      lines = {
+        { id = "x8_sell2_1", text = "Enough gold to buy a small house in Darnassus, the second time. I laughed, and the goblin was offended, and then he offered me more, which was when I understood that we were not having the same conversation at all." },
+      },
+      choices = {
+        { text = "Some things don't have a price.", next = "BACK", reply = "I agree. The goblins disagree, and they may be right about everything else." },
+      },
+    },
+    x8_elder = {
+      lines = {
+        { id = "x8_elder_1", text = "Elder Morningdew, at the turning of the year, yes, and I spoke with her once. She remembers this place as a sea, with herons and warm water, and she told me where the old shore ran, which is how I knew to dig near the cliffs." },
+        { id = "x8_elder_2", when = { race = "NightElf" }, text = "Elder Morningdew, at the turning of the year, and you'd be moved by her as I was, being kaldorei. She remembers this place as a sea, and she told me where the old shore ran, which is how I knew where to dig for life." },
+      },
+      choices = {
+        { text = "So the seedling is her gift, in a way.", next = "x8_elder2" },
+        { text = "Advice from the dead. That's an unusual source.", next = "x8_elder2" },
+      },
+    },
+    x8_elder2 = {
+      lines = {
+        { id = "x8_elder2_1", text = "In a way, yes, and I would not have found it without her. I like to think that one of us is remembering, and the other is planting, and that between us the flats are not quite as empty as they look." },
+      },
+      choices = {
+        { text = "Remember and plant. That's a good partnership.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Quentin. I came to see whether these flats could ever bear life again. Once, I believe, there was water here, and where there was water, there can be soil." },
@@ -1693,6 +1925,8 @@ P:NPC {
         { text = "Do the racers harm the flats?", next = "xraces2" },
         { text = "Have you found any sign of life?", next = "ysign" },
         { text = "What have you learned from the salt?", next = "w7_salt" },
+        { text = "Why won't you sell your seedling to the goblins?", next = "x8_sell" },
+        { text = "Have you seen the elder spirit who comes to the flats?", next = "x8_elder" },
         { text = "Good luck with your work.", next = "END" },
       },
     },
@@ -1817,6 +2051,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_quen = {
+      lines = {
+        { id = "x8_quen_1", text = "I know him. A patient child, digging where I told him the shore once ran, and he found something growing there, which I did not expect. I watch him from the old cliffs on the nights I am here, and I find it comforts me more than any offering." },
+      },
+      choices = {
+        { text = "Why does it comfort you?", next = "x8_quen2" },
+        { text = "He seems devoted to his work.", next = "x8_quen2" },
+        { text = "I'll leave him to his digging. Something else, Elder.", next = "BACK" },
+      },
+    },
+    x8_quen2 = {
+      lines = {
+        { id = "x8_quen2_1", text = "Because the young of my people so rarely look backward, and he looks backward in order to plant something forward. That is what the elders are for, and it is a gift to see someone use us properly." },
+      },
+      choices = {
+        { text = "Then he honours you, without knowing it.", next = "BACK" },
+      },
+    },
+    x8_moon = {
+      lines = {
+        { id = "x8_moon_1", text = "It does, {class}. On water, Elune's light moved and shattered and came together again, and the priestesses read omens in it. On salt it lies still and white, as if the moon had fallen and broken across the ground, and I find it lonely to look at." },
+        { id = "x8_moon_2", when = { race = "NightElf" }, text = "It does, child of Elune. On water her light moved and shattered and came together again, and we priestesses read omens in it. On salt it lies still and white, as if the moon had fallen here, and I find it lonely." },
+      },
+      choices = {
+        { text = "Are there still omens in it?", next = "x8_moon2" },
+        { text = "Lonely, but still beautiful, I think.", next = "x8_moon2" },
+      },
+    },
+    x8_moon2 = {
+      lines = {
+        { id = "x8_moon2_1", text = "Perhaps, for one who knows how to read stillness instead of movement. I never learned that in life, and I am too old in death to learn it now, but perhaps a younger priestess will read the salt one day and tell me what it says." },
+      },
+      choices = {
+        { text = "Perhaps she will, Elder.", next = "BACK" },
+      },
+    },
+
     hello = {
       narr = "She wrinkles her nose as a goblin engine roars somewhere out on the flats.",
       lines = { { id = "h_default", text = "I am Elder Morningdew, and I was a priestess of Elune when this desert was green and the sea had not yet left it. My spirit is honoured at the Lunar Festival, and this year it has brought me here, to the edge of the Shimmering Flats." } },
@@ -1829,6 +2100,8 @@ P:NPC {
         { text = "What did this land look like, back then?", next = "yland" },
         { text = "Do the goblins disturb your rest?", next = "ygoblins" },
         { text = "Do you remember the sea that was here?", next = "w7_sea" },
+        { text = "There's a night elf named Quentin studying the salt.", next = "x8_quen" },
+        { text = "Does the moonlight look different on the salt?", next = "x8_moon" },
         { text = "Rest well, Elder.", next = "END" },
       },
     },
@@ -1941,6 +2214,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_high = {
+      lines = {
+        { id = "x8_high_1", text = "That they nest on the western spires, higher than any tauren climbs, and that they come down to hunt the canyon floor at dusk. A brave who wants to prove himself climbs to Highperch for a feather, and some of them come back with one." },
+      },
+      choices = {
+        { text = "And the ones who don't come back?", next = "x8_high2" },
+        { text = "A feather for courage. That's an old custom.", next = "x8_high2" },
+        { text = "I'll keep away from Highperch. Something else.", next = "BACK" },
+      },
+    },
+    x8_high2 = {
+      lines = {
+        { id = "x8_high2_1", text = "The serpents' breath knocks them from the spire, and the canyon takes the rest. My cousin went up three summers ago and came back with a feather and a broken horn, and he wears both proudly, though he walks a little crooked now." },
+      },
+      choices = {
+        { text = "A feather and a crooked walk. A fair trade?", next = "BACK", reply = "He says yes. His mother says no. I think they are both right." },
+      },
+    },
+    x8_came = {
+      lines = {
+        { id = "x8_came_1", text = "By the dust on you, {class}, and the way you watch the rope, I think you climbed up from below and not down from the Great Lift. Tell me, which way did you come into the Needles?" },
+        { id = "x8_came_2", when = { race = "Tauren" }, text = "By the way you walk, I would say from Mulgore, by the Great Lift, though the dust on you says the Barrens too. Tell me, which way did you come into the Needles?" },
+      },
+      choices = {
+        { text = "From the Great Lift, down from the Barrens.", next = "BACK", reply = "The runners' road. Then you've seen Grish Longrunner, or he has seen you.", fx = { trait = { practical = 1 } } },
+        { text = "Up from the Shimmering Flats, past the races.", next = "BACK", reply = "Then you have heard the goblins' engines, and I am sorry for your ears.", fx = { trait = { witty = 1 } } },
+        { text = "From Feralas, through the western canyons.", next = "x8_came2" },
+      },
+    },
+    x8_came2 = {
+      lines = {
+        { id = "x8_came2_1", text = "Through Galak country, then, and you are still standing, which says something about you. Few travellers come that way on purpose, and fewer still arrive with all their gear." },
+      },
+      choices = {
+        { text = "I'm harder to stop than the Galak think.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I guard the ramp and the lifts of Freewind Post, so that nothing climbs up here that we did not invite. The Grimtotem and the centaur would both like to try." },
                 { id = "h_alli", when = { faction = "Alliance" }, text = "I guard the lifts of Freewind Post for the Horde and for Thunder Bluff. Say what you need and be on your way." } },
@@ -1952,6 +2263,8 @@ P:NPC {
         { text = "What lies below in the canyons?", next = "xbelow" },
         { text = "What do you think of the Raceway?", next = "xrace" },
         { text = "What's the hardest part of guarding the lifts?", next = "w7_lift" },
+        { text = "What do you know of the wind serpents at Highperch?", next = "x8_high" },
+        { text = "Where did I come from, do you think?", next = "x8_came" },
         { text = "Farewell, brave.", next = "END" },
       },
     },

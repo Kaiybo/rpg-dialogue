@@ -151,6 +151,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_turt = {
+      lines = {
+        { id = "x8_turt_1", text = "Oh, they're marvellous! Great big shells, slow as anything, and they come up on the far beach to lay their eggs when the moon is full. I've measured three of them, and the largest is just over two gnomes long, and she lets me sit on her shell if I don't fidget." },
+      },
+      choices = {
+        { text = "She lets you sit on her?", next = "x8_turt2" },
+        { text = "Measuring turtles on holiday. Of course you are.", next = "x8_turt2" },
+        { text = "Leave the turtles in peace. Something else, Winkey.", next = "BACK" },
+      },
+    },
+    x8_turt2 = {
+      lines = {
+        { id = "x8_turt2_1", text = "Only on calm days, and only for about four minutes, which I've timed. Then she rolls her eye at me and I hop off, and she goes back to the water. I've named her Valve, after the thing I used to calibrate, which I think she would find flattering if she knew." },
+      },
+      choices = {
+        { text = "I'm sure Valve is flattered.", next = "BACK" },
+      },
+    },
+    x8_hol = {
+      lines = {
+        { id = "x8_hol_1", text = "Are you? Oh, how wonderful! Then you must sit, and lie down, and absolutely not do anything at all. Tell me honestly, though, when did you last do nothing?" },
+        { id = "x8_hol_2", when = { race = "Gnome" }, text = "Are you? Oh, a gnome on holiday is the rarest creature in the world! Sit, lie down, and absolutely do nothing. But tell me honestly, fellow gnome, when did you last do nothing?" },
+      },
+      choices = {
+        { text = "Never. I can't sit still.", next = "BACK", reply = "Then you need this island more than I do, and that is saying something.", fx = { trait = { brave = 1 } } },
+        { text = "Just now, listening to you.", next = "BACK", reply = "Oh, that's lovely! You're a natural at doing nothing.", fx = { affinity = 1 } },
+        { text = "What's the secret to doing nothing?", next = "x8_hol2" },
+      },
+    },
+    x8_hol2 = {
+      lines = {
+        { id = "x8_hol2_1", text = "Measuring it, of course! I keep a log of every hour I spend doing nothing, and I'm up to four hundred and twelve, which is a personal record. The trick is to not look at the log too often, because then it becomes work." },
+      },
+      choices = {
+        { text = "That sounds like work already.", next = "BACK", reply = "Hush! Don't tell me that. I'm on holiday." },
+      },
+    },
+
     y_hist = {
       lines = {
         { id = "y_y_hist", text = "I spent eleven years in Gnomeregan calibrating pressure valves. Then Gnomeregan was lost, and I spent four more in Ironforge calibrating them all over again. One morning I realised I'd never seen the sea. So I came to see it." },
@@ -202,6 +240,8 @@ P:NPC {
         { text = "Will you ever go back to work?", next = "y_back" },
         { text = "I'm an engineer myself.", next = "BACK", when = { profession = "Engineering" }, reply = "Oh dear. Please don't tell me what you're working on. I'll want to help, and then I'll be working." },
         { text = "What do you eat out here on your own?", next = "w9_eat" },
+        { text = "Tell me about the sea turtles around your island.", next = "x8_turt" },
+        { text = "I might be on holiday too, you know.", next = "x8_hol" },
         { text = "Enjoy the sun, Winkey.", next = "END" },
       },
     },

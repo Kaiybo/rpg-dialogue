@@ -188,6 +188,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_magni = {
+      lines = {
+        { id = "x6_magni_l0", text = "In the High Seat, wi' nobody else in the room, an' his voice so quiet I had tae lean in tae hear it. He said, bring her home, Kharan, whatever she says tae ye, an' he gave me his own ring as a token so she'd know he'd sent me." },
+      },
+      choices = {
+        { text = "Does Moira know you carry his ring?", next = "x6_magni2" },
+        { text = "A father's grief. That's a heavy charge.", next = "x6_magni2" },
+      },
+    },
+    x6_magni2 = {
+      lines = {
+        { id = "x6_magni2_l0", text = "I showed it her, in the throne room, an' she looked at it a long while an' said nothin', an' then the guards came. The Dark Irons took the ring off me with my boots, an' that's the part I cannae forgive myself for." },
+      },
+      choices = {
+        { text = "Then we'll get it back.", next = "BACK", fx = { affinity = 1 } },
+        { text = "The king won't blame you for that.", next = "BACK" },
+      },
+    },
+    x6_guards = {
+      lines = {
+        { id = "x6_guards_l0", text = "That the Emperor's temper is worse every week, an' that the ambassador from the fire below makes demands o' him in the throne room as if Thaurissan were the servant. They're frightened, the lot o' them, an' frightened guards drink an' talk." },
+      },
+      choices = {
+        { text = "The Dark Irons fear their own master?", next = "x6_guards2" },
+        { text = "An ambassador from the fire. Ragnaros's servant?", next = "x6_guards2" },
+      },
+    },
+    x6_guards2 = {
+      lines = {
+        { id = "x6_guards2_l0", text = "They fear what's under their master, an' they've good reason, for it's what burned their grandfathers. I've heard a guard weepin' in the dark after his shift, an' I'll tell ye honestly, I didnae enjoy it as much as I'd have expected." },
+      },
+      choices = {
+        { text = "Even enemies can be pitied.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     w8_if = {
       lines = { { id = "w8_if_a", text = "The sound o' the Great Forge, mostly, the hammers goin' all day an' all night like the mountain's own heartbeat. An' the Stonefire Tavern, an' a lass who served me ale there an' never once let me pay the full price." } },
       choices = {
@@ -225,6 +261,8 @@ P:NPC {
         { text = "Why would a Bronzebeard talk to the Horde?", next = "horde", when = { faction = "Horde" } },
         { text = "What do you need from me?", next = "BUSINESS" },
         { text = "What do you remember of Ironforge, sitting here?", next = "w8_if" },
+        { text = "Tell me about King Magni. How did he send you?", next = "x6_magni" },
+        { text = "What do the guards say when they think you're asleep?", next = "x6_guards" },
         { text = "Stay strong. I'll be back.", next = "END" },
       },
     },
@@ -323,6 +361,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_men = {
+      lines = {
+        { id = "x6_men_l0", text = "Twelve good soldiers of Stormwind, hand-picked, and Tobias Seecher, who wasn't hand-picked but volunteered so loudly I couldn't refuse him. Four of them are still alive, as far as I know, and every one of the others has a name I say aloud at night." },
+      },
+      choices = {
+        { text = "You blame yourself for their deaths.", next = "x6_men2" },
+        { text = "Tobias is one of the four, I take it.", next = "x6_men2" },
+      },
+    },
+    x6_men2 = {
+      lines = {
+        { id = "x6_men2_l0", text = "A commander always does, and should, a little. They followed me because I asked, and I led them carelessly on the road past the Steppes. When I'm out, I'll write to each of their families myself, and I'll not let a clerk do it for me." },
+      },
+      choices = {
+        { text = "That's the right thing to do.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_prisoners = {
+      lines = {
+        { id = "x6_prisoners_l0", text = "Kharan Mighthammer is the best of them, a Bronzebeard who'd sooner die than talk. The orc, Gor'shak, is a soldier, whatever banner he's under, and I've come to respect his roaring. The rest, the killers and the Crusader, I'd leave where they are." },
+      },
+      choices = {
+        { text = "An orc and a marshal, allies in a cell.", next = "x6_prisoners2" },
+        { text = "Even the Crusader? He's human, like you.", next = "x6_prisoners2" },
+      },
+    },
+    x6_prisoners2 = {
+      lines = {
+        { id = "x6_prisoners2_l0", text = "Strange company makes strange respect. As for the Crusader, his kind would burn half of Stormwind if they thought it carried the plague, and I'll not open a door to that. A cell has taught me a great deal about who my real enemies are." },
+      },
+      choices = {
+        { text = "And who are they?", next = "BACK", reply = "The ones who smile in Stormwind's court. Get me out, and I'll tell you more." },
+        { text = "Fair judgement, Marshal. Something else.", next = "BACK" },
+      },
+    },
     w8_str = {
       lines = { { id = "w8_str_a", text = "Drill, every morning, in a cell three paces wide, and a prayer every night for the men I brought into these mountains. A soldier's body follows his habits, and I'll not give the Dark Irons the satisfaction of watching me go soft." } },
       choices = {
@@ -359,6 +433,8 @@ P:NPC {
         { text = "A paladin of the Light at your service, Marshal.", next = "paladin", when = { class = "PALADIN" } },
         { text = "Let's get you out of here.", next = "BUSINESS" },
         { text = "How have you kept your strength in here?", next = "w8_str" },
+        { text = "Who came with you into these mountains?", next = "x6_men" },
+        { text = "What do you make of the other prisoners?", next = "x6_prisoners" },
         { text = "Hold on a little longer.", next = "END" },
       },
     },
@@ -451,6 +527,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_windsor = {
+      lines = {
+        { id = "x6_windsor_l0", text = "A warrior, whatever his skin. He drills every morning in a cell where I would barely stand, and I roar the time for him through the wall, and he has learned to answer. If we meet on a battlefield after this, I will be sorry to kill him." },
+      },
+      choices = {
+        { text = "Would you truly kill him?", next = "x6_windsor2" },
+        { text = "Honour finds strange friends in a prison.", next = "x6_windsor2" },
+      },
+    },
+    x6_windsor2 = {
+      lines = {
+        { id = "x6_windsor2_l0", text = "If the warchief commanded it, yes, and he would do the same for his king. But I would do it quickly and with respect, and I would tell my sons his name. That is more than I would give Rend." },
+      },
+      choices = {
+        { text = "That's an orc's honour.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_thrall = {
+      lines = {
+        { id = "x6_thrall_l0", text = "He opened the gates of the internment camp where I had sat for six years, sick and listless like the rest of us, with the demon blood gone out of our veins and nothing to put in its place. He gave us the old ways back, and I have served him every day since." },
+      },
+      choices = {
+        { text = "The camps must have been hard.", next = "x6_thrall2" },
+        { text = "Six years. And now another cell.", next = "x6_thrall2" },
+      },
+    },
+    x6_thrall2 = {
+      lines = {
+        { id = "x6_thrall2_l0", text = "Harder than this cell, because then I did not know why I was alive. Now I know: for the Horde, and for the warchief who freed it. A cage cannot take that from an orc, and the Dark Irons have not learned that yet." },
+      },
+      choices = {
+        { text = "Lok'tar, commander.", next = "BACK", when = { faction = "Horde" } },
+        { text = "Then hold on to it.", next = "BACK" },
+      },
+    },
     w8_sct = {
       lines = { { id = "w8_sct_a", text = "They died at the gate, with their axes in Dark Iron throats, as orcs should. I carry their names in my head, and every night I say them so the guards will hear, and so I will not forget." } },
       choices = {
@@ -483,6 +595,8 @@ P:NPC {
         { text = "An Alliance soldier freeing a Horde commander. Strange times.", next = "alliance", when = { faction = "Alliance" } },
         { text = "What do you need?", next = "BUSINESS" },
         { text = "What became of the scouts who came with you?", next = "w8_sct" },
+        { text = "What do you make of the Stormwind marshal?", next = "x6_windsor" },
+        { text = "How did you come to serve Thrall?", next = "x6_thrall" },
         { text = "Be patient, commander.", next = "END" },
       },
     },
@@ -572,6 +686,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_death = {
+      lines = {
+        { id = "x6_death_l0", text = "In the hour Thaurissan's summoning went wrong, in the deep forge beneath the throne, where I had gone to watch my work be used. The fire came up through the floor I had laid, and I felt the mountain itself scream, and then there was only this." },
+      },
+      choices = {
+        { text = "You saw the Firelord rise?", next = "x6_death2" },
+        { text = "You died in your own forge. That's cruel.", next = "x6_death2" },
+      },
+    },
+    x6_death2 = {
+      lines = {
+        { id = "x6_death2_l0", text = "I saw a light so great it had no colour, and a shape within it that the stone could not hold. The Emperor stood before it with his arms raised, laughing, and I remember thinking that he had never once laughed at anything I built." },
+      },
+      choices = {
+        { text = "Then he understood nothing.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_before = {
+      lines = {
+        { id = "x6_before_l0", text = "Cool, if you can believe it, with water running in channels down every street and halls lit by crystal, not by fire. The forges were deep below the living quarters, and the smoke went out through shafts I designed myself, so a child could breathe in the market square." },
+      },
+      choices = {
+        { text = "And now the city burns.", next = "x6_before2" },
+        { text = "Water and crystal. That's hard to imagine here.", next = "x6_before2" },
+      },
+    },
+    x6_before2 = {
+      lines = {
+        { id = "x6_before2_l0", text = "Now the channels run with slag and the crystals have cracked from the heat, and the Firelord's servants walk where children once played. If you find a dry channel with a carved fish on its edge, that is one of mine, and it is the last honest thing in this city." },
+      },
+      choices = {
+        { text = "I'll look for the carved fish.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, spirit.", next = "BACK" },
+      },
+    },
     w8_prd = {
       lines = { { id = "w8_prd_a", text = "The great gate, which no army has broken, and the Black Anvil, which no hammer but the Emperor's chosen has struck. I put my whole craft into stone and iron, mortal, and the stone and iron have outlived my good name." } },
       choices = {
@@ -605,6 +755,8 @@ P:NPC {
         { text = "Can't a priest's prayers let you rest?", next = "priest", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "What would you have me do?", next = "BUSINESS" },
         { text = "Which of your works are you proudest of?", next = "w8_prd" },
+        { text = "How did you die, Franclorn?", next = "x6_death" },
+        { text = "What was the city like, before the fire?", next = "x6_before" },
         { text = "Rest easy, spirit.", next = "END" },
       },
     },
@@ -699,6 +851,49 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_ways = {
+      lines = {
+        { id = "x6_ways_l0", text = "It means I pour, I smile, I break up the fights before Plugger has to, and I listen, love, which is the part nobody notices. A guard three ales deep tells a pretty face things he'd not tell his own captain." },
+      },
+      choices = {
+        { text = "And what do you do with what you hear?", next = "x6_ways2" },
+        { text = "So you're a spy as much as a hostess.", next = "x6_ways2" },
+      },
+    },
+    x6_ways2 = {
+      lines = {
+        { id = "x6_ways2_l0", text = "I keep it, mostly, the way a dwarf keeps old coins. Now and then a quiet smith from the Brotherhood buys me a drink and asks what's new, and I tell him, and I'll not say more than that in a room with this many ears." },
+      },
+      choices = {
+        { text = "Your secret's safe with me.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_sweet = {
+      lines = {
+        { id = "x6_sweet_l0", text = "Oh, aren't ye a nosy one! Go on, then, I'll answer if ye will: have ye ever been sweet on somebody who wouldn't look at ye twice?" },
+      },
+      choices = {
+        { text = "Once. It didn't end well.", next = "x6_sweet2", fx = { trait = { honest = 1 } } },
+        { text = "Never. Nobody's ever ignored me.", next = "x6_sweet3", fx = { trait = { proud = 1 } } },
+      },
+    },
+    x6_sweet2 = {
+      lines = {
+        { id = "x6_sweet2_l0", text = "Then ye know why I'm sendin' ye halfway across the world for a potion, and ye'll not laugh at me for it. There was a smith once, before Rocknot, who left for the Gorge with the Brotherhood, and I didn't follow, and I've wondered since." },
+      },
+      choices = {
+        { text = "You could still go.", next = "BACK" },
+      },
+    },
+    x6_sweet3 = {
+      lines = {
+        { id = "x6_sweet3_l0", text = "Ha! Then ye're either very lucky or ye've never noticed, love, and I'd bet on the second. Bring me that potion and maybe ye'll learn something about how the rest of us live." },
+      },
+      choices = {
+        { text = "Perhaps I will. Something else?", next = "BACK" },
+      },
+    },
     w8_reg = {
       lines = { { id = "w8_reg_a", text = "Off-duty guards with sore heads, a few Brotherhood smiths who think nobody knows who they are, and Hurley Blackbreath when he can get in, which Plugger tries very hard to prevent. Hurley's the one who keeps stealing the thunderbrew recipe, sweetling, and Plugger keeps stealing it back." } },
       choices = {
@@ -730,6 +925,8 @@ P:NPC {
         { text = "A Dark Iron flirting with a Bronzebeard. Now I've seen everything.", next = "dwarf", when = { race = "Dwarf" } },
         { text = "How did you end up in the Guzzler?", next = "yhow" },
         { text = "Who are the regulars in the Guzzler?", next = "w8_reg" },
+        { text = "What does 'one way or another' mean, exactly?", next = "x6_ways" },
+        { text = "Have you ever been sweet on anyone before Rocknot?", next = "x6_sweet" },
         { text = "I'll leave you to it.", next = "END" },
       },
     },
@@ -828,6 +1025,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_fight = {
+      lines = {
+        { id = "x6_fight_l0", text = "Wi' stormhammers, thrown from the saddle an' called back by the storm in them, or that's what we tell Bronzebeards who ask. The truth is half aim an' half the gryphon knowin' where ye'll want tae be before ye know it yourself." },
+      },
+      choices = {
+        { text = "Can any dwarf learn to throw them?", next = "x6_fight2" },
+        { text = "Half aim, half gryphon. That's a partnership.", next = "x6_fight2" },
+      },
+    },
+    x6_fight2 = {
+      lines = {
+        { id = "x6_fight2_l0", text = "A Wildhammer can, wi' twenty years an' a gryphon who'll put up wi' them. I've seen a Bronzebeard try it once at the Peak an' take his own ear off, an' Falstad laughed so hard he fell off the cliff, an' his gryphon had tae catch him." },
+      },
+      choices = {
+        { text = "I'll leave the hammers to you.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_tattoos = {
+      lines = {
+        { id = "x6_tattoos_l0", text = "Each one's a deed or a debt. This knot's my first flight, this one's the day I bonded wi' Skyrender, an' this wee line here is a friend I lost at Grim Batol, for we wear our dead on our skin so we cannae forget them." },
+      },
+      choices = {
+        { text = "Will Grimbald have a mark too?", next = "x6_tattoos2" },
+        { text = "A whole life written on your arms.", next = "x6_tattoos2" },
+      },
+    },
+    x6_tattoos2 = {
+      lines = {
+        { id = "x6_tattoos2_l0", text = "If I get out, aye, the first thing I'll do at the Peak, before the ale even. An' if I don't get out, somebody'll have tae carve two marks, an' I'd rather they didnae have to." },
+      },
+      choices = {
+        { text = "Then let's make sure they don't.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, Dughal.", next = "BACK" },
+      },
+    },
     w8_gry = {
       lines = { { id = "w8_gry_a", text = "Skyrender, an' she's the best flier at Aerie Peak, whatever Falstad says about his own. She took a Dark Iron bolt for me on the slopes, an' I dinnae ken if she lived, for they dragged me off before I could see." } },
       choices = {
@@ -862,6 +1095,8 @@ P:NPC {
         { text = "I've flown a gryphon from Aerie Peak myself.", next = "xflown", when = { race = "Dwarf" } },
         { text = "What will you do when you're free?", next = "yfree" },
         { text = "What's your gryphon's name?", next = "w8_gry" },
+        { text = "How do Wildhammers fight from gryphon-back?", next = "x6_fight" },
+        { text = "What do the tattoos on your arms mean?", next = "x6_tattoos" },
         { text = "Go. Find your way out.", next = "END" },
       },
     },
@@ -955,6 +1190,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_marshal = {
+      lines = {
+        { id = "x6_marshal_l0", text = "The kind who learns your name the first day and your mother's name the second, and shouts at you like a sergeant and then gives you his own blanket. I volunteered for this company because I'd seen him march past the Lakeshire bridge once and thought, there's a man worth following." },
+      },
+      choices = {
+        { text = "Do you still think so?", next = "x6_marshal2" },
+        { text = "He blames himself for your company.", next = "x6_marshal2" },
+      },
+    },
+    x6_marshal2 = {
+      lines = {
+        { id = "x6_marshal2_l0", text = "I do, though he walked us right into a Dark Iron patrol. Anybody can make a mistake on a road; it's what you do in the cell after that tells you who someone is, and he's held us together with nothing but his voice through a wall." },
+      },
+      choices = {
+        { text = "That's loyalty well placed.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_lakeshire = {
+      lines = {
+        { id = "x6_lakeshire_l0", text = "Lake, bridge, inn, and Molly's bakery by the water, and the Redridge Mountains standing all round like they're keeping it safe. They're not, though, because the Blackrock orcs come down out of the Burning Steppes and the gnolls up from the hills, and I'd go back and fight them both for one honey cake." },
+      },
+      choices = {
+        { text = "The orcs from these very mountains.", next = "x6_lakeshire2" },
+        { text = "I've passed through Lakeshire. It still stands.", next = "x6_lakeshire2" },
+      },
+    },
+    x6_lakeshire2 = {
+      lines = {
+        { id = "x6_lakeshire2_l0", text = "That's the joke of it, isn't it? I came all the way here to find out what the Blackrock orcs were up to, and I could have stayed home and watched them come over the hill. Still, it stands, you say, and that's worth more than you know." },
+      },
+      choices = {
+        { text = "It stands. Hold on to that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, Tobias.", next = "BACK" },
+      },
+    },
     w8_food = {
       lines = { { id = "w8_food_a", text = "One of Molly's honey cakes, if she'll still make me one, and a whole roast chicken from the inn at Lakeshire, and then probably I'll be sick, because my stomach's forgotten anything that isn't gruel." } },
       choices = {
@@ -986,6 +1257,8 @@ P:NPC {
         { text = "I'm from Stormwind. I'll carry word back.", next = "xstormwind", when = { race = "Human" } },
         { text = "Do you have family waiting for you?", next = "yfamily" },
         { text = "What's the first thing you'll eat when you're free?", next = "w8_food" },
+        { text = "What's Marshal Windsor like, as a commander?", next = "x6_marshal" },
+        { text = "Tell me about Lakeshire, then.", next = "x6_lakeshire" },
         { text = "Get moving.", next = "END" },
       },
     },
@@ -1064,6 +1337,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_hardest = {
+      lines = {
+        { id = "x6_hardest_l0", text = "A lord in the north of Lordaeron, before the plague, who slept in a tower with one door and twelve guards on it. I went in through the privy shaft, which I'll not describe, and I came out the same way with his ring, and I've never been able to wear that cloak again." },
+      },
+      choices = {
+        { text = "Through the privy. That's dedication.", next = "x6_hardest2", fx = { trait = { witty = 1 } } },
+        { text = "You murdered a man in his bed.", next = "x6_hardest2" },
+      },
+    },
+    x6_hardest2 = {
+      lines = {
+        { id = "x6_hardest2_l0", text = "I did, and his nephew paid me double for it, and wept at the funeral like an actor. Nobles make the best clients and the worst victims, cousin, for they never once think it'll be them." },
+      },
+      choices = {
+        { text = "And now you're the one in a cell.", next = "BACK", reply = "Aye, and it turns out I never once thought it'd be me, either." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_prisoners = {
+      lines = {
+        { id = "x6_prisoners_l0", text = "The marshal's an honest soldier, which means he'd hang me the day we got out. Mighthammer's a Bronzebeard who looks at me like I'm something on his boot, and the Crusader prays all night, so I'd cut his throat for the quiet if I had a blade." },
+      },
+      choices = {
+        { text = "You'd kill a fellow prisoner for silence?", next = "x6_prisoners2" },
+        { text = "Not a popular man among the cells, then.", next = "x6_prisoners2" },
+      },
+    },
+    x6_prisoners2 = {
+      lines = {
+        { id = "x6_prisoners2_l0", text = "Popular's never been my trade. But I'll tell ye one thing for free: the orc and the ogre are the only honest ones down here, because they'll tell ye to yer face they'd kill ye, and the rest of us only think it." },
+      },
+      choices = {
+        { text = "Honest killers. A strange comfort.", next = "BACK" },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_ring = {
       lines = { { id = "w8_ring_a", text = "I kept every one on a cord round my neck, until the Dark Irons took them off me and melted them down for the gold. Forty-one rings, and they made one ugly ingot, and some jailer's wife wears it now as a bangle." } },
       choices = {
@@ -1095,6 +1404,8 @@ P:NPC {
         { text = "I know a few nobles I'd pay you to visit.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "You're a disgrace to dwarvenkind.", next = "xdwarf", when = { race = "Dwarf" } },
         { text = "What became of the rings you took?", next = "w8_ring" },
+        { text = "Which noble was the hardest to reach?", next = "x6_hardest" },
+        { text = "What do you make of the other prisoners here?", next = "x6_prisoners" },
         { text = "I'll leave your door shut.", next = "END" },
       },
     },
@@ -1172,6 +1483,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_firegut = {
+      lines = {
+        { id = "x6_firegut_l0", text = "Firegut is Ograbisi's clan, out in the burning lands where the ground smokes. Firegut ogres are big and strong and very hungry, and the black dragons pay them to stand in front of things and hit whatever comes." },
+      },
+      choices = {
+        { text = "Do the Fireguts miss you?", next = "x6_firegut2" },
+        { text = "Standing and hitting. Simple work.", next = "x6_firegut2" },
+      },
+    },
+    x6_firegut2 = {
+      lines = {
+        { id = "x6_firegut2_l0", text = "Fireguts do not miss anybody, little one, they only notice who is not at supper. Maybe they ate Ograbisi's share by now, and when Ograbisi gets out, he will go home and eat theirs, and that is fair." },
+      },
+      choices = {
+        { text = "That does seem fair, for ogres.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_laugh = {
+      lines = {
+        { id = "x6_laugh_l0", text = "The jailer with the yellow beard, who brings the gruel. He laughs when Ograbisi hits his head on the door, every time, and Ograbisi hits his head every time, so the dwarf is always laughing." },
+      },
+      choices = {
+        { text = "You could stop hitting your head.", next = "x6_laugh2", fx = { trait = { witty = 1 } } },
+        { text = "He shouldn't laugh at you.", next = "x6_laugh2", fx = { trait = { kind = 1 } } },
+      },
+    },
+    x6_laugh2 = {
+      lines = {
+        { id = "x6_laugh2_l0", text = "Ograbisi thought about that, and the door is too small, and Ograbisi is too big, so Ograbisi will keep hitting it. But Ograbisi is counting the laughs, the same as the bars, and one day the counting will stop and the smashing will start." },
+      },
+      choices = {
+        { text = "I'd stay away from that jailer, then.", next = "BACK" },
+        { text = "Good luck with your counting. Something else.", next = "BACK" },
+      },
+    },
     w8_time = {
       lines = { { id = "w8_time_a", text = "Ograbisi counts the bars, and there are nine, and then he counts them again in case one ran away. Then he sleeps, and then he dreams of goat, and then he wakes up and there is only gruel." } },
       choices = {
@@ -1203,6 +1550,8 @@ P:NPC {
         { text = "I'm an orc. I could speak to Jaz for you.", next = "xorc", when = { race = "Orc" } },
         { text = "What did ogres eat, back in the mountains?", next = "yfood" },
         { text = "How do you pass the time in this cell?", next = "w8_time" },
+        { text = "Tell me about the Firegut ogres.", next = "x6_firegut" },
+        { text = "Who is the dwarf who laughs loudest?", next = "x6_laugh" },
         { text = "Enjoy your gruel.", next = "END" },
       },
     },
@@ -1289,6 +1638,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_scourge = {
+      lines = {
+        { id = "x6_scourge_l0", text = "At Andorhal, in the fields where the grain was grown that killed my village, and at the gates of Hearthglen when the dead came over the hill in a tide. I've burned more than I can count and I'll burn more, if the Light lets me out of this pit." },
+      },
+      choices = {
+        { text = "What did the dead look like, up close?", next = "x6_scourge2" },
+        { text = "Burning the dead must haunt you.", next = "x6_scourge2" },
+      },
+    },
+    x6_scourge2 = {
+      lines = {
+        { id = "x6_scourge2_l0", text = "Like neighbours, stranger, and that is the horror of it. I knew the miller's face when I put the torch to him, and the Light gave me the strength to do it anyway. Those who have not done such a thing should not judge those who have." },
+      },
+      choices = {
+        { text = "I don't judge the burning. Only the innocents.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_test = {
+      lines = {
+        { id = "x6_test_l0", text = "Every traveller who comes to Tyr's Hand is examined, by a priest and a blade, and if there's any doubt, there is no doubt. Would you submit to it, stranger, if the Crusade asked you to bare your arms?" },
+      },
+      choices = {
+        { text = "Purity must be guarded, whatever the cost.", next = "BACK", reply = "Then the Light has not abandoned you yet. There may be a place for you in the Crusade.", fx = { align = { light = -1 } } },
+        { text = "The Light doesn't ask for murder, Crusader.", next = "BACK", reply = "The Light asks for whatever saves the living. You'll learn that, if the plague reaches your door.", fx = { align = { light = 1 } } },
+        { text = "What happens to those who fail the test?", next = "x6_test2" },
+      },
+    },
+    x6_test2 = {
+      lines = {
+        { id = "x6_test2_l0", text = "They are given the rites and a clean death, which is more than the plague would give them. Some weep, some curse, and some thank us, and I remember the ones who thanked us longest of all." },
+      },
+      choices = {
+        { text = "That's a terrible thing to remember.", next = "BACK" },
+        { text = "Something else, Crusader.", next = "BACK" },
+      },
+    },
     w8_win = {
       lines = { { id = "w8_win_a", text = "Uther the Lightbringer, with his hammer raised and the sun behind him, and the light through it used to fall on the altar like water. The plague came through the village before the harvest, and the window was the only thing left standing when we burned the rest." } },
       choices = {
@@ -1320,6 +1706,8 @@ P:NPC {
         { text = "I'm a paladin. Your Crusade shames the Light.", next = "xpaladin", when = { class = "PALADIN" } },
         { text = "Where were you from, before the Crusade?", next = "yfrom" },
         { text = "What did your chapel's blue window show?", next = "w8_win" },
+        { text = "Have you faced the Scourge yourself?", next = "x6_scourge" },
+        { text = "Would the Crusade test me for the plague?", next = "x6_test" },
         { text = "Pray on, then.", next = "END" },
       },
     },

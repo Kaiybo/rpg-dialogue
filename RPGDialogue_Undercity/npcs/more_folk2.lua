@@ -34,6 +34,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_glass = {
+      lines = {
+        { id = "x3_glass_1", text = "A glassblower in the Trade Quarter who lost both lungs to the plague and blows with a bellows strapped to her chest, which produces the finest flasks I have ever used. She charges a ruinous price and is worth every copper, since a flask with a bubble in the wall is a flask that will one day meet your face." },
+      },
+      choices = {
+        { text = "Has a flask ever met your face?", next = "x3_glass2" },
+        { text = "Flawless flasks at any price. Something else.", next = "BACK" },
+      },
+    },
+    x3_glass2 = {
+      lines = {
+        { id = "x3_glass2_1", text = "Once, in my first year, a cheap flask from a goblin trader that cracked in the seventh minute and painted my left cheek with something I had been very proud of. The cheek has not grown back properly, I have not bought goblin glass since, and I tell every student that story on their first day." },
+      },
+      choices = {
+        { text = "A lesson worn on the face. Something else.", next = "BACK" },
+        { text = "I'll leave you to your flasks, Doctor.", next = "END" },
+      },
+    },
+    x3_quiz = {
+      lines = {
+        { id = "x3_quiz_1", text = "I test everyone, whether they ask or not, so you have merely saved me the trouble of an ambush. Very well: a minor healing potion, what goes into it, and in what order?" },
+      },
+      choices = {
+        { text = "Peacebloom and silverleaf, then the vial.", next = "BACK", when = { profession = "Alchemy" }, reply = "Correct, and in a sensible order, which half of Marsh's students cannot manage. You may stay.", fx = { trait = { practical = 1 } } },
+        { text = "Something red, I imagine, and hope.", next = "BACK", reply = "Hope is the ingredient of every failed alchemist I have ever buried. Go and see Felben.", fx = { trait = { witty = 1 } } },
+        { text = "I don't know. Why does the order matter?", next = "x3_quiz2" },
+      },
+    },
+    x3_quiz2 = {
+      lines = {
+        { id = "x3_quiz2_1", text = "Because a herb added to a cold vial gives up its virtue slowly, and one added to a warm vial gives it up all at once and ruins the draught. Every recipe is a sentence, and an alchemist who scrambles the words gets nonsense, or worse, poetry." },
+      },
+      choices = {
+        { text = "Recipes as sentences. Something else, Doctor.", next = "BACK" },
+        { text = "I'll leave you to your flasks.", next = "END" },
+      },
+    },
     w3_silence = {
       lines = {
         { id = "w3_silence_1", text = "The flask doesn't care, strictly, but I do, because I count the drops by ear and a careless word costs me the count. A cough in the third minute is a ruined batch, and a ruined batch of something I'm brewing costs more than your boots." },
@@ -71,6 +108,8 @@ P:NPC {
         { text = "What does the Society have you brewing?", next = "work" },
         { text = "Would you ever study under a witch doctor?", next = "troll", when = { race = "Troll" } },
         { text = "Why does a distillation need silence?", next = "w3_silence" },
+        { text = "Who makes your glassware?", next = "x3_glass" },
+        { text = "Would you test me, Doctor?", next = "x3_quiz" },
         { text = "I'll leave you to your flasks.", next = "END" },
       },
     },
@@ -998,6 +1037,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_first = {
+      lines = {
+        { id = "x3_first_1", text = "How to hold the knife so it cuts the hide and not your thumb, which matters more than you'd think when you can't feel your thumb. Then the punch, then the saddle stitch, which goes in and out of the same hole from both sides, and that takes most people a week to stop getting backwards." },
+      },
+      choices = {
+        { text = "Did it take you a week?", next = "x3_first2" },
+        { text = "Knife, punch, saddle stitch. Something else, Dan.", next = "BACK" },
+      },
+    },
+    x3_first2 = {
+      lines = {
+        { id = "x3_first2_1", text = "A month, honestly, and Arthur never once took the needle off me; he just stood behind me and said \"other side\" every time. I still hear \"other side\" in my sleep, except I don't sleep, so I hear it while I'm stitching, which is probably the point." },
+      },
+      choices = {
+        { text = "Arthur's patience paid off. Something else.", next = "BACK" },
+        { text = "I'll leave you to it, Dan.", next = "END" },
+      },
+    },
+    x3_check = {
+      lines = {
+        { id = "x3_check_1", text = "Would you? Here, this belt for a Deathguard, along the edge where it's meant to be straight. Be honest, because Arthur will be, and I'd rather hear it from you first: is it straight?" },
+      },
+      choices = {
+        { text = "Straight as a bowstring. Well done.", next = "BACK", reply = "Really? Oh, that's grand. I'll show Arthur before I lose my nerve, and if he says otherwise, I'll tell him you said so.", fx = { affinity = 1 } },
+        { text = "It wanders near the buckle.", next = "BACK", reply = "Near the buckle. Of course it does, that's where I got bored. Thank you, truly; I'll pick it out and do it again.", fx = { trait = { honest = 1 } } },
+        { text = "Your stitch length's uneven. Use a pricking iron.", next = "BACK", when = { profession = "Leatherworking" }, reply = "A pricking iron! Arthur has one and won't lend it. If you've a spare, I'd trade a satchel for it, with the strap on the outside." },
+        { text = "Does it matter if a belt's a little crooked?", next = "x3_check2" },
+      },
+    },
+    x3_check2 = {
+      lines = {
+        { id = "x3_check2_1", text = "Arthur says a crooked stitch is where a belt will tear first, because the strain finds the weakest hole every time. A Deathguard's belt holds his sword and his bandages, so if it tears at the Bulwark, he's left with neither, and that would be my fault." },
+      },
+      choices = {
+        { text = "Then make it straight. Something else.", next = "BACK" },
+        { text = "I'll leave you to it, Dan.", next = "END" },
+      },
+    },
     w3_quiver = {
       lines = {
         { id = "w3_quiver_1", text = "Much better! The first one had the opening at the bottom, which Arthur says is a common mistake, though he'd never seen anyone make it before me. This one opens at the top and only drops an arrow when you bend over, which is nearly right." },
@@ -1037,6 +1114,8 @@ P:NPC {
         { text = "Why do the leatherworkers sit in the Rogues' Quarter?", next = "place" },
         { text = "Hides don't offend us, if they're honoured.", next = "tauren", when = { race = "Tauren" } },
         { text = "How's the quiver coming along?", next = "w3_quiver" },
+        { text = "What's the first thing you teach a beginner?", next = "x3_first" },
+        { text = "Shall I look over your stitching?", next = "x3_check" },
         { text = "I'll leave you to it, Dan.", next = "END" },
       },
     },
@@ -1139,6 +1218,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_lost = {
+      lines = {
+        { id = "x3_lost_1", text = "Adrian talks too much, which is a virtue in a copyist and a vice in a warlock. Yes, in my first year of teaching, a quick girl who closed her circle a breath before the imp had agreed to its terms, and the imp took the breath, and then the rest of her." },
+      },
+      choices = {
+        { text = "Do you blame yourself?", next = "x3_lost2" },
+        { text = "That's why the theory comes first. Something else.", next = "BACK" },
+      },
+    },
+    x3_lost2 = {
+      lines = {
+        { id = "x3_lost2_1", text = "I blame the breath, and I teach my students to count theirs, which is the only kind of blame that does anyone any good. I keep her chalk in my desk, a short stub worn on one side, and when a student hurries a binding, I set it in front of them without a word." },
+      },
+      choices = {
+        { text = "A silent lesson. Something else, Mistress Pruitt.", next = "BACK" },
+        { text = "I'll leave you to your class.", next = "END" },
+      },
+    },
+    x3_choose = {
+      lines = {
+        { id = "x3_choose_1", text = "None of them, which is the correct answer and the one my students never give, since they think trust is a thing a demon can earn. Answer me something in return, since you've been listening: if you could bind one, which would you choose, and why?" },
+      },
+      choices = {
+        { text = "The voidwalker. It endures, and it obeys.", next = "BACK", reply = "The answer of someone who has stood at the back of a fight. Sensible, unglamorous and correct.", fx = { trait = { cautious = 1 } } },
+        { text = "The succubus. Charm wins more than claws.", next = "BACK", reply = "Bold, and rather revealing, and Winifred would agree with you, which ought to worry you.", fx = { trait = { charming = 1 } } },
+        { text = "I already have one bound.", next = "BACK", when = { class = "WARLOCK" }, reply = "Then you know the answer is always the one in front of you, and that it is always watching for your mistake." },
+        { text = "I wouldn't bind any of them.", next = "x3_choose2" },
+      },
+    },
+    x3_choose2 = {
+      lines = {
+        { id = "x3_choose2_1", text = "Then you're wiser than my students and duller than my lectures, and I respect both. The Nether is not going to stop sending its creatures because you've declined to call them, {class}, so someone must learn to hold the leash, and I'd rather it were the Forsaken." },
+      },
+      choices = {
+        { text = "Better your leash than none. Something else.", next = "BACK" },
+        { text = "I'll leave you to your class.", next = "END" },
+      },
+    },
     w3_stage = {
       lines = {
         { id = "w3_stage_1", text = "Because a summoning is a performance, and the audience is the demon. A creature of the Nether respects presence long before it respects power, and a summoner who mumbles will find herself giving orders to something that has stopped listening." },
@@ -1174,6 +1291,8 @@ P:NPC {
         { text = "I sense no magic in you at all.", next = "mana", when = { class = { "WARLOCK", "MAGE", "PRIEST" } } },
         { text = "We stand by the door for good reason.", next = "orc", when = { race = "Orc" } },
         { text = "You lecture like someone on a stage.", next = "w3_stage" },
+        { text = "Adrian says you lost a pupil, once.", next = "x3_lost" },
+        { text = "Which of your demons would you trust least?", next = "x3_choose" },
         { text = "I'll leave you to your class.", next = "END" },
       },
     },
@@ -1464,6 +1583,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_ambermill = {
+      lines = {
+        { id = "x3_ambermill_1", text = "Because the Dalaran wizards there have shut themselves behind a wall and a great many very clever wards, and the Dark Lady would like to know what they're keeping so carefully. Wizards' locks don't care for picks, so the lads go in with chalk and patience and come back with sketches of doors." },
+      },
+      choices = {
+        { text = "What's behind the doors?", next = "x3_ambermill2" },
+        { text = "Chalk and patience against wizards. Something else.", next = "BACK" },
+      },
+    },
+    x3_ambermill2 = {
+      lines = {
+        { id = "x3_ambermill2_1", text = "That's Mennet's business and the Dark Lady's, dear, and I only hear of it when a set of my picks comes back melted. Three this year, melted clean through as if they'd been dipped in a forge, and not one of the lads who held them will say what touched them." },
+      },
+      choices = {
+        { text = "Wizards' wards. Nasty work. Something else.", next = "BACK" },
+        { text = "I'll keep my hands to myself, Estelle.", next = "END" },
+      },
+    },
+    x3_price = {
+      lines = {
+        { id = "x3_price_1", text = "Oh, you'd like to know that, wouldn't you? Let me see your hands first, dear, palms up, and tell me honestly: have you ever opened something that wasn't yours to open?" },
+      },
+      choices = {
+        { text = "Often. It's part of the trade.", next = "BACK", when = { class = "ROGUE" }, reply = "Then your fingers are worth a good deal, and the rest of you is worth whatever Mennet decides. I'd kit you out tomorrow." },
+        { text = "Never. I knock first.", next = "BACK", reply = "A knocker! How quaint. Then you're worth very little to me and a great deal to whoever's on the other side of the door.", fx = { trait = { honest = 1 } } },
+        { text = "Only a few lockboxes off the dead.", next = "BACK", reply = "The dead don't object, which makes it practice, not theft. I'd price you at a modest set of picks and a stern word.", fx = { trait = { practical = 1 } } },
+        { text = "What do you look for in someone's hands?", next = "x3_price2" },
+      },
+    },
+    x3_price2 = {
+      lines = {
+        { id = "x3_price2_1", text = "Calluses on the fingertips from fine work, a steady thumb, and nails short enough not to catch on a ward. Most people's hands tell me they've only ever opened doors with a key, and that's a lovely, peaceful way to live, but it's no use to me." },
+      },
+      choices = {
+        { text = "I'll keep my hands peaceful, then. Something else.", next = "BACK" },
+        { text = "I'll keep my hands to myself. Farewell.", next = "END" },
+      },
+    },
     w3_owes = {
       lines = {
         { id = "w3_owes_1", text = "A Deathstalker who went into Shadowfang Keep with my best set and a promise to bring them back, and who's been gone four months. I've not written him off, because Mennet hasn't, but I've written the picks off, and I've told the new ones his name as a lesson." },
@@ -1499,6 +1656,8 @@ P:NPC {
         { text = "How do you get on with Mennet Carkad?", next = "mennet" },
         { text = "Everyone in this quarter watches everyone else.", next = "quarter" },
         { text = "Who owes you the most picks?", next = "w3_owes" },
+        { text = "Why do the Deathstalkers go to Ambermill?", next = "x3_ambermill" },
+        { text = "What price would you put on me, Estelle?", next = "x3_price" },
         { text = "I'll keep my hands to myself. Farewell.", next = "END" },
       },
     },
@@ -1604,6 +1763,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_hunters = {
+      lines = {
+        { id = "x3_hunters_1", text = "Hunters of the Bloodhoof, four besides me, and a Darkspear tracker who knew the naga's ways better than any of us. They carried me to Valormok, where the orcs keep their wind riders, and from there I came by Orgrimmar and the zeppelin, because a shaman in the Valley of Wisdom said only the Forsaken knew poisons this strange." },
+      },
+      choices = {
+        { text = "Do they write to you?", next = "x3_hunters2" },
+        { text = "A long road to the Undercity. Something else.", next = "BACK" },
+      },
+    },
+    x3_hunters2 = {
+      lines = {
+        { id = "x3_hunters2_1", text = "The tracker does, in a hand I can barely read, with fish drawn in the margins to make me laugh, and they do. The Bloodhoof send their prayers by every tauren who passes through, so I am never long without a blessing, even here, where the Earth Mother's hand feels very far away." },
+      },
+      choices = {
+        { text = "You're not forgotten, then. Something else, Thersa.", next = "BACK" },
+        { text = "Rest, Thersa. I'll go.", next = "END" },
+      },
+    },
+    x3_sea = {
+      lines = {
+        { id = "x3_sea_1", text = "Only that one shore in Azshara, and I was too busy fighting to look at it, and then too sick. You have travelled more than I have, so tell me, what is the sea like, when you stand beside it with clear eyes?" },
+      },
+      choices = {
+        { text = "Endless, and grey, and always moving.", next = "BACK", reply = "Always moving. Yes, that is how it is in my dreams too, and I am glad it is not only the sickness that makes it so." },
+        { text = "Peaceful, on a calm morning. Truly.", next = "BACK", reply = "Peaceful. I will hold on to that word tonight, when the dream comes, and see whether the water listens.", fx = { trait = { kind = 1 } } },
+        { text = "Dangerous. I'd keep away from it.", next = "BACK", reply = "You may be right, and the water I drank would agree with you. Still, I should like to see it once, awake.", fx = { trait = { cautious = 1 } } },
+        { text = "Why does the sea call to you?", next = "x3_sea2" },
+      },
+    },
+    x3_sea2 = {
+      lines = {
+        { id = "x3_sea2_1", text = "I think whatever slept in that tide pool came from the sea, long ago, and it misses the deep the way I miss the plains. We are two homesick things in one body, and some nights I cannot tell which of us is dreaming." },
+      },
+      choices = {
+        { text = "That's a heavy thing to carry. Something else.", next = "BACK" },
+        { text = "Rest, Thersa. Walk with the Earth Mother.", next = "END" },
+      },
+    },
     w3_sky = {
       lines = {
         { id = "w3_sky_1", text = "He did, or a Deathguard did for him, and it was kindly meant. The clouds are the wrong shape, for they are Lordaeron clouds, low and grey and in a hurry, and the clouds over Mulgore are tall and slow and white as a kodo's milk." },
@@ -1641,6 +1838,8 @@ P:NPC {
         { text = "You are a long way from Mulgore.", next = "home" },
         { text = "Something of the water still clings to you, Thersa. I can hear it.", next = "listen", when = { class = { "DRUID", "SHAMAN" } } },
         { text = "Chemist Cuely painted a sky on your wall.", next = "w3_sky" },
+        { text = "Who else was with you on that march?", next = "x3_hunters" },
+        { text = "Have you ever seen the sea while awake, Thersa?", next = "x3_sea" },
         { text = "Rest, Thersa. I'll go.", next = "END" },
       },
     },

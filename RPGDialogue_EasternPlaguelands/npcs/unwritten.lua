@@ -325,6 +325,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_chapel = {
+      lines = {
+        { id = "x3_chapel_1", text = "You have a good eye for it. The priests say this ground was hallowed long before the plague came, and whatever they did here still holds, for the Scourge will not cross it, and the grass along the wall remembers how to be grass." },
+      },
+      choices = {
+        { text = "Could the Circle learn something from what the priests did?", next = "x3_chapel2" },
+        { text = "Light or nature, I'll take whatever holds the dead back.", next = "BACK" },
+      },
+    },
+    x3_chapel2 = {
+      lines = {
+        { id = "x3_chapel2_1", text = "I have asked, and Lord Maxwell Tyrosus was kind enough to let me kneel in the yard with my hands in the soil. What I felt there was not Elune's touch, nor the touch of any grove I know, but it was stubborn and warm all the same, and I am still deciding what to tell Moonglade of it." },
+      },
+      choices = {
+        { text = "Tell them the truth: it's something new. Let's talk of another thing.", next = "BACK" },
+        { text = "Some things needn't be explained, Rayne. What else?", next = "BACK", reply = "Spoken like one of the Dawn's soldiers, and perhaps you are right. A druid's curse is wanting to know why the rain falls as well as being glad of it." },
+      },
+    },
+    x3_carry = {
+      lines = {
+        { id = "x3_carry_1", text = "Whatever keeps them standing: bandage moss, a little salve, and seeds for anyone with the patience to plant them. Tell me, do you gather herbs on your travels, or do you leave the gathering to others?" },
+      },
+      choices = {
+        { text = "I gather wherever I go.", next = "BACK", when = { profession = "Herbalism" }, reply = "Then pick the plaguebloom with gloves, never with bare hands, and leave the roots in the ground, so the poison stays bound where it lies.", fx = { affinity = 1 } },
+        { text = "I leave it to others. Why do you ask?", next = "x3_carry2" },
+        { text = "I came here for the Scourge, not for flowers.", next = "BACK", reply = "Then I hope you come back to me for moss when they have finished with you. The Scourge have a way of teaching soldiers to love flowers." },
+      },
+    },
+    x3_carry2 = {
+      lines = {
+        { id = "x3_carry2_1", text = "Because a soldier who plucks a leaf for himself learns a little of what the land is, and one who knows the land fights harder for it. The Dawn's captains laugh at that, though I notice they still buy my moss." },
+      },
+      choices = {
+        { text = "Then perhaps I'll learn. Something else, Rayne.", next = "BACK" },
+        { text = "Keep your moss for now. I'll be off.", next = "END" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Rayne of the Cenarion Circle, and I have come to aid the Argent Dawn against the Scourge. The plague is a poison not just to the living but to the land itself, and the Circle cannot stand by while it spreads." } },
       again = { { id = "h_again", text = "What else? Ask, and I will listen as the earth listens, slowly and with care." } },
@@ -339,6 +376,8 @@ P:NPC {
         { text = "What does the Circle care about human lands?", next = "why" },
         { text = "What lies in the sky over Plaguewood?", next = "naxx" },
         { text = "Does anything grow here at all?", next = "w9_grow" },
+        { text = "The grass by the chapel wall is still green.", next = "x3_chapel" },
+        { text = "What does a druid sell to soldiers?", next = "x3_carry" },
         { text = "Elune guide you.", next = "END" },
       },
     },

@@ -201,6 +201,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_wyrm = {
+      lines = { { id = "x7_wyrm_l", text = "Every clear night, black shapes going south over the marsh toward the Wyrmbog. The lads used to wake me for it, and now they don't bother, because there's nothing a tower full of deserters can do about a dragon except keep the lamps low." } },
+      choices = {
+        { text = "Does Theramore know what's down there?", next = "x7_wyrm2" },
+        { text = "Keeping the lamps low sounds wise.", next = "x7_wyrm2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_wyrm2 = {
+      lines = { { id = "x7_wyrm2_l", text = "Theramore knows the way a man knows there's rot in his floorboards and keeps walking on them. I sent word once, before I left, and got back a note thanking me for my diligence; I used it to light the stove." } },
+      choices = {
+        { text = "Somebody in Theramore should listen.", next = "BACK", reply = "Someone in Theramore should do a great many things. I stopped waiting for them." },
+        { text = "Something else, Balos.", next = "BACK" },
+      },
+    },
+    x7_again = {
+      lines = {
+        { id = "x7_again_l", text = "Every night I ask myself the same, and every morning I'm still here. You tell me, then: if your own commander gave you an order you knew was wrong, would you obey it?" },
+        { id = "x7_again_a", when = { faction = "Alliance" }, text = "You wear the Alliance's colours, so you'll have an answer ready, I expect. Tell me plainly: if your own commander gave you an order you knew was wrong, would you obey it?" },
+      },
+      choices = {
+        { text = "I'd obey, and argue it after.", next = "x7_again2", fx = { trait = { stern = 1 } } },
+        { text = "No. I'd walk, same as you.", next = "x7_again2", fx = { trait = { brave = 1 } } },
+        { text = "I'd find a way around it.", next = "x7_again2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x7_again2 = {
+      lines = { { id = "x7_again2_l", text = "That's an easy answer in a dry room. Out here it rains on you while you decide, and the men who walked with me lost their pay and their names over my choosing, so whatever you'd do, make sure you're ready to pay for it." } },
+      choices = {
+        { text = "I'll remember that, Balos.", next = "BACK" },
+        { text = "Enough about choices. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Balos Jacken, once of the Theramore Guard, and before that of Kul Tiras, and now of this leaking tower. Ask what you came to ask, and then leave us to the mosquitoes." },
@@ -222,6 +255,8 @@ P:NPC {
         { text = "Captain Vimes wants answers from you.", next = "vimes", when = { faction = "Alliance" } },
         { text = "Do you blame Lady Proudmoore, like Reethe does?", next = "kt_jaina" },
         { text = "What do the men at Lost Point do all day?", next = "w7_days" },
+        { text = "Your lookouts must see the dragons over the Wyrmbog.", next = "x7_wyrm" },
+        { text = "Would you do it again, walking out on the Guard?", next = "x7_again" },
         { text = "I'll be going.", next = "END" },
       },
     },

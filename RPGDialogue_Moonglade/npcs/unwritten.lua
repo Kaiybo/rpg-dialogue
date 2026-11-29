@@ -21,6 +21,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_fly = {
+      lines = {
+        { id = "x8_fly_1", text = "We share a name and a road through the sky, and that is enough to make us family in the Circle's eyes. Bunthen carries druids up from Thunder Bluff when the Circle calls them, and I carry them home again, so between us no shu'halo druid has to walk the whole way." },
+        { id = "x8_fly_2", when = { class = "DRUID" }, text = "We share a name and a road through the sky, druid, and you have likely ridden it already or soon will. Bunthen carries you up from Thunder Bluff when the Circle calls, and I carry you home again, so neither of us lets a druid walk the whole way." },
+      },
+      choices = {
+        { text = "What is it like, flying that far?", next = "x8_fly2" },
+        { text = "A road through the sky is a fine thing to keep.", next = "x8_fly2" },
+        { text = "I'll keep my feet on the ground today. Something else.", next = "BACK" },
+      },
+    },
+    x8_fly2 = {
+      lines = {
+        { id = "x8_fly2_1", text = "Cold, and long, and very beautiful, with the whole of Kalimdor laid out below like a hide stretched for drying. I always look for the grass of Mulgore as we come down over the Barrens, and I always find it before the rider does." },
+      },
+      choices = {
+        { text = "You still navigate by home, then.", next = "BACK", reply = "Every tauren does, I think. The Earth Mother puts it in us before we are born." },
+      },
+    },
+    x8_foot = {
+      lines = {
+        { id = "x8_foot_1", text = "The long way, through Felwood and up through the tunnels of the Timbermaw. The furbolgs let pass only those they have reason to trust, so a druid who wants to walk here must first make friends with a people the rest of the Horde barely knows." },
+      },
+      choices = {
+        { text = "And if the Timbermaw don't trust you?", next = "x8_foot2" },
+        { text = "Making friends to reach a holy place seems fitting.", next = "x8_foot2" },
+      },
+    },
+    x8_foot2 = {
+      lines = {
+        { id = "x8_foot2_1", text = "Then you turn back, or you fight your way through, and the second is a poor way to arrive at Moonglade. I tell young druids to bring the furbolgs something honest, a kindness or a task done well, because the Timbermaw remember both." },
+      },
+      choices = {
+        { text = "Sound advice for anyone walking that road.", next = "BACK" },
+        { text = "Some would rather fly than bargain with furbolgs.", next = "BACK", reply = "Many would, and that is why the Circle keeps riders like me. Still, the walk teaches things the sky does not." },
+      },
+    },
+
     xpath = {
       narr = "Bessany smiles and runs a broad hand along the grass at her side.",
       lines = { { id = "xpath_default", text = "Through Hamuul Runetotem, who was the first of us to come to Moonglade. He said the shu'halo had walked with Cenarius long before the kaldorei found us again, and that we should walk with his teachers too." } },
@@ -74,6 +112,8 @@ P:NPC {
         { text = "Do the night elves treat you as an equal here?", next = "equal" },
         { text = "What makes Moonglade special?", next = "glade" },
         { text = "Who was your first friend among the elves?", next = "w_friend" },
+        { text = "You share a name with Bunthen Plainswind in Thunder Bluff.", next = "x8_fly" },
+        { text = "How do Horde druids reach Moonglade on foot?", next = "x8_foot" },
         { text = "Farewell, Bessany.", next = "END" },
       },
     },
@@ -146,6 +186,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_tun = {
+      lines = {
+        { id = "x8_tun_1", text = "Closely, as they step out of the furbolgs' hold and into the glade. The Timbermaw do their own judging at their end of the road, and they judge well, but they do not know the Circle's law, so the first thing I tell every newcomer is to sheathe their steel." },
+        { id = "x8_tun_2", when = { faction = "Horde" }, text = "Closely, and your people come through that way more than most, since the tunnels are your road here from Felwood. The Timbermaw judge well at their end, but they do not know the Circle's law, so the first thing I tell every newcomer is to sheathe their steel." },
+      },
+      choices = {
+        { text = "Have the furbolgs ever let through someone they shouldn't?", next = "x8_tun2" },
+        { text = "The furbolgs must be good friends to the Circle.", next = "x8_tun2" },
+        { text = "I'll keep my blade sheathed. Something else.", next = "BACK" },
+      },
+    },
+    x8_tun2 = {
+      lines = {
+        { id = "x8_tun2_1", text = "Once, a satyr wearing a cloak and a borrowed name, and it was the Timbermaw who sent word after him before we had even seen him. They hate the Legion's taint more than we do, I think, because they have watched it rot their brothers in Felwood." },
+      },
+      choices = {
+        { text = "Then the glade owes them a debt.", next = "BACK" },
+      },
+    },
+    x8_barrow = {
+      lines = {
+        { id = "x8_barrow_1", text = "Sleepers, {class}. Druids who have gone into the Emerald Dream and left their bodies in the dens to wait for them, and the wardens keep watch so that nothing disturbs them before they choose to wake. The Arch Druid himself is said to lie in the deepest of them." },
+      },
+      choices = {
+        { text = "Why must they be guarded?", next = "x8_barrow2" },
+        { text = "Sleeping that long sounds like a kind of death.", next = "x8_barrow2" },
+      },
+    },
+    x8_barrow2 = {
+      lines = {
+        { id = "x8_barrow2_1", text = "Because a sleeper's body is as helpless as a newborn fawn, and the Dream is not always kind to those who wander it. If one of them stirs or cries out, we send for Rabine Saturna, and otherwise we stand our watch and keep our voices low." },
+      },
+      choices = {
+        { text = "A strange duty, but an honourable one.", next = "BACK" },
+        { text = "I'll go quietly past the dens, then.", next = "BACK" },
+      },
+    },
+
     xfight = {
       narr = "The warden's mouth thins, and for a moment she looks very old.",
       lines = { { id = "xfight_default", text = "More than once. An orc and a human came to blows by the lake last spring, over a word neither would repeat. We put them both in roots until they cooled. They left the glade the next morning, still glaring, but alive." } },
@@ -186,6 +264,8 @@ P:NPC {
         { text = "Why keep the peace between enemies?", next = "peace" },
         { text = "What is this place?", next = "place" },
         { text = "What's the hardest part of your watch?", next = "w_hard" },
+        { text = "Travellers come through the Timbermaw tunnels. Do you watch them?", next = "x8_tun" },
+        { text = "What lies in the Stormrage Barrow Dens?", next = "x8_barrow" },
         { text = "I'll keep the peace.", next = "END" },
       },
     },

@@ -40,6 +40,8 @@ P:NPC {
         { text = "What's the biggest tree ever cut here?", next = "ybig" },
         { text = "I'm a dwarf. We know about axes.", next = "ydwarf", when = { race = "Dwarf" } },
         { text = "Show me how the loggers cut the notch.", next = "e3_notch" },
+        { text = "Does the supply wagon come regularly?", next = "q7_wagon" },
+        { text = "Test me, then. Which way does a tree fall?", next = "q7_quiz" },
         { text = "Keep clear of the saws, Eric.", next = "END" },
       },
     },
@@ -113,6 +115,43 @@ P:NPC {
         { text = "Your father's a good teacher.", next = "BACK" },
       },
     },
+    q7_wagon = {
+      lines = {
+        { id = "q7_wagon_l0", text = "Ormin Pelford brings it from the trading post, with new saws and axe heads and a sack of salt for the cook. Last week he came in late and wet to the knees and said he'd been cleaning the axe in the river, and the men all looked at each other." },
+      },
+      choices = {
+        { text = "What do the men think happened?", next = "q7_wagon2" },
+        { text = "Cleaning axes in rivers is a fine habit.", next = "BACK", reply = "That's what Ormin said, and nobody believed him, but they were nice about it." },
+      },
+    },
+    q7_wagon2 = {
+      lines = {
+        { id = "q7_wagon2_l0", text = "Dad says it's none of our business, and that Ormin's never once been short on a count, which is worth more than dry boots. The saws are from Smith Argus in Goldshire, and Dad says a Goldshire saw cuts truer than anything from the city." },
+      },
+      choices = {
+        { text = "Your dad sounds a fair man.", next = "BACK" },
+        { text = "Argus makes good saws, then. Something else?", next = "BACK" },
+      },
+    },
+    q7_quiz = {
+      lines = {
+        { id = "q7_quiz_l0", text = "All right! The notch is on the river side, and the heavy branches are on the river side too. Which way does it fall?" },
+      },
+      choices = {
+        { text = "Toward the river, into the notch.", next = "q7_quiz2", fx = { trait = { curious = 1 } }, reply = "Right! You'd make a logger, nearly." },
+        { text = "Away from the notch.", next = "q7_quiz2", reply = "No! That's what everybody says, and then they get flattened." },
+        { text = "Toward the heavy branches, whatever the notch says.", next = "q7_quiz2", when = { race = "Dwarf" }, reply = "That's a dwarf answer, Dad says, and it's half right, which is the dangerous half." },
+      },
+    },
+    q7_quiz2 = {
+      lines = {
+        { id = "q7_quiz2_l0", text = "The notch and the branches have to agree, or the tree does what it likes, and a tree that does what it likes kills people. That's why Dad looks at every tree for ages before he cuts, and the other men laugh, and he's never been hurt." },
+      },
+      choices = {
+        { text = "Your father's a careful man.", next = "BACK" },
+        { text = "I'll leave the trees to him. Ask me something, Eric?", next = "BACK" },
+      },
+    },
   },
   topics = {
     raelen = { { id = "yt_raelen", text = "Supervisor Raelen shouts a lot, but she knows the name of every tree in the cutting." } },
@@ -157,6 +196,8 @@ P:NPC {
         { text = "What worries you about the camp?", next = "yworry" },
         { text = "I'm a hunter. My pet's a beast too.", next = "ypet", when = { class = "HUNTER" } },
         { text = "You found a horseshoe by the stables?", next = "e3_horseshoe" },
+        { text = "Who comes to buy the horses?", next = "q7_buy" },
+        { text = "Will you ask me something about horses?", next = "q7_horse" },
         { text = "Goodbye, Jay.", next = "END" },
       },
     },
@@ -227,6 +268,43 @@ P:NPC {
         { text = "Luck won't stop wolves, Jay.", next = "BACK" },
       },
     },
+    q7_buy = {
+      lines = {
+        { id = "q7_buy_l0", text = "Knights and rich adventurers, mostly, with great heavy purses, and Katie won't sell to just anybody, only to Stormwind folk or friends the kingdom trusts. She looks at them for a long while first, the way the horses look at me." },
+      },
+      choices = {
+        { text = "Has anybody chosen the pinto yet?", next = "q7_buy2" },
+        { text = "Katie's careful with her horses. Good.", next = "BACK" },
+      },
+    },
+    q7_buy2 = {
+      lines = {
+        { id = "q7_buy2_l0", text = "Last month, a knight with so much gold he had to carry it in two bags, and he chose the pinto, and I was so happy I gave her an extra brushing to say goodbye. The chestnut mare's still here, so I've a while yet to save up." },
+      },
+      choices = {
+        { text = "Keep saving, Jay.", next = "BACK" },
+        { text = "The chestnut's waiting for you. Something else?", next = "BACK" },
+      },
+    },
+    q7_horse = {
+      lines = {
+        { id = "q7_horse_l0", text = "All right. Have you got a horse of your own, or do you walk everywhere like us?" },
+      },
+      choices = {
+        { text = "I ride a horse of my own.", next = "q7_horse2", when = { minLevel = 40 }, reply = "You do? What's her name? No, don't tell me, I'll guess it by looking at you." },
+        { text = "I walk, mostly, or take the gryphons.", next = "q7_horse2", reply = "Gryphons don't count, they're too proud to be brushed." },
+        { text = "I've a cat instead, a big one.", next = "q7_horse2", when = { race = "NightElf" }, reply = "A saber? Do sabers like being brushed? I bet they purr." },
+      },
+    },
+    q7_horse2 = {
+      lines = {
+        { id = "q7_horse2_l0", text = "Whatever you ride, talk to it every day, even if it's only nonsense, because Randal says a horse that's talked to trusts you on the road when things go bad. I talk to the chestnut about everything, and she's never told anybody." },
+      },
+      choices = {
+        { text = "She keeps your secrets well.", next = "BACK" },
+        { text = "I'll talk to my mount more. One more thing, Jay?", next = "BACK" },
+      },
+    },
   },
   topics = {
     katie = { { id = "yt_katie", text = "Katie Hunter talks to every traveller who comes through, and she always knows the gossip from Goldshire first." } },
@@ -271,6 +349,8 @@ P:NPC {
         { text = "Where are your parents now?", next = "yparents" },
         { text = "I could teach you to hide in shadows.", next = "yshadow", when = { class = "ROGUE" } },
         { text = "What's the squeaky board for in your plan?", next = "e3_squeak" },
+        { text = "What's Kyle like as a cousin?", next = "q7_kyle" },
+        { text = "Ask me anything about wolves.", next = "q7_wolf" },
         { text = "Hold fast in there, Kevin.", next = "END" },
       },
     },
@@ -344,6 +424,43 @@ P:NPC {
         { text = "Stay inside, Kevin. I mean it.", next = "BACK" },
       },
     },
+    q7_kyle = {
+      lines = {
+        { id = "q7_kyle_l0", text = "He's all right, only he's useless at coughing, because he coughs too early every single time. I think he's just bad at it, and I'm going to teach him properly when I've time." },
+      },
+      choices = {
+        { text = "Maybe Kyle has his reasons.", next = "q7_kyle2" },
+        { text = "Coughing on cue is harder than it looks.", next = "BACK" },
+      },
+    },
+    q7_kyle2 = {
+      lines = {
+        { id = "q7_kyle2_l0", text = "Kyle doesn't have reasons, he has worries, Mother says. At night when the wolves howl he comes and sits on the end of my bed and pretends he's checking the window, and I let him, because I'm braver." },
+      },
+      choices = {
+        { text = "That's kind of you, Kevin.", next = "BACK" },
+        { text = "Brave cousins look after worried ones. Something else?", next = "BACK" },
+      },
+    },
+    q7_wolf = {
+      lines = {
+        { id = "q7_wolf_l0", text = "Have you seen one close? Really close? How big is it, and does it smell, and do its eyes shine?" },
+      },
+      choices = {
+        { text = "Big as a pony, and its eyes shine.", next = "q7_wolf2", fx = { trait = { brave = 1 } }, reply = "As big as a pony! I'm telling Eric, and he'll make it two ponies." },
+        { text = "Close enough, and I'd rather not again.", next = "q7_wolf2", fx = { trait = { cautious = 1 } }, reply = "But you're all right, so it wasn't that bad, was it?" },
+        { text = "{pet} is a wolf, near enough.", next = "q7_wolf2", when = { class = "HUNTER" }, reply = "{pet} is? Then I've seen one up close after all, and I'm not even scared!" },
+      },
+    },
+    q7_wolf2 = {
+      lines = {
+        { id = "q7_wolf2_l0", text = "I'm going to draw one on the wall by my bed, from what you said, so I don't have to sneak out to see. Mother might not like it on the wall, but it's better than me on the woodpile, so she'll probably say yes." },
+      },
+      choices = {
+        { text = "That's a much better plan.", next = "BACK" },
+        { text = "Draw it big. Something else, Kevin?", next = "BACK" },
+      },
+    },
   },
   topics = {
     kyle = { { id = "yt_kyle", text = "Kyle's my cousin. He's careful about everything, which is useful, but he never ever wants to have any fun." } },
@@ -388,6 +505,8 @@ P:NPC {
         { text = "How did Kevin come to live with you?", next = "ycousin" },
         { text = "I'm a healer. Do you need anything?", next = "yheal", when = { class = { "PRIEST", "PALADIN", "DRUID", "SHAMAN" } } },
         { text = "What words did the brother say when he mended the logger?", next = "e3_words" },
+        { text = "What does Marshal Haggard do on his porch?", next = "q7_hag" },
+        { text = "Do you think the Light is real, Kyle?", next = "q7_light" },
         { text = "Look after him, Kyle.", next = "END" },
       },
     },
@@ -459,6 +578,44 @@ P:NPC {
         { text = "Kevin will manage without you, surely.", next = "BACK" },
       },
     },
+    q7_hag = {
+      lines = {
+        { id = "q7_hag_l0", text = "He sits with a crossbow across his knees and a pipe he never lights, watching the tree line. At dusk he walks round every house and knocks twice on each door, and I worked out that's him counting us." },
+      },
+      choices = {
+        { text = "Does he ever knock differently?", next = "q7_hag2" },
+        { text = "A quiet way to keep a camp safe.", next = "BACK" },
+      },
+    },
+    q7_hag2 = {
+      lines = {
+        { id = "q7_hag2_l0", text = "Once he knocked only once, and Mother went white, but it was only that he'd hurt his hand on the latch. Now I knock back twice from inside, so he knows we're all here, and he's started waiting for it." },
+      },
+      choices = {
+        { text = "That's a good signal.", next = "BACK" },
+        { text = "Two knocks for safe. I'll remember. Something else?", next = "BACK" },
+      },
+    },
+    q7_light = {
+      lines = {
+        { id = "q7_light_l0", text = "I think so, but I've only seen it once, on the logger's arm. Do you think it's real?" },
+      },
+      choices = {
+        { text = "I carry it in my hands, Kyle.", next = "q7_light2", when = { class = { "PRIEST", "PALADIN" } }, fx = { trait = { pious = 1 } }, reply = "You do? Then I wasn't imagining it, and Kevin owes me an apology." },
+        { text = "I believe it is.", next = "q7_light2", fx = { trait = { pious = 1 } }, reply = "That's what Mother says, and she's mostly right about things." },
+        { text = "I'm not sure, honestly.", next = "q7_light2", fx = { trait = { skeptical = 1 } }, reply = "That's all right, I wasn't sure either until I saw it." },
+        { text = "My people trust Elune and the moon.", next = "q7_light2", when = { race = "NightElf" }, reply = "Is the moon like the Light? I'll ask the brother, he knows everything." },
+      },
+    },
+    q7_light2 = {
+      lines = {
+        { id = "q7_light2_l0", text = "The brother said the Light's quieter than people think, and that it mostly looks like someone staying when they could leave. I've been thinking about that, because it sounds a lot like minding Kevin." },
+      },
+      choices = {
+        { text = "It sounds exactly like minding Kevin.", next = "BACK" },
+        { text = "The brother was wise. Ask me something else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     abbey = { { id = "yt_abbey", text = "Northshire Abbey is where the brothers learn the Light. One day I'm going to walk there and ask to join." } },
@@ -503,6 +660,8 @@ P:NPC {
         { text = "Have you ever been beyond Eastvale?", next = "ybeyond" },
         { text = "I serve in the Alliance's army.", next = "yarmy", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "What do you think of Marshal Haggard?", next = "e3_haggard" },
+        { text = "What's out at the far cutting?", next = "q7_far" },
+        { text = "Would you like advice on your watch?", next = "q7_post" },
         { text = "Carry on, watchman.", next = "END" },
       },
     },
@@ -576,6 +735,43 @@ P:NPC {
         { text = "Don't let it go to your head.", next = "BACK" },
       },
     },
+    q7_far = {
+      lines = {
+        { id = "q7_far_l0", text = "The best oaks in Eastvale, and the wolf dens, because the cutting's opened the woods right up to their hill. My father's out there, and he says the wolves watch the men work like they're waiting their turn." },
+      },
+      choices = {
+        { text = "Why not stop cutting there?", next = "q7_far2" },
+        { text = "Wolves waiting their turn. That's grim.", next = "BACK" },
+      },
+    },
+    q7_far2 = {
+      lines = {
+        { id = "q7_far2_l0", text = "Marshal Haggard wants the far cutting stopped till spring, and Supervisor Raelen says Stormwind won't wait for spring. So the men go out with three guards, and I stand here and count them out and count them back." },
+      },
+      choices = {
+        { text = "Keep counting them back.", next = "BACK" },
+        { text = "Stormwind asks a great deal. Something else, Solomon?", next = "BACK" },
+      },
+    },
+    q7_post = {
+      lines = {
+        { id = "q7_post_l0", text = "Advice? From a real one? Yes, please, and tell me honestly what I'm doing wrong." },
+      },
+      choices = {
+        { text = "Stand with the sun behind you.", next = "q7_post2", reply = "So anything coming sees the sun and not me! I'll move this afternoon." },
+        { text = "Get a horn and stop shouting.", next = "q7_post2", fx = { trait = { practical = 1 } }, reply = "A horn! The cook's got an old one for calling supper. I'll ask her." },
+        { text = "Watch the birds. They'll warn you first.", next = "q7_post2", when = { class = "HUNTER" }, reply = "The birds? I never thought of the birds, and they're right there." },
+      },
+    },
+    q7_post2 = {
+      lines = {
+        { id = "q7_post2_l0", text = "I'll do it, and I'll tell Marshal Haggard it was a soldier's advice, so he doesn't think I made it up. See first and speak second, he says, but I think it's all right to speak first when you're asking." },
+      },
+      choices = {
+        { text = "It is, Solomon.", next = "BACK" },
+        { text = "You'll make a fine guard. Something else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     thomas = { { id = "yt_thomas", text = "Guard Thomas on the east bridge taught me what a watch is for. You notice, and then you tell." } },
@@ -624,6 +820,8 @@ P:NPC {
         { text = "Where did you learn your trade?", next = "ylearn" },
         { text = "What's the grey bolt you warned me off?", next = "ygrey" },
         { text = "What's the worst thing Theocritus has spilled?", next = "e3_spill" },
+        { text = "Do you dress the gnome who feeds the wards?", next = "q7_serv" },
+        { text = "You're eyeing my clothes, Master Eberlein.", next = "q7_made" },
         { text = "Good day, Master Eberlein.", next = "END" },
       },
     },
@@ -688,6 +886,43 @@ P:NPC {
       choices = {
         { text = "Wise planning. Something else.", next = "BACK" },
         { text = "Perhaps he should wear an apron.", next = "BACK" },
+      },
+    },
+    q7_serv = {
+      lines = {
+        { id = "q7_serv_l0", text = "The little one who counts the stairs? He keeps asking me to count them for him, and I tell him I count stitches, not steps. He's the only gnome in this tower whose sleeves I don't cut short, because he has never once set them alight." },
+      },
+      choices = {
+        { text = "What does he wear?", next = "q7_serv2" },
+        { text = "A gnome with unsinged sleeves is a rare thing.", next = "BACK" },
+      },
+    },
+    q7_serv2 = {
+      lines = {
+        { id = "q7_serv2_l0", text = "The same brown robe every day, because it was the last thing he bought before Gnomeregan fell, and I've patched it eleven times. I've offered to make him a new one, and he won't hear of it, and I find I respect that more than I'd like." },
+      },
+      choices = {
+        { text = "Some cloth is worth keeping.", next = "BACK" },
+        { text = "Patch it a twelfth time, then. Something else?", next = "BACK" },
+      },
+    },
+    q7_made = {
+      lines = {
+        { id = "q7_made_l0", text = "I am. Tell me, when did you last wear anything made for you, rather than something you took off a bandit?" },
+      },
+      choices = {
+        { text = "Never. Everything I own was found.", next = "q7_made2", fx = { trait = { witty = 1 } }, reply = "I can tell, and I say that with great sympathy." },
+        { text = "My mother made this, long ago.", next = "q7_made2", fx = { trait = { kind = 1 } }, reply = "Then I'll not say a word against it, though the seams are begging me to." },
+        { text = "I made it myself, thank you.", next = "q7_made2", when = { profession = "Tailoring" }, reply = "Did you? The cuffs are good; the shoulders we'll not discuss." },
+      },
+    },
+    q7_made2 = {
+      lines = {
+        { id = "q7_made2_l0", text = "A garment made for you learns your shoulders and keeps your shape, and one taken off a stranger keeps his. It's why so many adventurers walk as though they're borrowing someone else's back." },
+      },
+      choices = {
+        { text = "I'll think about that.", next = "BACK" },
+        { text = "Borrowing someone's back. I'll ask about something else.", next = "BACK" },
       },
     },
   },

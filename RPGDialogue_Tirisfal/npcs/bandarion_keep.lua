@@ -777,6 +777,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_riders = {
+      lines = {
+        { id = "x3_riders_1", text = "Like sacks of turnips, most of them, because half were clerks and cobblers before they died, and the other half learned to ride on living horses that cared whether they fell off. A dead charger doesn't care, so I spend my mornings teaching knights to stay in the saddle and my afternoons picking them out of the mud." },
+      },
+      choices = {
+        { text = "Who's the worst of them?", next = "x3_riders2" },
+        { text = "Turnips with swords. I'll keep that picture. Something else.", next = "BACK" },
+      },
+    },
+    x3_riders2 = {
+      lines = {
+        { id = "x3_riders2_1", text = "I'll not name names, oi, but there's one who steers with his knees and prays at the horse, and neither of them listens to the other. Danitha rides like she was born in a saddle, mind, and the trainees would learn more watching her than listening to Hilda shout." },
+      },
+      choices = {
+        { text = "Then I'll watch Danitha. Something else, Ephram.", next = "BACK" },
+        { text = "I ride well enough myself.", next = "BACK", when = { class = "PALADIN" }, reply = "We'll see about that, won't we? Come round the back one morning and I'll put you up on old Cinder, and we'll find out who's the turnip." },
+      },
+    },
+    x3_mount = {
+      lines = {
+        { id = "x3_mount_1", text = "More than you've got, because these are the keep's horses and they carry the keep's knights, not every traveller who wanders up the hill. Tell me, though, do you ride at all, or do you walk everywhere like a gnoll?" },
+      },
+      choices = {
+        { text = "I ride when I can afford to.", next = "BACK", reply = "Then you'll know what a horse costs in oats, and a dead horse costs nothing in oats and everything in temper." },
+        { text = "Tauren don't ride horses, Ephram. We'd flatten them.", next = "BACK", when = { race = "Tauren" }, reply = "Ha! You would, and I'd charge you for the horse. Kodo, isn't it, with your lot? I'd like to shoe one of those before I fall apart." },
+        { text = "I walk. What's wrong with walking?", next = "x3_mount2" },
+      },
+    },
+    x3_mount2 = {
+      lines = {
+        { id = "x3_mount2_1", text = "Nothing, if you like blisters and turning up late to every fight. A horse carries you to the battle with your wind still in you, and carries you out of it when the battle's gone wrong, which is the part folk forget until they're limping home." },
+      },
+      choices = {
+        { text = "Point taken. Something else, Ephram.", next = "BACK" },
+        { text = "I'll walk on, then. Good day.", next = "END" },
+      },
+    },
     w3_shoe = {
       lines = {
         { id = "w3_shoe_1", text = "Same as a living one, only it doesn't flinch when the nail goes in, which takes the fun out of it if I'm honest. Angus makes the shoes from old scrap and I nail them on, and Jorin pretends he doesn't know where the nails come from." },
@@ -824,6 +861,8 @@ P:NPC {
         { text = "I've a way with beasts myself.", next = "xhunt", when = { class = "HUNTER" } },
         { text = "Show me the stables.", next = "BUSINESS" },
         { text = "How do you shoe a dead horse?", next = "w3_shoe" },
+        { text = "Do the paladins here ride well?", next = "x3_riders" },
+        { text = "What would it take to ride one of your chargers?", next = "x3_mount" },
         { text = "I'll leave you to it.", next = "END" },
       },
     },
@@ -1099,6 +1138,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_dummy = {
+      lines = {
+        { id = "x3_dummy_1", text = "They're Scarlet tabards stuffed with straw from the old keep's mattresses, and the trainees hit harder once they know whose colours they're hitting. Angus stitches them back together every evening, grumbling that it's the worst use of a smith he's ever heard of." },
+      },
+      choices = {
+        { text = "Where did you come by Scarlet tabards?", next = "x3_dummy2" },
+        { text = "Fitting target practice. Something else, Hilda.", next = "BACK" },
+      },
+    },
+    x3_dummy2 = {
+      lines = {
+        { id = "x3_dummy2_1", text = "Off Scarlets, recruit, where else? The Crusade sends patrols past the bluffs every other week, and the ones who don't go home leave their laundry behind, so it's a sort of donation, if you squint." },
+      },
+      choices = {
+        { text = "Generous of them. Can I ask you something else?", next = "BACK" },
+        { text = "That's grim, even for the Forsaken.", next = "BACK", reply = "Grim's the whole country, recruit. At least our grim gets put to some use." },
+      },
+    },
+    x3_test = {
+      lines = {
+        { id = "x3_test_1", text = "To get up, first, because everyone falls on the dummies and only the ones who stand again are worth teaching. Here's your first test, then: when the trainee beside you goes down, do you haul them up, or let them find their own feet?" },
+      },
+      choices = {
+        { text = "I haul them up. Nobody stands alone.", next = "BACK", reply = "Soft, but the right kind of soft, and Danitha would keep you for it. I'd only shout at you a little.", fx = { align = { light = 1 } } },
+        { text = "They rise alone. That's how they learn.", next = "BACK", reply = "Hard, and fair. You'd last a season on my yard, which is more than most of them manage.", fx = { align = { light = -1 } } },
+        { text = "Which is the right answer?", next = "x3_test2" },
+      },
+    },
+    x3_test2 = {
+      lines = {
+        { id = "x3_test2_1", text = "Both, recruit, which is why it's a test and not a rule. On the yard you let them find their own feet, and on a battlefield you drag them out by the collar, and the whole trick is never mixing up the two." },
+      },
+      choices = {
+        { text = "A fine distinction. Something else.", next = "BACK" },
+        { text = "I'll remember that. Good day, Hilda.", next = "END" },
+      },
+    },
     w3_danitha = {
       lines = {
         { id = "w3_danitha_1", text = "She's the only commander I've served under, living or dead, who's never once asked me to be gentle. She took a ruin and a handful of burned-out knights and called it a keep, and I'd follow her into the Plaguelands with a broken mace and no shield." },
@@ -1147,6 +1223,8 @@ P:NPC {
         { text = "Could you train someone who isn't a paladin?", next = "xnonpal", when = { ["not"] = { class = "PALADIN" } } },
         { text = "Please train me.", next = "BUSINESS", when = { class = "PALADIN" } },
         { text = "What do you make of Danitha Morr?", next = "w3_danitha" },
+        { text = "Those training dummies have taken some punishment.", next = "x3_dummy" },
+        { text = "What would you teach me, if I were one of yours?", next = "x3_test" },
         { text = "I'll let you get back to it.", next = "END" },
       },
     },

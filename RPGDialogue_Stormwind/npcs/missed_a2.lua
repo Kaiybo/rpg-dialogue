@@ -334,6 +334,8 @@ P:NPC {
         { text = "What does Rema think of the Defias trouble?", next = "x_rema" },
         { text = "Your wife's stitching is said to be fine work.", next = "x_tailor", when = { profession = "Tailoring" } },
         { text = "How do the shop's books look this season?", next = "e3_books" },
+        { text = "What's Harlan at the Lionheart like to work for?", next = "q7_harlan" },
+        { text = "Your Rema would despair of my clothes.", next = "q7_mend" },
         { text = "Good day, Corbett.", next = "END" },
       },
     },
@@ -417,6 +419,43 @@ P:NPC {
         { text = "The nobles always pay the least.", next = "BACK" },
       },
     },
+    q7_harlan = {
+      lines = {
+        { id = "q7_harlan_l0", text = "Exacting, friend. He holds every padded shirt up to the window looking for thin patches, and last month he sent a whole crate back because the stitches ran crooked, which Rema still hasn't forgiven." },
+      },
+      choices = {
+        { text = "Crooked stitches hardly matter under mail.", next = "q7_harlan2" },
+        { text = "A careful buyer keeps a shop honest.", next = "BACK" },
+      },
+    },
+    q7_harlan2 = {
+      lines = {
+        { id = "q7_harlan2_l0", text = "That's what Rema said, until Harlan told her the mail goes out on recruits marching to Redridge, and a crooked seam rubs a lad raw by the second day. She unpicked the whole crate herself without a word, and she's checked every stitch twice since." },
+      },
+      choices = {
+        { text = "Then Harlan was right to send it back.", next = "BACK" },
+        { text = "Good of her. Let me ask you something else.", next = "BACK" },
+      },
+    },
+    q7_mend = {
+      lines = {
+        { id = "q7_mend_l0", text = "I wasn't going to say so, friend, but she would, and she'd reach for her pins before you'd finished saying good day. Who does your mending, out there on the roads?" },
+      },
+      choices = {
+        { text = "I mend my own, badly.", next = "q7_mend2", fx = { trait = { practical = 1 } }, reply = "Badly's better than not at all, and Rema would say the same, kindly." },
+        { text = "I sew my own, and well enough.", next = "q7_mend2", when = { profession = "Tailoring" }, reply = "Do you? Then forgive me, it must be the road and not the needle." },
+        { text = "Nobody. I just buy new when it tears.", next = "q7_mend2", reply = "Don't let Rema hear that, friend, or she'll have you sat down with a thimble before supper." },
+      },
+    },
+    q7_mend2 = {
+      lines = {
+        { id = "q7_mend2_l0", text = "Then take the trick she taught me: carry a hank of waxed thread and double the stitches wherever the weight sits, at the shoulders and the knees. A coat sewn that way outlasts the man inside it, she says, and I hope she's wrong about the second part." },
+      },
+      choices = {
+        { text = "Waxed thread and double stitches. I'll remember.", next = "BACK" },
+        { text = "Rema knows her trade. One more question, Corbett.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "I married a tailor and I've carried her parcels ever since, and I've never regretted a step of it. We've had the shop by the bridge since the canals were dug anew." } },
@@ -465,6 +504,8 @@ P:NPC {
         { text = "Stretching the truth is harmless if it fills a tavern.", next = "x_stance" },
         { text = "Do mages drink at the Recluse?", next = "x_mage", when = { class = "MAGE" } },
         { text = "Does any other tavern compete with the Recluse?", next = "e3_rival" },
+        { text = "Your voice must be raw by evening.", next = "q7_voice" },
+        { text = "Who walks these lawns besides you?", next = "q7_lawn" },
         { text = "Perhaps later, Erich.", next = "END" },
       },
     },
@@ -547,6 +588,43 @@ P:NPC {
       choices = {
         { text = "Spite is a fine reason to shout. Something else.", next = "BACK" },
         { text = "Best stay clear of that door, Erich.", next = "BACK" },
+      },
+    },
+    q7_voice = {
+      lines = {
+        { id = "q7_voice_l0", text = "Raw as a peeled onion, friend, and I soothe it with Steven's honey cider. You can help me, as it happens: which is better, the warmest hearth in the Mage Quarter, or the only tavern a wizard can't improve?" },
+      },
+      choices = {
+        { text = "The warmest hearth. Simple and true.", next = "q7_voice2", fx = { trait = { kind = 1 } }, reply = "Simple and true, he says, as if those ever filled a tavern! Still, I like it." },
+        { text = "The wizard line. It'll start arguments.", next = "q7_voice2", fx = { trait = { witty = 1 } }, reply = "Arguments are custom, friend, because nobody argues standing up for long." },
+        { text = "Neither. Just tell them the food is good.", next = "q7_voice2", fx = { trait = { practical = 1 } }, reply = "The food is good. That's dreadfully plain, and it might just work." },
+      },
+    },
+    q7_voice2 = {
+      lines = {
+        { id = "q7_voice2_l0", text = "Then I'll shout that one tomorrow and tell Steven it was your idea, so that if Joachim complains I've somebody to blame. A man in my trade always keeps a spare name about him for that purpose." },
+      },
+      choices = {
+        { text = "Blame me, then. I don't mind.", next = "BACK" },
+        { text = "I'll stay out of Joachim's sight. What else?", next = "BACK" },
+      },
+    },
+    q7_lawn = {
+      lines = {
+        { id = "q7_lawn_l0", text = "Apprentices with their noses in books who walk into the fountain, old archmages in robes too good for the grass, and Officer Pomeroy, who passes me twice an hour and writes something down each time." },
+      },
+      choices = {
+        { text = "What does Pomeroy write about you?", next = "q7_lawn2" },
+        { text = "Apprentices walking into fountains sounds worth watching.", next = "BACK", reply = "It is, friend, and on a good day I sell the watchers a drink afterwards." },
+      },
+    },
+    q7_lawn2 = {
+      lines = {
+        { id = "q7_lawn2_l0", text = "I asked him once, and he said noise complaints, unresolved. I've decided to take it as a mark of respect, because the alternative is a fine, and I'd sooner be respected." },
+      },
+      choices = {
+        { text = "Respect it is, then. I'll ask about something else.", next = "BACK" },
+        { text = "You could try shouting a little quieter.", next = "BACK", reply = "And lose my living? Not for all the ledgers in the guardhouse." },
       },
     },
   },

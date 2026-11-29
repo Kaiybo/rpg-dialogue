@@ -34,6 +34,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_powder = {
+      lines = {
+        { id = "q4_powder_l", text = "The fine stuff's milled in Ironforge, by the Military Ward's powder-wrights, an' comes down the road on a cart that nobody's allowed tae smoke near. The coarse blastin' powder I grind here myself, slow, in a stone bowl, for I'll no' trust a gnome's grindin' engine wi' it after what I've seen." },
+      },
+      choices = {
+        { text = "What did you see?", next = "q4_powder2" },
+        { text = "Grinding it by hand sounds slow and dangerous.", next = "q4_powder2" },
+        { text = "Best not to ask more. Something else, Loslor.", next = "BACK" },
+      },
+    },
+    q4_powder2 = {
+      lines = {
+        { id = "q4_powder2_l", text = "A grindin' engine wi' a spark-wheel in it, which is exactly as clever as it sounds, an' a gnome who now has eyebrows drawn on wi' charcoal. Slow is safe, an' safe is why I've still got mine, an' all ten fingers tae count my crates wi'." },
+      },
+      choices = {
+        { text = "Slow and safe. I can respect that.", next = "BACK", reply = "Good, then ye can buy from me wi' a clear conscience." },
+        { text = "The gnome must have learned something, at least.", next = "BACK", reply = "Aye, he learned tae draw. Very fine eyebrows they are, too." },
+      },
+    },
+    q4_adv = {
+      lines = {
+        { id = "q4_adv_l", text = "Blastin' powder an' bolts for their own contraptions, if they're engineers, an' if they're no', they want somethin' tae throw at troggs, which I'll no' sell tae anyone who looks like they'd light it indoors. Ye'd be surprised how many look like that." },
+      },
+      choices = {
+        { text = "I'm an engineer. Powder and bolts, please.", next = "q4_adv2", when = { profession = "Engineering" } },
+        { text = "And do I look like I'd light it indoors?", next = "q4_adv2" },
+        { text = "Not tonight, thanks. Another question.", next = "BACK" },
+      },
+    },
+    q4_adv2 = {
+      lines = {
+        { id = "q4_adv2_l", text = "Ye look like ye'd light it near the door, which is close enough tae make me nervous. Every engineer starts wi' rough powder an' a handful o' copper bolts, an' if ye keep yer fingers past the first month, Bronk'll teach ye the rest." },
+        { id = "q4_adv2_en", when = { profession = "Engineering" }, text = "A real engineer, good. Then ye'll ken the rough powder's for practice an' the coarse for when ye mean it, an' if ye need copper bolts by the handful, I've a barrel o' them Bronk's students havenae blown up yet." },
+      },
+      choices = {
+        { text = "I'll mind the door.", next = "BACK", reply = "Mind the roof as well. It's the Depot's, an' Beldin counts the beams." },
+        { text = "Ten fingers, Loslor. I'll keep them.", next = "BACK", reply = "That's the spirit. Count them every mornin'.", fx = { affinity = 1 } },
+      },
+    },
     w2_danger = {
       lines = {
         { id = "w2_danger_l0", text = "Coarse blasting powder in the back, packed in sawdust. One crate o' it would take the Depot roof off, an' I've six. I sleep above the shop, which tells ye how much I trust my own packin'." },
@@ -82,6 +121,8 @@ P:NPC {
         { text = "Gnomeregan's engineers must have bought from you once.", next = "lr_gnome", when = { race = "Gnome" } },
         { text = "I shoot one of Hegnar's guns myself.", next = "lr_hunter", when = { class = "HUNTER" } },
         { text = "What's the most dangerous thing you stock?", next = "w2_danger" },
+        { text = "Where does all your powder come from?", next = "q4_powder" },
+        { text = "What do adventurers buy from you, mostly?", next = "q4_adv" },
         { text = "Good day, Loslor.", next = "END" },
       },
     },
@@ -1423,6 +1464,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_news = {
+      lines = {
+        { id = "q4_news_l", text = "Trouble from the east, mostly, for every carter who comes up from Loch Modan says the troggs are worse than ever an' Thelsamar's walls are gettin' shorter. An' from the Wetlands, they say the Dragonmaw orcs are out o' their caves an' bold, which Belm says is nonsense an' I say is why the gryphons fly so high." },
+      },
+      choices = {
+        { text = "Who do you believe, the carters or Belm?", next = "q4_news2" },
+        { text = "I've heard the same about the Wetlands.", next = "q4_news2" },
+        { text = "Troubling news. Anything else, Kogan?", next = "BACK" },
+      },
+    },
+    q4_news2 = {
+      lines = {
+        { id = "q4_news2_l", text = "The carters, always, for a carter's got nae reason tae lie an' every reason tae get home. Belm only disbelieves bad news because it's bad for trade, an' I tell him the troggs won't stop at Thelsamar just because he's got rooms tae let." },
+      },
+      choices = {
+        { text = "Belm has a business to protect.", next = "BACK", reply = "Aye, an' I've a stool tae protect, an' mine's the better cause." },
+        { text = "You're right to listen to the road.", next = "BACK", reply = "Course I am. I'm always right. Ask anyone but Belm." },
+      },
+    },
+    q4_settle = {
+      lines = {
+        { id = "q4_settle_l", text = "Would ye? Grand! Belm says Thunder Ale's best drunk cold off the snow, an' I say it wants tae sit by the fire till it's warm as blood, for that's how my father drank it. Which is it, then, an' mind ye answer loud enough for the cellar tae hear?" },
+      },
+      choices = {
+        { text = "Warm, by the fire. You're right, Kogan.", next = "q4_settle2", fx = { affinity = 1 } },
+        { text = "Cold off the snow. Belm wins this one.", next = "q4_settle2", fx = { affinity = -1 } },
+        { text = "Cold for summer, warm for winter.", next = "q4_settle2" },
+      },
+    },
+    q4_settle2 = {
+      lines = {
+        { id = "q4_settle2_l", text = "Ha! Well, that's settled, an' I'll tell Belm the stranger agreed wi' me whatever ye said, for he wasnae here tae hear it. That's the trick o' argument in Kharanos: the one who's still on the stool when the other comes back wins." },
+      },
+      choices = {
+        { text = "That hardly seems fair.", next = "BACK", reply = "Fair? This is Kharanos, friend, no' the Senate." },
+        { text = "Then keep the stool warm.", next = "BACK", reply = "I always do. Eleven years an' it's never once gone cold." },
+      },
+    },
     w2_lost = {
       lines = {
         { id = "w2_lost_l0", text = "Once, in eleven years, an' I'll never forgive him for it. It was about whether a ram could swim, an' he took one down tae the loch tae prove it. The ram swam, an' then it bit me." },
@@ -1455,6 +1534,8 @@ P:NPC {
         { text = "You know the brewers' feud, I take it.", next = "feud" },
         { text = "What should a newcomer do first here?", next = "first" },
         { text = "Have you ever lost an argument to Belm?", next = "w2_lost" },
+        { text = "What news comes through Kharanos these days?", next = "q4_news" },
+        { text = "Want me to settle tonight's argument?", next = "q4_settle" },
         { text = "Good evening, Kogan.", next = "END" },
       },
     },

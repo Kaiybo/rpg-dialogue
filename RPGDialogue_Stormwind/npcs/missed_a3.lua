@@ -47,6 +47,8 @@ P:NPC {
         { text = "Soldiers drink too much and talk too freely.", next = "x_stance" },
         { text = "Do dwarves drink you dry in here?", next = "x_dwarf", when = { race = "Dwarf" } },
         { text = "You must know every barrel in that cellar by name.", next = "e3_ale" },
+        { text = "Is Dashel Stonefist as hard as folk say?", next = "q7_dash" },
+        { text = "Your regulars must be sick of the same old stories.", next = "q7_tale" },
         { text = "I'll find a seat, David.", next = "END" },
       },
     },
@@ -131,6 +133,44 @@ P:NPC {
         { text = "Every tavern has its secrets, I suppose.", next = "BACK" },
       },
     },
+    q7_dash = {
+      lines = {
+        { id = "q7_dash_l0", text = "Harder, and he'll tell you so himself before you've finished asking. He works the docks by day and stands near our door most nights, and Reese stands him his ale, which works out cheaper than new chairs." },
+      },
+      choices = {
+        { text = "Has anybody ever put him down?", next = "q7_dash2" },
+        { text = "I'd sooner buy him a drink than find out.", next = "BACK" },
+      },
+    },
+    q7_dash2 = {
+      lines = {
+        { id = "q7_dash2_l0", text = "Not under this roof, though plenty have tried after their fourth mug. He's been short-tempered this season, mind, and he meets fellows at the side door who neither drink nor smile, so I pour and keep my eyes on the mugs." },
+      },
+      choices = {
+        { text = "Men who don't drink in a tavern are here for something.", next = "BACK" },
+        { text = "Wise of you. Let's leave Dashel to his friends.", next = "BACK" },
+      },
+    },
+    q7_tale = {
+      lines = {
+        { id = "q7_tale_l0", text = "Sick to the teeth, friend, which is why I collect new ones off anyone who'll sit still. You've the look of somebody who's been out past the walls, so tell me: what's the best thing you've seen out there?" },
+      },
+      choices = {
+        { text = "Westfall's farms burning, and the Defias laughing.", next = "q7_tale2", reply = "That's not the best thing, friend, that's the worst, though I'll grant it's a story." },
+        { text = "Sunrise over Lake Everstill, from the Lakeshire bridge.", next = "q7_tale2", fx = { trait = { kind = 1 } }, reply = "Now that's one I can tell to a soldier who's homesick." },
+        { text = "A gnoll the size of an ox, and I put him down.", next = "q7_tale2", when = { minLevel = 10 }, fx = { trait = { brave = 1 } }, reply = "An ox, was it? By Tuesday it'll be a horse, and you'll have done it with one hand." },
+        { text = "Nothing worth telling yet, I'm afraid.", next = "q7_tale2" },
+      },
+    },
+    q7_tale2 = {
+      lines = {
+        { id = "q7_tale2_l0", text = "I'll make it better than you did by the time I tell it, which is the only fee I charge. The trouble is the soldiers want stories where we win and the dockhands want stories where the nobles lose, and I can never please both tables at once." },
+      },
+      choices = {
+        { text = "Tell them the truth, win or lose. They've earned it.", next = "BACK", fx = { align = { honor = 1 } }, reply = "The truth's a hard sell at closing time, but I'll try it on a quiet night." },
+        { text = "Give each table what it wants. It's a tavern, not a court.", next = "BACK", fx = { align = { honor = -1 } }, reply = "That's the Langston way, and the tips agree with you." },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "I was raised between these tables, and I learned my numbers counting mugs. I can't picture living anywhere that doesn't smell of ale and woodsmoke." } },
@@ -205,6 +245,8 @@ P:NPC {
         { text = "Where do you live?", next = "ylive" },
         { text = "What if William just wants to be friends?", next = "yfriends" },
         { text = "Which way does William usually run?", next = "e3_route" },
+        { text = "Have you asked the guards to help you?", next = "q7_guard" },
+        { text = "I lost something precious once, too.", next = "q7_lost" },
         { text = "Run, Donna, he went that way.", next = "END" },
       },
     },
@@ -261,6 +303,43 @@ P:NPC {
         { text = "Go on, then, before he changes his route.", next = "BACK" },
       },
     },
+    q7_guard = {
+      lines = {
+        { id = "q7_guard_l0", text = "I asked three of them, and one laughed, one said he was on duty, and one gave me a sweet and told me to run along, which I was doing anyway. Mum says the guards have the Defias to worry about, but I don't see why they can't worry about William for one minute." },
+      },
+      choices = {
+        { text = "The Defias are bigger trouble than William, Donna.", next = "q7_guard2" },
+        { text = "A sweet's not much use when you want justice.", next = "BACK" },
+      },
+    },
+    q7_guard2 = {
+      lines = {
+        { id = "q7_guard2_l0", text = "Probably, but the Defias didn't take my doll, did they? Robbie says when he's a guard he'll lock up anybody who takes things off little girls, and I'm going to make him say it again in front of Mum so he can't wriggle out of it." },
+      },
+      choices = {
+        { text = "Robbie sounds like he'll make a fine guard.", next = "BACK" },
+        { text = "I'll keep an eye out for William as I go.", next = "BACK" },
+      },
+    },
+    q7_lost = {
+      lines = {
+        { id = "q7_lost_l0", text = "Did you get it back? Tell me you did, because if you didn't then I don't want to hear the end of it." },
+      },
+      choices = {
+        { text = "I did. I never stopped looking until it turned up.", next = "q7_lost2", fx = { trait = { brave = 1 } }, reply = "I knew it! That's exactly what I'm doing, so it'll work for me too." },
+        { text = "No, but I learned to let it go.", next = "q7_lost2", fx = { trait = { patient = 1 } }, reply = "Well, I'm not letting go of Betsy, so don't even say it." },
+        { text = "I took it back while nobody was looking.", next = "q7_lost2", when = { class = "ROGUE" }, fx = { trait = { witty = 1 } }, reply = "Ooh, that's sneaky, and I'm not supposed to like sneaky, but I do." },
+      },
+    },
+    q7_lost2 = {
+      lines = {
+        { id = "q7_lost2_l0", text = "Mum says the way to keep a thing is never to let it out of your hands, but I only put Betsy down for one second to do up my shoe. Next time I'll tie my shoes before I leave the house, and then nobody will ever get the chance again." },
+      },
+      choices = {
+        { text = "That's a very sensible plan, Donna.", next = "BACK" },
+        { text = "Shoes first, then William. Off you go.", next = "BACK" },
+      },
+    },
   },
   topics = {
     william = { { id = "ydonnastormwind5", text = "He took Betsy. He's horrible, mostly." } },
@@ -312,6 +391,8 @@ P:NPC {
         { text = "The nobles should fund the army before their own houses.", next = "x_stance" },
         { text = "Paladin of the Silver Hand, Marshal. Use me where you need me.", next = "x_pal", when = { class = "PALADIN" } },
         { text = "Who carries your dispatches down from Redridge?", next = "e3_riders" },
+        { text = "How do you and General Jonathan divide the work?", next = "q7_gen" },
+        { text = "You've the look of someone sizing up recruits.", next = "q7_rec" },
         { text = "I'll take no more of your time, Marshal.", next = "END" },
       },
     },
@@ -398,6 +479,44 @@ P:NPC {
         { text = "Understood. I'll say nothing of it.", next = "BACK" },
       },
     },
+    q7_gen = {
+      lines = {
+        { id = "q7_gen_l0", text = "He has the city's defence and this gate, and I have the reports from beyond it, which suits us both. Marcus has held walls longer than some of my captains have been alive, though he would sooner die than say anything warm about it." },
+      },
+      choices = {
+        { text = "Does he trust your reports?", next = "q7_gen2" },
+        { text = "Two soldiers who don't flatter each other. Good.", next = "BACK" },
+      },
+    },
+    q7_gen2 = {
+      lines = {
+        { id = "q7_gen2_l0", text = "He trusts nothing he hasn't seen, which is why we work well together. I send him a summary at dusk and he sends back the questions I should have asked, and lately they are all about Westfall, where the People's Militia at Sentinel Hill is doing work his own men ought to be doing." },
+      },
+      choices = {
+        { text = "Then someone should send men to Sentinel Hill.", next = "BACK" },
+        { text = "I've heard of Gryan Stoutmantle's militia. Tell me something else.", next = "BACK", fx = { learn = { "people_militia" } } },
+      },
+    },
+    q7_rec = {
+      lines = {
+        { id = "q7_rec_l0", text = "I weigh everyone, {class}; it's a habit of the post. Since you've come to my arch, tell me plainly: why do you fight for Stormwind?" },
+      },
+      choices = {
+        { text = "For the King, wherever he is.", next = "q7_rec2", fx = { trait = { stern = 1 } }, reply = "Many say it, and fewer mean it. You sound as though you do." },
+        { text = "For the farmers, not the lords.", next = "q7_rec2", fx = { trait = { kind = 1 } }, reply = "The farmers would thank you, if the lords let them keep enough to buy you a drink." },
+        { text = "For the coin, if I'm honest.", next = "q7_rec2", fx = { trait = { greedy = 1 } }, reply = "Coin buys a sword for a season. I've hired worse reasons." },
+        { text = "I'm not of Stormwind, but the Alliance needs it standing.", next = "q7_rec2", when = { race = { "Dwarf", "Gnome", "NightElf" } }, reply = "Then you understand it better than half the House of Nobles does." },
+      },
+    },
+    q7_rec2 = {
+      lines = {
+        { id = "q7_rec2_l0", text = "Honest answers are the only kind I can use. Whatever brings you, Magistrate Solomon in Lakeshire will take anyone who can hold a line, and Sentinel Hill will feed you if you'll stand a night on its wall." },
+      },
+      choices = {
+        { text = "I'll think on where I'm needed most.", next = "BACK" },
+        { text = "Redridge first, then. I've another question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "I earned this rank in the field, and I've no intention of keeping it from behind a desk. That is all you need know of me." } },
@@ -477,6 +596,8 @@ P:NPC {
         { text = "What do you want to be when you're big?", next = "ybig" },
         { text = "I could tell you about the Mage Quarter.", next = "BACK", when = { class = "MAGE" }, reply = "Really? Is there a door that goes nowhere? Paige says there isn't, but I heard one." },
         { text = "How many corners have you walked past today, Gil?", next = "e3_count" },
+        { text = "What's the best thing you've seen on your walk?", next = "q7_best" },
+        { text = "I'm an adventurer, you know.", next = "q7_adv" },
         { text = "Not far now, Gil.", next = "END" },
       },
     },
@@ -531,6 +652,43 @@ P:NPC {
       },
       choices = {
         { text = "They usually are. Keep walking, Gil.", next = "BACK" },
+      },
+    },
+    q7_best = {
+      lines = {
+        { id = "q7_best_l0", text = "The griffons, because one flew right over the canal and Paige screamed and I didn't, not even a little bit. The dwarf who looks after them said I could pat one when I'm taller, so I've been standing up very straight all day." },
+      },
+      choices = {
+        { text = "Griffons bite, you know.", next = "q7_best2" },
+        { text = "Standing straight's a fine start, Gil.", next = "BACK" },
+      },
+    },
+    q7_best2 = {
+      lines = {
+        { id = "q7_best2_l0", text = "They don't bite friends, the dwarf said, only orcs and people who forget to bring them fish. I'm going to bring a whole fish next time, and Mum says that's lovely but not in my pockets." },
+      },
+      choices = {
+        { text = "Keep the fish out of your pockets, then.", next = "BACK" },
+        { text = "Bring two fish, to be safe.", next = "BACK", fx = { trait = { witty = 1 } } },
+      },
+    },
+    q7_adv = {
+      lines = {
+        { id = "q7_adv_l0", text = "A real one? Have you ever fought a dragon, or a kobold, or anything at all with teeth?" },
+      },
+      choices = {
+        { text = "A kobold or two, out by the Elwynn mines.", next = "q7_adv2", reply = "Kobolds! Paige says they smell like old candles, and now I know she was only guessing." },
+        { text = "A dragon, once, and I'd rather not again.", next = "q7_adv2", when = { minLevel = 30 }, fx = { trait = { brave = 1 } }, reply = "A dragon! Mum, did you hear? This one fought a dragon and didn't even die!" },
+        { text = "Mostly I fight sore feet, Gil, same as you.", next = "q7_adv2", fx = { trait = { witty = 1 } }, reply = "Then you're a very brave adventurer, because my feet are the worst." },
+      },
+    },
+    q7_adv2 = {
+      lines = {
+        { id = "q7_adv2_l0", text = "Paige says adventurers are just people who haven't got proper jobs, but I think she's jealous. I'm going to tell everyone at home I met one, and I'll make your sword bigger when I tell it." },
+      },
+      choices = {
+        { text = "Make it twice as big, then.", next = "BACK" },
+        { text = "Your sister may be half right, you know.", next = "BACK" },
       },
     },
   },

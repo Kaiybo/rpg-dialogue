@@ -755,6 +755,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_tannery = {
+      lines = {
+        { id = "x3_tannery_1", text = "Down by the river below the bridge, where the water carried the stink away from the nobles and toward the poor, which is how a city decides where its tanners go. I had six vats, three apprentices and a bookkeeper who never got a column wrong, and I'm told he spends his evenings now shouting at the fighting pit." },
+      },
+      choices = {
+        { text = "Andrew Hartwell kept your books?", next = "x3_tannery2" },
+        { text = "Six vats by the river. Something else, Arthur.", next = "BACK" },
+      },
+    },
+    x3_tannery2 = {
+      lines = {
+        { id = "x3_tannery2_1", text = "He did, for eleven years, and he could tell you to the copper what a bull hide cost us in a wet spring. He doesn't come round and I don't go to the pit, but we nod across the Trade Quarter, and once he sent me a note to say the old ledgers balanced to the very end, which I keep." },
+      },
+      choices = {
+        { text = "A loyal bookkeeper. Something else.", next = "BACK" },
+        { text = "Good day, Arthur.", next = "END" },
+      },
+    },
+    x3_boots = {
+      lines = {
+        { id = "x3_boots_1", text = "A thick sole, a high cuff to keep a ghoul's teeth off the shin, and the seam on the outside of the foot, never the inside, where a dead man's foot rubs through without his knowing. The living can feel a blister coming and the dead can't, so I build the boot to do the feeling for them." },
+      },
+      choices = {
+        { text = "How long does a pair last?", next = "x3_boots2" },
+        { text = "A boot that does the feeling. Something else.", next = "BACK" },
+      },
+    },
+    x3_boots2 = {
+      lines = {
+        { id = "x3_boots2_1", text = "A season at the Bulwark, two in Brill, and forever in the Royal Quarter, where nobody walks anywhere that matters. I'd rather make boots for the Bulwark, honestly, because a boot that comes back worn through has done its work, and that's the only praise leather ever gets." },
+      },
+      choices = {
+        { text = "Worn through is praise. Something else, Arthur.", next = "BACK" },
+        { text = "I'll wear mine out, then.", next = "BACK", reply = "Do that, and bring them back to me in pieces, and I'll cut you another pair from the same pattern.", fx = { trait = { brave = 1 } } },
+      },
+    },
     w3_dan = {
       lines = {
         { id = "w3_dan_1", text = "He cuts a decent strap and a poor seam, which is the right way round for a beginner, since straps keep armour on and seams only keep it handsome. I give him the jobs Gillian Moore sends over, and I check every one before it goes back." },
@@ -792,6 +828,8 @@ P:NPC {
         { text = "I'm a druid. I wear a bear sometimes.", next = "druid", when = { class = "DRUID" } },
         { text = "Teach me leatherworking.", next = "BUSINESS", when = { profession = "Leatherworking" } },
         { text = "How is Dan Golthas getting on?", next = "w3_dan" },
+        { text = "Where was your tannery, in the capital?", next = "x3_tannery" },
+        { text = "What makes a good boot for a Deathguard?", next = "x3_boots" },
         { text = "Good day, Arthur.", next = "END" },
       },
     },

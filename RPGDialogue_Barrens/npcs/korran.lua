@@ -31,6 +31,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_tauren = {
+      lines = {
+        { id = "x4_tauren_1", text = "Ruga Ragetotem at Camp Taurajo says his grandmothers told of a desert far to the south, mon, where such things swarm under the sand like ants. He don't like talkin' about it, an' he looks south when he does." },
+      },
+      choices = {
+        { text = "What else did Ruga say?", next = "x4_tauren2" },
+        { text = "A desert full of these things. That's grim.", next = "x4_tauren2" },
+        { text = "I'll ask Ruga myself. Something else.", next = "BACK" },
+      },
+    },
+    x4_tauren2 = {
+      lines = {
+        { id = "x4_tauren2_1", text = "Only dat the old tauren never went dere, an' they had a word for it dat means the place where the ground eats. I wrote it down, mon, but I don't know how to say it right, an' Ruga won't say it twice." },
+      },
+      choices = {
+        { text = "Then the word itself is a warning.", next = "BACK", reply = "Dat be what I thought too, mon. I keep it on de first page." },
+        { text = "Old tales grow in the telling.", next = "BACK", reply = "Maybe so, mon, but dis one be growin' in the ground too." },
+      },
+    },
+    x4_attack = {
+      lines = {
+        { id = "x4_attack_1", text = "A kodo herd, mon, on de edge of de Field of Giants, an' de herders still don't talk about it. The bugs came up from de mounds all at once an' took the young ones, an' then they went back down an' the ground closed over." },
+      },
+      choices = {
+        { text = "Did anyone fight them off?", next = "x4_attack2" },
+        { text = "Like the ground swallowed the herd.", next = "x4_attack2" },
+        { text = "That's enough, Korran. Something else.", next = "BACK" },
+      },
+    },
+    x4_attack2 = {
+      lines = {
+        { id = "x4_attack2_1", text = "The herders tried, wit' spears, an' the spears broke on de shells. Dat be why I study 'em, mon, so somebody know where de shells be soft before de next herd. You fought one yet, {class}?" },
+      },
+      choices = {
+        { text = "I have. The joints at the legs are weak.", next = "BACK", reply = "De legs! I write dat down, mon. You be more useful dan Belgrom already.", fx = { trait = { brave = 1 } } },
+        { text = "Not yet, and I don't want to.", next = "BACK", reply = "Good sense, mon. Dey be no beast you want to meet on purpose.", fx = { trait = { cautious = 1 } } },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Korran, of the Darkspear. Belgrom Rockmaul send me to the Crossroads to watch the land and write down what happen, and what be happening, mon, be insects." },
@@ -55,6 +93,8 @@ P:NPC {
         { text = "I brought the eggs. What did you find?", next = "findings", when = { questDone = TODO_QUEST("Egg Hunt") } },
         { text = "I'll help you.", next = "BUSINESS" },
         { text = "What do the orcs at the Crossroads make of your notes?", next = "w5_notes" },
+        { text = "Do the tauren know more of these insects?", next = "x4_tauren" },
+        { text = "Have the silithid ever attacked anyone?", next = "x4_attack" },
         { text = "Watch the road, Korran.", next = "END" },
       },
     },

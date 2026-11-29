@@ -181,6 +181,43 @@ P:NPC {
   },
 
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "You've caught me. All right, then: what made you take the boat to Kalimdor, when you could have stayed on the other side of the water where it's safer?" },
+      },
+      choices = {
+        { text = "Adventure. I wanted to see the world.", next = "x5_ask2" },
+        { text = "Duty. The Alliance needs us here.", next = "x5_ask2" },
+        { text = "I'm kaldorei. This is home.", next = "x5_ask2", when = {race = "NightElf"} },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "That's a good reason, and it's more than most can tell me. Red Jack will want to hear it, so if you ever cross back to Menethil, tell him Fiora sent you." },
+      },
+      choices = {
+        { text = "I'll tell him.", next = "BACK" },
+        { text = "Safe travels to Red Jack. Something else?", next = "BACK" },
+      },
+    },
+    x5_dock = {
+      lines = {
+        { id = "x5_dock_default", text = "Yalda, a quiet kaldorei who sits on the pier every evening and watches for a brother who never came back. We sit together sometimes, without saying much, and I think we're both waiting for the same thing." },
+      },
+      choices = {
+        { text = "What are you waiting for?", next = "x5_dock2" },
+      },
+    },
+    x5_dock2 = {
+      lines = {
+        { id = "x5_dock2_default", text = "For the past to come in on the next boat, I suppose. It never does, but we keep watching, because it's easier than turning around." },
+      },
+      choices = {
+        { text = "Someday you'll stop watching.", next = "BACK", reply = "Maybe, when I've something better to look at.", fx = { align = { order = -1 } } },
+        { text = "Watching is how you remember.", next = "BACK", reply = "That's kind, and true, I think.", fx = { align = { order = 1 } } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     y_flint = {
       lines = {
         { id = "y_y_flint", text = "Red Jack Flint pulled me out of the water off Menethil when my ship went down in a storm. I owed him a life, and he asked me to help him send travellers the right way instead. I've been paying it back ever since." },
@@ -236,6 +273,8 @@ P:NPC {
         { text = "Will you ever go back to Quel'Thalas?", next = "y_return" },
         { text = "Is it true about Quel'Thalas?", next = "BACK", when = { class = "MAGE" }, reply = "The Sunwell's gone, if that's what you mean. A mage would feel the lack of it. I do, every day." },
         { text = "What do you make of the night elves, honestly?", next = "w_kaldorei" },
+        { text = "Ask me something. You size up every traveller.", next = "x5_ask" },
+        { text = "Who else watches the boats with you?", next = "x5_dock" },
         { text = "Goodbye, Fiora.", next = "END" },
       },
     },

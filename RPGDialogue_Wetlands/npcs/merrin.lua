@@ -33,6 +33,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_bones = {
+      lines = {
+        { id = "x6_bones_l0", text = "If we ever get them out, they'll go tae the Hall o' Explorers in Ironforge, crated in straw, an' some scholar will spend ten years arguin' about what they were. I've my own guess, but the Prospector says a guess isnae a finding." },
+      },
+      choices = {
+        { text = "What's your guess, then?", next = "x6_bones2" },
+        { text = "Ten years of arguing. Sounds like the League.", next = "x6_bones2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_bones2 = {
+      lines = {
+        { id = "x6_bones2_l0", text = "Somethin' that walked on four legs an' stood taller than the keep in Menethil, long before there were dwarves in Khaz Modan tae dig it up. The raptors came for the dig the day we found the skull, an' I'll no' say it's connected, but I'll no' say it isnae." },
+      },
+      choices = {
+        { text = "Old bones and angry raptors. Curious.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_supplies = {
+      lines = {
+        { id = "x6_supplies_l0", text = "A runner from Menethil every few days, when the raptors let one through, wi' lamp oil an' meal from Gruham Rumdnul's shop on the League's account. Derina keeps the ledger, an' I'm told we owe more than a dig's worth o' lamp oil by now." },
+      },
+      choices = {
+        { text = "How do the runners get past the raptors?", next = "x6_supplies2" },
+        { text = "The League will pay it. Eventually.", next = "x6_supplies2" },
+      },
+    },
+    x6_supplies2 = {
+      lines = {
+        { id = "x6_supplies2_l0", text = "Quick, an' at noon, when the raptors are sleepin' in the shade, an' wi' a bag o' raw meat tae throw behind them if they're followed. We've lost two bags o' meat an' nae runners, so it's a fair trade so far." },
+      },
+      choices = {
+        { text = "Meat as a decoy. Clever.", next = "BACK" },
+        { text = "I'll leave you to your ridge. One more thing.", next = "BACK" },
+      },
+    },
     w8_rdg = {
       lines = { { id = "w8_rdg_a", text = "Ormer an' Prospector Whelgar, a few diggers wi' raptor bites, an' a lad wi' a red beard who's braver than he's wise. We keep a fire low behind the rocks an' a lookout on the slope, an' we take turns sleepin' when the raptors let us." } },
       choices = {
@@ -75,6 +111,8 @@ P:NPC {
         { text = "Tarrel misses you.", next = "tarrel", when = { heardLine = "tarrel.h_default" } },
         { text = "I can tend that raptor bite.", next = "heal", when = { class = { "PRIEST", "PALADIN", "DRUID" } } },
         { text = "Who else is up here on the ridge with you?", next = "w8_rdg" },
+        { text = "What will become of the big bones you found?", next = "x6_bones" },
+        { text = "How do you get supplies up on this ridge?", next = "x6_supplies" },
         { text = "Stay safe, Merrin.", next = "END" },
       },
     },

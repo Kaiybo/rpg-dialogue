@@ -27,6 +27,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_manual = {
+      lines = {
+        { id = "x3_manual_1", text = "An old Lordaeron drill manual for pikemen, from before the Second War, which I bought from a stall in the Trade Quarter for three coppers. Half of it concerns marching in step on parade, which is no use at all, and the other half explains why a man holding his ground beats a man swinging wildly, which Houser says in four words." },
+      },
+      choices = {
+        { text = "What does Houser think of the book?", next = "x3_manual2" },
+        { text = "Three coppers well spent. Something else, recruit.", next = "BACK" },
+      },
+    },
+    x3_manual2 = {
+      lines = {
+        { id = "x3_manual2_1", text = "He took it from me, read it overnight, and gave it back without a word, except that the next day he had us drill the pike square from chapter six. I've decided that's the highest praise a book has ever received, and I've written as much on the flyleaf." },
+      },
+      choices = {
+        { text = "A sergeant who reads. A rare thing. Something else.", next = "BACK" },
+        { text = "Back to it, recruit.", next = "END" },
+      },
+    },
+    x3_brill = {
+      lines = {
+        { id = "x3_brill_1", text = "Once, to look at the parish book, which the Deathguard keep in the town hall now as a curiosity. My last entry is still there, a burial, in a hand I barely recognise, and the line beneath it is blank, because there was nobody left to write the next one." },
+      },
+      choices = {
+        { text = "Did you write anything in it?", next = "x3_brill2" },
+        { text = "A blank line says enough. Something else.", next = "BACK" },
+      },
+    },
+    x3_brill2 = {
+      lines = {
+        { id = "x3_brill2_1", text = "I wrote \"the parish rose again\" in the margin, in small letters, and dated it, which Magistrate Sevren will call vandalism if he ever finds it. It seemed to me that somebody ought to record it, and I was the last person who was ever paid to." },
+      },
+      choices = {
+        { text = "Then it's recorded properly. Something else, Eldin.", next = "BACK" },
+        { text = "Sevren would understand, I think.", next = "BACK", reply = "Perhaps. He kept good accounts in life too, they say, and a man who keeps accounts knows what an entry is worth." },
+      },
+    },
     w3_travist = {
       lines = {
         { id = "w3_travist_1", text = "Because Travist swings as though the dummy had insulted his mother, and he has split three of them since the month began. Houser says strength without aim is just a way of tiring yourself out before the ghouls arrive, and he says it at Travist, at length, every morning." },
@@ -89,6 +125,8 @@ P:NPC {
         { text = "What worries you about the front?", next = "yworry" },
         { text = "Does Houser ever praise anyone?", next = "yhouser" },
         { text = "Why does the sergeant shout at Travist so much?", next = "w3_travist" },
+        { text = "What are you reading between drills?", next = "x3_manual" },
+        { text = "Have you been back to Brill since you rose?", next = "x3_brill" },
         { text = "Back to it, recruit.", next = "END" },
       },
     },
@@ -147,6 +185,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_kind = {
+      lines = {
+        { id = "x3_kind_1", text = "The one with the round spectacles who comes on the fourth day for my breath, because he says \"thank you\" into the jar, which nobody else does. The others are polite, but he's the only one who asked my name before he asked my percentage, and I've decided he's my friend whether or not he knows it yet." },
+      },
+      choices = {
+        { text = "Does he know you think of him as a friend?", next = "x3_kind2" },
+        { text = "Manners matter, even down here. Something else.", next = "BACK" },
+      },
+    },
+    x3_kind2 = {
+      lines = {
+        { id = "x3_kind2_1", text = "I told him so last week, and he wrote it down in his book, which I'm choosing to take as a good sign. Then he looked at me a very long time and said \"be careful, little one,\" very quietly, and I've worked out since that it was either kindness or a warning, roughly forty parts to sixty, though I keep swapping which is which." },
+      },
+      choices = {
+        { text = "Maybe both. Listen to him. Something else.", next = "BACK" },
+        { text = "Then do be careful, Ganoosh.", next = "BACK", reply = "I will! I'm always careful now. Before, not so much, as you can tell from the colour.", fx = { trait = { kind = 1 } } },
+      },
+    },
+    x3_tinker = {
+      lines = {
+        { id = "x3_tinker_1", text = "Oh, all the time, with whatever they'll let me have, which is mostly spoons and string and the odd broken pipette. I've made a little clock out of a tin cup that only tells the time when you drop it, which isn't useful, but it ticks, and I like to hear something tick." },
+      },
+      choices = {
+        { text = "Could I see the clock?", next = "x3_tinker2" },
+        { text = "Add a spring escapement. It'll tick on its own.", next = "BACK", when = { profession = "Engineering" }, reply = "A spring escapement! Of course! I did know that once, I'm sure of it, so now I only need a spring. Have you got a spring?" },
+        { text = "A clock that works when dropped. Very gnomish. Something else.", next = "BACK" },
+      },
+    },
+    x3_tinker2 = {
+      lines = {
+        { id = "x3_tinker2_1", text = "Of course! There, you see, I drop it, and it ticks, and then it stops when it's tired, just like me. The tall dead people call it \"evidence of retained motor function,\" which I've decided is a compliment, and I've scratched it on the bottom with a pin." },
+      },
+      choices = {
+        { text = "It's a fine clock, Ganoosh. Something else.", next = "BACK" },
+        { text = "Keep well, Ganoosh.", next = "END" },
+      },
+    },
     w3_calc = {
       lines = {
         { id = "w3_calc_1", text = "How much of me glows, and how fast it stops! I count the green on my fingers every morning with a little copper dial I made out of a spoon, and so far I'm down by four parts in a hundred, or else the spoon is wrong, which is also likely." },
@@ -208,6 +283,8 @@ P:NPC {
         { text = "Are you afraid of the apothecaries?", next = "yafraid" },
         { text = "Would you go home, if you could?", next = "yhome" },
         { text = "What are you calculating, Ganoosh?", next = "w3_calc" },
+        { text = "Which of the apothecaries is kindest to you?", next = "x3_kind" },
+        { text = "Do you still tinker, Ganoosh?", next = "x3_tinker" },
         { text = "Keep well, Ganoosh.", next = "END" },
       },
     },
@@ -669,6 +746,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_spikes = {
+      lines = {
+        { id = "x3_spikes_1", text = "A smith in the War Quarter who asked no questions and charged double for the privilege, and she was right to. They're the only thing I own that I'd go back into a burning building for, which is saying something, since I'm told I'd burn very nicely." },
+      },
+      choices = {
+        { text = "Have you ever had to use them in earnest?", next = "x3_spikes2" },
+        { text = "No questions, double the price. Something else.", next = "BACK" },
+      },
+    },
+    x3_spikes2 = {
+      lines = {
+        { id = "x3_spikes2_1", text = "Once, on a Syndicate man who thought a collector working alone was a collector he could rob. He's still in the city, last I heard, and he waves to me across the Trade Quarter with the hand that still works, which I've decided is a kind of apology." },
+      },
+      choices = {
+        { text = "A wave counts for something. Something else, Hepzibah.", next = "BACK" },
+        { text = "Remind me never to owe you money.", next = "BACK", reply = "You'd never need reminding, friend. The people who owe me remember it in their sleep, and the Forsaken don't sleep.", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x3_debts = {
+      lines = {
+        { id = "x3_debts_1", text = "Habit, and I'll not apologise for it. Tell me something, though, since you've a face I can't quite read: when you owe someone, do you pay on the day, or do you make them come and find you?" },
+      },
+      choices = {
+        { text = "On the day, every time.", next = "BACK", reply = "Then you and I will never meet on business, which is the best kind of friendship I have.", fx = { trait = { honest = 1 } } },
+        { text = "They can come and find me.", next = "BACK", reply = "Then I'll hope they don't send me, because I'm very good at finding, and you're very easy to describe.", fx = { trait = { proud = 1 } } },
+        { text = "Why should my habits interest you?", next = "x3_debts2" },
+      },
+    },
+    x3_debts2 = {
+      lines = {
+        { id = "x3_debts2_1", text = "Because a person's debts are the truest thing about them, truer than their oaths or their prayers. I've collected from priests and Deathguard and one apothecary of the Society, and the ones who paid without being asked were never the ones who boasted of their honour." },
+      },
+      choices = {
+        { text = "A collector's philosophy. Something else.", next = "BACK" },
+        { text = "I'll walk my own way, Hepzibah.", next = "END" },
+      },
+    },
     w3_late = {
       lines = {
         { id = "w3_late_1", text = "I don't give out names, but I'll tell you there's a young man who borrowed against a trip to Shadowfang Keep and came back without the treasure he promised, or his left hand. I'm going to see him this afternoon, and I'll be gentle, because a man with one hand is halfway to repaying in sympathy." },
@@ -728,6 +842,8 @@ P:NPC {
         { text = "What did you do in life?", next = "ylife" },
         { text = "Have you ever let someone off?", next = "yoff" },
         { text = "Who's late paying this week?", next = "w3_late" },
+        { text = "Who made those spikes on your knuckles?", next = "x3_spikes" },
+        { text = "You look at me like you're checking a ledger.", next = "x3_debts" },
         { text = "I'll walk my own way.", next = "END" },
       },
     },

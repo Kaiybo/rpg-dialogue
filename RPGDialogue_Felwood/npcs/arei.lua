@@ -30,6 +30,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_fel = {
+      lines = {
+        { id = "x8_fel_1", text = "I do, little one, the way a living tree feels a beetle boring into its heartwood. The fel has a sound to it, a thin hum like an insect in the ear, and when the corrupted beasts come near, it grows loud enough that I can barely hear the wind." },
+        { id = "x8_fel_2", when = { class = "WARLOCK" }, text = "I do, little one, and I feel it on you as well, a thin hum like an insect in the ear. I will not hold it against you, for you are leading me home, but I would be lying if I said it did not ache." },
+      },
+      choices = {
+        { text = "Does it hurt you?", next = "x8_fel2" },
+        { text = "So you can warn us before they strike.", next = "x8_fel2" },
+        { text = "I'll keep the fel away from you. Something else.", next = "BACK" },
+      },
+    },
+    x8_fel2 = {
+      lines = {
+        { id = "x8_fel2_1", text = "It aches, as an old wound aches before rain. When we walk past the worst of the rot, I will slow, and I ask you not to hurry me then, for I am only listening for the clean places between the humming, and they are very small now." },
+      },
+      choices = {
+        { text = "I won't hurry you, Arei.", next = "BACK", reply = "Thank you, little one. Patience is a kind of healing.", fx = { affinity = 1 } },
+      },
+    },
+    x8_look = {
+      lines = {
+        { id = "x8_look_1", text = "For what kind of home you came from, little one, for you walk through this ruin like someone who knows what it ought to look like. Tell me, is there green where you were born?" },
+        { id = "x8_look_2", when = { race = "Tauren" }, text = "For what kind of home you came from, though I think I can guess: you walk as the plains people do, as if the ground might bruise. Tell me, is there green where you were born?" },
+      },
+      choices = {
+        { text = "Yes, endless green. I'd like to see it again.", next = "BACK", reply = "Then hold on to it, and let it teach your hands what Felwood has forgotten.", fx = { trait = { kind = 1 } } },
+        { text = "Stone and smoke, mostly. Green is something I've learned since.", next = "x8_look2" },
+      },
+    },
+    x8_look2 = {
+      lines = {
+        { id = "x8_look2_1", text = "Then you are like the saplings that sprout from a burnt stump, and they are the strongest of all, little one. Remember that when we reach the clean places, for they need people who know how to grow from ash." },
+      },
+      choices = {
+        { text = "I'll remember, Arei.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Arei, and I stood in this forest when it was green and peaceful, before the Legion came. The infernals and the skull of Gul'dan spared nothing here, and even as a spirit I am bound to bear what this land suffers." },
@@ -52,6 +90,8 @@ P:NPC {
         { text = "Can Felwood be healed?", next = "xdruid", when = { class = "DRUID" } },
         { text = "I carry what burned this place, and I'll still lead you home.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What do you remember of your own fall?", next = "w_fall" },
+        { text = "Do you feel it when fel creatures come near?", next = "x8_fel" },
+        { text = "You keep watching me, Arei. What are you looking for?", next = "x8_look" },
         { text = "Rest a while, Arei.", next = "END" },
       },
     },

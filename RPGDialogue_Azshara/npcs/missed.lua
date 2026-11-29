@@ -27,6 +27,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_relic = {
+      lines = {
+        { id = "x8_relic_1", text = "Shards of old wards, cracked lamps, carved stones they can barely lift, and once a sealed casket that two of them carried between them as if it were full of embers. I watched them take it up the stairs, and I did not see it come down again." },
+        { id = "x8_relic_2", when = { class = "MAGE" }, text = "Shards of old wards, cracked lamps, and once a sealed casket carried between two of them like embers, mage. You would know better than I what a Highborne seal is for, and whether opening one is ever wise." },
+      },
+      choices = {
+        { text = "Do you know what was in the casket?", next = "x8_relic2" },
+        { text = "That casket would worry me too.", next = "x8_relic2" },
+        { text = "Enough of relics. I'll ask something else.", next = "BACK" },
+      },
+    },
+    x8_relic2 = {
+      lines = {
+        { id = "x8_relic2_1", text = "No, and that is the trouble with watching from a cliff: I see what is carried, and never what is done with it. I keep a list, written in Darnassian on bark, and if the day comes when Talrendis listens, they will find every piece on it." },
+      },
+      choices = {
+        { text = "A careful record. The Sentinels should be grateful.", next = "BACK" },
+      },
+    },
+    x8_door = {
+      lines = {
+        { id = "x8_door_1", text = "Sanath, the apprentices call him, and he is a demon, whatever else Xylem calls him. He stands at the foot of the tower and decides who may go up, and he speaks to them with a courtesy I find more unsettling than any snarl." },
+      },
+      choices = {
+        { text = "How does a mage come to keep a demon?", next = "x8_door2" },
+        { text = "A demon as a doorman. That's bold of Xylem.", next = "x8_door2" },
+      },
+    },
+    x8_door2 = {
+      lines = {
+        { id = "x8_door2_1", text = "The same way the Highborne did, I fear, by believing he is clever enough to hold the leash. Ten thousand years ago my people learned what comes through the door once you have made friends with the doorman, and I will not pretend I have forgotten." },
+      },
+      choices = {
+        { text = "Then keep your glaive close and your list closer.", next = "BACK" },
+      },
+    },
+
     ylife = {
       lines = { { id = "ylife_x", text = "A Sentinel of Astranaar, under Shandris Feathermoon's command for a time. I fought the Warsong orcs in the forest. When word came of a human mage digging in Azshara, I asked to be the one who watched him. My captain did not refuse." } },
       choices = {
@@ -69,6 +106,8 @@ P:NPC {
         { text = "What would you do if Xylem woke something?", next = "ywoke" },
         { text = "Do you watch the naga too?", next = "ynaga" },
         { text = "What does the tower look like at night?", next = "w_night" },
+        { text = "What do the apprentices carry back from the ruins?", next = "x8_relic" },
+        { text = "Tell me about the thing that guards the tower door.", next = "x8_door" },
         { text = "Keep your watch well.", next = "END" },
       },
     },
@@ -143,6 +182,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_coral = {
+      lines = {
+        { id = "x8_coral_1", text = "Coral Moongale, yes, I've noticed, and so has the Archmage, and he seems to find it rather charming, which I'm sure she'd hate. I take her a bit of bread now and then and tell her what I can, which isn't much, because I'm not trusted with much." },
+      },
+      choices = {
+        { text = "Is she right to be wary?", next = "x8_coral2" },
+        { text = "Bringing bread to your master's watcher is generous.", next = "x8_coral2" },
+        { text = "I'll leave the watching to her. Something else.", next = "BACK" },
+      },
+    },
+    x8_coral2 = {
+      lines = {
+        { id = "x8_coral2_1", text = "Probably, though I'd never say so upstairs. She told me once that her grandmother was Highborne and walked away from it, and I think she sees the Archmage as a road her family already went down. I hope she's wrong, honestly." },
+      },
+      choices = {
+        { text = "So do I, Nyrill.", next = "BACK" },
+      },
+    },
+    x8_ward = {
+      lines = {
+        { id = "x8_ward_1", text = "A binding ward, the Archmage's own design, meant to hold a small elemental for exactly one hour without it noticing it's been held. I've drawn it nine times so far, and nine times the chalk has smoked when I closed the circle, which I'm told is a bad sign." },
+        { id = "x8_ward_2", when = { class = "MAGE" }, text = "A binding ward, meant to hold a small elemental for an hour without it noticing, and you'll know how hard that last part is. Nine times now the chalk has smoked when I closed the circle, so tell me, do you close yours clockwise or against?" },
+      },
+      choices = {
+        { text = "What happens on the tenth try?", next = "x8_ward2" },
+        { text = "Smoking chalk sounds like a lesson in waiting.", next = "x8_ward2" },
+      },
+    },
+    x8_ward2 = {
+      lines = {
+        { id = "x8_ward2_1", text = "If it holds, the Archmage nods at me, which is worth more than a month of praise from anyone else. If it doesn't, I sweep up, write down what went wrong, and try again tomorrow, which is most of what an apprenticeship turns out to be." },
+      },
+      choices = {
+        { text = "Good luck with the tenth.", next = "BACK", reply = "Thank you. I'll need it, and probably a new stick of chalk as well." },
+      },
+    },
+
     ylife = {
       lines = { { id = "ylife_x", text = "In Stormwind, at the Mage Quarter's little school, until my tutor said I'd learned all he could teach. He wrote a letter to the Archmage for me. I sometimes wonder whether that was praise or revenge." } },
       choices = { { text = "Something else.", next = "BACK" } },
@@ -185,6 +261,8 @@ P:NPC {
         { text = "What happened to the apprentice who met the drake?", next = "ydrake" },
         { text = "Do you think Xylem is a good man?", next = "ygood" },
         { text = "What's the hardest thing Xylem has asked you to do?", next = "w_hard" },
+        { text = "That night elf on the cliff never stops watching the tower.", next = "x8_coral" },
+        { text = "What's the ward you're working on now?", next = "x8_ward" },
         { text = "Good luck with your ward.", next = "END" },
       },
     },

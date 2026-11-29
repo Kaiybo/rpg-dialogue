@@ -47,6 +47,8 @@ P:NPC {
         { text = "Ishnu-alah, sister. How fares Ashenvale?", next = "x_elf", when = { race = "NightElf" } },
         { text = "I'm a druid. The forest's wounds are mine too.", next = "x_druid", when = { class = "DRUID" } },
         { text = "What sort of fighters answer your call here?", next = "e3_recruits" },
+        { text = "How do you find Stormwind, so far from the forest?", next = "q7_city" },
+        { text = "You're weighing me, Sentinel.", next = "q7_ask" },
         { text = "Elune guide you.", next = "END" },
       },
     },
@@ -129,6 +131,44 @@ P:NPC {
         { text = "I'll remember to touch the bark.", next = "BACK" },
       },
     },
+    q7_city = {
+      lines = {
+        { id = "q7_city_l0", text = "Loud, and built of dead stone, though I will grant that your people build as if they mean to stay. At dusk I walk in the Park, where the druids have coaxed a few oaks to grow, and I count them, and there are fewer than I would like." },
+      },
+      choices = {
+        { text = "Does anyone in the city understand your war?", next = "q7_city2" },
+        { text = "A few oaks are better than none.", next = "BACK", reply = "So the druids tell me, and they are patient, which I am learning not to be." },
+      },
+    },
+    q7_city2 = {
+      lines = {
+        { id = "q7_city2_l0", text = "A human child asked me in the Park whether all kaldorei are tall, and I told her we are tall enough to see over an orc. She laughed, and then she asked whether the orcs were coming here, and I found I could not answer her both kindly and honestly." },
+      },
+      choices = {
+        { text = "Then answer her honestly.", next = "BACK" },
+        { text = "Some questions are too heavy for a child. Let me ask another.", next = "BACK" },
+      },
+    },
+    q7_ask = {
+      lines = {
+        { id = "q7_ask_l0", text = "I am. Tell me, outlander, when you lift a blade for Ashenvale, what will you be fighting for?" },
+      },
+      choices = {
+        { text = "For the trees, and what they mean to your people.", next = "q7_ask2", fx = { trait = { kind = 1 } }, reply = "Then you have listened, which is more than most outlanders do." },
+        { text = "For the Alliance, and the oaths between us.", next = "q7_ask2", fx = { trait = { stern = 1 } }, reply = "An oath is a fine root to grow from, if it runs deep." },
+        { text = "For the glory of the fight.", next = "q7_ask2", fx = { trait = { brave = 1 } }, reply = "Glory fades quicker than a felled trunk rots, but I will take your blade all the same." },
+        { text = "For home, sister. Only that.", next = "q7_ask2", when = { race = "NightElf" }, reply = "Then we fight for the same thing, and Elune hears us both." },
+      },
+    },
+    q7_ask2 = {
+      lines = {
+        { id = "q7_ask2_l0", text = "Whatever your reason, the forest will take it. Remember only that the Warsong do not fight for sport; they fight because their war is hungry for timber, and they will not stop until something stops them." },
+      },
+      choices = {
+        { text = "Then something will stop them.", next = "BACK" },
+        { text = "I'll remember that. Another question, Sentinel.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "I have served the Sentinels longer than your kingdom has had a name. Now I serve them here, among stone." } },
@@ -175,6 +215,8 @@ P:NPC {
         { text = "I'm a paladin. Arathor's cause is just.", next = "x_pal", when = { class = "PALADIN" } },
         { text = "Humans built Arathor. I'd see it rise again.", next = "x_human", when = { race = "Human" } },
         { text = "Do many Arathi folk live in Stormwind now?", next = "e3_refugees" },
+        { text = "How do fighters reach the Basin from here?", next = "q7_road" },
+        { text = "Do Syndicate men ever try to join the League?", next = "q7_syn" },
         { text = "Good day, my lady.", next = "END" },
       },
     },
@@ -256,6 +298,43 @@ P:NPC {
         { text = "Some homes can't be won back, my lady.", next = "BACK" },
       },
     },
+    q7_road = {
+      lines = {
+        { id = "q7_road_l0", text = "By ship to Menethil Harbor, then north across the Thandol Span into the Highlands, and on to Refuge Pointe, a hill fort the Alliance holds by stubbornness more than by numbers. From there the Basin is a day's hard march." },
+      },
+      choices = {
+        { text = "Is the Span safe to cross?", next = "q7_road2" },
+        { text = "Refuge Pointe sounds a grim welcome.", next = "BACK", reply = "It is, but it is Arathi ground under the mud, and that makes it home to some of us." },
+      },
+    },
+    q7_road2 = {
+      lines = {
+        { id = "q7_road2_l0", text = "Safe enough by day, if you keep moving. The Dark Iron dwarves at Dun Modr watch it from the Wetlands side, and they have dropped stones on carts that slowed down to admire the view, so do not admire the view." },
+      },
+      choices = {
+        { text = "Keep moving and don't look down. Understood.", next = "BACK" },
+        { text = "Dark Irons this far north? I'll ask you something else.", next = "BACK" },
+      },
+    },
+    q7_syn = {
+      lines = {
+        { id = "q7_syn_l0", text = "Now and then a Syndicate cutthroat comes to our camp swearing he was an honest Alterac farmer pressed into service. Some of them are telling the truth, I think, and I have no way of knowing which." },
+      },
+      choices = {
+        { text = "Take them in. A man can turn from a bad road.", next = "BACK", fx = { align = { light = 1 } }, reply = "That is my own hope, though it has cost me a purse or two before now." },
+        { text = "Turn them away. Alterac's traitors earned their exile.", next = "BACK", fx = { align = { light = -1 } }, reply = "Many in the League would agree, and I do not call them wrong." },
+        { text = "How would you even test them?", next = "q7_syn2" },
+      },
+    },
+    q7_syn2 = {
+      lines = {
+        { id = "q7_syn2_l0", text = "I set them to dig graves for the League's dead, a full week of it with no pay. The ones who came for an easy meal leave by the third day, and the ones who stay, I let carry a spear." },
+      },
+      choices = {
+        { text = "A hard test, and a fair one.", next = "BACK" },
+        { text = "Graves first, then spears. I'll remember that.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "My family held land in the Highlands for generations. The orcs took it, then the dead, and now I mean to take it back." } },
@@ -302,6 +381,8 @@ P:NPC {
         { text = "Ironforge must be proud of the Stormpike.", next = "x_dwarf", when = { race = "Dwarf" } },
         { text = "Gnomes fight in the valley too, I hear.", next = "x_gnome", when = { race = "Gnome" } },
         { text = "How do the wounded get home from Alterac?", next = "e3_wounded" },
+        { text = "How do you get on with the others in this room?", next = "q7_war" },
+        { text = "Do the Stormpike fly gryphons in the valley?", next = "q7_wing" },
         { text = "Farewell, Thelman.", next = "END" },
       },
     },
@@ -384,6 +465,42 @@ P:NPC {
         { text = "I'll leave the healing to the healers.", next = "BACK" },
       },
     },
+    q7_war = {
+      lines = {
+        { id = "q7_war_l0", text = "We share a fire an' a sort o' contest, tae see who sends the most fighters out each week. The elf wins in summer, the lady wins at harvest, an' I win in the deep o' winter, for nae sane body goes tae Alterac in summer if he can fight in a nice warm gulch." },
+      },
+      choices = {
+        { text = "Who keeps the tally?", next = "q7_war2" },
+        { text = "A friendly rivalry, then.", next = "BACK" },
+      },
+    },
+    q7_war2 = {
+      lines = {
+        { id = "q7_war2_l0", text = "Mithras at his map keeps it, an' he moves a wee flag for each o' us. He's been accused o' favourin' me, bein' a dwarf, so he nudges my flag back a hair every so often tae prove he doesnae, an' I've learned tae count my own." },
+      },
+      choices = {
+        { text = "Count your own. Wise.", next = "BACK" },
+        { text = "Mithras sounds scrupulously fair. Something else.", next = "BACK" },
+      },
+    },
+    q7_wing = {
+      lines = {
+        { id = "q7_wing_l0", text = "Aye, the Wing Commanders, Ichman an' Slidore an' Vipore, an' they're the finest flyers ye'll ever see. The trouble is the orcs keep catchin' them, for a rider who's been shot down lands wherever the wind drops him, an' that's often in a Frostwolf camp." },
+      },
+      choices = {
+        { text = "So they need rescuing?", next = "q7_wing2" },
+        { text = "Riders who fall into orc camps sound unlucky.", next = "BACK", reply = "Unlucky, aye, an' stubborn, for not one o' them has ever talked." },
+      },
+    },
+    q7_wing2 = {
+      lines = {
+        { id = "q7_wing2_l0", text = "Find one held in a Frostwolf camp an' cut him loose, an' he'll fly cover for our lads for the rest o' the fight. The Stormpike remember who brought their riders home, an' so do the gryphons, which is worth more." },
+      },
+      choices = {
+        { text = "I'll cut them loose if I find them.", next = "BACK" },
+        { text = "Gryphons with long memories. Let me ask about something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "Born in the hills wi' a pick in my hand, an' I'll die wi' one too, if the Frostwolves let me." } },
@@ -428,6 +545,8 @@ P:NPC {
         { text = "I can tell you what I've seen on the roads.", next = "x_report", when = { minLevel = 20 } },
         { text = "A fellow dwarf in the War Room! How came ye here?", next = "x_dw", when = { race = "Dwarf" } },
         { text = "Who gives you the news to move the flags?", next = "e3_flags" },
+        { text = "Who drew the map itself?", next = "q7_map" },
+        { text = "I could point to where I've been.", next = "q7_pt" },
         { text = "Good day, Mithras.", next = "END" },
       },
     },
@@ -509,6 +628,44 @@ P:NPC {
       choices = {
         { text = "Fair enough. Something else, Mithras.", next = "BACK" },
         { text = "Fear makes armies of small bands.", next = "BACK" },
+      },
+    },
+    q7_map = {
+      lines = {
+        { id = "q7_map_l0", text = "Most o' it's my own hand, on calfskin, from surveys I walked meself when I was younger an' lighter. The parts I never walked come frae the Explorers' League in Ironforge, an' I've learned tae check their mountains, for they always draw them a wee bit taller than they are." },
+      },
+      choices = {
+        { text = "Is there any corner you've left blank?", next = "q7_map2" },
+        { text = "Dwarves drawing their mountains tall. Fancy that.", next = "BACK" },
+      },
+    },
+    q7_map2 = {
+      lines = {
+        { id = "q7_map2_l0", text = "Aye, a stretch south o' Stranglethorn that every report contradicts. Booty Bay sends one version, the Explorers send another, an' a goblin once offered tae sell me the true one for fifty gold, which is how I knew it was false." },
+      },
+      choices = {
+        { text = "Leave it blank until someone honest walks it.", next = "BACK" },
+        { text = "Fifty gold for a lie. Fair goblin price. Something else.", next = "BACK" },
+      },
+    },
+    q7_pt = {
+      lines = {
+        { id = "q7_pt_l0", text = "Go on, then, put yer finger on it, an' mind ye don't knock the flags over." },
+      },
+      choices = {
+        { text = "Here, Westfall, by Sentinel Hill.", next = "q7_pt2", fx = { learn = { "people_militia" } }, reply = "Sentinel Hill! Stoutmantle's still holdin', then, an' that's a flag I'm glad tae leave standin'." },
+        { text = "Redridge, on the Lakeshire bridge.", next = "q7_pt2", when = { minLevel = 15 }, reply = "Lakeshire, aye, an' I'll wager the orcs were watchin' ye cross." },
+        { text = "Duskwood, along the Raven Hill road.", next = "q7_pt2", when = { minLevel = 20 }, reply = "Raven Hill, an' ye came back. That's more than my wee skull can say for most." },
+        { text = "Only Elwynn, so far.", next = "q7_pt2", when = { maxLevel = 12 }, reply = "Everybody starts wi' Elwynn, an' it's a good square o' map tae start on." },
+      },
+    },
+    q7_pt2 = {
+      lines = {
+        { id = "q7_pt2_l0", text = "Every finger tells me somethin' the riders don't, for a rider sees the road an' an adventurer sees what's off it. I'll put a wee pin where ye've stood, an' if the pin's still there next season, I'll know ye were tellin' the truth." },
+      },
+      choices = {
+        { text = "Leave the pin in, Mithras.", next = "BACK" },
+        { text = "A pin for every road. One more question.", next = "BACK" },
       },
     },
   },
@@ -723,6 +880,8 @@ P:NPC {
         { text = "You're far from Undermine, cousin.", next = "BACK", when = { race = "Goblin" }, reply = "Far from Undermine, close to customers, sweetheart. That's the goblin way, and you know it." },
         { text = "What's your best seller?", next = "ybest" },
         { text = "What does gift-wrapping cost, exactly?", next = "e3_wrap" },
+        { text = "What do you sell when Winter Veil's over?", next = "q7_off" },
+        { text = "I'm only looking, Guchie.", next = "q7_want" },
         { text = "Merry Winter Veil, Guchie.", next = "END" },
       },
     },
@@ -787,6 +946,43 @@ P:NPC {
       choices = {
         { text = "That's a goblin kindness. Something else.", next = "BACK" },
         { text = "That's swindling, plain and simple.", next = "BACK" },
+      },
+    },
+    q7_off = {
+      lines = {
+        { id = "q7_off_l0", text = "Off-season, sweetheart? There's no such thing, only seasons I haven't sold yet. Come the warm months I'm down in Booty Bay pushin' sunshades and cold drinks to sailors, and the margin's thinner, but nobody haggles in that heat." },
+      },
+      choices = {
+        { text = "Doesn't that get tiring?", next = "q7_off2" },
+        { text = "Sunshades to sailors. Shameless again.", next = "BACK", reply = "Shameless is a word for folks who aren't makin' a profit, pal." },
+      },
+    },
+    q7_off2 = {
+      lines = {
+        { id = "q7_off2_l0", text = "Tiring? Pal, it's the same product every season, a reason to spend, and you just change the hat it's wearin'. The Veil's my favourite, though, 'cause it's the only time of year folks feel guilty for not spendin'." },
+      },
+      choices = {
+        { text = "That's a grim way to see a holiday.", next = "BACK" },
+        { text = "Change the hat, keep the product. Clever.", next = "BACK" },
+      },
+    },
+    q7_want = {
+      lines = {
+        { id = "q7_want_l0", text = "Only lookin', the saddest words in commerce! Tell me what you're hopin' Greatfather Winter brings ya, and I'll tell you which shelf it's on." },
+      },
+      choices = {
+        { text = "A warm coat and dry boots.", next = "q7_want2", fx = { trait = { practical = 1 } }, reply = "Practical! I don't stock it, but I respect it, and Khole's got socks." },
+        { text = "Peace, honestly.", next = "q7_want2", fx = { trait = { kind = 1 } }, reply = "Peace I don't stock, sweetheart, but I've a candle shaped like a dove at a very peaceful price." },
+        { text = "Gold, and plenty of it.", next = "q7_want2", fx = { trait = { greedy = 1 } }, reply = "Now you're speakin' my language, and the answer's the same as mine: sell somethin'." },
+      },
+    },
+    q7_want2 = {
+      lines = {
+        { id = "q7_want2_l0", text = "See, that's the beauty of it, pal: whatever you want, there's somethin' on this stall that'll remind you of it, and remindin' is half of buyin'. You go have a think, and I'll be right here, smilin'." },
+      },
+      choices = {
+        { text = "I'll think about it.", next = "BACK" },
+        { text = "I'll keep my purse closed a while longer. What else?", next = "BACK" },
       },
     },
   },
@@ -864,6 +1060,8 @@ P:NPC {
         { text = "Any work for a goblin in your line?", next = "BACK", when = { race = "Goblin" }, reply = "Sure, chum, if you can sell snow to an Ironforge dwarf. I'll put in a word with the boss, for a cut." },
         { text = "What's your best seller?", next = "ybest" },
         { text = "Where does all that snow come from?", next = "e3_snow" },
+        { text = "Who buys from you the most?", next = "q7_kids" },
+        { text = "Your cousin looks like she needs a snowball.", next = "q7_throw" },
         { text = "Merry Winter Veil.", next = "END" },
       },
     },
@@ -928,6 +1126,42 @@ P:NPC {
       choices = {
         { text = "You'll be a trade prince yet. Something else.", next = "BACK" },
         { text = "That's just water, Khole.", next = "BACK" },
+      },
+    },
+    q7_kids = {
+      lines = {
+        { id = "q7_kids_l0", text = "Kids, chum, every kid in Stormwind with a copper, and I'm their favourite goblin, which isn't a hard contest. There's a little lad from the canals who comes by every day for one candy cane and pays in buttons, and I take 'em." },
+      },
+      choices = {
+        { text = "Buttons? What use are buttons to you?", next = "q7_kids2" },
+        { text = "That's a soft heart for a goblin.", next = "BACK", reply = "Soft heart nothin', pal, he's gonna be a customer for fifty years." },
+      },
+    },
+    q7_kids2 = {
+      lines = {
+        { id = "q7_kids2_l0", text = "None yet, but I've a whole jar of 'em now, and one day I'm gonna sell the jar to a tailor at a markup. Guchie says I'm runnin' a charity, and I say I'm buildin' loyalty, and we'll see whose ledger looks better in twenty years." },
+      },
+      choices = {
+        { text = "My copper's on yours, Khole.", next = "BACK" },
+        { text = "A jar of buttons is still a jar of buttons. Something else.", next = "BACK" },
+      },
+    },
+    q7_throw = {
+      lines = {
+        { id = "q7_throw_l0", text = "Ha! Now there's a customer with vision. One copper for the snowball, and the look on her face is all yours, but you didn't hear that from me, so are you gonna do it or what?" },
+      },
+      choices = {
+        { text = "Here's my copper. Hand it over.", next = "q7_throw2", fx = { trait = { witty = 1 } }, reply = "Atta pal! Aim for the hat, it's insured." },
+        { text = "I'd sooner not start a goblin war.", next = "q7_throw2", fx = { trait = { cautious = 1 } }, reply = "Smart, smart, they're very expensive wars." },
+      },
+    },
+    q7_throw2 = {
+      lines = {
+        { id = "q7_throw2_l0", text = "The last fella who tried it got a cheer surcharge on everything Guchie sold him for the rest of the season, and he paid it, too, 'cause he said it was worth it. That's the thing about family business, chum: everybody's keepin' accounts." },
+      },
+      choices = {
+        { text = "I'll keep my snowballs to myself, then.", next = "BACK" },
+        { text = "Everybody's keeping accounts. Noted.", next = "BACK" },
       },
     },
   },
@@ -999,6 +1233,8 @@ P:NPC {
         { text = "Gnomes made the first fireworks, didn't they?", next = "x_gnome", when = { race = "Gnome" } },
         { text = "Does Darian ever take the stall out?", next = "ydarian" },
         { text = "Which festival sells the most fireworks?", next = "e3_festival" },
+        { text = "Where does your powder come from?", next = "q7_powder" },
+        { text = "I'd love to see one of Darian's red clusters.", next = "q7_col" },
         { text = "Have a bright festival.", next = "END" },
       },
     },
@@ -1073,6 +1309,44 @@ P:NPC {
         { text = "He'll pick up a fuse again one day.", next = "BACK" },
       },
     },
+    q7_powder = {
+      lines = {
+        { id = "q7_powder_l0", text = "From a gnome in the Dwarven District who mixes it to Darian's own recipes, and who charges us in silver and in arguments. He insists the green should be brighter and Darian insists it should be softer, and I carry notes between them like a herald between two kings." },
+      },
+      choices = {
+        { text = "Where do you keep it all?", next = "q7_powder2" },
+        { text = "A herald between kings. That sounds exhausting.", next = "BACK", reply = "It is, and neither king has ever once thanked the herald." },
+      },
+    },
+    q7_powder2 = {
+      lines = {
+        { id = "q7_powder2_l0", text = "In clay jars sealed with wax, down in the cellar under a wet blanket. The gnome says that's unscientific, and Darian says it's the only reason the house is still standing, and I've decided they're both right." },
+      },
+      choices = {
+        { text = "A wet blanket beats a scorched house.", next = "BACK" },
+        { text = "I'll stand well back from your cellar. What else?", next = "BACK" },
+      },
+    },
+    q7_col = {
+      lines = {
+        { id = "q7_col_l0", text = "So would everyone, and he won't make them any more. But tell me, if you could light the sky over the canals in a single colour, which would it be?" },
+      },
+      choices = {
+        { text = "Gold, like the banners of Stormwind.", next = "q7_col2", reply = "Gold! The guards would like that, and so would the Keep." },
+        { text = "Silver-blue, like Elune's moonlight.", next = "q7_col2", when = { race = "NightElf" }, reply = "That's the hardest colour in the trade, and the loveliest when it works." },
+        { text = "Green, and as bright as it'll go.", next = "q7_col2", when = { race = "Gnome" }, reply = "You sound exactly like our powder-maker, and I'll tell him he has an ally." },
+        { text = "Plain white, like a clear star.", next = "q7_col2", fx = { trait = { reserved = 1 } }, reply = "White's an old-fashioned choice, and Darian always says the old ones are best." },
+      },
+    },
+    q7_col2 = {
+      lines = {
+        { id = "q7_col2_l0", text = "I'll tell Darian. He asks every customer for their colour and writes it in the back of the ledger, and he says one day he'll make a rocket for each of them, which I think is his way of saying he isn't finished yet." },
+      },
+      choices = {
+        { text = "I hope he makes them all.", next = "BACK" },
+        { text = "Then he'll pick up a fuse again. Ask you something else?", next = "BACK" },
+      },
+    },
   },
   topics = {
     darian = { { id = "yswlilliansingh4", text = "My cousin. He sells fireworks in the Mage Quarter, and he burned his hand two years ago." } },
@@ -1140,6 +1414,8 @@ P:NPC {
         { text = "Did you escape Gnomeregan with the others?", next = "x_gnome", when = { race = "Gnome" } },
         { text = "What do you miss most from Gnomeregan?", next = "ymiss" },
         { text = "You mentioned recalibrating your scale.", next = "e3_scale" },
+        { text = "Where do you make the sweets now?", next = "q7_oven" },
+        { text = "I haven't had a sweet since I was small.", next = "q7_fav" },
         { text = "Good day, Emmithue.", next = "END" },
       },
     },
@@ -1204,6 +1480,44 @@ P:NPC {
       choices = {
         { text = "Priorities are priorities. Something else.", next = "BACK" },
         { text = "That explains the boot.", next = "BACK" },
+      },
+    },
+    q7_oven = {
+      lines = {
+        { id = "q7_oven_l0", text = "In a borrowed oven at the back of a bakery in the Trade District, which burns wood and had no temperature gauge whatsoever until I installed one. The baker was very cross about the holes in his oven door until he tasted the first batch." },
+      },
+      choices = {
+        { text = "What's the hardest part, cooking here?", next = "q7_oven2" },
+        { text = "A gnome improving a baker's oven. He's lucky.", next = "BACK", reply = "That's what I told him, and he's started to agree, mostly when the bread comes out even." },
+      },
+    },
+    q7_oven2 = {
+      lines = {
+        { id = "q7_oven2_l0", text = "The sugar, dear friend. It comes up from the south by ship and it's coarse as gravel, so I sieve every batch three times, and even then the toffee only reaches ninety-one percent of Gnomeregan standard, which I tell nobody but you." },
+      },
+      choices = {
+        { text = "Ninety-one percent is still very good.", next = "BACK" },
+        { text = "Your secret's safe. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    q7_fav = {
+      lines = {
+        { id = "q7_fav_l0", text = "Then that's a calamity I can calculate my way out of! What was your favourite, back then?" },
+      },
+      choices = {
+        { text = "Honey cakes from the village fair.", next = "q7_fav2", reply = "Honey cakes! A classic, with a very forgiving recipe, and I approve." },
+        { text = "Whatever I could steal off the stalls.", next = "q7_fav2", when = { class = "ROGUE" }, fx = { trait = { witty = 1 } }, reply = "Oh dear, oh dear, I'll put that down as a sampling error and say no more." },
+        { text = "Toffee from the Sugar Works itself.", next = "q7_fav2", when = { race = "Gnome" }, reply = "You remember the Works! Then you'll know why I sieve the sugar three times." },
+        { text = "I don't remember, honestly.", next = "q7_fav2", reply = "That's the saddest data I've had all week." },
+      },
+    },
+    q7_fav2 = {
+      lines = {
+        { id = "q7_fav2_l0", text = "Then my professional prescription is one piece of toffee on the day you finish whatever brave thing you're doing next. Sweets taste better when they're owed; I've measured it, and the effect is quite significant." },
+      },
+      choices = {
+        { text = "I'll hold you to the prescription.", next = "BACK" },
+        { text = "Doctor's orders, then. One more question.", next = "BACK" },
       },
     },
   },
@@ -1280,6 +1594,8 @@ P:NPC {
         { text = "I'd squire for a knight like that.", next = "BACK", when = { class = { "PALADIN", "WARRIOR" } }, reply = "Then you know what it means. If he comes back, I'll introduce you. He likes a straight back." },
         { text = "What do you think of Lady Prestor?", next = "yprestor" },
         { text = "Who is Mercutio?", next = "e3_mercutio" },
+        { text = "What did the marshal tell you before he rode out?", next = "q7_left" },
+        { text = "You'll make a fine knight one day, Rowe.", next = "q7_knight" },
         { text = "Keep the faith, squire.", next = "END" },
       },
     },
@@ -1327,6 +1643,43 @@ P:NPC {
         { text = "Horses can sense things we can't.", next = "BACK" },
       },
     },
+    q7_left = {
+      lines = {
+        { id = "q7_left_l0", text = "To keep his armour oiled and his horse walked, and to stay out of the Keep's business while he was gone. Then he said that if any man asked where he'd gone, I was to say Redridge, and I've said Redridge ever since, though I knew it was the mountain." },
+      },
+      choices = {
+        { text = "Why would he hide where he went?", next = "q7_left2" },
+        { text = "You've kept his secret well.", next = "BACK" },
+      },
+    },
+    q7_left2 = {
+      lines = {
+        { id = "q7_left2_l0", text = "I think he didn't want the court to know. Somebody in that court must have known all the same, because the Dark Irons were waiting for him, or so I've always believed, and I've never said it aloud until now." },
+      },
+      choices = {
+        { text = "Then keep saying Redridge, for now.", next = "BACK" },
+        { text = "Your secret's safe with me. Something else, Rowe.", next = "BACK" },
+      },
+    },
+    q7_knight = {
+      lines = {
+        { id = "q7_knight_l0", text = "Do you think so? Tell me honestly, then, because I ask everyone who stops: what makes a good knight?" },
+      },
+      choices = {
+        { text = "Keeping your word, whatever it costs you.", next = "q7_knight2", fx = { align = { honor = 1 } }, reply = "That's what the marshal says, nearly word for word." },
+        { text = "Winning. Nobody remembers the knight who lost honourably.", next = "q7_knight2", fx = { align = { honor = -1 } }, reply = "Maybe, but I'd rather be remembered for the right thing than for nothing at all." },
+        { text = "Faith in the Light, first and last.", next = "q7_knight2", when = { class = "PALADIN" }, reply = "The marshal's no paladin, but he'd say you were right." },
+      },
+    },
+    q7_knight2 = {
+      lines = {
+        { id = "q7_knight2_l0", text = "The marshal used to say a knight is only a man who has decided in advance what he will not do. I'm still writing my list, and leaving this gate before he comes home is the first thing on it." },
+      },
+      choices = {
+        { text = "That's a good first line, Rowe.", next = "BACK" },
+        { text = "Keep writing it. I've another question.", next = "BACK" },
+      },
+    },
   },
   topics = {
     windsor = { { id = "yswsquirerowe5", text = "The finest knight in Stormwind. He'll come home." } },
@@ -1369,6 +1722,8 @@ P:NPC {
         { text = "The Light will reveal her for what she is.", next = "light", when = { class = { "PALADIN", "PRIEST" } } },
         { text = "The Dark Irons held you? That's my people's shame too.", next = "darkiron", when = { race = "Dwarf" } },
         { text = "Your squire waited for you every day at the gate.", next = "e3_rowe" },
+        { text = "How did you get out of Blackrock?", next = "q7_out" },
+        { text = "What of the boy king, Anduin?", next = "q7_boy" },
         { text = "Lead on, Marshal.", next = "END" },
       },
     },
@@ -1433,6 +1788,42 @@ P:NPC {
       choices = {
         { text = "Let's finish this first. Something else.", next = "BACK" },
         { text = "They'll be glad to see you.", next = "BACK" },
+      },
+    },
+    q7_out = {
+      lines = {
+        { id = "q7_out_l0", text = "Adventurers sent by Marshal Maxwell at Morgan's Vigil fought their way into the detention block beneath the mountain and broke the locks. I walked out on legs that had forgotten how, with half the Depths at our heels." },
+      },
+      choices = {
+        { text = "And the proof came out with you?", next = "q7_out2" },
+        { text = "Maxwell's people did fine work.", next = "BACK", reply = "They did, and I've a debt to every one of them that I mean to pay in the King's own hall." },
+      },
+    },
+    q7_out2 = {
+      lines = {
+        { id = "q7_out2_l0", text = "Not at first, because the Dark Irons had taken my notes and handed them to their generals, Angerforge and Argelmach. It took braver souls than me to go back down for them, and I'll not easily forgive myself for that." },
+      },
+      choices = {
+        { text = "They chose to go. That's no fault of yours.", next = "BACK" },
+        { text = "Then let's make it count. Something else, Marshal.", next = "BACK" },
+      },
+    },
+    q7_boy = {
+      lines = {
+        { id = "q7_boy_l0", text = "A boy of ten, with his father's eyes, raised beside that creature's chair while Bolvar does his honest best. Every day he spends listening to her is a day she spends deciding what sort of king he'll be." },
+      },
+      choices = {
+        { text = "What would you have done for him?", next = "q7_boy2" },
+        { text = "Bolvar won't let her harm the boy.", next = "BACK", reply = "Not with a knife, no, but there are slower ways to harm a king." },
+      },
+    },
+    q7_boy2 = {
+      lines = {
+        { id = "q7_boy2_l0", text = "When this is done, I'll ask Bolvar to let me teach him to ride, out past the gate and away from the court. A king who knows only reports is a king who can be steered, and Varian's son deserves better than steering." },
+      },
+      choices = {
+        { text = "He'd be lucky to have you, Marshal.", next = "BACK" },
+        { text = "One fight at a time. What else?", next = "BACK" },
       },
     },
   },
@@ -1938,6 +2329,8 @@ P:NPC {
         { text = "What would you do about the divisions?", next = "yfix" },
         { text = "Any advice for a warrior?", next = "BACK", when = { class = "WARRIOR" }, reply = "Keep yer shield high, yer axe sharp, an' never trust a goblin wi' yer pay. That last one's the most important." },
         { text = "What do ye make o' Cenarion Hold an' its druids?", next = "e3_hold" },
+        { text = "Is the name Foehammer your own, or the hammer's?", next = "q7_name" },
+        { text = "Ever fought in a shield wall with humans?", next = "q7_wall" },
         { text = "Farewell, Duke.", next = "END" },
       },
     },
@@ -1984,6 +2377,43 @@ P:NPC {
       choices = {
         { text = "Ye'll find no beard among elves. Something else.", next = "BACK" },
         { text = "Orders are orders, Duke.", next = "BACK" },
+      },
+    },
+    q7_name = {
+      lines = {
+        { id = "q7_name_l0", text = "The family's, {g:lad|lass}, back eight generations o' Ironforge stubbornness. The hammer's only had it since the Second War, when I broke a troll's skull at the Span wi' it an' some wag in me company said it had earned the name better than I had." },
+      },
+      choices = {
+        { text = "Is the hammer from Ironforge?", next = "q7_name2" },
+        { text = "Some wag after my own heart.", next = "BACK", reply = "He was, an' he got extra watches for a month, an' he laughed through every one o' them." },
+      },
+    },
+    q7_name2 = {
+      lines = {
+        { id = "q7_name2_l0", text = "Forged at the Great Forge by me own uncle, wi' a haft o' Dun Morogh ash that's been replaced three times. Me uncle says that makes it a new hammer, an' I say it's the same hammer wi' three new handles, an' we've argued it at every feast for twenty years." },
+      },
+      choices = {
+        { text = "It's the same hammer, Duke.", next = "BACK" },
+        { text = "That's a very dwarven argument. Something else.", next = "BACK" },
+      },
+    },
+    q7_wall = {
+      lines = {
+        { id = "q7_wall_l0", text = "Aye, many a time, an' they're braver than they're tall, which is sayin' a great deal for humans. Tell me, have ye ever stood in a line wi' a dwarf at yer shoulder?" },
+      },
+      choices = {
+        { text = "Many times. You're good to have close.", next = "q7_wall2", when = { minLevel = 30 }, fx = { trait = { brave = 1 } }, reply = "Good answer! Ye've been close enough tae smell us, then." },
+        { text = "I am the dwarf at someone's shoulder.", next = "q7_wall2", when = { race = "Dwarf" }, reply = "Then ye'll know the trick o' it, kin, an' I'll not lecture ye." },
+        { text = "Never yet, Duke.", next = "q7_wall2", reply = "Then ye've a treat comin', an' a sore shoulder." },
+      },
+    },
+    q7_wall2 = {
+      lines = {
+        { id = "q7_wall2_l0", text = "The trick is tae keep yer shield low enough tae cover the dwarf's head an' high enough tae cover yer own, which the humans learn by gettin' it wrong once. The dwarf will never tell ye he's sheltered under yer shield, mind, but he'll stand there the whole fight." },
+      },
+      choices = {
+        { text = "Low and high. I'll remember it.", next = "BACK" },
+        { text = "Your secret's safe, Duke. I've another question.", next = "BACK" },
       },
     },
   },
@@ -2064,6 +2494,8 @@ P:NPC {
         { text = "I'd serve the fleet if called.", next = "BACK", when = { race = "Human" }, reply = "Then you'll be called, in time. Stormwind's coast is longer than it was, and its sailors fewer." },
         { text = "Do you ever miss the sea?", next = "ymiss" },
         { text = "How do you fight the Bloodsails with so few ships?", next = "e3_bloodsail" },
+        { text = "Who builds your ships, with Kul Tiras gone?", next = "q7_ships" },
+        { text = "You look at me as if I needed refitting.", next = "q7_aboard" },
         { text = "I'll take my leave, admiral.", next = "END" },
       },
     },
@@ -2109,6 +2541,44 @@ P:NPC {
       choices = {
         { text = "The court and the sea are much alike. Something else.", next = "BACK" },
         { text = "Paying pirates' friends seems dishonourable.", next = "BACK" },
+      },
+    },
+    q7_ships = {
+      lines = {
+        { id = "q7_ships_l0", text = "Our own yards, slowly, with Elwynn oak and shipwrights who learned their trade under Kul Tiran masters before the withdrawal. A frigate takes two years to build, and the House of Nobles debates each one for three." },
+      },
+      choices = {
+        { text = "Is Elwynn oak good enough?", next = "q7_ships2" },
+        { text = "Nobles debating ships they'll never sail. Typical.", next = "BACK", reply = "Your words, not mine, though I shall not correct them." },
+      },
+    },
+    q7_ships2 = {
+      lines = {
+        { id = "q7_ships2_l0", text = "Good, but young. The finest timber in the kingdom grows in Duskwood, where nobody will cut it now, and my request to fell it under armed guard has been under consideration for eleven months." },
+      },
+      choices = {
+        { text = "Duskwood's woods are dangerous for any crew.", next = "BACK" },
+        { text = "Eleven months. I'll not ask how long the next takes.", next = "BACK" },
+      },
+    },
+    q7_aboard = {
+      lines = {
+        { id = "q7_aboard_l0", text = "Perhaps you do. Tell me, have you ever been aboard a ship in open water?" },
+      },
+      choices = {
+        { text = "Yes, the crossing from Menethil to Auberdine.", next = "q7_aboard2", reply = "A gentle run in summer and a cruel one in winter, as you may have learned." },
+        { text = "Only to come here from Auberdine.", next = "q7_aboard2", when = { race = "NightElf" }, reply = "Then you've crossed more sea than most of this court ever will." },
+        { text = "The goblin boats, Booty Bay to Ratchet.", next = "q7_aboard2", when = { minLevel = 30 }, reply = "On goblin decks? Then you are braver than you look, and you look fairly brave." },
+        { text = "Never, and I'd rather keep it that way.", next = "q7_aboard2", fx = { trait = { cautious = 1 } }, reply = "An honest answer, and the sea would respect it." },
+      },
+    },
+    q7_aboard2 = {
+      lines = {
+        { id = "q7_aboard2_l0", text = "A sailor learns first that the sea doesn't care for rank, and I would give a great deal to take the whole regent's council past the breakwater in a squall for one afternoon. They would vote very differently on the fleet afterwards, I assure you." },
+      },
+      choices = {
+        { text = "I'd pay to watch that voyage.", next = "BACK" },
+        { text = "The sea teaches what councils can't. Something else.", next = "BACK" },
       },
     },
   },

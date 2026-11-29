@@ -175,6 +175,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_hook = {
+      lines = {
+        { id = "x8_hook_1", text = "A naga's earring, gold and set with a green stone, still attached to a piece of something I prefer not to name. I hung it on the wall of the shop to remind the fishers that we are not the only ones who hunt these waters." },
+      },
+      choices = {
+        { text = "What did Brannock make of it?", next = "x8_hook2" },
+        { text = "A warning on the wall. That's practical.", next = "x8_hook2" },
+        { text = "Keep it hung. Let me ask something else.", next = "BACK" },
+      },
+    },
+    x8_hook2 = {
+      lines = {
+        { id = "x8_hook2_1", text = "He wanted to use it as a lure, of course, and I told him that I would not have a naga coming to the stronghold looking for her jewellery. We argued for a week, and it is still on my wall, so you may judge who won." },
+      },
+      choices = {
+        { text = "You did, clearly.", next = "BACK", reply = "Clearly. He has not admitted it, but clearly." },
+      },
+    },
+    x8_lost = {
+      lines = {
+        { id = "x8_lost_1", text = "You do, the particular frown of someone who had a fish on the line and lost it at the last moment and has thought about it ever since. Tell me, how big was it?" },
+        { id = "x8_lost_2", when = { profession = "Fishing" }, text = "You do, and every fisher wears it, so I recognised the look at once. You had a fish on the line, lost it at the last, and you have thought about it ever since. How big was it?" },
+      },
+      choices = {
+        { text = "Enormous. As long as my arm, at least.", next = "BACK", reply = "They are always as long as your arm. That is how you know it was real.", fx = { trait = { witty = 1 } } },
+        { text = "I've never lost a fish in my life.", next = "BACK", reply = "Then you have never fished properly. Come back when you have, and I'll sell you a better line.", fx = { trait = { skeptical = 1 } } },
+        { text = "I'm not a fisher. That's just my face.", next = "x8_lost2" },
+      },
+    },
+    x8_lost2 = {
+      lines = {
+        { id = "x8_lost2_1", text = "Then I apologise to your face, which has done nothing to deserve it. Though I would suggest you take up fishing, because a face like that is wasted on anything else." },
+      },
+      choices = {
+        { text = "I'll consider it, Savanne.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Savanne, and I keep the stronghold in hooks, line and bait. Brannock teaches the art and I supply the means, and between us nobody on this island need go hungry." },
@@ -192,6 +230,8 @@ P:NPC {
         { text = "You and Brannock work side by side.", next = "brannock" },
         { text = "Do the naga trouble your trade?", next = "naga" },
         { text = "Which of your lures is your own design?", next = "w7_lure" },
+        { text = "What's the strangest thing you've ever hooked here?", next = "x8_hook" },
+        { text = "Do I really look like I've lost a good fish?", next = "x8_lost" },
         { text = "Fair winds, Savanne.", next = "END" },
       },
     },
@@ -312,6 +352,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_shan = {
+      lines = {
+        { id = "x8_shan_1", text = "Her cloak, the one she wears at ceremonies, when the Sentinels stand for the fallen. She sends it to me after each one with a note asking that I mend nothing that has meaning, and so I clean it and leave every tear exactly where it is." },
+      },
+      choices = {
+        { text = "Why keep the tears?", next = "x8_shan2" },
+        { text = "A cloak that remembers. That's fitting for a general.", next = "x8_shan2" },
+        { text = "I'll leave the General's cloak to you. Something else.", next = "BACK" },
+      },
+    },
+    x8_shan2 = {
+      lines = {
+        { id = "x8_shan2_1", text = "Because each one came from a battle she survived and someone else did not, and she wishes to carry them. I asked her once whether she would like a new cloak, and she looked at me so kindly that I have never asked again." },
+      },
+      choices = {
+        { text = "Some things shouldn't be mended.", next = "BACK" },
+      },
+    },
+    x8_wear = {
+      lines = {
+        { id = "x8_wear_1", text = "Everything, if you let me, but I will be kind and choose only three things. Your hem is soaked through, your seams are pulling at the shoulder, and the colour is wrong for your eyes, which is less important but still true." },
+        { id = "x8_wear_2", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "Everything, but for a caster I will choose three: your hem is soaked, your sleeves will catch on every spell you throw, and the colour is wrong for your eyes. The last matters least, but it is still true." },
+      },
+      choices = {
+        { text = "Fix the seams. I don't care about colour.", next = "BACK", reply = "A practical answer. Bring it to me before you leave, and I will see to it.", fx = { trait = { practical = 1 } } },
+        { text = "The colour too. If I'm to die, I'll die handsome.", next = "BACK", reply = "Now that is the kind of customer I came to Feathermoon for.", fx = { trait = { witty = 1 } } },
+        { text = "Wrong for my eyes? How so?", next = "x8_wear2" },
+      },
+    },
+    x8_wear2 = {
+      lines = {
+        { id = "x8_wear2_1", text = "Too dark, and it makes you look as tired as you probably are. A lighter weave, a little silver at the collar, and people would think you had slept, which on this island is almost as good as sleeping." },
+      },
+      choices = {
+        { text = "I'll think about the silver.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Dulciea Frostmoon. In a stronghold full of mail and glaives I sell silk and woven cloth, and you would be surprised how many Sentinels come to me when their watch is over." },
@@ -329,6 +407,8 @@ P:NPC {
         { text = "How does cloth fare in this wet forest?", next = "wet" },
         { text = "Cloth won't turn an ogre's club.", next = "club" },
         { text = "What colours are hardest to keep in this damp?", next = "w7_dye" },
+        { text = "Do you weave anything for General Feathermoon herself?", next = "x8_shan" },
+        { text = "What would you change about what I'm wearing?", next = "x8_wear" },
         { text = "Good day, Dulciea.", next = "END" },
       },
     },
@@ -449,6 +529,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_prec = {
+      lines = {
+        { id = "x8_prec_1", text = "Salt, though most would guess arrows. Without salt the fish rot before the patrols can eat them, and without the fish the patrols go hungry, so I keep the salt locked in a chest under my own bed and I count it every morning." },
+      },
+      choices = {
+        { text = "Do the Sentinels know you sleep on the salt?", next = "x8_prec2" },
+        { text = "Guarding salt like gold. That's a quartermaster's heart.", next = "x8_prec2" },
+        { text = "Keep it locked. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x8_prec2 = {
+      lines = {
+        { id = "x8_prec2_1", text = "Mardrack does, and he finds it very funny, and he still comes to me every morning for his measure of it. The General knows, too, and she has told me that if the stronghold ever falls, she expects to find me still lying on the chest." },
+      },
+      choices = {
+        { text = "She's probably right.", next = "BACK", reply = "She usually is. It is the most irritating thing about her." },
+      },
+    },
+    x8_bound = {
+      lines = {
+        { id = "x8_bound_1", text = "By your boots, inland, and by your face, somewhere you have not been before. Tell me plainly, {class}, where are you going from here?" },
+        { id = "x8_bound_2", when = { race = "NightElf" }, text = "By your boots, inland, and by your manner, somewhere our people once lived. Tell me plainly, where are you going from here?" },
+      },
+      choices = {
+        { text = "Into the highlands, after the Gordunni.", next = "BACK", reply = "Then take extra water and a second bowstring. The ogres do not stop to let you restring.", fx = { trait = { brave = 1 } } },
+        { text = "To Dire Maul, to see what's left of Eldre'Thalas.", next = "x8_bound2" },
+        { text = "I'd rather not say.", next = "BACK", reply = "Then I will pack for anything, which costs you more.", fx = { trait = { discreet = 1 } } },
+      },
+    },
+    x8_bound2 = {
+      lines = {
+        { id = "x8_bound2_1", text = "Then you will need light, rope and more patience than you have ever had in your life. People come back from those halls with treasure, or with stories, or not at all, and I would like you to come back with both of the first." },
+      },
+      choices = {
+        { text = "I'll do my best, Faralorn.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Faralorn, and anything a traveller needs that is not a weapon passes across my counter. The Sentinels provision here before every crossing to the mainland, and I have yet to send one out short." },
@@ -466,6 +584,8 @@ P:NPC {
         { text = "How do supplies reach an island?", next = "ships" },
         { text = "The Sentinels seem stretched thin.", next = "thin" },
         { text = "What do you never let a patrol leave without?", next = "w7_never" },
+        { text = "What's the most precious thing in your stores?", next = "x8_prec" },
+        { text = "Where am I bound, do you think?", next = "x8_bound" },
         { text = "I'm well packed. Farewell.", next = "END" },
       },
     },
@@ -584,6 +704,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_herb = {
+      lines = {
+        { id = "x8_herb_1", text = "Sungrass from the open hills, purple lotus where the water is still, and gromsblood from the edges of the ogre country, which is why gromsblood is expensive. Kylanna insists her students gather their own at least once, so that they understand what the price of each herb means." },
+        { id = "x8_herb_2", when = { profession = { "Herbalism", "Alchemy" } }, text = "Sungrass from the hills, purple lotus where the water is still, and gromsblood from the ogre country, as you'll have seen. Kylanna makes her students gather their own once, so they learn what the price of a herb truly means." },
+      },
+      choices = {
+        { text = "And what does gromsblood cost them?", next = "x8_herb2" },
+        { text = "Learning by gathering. That's a wise rule.", next = "x8_herb2" },
+        { text = "I'll gather my own. Ask you something else.", next = "BACK" },
+      },
+    },
+    x8_herb2 = {
+      lines = {
+        { id = "x8_herb2_1", text = "A long walk and a great deal of fear, mostly, and once a broken arm, when a student fled a Gordunni patrol down a ravine. She came back with the herb clutched in her good hand, and Kylanna gave her the highest mark of the season." },
+      },
+      choices = {
+        { text = "High marks for a broken arm.", next = "BACK", reply = "Kylanna would say high marks for the herb. The arm was her own business." },
+      },
+    },
+    x8_brew = {
+      lines = {
+        { id = "x8_brew_1", text = "A tincture Kylanna was making last spring from the venom of the island's serpents, which was meant to cure fever and instead ate through two vials and the table beneath them. You can still see the scar on the wood there, by your hand." },
+      },
+      choices = {
+        { text = "What happened to the tincture?", next = "x8_brew2" },
+        { text = "A tincture that eats tables. Useful, in its way.", next = "x8_brew2" },
+      },
+    },
+    x8_brew2 = {
+      lines = {
+        { id = "x8_brew2_1", text = "She poured the rest into the sea, very carefully, and began again with a weaker venom. The fever cure works now, and nobody has asked about the table, and I have quietly ordered a thicker piece of wood." },
+      },
+      choices = {
+        { text = "A good assistant, Logannas.", next = "BACK", reply = "Thank you. I find that the best assistants are the ones nobody notices." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Logannas. Mistress Kylanna teaches the art, and I see that her students have glass to practise in and something to put in it. It is humble work, though nothing here would be brewed without it." },
@@ -601,6 +758,8 @@ P:NPC {
         { text = "What is it like working beside Kylanna?", next = "kylanna" },
         { text = "Her students must break a great deal.", next = "students" },
         { text = "How do you pack glass for a hippogryph flight?", next = "w7_pack" },
+        { text = "What herbs do Kylanna's students gather here?", next = "x8_herb" },
+        { text = "What's the most dangerous thing brewed at this table?", next = "x8_brew" },
         { text = "I'll mind the crates. Farewell.", next = "END" },
       },
     },
@@ -721,6 +880,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_meat = {
+      lines = {
+        { id = "x8_meat_1", text = "A few of the Sentinels on their days off, and the hunters who come across from the mainland with the boat. The island itself has little game, so most of the meat is from the Feralas forests, carried across smoked and salted, which is why Faralorn sleeps on the salt." },
+      },
+      choices = {
+        { text = "Is the mainland meat any good?", next = "x8_meat2" },
+        { text = "Meat from across the water. That's a long road for supper.", next = "x8_meat2" },
+        { text = "I'll leave the hunting to them. Something else, Mardrack.", next = "BACK" },
+      },
+    },
+    x8_meat2 = {
+      lines = {
+        { id = "x8_meat2_1", text = "The stag is very good, and the bear is acceptable if you stew it long enough, and the ape is something I refuse to cook, whatever the hunters say. Sentinels will eat nearly anything after a long patrol, but I have standards." },
+      },
+      choices = {
+        { text = "Standards are good.", next = "BACK", reply = "They are, and an ape is below them. Sit down, and I will find you something better." },
+      },
+    },
+    x8_cook = {
+      lines = {
+        { id = "x8_cook_1", text = "That depends on how long you have been walking, how hungry you are, and whether you like fish. Tell me honestly, and I will tell you what is in the pot." },
+        { id = "x8_cook_2", when = { race = "NightElf" }, text = "For one of our own, a moonberry broth, I think, if you can still bear the taste of home. But tell me honestly how hungry you are, and I will tell you what else is in the pot." },
+      },
+      choices = {
+        { text = "Starving. Whatever's hot.", next = "BACK", reply = "Then sit, and you shall have the fish stew, and a second bowl after.", fx = { affinity = 1 } },
+        { text = "Not very. Something light, please.", next = "BACK", reply = "Fruit and bread, then, and a cup of tea, and you may thank me later.", fx = { trait = { practical = 1 } } },
+        { text = "Do you ever cook for yourself?", next = "x8_cook2" },
+      },
+    },
+    x8_cook2 = {
+      lines = {
+        { id = "x8_cook2_1", text = "Never, and I do not mind it. I eat the last of whatever is left when the watch has been fed, standing at the pot, and it always tastes better than anything I would cook for myself." },
+      },
+      choices = {
+        { text = "Then the watch is lucky, Mardrack.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Mardrack Greenwell, and I keep the Sentinels fed, which is harder than keeping them armed. A soldier will forgive a dull blade sooner than a cold supper, and I have ten thousand years of experience to say so." },
@@ -738,6 +935,8 @@ P:NPC {
         { text = "You're merrier than most of your kin.", next = "merry" },
         { text = "Does the garrison ever run short?", next = "short" },
         { text = "What's your favourite thing to cook?", next = "w7_fav" },
+        { text = "Who hunts meat for the garrison?", next = "x8_meat" },
+        { text = "What would you cook for me tonight?", next = "x8_cook" },
         { text = "Thank you, Mardrack.", next = "END" },
       },
     },
@@ -857,6 +1056,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_road = {
+      lines = {
+        { id = "x8_road_1", text = "Traders, in the early season, and soldiers of both sides going to and from their camps. The Horde go east toward Mojache and the Alliance go west to the coast, and they all pass between these two stones and pretend not to see each other." },
+      },
+      choices = {
+        { text = "Do they ever fight on the road?", next = "x8_road2" },
+        { text = "A road both sides share. That's a delicate thing.", next = "x8_road2" },
+        { text = "Watch the road well. I'll ask something else.", next = "BACK" },
+      },
+    },
+    x8_road2 = {
+      lines = {
+        { id = "x8_road2_1", text = "Sometimes, and then I write it down very carefully, because the Sentinels like to know who started it. Kalin says I should stop writing who started it, because I always forget halfway through the fight." },
+      },
+      choices = {
+        { text = "That's a fair complaint from Kalin.", next = "BACK", reply = "It is, and I have written it down, so that I remember to be annoyed about it." },
+      },
+    },
+    x8_count = {
+      lines = {
+        { id = "x8_count_1", text = "Oh, I write everyone, a line for each traveller! Let me see: a {class}, which is easy, and then something about your face, and then where you are going. Where are you going, so I can finish the line?" },
+      },
+      choices = {
+        { text = "North, toward Camp Mojache.", next = "BACK", reply = "North, then, and I will add \"kind face,\" because I think you have one.", fx = { trait = { kind = 1 } } },
+        { text = "West, toward Feathermoon.", next = "BACK", reply = "West, then, and I will add \"in a hurry,\" because you plainly are.", fx = { trait = { practical = 1 } } },
+        { text = "Why do you need to know?", next = "x8_count2" },
+      },
+    },
+    x8_count2 = {
+      lines = {
+        { id = "x8_count2_1", text = "So that if you do not come back, someone will know which way to look. That is the whole of the watch, really, though Kalin thinks it is about ogres, and I let him think so." },
+      },
+      choices = {
+        { text = "Then write me down well, Marli.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Marli Wishrunner, and this hollow is my half of the watch. My partner Kalin keeps the other half, up on top of the far Colossal, where he can see half of Feralas and I can scarcely see him." },
@@ -874,6 +1110,8 @@ P:NPC {
         { text = "How does Kalin get up there?", next = "kalin" },
         { text = "Tell me about the Colossals themselves.", next = "stones" },
         { text = "What do you do when the watch is quiet?", next = "w7_quiet" },
+        { text = "Who passes most often on the road below?", next = "x8_road" },
+        { text = "What would you write about me in your count?", next = "x8_count" },
         { text = "Keep hold of your cloak. Farewell.", next = "END" },
       },
     },
@@ -992,6 +1230,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_storm = {
+      lines = {
+        { id = "x8_storm_1", text = "Loud, wet and very educational. The stone sways a little, which nobody believes until they feel it, and I tie myself to the old rings at the top with a rope that Marli swears she checks, though I suspect she forgets." },
+      },
+      choices = {
+        { text = "The stone sways?", next = "x8_storm2" },
+        { text = "Tied to a stone in a storm. That's devotion.", next = "x8_storm2" },
+        { text = "I'll take your word for it. Something else, Kalin.", next = "BACK" },
+      },
+    },
+    x8_storm2 = {
+      lines = {
+        { id = "x8_storm2_1", text = "A hand's width, no more, but it is enough to make a person think about the people who carved those rings. They must have stood up here in storms too, ten thousand years ago, and I like to think they were as frightened as I am." },
+      },
+      choices = {
+        { text = "Fellowship across the ages.", next = "BACK", reply = "Fellowship, yes, or shared nonsense. Either way, I am glad of it." },
+      },
+    },
+    x8_hippo = {
+      lines = {
+        { id = "x8_hippo_1", text = "The young ones do, out of curiosity, and they peck at my boots and steal whatever bread I have not hidden. I have named one of them Thief, and he answers to it, which I find very satisfying." },
+        { id = "x8_hippo_2", when = { class = { "HUNTER", "DRUID" } }, text = "The young ones do, and you would like them: they peck at my boots and steal my bread, and they know when someone is watching them kindly. I have named one Thief, and he answers to it." },
+      },
+      choices = {
+        { text = "Does Thief ever bring anything back?", next = "x8_hippo2" },
+        { text = "A thief for a neighbour. That's good company.", next = "x8_hippo2" },
+      },
+    },
+    x8_hippo2 = {
+      lines = {
+        { id = "x8_hippo2_1", text = "Once, a single feather, laid at my feet as if in payment. I keep it in my belt, and I have not told Marli, because she would want to write it in her count, and she would get the colour wrong." },
+      },
+      choices = {
+        { text = "Your secret's safe.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", text = "I am Kalin Windflight. From this stone I can see the highlands, the road and the sea, and I send word of what moves on them to Feathermoon. My partner Marli keeps the camp below, and decides when I come down." },
@@ -1009,6 +1284,8 @@ P:NPC {
         { text = "Marli decides when you come down?", next = "marli" },
         { text = "It's a lonely post.", next = "lonely" },
         { text = "What do you eat up here?", next = "w7_food" },
+        { text = "What's it like up here in a storm?", next = "x8_storm" },
+        { text = "Do the hippogryphs ever land beside you?", next = "x8_hippo" },
         { text = "I'll watch my step. Farewell.", next = "END" },
       },
     },

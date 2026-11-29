@@ -34,6 +34,35 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q7_baren = {
+      lines = { { id = "q7_baren_l", text = "He knows, and he has decided not to know, which is the most useful thing a dockmaster can decide. In return I tell Lucius which boats the murloc poachers have been slipping their nets under, and Baren finds the information on his desk by morning." } },
+      choices = {
+        { text = "So you're helping the town after all.", next = "q7_baren2" },
+        { text = "A quiet arrangement. Something else.", next = "BACK" },
+      },
+    },
+    q7_baren2 = {
+      lines = { { id = "q7_baren2_l", text = "I am helping myself. A dock with fewer thieves on it is a dock where my own watching goes unnoticed, and the murlocs make a great deal of noise. If the fishermen eat better for it, I have no objection." } },
+      choices = {
+        { text = "Call it what you like. It's still a kindness.", next = "BACK", reply = "Call it that where nobody can hear you, if you must." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_still = {
+      lines = { { id = "q7_still_l", text = "The Sentinels teach the young to stand among the trees until the trees forget them, and Ravenholdt taught me to do the same among people. A man who moves is a man someone looks at; a man who does not is a post." } },
+      choices = {
+        { text = "How long can you stand like that?", next = "q7_still2" },
+        { text = "A useful talent. Something else.", next = "BACK" },
+      },
+    },
+    q7_still2 = {
+      lines = { { id = "q7_still2_l", text = "From dusk until the fishing boats go out, if the horns are worth it. Last week a Blackrock scout stood beside me for a quarter of an hour, counting the boats, and never knew I was there. Could you do as much?" } },
+      choices = {
+        { text = "I've done it in the shadows of Stormwind.", next = "BACK", when = { class = "ROGUE" }, reply = "Then you'll do. Come and stand a night with me when you tire of locks." },
+        { text = "Elune gave us the stillness. I could.", next = "BACK", when = { race = "NightElf" }, reply = "She did, sister or brother, and most of our kin have forgotten how to use it." },
+        { text = "Not for a quarter of an hour, no.", next = "BACK", reply = "Few can. That is why so few last in my trade." },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Horns of Nez'ra") } }, key = true,
@@ -54,6 +83,8 @@ P:NPC {
         { text = "Can I help recover the horns?", next = "help", when = { ["not"] = { questDone = TODO_QUEST("Horns of Nez'ra") }, class = "ROGUE" } },
         { text = "You and Lucius know each other?", next = "lucius" },
         { text = "What do you make of Lakeshire's defences?", next = "e3_lakeshire" },
+        { text = "Does Dockmaster Baren know you watch his docks at night?", next = "q7_baren" },
+        { text = "You stand on these planks like a statue.", next = "q7_still" },
         { text = "I'll leave you to your watching.", next = "END" },
       },
     },
