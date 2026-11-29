@@ -887,6 +887,26 @@ P:NPC {
       choices = {
         { text = "Ask Brother Joshua first, Thomas, and then I'll tell you.", next = "BACK", reply = "All right, but he'll say no, and then I'll come back and ask you anyway.", fx = { align = { order = 1 } } },
         { text = "Never mind Joshua. A good question doesn't need permission.", next = "BACK", reply = "Really? Then tell me now, before Brother Joshua comes round the pillar!", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "It's a pool of still water that shines silver, blessed by Elune.", next = "xdruid_well" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    xdruid_well = {
+      big = true,
+      lines = { { id = "xdruid_well_default", text = "Shines by itself, even when there's no moon out? Our font only shines when I've polished the brass, and that takes all morning. Can you drink from it, or is it only for looking at, like the windows?" } },
+      choices = {
+        { text = "You can drink. It heals wounds and eases a tired heart.", next = "xdruid_well2" },
+        { text = "The Light and Elune both give comfort, Thomas. Neither is wrong.", next = "BACK", reply = "I'll remember that, though I won't say it to Brother Joshua. Not yet, anyway.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Keep to your own font, Thomas. Elune's wells aren't for you.", next = "BACK", reply = "I know. I'm meant to love the Light. But I can still wonder, can't I?", fx = { align = { order = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    xdruid_well2 = {
+      big = true,
+      lines = { { id = "xdruid_well2_default", text = "Heals wounds and tired hearts? Then it's like a priest you can carry in a cup! I'm going to dream about it tonight, a silver pool with the trees all round, and nobody telling me to sweep." } },
+      choices = {
+        { text = "Dream all you like. One day you might see one yourself.", next = "BACK", reply = "Do you think so? I'd walk the whole way, even if it took a year.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Dreams won't sweep the floor, Thomas. Back to your chores.", next = "BACK", reply = "You sound just like Brother Joshua now. All right, I'm going.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
