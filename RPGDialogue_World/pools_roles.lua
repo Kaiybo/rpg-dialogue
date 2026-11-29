@@ -4983,9 +4983,9 @@ P:Pool {
     { id = "n_skyborne", cat = "race", when = { race = "Skyborne" },
       text = "You'll be one of the elves out of the sky. The sergeant read us a notice about your people; it was short, and it said to be polite." },
     -- Racial pass: the road watch outside the capitals (capital guards have their own).
-    { id = "n_human", cat = "race", when = { race = "Human", ["not"] = { capital = true } },
+    { id = "n_human", cat = "race", when = { race = "Human", ["not"] = { any = { { capital = true }, { npcRace = { "NightElf", "Dwarf", "Gnome" } } } } },
       text = "One of the King's own subjects, by the look of you. You'll know the drill, then: keep to the road, report the bandits, and don't believe a word a Defias tells you about the price of bread." },
-    { id = "n_dwarf", cat = "race", when = { race = "Dwarf", ["not"] = { capital = true } },
+    { id = "n_dwarf", cat = "race", when = { race = "Dwarf", ["not"] = { any = { { capital = true }, { npcRace = "Dwarf" } } } },
       text = "A dwarf on foot and in no hurry, that's a new one. Your kin who come through usually have a rifle over one shoulder and an Explorers' League map under the other arm, and they ask the way to the nearest dig before they say good morning." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome", ["not"] = { capital = true } },
       text = "Another of the Gnomeregan folk, and still on the road. I'm sorry about your city, truly; the watch was told what happened down there, and nobody laughed, whatever you might have heard." },
@@ -4996,7 +4996,7 @@ P:Pool {
     { id = "n_lock_steed", cat = "lock_steed", when = { class = "WARLOCK", aura = { 5784, 23161 } },
       text = "You can't ride that burning horse through the farmland. There's a harvest coming in somewhere every week, and one spark from those hooves will fire a whole field." },
     { id = "n_lock_armor", cat = "lock_armor", when = { class = "WARLOCK", aura = { 687, 696, 706, 1086, 11733, 11734, 11735 } },
-      text = "That's demon skin you're wearing in plain sight on the King's road. I'll not arrest you for it, but I'll be writing it down." },
+      text = "That's demon skin you're wearing in plain sight on an Alliance road. I'll not arrest you for it, but I'll be writing it down." },
     { id = "n_lock_eyes", cat = "lock_eyes", when = { aura = { 132, 2970, 11743 } },
       text = "You're looking at me as if you can see straight through my coat to what's in my pockets. Whatever spell's on your eyes, keep it off the farmers." },
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
@@ -5004,7 +5004,7 @@ P:Pool {
   },
   react = {
     { id = "r_stealth", on = "stealth", text = "Show yourself!" },
-    { id = "r_shadow", on = "form", when = { form = "shadow" }, text = "Hold! Oh, it's a priest. You might warn a man first." },
+    { id = "r_shadow", on = "form", when = { form = "shadow" }, text = "Hold! Oh, it's a priest. You might give a guard some warning first." },
     { id = "r_lock_soulstone", on = "aura", when = { aura = { 20707, 20762, 20763, 20764, 20765 } }, text = "Did a soulstone just go into you, in front of a guard? Keep it, I suppose, but don't make me find out whether it works." },
   },
   lines = {
@@ -5695,7 +5695,7 @@ P:Pool {
       text = "A tauren, a long way from Mulgore. The grunts sleep better with one of your people on the next watch, because you don't startle, and nothing on four legs gets past you." },
     { id = "n_troll_lock", cat = "class", when = { race = "Troll", class = "WARLOCK" },
       text = "A Darkspear with demon-stink on them. I thought Vol'jin's people knew better than that." },
-    { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
+    { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK", ["not"] = { npcRace = { "Troll", "Tauren", "Scourge", "Goblin" } } },
       text = "My father told me the sky was green when the warlocks ran the Horde, and you've a little of that green about you. The Warchief says your kind serve us now, so walk on." },
     { id = "n_lock_steed", cat = "lock_steed", when = { class = "WARLOCK", aura = { 5784 } },
       text = "A demon horse at a Horde gate. The wolves won't stop howling until it's gone, so be gone quickly." },
