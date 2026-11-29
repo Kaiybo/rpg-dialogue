@@ -414,8 +414,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "One o' ours, an' one o' the best. Come in an' sit, for I've been hopin' ye'd find yer way back down here." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "One o' ours, I suppose. Come in, keep yer voice down, an' let's get this done before I change my mind." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' one o' the best. Come in an' sit, for I've been hopin' ye'd find yer way back down here." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, I see. Come in, keep yer voice down, an' let's get this done before I change my mind." },
     { id = "g_default", text = "Ye found the Forlorn Cavern, then. Most folk walk past it twice." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "One o' ours. Come in, an' keep yer voice down." },
   },

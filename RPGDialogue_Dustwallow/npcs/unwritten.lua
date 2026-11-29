@@ -426,7 +426,7 @@ P:NPC {
     third = "{name} met Helenia Olden, who sells trade supplies near Theramore's docks.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Just off the boat again? Welcome back, friend. Directions are free, and so is a smile." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Just off the boat again? Welcome back, friend. Directions are free, and so is a smile." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Just off the boat? Thread, dye, flux. Directions are free. That's all." },
     { id = "g_default", text = "Just off the boat? Everyone is, at first. I've thread, dye and flux, and directions are free." },
   },
@@ -834,7 +834,7 @@ P:NPC {
     third = "{name} spoke with a Theramore Lieutenant on the isle.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, friend. Theramore is glad of your help, always." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome back, friend. Theramore is glad of your help, always." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "State your business on the isle, please." },
     { id = "g_default", text = "State your business on the isle, please. If it's honest, you'll find us glad of the help." },
   },
@@ -1655,7 +1655,7 @@ P:NPC {
     third = "{name} spoke with one of the Theramore Guard.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back to Theramore, friend. Lady Proudmoore would be glad to see you." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome back to Theramore, friend. Lady Proudmoore would be glad to see you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Theramore. Mind yourself; we keep the peace here." },
     { id = "g_default", text = "Welcome to Theramore, traveller. Lady Proudmoore keeps the peace here, and we keep it for her, so please do the same." },
   },

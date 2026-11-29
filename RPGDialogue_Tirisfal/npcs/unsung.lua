@@ -227,8 +227,8 @@ P:NPC {
     third = "{name} met Dark Cleric Duesten, the priest trainer of Deathknell and a voice of the Cult of Forgotten Shadows.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Another of the faithful, come back stronger. Your will has grown since I saw you last, and the Forgotten Shadow is pleased." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Your will is weak, and your spells weaker, so speak your business quickly and leave me to my prayers." },
+    { id = "dp_svw", when = { class = "PRIEST", metBefore = true, disposition = { min = 60 } }, text = "Another of the faithful, come back stronger. Your will has grown since I saw you last, and the Forgotten Shadow is pleased." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Your will is weak, and your manners weaker, so speak your business quickly and leave me to my prayers." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Another of the faithful, come back from the fields. Tell me, does your will grow stronger, or only your spells?" },
     { id = "g_other", when = { ["not"] = { class = "PRIEST" } }, text = "You are not a priest, but the Forgotten Shadow will take anyone stubborn enough to keep walking after they've died." },
     { id = "g_xchapel", when = { origin = "forsaken_chapel_priest" }, text = "You preached in Lordaeron's chapels once; you still stand at the front of a room as if there's a pulpit behind you. The Forgotten Shadow asks less of you than the Light did, and it does not hurt to listen to." },
@@ -584,7 +584,7 @@ P:NPC {
     third = "{name} met Rupert Boch, the warlock trainer of Brill.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "A fellow practitioner, up all those stairs again. Come in, and let me see how well your little friend has been behaving." },
+    { id = "dp_svw", when = { class = "WARLOCK", metBefore = true, disposition = { min = 60 } }, text = "A fellow practitioner, up all those stairs again. Come in, and let me see how well your little friend has been behaving." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Come in, if you must, and don't touch anything that moves, or anything that doesn't." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "A fellow practitioner, and up all those stairs without complaint. Come in, and tell me how your little friend is behaving." },
     { id = "g_other", when = { ["not"] = { class = "WARLOCK" } }, text = "You aren't a warlock, but you are welcome to look around. Don't touch anything that moves." },
@@ -811,7 +811,7 @@ P:NPC {
     third = "{name} met Carolai Anise, the alchemy trainer of Brill.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Another alchemist, and a good one, back again. Come and tell me what you've been brewing, and mind the biting vials." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. Come and tell me what you've been up to, and mind the biting vials." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the vials, touch nothing, and tell me what you want without making a fuss of it." },
     { id = "g_shop", text = "Mind the vials; some of them bite, and the rest only eat through skin, which you'll hardly miss. What can I do for you?" },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "Another alchemist, good. Come and tell me what you've been brewing." },

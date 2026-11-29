@@ -237,7 +237,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Come in, come in! Pick somethin' up, it's allowed in here." },
-    { id = "g_dwarf", when = { race = "Dwarf" }, text = "Well met, cousin! A beard in the Exhibit always cheers me." },
+    { id = "g_dwarf", when = { race = "Dwarf" }, text = "Well met, cousin! A dwarven face in the Exhibit always cheers me." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more history, are ye? Good, there's plenty of it." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, and I've put up two new cases since. Come and have a look, and mind the elbows." },
   },

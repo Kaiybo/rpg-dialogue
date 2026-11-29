@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back again? The beasts remember you, so they won't bite. Probably." },
   },
   notice = {
-    { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
+    { id = "n_hunter", cat = "class", when = { class = "HUNTER", pet = { type = "Beast" } },
       text = "A hunter, and your beast is eyeing my wind riders like they're dinner. Keep it close, because they bite back." },
     { id = "n_lock_steed", cat = "lock_steed", when = { class = "WARLOCK", aura = { 5784, 23161 } },
       text = "Keep that horse with the burning hooves well back from the roost, because my wind riders are pacing and one has already bitten through its tether. They'll fly you, but they won't breathe the same air as that thing." },

@@ -858,7 +858,7 @@ P:NPC {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Cenarius bless you, I say to everyone, though the words stick today. The groves I heal were burned by the masters you bargain with." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "I've watched you come and go, and no grove has blackened behind you yet. Cenarius bless you, then, and I'll try to mean it." },
     { id = "g_cenarius", text = "The blessings of Cenarius be yours, {class}." },
-    { id = "g_druid", when = { class = "DRUID" }, text = "Back again, young druid? Good; the forest has been waiting for you to grow into it." },
+    { id = "g_druid", when = { class = "DRUID" }, text = "Cenarius bless you, young druid. The forest has been waiting for you to grow into it." },
     { id = "dr_g_bear", when = { class = "DRUID", minLevel = 10, maxLevel = 13 }, text = "Cenarius bless you, young druid, and I think the bear is very near now. Mathrengyl has been asking after you, so climb up to him when we are done." },
     { id = "dr_g_old", when = { class = "DRUID", minLevel = 40 }, text = "Cenarius bless you, and look at you, taller in every shape than when you first sat on my bench. Sit anyway; the bench has forgiven you." },
   },

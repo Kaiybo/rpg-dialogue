@@ -1049,7 +1049,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Up the lift and still on your feet, friend! Good! Sit down, I've a story for you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Up the lift again. Still on your feet. Buy what you need and don't make me talk." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Up the lift, and still on your feet. Buy what you need and don't make me talk." },
     { id = "g_hi", text = "Up the lift and still on your feet! Good. Half my customers need a sit and a drink before they can say what they want." },
     { id = "g_back", when = { metBefore = true }, text = "Back up again, friend? The lift must be getting to know you." },
     { id = "g_away", when = { away = 14 }, text = "{away} down below. I hope you found some shade, because we have none to sell." },
@@ -1219,7 +1219,7 @@ P:NPC {
     third = "{name} met Laer Stepperunner, who sells food and drink at Whitereach Post.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome back to Whitereach, friend. Come, sit, and tell me what you've seen in the canyon." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome to Whitereach, friend. Come, sit, and tell me what you've seen in the canyon." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Whitereach. You've canyon dust to your knees. Do mind where you shake it." },
     { id = "g_hi", text = "Welcome to Whitereach, traveller. You have canyon dust to your knees, so sit, and I will bring you water before you say another word." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back down the canyon! Sit where you sat before, for I have kept the bread warm on the chance of it." },

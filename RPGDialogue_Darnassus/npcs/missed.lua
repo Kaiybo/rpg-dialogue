@@ -154,7 +154,7 @@ P:NPC {
     third = "{name} met Cyridan, who sells leather armor on the Tradesmen's Terrace.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. Your step is lighter now. Let me mend what remains." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend. Your step is lighter now. Let me mend what remains." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I heard you before I saw you. We might mend that. Or not." },
     { id = "g_default", text = "Ishnu-alah. I heard you on the walkway well before I saw you, and we may be able to mend that." },
     { id = "g_back", when = { metBefore = true }, text = "You tread more softly than you did last time. Is that my leather, or have you been practising?" },

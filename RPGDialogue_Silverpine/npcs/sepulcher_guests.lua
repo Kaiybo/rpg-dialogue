@@ -230,7 +230,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Hello, hello! Nothing for you today, I'm afraid, unless you're expecting a letter, and you don't look like someone who expects letters." },
-    { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of the light-fingered sort. Keep your hands where I can admire them, friend, there's a good fellow." },
+    { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of the light-fingered sort. Keep your hands where I can admire them, friend, there's a dear." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Deathstalkers") }, text = "You've been watching me since you came in. I'm very dull, I promise you, and so is everything I carry." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Deathstalkers") }, text = "I lost a letter not long ago, a very ordinary letter, and somebody went to a lot of trouble on a dark road for it. You wouldn't know anything about that, I'm sure." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were you? I've walked to Brill and back four times since, and my boots have the holes to prove it." },

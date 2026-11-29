@@ -416,7 +416,7 @@ P:NPC {
     third = "{name} met Gorm Grimtotem, a brooding Grimtotem tauren on the Elder Rise.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hmph. You again. You're all right, I suppose. What do you want?" },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hmph. You're all right, I suppose. What do you want?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hmph. Another wanderer. Go away." },
     { id = "g_default", text = "Hmph. Another wanderer. What do you want?" },
     { id = "g_back", when = { metBefore = true }, text = "You keep coming back. I have not decided if I mind." },

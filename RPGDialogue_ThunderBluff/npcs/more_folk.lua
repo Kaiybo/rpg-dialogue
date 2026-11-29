@@ -3740,7 +3740,7 @@ P:NPC {
   },
   notice = {
     { id = "n_miner", cat = "craft", when = { profession = "Mining" },
-      text = "There is rock dust in your fur and a squint in your eye from looking at cliff faces. You have the sickness, and there is no cure but more ore." },
+      text = "There is rock dust on your sleeves and a squint in your eye from looking at cliff faces. You have the sickness, and there is no cure but more ore." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "Some of the elders still frown at a tauren with a pick. Hold your head up, young one, and take only what the Earth Mother shows you." },
   },

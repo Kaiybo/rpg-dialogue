@@ -633,8 +633,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You again, pal. Good. I'll teach you the deep veins, the ones I don't show the lazy ones." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Pick, back, patience. I'll teach you, pal, but you better bring more patience than you did last time." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, pal. Good. I'll teach you the deep veins, the ones I don't show the lazy ones." },
+    { id = "g_disp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Pick, back, patience. I'll teach you, pal, but you better bring more patience than you did last time." },
     { id = "g_default", text = "Pick, a good back and a little patience, pal; that's all mining takes, and I'll teach you the rest for a fee, a fair one, by goblin reckoning." },
   },
 

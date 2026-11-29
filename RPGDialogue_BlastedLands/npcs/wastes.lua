@@ -451,7 +451,7 @@ P:NPC {
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
       text = "A warrior! Look at the shoulders on you; my sister may keep her basilisk brains, I'd sooner study you." },
-    { id = "n_pet", cat = "pet", when = { pet = { type = "beast" } },
+    { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Your beast hasn't been changed by the Portal yet, which makes it a perfect control for my study. Don't let it eat anything out here." },
     { id = "n_lock_taint", cat = "lock_taint", when = { taint = { min = 30 } },
       text = "Oh, look at the green under your fingernails! You've soaked up more fel than any boar in the wastes, I'd wager, and I would dearly love a drop of your blood for the measurements, purely for science." },

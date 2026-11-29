@@ -375,7 +375,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the hungry one. I grew a fresh batch in the cellar for you, and no, I'll still not tell you where the cellar is." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The mushrooms are fresh enough, and you can take them or leave them, as you please." },
     { id = "g_default", text = "Mushrooms, fresh from the dark. Well, fresh enough." },
-    { id = "g_back", when = { metBefore = true }, text = "Hungry again? The living always are." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again? Folk always come back to my baskets, living or otherwise." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "A tauren! You lot like your greens, so you'll love my greys." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "One of the family! You'll not need feeding, then, but stop and talk, because the orcs only ever grunt at me." },
   },

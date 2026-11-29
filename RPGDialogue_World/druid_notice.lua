@@ -92,7 +92,7 @@ P:Pool {
     { id = "n_dr_travel", cat = "form", when = { form = "travel", zone = { "Orgrimmar", "Durotar" } },
       text = "You came through the gate on four legs like a running cheetah, and two grunts nearly put spears in you. The Warchief's road is for walking, druid." },
     { id = "n_dr_tauren", cat = "class", when = { class = "DRUID", race = "Tauren" },
-      text = "One of Hamuul's druids. The Elder Rise waited a long time for our people to hear the old ways again, and I am glad to see you walking the road with them." },
+      text = "One of Hamuul's druids. The Elder Rise waited a long time for the tauren to hear the old ways again, and I am glad to see you walking the road with them." },
     { id = "n_dr_ogrim", cat = "class", when = { class = "DRUID", zone = "Orgrimmar", ["not"] = { race = "Tauren" } },
       text = "A druid in Orgrimmar. Grom's axe slew the night elves' forest god in Ashenvale, and some of the old guard still wonder whose side your Circle would take, so don't be surprised by the looks." },
     { id = "n_dr_mark", cat = "aura", when = { aura = MARK, ["not"] = NOT_DRUID },
@@ -127,7 +127,7 @@ P:Pool {
     { id = "n_dr_rejuv", cat = "aura", when = { aura = HOTS, ["not"] = NOT_DRUID },
       text = "There's a little green light under your skin, mending you while you stand there. Was it a druid that did that? I'd pay a whole silver to have my knees seen to like that." },
     { id = "n_dr_human", cat = "class", when = { class = "DRUID", race = "Human" },
-      text = "A human druid! My gran swore our people had hedge-witches once who talked to the oaks, back before there was a Stormwind, so perhaps it's in the blood after all." },
+      text = "A human druid! My gran swore humans had hedge-witches once who talked to the oaks, back before there was a Stormwind, so perhaps it's in the blood after all." },
     { id = "n_dr_nelf", cat = "class", when = { class = "DRUID", race = "NightElf", ["not"] = { zone = ELF_TOWNS } },
       text = "Is it true your druids slept for a thousand years in a dream? I can barely manage eight hours, and only when the baby lets me." },
     { id = "n_dr_dwarf", cat = "class", when = { class = "DRUID", race = "Dwarf" },
@@ -142,7 +142,7 @@ P:Pool {
   notice = {
     { id = "n_dr_bear", cat = "form", when = { form = "bear", zone = { "Orgrimmar", "Durotar" } },
       text = "A bear in the Drag! The peons scattered like quail, druid, so I hope you're pleased with yourself." },
-    { id = "n_dr_tauren", cat = "class", when = { class = "DRUID", race = "Tauren", zone = BLUFF },
+    { id = "n_dr_tauren", cat = "class", when = { class = "DRUID", race = "Tauren", zone = BLUFF, ["not"] = { npcRace = { "Orc", "Troll", "Scourge", "Goblin" } } },
       text = "Our people are druids again, after so long without. My grandmother wept when Hamuul came home from Moonglade, and I think she would weep again to see you, little one." },
     { id = "n_dr_tauren_away", cat = "class", when = { class = "DRUID", race = "Tauren", ["not"] = { zone = BLUFF } },
       text = "A tauren druid, this far from the grass. The orcs here don't know what to make of your kind, so they'll ask you to heal their wolves, and you'd be wise to say yes." },
@@ -409,7 +409,7 @@ P:Pool {
     { id = "n_dr_class", cat = "class", when = { class = "DRUID" },
       text = "A druid. You listen to the beasts and the moon and I listen to the elements, and in all my years I've never seen the spirits quarrel over it." },
     { id = "n_dr_tauren", cat = "class", when = { class = "DRUID", race = "Tauren" },
-      text = "A tauren druid in a shaman's lodge. Our people walked both paths before the Circle came to teach us, so don't forget the elements while you learn the moon." },
+      text = "A tauren druid in a shaman's lodge. Your people walked both paths before the Circle came to teach them, so don't forget the elements while you learn the moon." },
   },
 }
 

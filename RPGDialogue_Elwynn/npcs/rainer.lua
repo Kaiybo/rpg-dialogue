@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'm watching you, and I'll keep watching until you're past the gate." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "My brother went through the Dark Portal with the expedition and never came back, and it was warlocks that opened it. Keep away from my lads." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I asked the crown for soldiers and got a warlock. Stand by the gate where I can see you, and keep your creature on the far side of it." },
-    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've held this gate with us more than once, and the lads have stopped crossing themselves when you come. I haven't, quite, but I'm getting there." },
+    { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've held this gate with us more than once, and the lads have stopped making the sign of the Light when you come. I haven't, quite, but I'm getting there." },
     { id = "g_gate", text = "Welcome to Westbrook Garrison, what there is of it." },
     { id = "g_help", when = { questActive = TODO_QUEST("Westbrook Garrison Needs Help!") }, text = "So Marshal Dughan sent you, did he? Good; I asked for a squad, but you'll do." },
     { id = "g_bounty", when = { questActive = TODO_QUEST("Riverpaw Gnoll Bounty") }, text = "Bring me proof off those gnolls, and a good fistful of it." },

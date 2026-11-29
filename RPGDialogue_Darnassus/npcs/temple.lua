@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "g_elune", text = "Elune be with you. The Temple is quiet at this hour, so speak softly and you'll be heard." },
-    { id = "g_priest", when = { class = "PRIEST" }, text = "Welcome back to the Temple, young priest. Sit, if you have time; the lessons keep." },
+    { id = "g_priest", when = { class = "PRIEST" }, text = "Welcome to the Temple, young priest. Sit, if you have time; the lessons keep." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and I'm glad of it. The moon notices who comes back to her." },
     { id = "g_away", when = { away = 14 }, text = "You have been away {away}, and the Temple kept its quiet in your absence. Sit a while, and let it settle you again." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown much since your last lesson here, and I can see the road in how you carry yourself. Elune has watched over you, it seems, and so has your own resolve." },
@@ -768,12 +768,12 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you. Sit. I've drawn enough fel-sickness to know a friend when I see one." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, you. Sit. I've drawn enough fel-sickness to know a friend when I see one." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I've drawn fel-sickness from many. You'd be no different." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I've spent too many nights drawing fel-sickness out of wounded Sentinels to pretend I don't know what you are. Stand back from the altar." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've been in and out of this Temple and never once brought trouble with you. I'll say that much, though I'll still keep an eye on your hands." },
     { id = "g_short", text = "Elune be with you. If you're here to learn, let's begin; if not, the pool is that way." },
-    { id = "g_priest", when = { class = "PRIEST" }, text = "Back for more training? Good, because your hands are steadier than last time, I think." },
+    { id = "g_priest", when = { metBefore = true, class = "PRIEST" }, text = "Back for more training? Good, because your hands are steadier than last time, I think." },
   },
 
   notice = {
@@ -980,7 +980,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Elune be with you, friend. Look at the pool with me." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Elune be with you. Keep the pool still." },
     { id = "g_quiet", text = "Elune be with you. The pool is very still tonight; I'd keep it that way." },
-    { id = "g_priest", when = { class = "PRIEST" }, text = "Ready to learn something new? I can see you've been using what I taught you." },
+    { id = "g_priest", when = { metBefore = true, class = "PRIEST" }, text = "Ready to learn something new? I can see you've been using what I taught you." },
   },
 
   notice = {
@@ -1457,7 +1457,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend, and welcome back. Your account is in good order." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend, and welcome back. Your account is in good order." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to the Bank. Do you have an account? Then state your business." },
     { id = "g_bank", text = "Ishnu-alah, and welcome to the Bank of Darnassus. Do you already have an account with us, {g:sir|ma'am}?" },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. Your box is exactly where you left it, as always." },

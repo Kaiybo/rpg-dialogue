@@ -159,7 +159,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Hands off the shelf, buy what you mean to buy, and let me get back to my books." },
     { id = "g_default", text = "Keep your hands off the shelf unless you mean to buy. Some of these books bite, and the rest are worse." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "A warlock, and a customer, I hope. I was beginning to think Rupert had frightened all the custom away." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, I see. How is your servant behaving?" },
+    { id = "g_back", when = { class = "WARLOCK", metBefore = true }, text = "Back again, I see. How is your servant behaving?" },
     { id = "g_summons", when = { questActive = TODO_QUEST("Halgar's Summons") }, text = "Still in Brill? Halgar does not send for a student twice, so I would take the road to the Undercity before he decides you were not worth the message." },
   },
 
@@ -942,7 +942,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "So you've climbed the stairs again, and the third step's still missing. Sit with me a while, if you've the patience." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "So he's found me even up here, again. You know where the stairs are, so I'll trust you to find them on your way down." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "So you've found me even up here, again. You know where the stairs are, so I'll trust you to find them on your way down." },
     { id = "g_default", text = "Up the stairs, are you? Not many bother. Mind the third step; it isn't there." },
     { id = "g_discipline", when = { questActive = TODO_QUEST("Discipline") }, text = "So he's found me even up here. I suppose that's a compliment, of a sort." },
     { id = "g_back", when = { metBefore = true }, text = "You found the stairs again, and remembered the third step by the look of you. That makes you my most regular visitor." },
@@ -2122,11 +2122,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and your demon's looking well kept. Close the door behind you, and let me say hello to it properly." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Close the door, please, and keep your demon from turning pages it shouldn't." },
+    { id = "dp_svw", when = { class = "WARLOCK", metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and your demon's looking well kept. Close the door behind you, and let me say hello to it properly." },
+    { id = "dp_svc", when = { class = "WARLOCK", metBefore = true, disposition = { max = 34 } }, text = "You again. Close the door, please, and keep your demon from turning pages it shouldn't." },
     { id = "g_default", text = "Close the door behind you, if you please. The draught turns the pages, and some of these should not be read by accident." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "A warlock, and one who climbed the stairs, which already sets you above the ones who stop at Ageron's shelf. Let me see what you've brought with you." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I wondered whether you would come back, or whether your servant would come back without you." },
+    { id = "g_back", when = { class = "WARLOCK", metBefore = true }, text = "You again. I wondered whether you would come back, or whether your servant would come back without you." },
   },
 
   notice = {
@@ -2294,7 +2294,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "An alchemist I like, back again. The leaded vials are where they always are, and the rack is level, for once." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "A customer I like, back again. The leaded vials are where they always are, and the rack is level, for once." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't lean on the table, because the rack is balanced, and I'll not rebalance it for you." },
     { id = "g_default", text = "Vials, herbs and clean glass. Please don't lean on the table, because the rack is balanced and I've only just got it level." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist. Good, then I needn't explain why you want the leaded vials and not the cheap ones." },
@@ -2434,7 +2434,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, colleague, you're back, and with clean grey dust under your nails. Sit, and let me see what you've been working on." },
+    { id = "dp_svw", when = { profession = "Enchanting", metBefore = true, disposition = { min = 60 } }, text = "Ah, colleague, you're back, and with clean grey dust under your nails. Sit, and let me see what you've been working on." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "One moment, I'm in the middle of a rune. You again, I see. Show me what you've brought and then let me work." },
     { id = "g_default", text = "One moment, I am in the middle of a rune. There. Now, what have you brought me to look at?" },
     { id = "g_ench", when = { profession = "Enchanting" }, text = "You have dust under your nails, the grey kind that never quite washes out. Sit down, colleague, and show me your rod." },
@@ -3212,7 +3212,7 @@ P:NPC {
     { id = "n_forsaken", cat = "race", when = { race = "Scourge" },
       text = "No offence, pal, but I'm gonna ask you to hold on with both hands this trip. We had a fella lose an arm over the Great Sea last month, and the paperwork was murder." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "Big fella, do me a favour and stand in the middle of the deck. It's a load balance thing, nothin' personal, the ship just flies better level." },
+      text = "Big {g:fella|gal}, do me a favour and stand in the middle of the deck. It's a load balance thing, nothin' personal, the ship just flies better level." },
   },
 
   start = "hello",

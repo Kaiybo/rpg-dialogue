@@ -491,7 +491,7 @@ P:NPC {
     { id = "n_x2", cat = "class", when = { race = "NightElf" },
       text = "Forgive me for staring. It's the ears, you see; I've been trying to cut a brim that would sit round a pair like those for two years." },
     { id = "n_plate", cat = "class", when = { class = { "WARRIOR", "PALADIN" } },
-      text = "A helm man, I see. I keep a few good mail coifs at the back for folk who'd sooner keep their skulls than their style." },
+      text = "{g:A helm man|A helm woman}, I see. I keep a few good mail coifs at the back for folk who'd sooner keep their skulls than their style." },
     { id = "n_mage", cat = "class", when = { class = { "MAGE", "WARLOCK", "PRIEST" } },
       text = "A robe-wearer! You'll want something with a brim, then, or a circlet at least. The Sanctum's mages are terribly particular about brims." },
   },

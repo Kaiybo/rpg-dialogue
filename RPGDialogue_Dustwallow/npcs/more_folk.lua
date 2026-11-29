@@ -2419,7 +2419,7 @@ P:NPC {
     third = "{name} met the orc Zanara, who sells bows in Brackenwall Village.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. I've a bow the marsh hasn't touched. Look." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You again. Good. I've a bow the marsh hasn't touched. Look." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bows, arrows, strings. Look, and be quick." },
     { id = "g_default", text = "Bows, arrows, and strings that the marsh has not rotted. Look them over, and be quick about it." },
     { id = "g_2", when = { metBefore = true }, text = "You return. Good, for the last one who bought from me came back too, and that is the best thing a bowyer can hear." },

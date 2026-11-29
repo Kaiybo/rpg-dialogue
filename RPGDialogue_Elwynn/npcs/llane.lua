@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_prejlock2", when = { prejudiced = true }, text = "You let something else bleed for you, and then you call it fighting. I've no respect for that, and I'll not pretend I have." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've stood your own ground a time or two, I'll grant you. I still don't care for your creature, but you've earned a word." },
     { id = "g_feet", text = "Feet apart, recruit, and shield arm up, even while you're talking to me. Now, what do you need?" },
-    { id = "g_drills", when = { class = "WARRIOR" }, text = "Back for more drills, are you? Good, because the dummies have been missing you." },
+    { id = "g_drills", when = { class = "WARRIOR" }, text = "Here for drills, are you? Good, because the dummies have been waiting for you." },
   },
 
   notice = {

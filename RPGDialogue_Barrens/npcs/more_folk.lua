@@ -4828,6 +4828,7 @@ P:NPC {
     third = "{name} met Feegly the Exiled, a trogg outcast who covets a gem held by the dwarves of Bael Modan.",
   },
   greetings = {
+    { id = "g_dwarf", when = { race = "Dwarf" }, text = "A beard-one! No, no, do not call the others. Feegly is only sitting behind his rock, and Feegly is not stealing anything today." },
     { id = "g_default", text = "Psst! You, not-dwarf! Come close and talk quiet, because Feegly has a thing to say and the beard-ones have big ears." },
     { id = "g_find", when = { questActive = TODO_QUEST("Feegly the Exiled") }, text = "Somebody told you about Feegly? Good, good, then you came to help. Feegly knew a friend would come, if Feegly waited long enough behind this rock." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Tear of the Moons") }, text = "You have it? You have Feegly's shiny? No? Then why are you here and not in the keep, where the general's box is?" },

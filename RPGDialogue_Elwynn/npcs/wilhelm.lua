@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've kept to the fence every time I asked, and you've done good work in Goldshire. I'll speak with you, though I'll not forget what you carry." },
     { id = "g_op_forsaken_hate", when = { opinion = { topic = "forsaken", stance = "hate" } }, text = "Back again? Good. I've been thinking about what you said of the Forsaken, and I'd like you to stay for evening prayers before you go north." },
     { id = "g_default", text = "Brother Wilhelm. Mind the forge smoke, it gets everywhere." },
-    { id = "g_paladin", when = { class = "PALADIN" }, text = "Back for more? Good, sit down, if you can find a dry spot." },
+    { id = "g_paladin", when = { class = "PALADIN" }, text = "Here to train? Good, sit down, if you can find a dry spot." },
     { id = "g_other", when = { ["not"] = { class = "PALADIN" } }, text = "Lost? The smith's round the front. I only mend souls, and slowly." },
     { id = "g_rall", tags = { "news" }, when = { questRecent = { TODO_QUEST("Tome of Divinity"), days = 3 } },
       text = "Well? Did Duthorian Rall frighten you? He frightens everyone, and it's a kindness, mostly." },

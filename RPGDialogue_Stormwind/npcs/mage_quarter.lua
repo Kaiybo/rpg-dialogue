@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "g_wary", text = "Well met, traveler. Be wary of magic; it burns the untrained." },
-    { id = "g_mage", when = { class = "MAGE" }, text = "Greetings, mage. Shall we see what you've learned since last time?" },
+    { id = "g_mage", when = { class = "MAGE" }, text = "Greetings, mage. Shall we see what you've learned?" },
     { id = "g_xylem", when = { questActive = TODO_QUEST("Magecraft") }, text = "Azshara is far, but Xylem is worth the journey. Mind his servant." },
   },
 

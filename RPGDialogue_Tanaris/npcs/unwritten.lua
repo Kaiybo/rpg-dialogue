@@ -536,7 +536,7 @@ P:NPC {
     third = "{name} met Zalashji, a solitary naga on the Tanaris coast.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You return, land-dweller, and I find I am glad of it. Few stay to speak with me as you have." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, land-dweller, and I find I am glad of it. Few stay to speak with me as you have." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You need not draw your weapon, land-dweller. I would rather you simply went your way." },
     { id = "g_default", text = "You need not draw your weapon, land-dweller. I have no quarrel with you, and no one else to quarrel with." },
     { id = "yg_0", when = { class = "PRIEST" }, text = "A priest. Do you pray to the moon, like the elves? My grandmother did, once, she told me. I do not know who I pray to." },

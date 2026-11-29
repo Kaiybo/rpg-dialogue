@@ -152,7 +152,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hey now, friend! You lookin' for a shaman? You found de best one for you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey now. You lookin' for a shaman, or just lost again?" },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey now. You lookin' for a shaman, or just lost?" },
     { id = "g_default", text = "Hey now, you be lookin' for a shaman or just lost in de big orc house? Both happen here more than you think." },
     { id = "g_back", when = { metBefore = true }, text = "You be back, and still in one piece. De spirits must like you, mon." },
     { id = "g_troll", when = { race = "Troll" }, text = "A Darkspear, good, somebody in dis hall who knows how to smile. Sit, sit." },
@@ -3297,7 +3297,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ha, it be you! Stand anywhere, friend, I be glad to have you here." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ha, you again. Stand dere, mon, and don't move. Not even a little." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ha, you. Stand dere, mon, and don't move. Not even a little." },
     { id = "g_default", text = "Ha, a new face! Stand dere, mon, a little to de left, because de last one stood where you be standin' and lost an eyebrow." },
     { id = "g_back", when = { metBefore = true }, text = "You be back! Pephredo bet me you would, so you have cost me a silver and I be glad to see you anyway." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Now here be one of mine. Show me de biggest thing you can cast, and don't tell Deino I asked." },
@@ -3855,7 +3855,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you walk quietly now. Good, friend. I barely heard you, and that's high praise." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You walked in heel first again. I heard you from the top of the stair." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You walked in heel first. I heard you from the top of the stair." },
     { id = "g_default", text = "You walked in heel first. I heard you from the top of the ramp, and so did everyone else in here." },
     { id = "g_back", when = { metBefore = true }, text = "You're quieter than last time. You're still not quiet, but I'll grant you quieter." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "One of ours. Stand out of the lamplight when you talk to me; it's a habit worth having." },

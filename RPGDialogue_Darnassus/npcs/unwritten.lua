@@ -848,7 +848,7 @@ P:NPC {
     { id = "g_done", when = { questDone = TODO_QUEST("Bladeswift the Elder") }, text = "My coin is yours already. Guard it as you would guard the borders of Ashenvale." },
   },
   notice = {
-    { id = "n_race", cat = "race", when = { race = "NightElf" }, text = "A daughter or son of the Kaldorei. You stand straighter than most of the young ones I see." },
+    { id = "n_race", cat = "race", when = { race = "NightElf" }, text = "A {g:son|daughter} of the kaldorei. You stand straighter than most of the young ones I see." },
   },
   start = "hello",
   nodes = {
@@ -1117,7 +1117,7 @@ P:NPC {
     third = "{name} listened to an Ancient of Lore speak of the kaldorei's long memory.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hroom. A friend. Hmm. Come closer, little one; I remember you fondly." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Hroom. A friend. Hmm. Come closer, little one; I remember you fondly." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hroom. A visitor. Hmm. Speak, and go." },
     { id = "g_default", text = "Hroom. A visitor. Hmmm. Come closer, little one; my hearing is very old, and so is everything else about me." },
     { id = "g_back", when = { metBefore = true }, text = "Hmmm. You again, and so soon. It feels like a heartbeat since you left. It was probably a season." },

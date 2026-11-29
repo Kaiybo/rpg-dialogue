@@ -14,8 +14,8 @@ P:NPC {
 
   greetings = {
     { id = "g_camp", text = "The Barrens look empty to those who don't know where to look. Sit; I'll show you where to look." },
-    { id = "g_back", when = { metBefore = true }, text = "The hunter returns. Tell me what the grass showed you." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, hunter, so tell me what the grass showed you in all that time." },
+    { id = "g_back", when = { metBefore = true }, text = "You return to my fire. Tell me what the grass showed you." },
+    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, so tell me what the grass showed you in all that time." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You walk more quietly than you did when you first sat by my fire, and you've grown strong besides. The Barrens has been a good teacher to you." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "I'm told you said something in Taurajo that warmed someone's heart. A good hunter is patient with people as well as prey." },
     { id = "g_kw_soured", when = { thread = { id = "kolkar_war", state = "soured" } }, text = "Regthar's grunts rode down the centaur who were running home, I hear. The Kolkar in Desolace will count those dead, and a people who count their dead remember who did the killing." },

@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Elune be with you, {class}. The Park is quiet this evening, and so am I, if you've need of a listening ear." },
-    { id = "g_priest", when = { class = "PRIEST" }, text = "Welcome back to the shade, young priest. Your lessons will keep until you're ready for them." },
+    { id = "g_priest", when = { class = "PRIEST" }, text = "Welcome to the shade, young priest. Your lessons will keep until you're ready for them." },
     { id = "g_home", when = { questActive = Q_HOME }, text = "Darnassus is a long road from here, I know, but Priestess Alathea won't keep her news forever." },
     { id = "g_prayer", when = { questActive = Q_PRAYER }, text = "The Cathedral is only across the canals, {name}. Go on, for the High Priestess is expecting you." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The moon is up, and I'm the happier for it. Come and stand in her light a moment." },

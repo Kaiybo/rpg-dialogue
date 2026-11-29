@@ -358,7 +358,7 @@ P:NPC {
     third = "{name} met Earthcaller Franzahl, a high elf who studies the elements on Mount Hyjal.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you again, and welcome. Come and stand by me; the elements have been chattering all morning, and you are one of the few who listens properly." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, you again, and welcome. Come and stand by me; the elements have been chattering all morning, and you are one of the few who listens properly." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Yes, yes, I see you. Keep to the far side of the gorge, if you would, and do not touch my stones." },
     { id = "g_default", text = "Ah, a visitor. Do mind the edge; the gorge is deeper than it looks, and noisier." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? I've made some progress since we last spoke, though I fear the elements have not." },

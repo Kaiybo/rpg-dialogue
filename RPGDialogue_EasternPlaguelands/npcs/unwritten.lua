@@ -440,10 +440,10 @@ P:NPC {
     third = "{name} met Craftsman Wilhelm, the Brotherhood of the Light's smith at Light's Hope Chapel.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's my best customer, back an' breathin'! Come see what I've just tempered, {g:lad|lass}; I blessed it with ye in mind." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's my best customer, back in one piece! Come see what I've just tempered, {g:lad|lass}; I blessed it with ye in mind." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I'll forge for ye, since the Light bids me, but I'll not be blessin' it any harder than I must." },
     { id = "g_default", text = "Welcome, {g:lad|lass}, tae the finest forge in the Plaguelands! Every piece I make is blessed by the Light an' tempered against the Scourge." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' still breathin'! My armor must be doin' its job." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, an' still in one piece! My armor must be doin' its job." },
   },
   notice = {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },

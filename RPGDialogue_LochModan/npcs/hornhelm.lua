@@ -29,7 +29,7 @@ P:NPC {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "Ye look like the troggs at the dig had a go at ye, an' I'd put that in the report if I could. Get yer kit mended before ye go back out there." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf", origin = "dwarf_explorers_league" },
-      text = "One o' the League's own, by the dust in yer beard! Good, for I've work that wants someone who knows what a trowel's for." },
+      text = "One o' the League's own, by the dust in yer {g:beard|braids}! Good, for I've work that wants someone who knows what a trowel's for." },
   },
 
   start = "hello",
