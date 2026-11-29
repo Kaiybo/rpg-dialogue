@@ -21,7 +21,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "Psst, over here, and keep your voice down! You've got two legs and you're not trying to eat me, so you're hired." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back! Good, because I'd nearly finished chewing through this bar and I'd hate to waste the teeth." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Get Me Out of Here!") }, metBefore = true }, text = "You came back! Good, because I'd nearly finished chewing through this bar and I'd hate to waste the teeth." },
   },
   notice = {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
@@ -33,7 +33,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "Melizza Brimbuzzle, of Gadgetzan, and currently the property of a bunch of four-legged morons. Get me out of this cage and walk me clear of their camp, and I'll make it worth your while the minute I'm somewhere I can reach my purse." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Get Me Out of Here!") } }, text = "Melizza Brimbuzzle, of Gadgetzan, and currently the property of a bunch of four-legged morons. Get me out of this cage and walk me clear of their camp, and I'll make it worth your while the minute I'm somewhere I can reach my purse." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Get Me Out of Here!") }, text = "What are we standing around for? Stay close, hit anything with hooves, and don't let me out of your sight until we're well clear of the spears." },
         { id = "h_done", when = { questDone = TODO_QUEST("Get Me Out of Here!") }, text = "Well, look who it is, my own personal bodyguard! I meant what I said about making it worth your while, and a Brimbuzzle pays her debts, unlike some brothers I could name." },
       },
@@ -45,11 +45,12 @@ P:NPC {
         { text = "How did you end up in a cage?", next = "how" },
         { text = "What do the Maraudine want with you?", next = "want" },
         { text = "Your brother is sick with worry.", next = "brother", when = { heardLine = "hornizz.sister_d" } },
-        { text = "What's the plan once you're out?", next = "plan" },
+        { text = "What's the plan once you're out?", next = "plan", when = { ["not"] = { questDone = TODO_QUEST("Get Me Out of Here!") } } },
         { text = "What's ghost-o-plasm actually worth?", next = "plasm" },
         { text = "The Maraudine argue a lot for captors.", next = "mara" },
-        { text = "I could just pick this lock.", next = "lockpick", when = { class = "ROGUE" } },
-        { text = "Hold on. I'll get you out.", next = "END", fx = { affinity = 1 } },
+        { text = "I could just pick this lock.", next = "lockpick", when = { ["not"] = { questDone = TODO_QUEST("Get Me Out of Here!") }, class = "ROGUE" } },
+        { text = "Mind the centaur on your way home, Melizza.", next = "END", when = { questDone = TODO_QUEST("Get Me Out of Here!") } },
+        { text = "Hold on. I'll get you out.", next = "END", fx = { affinity = 1 }, when = { ["not"] = { questDone = TODO_QUEST("Get Me Out of Here!") } } },
       },
     },
     plasm = {
@@ -206,7 +207,7 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", text = "I am Selendra, and I came down from the Stonetalon Mountains with my brother Marandis and my sisters. We seek one of our own who lies in the caverns of Maraudon, and we cannot reach him while the earth-princess lives.", fx = { learn = { "maraudon" } } },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Corruption of Earth and Seed") } }, text = "I am Selendra, and I came down from the Stonetalon Mountains with my brother Marandis and my sisters. We seek one of our own who lies in the caverns of Maraudon, and we cannot reach him while the earth-princess lives.", fx = { learn = { "maraudon" } } },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Corruption of Earth and Seed") }, text = "You have not yet gone into the deep places, have you? Princess Theradras waits at the very heart of Maraudon, and until she is ended my kinsman cannot rest." },
         { id = "h_done", when = { questDone = TODO_QUEST("Corruption of Earth and Seed") }, text = "You did what the Circle itself could not, and Zaetar is free of her at last. My sisters and I will sing of you in Stonetalon, when we have taken him home." },
       },

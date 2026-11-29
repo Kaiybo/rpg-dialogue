@@ -110,7 +110,7 @@ P:NPC {
         { text = "Any other news from the isle?", next = "courier" },
         { text = "Why fight the naga at all? Night elves aren't warmongers.", next = "strike" },
         { text = "Does the Alliance send Feathermoon any help?", next = "ally" },
-        { text = "You speak of Stormwind as if it owed you something.", next = "xhuman_lat", when = { race = "Human" } },
+        { text = "Do you hold a grudge against Stormwind, Latronicus?", next = "xhuman_lat", when = { race = "Human" } },
         { text = "Vestia thinks better of the Alliance than you do.", next = "ally_vestia", when = { heardLine = "vestia.al_default" } },
         { text = "I've fought naga before. What should I know?", next = "veteran", when = { class = { "WARRIOR", "PALADIN", "HUNTER" } } },
         { text = "Give me a task.", next = "BUSINESS" },
@@ -328,7 +328,7 @@ P:NPC {
       },
       choices = {
         { text = "It's a tool, Vestia. In careful hands it does great good.", next = "op_arcane_r1", fx = { align = { order = 1 }, opinion = { arcane_magic = "useful" } } },
-        { text = "It's a disease, as you said. Every mage is a risk.", next = "op_arcane_r2", fx = { affinity = 1, align = { order = -1 }, opinion = { arcane_magic = "dangerous" } } },
+        { text = "It's a disease, Vestia. Every mage is a risk.", next = "op_arcane_r2", fx = { affinity = 1, align = { order = -1 }, opinion = { arcane_magic = "dangerous" } } },
         { text = "It burned the Well of Eternity. Your people were right to forbid it.", next = "op_arcane_r3", fx = { affinity = 2, opinion = { arcane_magic = "wrong" } }, when = { race = "NightElf" } },
         { text = "It's power, and power is worth the risk.", next = "op_arcane_r4", fx = { affinity = -2, trait = { ambitious = 1 }, opinion = { arcane_magic = "power" } } },
         { text = "I'll leave magic to the scholars, Vestia.", next = "BACK" },
@@ -344,7 +344,7 @@ P:NPC {
     },
     op_arcane_r2 = {
       lines = {
-        { id = "op_arcane_r2", text = "I said I study it like a disease, and I meant only that I am careful. I'd not call every mage a risk, though I understand why you would." },
+        { id = "op_arcane_r2", text = "I study it as one studies a disease, but only because I am careful. I'd not call every mage a risk, though I understand why you would." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

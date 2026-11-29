@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hall", text = "Some truths only come to us in dreams, {class}, though lately I wish they'd find another door." },
+    { id = "g_hall", when = { ["not"] = { questDone = TODO_QUEST("Leaders of the Fang") } }, text = "Some truths only come to us in dreams, {class}, though lately I wish they'd find another door." },
     { id = "g_active", when = { questActive = TODO_QUEST("Leaders of the Fang") }, text = "Cobrahn, Anacondra, Pythas, Serpentis. Bring me their gems, and bring yourself back too." },
     { id = "g_done", when = { questDone = TODO_QUEST("Leaders of the Fang") }, text = "I slept through the night last night, under Mu'sha's light and nothing else. I'd almost forgotten how." },
     { id = "g_away", when = { away = 14 }, text = "{away} gone! I dreamed of you once while you were away, and you were somewhere green." },
@@ -67,13 +67,14 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I'm Nara Wildmane, and I study with the druids of the Hall of Elders. Lately I dream of the Barrens every night, and in every dream the Druids of the Fang are watching me." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Leaders of the Fang") } }, key = true, text = "I'm Nara Wildmane, and I study with the druids of the Hall of Elders. Lately I dream of the Barrens every night, and in every dream the Druids of the Fang are watching me." },
         { id = "h_sent", when = { questActive = TODO_QUEST("Nara Wildmane") },
           text = "Hamuul sent you to me? Then you've heard some of it already, and he trusts you, so I'll tell you the rest." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Leaders of the Fang") },
           text = "The Druids of the Fang in the Wailing Caverns were once a noble order that meant to heal the Barrens. Now they want to remake that land to match their own twisted dreams, and I see the faces of their four leaders every time I close my eyes." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Leaders of the Fang"), days = 3 } },
           text = "You did it, {name}. My dreams are free of their faces, and you've helped save the Barrens from a cursed future, so I thank you for myself, for the druids of Thunder Bluff, and for the land." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Leaders of the Fang") }, text = "I'm Nara Wildmane, and my dreams are my own again. Most nights I dream of nothing at all, and you'd be surprised how precious nothing can be." },
         { id = "h_dr_fang", when = { class = "DRUID", minLevel = 15, maxLevel = 24, ["not"] = { questDone = TODO_QUEST("Leaders of the Fang") } },
           text = "You're a druid, and old enough now to feel the Dream when you sleep, so listen to me before you go near the Barrens oases. The Druids of the Fang were druids just like us once, and the nightmare that took them is still looking for more." },
         { id = "h_cleared", tags = { "news" }, when = { cleared = "Wailing Caverns" }, text = "You've been to the depths of the Wailing Caverns. Did you see Naralex? Did he look peaceful, or was he still trapped in the dream?" },

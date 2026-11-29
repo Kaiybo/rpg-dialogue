@@ -73,7 +73,7 @@ P:NPC {
         { text = "The forest must be defended.", next = "BACK", reply = "It must. Join us.", fx = { align = { order = 1 } } },
         { text = "The forest can defend itself.", next = "BACK", reply = "It cannot.", fx = { align = { order = -1 } } },
         { text = "What happens in Warsong Gulch?", next = "gulch" },
-        { text = "You sound like you've lost friends there.", next = "lost" },
+        { text = "Have you lost friends in the gulch, Aethalas?", next = "lost" },
         { text = "Send me to the gulch.", next = "BUSINESS" },
         { text = "Who commands the Silverwing Sentinels?", next = "x_ld" },
         { text = "What should I know before I go?", next = "x_adv" },

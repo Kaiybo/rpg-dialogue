@@ -2208,7 +2208,7 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "hello_1", text = "Corporal Kaleb, and I feed this camp, or I did. I'd a mechanical cooking pot from a goblin named Krazek, a marvel of a thing that stewed and stirred on its own, and it's broken, and I'm back to a kettle over a fire like my grandmother." },
+        { id = "hello_1", when = { ["not"] = { questDone = TODO_QUEST("Return to Corporal Kaleb") } }, text = "Corporal Kaleb, and I feed this camp, or I did. I'd a mechanical cooking pot from a goblin named Krazek, a marvel of a thing that stewed and stirred on its own, and it's broken, and I'm back to a kettle over a fire like my grandmother." },
         { id = "hello_2", when = { questDone = TODO_QUEST("Return to Corporal Kaleb") }, text = "Corporal Kaleb, and thanks to you I'm a cook again and not a man burning things in a kettle. The pot's back on the fire, and the lads have stopped looking at me like I'd betrayed the crown." },
         { id = "hello_3", when = { questActive = TODO_QUEST("Krazek's Cookery") }, text = "Corporal Kaleb. You've got my pot, so I'll say it again; Krazek's at Nesingwary's camp, down the road and across the river, and he's the only one alive who knows what's inside the thing." },
       },

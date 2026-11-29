@@ -82,7 +82,7 @@ P:NPC {
           text = "Back from the dark again, are you? I stitched you together well enough the first time, so I'll thank you not to undo all my work out there." },
       },
       choices = {
-        { text = "What words do you say over the ones who don't wake?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
+        { text = "Do you say any words over the dead who never rise?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Does the earth mind holding so many dead, Mordo?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Could the old yew be brought back, Mordo?", next = "druid_q", when = { class = "DRUID" } },
         { text = "My hands still know a sword, though I don't remember learning.", next = "warrior", when = { class = "WARRIOR" } },

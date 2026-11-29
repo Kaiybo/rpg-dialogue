@@ -22,7 +22,7 @@ P:NPC {
   greetings = {
     { id = "g_hello", text = "Halt a moment. The Council of the Forest has orders for those who walk this road." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Walk with me, then; I don't stop on this road." },
-    { id = "g_zenn", when = { questDone = TODO_QUEST("Zenn's Bidding") }, text = "The Council knows what you did for the satyr Foulhoof. We should speak." },
+    { id = "g_zenn", when = { ["not"] = { questDone = TODO_QUEST("Seek Redemption!") }, questDone = TODO_QUEST("Zenn's Bidding") }, text = "The Council knows what you did for the satyr Foulhoof. We should speak." },
     { id = "g_bounty", when = { questActive = TODO_QUEST("Gnarlpine Bounty") }, text = "Have you the fangs? The Council's decree stands until the Gnarlpine are no longer a danger." },
   },
 
@@ -76,7 +76,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true,
           text = "I am Sentinel Shayla Nightbreeze, and I carry the word of the Council of the Forest along this road. The Gnarlpine furbolgs have fallen to corruption, and the Council has decreed a bounty on them, by strict order." },
-        { id = "h_zenn", tags = { "news" }, when = { any = { { questDone = TODO_QUEST("Zenn's Bidding") }, { questActive = TODO_QUEST("Seek Redemption!") } } },
+        { id = "h_zenn", tags = { "news" }, when = { ["not"] = { questDone = TODO_QUEST("Seek Redemption!") }, any = { { questDone = TODO_QUEST("Zenn's Bidding") }, { questActive = TODO_QUEST("Seek Redemption!") } } },
           text = "The Council has learned that you aided Zenn Foulhoof. The satyr is an enemy of the forest, and you killed nature's creatures at his bidding, so you must redeem yourself if you would remain a friend of Teldrassil." },
         { id = "h_redeemed", when = { questDone = TODO_QUEST("Seek Redemption!") },
           text = "Foulhoof croaks in the grass by Dolanaar, and the Council considers your debt paid. I'll not speak of it again, and neither should you." },
@@ -87,11 +87,11 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the Gnarlpine?", next = "gnarlpine" },
-        { text = "How do I redeem myself?", next = "redeem", when = { any = { { questDone = TODO_QUEST("Zenn's Bidding") }, { questActive = TODO_QUEST("Seek Redemption!") } } } },
+        { text = "How do I redeem myself?", next = "redeem", when = { ["not"] = { questDone = TODO_QUEST("Seek Redemption!") }, any = { { questDone = TODO_QUEST("Zenn's Bidding") }, { questActive = TODO_QUEST("Seek Redemption!") } } } },
         { text = "What is the Council of the Forest?", next = "council" },
         { text = "You never stop walking, do you?", next = "patrol" },
         { text = "Why do Sentinels pray before they shoot?", next = "ne_pray", when = { race = "NightElf" } },
-        { text = "Tell me about this list you keep.", next = "w_list" },
+        { text = "Do you keep a list of those who harm the forest, Shayla?", next = "w_list" },
         { text = "Which stretch of road worries you most?", next = "x5_road" },
         { text = "You haven't asked whose side I'm on.", next = "x5_ask" },
         { text = "I'll keep to the forest's laws.", next = "END" },
@@ -204,7 +204,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Greetings, young one. Can you offer me aid? It's a small thing, I promise." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Dolanaar Delivery") } }, text = "Greetings, young one. Can you offer me aid? It's a small thing, I promise." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Shadowglen? I'm still here, as you see. The druids have kept me talking." },
     { id = "g_active", when = { questActive = TODO_QUEST("Dolanaar Delivery") }, text = "Is the package still in your pack? Keldamyr will be waiting, so don't dawdle too long." },
     { id = "g_done", when = { questDone = TODO_QUEST("Dolanaar Delivery") }, text = "Keldamyr has the herbs, then. Thank you; you've saved an old elf a long walk." },
@@ -254,7 +254,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "I am Porthannius. I have a package of herbs that must reach Dolanaar, but I still have business with the druids of Shadowglen and cannot yet leave. Would you take it to Innkeeper Keldamyr at the inn, along the road to the south?" },
+          when = { ["not"] = { questDone = TODO_QUEST("Dolanaar Delivery") } }, text = "I am Porthannius. I have a package of herbs that must reach Dolanaar, but I still have business with the druids of Shadowglen and cannot yet leave. Would you take it to Innkeeper Keldamyr at the inn, along the road to the south?" },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Dolanaar Delivery") },
           text = "Follow the road south out of Shadowglen and you can't miss Dolanaar. Keldamyr keeps the inn there, and he'll know the herbs by their smell before you've unwrapped them." },
         { id = "h_done", when = { questDone = TODO_QUEST("Dolanaar Delivery") },
@@ -269,7 +269,7 @@ P:NPC {
         { text = "What sort of herbs are they?", next = "herbs" },
         { text = "What business keeps you here?", next = "business" },
         { text = "Who is Keldamyr?", next = "keldamyr" },
-        { text = "You could carry it yourself in an afternoon.", next = "lazy" },
+        { when = { ["not"] = { questDone = TODO_QUEST("Dolanaar Delivery") } }, text = "You could carry it yourself in an afternoon.", next = "lazy" },
         { text = "You know the folk of Shadowglen well.", next = "folk" },
         { text = "I gather herbs myself. Let me see the bundle.", next = "xherb", when = { profession = "Herbalism" } },
         { text = "The Conservator set me to thinning the glade.", next = "xbalance", when = { questDone = TODO_QUEST("The Balance of Nature") } },

@@ -12,6 +12,8 @@ P:Pool {
   id = "stablemaster", role = "stablemaster",
   greetings = {
     { id = "g_stalls", text = "Stalls are clean, mostly." },
+    { id = "g_tr_stab1", when = { npcRace = "Troll" }, text = "Your beast be safe with me, mon, safe as a raptor egg in a warm nest." },
+    { id = "g_tr_stab2", when = { npcRace = "Troll" }, text = "Come in, come in. De animals be calm today, so the loa must like you." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Leave {pet} with me or take {pet} along. Either way, mind the hay." },
     { id = "g_away", when = { away = 7 }, text = "You've been gone {away}, and whatever you left with me is fatter for it. Come and see." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk say you did the town a good turn. The animals don't care, but I do." },
@@ -68,6 +70,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Fed, watered, brushed: whatever you leave with me comes back in better shape than it went in." },
+        { id = "l_tr_stab1", when = { npcRace = "Troll" }, text = "I been keepin' raptors since I could walk, mon, so whatever you leave here, I treat like my own." },
+        { id = "l_tr_stab2", when = { npcRace = "Troll" }, text = "Every beast got a spirit, ya, and a happy spirit comes back to you fat and faithful. Dat be the whole secret of this work." },
         { id = "l_hunter", when = { class = "HUNTER" }, text = "A hunter, then. Feed them before yourself and they'll follow you anywhere." },
         { id = "l_druid", when = { class = "DRUID" }, text = "A druid knows animals from the inside, which is more than I can say. If any of mine look unhappy to you, tell me." },
         { id = "l_warlock", when = { class = "WARLOCK" }, text = "Keep your servants well away from my stalls. Nothing in here was born to stand next to one of those." },
@@ -326,6 +330,8 @@ P:Pool {
   id = "banker", role = "banker",
   greetings = {
     { id = "g_vault", text = "Deposit, withdrawal, or are you just admiring the vault?" },
+    { id = "g_tr_bank1", when = { npcRace = "Troll" }, text = "You keepin' or takin' today, mon? De vault don't mind either way." },
+    { id = "g_tr_bank2", when = { npcRace = "Troll" }, text = "Ah, come in. Your gold be sleepin' safe, and I don't let nobody wake it but you." },
     { id = "g_rich", when = { money = { min = 1000000 } }, text = "Ah, do come in, and mind the step." },
     { id = "g_away", when = { away = 7 }, text = "Back after {away}. Your vault's exactly as you left it, which is the whole point of us." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "There's talk you've been telling clever stories in town. The bank believes in ledgers rather than stories, so let's keep to those." },
@@ -337,6 +343,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "What you leave here stays here. That's the whole of the job, and I'm very good at it." },
+        { id = "l_tr_bank1", when = { npcRace = "Troll" }, text = "What you leave with me stays with me, mon. Even a witch doctor couldn't hex it out of dat vault." },
+        { id = "l_tr_bank2", when = { npcRace = "Troll" }, text = "My grandfather buried his treasure in the sand, and the tide took it. A vault be better, ya, because the tide never come for it." },
         { id = "l_poor", when = { money = { max = 100 } }, text = "We keep anything, friend, even very little." },
         { id = "l_dwarf", when = { race = "Dwarf" }, text = "Your people built the great Vault of Ironforge, so I expect you'll judge ours harshly. It locks and it keeps, and I'd ask you to judge it on that." },
         { id = "l_gnome", when = { race = "Gnome" }, text = "I've never once had a gnome dispute a ledger, because they've always counted it twice before they reach the counter. That makes you my favourite sort of customer." },
@@ -416,6 +424,8 @@ P:Pool {
   id = "auctioneer", role = "auctioneer",
   greetings = {
     { id = "g_bid", text = "Bidding, buying out, or selling?" },
+    { id = "g_tr_auc1", when = { npcRace = "Troll" }, text = "Buyin', sellin', or just lookin' at de prices and cryin'?" },
+    { id = "g_tr_auc2", when = { npcRace = "Troll" }, text = "Step up, mon. Everything in de house goes to whoever pays the most, and dat be the only rule I keep." },
     { id = "g_away", when = { away = 7 }, text = "Back after {away}? Most of the listings have changed hands since, so have a look." },
   },
   -- Race-variant lines and race-gated replies only; a broad role never notices.
@@ -425,6 +435,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "The house takes its cut, the seller takes the rest, and everybody blames me for the prices." },
+        { id = "l_tr_auc1", when = { npcRace = "Troll" }, text = "De house takes its cut and the seller takes the rest, ya, and somehow everybody still blames the troll in the middle." },
+        { id = "l_tr_auc2", when = { npcRace = "Troll" }, text = "Prices go up and prices go down like the tide, mon. I just stand here and watch dem wash in." },
         { id = "l_dwarf", when = { race = "Dwarf" }, text = "Every dwarf who comes to this counter wants to know what thorium's fetching, and every one of them swears at the answer. Go on, then, ask." },
         { id = "l_gnome", when = { race = "Gnome" }, text = "Gnomes sell the strangest lots through this house, springs and cogs and half a mechanical chicken once, and every one comes with three pages of notes." },
         { id = "l_nightelf", when = { race = "NightElf" }, text = "The kaldorei are the only sellers who list something, wander off for a week and come back surprised that it sold. Your people are patient, I'll give you that." },
@@ -514,6 +526,8 @@ P:Pool {
   id = "blacksmith", role = "blacksmith",
   greetings = {
     { id = "g_anvil", text = "Repairs, or something new?" },
+    { id = "g_tr_smith1", when = { npcRace = "Troll" }, text = "Repairs, mon, or you want somethin' new and sharp?" },
+    { id = "g_tr_smith2", when = { npcRace = "Troll" }, text = "Come, come. De forge be hot and my hammer be hungry." },
     { id = "g_broken", when = { durability = { max = 0.25 } }, text = "Put it all on the bench, all of it." },
     { id = "g_away", when = { away = 7 }, text = "You've been gone {away}, and by the look of your gear you spent most of it getting hit. Put it on the bench." },
     { id = "g_dd_deaths", when = { deaths = { min = 25 } }, text = "Gear that's been through a death has a look to it, and yours has been through more than a few. Put it on the bench and tell me nothing; I'd rather not know." },
@@ -573,6 +587,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Good steel's patient; it waits for you to need it. Bad steel waits for the worst moment." },
+        { id = "l_tr_smith1", when = { npcRace = "Troll" }, text = "Good steel be like a good spear, mon: it waits for you, and it never lies about what it can do." },
+        { id = "l_tr_smith2", when = { npcRace = "Troll" }, text = "My grandfather chipped his blades from stone on the old islands. I use iron now, ya, but I still talk to every edge before it leaves dis anvil." },
         { id = "l_low", when = { durability = { max = 0.5 } }, text = "Half of that's held together by habit. Let me look before it lets you down." },
         { id = "l_warrior", when = { class = "WARRIOR" }, text = "A warrior's gear tells me everything: where you were hit, how often, and how often you didn't move out of the way." },
         { id = "l_warlock", when = { class = "WARLOCK" }, text = "Brimstone and soot smell much the same, but I know the difference. Keep your conjuring out of my coals." },
@@ -663,6 +679,8 @@ P:Pool {
     { id = "g_h_hall", when = { holiday = "hallows_end" }, text = "Hallow's End sweets, all made this morning! Well, most of them were made this morning." },
     { id = "g_h_noble", when = { holiday = "noblegarden" }, text = "Noblegarden chocolate, if you've a sweet tooth. I'd sell you eggs too, but the children have hidden them all." },
     { id = "g_fresh", text = "Fresh today, or mostly today." },
+    { id = "g_tr_food1", when = { npcRace = "Troll" }, text = "Fresh fish, fresh fruit, an' a little somethin' spicy, mon. Come see." },
+    { id = "g_tr_food2", when = { npcRace = "Troll" }, text = "You look hungry, mon, and dat be the best kind of customer." },
     { id = "g_away", when = { away = 7 }, text = "Back after {away}? You'll be hungry, then, because road food never fills anyone." },
   },
   -- Narrowed by title, so it may notice what a cook would.
@@ -689,6 +707,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "You'll not fight on an empty stomach. Well, you will, but not for long." },
+        { id = "l_tr_food1", when = { npcRace = "Troll" }, text = "You can't fight on an empty belly, mon. Well, you can, but the loa laugh at you while you do it." },
+        { id = "l_tr_food2", when = { npcRace = "Troll" }, text = "Dis fish be smoked over the fire the way my grandmother did it on the islands. Eat, ya, and you'll walk twice as far." },
         { id = "l_tauren", when = { race = "Tauren" }, text = "You'll want the big loaves, I expect, and maybe two of them. I've never once seen a tauren leave this stall still hungry, and I'd hate you to be the first." },
         { id = "l_low", when = { maxLevel = 15 }, text = "New to the road? Then buy more than you think you'll need, because you'll eat twice what you planned and you'll be glad of every crumb." },
       },
@@ -820,6 +840,8 @@ P:Pool {
     { id = "g_h_love", when = { holiday = "love_is_in_the_air" }, text = "Buying for two, are we? Love is in the Air, they tell me, and it's very good for business." },
     { id = "g_h_lunar", when = { holiday = "lunar" }, text = "A toast to the elders for the Lunar Festival? I'll pour one for you and one for them." },
     { id = "g_pour", text = "Something to wash the road down?" },
+    { id = "g_tr_drink1", when = { npcRace = "Troll" }, text = "Somethin' to wet your throat, mon? De road be dusty out there." },
+    { id = "g_tr_drink2", when = { npcRace = "Troll" }, text = "Sit, sit. I got a drink here dat will have you seein' the loa dance." },
     { id = "g_camp", when = { resting = false }, text = "Thirsty? It's a long walk to the nearest inn, so you'd best drink while you can." },
     { id = "g_away", when = { away = 7 }, text = "You've been gone {away}, so I'd say you're owed a drink. You'll be paying for it, mind." },
   },
@@ -850,6 +872,8 @@ P:Pool {
       lines = {
         { id = "l_default", when = { resting = true }, text = "Every bottle's honest. Some are honest about being terrible." },
         { id = "l_camp", text = "There's no counter out here and no fire to sit by, but the water's clean and the wine travelled well enough. What can I get you?" },
+        { id = "l_tr_drink1", when = { npcRace = "Troll" }, text = "Every bottle I sell be honest, mon, and a few of dem be honest about bein' terrible." },
+        { id = "l_tr_drink2", when = { npcRace = "Troll" }, text = "Drink slow, ya? Dis stuff be brewed strong, and the last fella who drank it fast still be lookin' for his boots." },
         { id = "l_drunk", when = { drunk = { min = 2 } }, text = "You've had a few. I'll sell you one more, and then I'll sell you water." },
       },
       again = {
@@ -993,6 +1017,8 @@ P:Pool {
   id = "vendor_reagents", role = "vendor", subtitle = { "reagent", "herbalism supplies", "alchemy supplies", "poison" },
   greetings = {
     { id = "g_weigh", text = "Weighed fair, every pinch of it." },
+    { id = "g_tr_reag1", when = { npcRace = "Troll" }, text = "Roots, powders, an' little jars of things you don't want to sniff, mon. What you need?" },
+    { id = "g_tr_reag2", when = { npcRace = "Troll" }, text = "Careful with dat shelf, friend; some of those jars still be wigglin'." },
     { id = "g_away", when = { away = 7 }, text = "Back after {away}? You'll have run through your pouches by now, I expect." },
   },
   -- Narrowed by title, so it may notice what someone weighing out herbs would.
@@ -1023,6 +1049,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Powders, roots, little jars of things you don't want to sniff. What do you need?" },
+        { id = "l_tr_reag1", when = { npcRace = "Troll" }, text = "Every pinch be weighed fair, mon. A witch doctor taught me dat cheatin' on reagents makes the spirits angry, and angry spirits don't pay." },
+        { id = "l_tr_reag2", when = { npcRace = "Troll" }, text = "I keep the good stuff in the back, ya, where the light don't spoil it. Tell me what you be mixin', and I'll tell you what you need." },
         { id = "l_caster", when = { class = { "MAGE", "PRIEST", "WARLOCK", "SHAMAN", "DRUID", "PALADIN" } },
           text = "One of the casting sort, are you? You'll be back; they're always back." },
       },
@@ -1662,6 +1690,8 @@ P:Pool {
   id = "trainer_priest", role = "trainer", subtitle = "priest trainer", tier = "service",
   greetings = {
     { id = "g_peace", text = "Peace. What do you need?" },
+    { id = "g_tr_pri1", when = { npcRace = "Troll" }, text = "Peace, mon. You come to learn, or just to sit with the spirits a while?" },
+    { id = "g_tr_pri2", when = { npcRace = "Troll" }, text = "Come in. De loa been whisperin' that somebody would visit today." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Back for more? Good; the Light rewards the stubborn." },
     { id = "g_away", when = { away = 7 }, text = "Back after {away}. I hope you prayed while you were gone, because I prayed for you." },
     { id = "g_since", when = { levelsSince = 6 }, text = "You've grown since our last lesson, and the Light has grown in you with it. Sit, and we'll go on." },
@@ -1737,6 +1767,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Healing is the easy part. Knowing when to let someone fall and learn is harder." },
+        { id = "l_tr_pri1", when = { npcRace = "Troll" }, text = "Healin' be the easy part, mon. Knowin' when to let somebody fall and learn be much harder, and nobody can teach it fast." },
+        { id = "l_tr_pri2", when = { npcRace = "Troll" }, text = "The Light and the shadow both be voices, ya, and a good priest learns which one be talkin' before answerin'." },
         { id = "l_young", when = { class = "PRIEST", maxLevel = 20 }, text = "Still learning to keep your friends standing? That takes longer than learning the words, so be patient with yourself." },
         { id = "l_veteran", when = { class = "PRIEST", minLevel = 45 }, text = "You've seen things I only teach about. Don't let them make you hard; let them make you careful." },
         { id = "l_other", when = { ["not"] = { class = "PRIEST" } }, text = "Not one of mine, but the Light doesn't mind. If you're ever hurt and far from a priest, pray anyway. It hears more than we do." },
@@ -1882,6 +1914,8 @@ P:Pool {
   id = "trainer_mage", role = "trainer", subtitle = "mage trainer", tier = "service",
   greetings = {
     { id = "g_study", text = "Have you been studying, or just setting things on fire?" },
+    { id = "g_tr_mage1", when = { npcRace = "Troll" }, text = "You been studyin', mon, or just settin' things on fire?" },
+    { id = "g_tr_mage2", when = { npcRace = "Troll" }, text = "Ah, a student. Mind the candles; dey bite." },
     { id = "g_vet", when = { class = "MAGE", minLevel = 40 }, text = "You've still got both eyebrows, I see, which means you've been careful. Come in." },
     { id = "g_away", when = { away = 7 }, text = "You've been gone {away}, and nothing's exploded in your absence. Make of that what you will." },
     { id = "g_since", when = { levelsSince = 6 }, text = "You've come on a long way since I last taught you; I can feel it in the air around you. Let's not waste it." },
@@ -1958,6 +1992,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Magic is a debt: you borrow power and you pay it back in focus. Don't fall behind on payments." },
+        { id = "l_tr_mage1", when = { npcRace = "Troll" }, text = "Magic be a debt, mon. You borrow the power and you pay it back in focus, so don't you fall behind on payments." },
+        { id = "l_tr_mage2", when = { npcRace = "Troll" }, text = "Old troll mojo and the arcane be cousins, ya, whatever the scholars say. Come in, and let's see which one likes you better." },
         { id = "l_young", when = { class = "MAGE", maxLevel = 20 }, text = "You still count your mana in fireballs, don't you? Count it in heartbeats instead, and you'll live a good deal longer." },
         { id = "l_veteran", when = { class = "MAGE", minLevel = 45 }, text = "You've read things out in the field that aren't in any library I can get into. Write them down, and be careful who you show them to." },
         { id = "l_other", when = { ["not"] = { class = "MAGE" } }, text = "You're no mage, but you're welcome to stand in the corner and look impressed. Most of my students would kill for an audience." },
@@ -2270,6 +2306,8 @@ P:Pool {
   id = "trainer_warlock", role = "trainer", subtitle = "warlock trainer", tier = "service",
   greetings = {
     { id = "g_quiet", text = "Shut that door behind you first, and then tell me what you want." },
+    { id = "g_tr_lock1", when = { npcRace = "Troll" }, text = "Close dat door behind you first, mon, and then tell me what you want." },
+    { id = "g_tr_lock2", when = { npcRace = "Troll" }, text = "Quiet now. Some of what I keep in here don't like loud voices." },
     { id = "g_vet", when = { class = "WARLOCK", minLevel = 40 }, text = "You're still yourself, I see, and not everyone who comes back from where you've been can say that." },
     { id = "g_away", when = { away = 7 }, text = "You've been away {away}, and you're still yourself. Shut the door and sit." },
     { id = "g_since", when = { levelsSince = 6 }, text = "You've grown stronger since our last lesson, and something has noticed. Let's make certain you stay the master of it." },
@@ -2352,6 +2390,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Power is power, and the ones who sneer at where it comes from never seem to have enough of it." },
+        { id = "l_tr_lock1", when = { npcRace = "Troll" }, text = "Power be power, mon, and the ones who sneer at where it comes from never seem to have enough of it." },
+        { id = "l_tr_lock2", when = { npcRace = "Troll" }, text = "The witch doctors call it bad mojo, ya, but dey still come knockin' when a hex gets too big for them." },
         { id = "l_young", when = { class = "WARLOCK", maxLevel = 20 }, text = "Your imp still talks back to you, doesn't it? Good; the day it goes quiet is the day you should start worrying." },
         { id = "l_veteran", when = { class = "WARLOCK", minLevel = 45 }, text = "You've bound things I'd hesitate to name aloud. Tell me how, quietly, and then tell me what they asked for in return." },
         { id = "l_other", when = { ["not"] = { class = "WARLOCK" } }, text = "You're no warlock, so I'll not explain myself. Most people who ask what I do don't really want to know." },
@@ -2843,6 +2883,8 @@ P:Pool {
   id = "trainer_hunter", role = "trainer", subtitle = "hunter trainer", tier = "service",
   greetings = {
     { id = "g_track", text = "Wind's from the west, a good day for it. What do you need?" },
+    { id = "g_tr_hunt1", when = { npcRace = "Troll" }, text = "Wind be from the west, mon, a good day for huntin'. What you need?" },
+    { id = "g_tr_hunt2", when = { npcRace = "Troll" }, text = "Ah, a hunter. I can see it in how you watch de treeline." },
     { id = "g_pet", when = { class = "HUNTER", pet = { type = "Beast" } }, text = "You and {pet} again. One of you is improving, and I won't say which." },
     { id = "g_away", when = { away = 7 }, text = "You've been gone {away}, and you smell of the wild. Good; that means you've been working." },
     { id = "g_since", when = { levelsSince = 6 }, text = "You've come on a long way since I last taught you. Your aim's steadier, and you move quieter, too." },
@@ -2936,6 +2978,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Patience first, aim second, and the rest is weather and luck." },
+        { id = "l_tr_hunt1", when = { npcRace = "Troll" }, text = "Patience first, aim second, mon, and the rest be weather and luck." },
+        { id = "l_tr_hunt2", when = { npcRace = "Troll" }, text = "My people been huntin' the jungle since before there was a Horde, ya. Listen well, and I'll teach you what the big cats taught us." },
         { id = "l_young", when = { class = "HUNTER", maxLevel = 20 }, text = "Your shots go wide when you're worried, and you're worried most of the time. Breathe out before you loose, and stop watching the arrow." },
         { id = "l_veteran", when = { class = "HUNTER", minLevel = 45 }, text = "You and your beast move like one animal now. There's not much left I can teach you, except to remember how you got there." },
         { id = "l_other", when = { ["not"] = { class = "HUNTER" } }, text = "You're not a hunter, but you've eyes, so use them. Most of my craft is noticing what the rest of the world walks past." },
@@ -3468,6 +3512,8 @@ P:Pool {
   id = "trainer_shaman", role = "trainer", subtitle = "shaman trainer", tier = "service",
   greetings = {
     { id = "g_elements", text = "The elements are restless today; come in." },
+    { id = "g_tr_sham1", when = { npcRace = "Troll" }, text = "De spirits be restless today, mon. Come in out of the wind." },
+    { id = "g_tr_sham2", when = { npcRace = "Troll" }, text = "Welcome, welcome. The elements told me you were comin', and the loa didn't argue." },
     { id = "g_wolf", when = { form = "ghostwolf" }, text = "Come in out of the wolf, and sit." },
     { id = "g_away", when = { away = 7 }, text = "The spirits said you would return, and after {away}, here you are. Sit, and tell me what the elements showed you." },
     { id = "g_since", when = { levelsSince = 6 }, text = "You have come a long way since I last taught you. The elements answer you more readily now, and I can hear it." },
@@ -3541,6 +3587,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "You don't command the elements; you ask, and you listen when they answer. Most forget the second part." },
+        { id = "l_tr_sham1", when = { npcRace = "Troll" }, text = "You don't command the spirits, mon; you ask, and you listen when dey answer. Most forget the second part." },
+        { id = "l_tr_sham2", when = { npcRace = "Troll" }, text = "The orcs taught us the elements, ya, but the loa were whisperin' to trolls long before. A good shaman hears both." },
         { id = "l_young", when = { class = "SHAMAN", maxLevel = 20 }, text = "The earth answered you first, didn't it? It answers everyone first, being the most patient. Fire will make you wait, and then it'll make you sorry." },
         { id = "l_veteran", when = { class = "SHAMAN", minLevel = 45 }, text = "The elements know your voice now, and they come quicker for you than they do for me. Be humble about it, because they can still decide to stop." },
         { id = "l_other", when = { ["not"] = { class = "SHAMAN" } }, text = "You don't walk with the spirits, but they see you all the same. Be kind to the land where you tread, and they'll remember it." },
@@ -4104,6 +4152,8 @@ P:Pool {
   id = "trainer_rogue", role = "trainer", subtitle = "rogue trainer", tier = "service",
   greetings = {
     { id = "g_whisper", text = "Keep your voice down. What do you want to learn?" },
+    { id = "g_tr_rog1", when = { npcRace = "Troll" }, text = "Keep your voice down, mon. What you want to learn?" },
+    { id = "g_tr_rog2", when = { npcRace = "Troll" }, text = "Ah, you walk quiet. Good, dat be the first lesson done already." },
     { id = "g_vet", when = { class = "ROGUE", minLevel = 40 }, text = "You came in by the door this time. Getting sentimental?" },
     { id = "g_away", when = { away = 7 }, text = "You've been gone {away}, and nobody's come asking after you, which is either good work or good luck." },
     { id = "g_since", when = { levelsSince = 6 }, text = "You've come a long way since I last taught you, and you walked in quieter than you used to. Good." },
@@ -4179,6 +4229,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Nobody remembers a quiet blade. That's the point of it." },
+        { id = "l_tr_rog1", when = { npcRace = "Troll" }, text = "Nobody remember a quiet blade, mon. Dat be the whole point of it." },
+        { id = "l_tr_rog2", when = { npcRace = "Troll" }, text = "A headhunter don't charge through the trees shoutin', ya. He waits, and the jungle brings the head to him." },
         { id = "l_young", when = { class = "ROGUE", maxLevel = 20 }, text = "You still look over your shoulder before you do anything shady. Stop it; nobody suspects the one who looks bored." },
         { id = "l_veteran", when = { class = "ROGUE", minLevel = 45 }, text = "I've heard your name from people who shouldn't know it. That's either very good work or very bad, and you'll have to tell me which." },
         { id = "l_other", when = { ["not"] = { class = "ROGUE" } }, text = "You're not one of mine, so I'll assume you're lost. The door's behind you, and I'd count your coins on the way out." },
@@ -4342,6 +4394,8 @@ P:Pool {
   id = "trainer_warrior", role = "trainer", subtitle = "warrior trainer", tier = "service",
   greetings = {
     { id = "g_stance", text = "Feet apart, shield up. Now, what do you want?" },
+    { id = "g_tr_war1", when = { npcRace = "Troll" }, text = "Feet apart, weapon up, mon. Now, what you want?" },
+    { id = "g_tr_war2", when = { npcRace = "Troll" }, text = "Come in, come in. You look like you been in a fight, and dat be good, because I want to see what you learned." },
     { id = "g_vet", when = { class = "WARRIOR", minLevel = 40 }, text = "Still standing, I see. Good; standing's most of the job." },
     { id = "g_away", when = { away = 7 }, text = "You've been gone {away}, and you've the bruises to show for it. Good; bruises are how you learn." },
     { id = "g_since", when = { levelsSince = 6 }, text = "You've come a long way since I last taught you; I can see it in your feet. Shield up, and let's go on." },
@@ -4428,6 +4482,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Anyone can swing a sword. A warrior knows when not to." },
+        { id = "l_tr_war1", when = { npcRace = "Troll" }, text = "Anybody can swing an axe, mon. A warrior knows when not to." },
+        { id = "l_tr_war2", when = { npcRace = "Troll" }, text = "Trolls fight with spear and axe and a laugh on their lips, ya. Learn the first two from me; the laugh you bring yourself." },
         { id = "l_young", when = { class = "WARRIOR", maxLevel = 20 }, text = "Your shield arm's dropping; I can see it from here. Keep it up, and one day it'll stop feeling heavy." },
         { id = "l_veteran", when = { class = "WARRIOR", minLevel = 45 }, text = "You've stood in front of things I've only heard about in the barracks. I can still teach you, but I'll be learning back." },
         { id = "l_other", when = { ["not"] = { class = "WARRIOR" } }, text = "You're no warrior, but you'll get hit like one sooner or later. Keep your feet under you and your back to something solid." },
@@ -4821,6 +4877,8 @@ P:Pool {
   id = "flightmaster_horde", role = "flightmaster", faction = "Horde",
   greetings = {
     { id = "g_where", text = "Where are you flying? Speak up, the wind riders are hungry." },
+    { id = "g_tr_fly1", when = { npcRace = "Troll" }, text = "Where you flyin', mon? Speak up, de wind riders be hungry." },
+    { id = "g_tr_fly2", when = { npcRace = "Troll" }, text = "Up you go, ya? Hold tight, because the wind rider don't stop for nobody who falls." },
     { id = "g_again", when = { timesTalked = { min = 5 } }, text = "Back so soon? The riders know your smell by now." },
     { id = "g_away", when = { away = 7 }, text = "You've been gone {away}, and the wind riders have forgotten your smell. They'll learn it again soon enough." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "The riders say you threw your weight about in town. Don't try it with the wind riders, because they bite." },
@@ -4866,6 +4924,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "h_default", text = "The riders are fed and the harness is mended, so you can be in the air before the dust settles. Where are you bound, or is there something you want to ask first?" },
+        { id = "h_tr_fly1", when = { npcRace = "Troll" }, text = "De riders be fed and the harness be mended, mon, so you can be in the air before the dust settles. Where you headin'?" },
+        { id = "h_tr_fly2", when = { npcRace = "Troll" }, text = "A troll belongs on a raptor, not up in the clouds, but the wind riders know the way better than any of us, ya. Where to?" },
         { id = "h_orc", when = { race = "Orc" }, text = "Another orc who'd sooner trust a wolf than a pair of wings; I can see it in your face. Ask what you want, and then get in the saddle." },
       },
       again = {
@@ -5664,6 +5724,9 @@ P:Pool {
     { id = "g_h_mid", when = { holiday = "midsummer" }, text = "The Midsummer fires burn tonight. Honor them, but do not steal from the Alliance's, or I will hear about it." },
     { id = "g_h_kids", when = { holiday = "childrens_week" }, text = "An orphan follows you this Children's Week? Good. Teach them honor, and keep them away from the goblins." },
     { id = "g_strength", text = "Strength and honor. What is it you want?" },
+    { id = "g_tr_grd1", when = { npcRace = "Troll" }, text = "Strength and honor, mon. What you want?" },
+    { id = "g_tr_grd2", when = { npcRace = "Troll" }, text = "Keep your weapon low an' your business honest, and we be friends." },
+    { id = "g_tr_grd3", when = { npcRace = "Troll" }, text = "I be watchin' this road for the Horde. Speak, ya, and make it quick." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "It's the night watch, so don't make it interesting." },
     { id = "g_away", when = { away = 7 }, text = "You've been gone {away}. The watch stood without you, but it's good to see you back." },
     { id = "g_word_angry", when = { word = "angered" }, text = "I hear you made someone in town very angry. Grudges turn into fights, and fights are my business, so watch yourself." },
@@ -5724,6 +5787,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "h_default", text = "Speak your business. The Horde keeps this post, and I keep it for the Horde." },
+        { id = "h_tr_grd1", when = { npcRace = "Troll" }, text = "Speak your business, mon. The Horde keep dis post, and I keep it for the Horde." },
+        { id = "h_tr_grd2", when = { npcRace = "Troll" }, text = "Trolls stand the watch beside the orcs now, ya, and we don't sleep on de job. What you need?" },
         { id = "h_capital", when = { capital = true }, text = "The Horde's people pass this way by the hundred, so make it quick and make it worth my while." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "The night watch is the long one, so talk if you've something to say; it passes the time." },
         { id = "h_young", when = { maxLevel = 12 }, text = "You're young to be this far from the fires, so keep close to the posts until your arm is stronger. What do you want?" },

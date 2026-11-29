@@ -897,7 +897,7 @@ P:NPC {
         { text = "What should I be drilling into my imp, La Salle?", next = "practise", when = { class = "WARLOCK" } },
         { text = "Do warlocks serve the Burning Legion, or only rob it?", next = "legion", when = { class = "WARLOCK" } },
         { text = "The imp I called keeps sneering when it calls me master.", next = "firstimp", when = { class = "WARLOCK", maxLevel = 12 } },
-        { text = "You keep saying the arcane devours the weak.", next = "weak", when = { class = "WARLOCK" } },
+        { text = "Why do you teach that the arcane devours the weak?", next = "weak", when = { class = "WARLOCK" } },
         { text = "My family would disown me if they knew what I'm learning.", next = "family", when = { class = "WARLOCK", race = "Human" } },
         { text = "Gnomeregan's forbidden shelves taught me the basics.", next = "gnome", when = { race = "Gnome", class = "WARLOCK" } },
         { text = "Why would the dead want a knock on a headstone?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },

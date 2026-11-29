@@ -618,7 +618,7 @@ P:NPC {
         { text = "Priests can't carry many weapons worth writing down.", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "My sort probably doesn't belong in your study, Tatternack.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "What can a paladin teach you, Tatternack?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
-        { text = "Who reads all these notes you keep?", next = "w5_pages" },
+        { text = "Do you write down what you learn, Tatternack? Who reads it?", next = "w5_pages" },
         { text = "I'll bring you something interesting.", next = "END", fx = { affinity = 2, trait = { curious = 1 } } },
       },
       again = {

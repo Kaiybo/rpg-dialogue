@@ -143,7 +143,7 @@ P:NPC {
         { text = "I'll need dark dye, the darkest you have.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Nobody here seems to buy anything but thread.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Do the hunters here buy much salt, Hewen?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "You say the hill is mending. Are its people mending too?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "The hill is mending, they say. Are its people mending too?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you blame the Stonemasons for what Westfall became?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What does Westfall still give you for dyes, Hewen?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "What would sell best to someone in my line of work?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
@@ -936,7 +936,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "hello_1", text = "Protector Bialon, People's Militia. That man there wore the red mask until last week, and now he says he'll lead us to their hideout. Stoutmantle believes him. I believe him as far as this spear reaches." },
+        { id = "hello_1", when = { ["not"] = { questDone = TODO_QUEST("The Defias Brotherhood") } }, text = "Protector Bialon, People's Militia. That man there wore the red mask until last week, and now he says he'll lead us to their hideout. Stoutmantle believes him. I believe him as far as this spear reaches." },
         { id = "hello_2", when = { questDone = TODO_QUEST("The Defias Brotherhood") }, text = "Protector Bialon, People's Militia. So the traitor kept his word, and you saw to the rest. I was wrong about him, by a little. I'd have stood here another year to be wrong like that." },
       },
       again = {

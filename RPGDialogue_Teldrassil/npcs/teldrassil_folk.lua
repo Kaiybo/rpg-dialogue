@@ -23,7 +23,7 @@ P:NPC {
   greetings = {
     { id = "g_hello", text = "Halt a moment, {class}. The Council of the Forest has an eye on everyone who passes through Dolanaar." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I trust you've kept clear of satyrs since we last spoke." },
-    { id = "g_zenn", when = { questDone = TODO_QUEST("Zenn's Bidding") },
+    { id = "g_zenn", when = { ["not"] = { questDone = TODO_QUEST("Seek Redemption!") }, questDone = TODO_QUEST("Zenn's Bidding") },
       text = "The Council has heard that you aided Zenn Foulhoof, the satyr by the road. You'll want to hear what I have to say about that." },
     { id = "g_redeemed", when = { questDone = TODO_QUEST("Seek Redemption!") },
       text = "Foulhoof ate the cones, I hear, and the Council is satisfied. Consider your name clean, and keep it that way." },
@@ -92,7 +92,7 @@ P:NPC {
           text = "I am Sentinel Kyra Starsong, and I pass on the orders of the Council of the Forest. Those who keep Teldrassil's laws have nothing to fear from me, and those who don't will find me very hard to avoid." },
         { id = "h_seek", tags = { "news" }, when = { questActive = TODO_QUEST("Seek Redemption!") },
           text = "Fel cones are corrupted seeds that fall from the trees and billow green smoke. Gather three and give them to Foulhoof, and he'll think you've brought him a harmless snack, which will teach him something about trusting strangers." },
-        { id = "h_zenn", when = { questDone = TODO_QUEST("Zenn's Bidding") },
+        { id = "h_zenn", when = { ["not"] = { questDone = TODO_QUEST("Seek Redemption!") }, questDone = TODO_QUEST("Zenn's Bidding") },
           text = "You killed nature's creatures for a satyr, and the Council has heard of it. You must redeem yourself in its eyes if you wish to remain a friend of Teldrassil." },
       },
       again = {
@@ -642,7 +642,7 @@ P:NPC {
         { text = "Why not go to Darnassus yourself?", next = "go" },
         { text = "How did someone like you become a rogue?", next = "rogue" },
         { text = "Is this how all elves go courting?", next = "court", when = { race = { "Human", "Dwarf", "Gnome" } } },
-        { text = "What would you say to her, if you were brave?", next = "w_say" },
+        { text = "What would you say to Syurna, if you were brave?", next = "w_say" },
         { text = "Good luck with that.", next = "END" },
       },
     },

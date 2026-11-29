@@ -300,7 +300,7 @@ P:NPC {
         { id = "h_again2", text = "Ask away, sweetie. I've got all day, and most of the night too, and neither one costs a copper." },
       },
       choices = {
-        { text = "You were saying Seril smiled at you.", next = "dd_seril", when = { questDone = TODO_QUEST("Corruption") } },
+        { text = "Did Seril the swordsmith really smile at you, Meggi?", next = "dd_seril", when = { questDone = TODO_QUEST("Corruption") } },
         { text = "What trouble, Meggi?", next = "trouble" },
         { text = "Why do you love the wilds so much?", next = "hills" },
         { text = "I never thought I'd meet a goblin who likes the outdoors.", next = "goblin" },

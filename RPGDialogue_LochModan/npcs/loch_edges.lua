@@ -407,7 +407,7 @@ P:NPC {
         { text = "Please open the gate.", next = "gate" },
         { text = "Then how do I reach the Searing Gorge?", next = "route" },
         { text = "What's beyond the gate?", next = "gorge" },
-        { text = "Tell me about this ogre and your axe.", next = "margol" },
+        { text = "Have you ever crossed axes with an ogre, Pebblebitty?", next = "margol" },
         { text = "I'm invulnerable. The Gorge can't hurt me.", next = "boast" },
         { text = "I've brought you Margol's horn.", next = "horn", when = { questActive = TODO_QUEST("The Horn of the Beast") } },
         { text = "Fine. I'll leave you to it.", next = "END" },

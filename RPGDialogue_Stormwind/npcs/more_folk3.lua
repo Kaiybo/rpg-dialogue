@@ -1409,7 +1409,7 @@ P:NPC {
         { text = "What do you teach that the others don't?", next = "teach" },
         { text = "These trees look tired to me.", next = "trees" },
         { text = "Tranquility. Is it really only stillness?", next = "d_tranq", when = { class = "DRUID", minLevel = 30 } },
-        { text = "Will the Dream call me, as you said it would?", next = "d_call", when = { class = "DRUID", minLevel = 40 } },
+        { text = "Will the Emerald Dream call me one day, Maldryn?", next = "d_call", when = { class = "DRUID", minLevel = 40 } },
         { text = "Elune light your path, Maldryn.", next = "END" },
       },
     },
@@ -1594,7 +1594,7 @@ P:NPC {
         { text = "What are the maple seeds for?", next = "seeds" },
         { text = "What will the bear ask of me?", next = "bear", when = { class = "DRUID" } },
         { text = "I feel the bear stirring, Theridran.", next = "stirring", when = { class = "DRUID", minLevel = 10 } },
-        { text = "What is this call you speak of?", next = "call" },
+        { text = "What calls a druid to Moonglade, Theridran?", next = "call" },
         { text = "Do you remember every pupil you sent north?", next = "d_pupils", when = { class = "DRUID", minLevel = 20 } },
         { text = "Were you at Hyjal?", next = "hyjal", when = { race = "NightElf" } },
         { text = "Walk in peace, Theridran.", next = "END" },
@@ -2664,7 +2664,7 @@ P:NPC {
         { text = "Tell me about the Flintridges.", next = "family" },
         { text = "Who was Stalvan Mistmantle?", next = "stalvan" },
         { text = "What became of the estate?", next = "estate" },
-        { text = "You speak as if their deaths were your fault.", next = "fault" },
+        { text = "Do you blame yourself for what happened to the Flintridges, Folsom?", next = "fault" },
         { text = "Where should I look next?", next = "next", when = { questActive = TODO_QUEST("The Legend of Stalvan") } },
         { text = "I saw him ended, Folsom. He's gone.", next = "ended", when = { questDone = TODO_QUEST("The Legend of Stalvan") } },
         { text = "I know what it is to lose a household.", next = "household", when = { origin = { "human_lordaeron_refugee", "human_minor_noble" } } },
@@ -2726,7 +2726,7 @@ P:NPC {
     fault = {
       big = true,
       lines = {
-        { id = "fault_1", text = "I opened the door to him. I carried his bag up the stair and told the mistress he seemed a steady sort. A servant's whole craft is in judging who comes into a house, and I judged wrong, once." },
+        { id = "fault_1", text = "I opened the door to their murderer. I carried his bag up the stair and told the mistress he seemed a steady sort. A servant's whole craft is in judging who comes into a house, and I judged wrong, once." },
       },
       choices = {
         { text = "You couldn't have known. The guilt is his alone.", next = "BACK", reply = "So the priests have told me. It's easier to hear it from someone who has looked into the matter. Thank you.", fx = { align = { light = 1 }, affinity = 2 } },
@@ -2814,7 +2814,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "hello_1", text = "Tyrion. I'm an associate of Elling Trias, from before he took up cheese, and I'm here on a matter that concerns the crown and one of its lords. This contraption beside me is the cleverest thing in the Keep, and I'm including the people." },
+        { id = "hello_1", when = { ["not"] = { questDone = TODO_QUEST("The Attack!") } }, text = "Tyrion. I'm an associate of Elling Trias, from before he took up cheese, and I'm here on a matter that concerns the crown and one of its lords. This contraption beside me is the cleverest thing in the Keep, and I'm including the people." },
         { id = "hello_2", when = { questActive = TODO_QUEST("Items of Some Consequence") }, text = "Tyrion. The spybot needs a disguise before it can walk past the guards, and I can't leave this garden to fetch the parts. So you're my legs. Be quick, and don't tell anyone what they're for." },
         { id = "hello_3", when = { questActive = TODO_QUEST("The Attack!") }, text = "Tyrion, and we've no time for introductions. Lescovar meets his contact in this garden today. My spybot will send the guards away, and then the two of them are yours. Wait for my signal." },
         { id = "hello_4", when = { questDone = TODO_QUEST("The Attack!") }, text = "Tyrion. Well, that was messier than my calculations, but the answer came out right. Lescovar won't be selling the kingdom's secrets to the Defias again. Trias and Shaw will want to hear it from you." },

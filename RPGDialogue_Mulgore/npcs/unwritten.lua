@@ -25,7 +25,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "I am Antur Fallow, and I am on my Rite of Strength, or I should be. My father asked me to carry these furs to Bloodhoof Village, and I cannot do both before the sun sets." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Task Unfinished") } }, text = "I am Antur Fallow, and I am on my Rite of Strength, or I should be. My father asked me to carry these furs to Bloodhoof Village, and I cannot do both before the sun sets." },
         { id = "h_q", when = { questActive = TODO_QUEST("A Task Unfinished") }, text = "You have the furs? Then my father's trade is in good hands, and I can go and prove myself without shame." },
         { id = "h_done", when = { questDone = TODO_QUEST("A Task Unfinished") }, text = "My father sent word that the furs arrived. I owe you more thanks than I know how to give, so I will give you all of it." },
       },
@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "What is your Rite of Strength?", next = "rite" },
         { text = "Tell me about your father.", next = "father" },
-        { text = "Why not do one, then the other?", next = "choose" },
+        { text = "Why not do one, then the other?", next = "choose", when = { ["not"] = { questDone = TODO_QUEST("A Task Unfinished") } } },
         { text = "I walked the Rite myself, not long ago.", next = "tauren", when = { race = "Tauren" } },
         { text = "What will you do after the Rite?", next = "yafter" },
         { text = "Do you have friends at Narache?", next = "yfriends" },
@@ -297,13 +297,13 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "Step up, step up, mon! The Faire be in town, and Rinling wants to see you smile." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! You got a good eye, or you just like losin' to targets?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, mon! You got a good eye, or you just like losin' to targets?" },
   },
   start = "hello",
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "Rinling, keeper of the gallery and collector of clever bits. The Faire sets up in Mulgore for a while, and the tauren be the best shots I ever lost money to." },
+        { id = "h_default", text = "Rinling, keeper of de gallery and collector of clever bits. The Faire sets up in Mulgore for a while, and de tauren be the best shots I ever lost money to." },
         { id = "h_eng", when = { profession = "Engineering" }, text = "You smell of oil and gunpowder, mon! An engineer! Rinling always has work for a tinkerer." },
       },
       again = {
@@ -351,7 +351,7 @@ P:NPC {
       },
     },
     parts = {
-      lines = { { id = "p_default", text = "Modulators, gizmos, repair kits, whatever you make. Silas wants the gallery to spin and whistle and explode just a little, and I can't build what I don't have." } },
+      lines = { { id = "p_default", text = "Modulators, gizmos, repair kits, whatever you make, mon. Silas wants de gallery to spin and whistle and explode just a little, and I can't build what I don't have." } },
       choices = {
         { text = "Explode just a little?", next = "explode" },
         { text = "Something else.", next = "BACK" },
@@ -362,7 +362,7 @@ P:NPC {
       choices = { { text = "Wise. Something else.", next = "BACK" } },
     },
     smile = {
-      lines = { { id = "s_default", text = "Because that be the job, and Silas Darkmoon pays for it. A sad customer don't come back, and a customer who don't come back don't buy more tickets." } },
+      lines = { { id = "s_default", text = "Because dat be the job, and Silas Darkmoon pays for it. A sad customer don't come back, mon, and a customer who don't come back don't buy more tickets." } },
       choices = {
         { text = "The Faire's a fine thing for weary folk.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "The Faire's just a pretty way to take coin.", next = "BACK", fx = { align = { light = -1 } } },
@@ -373,7 +373,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     gizmo = {
-      lines = { { id = "gizmo_default", text = "Bring them over and I'll trade you Faire tickets for each one that whirrs. Rinling don't pay for things that just sit there looking sad." } },
+      lines = { { id = "gizmo_default", text = "Bring dem over and I'll trade you Faire tickets for each one that whirrs. Rinling don't pay for tings that just sit there lookin' sad." } },
       choices = { { text = "Deal.", next = "BACK", fx = { affinity = 1 } } },
     },
     xlong = {
@@ -390,7 +390,7 @@ P:NPC {
         { id = "x_xcheat", text = "Never at me own gallery, mon, Silas would have me ears. But a little edge here and dere, dat be how de Faire stay alive on de road." },
       },
       choices = {
-        { text = "A fair game should be fair. No edges.", next = "BACK", reply = "You sound like Silas, and he be a very boring man about rules.", fx = { align = { honor = 1 } } },
+        { text = "A fair game should be fair. No edges.", next = "BACK", reply = "You sound like Silas, mon, and he be a very borin' man about rules.", fx = { align = { honor = 1 } } },
         { text = "A little edge never hurt anyone.", next = "BACK", reply = "Ha! You be a Faire person at heart, I see it.", fx = { align = { honor = -1 } } },
       },
     },

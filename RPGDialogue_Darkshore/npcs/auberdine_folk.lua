@@ -22,7 +22,7 @@ P:NPC {
 
   greetings = {
     { id = "g_hello", text = "Oh! You're not a golem, thank the Titans. Sorry, I've been jumpy ever since the dig." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Have you any word from the south? Please say you've word from the south." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Absent Minded Prospector") }, metBefore = true }, text = "Back again! Have you any word from the south? Please say you've word from the south." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Absent Minded Prospector") },
       text = "You found him alive, and still digging, I'd wager. I could hug you, though I'd get mud on you." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A face from home! You've no idea how good it is to hear a proper accent among all these tall, quiet elves." },
@@ -50,13 +50,13 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_ameth", tags = { "news" }, when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") }, text = "Sentinel Tysha says you read the tablets at Ameth'Aran for her, and I have been sick with envy ever since! I've written to Greywhisker in Darnassus, and he'll want to hear every word you remember." },
-        { id = "h_default", key = true,
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("The Absent Minded Prospector") } },
           text = "Hollee, of the Explorers' League, at your service, or at anyone's service who can swing a pick at a golem. I left Prospector Remtravel at the dig to the south when the ground opened up, and I've not slept properly since." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("The Absent Minded Prospector") },
           text = "Follow the coast road south and keep going until you see the tents. If the prospector is still alive, he'll be the one muttering at a rock and not looking at the golem behind him." },
         { id = "h_done", when = { questDone = TODO_QUEST("The Absent Minded Prospector") },
           text = "Master Greywhisker, who runs the League's office in Darnassus, will hear how you went looking for the prospector, I promise you that. I've written him three letters already, and two of them were mostly about you." },
-        { id = "h_dwarf", when = { race = "Dwarf" },
+        { id = "h_dwarf", when = { ["not"] = { questDone = TODO_QUEST("The Absent Minded Prospector") }, race = "Dwarf" },
           text = "Another dwarf, and so far from the mountain! I'm Hollee, of the League, and I'm in a spot of trouble, so I'll skip the pleasantries if you don't mind." },
         { id = "h_gnome", when = { race = "Gnome" },
           text = "A gnome! You'll understand golems better than I do, I expect. These ones came up out of the earth like they'd been waiting, and I'd very much like a clever head to tell me why." },
@@ -72,8 +72,9 @@ P:NPC {
         { text = "How does a dwarf end up in Darkshore?", next = "league" },
         { text = "What do the elves make of you?", next = "elves" },
         { text = "What were you digging for, exactly?", next = "society", when = { race = { "Dwarf", "Gnome" } } },
-        { text = "He's alive. Muttering at rocks, as you said.", next = "found", when = { questDone = TODO_QUEST("The Absent Minded Prospector") } },
-        { text = "I'll leave you to your worrying.", next = "END" },
+        { text = "He's alive, and he was muttering at a rock when I found him.", next = "found", when = { questDone = TODO_QUEST("The Absent Minded Prospector") } },
+        { text = "Give Remtravel my regards, Hollee.", next = "END", when = { questDone = TODO_QUEST("The Absent Minded Prospector") } },
+        { text = "I'll leave you to your worrying.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Absent Minded Prospector") } } },
       },
     },
 
@@ -761,7 +762,7 @@ P:NPC {
         { text = "How do you get on with the elves?", next = "elves" },
         { text = "Any relation to Thelgrum Stonehammer?", next = "thelgrum" },
         { text = "What's dangerous in those hills?", next = "hills" },
-        { text = "You sound homesick for the mountain.", next = "home", when = { race = { "Dwarf", "Gnome" } } },
+        { text = "Do you miss the mountain, Kurdram?", next = "home", when = { race = { "Dwarf", "Gnome" } } },
         { text = "Does it trouble you, digging in our land?", next = "kaldorei", when = { race = "NightElf" } },
         { text = "I'll leave you be.", next = "END" },
       },

@@ -309,7 +309,7 @@ P:NPC {
           text = "A note, you say, signed with a letter? Could be anyone, friend. Half the men here can't write their own names, and the other half write them badly." },
       },
       choices = {
-        { text = "What do you mean by that?", next = "thorsen_more" },
+        { text = "Are you saying Thorsen was careless?", next = "thorsen_more" },
         { text = "Something else.", next = "BACK" },
       },
     },

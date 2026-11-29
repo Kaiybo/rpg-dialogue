@@ -245,7 +245,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend, sit. Catch your breath. Ken'jai glad to see you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah. Sit, if you must. Speak quick." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah. Sit, if you must, mon, and speak quick." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Ah, mon, you be one of mine. Sit down, catch your breath, and tell Ken'jai what the valley did to you." },
     { id = "g_other", text = "You be hurt, you come to Ken'jai, and if you be not hurt yet, give it a day in this valley. The boars here bite ankles, and the recruits run into cactus backwards." },
     { id = "g_loa", when = { origin = "troll_loa_speaker" }, text = "Ah, the one the loa talk to, come to the valley. Tell them Ken'jai say hello and keep the jokes kind, mon, because my recruits be bleeding enough without the spirits laughing at them." },
@@ -402,7 +402,7 @@ P:NPC {
       choices = { { text = "What do the imps do to them?", next = "mend_imps" } },
     },
     mend_imps = {
-      lines = { { id = "mi_default", text = "Burn them and scratch them, mostly, and the burns of a fel creature heal slower than a boar's bite. Zureetha Fargaze up the hill send recruits to kill the familiars, so Ken'jai sees a lot of singed eyebrows." } },
+      lines = { { id = "mi_default", text = "Dey burn them and scratch them, mostly, mon, and the burns of a fel creature heal slower than a boar's bite. Zureetha Fargaze up the hill send recruits to kill the familiars, so Ken'jai sees a lot of singed eyebrows." } },
       choices = { { text = "Thank you, Ken'jai. Now something else.", next = "BACK" } },
     },
   },
@@ -410,7 +410,7 @@ P:NPC {
     _none = { { id = "tp_none", text = "Ken'jai knows healing and the Darkspear, mon, but not that. Ask Gornek, he knows everything in the valley." } },
     the_elements = { { id = "tp_the_elements", text = "The spirits be like neighbours, you see, and you keep them sweet with gifts and good manners. Forget them, and they forget you." } },
     holy_light = { { id = "tp_holy_light", text = "The humans pray to something they call the Light, and I hear it heals as well as the spirits do. It don't sit right with me, though, because a light like that never asks your name." } },
-    darkspear = { { id = "tp_darkspear", text = "The Darkspear take care of their own, and since Thrall, the orcs be our own too. That's why I patch up Frang's recruits, even when they don't deserve it." } },
+    darkspear = { { id = "tp_darkspear", text = "The Darkspear take care of their own, and since Thrall, the orcs be our own too. Dat be why I patch up Frang's recruits, even when they don't deserve it." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin's a good chief for the trolls, mon. He listens to the old ones and the young ones both, and that's harder than it sounds." } },
   },
 }
@@ -1268,7 +1268,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend! Tai'jin be so glad to see you. Sit, sit." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah. Sit, if you must, and say what you need." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah. Sit, if you must, and say what you be needin'." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Ah, a healer come to see Tai'jin! Sit down, sit down, and tell me what you be needing." },
     { id = "g_other", text = "Welcome, mon. If you be hurt, Tai'jin can see to it, and if not, you can still keep me company." },
     { id = "g_echo", when = { origin = "troll_echo_isles" }, text = "Another one from the isles, mon! You smell the sea on the wind from here too, don't you? Every night I tell myself we going back, and every morning I go mend orcs instead." },
@@ -1315,7 +1315,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "More than they'd admit, because they get hurt where nobody can see, and they don't like to say how. I mend them all the same, and I don't ask who stuck the knife in, though I sometimes wonder." },
+        { id = "xrogue_default", text = "More dan they admit, mon, because they get hurt where nobody can see, and they don't like to say how. I mend them all the same, and I don't ask who stuck the knife in, though I sometimes wonder." },
       },
       choices = {
         { text = "Thank you. I'll try not to need you so often.", next = "BACK", reply = "Ha! Try all you like, mon, but rogues always need me. I be here.", fx = { align = { honor = 1 } } },
@@ -1431,8 +1431,8 @@ P:NPC {
     _none = { { id = "tp_none", text = "That be beyond Tai'jin, mon. Ask Orgnil or the commander in the barracks." } },
     holy_light = { { id = "tp_holy_light", text = "The humans' priests pray to the Light, and I hear it works for them. I pray to the loa and the spirits, and they work for me, so we're even." } },
     darkspear = { { id = "tp_darkspear", text = "My people be scattered between Sen'jin and the city now, but we still meet on the beach to dance. I miss the sea, mon, but at least I can see it from here." } },
-    echo_isles = { { id = "tp_echo_isles", text = "The Echo Isles were home, and Zalazane took them, and now the crabs and the mad trolls sing there. I'll go back one day, if Vol'jin takes them back." } },
-    voljin = { { id = "tp_voljin", text = "Vol'jin will take the Echo Isles back, I'm sure of it. He just be waiting for the right time, because a Darkspear never rushes a fight." } },
+    echo_isles = { { id = "tp_echo_isles", text = "The Echo Isles be home, and Zalazane take dem, and now the crabs and the mad trolls sing there. I go back one day, if Vol'jin take them back." } },
+    voljin = { { id = "tp_voljin", text = "Vol'jin will take the Echo Isles back, I be sure of it. He just be waiting for the right time, because a Darkspear never rushes a fight." } },
   },
 }
 
@@ -1452,7 +1452,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend, come in, come in. Mind the candles, mon, because my students leave them burnin'." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in, if you must, and don't touch anything that glows." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in, if you must, mon, and don't be touchin' anything that glow." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Another student of the arcane, mon. Come in, before you set something on fire out there." },
     { id = "g_other", when = { ["not"] = { class = "MAGE" } }, text = "You not be a mage, I can tell, but you can still stand there and admire the hut." },
     { id = "g_primer", when = { origin = "orc_camp_primer" }, text = "So you be the orc who learn letters from a human guard's book, and then learn fire all alone! Come in, mon, because Un'Thuwa did near the same thing with an elf's scroll, and nobody ever believe either of us." },
@@ -1627,7 +1627,7 @@ P:NPC {
       lines = { { id = "mt_default", text = "Then you can step back to Orgrimmar from anywhere with a rune from Magenius in the Drag and one breath. Un'Thuwa still walk to Sen'jin, because the sea road remind me why I fight, but you do as you like, mon." } },
       choices = {
         { text = "I'll walk when I can. The road teaches.", next = "m_road", reply = "It do, mon. The road teach you where everything be, and the rune only teach you where home be.", fx = { align = { order = 1 } } },
-        { text = "Walking is for those who can't step.", next = "m_road", reply = "Ha! Then Un'Thuwa be a walker by choice, and proud of it.", fx = { align = { order = -1 } } },
+        { text = "Walking is for those who can't step.", next = "m_road", reply = "Ha! Den Un'Thuwa be a walker by choice, and proud of it.", fx = { align = { order = -1 } } },
         { text = "Back to the road.", next = "m_road" },
       },
     },
@@ -1639,7 +1639,7 @@ P:NPC {
       big = true,
       lines = { { id = "mo_default", text = "Face them with patience, mon. Your shaman frown because the last orcs who wanted power without the spirits sold their whole people to demons, and they not wrong to remember it. But you learn the arcane from a troll in a hut by the sea, and no demon ever come to Sen'jin for supper." } },
       choices = {
-        { text = "I'll prove the arcane clean, spell by spell.", next = "BACK", reply = "Then come back and tell Un'Thuwa when the first old orc nod at you. That be a good day.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll prove the arcane clean, spell by spell.", next = "BACK", reply = "Den come back and tell Un'Thuwa when the first old orc nod at you. That be a good day.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their memories are their problem, not mine.", next = "BACK", reply = "Their memories be why there still be a Horde, mon. Don't be so quick.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -1675,8 +1675,8 @@ P:NPC {
     },
   },
   topics = {
-    _none = { { id = "tp_none", text = "Un'Thuwa knows spells, not that. Ask Master Gadrin, he knows everyone's business." } },
-    dalaran = { { id = "tp_dalaran", text = "Dalaran was the greatest city of magic in the world, and the demons burned it. The humans are building it again, I hear, though they're not letting anyone in to see." } },
+    _none = { { id = "tp_none", text = "Un'Thuwa know spells, not dat. Ask Master Gadrin, he know everybody's business." } },
+    dalaran = { { id = "tp_dalaran", text = "Dalaran was the greatest city of magic in the world, mon, and the demons burn it. The humans be buildin' it again, I hear, though dey not lettin' anyone in to see." } },
     kirin_tor = { { id = "tp_kirin_tor", text = "The Kirin Tor be the human mages who run Dalaran, mon. They never let a troll through their gates, so Un'Thuwa teach himself from scraps, and he think he do all right." } },
     darkspear = { { id = "tp_darkspear", text = "A Darkspear learn what the tribe need to survive, mon, and right now the Horde need mages. Un'Thuwa be happy to oblige, and quietly proud he cast cleaner than most of the orcs." } },
     the_elements = { { id = "tp_the_elements", text = "The spirits and the arcane don't always agree, and the shaman like to remind Un'Thuwa of it. I tell them the fire spirits never once complain about my fireballs, and that usually end the argument." } },

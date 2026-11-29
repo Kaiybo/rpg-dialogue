@@ -541,7 +541,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Shh! Little one gets down, because the purple ones look this way sometimes." },
+    { id = "g_default", text = "Shh! Little one gets down, because the purple ones look this way sometimes.", when = { ["not"] = { questDone = TODO_QUEST("Twilight No More!") } } },
     { id = "g_back", when = { metBefore = true }, text = "Little one came back, and Clubtoe is glad, because nobody else comes to talk to Clubtoe." },
     { id = "g_done", when = { questDone = TODO_QUEST("Twilight No More!") }, text = "Little one who broke the Twilight! Clubtoe tells everybody, and everybody says Clubtoe lies, but Clubtoe does not lie." },
   },
@@ -559,7 +559,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true,
-          text = "Clubtoe watches the purple ones in Sunnyglade, every day and every night. They do bad things in the old human town, and somebody must stop them, so maybe it is you." },
+          text = "Clubtoe watches the purple ones in Sunnyglade, every day and every night. They do bad things in the old human town, and somebody must stop them, so maybe it is you.", when = { ["not"] = { questDone = TODO_QUEST("Twilight No More!") } } },
         { id = "h_purple", tags = { "news" }, when = { questActive = TODO_QUEST("The Purple Ones") },
           text = "Did little one hit the purple ones yet? They walk around the ruins in their robes like they own them, and Clubtoe wants fewer of them walking." },
         { id = "h_lights", tags = { "news" }, when = { questActive = TODO_QUEST("Sickening Lights") },

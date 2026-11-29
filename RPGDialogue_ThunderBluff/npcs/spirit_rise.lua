@@ -423,6 +423,7 @@ P:NPC {
     fk_tell = {
       lines = { { id = "fk_default", text = "Would you? Only if you want to, and only as much as you want to. The spirits say death is a door that opens one way, and you came back through it, so I think you know something none of us do." } },
       choices = {
+        { text = "It was grey and cold, with a spirit calling me back.", next = "BACK", reply = "A spirit calling you back. Then the door does open both ways, for some, and someone waits on the other side to guide you. Thank you for telling me. I'll remember it.", fx = { affinity = 1 } },
         { text = "It was quiet. I'd rather not say more.", next = "BACK" },
         { text = "Another time, perhaps.", next = "BACK" },
       },

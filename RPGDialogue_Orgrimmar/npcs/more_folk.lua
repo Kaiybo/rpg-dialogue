@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "Train me, Sagorne.", next = "BUSINESS", when = { class = "SHAMAN" } },
         { text = "Why does a tauren teach in an orc hall?", next = "why" },
-        { text = "You speak of the elements as if they were weather.", next = "weather" },
+        { text = "Are the elements a little like the weather, Sagorne?", next = "weather" },
         { text = "What is the Darkreaver Menace?", next = "dark", when = { class = "SHAMAN", minLevel = 55 } },
         { text = "Do you miss Thunder Bluff?", next = "home" },
         { text = "What does Grommash Hold sound like to the spirits?", next = "w2hold" },
@@ -138,7 +138,7 @@ P:NPC {
       },
     },
     weather = {
-      lines = { { id = "we_default", text = "Ha, you have a good ear. The elements are like the weather on the plains, because you cannot command the rain, only learn where it will fall and stand ready with your bowl." } },
+      lines = { { id = "we_default", text = "Ha, you guess well. The elements are like the weather on the plains, because you cannot command the rain, only learn where it will fall and stand ready with your bowl." } },
       choices = {
         { text = "Some say a shaman commands them.", next = "weather2" },
         { text = "Something else.", next = "BACK" },
@@ -376,7 +376,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else? De meat won't chop itself." },
-        { id = "h_again2", text = "Go on, I can talk and chop together." },
+        { id = "h_again2", text = "Go on, mon, I can talk an' chop together." },
         { id = "h_again3", text = "Talk, talk, but stand upwind of de pepper pot or you be cryin' on my floor." },
       },
       choices = {
@@ -1650,7 +1650,7 @@ P:NPC {
       choices = {
         { text = "What do you make of humans, Nazgrel?", next = "hu_view" },
         { text = "What does the Warchief's advisor advise?", next = "advise" },
-        { text = "You speak of the Frostwolves as if they stood apart.", next = "frostwolf" },
+        { text = "Did the Frostwolves stand apart from the other clans?", next = "frostwolf" },
         { text = "You don't seem to trust anyone who walks in here.", next = "trust" },
         { text = "Gar'Thok at Razor Hill speaks of you often.", next = "garthok" },
         { text = "I'm a Frostwolf's kin in spirit. I hear the wind.", next = "shaman", when = { class = "SHAMAN" } },
@@ -2163,7 +2163,7 @@ P:NPC {
         { id = "h_again3", text = "Go on, then, while my arm rests." },
       },
       choices = {
-        { text = "Tell me about this hammer of yours.", next = "hammer" },
+        { text = "Is that a warhammer you're working on, Borgosh?", next = "hammer" },
         { text = "You swing everything you make yourself.", next = "swing" },
         { text = "Krathok chose armor. You chose the other road.", next = "krathok" },
         { text = "What makes a weapon feel right?", next = "balance" },
@@ -2474,7 +2474,7 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "I be Zayus, child of de tribe, and you know what I be. When you need de loa, come to me before you go to dem alone, because dey be kinder to dose who are introduced." },
       },
       again = {
-        { id = "h_again", text = "What else weighs on you? Speak it." },
+        { id = "h_again", text = "What else be weighin' on you? Speak it." },
         { id = "h_again2", text = "Ask, child. De loa be patient today, and I borrow from dem." },
         { id = "h_again3", text = "You got another question. Good, de ones with no questions frighten me." },
       },
@@ -2559,7 +2559,7 @@ P:NPC {
     third = "{name} met Pephredo, a Darkspear mage who trains spellcasters in Orgrimmar's Valley of Spirits.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Stand where you like, friend. You know better than to scorch my floor." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Stand where you like, friend. You know better dan to scorch my floor." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand dere, where de floor be scorched already. I'd rather not have more of it." },
     { id = "g_default", text = "Stand dere, where de floor be scorched already. Now, what you want from de mages, mon?" },
     { id = "g_mage", when = { class = "MAGE" }, text = "A student! Good, show me your hands. Hm. You been castin' angry, I can see de burn on de fingertips." },
@@ -2651,7 +2651,7 @@ P:NPC {
       lines = { { id = "ms_default", text = "Fire be honest, frost be patient, and de arcane be de one dat looks back at you. Most Darkspear go to frost, because de islands never had any and so it be easy to think clear inside it. Which be you, mon?" } },
       choices = {
         { text = "Fire. Burn it and be done.", next = "m_road", reply = "Honest, like I said. Just remember dat fire be honest about you too, and it shows every mistake.", fx = { align = { order = -1 } } },
-        { text = "Frost. Patience and control win fights.", next = "m_road", reply = "Spoken like Deino, and she will be pleased if I tell her. I may not tell her.", fx = { align = { order = 1 } } },
+        { text = "Frost. Patience and control win fights.", next = "m_road", reply = "Spoken like Deino, mon, and she be pleased if I tell her. I may not tell her.", fx = { align = { order = 1 } } },
         { text = "The arcane. I want to understand all of it.", next = "m_arcane" },
       },
     },
@@ -2678,7 +2678,7 @@ P:NPC {
       big = true,
       lines = { { id = "mtb2_default", text = "It be strange, and some of de grunts would spit if dey heard it. But de Horde has not enough old mages to teach what she teaches, and she has never once sold a student to Theramore. I would sooner you learn from an honest human dan from a dishonest book." } },
       choices = {
-        { text = "Knowledge is knowledge. I'll learn from her gladly.", next = "m_road", reply = "So I told her last student, and he came back with a wand and better manners.", fx = { align = { order = -1 } } },
+        { text = "Knowledge is knowledge. I'll learn from her gladly.", next = "m_road", reply = "Dat be what I told her last student, and he come back with a wand and better manners.", fx = { align = { order = -1 } } },
         { text = "I'll go, but I'll trust her no further than her wand.", next = "m_road", reply = "Fair, mon. She will trust you exactly as far, so you will understand each other.", fx = { align = { order = 1 } } },
         { text = "Back to the road.", next = "m_road" },
       },
@@ -2779,7 +2779,7 @@ P:NPC {
     thrall = { { id = "tp_thrall", text = "De Warchief be a shaman and made a home for mages anyway. He said a Horde dat only had one kind of power would be de old Horde again." } },
     burning_legion = { { id = "tp_legion", text = "De arcane be what drew dem to dis world in de first place, long ago. Every mage should know dat, and cast like somebody might be listenin'." } },
     advice = { { id = "tp_ad", text = "Argue with de spell before you cast it, mon. If you can't say why it could go wrong, you don't know it yet." } },
-    _none = { { id = "tp_none", text = "Ask Deino, she reads more. I only know what I burned my fingers on." } },
+    _none = { { id = "tp_none", text = "Ask Deino, she read more dan me. I only know what I burn my fingers on." } },
   },
 }
 
@@ -3268,7 +3268,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Come in, friend, and step where you like. You never smudge de chalk." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in slowly, mon, and mind de chalk. Dat circle be for you, if you mess it up." },
     { id = "g_default", text = "Come in slowly, mon, and mind de chalk on de floor. Dat circle took me all mornin' and I be not done checkin' it." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back, as I told Pephredo you would. Sit, and show me your hands before you show me any spell." },
+    { id = "g_back", when = { metBefore = true }, text = "You come back, as I tell Pephredo you would. Sit, and show me your hands before you show me any spell." },
     { id = "g_mage", when = { class = "MAGE" }, text = "A mage of de Horde. Good, den you will know better dan to step across a line you did not draw yourself." },
   },
   notice = {
@@ -3287,7 +3287,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? I have time, I always make time." },
-        { id = "h_again2", text = "Ask it carefully and I will answer it carefully." },
+        { id = "h_again2", text = "Ask it careful, mon, and I answer it careful." },
         { id = "h_again3", text = "Go on. Pephredo be not here to answer for me, for once." },
       },
       choices = {
@@ -3731,7 +3731,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stay on dis side of de stones, mon. Dere be nothin' open for you over dere." },
     { id = "g_default", text = "Stay on dis side of de stones, mon. Dere be nothin' open just now, but I like to keep de habit." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good, you came by de path and not through de air, so you have been listenin'." },
-    { id = "g_away", when = { away = 14 }, text = "You have been far, I can tell. Tell me where, and I will tell you how close I could have set you down." },
+    { id = "g_away", when = { away = 14 }, text = "You been far, mon, I can tell. Tell me where, and I will tell you how close I could have set you down." },
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
@@ -3876,7 +3876,7 @@ P:NPC {
   },
   topics = {
     the_elements = { { id = "tp_the_elements", text = "De shaman say de storms be spirits quarrellin'. I only know dat when dey quarrel over Durotar, my doors go crooked." } },
-    thrall = { { id = "tp_thrall", text = "He sent a note where another chief would have sent a guard. I keep it folded in my book." } },
+    thrall = { { id = "tp_thrall", text = "He send a note where another chief would send a guard, mon. I keep it folded in my book." } },
     dalaran = { { id = "tp_dalaran", text = "Dey say its mages could step across de world before breakfast. Den it fell, and all dose doors shut at once." } },
     advice = { { id = "tp_advice", text = "Never step through a door a stranger opened in a hurry, mon." } },
     _none = { { id = "tp_none", text = "I cannot see dat from here, and I do not speak about what I cannot see." } },
@@ -3970,7 +3970,7 @@ P:NPC {
         { text = "What do you do when the spirits don't answer?", next = "silence" },
         { text = "Zayus says his knees send the students to you.", next = "zayus" },
         { text = "Why would a Darkspear priest help the druids?", next = "cenarion" },
-        { text = "You speak of the spirits like family.", next = "family" },
+        { text = "Do you think of the spirits as family?", next = "family" },
         { text = "The Light I knew in life never answered either.", next = "forsaken", when = { race = "Scourge" } },
         { text = "What does Ur'kyo teach that you don't?", next = "xy_urkyo" },
         { text = "What are the four questions every student asks?", next = "xy_four" },
@@ -4419,7 +4419,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? I be listenin' with one ear and watchin' de door with de other." },
-        { id = "h_again2", text = "Go on. A hunter asks before she shoots." },
+        { id = "h_again2", text = "Go on, mon. A hunter ask before she shoot." },
         { id = "h_again3", text = "Ask it, den. De beasts be not goin' anywhere." },
       },
       choices = {
@@ -4571,7 +4571,7 @@ P:NPC {
   },
   topics = {
     echo_isles = { { id = "tp_echo_isles", text = "Home, mon, and full of someone else's madness now. I will see it again or my daughters will." } },
-    voljin = { { id = "tp_voljin", text = "He hunted with us as a boy and he hunts for all of us now. I would follow him onto any shore." } },
+    voljin = { { id = "tp_voljin", text = "He hunt with us as a boy and he hunt for all of us now. I follow him onto any shore, ya." } },
     quilboar = { { id = "tp_quilboar", text = "Dey eat everythin' and plant nothin', so de game runs thin wherever dey dig in." } },
     advice = { { id = "tp_advice", text = "Count de pack before you shoot, mon. If you cannot count it, you be not close enough." } },
     _none = { { id = "tp_none", text = "I never tracked dat, so I will not tell you where it sleeps." } },
@@ -4591,7 +4591,7 @@ P:NPC {
     third = "{name} met Xor'juul, the Darkspear trapper who trains hunters in Orgrimmar's Valley of Honor.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Watch your feet, but you always do. Come, let's train." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Watch your feet, but you always do, ya. Come, let's train." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Watch your feet, mon. Nothin' set on dis floor yet, but I could change dat." },
     { id = "g_default", text = "Watch your feet, mon. Dere be nothin' set on dis floor, but you did not know dat when you walked in." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and you looked at de floor first dis time. Good, somethin' stuck." },
@@ -4614,7 +4614,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "What else? Ask while I be oilin' dis spring." },
         { id = "h_again2", text = "Go on, mon. I talk better with my hands busy." },
-        { id = "h_again3", text = "Ask it. Mind where you lean." },
+        { id = "h_again3", text = "Ask it, mon, but mind where you lean." },
       },
       choices = {
         { text = "Teach me the close work, Xor'juul.", next = "BUSINESS", when = { class = "HUNTER" } },
@@ -4652,7 +4652,7 @@ P:NPC {
         { id = "finger3_default", text = "He was, and he was right, and I still have not decided if I forgive him. I teach de same way he did, up to a point. I make dem reset de trap dat bit dem, but I do not stand over dem while dey do it." },
       },
       choices = {
-        { text = "He was right. Fear has to be faced at once.", next = "BACK", reply = "So he said. It worked on me, and I have seen it break others, so I keep one foot on each side of it.", fx = { align = { order = 1 } } },
+        { text = "He was right. Fear has to be faced at once.", next = "BACK", reply = "So he say. It worked on me, and I have seen it break others, so I keep one foot on each side of it.", fx = { align = { order = 1 } } },
         { text = "A lesson learned in fear is only half learned.", next = "BACK", reply = "Dat be what my mother told him, across de fire, for about a year. I have come round to her side slowly.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -4698,7 +4698,7 @@ P:NPC {
         { text = "Which traps should I learn first?", next = "x_traps", when = { minLevel = 14 } },
         { text = "Ormak says you can teach a hunter to die.", next = "x_feign", when = { minLevel = 26 } },
         { text = "I'd rather my beast took the close work.", next = "x_beast" },
-        { text = "Trolls set snares before they walk, you said.", next = "x_troll", when = { race = "Troll" } },
+        { text = "Do troll children really learn to set snares before they walk?", next = "x_troll", when = { race = "Troll" } },
         { text = "Enough about the close work, Xor'juul.", next = "BACK" },
       },
     },
@@ -5258,7 +5258,7 @@ P:NPC {
         { text = "What are Nogg and Roxxik like to work for?", next = "bosses" },
         { text = "What does this shop actually build?", next = "build" },
         { text = "Goblin and gnomish work. Which do you favor?", next = "schools", when = { profession = "Engineering" } },
-        { text = "Your clan thinks you've lost your mind, you said.", next = "td_clan" },
+        { text = "Does your clan think you've lost your mind, working here?", next = "td_clan" },
         { text = "What's the worst thing a student's ever built here?", next = "td_worst" },
         { text = "What do you build in your own time?", next = "w2tinker" },
         { text = "Keep your fingers, Thund.", next = "END" },
@@ -5589,11 +5589,11 @@ P:NPC {
       choices = {
         { text = "Teach me to work leather, Kamari.", next = "BUSINESS" },
         { text = "Tell me about the beast on your floor.", next = "rug" },
-        { text = "You speak of the centaur with real hatred.", next = "centaur" },
+        { text = "You seem to have no love for the centaur.", next = "centaur" },
         { text = "Who else works in this shop?", next = "shop" },
         { text = "What's so special about thunder lizard hide?", next = "lizard" },
         { text = "I hunt for the hides myself.", next = "hunter", when = { class = "HUNTER" } },
-        { text = "You said you'd sooner be past the gate.", next = "ka_gate" },
+        { text = "Would you sooner be out past the gate than in here?", next = "ka_gate" },
         { text = "What makes good leather, besides the kill?", next = "ka_tan" },
         { text = "Where would you hunt, if you could leave the shop?", next = "w2hunt" },
         { text = "Good hunting, Kamari.", next = "END" },

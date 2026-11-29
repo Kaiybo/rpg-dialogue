@@ -861,7 +861,7 @@ P:NPC {
         { text = "What does the Brood see in mages?", next = "xmage", when = { class = "MAGE" } },
         { text = "What waits behind the Scarab Wall, Watcher?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What can a priest do against the swarm, Baristolth?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "You speak as one who stood before the hive yourself.", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "Are the hive and the Twilight's Hammer one enemy, Baristolth?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "How does one read the tracks of the hive, Baristolth?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "What have you seen of the Light in your long watch?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What have you watched for a thousand years, Baristolth?", next = "xrogue", when = { class = "ROGUE" } },

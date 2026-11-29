@@ -268,7 +268,7 @@ P:NPC {
       choices = {
         { text = "I earned my rank on the battlefields, Warlord.", next = "dd_gt_rank", when = { pvpRank = 6, faction = "Horde" } },
         { text = "The land here is sick, Warlord. Can it heal?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "You sound like you'd rather be fighting.", next = "dream" },
+        { text = "Would you rather be fighting than holding this tower?", next = "dream" },
         { text = "Why does the Horde hold Kargath at all?", next = "why" },
         { text = "Have the Dark Irons cost you dearly?", next = "the109" },
         { text = "You keep an odd lot of officers at Kargath.", next = "staff" },

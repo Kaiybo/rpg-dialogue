@@ -40,8 +40,8 @@ P:NPC {
         { id = "dd_zl_default", text = "I knew him as a clever boy who learned faster than the rest, and Gadrin loved him for it. Cleverness without patience be a sickness, though, and Zalazane wanted the loa's power before the loa wanted him. Do you feel sorry for him, now that he be dead?" },
       },
       choices = {
-        { text = "No. He hexed his own people. He earned that end.", next = "BACK", reply = "He did, and the Darkspear will sleep easier for it. I only wish the hexed ones could wake up as easy as he died.", fx = { align = { light = -1 } } },
-        { text = "A little. He was someone's student once.", next = "BACK", reply = "You have a kind heart, and Gadrin would thank you for it, though he never say so. Keep it, because this world takes kindness off people quick.", fx = { align = { light = 1 } } },
+        { text = "No. He hexed his own people. He earned that end.", next = "BACK", reply = "He did, mon, and the Darkspear sleep easier for it. I only wish the hexed ones could wake up as easy as he die.", fx = { align = { light = -1 } } },
+        { text = "A little. He was someone's student once.", next = "BACK", reply = "You got a kind heart, and Gadrin would thank you for it, though he never say so. Keep it, because dis world take kindness off people quick.", fx = { align = { light = 1 } } },
         { text = "Something else, Master Vornal.", next = "BACK" },
       },
     },
@@ -215,7 +215,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Mind the drying racks, mon. The hides be wet and the flies be hungry." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. You bring me furs, or you bring me questions?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, mon. You bring me furs, or you bring me questions?" },
     { id = "g_prey", when = { questActive = TODO_QUEST("Practical Prey") }, text = "The tigers be on the islands south of here, mon. Bring me four good furs, not shredded ones." },
     { id = "g_away", when = { away = 14 }, text = "You be gone {away}, mon, and the racks fill up and empty again while you be away." },
   },
@@ -270,7 +270,7 @@ P:NPC {
           text = "A hunter come to see the hide-man. You and me, we take from the land, so we know it be a debt and not a gift." },
       },
       again = {
-        { id = "h_again", text = "What else? The racks will wait a moment." },
+        { id = "h_again", text = "What else? De racks can wait a moment." },
         { id = "h_again2", text = "Ask, mon. My hands be busy, my mouth be free." },
       },
       choices = {
@@ -384,7 +384,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "The spirits say somebody come to the forge today. They do not say who, so I be glad it be you." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. The anvil remember your face, even if I pretend I do not." },
-    { id = "g_hooves", when = { questActive = TODO_QUEST("Satyr Hooves") }, text = "The hooves, warrior, the swollen ones from northeastern Ashenvale. The satyrs will not give them up easy, so do not ask them nicely." },
+    { id = "g_hooves", when = { questActive = TODO_QUEST("Satyr Hooves") }, text = "The hooves, warrior, the swollen ones from northeastern Ashenvale. Dem satyrs not give them up easy, so don't be askin' nicely." },
     { id = "g_away", when = { away = 30 }, text = "You be gone {away}, and the spirits tell me many foes fall before you in that time. They gossip, mon." },
   },
 
@@ -437,7 +437,7 @@ P:NPC {
         { text = "What makes your gauntlets brutal?", next = "gauntlets" },
         { text = "Why satyr hooves?", next = "hooves", when = { minLevel = 25 } },
         { text = "How do you know Thun'grim Firegaze?", next = "thungrim" },
-        { text = "You say the spirits tell you things?", next = "spirits" },
+        { text = "Do the spirits really tell you things, Ula'elek?", next = "spirits" },
         { text = "I'm a warrior. Make me something worth wearing.", next = "xwar", when = { class = "WARRIOR" } },
         { text = "What's the hardest thing you ever forged?", next = "w2hardest" },
         { text = "I'll come back when I'm ready.", next = "END" },
@@ -462,7 +462,7 @@ P:NPC {
     },
 
     hooves = {
-      lines = { { id = "ho_default", text = "The satyrs dwell in northeastern Ashenvale because of the forest's power, and they feed off its purity. You can tell which of them drink the most by their hooves, swollen and uncloven, and those be the ones I need." } },
+      lines = { { id = "ho_default", text = "The satyrs dwell in northeastern Ashenvale for the forest's power, mon, and they feed off its purity. You can tell which of them drink the most by their hooves, swollen and uncloven, and those be the ones I need." } },
       choices = {
         { text = "How many?", next = "ho_count" },
         { text = "What are satyrs, exactly?", next = "ho_satyr", fx = { learn = { "satyrs" } } },
@@ -510,9 +510,9 @@ P:NPC {
 
     xwar = {
       big = true,
-      lines = { { id = "xw_default", text = "Then tell me why you fight, warrior, because I put that into the iron too. A gauntlet for a proud fist and a gauntlet for a faithful one be made the same, but they do not hit the same." } },
+      lines = { { id = "xw_default", text = "Den tell me why you fight, warrior, because I put dat into the iron too. A gauntlet for a proud fist and a gauntlet for a faithful one be made the same, but they do not hit the same." } },
       choices = {
-        { text = "I fight for the Horde and its Warchief.", next = "BACK", reply = "Then the iron get the Warchief's fire in it, and it'll hit like the whole Horde behind you. A good reason to fight, warrior.", fx = { align = { order = 1 } } },
+        { text = "I fight for the Horde and its Warchief.", next = "BACK", reply = "Den the iron get the Warchief's fire in it, and it'll hit like the whole Horde behind you. A good reason to fight, warrior.", fx = { align = { order = 1 } } },
         { text = "I fight for myself, and for those I choose.", next = "BACK", reply = "For yourself and your chosen, eh? Then the iron be loyal to you alone, mon, and that be a hard, true kind of strength.", fx = { align = { order = -1 } } },
         { text = "I'd rather not say.", next = "BACK", fx = { trait = { discreet = 1 } } },
       },

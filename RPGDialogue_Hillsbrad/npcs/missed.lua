@@ -17,9 +17,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back again, {class}. My people will hear your name before I am done telling this story, and they will honour it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak if you must, but I have not forgotten how you behaved, and these walls have taught me patience with no one." },
-    { id = "g_default", text = "You are no Syndicate dog. Speak quickly, {class}, before Jailor Eston comes back with his keys and his whip." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. Good, for a warrior who returns is worth ten who promise." },
+    { id = "dp_svc", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true, disposition = { max = 34 } }, text = "You again. Speak if you must, but I have not forgotten how you behaved, and these walls have taught me patience with no one." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") } }, text = "You are no Syndicate dog. Speak quickly, {class}, before Jailor Eston comes back with his keys and his whip." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true }, text = "You came back. Good, for a warrior who returns is worth ten who promise." },
     { id = "g_free", when = { questDone = TODO_QUEST("The Rescue") }, text = "Lok'tar, {class}! I breathe free air because of you, and I will not forget whose hand opened the lock." },
   },
   notice = {
@@ -118,14 +118,15 @@ P:NPC {
       choices = {
         { text = "A warrior keeps his word even to his jailors.", next = "BACK", reply = "Then you are a truer orc than most I have known, {class}. Even here, a word given is a blade we still carry.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Lie to the jailors, and smile while you do it.", next = "BACK", reply = "Perhaps that frees a body, but it does not free the spirit. I will escape these walls with my honour, or not at all.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Who holds you here?", next = "jailor" },
+        { text = "Who holds you here?", next = "jailor", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") } } },
         { text = "What was your party sent to find?", next = "sent" },
         { text = "This keep was an internment camp once.", next = "camp" },
-        { text = "How do they treat you in here?", next = "d2_treat" },
+        { text = "How do they treat you in here?", next = "d2_treat", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") } } },
         { text = "What do you know of the Syndicate?", next = "d2_synd" },
-        { text = "We'll break these chains, brother.", next = "d2_orc", when = { race = "Orc" } },
+        { text = "We'll break these chains, brother.", next = "d2_orc", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, race = "Orc" } },
         { text = "Tell me about Gol'dir.", next = "w3_goldir" },
-        { text = "Stay strong, Drull.", next = "END" },
+        { text = "Get your strength back, Drull.", next = "END", when = { questDone = TODO_QUEST("The Rescue") } },
+        { text = "Stay strong, Drull.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") } } },
       },
     },
     jailor = {
@@ -166,10 +167,10 @@ P:NPC {
     third = "{name} found Tog'thar, an orc warrior held captive by the Syndicate in Durnholde Keep.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and Marlgen is far down the hall. Sit by the bars, {class}, and I'll tell you what I've counted since last time." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Marlgen passes in two hundred breaths, and I'd rather spend them listening for him than talking to you." },
+    { id = "dp_svw", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true, disposition = { min = 60 } }, text = "You again, and Marlgen is far down the hall. Sit by the bars, {class}, and I'll tell you what I've counted since last time." },
+    { id = "dp_svc", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true, disposition = { max = 34 } }, text = "You. Marlgen passes in two hundred breaths, and I'd rather spend them listening for him than talking to you." },
     { id = "g_default", text = "A new face, and no mask on it. Come closer, {class}, and keep your voice below the wind." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Marlgen passes every two hundred breaths, so we have a little time." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true }, text = "You again. Marlgen passes every two hundred breaths, so we have a little time." },
     { id = "g_free", when = { questDone = TODO_QUEST("The Rescue") }, text = "Throm-ka, {class}. I had counted on dying in those chains, and I am glad to have counted wrong." },
   },
   notice = {
@@ -296,10 +297,11 @@ P:NPC {
         { text = "You've been counting the jailor's footsteps.", next = "d2_steps" },
         { text = "This is where Thrall was raised.", next = "d2_thrall" },
         { text = "I can deal with their shadow casters.", next = "d2_caster", when = { class = { "MAGE", "WARLOCK", "PRIEST" } } },
-        { text = "What do you miss most, chained up here?", next = "w3_miss" },
+        { text = "What do you miss most, chained up here?", next = "w3_miss", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") } } },
         { text = "What became of Gol'dir?", next = "x7_goldir" },
         { text = "Are there other prisoners in these cells?", next = "x7_cells" },
-        { text = "Hold on, Tog'thar.", next = "END" },
+        { text = "Walk free, Tog'thar.", next = "END", when = { questDone = TODO_QUEST("The Rescue") } },
+        { text = "Hold on, Tog'thar.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") } } },
       },
     },
     taken = {
@@ -401,7 +403,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "My name is Elysa. Lord Perenolde keeps me in this room and calls it an honour, and I have learned to say thank you, because the Syndicate is not kind to people who say anything else." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Lord Aliden Perenolde") } }, text = "My name is Elysa. Lord Perenolde keeps me in this room and calls it an honour, and I have learned to say thank you, because the Syndicate is not kind to people who say anything else." },
         { id = "h_after", when = { questDone = TODO_QUEST("Lord Aliden Perenolde") }, text = "I'm Elysa, and for the first time in a long while that's all I am. The pendant is yours if you want it, for I want no memory of him, so only please leave in peace." },
         { id = "h_gift", when = { questDone = TODO_QUEST("Taretha's Gift") }, text = "You took the pendant and left me alive, and both were kindnesses. I mean to be gone from this house before his men remember that I'm in it." },
       },
@@ -415,7 +417,7 @@ P:NPC {
         { text = "How did you come to be here?", next = "how" },
         { text = "What will you do now?", next = "now" },
         { text = "Come with me now. I can get you past his guards.", next = "escape", when = { class = "ROGUE" } },
-        { text = "Does anyone visit Lord Perenolde?", next = "d2_visit" },
+        { text = "Does anyone visit Lord Perenolde?", next = "d2_visit", when = { ["not"] = { questDone = TODO_QUEST("Lord Aliden Perenolde") } } },
         { text = "You keep looking at the window.", next = "d2_window" },
         { text = "Southshore's militia would take you in.", next = "d2_south", when = { faction = "Alliance" } },
         { text = "I mean you no harm.", next = "END" },
@@ -479,7 +481,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "Urrgh, so this is how it goes, hurt and dying with the enemy standing over me. Well, get on with it, or sit down and listen." },
-    { id = "g_back", when = { metBefore = true }, text = "Back, are you? Did you bring me something to drink, or have you only come to finish the job?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Valik") }, metBefore = true }, text = "Back, are you? Did you bring me something to drink, or have you only come to finish the job?" },
     { id = "g_done", when = { questDone = TODO_QUEST("Valik") }, text = "Still here, as you see. That stout was the sweetest thing I ever tasted, and I'm making the memory last." },
   },
   notice = {

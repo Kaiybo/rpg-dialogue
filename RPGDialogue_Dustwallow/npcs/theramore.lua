@@ -1506,7 +1506,7 @@ P:NPC {
         { text = "Why don't you think it was the Horde?", next = "why" },
         { text = "Who were the Hyals?", next = "hyal" },
         { text = "What are people saying in the taverns?", next = "taverns" },
-        { text = "You speak orcish?", next = "orcish" },
+        { text = "Do you speak orcish, Captain?", next = "orcish" },
         { text = "Let me read the tracks myself.", next = "tracks", when = { class = { "HUNTER", "ROGUE", "DRUID" } } },
         { text = "I could sit with James Hyal.", next = "priest_hyal", when = { class = "PRIEST" } },
         { text = "Want another sword in the Guard, Captain?", next = "x_warrior", when = { class = "WARRIOR" } },

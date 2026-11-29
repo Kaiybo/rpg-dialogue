@@ -20,8 +20,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "You! Have you seen any loose pages blowing about? Paper, with pictures of gears on it?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Tell me you've found more pages, because the Lumber Camp is going to have my hide." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } }, text = "You! Have you seen any loose pages blowing about? Paper, with pictures of gears on it?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") }, metBefore = true }, text = "Back again. Tell me you've found more pages, because the Lumber Camp is going to have my hide." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Lost Pages") }, text = "Any pages yet? Every hour I sit here is an hour I'm not on duty." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Lost Pages") }, text = "The shredder runs! Mostly. Thanks to you, I can get back to work." },
   },
@@ -69,7 +69,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } }, key = true,
           text = "I'm Gurda Ragescar. I picked up a shredder from Ratchet for the Warsong Lumber Camp, where I'm supposed to be on duty, and they gave me a manual for it. On the way back, a gust of wind tore it out of my hands, and all I've got left is the cover." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("The Lost Pages") },
           text = "Twelve pages, three chapters. They could be anywhere by now, and the folk of this forest have been picking them up, I'd wager, so check what you take off them." },
@@ -83,15 +83,16 @@ P:NPC {
       },
       choices = {
         { text = "What's a shredder?", next = "shredder" },
-        { text = "Where might the pages have gone?", next = "pages" },
-        { text = "Can't you run the thing without a manual?", next = "manual" },
+        { text = "Where might the pages have gone?", next = "pages", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } } },
+        { text = "Can't you run the thing without a manual?", next = "manual", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } } },
         { text = "You seem more scared of your overseer than the elves.", next = "overseer" },
         { text = "That goblin in Ratchet saw you coming.", next = "goblin" },
         { text = "You can't read well, so I'll read them to you.", next = "xread", when = { questActive = TODO_QUEST("The Lost Pages") } },
         { text = "I'm an engineer. Let me look at this machine.", next = "xeng", when = { profession = "Engineering" } },
         { text = "A goblin sold you this? I know the type.", next = "xgoblin", when = { race = { "Troll", "Orc" } } },
         { text = "What will you do once the shredder runs?", next = "w_after" },
-        { text = "I'll keep an eye out.", next = "END" },
+        { text = "I'll keep an eye out.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } } },
+        { text = "Good luck with the shredder, Gurda.", next = "END", when = { questDone = TODO_QUEST("The Lost Pages") } },
       },
     },
 
@@ -182,8 +183,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Have you seen my brother Ruul? He walked into the forest days ago and has not returned." },
-    { id = "g_back", when = { metBefore = true }, text = "You've come back. Is there any word of Ruul?" },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") } }, text = "Have you seen my brother Ruul? He walked into the forest days ago and has not returned." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") }, metBefore = true }, text = "You've come back. Is there any word of Ruul?" },
     { id = "g_done", when = { questDone = TODO_QUEST("Freedom to Ruul") }, text = "My brother is safe because of you. The Earth Mother watched over you both, I think." },
   },
 
@@ -198,7 +199,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") } }, key = true,
           text = "I am Yama Snowhoof. My brother Ruul is a druid, and he walked into the forest to commune with it, as he often does, and he has not come back. I fear the Thistlefur furbolgs to the north, because they have turned cruel." },
         { id = "h_done", when = { questDone = TODO_QUEST("Freedom to Ruul") },
           text = "You found my brother. The Thistlefur captured him, thinking he was a bear, and starved him, which is terrible to hear, though many furbolgs are noble creatures. Thank you for bringing him out; he will likely sleep a long while after this." },
@@ -215,7 +216,8 @@ P:NPC {
         { text = "How do you pass the days at Splintertree?", next = "days" },
         { text = "The night elves must not welcome a tauren here.", next = "elves" },
         { text = "What do you cook for Ruul?", next = "w_cook" },
-        { text = "I'll watch for him.", next = "END" },
+        { text = "I'll watch for him.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") } } },
+        { text = "I'm glad Ruul is home safe, Yama.", next = "END", when = { questDone = TODO_QUEST("Freedom to Ruul") } },
       },
     },
 
@@ -1519,7 +1521,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Well met, friend! You've the look of someone who can handle a weapon, and I'm in sore need of one who can." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Supplies to Auberdine") } }, text = "Well met, friend! You've the look of someone who can handle a weapon, and I'm in sore need of one who can." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. The cart's still here and so am I, as you see." },
     { id = "g_active", when = { questActive = TODO_QUEST("Supplies to Auberdine") }, text = "Stay close on the road, and watch the trees. They've a habit of coming at us in threes." },
     { id = "g_done", when = { questDone = TODO_QUEST("Supplies to Auberdine") }, text = "Auberdine has its supplies and I still have my head. I count that a fine day's work, and half of it's yours." },
@@ -1538,7 +1540,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Feero Ironhand, at your service. I came north with Delgren the Purifier to break the Dark Strand, and I've a load of supplies that our friends in Auberdine are waiting on. The trouble is that the cult knows it, and I'll not get a mile up that road alone." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Supplies to Auberdine") } }, key = true, text = "Feero Ironhand, at your service. I came north with Delgren the Purifier to break the Dark Strand, and I've a load of supplies that our friends in Auberdine are waiting on. The trouble is that the cult knows it, and I'll not get a mile up that road alone." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Supplies to Auberdine") }, text = "We go north along the road toward Darkshore. They will ambush us, likely more than once, so keep your blade loose and don't wander from the cart." },
         { id = "h_done", when = { questDone = TODO_QUEST("Supplies to Auberdine") }, text = "They threw three ambushes at us and we walked through every one. Delgren says the Dark Strand will think twice about that road now, and I mean to make them think a third time." },
       },
@@ -1548,7 +1550,7 @@ P:NPC {
         { id = "h_again3", text = "Go on, I'm listening. The road isn't going anywhere, more's the pity." },
       },
       choices = {
-        { text = "What are you carrying to Auberdine?", next = "supplies" },
+        { text = "What are you carrying to Auberdine?", next = "supplies", when = { ["not"] = { questDone = TODO_QUEST("Supplies to Auberdine") } } },
         { text = "What brought a human to Ashenvale?", next = "delgren" },
         { text = "You'd walk that road alone if you had to.", next = "alone" },
         { text = "The Light sent you a long way from home.", next = "xpal", when = { class = { "PALADIN", "PRIEST" } } },
@@ -1751,7 +1753,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Name's Pixel, and I move goods to wherever goods are short, which right now is here. I've got a wagon of saw blades the Lumber Camp is screamin' for, and I've got a side order for satyr horns that pays better than the blades, so guess which one I'm excited about." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Satyr Horns") } }, key = true, text = "Name's Pixel, and I move goods to wherever goods are short, which right now is here. I've got a wagon of saw blades the Lumber Camp is screamin' for, and I've got a side order for satyr horns that pays better than the blades, so guess which one I'm excited about." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Satyr Horns") }, text = "The satyrs are up at Satyrnaar and Xavian, north-east of here, the ones with the hooves and the bad attitude. Sixteen horns, and don't ask me what the buyer wants 'em for, because I didn't." },
         { id = "h_done", when = { questDone = TODO_QUEST("Satyr Horns") }, text = "The horns shipped out on the last wind rider and the buyer paid in full, no questions, which is my favorite kind of buyer. Anything else you find with horns on, you know where I am." },
       },
@@ -2686,7 +2688,7 @@ P:NPC {
         { text = "Does Mystral Lake's water still serve for potions?", next = "xalch", when = { profession = "Alchemy" } },
         { text = "I can gather for you. What grows near here?", next = "xherb", when = { profession = "Herbalism" } },
         { text = "What's in the bitter tea that keeps them awake?", next = "tea" },
-        { text = "The orcs' road runs right past the Refuge, you said.", next = "road" },
+        { text = "Does the orcs' road run close to the Refuge?", next = "road" },
         { text = "What was your worst accident?", next = "w_worst" },
         { text = "Good brewing, Kylanna.", next = "END" },
       },
@@ -3023,7 +3025,7 @@ P:NPC {
     { id = "n_fish", cat = "craft", when = { profession = "Fishing" },
       text = "Dat be a river pole ya carrying, mon, too stiff for dis surf. De big ones here pull sideways, and a stiff pole snaps where a whippy one bends." },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "An orc who looks at fish like food instead of bait. Karang could use more like you, for his warriors think a meal must have had legs." },
+      text = "An orc who look at fish like food instead of bait! Karang could use more like you, mon, for his warriors think a meal must have had legs." },
   },
 
   start = "hello",
@@ -3108,7 +3110,7 @@ P:NPC {
     },
     water2 = {
       lines = {
-        { id = "water2_default", text = "Young ones, mostly, no longer dan my arm, hissing like a kettle. Je'neu say dey come from de deep place under de ruins, Blackfathom, and dat somet'ing down dere be stirring dem up. I only know de fish be moving closer to shore, like dey running from it." },
+        { id = "water2_default", text = "Young ones, mostly, no longer than my arm, hissin' like a kettle. Je'neu say they come from de deep place under the ruins, Blackfathom, and that somethin' down there be stirrin' them up. I only know the fish be movin' closer to shore, like dey runnin' from it." },
       },
       choices = {
         { text = "Fish running from the deep is a bad sign.", next = "water3" },
@@ -3167,7 +3169,7 @@ P:NPC {
     },
     w_best2 = {
       lines = {
-        { id = "w_best2_default", text = "Every mornin', mon, when de sun come up out of de sea and dere be no Isles in it. Zalazane took dem, and Vol'jin say we take dem back one day. Till den, I fish dis sea, and I t'ink of my fat'er every time de line go tight." },
+        { id = "w_best2_default", text = "Every mornin', mon, when the sun come up out of the sea and there be no Isles in it. Zalazane took them, and Vol'jin say we take them back one day. Till den, I fish dis sea, and I think of my father every time the line go tight." },
         { id = "w_best2_w1", when = { race = "Troll" }, text = "You be Darkspear too, I can tell. One day we stand on dose beaches again, you and me, and we fish dere, and we laugh at Zalazane." },
       },
       choices = {
@@ -3211,7 +3213,7 @@ P:NPC {
 
   notice = {
     { id = "n_fish", cat = "craft", when = { profession = "Fishing" },
-      text = "Ya watch de float. Dat be a river habit. In surf ya watch de line where it meets de water, for de float tells ya too late." },
+      text = "Ya watch the float. Dat be a river habit. In surf you watch the line where it meets the water, for the float tells you too late." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren. Ya people know how to stand still, and dat be most of fishing. I have taught two of ya, and both were better dan any orc." },
   },
@@ -3260,12 +3262,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else? De tide be turnin'." },
-        { id = "h_again2", text = "Ask, softly." },
+        { id = "h_again2", text = "Ask, mon, but softly." },
         { id = "h_again3", text = "I be listening." },
       },
       choices = {
         { text = "Quiet is the first lesson.", next = "BACK", reply = "Ya learn it well.", fx = { align = { order = 1 } } },
-        { text = "Fishing's just waiting around for luck.", next = "BACK", reply = "Den go and wait for luck somewhere else.", fx = { align = { order = -1 } } },
+        { text = "Fishing's just waiting around for luck.", next = "BACK", reply = "Den go wait for luck somewhere else, mon.", fx = { align = { order = -1 } } },
         { text = "Teach me to fish.", next = "BUSINESS" },
         { text = "The sea is troubled, you say?", next = "troubled" },
         { text = "How do you ask the sea with respect?", next = "respect" },
@@ -3280,7 +3282,7 @@ P:NPC {
     },
     troubled = {
       lines = {
-        { id = "troubled_default", text = "Under de ruins to de north dere be a deep place. De elves built it and de sea took it, long ago. Now somet'ing lives dere dat de water don't like. I feel it in de line some mornings, a pull dat be no fish and no tide." },
+        { id = "troubled_default", text = "Under the ruins to the north there be a deep place. The elves built it and de sea took it, long ago. Now somethin' lives there that the water don't like. I feel it in the line some mornings, a pull dat be no fish and no tide." },
       },
       choices = {
         { text = "What do you do, on those mornings?", next = "troubled2" },
@@ -3299,7 +3301,7 @@ P:NPC {
     },
     respect = {
       lines = {
-        { id = "respect_default", text = "Ya take what ya can eat and what ya can sell today. Ya put back de small ones and de ones heavy wit' eggs. And de first fish of every morning goes back, whatever it be, for de sea. My mot'er taught me dat on de Echo Isles, and her mot'er taught her." },
+        { id = "respect_default", text = "Ya take what you can eat and what you can sell today. You put back the small ones and the ones heavy with eggs. And the first fish of every mornin' goes back, whatever it be, for de sea. My mother taught me that on the Echo Isles, and her mother taught her." },
       },
       choices = {
         { text = "Even if the first one is the best of the day?", next = "respect2" },
@@ -3341,7 +3343,7 @@ P:NPC {
     },
     xtauren = {
       lines = {
-        { id = "xtauren_default", text = "Because an orc wants to win. He fights de fish, and de line, and de sea, and he loses to all t'ree. Ya people wait. Ya know de land gives when it be ready. De sea be de same as de plains dat way, only wetter." },
+        { id = "xtauren_default", text = "Because an orc wants to win. He fights the fish, and the line, and de sea, and he loses to all three. Your people wait, mon. You know the land gives when it be ready. The sea be the same as the plains that way, only wetter." },
       },
       choices = {
         { text = "The Earth Mother's waters, then. I'll remember.", next = "BACK", fx = { affinity = 1 } },
@@ -5034,8 +5036,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Oh! A traveller. Have you come down from Darkshore, by any chance? My sister went wandering that way, and she has not come home." },
-    { id = "g_back", when = { metBefore = true }, text = "It is you again! Have you any news from the north? No, I can see that you have not, or you would be saying it." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, text = "Oh! A traveller. Have you come down from Darkshore, by any chance? My sister went wandering that way, and she has not come home." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") }, metBefore = true }, text = "It is you again! Have you any news from the north? No, I can see that you have not, or you would be saying it." },
     { id = "g_active", when = { questActive = TODO_QUEST("Therylune's Escape") }, text = "You have seen her? You are with her? Then why are you here? Oh, please do not leave her alone among those dreadful people!" },
     { id = "g_done", when = { questDone = TODO_QUEST("Therylune's Escape") }, text = "My sister's friend! Therylune is safe, and it is your doing. I have not stopped dancing since I heard it, and I do not intend to." },
   },
@@ -5052,7 +5054,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_done", when = { questDone = TODO_QUEST("Therylune's Escape") }, text = "She is safe, she is safe! Therylune sent word by a wisp that you walked her out past every one of those cultists. I have scolded her by wisp already, and I shall do it again when she is home." },
-        { id = "h_default", key = true, text = "I am Therysil. This is Aessina's shrine, and my sisters and I tend it. All but Therylune, who cannot stay in one glade for a whole day. She went north to see the great sword in the earth, in Darkshore, and I have had the most awful feeling ever since." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, key = true, text = "I am Therysil. This is Aessina's shrine, and my sisters and I tend it. All but Therylune, who cannot stay in one glade for a whole day. She went north to see the great sword in the earth, in Darkshore, and I have had the most awful feeling ever since." },
       },
       again = {
         { id = "h_again", text = "What else? Oh, do ask, for it keeps me from fretting." },
@@ -5062,7 +5064,7 @@ P:NPC {
       choices = {
         { text = "Tell me about your sister.", next = "sister" },
         { text = "What is this shrine?", next = "shrine" },
-        { text = "What sort of awful feeling?", next = "feeling" },
+        { text = "What sort of awful feeling?", next = "feeling", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } } },
         { text = "Who else keeps the shrine with you?", next = "others" },
         { text = "Therylune is safe. I walked her out myself.", next = "safe", when = { questDone = TODO_QUEST("Therylune's Escape") } },
         { text = "I feel it too. A cold wind from the north.", next = "xdruid", when = { class = "DRUID" } },

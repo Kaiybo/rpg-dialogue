@@ -94,7 +94,7 @@ P:NPC {
         { text = "Mugg is dead. What now?", next = "after_mugg", when = { questDone = TODO_QUEST("Eye of Mugg") } },
         { text = "Some of those orcs in the caves were Horde once.", next = "xorc", when = { race = "Orc" } },
         { text = "Krol'dok has ogres who think they can't die.", next = "xwarrior", when = { class = "WARRIOR" } },
-        { text = "Whose kill do you mean, twenty years ago?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "Who broke the old Horde's siege of Farholde, Krom'rosh?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "You don't seem to want my sort in your hall, Krom'rosh.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Are the spirits angry at us too?", next = "xshaman", when = { class = "SHAMAN" } },
         { text = "The Hammer seems to be poisoning the land.", next = "xland", when = { any = { { class = "DRUID" }, { race = "Tauren" } } } },
@@ -749,7 +749,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Tan'jani, headhunter. Orcs be good at hittin' humans with axes, but when ya want to stick 'em before dey see ya comin', dat's when ya call on me, and I make my spears from de humans' own wood." },
         { id = "h_fletch", when = { questActive = TODO_QUEST("Fetch 'n' Fletch") },
-          text = "Ya got dat wood yet? It be stacked at de human loggin' camp to de west, mon." },
+          text = "Ya got dat wood yet? It be stacked at the human loggin' camp to the west, mon." },
         { id = "h_fletch_done", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Fetch 'n' Fletch"), days = 3 } },
           text = "Dese spears be nice and sharp, mon. Dey gonna stick good, and de humans gonna wonder where all dey firewood went." },
         { id = "h_orc", when = { race = "Orc" },
@@ -764,7 +764,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? Ask quick, de spears be gettin' lonely without Tan'jani." },
-        { id = "h_again2", text = "Ask away, ask away." },
+        { id = "h_again2", text = "Ask away, mon, ask away." },
       },
       choices = {
         { text = "What's a headhunter?", next = "headhunter" },
@@ -820,14 +820,14 @@ P:NPC {
         { id = "wo_default", text = "'Cause it be good wood, mon, already cut and stacked nice by de humans, and it make fine spears. Dey cut it to build walls against us, so I take it to make spears against dem, and dat seem fair to Tan'jani." },
       },
       choices = {
-        { text = "Take what the enemy leaves out. Their loss.", next = "BACK", reply = "Ya, dere loss and Tan'jani's gain, mon. De spears thank dem.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Take what the enemy leaves out. Their loss.", next = "BACK", reply = "Ya, their loss and Tan'jani's gain, mon. The spears thank them.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Stealing from woodcutters is beneath a warrior.", next = "BACK", reply = "Beneath, ya? Tan'jani be warrior and thief both, mon, and he sleep fine.", fx = { align = { honor = 1 } } },
         { text = "The humans must notice.", next = "wood_notice" },
       },
     },
     wood_notice = {
       lines = {
-        { id = "wn_default", text = "Dey notice, mon! Dey sing loud while dey work, so I know where dey are, and dey post a lookout who falls asleep after lunch. It be de easiest hunt in de glades." },
+        { id = "wn_default", text = "Dey notice, mon! They sing loud while they work, so I know where they are, and they post a lookout who falls asleep after lunch. It be the easiest hunt in the glades." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -844,7 +844,7 @@ P:NPC {
     },
     after = {
       lines = {
-        { id = "af_default", text = "Now ya got spears, so now ya learn to stick 'em, mon. Come back when ya ready, and bring dat look in ya eyes." },
+        { id = "af_default", text = "Now you got spears, so now you learn to stick 'em, mon. Come back when you ready, and bring that look in your eyes." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -861,7 +861,7 @@ P:NPC {
       },
       choices = {
         { text = "Leave them be, or I'll stop you myself.", next = "BACK", reply = "Stop Tan'jani? Ha, you can try, mon, but de loggers be very slow.", fx = { align = { light = 1 }, affinity = -1 } },
-        { text = "Take the wood, then. Just leave the loggers.", next = "BACK", reply = "Ya, dat be de plan, mon. Tan'jani never touch a logger who stay put.", fx = { align = { light = -1 } } },
+        { text = "Take the wood, then. Just leave the loggers.", next = "BACK", reply = "Ya, that be the plan, mon. Tan'jani never touch a logger who stay put.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -869,7 +869,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_bg", text = "Darkspear, born on de islands, throwin' spears since before I could walk proper. Dat's all ya need to know, mon." } },
-    advice = { { id = "tp_ad", text = "Aim for de middle, mon. De head be a fine target, but de middle be bigger." } },
+    advice = { { id = "tp_ad", text = "Aim for de middle, mon. The head be a fine target, but the middle be bigger." } },
     brotherhood_horse = { { id = "tp_bh", text = "Humans on horses! A horse be a big target, mon, so dey not as scary as dey think." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin be da leader of da Darkspear, and he be a smart one, mon. He keep us alive when nobody else would." } },
     darkspear = { { id = "tp_darkspear", text = "Da Darkspear be proud, and we stand with da Horde because da Warchief saved us. I be throwin' spears for him until I die, and maybe after." } },

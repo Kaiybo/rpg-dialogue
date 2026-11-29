@@ -1,4 +1,4 @@
--- The Dalaran Orphanage: the children Brock, Dallas, Josie, Korben, Liam and Lilly, and the two who feed them,
+-- The Dalaran Orphanage: the children Brock, Dallas, Josie, Korben, Liam, Lilly and Randal, and the two who feed them,
 -- Cody the baker and Paige the chef. The rabbits (Baron Von Bunwick, Duchess Elisabun, Countess Bunidict,
 -- Count Ash Bunnington) live upstairs, and Luna the wolf plays with Liam. Short conversations by design.
 -- Voice: bibles/orphanage.md
@@ -1090,5 +1090,138 @@ P:NPC {
     stromgarde = { { id = "tp_strom", text = "Stromgarde was a proud kingdom once, and it's a proud fortress now, and pride doesn't fill a pot. I cooked there, and I cook here, and here the children eat." } },
     syndicate = { { id = "tp_syn", text = "Thieves in noble boots who took half the Highlands once the soldiers were gone. If one of them comes near my kitchen, he'll learn what a ladle's for." } },
     _none = { { id = "tp_none", text = "No idea, and I've soup on. Ask someone without a stockpot." } },
+  },
+}
+
+P:NPC {
+  key = "dal_randal", id = TODO_NPC("Randal"), name = "Randal",
+  bible = "bibles/orphanage.md", role = "child", tier = "service",
+  communities = { "dalaran", "dal_orphanage" }, temper = { "restless", "earnest" }, values = { "hardworking" },
+  notices = { "race" },
+
+  impression = {
+    first = "He can't stand still, because somebody might be coming for him.",
+    third = "{name} met Randal, a boy at the Dalaran Orphanage who paces the room while he waits for a mason.",
+  },
+
+  greetings = {
+    { id = "ra_dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, I thought it might be him! It's all right, I'm glad it's you instead, nearly." },
+    { id = "ra_dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'm waiting for somebody, and it isn't you, so please don't stand in the doorway." },
+    { id = "ra_g_default", text = "Sorry, I can't stop walking, because if I sit down it takes longer." },
+    { id = "ra_g_dwarf", when = { race = "Dwarf" }, text = "You're a dwarf! Do you build things? Please say you build things." },
+  },
+
+  notice = {
+    { id = "ra_n_dwarf", cat = "race", when = { race = "Dwarf" },
+      text = "Cody says dwarves built half the walls in Dalaran before the fall, and they built them so well that some are still standing, which is more than the magi's towers did." },
+  },
+
+  start = "ra_hello",
+  nodes = {
+    ra_hello = {
+      lines = {
+        { id = "ra_h_default", key = true, text = "I'm Randal, and I'm waiting, which is the worst thing there is. Paige says a master mason who works on the city walls is coming to look at the older boys for an apprentice, maybe today or maybe tomorrow, and she won't say which, so I keep walking to the window and back." },
+        { id = "ra_h_horde", when = { faction = "Horde" }, text = "I'm Randal, and I'm waiting for a mason, not for you, though you're very welcome, Paige says, because the Archmage says. I keep walking to the window and back, so you'll have to talk while I walk." },
+      },
+      again = {
+        { id = "ra_h_again", text = "What else? I'll go to the window once more, and then you can ask." },
+        { id = "ra_h_again2", text = "Ask me something, please, because it makes the waiting go quicker." },
+      },
+      choices = {
+        { text = "Why do you want to be a mason?", next = "ra_why" },
+        { text = "Korben paces too. Is it catching?", next = "ra_korben" },
+        { text = "What if the mason picks someone else?", next = "ra_else" },
+        { text = "You've worn a path in that rug.", next = "ra_rug" },
+        { text = "My people know a thing or two about stone.", next = "ra_dwarf", when = { race = "Dwarf" } },
+        { text = "I'm a warrior. Masons need strong backs, too.", next = "ra_strong", when = { class = "WARRIOR" } },
+        { text = "Good luck with your mason, Randal.", next = "END" },
+      },
+    },
+    ra_why = {
+      lines = { { id = "ra_wy_l", text = "Because the masons are the ones putting the city back together, stone by stone, and you can see what they've done at the end of every day. Brock wants to be an archmage and fix things with magic, but I'd rather fix them with my hands, where I can see it." } },
+      choices = {
+        { text = "Where have you watched them work?", next = "ra_why2" },
+        { text = "Honest work, that.", next = "ra_why2" },
+        { text = "Something else, Randal.", next = "BACK" },
+      },
+    },
+    ra_why2 = {
+      lines = { { id = "ra_wy2_l", text = "By the bakery, mostly, because they come to Cody's window in the morning all white with stone dust, and I carry the loaves out to them. One of them let me hold his chisel once, and it was ever so heavy, and he said a good mason never drops it on his foot more than once." } },
+      choices = {
+        { text = "Is that the mason who's coming?", next = "ra_why3" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    ra_why3 = {
+      lines = { { id = "ra_wy3_l", text = "I don't know, and that's the worst part, because if it's him, he knows me already, and if it isn't, I have to start all over. Cody says I should tell whoever it is that I carry bread every morning without being asked, because that's what a mason wants, somebody who shows up." } },
+      choices = {
+        { text = "Cody's right. Showing up counts for a lot.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    ra_korben = {
+      lines = { { id = "ra_ko_l", text = "No, Korben walks round the edges and counts the boards, and I walk straight to the window and back, so we only bump into each other in the middle. He says I'm spoiling his count, and I say he's in my way, and Paige says we're both wearing out her floor." } },
+      choices = {
+        { text = "Why does Korben count?", next = "ra_korben2" },
+        { text = "Two boys, one floor. That's a problem.", next = "ra_korben2", fx = { trait = { witty = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    ra_korben2 = {
+      lines = { { id = "ra_ko2_l", text = "Because of the lamps, the night they went blue, and he wants to hear anything that comes in. I don't think anything's coming, except maybe a mason, but I let him have the edges, because he needs them more than I do." } },
+      choices = {
+        { text = "That's kind of you, Randal.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    ra_else = {
+      big = true,
+      lines = { { id = "ra_el_l", text = "Then I'll keep carrying the bread, and I'll ask the next one, and the next. Brock says I should tell the mason I'm stronger than I am, so he'll pick me, but that feels like a lie with a hat on. What would you do?" } },
+      choices = {
+        { text = "Tell him the truth. A mason needs someone honest.", next = "BACK", reply = "That's what I thought, and if he doesn't want me as I am, then he isn't my mason anyway.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Puff yourself up a bit. Everyone does.", next = "BACK", reply = "Maybe just a little, then, and I'll carry two loaves at once so it's half true.", fx = { align = { honor = -1 } } },
+        { text = "Would you mind leaving the others?", next = "ra_leave" },
+      },
+    },
+    ra_leave = {
+      lines = { { id = "ra_lv_l", text = "A bit, because Lilly's only just stopped crying at night and Dallas would have to count the rabbits on his own. But Cody says apprentices sleep at their master's and come back for supper on rest days, so it isn't like going away, not really." } },
+      choices = {
+        { text = "You'll still be family to them.", next = "BACK", fx = { affinity = 2 } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    ra_rug = {
+      lines = { { id = "ra_ru_l", text = "Paige said the same, and she turned it round so the path would be on the other side, and now I'm wearing that side out instead. She told me to sit and peel the turnips if I wanted something to do with myself, but I peeled them all in no time and then I had to walk again." } },
+      choices = {
+        { text = "Maybe you could help Cody instead?", next = "ra_rug2" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    ra_rug2 = {
+      lines = { { id = "ra_ru2_l", text = "I tried, but you can't watch the door from the ovens, and Cody burned a whole tray of buns because I kept asking him if that was a knock. He said I was more trouble than the wolf, and Luna once ate a whole loaf off the sill." } },
+      choices = {
+        { text = "Then keep walking, Randal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    ra_dwarf = {
+      lines = { { id = "ra_dw_l", text = "Do you? Is it true dwarves can tell if a stone is good just by knocking on it? Show me, please, on the wall, and then I can do it when the mason comes, and he'll think I'm a natural." } },
+      choices = {
+        { text = "Knock, and listen for a clear ring.", next = "BACK", fx = { affinity = 2 } },
+        { text = "Some things take years, lad.", next = "BACK" },
+      },
+    },
+    ra_strong = {
+      lines = { { id = "ra_st_l", text = "I've been carrying the bread sacks up the stairs for Paige, two at a time, to practise, and my arms only shake a little now. Do you think a mason would notice that, if he looked at my arms?" } },
+      choices = {
+        { text = "He'll notice you never stop working.", next = "BACK", fx = { affinity = 2 } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+  },
+
+  topics = {
+    dalaran = { { id = "ra_tp_dalaran", text = "Dalaran's still got lots of broken bits, which is good, because it means there'll be work for masons for ages." } },
+    _none = { { id = "ra_tp_none", text = "I don't know, sorry, I was listening for the door." } },
   },
 }

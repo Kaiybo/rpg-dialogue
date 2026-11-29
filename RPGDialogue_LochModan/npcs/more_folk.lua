@@ -18,8 +18,9 @@ P:NPC {
     third = "{name} met Pilot Hammerfoot at the North Gate Outpost, a dwarf pilot grieving a lost comrade.",
   },
   greetings = {
-    { id = "g_hi", text = "Ye've come through the North Gate, then. Did ye see any wreckage out there, any sign o' a gyrocopter?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Ye've the look o' someone who's been up in the hills; did ye see anythin' that glinted like a rotor?" },
+    { id = "g_hi", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pilot") } }, text = "Ye've come through the North Gate, then. Did ye see any wreckage out there, any sign o' a gyrocopter?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pilot") }, metBefore = true }, text = "Back again. Ye've the look o' someone who's been up in the hills; did ye see anythin' that glinted like a rotor?" },
+    { id = "g_after", when = { ["not"] = { questDone = TODO_QUEST("A Pilot's Revenge") }, questDone = TODO_QUEST("The Lost Pilot") }, text = "Ye're back. I've been thinkin' on that bear every hour since ye brought me the news, an' I've no' slept much for it." },
     { id = "g_lost", when = { questActive = TODO_QUEST("The Lost Pilot") }, text = "Have ye found him yet? I know what ye'll likely find, but I need tae hear it." },
     { id = "g_revenge", when = { questActive = TODO_QUEST("A Pilot's Revenge") }, text = "Mangeclaw's still out there, I can feel it. Bring me its claw, an' I'll sleep again." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Pilot's Revenge") }, text = "The beast's dead, an' my friend can rest. I'll no' forget what ye did, friend." },
@@ -123,7 +124,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "I'm Pilot Hammerfoot, an' one o' our pilots went down in the hills near here, an' I've had no word since. I'd go look myself, but my orders keep me at the Gate." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pilot") } }, text = "I'm Pilot Hammerfoot, an' one o' our pilots went down in the hills near here, an' I've had no word since. I'd go look myself, but my orders keep me at the Gate." },
         { id = "h_found", when = { questDone = TODO_QUEST("The Lost Pilot") }, text = "Ye found him, an' I thank ye for it, though I'd hoped for different news. There was a bear, a big one, an' I know its name: Mangeclaw." },
       },
       again = {
@@ -131,7 +132,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then. I've nothin' but time at this post." },
       },
       choices = {
-        { text = "Tell me about your missing pilot.", next = "pilot" },
+        { text = "Tell me about your missing pilot.", next = "pilot", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pilot") } } },
         { text = "What's Mangeclaw?", next = "mangeclaw" },
         { text = "What do you guard here?", next = "gate" },
         { text = "I know how to track a beast.", next = "track", when = { class = "HUNTER" } },

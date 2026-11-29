@@ -186,7 +186,7 @@ P:NPC {
       choices = {
         { text = "I have a parcel for an Emma Felstone.", next = "felstone", when = { questActive = TODO_QUEST("Better Late Than Never") } },
         { text = "How does a census work in a city this size?", next = "census" },
-        { text = "What do you mean, arcane means?", next = "arcane" },
+        { text = "How are the census records kept, Bathrilor?", next = "arcane" },
         { text = "Am I in your records?", next = "me" },
         { text = "You must know everyone's secrets.", next = "secrets" },
         { text = "Has a record of yours ever been wrong?", next = "e3_errors" },
@@ -228,7 +228,7 @@ P:NPC {
     },
     arcane = {
       lines = {
-        { id = "ar_default", text = "Precisely what I said, and nothing more, because the methods are the crown's business. Suffice it that a record kept only on paper can burn, and Stormwind has burned before." },
+        { id = "ar_default", text = "By means I'll not describe, because the methods are the crown's business. Suffice it that a record kept only on paper can burn, and Stormwind has burned before." },
         { id = "ar_mage", when = { class = "MAGE" }, text = "You of all people should know better than to ask a man how his wards are built, {class}. The Wizard's Sanctum helped with them, and that's all I'll say." },
       },
       choices = {
@@ -694,7 +694,7 @@ P:NPC {
         { text = "Who was Morganth?", next = "morganth" },
         { text = "How fares Dalaran?", next = "dalaran" },
         { text = "What dangers don't come through the gate?", next = "dangers" },
-        { text = "You've work for a mage, you said.", next = "mage", when = { class = "MAGE" } },
+        { text = "Has the Sanctum any work for a mage like me?", next = "mage", when = { class = "MAGE" } },
         { text = "Mages only borrow their power, Sorcerer. Some of us take ours.", next = "warlock", when = { class = "WARLOCK" } },
         { text = "What does the Sanctum expect of a mage it trained?", next = "an_expect", when = { class = "MAGE" } },
         { text = "The High Order answers to the Kirin Tor, not to you.", next = "an_sky", when = { race = "Skyborne", class = "MAGE" } },
@@ -974,7 +974,7 @@ P:NPC {
         { text = "Some of those books must be dangerous.", next = "danger" },
         { text = "How does this compare to Dalaran's libraries?", next = "dalaran" },
         { text = "Where do the books go once you have them?", next = "shelves" },
-        { text = "You speak of lost books as if they were people.", next = "people" },
+        { text = "You must care about these books a great deal.", next = "people" },
         { text = "I've found books in stranger places than tombs.", next = "finds", when = { class = "MAGE", minLevel = 30 } },
         { text = "My people kept libraries before yours had letters.", next = "elves", when = { race = "NightElf" } },
         { text = "Is there a book you've been hoping someone will find?", next = "e3_lost" },

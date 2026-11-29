@@ -27,16 +27,16 @@ P:NPC {
 
   notice = {
     { id = "n_revered", cat = "status", when = { reputation = { faction = "Argent Dawn", min = "revered" } },
-      text = "Revered by de Dawn, eh? Den we should be talkin' about de mantles, mon." },
+      text = "Revered by de Dawn, eh? Den we should be talkin' about the mantles, mon." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
-      text = "A Darkspear, so far from de islands! Dis wall be cold for de likes of us, ya?" },
+      text = "A Darkspear, so far from de islands! Dis wall be cold for the likes of us, ya?" },
   },
 
   start = "hello",
   nodes = {
 
     hs_stones = {
-      lines = { { id = "hss_1", text = "Garush take de stones, mon, an' Hasana take de tokens Garush give you for dem. Every Scourge minion carry a little stone of its master's will, an' de Dawn want every last one broke." } },
+      lines = { { id = "hss_1", text = "Garush take de stones, mon, an' Hasana take de tokens Garush give you for dem. Every Scourge minion carry a little stone of its master's will, an' the Dawn want every last one broke." } },
       choices = {
         { text = "Why do the stones matter so much?", next = "hs_stones2" },
         { text = "I'm Darkspear too. Do you miss the Echo Isles?", next = "hs_isles", when = { race = "Troll" } },
@@ -44,15 +44,15 @@ P:NPC {
       },
     },
     hs_stones2 = {
-      lines = { { id = "hss2_1", text = "Because de stone be how de Scourge listen to dem dat command it, mon, an' a broke stone be one less ear. You want to start, wear de Dawn's commission, an' den de stones show demselves when you kill de walkers." } },
+      lines = { { id = "hss2_1", text = "Because de stone be how de Scourge listen to dem dat command it, mon, an' a broke stone be one less ear. You want to start, wear the Dawn's commission, an' then the stones show demselves when you kill the walkers." } },
       choices = {
-        { text = "Then I'll bring Garush a sackful.", next = "BACK", reply = "Dat be de spirit! Bring dem by de bagful, an' Hasana keep de good bandages ready for you.", fx = { affinity = 1 } },
+        { text = "Then I'll bring Garush a sackful.", next = "BACK", reply = "Dat be de spirit! Bring them by the bagful, an' Hasana keep the good bandages ready for you.", fx = { affinity = 1 } },
         { text = "Stones for tokens. A fair trade.", next = "BACK" },
         { text = "Something else.", next = "BACK" },
       },
     },
     hs_isles = {
-      lines = { { id = "hsi_1", text = "Every mornin', mon, when de fog come down off de hills instead of de warm wind off de sea. But Vol'jin say we owe Thrall, an' Hasana say de whole world owe de Dawn, so here I be, freezin' my tusks for everybody." } },
+      lines = { { id = "hsi_1", text = "Every mornin', mon, when de fog come down off de hills instead of de warm wind off de sea. But Vol'jin say we owe Thrall, an' Hasana say the whole world owe the Dawn, so here I be, freezin' my tusks for everybody." } },
       choices = {
         { text = "The sea will still be warm when you get back.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "hsb2_1", text = "Derrington let him stay, mon, because a Barov owe de Forsaken more dan he can pay. Hasana don't sell him nuttin' but bandages, an' she count de coins twice." } },
       choices = {
         { text = "Wise of you to count twice.", next = "BACK" },
-        { text = "His brother Weldon is at Chillwind, I hear.", next = "BACK", reply = "Two brothers, two walls, an' both of dem want de same deeds. De loa must be laughin' at dat family, mon." },
+        { text = "His brother Weldon is at Chillwind, I hear.", next = "BACK", reply = "Two brothers, two walls, an' both of dem want de same deeds. De loa must be laughin' at that family, mon." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -84,7 +84,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Hasana, quartermaster for de Argent Dawn here at de Bulwark. Bandages, holy water, an' all de little tings dat keep a body alive, for dem dat de Dawn trust." },
+          text = "Hasana, quartermaster for de Argent Dawn here at de Bulwark. Bandages, holy water, an' all de little tings that keep a body alive, for them that the Dawn trust." },
         { id = "h_mantle", when = { reputation = { faction = "Argent Dawn", min = "revered" } },
           text = "You revered among us now, mon, so I can sell you de mantles of de Dawn, if you bring me ten valor tokens first. De tokens be your tribute, an' de tribute show you mean it." },
         { id = "h_mantle_done", when = { questDone = TODO_QUEST("Mantles of the Dawn") },
@@ -94,7 +94,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "What else, mon? Hasana got time for you." } },
       choices = {
-        { text = "The Dawn's friends should pay what's fair, nothing more.", next = "BACK", reply = "Dat be de way, mon. De Dawn don't run on greed, it run on scourgestones and good hearts.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "The Dawn's friends should pay what's fair, nothing more.", next = "BACK", reply = "Dat be de way, mon. The Dawn don't run on greed, it run on scourgestones and good hearts.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the newcomers extra. They'll never know the difference.", next = "BACK", reply = "Ha! Hasana would know, mon, and de loa be watchin' de ledger too.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your stores.", next = "BUSINESS" },
         { text = "Why does a troll serve the Argent Dawn?", next = "why" },
@@ -110,7 +110,7 @@ P:NPC {
 
     w9_holy = {
       lines = {
-        { id = "w9_holy_d", text = "Hasana think it be good mojo, mon, even if de priests call it Light and de loa call it somethin' else. Splash it on a ghoul and de ghoul stop, and when somethin' work dat well, a troll don't argue about whose spirit be in de bottle." },
+        { id = "w9_holy_d", text = "Hasana think it be good mojo, mon, even if de priests call it Light and de loa call it somethin' else. Splash it on a ghoul and de ghoul stop, and when somethin' work dat well, a troll don't argue about whose spirit be in the bottle." },
         { id = "w9_holy_v1", when = { race = "Troll" }, text = "You be askin' what I ask myself, cousin. De priests call it Light, and our witch doctors would call it a strong blessin', and Hasana call it whatever stop de ghoul, which it do very well." },
       },
       choices = {
@@ -121,7 +121,7 @@ P:NPC {
     },
 
     w9_holy2 = {
-      lines = { { id = "w9_holy2_d", text = "De loa hate de Scourge more dan anybody, mon, because de dead belong to Bwonsamdi and de Lich King be stealin' from him. So Hasana figure de loa be laughin' every time a bottle of holy water break on a skeleton." } },
+      lines = { { id = "w9_holy2_d", text = "De loa hate de Scourge more dan anybody, mon, because de dead belong to Bwonsamdi and the Lich King be stealin' from him. So Hasana figure the loa be laughin' every time a bottle of holy water break on a skeleton." } },
       choices = {
         { text = "Then the Dawn and the loa agree.", next = "BACK", reply = "For once, mon, everybody agree. Dat be rarer dan holy water." },
         { text = "Something else.", next = "BACK" },
@@ -129,7 +129,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wy_default", text = "Because de Scourge don't care what tusks you got, mon, it eat everybody de same. De Dawn be de only ones fightin' it for everybody, an' Hasana like dat kind of fight." } },
+      lines = { { id = "wy_default", text = "Because de Scourge don't care what tusks you got, mon, it eat everybody de same. De Dawn be the only ones fightin' it for everybody, an' Hasana like that kind of fight." } },
       choices = {
         { text = "Does your tribe mind?", next = "why_tribe" },
         { text = "Something else.", next = "BACK" },
@@ -137,7 +137,7 @@ P:NPC {
     },
     why_tribe = {
       big = true,
-      lines = { { id = "wt_default", text = "Some say I should be fightin' for de Horde first an' de Dawn second. I say de Horde need a world to live in, an' dat come first, mon." } },
+      lines = { { id = "wt_default", text = "Some say I should be fightin' for de Horde first an' de Dawn second. I say de Horde need a world to live in, an' that come first, mon." } },
       choices = {
         { text = "You're right. The world first, banners second.", next = "BACK", reply = "Dat's it, mon, you see it plain. A banner don't mean much if dere's no ground left to plant it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Your tribe has a point. Loyalty starts at home.", next = "BACK", reply = "Loyalty start at home, sure, but home don't last long wit' de Scourge at de door. I'll keep my post here, mon.", fx = { align = { order = 1 } } },
@@ -147,7 +147,7 @@ P:NPC {
 
     forsaken = {
       big = true,
-      lines = { { id = "fs_default", text = "Dey be cold, but dey be fair, an' dey fight harder dan anybody on dis wall, because dey know what de Scourge do to you. De apothecaries, though, I keep my stores far from dem, mon." } },
+      lines = { { id = "fs_default", text = "Dey be cold, but dey be fair, an' dey fight harder dan anybody on this wall, because they know what the Scourge do to you. The apothecaries, though, I keep my stores far from them, mon." } },
       choices = {
         { text = "Wise. The apothecaries can't be trusted.", next = "BACK", reply = "Not much, mon, an' I'll keep my stores well away from dem. You do de same, eh?", fx = { align = { light = 1 } } },
         { text = "The apothecaries' work keeps this wall standing.", next = "BACK", reply = "Maybe it do, mon, but I still don't want dem near my crates. Wall can stand a little further from de vials.", fx = { align = { light = -1 } } },
@@ -164,7 +164,7 @@ P:NPC {
     },
 
     wares = {
-      lines = { { id = "wr_default", text = "Bandages, mon, always bandages, an' de holy water for dem dat need to burn a ghoul in a hurry. De Forsaken don't buy de bandages, of course, dey just stitch demselves back up an' keep walkin'." } },
+      lines = { { id = "wr_default", text = "Bandages, mon, always bandages, an' de holy water for dem dat need to burn a ghoul in a hurry. De Forsaken don't buy the bandages, of course, they just stitch demselves back up an' keep walkin'." } },
       choices = {
         { text = "Handy trick, that.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "Something else.", next = "BACK" },
@@ -174,7 +174,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_bg", text = "Darkspear, mon, from de islands, an' now quartermaster on a cold wall. Life be funny." } },
-    argent_dawn = { { id = "tp_ad", text = "Everybody fightin' de Scourge together, mon. It be de only good idea dis land had in years." } },
+    argent_dawn = { { id = "tp_ad", text = "Everybody fightin' de Scourge together, mon. It be de only good idea this land had in years." } },
     _none = { { id = "tp_none", text = "Hasana don't know dat one, mon. Ask Derrington, he know everyting an' tell nuttin'." } },
   },
 }

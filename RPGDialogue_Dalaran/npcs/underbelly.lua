@@ -123,7 +123,7 @@ P:NPC {
         { text = "You're after something down here, I'd guess.", next = "after" },
         { text = "This is stealing, plain and simple.", next = "steal" },
         { text = "Need a partner, Rexxie?", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "You came in through the plumbing, you said.", next = "rex_pipe1" },
+        { text = "How'd a goblin get into Dalaran, anyway? Through the plumbing?", next = "rex_pipe1" },
         { text = "That gold paint trick sounds like an old one.", next = "rex_gold1" },
         { text = "Who else trades down here in the sewers?", next = "w8_sew" },
         { text = "See you around, Rexxie.", next = "END" },

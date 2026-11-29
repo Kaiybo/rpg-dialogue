@@ -1141,7 +1141,7 @@ P:NPC {
     hu_dizzywig_x = {
       lines = {
         { id = "hux_default", key = true,
-          text = "Because on my books, pal, that's exactly what they are. I've got a page for every race that ties up in this harbour, and the human page is the only one with a whole column marked Will Pay Next Voyage." },
+          text = "As bad debts, pal, because on my books that's exactly what they are. I've got a page for every race that ties up in this harbour, and the human page is the only one with a whole column marked Will Pay Next Voyage." },
       },
       choices = {
         { text = "Do any of them actually pay next voyage?", next = "BACK",
@@ -1219,7 +1219,7 @@ P:NPC {
         { text = "My demon could guard your docks, Dizzywig. It doesn't sleep.", next = "xwarlock", when = { class = "WARLOCK" } },
         { text = "Can the Light help find your crates, Dizzywig?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "What do you make of humans, Wharfmaster?", next = "hu_dizzywig" },
-        { text = "You talk about humans like they're bad debts, Wharfmaster.", next = "hu_dizzywig_x", when = { race = "Human" } },
+        { text = "How do humans rate in your ledger, Wharfmaster?", next = "hu_dizzywig_x", when = { race = "Human" } },
         { text = "Am I still in the good column, Wharfmaster?", next = "hu_dizzywig_ns", when = { race = "Human", npcFlagBefore = "dizzywig_human_soft" } },
         { text = "I'll let you work.", next = "END" },
       },

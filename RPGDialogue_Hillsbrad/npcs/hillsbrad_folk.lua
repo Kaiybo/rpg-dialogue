@@ -24,7 +24,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "What do you want, stranger?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Have you any news, or have you only come to stare?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Vorrel's Revenge") }, metBefore = true }, text = "You again. Have you any news, or have you only come to stare?" },
     { id = "g_done", when = { questDone = Q_VORREL }, text = "You brought me his ring. I wear it on a cord now, because my fingers aren't what they were." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "A living thing of the Alliance in Tarren Mill. Say your piece and go, before the Deathguard notice you." },
   },
@@ -87,7 +87,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Vorrel's Revenge") } }, key = true,
           text = "I'm Monika Sengutz, and I'm waiting for my husband, though I've been told not to. Vorrel went north on the Dark Lady's business and the Scarlets took him, and nobody in this town will say the word \"dead\" to my face." },
         { id = "h_active", tags = { "news" }, when = { questActive = Q_VORREL },
           text = "You've seen him? You've spoken with him? Tell me what he said, all of it, and don't soften it for my sake." },
@@ -943,7 +943,7 @@ P:NPC {
     },
     w3_kelly = {
       lines = {
-        { id = "w3_kelly_1", text = "And he takes the credit for every good night in this house, love. I make the food, I carry the trays, I remember who wants what, and Kelly stands behind the bar polishing the same mug and accepting everyone's thanks." },
+        { id = "w3_kelly_1", text = "He pours, love, and he takes the credit for every good night in this house. I make the food, I carry the trays, I remember who wants what, and Kelly stands behind the bar polishing the same mug and accepting everyone's thanks." },
       },
       choices = {
         { text = "Do you two get on?", next = "w3_geton" },
@@ -1032,9 +1032,9 @@ P:NPC {
         { text = "What's the gossip in town?", next = "gossip" },
         { text = "Is it hard work, keeping this place fed?", next = "work" },
         { text = "Who are your regulars?", next = "d2_regulars" },
-        { text = "The soldiers tip in stories, you said.", next = "d2_stories" },
+        { text = "Do the soldiers ever tip you in stories, Neema?", next = "d2_stories" },
         { text = "Any decent ale in this house?", next = "d2_ale", when = { race = "Dwarf" } },
-        { text = "Barkeep Kelly only pours, you said.", next = "w3_kelly" },
+        { text = "What does Barkeep Kelly do around here, Neema?", next = "w3_kelly" },
         { text = "Who's staying in the rooms upstairs?", next = "x7_rooms" },
         { text = "You keep trying to guess where I'm from.", next = "x7_from" },
         { text = "Thanks, Neema.", next = "END" },

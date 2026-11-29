@@ -84,7 +84,7 @@ P:NPC {
       choices = { { text = "Patience suits you. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     scars = {
-      lines = { { id = "s_default", text = "Every one be a lesson, and I can tell you which raptor gave it and what I did wrong. I been takin' a little of the venom on purpose, a scratch at a time, and it don't lay me out for three days anymore, only one." } },
+      lines = { { id = "s_default", text = "Every one be a lesson, mon, an' I can tell you which raptor gave it and what I did wrong. I been takin' a little of de venom on purpose, a scratch at a time, and it don't lay me out for three days anymore, only one." } },
       choices = {
         { text = "You poison yourself deliberately?", next = "poison" },
         { text = "Tell me something else.", next = "BACK" },
@@ -111,7 +111,7 @@ P:NPC {
       choices = { { text = "Very educated. Something else.", next = "BACK" } },
     },
     refuge = {
-      lines = { { id = "rf_default", text = "Dey think I be mad, mon, and dey sell me bandages at twice de price because of it. De scientists like me better, because I tell dem where de ravasaurs nest, and dey write it in deir books and argue about it all night." } },
+      lines = { { id = "rf_default", text = "Dey think I be mad, mon, and they sell me bandages at twice the price because of it. The scientists like me better, because I tell them where the ravasaurs nest, and they write it in their books and argue about it all night." } },
       choices = {
         { text = "Do you trust the scientists with what you know?", next = "refuge2" },
         { text = "Twice the price for bandages. That's the goblin way.", next = "refuge2" },
@@ -127,7 +127,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "A raptor handler of the Darkspear, come to Un'Goro to learn the venomhides. They be teachin' me slow." } },
+    background = { { id = "tp_bg", text = "A raptor handler of de Darkspear, come to Un'Goro to learn the venomhides. Dey be teachin' me slow, mon." } },
     devilsaurs = { { id = "tp_dv", text = "When the ground shakes, mon, you don't look for it. You just be somewhere else." } },
     _none = { { id = "tp_none", text = "Dat I couldn't tell you, mon. Ask up at the Refuge, they write everything down." } },
   },

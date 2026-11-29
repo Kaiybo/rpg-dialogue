@@ -38,7 +38,7 @@ P:NPC {
   nodes = {
     dd_naga = {
       lines = {
-        { id = "ddn_default", text = "Because somet'ing in Blackfathom Deeps be callin' dem, and de water spirits be cryin' about it. De naga be old, older dan de Horde, and dey come from under de sea where no shaman go, so we watch, and we kill dem when dey come too close." },
+        { id = "ddn_default", text = "Because somethin' in Blackfathom Deeps be callin' them, and the water spirits be cryin' about it. The naga be old, older than the Horde, and dey come from under the sea where no shaman go, so we watch, and we kill them when they come too close." },
       },
       choices = {
         { text = "Then we should go into Blackfathom and end it.", next = "BACK", reply = "Brave talk, and maybe one day you do it. Go wit' friends, and listen to de water before you go too deep." },
@@ -51,9 +51,9 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I be Je'neu Sancrea, of da Earthen Ring. Something stir in Blackfathom Deeps, north along da strand, and da water spirits be crying out about it, so I come here to listen and to answer." },
         { id = "h_ruins", tags = { "news" }, when = { questActive = TODO_QUEST("Amongst the Ruins") },
-          text = "Da Twilight's Hammer be in da Moonshrine Ruins, deep in Blackfathom, bending da elements to their will. Find da fathom stone in da water dere and bring me its core, and da Ring may yet undo what dey be doing." },
+          text = "The Twilight's Hammer be in the Moonshrine Ruins, deep in Blackfathom, bendin' the elements to their will. Find da fathom stone in the water there and bring me its core, and the Ring may yet undo what dey be doing." },
         { id = "h_aku", tags = { "news" }, when = { questActive = TODO_QUEST("The Essence of Aku'Mai") },
-          text = "Da sapphires grow on da cave walls near da entrance of da Deeps, and da naga be cutting dem out. Bring me twenty, before da naga get any more, and we see why dey want dem so bad." },
+          text = "The sapphires grow on the cave walls near the entrance of the Deeps, and da naga be cutting them out. Bring me twenty before they get any more, mon, and we see why dey want them so bad." },
         { id = "h_sham", when = { class = "SHAMAN" },
           text = "A shaman! Den you already hear what I hear, da water talking too fast and too frightened. Da Ring could use you, if you ever want to walk dat road." },
       },
@@ -77,7 +77,7 @@ P:NPC {
     ring = {
       lines = { { id = "ri_default", text = "We be shamans of many peoples, orc and troll and tauren, who keep da balance between da elements and da world. We don't fight for any warchief, only for da earth and sea and sky, and some in Orgrimmar think dat strange." } },
       choices = {
-        { text = "Balance matters more than any banner.", next = "BACK", reply = "Ya, mon, you hear it like de Ring hears it. De elements don't know nothin' about banners, and dey never will.", fx = { align = { order = 1 } } },
+        { text = "Balance matters more than any banner.", next = "BACK", reply = "Ya, you hear it like the Ring hears it, mon. The elements don't know nothin' about banners, and they never will.", fx = { align = { order = 1 } } },
         { text = "A shaman should serve the Horde first.", next = "BACK", reply = "Da Horde be family, mon, and I'll not say different. But da earth was here before any warchief, and she'll be here after.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -105,7 +105,7 @@ P:NPC {
     tw_stance = {
       lines = { { id = "tws_default", text = "Burn dem, and da fire get loose too, mon. I want da fathom core first, so we know what dey done to da water, and den we decide." } },
       choices = {
-        { text = "Understand first, then act. You're right.", next = "BACK", reply = "Ya, mon, dat be da way. Know what's sick before you start cuttin'.", fx = { align = { light = 1 }, learn = { "twilights_hammer" } } },
+        { text = "Understand first, then act. You're right.", next = "BACK", reply = "Ya, mon, that be the way. Know what's sick before you start cuttin'.", fx = { align = { light = 1 }, learn = { "twilights_hammer" } } },
         { text = "Every day you wait, they grow stronger.", next = "BACK", reply = "Dey do, mon, and I feel it every morning. But burn blind and we lose da coast with dem.", fx = { align = { light = -1 }, learn = { "twilights_hammer" } } },
       },
     },
@@ -153,7 +153,7 @@ P:NPC {
     xwhy = {
       lines = { { id = "xw_default", text = "Because da sea don't care whose ruin it be, and when da water go sick, it be sick at Zoram'gar too. Da elves and us, we drink from da same coast, whether we like it or not." } },
       choices = {
-        { text = "Then the elves should help clean it.", next = "BACK", reply = "Dey should, mon, and maybe one day dey will. Da water don't care who start da cleanin'.", fx = { align = { honor = 1 } } },
+        { text = "Then the elves should help clean it.", next = "BACK", reply = "They should, mon, and maybe one day they will. Da water don't care who start the cleanin'.", fx = { align = { honor = 1 } } },
         { text = "Let the elves rot. We fix what's ours.", next = "BACK", reply = "Ours be the whole coast, mon, whether we like it or no. Sick water swim to Zoram'gar too.", fx = { align = { honor = -1 } } },
       },
     },
@@ -212,14 +212,14 @@ P:NPC {
   start = "hello",
   nodes = {
     watch = {
-      lines = { { id = "wt_default", text = "Dat be my whole job, mon. I count da heads dat come up at dusk and I count da ones dat go back down at dawn, and when da two numbers don't match I go wake Karang. Last week dey didn't match three nights running." } },
+      lines = { { id = "wt_default", text = "Dat be my whole job, mon. I count the heads that come up at dusk and I count the ones that go back down at dawn, and when the two numbers don't match I go wake Karang. Last week they didn't match three nights runnin'." } },
       choices = {
         { text = "Where did the missing ones go?", next = "watch2" },
         { text = "Something else.", next = "BACK" },
       },
     },
     watch2 = {
-      lines = { { id = "wt2_default", text = "Up da strand toward da old elf ruins, where dey be digging in da sand for something. Naga don't dig for fun, mon, so whatever be under dere, dey want it more dan dey want us, and dat be da only reason we still got tents." } },
+      lines = { { id = "wt2_default", text = "Up the strand toward the old elf ruins, where dey be diggin' in the sand for somethin'. Naga don't dig for fun, mon, so whatever be under there, they want it more than they want us, and that be the only reason we still got tents." } },
       choices = {
         { text = "Then strike while their backs are turned.", next = "BACK", reply = "Dat be what Karang say too, and why he send for fighters like you. Hit dem while dey be looking down.", fx = { align = { order = -1 } } },
         { text = "Watch longer. Learn what they're digging for.", next = "BACK", reply = "Patient, mon, like a good fisherman. I keep counting heads, den, and you keep your spear dry.", fx = { align = { order = 1 } } },
@@ -227,7 +227,7 @@ P:NPC {
       },
     },
     city = {
-      lines = { { id = "ci_default", text = "You got dat right. Da elves call it Zoram, and when da tide go out you see da tops of da towers standing in da surf like broken teeth. Da old folk on da Isles would say a place like dat keep its dead, and I not be going out dere to find out." } },
+      lines = { { id = "ci_default", text = "You got that right. The elves call it Zoram, and when the tide go out you see the tops of the towers standin' in the surf like broken teeth. The old folk on the Isles would say a place like dat keep its dead, and I not be goin' out there to find out." } },
       choices = {
         { text = "And the Deeps beyond it?", next = "city2" },
         { text = "Something else.", next = "BACK" },
@@ -312,7 +312,7 @@ P:NPC {
         { id = "w_best2_w1", when = { race = "Orc" }, text = "You be orc, so you know dat kind of pride. Maybe you talk to him, warrior to warrior. He won't listen to me." },
       },
       choices = {
-        { text = "Pride keeps a post standing.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Maybe. Or it keep it standing right up until it fall over." },
+        { text = "Pride keeps a post standing.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Maybe, mon. Or maybe it keep standin' right up until de day it fall over." },
         { text = "Pride gets people killed.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Dat's what I say, mon. Say it to Karang, and duck." },
         { text = "Something else, Marukai.", next = "BACK" },
       },
@@ -409,7 +409,7 @@ P:NPC {
       },
     },
     sister = {
-      lines = { { id = "si_default", text = "Da old boat songs, da ones we sing rowing out from da Isles before Zalazane take dem from us. She had a voice dat carry over water like a gull's, and da little ones follow her round da village just to hear it. I try to sing dem now and it come out wrong, but I try." } },
+      lines = { { id = "si_default", text = "The old boat songs, the ones we sing rowin' out from the Isles before Zalazane take them from us. She had a voice that carry over water like a gull's, and the little ones follow her round da village just to hear it. I try to sing dem now and it come out wrong, but I try." } },
       choices = {
         { text = "Sing them anyway. She'd know the tune.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Something else.", next = "BACK" },
@@ -444,7 +444,8 @@ P:NPC {
         { text = "What will you do with the charms, once they're back?", next = "w_charms" },
         { text = "Ask me anything, Mitsuwa.", next = "x5_ask" },
         { text = "How is Zoram'gar holding up?", next = "x5_zoram" },
-        { text = "I'll bring the charms back.", next = "END" },
+        { text = "I'll bring the charms back.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Troll Charm") } } },
+        { text = "Your kin's charms are home, Mitsuwa. Rest easy.", next = "END", when = { questDone = TODO_QUEST("Troll Charm") } },
       },
     },
     kin = {
@@ -470,13 +471,13 @@ P:NPC {
       lines = { { id = "re_default", text = "Some days, mon. Some days I want to go up dat valley with a torch and burn every den I find. Other days I think da furbolgs be sick, not wicked, and burning dem won't bring nobody back." } },
       choices = {
         { text = "Blood for blood. Your kin deserve it.", next = "BACK", reply = "Ya, mon, part of me want dat too. But blood don't bring nobody home, it only make more empty beds.", fx = { align = { light = -1 } } },
-        { text = "Bring the charms home. Let the dead rest.", next = "BACK", reply = "Ya, mon, dat be what my heart say on da quiet days. Bring dem home, and da spirits will do da rest.", fx = { align = { light = 1 } } },
+        { text = "Bring the charms home. Let the dead rest.", next = "BACK", reply = "Ya, mon, that be what my heart say on the quiet days. Bring them home, and the spirits will do the rest.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
     w_charms = {
       lines = {
-        { id = "w_charms_default", text = "Hang one over de door for each of my kin, mon, and burn de sea-grass knot on de beach at dusk while I sing de old boat song. De smoke carry dem home to de loa, de witch doctors say, and den dey not be wanderin' in dis cold forest no more." },
+        { id = "w_charms_default", text = "Hang one over the door for each of my kin, mon, and burn the sea-grass knot on the beach at dusk while I sing the old boat song. The smoke carry them home to de loa, the witch doctors say, and then they not be wanderin' in dis cold forest no more." },
       },
       choices = {
         { text = "Will you sing it alone?", next = "w_charms2" },
@@ -517,8 +518,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "You! You look like you can swing a blade. Do you want to see a hydra die?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and Vorsha's still breathing. That bothers me more than you know." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } }, text = "You! You look like you can swing a blade. Do you want to see a hydra die?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") }, metBefore = true }, text = "Back again, and Vorsha's still breathing. That bothers me more than you know." },
     { id = "g_done", when = { questDone = TODO_QUEST("Vorsha the Lasher") },
       text = "Vorsha is dead! I've told it to every orc on this beach, and some of them twice." },
   },
@@ -534,7 +535,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } }, key = true,
           text = "I am Muglash. Vorsha the Lasher, the fiendish hydra that roams the seas, has taken too many of ours from these shores, and I mean to call her up and kill her, but I can't do it alone." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Vorsha the Lasher") },
           text = "The naga keep a brazier on the strand, and when it's lit, Vorsha comes. Guard my back while I get to it, then we fight her together, and if I fall, finish her and tell the runner at Zoram'gar." },
@@ -547,13 +548,14 @@ P:NPC {
       },
       choices = {
         { text = "Why do you hate this hydra so much?", next = "why" },
-        { text = "How do you call up a hydra?", next = "brazier" },
-        { text = "Wouldn't it be smarter to leave her be?", next = "leave" },
+        { text = "How do you call up a hydra?", next = "brazier", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
+        { text = "Wouldn't it be smarter to leave her be?", next = "leave", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
         { text = "What is Zoram'gar doing on this beach?", next = "outpost" },
         { text = "What will you do now she's dead?", next = "after", when = { questDone = TODO_QUEST("Vorsha the Lasher") } },
-        { text = "A shaman could ask the waters where she sleeps.", next = "shaman", when = { class = "SHAMAN" } },
+        { text = "A shaman could ask the waters where she sleeps.", next = "shaman", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") }, class = "SHAMAN" } },
         { text = "What was Gorlash like?", next = "w_gorlash" },
-        { text = "I'll help you kill her.", next = "END" },
+        { text = "I'll help you kill her.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
+        { text = "Good hunting, Muglash. Find yourself another hydra.", next = "END", when = { questDone = TODO_QUEST("Vorsha the Lasher") } },
       },
     },
     why = {
@@ -1190,8 +1192,8 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, friend. Da beasts be quiet for you. Come in, and leave your worries at de gate." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Easy, mon. Da beasts don't like you today, so keep your voice down." },
-    { id = "g_hello", text = "Easy, mon. Leave da shouting at da gate, da beasts don't like it." },
-    { id = "g_back", when = { metBefore = true }, text = "You come back for your beast, or bring me another one?" },
+    { id = "g_hello", text = "Easy, mon. Leave the shoutin' at the gate, for da beasts don't like it." },
+    { id = "g_back", when = { metBefore = true }, text = "You come back for your beast, mon, or you bringin' me another one?" },
   },
 
   notice = {
@@ -1204,7 +1206,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Qeeju, and dese be my stables. I keep your beasts fed and quiet while you go do whatever you hunters do in dese trees, and I don't ask too many questions." },
+          text = "Qeeju, an' dese be my stables. I keep your beasts fed and quiet while you go do whatever you hunters do in dese trees, and I don't ask too many questions." },
         { id = "h_troll", when = { race = "Troll" },
           text = "Ah, a Darkspear, far from da Echo Isles like me! Qeeju, and dese be my stables, and you be welcome to sit wit' da beasts any time you miss da sound of da sea, because dey breathe slow like da tide." },
       },
@@ -1214,7 +1216,7 @@ P:NPC {
       },
       choices = {
         { text = "Quiet beasts are happy beasts.", next = "BACK", reply = "Dat be true, mon. You learn well.", fx = { align = { light = 1 } } },
-        { text = "Beasts need discipline, not coddling.", next = "BACK", reply = "Den keep your own beast, and see how long it stay.", fx = { align = { light = -1 } } },
+        { text = "Beasts need discipline, not coddling.", next = "BACK", reply = "Den keep your own beast, mon, and see how long it stay.", fx = { align = { light = -1 } } },
         { text = "I'd like to use the stables.", next = "BUSINESS" },
         { text = "How do you keep them so calm?", next = "calm" },
         { text = "Any beasts here worth taming?", next = "tame" },
@@ -1258,7 +1260,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
     song = {
-      lines = { { id = "sg_default", text = "Old songs from da islands, about da tide and da raptors and da loa who watch da hunt. Da beasts don't understand da words, but dey understand a slow voice, and a slow voice be hard to find in a war camp." } },
+      lines = { { id = "sg_default", text = "Old songs from the islands, about the tide and the raptors and da loa who watch the hunt. The beasts don't understand the words, but dey understand a slow voice, and a slow voice be hard to find in a war camp." } },
       choices = { { text = "Something else.", next = "BACK", fx = { learn = { "echo_isles" } } } },
     },
     home = {
@@ -1307,7 +1309,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "Beasts, mon, and da songs dat calm dem. Not much else worth knowin'." } },
+    knows = { { id = "tp_knows", text = "Beasts, mon, and the songs that calm them. Not much else worth knowin'." } },
     echo_isles = { { id = "tp_echo", text = "Home, mon, and Zalazane sittin' on it like a vulture. One day we take it back." } },
     _none = { { id = "tp_none", text = "Qeeju don't know dat one, mon. Ask a beast; dey know more dan you t'ink." } },
   },

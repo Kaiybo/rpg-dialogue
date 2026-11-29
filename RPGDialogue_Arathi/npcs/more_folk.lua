@@ -245,10 +245,12 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Sunken Treasure") } }, key = true,
           text = "Doctor Draxlegauge, engineer, physician when required, and the reason half the Professor's machines still work. The treasure's been on the sea floor so long it's calcified into thick stone, but a little gnomish ingenuity goes a long way!" },
         { id = "h_gems_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Sunken Treasure"), days = 3 } },
           text = "The gems are with O'Breen, and the Captain will be very pleased, and just wait until word gets back to Fleet Master Seahorn! I've already started a paper on the goggles, though nobody here will read it." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Sunken Treasure") },
+          text = "Doctor Draxlegauge, engineer and occasional physician. The gems are up off the sea floor at last, and I'm already improving the goggles for the next poor soul who needs them." },
         { id = "h_engineer", when = { profession = "Engineering" },
           text = "An engineer! Come, come, and look at this coil, because I've had nobody to show it to but Lolo, and Lolo only asks whether it's edible." },
       },
@@ -258,7 +260,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about these goggles of yours.", next = "goggles" },
-        { text = "Why not go down for the gems yourself?", next = "swim" },
+        { text = "Why not go down for the gems yourself?", next = "swim", when = { ["not"] = { questDone = TODO_QUEST("Sunken Treasure") } } },
         { text = "How does a gnome end up with pirates?", next = "pirates" },
         { text = "What's in the cave up the hill?", next = "cave" },
         { text = "What happened to Gnomeregan, from your side?", next = "gnomeregan", when = { race = "Gnome" } },
@@ -1269,7 +1271,7 @@ P:NPC {
         { text = "Why should a warrior learn to cook?", next = "warrior" },
         { text = "Who eats at your fire?", next = "eaters" },
         { text = "Hammerfall has a heavy name for a small fort.", next = "hammerfall" },
-        { text = "You spoke of the camps.", next = "camps", when = { race = "Orc" } },
+        { text = "Were you in the internment camps, Slagg?", next = "camps", when = { race = "Orc" } },
         { text = "I cook a little myself. What do the Highlands offer?", next = "larder", when = { profession = "Cooking" } },
         { text = "What would you cook for a feast here?", next = "w2_feast" },
         { text = "Not now.", next = "END" },
@@ -1520,7 +1522,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Deep Sea Salvage") } }, key = true,
           text = "Nilzlix, first mate of the Harbinger, and keeper of the logs for what used to be three ships. Two of them ran aground on some sort of temple in the reef, and their charts and logs went down with them, which is my problem and could be your payday." },
         { id = "h_active", when = { questActive = TODO_QUEST("Deep Sea Salvage") },
           text = "The Maiden's Folly and the Spirit of Silverpine are both out past the rocks, you can see the masts. The charts and the logs will be in the captains' cabins, in the lockboxes, and the naga are swimming all over them, so mind yourself." },
@@ -1540,7 +1542,7 @@ P:NPC {
         { text = "What does a first mate do with no ship moving?", next = "mate" },
         { text = "What has this cost the Raiders so far?", next = "cost" },
         { text = "I can stay under longer than most. Where exactly?", next = "x_swim", when = { class = { "DRUID", "SHAMAN", "WARLOCK" } } },
-        { text = "A lockbox, you say. I'm good with locks.", next = "x_rogue", when = { class = "ROGUE" } },
+        { text = "If those logs are locked away, Nilzlix, I'm good with locks.", next = "x_rogue", when = { class = "ROGUE" } },
         { text = "Does Booty Bay know you're stuck here?", next = "x_goblin", when = { race = { "Goblin", "Gnome" } } },
         { text = "Keep your ledger dry, Nilzlix.", next = "END" },
       },
@@ -1917,7 +1919,7 @@ P:NPC {
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "What hides do the Highlands give you?", next = "hides" },
         { text = "A soldiers' camp must go through a lot of leather.", next = "camp" },
-        { text = "You said a man has to keep his scalp.", next = "danger" },
+        { text = "Do men really lose their scalps out in these Highlands?", next = "danger" },
         { text = "Which hide here is hardest to take off whole?", next = "x_skin", when = { profession = { "Skinning", "Leatherworking" } } },
         { text = "Where should a hunter look for good pelts?", next = "x_hunter", when = { class = "HUNTER" } },
         { text = "Who else keeps Refuge Pointe supplied?", next = "af_neigh" },
@@ -2002,7 +2004,7 @@ P:NPC {
     danger = {
       big = true,
       lines = {
-        { id = "da_default", text = "I meant it plainly. The Witherbark trolls to the east take heads, the Boulderfist ogres to the west take everything, and the Syndicate hold Stromgarde's streets. I go out for hides with two of the Captain's men or not at all." },
+        { id = "da_default", text = "Some do, and I mean that plainly. The Witherbark trolls to the east take heads, the Boulderfist ogres to the west take everything, and the Syndicate hold Stromgarde's streets. I go out for hides with two of the Captain's men or not at all." },
       },
       choices = {
         { text = "No hide is worth a life. You're right to wait.", next = "BACK", reply = "So my wife said, in her last letter, and she underlined it.", fx = { align = { order = 1 } } },

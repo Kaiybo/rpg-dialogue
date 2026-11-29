@@ -146,7 +146,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, ask me anything. Wine first, if you can manage it." },
       },
       choices = {
-        { text = "You mentioned a free bottle.", next = "offer", when = { ["not"] = { questDone = TODO_QUEST("Wine Shop Advert") } } },
+        { text = "Do you ever give away a free bottle, Renato?", next = "offer", when = { ["not"] = { questDone = TODO_QUEST("Wine Shop Advert") } } },
         { text = "Why should I believe it's the best?", next = "best" },
         { text = "You can't run the winery alone.", next = "family" },
         { text = "You must shout like this all day.", next = "square" },
@@ -1695,7 +1695,7 @@ P:NPC {
         { text = "Show me your armor.", next = "BUSINESS" },
         { text = "Why is business so good?", next = "boom" },
         { text = "I could carry something for you.", next = "resupply", when = { ["not"] = { questDone = TODO_QUEST("Harlan Needs a Resupply") } } },
-        { text = "You mentioned three sellers.", next = "staff" },
+        { text = "Who sells the armour in here, Harlan?", next = "staff" },
         { text = "Warriors go through armor fast. Who else is buying?", next = "warrior", when = { class = "WARRIOR" } },
         { text = "I'd wager someone tries the back window now and then.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Trade with the Mage Quarter looks good from here.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },

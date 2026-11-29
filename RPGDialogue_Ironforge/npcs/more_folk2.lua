@@ -1483,7 +1483,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "Hands Springsprocket, and this crate is meant for the inn at Kharanos. I can't get through the pass myself with the troggs in it, and it'll be days before a mountaineer escort comes by." },
+        { id = "h_default", text = "Hands Springsprocket, and this crate is meant for the inn at Kharanos. I can't get through the pass myself with the troggs in it, and it'll be days before a mountaineer escort comes by.", when = { ["not"] = { questDone = TODO_QUEST("Supplies to Tannok") } } },
         { id = "h_done", when = { questDone = TODO_QUEST("Supplies to Tannok") }, text = "There's my courier! The inn's stocked, Tannok's stopped worrying, and I've another crate half packed if the pass stays this bad." },
       },
       again = {
@@ -1629,7 +1629,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "Tannok Frosthammer, an' I help Innkeeper Belm keep this place stocked an' standin'. We've had scarce word from Anvilmar since the troggs overran the pass, an' I'll admit it's been weighin' on me." },
+        { id = "h_default", text = "Tannok Frosthammer, an' I help Innkeeper Belm keep this place stocked an' standin'. We've had scarce word from Anvilmar since the troggs overran the pass, an' I'll admit it's been weighin' on me.", when = { ["not"] = { questDone = TODO_QUEST("Supplies to Tannok") } } },
         { id = "h_done", when = { questDone = TODO_QUEST("Supplies to Tannok") }, text = "There's the one who brought the supplies from Hands! I was beginnin' tae worry, an' now I can worry about somethin' else for a change. Make yerself comfortable." },
       },
       again = {
@@ -1821,7 +1821,7 @@ P:NPC {
         { id = "h_again3", text = "Aye? I'm listenin', wi' one ear on the tunnel." },
       },
       choices = {
-        { text = "Tell me about this Shimmer Stout.", next = "stout" },
+        { text = "What are you drinking out here, Barleybrew?", next = "stout" },
         { text = "Who is the stout for?", next = "kadrell" },
         { text = "What do you watch for at this gate?", next = "gate" },
         { text = "A Barleybrew in the Mountaineers, not the brewery.", next = "family", when = { race = "Dwarf" } },
@@ -1833,7 +1833,7 @@ P:NPC {
       },
     },
     stout = {
-      lines = { { id = "st_default", text = "Rejold's newest, brewed out at Brewnall Village wi' somethin' in it he'll no' name, even tae me. It's dark as a mine an' it sets yer head turnin', an' I've never had its like." } },
+      lines = { { id = "st_default", text = "Shimmer Stout, Rejold's newest, brewed out at Brewnall Village wi' somethin' in it he'll no' name, even tae me. It's dark as a mine an' it sets yer head turnin', an' I've never had its like." } },
       choices = {
         { text = "Better than Thunder Ale?", next = "stout_rival" },
         { text = "Something else.", next = "BACK" },

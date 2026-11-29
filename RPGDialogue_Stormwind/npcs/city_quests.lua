@@ -302,7 +302,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("The Corruption Abroad") } },
           text = "I am Argos Nightwhisper. I have travelled from afar to seek help, because it is said that brave adventurers roam these city streets, and my brother Gershala needs help in Darkshore, in the seaside town of Auberdine." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("The Corruption Abroad") },
           text = "You will go to Gershala? Thank you. Take the ship from Menethil Harbor to Auberdine, and tell him that his brother sent you, and that I am well, even if Stormwind's food is not." },

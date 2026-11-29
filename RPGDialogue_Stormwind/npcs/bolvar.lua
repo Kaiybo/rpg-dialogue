@@ -338,7 +338,7 @@ P:NPC {
         { text = "Onyxia is dead, Highlord. I was there in her lair.", next = "xcl_onyxia", when = { cleared = "Onyxia's Lair", faction = "Alliance", questDone = TODO_QUEST("The Great Masquerade") } },
         { text = "Nefarian is dead. What becomes of Blackrock Mountain now?", next = "xcl_bwl", when = { cleared = "Blackwing Lair", faction = "Alliance" } },
         { text = "Do small companies like ours still matter to Stormwind, Highlord?", next = "xpt_bolvar", when = { party = true } },
-        { text = "You mentioned someone else like me, Highlord?", next = "xalt_bolvar", when = { alt = true } },
+        { text = "Have you met someone like me before, Highlord?", next = "xalt_bolvar", when = { alt = true } },
         { text = "Will King Varian come home, Highlord?", next = "hu_varian", when = { race = "Human" } },
         { text = "Our people are tired, Highlord. The Alliance asks too much.", next = "hu_strain", when = { race = "Human" } },
         { text = "What are humans, at heart, Highlord?", next = "hu_what", when = { race = { "Dwarf", "Gnome", "NightElf" } } },

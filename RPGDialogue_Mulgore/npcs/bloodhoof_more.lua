@@ -402,7 +402,7 @@ P:NPC {
     },
     w7_wait = {
       lines = {
-        { id = "w7_wait_l1", text = "I carve little loa masks out of bark, mon, and give dem to the tauren calves, who think dey be the funniest things in de world. De elders frown, but de calves love dem, and de masks keep de bad dreams away, my grandmother said." },
+        { id = "w7_wait_l1", text = "I carve little loa masks out of bark, mon, and give them to the tauren calves, who think dey be the funniest things in the world. The elders frown, but the calves love them, and the masks keep bad dreams away, my grandmother said." },
       },
       choices = {
         { text = "Do they keep bad dreams away?", next = "w7_wait2" },
@@ -413,7 +413,7 @@ P:NPC {
     w7_wait2 = {
       lines = {
         { id = "w7_wait2_l1", text = "De calves say yes, mon, and de calves would know. One little one came to me and said she slept all night without dreaming of quilboar, and dat be worth more dan any blessing I could give." },
-        { id = "w7_wait2_l2", when = { race = "Troll" }, text = "De calves say so, mon, and you know how de old charms work: dey work if you believe. Come and help me carve one; I show you de old pattern from de Echo Isles, de one with de wide eyes." },
+        { id = "w7_wait2_l2", when = { race = "Troll" }, text = "The calves say so, mon, and you know how de old charms work: they work if you believe. Come and help me carve one; I show you the old pattern from the Echo Isles, the one with the wide eyes." },
       },
       choices = {
         { text = "I'd like that.", next = "BACK", reply = "Den sit, mon, and bring your knife." },

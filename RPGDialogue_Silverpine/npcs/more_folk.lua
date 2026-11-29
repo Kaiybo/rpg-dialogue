@@ -69,8 +69,8 @@ P:NPC {
     },
     w3_isles = {
       lines = {
-        { id = "w3_isles_1", text = "Every mornin', mon, when de fog come in off de lake instead of de sun off de sea. Silverpine be cold and grey and full of wolves, and Tiev's toes never warm up, but de water here need help, and de loa don't send you where it be comfortable." },
-        { id = "w3_isles_2", when = { race = "Troll" }, text = "Every mornin', {g:brotha|sista}, and you know how it be. De fog come in where de sun ought to, and de toes never warm, but de loa don't send us where it be comfortable, ya?" },
+        { id = "w3_isles_1", text = "Every mornin', mon, when de fog come in off de lake instead of de sun off de sea. Silverpine be cold and grey and full of wolves, and Tiev's toes never warm up, but the water here need help, and the loa don't send you where it be comfortable." },
+        { id = "w3_isles_2", when = { race = "Troll" }, text = "Every mornin', {g:brotha|sista}, and you know how it be. De fog come in where de sun ought to, and de toes never warm, but the loa don't send us where it be comfortable, ya?" },
       },
       choices = {
         { text = "What would you do first, back home?", next = "w3_home" },
@@ -123,7 +123,7 @@ P:NPC {
     },
     spirit_sick = {
       lines = {
-        { id = "ss_default", text = "Tiev don't know for sure, but de whole forest be sick, ya? De dead walk it, de worgen howl in it, and de rot of Lordaeron run down into every stream. De water spirits feel all of it." },
+        { id = "ss_default", text = "Tiev don't know for sure, but de whole forest be sick, ya? De dead walk it, de worgen howl in it, and de rot of Lordaeron run down into every stream. The water spirits feel all of it." },
       },
       choices = {
         { text = "Can it be healed?", next = "spirit_heal" },
@@ -165,7 +165,7 @@ P:NPC {
       lines = {
         { id = "sa_default", text = "A water sapta, from Islen, to let you see into de spirit world. Bring Tiev one as proof you be ready, and Tiev will put his bracers and de last drops of water on de brazier so you can speak to de spirit too." },
         { id = "sa_active", when = { questActive = TODO_QUEST("Call of Water") },
-          text = "Bring de sapta here, {g:brotha|sista}, and don't worry none about seein' into de spirit world wit' it. Ol' Tiev know a trick or two about how de sapta magic works." },
+          text = "Bring de sapta here, {g:brotha|sista}, and don't worry none about seein' into de spirit world wit' it. Ol' Tiev know a trick or two about how the sapta magic works." },
       },
       choices = {
         { text = "What trick?", next = "sapta_trick" },
@@ -185,7 +185,7 @@ P:NPC {
     forsaken = {
       big = true,
       lines = {
-        { id = "fo_default", text = "Alone, but not so lonely, mon. De Forsaken at de Sepulcher be strange, and dey smell like old graves, but dey Horde, and Thrall say dey Horde, so Tiev say it too." },
+        { id = "fo_default", text = "Alone, but not so lonely, mon. De Forsaken at de Sepulcher be strange, and dey smell like old graves, but they Horde, and Thrall say they Horde, so Tiev say it too." },
         { id = "fo_forsaken", when = { race = "Scourge" },
           text = "Alone, but you here now, so not so alone! Tiev don't mind de Forsaken, though Tiev wonder sometimes what de loa think of folk who don't stay dead." },
       },
@@ -652,7 +652,7 @@ P:NPC {
         { text = "Who buys fish in a forest of the dead?", next = "buyers" },
         { text = "Does the lake give up anything besides fish?", next = "haul", when = { profession = "Fishing" } },
         { text = "Does anything live in Lordamere besides fish?", next = "d2_deep" },
-        { text = "You keep your trade small on purpose, you said.", next = "d2_small" },
+        { text = "Why keep your trade so small, Killian?", next = "d2_small" },
         { text = "Living fishermen don't last long on this shore, I'd guess.", next = "d2_living", when = { race = { "Orc", "Troll", "Tauren" } } },
         { text = "I'll leave you to your lines.", next = "END" },
       },

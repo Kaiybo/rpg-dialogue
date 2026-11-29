@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_done", when = { questDone = TODO_QUEST("Weapons of Spirit") }, text = "How dat weapon sit in your hand, mon? It remember every beast you caught for it." },
     { id = "g_away", when = { away = 14 }, text = "You been gone {away}, and da muisek in my jars been restless da whole time. Maybe dey missed you." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Da camp says you been useful, and Uzer'i has a use for useful people." },
-    { id = "g_word_deceived", when = { word = "deceived" }, text = "Da camp says you told somebody a story dat wasn't true. Careful, mon; da spirits hear lies too, and dey hold grudges." },
+    { id = "g_word_deceived", when = { word = "deceived" }, text = "The camp says you told somebody a story that wasn't true. Careful, mon; da spirits hear lies too, and they hold grudges." },
   },
 
   notice = {
@@ -39,7 +39,7 @@ P:NPC {
         { id = "h_return", when = { questDone = TODO_QUEST("A Strange Request"), questBefore = TODO_QUEST("Testing the Vessel") },
           text = "Da herbs are just what I needed, and da vessel is ready. Now we see if it work, and if you do." },
         { id = "h_vessel", tags = { "news" }, when = { questActive = TODO_QUEST("Testing the Vessel") },
-          text = "Da wildkin in da Hinterlands, mon, da owlbeasts dat once belonged to da elves' moon goddess. Kill dem, then shrink dem with da vessel before da muisek escape." },
+          text = "Da wildkin in the Hinterlands, mon, the owlbeasts that once belonged to the elves' moon goddess. Kill them, then shrink dem with the vessel before the muisek escape." },
         { id = "h_hippo", tags = { "news" }, when = { questActive = TODO_QUEST("Hippogryph Muisek") },
           text = "Hippogryphs been loyal to da elves for a long time, and dere spirits are steady. Dat steadiness is what I want in a weapon." },
         { id = "h_mats", when = { questActive = TODO_QUEST("Natural Materials") },
@@ -61,7 +61,7 @@ P:NPC {
         { text = "Binding spirits in jars is cruel, Uzer'i.", next = "shaman", when = { class = { "SHAMAN", "DRUID" } } },
         { text = "Is my companion's spirit safe from you?", next = "hunter", when = { class = "HUNTER" } },
         { text = "What work do you have?", next = "BUSINESS" },
-        { text = "Which jar holds the spirit that owes you money?", next = "w7_jar" },
+        { text = "Which of your jars has the best story, Uzer'i?", next = "w7_jar" },
         { text = "Later, witch doctor.", next = "END" },
       },
     },
@@ -157,14 +157,14 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_bg", text = "Darkspear born, witch doctor trained, and sent out here to find what da land got to give. Dat's all you need, mon." } },
-    advice = { { id = "tp_ad", text = "Never kill a big beast and walk away whistlin'. Somethin' might be followin' you home." } },
+    advice = { { id = "tp_ad", text = "Never kill a big beast and walk away whistlin', mon. Somethin' might be followin' you home." } },
     cenarion_circle = { { id = "tp_cc", text = "Da druids would not like my jars, mon, so I don't invite dem over." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin lead the Darkspear well, mon, and he keep us close to the Warchief, which is smart. A troll alone in this world is a troll in a cookpot." } },
     darkspear = { { id = "tp_darkspear", text = "The Darkspear be small in number and big in spirit, mon. We come from the Echo Isles, and one day we be going back there to clean house." } },
     zul_gurub = { { id = "tp_zul_gurub", text = "Zul'Gurub got the Blood God himself wakin' up, and the Gurubashi priests be fools for it. You don't want a god who drinks blood, mon, because he never stop being thirsty." } },
     thrall = { { id = "tp_thrall", text = "The Warchief save the Darkspear from the sea witch and the humans both, and Uzer'i don't forget a debt like that. Uzer'i put a little extra spirit in the weapons for him." } },
     dire_maul = { { id = "tp_dire_maul", text = "The ogres in Dire Maul got all kinds of spirits trapped in that place, old ones, elf ones. Uzer'i would like a jar or two of them, mon, if anybody be brave enough to fetch them." } },
-    tyrande = { { id = "tp_tyrande", text = "The night elf priestess think her moon goddess keep her safe. Uzer'i got a little vessel ready for her too, just in case." } },
+    tyrande = { { id = "tp_tyrande", text = "De night elf priestess think her moon goddess keep her safe. Uzer'i got a little vessel ready for her too, just in case." } },
     _none = { { id = "tp_none", text = "Dat I don't know, mon, and da loa not tellin' me either, no matter how many chickens I offer." } },
   },
 }

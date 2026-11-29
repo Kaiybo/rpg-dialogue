@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "Alchemy should heal the Dark Lady's people before it harms anyone.", next = "BACK", reply = "A tidy sentiment. The Royal Apothecaries may not share it, but I do.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A potion's worth is in how much damage it can do.", next = "BACK", reply = "Spoken like Faranell's best pupil. I'd keep you off my healing draughts.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "You speak of your patients as if they're gone.", next = "patients" },
+        { text = "What became of your patients from before the plague, Doctor?", next = "patients" },
         { text = "What does the Society actually make here?", next = "society" },
         { text = "Teach me alchemy.", next = "BUSINESS", when = { profession = "Alchemy" } },
         { text = "How did a physician come to the Society?", next = "join" },
@@ -215,7 +215,7 @@ P:NPC {
         { text = "Tell me about the farm.", next = "farm" },
         { text = "Teach me herbalism.", next = "BUSINESS", when = { profession = "Herbalism" } },
         { text = "What still grows in Tirisfal these days?", next = "herbs" },
-        { text = "You mentioned your late husband.", next = "husband" },
+        { text = "Were you married, before the plague, Martha?", next = "husband" },
         { text = "What can the living learn from you?", next = "living", when = { race = { "Orc", "Tauren", "Troll" } } },
         { text = "Your peacebloom looks happy enough to me.", next = "druid", when = { class = "DRUID" } },
         { text = "What did your mother grow in her garden?", next = "w3_garden" },

@@ -250,7 +250,7 @@ P:NPC {
         { id = "fn_farmhand", when = { origin = "human_westfall_farmhand" }, text = "The Saldeans and the Furlbrows, mostly, and you'll know them better than I do these days. Tell Verna Furlbrow that Topper's alive, if you're ever down that way, and don't tell her where." },
       },
       choices = {
-        { text = "Why didn't you say goodbye?", next = "f_goodbye" },
+        { text = "Why don't your old neighbours know where you went?", next = "f_goodbye" },
         { text = "I know the Furlbrows. They're still there.", next = "f_furlbrows", when = { questDone = TODO_QUEST("Poor Old Blanchy") } },
         { text = "Let's talk about something else.", next = "BACK" },
       },

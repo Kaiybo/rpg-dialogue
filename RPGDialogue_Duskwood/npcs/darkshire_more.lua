@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "What's moving where it shouldn't, lately?", next = "raven" },
         { text = "Who needs supplies most these days?", next = "sven" },
-        { text = "You said someone hasn't been seen in a while.", next = "hermit" },
+        { text = "Is there anyone you haven't seen in a while?", next = "hermit", when = { ["not"] = { questDone = TODO_QUEST("Translation to Ello") } } },
         { text = "Your family seems to have a hand in everything in Darkshire.", next = "family" },
         { text = "Do you walk under the Light, Elaine?", next = "light", when = { class = "PRIEST" } },
         { text = "About the hermit you sent me to...", next = "hermit_after", when = { questDone = TODO_QUEST("Translation to Ello") } },
@@ -409,7 +409,7 @@ P:NPC {
         { text = "What's the road to Nethergarde like?", next = "road" },
         { text = "Why does Darkshire supply Nethergarde?", next = "why" },
         { text = "I'd guessed you answered to the Night Watch.", next = "watch" },
-        { text = "I've walked that road. It's worse than you say.", next = "veteran", when = { questDone = TODO_QUEST("Supplies for Nethergarde") } },
+        { text = "I've walked the road to Nethergarde, Sorigal. It's worse than anyone says.", next = "veteran", when = { questDone = TODO_QUEST("Supplies for Nethergarde") } },
         { text = "Nethergarde's mages. What do they need so badly?", next = "mage", when = { class = "MAGE" } },
         { text = "Your crates go missing on the road. Who's taking them?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "An escort would see your crates safely to Nethergarde, Watchmaster.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -1322,7 +1322,7 @@ P:NPC {
 
         { text = "Why can't you go out?", next = "grave" },
         { text = "Why haven't Stormwind's guards come?", next = "guards" },
-        { text = "You talk as if something's coming.", next = "dark" },
+        { text = "Do you think something is coming to Darkshire?", next = "dark" },
         { text = "I could walk you to the cemetery.", next = "escort", when = { minLevel = 25 } },
         { text = "I could slip past the dead to your father's grave.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "A light spell would hold the dead back from the graves.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
