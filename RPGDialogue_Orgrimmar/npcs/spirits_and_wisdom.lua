@@ -134,10 +134,10 @@ P:NPC {
     third = "{name} met Uthel'nay, a Darkspear mage trainer in Orgrimmar's Valley of Spirits.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Speak as long as you like, friend. My students can burn the place down for you." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Speak as long as you like, friend. My students can burn the place down while we talk, ya." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Speak quick, mon. My students be setting fire to things, and I have no time for you." },
     { id = "g_hi", text = "Speak quick, mon, I've got students setting fire to the curtains again." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, maybe this time you'll remember what I taught you." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, maybe dis time you remember what I teach you." },
     { id = "g_smoke", text = "If you smell smoke, mon, don't tell me about it, because I already know." },
     { id = "g_troll_mage", when = { race = "Troll", class = "MAGE" }, text = "A Darkspear mage! Good, stand up straight, because the Forsaken be watching and I won't have them thinking we be slow." },
   },
@@ -165,7 +165,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Uthel'nay, and I teach mages in the Darkbriar Lodge. The humans in Dalaran think nobody else knows magic, and I mean to prove them wrong one student at a time." },
+        { id = "h_default", key = true, text = "Uthel'nay, and I teach mages in the Darkbriar Lodge. The humans in Dalaran think nobody else knows magic, and I mean to prove dem wrong one student at a time." },
         { id = "h_forsaken", when = { race = "Scourge", class = "MAGE" }, text = "Uthel'nay, and you be one of the Forsaken who studied in Dalaran before you died, I think. Don't tell me they taught you better, mon, because they didn't." },
       },
       again = {

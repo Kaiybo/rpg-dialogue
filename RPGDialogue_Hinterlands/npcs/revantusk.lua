@@ -16,11 +16,11 @@ P:NPC {
 
   greetings = {
     { id = "g_village", text = "You be standin' in Revantusk, stranger, the last forest trolls who still keep faith with the Horde. Speak plain, for I got little time for pretty words." },
-    { id = "g_back", when = { metBefore = true }, text = "You come back to the coast, good. Revantusk remembers who walks in and who walks out again." },
-    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You been gone {away}, stranger, and Revantusk watched the trail for you. Good to see you walk in on your own feet." },
-    { id = "g_away_long", when = { away = 60 }, text = "After {away} away I thought the Vilebranch or the dwarves had you. Revantusk remembers who comes back, and you came back." },
-    { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You stand stronger than when we last talk, and my people see it. Good, because the Vilebranch don't get any weaker." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "My people say one of them caught you in a lie. Revantusk kept faith with the Horde when nobody else did, so we don't take kindly to a forked tongue." },
+    { id = "g_back", when = { metBefore = true }, text = "You come back to de coast, good. Revantusk remember who walk in and who walk out again." },
+    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You been gone {away}, stranger, and Revantusk watched de trail for you. Good to see you walk in on your own feet, mon." },
+    { id = "g_away_long", when = { away = 60 }, text = "After {away} away I thought de Vilebranch or the dwarves had you. Revantusk remember who come back, and you came back." },
+    { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You stand stronger dan when we last talk, and my people see it. Good, because de Vilebranch don't get any weaker." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "My people say one of dem caught you in a lie. Revantusk kept faith with de Horde when nobody else did, so we don't take kindly to a forked tongue." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The village be talkin' about what you did for us. That be good talk, and Revantusk don't forget it." },
   },
 
@@ -53,7 +53,7 @@ P:NPC {
     },
     opn_wildhammer_r = {
       lines = {
-        { id = "opn_wildhammer_r_default", text = "It is, and it sits on me heavy. Go, and come back with Vilebranch blood on you." },
+        { id = "opn_wildhammer_r_default", text = "It is, and it sit on me heavy, mon. Go, and come back with Vilebranch blood on you." },
       },
       choices = {
         { text = "Something else, Primal.", next = "BACK" },
@@ -188,9 +188,9 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead one wit' the Light, comin' to Revantusk. The Amani fought the humans and the elves and their holy men for longer than anyone remember, and now a Light-bearer stand in my village and call me ally, so the world be very strange these days." },
       },
       again = {
-        { id = "h_again", text = "What else do you need, then? Say it quick." },
+        { id = "h_again", text = "What else you need, den? Say it quick." },
         { id = "h_again2", text = "Go on. The tide be comin' in, but I can listen." },
-        { id = "h_again3", when = { questDone = TODO_QUEST("Return to Primal Torntusk") }, text = "Ask what you want, friend of Revantusk." },
+        { id = "h_again3", when = { questDone = TODO_QUEST("Return to Primal Torntusk") }, text = "Ask what you want, friend of Revantusk. I be listenin'." },
       },
       choices = {
         { text = "The Revantusk need more warriors, Primal. I can fight.", next = "xhwar", when = { class = "WARRIOR", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
@@ -249,7 +249,7 @@ P:NPC {
     raid = {
       big = true,
       lines = {
-        { id = "ra_default", text = "They came up from the south in the dark, quiet as fog, and they knew where every hut stood. Malkhor met them at the gate with a spear, and they dragged him up the hill with my mate and killed him there." },
+        { id = "ra_default", text = "Dey came up from de south in the dark, quiet as fog, and they knew where every hut stood. Malkhor met them at the gate with a spear, and they dragged him up the hill with my mate and killed him there." },
       },
       choices = {
         { text = "How did they know the village so well?", next = "raid_spies" },
@@ -308,7 +308,7 @@ P:NPC {
     },
     wildhammer = {
       big = true,
-      lines = { { id = "wh_default", text = "The dwarves at Aerie Peak hate all trolls the same, Revantusk or Vilebranch, and their gryphons kill our hunters in the hills. Otho the spice seller wants to send them messages in blood, and Markhor wants their birds dead. I want my mate back first, and then we see." } },
+      lines = { { id = "wh_default", text = "De dwarves at Aerie Peak hate all trolls the same, Revantusk or Vilebranch, and their gryphons kill our hunters in the hills. Otho the spice seller want to send them messages in blood, and Markhor want their birds dead. I want my mate back first, and den we see." } },
       choices = {
         { text = "What should the Revantusk do about the dwarves?", next = "opn_wildhammer" },
         { text = "The Wildhammer fight the Vilebranch too. Use that.", next = "BACK", reply = "Ya, dat be sense, mon, though de dwarves would hate to hear it. Let dem do half our work.", fx = { align = { order = 1 } } },
@@ -325,7 +325,7 @@ P:NPC {
     },
     malkhor_job = {
       lines = {
-        { id = "mj_default", text = "Whoever proves it on the Vilebranch, troll or orc or anything else that bleeds for us. I posted the notice myself, and so far nobody brought me enough heads to be worth the title." },
+        { id = "mj_default", text = "Whoever prove it on de Vilebranch, troll or orc or anything else that bleed for us. I posted the notice myself, and so far nobody brought me enough heads to be worth de title." },
         { id = "mj_done", when = { questDone = TODO_QUEST("Job Opening: Guard Captain of Revantusk Village") },
           text = "You brought me the heads, so the post be yours in my heart, even if you never stand at our gate. The watchers already call you captain when you not listenin'." },
       },
@@ -342,7 +342,7 @@ P:NPC {
       },
     },
     orc = {
-      lines = { { id = "oc_default", text = "Then you know the shame I carry, that we ran and left you behind the walls. Thrall forgave it when he made the pact; I hope you can forgive it too, in time." } },
+      lines = { { id = "oc_default", text = "Den you know the shame I carry, that we ran and left you behind the walls, mon. Thrall forgave it when he made the pact; I hope you can forgive it too, in time." } },
       choices = {
         { text = "There's nothing to forgive.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Help me pay the humans back, and we're even.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
@@ -364,7 +364,7 @@ P:NPC {
       },
     },
     forsaken = {
-      lines = { { id = "fs_default", text = "Plenty of use. The Vilebranch fear the dead almost as much as they fear their own priests, and you don't need sleep to stand a watch at midnight." } },
+      lines = { { id = "fs_default", text = "Plenty of use, mon. De Vilebranch fear the dead almost as much as they fear their own priests, and you don't need sleep to stand a watch at midnight." } },
       choices = {
         { text = "Then I'll stand your watch.", next = "BACK", fx = { affinity = 2 } },
         { text = "Something else.", next = "BACK" },
@@ -389,7 +389,7 @@ P:NPC {
         { id = "s2", text = "Ya be bold, stranger, bolder than most who come down that trail. Good, because the Hinterlands eat the timid ones." },
       },
       fail = {
-        { id = "f1", text = "Watch that tongue, or I'll hang it on the rack with the fish. Nobody mocks Revantusk on Revantusk sand." },
+        { id = "f1", text = "Watch dat tongue, or I hang it on the rack with the fish. Nobody mock Revantusk on Revantusk sand." },
         { id = "f2", text = "My mate be in a Vilebranch cage and my people be few, so I got no laughter for that. Speak with respect or walk back up the trail." },
       },
     },
@@ -450,16 +450,16 @@ P:NPC {
       { id = "gt1", text = "That be Revantusk business, and ya haven't earned a share of it. Do right by the village first, and then ask me." },
       { id = "gt2", text = "I know it, and I'm not tellin' a stranger. Come back when my people speak well of ya." },
     },
-    knows = { { id = "tp_knows", text = "I know the Hinterlands and every tribe in them. Ask, and I tell you what serves Revantusk." } },
-    background = { { id = "tp_bg", text = "Revantusk born, Revantusk chief, and Horde since the runners came home with Thrall's word.", next = "horde" } },
+    knows = { { id = "tp_knows", text = "I know de Hinterlands and every tribe in them. Ask, and I tell you what serve Revantusk." } },
+    background = { { id = "tp_bg", text = "Revantusk born, Revantusk chief, and Horde since de runners came home with Thrall's word, mon.", next = "horde" } },
     advice = { { id = "tp_ad", text = "Never sleep in the open near Jintha'Alor, mon. The Vilebranch like their meat fresh, and they don't wait for you to wake up." } },
     vilebranch = { { id = "tp_vile", text = "Cannibals and traitors who drink what they should bury. Ask Mystic Yayo'jin, if you want the long tellin'.", next = "tribes" } },
-    darkspear = { { id = "tp_darkspear", text = "The Darkspear and the Revantusk are cousins, and Vol'jin's people stood with Thrall before we did. We paid for our place in the Horde with blood, twice over, and we'd pay again." } },
-    voljin = { { id = "tp_voljin", text = "Vol'jin is a true leader, and he knows what it is to lose everything and build again. He sent word to me when my mate was taken, and I'll not forget it." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief of the Horde welcomed my tribe when no one else would, and we fight for him now. My mate sits in a Vilebranch cage, and I'll see him freed in the Horde's name." }, { id = "tp_thrall2", when = { faction = "Alliance" }, text = "You fly with the Wildhammer and ask me about my warchief? He gave my people a home and a cause, and that is more than your kings have ever given anyone." } },
-    wildhammer = { { id = "tp_wildhammer", text = "The Wildhammer are our enemies, and they've been our enemies since before your grandfather was born. They kill our people, and we kill theirs, and that is the way of the Hinterlands." } },
-    zul_gurub = { { id = "tp_zul_gurub", text = "The Gurubashi have woken Hakkar in their old city, and his priests' blood magic has reached even the Vilebranch. The Zandalar are gathering heroes to stop it, and I hope they're quick." } },
-    sunken_temple = { { id = "tp_sunken_temple", text = "The Atal'ai worship the blood god in their sunken temple in the south, and the Vilebranch have learned their ways. I'll burn every one of their altars, if I live long enough." } },
+    darkspear = { { id = "tp_darkspear", text = "The Darkspear and the Revantusk be cousins, mon, and Vol'jin's people stood with Thrall before we did. We paid for our place in de Horde with blood, twice over, and we pay again." } },
+    voljin = { { id = "tp_voljin", text = "Vol'jin be a true leader, and he know what it is to lose everything and build again. He sent word to me when my mate was taken, and I not forget it." } },
+    thrall = { { id = "tp_thrall", text = "De Warchief of the Horde welcomed my tribe when no one else would, and we fight for him now. My mate sit in a Vilebranch cage, and I see him freed in the Horde's name." }, { id = "tp_thrall2", when = { faction = "Alliance" }, text = "You fly with de Wildhammer and ask me about my warchief? He gave my people a home and a cause, and dat be more than your kings ever gave anyone." } },
+    wildhammer = { { id = "tp_wildhammer", text = "De Wildhammer be our enemies, and dey been our enemies since before your grandfather was born. They kill our people, and we kill theirs, and that is the way of the Hinterlands." } },
+    zul_gurub = { { id = "tp_zul_gurub", text = "De Gurubashi woke Hakkar in their old city, and his priests' blood magic reach even the Vilebranch now. The Zandalar gather heroes to stop it, and I hope dey be quick." } },
+    sunken_temple = { { id = "tp_sunken_temple", text = "De Atal'ai worship the blood god in their sunken temple in the south, and the Vilebranch learned their ways. I burn every one of their altars, mon, if I live long enough." } },
     _none = { { id = "tp_none", text = "That don't feed the village or free my mate. Ask me somethin' else." } },
     grievance = {
       { id = "gv_1", text = "You come to my beach and you give de Revantusk nothin', mon. Dat be my problem." },
@@ -481,7 +481,7 @@ P:NPC {
     { id = "cnf_3", text = "Lard keeps de peace in de inn by knowin' every secret in de village, so if you need to know somethin', buy him a fish." },
   },
   blurts = {
-    { id = "bl_1", text = "De Vilebranch keep dere cages at de top of Jintha'Alor, mon, and dat be where my mate sit. You want to hurt dem, hurt dem dere." },
+    { id = "bl_1", text = "De Vilebranch keep their cages at the top of Jintha'Alor, mon, and dat be where my mate sit. You want to hurt dem, hurt dem there." },
     { id = "bl_2", text = "De elves at Quel'Danil Lodge hunt trolls in de hills like we be deer. Nobody at Aerie Peak stop dem, and I remember it." },
     { id = "bl_3", text = "De Witherbark at Shadra'Alor worship de spider loa, and dey be worse dan de Vilebranch, mon. Even my own people don't go near dere." },
   },
@@ -591,7 +591,7 @@ P:NPC {
           text = "Primal Torntusk tells me Hexx is dead and her altar at Jintha'Alor stands empty. I've hunted the Hinterlands for years, and I'll say plainly I never got that close to her." },
       },
       again = {
-        { id = "h_again", text = "What else you need, hunter?" },
+        { id = "h_again", text = "What else you be needin', hunter?" },
         { id = "h_again2", text = "Speak, then. The beasts be quiet for now." },
       },
       choices = {
@@ -658,7 +658,7 @@ P:NPC {
       },
     },
     wilds_silvermane = {
-      lines = { { id = "ws_default", text = "You think like them. They wait downwind and they strike when you look away, so you never look away, and you strike first." } },
+      lines = { { id = "ws_default", text = "You think like dem. Dey wait downwind and they strike when you look away, so you never look away, and you strike first." } },
       choices = {
         { text = "The trolls say Zul'jin will return. Do you believe it?", next = "wilds_zuljin" },
         { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } },
@@ -673,14 +673,14 @@ P:NPC {
     },
     brother = {
       big = true,
-      lines = { { id = "b_default", text = "Malkhor, my twin, our guard captain. The Vilebranch took him in the same raid as Torntusk's mate, and him they did not keep for any altar; they killed him quick and fed him to their oozes and their wolves." } },
+      lines = { { id = "b_default", text = "Malkhor, my twin, our guard captain. De Vilebranch took him in the same raid as Torntusk's mate, and him they did not keep for any altar; they killed him quick and fed him to their oozes and their wolves." } },
       choices = {
         { text = "Then let me bring his remains home.", next = "brother_bones", fx = { trait = { kind = 1 } } },
         { text = "You must want revenge.", next = "brother_revenge" },
       },
     },
     brother_bones = {
-      lines = { { id = "bb_default", text = "The refuse pit near the top of Jintha'Alor, where the oozes live, and the wolf den beside it. Bring back what you find, and Yayo'jin will prepare him for a proper burial." } },
+      lines = { { id = "bb_default", text = "De refuse pit near the top of Jintha'Alor, where the oozes live, and the wolf den beside it. Bring back what you find, and Yayo'jin prepare him for a proper burial, so his spirit can rest." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     brother_revenge = {
@@ -692,7 +692,7 @@ P:NPC {
     },
     gryphons = {
       big = true,
-      lines = { { id = "gr_default", text = "The Wildhammer train them to kill trolls, and they do it well. The Skylords breed the young ones, so you kill a Skylord and you kill a hundred hunts before they ever happen." } },
+      lines = { { id = "gr_default", text = "De Wildhammer train dem to kill trolls, and they do it well. The Skylords breed the young ones, so you kill a Skylord and you kill a hundred hunts before dey ever happen." } },
       choices = {
         { text = "Then the Skylords die first.", next = "BACK", reply = "Ya, de Skylords first, mon, and de young ones won't grow up to hunt us.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "The beasts aren't to blame. Hunt the riders instead.", next = "BACK", reply = "De beasts only do what dey taught, ya, and dat be true. But dey still bite, mon.", fx = { align = { order = -1 } } },
@@ -717,12 +717,12 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the beasts and the trails. Ask me those, and leave the talk of mojo to Yayo'jin." } },
+    knows = { { id = "tp_knows", text = "I know de beasts and de trails. Ask me those, and leave the talk of mojo to Yayo'jin." } },
     background = { { id = "tp_bg", text = "Master huntsman of Revantusk, and once a twin. Now Markhor only be de first of dose two things.", next = "brother" } },
-    advice = { { id = "tp_ad", text = "Watch the brush, not the path. Nothing in the Hinterlands walks on the path." } },
-    wildhammer = { { id = "tp_wildhammer", text = "The Wildhammer have shot more Revantusk than I can count, and my brother hated them as I do. It was the Vilebranch who killed him, though, so my arrows go to Jintha'Alor first." } },
+    advice = { { id = "tp_ad", text = "Watch de brush, not the path, mon. Nothin' in the Hinterlands walk on the path." } },
+    wildhammer = { { id = "tp_wildhammer", text = "De Wildhammer shot more Revantusk dan I can count, and my brother hated them as I do. It was the Vilebranch who killed him, though, so my arrows go to Jintha'Alor first." } },
     the_elements = { { id = "tp_the_elements", text = "The beasts of the Hinterlands are restless, and the spirits are angry, and I think it's the blood magic in Jintha'Alor. My raptors won't go near it, and neither will I." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief's Horde is the only home the Revantusk have now, and I'll defend it. My brother died for it, and I'll not see his death wasted." } },
+    thrall = { { id = "tp_thrall", text = "De Warchief's Horde be the only home the Revantusk got now, and I defend it. My brother died for it, and I not see his death wasted." } },
     _none = { { id = "tp_none", text = "That be no beast I know. Ask somebody else." } },
   },
 }
@@ -828,7 +828,7 @@ P:NPC {
     },
     opn_elves_r_kin = {
       lines = {
-        { id = "opn_elves_r_kin", text = "You were, eh? Then you know the forest better than you want to. I choose my words, and you choose your powders, and we both get along." },
+        { id = "opn_elves_r_kin", text = "You were, eh? Den you know de forest better than you want to. I choose my words, and you choose your powders, and we both get along." },
       },
       choices = {
         { text = "Something else, Mystic.", next = "BACK" },
@@ -972,7 +972,7 @@ P:NPC {
       },
     },
     vilebranch_end = {
-      lines = { { id = "ve_default", text = "Good. Go north to the temples and bring the fight to them; the soothsayers first, because they whisper the rest into madness." } },
+      lines = { { id = "ve_default", text = "Good. Go north to de temples and bring the fight to them; the soothsayers first, mon, because dey whisper the rest into madness." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     zuljin = {
@@ -992,7 +992,7 @@ P:NPC {
       },
     },
     goods = {
-      lines = { { id = "go_default", text = "Powders for the priests and the shaman, candles for the ones who call on darker things, and herbs I won't name to a stranger. Everything you need, and a few things you shouldn't." } },
+      lines = { { id = "go_default", text = "Powders for de priests and de shaman, candles for the ones who call on darker things, and herbs I won't name to a stranger. Everything you need, and a few tings you shouldn't." } },
       choices = {
         { text = "Which ones shouldn't I need?", next = "goods_dark" },
         { text = "Let me see your goods.", next = "BUSINESS" },
@@ -1016,11 +1016,11 @@ P:NPC {
   topics = {
     knows = { { id = "tp_knows", text = "I know the spirits, the tribes and the price of every powder on this coast. Ask, and I tell you one of the three." } },
     background = { { id = "tp_bg", text = "A mystic sells mystery, mon. You don't get mine for free." } },
-    advice = { { id = "tp_ad", text = "Never buy a reagent from a Vilebranch. You never know what they mixed in." } },
+    advice = { { id = "tp_ad", text = "Never buy a reagent from a Vilebranch, mon. You never know what dey mixed in." } },
     vilebranch = { { id = "tp_vile", text = "Cannibals, mon, and proud of it.", next = "vilebranch" } },
     zul_gurub = { { id = "tp_zul_gurub", text = "Zul'Gurub is the old heart of the Gurubashi, and they have woken their blood god in it. I sell reagents to anyone who'll go and stop it, mon, and I'll pray they come back." } },
-    darkspear = { { id = "tp_darkspear", text = "The Darkspear are our cousins, and Vol'jin is a wise chief. He knows the old ways and the new ways both." } },
-    sunken_temple = { { id = "tp_sunken_temple", text = "The Atal'ai worship Hakkar in their swamp, and their madness is spreading. I sell charms against their blood magic, and I hope they work." } },
+    darkspear = { { id = "tp_darkspear", text = "De Darkspear be our cousins, and Vol'jin a wise chief. He know de old ways and the new ways both." } },
+    sunken_temple = { { id = "tp_sunken_temple", text = "De Atal'ai worship Hakkar in their swamp, and their madness be spreadin'. I sell charms against their blood magic, and I hope de loa make them work." } },
     _none = { { id = "tp_none", text = "The spirits don't say nothin' about that, and neither do I." } },
   },
 }
@@ -1858,7 +1858,7 @@ P:NPC {
     },
     message = {
       big = true,
-      lines = { { id = "m_default", text = "First the elves, so they know their friends can't protect them. Then the gryphons, so they know their birds can't protect themselves. Then a spear in the middle of their town, so they know nothin' can." } },
+      lines = { { id = "m_default", text = "First de elves, so they know their friends can't protect them. Then the gryphons, so they know their birds can't protect themselves. Then a spear in the middle of their town, so dey know nothin' can." } },
       choices = {
         { text = "Fear is a weapon, Otho. I'll carry it.", next = "message_go", fx = { align = { honor = -1 } } },
         { text = "I'd rather fight their warriors face to face.", next = "message_go", fx = { align = { honor = 1 } } },
@@ -1887,9 +1887,9 @@ P:NPC {
     knows = { { id = "tp_knows", text = "I know cookin' and I know grudges, mon. Ask about either." } },
     background = { { id = "tp_bg", text = "Revantusk all my life, mon, and angry at the dwarves for most of it.", next = "dwarves" } },
     advice = { { id = "tp_ad", text = "Salt your meat and watch the sky, mon. De gryphons love a troll who don't look up." } },
-    wildhammer = { { id = "tp_wildhammer", text = "The Wildhammer are pests, and I'll terrify Aerie Peak one day, mark my words. They'll scream when they see what I've got planned." } },
-    darkspear = { { id = "tp_darkspear", text = "The Darkspear are our cousins, and they've never once tried to steal my cooking. The Wildhammer came sniffing round my pot the first week we pitched camp." } },
-    zul_gurub = { { id = "tp_zul_gurub", text = "The Gurubashi have woken their blood god, and they're spreading his madness. I'll not cook for any troll who serves him." } },
+    wildhammer = { { id = "tp_wildhammer", text = "De Wildhammer be pests, and Otho terrify Aerie Peak one day, mark my words. Dey scream when they see what Otho got planned." } },
+    darkspear = { { id = "tp_darkspear", text = "The Darkspear be our cousins, mon, and dey never once tried to steal my cookin'. The Wildhammer came sniffin' round my pot the first week we pitched camp." } },
+    zul_gurub = { { id = "tp_zul_gurub", text = "De Gurubashi woke their blood god, and dey be spreadin' his madness. Otho not cook for any troll who serve him." } },
     _none = { { id = "tp_none", text = "That don't cook and it don't scare dwarves, so I don't care, mon." } },
   },
 }

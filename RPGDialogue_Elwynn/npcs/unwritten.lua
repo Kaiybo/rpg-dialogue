@@ -548,34 +548,34 @@ P:NPC {
       },
     },
     parts = {
-      lines = { { id = "p_default", text = "Copper modulators for de little ones startin' out, bronze gizmos and green fireworks after dat, and thorium widgets for de real engineers. Bring me any, and de tickets be yours.", fx = { learn = { "darkmoon_faire" } } } },
+      lines = { { id = "p_default", text = "Copper modulators for de little ones startin' out, bronze gizmos and green fireworks after dat, and thorium widgets for de real engineers. Bring me any, and the tickets be yours.", fx = { learn = { "darkmoon_faire" } } } },
       choices = {
         { text = "Honest work for honest pay. I'll bring them.", next = "BACK", reply = "Dat's de spirit, mon, and Rinling always pays what he says.", fx = { align = { honor = 1 } } },
         { text = "I'll bring them, if the price is right.", next = "BACK", reply = "Ha! You bargain like a goblin, but de price be fixed, so save your breath.", fx = { align = { honor = -1 } } },
       },
     },
     tickets = {
-      lines = { { id = "t_default", text = "Everythin' worth havin', my friend, from trinkets to fine things you never see outside de Faire. Talk to de ticket redeemers by de main tent, and dey show you what de pile is worth." } },
+      lines = { { id = "t_default", text = "Everythin' worth havin', my friend, from trinkets to fine things you never see outside de Faire. Talk to de ticket redeemers by de main tent, and they show you what the pile is worth." } },
       choices = { { text = "Then I'll start collecting. Something else.", next = "BACK" } },
     },
     odd = {
-      lines = { { id = "o_default", text = "Odd be good for business, mon! Folk come to de Faire to see what dey never seen, and Rinling be happy to be de thing dey talk about on de way home. Dey stare, dey laugh, and den dey buy." } },
+      lines = { { id = "o_default", text = "Odd be good for business, mon! Folk come to de Faire to see what dey never seen, and Rinling be happy to be de thing dey talk about on the way home. They stare, they laugh, and then they buy." } },
       choices = { { text = "A smart way to see it. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     modulator = {
-      lines = { { id = "md_default", text = "Ah, dat little modulator, it hums so nice in de machine. You keep bringin' parts like dat and Rinling might even let you see de thing work, one day." } },
+      lines = { { id = "md_default", text = "Ah, dat little modulator, it hums so nice in de machine. You keep bringin' parts like dat and Rinling might even let you see the thing work, one day." } },
       choices = { { text = "I'll hold you to that. Something else.", next = "BACK" } },
     },
     yjoin = {
       narr = "He spins a little brass widget on one long finger while he thinks.",
-      lines = { { id = "yj_default", text = "Rinling be leavin' de islands young, mon, with a head full of gears and no tribe dat wanted dem. De Faire wagons come through Stranglethorn, and Silas Darkmoon look at Rinling's first little whirligig and laugh so hard he hire me on de spot." } },
+      lines = { { id = "yj_default", text = "Rinling be leavin' de islands young, mon, with a head full of gears and no tribe dat wanted dem. De Faire wagons come through Stranglethorn, and Silas Darkmoon look at Rinling's first little whirligig and laugh so hard he hire me on the spot." } },
       choices = {
         { text = "Why didn't your tribe want you?", next = "ytribe" },
         { text = "Something else.", next = "BACK" },
       },
     },
     ytribe = {
-      lines = { { id = "ytr_default", text = "De elders say a troll should hunt and pray to de loa, not tinker with goblin toys. Maybe dey be right, maybe not, but de loa never sent Rinling a single gear, and de goblins sell dem cheap." } },
+      lines = { { id = "ytr_default", text = "De elders say a troll should hunt and pray to de loa, not tinker with goblin toys. Maybe dey be right, maybe not, but de loa never sent Rinling a single gear, and the goblins sell them cheap." } },
       choices = { { text = "Your own path, then. Something else.", next = "BACK" } },
     },
     yhurt = {
@@ -601,7 +601,7 @@ P:NPC {
     },
     e3_silas = {
       lines = {
-        { id = "e3_silas_l0", text = "Silas Darkmoon, de master of de Faire, mon, with de top hat and de voice dat carries over de whole crowd. He pay Rinling in tickets and in patience, and Rinling be needin' plenty of both after de last explosion." },
+        { id = "e3_silas_l0", text = "Silas Darkmoon, de master of de Faire, mon, with de top hat and de voice that carries over the whole crowd. He pay Rinling in tickets and in patience, and Rinling be needin' plenty of both after the last explosion." },
       },
       choices = {
         { text = "Does Silas ever lose patience?", next = "e3_silas2" },
@@ -620,7 +620,7 @@ P:NPC {
   },
   topics = {
     silas = { { id = "yt_silas", text = "Silas Darkmoon be de boss of de Faire, mon. He laugh loud and pay fair, and Rinling like both." } },
-    engineering = { { id = "yt_eng", text = "Gears and springs be de same everywhere, mon. Dey don't care who holds de wrench." } },
+    engineering = { { id = "yt_eng", text = "Gears and springs be de same everywhere, mon. Dey don't care who holds the wrench." } },
     background = { { id = "tp_bg", text = "Rinling go where de Faire go, and de Faire go everywhere. Home be a tent, and de tent be wherever it stands." } },
     darkmoon_faire = { { id = "tp_dmf", text = "De best show in de world, mon, and it pays its trolls fair, which is more than I can say for most." } },
     _none = { { id = "tp_none", text = "Rinling don't know dat one, mon. Ask Sayge; he knows everythin', or he says he does." } },

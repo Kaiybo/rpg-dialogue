@@ -2062,14 +2062,14 @@ P:NPC {
     third = "{name} met the troll Balai Lok'Wein, who sells potions and reagents in Brackenwall Village.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come close, friend. Balai got special tings for you today." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come close, friend. Balai got special tings for you today, mon." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Balai got what ya need. Pay, and go." },
-    { id = "g_default", text = "Come close, mon. Balai got what ya need, and a few tings ya don't know ya need yet." },
-    { id = "g_2", when = { metBefore = true }, text = "Ya come back to Balai. De spirits said ya would, though dey didn't say when." },
+    { id = "g_default", text = "Come close, mon. Balai got what you need, and a few tings you don't know you need yet." },
+    { id = "g_2", when = { metBefore = true }, text = "Ya come back to Balai. The spirits said you would, though dey didn't say when." },
   },
   notice = {
     { id = "n_1", cat = "class", when = { class = { "SHAMAN", "PRIEST" } },
-      text = "Ya walk with de spirits, I can see dem crowdin' round ya. Dis marsh be full of dem, so mind who ya listen to." },
+      text = "Ya walk with the spirits, I can see dem crowdin' round you. This marsh be full of them, so mind who you listen to." },
     { id = "n_2", cat = "race", when = { race = "Troll" },
       text = "Ah, one of me own, here in de mud with de big ones! Sit, {g:brother|sister}, and tell me how de Echo Isles be lookin'." },
     { id = "n_b1", cat = "class", when = { class = "HUNTER" },
@@ -2088,7 +2088,7 @@ P:NPC {
         { id = "hello_again3", text = "Speak up. De frogs be loud today." },
       },
       choices = {
-        { text = "De right potion saves a life.", next = "BACK", reply = "Ya, mon, it does, and dat be why Balai keeps de shelves full even when de ogres complain about de price.", fx = { align = { light = 1 } } },
+        { text = "De right potion saves a life.", next = "BACK", reply = "Ya, mon, it does, and that be why Balai keeps the shelves full even when the ogres complain about the price.", fx = { align = { light = 1 } } },
         { text = "Potions are for the weak.", next = "BACK", reply = "Den don't buy any, mon. Go.", fx = { align = { light = -1 } } },
         { text = "Show me your wares.", next = "BUSINESS", when = { faction = "Horde" } },
         { text = "How does a troll end up among ogres?", next = "ogres" },
@@ -2102,7 +2102,7 @@ P:NPC {
     },
     w7_odd = {
       lines = {
-        { id = "w7_odd_l1", text = "Ha! Dey come and ask Balai for a potion to make dem smart, mon, every week, and every week Balai tells dem dere be no such ting. Den dey buy a belly potion instead, because dey hungry from thinkin'." },
+        { id = "w7_odd_l1", text = "Ha! They come and ask Balai for a potion to make them smart, mon, every week, and every week Balai tells them there be no such ting. Then dey buy a belly potion instead, because they hungry from thinkin'." },
       },
       choices = {
         { text = "Is there really no such thing?", next = "w7_odd2" },
@@ -2156,7 +2156,7 @@ P:NPC {
     },
     marsh = {
       lines = {
-        { id = "marsh_default", text = "Dere's old tings in it, mon. Witch Hill to de north be bad ground, and de dead walk at de old wrecks on de shore. I don't sleep facin' dat way." },
+        { id = "marsh_default", text = "There's old tings in it, mon. Witch Hill to the north be bad ground, and the dead walk at the old wrecks on the shore. I don't sleep facin' that way." },
       },
       choices = {
         { text = "What makes Witch Hill bad ground?", next = "marsh_hill" },
@@ -2174,10 +2174,10 @@ P:NPC {
     spirits = {
       big = true,
       lines = {
-        { id = "spirits_default", text = "De orcs say dat to me sometimes. Den dey get de marsh fever, and I give dem de potion and say de words over it as well, and dey don't ask me to leave de words out." },
+        { id = "spirits_default", text = "The orcs say that to me sometimes. Den they get the marsh fever, and I give them the potion and say de words over it as well, and they don't ask me to leave the words out." },
       },
       choices = {
-        { text = "Respect the spirits. They were here before us.", next = "BACK", reply = "Dat's right, mon. Ya be a guest in dis swamp, same as Balai.", fx = { align = { light = 1 } } },
+        { text = "Respect the spirits. They were here before us.", next = "BACK", reply = "That's right, mon. You be a guest in dis swamp, same as Balai.", fx = { align = { light = 1 } } },
         { text = "Words are wind. The potion cured them.", next = "BACK", reply = "Maybe so. Ya be welcome to try de marsh widout de words, and tell me how it goes.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

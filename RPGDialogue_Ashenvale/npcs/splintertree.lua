@@ -446,7 +446,7 @@ P:NPC {
 
   notice = {
     { id = "n_rogue", cat = "stealth", when = { class = "ROGUE" },
-      text = "A shadow-walker, good. We need folk who can see the elves before the elves see us." },
+      text = "A shadow-walker, good. We need folk who can see de elves before de elves see us." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "Darkspear! Good to see a cousin this far from the Echo Isles; the forest be strange to us, but we be stranger to it." },
   },
@@ -475,7 +475,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Light the dark places, mon, because the elves love the dark and they run through it like it be their mother's arms. A little fire in the right spot at the right time, and I see every runner before he see me." } },
       choices = {
-        { text = "I'll light your paths and keep the forest standing.", next = "BACK", reply = "Ya, mon, dat be de way, and de forest stay standin' for it. Keep your torch low near de old trees.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll light your paths and keep the forest standing.", next = "BACK", reply = "Ya, mon, that be the way, and de forest stay standin' for it. Keep your torch low near the old trees.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Burn the whole thicket. Then there's nowhere to hide.", next = "BACK", reply = "Dat be a lot of fire, mon, and de whole Horde gonna smell it. Be careful what you start.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -484,19 +484,19 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Sometimes the runner turn away before I see him, like the trees told him I be waiting. I don't like fighting the forest as well as the elves, but the Warchief need the timber, so I watch the paths anyway." } },
       choices = {
-        { text = "Fight the elves, not the forest. The spirits aren't our enemy.", next = "BACK", reply = "Ya, mon, dat be what de spirits tell me too. Fight de elves and leave de trees be.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Fight the elves, not the forest. The spirits aren't our enemy.", next = "BACK", reply = "Ya, mon, that be what de spirits tell me too. Fight the elves and leave the trees be.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If the trees take the elves' side, they're enemies too.", next = "BACK", reply = "Den you fightin' de whole forest, mon, and dat be a fight nobody ever win.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
     hunter_k = {
       lines = {
-        { id = "hk_default", text = "Ha, now that be useful talk. The outrunners come down the creek bed at dusk, low and fast, and they don't stop for nothin' but a good arrow; put your beast on the bank and your bow in the trees, and we see who gets home." },
+        { id = "hk_default", text = "Ha, now dat be useful talk. The outrunners come down the creek bed at dusk, low and fast, and they don't stop for nothin' but a good arrow; put your beast on the bank and your bow in the trees, and we see who gets home." },
         { id = "hk_head", when = { origin = "troll_headhunter" },
           text = "A headhunter of the Darkspear, mon! Then you know the work already; the elves be quicker than a raptor and twice as proud, so take your time and take your trophy." },
       },
       choices = {
-        { text = "I'll take them quiet, one by one.", next = "BACK", reply = "Ya, mon, quiet and one by one, dat be de best way. De creek gonna be quiet tonight.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "I'll take them quiet, one by one.", next = "BACK", reply = "Ya, mon, quiet and one by one, that be the best way. De creek gonna be quiet tonight.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "I'll meet them head on. Let them see me.", next = "BACK", reply = "Ha! Brave, mon, and maybe foolish, but de elves gonna remember you. Good luck.", fx = { align = { honor = 1 } } },
       },
     },
@@ -507,11 +507,11 @@ P:NPC {
           text = "Torek be tellin' everyone you think Thrall gone soft, mon. Careful, de Darkspear owe him our lives, an' we don't forget it." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, eh? The night elves got their own spirits in these trees, and they be whispering about us, so keep your ears open on the paths." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest walkin' into Splintertree, mon. The loa or the Light or whatever you be listenin' to, I hope it tell you where the elves be hidin', because the trees sure won't." },
-        { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "A mage, eh? The elf runners be too quick for arrows half the time, so if you can freeze one where he stand, Kuray'bin gonna like you a lot." },
+        { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "A mage, eh? De elf runners be too quick for arrows half the time, so if you can freeze one where he stand, Kuray'bin gonna like you a lot." },
         { id = "h_hlock", when = { class = "WARLOCK", race = { "Orc", "Scourge" } }, text = "The orcs here be watchin' you sideways, mon, so don't take it personal. They got long memories about the kind of power you smell of." },
         { id = "h_default", text = "I be Kuray'bin, and I watch the paths into Splintertree. The night elves send runners through the trees, quick and quiet, and I make sure they don't get home." },
         { id = "h_outrunners", tags = { "news" }, when = { questActive = TODO_QUEST("Ashenvale Outrunners") },
-          text = "Outrunners from Silverwing Outpost be sneakin' round our ground, countin' our numbers for their captains. Hunt them in the forest south of here before they get home." },
+          text = "Outrunners from Silverwing Outpost be sneakin' round our ground, countin' our numbers for dey captains. Hunt dem in the forest south of here before they get home." },
         { id = "h_creak", when = { metBefore = true }, text = "Every night the trees creak and I think it be elves, and every morning I still be alive. Either I'm lucky, mon, or the trees be on my side." },
         { id = "h_blind", when = { questDone = TODO_QUEST("Ashenvale Outrunners") },
           text = "Those outrunners won't be tellin' anybody nothin' now. Blind the Alliance, mon, and they think twice before they come." },
@@ -623,7 +623,7 @@ P:NPC {
       },
     },
     rogue_k = {
-      lines = { { id = "rk_default", text = "Then go south of the post and east of Silverwing, quiet-like. The outrunners be fast, but they never look up into the branches." } },
+      lines = { { id = "rk_default", text = "Den go south of the post and east of Silverwing, quiet-like. De outrunners be fast, but they never look up into the branches." } },
       choices = { { text = "I'll be in the branches.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } } },
     },
   },
@@ -632,7 +632,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I be a Darkspear far from home, watchin' trees for elves. Not much more to it than that, mon." } },
     advice = { { id = "tp_ad", text = "Listen to the birds, mon, because when they stop singin', somebody be comin'." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin be our chieftain, and he brought the Darkspear out of the Broken Isles alive. I'd follow him into any forest, mon, even dis one." } },
-    thrall = { { id = "tp_thrall", text = "Thrall saved the Darkspear when we had nowhere else to run. We pay him back by watchin' his trees for elves." } },
+    thrall = { { id = "tp_thrall", text = "Thrall saved de Darkspear when we had nowhere else to run, mon. We pay him back by watchin' his trees for elves." } },
     darkspear = { { id = "tp_darkspear", text = "The Darkspear be proud and few, mon, and we don't forget who helped us or who didn't. I'm far from home, but I'm still Darkspear." } },
     zul_gurub = { { id = "tp_zul_gurub", text = "Hakkar's priests in Zul'Gurub be no friends of de Darkspear. If dey bring him back, we all be in trouble." } },
     _none = { { id = "tp_none", text = "Don't know, mon, so ask the shamans; they be talkin' to the spirits, not me." } },

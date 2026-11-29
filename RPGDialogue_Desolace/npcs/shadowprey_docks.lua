@@ -91,7 +91,7 @@ P:NPC {
 
     morning = {
       lines = {
-        { id = "mo_default", text = "It was foggy on de water, mon, and de nets were out, and Zul'tek was singin' like always to bring de fish. Den de singin' stopped, and de water came up over de side full of scales and spears, and I was in de sea before I knew it, and I swam." },
+        { id = "mo_default", text = "It was foggy on de water, mon, and the nets were out, and Zul'tek was singin' like always to bring the fish. Then the singin' stopped, and the water came up over the side full of scales and spears, and I was in the sea before I knew it, and I swam." },
       },
       choices = {
         { text = "You swam away?", next = "morning_swam" },
@@ -100,7 +100,7 @@ P:NPC {
     },
     morning_swam = {
       lines = {
-        { id = "ms_default", text = "I swam, mon, all de way to de wreck and hid in de hull till dark, listenin'. Dat's de part de others in de village don't say out loud, but I hear dem not sayin' it." },
+        { id = "ms_default", text = "I swam, mon, all the way to de wreck and hid in the hull till dark, listenin'. That's the part the others in the village don't say out loud, but I hear dem not sayin' it." },
       },
       choices = {
         { text = "Anyone would have swum.", next = "morning_judge" },
@@ -113,7 +113,7 @@ P:NPC {
         { id = "mj_default", text = "Maybe, but anyone wasn't de one who lived. A Darkspear be supposed to stand by his crew, and I didn't, and now I pay strangers to do de standin' for me." },
       },
       choices = {
-        { text = "Living isn't a crime. You survived to remember them.", next = "BACK", reply = "Ya, maybe, mon, and I tell myself dat every mornin', but it don't stop me hearin' dem in de waves.", fx = { align = { honor = -1 } } },
+        { text = "Living isn't a crime. You survived to remember them.", next = "BACK", reply = "Ya, maybe, mon, and I tell myself that every mornin', but it don't stop me hearin' dem in the waves.", fx = { align = { honor = -1 } } },
         { text = "Then stand now. Take up a spear yourself.", next = "BACK", reply = "You think I haven't tried, mon? Every time I pick one up, me hands shake like de boat did dat night.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -121,7 +121,7 @@ P:NPC {
 
     naga = {
       lines = {
-        { id = "na_default", text = "Snake people from de deep sea, with too many arms and no mercy in dem. De Slitherblade nest on de isles to de north and up de coast, and dey been comin' further south every season, like dey be lookin' for somethin'." },
+        { id = "na_default", text = "Snake people from de deep sea, with too many arms and no mercy in them. The Slitherblade nest on the isles to the north and up the coast, and dey been comin' further south every season, like they be lookin' for somethin'." },
       },
       choices = {
         { text = "Looking for what?", next = "naga_what" },
@@ -130,7 +130,7 @@ P:NPC {
     },
     naga_what = {
       lines = {
-        { id = "nw_default", text = "Nobody knows, mon. De old trolls say de naga were elves once, before de sea swallowed dem, and dat dey still remember de land dey lost. If dat be true, dey be wantin' it back, and dey don't care who be standin' on it." },
+        { id = "nw_default", text = "Nobody knows, mon. The old trolls say de naga were elves once, before the sea swallowed them, and that they still remember the land they lost. If dat be true, they be wantin' it back, and they don't care who be standin' on it." },
       },
       choices = {
         { text = "That's a grim thought.", next = "BACK", fx = { trait = { curious = 1 } } },
@@ -182,7 +182,7 @@ P:NPC {
 
     crew = {
       lines = {
-        { id = "cr_default", text = "Five of dem: Zul'tek de singer, his brother Makazi, old Tanga who mended de nets, and two young ones who'd only come aboard dat spring. I took dem north because de fish were fatter dere, and dat was me choice, mon, not dere's." },
+        { id = "cr_default", text = "Five of dem: Zul'tek the singer, his brother Makazi, old Tanga who mended the nets, and two young ones who'd only come aboard that spring. I took them north because the fish were fatter there, and that was me choice, mon, not theirs." },
         { id = "cr_troll", when = { race = "Troll" }, text = "Five Darkspear, and you'd have liked dem: Zul'tek who sang, Makazi who laughed, Tanga who mended, and two young ones from de Echo Isles who'd never seen a naga before dat mornin'. I took dem north, mon, and dat was me choice." },
       },
       choices = {

@@ -2722,7 +2722,7 @@ P:NPC {
     { id = "n_fish", cat = "craft", when = { profession = "Fishing" },
       text = "Dat be a river pole ya carrying, mon, too stiff for dis surf. De big ones here pull sideways, and a stiff pole snaps where a whippy one bends." },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "An orc who looks at fish like food instead of bait. Karang could use more like you, for his warriors think a meal must have had legs." },
+      text = "An orc who look at fish like food instead of bait! Karang could use more like you, mon, for his warriors think a meal must have had legs." },
   },
 
   start = "hello",
@@ -2770,7 +2770,7 @@ P:NPC {
     },
     water2 = {
       lines = {
-        { id = "water2_default", text = "Young ones, mostly, no longer dan my arm, hissing like a kettle. Je'neu say dey come from de deep place under de ruins, Blackfathom, and dat somet'ing down dere be stirring dem up. I only know de fish be moving closer to shore, like dey running from it." },
+        { id = "water2_default", text = "Young ones, mostly, no longer than my arm, hissin' like a kettle. Je'neu say they come from de deep place under the ruins, Blackfathom, and that somethin' down there be stirrin' them up. I only know the fish be movin' closer to shore, like dey runnin' from it." },
       },
       choices = {
         { text = "Fish running from the deep is a bad sign.", next = "water3" },
@@ -2829,7 +2829,7 @@ P:NPC {
     },
     w_best2 = {
       lines = {
-        { id = "w_best2_default", text = "Every mornin', mon, when de sun come up out of de sea and dere be no Isles in it. Zalazane took dem, and Vol'jin say we take dem back one day. Till den, I fish dis sea, and I t'ink of my fat'er every time de line go tight." },
+        { id = "w_best2_default", text = "Every mornin', mon, when the sun come up out of the sea and there be no Isles in it. Zalazane took them, and Vol'jin say we take them back one day. Till den, I fish dis sea, and I think of my father every time the line go tight." },
         { id = "w_best2_w1", when = { race = "Troll" }, text = "You be Darkspear too, I can tell. One day we stand on dose beaches again, you and me, and we fish dere, and we laugh at Zalazane." },
       },
       choices = {
@@ -2873,7 +2873,7 @@ P:NPC {
 
   notice = {
     { id = "n_fish", cat = "craft", when = { profession = "Fishing" },
-      text = "Ya watch de float. Dat be a river habit. In surf ya watch de line where it meets de water, for de float tells ya too late." },
+      text = "Ya watch the float. Dat be a river habit. In surf you watch the line where it meets the water, for the float tells you too late." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren. Ya people know how to stand still, and dat be most of fishing. I have taught two of ya, and both were better dan any orc." },
   },
@@ -2886,12 +2886,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else? De tide be turnin'." },
-        { id = "h_again2", text = "Ask, softly." },
+        { id = "h_again2", text = "Ask, mon, but softly." },
         { id = "h_again3", text = "I be listening." },
       },
       choices = {
         { text = "Quiet is the first lesson.", next = "BACK", reply = "Ya learn it well.", fx = { align = { order = 1 } } },
-        { text = "Fishing's just waiting around for luck.", next = "BACK", reply = "Den go and wait for luck somewhere else.", fx = { align = { order = -1 } } },
+        { text = "Fishing's just waiting around for luck.", next = "BACK", reply = "Den go wait for luck somewhere else, mon.", fx = { align = { order = -1 } } },
         { text = "Teach me to fish.", next = "BUSINESS" },
         { text = "The sea is troubled, you say?", next = "troubled" },
         { text = "How do you ask the sea with respect?", next = "respect" },
@@ -2904,7 +2904,7 @@ P:NPC {
     },
     troubled = {
       lines = {
-        { id = "troubled_default", text = "Under de ruins to de north dere be a deep place. De elves built it and de sea took it, long ago. Now somet'ing lives dere dat de water don't like. I feel it in de line some mornings, a pull dat be no fish and no tide." },
+        { id = "troubled_default", text = "Under the ruins to the north there be a deep place. The elves built it and de sea took it, long ago. Now somethin' lives there that the water don't like. I feel it in the line some mornings, a pull dat be no fish and no tide." },
       },
       choices = {
         { text = "What do you do, on those mornings?", next = "troubled2" },
@@ -2923,7 +2923,7 @@ P:NPC {
     },
     respect = {
       lines = {
-        { id = "respect_default", text = "Ya take what ya can eat and what ya can sell today. Ya put back de small ones and de ones heavy wit' eggs. And de first fish of every morning goes back, whatever it be, for de sea. My mot'er taught me dat on de Echo Isles, and her mot'er taught her." },
+        { id = "respect_default", text = "Ya take what you can eat and what you can sell today. You put back the small ones and the ones heavy with eggs. And the first fish of every mornin' goes back, whatever it be, for de sea. My mother taught me that on the Echo Isles, and her mother taught her." },
       },
       choices = {
         { text = "Even if the first one is the best of the day?", next = "respect2" },
@@ -2965,7 +2965,7 @@ P:NPC {
     },
     xtauren = {
       lines = {
-        { id = "xtauren_default", text = "Because an orc wants to win. He fights de fish, and de line, and de sea, and he loses to all t'ree. Ya people wait. Ya know de land gives when it be ready. De sea be de same as de plains dat way, only wetter." },
+        { id = "xtauren_default", text = "Because an orc wants to win. He fights the fish, and the line, and de sea, and he loses to all three. Your people wait, mon. You know the land gives when it be ready. The sea be the same as the plains that way, only wetter." },
       },
       choices = {
         { text = "The Earth Mother's waters, then. I'll remember.", next = "BACK", fx = { affinity = 1 } },

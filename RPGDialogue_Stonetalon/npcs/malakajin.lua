@@ -191,15 +191,15 @@ P:NPC {
   greetings = {
     { id = "g_hello", text = "Ey, come in close to the fire, mon, because the dark be where the spiders are." },
     { id = "g_active", when = { questActive = TODO_QUEST("Blood Feeders") }, text = "The Deepmoss still be crawlin' up the path, so you still got work, mon." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Blood Feeders") }, text = "The meat racks be full in the morning now, and that be your doing, {name}." },
-    { id = "g_back", when = { metBefore = true }, text = "You come back to Malaka'jin! The trolls remember a friend, and they remember who brought the spider legs." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Blood Feeders") }, text = "De meat racks be full in the morning now, and dat be your doing, {name}." },
+    { id = "g_back", when = { metBefore = true }, text = "You come back to Malaka'jin, mon! De trolls remember a friend, and they remember who brought the spider legs." },
   },
 
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "Darkspear blood, I can see it in the tusks. Sen'jin's spirit be proud you came this far from the Echo Isles." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER", pet = { type = "Beast" } },
-      text = "A hunter with a beast at the heel! {pet} would make short work of a creeper, so long as it don't mind the taste." },
+      text = "A hunter with a beast at de heel! {pet} would make short work of a creeper, so long as it don't mind the taste, mon." },
   },
 
   start = "hello",
@@ -305,7 +305,7 @@ P:NPC {
     hunt = {
       lines = {
         { id = "hu_default", text = "Slow and low, mon, with the wind in your face, and you never chase a stag uphill because the stag wins every time. The best hunting be on the slopes above the Charred Vale, though the fire elementals make it noisy." },
-        { id = "hu_hunter", when = { class = "HUNTER" }, text = "You know already, hunter, so I just tell you where: the slopes above the Charred Vale, before dawn, with {pet} downwind of you." },
+        { id = "hu_hunter", when = { class = "HUNTER" }, text = "You know already, hunter, so I just tell you where: de slopes above the Charred Vale, before dawn, with {pet} downwind of you." },
       },
       choices = {
         { text = "Thanks for the advice.", next = "BACK", fx = { affinity = 1 } },
@@ -378,14 +378,14 @@ P:NPC {
   greetings = {
     { id = "g_hello", text = "Don't touch the pots, mon. Anything else you can touch, but not the pots." },
     { id = "g_active", when = { questActive = TODO_QUEST("Ken'zigla's Draught") }, text = "Give Dogran half the draught, mon, then wait a night before the other half, and don't you forget." },
-    { id = "g_done", when = { questDone = TODO_QUEST("Ken'zigla's Draught") }, text = "Word come back from Taurajo that the grunt be walking. Good brew, if I say so myself." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Ken'zigla's Draught") }, text = "Word come back from Taurajo dat the grunt be walkin'. Good brew, mon, if I say so myself." },
   },
 
   notice = {
     { id = "n_hurt", cat = "weary", when = { resSick = true },
       text = "You look like the spirits sent you back before they finished with you, mon. Sit down before you fall in my pot." },
     { id = "n_priest", cat = "class", when = { class = { "PRIEST", "SHAMAN", "DRUID" } },
-      text = "A healer, eh? Then you know a wound don't care how pretty the prayer be, only how clean the cut." },
+      text = "A healer, eh? Den you know a wound don't care how pretty de prayer be, only how clean the cut." },
   },
 
   start = "hello",
@@ -405,7 +405,7 @@ P:NPC {
         { id = "h_dd_deaths", when = { deaths = { min = 6 } },
           text = "You come up the road with more than holes in you, mon. You come up with the cold of the spirit healer's touch still on your skin, and more than once, I think, so sit and drink something warm before you go dying again." },
         { id = "h_default", key = true,
-          text = "Ken'zigla, brewer of Malaka'jin. Folk come up the Barrens road with holes in them, and I send them back down with fewer, if they be patient and they listen." },
+          text = "Ken'zigla, brewer of Malaka'jin. Folk come up de Barrens road with holes in them, and I send dem back down with fewer, if they be patient and they listen." },
         { id = "h_news", tags = { "news" }, when = { questActive = TODO_QUEST("News of Dogran") },
           text = "You come from Camp Taurajo about the grunt? Then I already know why you be here, mon, because they sent a runner for my draught days ago and the runner never come back." },
         { id = "h_draught", when = { questActive = TODO_QUEST("Ken'zigla's Draught") },
@@ -415,7 +415,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? Speak while it simmers." },
-        { id = "h_again2", text = "Ask, then. The pot don't mind and neither do I." },
+        { id = "h_again2", text = "Ask, den. De pot don't mind, mon, and neither do I." },
       },
       choices = {
         { text = "Can your brews keep me from dying so often?", next = "dd_deaths", when = { deaths = { min = 6 } } },
@@ -440,7 +440,7 @@ P:NPC {
     w5_drinks2 = {
       lines = { { id = "w5_drinks2_l", text = "When he ready, mon. Ken'zigla don't push. A troll learn early dat grief got its own clock. I keep his draught warm, an' I make it a little stronger each week, so when he finally walk into dat canyon, he walk in steady." } },
       choices = {
-        { text = "You're brewing his courage slowly.", next = "BACK", reply = "Ya, mon. Slow brews be de strongest. Every witch doctor know dat." },
+        { text = "You're brewing his courage slowly.", next = "BACK", reply = "Ya, mon. Slow brews be the strongest, and every witch doctor know it." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -516,7 +516,7 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "Wounds, roots, and how long a grunt can lie in the dirt before he stops bein' a grunt. Ask." } },
+    knows = { { id = "tp_knows", text = "Wounds, roots, and how long a grunt can lie in de dirt before he stops bein' a grunt. Ask, mon." } },
     background = { { id = "tp_bg", text = "Darkspear, grandson of a brewer, brewer myself. Not much story in that, mon.", next = "learn" } },
     advice = { { id = "tp_ad", text = "Clean the wound before you pray over it, mon. The spirits like a clean wound better too." } },
     _none = { { id = "tp_none", text = "Don't know it, mon, and it don't go in a pot, so I don't need to." } },

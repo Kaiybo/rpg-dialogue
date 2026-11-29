@@ -1090,9 +1090,9 @@ P:NPC {
   start = "hello",
   nodes = {
     dd_witherbark = {
-      lines = { { id = "dd_witherbark_default", text = "Kin is a big word, mon. Dey troll, and I be troll, but de Witherbark turned away from Thrall and took dem old gods' bloody ways back up de hills, so dey made dem choice, and you only answered it." } },
+      lines = { { id = "dd_witherbark_default", text = "Kin is a big word, mon. Dey troll, and I be troll, but de Witherbark turned away from Thrall and took dem old gods' bloody ways back up de hills, so they made them choice, and you only answered it." } },
       choices = {
-        { text = "They chose blood. I'll keep answering it until they stop.", next = "BACK", reply = "Den keep your spear sharp, because dey don't stop easy. De loa watch, and dey keep count too.", fx = { align = { light = -1 } } },
+        { text = "They chose blood. I'll keep answering it until they stop.", next = "BACK", reply = "Den keep your spear sharp, because dey don't stop easy. The loa watch, and they keep count too.", fx = { align = { light = -1 } } },
         { text = "Some might come down from the hills, given the chance.", next = "BACK", reply = "Maybe one or two, mon, maybe. If you find one dat want to, you bring him to Zengu, and we see.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Something else, Zengu.", next = "BACK" },
       },
@@ -1109,7 +1109,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Trol'kalar was made to kill trolls, and Vol'jin say we turn it on the Gurubashi, who be worse than any human. I think there be justice in that, even if the sword don't care which troll it cut." } },
+      lines = { { id = "xdruid_default", text = "Trol'kalar was made to kill trolls, and Vol'jin say we turn it on the Gurubashi, who be worse than any human. I tink there be justice in dat, even if the sword don't care which troll it cut." } },
       choices = {
         { text = "Justice is justice. Turn the sword on the Gurubashi.", next = "BACK", reply = "Ya, justice for the Gurubashi, and a good laugh for the loa. You got the right idea, mon.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A blade made for slaughter ought to be broken.", next = "BACK", reply = "Broken? Maybe one day, mon, after it finish with the Gurubashi. Then we see.", fx = { align = { light = 1 } } },
@@ -1121,7 +1121,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Zengu trust you to carry it back here and nothin' more, mon. That blade been killin' trolls since the days of Arathor, and Zengu want to see it turned on the Gurubashi, which be the best joke in the whole Highlands." } },
       choices = {
         { text = "I'll fight Stromgarde's guards openly for it, not creep in.", next = "BACK", reply = "Openly, mon? Brave, and maybe foolish, but Zengu not tell you how to die.", fx = { align = { honor = 1 } } },
-        { text = "Steal it, turn it, whatever works. I like the joke.", next = "BACK", reply = "Ha! You see the joke too! Zengu like you more every minute.", fx = { align = { honor = -1 } } },
+        { text = "Steal it, turn it, whatever works. I like the joke.", next = "BACK", reply = "Ha! You see de joke too, mon! Zengu like you more every minute.", fx = { align = { honor = -1 } } },
         { text = "Something else, Zengu.", next = "BACK" },
       },
     },
@@ -1152,11 +1152,11 @@ P:NPC {
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Trol'kalar") } }, key = true,
           text = "Zengu, of the Darkspear. Vol'jin send me for a sword, Trol'kalar, made by humans to kill trolls and sleepin' now in Trollbane's tomb in Stromgarde, and we going to use it against the Gurubashi, which be a fine joke, mon." },
         { id = "h_trollbane", tags = { "news" }, when = { questActive = TODO_QUEST("Trollbane") },
-          text = "The sword sleep in Trollbane's tomb, in Stromgarde, and the humans guard it, so we going to need a key first." },
+          text = "The sword sleep in Trollbane's tomb, in Stromgarde, an' the humans guard it, so we gonna need a key first, mon." },
         { id = "h_sigil", when = { any = { { questActive = TODO_QUEST("Sigil of Strom") }, { questActive = TODO_QUEST("The Broken Sigil") }, { questActive = TODO_QUEST("Sigil of Thoradin") }, { questActive = TODO_QUEST("Sigil of Arathor") }, { questActive = TODO_QUEST("Sigil of Trollbane") } } },
           text = "The sigil be broken in pieces, all over these hills, so bring the pieces; a key that open a tomb don't come easy." },
         { id = "h_trolkalar", when = { questActive = TODO_QUEST("Trol'kalar") },
-          text = "Bring Trol'kalar out of that tomb, and the chief will hear your name." },
+          text = "Bring Trol'kalar out of dat tomb, and the chief will hear your name." },
         { id = "h_trolkalar_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Trol'kalar"), days = 3 } },
           text = "For longer than anyone remember, Strom and Arathor cut down our people, and now their best blade be in troll hands. I see it get to Nimboya at Grom'gol, mon, and the Darkspear owe you a debt." },
         { id = "h_after", when = { questDone = TODO_QUEST("Trol'kalar") },
@@ -1223,14 +1223,14 @@ P:NPC {
     },
     joke_history = {
       lines = {
-        { id = "jh_default", text = "Long ago, when the forest trolls fight the empire of Arathor, their worst enemy be Lord Ignaeus of Strom, and they call him Trollbane. He ride into battle with Trol'kalar, and in the old tongue that mean troll slayer." },
+        { id = "jh_default", text = "Long ago, when de forest trolls fight the empire of Arathor, their worst enemy be Lord Ignaeus of Strom, and they call him Trollbane. He ride into battle with Trol'kalar, and in the old tongue dat mean troll slayer." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
 
     why = {
       lines = {
-        { id = "w_default", text = "Thoras Trollbane be dead and Stromgarde be ruins, so the chief say now be the time to take the sword from human hands. We use it in the battles to come against the trolls of Zul'Gurub." },
+        { id = "w_default", text = "Thoras Trollbane be dead and Stromgarde be ruins, mon, so the chief say now be the time to take the sword from human hands. We use it in de battles to come against the trolls of Zul'Gurub." },
       },
       choices = {
         { text = "Where will it go?", next = "why_nimboya" },
@@ -1239,14 +1239,14 @@ P:NPC {
     },
     why_nimboya = {
       lines = {
-        { id = "wn_default", text = "South, to Nimboya at Grom'gol, closer to the Gurubashi. A sword that kill trolls should be near the trolls that need killing." },
+        { id = "wn_default", text = "South, to Nimboya at Grom'gol, closer to de Gurubashi. A sword dat kill trolls should be near the trolls that need killin'." },
       },
       choices = { { text = "Something else.", next = "BACK", fx = { learn = { "yenniku" } } } },
     },
 
     sigils = {
       lines = {
-        { id = "s_default", text = "The tomb be warded, and the sigils that open it were shared out among the last of Stromgarde. The Syndicate grab one, the militia hold pieces of another, the cavalry captain carry one, and Prince Galen keep the last himself." },
+        { id = "s_default", text = "The tomb be warded, mon, and the sigils dat open it were shared out among the last of Stromgarde. The Syndicate grab one, the militia hold pieces of another, the cavalry captain carry one, and Prince Galen keep the last himself." },
       },
       choices = {
         { text = "Pieces of another?", next = "sigils_torgan" },
@@ -1256,7 +1256,7 @@ P:NPC {
     },
     sigils_torgan = {
       lines = {
-        { id = "st_default", key = true, text = "Galen break the sigil of Thoradin into eleven bits and hand them to his defenders, clever boy. Bring the bits to Tor'gan, our shaman here, and he put it back together while you look away." },
+        { id = "st_default", key = true, text = "Galen break de sigil of Thoradin into eleven bits and hand them to his defenders, clever boy. Bring the bits to Tor'gan, our shaman here, an' he put it back together while you look away." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -1280,13 +1280,13 @@ P:NPC {
 
     hunter = {
       lines = {
-        { id = "hn_default", text = "Patience don't get taught, it get practiced. Sit on a rock from dawn to noon and don't move, and you be halfway there; the other half be not getting bored." },
+        { id = "hn_default", text = "Patience don't get taught, mon, it get practiced. Sit on a rock from dawn to noon and don't move, and you be halfway there; the other half be not gettin' bored." },
       },
       choices = { { text = "I'll try it.", next = "BACK", fx = { affinity = 2, trait = { patient = 1 } } } },
     },
     troll = {
       lines = {
-        { id = "tr_default", text = "The same thing he need from Zengu: the sword, in our hands, so our fight in the jungle stop crawling and start running. Every Darkspear who help with this be helping Vol'jin himself." },
+        { id = "tr_default", text = "The same ting he need from Zengu: the sword, in our hands, so our fight in de jungle stop crawlin' and start running. Every Darkspear who help with this be helping Vol'jin himself." },
       },
       choices = {
         { text = "Then I'll help you.", next = "BACK", reply = "Good, mon, then the jungle fight start running soon. Zengu thank you.", fx = { affinity = 3, align = { order = 1 } } },
@@ -1295,7 +1295,7 @@ P:NPC {
     },
     nimboya = {
       lines = {
-        { id = "ni_default", text = "Then you know he carry a heavy load for the chief, and this sword be going to him when we done. Tell him Zengu say the hunt go well, if you see him first." },
+        { id = "ni_default", text = "Then you know he carry a heavy load for de chief, mon, and this sword be going to him when we done. Tell him Zengu say the hunt go well, if you see him first." },
       },
       choices = { { text = "Something else.", next = "BACK", fx = { learn = { "yenniku" } } } },
     },
@@ -1311,7 +1311,7 @@ P:NPC {
       },
     },
     xwarlock_voljin = {
-      lines = { { id = "xwv_default", text = "Vol'jin say a troll be judged by what he do with the gift, not where it come from. Zengu still be watching you, but Zengu watch everybody." } },
+      lines = { { id = "xwv_default", text = "Vol'jin say a troll be judged by what he do with de gift, not where it come from. Zengu still be watchin' you, mon, but Zengu watch everybody." } },
       choices = {
         { text = "Let Zengu watch, then. I've nothing to hide.", next = "BACK", fx = { trait = { patient = 1 } } },
         { text = "Something else.", next = "BACK" },
@@ -1323,14 +1323,14 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Zengu hear plenty, mon, sittin' quiet while the orcs shout. Ask, and I tell you what I know." },
     },
-    yenniku = { { id = "tp_yenniku", text = "Yenniku be Vol'jin's boy, taken by the Bloodscalp in the jungle, and that be bad business. Nimboya see to that, and Zengu see to this." } },
+    yenniku = { { id = "tp_yenniku", text = "Yenniku be Vol'jin's boy, taken by de Bloodscalp in the jungle, and dat be bad business. Nimboya see to that, and Zengu see to this." } },
     echo_isles = { { id = "tp_isles", text = "The Echo Isles be home, and Zengu go back one day, mon, but first the sword, and then the rest." } },
     background = { { id = "tp_ba", text = "A Darkspear hunter, sent by the chief because I be patient, and stealing a sword out of a tomb take patience.", next = "why" } },
     advice = { { id = "tp_ad", text = "The Syndicate in Stromgarde wear masks, but their boots be loud. Listen for the boots, mon." } },
-    darkspear = { { id = "tp_darkspear", text = "The Darkspear stand with the Horde, and I am proud of it, mon, even this far from the Echo Isles. Vol'jin leads us well, and he don't forget a debt." } },
-    voljin = { { id = "tp_voljin", text = "Vol'jin is a clever leader, and he knows what it is to lose a home and build another. He sent me here for Trol'kalar, and Zengu don't go home without it." } },
-    zul_gurub = { { id = "tp_zul_gurub", text = "Zul'Gurub is the heart of the Gurubashi, and they have woken Hakkar again in there. The Zandalar are gathering to stop it, and I hope they move quickly." } },
-    _none = { { id = "tp_none", text = "Zengu only know the hunt, and the sword." } },
+    darkspear = { { id = "tp_darkspear", text = "The Darkspear stand with the Horde, and I be proud of it, mon, even this far from the Echo Isles. Vol'jin leads us well, and he don't forget a debt." } },
+    voljin = { { id = "tp_voljin", text = "Vol'jin be a clever leader, mon, and he know what it is to lose a home and build another. He send me here for Trol'kalar, and Zengu don't go home without it." } },
+    zul_gurub = { { id = "tp_zul_gurub", text = "Zul'Gurub be the heart of de Gurubashi, and dey have woken Hakkar again in there. The Zandalar be gathering to stop it, and Zengu hope they move quick." } },
+    _none = { { id = "tp_none", text = "Dat one Zengu don't know, mon. Zengu only know the hunt, and the sword." } },
   },
 }
 
