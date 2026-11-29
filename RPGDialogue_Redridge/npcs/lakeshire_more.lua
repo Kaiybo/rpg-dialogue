@@ -793,7 +793,7 @@ P:NPC {
         { text = "What do you think of the murlocs?", next = "murlocs" },
         { text = "Is fishing anything like fighting, Matthew?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What lives in Lake Everstill besides fish, Matthew?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "You speak of the lake like an old friend. Do you pray for it?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "Do you ever pray for the lake, Matthew?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Should the murlocs be driven out of the lake entirely?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What's ailing the lake, Hooper? I'd like to understand it.", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Is fishing really like a rogue's work, Matthew?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },

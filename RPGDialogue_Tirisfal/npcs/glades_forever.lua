@@ -1025,7 +1025,7 @@ P:NPC {
         { text = "How did you come to live out here?", next = "cottage" },
         { text = "It can't be easy, feeding a living dog out here.", next = "feeding" },
         { text = "The forest keeps its distance from your door.", next = "quiet" },
-        { text = "I know the faerie ring you mean, Relreo.", next = "ring", when = { class = "DRUID" } },
+        { text = "I know the mushroom ring where the faerie dragons sing, Relreo.", next = "ring", when = { class = "DRUID" } },
         { text = "Does Max hunt for his own supper?", next = "w3_hunt" },
         { text = "Goodbye, Relreo, and goodbye to you too, Max.", next = "END" },
       },

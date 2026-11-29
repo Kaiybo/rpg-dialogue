@@ -1674,7 +1674,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken. I'm not with the Crusade, before you ask, and I'll admit I've never been so relieved to see the Light in someone's hands as I am now that it isn't theirs." },
       },
       choices = {
-        { text = "Why do you keep telling everyone you're not with the Crusade?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
+        { text = "Why do you keep so far from the Crusade, Eleanor?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Do you light your fires with flint, Eleanor, or ask them?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Why stay in a dead land, Eleanor, when the world is wide?", next = "druid_q", when = { class = "DRUID" } },
         { text = "You'd be warmer in an inn than out here.", next = "why" },

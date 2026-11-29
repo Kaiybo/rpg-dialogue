@@ -2942,7 +2942,7 @@ P:NPC {
         { text = "Tell me about this dreadsteed.", next = "dread", when = { class = "WARLOCK", minLevel = 58 } },
         { text = "My felhunter eats everything with a spell on it.", next = "fel", when = { class = "WARLOCK", pet = { family = "Felhunter" } } },
         { text = "How do you train a demon with a book?", next = "book" },
-        { text = "You sound fond of them.", next = "fond" },
+        { text = "Are you fond of the demons you teach, Martha?", next = "fond" },
         { text = "Which servant gives the most trouble?", next = "trouble" },
         { text = "How do you get on with the warlock masters?", next = "masters" },
         { text = "My demon has started testing its chains. Not with the small orders yet.", next = "obey", when = { class = "WARLOCK" } },
@@ -3587,7 +3587,7 @@ P:NPC {
         { text = "A tailor should finish every seam, even the ones nobody sees.", next = "BACK", reply = "Thirty years of palace livery taught me that, and so did my sister.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Rush the hidden seams. Only the outside ever matters.", next = "BACK", reply = "Then the whole garment unravels, and you'll wonder what happened.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me to sew.", next = "BUSINESS" },
-        { text = "What's the tune you keep humming?", next = "tune" },
+        { text = "Do you hum while you sew? What's the tune?", next = "tune" },
         { text = "Tell me about the other tailors here.", next = "tailors" },
         { text = "What do the Forsaken need sewn?", next = "need" },
         { text = "Angela says you sewed the pages' liveries.", next = "livery", when = { heardLine = "uc_angela_ward.cl_default" } },

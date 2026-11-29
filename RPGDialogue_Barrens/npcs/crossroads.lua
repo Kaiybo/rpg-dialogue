@@ -1350,7 +1350,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage! The Society respects the arcane, in its place, and its place is usually a laboratory." },
       },
       choices = {
-        { text = "You sound like you've had trouble with druids before, Helbrim.", next = "prej_helbrim", when = { prejudiced = true } },
+        { text = "Have you had trouble with druids before, Helbrim?", next = "prej_helbrim", when = { prejudiced = true } },
         { text = "Why would an apothecary care what the elements think?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "The Society must want something from the Barrens' plants.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "What are you studying?", next = "study" },

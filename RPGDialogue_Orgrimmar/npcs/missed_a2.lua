@@ -225,7 +225,7 @@ P:NPC {
         { text = "Is a weaponsmith's work honourable?", next = "xhonor" },
         { text = "A shaman needs a weapon too. What would you give me?", when = { class = "SHAMAN" }, next = "xshaman" },
         { text = "Your axes all look the same to me.", next = "kb_same" },
-        { text = "Who's the bellows boy you mentioned?", next = "kb_boy" },
+        { text = "Who works the bellows for you?", next = "kb_boy" },
         { text = "What happens to an axe that comes back broken?", next = "w2broken" },
         { text = "Good forging, Kelgruk.", next = "END" },
       },

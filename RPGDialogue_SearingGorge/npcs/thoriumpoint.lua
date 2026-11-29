@@ -231,7 +231,7 @@ P:NPC {
         { text = "What did Thaurissan think he was calling up?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Did your people ever know the Light?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What would you have a paladin do down in the Gorge?", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
-        { text = "You keep eyeing my blade, Overseer.", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "What do you make of my blade, Overseer?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What's out there hunting in the Gorge?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "What are the Dark Irons up the road hoarding?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Will the Brotherhood trust a dead paladin?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
@@ -1048,7 +1048,7 @@ P:NPC {
       choices = {
         { text = "Tell me about your father.", next = "father" },
         { text = "Which Dark Iron? The Brotherhood?", next = "which" },
-        { text = "How do you mean to make them pay?", next = "torch" },
+        { text = "Whom do you mean to avenge, Kalaran, and how?", next = "torch" },
         { text = "Lolo says you don't smell of grief.", next = "lolo", when = { heardLine = "lolo.h_kalaran" } },
         { text = "You tell your story very smoothly, Kalaran.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What kind of fire would settle your debt?", next = "xlock", when = { class = "WARLOCK" } },
@@ -1091,7 +1091,7 @@ P:NPC {
       },
     },
     torch = {
-      lines = { { id = "t_default", text = "With a torch that will make them burn, as he burned. Bring me the pieces and you'll see, and you'll see him burn again, at the end." } },
+      lines = { { id = "t_default", text = "My father, whom the Dark Iron butchered here, and I'll do it with a torch that will make them burn, as he burned. Bring me the pieces and you'll see, and you'll see him burn again, at the end." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     lolo = {

@@ -45,7 +45,7 @@ P:NPC {
         { id = "h_again2", text = "There's more on your mind; I can see it. Go on." },
       },
       choices = {
-        { text = "What is the balance you speak of?", next = "balance" },
+        { text = "What is the balance of Light and Shadow?", next = "balance" },
         { text = "What is your trial?", next = "trial" },
         { text = "Who were you, in life?", next = "life" },
         { text = "Why keep watch beneath Light's Hope?", next = "chapel" },

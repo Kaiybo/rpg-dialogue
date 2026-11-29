@@ -230,7 +230,7 @@ P:NPC {
         { text = "Why teach here?", next = "why" },
         { text = "Talonbranch Glade seems to have held out well.", next = "glade" },
         { text = "You remember Felwood green. What happened to it?", next = "before" },
-        { text = "You speak of my people as if we poisoned this forest.", next = "xhuman", when = { race = "Human" } },
+        { text = "Do you blame my people for what happened to this forest?", next = "xhuman", when = { race = "Human" } },
         { text = "You've softened toward humans, Golhine.", next = "xsoft", when = { npcFlagBefore = "golhine_soft" } },
         { text = "What does a druid learn here that can't be learned at home?", next = "lesson", when = { class = "DRUID" } },
         { text = "I mean the moonwell no harm. Why so wary?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },

@@ -448,7 +448,7 @@ P:NPC {
         { text = "The Gnarlpine were friends of the Circle once.", next = "druid", when = { class = "DRUID" } },
         { text = "Your people don't often trust outsiders this far in.", next = "outsider", when = { ["not"] = { race = "NightElf" } } },
         { text = "I'll get you out of here.", next = "BUSINESS" },
-        { text = "How do you keep joking at a time like this?", next = "w_joke" },
+        { text = "How do you keep your spirits up down here?", next = "w_joke" },
         { text = "Hold on a little longer.", next = "END" },
       },
     },
@@ -507,7 +507,7 @@ P:NPC {
     },
     w_joke = {
       lines = {
-        { id = "w_joke_default", text = "Because if I stop, I'll start counting the furbolgs, and then I'll start thinking about Ilthara, and that won't get either of us out. My mother told me that a joke is a way of holding your breath without anyone noticing." },
+        { id = "w_joke_default", text = "I keep joking, because if I stop, I'll start counting the furbolgs, and then I'll start thinking about Ilthara, and that won't get either of us out. My mother told me that a joke is a way of holding your breath without anyone noticing." },
       },
       choices = {
         { text = "Your mother sounds wise.", next = "w_joke2" },

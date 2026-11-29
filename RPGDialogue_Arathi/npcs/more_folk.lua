@@ -1239,7 +1239,7 @@ P:NPC {
         { text = "Why should a warrior learn to cook?", next = "warrior" },
         { text = "Who eats at your fire?", next = "eaters" },
         { text = "Hammerfall has a heavy name for a small fort.", next = "hammerfall" },
-        { text = "You spoke of the camps.", next = "camps", when = { race = "Orc" } },
+        { text = "Were you in the internment camps, Slagg?", next = "camps", when = { race = "Orc" } },
         { text = "I cook a little myself. What do the Highlands offer?", next = "larder", when = { profession = "Cooking" } },
         { text = "What would you cook for a feast here?", next = "w2_feast" },
         { text = "Not now.", next = "END" },
@@ -1887,7 +1887,7 @@ P:NPC {
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "What hides do the Highlands give you?", next = "hides" },
         { text = "A soldiers' camp must go through a lot of leather.", next = "camp" },
-        { text = "You said a man has to keep his scalp.", next = "danger" },
+        { text = "Do men really lose their scalps out in these Highlands?", next = "danger" },
         { text = "Which hide here is hardest to take off whole?", next = "x_skin", when = { profession = { "Skinning", "Leatherworking" } } },
         { text = "Where should a hunter look for good pelts?", next = "x_hunter", when = { class = "HUNTER" } },
         { text = "Who else keeps Refuge Pointe supplied?", next = "af_neigh" },
@@ -1972,7 +1972,7 @@ P:NPC {
     danger = {
       big = true,
       lines = {
-        { id = "da_default", text = "I meant it plainly. The Witherbark trolls to the east take heads, the Boulderfist ogres to the west take everything, and the Syndicate hold Stromgarde's streets. I go out for hides with two of the Captain's men or not at all." },
+        { id = "da_default", text = "Some do, and I mean that plainly. The Witherbark trolls to the east take heads, the Boulderfist ogres to the west take everything, and the Syndicate hold Stromgarde's streets. I go out for hides with two of the Captain's men or not at all." },
       },
       choices = {
         { text = "No hide is worth a life. You're right to wait.", next = "BACK", reply = "So my wife said, in her last letter, and she underlined it.", fx = { align = { order = 1 } } },

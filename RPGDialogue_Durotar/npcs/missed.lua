@@ -242,7 +242,7 @@ P:NPC {
         { text = "Why not let others fight for a while?", next = "yrest" },
         { text = "A troll priest sent me. Are you friends?", next = "ytaijin" },
         { text = "Your stretch of road looks quiet now.", next = "kj_road" },
-        { text = "You mentioned your father.", next = "kj_father" },
+        { text = "Was your father a warrior too, Kor'ja?", next = "kj_father" },
         { text = "What's Tiragarde Keep like?", next = "w2keep" },
         { text = "Hold fast, grunt.", next = "END" },
       },

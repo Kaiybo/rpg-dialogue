@@ -515,7 +515,7 @@ P:NPC {
         { text = "You sell to the Horde and the Alliance alike?", next = "sides" },
         { text = "Who are your neighbours out here?", next = "neighbours" },
         { text = "What's a gnome trader's life, since Gnomeregan?", next = "x_gnome", when = { race = "Gnome" } },
-        { text = "You mentioned a pattern with feathers.", next = "x_lw", when = { profession = "Leatherworking" } },
+        { text = "Do you stock any leatherworking patterns, Gigget?", next = "x_lw", when = { profession = "Leatherworking" } },
         { text = "What sells best to people like me?", next = "x_craft", when = { profession = { "Tailoring", "Blacksmithing", "Engineering", "Alchemy" } } },
         { text = "What's the mule's name?", next = "w2_mule" },
         { text = "Good trading, Gigget.", next = "END" },

@@ -270,7 +270,7 @@ P:NPC {
         { text = "Stormwind doesn't seem to answer your requests, Lord Ebonlocke.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "The Stockade is quiet now, my lord. Does Darkshire care?", next = "xcl_stocks", when = { cleared = "The Stockade", faction = "Alliance" } },
         { text = "Lordaeron fell too, my lord. Darkshire isn't alone.", next = "hu_ello", when = { race = "Human" } },
-        { text = "You speak of the north rather coolly, my lord.", next = "hu_ello_x", when = { race = "Human", origin = "human_lordaeron_refugee", ["not"] = { npcFlag = "ello_hu_soft" } } },
+        { text = "Some say you speak of the north rather coolly, my lord.", next = "hu_ello_x", when = { race = "Human", origin = "human_lordaeron_refugee", ["not"] = { npcFlag = "ello_hu_soft" } } },
         { text = "What makes a human proud, my lord?", next = "hu_ello_n", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = "Good day, my lord.", next = "END" },
       },

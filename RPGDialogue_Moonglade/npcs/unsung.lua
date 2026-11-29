@@ -349,7 +349,7 @@ P:NPC {
       choices = {
         { text = "Teach me herbalism.", next = "BUSINESS" },
         { text = "What grows differently here?", next = "grows" },
-        { text = "I don't follow what you mean about the Dream.", next = "dream" },
+        { text = "What does the Emerald Dream have to do with Moonglade?", next = "dream" },
         { text = "Do Moonglade's herbs really listen to prayers?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "There's no poison growing anywhere in Moonglade?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "What would the arcane do to a dreaming plant?", next = "xmage", when = { class = "MAGE" } },

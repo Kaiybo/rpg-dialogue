@@ -387,7 +387,7 @@ P:NPC {
         { text = "Shall I ask the ancestors to give you peace?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Is the magic around the Dark Portal still dangerous?", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "What happened to Thrall's Grasp?", next = "grasp" },
-        { text = "What orders do you mean?", next = "orders" },
+        { text = "What became of your regiment, spirit?", next = "orders" },
         { text = "What lies in the Blasted Lands?", next = "lands" },
         { text = "Ruag swears he sent those orders.", next = "ruag", when = { questDone = TODO_QUEST("The Missing Orders") } },
         { text = "My demons seem to trouble your rest, spirit.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
@@ -426,7 +426,7 @@ P:NPC {
     },
     orders = {
       lines = {
-        { id = "or_default", text = "Orders from Stonard that would have turned us back, or so I believe. They never came, and Stonard has said nothing since, and silence from one's own people is a bitter thing." },
+        { id = "or_default", text = "Thrall's Grasp died beyond this swamp for want of orders from Stonard that would have turned us back, or so I believe. They never came, and Stonard has said nothing since, and silence from one's own people is a bitter thing." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },

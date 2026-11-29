@@ -904,7 +904,7 @@ P:NPC {
         { text = "Will your priestesses heal a hunter's companion too?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do you think I'm beyond healing, Priestess?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "What's the hardest healing you've done in the field?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "Which mistakes do you mean, Jandria?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "What mistakes do paladins make as healers, Jandria?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Any advice for a druid who heals in the thick of it?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "What should a rogue know about healing, Priestess?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Do the spirits answer practice, Jandria?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },

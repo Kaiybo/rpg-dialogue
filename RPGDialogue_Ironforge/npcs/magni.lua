@@ -255,7 +255,7 @@ P:NPC {
         { text = "Do you ever hunt in the high snows, Your Majesty?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Thaurissan is dead, Your Majesty. I was there.", next = "xcl_brd", when = { cleared = "Blackrock Depths", faction = "Alliance" } },
         { text = "What does Ironforge think of the companies that pass through?", next = "xpt_magni", when = { party = true } },
-        { text = "Who's this other one you keep mentioning, Your Majesty?", next = "xalt_magni", when = { alt = true } },
+        { text = "Has someone who looks like me been here, Your Majesty?", next = "xalt_magni", when = { alt = true } },
         { text = "I've come home to the mountain, my king.", next = "dw_hold", when = { race = "Dwarf" } },
         { text = "Will the Wildhammer ever stand with Ironforge again?", next = "dw_wild" },
         { text = "Stormwind hasn't forgotten what Ironforge gave in the Second War.", next = "hu_war", when = { race = "Human" } },

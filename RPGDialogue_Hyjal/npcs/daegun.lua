@@ -104,7 +104,7 @@ P:NPC {
         { text = "Do you think the Legion is finished?", next = "op_ask" },
         { text = "Why do you hunt these demons?", next = "why" },
         { text = "Those bonfires are no cooking fires.", next = "bonfires" },
-        { text = "Where is this Dae'gun you keep mentioning?", next = "daegun" },
+        { text = "Where do the demons on this mountain hide, Yashiro?", next = "daegun" },
         { text = "What does a blademaster do?", next = "path" },
         { text = "Tell me about the spirit bead you offered.", next = "bead", when = { questDone = TODO_QUEST("Yashiro's Windwalk") } },
         { text = "Our peoples fought together here, didn't they?", next = "xally", when = { faction = "Alliance" } },

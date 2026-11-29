@@ -2146,7 +2146,7 @@ P:NPC {
         { text = "I ended the Stalvan matter. Does the town know?", next = "stalvan", when = { questDone = TODO_QUEST("The Legend of Stalvan") } },
         { text = "I came south from Lordaeron. Are there others here?", next = "refugee", when = { race = "Human", origin = "human_lordaeron_refugee" } },
         { text = "Do strangers ever cause trouble at the inn?", next = "strangers" },
-        { text = "You mentioned a pale fellow who asked questions.", next = "fra_pale1" },
+        { text = "Has a pale fellow been asking questions at the inn?", next = "fra_pale1" },
         { text = "Is Smitts really as gruff as they say?", next = "fra_smi1" },
         { text = "Good night, Fraizer.", next = "END" },
       },

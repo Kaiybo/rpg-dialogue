@@ -715,7 +715,7 @@ P:NPC {
       choices = {
         { text = "Who is Zalazane?", next = "zalazane" },
         { text = "What do the pendants do?", next = "pendants" },
-        { text = "Why do you speak as if you're on the isles?", next = "isles" },
+        { text = "Why do your eyes keep going to the Echo Isles?", next = "isles" },
         { text = "Tell me about enchanting.", next = "craft" },
         { text = "I'm a Darkspear too. Those are my people over there.", next = "xtroll", when = { race = "Troll" } },
         { text = "I bind magic too. Show me how his works.", next = "xmagic", when = { class = { "MAGE", "WARLOCK", "PRIEST" } } },

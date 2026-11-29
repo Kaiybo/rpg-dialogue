@@ -617,7 +617,7 @@ P:NPC {
         { text = "A warlock should master his demon, not trick it into service.", next = "BACK", reply = "Mastery lasts, and tricks wear thin. You have the makings of a proper practitioner.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Trick the demon however you can. Results are all that count.", next = "BACK", reply = "Results today, perhaps, and a very unpleasant surprise tomorrow. Demons keep careful accounts.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "WARLOCK" } },
-        { text = "You keep calling spells contracts.", next = "contract", when = { class = "WARLOCK" } },
+        { text = "Why do some warlocks call their spells contracts?", next = "contract", when = { class = "WARLOCK" } },
         { text = "Teach me to curse a Scarlet properly.", next = "curse", when = { class = "WARLOCK" } },
         { text = "I served the Cult once. Does that trouble you?", next = "cult", when = { class = "WARLOCK", origin = "forsaken_cult_remnant" } },
         { text = "Do you think priests and warlocks are so different, Rupert?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },

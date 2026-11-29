@@ -263,7 +263,7 @@ P:NPC {
         { text = "What is the Crystal of Zin-Malor?", next = "crystal" },
         { text = "Why do you stand apart from the lodge?", next = "lodge" },
         { text = "What happened to this forest?", next = "forest" },
-        { text = "You speak as if you carry your ancestors' guilt.", next = "guilt" },
+        { text = "Do you carry your ancestors' guilt, priestess?", next = "guilt" },
         { text = "Our peoples were one, once.", next = "kin", when = { race = "NightElf" } },
         { text = "I'll pray with you.", next = "pray", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "What are these sacred writings you keep?", next = "w9_books" },

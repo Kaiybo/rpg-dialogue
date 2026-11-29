@@ -840,7 +840,7 @@ P:NPC {
           text = "You were one of them not long ago, so I'll tell you plainly. Since Hyjal a fall in the forest can be the last one, and every time I bless one of you on your way down, I wonder whether I said enough." },
       },
       choices = {
-        { text = "You say enough, Tenaron. They remember it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "Your blessings are enough, Tenaron. They remember them.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

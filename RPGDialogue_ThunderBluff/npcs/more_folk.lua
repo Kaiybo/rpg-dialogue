@@ -45,7 +45,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do your totems need paint at all?", next = "paint" },
-        { text = "You said the red was the last of it.", next = "pigments" },
+        { text = "Is your red paint running out, Tah?", next = "pigments" },
         { text = "Who carves totems for the other tribes?", next = "tribes" },
         { text = "I walk with the spirits too, Tah.", next = "shaman", when = { class = "SHAMAN" } },
         { text = "These totems carry far more than decoration, don't they?", next = "druid", when = { class = "DRUID" } },
@@ -501,7 +501,7 @@ P:NPC {
       choices = {
         { text = "Teach me skinning.", next = "BUSINESS" },
         { text = "Who buys the hides you take?", next = "hides" },
-        { text = "What do you mean, the beast gives itself twice?", next = "twice" },
+        { text = "What does a skinner owe the beast, Mooranta?", next = "twice" },
         { text = "Some skinners just sell the best hide and leave the rest.", next = "waste" },
         { text = "Who sends hunters to you?", next = "hunters" },
         { text = "Thunder Bluff must use a great many hides.", next = "city" },
@@ -542,7 +542,7 @@ P:NPC {
       },
     },
     twice = {
-      lines = { { id = "tw_default", text = "Once to the hunter, who takes its life, and once to the skinner, who takes the rest. The hunter's debt is paid in prayer, but the skinner's debt is paid in care, because a torn hide is a gift thrown in the dirt." } },
+      lines = { { id = "tw_default", text = "The beast gives itself twice: once to the hunter, who takes its life, and once to the skinner, who takes the rest. The hunter's debt is paid in prayer, but the skinner's debt is paid in care, because a torn hide is a gift thrown in the dirt." } },
       choices = {
         { text = "Something else.", next = "BACK" },
       },
@@ -4372,7 +4372,7 @@ P:NPC {
       choices = {
         { text = "Show me what you have to sell.", next = "BUSINESS" },
         { text = "What do you weave them from?", next = "reeds" },
-        { text = "Nobody thinks about baskets, you said.", next = "think" },
+        { text = "Does anyone on this bluff ever think about baskets?", next = "think" },
         { text = "Who buys from you?", next = "buys" },
         { text = "Those patterns look like they mean something.", next = "pattern" },
         { text = "What basket suits a gatherer?", next = "gather", when = { profession = "Herbalism" } },
@@ -4524,7 +4524,7 @@ P:NPC {
         { text = "Your hut has its back to the whole city.", next = "hut" },
         { text = "Why prairie dogs?", next = "why" },
         { text = "How do I care for one on the road?", next = "care" },
-        { text = "You said you turn some buyers away.", next = "turn" },
+        { text = "Have you ever turned a buyer away, Halpa?", next = "turn" },
         { text = "Do hunters trouble you?", next = "hunters", when = { class = "HUNTER" } },
         { text = "Where do your prairie dogs come from?", next = "origin" },
         { text = "The grey one hasn't stopped staring at me.", next = "grey" },
@@ -6182,7 +6182,7 @@ P:NPC {
         { text = "Patterns are best left to the teachers.", next = "BACK", reply = "So everyone says. Very well, then, I will keep to the salt.", fx = { align = { honor = -1 } } },
         { text = "Let us get to business.", next = "BUSINESS" },
         { text = "What does curing a hide take?", next = "cure" },
-        { text = "You said nobody asks you to cut patterns.", next = "pattern" },
+        { text = "Does anyone ask you to cut the patterns, Mak?", next = "pattern" },
         { text = "Mahu sells leatherworking supplies too.", next = "mahu" },
         { text = "Where do the dyes come from?", next = "dye" },
         { text = "How do I waste less hide?", next = "waste", when = { profession = "Leatherworking" } },
@@ -6634,7 +6634,7 @@ P:NPC {
       choices = {
         { text = "Teach me enchanting.", next = "BUSINESS" },
         { text = "Enchanting seems an odd craft for a tauren.", next = "odd" },
-        { text = "You say an enchantment is asked for.", next = "asked" },
+        { text = "Is an enchantment made, Teg, or is it asked for?", next = "asked" },
         { text = "Tell me about your family.", next = "family" },
         { text = "Where does a Dawnstrider get the name?", next = "name" },
         { text = "What should an enchanter study next?", next = "next", when = { profession = "Enchanting" } },
@@ -6702,7 +6702,7 @@ P:NPC {
       },
     },
     asked = {
-      lines = { { id = "asked_d", text = "It is. To enchant a blade, I must first unmake some other thing that held power, and take what is left of it. That is a small death, and I will not teach a student who cannot see that it is one." } },
+      lines = { { id = "asked_d", text = "It is asked for, always. To enchant a blade, I must first unmake some other thing that held power, and take what is left of it. That is a small death, and I will not teach a student who cannot see that it is one." } },
       choices = {
         { text = "What do you ask of your students, then?", next = "asked_students" },
         { text = "Something else.", next = "BACK" },

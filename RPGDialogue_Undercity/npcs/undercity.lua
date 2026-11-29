@@ -1682,7 +1682,7 @@ P:NPC {
         { text = "Is the arcane so different from the elements, Bethor?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Does that make druids wiser than mages, Bethor?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Do mages ever need a hunter, Bethor?", next = "xhhunt", when = { class = "HUNTER", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
-        { text = "You speak of Thule with no love at all.", next = "thule" },
+        { text = "What do you think of Thule Ravenclaw now, Bethor?", next = "thule" },
         { text = "I studied in Dalaran too. Do you miss it?", next = "mage", when = { class = "MAGE", race = "Scourge" } },
         { text = "An orc mage. What does Dalaran's man make of that?", next = "orcmage", when = { race = "Orc", class = "MAGE" } },
         { text = "I've struck bargains in the dark, as Thule did.", next = "warlock", when = { class = "WARLOCK" } },
@@ -1768,7 +1768,7 @@ P:NPC {
       choices = {
         { text = "I'll fetch what you need and nothing more.", next = "BACK", reply = "Good, and if you find anything else, leave it buried. Thule's secrets are poison.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Whatever else I find there, I keep.", next = "BACK", reply = "Then keep it, and may it never keep you. Thule's things have a way of doing that.", fx = { align = { order = -1 } } },
-        { text = "You speak of Thule with no love at all.", next = "thule" },
+        { text = "What do you think of Thule Ravenclaw now, Bethor?", next = "thule" },
       },
     },
   },
