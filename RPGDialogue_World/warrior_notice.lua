@@ -100,7 +100,7 @@ P:Pool {
   id = "war_citizen_alliance", role = "citizen", faction = "Alliance",
   notice = {
     { id = "n_wr_shout", cat = "aura", when = { aura = SHOUT },
-      text = "Was that you shouting just now? My little one dropped her bread in the canal, and my ears are still ringing with it." },
+      text = "Was that you shouting just now? My little one dropped her bread in the gutter, and my ears are still ringing with it." },
     { id = "n_wr_battered", cat = "gear", when = { class = "WARRIOR", durability = BATTERED },
       text = "You're dented all over like an old pot, and there's blood on the rivets. Is any of it yours, or does it all belong to somebody else?" },
     { id = "n_wr_reaper", cat = "gear", when = { equipped = REAPER },
@@ -362,7 +362,7 @@ P:Pool {
     { id = "n_wr_angry", cat = "aura", when = { class = "WARRIOR", aura = ANGRY },
       text = "Your rage burns like a grass fire, warrior, and the spirits of fire stir in their totems to watch it. Fire needs a hearth or it burns the whole house down." },
     { id = "n_wr_orc", cat = "class", when = { class = "WARRIOR", race = "Orc" },
-      text = "Before the warlocks came, our warriors fought beside the shamans and listened to the elements. Thrall has brought that back, and I would have you remember it when your blood is up." },
+      text = "Before the warlocks came, orc warriors fought beside the shamans and listened to the elements. Thrall has brought that back, and I would have you remember it when your blood is up." },
   },
 }
 

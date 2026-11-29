@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "De spirits be glad of you, friend. Come, sit, and let us talk." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "De spirits be quiet today, mon. Dey not much like you, I think." },
     { id = "g_hi", text = "The spirits be quiet today, mon. Come and sit, and let's see if they wake up for you." },
-    { id = "g_forsaken", when = { race = "Scourge" }, text = "A Forsaken priest, and you still pray. That be the strangest thing in this whole valley, and I like it." },
+    { id = "g_forsaken", when = { race = "Scourge", class = "PRIEST" }, text = "A Forsaken priest, and you still pray. That be the strangest thing in this whole valley, and I like it." },
     { id = "g_bowl", text = "Drop something in the offering bowl by my feet if you like, mon, a coin or a button or a bad memory, because the spirits not be fussy." },
   },
   notice = {

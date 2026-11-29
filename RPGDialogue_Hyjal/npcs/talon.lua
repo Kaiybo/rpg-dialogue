@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "Keep your voice down near the nests, and keep walking if you've nothing to say." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and still in one piece. The mountain hasn't eaten you yet, then." },
-    { id = "g_warm", when = { disposition = { min = 70 } }, text = "There you are! I was hoping you'd come back up this way; I've got opinions to share and nobody worth sharing them with." },
+    { id = "g_warm", when = { metBefore = true, disposition = { min = 70 } }, text = "There you are! I was hoping you'd come back up this way; I've got opinions to share and nobody worth sharing them with." },
     { id = "g_cold", when = { disposition = { max = 34 } }, text = "Oh, it's you. Say your piece, and then let me get back to work." },
     { id = "g_initiate", when = { origin = "nightelf_druid_initiate" }, text = "Oh, you're one of the ones who slept through everything, aren't you? Don't look like that, I'm not cross, only you've a lot of catching up to do, and the mountain won't wait while you yawn." },
     { id = "g_hyjal", when = { origin = "nightelf_hyjal_survivor" }, text = "You were up here for the battle, weren't you? I was too young to stand on the line, and I've been trying to make up for it ever since, so tell me what you saw when you've a moment, because the elders never will." },

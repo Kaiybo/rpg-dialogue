@@ -23,7 +23,7 @@ P:NPC {
   },
 
   notice = {
-    { id = "n_priest", cat = "class", when = { class = "PRIEST" },
+    { id = "n_priest", cat = "class", when = { class = "PRIEST", ["not"] = { race = "Scourge" } },
       text = "You carry the shadow well, priest, for one who still has a heartbeat." },
   },
 

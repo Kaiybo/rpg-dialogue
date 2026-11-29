@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. I've a shield set aside that'll suit you better than anything on the rack." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You again. Good. I've a shield set aside that'll suit you better than anything on the rack." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Armor and shields. Prices are fixed. Buy or move along." },
     { id = "g_hello", text = "Armor and shields. If you're heading up the coast, you'll want both." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the coast with all your limbs, I see. Something of mine must have held." },
@@ -168,7 +168,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "There you are, dear! I saved you a warm loaf from the first batch. Take it, take it." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "There you are, dear! I saved you a warm loaf from the first batch. Take it, take it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bread and water. Pay, please, I've two baskets to finish." },
     { id = "g_hello", text = "Fresh bread, and water from the spring. You look like you could use both." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? I baked extra today, in case." },
@@ -311,7 +311,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back! I knew you'd be hungry after the crossing. Sit, I'll find you the best of today." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome back! I knew you'd be hungry after the crossing. Sit, I'll find you the best of today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You'll want something to eat. Pay first, please, and quickly." },
     { id = "g_hello", text = "Welcome to Auberdine! You'll want something to eat, I expect. Everyone does, after the crossing." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! Still alive, still hungry. That's how I like my customers." },
@@ -480,7 +480,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, it's you. Do come and look; I've a new grey that I think would suit you perfectly." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, it's you. Do come and look; I've a new grey that I think would suit you perfectly." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Robes, gloves, boots. Please don't drag them on the floor. Just buy, please." },
     { id = "g_hello", text = "Robes, gloves, and soft boots. Do look, and please don't drag them on the floor." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. Your robe's held up, I see. Mostly." },
@@ -621,7 +621,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You. Good. I've some cured hides I've been saving. Want to see them before the hunters do?" },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You. Good. I've some cured hides I've been saving. Want to see them before the hunters do?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Leather, thread, dye, salt. What do you want? Make it quick." },
     { id = "g_hello", text = "Leather armor, thread, dye, and salt for curing. What are you after?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Bring me anything worth curing?" },
@@ -1266,7 +1266,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, there ye are! Come in out o' the drizzle, an' I'll show ye something a smith should know." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, there ye are! Come in out o' the drizzle, an' I'll show ye something a smith should know." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Aye, come in, if ye must. Learn or buy, but don't drip on my anvil." },
     { id = "g_hello", text = "Aye, come in out o' the drizzle. It's always drizzle here. Are ye wantin' to learn, or just to stand by the fire like the rest o' them?" },
     { id = "g_back", when = { metBefore = true }, text = "Back, are ye? Let's see yer hands, then, for a smith's hands never lie, and aye, ye've been at it. Good." },
@@ -1590,7 +1590,7 @@ P:NPC {
 
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "A dwarf! Good to see a beard. Ye'll understand the pain o' a paid-for cargo lyin' on the seabed, which the elves, bless them, do not." },
+      text = "A dwarf! Good to see a face from Khaz Modan. Ye'll understand the pain o' a paid-for cargo lyin' on the seabed, which the elves, bless them, do not." },
     { id = "n_craft", cat = "craft", when = { profession = { "Tailoring", "Blacksmithing", "Alchemy", "Leatherworking" } },
       text = "A crafter, I can tell by the hands. Whatever ye're short of, I have it or I had it before the Mist Veil went down." },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
@@ -1756,7 +1756,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, there ye are! Picks, shovels, lamp oil, an' the friendliest dwarf this side o' the sea. What'll it be?" },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, there ye are! Picks, shovels, lamp oil, an' the friendliest dwarf this side o' the sea. What'll it be?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Picks, shovels, oil, sacks. Pay up an' be off." },
     { id = "g_hello", text = "Picks, shovels, lamp oil and a good stout sack. If ye're diggin', I'm your dwarf." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Broke the pick, or lost it? It's aye one or the other." },
@@ -1912,7 +1912,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend. The last boat brought something special, and I set it aside for you. Please, look." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Good day, friend. The last boat brought something special, and I set it aside for you. Please, look." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. Thread and cloth, as the boat left me. Buy what you need, please." },
     { id = "g_hello", text = "Good day. Thread, dye and cloth, such as the last boat left me. Please, look." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you are back. I have a little more of the blue than I had, and no more of anything else." },
@@ -2099,7 +2099,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome, friend. Let your companion come forward; it knows me now, and I know you." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome, friend. Let your companion come forward; it knows me now, and I know you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "If you have a companion, let it come forward. I will see to it. Not to you." },
     { id = "g_hello", text = "Welcome. If you have a companion with you, let it come forward on its own; I like to be introduced properly." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Hello, {pet}. You have had a long walk, I can see it in how you stand. Come and have some water." },

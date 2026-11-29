@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_durgan_resolved", when = { class = "HUNTER", thread = { id = "hun_alliance", state = "resolved" } }, text = "I stood beside Durgan on the dock when he did it, and he sang to the bear the whole time. Thank you for telling me to go." },
     { id = "g_durgan_soured", when = { class = "HUNTER", thread = { id = "hun_alliance", state = "soured" } }, text = "Shadow still looks for Slate when we pass the Auberdine boat. I try not to think about what Durgan looks for." },
     { id = "g_hello", text = "Shadow's decided you're harmless. I'll take her word for it, for now." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "Back for more, hunter? Good, then let's see what the forest has taught you since I last did." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Here to train, hunter? Good, then let's see what the forest has taught you so far." },
     { id = "g_away", when = { away = 14 }, text = "Shadow noticed you were gone {away} before I did. She always does." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 10, class = "HUNTER" }, text = "You've grown into your bow since we last met. Shadow has stopped watching your hands, which means she trusts them." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Word is you've been leaning on folk about the city. A good hunter doesn't need to frighten what it isn't hunting, remember that." },

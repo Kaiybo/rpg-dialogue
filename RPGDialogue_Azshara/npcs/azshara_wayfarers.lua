@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Oh, it's you! Good, come up. I found the most marvellous fragment yesterday, and you're the only one who'll care." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You. I suppose Sanath let you in again. Don't touch anything, and don't stay long." },
+    { id = "g_disp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I suppose Sanath let you in again. Don't touch anything, and don't stay long." },
     { id = "g_default", text = "Oh. You came up. The Archmage doesn't usually let visitors past Sanath at the door." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Mind the books, they're older than your kingdom." },
   },
@@ -183,7 +183,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, welcome back. I was just finishing a copy; you can see it before Joy steals it away. How may I help?" },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, welcome back. I was just finishing a copy; you can see it before Joy steals it away. How may I help?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good evening. I am rather busy with these inscriptions. What do you require, briefly?" },
     { id = "g_default", text = "Good evening, or good day; it's hard to tell up here. How can I help you?" },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. Joy is out on the balcony, if it's her you want." },

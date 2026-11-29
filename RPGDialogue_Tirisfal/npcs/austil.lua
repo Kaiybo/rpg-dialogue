@@ -27,7 +27,7 @@ P:NPC {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR", race = { "Orc", "Tauren", "Troll" } },
       text = "A warrior of the Horde, in my tavern. I'll not pretend I can teach an orc much about swinging an axe, but I can teach you how a Lordaeron footman fights, and you'll be meeting plenty of them in red." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
-      text = "Look at that armor. A warrior who lets his gear rot is telling his enemies where to aim." },
+      text = "Look at that armor. Let your gear rot like that, and you're telling your enemies where to aim." },
   },
 
   start = "hello",

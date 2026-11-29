@@ -148,7 +148,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "There you are, {class}. I put the kettle on a little early, I'm afraid, but you've made good time across the grass." },
-    { id = "g_lock", when = { class = "WARLOCK" }, text = "Was the crossing hard, warlock? You've come a long way from the cellar under the Slaughtered Lamb, and I know who sent you and what you're after." },
+    { id = "g_lock", when = { class = "WARLOCK", faction = "Alliance" }, text = "Was the crossing hard, warlock? You've come a long way from the cellar under the Slaughtered Lamb, and I know who sent you and what you're after." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You may stand by the fire, but I'll ask you to keep your hands where I can see them. I've watched what your people do to lone travellers, and I'd rather not watch it twice." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, just as I thought you'd be. Do sit down, since the hyenas rarely trouble this fire." },
   },

@@ -211,7 +211,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Feet apart, shoulders loose. Good. You've improved." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Feet apart, shoulders loose. Good. You've improved." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Feet apart, shoulders loose. Stand properly." },
     { id = "g_default", text = "Feet apart and shoulders loose, and if you came to talk, you can do it standing properly." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are you? Then show me you've kept your guard up since last time." },
@@ -632,7 +632,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Slowly, friend, but come. The sabers know you now." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Slowly, friend, but come. The sabers know you now." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Slowly. Let them see your hands. Slower." },
     { id = "g_default", text = "Slowly, please, and let them see your hands. My sabers are gentle, but they don't like surprises." },
     { id = "g_back", when = { metBefore = true }, text = "They remember your scent now. That one in the corner even stopped growling." },
@@ -1637,7 +1637,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Elune's peace, friend. Your hands are steady now. Let me teach you more." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Elune's peace, friend. Your hands are steady now. Let me teach you more." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Elune's peace. Show me your hands. Hm." },
     { id = "g_default", text = "Elune's peace on you. Sit down a moment and let me see your hands, because steady hands make good bandages." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. I hope you've needed my lessons less than you feared." },

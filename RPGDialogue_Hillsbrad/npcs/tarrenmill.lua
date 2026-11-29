@@ -216,7 +216,7 @@ P:NPC {
           text = "A tauren druid, among the dead. Your people make their oaths to the Earth Mother, I'm told, and I have yet to decide whether she would count us among her children." },
         { id = "h_default", key = true,
           text = "High Executor Darthalia. I hold Tarren Mill for the Dark Lady and Lord Varimathras, and I push the line against the humans of Southshore, one field at a time if I must." },
-        { id = "h_strike", tags = { "news" }, when = { questActive = TODO_QUEST("Time to Strike") },
+        { id = "h_strike", tags = { "news" }, when = { questActive = TODO_QUEST("Time To Strike") },
           text = "The humans are slow and comfortable. Time we reminded them otherwise, before they notice how far we've come." },
         { id = "h_syndicate", when = { questActive = TODO_QUEST("WANTED: Syndicate Personnel") },
           text = "The Syndicate are thieves who think the land still belongs to their grandfathers. Remind them the land belongs to the dead now." },

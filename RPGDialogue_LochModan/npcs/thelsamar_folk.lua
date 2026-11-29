@@ -248,7 +248,7 @@ P:NPC {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "A dwarf! Ye've the blood o' the old builders in ye, whatever they were, an' that's half the reason the League digs at all." },
     { id = "n_origin", cat = "origin", when = { origin = "dwarf_explorers_league" },
-      text = "League dust in yer beard, I'd know it anywhere. Which dig? No, let me guess: ye've the sunburn o' the Badlands." },
+      text = "League dust in yer {g:beard|braids}, I'd know it anywhere. Which dig? No, let me guess: ye've the sunburn o' the Badlands." },
   },
 
   start = "hello",

@@ -1622,7 +1622,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" }, text = "A hunter. Then you will know good arrows when you see them." },
-    { id = "n_tauren", cat = "race", when = { race = "Tauren" }, text = "A brother of the plains, far from home like me. The Earth Mother sends us all over her lands, it seems." },
+    { id = "n_tauren", cat = "race", when = { race = "Tauren" }, text = "A {g:brother|sister} of the plains, far from home like me. The Earth Mother sends us all over her lands, it seems." },
   },
   start = "hello",
   nodes = {
@@ -4662,7 +4662,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Lok'tar, friend. The Warchief's city is glad of you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Lok'tar. Speak your business. The Warchief's city is busy." }, { id = "g_default", text = "Lok'tar. Speak your business; the Warchief's city is busy." } },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Lok'tar. Speak your business and move along, because I am watching you." }, { id = "g_default", text = "Lok'tar. Speak your business; the Warchief's city is busy." } },
   start = "hello",
   nodes = {
     w2ogre = {

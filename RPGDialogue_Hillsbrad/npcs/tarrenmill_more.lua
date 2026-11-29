@@ -15,6 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "You're Horde, and your blood still runs warm. Good, because I need both, and the dead here fight for their Dark Lady, not for orcs." },
+    { id = "g_scourge", when = { race = "Scourge" }, text = "You're Horde, and that's enough for me, dead or not. I need help, and the rest of the dead here fight for their Dark Lady, not for orcs." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Speak plainly, {class}: is there any word of my brothers?" },
   },
 

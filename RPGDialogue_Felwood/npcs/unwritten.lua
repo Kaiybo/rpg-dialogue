@@ -14,7 +14,7 @@ P:NPC {
     third = "{name} met Altsoba Ragetotem, the tauren who sells weapons at Bloodvenom Post in Felwood.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You came back through the stink to see me. I respect that. Show me your weapon and I'll see what I can do." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You came back through the stink to see me. I respect that. Show me your weapon and I'll see what I can do." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hm. You. Buy or leave; I've got a forge to keep hot, and that's all I'll say." },
     { id = "g_default", text = "Hm. You'll want a weapon, coming through Felwood. Everyone does, sooner or later." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "One of the shu'halo, here in this sick place. The Earth Mother guard you, for this land will not." },

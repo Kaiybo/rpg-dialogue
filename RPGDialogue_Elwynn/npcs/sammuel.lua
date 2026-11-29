@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I can feel what follows you even when it's hidden. Speak, if you must, but don't think a paladin will call that a gift." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've stood with the Brotherhood more than once, and I've not forgotten it. I still pray for your soul each night, whether you want me to or not." },
     { id = "g_light", text = "The Light keeps you." },
-    { id = "g_lesson", when = { class = "PALADIN" }, text = "Ready for your next lesson?" },
+    { id = "g_lesson", when = { class = "PALADIN" }, text = "Ready for your first lesson, or your next?" },
     { id = "g_other", when = { ["not"] = { class = "PALADIN" } }, text = "Not one of mine, but welcome all the same." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "One of Priestess Anetta's, are you? Welcome to the hall of arms, and mind the practice swords." },
   },

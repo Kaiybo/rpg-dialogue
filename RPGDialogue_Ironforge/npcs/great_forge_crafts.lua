@@ -379,7 +379,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back from the deeps wi' all yer fingers again! Come in, for I've a few tricks left that I only teach tae the patient ones." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll teach ye, since a dwarf who cannae mine is a danger tae every tunnel he walks in. Just dinnae ask me tae like it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll teach ye, since anyone who cannae mine is a danger tae every tunnel they walk in. Just dinnae ask me tae like it." },
     { id = "g_default", text = "Lookin' tae learn the pick? I can teach ye, if ye've the shoulders for it." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the tunnels? Ye've still all yer fingers, which is a fine start." },
   },

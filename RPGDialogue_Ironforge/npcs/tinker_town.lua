@@ -32,7 +32,7 @@ P:NPC {
     { id = "n_eng", cat = "craft", when = { profession = { name = "Engineering", min = 200 } },
       text = "You've the burn marks of a serious engineer, and the eyebrows of one who's learned from them. Have you chosen a discipline yet? Choose wisely; choose gnomish." },
     { id = "n_priest", cat = "craft", when = { class = "PRIEST" },
-      text = "A priest! Brother Sarno in your Cathedral was very kind about Techbot when I wrote to him. Do thank him for me, if you're passing." },
+      text = "A priest! Brother Sarno in the Cathedral of Light was very kind about Techbot when I wrote to him. Do thank him for me, if you're passing." },
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
       text = "My nearest gauge has dropped four notches since you came in, and it measures ambient warmth, so I'd say you're carrying a little shadow with you. Do stand clear of the sensitive instruments, would you, for they're expensive and they sulk." },
   },

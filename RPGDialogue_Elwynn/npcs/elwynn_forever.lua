@@ -1177,7 +1177,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "Wot kin I do fer ye? Speak up, lad or lass, I've had a kobold yellin' in me ear all mornin'." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Wot kin I do fer ye? Speak up, {g:lad|lass}, I've had a kobold yellin' in me ear all mornin'." },
     { id = "g_other", when = { ["not"] = { class = "HUNTER" } }, text = "Wot kin I do fer ye? I'm no use to ye unless ye've a bow on yer back, mind." },
     { id = "g_letter", when = { questActive = TODO_QUEST("A Scribbled Letter") }, text = "Got a letter fer me, have ye? Hand it over, an' let's see if I can read the scrawl." },
     { id = "g_hunting", when = { questActive = TODO_QUEST("Shhh! We're Hunting Kobolds") }, text = "Shhh! Quiet, now! Ye'll never sneak up on a kobold makin' that much noise." },

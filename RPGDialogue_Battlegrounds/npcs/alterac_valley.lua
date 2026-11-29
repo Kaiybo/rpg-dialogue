@@ -794,7 +794,7 @@ P:NPC {
   notices = { "race" },
 
   impression = {
-    first = "He sees the valley as a ledger of ore, and the war as a delay.",
+    first = "She sees the valley as a ledger of ore, and the war as a delay.",
     third = "{name} spoke with Prospector Stonehewer about the mines of Alterac Valley.",
   },
 
@@ -2154,7 +2154,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "You bring scraps? Good, the forge is hungry." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Bring more dwarf iron, and I will make it Frostwolf iron." },
-    { id = "g_scraps", when = { questActive = TODO_QUEST("Armor Scraps (Horde)") }, text = "Armor scraps from the Stormpike dead, as many as you can carry. Dwarven iron is good iron, even on the wrong side." },
+    { id = "g_scraps", when = { questActive = TODO_QUEST("Enemy Booty") }, text = "Armor scraps from the Stormpike dead, as many as you can carry. Dwarven iron is good iron, even on the wrong side." },
   },
 
   notice = {
@@ -3750,9 +3750,9 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Another soldier! Come here, lad, an' let me tell ye about the orcs!" },
+    { id = "g_default", text = "Another soldier! Come here, {g:lad|lass}, an' let me tell ye about the orcs!" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Have ye killed any more orcs yet? I want tae hear all about it." },
-    { id = "g_enemy", when = { faction = "Horde" }, text = "An orc? Here? In the middle o' Dun Baldar? Somebody fetch my axe!" },
+    { id = "g_enemy", when = { faction = "Horde" }, text = "A Frostwolf? Here? In the middle o' Dun Baldar? Somebody fetch my axe!" },
   },
 
   start = "hello",
@@ -4362,7 +4362,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Ho there! Another soldier for the Guard? Grand, grand, we need every one o' ye!" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, lad! The mountains are still cold, an' I'm still loud!" },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, {g:lad|lass}! The mountains are still cold, an' I'm still loud!" },
     { id = "g_enemy", when = { faction = "Horde" }, text = "A Horde soldier in my camp? Ye'd best run, before I start shoutin'!" },
   },
 
@@ -4852,7 +4852,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Ye've come tae the stables, lad. Mind yer step, the rams dinnae like strangers." },
+    { id = "g_default", text = "Ye've come tae the stables, {g:lad|lass}. Mind yer step, the rams dinnae like strangers." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! The rams remember ye, an' so do I." },
     { id = "g_enemy", when = { faction = "Horde" }, text = "A Frostwolf in my stables! The rams'll have yer hide before I do." },
   },
@@ -5220,7 +5220,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in Coldtooth, friend! Mind the low beams, an' I'll tell the others ye're welcome down here." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Say yer business quick an' get out o' my mine, before I count ye among the kobold leavings." },
-    { id = "g_default", text = "Coldtooth's ours for now, lad, an' I mean tae keep it that way." },
+    { id = "g_default", text = "Coldtooth's ours for now, {g:lad|lass}, an' I mean tae keep it that way." },
     { id = "g_back", when = { metBefore = true }, text = "Back in the mine, are ye? Mind the low beams." },
     { id = "g_enemy", when = { faction = "Horde" }, text = "A Frostwolf in my mine! Ye'll leave it in a cart, then." },
     { id = "yg_0", when = { race = "Dwarf" }, text = "Kinsman! Grab a lantern an' help me count the carts, would ye?" },
@@ -5364,7 +5364,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for another, eh? I knew ye had good taste, an' there's a fresh barrel o' Thunderbrew just tapped." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll pour ye a pint, since it's my trade, but drink it by the door an' no' at my counter." },
-    { id = "g_default", text = "Come in out o' the snow, lad! A Thunderbrew pint'll warm ye better than any fire." },
+    { id = "g_default", text = "Come in out o' the snow, {g:lad|lass}! A Thunderbrew pint'll warm ye better than any fire." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another, eh? I knew ye had good taste." },
     { id = "g_enemy", when = { faction = "Horde" }, text = "A Frostwolf at my counter? Well, I'll no' serve ye, but I'll no' throw the first mug either." },
     { id = "yg_0", when = { race = "Dwarf" }, text = "A dwarf wi' a thirst! Pull up a stool, the first mug's on the house." },
@@ -5800,7 +5800,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back again? Good. Every sword helps." },
     { id = "g_enemy", when = { faction = "Horde" }, text = "Horde. Ye'll get no closer tae the General than this." },
     { id = "yg_0", when = { race = "Dwarf" }, text = "A Stormpike face! Stand easy, kinsman, the north bunker's glad o' ye." },
-    { id = "yg_1", when = { race = "Human" }, text = "A man o' Lordaeron? Ye'll find Alterac colder than the lowlands, but ye'll find it worth the fight." },
+    { id = "yg_1", when = { race = "Human" }, text = "A {g:man|woman} o' Lordaeron? Ye'll find Alterac colder than the lowlands, but ye'll find it worth the fight." },
   },
 
   start = "hello",
@@ -7528,7 +7528,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I've seen ye raid, an' I'd sooner go out alone than wi' ye at my back." },
     { id = "g_default", text = "Ho there! Ready tae go out an' make the wolves sorry they woke up?" },
     { id = "g_back", when = { metBefore = true }, text = "Back, are ye? Grand, there's a raid goin' out at dusk an' a place in it." },
-    { id = "g_enemy", when = { faction = "Horde" }, text = "A Frostwolf in the camp! Up, lads, up an' at him!" },
+    { id = "g_enemy", when = { faction = "Horde" }, text = "A Frostwolf in the camp! Up, lads, up an' at {g:him|her}!" },
     { id = "yg_0", when = { race = "Dwarf" }, text = "A Stormpike kinsman! Ye'll want quiet boots an' a sharp knife, an' we've both." },
     { id = "yg_1", when = { class = "ROGUE" }, text = "Ye've the step o' a commando already. Stay in the snow shadows an' the wolves'll walk right past ye." },
   },
@@ -7672,7 +7672,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Twenty raids in this valley, an' I've never trusted anyone less." },
     { id = "g_default", text = "There ye are. Another raid in the offing, an' I'd hoped ye'd be on it." },
     { id = "g_back", when = { metBefore = true }, text = "Back, then. Good. There's always another raid, an' fewer of us each time." },
-    { id = "g_enemy", when = { faction = "Horde" }, text = "Frostwolf! Commandos, on me, an' mind his wolf!" },
+    { id = "g_enemy", when = { faction = "Horde" }, text = "Frostwolf! Commandos, on me, an' mind {g:his|her} wolf!" },
     { id = "yg_0", when = { race = "Dwarf" }, text = "Kinsman. Ye'll want soft boots an' a hard heart for this work. I've the first tae lend ye." },
     { id = "yg_1", when = { class = "ROGUE" }, text = "Ye walk like a commando. Keep tae the shadows, an' the wolves'll never know ye were there, which is the best way tae leave them." },
   },
@@ -7816,7 +7816,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. A champion's earned the right tae choose his company, an' I'd no' choose you." },
     { id = "g_default", text = "Ready, soldier? The wolves are thin at the Relief Hut tonight, an' I mean tae thin them further." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Good. I've a raid planned an' a gap in it." },
-    { id = "g_enemy", when = { faction = "Horde" }, text = "A Frostwolf! On me, commandos, an' cut off his road!" },
+    { id = "g_enemy", when = { faction = "Horde" }, text = "A Frostwolf! On me, commandos, an' cut off {g:his|her} road!" },
     { id = "yg_0", when = { race = "Dwarf" }, text = "Kinsman! Quiet boots an' a steady hand, that's all I ask o' my commandos. Ye look tae have both." },
     { id = "yg_1", when = { class = "ROGUE" }, text = "Ye move like ye've done this before. Keep tae the snow shadows an' follow my lead." },
   },

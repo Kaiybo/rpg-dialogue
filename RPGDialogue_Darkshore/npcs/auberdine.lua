@@ -1541,7 +1541,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. Your old room is free, and I kept the window shut against the wind for you. Rest as long as you need." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend. Your old room is free, and I kept the window shut against the wind for you. Rest as long as you need." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You may rest here, as anyone may. I keep a quiet house, and I ask you to keep it quiet too." },
     { id = "g_rest", text = "Ishnu-alah. Your spirit is tired, I can tell, so rest here; the waves are loud, but they'll sing you to sleep after a night or two." },
     { id = "g_flirt", when = { flirt = true, chance = 0.4, ["not"] = { npcFlag = "shaussiy_flirt_no" } }, cooldown = "2d",

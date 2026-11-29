@@ -769,7 +769,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' wi' mair snow on ye than ever! Sit doon, for I've been waitin' tae hear wot news ye bring frae the valley." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Wot d'ye want this time? If it's trainin', I'll gie it ye, but dinnae expect me tae be glad aboot it." },
-    { id = "g_back", when = { metBefore = true }, text = "Ye're back, an' ye've a bit mair snow in yer beard, or ye would hae if ye'd a beard. Wot news frae the valley?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ye're back, an' ye've a bit mair snow on yer shoulders than last time. Wot news frae the valley?" },
     { id = "g_hi", text = "Wot kin I do fer ye? If it's trainin' ye're after, ye've come tae the right dwarf." },
     { id = "g_hunt", when = { class = "HUNTER" }, text = "Back frae the snow, are ye? Good; let's see wot ye've learned oot there." },
     { id = "g_rune", when = { questActive = TODO_QUEST("Etched Rune") }, text = "Sten's rune, is it? Gie it here, an' we'll get ye started." },

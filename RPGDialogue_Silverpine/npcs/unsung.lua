@@ -195,7 +195,7 @@ P:NPC {
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" },
       text = "A tailor! Then you'll understand my pain when I see the stitching on the Deathguards' tabards." },
     { id = "n_naked", cat = "kit", when = { nearlyNaked = true },
-      text = "Good grief, you're barely wearing anything at all! I know we're dead, but have some dignity, please." },
+      text = "Good grief, you're barely wearing anything at all! I know this is a crypt, but have some dignity, please." },
     { id = "n_lock_armor", cat = "lock_armor", when = { class = "WARLOCK", aura = { 687, 696, 706, 1086, 11733, 11734, 11735 } },
       text = "That demon hide is ruining the drape of your robe, and I'm not even certain which side of the cloth it's on. Wear black over it, and nobody will notice the bulge." },
   },

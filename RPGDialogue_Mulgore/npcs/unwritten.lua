@@ -1273,7 +1273,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "You again! Have you come to hear about my stomp? Everyone does, sooner or later." },
   },
   notice = {
-    { id = "n_tauren", cat = "race", when = { race = "Tauren" }, text = "Another young bull from the village, out seeing the world. I will catch you up soon, you watch." },
+    { id = "n_tauren", cat = "race", when = { race = "Tauren" }, text = "Another young one from the village, out seeing the world. I will catch you up soon, you watch." },
   },
   start = "hello",
   nodes = {

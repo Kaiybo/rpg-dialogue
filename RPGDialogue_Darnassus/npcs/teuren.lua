@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, friend! Sit; I've a new style just for you." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome back, friend! Sit; I've a new style just for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Sit down, if you must, and let me see what the wind has done to your hair." },
     { id = "g_default", text = "Welcome to my barbershop! Cuts, colours and more; have a seat and we'll get to work." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon? Either you loved it or you hated it, and I'm hoping for the first." },
@@ -30,7 +30,7 @@ P:NPC {
 
   notice = {
     { id = "n_beard", cat = "beard", when = { race = "Dwarf" },
-      text = "Now that is a beard with a history! I'll not touch a braid without your leave, but I'd dearly love to." },
+      text = "{g:Now that is a beard|Now those are braids} with a history! I'll not touch a braid without your leave, but I'd dearly love to." },
     { id = "n_marks", cat = "markings", when = { race = "NightElf", class = "DRUID" },
       text = "Your markings are fading at the edges. A druid's face should say what it means, so let me freshen them." },
     { id = "n_weather", cat = "weathered", when = { minLevel = 40 },
