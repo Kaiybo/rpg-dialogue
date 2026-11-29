@@ -375,7 +375,7 @@ P:NPC {
         { text = "They say you left the Night Watch.", next = "watch" },
         { text = "How do I prove myself?", next = "prove" },
         { text = "What do you know about the worgen?", next = "worgen" },
-        { text = "Seen anything strange out there lately?", next = "ravenhill" },
+        { text = "Seen anything strange out there lately?", next = "ravenhill", when = { ["not"] = { questDone = TODO_QUEST("Raven Hill") } } },
         { text = "You look like a man who prays before he hunts.", next = "priest", when = { class = "PRIEST" } },
         { text = "Let me ride out with you.", next = "paladin", when = { class = "PALADIN" } },
         { text = "I've stood a watch or two myself.", next = "warrior", when = { class = "WARRIOR" } },
@@ -1420,7 +1420,7 @@ P:NPC {
       choices = {
         { text = "You don't sound fond of Stormwind.", next = "stormwind" },
         { text = "What does the Council do?", next = "council" },
-        { text = "Has Darkshire caught any criminals lately?", next = "ward" },
+        { text = "Has Darkshire caught any criminals lately?", next = "ward", when = { ["not"] = { questDone = TODO_QUEST("Crime and Punishment") } } },
         { text = "What would you do, in Stormwind's place?", next = "place" },
         { text = "My family sits in the House of Nobles.", next = "noble", when = { origin = "human_minor_noble" } },
         { text = "Ward's dead. Was that justice, or a message?", next = "justice", when = { questDone = TODO_QUEST("Crime and Punishment") } },
@@ -1733,7 +1733,10 @@ P:NPC {
       lines = {
         { id = "pr_default", text = "Would you? I'll take any help that keeps them shut, so bless the hinges too, because the hinges are where it all goes wrong." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2, standing = { darkshire = 1 } } } },
+      choices = {
+        { text = "[Bless the shutters] Light keep these closed and everyone behind them safe.", next = "BACK", reply = "And the hinges? Good. I'll sleep a little easier tonight, and so will the guests, if I tell them.", fx = { affinity = 2, standing = { darkshire = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
     },
   },
 

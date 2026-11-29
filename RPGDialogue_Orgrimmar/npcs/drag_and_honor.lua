@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "g_hi", text = "Mind the scrolls, please, because Nerog, who owns this shop, has them sorted by a system only he understands. Did you need somethin' from me?" },
-    { id = "g_report", when = { questActive = TODO_QUEST("Zukk'ash Report") }, text = "Is that a report from Camp Mojache under your arm? Hadoken said he'd send one, so give it here, quickly." },
+    { id = "g_report", when = { questActive = TODO_QUEST("Zukk'ash Report") }, text = "Is that a report from Camp Mojache under your arm? Hadoken say he send one, so give it here, quick, mon." },
   },
 
   notice = {
@@ -33,7 +33,7 @@ P:NPC {
     w2bug = {
       lines = {
         { id = "w2b_troll", when = { race = "Troll" }, text = "Only a dead one, cousin, and that was plenty. Fizzledowser shipped me a leg from Tanaris packed in salt, longer than my arm, and I swear by every loa on the Echo Isles that it twitched when I first lifted the lid." },
-        { id = "w2b_default", text = "Only a dead one, and that was plenty for me. Fizzledowser shipped me a leg from Tanaris packed in salt, longer than my arm, and I swear it twitched when I first lifted the lid." },
+        { id = "w2b_default", text = "Only a dead one, and that was plenty for me. Fizzledowser shipped me a leg from Tanaris packed in salt, longer than my arm, and I swear by the loa it twitched when I first lifted the lid." },
       },
       choices = {
         { text = "What did you learn from it?", next = "w2bug2" },
@@ -42,7 +42,7 @@ P:NPC {
       },
     },
     w2bug2 = {
-      lines = { { id = "w2b2_default", text = "That the shell is harder than bronze and lighter than wood, and that the joints are built for digging, not for walking. Nothing grows a leg like that unless it means to spend its whole life tunnelling under someone else's feet." } },
+      lines = { { id = "w2b2_default", text = "That the shell is harder than bronze and lighter than wood, and that the joints are built for digging, not for walking. Nothin' grow a leg like dat unless it means to spend its whole life tunnelling under someone else's feet." } },
       choices = { { text = "That is an unpleasant thought.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
     },
     zz_nerog = {
@@ -54,14 +54,14 @@ P:NPC {
       },
     },
     zz_nerog2 = {
-      lines = { { id = "zz_nerog2_l", text = "He believes the reports are real, and he thinks they're somebody else's problem, which is what most of Orgrimmar thinks. I've stopped arguin' with him and started makin' him copies, so at least the warnings are kept somewhere safe." } },
+      lines = { { id = "zz_nerog2_l", text = "He believes the reports are real, and he thinks they're somebody else's problem, which be what most of Orgrimmar think. I've stopped arguin' with him and started makin' him copies, so at least the warnings are kept somewhere safe." } },
       choices = {
         { text = "Copies are a good idea.", next = "BACK" },
         { text = "Something else, Zil.", next = "BACK" },
       },
     },
     zz_isles = {
-      lines = { { id = "zz_isles_l", text = "I left before Zalazane took them, which I count as luck and not wisdom. My elders thought a troll who wanted to read was a troll who didn't want to hunt, and they weren't entirely wrong." } },
+      lines = { { id = "zz_isles_l", text = "I left before Zalazane took them, which I count as luck and not wisdom. My elders thought a troll who wanted to read was a troll who didn't want to hunt, and dey weren't entirely wrong." } },
       choices = {
         { text = "Do you regret it?", next = "zz_isles2" },
         { text = "Reading has its own kind of hunting.", next = "zz_isles2" },
@@ -72,21 +72,21 @@ P:NPC {
       lines = { { id = "zz_isles2_l", text = "Some days, when the reports are bad and nobody listens. But a hunter tracks what he can see, and a scholar tracks what's comin', and I'd rather see the silithid comin' than hear about them when they're at the gates." } },
       choices = {
         { text = "The Horde should heed you before it's too late.", next = "BACK", reply = "That's what I keep sayin', friend. Tell the Warchief's officers you heard it from a troll with ink on his fingers.", fx = { align = { order = -1 } } },
-        { text = "The Horde has enemies enough close to home.", next = "BACK", reply = "It does, and that's the trouble. The enemy you can see always gets the axes first.", fx = { align = { order = 1 } } },
+        { text = "The Horde has enemies enough close to home.", next = "BACK", reply = "It does, mon, and dat be the trouble. The enemy you can see always gets the axes first.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK", fx = { learn = { "silithid" } } },
       },
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Zilzibin Drumlore, scholar, though my friends call me Zil, and I have spent a long time studying the creatures that don't belong to any ordinary part of Azeroth. Lately one kind of creature takes up all my time, and it frightens me more than any Alliance army." },
+        { id = "h_default", key = true, text = "Zilzibin Drumlore, scholar, though my friends call me Zil, and I have spent a long time studying the creatures that don't belong to any ordinary part of Azeroth. Lately one kind of creature takes up all my time, and it frighten me more dan any Alliance army." },
         { id = "h_zukk", when = { questDone = TODO_QUEST("Zukk'ash Report") },
           text = "Hadoken was wise to send that report, and you with it. The Zukk'ash in Feralas are silithid, sure as anything, and the Horde keeps choosin' to look the other way." },
         { id = "h_calm", when = { questDone = TODO_QUEST("Calm Before the Storm") },
           text = "Pestlezugg's report is the clearest yet, and I thank you for carryin' it. I only wish I knew what good it will do, because the Horde ignores every threat that doesn't fly an Alliance banner." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quickly, before Nerog files you." },
-        { id = "h_again2", text = "Go on, I'm listening, though half my mind is on the next report." },
+        { id = "h_again", text = "What else, mon? Ask quick, before Nerog file you." },
+        { id = "h_again2", text = "Go on, I be listenin', though half my mind be on the next report." },
       },
       choices = {
         { text = "What are the silithid?", next = "silithid" },
@@ -101,7 +101,7 @@ P:NPC {
       },
     },
     silithid = {
-      lines = { { id = "si_default", text = "Insects, on the surface, the size of a kodo and hungry in ways that don't make sense for any honest beast. They come up out of the ground in Silithus, in Tanaris, now in Feralas and Un'Goro, and every report says there are more than the last." } },
+      lines = { { id = "si_default", text = "Insects, on the surface, the size of a kodo and hungry in ways that don't make sense for any honest beast. They come up out of the ground in Silithus, in Tanaris, now in Feralas and Un'Goro, and every report say dere be more dan the last." } },
       choices = {
         { text = "Where do they come from?", next = "silithid2" },
         { text = "Something else.", next = "BACK", fx = { learn = { "silithid" } } },
@@ -109,30 +109,30 @@ P:NPC {
     },
     silithid2 = {
       big = true,
-      lines = { { id = "s2_default", text = "From deep, deeper than anyone has dug, and I think something down there is drivin' them, though I can't prove it yet. They're a threat to the Horde and the Alliance both, and to the land itself, and I'd sit down with a human scholar tomorrow if it meant stoppin' them." } },
+      lines = { { id = "s2_default", text = "From deep, deeper than anyone has dug, and I think something down there is drivin' them, though I can't prove it yet. They're a threat to the Horde and the Alliance both, and to the land itself, and I'd sit down with a human scholar tomorrow, ya, if it meant stoppin' them." } },
       choices = {
-        { text = "Then work with the Alliance. This is bigger than us.", next = "BACK", reply = "You see it too, then, and I can't tell you how rare that is in this city. Help me get word to someone who'll listen, Horde or Alliance.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "The Horde should handle its own threats alone.", next = "BACK", reply = "And when the silithid come up through Orgrimmar's floor, the Horde can handle that alone too. I hope you're right, friend.", fx = { align = { order = 1 } } },
+        { text = "Then work with the Alliance. This is bigger than us.", next = "BACK", reply = "You see it too, then, and I can't tell you how rare dat be in dis city. Help me get word to someone who'll listen, Horde or Alliance.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The Horde should handle its own threats alone.", next = "BACK", reply = "And when the silithid come up through Orgrimmar's floor, the Horde can handle that alone too. I hope you be right, friend.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK", fx = { learn = { "silithid" } } },
       },
     },
     reports = {
-      lines = { { id = "re_default", text = "Friends, mostly, scattered wherever the trouble is. Senior Surveyor Fizzledowser in Tanaris, Hadoken Swiftstrider at Camp Mojache, and Pestlezugg the alchemist in Gadgetzan, who studies the crater in Un'Goro." } },
+      lines = { { id = "re_default", text = "Friends, mostly, scattered wherever the trouble be. Senior Surveyor Fizzledowser in Tanaris, Hadoken Swiftstrider at Camp Mojache, and Pestlezugg the alchemist in Gadgetzan, who studies the crater in Un'Goro." } },
       choices = {
         { text = "Goblins and tauren, writing to a troll?", next = "reports2" },
         { text = "Something else.", next = "BACK" },
       },
     },
     reports2 = {
-      lines = { { id = "r2_default", text = "Scholars write to whoever will read, friend, and I read everything. A goblin's report is mostly invoices, but whatever's left between the bills is usually right." } },
+      lines = { { id = "r2_default", text = "Scholars write to whoever will read, friend, and I read everything. A goblin's report be mostly invoices, but whatever's left between the bills is usually right." } },
       choices = { { text = "Something else, Zil.", next = "BACK" } },
     },
     council = {
       big = true,
-      lines = { { id = "co_default", text = "The Warchief himself might act if the facts were laid before him, but he's beset on every side by advisers who'd have us chase the Alliance out of Ashenvale first. Meanwhile the ground under Silithus gets hollower every season, and the fools call that patience." } },
+      lines = { { id = "co_default", text = "The Warchief himself might act if the facts were laid before him, but he's beset on every side by advisers who'd have us chase the Alliance out of Ashenvale first. Meanwhile the ground under Silithus gets hollower every season, and the fools call dat patience." } },
       choices = {
-        { text = "The Alliance is the threat we can see. Deal with it first.", next = "BACK", reply = "You sound like the Warchief's advisers, and they've never seen a silithid hive. The Alliance can wait; what's under Silithus won't.", fx = { align = { honor = -1 } } },
-        { text = "Then I'll carry your reports wherever they need to go.", next = "BACK", reply = "Would you? Oh, friend, that's more help than I've had in a year. Take these, and get them to someone who'll read them.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The Alliance is the threat we can see. Deal with it first.", next = "BACK", reply = "You sound like the Warchief's advisers, and they've never seen a silithid hive. The Alliance can wait; what be under Silithus won't.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll carry your reports wherever they need to go.", next = "BACK", reply = "Would you? Oh, friend, dat be more help than I've had in a year. Take these, and get them to someone who'll read them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -141,15 +141,15 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     circle = {
-      lines = { { id = "ci_default", text = "Then you've seen more of Silithus than anyone in Orgrimmar, and I'd beg you to write it down for me. If the Circle and the Horde's scholars kept the same notes, we might find out what's under that desert before it finds us." } },
+      lines = { { id = "ci_default", text = "Then you've seen more of Silithus than anyone in Orgrimmar, and I beg you, mon, write it down for me. If the Circle and the Horde's scholars kept the same notes, we might find out what's under that desert before it finds us." } },
       choices = { { text = "Something else, Zil.", next = "BACK" } },
     },
   },
 
   topics = {
-    background = { { id = "tp_bg", text = "I left the Echo Isles to study, which my family thought was a terrible waste of a good spear arm. They're probably right." } },
-    advice = { { id = "tp_ad", text = "Write everything down, friend. A thing you saw once is a story, but a thing you wrote down is evidence." } },
-    _none = { { id = "tp_none", text = "Not my field, I'm afraid, and I have too many fields as it is." } },
+    background = { { id = "tp_bg", text = "I left the Echo Isles to study, which my family thought was a terrible waste of a good spear arm. Dey probably right." } },
+    advice = { { id = "tp_ad", text = "Write everythin' down, friend. A thing you saw once is a story, but a thing you wrote down is evidence." } },
+    _none = { { id = "tp_none", text = "Not my field, mon, and I got too many fields as it is." } },
   },
 }
 
@@ -237,8 +237,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Orokk Omosh, last of the Omosh, and this hammer has passed through twenty pairs of Omosh hands. Mountains of iron our family has shaped, and it stops with Orokk, because Orokk has no kin left and no children to teach." },
-        { id = "h_smith", when = { profession = "Blacksmithing" },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Barbaric Battlements") } }, key = true, text = "Orokk Omosh, last of the Omosh, and this hammer has passed through twenty pairs of Omosh hands. Mountains of iron our family has shaped, and it stops with Orokk, because Orokk has no kin left and no children to teach." },
+        { id = "h_smith", when = { ["not"] = { questDone = TODO_QUEST("Barbaric Battlements") }, profession = "Blacksmithing" },
           text = "Orokk cannot let the secrets of Omosh die with him, so someone must carry the legacy, Omosh or not. Prove to Orokk that you are a blacksmith, and Orokk will teach you what his father taught him." },
         { id = "h_after", when = { questDone = TODO_QUEST("Barbaric Battlements") },
           text = "The bloodline will fade, but the legend of Omosh will go on in your forge. Orokk sleeps better now, and that is true." },
@@ -249,7 +249,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the Omosh family.", next = "family" },
-        { text = "What would you have me prove?", next = "test", when = { profession = "Blacksmithing" } },
+        { text = "What would you have me prove?", next = "test", when = { ["not"] = { questDone = TODO_QUEST("Barbaric Battlements") }, profession = "Blacksmithing" } },
         { text = "What is the Omosh Dance of Joy?", next = "dance", when = { questDone = TODO_QUEST("Joys of Omosh") } },
         { text = "Who else works the forges here?", next = "neighbours" },
         { text = "I'm no smith. Could I learn?", next = "learn", when = { class = "WARRIOR" } },

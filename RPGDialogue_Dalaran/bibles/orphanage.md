@@ -1,4 +1,4 @@
-# The Dalaran Orphanage  (keys: dal_brock, dal_dallas, dal_josie, dal_korben, dal_liam, dal_lilly, dal_cody, dal_paige)
+# The Dalaran Orphanage  (keys: dal_brock, dal_dallas, dal_josie, dal_korben, dal_liam, dal_lilly, dal_randal, dal_cody, dal_paige)
 
 File: npcs/orphanage.lua. Forever-only NPCs (patch 1.60.1). Short conversations by design: children get 3-5 nodes; the two adults are service vendors.
 

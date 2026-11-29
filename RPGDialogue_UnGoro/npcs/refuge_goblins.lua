@@ -22,7 +22,7 @@ P:NPC {
       text = "Whoa, whoa, a human! Don't touch the flyer, pal, don't even look at it too hard, because the last human who touched it called it quaint." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "shizzle_human_soft" }, priority = 10,
       text = "Hey, it's my favourite human! Come look at the flyer, pal; you're the only one of your kind who doesn't call it quaint." },
-    { id = "g_default", text = "Hey, hey, pal, you look like somebody who isn't scared of big flappy lizards. Got a minute? Got a minute for a business opportunity?" },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Shizzle's Flyer") } }, text = "Hey, hey, pal, you look like somebody who isn't scared of big flappy lizards. Got a minute? Got a minute for a business opportunity?" },
     { id = "g_flyer", when = { questActive = TODO_QUEST("Shizzle's Flyer") }, text = "Scales, buddy, webbed scales, off the pterrordax out west in the Screaming Reaches. Every one you bring is a rivet in my ticket home." },
     { id = "g_flyer_done", when = { questDone = TODO_QUEST("Shizzle's Flyer") }, text = "She's got wings now, pal, real wings! I haven't flown her yet, but I've sat in her and made the noises, and that's practically the same." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'm still here, which tells ya how the flyer's going. Don't ask about the flyer." },
@@ -114,7 +114,8 @@ P:NPC {
       lines = {
         { id = "h_hu_human", when = { race = "Human" },
           text = "Human, huh? Listen, pal, I know the expedition folk say goblins are all scams and fireworks, but this flyer's real, and it's only a little bit fireworks." },
-        { id = "h_default", key = true, text = "Name's Shizzle, inventor, entrepreneur and, at present, a castaway, so here's the deal, friend. I came down into this crater on a job, the job went sideways, and now I'm stuck, so I'm building myself a flyer out of parts and stubbornness, and all she needs now is a pair of wings." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Shizzle's Flyer") }, text = "Name's Shizzle, and she's got her wings now, pal, thanks to you. All she needs is a test flight and somebody braver than me to sit in her first, so if you know anybody, I pay well." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Shizzle's Flyer") } }, text = "Name's Shizzle, inventor, entrepreneur and, at present, a castaway, so here's the deal, friend. I came down into this crater on a job, the job went sideways, and now I'm stuck, so I'm building myself a flyer out of parts and stubbornness, and all she needs now is a pair of wings." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Shizzle's Flyer") },
           text = "The best wing stuff in the crater is webbed scales off the pterrordax in the Screaming Reaches, out west, light as paper and tough as a banker. I'd go get 'em myself, but I've seen what those things do to a goblin, and I'm attached to my arms." },
         { id = "h_active", when = { questActive = TODO_QUEST("Shizzle's Flyer") },
@@ -129,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "How did you end up stranded?", next = "stranded" },
-        { text = "Tell me about this flyer.", next = "flyer" },
+        { text = "What are you building down here, Shizzle?", next = "flyer" },
         { text = "Why not just walk out of the crater?", next = "walk" },
         { text = "Are you really that scared of pterrordax?", next = "scared" },
         { text = "Let me see your engine work.", next = "xeng", when = { profession = "Engineering" } },

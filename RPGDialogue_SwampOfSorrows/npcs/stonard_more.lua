@@ -575,7 +575,7 @@ P:NPC {
         { text = "Why sell to warlocks here, of all places?", next = "why" },
         { text = "Are there other warlocks in Stonard?", next = "felzerul" },
         { text = "Show me your grimoires.", next = "BUSINESS", when = { class = "WARLOCK" } },
-        { text = "The arcane is cleaner than the fel, whatever you say.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
+        { text = "The arcane is cleaner than the fel, Greshka, whatever warlocks say.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Your grimoires look like they might bite.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "You don't seem to like warriors much, Greshka.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Are demons really better than beasts, Greshka?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },

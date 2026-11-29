@@ -18,9 +18,9 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the loa smile, for once. Sit, and I will tell you what they whisper." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The loa do not favour you today, and neither do I." },
     { id = "g_default", text = "You are brave to come here, or foolish, and in Shadra'Alor the loa do not trouble to tell the two apart." },
-    { id = "g_back", when = { metBefore = true }, text = "You return, and the Witherbark have not killed you yet. Speak quickly, before they reconsider." },
+    { id = "g_back", when = { metBefore = true }, text = "You return, and the Witherbark have not killed you yet; the loa must find you amusing. Speak quickly, before they reconsider." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I am still here, still an exile. Time passes differently for those with nowhere to go, and the spirits of my fathers do not visit an outcast's fire." },
-    { id = "g_head", when = { questActive = TODO_QUEST("Jammal'an the Prophet") }, text = "Once Jammal'an has been removed, I stand a chance of returning to my people. Remember that, inside the temple." },
+    { id = "g_head", when = { questActive = TODO_QUEST("Jammal'an the Prophet") }, text = "Once Jammal'an has been removed, I stand a chance of returning to my people. Remember that inside the temple, and let the loa guide your blade." },
   },
 
   notice = {
@@ -74,7 +74,7 @@ P:NPC {
     },
     w2_temple = {
       lines = {
-        { id = "w2_temple_l", text = "We kept the flames of the Temple of Atal'Hakkar and we read the old texts, the ones written before the Gurubashi broke apart. I was a reader. I knew the texts better than Jammal'an, and that was my crime." },
+        { id = "w2_temple_l", text = "We kept the flames of the Temple of Atal'Hakkar and we read the old texts, the ones written before the Gurubashi broke apart. I was a reader, and the spirits of my fathers spoke to me through those pages. I knew them better than Jammal'an, and that was my crime." },
       },
       choices = {
         { text = "What did the texts say that he didn't want heard?", next = "w2_temple2" },
@@ -83,12 +83,12 @@ P:NPC {
     },
     w2_temple2 = {
       lines = {
-        { id = "w2_temple2_l", text = "That Hakkar devoured those who served him as readily as those who opposed him. The old Gurubashi learned this, and they cast him out with blood. Jammal'an tore those pages from the scrolls and called the rest a prophecy." },
-        { id = "w2_temple2_l1", when = { race = "Troll" }, text = "That Hakkar devoured his servants as readily as his foes. The old Gurubashi, the empire your own tribe once served, cast him out with blood, troll, and Jammal'an tore those pages from the scrolls so no one would remember." },
+        { id = "w2_temple2_l", text = "That Hakkar devoured those who served him as readily as those who opposed him. The old Gurubashi learned this, and they cast him out with blood. Jammal'an tore those pages from the scrolls and called the rest a prophecy, and the loa wept to see it." },
+        { id = "w2_temple2_l1", when = { race = "Troll" }, text = "That Hakkar devoured his servants as readily as his foes. The old Gurubashi, the empire your own tribe once served, cast him out with blood, troll, and Jammal'an tore those pages from the scrolls so no one would remember. The loa remember, all the same." },
       },
       choices = {
-        { text = "Then you were right to speak against him.", next = "BACK", reply = "Right, yes. It is a poor comfort, among the Witherbark, but it is the only one I have.", fx = { align = { light = 1 } } },
-        { text = "A god's power is worth the risk of being eaten.", next = "BACK", reply = "So Jammal'an said, and Jammal'an is dead. I will not argue with a fool twice.", fx = { align = { light = -1 } } },
+        { text = "Then you were right to speak against him.", next = "BACK", reply = "Right, yes. It is a poor comfort among the Witherbark, but it is the only one I have, and the loa have not offered me another.", fx = { align = { light = 1 } } },
+        { text = "A god's power is worth the risk of being eaten.", next = "BACK", reply = "So Jammal'an said, and Jammal'an is dead, and the spirits be judging him now. I will not argue with a fool twice.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -108,8 +108,8 @@ P:NPC {
           text = "A troll who walks with the Horde. My people would call you lost, and perhaps I would have, once, but now I am the lost one." },
       },
       again = {
-        { id = "h_again", text = "What else? The Witherbark are watching us, and their witch doctors are watching hardest." },
-        { id = "h_again2", text = "Ask, if you must. An exile has much time and little else, and the Witherbark do not ask me anything." },
+        { id = "h_again", text = "What else? The Witherbark are watching us, and their witch doctors are watching hardest, with one eye on the spirits." },
+        { id = "h_again2", text = "Ask, if you must. An exile has much time and little else, and neither the Witherbark nor the loa ask me anything now." },
       },
       choices = {
         { text = "Why were you exiled?", next = "exile" },
@@ -126,7 +126,7 @@ P:NPC {
 
     exile = {
       lines = {
-        { id = "ex_default", text = "I urged caution. I asked what would happen if the prophecy were nothing but manipulation, a trap laid by something that wanted to be summoned, and for that question I was named an infidel." },
+        { id = "ex_default", text = "I urged caution. I asked what would happen if the prophecy were nothing but manipulation, a trap laid by something that wanted to be summoned, and for that one question the priests named me an infidel before the loa." },
       },
       choices = {
         { text = "Did anyone else share your doubts?", next = "exile_others" },
@@ -135,7 +135,7 @@ P:NPC {
     },
     exile_others = {
       lines = {
-        { id = "eo_default", text = "Some, in whispers, and they whispered more quietly once they saw what was done to me. Fear is a strong mortar, stranger, and Jammal'an builds his temple with it." },
+        { id = "eo_default", text = "Some, in whispers, and they whispered more quietly once they saw what was done to me. Fear be a strong mortar, stranger, and Jammal'an builds his temple with it." },
       },
       choices = {
         { text = "Do you want to go home?", next = "exile_home" },
@@ -145,18 +145,18 @@ P:NPC {
     exile_home = {
       big = true,
       lines = {
-        { id = "eh_default", text = "If Jammal'an were gone, I might stand a chance of returning, and of freeing my people from Hakkar's grip. If not, then I have made my peace with being Atal'ai no longer, though the peace is thin." },
+        { id = "eh_default", text = "If Jammal'an were gone, I might stand a chance of returning, and of freeing my people from Hakkar's grip. If not, then I have made my peace with being Atal'ai no longer, though the peace is thin and the spirits of my fathers do not share it." },
       },
       choices = {
         { text = "Then let me end Jammal'an. Vengeance is owed.", next = "BACK", reply = "You would do this for a stranger, for an exile? Then the loa have not forgotten me entirely, and I will pray they guide your blade.", fx = { align = { light = -1 } } },
-        { text = "Go back and reason with them. Blood won't free them.", next = "BACK", reply = "Reason with them? They would feed me to the Soulflayer before I finished my first word. You do not know the Atal'ai.", fx = { align = { light = 1 } } },
+        { text = "Go back and reason with them. Blood won't free them.", next = "BACK", reply = "Reason with them? They would feed me to the Soulflayer before I finished my first word. You do not know the Atal'ai, stranger, nor the god they sing to.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
 
     prophecy = {
       lines = {
-        { id = "pr_default", text = "That the summoning of Hakkar the Soulflayer will grant the Atal'ai immortality, and return the glory of the old empire. Jammal'an believes it utterly, and a man who believes utterly cannot be warned." },
+        { id = "pr_default", text = "That the summoning of Hakkar the Soulflayer will grant the Atal'ai immortality, and return the glory of the old empire. Jammal'an believes it utterly, and a man who believes utterly cannot be warned, not by his priests and not by the loa." },
       },
       choices = {
         { text = "Why not believe it?", next = "prophecy_why" },
@@ -165,7 +165,7 @@ P:NPC {
     },
     prophecy_why = {
       lines = {
-        { id = "pw_default", text = "Because gods who demand blood rarely pay what they promise, and Hakkar has demanded a great deal of blood. My ancestors learned that once before, and it cost them their place in the empire." },
+        { id = "pw_default", text = "Because gods who demand blood rarely pay what they promise, and Hakkar has demanded a great deal of blood. My ancestors learned that once before, and it cost them their place in the empire and the favour of the older loa." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -173,18 +173,18 @@ P:NPC {
     hakkar = {
       big = true,
       lines = {
-        { id = "ha_default", text = "The Soulflayer, the blood god, whom the Atal'ai worshipped long ago until his hunger nearly devoured them. The other tribes drove them out for it, and when they raised a temple in the swamp to call him back, the green dragons drowned it, and still they pray." },
+        { id = "ha_default", text = "The Soulflayer, the blood god, whom the Atal'ai worshipped long ago until his hunger nearly devoured them. The other tribes drove them out for it, and when they raised a temple in the swamp to call him back, the green dragons drowned it, and still they pray to him, deaf to every other spirit." },
       },
       choices = {
-        { text = "Some gods ought to stay drowned.", next = "BACK", reply = "Yes, drowned and forgotten, as the other tribes wished. I said as much at the temple steps, and the scar on my back is what the priests gave me for it.", fx = { align = { order = 1 } } },
-        { text = "Power is power. Perhaps they'll master him.", next = "BACK", reply = "Master him? No one masters Hakkar, stranger; he masters you, and then he eats you. Do not wish for it.", fx = { align = { order = -1 } } },
+        { text = "Some gods ought to stay drowned.", next = "BACK", reply = "Yes, drowned and forgotten, as the other tribes and the loa wished. I said as much at the temple steps, and the scar on my back is what the priests gave me for it.", fx = { align = { order = 1 } } },
+        { text = "Power is power. Perhaps they'll master him.", next = "BACK", reply = "Master him? No one masters Hakkar, stranger; he masters you, and then he eats you, soul and all. Do not wish for it.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
 
     witherbark = {
       lines = {
-        { id = "wi_default", text = "As a guest they do not want and will not kill, because a priest is a priest, even an outcast one. I tend their sick, and they let me sleep at the edge of their fires." },
+        { id = "wi_default", text = "As a guest they do not want and will not kill, because a priest be a priest, even an outcast one. I tend their sick and speak to their spirits, and they let me sleep at the edge of their fires." },
       },
       choices = {
         { text = "They must be dangerous to you.", next = "witherbark_danger" },
@@ -193,7 +193,7 @@ P:NPC {
     },
     witherbark_danger = {
       lines = {
-        { id = "wd_default", text = "To me, less than to you. They hate the Wildhammer for taking their lands and the Revantusk for leaving their ways, and a stranger is easier to hate than either." },
+        { id = "wd_default", text = "To me, less than to you. They hate the Wildhammer for taking their lands and the Revantusk for leaving the old ways, and a stranger is easier to hate than either, for no loa speaks for a stranger." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -211,17 +211,17 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You listen, and you doubt, and that is wisdom. Jammal'an never understood that." },
+      { id = "dp_rg", text = "You listen, and you doubt, and that is a wisdom the loa reward. Jammal'an never understood that." },
     },
     grievance = {
-      { id = "dp_gv", text = "You have shown me contempt, and I am already an exile. Do not make me an enemy." },
+      { id = "dp_gv", text = "You have shown me contempt, and I am already an exile. Do not make me an enemy as well, stranger, for even an outcast keeps a few curses." },
     },
     knows = { { id = "tp_knows", text = "I know the Atal'ai, their temple and their god, more than I would wish to, for I sang his hymns with blood on my hands. Ask, stranger." } },
-    background = { { id = "tp_bg", text = "A priest of the Atal'ai, once. Now only an exile, and the Witherbark do not let me forget it." } },
-    advice = { { id = "tp_ad", text = "If you enter the temple, do not listen to the singing. Some of it is meant for you." } },
-    sunken_temple = { { id = "tp_sunken_temple", text = "The green dragons drowned the Atal'ai temple, and still they worship their god in the swamp. Jammal'an leads them now, and he is mad, and I said so, and that is why I am here." } },
-    zul_gurub = { { id = "tp_zul_gurub", text = "The Gurubashi have woken Hakkar in Zul'Gurub, and his priests are spreading his blood through every tribe that will listen. The Witherbark are listening, and I am trying to make them stop." } },
-    darkspear = { { id = "tp_darkspear", text = "The Darkspear are traitors, the Atal'ai say, for siding with the orcs. I think they are the only trolls with any sense left in them." } },
+    background = { { id = "tp_bg", text = "A priest of the Atal'ai, once. Now only an exile, and neither the Witherbark nor the spirits let me forget it." } },
+    advice = { { id = "tp_ad", text = "If you enter the temple, do not listen to the singing. Some of it is meant for you, and the Soulflayer is patient." } },
+    sunken_temple = { { id = "tp_sunken_temple", text = "The green dragons drowned the Atal'ai temple, and still they worship their god in the swamp. Jammal'an leads them now, and he be mad, and I said so, and that is why I am here." } },
+    zul_gurub = { { id = "tp_zul_gurub", text = "The Gurubashi have woken Hakkar in Zul'Gurub, and his priests are spreading his blood through every tribe that will listen. The Witherbark are listening, and I am trying to make them stop before their own loa turn away from them." } },
+    darkspear = { { id = "tp_darkspear", text = "The Darkspear are traitors, the Atal'ai say, for siding with the orcs. I think they be the only trolls with any sense left in them." } },
     _none = { { id = "tp_none", text = "That is not a thing an exile would know. Ask someone with a home, and loa who still answer." } },
   },
 }

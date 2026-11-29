@@ -49,7 +49,7 @@ P:NPC {
         { text = "Why brew in a goblin town?", next = "ratchet" },
         { text = "What was trogg brew like?", next = "trogg", when = { questDone = TODO_QUEST("Chen's Empty Keg") } },
         { text = "Who drinks your ale, mostly?", next = "drinkers" },
-        { text = "Your mentor got out of a trogg cave alive, you said.", next = "mentor" },
+        { text = "Did your mentor ever get into real trouble, Drohn?", next = "mentor" },
         { text = "What do you brew with, so far from good grain?", next = "w5_grain" },
         { text = "I'll leave you to your barrel.", next = "END" },
       },
@@ -117,7 +117,7 @@ P:NPC {
       choices = { { text = "Thank the tauren, then. Something else.", next = "BACK" } },
     },
     mentor = {
-      lines = { { id = "mn_default", text = "He did, by rolling a barrel of trogg brew into their tunnel and walking out while they fought over it. He used to say it was the only time a bad beer saved a good brewer. He was a dwarf-sized orc with a laugh you could hear from the docks." } },
+      lines = { { id = "mn_default", text = "Once, in a trogg cave, and he got out alive by rolling a barrel of trogg brew into their tunnel and walking out while they fought over it. He used to say it was the only time a bad beer saved a good brewer. He was a dwarf-sized orc with a laugh you could hear from the docks." } },
       choices = {
         { text = "Is he still living?", next = "mentor2" },
         { text = "A barrel's a fine weapon, used right.", next = "mentor2" },
@@ -173,7 +173,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Crane Operator Bigglefuzz, and I move more cargo in a day than any three crews in Ratchet, I say, any three. Had a little mishap this morning, as ya can see, but nothin' that can't be made right with a small investment of your time." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Trouble at the Docks") } }, text = "Crane Operator Bigglefuzz, and I move more cargo in a day than any three crews in Ratchet, I say, any three. Had a little mishap this morning, as ya can see, but nothin' that can't be made right with a small investment of your time." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Trouble at the Docks") },
           text = "The morning shipment from Booty Bay was huge, I say, huge, never seen so many crates. I tried to speed things up, unloaded a bit more than she could handle, and down it all came, and that menace Mad Magglish ran off with a bottle of ninety-nine-year-old port." },
         { id = "h_done", when = { questDone = TODO_QUEST("Trouble at the Docks") },
@@ -324,7 +324,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Wrenix the Wretched, entrepreneur, inventor, and the finest fence on this stretch of coast, and don't let the name put ya off, it's a family title. I specialize in reclaiming property from people who stole it first, which makes it barely stealing at all." },
-        { id = "h_rogue", when = { class = "ROGUE", questDone = TODO_QUEST("Wrenix of Ratchet") },
+        { id = "h_rogue", when = { ["not"] = { questDone = TODO_QUEST("Plundering the Plunderers") }, class = "ROGUE", questDone = TODO_QUEST("Wrenix of Ratchet") },
           text = "South along the coast you'll find the Tide Razor, the Southsea Freebooters' ship, and in the hold is the payoff, the Southsea treasure. Grab your tools from the apparatus first, because the last five went aboard without them, and look how that went." },
         { id = "h_done", when = { questDone = TODO_QUEST("Plundering the Plunderers") },
           text = "You came back, pal, with the goods and all your fingers! Either that's talent or the luckiest streak on the coast, and I'll put either one on my books." },

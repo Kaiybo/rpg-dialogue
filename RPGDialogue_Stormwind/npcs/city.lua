@@ -1032,10 +1032,10 @@ P:NPC {
         { text = "Teach me more, Gakin. I'm hungry for it.", next = "BUSINESS", when = { class = "WARLOCK" } },
         { text = "This place feels like more than a tavern cellar.", next = "lamb" },
         { text = "There are a lot of dwarves and gnomes down here.", next = "khaz" },
-        { text = "You spoke of Surena as if she mattered.", next = "surena", when = { questDone = TODO_QUEST("Surena Caledon") } },
+        { text = "Did Surena matter to you, Darkbinder?", next = "surena", when = { questDone = TODO_QUEST("Surena Caledon") } },
         { text = "Why did Surena steal from you?", next = "surena_why", when = { questActive = TODO_QUEST("Surena Caledon") } },
         { text = "Marcot says I'm ready for a voidwalker.", next = "void", when = { class = "WARLOCK", minLevel = 10, maxLevel = 19 } },
-        { text = "You said a succubus eats the ones who aren't ready.", next = "succ", when = { class = "WARLOCK", minLevel = 20, maxLevel = 39 } },
+        { text = "How dangerous is a succubus to bind, Darkbinder?", next = "succ", when = { class = "WARLOCK", minLevel = 20, maxLevel = 39 } },
         { text = "I hear there's more to learn than the felsteed.", next = "ritual", when = { class = "WARLOCK", minLevel = 50 } },
         { text = "My family thinks I study at the Sanctum.", next = "family", when = { class = "WARLOCK", race = "Human" } },
         { text = "Ursula and Demisette told me their side of Surena.", next = "surena_end",
@@ -1053,7 +1053,7 @@ P:NPC {
         { text = "Does the crown know what you teach down here?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Does the fel down here seep into the soil, Gakin?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "What does the Slaughtered Lamb want from someone like me?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "What do you mean by that, Darkbinder?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "Are you warning me about something, Darkbinder?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'll go.", next = "END" },
       },
     },
@@ -1179,7 +1179,7 @@ P:NPC {
     },
     succ = {
       lines = {
-        { id = "sc_default", text = "I did, and I meant it. A succubus is the cleverest servant you'll bind before the felhunter, and she spends every hour of her service looking for the one thing you want more than you want to be free of her." },
+        { id = "sc_default", text = "Dangerous enough to eat the ones who aren't ready, and I mean that. A succubus is the cleverest servant you'll bind before the felhunter, and she spends every hour of her service looking for the one thing you want more than you want to be free of her." },
         { id = "sc_pet", when = { pet = { family = "Succubus" } }, text = "You've already bound her, so you know what I mean. She's watching you while I talk, and she isn't listening to me at all." },
       },
       choices = {

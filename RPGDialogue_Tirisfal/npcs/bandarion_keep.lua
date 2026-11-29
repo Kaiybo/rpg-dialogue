@@ -853,7 +853,7 @@ P:NPC {
         { id = "h_again2", text = "Anything else, or can I get back to the horses? They're better company." },
       },
       choices = {
-        { text = "What's this about a crystal?", next = "crystal" },
+        { text = "Has the Cult of the Damned been stirring near here, Ephram?", next = "crystal" },
         { text = "Tell me about your horses.", next = "horses" },
         { text = "Why so gruff, Ephram?", next = "gruff" },
         { text = "Do you hold the Light, like the others?", next = "light" },

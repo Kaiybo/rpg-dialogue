@@ -216,7 +216,7 @@ P:NPC {
         { text = "Do you know Viktori's star device?", next = "viktori" },
         { text = "What do you build for the town?", next = "build" },
         { text = "Your workbench has scorch marks on every inch.", next = "scorch" },
-        { text = "I was Gnomeregan too. Which workshops did you say?", next = "gnome_home", when = { race = "Gnome" } },
+        { text = "I'm from Gnomeregan too, Finbus. Where was your workshop?", next = "gnome_home", when = { race = "Gnome" } },
         { text = "Can you fit a better scope to my gun?", next = "scope", when = { class = "HUNTER" } },
         { text = "Farewell, Finbus.", next = "END" },
       },

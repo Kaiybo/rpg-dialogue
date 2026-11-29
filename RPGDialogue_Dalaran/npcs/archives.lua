@@ -654,7 +654,7 @@ P:NPC {
         { text = "How does a glamour work?", next = "glamour" },
         { text = "Why does a night elf weave spells here?", next = "why" },
         { text = "Whose cat is that on the silk?", next = "momo" },
-        { text = "Your mother writes every season, you said?", next = "mother" },
+        { text = "Does your mother ever write to you, Thaldris?", next = "mother" },
         { text = "Who are your strangest customers?", next = "cust" },
         { text = "Be honest. What would you change about me?", next = "look" },
         { text = "Could a glamour change a face, too?", next = "xrogue", when = { class = "ROGUE" } },

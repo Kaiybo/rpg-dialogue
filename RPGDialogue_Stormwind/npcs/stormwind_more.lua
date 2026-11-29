@@ -714,7 +714,7 @@ P:NPC {
       choices = {
         { text = "Shadoweave must be learned stitch by careful stitch.", next = "BACK", reply = "Yes, and every careless stitch lets the shadow out, which does no one any good.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Steal another tailor's pattern and save yourself the years.", next = "BACK", reply = "Then the shadow will find out what you are, and it's far less forgiving than I am.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "What do you mean, between the light and the dark?", next = "shadow" },
+        { text = "Is there anything between the Light and the dark, Jalane?", next = "shadow" },
         { text = "What is Shadoweave, exactly?", next = "weave" },
         { text = "Who buys cloth like that?", next = "buyers" },
         { text = "Why sew down here, with the warlocks?", next = "coven" },
@@ -996,7 +996,7 @@ P:NPC {
         { text = "I've worked the canals. I know the corner trade.", next = "xrogue", when = { origin = "human_canal_pickpocket" } },
         { text = "A place like this needs the Light, I'd say.", next = "xlight", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "Do my fellows from the cellar treat you well, Jarel?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "Thunderbrew, you said? Prove it.", next = "xdwarf", when = { race = "Dwarf" } },
+        { text = "Is there any real Thunderbrew in this city, barkeep?", next = "xdwarf", when = { race = "Dwarf" } },
         { text = "Pour me something.", next = "BUSINESS" },
         { text = "You've polished that cup since I walked in, Jarel.", next = "fl_cup", when = { flirt = true } },
         { text = "I'll be going.", next = "END" },

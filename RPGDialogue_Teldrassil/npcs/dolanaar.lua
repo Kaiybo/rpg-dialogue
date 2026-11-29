@@ -165,7 +165,7 @@ P:NPC {
         { text = "Was Lord Melenas the one fouling the third well?", next = "dd_melenas", when = { questDone = TODO_QUEST("Twisted Hatred") } },
         { text = "You'd rather outsiders stayed off Teldrassil, wouldn't you?", next = "prej", when = { race = { "Human", "Dwarf", "Gnome" }, prejudiced = true } },
         { text = "What's wrong with the wells?", next = "wells" },
-        { text = "You speak of Hyjal as if you lost more than a tree.", next = "mortal" },
+        { text = "What did you lose at Hyjal, Corithras?", next = "mortal" },
         { text = "Tell me the story Tenaron began.", next = "story", when = { any = { { questActive = TODO_QUEST("Crown of the Earth") }, { questDone = TODO_QUEST("Crown of the Earth") } } } },
         { text = "You must have more than one well to watch over.", next = "which" },
         { text = "I can feel something in the water too.", next = "feel", when = { class = { "PRIEST", "DRUID" } } },

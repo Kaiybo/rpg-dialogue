@@ -1261,7 +1261,7 @@ P:NPC {
   confides = {
     { id = "cnf_1", text = "Zalazane keep his hut on the biggest of the Echo Isles, and his hexed trolls gather around it at night when the fires be lit." },
     { id = "cnf_2", text = "There be Darkspear among the Bloodscalp in Stranglethorn who still remember Sen'jin's name, and they will talk to a stranger who says it right." },
-    { id = "cnf_3", text = "The shamans in the Valley of Wisdom hear everything said in Grommash Hold within a day, because the Warchief's advisors gossip worse than fishwives." },
+    { id = "cnf_3", text = "The shamans in the Valley of Wisdom hear everything said in Grommash Hold within a day, because the Warchief's advisors, dey gossip worse dan fishwives." },
   },
   blurts = {
     { id = "bl1", text = "My son Yenniku be a prisoner of the Bloodscalp in Stranglethorn, and they keep him under a hex. I don't speak of it, because a chief with a captive son be a chief who can be bargained with." },
@@ -1285,7 +1285,7 @@ P:NPC {
     },
     watchout = {
       { id = "wo_1", text = "Watch the Forsaken apothecaries, mon, and what they be asking about plague and poison. I told the Warchief, and he got bigger fires to put out, so now I'm telling you." },
-      { id = "wo_2", text = "If you go to the Echo Isles, don't let Zalazane's hexed trolls get you surrounded. They were my people once, and they still fight like Darkspear." },
+      { id = "wo_2", text = "If you go to the Echo Isles, don't let Zalazane's hexed trolls get you surrounded. Dey were my people once, mon, and they still fight like Darkspear." },
     },
     worries = {
       { id = "wy_1", text = "I worry my people be getting soft in Sen'jin Village, waiting for a home they think the orcs will win back for them. The Darkspear should take the Echo Isles with Darkspear spears." },
@@ -1331,20 +1331,20 @@ P:NPC {
       { id = "tp_knows_cold", when = { disposition = { max = 34 } }, text = "I tell you some, but Vol'jin don't hand his whole mind to strangers." },
     },
     yenniku = { { id = "tp_yenniku", text = "He be my son. Say his name careful, mon; I say it every night." } },
-    echo_isles = { { id = "tp_isles", text = "I see them in my sleep: the sand, the sea, the old huts, and Zalazane's puppets walking where my father walked." } },
-    burning_blade = { { id = "tp_blade", text = "Orcs who miss the demons. The Warchief watch them closer than they think, and so do I." } },
+    echo_isles = { { id = "tp_isles", text = "I see dem in my sleep: the sand, the sea, the old huts, and Zalazane's puppets walking where my father walked." } },
+    burning_blade = { { id = "tp_blade", text = "Dem be orcs who miss the demons. The Warchief watch them closer than they think, and so do I." } },
     thrall = { { id = "tp_thrall", text = "Thrall pulled the Darkspear out of the sea when the murlocs and the humans would have finished us, and I swore my people to him on that beach. He never asked for de oath, and dat be why it holds." } },
     darkspear = {
       { id = "tp_darkspear", text = "The Darkspear are a small tribe with a long memory, mon, and we don't forget a friend or an enemy. We came to Kalimdor with nothing, and now we have Sen'jin, and soon we'll have the isles again." },
-      { id = "tp_darkspear2", when = { race = "Troll" }, text = "You're one of mine, and I see it in how you stand. Make the Darkspear proud out there, and come home to Sen'jin when you need to remember who you are." },
+      { id = "tp_darkspear2", when = { race = "Troll" }, text = "You be one of mine, and I see it in how you stand. Make the Darkspear proud out there, and come home to Sen'jin when you need to remember who you are." },
     },
     sylvanas = { { id = "tp_sylvanas", text = "The Banshee Queen is clever, and clever is dangerous when it doesn't love you. I watch her, mon, the same way I'd watch a snake that says it's a friend." } },
-    cairne = { { id = "tp_cairne", text = "Cairne is the wisest of us, and he laughs at the right things. When the Horde argues, it's often Cairne who stops us before we make fools of ourselves." } },
-    zul_gurub = { { id = "tp_zul_gurub", text = "The Gurubashi priests are trying to wake Hakkar in Zul'Gurub, and that's a madness that could swallow every troll in Stranglethorn. The Darkspear left that empire long ago, and I'd like it to stay buried." } },
-    zul_farrak = { { id = "tp_zul_farrak", text = "The Sandfury trolls of Zul'Farrak are cousins of a kind, but they never learned to share the desert. They kill anyone who comes near their walls, and they've been doing it since before the orcs came to this world." } },
-    forsaken = { { id = "tp_forsaken", text = "The Forsaken smell of graves and talk of loyalty, and the Warchief has given them his word. I don't trust what I can't read, but I respect the Warchief's judgment, mostly." } },
+    cairne = { { id = "tp_cairne", text = "Cairne be the wisest of us, and he laugh at the right things. When the Horde argue, it be Cairne who stop us before we make fools of ourselves." } },
+    zul_gurub = { { id = "tp_zul_gurub", text = "The Gurubashi priests be tryin' to wake Hakkar in Zul'Gurub, and that's a madness that could swallow every troll in Stranglethorn. The Darkspear left that empire long ago, and Vol'jin want it to stay buried." } },
+    zul_farrak = { { id = "tp_zul_farrak", text = "The Sandfury trolls of Zul'Farrak be cousins of a kind, but they never learned to share the desert. They kill anyone who comes near their walls, and they been doin' it since before the orcs came to this world." } },
+    forsaken = { { id = "tp_forsaken", text = "The Forsaken smell of graves and talk of loyalty, and the Warchief give them his word. Vol'jin don't trust what he can't read, but he respect the Warchief's judgment, mostly." } },
     the_elements = { { id = "tp_the_elements", text = "The loa and the elements are cousins, mon, and they don't always like each other. A Darkspear shaman learns both, and keeps them both happy." } },
-    sunken_temple = { { id = "tp_sunken_temple", text = "The Atal'ai priests sank their temple trying to bring back Hakkar long ago, and the green dragons have been guarding the ruins ever since. If they ever wake that god, it won't stay in the swamp." } },
+    sunken_temple = { { id = "tp_sunken_temple", text = "The Atal'ai priests sank their temple trying to bring back Hakkar long ago, and the green dragons been guardin' the ruins ever since. If dey ever wake dat god, it won't stay in the swamp." } },
     _none = { { id = "tp_none", text = "Vol'jin don't know that one, and Vol'jin don't pretend." } },
   },
 }

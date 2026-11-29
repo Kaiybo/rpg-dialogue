@@ -41,7 +41,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true, text = "Gur'ak. I've held this crossroads against the quilboar since before the walls were finished, and I'll hold it till they bury me under it. You want to be useful, I've a pig that needs killing." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = QGA } }, text = "Gur'ak. I've held this crossroads against the quilboar since before the walls were finished, and I'll hold it till they bury me under it. You want to be useful, I've a pig that needs killing." },
         { id = "h_before", when = { questBefore = QGA },
           text = "There's a Razormane butcher called Chol'aruk who lairs in a cave up on Thorn Hill, east of here, and he eats what he kills. I want his head on a spike, and I'm too old to crawl into his hole and fetch it myself." },
         { id = "h_active", tags = { "news" }, when = { questActive = QGA },
@@ -62,7 +62,7 @@ P:NPC {
         { text = "What's life like at the Crossroads?", next = "crossroads" },
         { text = "I'm a tauren. The quilboar are an old enemy of ours.", next = "xtauren", when = { race = "Tauren" } },
         { text = "Chol'aruk is dead. I took his head myself.", next = "xdone", when = { questDone = QGA } },
-        { text = "I'll get his head.", next = "BUSINESS" },
+        { text = "I'll get his head.", next = "BUSINESS", when = { ["not"] = { questDone = QGA } } },
         { text = "I'll be on my way.", next = "END" },
       },
     },
@@ -396,14 +396,15 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true, text = "Hey, up here! I'm Sulhasa, from Camp Taurajo, and I've been sitting in this tree since yesterday morning. The beasts in that field won't let me down, and I'm starting to talk to the leaves." },
+        { id = "h_after", when = { questDone = QSU }, text = "My legs finally remember how to be legs, friend, and the field below is quiet. I still climb up here sometimes, because the view of the plains is better than I ever noticed while I was stuck." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = QSU } }, text = "Hey, up here! I'm Sulhasa, from Camp Taurajo, and I've been sitting in this tree since yesterday morning. The beasts in that field won't let me down, and I'm starting to talk to the leaves." },
         { id = "h_before", when = { questBefore = QSU },
           text = "Up here! Thank the Earth Mother, somebody with a weapon. The field below is crawling with beasts, and if you could clear it, I could get down and get home before my legs turn to wood." },
         { id = "h_active", tags = { "news" }, when = { questActive = QSU },
           text = "You're doing it, I can see it from here! There are still a few lurking in the grass, though, so watch your back and don't let them circle you." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { QSU, days = 3 } },
           text = "It's quiet down there now, and I can hear the wind again instead of growling. I'll climb down in a moment, friend, once my legs remember how to be legs." },
-        { id = "h_druid", when = { class = "DRUID" }, text = "A druid! Maybe you could ask the beasts nicely to leave? No? I didn't think so, but it was worth asking." },
+        { id = "h_druid", when = { ["not"] = { questDone = QSU }, class = "DRUID" }, text = "A druid! Maybe you could ask the beasts nicely to leave? No? I didn't think so, but it was worth asking." },
       },
       again = {
         { id = "h_again", text = "Anything else? Take your time. These beasts below certainly are." },
@@ -417,7 +418,7 @@ P:NPC {
         { text = "Shall I tell Taurajo where you are?", next = "xtell", when = { race = "Tauren" } },
         { text = "I could carry you down, in bear form.", next = "xbear", when = { class = "DRUID" } },
         { text = "What happens to the field now?", next = "field_after", when = { questDone = QSU } },
-        { text = "I'll clear the field.", next = "BUSINESS" },
+        { text = "I'll clear the field.", next = "BUSINESS", when = { ["not"] = { questDone = QSU } } },
         { text = "Stay safe up there.", next = "END" },
       },
     },
@@ -592,7 +593,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true, text = "Aza'bek, and I cook for de whole camp, from de crafters to de kodo drivers who come in off de road with dust in deir teeth. De Supply and Logistics feed de caravans, and somebody got to feed de Supply and Logistics, ya?" },
+        { id = "h_default", key = true, text = "Aza'bek, and I cook for the whole camp, from the crafters to the kodo drivers who come in off de road with dust in their teeth. The Supply and Logistics feed the caravans, and somebody got to feed the Supply and Logistics, ya?" },
       },
       again = {
         { id = "h_again", text = "What else you want, while de pot be bubbling?" },
@@ -630,7 +631,7 @@ P:NPC {
       },
     },
     camp = {
-      lines = { { id = "c_default", text = "De Durotar Supply and Logistics, and dey move everything de Horde need from Orgrimmar down de road and out to every camp in de Barrens. De crafters here sell deir best patterns only to folk who help de camp, so if you want de good stuff, you got to earn it first." } },
+      lines = { { id = "c_default", text = "De Durotar Supply and Logistics, and they move everything the Horde need from Orgrimmar down the road and out to every camp in the Barrens. The crafters here sell their best patterns only to folk who help de camp, so if you want the good stuff, you got to earn it first." } },
       choices = {
         { text = "Who should I talk to here?", next = "who" },
         { text = "Something else.", next = "BACK" },
@@ -687,7 +688,7 @@ P:NPC {
       choices = { { text = "Your secret's safe. Something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     tauren_me = {
-      lines = { { id = "tm_default", text = "I know, I know, and I keep a pot for Pawani already, so I keep a bowl for you too. Greens and bread and a little zhevra, and no kodo, I promise on my mother's pot." } },
+      lines = { { id = "tm_default", text = "I know, I know, an' I keep a pot for Pawani already, so I keep a bowl for you too. Greens and bread and a little zhevra, and no kodo, I promise on my mother's pot." } },
       choices = { { text = "Thank you, Aza'bek. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     forsaken = {
@@ -697,7 +698,7 @@ P:NPC {
   },
   topics = {
     zalazane = { { id = "tp_zalazane", text = "He took de Echo Isles and my mother's pot. I want de pot back most of all." } },
-    pepper = { { id = "tp_pepper", text = "More pepper fix most things. Not scorpid. Nothin' fix scorpid." } },
+    pepper = { { id = "tp_pepper", text = "More pepper fix most tings, mon. Not scorpid. Nothin' fix scorpid." } },
     _none = { { id = "tp_none", text = "I don't know dat, mon, but I know de stew be ready in an hour." } },
   },
 }
@@ -1102,13 +1103,13 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend! Your stitching be better now, mon. Come, I show you somethin' new." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Look at dat stitching. Bad, mon. Very bad." },
     { id = "g_default", text = "Ah, look at dat stitching on you, mon. We can do better, ya, much better." },
-    { id = "g_back", when = { metBefore = true }, text = "Back to Jim'bek! You finally decide to dress like you mean it?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back to Jim'bek! You finally decide to dress like you mean it, mon?" },
   },
   notice = {
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" },
       text = "Needle calluses on de thumb! A tailor, and you still wearing dat? Shame on you, mon." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
-      text = "A Darkspear cousin! You tell Aza'bek her pepper burn holes in my cloth, and she don't believe me." },
+      text = "A Darkspear cousin! You tell Aza'bek her pepper burn holes in my cloth, mon, 'cause she don't believe me." },
   },
   start = "hello",
   nodes = {
@@ -1208,7 +1209,7 @@ P:NPC {
       lines = { { id = "cu_default", text = "A Forsaken warlock from Undercity who come through every month and buy de black cloth by de bolt. She never smile, she never haggle, and she pay in gold, so she be my favourite customer in de whole world, mon." } },
       choices = {
         { text = "Good stitching is a craft worth learning.", next = "BACK", reply = "It be, mon! My mother taught me.", fx = { align = { order = 1 } } },
-        { text = "Stitching's just sewing holes together.", next = "BACK", reply = "Den go sew your own holes.", fx = { align = { order = -1 } } },
+        { text = "Stitching's just sewing holes together.", next = "BACK", reply = "Den go sew your own holes, mon.", fx = { align = { order = -1 } } },
         { text = "And your worst?", next = "customer_worst" },
         { text = "Something else.", next = "BACK" },
       },
@@ -1239,7 +1240,7 @@ P:NPC {
       lines = { { id = "cs_default", text = "Maybe, maybe not, mon, de goblins don't say and I don't ask. Some grunts say a Horde tailor should only use Horde cloth. What you think?" } },
       choices = {
         { text = "Good cloth is good cloth. Buy what works.", next = "BACK", reply = "Dat be what I say! A seam don't know who grew de silk.", fx = { align = { honor = -1 } } },
-        { text = "The grunts are right. Buy from your own.", next = "BACK", reply = "Hm, maybe, and maybe I try it, if Mulgore ever learn to grow silk.", fx = { align = { honor = 1 } } },
+        { text = "The grunts are right. Buy from your own.", next = "BACK", reply = "Hm, maybe, an' maybe I try it, if Mulgore ever learn to grow silk.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

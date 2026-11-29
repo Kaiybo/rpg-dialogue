@@ -197,7 +197,10 @@ P:NPC {
       lines = {
         { id = "rw_default", text = "Tell him the bears are east of him, east! And ask whether the army owns a map, because I'd buy them one if they'd use it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = {
+        { text = "East, and a map. I'll tell him both, word for word.", next = "BACK", reply = "Thank you. If he still marches west after that, I'll go and turn him round myself.", fx = { affinity = 1 } },
+        { text = "Something else.", next = "BACK" },
+      },
     },
     rainer_heard = {
       lines = {

@@ -24,7 +24,7 @@ P:NPC {
   greetings = {
     { id = "dp_rep_zt_f", when = { rep = { faction = "Zandalar Tribe", min = "Friendly" } }, text = "De Zandalar count you a friend now, mon. Hakkar be our enemy, and you stand with us against him." },
     { id = "dp_rep_zt_r", when = { rep = { faction = "Zandalar Tribe", min = "Revered" } }, text = "De ancestors of Zandalar know your name, mon. Few outsiders ever be spoken of so." },
-    { id = "g_default", text = "You stand on Zandalari ground, stranger, so stand straight. De blood god has returned to dis world, and I have no time for anyone who has come only to look." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("The Heart of Hakkar") } }, text = "You stand on Zandalari ground, stranger, so stand straight. De blood god has returned to dis world, and I have no time for anyone who has come only to look." },
     { id = "g_back", when = { metBefore = true }, text = "You return to Yojamba. Good, for every blade dat comes back to dis island is one de Soulflayer has not taken." },
     { id = "g_hero", when = { questDone = TODO_QUEST("The Heart of Hakkar") }, text = "Slayer of de Soulflayer, you are welcome at my fire for as long as de Zandalar keep one on dis shore." },
   },
@@ -40,7 +40,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("The Heart of Hakkar") } }, key = true,
           text = "I am Molthor, de Hand of King Rastakhan, and I speak for de Zandalar on dis shore. De Gurubashi priests have called Hakkar de Soulflayer back into Zul'Gurub, and if he grows strong enough to leave it, every troll and every outsider in dis world will bleed to feed him." },
         { id = "h_hand", tags = { "news" }, when = { questActive = TODO_QUEST("The Hand of Rastakhan") },
           text = "You were sent by Ironboot, de dwarf prospector? He was wise to send you here. Speak with all of my people on dis isle, and heed dem, for de task before you is soaked in blood." },
@@ -50,6 +50,7 @@ P:NPC {
           text = "You carry de heart of Hakkar. I can feel it from here, beating where no heart should beat. Give it to me, quickly, before it learns your name." },
         { id = "h_heart_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("The Heart of Hakkar"), days = 3 } },
           text = "De Soulflayer's heart is in Zandalari hands, and de Spirit of Zandalar has been called down over dis whole coast. You did dat, and every troll who remembers de old empire will know it." },
+        { id = "h_after", when = { questDone = TODO_QUEST("The Heart of Hakkar") }, text = "I am Molthor, de Hand of King Rastakhan. De Soulflayer's heart is in Zandalari hands, but Zul'Gurub still hides his priests, and de Zandalar will keep watch on dis shore until de last of dem is gone." },
         { id = "h_cleared", when = { cleared = "Zul'Gurub" },
           text = "Hakkar is cast out of dis world, for now. My people will sing of it, but de Zandalar have long memories, and we remember dat gods do not stay dead." },
       },
@@ -80,7 +81,7 @@ P:NPC {
       },
     },
     hakkar_back = {
-      lines = { { id = "hb_default", text = "De Atal'ai began it, and de Gurubashi of Zul'Gurub finished it. Dey have bound de power of our own gods, de loa of de bat, de snake, de tiger and de rest, through deir high priests, and dey pour it into Hakkar like water into a cracked jar." } },
+      lines = { { id = "hb_default", text = "The Atal'ai began it, and de Gurubashi of Zul'Gurub finished it. They have bound the power of our own gods, the loa of bat, snake, tiger and the rest, through their high priests, and dey pour it into Hakkar like water into a cracked jar." } },
       choices = {
         { text = "Then the priests must die first.", next = "priests" },
         { text = "Something else.", next = "BACK" },
@@ -88,7 +89,7 @@ P:NPC {
     },
     priests = {
       big = true,
-      lines = { { id = "pr_default", text = "Yes, every one of dem, and when dey fall de power dey stole goes back to de loa, and Hakkar grows weaker. Some of my people would rather capture de priests and free dem of de god's grip, but I have seen what a man becomes when Hakkar has held him, and dere is nothing left to save." } },
+      lines = { { id = "pr_default", text = "Yes, every one of dem, and when they fall the power they stole goes back to de loa, and Hakkar grows weaker. Some of my people would rather capture the priests and free them of the god's grip, but I have seen what a man becomes when Hakkar has held him, and dere is nothing left to save." } },
       choices = {
         { text = "Then kill them cleanly. Mercy is wasted on them now.", next = "BACK", reply = "Dat is de warrior's answer, and maybe de right one, but de priests were our brothers once. I will remember dem as dey were, even as I cut dem down.", fx = { align = { light = -1 } } },
         { text = "If any can be saved, they should be. Try first.", next = "BACK", reply = "You have a gentle heart for dis work, and I will not mock it, for some of my elders say de same. Try if you can, but do not die trying, because Hakkar will not wait.", fx = { align = { light = 1 } } },
@@ -123,7 +124,7 @@ P:NPC {
       },
     },
     zg_spoils = {
-      lines = { { id = "zs_default", text = "De coins and de bijous of de old empire, which my people here on de isle will trade for. Speak with dem, and with Exzhal, for each of my people has a part in dis, and dey will tell you dat part better dan I can." } },
+      lines = { { id = "zs_default", text = "The coins and bijous of de old empire, which my people here on the isle will trade for. Speak with them, and with Exzhal, for each of my people has a part in dis, and they will tell you that part better dan I can." } },
       choices = {
         { text = "I'll speak with them.", next = "BACK" },
       },
@@ -180,7 +181,7 @@ P:NPC {
     },
     kaldorei_balance = {
       lines = {
-        { id = "kb_default", text = "Dey do, and dey plant a great tree and send deir druids to sleep in its roots and call it wisdom. Perhaps it is, but de Zandalar remember what dey were before dey learned to be humble, and we do not trust a lesson dat was learned only at de bottom of de sea." },
+        { id = "kb_default", text = "Dey do, and they plant a great tree and send their druids to sleep in its roots and call it wisdom. Perhaps it is, but de Zandalar remember what they were before they learned to be humble, and we do not trust a lesson learned only at the bottom of the sea." },
       },
       choices = {
         { text = "A lesson learned late is still learned.", next = "BACK", reply = "Perhaps. De Zandalar will watch and see if it holds, for we have time, and so do dey.", fx = { affinity = 1 } },
@@ -198,7 +199,7 @@ P:NPC {
       },
     },
     darkspear = {
-      lines = { { id = "dk_default", text = "Dey were, long ago, before dey were driven to de islands and found deir orc chieftain. Dat is no shame. De Gurubashi of today would sacrifice you on deir altars, so you owe dem nothing, and de Zandalar ask only dat you remember your blood when you go up dat stair." } },
+      lines = { { id = "dk_default", text = "They were, long ago, before they were driven to de islands and found their orc chieftain. Dat is no shame. The Gurubashi of today would sacrifice you on their altars, so you owe them nothing, and the Zandalar ask only that you remember your blood when you go up dat stair." } },
       choices = {
         { text = "I'll remember.", next = "BACK", fx = { affinity = 1, learn = { "echo_isles" } } },
         { text = "My blood is Horde now.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -305,7 +306,7 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Collection of Heads") } }, key = true,
           text = "Hakkar now dwells in Zul'Gurub, bathing in de power of our gods, and his high priests feed it to him. I want deir heads, all of dem, strung on one cord, so dat de king may see what his servants have done in his name." },
         { id = "h_heads", tags = { "news" }, when = { questActive = TODO_QUEST("A Collection of Heads") },
           text = "You have de sacred cord. Do not tie anything else to it, and do not let any of de heads touch de ground, for dey were priests once, however far dey fell." },
@@ -347,7 +348,7 @@ P:NPC {
     },
 
     heads = {
-      lines = { { id = "hd_default", text = "Because de king must see proof, and because de priests must be seen to fall. A head on a cord is a message every troll understands, from de Gurubashi to de Amani in de north, and de message is dat de Zandalar still rule de old ways." } },
+      lines = { { id = "hd_default", text = "Because de king must see proof, and because the priests must be seen to fall. A head on a cord is a message every troll understands, from the Gurubashi to the Amani in the north, and the message is dat de Zandalar still rule the old ways." } },
       choices = {
         { text = "That sounds more like politics than war.", next = "heads_politics" },
         { text = "Something else.", next = "BACK" },
@@ -461,7 +462,7 @@ P:NPC {
       },
     },
     d6_fall = {
-      lines = { { id = "d6_fall_a", text = "It fell when its priests called up Hakkar and de god began to eat its own people. De Atal'ai who served him were driven out, and de tribes who were left could not forgive each other, so de empire broke into de Skullsplitter, de Bloodscalp and de rest, all fighting over de stones." } },
+      lines = { { id = "d6_fall_a", text = "It fell when its priests called up Hakkar and de god began to eat its own people. The Atal'ai who served him were driven out, and the tribes who were left could not forgive each other, so the empire broke into Skullsplitter, Bloodscalp and the rest, all fightin' over de stones." } },
       choices = {
         { text = "And the Darkspear?", next = "d6_fall2" },
         { text = "My people were driven out in that breaking.", next = "d6_fall2", when = { race = "Troll" } },
@@ -482,7 +483,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "I am Vinchaxa, servitor of Zanza. We pray here to bolster our resolve before de war with de Blood God, and any who destroy a Hakkari bijou upon dis altar prove demselves to de tribe. Bring me de old empire's coins, too, in de sets I seek, and I will trade you de honor tokens of de Zandalar." },
+          text = "I am Vinchaxa, servitor of Zanza. We pray here to bolster our resolve before de war with the Blood God, and any who destroy a Hakkari bijou upon dis altar prove themselves to the tribe. Bring me the old empire's coins, too, in the sets I seek, and I will trade you the honor tokens of de Zandalar." },
         { id = "h_bijou", tags = { "news" }, when = { questActive = TODO_QUEST("A Bijou for Zanza") },
           text = "You carry a bijou, I can feel its mojo from here. Place it on de altar and let Zanza unmake it, and de tribe will know what you have done." },
         { id = "h_rep", when = { reputation = { faction = ZT, min = "revered" } },
@@ -574,7 +575,7 @@ P:NPC {
   greetings = {
     { id = "dp_rep_zt_h", when = { rep = { faction = "Zandalar Tribe", min = "Honored" } }, text = "De Zandalar honour you, and so Jin'rokh honour you. Come, see what I forge." },
     { id = "g_default", text = "I am Jin'rokh de Breaker, envoy of Mugamba, de Fist of Rastakhan. My dealings are with warriors and paladins, so tell me which you are." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Did you kill anything since I last saw you, or only talk?" },
+    { id = "g_back", when = { metBefore = true }, text = "You again, mon. Did you kill anything since I last saw you, or only talk?" },
   },
 
   notice = {
@@ -587,7 +588,7 @@ P:NPC {
   start = "hello",
   nodes = {
     w8_forge = {
-      lines = { { id = "w8_forge_a", text = "We brought de smiths and de anvils across de sea in de long canoes, and we burn driftwood and Gurubashi bones in de forge. De bones burn hot, and de mojo in dem goes into de steel, which is why I tell you to bring me what you find." } },
+      lines = { { id = "w8_forge_a", text = "We brought de smiths and the anvils across the sea in the long canoes, and we burn driftwood and Gurubashi bones in the forge. The bones burn hot, and de mojo in dem goes into the steel, which is why I tell you to bring me what you find." } },
       choices = {
         { text = "You burn their bones? That's grim.", next = "w8_forge2" },
         { text = "Then the enemy forges your armor for you.", next = "w8_forge2" },
@@ -614,7 +615,7 @@ P:NPC {
       },
     },
     d6_fought = {
-      lines = { { id = "d6_fought_a", text = "At de gates and a little past dem, with de first party Molthor sent. De Gurubashi berserkers do not stop when dey should be dead, and dat is de first lesson of dat city, so hit dem twice and den once more." } },
+      lines = { { id = "d6_fought_a", text = "At the gates and a little past dem, with the first party Molthor sent. De Gurubashi berserkers do not stop when they should be dead, and that is the first lesson of dat city, so hit them twice and den once more." } },
       choices = {
         { text = "What should a warrior fear most in there?", next = "d6_fought2" },
         { text = "I've fought Bloodscalp and Skullsplitter already.", next = "d6_fought2", when = { class = "WARRIOR" } },
@@ -659,7 +660,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Paragons of Power are de old mojo of de Gurubashi Empire, and de Zandalar will take dat mojo for our own, so de Blood God cannot. Seek de coins, de bijous and de primal things in Zul'Gurub, bring dem to de tribe, and earn our respect and our battle gear." },
+          text = "Paragons of Power are de old mojo of the Gurubashi Empire, and the Zandalar will take that mojo for our own, so the Blood God cannot. Seek the coins, the bijous and the primal things in Zul'Gurub, bring dem to de tribe, and earn our respect and our battle gear." },
         { id = "h_warrior", when = { class = "WARRIOR" },
           text = "A warrior, finally, someone worth my time. De tribe makes armor for fighters like you, and I give it out, and I do not give it to anyone soft." },
         { id = "h_paladin", when = { class = "PALADIN" },
@@ -668,8 +669,8 @@ P:NPC {
           text = "De tribe trusts you now, and so do I, a little. Bring me de pieces and I will see you armored like a Zandalari champion." },
       },
       again = {
-        { id = "h_again", text = "Speak quick. Talking is not fighting." },
-        { id = "h_again2", text = "What else? I am listening, but I am not sitting down." },
+        { id = "h_again", text = "Speak quick. Talkin' is not fightin'." },
+        { id = "h_again2", text = "What else? I be listenin', but I am not sittin' down." },
       },
       choices = {
         { text = "What are the Paragons of Power?", next = "paragons" },
@@ -729,6 +730,6 @@ P:NPC {
   },
 
   topics = {
-    _none = { { id = "tp_none", text = "I do not know. Go and hit something, and maybe it will tell you." } },
+    _none = { { id = "tp_none", text = "I do not know, mon. Go and hit somethin', and maybe it will tell you." } },
   },
 }

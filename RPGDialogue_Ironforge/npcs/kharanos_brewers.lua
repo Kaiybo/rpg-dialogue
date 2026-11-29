@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Well now, ye've an honest face an' quiet boots, an' that's exactly what I need. Come here, come here, I've a wee job for ye." },
+    { id = "g_default", text = "Well now, ye've an honest face an' quiet boots, an' that's exactly what I need. Come here, come here, I've a wee job for ye.", when = { ["not"] = { questDone = TODO_QUEST("Return to Marleth") } } },
     { id = "g_back", when = { metBefore = true }, text = "There's my accomplice! Sit down an' have a mug, for ye've earned one, or ye will have soon enough." },
     { id = "g_fl_eye", when = { flirt = true, chance = 0.4 },
       text = "Well now, ye've broad shoulders for barrel work an' a smile that'd make old Jarven forget what he was guardin'. Come here, {g:lad|lass}, I've a mug wi' yer name on it." },
@@ -99,7 +99,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Marleth Barleybrew, an' my family's been brewin' in Dun Morogh as long as the Thunderbrews, whatever they tell the tourists. They need to learn that theirs isn't the only decent brew in these mountains, an' I've a barrel here that'll teach them." },
+          text = "Marleth Barleybrew, an' my family's been brewin' in Dun Morogh as long as the Thunderbrews, whatever they tell the tourists. They need to learn that theirs isn't the only decent brew in these mountains, an' I've a barrel here that'll teach them.", when = { ["not"] = { questDone = TODO_QUEST("Return to Marleth") } } },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Bitter Rivals") },
           text = "Have ye switched the barrel yet? It's down in the cellar o' the Thunderbrew Distillery, an' if Jarven Thunderbrew's on guard there, ye'll need to give him somethin' to look at besides the barrels." },
         { id = "h_return", tags = { "news" }, when = { questActive = TODO_QUEST("Return to Marleth") },
@@ -394,7 +394,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Rejold Barleybrew, an' I'm on a quest to make the perfect stout. Brewin's in my blood, an' I know I can do it, but I need the right recipe, an' the right recipe needs a weed that only grows among trolls." },
+          text = "Rejold Barleybrew, an' I'm on a quest to make the perfect stout. Brewin's in my blood, an' I know I can do it, but I need the right recipe, an' the right recipe needs a weed that only grows among trolls.", when = { ["not"] = { questDone = TODO_QUEST("The Perfect Stout") } } },
         { id = "h_stout", tags = { "news" }, when = { questActive = TODO_QUEST("The Perfect Stout") },
           text = "The shimmerweed, have ye got it? The Frostmane keep it in baskets up on Shimmer Ridge for their rituals. Seven, I need, an' I'll pay well for every one ye can borrow." },
         { id = "h_stout_done", tags = { "news" }, when = { questDone = TODO_QUEST("The Perfect Stout") },

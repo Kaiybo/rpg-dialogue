@@ -173,7 +173,7 @@ P:NPC {
         { text = "Darrowshire seems to weigh on you.", next = "battle" },
         { text = "Tell me about Joseph.", next = "joseph" },
         { text = "You must have other family somewhere.", next = "family" },
-        { text = "Is that why you joined the Argent Dawn, Carlin?", next = "xmage", when = { class = "MAGE" } },
+        { text = "Why did you join the Argent Dawn, Carlin?", next = "xmage", when = { class = "MAGE" } },
         { text = "What would you have done with more warning?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Were Darrowshire's priests ever laid to rest, Carlin?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Did Joseph stay loyal to the Silver Hand until the end?", next = "xapala", when = { class = "PALADIN" } },
@@ -199,7 +199,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Partly, for I wanted to stand with people who'd fight back the way he did. I'm no mage and no paladin either, but the Dawn doesn't care, so long as you're still standing when the Scourge comes." } },
+      lines = { { id = "xmage_default", text = "For Joseph, partly, because I wanted to stand with people who'd fight back the way he did. I'm no mage and no paladin either, but the Dawn doesn't care, so long as you're still standing when the Scourge comes." } },
       choices = {
         { text = "Standing is enough. You honour them by fighting.", next = "BACK", reply = "Thank you. Some days that's all that keeps me on my feet.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Better to live quietly and let the dead rest.", next = "BACK", reply = "Perhaps I should, but I couldn't live quietly while he's out there. Not yet.", fx = { align = { honor = -1 } } },
@@ -381,7 +381,7 @@ P:NPC {
       choices = {
         { text = "Would you like me to hold your hand a while?", next = "priest", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "Where is your papa, Pamela?", next = "papa" },
-        { text = "You keep talking about the pale people.", next = "pale" },
+        { text = "What are you hiding from, Pamela?", next = "pale" },
         { text = "Do you have any family left?", next = "family" },
         { text = "Your papa must have had many soldiers, Pamela.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "You seem to be missing your kitten, Pamela.", next = "xhuntcl", when = { class = "HUNTER" } },
@@ -578,7 +578,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin o' the Forsaken! Well, that's one fer the books, a dead {g:lad|lass} callin' down the Light, an' I'll no' pretend I'm no' curious, but hold yer smitin' till ye're out o' the workshop." },
       },
       choices = {
-        { text = "You sound jealous of Betina's gadget.", next = "dd_gambit", when = { questDone = TODO_QUEST("Dawn's Gambit") } },
+        { text = "Are you jealous of Betina's holy-vapour gadget, Smokey?", next = "dd_gambit", when = { questDone = TODO_QUEST("Dawn's Gambit") } },
         { text = "What does the plague do to the beasts out here?", next = "druid_q", when = { class = "DRUID" } },
         { text = "That compound smells dreadful.", next = "compound" },
         { text = "I'd guess they call you Smokey for a reason.", next = "name" },

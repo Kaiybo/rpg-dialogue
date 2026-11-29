@@ -283,7 +283,7 @@ P:NPC {
       },
     },
     earn = {
-      lines = { { id = "e_default", text = "You fight the Alliance where the Horde be fighting them, and you keep doing it until the officers know your name. Rank comes slow and it goes fast, so the ones who wear my armor are the ones who never stopped." } },
+      lines = { { id = "e_default", text = "You fight the Alliance where the Horde be fighting them, and you keep doing it until the officers know your name. Rank come slow and it go fast, mon, so the ones who wear my armor be the ones who never stop." } },
       choices = {
         { text = "Where is the fighting hardest?", next = "fronts" },
         { text = "Something else, Sergeant.", next = "BACK" },
@@ -345,7 +345,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "Darkspear born, headhunter raised, and a sergeant of the Horde now. The loa got a strange sense of humor, mon." } },
-    alterac = { { id = "tp_alt", text = "Cold enough to crack a tusk, they tell me, and the dwarves there fight like they own the mountain." } },
+    alterac = { { id = "tp_alt", text = "Cold enough to crack a tusk, dey tell me, and the dwarves there fight like they own the mountain." } },
     darkspear = { { id = "tp_x_darkspear", text = "Small tribe, sharp spears. We came to Kalimdor owing Thrall, and we pay what we owe, mon." } },
     warsong = { { id = "tp_x_warsong", text = "The Warsong took Ashenvale's trees, and the elves still be angry about it. They fight good in the gulch." } },
     _none = { { id = "tp_none", text = "I keep armor, mon, not answers. Ask the advisor, because he got an opinion on everything." } },

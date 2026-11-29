@@ -15,7 +15,7 @@ P:NPC {
     third = "{name} met Tuu'li, a Darkspear showman who calls himself a Magnificent Mystic, trading with a goblin partner at the edge of Stonetalon.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Come close, friend! Tuu'li sees good things in your future, and good prices too." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Come close, friend! Tuu'li see good tings in your future, mon, and good prices too." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Tuu'li sees all, mon, and what he sees in you, he not like so much." },
     { id = "g_default", text = "Come close, come close! Tuu'li sees all, mon, and what he sees right now is a customer." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, the spirits said you would return, mon. Well, Xaphod said so, but the spirits agreed." },
@@ -61,7 +61,7 @@ P:NPC {
     w5_worst2 = {
       lines = { { id = "w5_worst2_l", text = "A tree fall on him de next week, mon, one of de ones his own crew been cuttin'. Xaphod say it be coincidence. Tuu'li say maybe. But since dat day, when Tuu'li see nothin', he don't take de coin. Some fortunes, you give for free." } },
       choices = {
-        { text = "Some fortunes shouldn't be sold at all.", next = "BACK", reply = "Ya, mon. Dat be de first true thing Tuu'li learn in dis job." },
+        { text = "Some fortunes shouldn't be sold at all.", next = "BACK", reply = "Ya, mon. That be the first true thing Tuu'li learn in dis job." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -141,7 +141,7 @@ P:NPC {
       choices = { { text = "Peace through commerce. Something else.", next = "BACK" } },
     },
     voodoo = {
-      lines = { { id = "vd_default", text = "Enough to know de loa are real, mon, and to know Tuu'li is not de one they talk to. My grandmother could hear de spirits like you hear de wind. I can hear dem like you hear somebody talking in de next hut, a word here and dere." } },
+      lines = { { id = "vd_default", text = "Enough to know de loa are real, mon, and to know Tuu'li is not the one they talk to. My grandmother could hear the spirits like you hear the wind. I can hear dem like you hear somebody talkin' in the next hut, a word here and there." } },
       choices = {
         { text = "So you do hear something, sometimes?", next = "voodoo2" },
         { text = "Then your fortunes aren't all a trick.", next = "voodoo2" },
@@ -151,7 +151,7 @@ P:NPC {
     voodoo2 = {
       lines = { { id = "vd2_default", text = "Sometimes, mon, and those times I don't charge. Once I told a tauren brave not to go down de Webwinder dat day, and I don't know why I said it. He listened, and de next day he came back and bought every vial I had. I still don't know why." } },
       choices = {
-        { text = "I'm Darkspear. The loa hear more than you'd think.", next = "BACK", reply = "Hush, cousin, don't speak of them so loud on a mountain. Tuu'li still has to sleep tonight.", when = { race = "Troll" } },
+        { text = "I'm Darkspear. The loa hear more than you'd think.", next = "BACK", reply = "Hush, cousin, don't speak of dem so loud on a mountain. Tuu'li still got to sleep tonight.", when = { race = "Troll" } },
         { text = "Something else, Tuu'li.", next = "BACK" },
       },
     },
@@ -237,7 +237,7 @@ P:NPC {
       },
       choices = {
         { text = "Why sell mining picks out here?", next = "picks" },
-        { text = "Tell me about this kitten.", next = "kitten" },
+        { text = "Is that a kitten you're selling, Xaphod?", next = "kitten" },
         { text = "What's a Booty Bay goblin doing in Stonetalon?", next = "bootybay" },
         { text = "Are you with the Venture Company?", next = "venture" },
         { text = "Let's see what you've got.", next = "BUSINESS" },

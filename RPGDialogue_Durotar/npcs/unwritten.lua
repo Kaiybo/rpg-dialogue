@@ -184,7 +184,7 @@ P:NPC {
     third = "{name} spoke with one of the Sen'jin Watchers who guard the Darkspear village.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, friend of Sen'jin. Walk freely here." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, friend of Sen'jin. You walk free here, mon." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Sen'jin. Keep your weapons sheathed. I be watchin'." },
     { id = "g_default", text = "Welcome to Sen'jin, mon. Keep your weapons sheathed in de village and you be fine." },
   },
@@ -334,7 +334,7 @@ P:NPC {
     home = { { id = "ytp_home", text = "De Echo Isles be home. De sand be white and de water be warm, and Zalazane don't deserve dem." } },
     vol_jin = { { id = "ytp_vol_jin", text = "Vol'jin be our chief now. He clever, and he patient, and he hate Zalazane more dan anyone." } },
     murlocs = { { id = "ytp_murlocs", text = "De murlocs be everywhere on dis coast. Dey be noisy, but dey don't be smart." } },
-    sen_jin = { { id = "tp_xsen_jin", text = "Sen'jin Village be named for our old chief. He died so we could live." } },
+    sen_jin = { { id = "tp_xsen_jin", text = "Sen'jin Village be named for our old chief. He die so we could live." } },
     echo_isles = { { id = "tp_xecho_isles", text = "De Echo Isles be our home, and Zalazane stole dem." } },
     _none = { { id = "tp_none", text = "I don't know nothin' about dat, mon. I just watch de water." } },
   },

@@ -91,7 +91,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? De wind be cold up here." },
-        { id = "h_again2", text = "Ask, ask. I don't get much company." },
+        { id = "h_again2", text = "Ask, ask, mon. I don't get much company out here." },
       },
       choices = {
         { text = "What is the Dormant Flame?", next = "flame" },
@@ -420,7 +420,7 @@ P:NPC {
         { id = "h_low", when = { maxLevel = 20 }, text = "I be Xar'Ti, and I teach de Darkspear to ride. You be a long way from ready, but you can learn to fall today, and dat lesson costs nothin'." },
       },
       again = {
-        { id = "h_again", text = "What else? Quick now." },
+        { id = "h_again", text = "What else, mon? Quick now." },
         { id = "h_again2", text = "Ask, but don't stand behind de raptors." },
         { id = "h_again3", text = "You got more questions dan a hatchlin' got teeth. Go on den, one more." },
       },
@@ -759,7 +759,7 @@ P:NPC {
       },
     },
     torka = {
-      lines = { { id = "to_default", text = "Torka cooks for grunts, and grunts eat anything, so what does he know? I put pepper in mine, and he puts in nothin' but salt and complaints." } },
+      lines = { { id = "to_default", text = "Torka cooks for grunts, and grunts eat anything, so what he know? I put pepper in mine, and he puts in nothin' but salt and complaints." } },
       choices = {
         { text = "He says trolls always want more pepper.", next = "torka2" },
         { text = "Something else.", next = "BACK" },
@@ -1792,7 +1792,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "Oh, hello there. Forgive me if I don't get up, because my legs stopped listening to me somewhere back on the road." },
-    { id = "g_back", when = { metBefore = true }, text = "It's you again. I'm still sitting here, as you can see, though the rock has got no softer." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("A Peon's Burden") }, metBefore = true }, text = "It's you again. I'm still sitting here, as you can see, though the rock has got no softer." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Peon's Burden") }, text = "You're the one who carried my bundle to Grosk! I slept a whole night through after that, and I've not done that since the founding." },
   },
   notice = {
@@ -1860,13 +1860,14 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Ukor, and I'm only a peon, but I like to be of use. I carried this bundle of food down from Razor Hill for the recruits, and when I got here they told me the valley has plenty." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Peon's Burden") } }, key = true, text = "I am Ukor, and I'm only a peon, but I like to be of use. I carried this bundle of food down from Razor Hill for the recruits, and when I got here they told me the valley has plenty." },
         { id = "h_before", when = { questBefore = TODO_QUEST("A Peon's Burden") },
           text = "You look as though you're leaving the valley. I walked all the way from Razor Hill with this food and nobody here needs it, and I don't think my legs will carry it back to Innkeeper Grosk." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("A Peon's Burden") },
           text = "You still have my bundle? Follow the road north and east to Razor Hill, and give it to Innkeeper Grosk at the inn. Tell him Ukor is sorry it took so long." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("A Peon's Burden"), days = 3 } },
           text = "Grosk has his bundle, then, and nothing spoiled? That's a weight off me twice over. You've been kinder to a peon than most would trouble to be." },
+        { id = "h_after", when = { questDone = TODO_QUEST("A Peon's Burden") }, text = "I am Ukor, and I'm only a peon, but Grosk had his bundle in the end, thanks to you. My legs are my own again, and I've learned to rest them before they quit on me." },
         { id = "h_later", when = { questLater = { TODO_QUEST("A Peon's Burden"), days = 7 } },
           text = "I've been up and down that road twice since you helped me, and I rest at the halfway rock now, the way I should have before. A peon learns slowly, but he learns." },
       },
@@ -2057,7 +2058,7 @@ P:NPC {
         { text = "The Burning Blade were warlocks like you once.", next = "blade" },
         { text = "They keep you and Nartok out of sight back here.", next = "hidden" },
         { text = "What becomes of the ones who fail your test?", next = "fail" },
-        { text = "I felt the pull you spoke of. It wants something. What?", next = "pull", when = { class = "WARLOCK" } },
+        { text = "Something whispers at the edge of my thoughts. What does it want?", next = "pull", when = { class = "WARLOCK" } },
         { text = "I'll see what needs doing.", next = "BUSINESS" },
         { text = "Do you keep a demon of your own?", next = "w2imp" },
         { text = "What was the Burning Blade before it became a cult?", next = "x4_clan" },
@@ -2179,7 +2180,7 @@ P:NPC {
         { text = "My imp mocks every spell I cast.", next = "imp", when = { class = "WARLOCK", pet = { family = "Imp" } } },
         { text = "What comes after the imp?", next = "after", when = { class = "WARLOCK" } },
         { text = "What does a warlock learn first?", next = "first" },
-        { text = "You make it sound like bookkeeping.", next = "trade" },
+        { text = "Is the warlock's craft more bookkeeping than magic?", next = "trade" },
         { text = "Ruzan chooses and you teach. Why split it?", next = "ruzan" },
         { text = "Hraug handles the demons themselves, I hear.", next = "hraug" },
         { text = "There's a cave full of cultists right up the valley.", next = "coven" },
@@ -2361,7 +2362,7 @@ P:NPC {
     third = "{name} met Jen'shan, the Darkspear troll who trains hunters in the Valley of Trials.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Easy, friend. You walk soft now, and I notice it. Come in." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Easy, friend. You walk soft now, mon, and I notice it. Come in." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You walk loud, mon. De boars hear you. Come in, if you must." },
     { id = "g_default", text = "Easy now, mon, you walk so loud de boars heard you from Razor Hill. Come in, come in." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Dere be a hunter's eyes on you, young one. Let us see if dere be a hunter's hands to go with dem." },
@@ -2385,7 +2386,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "What else, young one? I got all day, and so does de boar." },
         { id = "h_again2", text = "Go on, mon, ask. Waitin' be what I'm good at." },
-        { id = "h_again3", text = "Still here? Good, a hunter should be hard to get rid of." },
+        { id = "h_again3", text = "Still here? Good, ya, a hunter should be hard to get rid of." },
       },
       choices = {
         { text = "A hunter should walk softly.", next = "BACK", reply = "Yes, mon. You learn well.", fx = { align = { order = 1 } } },
@@ -2447,7 +2448,7 @@ P:NPC {
       },
       again = {
         { id = "hr_again", text = "What else, young one? De road be long, but we be in no hurry." },
-        { id = "hr_again2", text = "Go on, ask. I answer slow, like a good shot." },
+        { id = "hr_again2", text = "Go on, ask. I be answerin' slow, like a good shot." },
       },
       choices = {
         { text = "Why do you teach the stings so early?", next = "jr_sting" },
@@ -2542,7 +2543,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come closer, friend, I promise not to singe you. You always be welcome here." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come closer. Don't worry, I won't singe you. Probably." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come closer. Don't worry, mon, I won't singe you. Probably." },
     { id = "g_default", text = "Come closer, mon, I don't singe anybody on purpose. You got de look of somebody with a question." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Dere you are! I felt you comin' up de path, young one, you leak power like a cracked gourd. We fix dat first." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and your eyebrows be still on. Den you been careful, and I be pleased." },
@@ -2573,7 +2574,7 @@ P:NPC {
         { text = "Teach me, Mai'ah.", next = "BUSINESS", when = { class = "MAGE" } },
         { text = "Where does a Darkspear learn the arcane?", next = "learn" },
         { text = "The orcs here seem wary of what you do.", next = "orcs" },
-        { text = "Fire first, you said. Why fire?", next = "fire" },
+        { text = "Why do your students learn fire first?", next = "fire" },
         { text = "Un'Thuwa teaches magic at Sen'jin as well.", next = "unthuwa" },
         { text = "The Forsaken have fine mages. Have you met any?", next = "forsaken", when = { race = "Scourge" } },
         { text = "What should a new mage learn first, Mai'ah?", next = "m_first", when = { class = "MAGE" } },
@@ -2588,7 +2589,7 @@ P:NPC {
       hub = true,
       lines = { { id = "mf_default", text = "Three things, young one: frost on your skin, water in your hands and fire on your fingertips. Ask me about any one of dem and I tell you why it comes before de others." } },
       again = {
-        { id = "mf_again", text = "Another lesson? Good, I like a greedy student." },
+        { id = "mf_again", text = "Another lesson? Good, mon, I like a greedy student." },
         { id = "mf_again2", text = "Go on, mon. De scorpids can wait a little longer." },
       },
       choices = {
@@ -3192,7 +3193,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Shh, friend, softly. Ah, you walk soft now. Come, sit by de line." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Shh. Walk soft, or don't walk here at all." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Shh. Walk soft, mon, or don't walk here at all." },
     { id = "g_default", text = "Shh, shh, softly, mon. You talk as loud as you like once de line be in, but walk soft on my sand." },
     { id = "g_fisher", when = { profession = "Fishing" }, text = "You carry dat pole like you know which end goes in de water. Come stand by me, mon, de tide be turnin'." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you be back. De fish missed you, mon, dey told me so." },
@@ -3267,7 +3268,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "What else, mon? De fish be in no hurry and neither am I." },
         { id = "h_again2", text = "Talk, talk. It don't scare dem, whatever de old ones say." },
-        { id = "h_again3", text = "Mm? Ask, I got one hand free." },
+        { id = "h_again3", text = "Mm? Ask, ya, I got one hand free." },
       },
       choices = {
         { text = "Patience is the fisherman's gift.", next = "BACK", reply = "Yes, mon. You understand.", fx = { align = { order = 1 } } },
@@ -4631,7 +4632,7 @@ P:NPC {
         { text = "How does a beast grow loyal?", next = "k_loyal" },
         { text = "How does my beast learn new tricks?", next = "k_learn" },
         { text = "My beast fell in a fight. I left it there.", next = "k_left", when = { minLevel = 10 } },
-        { text = "Orcs and wolves go back to Draenor, you said.", next = "k_wolf", when = { race = "Orc" } },
+        { text = "Orcs and wolves go back to Draenor, don't they?", next = "k_wolf", when = { race = "Orc" } },
         { text = "Enough about the keeping, Harruk.", next = "BACK" },
       },
     },
@@ -5505,10 +5506,10 @@ P:NPC {
     third = "{name} met K'waii, who sells general goods in Sen'jin Village.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come in, friend! I got food and water, and a fair price just for you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in. Food, water, bags. Fair price." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come in, friend! I got food an' water, and a fair price just for you, mon." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in, if you be buyin'. Food, water and bags, all at a fair price." },
     { id = "g_default", text = "Come in under de shade, mon. I got food, water, bags and rope, and I got dem all at a fair price, because I know everybody in dis village." },
-    { id = "g_troll", when = { race = "Troll" }, text = "Darkspear! Come, come, you look thin. Buy something to eat before your mother hears I let you walk by hungry." },
+    { id = "g_troll", when = { race = "Troll" }, text = "Darkspear! Come, come, you look thin, mon. Buy somethin' to eat before your mother hear I let you walk by hungry." },
     { id = "g_back", when = { metBefore = true }, text = "You be back. De road ate what I sold you already, did it?" },
     { id = "g_away", when = { away = 14 }, text = "Now dere's a face I thought de sea had taken. Sit, tell me where you been, and den buy something." },
   },
@@ -5570,7 +5571,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I be K'waii. Everything a body needs for de road, I keep it, and I keep it up high where de makrura can't reach. Sen'jin is small, but everyone bound for de isles or de Barrens comes through my door first." },
       },
       again = {
-        { id = "h_again", text = "What else you want to know? I like to talk, ask anyone." },
+        { id = "h_again", text = "What else you want to know? I like to talk, ya, ask anyone." },
         { id = "h_again2", text = "Go on, mon. De tide's out and so are my customers." },
         { id = "h_again3", text = "Ask it. I been sitting wit' dese baskets all morning." },
       },
@@ -5658,7 +5659,7 @@ P:NPC {
     { id = "g_default", text = "You got de look of somebody who needs something sharp. Come, let Trayexir show you what a Darkspear means by a weapon." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon, mon? Did you lose it, break it, or leave it in somebody?" },
     { id = "g_troll", when = { race = "Troll" }, text = "Ah, one of our own. Den you know how to throw, and I don't have to explain which end goes first." },
-    { id = "g_away", when = { away = 14 }, text = "Long time, long time. I hope whatever I sold you last has got some blood on it by now." },
+    { id = "g_away", when = { away = 14 }, text = "Long time, mon, long time. I hope whatever I sell you last got some blood on it by now." },
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
@@ -5721,7 +5722,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "What else, mon? I'm not going anywhere." },
         { id = "h_again2", text = "Ask. Talking's free, only de axes cost." },
-        { id = "h_again3", text = "Go on. I can sharpen and listen." },
+        { id = "h_again3", text = "Go on, mon. I can sharpen an' listen both." },
       },
       choices = {
         { text = "A Darkspear weapon is a fine weapon.", next = "BACK", reply = "It be, mon! De finest.", fx = { align = { honor = 1 } } },
@@ -5783,8 +5784,8 @@ P:NPC {
   topics = {
     advice = { { id = "tp_ad", text = "Throw before you close, mon. If de first one lands, de rest of de fight be easy." } },
     echo_isles = { { id = "tp_isles", text = "I left my forge dere, and my uncle. Zalazane can keep de forge." } },
-    thrall = { { id = "tp_thrall", text = "He carries a hammer big as a hut door. Not how I'd do it, but I hear it works for him." } },
-    quilboar = { { id = "tp_quilboar", text = "Thick hide, thick skull. Don't waste a throwing axe, use a spear and lean on it." } },
+    thrall = { { id = "tp_thrall", text = "He carry a hammer big as a hut door. Not how I'd do it, mon, but I hear it work for him." } },
+    quilboar = { { id = "tp_quilboar", text = "Thick hide, thick skull, dat one. Don't waste a throwin' axe; use a spear and lean on it." } },
     _none = { { id = "tp_none", text = "Don't know it, mon. If it can't be sharpened, I wasn't paying attention." } },
   },
 }
@@ -5803,7 +5804,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome, friend! Tai'tasi saved de good thread for you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Thread, vials, dyes. Pay, please." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Thread, vials an' dyes, and you pay first, please." },
     { id = "g_default", text = "Welcome, friend. Thread, vials, dyes, salt, whatever your hands be needing, Tai'tasi has it or knows who does." },
     { id = "g_craft", when = { profession = { "Tailoring", "Leatherworking", "Alchemy", "Cooking", "Blacksmithing", "Engineering" } }, text = "Ah, a maker. Good, de village can never have too many. What be on your bench today?" },
     { id = "g_back", when = { metBefore = true }, text = "You be back. Run out already, or did it come out wrong?" },
@@ -5864,13 +5865,13 @@ P:NPC {
         { id = "h_default", key = true, text = "I be Tai'tasi. A village dat lost everything has to make everything again, and I sell what de making takes. De tailors, de brewers, de ones who tan hides, dey all come by, and so I hear all de news before Master Gadrin does." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I've a little time." },
+        { id = "h_again", text = "What else, friend? I got a little time, ya." },
         { id = "h_again2", text = "Ask. I be counting spools, and it's dull." },
         { id = "h_again3", text = "Go on. De news is free wit' de thread." },
       },
       choices = {
         { text = "A village rebuilds with its own hands.", next = "BACK", reply = "It does, mon. We rebuild every day.", fx = { align = { order = 1 } } },
-        { text = "Sen'jin should ask Orgrimmar for help.", next = "BACK", reply = "We do. But we do most ourselves.", fx = { align = { order = -1 } } },
+        { text = "Sen'jin should ask Orgrimmar for help.", next = "BACK", reply = "We do, mon. But we be doin' most of it ourselves.", fx = { align = { order = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "What is the village making these days?", next = "making" },
         { text = "You keep looking toward the western road.", next = "lar" },
@@ -6013,7 +6014,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? Ask while I stir." },
-        { id = "h_again2", text = "Go on, I can dance and listen. I can do three things, even." },
+        { id = "h_again2", text = "Go on, mon, I can dance an' listen. I can do three things, even." },
         { id = "h_again3", text = "Ask it! De pot's got a while yet." },
       },
       choices = {
@@ -6160,9 +6161,9 @@ P:NPC {
         { id = "h_default", key = true, text = "I be Zansoa. Lau'Tiki teaches de fishing and I sell what you fish wit', so between us nobody in Sen'jin goes hungry who can hold a pole. De sea's de one thing we brought wit' us from de isles, since it be de same sea." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm only knotting." },
+        { id = "h_again", text = "What else, mon? I only be knottin'." },
         { id = "h_again2", text = "Ask, mon. De net's patient." },
-        { id = "h_again3", text = "Go on. Tide won't turn for a while yet." },
+        { id = "h_again3", text = "Go on. De tide won't turn for a while yet." },
       },
       choices = {
         { text = "A mended net catches more fish.", next = "BACK", reply = "Every knot, mon. De sea finds de one you skipped, so you skip none.", fx = { align = { order = 1 } } },
@@ -6226,7 +6227,7 @@ P:NPC {
     echo_isles = { { id = "tp_isles", text = "Good water gone bad. I don't look dat way when I cast." } },
     thrall = { { id = "tp_thrall", text = "He got us off a sinking island. Whatever else he does, he did dat." } },
     ratchet = { { id = "tp_ratchet", text = "De goblins dere fish wit' dynamite, I hear. Dat's not fishing, mon, dat's just being loud near water." } },
-    _none = { { id = "tp_none", text = "Couldn't say. If it don't swim, I haven't given it much thought." } },
+    _none = { { id = "tp_none", text = "Couldn't say, mon. If it don't swim, I never give it much thought." } },
   },
 }
 

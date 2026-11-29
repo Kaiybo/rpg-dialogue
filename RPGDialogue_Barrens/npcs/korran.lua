@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "g_watch", text = "Easy, mon. I be watching the south road, and you be standing in the way of it." },
     { id = "g_eggs", when = { questActive = TODO_QUEST("Egg Hunt") }, text = "The eggs be in the mounds in the Field of Giants, mon. Dig with the claw I gave you, and don't stay long by any one mound." },
-    { id = "g_note", when = { questActive = TODO_QUEST("The Swarm Grows") }, text = "Belgrom be outside the warriors' hall in Orgrimmar. Put the note in his hand, not his guard's." },
+    { id = "g_note", when = { questActive = TODO_QUEST("The Swarm Grows") }, text = "Belgrom be outside de warriors' hall in Orgrimmar, mon. Put the note in his hand, not his guard's." },
     { id = "g_parts", when = { questActive = TODO_QUEST("Parts of the Swarm") }, text = "Bring me carapace, talon and heart from those bugs, mon. Every piece teach me a little more, and I don't like most of it." },
     { id = "g_away", when = { away = 14 }, text = "You been gone {away}, mon, and the mounds in the south grew while you were away. I know, because I measure them." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You got stronger since you carried my eggs, mon. Good, because the bugs got stronger too." },
@@ -83,7 +83,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? The bugs don't mind waiting." },
-        { id = "h_again2", text = "Ask, ask. I talk better than I sleep, these days, with the beetles crawling in my hammock." },
+        { id = "h_again2", text = "Ask, ask. I talk better than I sleep dese days, with de beetles crawlin' in my hammock." },
       },
       choices = {
         { text = "These insects look like nothing else in the Barrens.", next = "insects" },
@@ -172,10 +172,10 @@ P:NPC {
     advice = { { id = "tp_ad", text = "If a thing never fights alone, mon, don't you fight it alone either." } },
     silithid = { { id = "tp_sil", text = "The silithid, mon. I know more about them than any troll should, and still not enough.", next = "insects" },
       { id = "tp_sil2", text = "Every mound I measure be bigger than the last. Write that down somewhere, mon, in case I ain't here to say it." } },
-    centaur = { { id = "tp_centaur", text = "The Kolkar are an annoyance, but they're children next to what lives in the Field of Giants. I'd take ten centaur over one of those hives waking up." } },
-    quilboar = { { id = "tp_quilboar", fx = { learn = { "razorfen" } }, text = "Razormane all through the south, and their warrens at Razorfen grow bigger every year. Belgrom wants them watched, and I watch them, but I keep coming back to the insects." } },
-    ahn_qiraj = { { id = "tp_ahn_qiraj", text = "There's talk among the goblins of a walled city in Silithus, somewhere under the sands, where these insects come from. I don't know if it's true, but I'd rather not find out the hard way." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief wants to know what's coming before it comes, and that's what Belgrom and I are for. I'd like to tell him something good for once." } },
+    centaur = { { id = "tp_centaur", text = "De Kolkar be an annoyance, mon, but they children next to what lives in the Field of Giants. I take ten centaur over one of dem hives wakin' up." } },
+    quilboar = { { id = "tp_quilboar", fx = { learn = { "razorfen" } }, text = "Razormane all through the south, mon, and dey warrens at Razorfen grow bigger every year. Belgrom wants them watched, and I watch them, but I keep comin' back to the insects." } },
+    ahn_qiraj = { { id = "tp_ahn_qiraj", text = "There be talk among de goblins of a walled city in Silithus, somewhere under the sands, where dese insects come from. I don't know if it be true, but I'd rather not find out the hard way." } },
+    thrall = { { id = "tp_thrall", text = "De Warchief wants to know what be comin' before it comes, and dat's what Belgrom and I be for. I'd like to tell him somethin' good for once." } },
     _none = { { id = "tp_none", text = "I only watch one thing these days, mon, and that ain't it." } },
   },
 }

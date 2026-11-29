@@ -3522,10 +3522,10 @@ P:NPC {
         { text = "Demons are tools. Use them up and summon another.", next = "BACK", reply = "And one day the tool turns round. I'll sell you a grimoire for that day.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me the grimoires, and the ones you keep back.", next = "BUSINESS", when = { class = "WARLOCK" } },
         { text = "My demon's stopped obeying the small commands.", next = "obey", when = { class = "WARLOCK" } },
-        { text = "Tell me about this dreadsteed.", next = "dread", when = { class = "WARLOCK", minLevel = 58 } },
+        { text = "How does a warlock win a dreadsteed, Martha?", next = "dread", when = { class = "WARLOCK", minLevel = 58 } },
         { text = "My felhunter eats everything with a spell on it.", next = "fel", when = { class = "WARLOCK", pet = { family = "Felhunter" } } },
         { text = "How do you train a demon with a book?", next = "book" },
-        { text = "You sound fond of them.", next = "fond" },
+        { text = "Are you fond of the demons you teach, Martha?", next = "fond" },
         { text = "Which servant gives the most trouble?", next = "trouble" },
         { text = "How do you get on with the warlock masters?", next = "masters" },
         { text = "My demon has started testing its chains. Not with the small orders yet.", next = "obey", when = { class = "WARLOCK" } },
@@ -3535,7 +3535,7 @@ P:NPC {
     },
 
     dread = {
-      lines = { { id = "dr_default", text = "A steed out of the Nether that makes a felsteed look like a pony at a fair. Mor'zul will tell you the working, and it means a ritual in the ruins of Dire Maul, where the elves once opened doors they shouldn't have, and you'll want friends with you who don't run." } },
+      lines = { { id = "dr_default", text = "A steed out of the Nether that makes a felsteed look like a pony at a fair. Mor'zul Bloodbringer, in the Burning Steppes, will tell you the working, and it means a ritual in the ruins of Dire Maul, where the elves once opened doors they shouldn't have, and you'll want friends with you who don't run." } },
       choices = {
         { text = "Why does an orc in the Steppes know this?", next = "dread2" },
         { text = "Back to the books, then.", next = "BACK" },
@@ -4074,7 +4074,7 @@ P:NPC {
         { text = "Clear the whole patch. Mushrooms grow back on their own.", next = "BACK", reply = "Not if you take the little ones too, they don't. Oh, you are cruel.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see the basket.", next = "BUSINESS" },
         { text = "Where do you grow them?", next = "beds" },
-        { text = "You talk to them.", next = "talk" },
+        { text = "Do you talk to your mushrooms, Tawny?", next = "talk" },
         { text = "Why do you wander, when others keep stalls?", next = "wander" },
         { text = "Morley Bates says yours are prettier than his.", next = "morley", when = { heardLine = "uc_bates.o_default" } },
         { text = "The earth here is sick. Do they mind?", next = "sick", when = { class = { "DRUID", "SHAMAN" } } },
@@ -4247,7 +4247,7 @@ P:NPC {
         { text = "A tailor should finish every seam, even the ones nobody sees.", next = "BACK", reply = "Thirty years of palace livery taught me that, and so did my sister.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Rush the hidden seams. Only the outside ever matters.", next = "BACK", reply = "Then the whole garment unravels, and you'll wonder what happened.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me to sew.", next = "BUSINESS" },
-        { text = "What's the tune you keep humming?", next = "tune" },
+        { text = "Do you hum while you sew? What's the tune?", next = "tune" },
         { text = "Tell me about the other tailors here.", next = "tailors" },
         { text = "What do the Forsaken need sewn?", next = "need" },
         { text = "Angela says you sewed the pages' liveries.", next = "livery", when = { heardLine = "uc_angela_ward.cl_default" } },

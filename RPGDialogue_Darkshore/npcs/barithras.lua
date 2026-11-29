@@ -33,7 +33,8 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_after", when = { questDone = TODO_QUEST("Cave Mushrooms") }, text = "The potion is coming along, thanks to the mushrooms you braved that cave for. I work more slowly than I used to, because I keep thinking about what the Ancients sensed down there." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Cave Mushrooms") } },
           text = "I am Barithras Moonshade. I make potions here in Auberdine, as I have for longer than the village has stood, and the one I am working on needs mushrooms that grow in only one place on this whole coast, a cave behind Cliffspring Falls that the Ancients of the grove, old Onu among them, have warned me away from." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Cave Mushrooms") },
           text = "The mushrooms grow in a cave behind Cliffspring Falls, to the east and a little north. I would fetch them myself, but the Grove of the Ancients has warned me away, for they sense a new evil hiding there." },
@@ -53,7 +54,7 @@ P:NPC {
       choices = {
         { text = "That potion smells strong.", next = "potion" },
         { text = "It's strange that the Ancients fear that cave.", next = "cave" },
-        { text = "Why not go yourself?", next = "coward" },
+        { text = "Why not go yourself?", next = "coward", when = { ["not"] = { questDone = TODO_QUEST("Cave Mushrooms") } } },
         { text = "Tell me about Onu.", next = "onu_b" },
         { text = "I found naga in the cave.", next = "naga", when = { questDone = TODO_QUEST("Cave Mushrooms") } },
         { text = "You guard your life more closely than most elves I've met.", next = "mortal" },

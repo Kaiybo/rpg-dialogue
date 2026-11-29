@@ -32,9 +32,10 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Clugfist is of Bolder'ok. Bolder'ok was Twilight once, but not now, and now Bolder'ok is Horde. Only young Jom-jom is missing, and Clugfist is worried." },
+          text = "Clugfist is of Bolder'ok. Bolder'ok was Twilight once, but not now, and now Bolder'ok is Horde. Only young Jom-jom is missing, and Clugfist is worried.", when = { ["not"] = { questDone = TODO_QUEST("Jom-Jom's Escape") } } },
         { id = "h_jomjom", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Jom-Jom's Escape"), days = 3 } },
           text = "Jom-jom saved by a little one, and Clugfist did not think little ones could carry so much ogre home. Little one is friend now." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Jom-Jom's Escape") }, text = "Clugfist is of Bolder'ok. Bolder'ok was Twilight once, but now Bolder'ok is Horde, and young Jom-jom is home safe because of little one." },
         { id = "h_orc", when = { race = "Orc" },
           text = "Orc! Orcs are good to Bolder'ok. Orcs give us a place to stand when the Twilight throw us out." },
         { id = "h_troll", when = { race = "Troll" },
@@ -201,7 +202,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Jom-jom wants to go home now." },
+    { id = "g_default", text = "Jom-jom wants to go home now.", when = { ["not"] = { questDone = TODO_QUEST("Jom-Jom's Escape") } } },
     { id = "g_home", when = { questDone = TODO_QUEST("Jom-Jom's Escape") }, text = "Little one! Jom-jom is home, and Jom-jom told everybody about you." },
   },
 
@@ -275,7 +276,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Jom-jom came looking for his friend, and his friend was not there, and now Jom-jom just wants to go home to Bolder'ok." },
+          text = "Jom-jom came looking for his friend, and his friend was not there, and now Jom-jom just wants to go home to Bolder'ok.", when = { ["not"] = { questDone = TODO_QUEST("Jom-Jom's Escape") } } },
         { id = "h_escape", when = { questActive = TODO_QUEST("Jom-Jom's Escape") },
           text = "You walk in front, little one, and Jom-jom walks behind. If the Twilight come, you hit them, and Jom-jom hits them too." },
         { id = "h_home", tags = { "news" }, key = true, when = { questDone = TODO_QUEST("Jom-Jom's Escape") },
@@ -300,7 +301,8 @@ P:NPC {
         { text = "The orcs bring axes to Bolder'ok?", next = "xorc", when = { race = "Orc" } },
         { text = "The spirits don't want anyone on those stones, Jom-jom.", next = "xshaman", when = { class = { "SHAMAN", "PRIEST", "DRUID" } } },
         { text = "A warrior your size shouldn't have to hide.", next = "xwar", when = { class = "WARRIOR" } },
-        { text = "Stay close.", next = "END" },
+        { text = "Stay close.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Jom-Jom's Escape") } } },
+        { text = "Take care, Jom-jom.", next = "END", when = { questDone = TODO_QUEST("Jom-Jom's Escape") } },
       },
     },
     friend = {

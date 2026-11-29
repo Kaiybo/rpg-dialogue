@@ -71,7 +71,7 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Field Duty") } },
           text = "I am Windcaller Kaldon. Before I give you any real work, you'll do your share of field duty like everyone else who comes to Cenarion Hold, because I need to know what you can do before I send you anywhere that matters." },
         { id = "h_alliance", when = { faction = "Alliance", questBefore = TODO_QUEST("Field Duty") },
           text = "You're Alliance, so you'll report to Captain Blackanvil's Ironforge Brigade outside Hive'Zora, or to his lieutenant, Janela Stouthammer. Get your papers signed there and come back to me, and please stay well away from the Orgrimmar Legion while you do it." },
@@ -79,6 +79,8 @@ P:NPC {
           text = "You're Horde, so you'll report to Krug Skullsplit and the Orgrimmar Legion's camp near Hive'Regal. Get your papers signed and come back to me, and do keep away from the dwarves while you're out there." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Field Duty"), days = 3 } },
           text = "Signed papers, and the captain's mark is genuine. I've prepared a set of tasks that should make good use of your skills, and you can get new briefings from the camp whenever you need them." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Field Duty") },
+          text = "Windcaller Kaldon. You've done your field duty, so you're on my real lists now, and I've more places to send you than I have people to send." },
       },
       again = {
         { id = "h_again", text = "What else? I've a dozen reports to read before the sun gets any higher." },
@@ -244,7 +246,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true,
           text = "Dirk Thunderwood, of Ravenholdt Manor, at your service. My brother and I run the manor's poison work, and Lord Ravenholdt sent me down here to find a new compound, one made from the venom of the nastiest beasts in Zul'Gurub and the Ruins of Ahn'Qiraj." },
-        { id = "h_rogue", when = { class = "ROGUE" },
+        { id = "h_rogue", when = { ["not"] = { questDone = TODO_QUEST("The Perfect Poison") }, class = "ROGUE" },
           text = "A rogue! Then I'll speak plainly. I need two venom sacs, from Venoxis in Zul'Gurub and from Kurinnaxx in the Ruins of Ahn'Qiraj, and the manor will be eternally grateful, which in our trade is worth a good deal." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("The Perfect Poison"), days = 3 } },
           text = "Both sacs, and still fresh! Ravenholdt thanks you, hero. I'll be up half the night working with these, and the other half writing to my brother about how clever I am." },

@@ -252,7 +252,7 @@ P:NPC {
         { text = "Who were you before?", next = "before" },
         { text = "Who else keeps Tarren Mill supplied?", next = "town" },
         { text = "Your dyes are all dark.", next = "dye" },
-        { text = "You said you had a shop in Hillsbrad.", next = "shop" },
+        { text = "Where did you keep shop before you died, Mallen?", next = "shop" },
         { text = "Which thread should a tailor carry out here?", next = "tailor", when = { profession = "Tailoring" } },
         { text = "Could you look at my own stitches?", next = "mend", when = { race = "Scourge" } },
         { text = "Who's your most difficult customer?", next = "w3_difficult" },

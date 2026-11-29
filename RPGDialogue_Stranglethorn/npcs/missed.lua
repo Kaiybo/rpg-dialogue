@@ -268,11 +268,11 @@ P:NPC {
       choices = { { text = "Work first, then. Something else.", next = "BACK" } },
     },
     zuldazar = {
-      lines = { { id = "z_default", text = "It is de first city of de first tribe, on an island far to de south, where King Rastakhan sits and de loa walk closer dan dey do here. Every troll people dere is came out of Zandalar once, and dat is why dis shame in Zul'Gurub is ours to mend." } },
+      lines = { { id = "z_default", text = "It is de first city of the first tribe, on an island far to the south, where King Rastakhan sits and the loa walk closer dan they do here. Every troll people in dis world came out of Zandalar once, and that is why the shame in Zul'Gurub is ours to mend." } },
       choices = { { text = "A long way from home. Something else.", next = "BACK" } },
     },
     elements = {
-      lines = { { id = "e_default", text = "You feel it too, den. De water near de city tastes of iron and de wind will not go over de walls, and when de elements shun a place, a shaman should ask what dey know dat she does not." } },
+      lines = { { id = "e_default", text = "You feel it too, den. The water near de city tastes of iron and the wind will not go over the walls, and when the elements shun a place, a shaman should ask what dey know that she does not." } },
       choices = { { text = "I mean to ask them. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     beasts = {

@@ -876,7 +876,7 @@ P:NPC {
       choices = {
         { text = "Show me your meat.", next = "BUSINESS" },
         { text = "Where does your meat come from?", next = "meat" },
-        { text = "You said no gnoll. Someone must have asked.", next = "gnoll" },
+        { text = "Has anyone ever asked if your meat is gnoll?", next = "gnoll" },
         { text = "Who eats the most?", next = "eaters" },
         { text = "What do the soldiers eat before a march, Sherman?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What makes a clean kill, Sherman?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },

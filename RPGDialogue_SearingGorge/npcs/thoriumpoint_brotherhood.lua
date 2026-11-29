@@ -93,11 +93,11 @@ P:NPC {
         { id = "h_again2", text = "Go on, I've time. The slag's no' goin' anywhere." },
       },
       choices = {
-        { text = "Exploit? Did you mean to say that?", next = "slip" },
+        { text = "Is the Brotherhood here to explore, or to exploit?", next = "slip" },
         { text = "What's it like out of the Depths?", next = "outside" },
         { text = "What are you working on?", next = "work" },
         { text = "Gnomes don't sell their best machines.", next = "xgnome", when = { race = "Gnome" } },
-        { text = "Who is this Overseer Oilfist you mentioned?", next = "es_oil" },
+        { text = "Who runs things here at Thorium Point?", next = "es_oil" },
         { text = "Plenty of Dark Iron here still kneel to the Emperor.", next = "es_loyal" },
         { text = "Where do you sell what you find?", next = "w9_sell" },
         { text = "I'll leave you to it.", next = "END" },
@@ -122,7 +122,7 @@ P:NPC {
     },
 
     slip = {
-      lines = { { id = "sl_default", text = "Did I? I'm sure I said explore, an' anyway, what's the difference between the two, really, apart from who ends up wi' the gold? Oilfist made me say it twenty times when I joined, an' I still get it wrong." } },
+      lines = { { id = "sl_default", text = "Explore, of course! An' anyway, what's the difference between the two, really, apart from who ends up wi' the gold? Oilfist made me say it twenty times when I joined, an' I still get it wrong." } },
       choices = {
         { text = "There's a big difference.", next = "slip_diff" },
         { text = "Something else.", next = "BACK" },

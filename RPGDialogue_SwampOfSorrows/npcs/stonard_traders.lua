@@ -607,7 +607,7 @@ P:NPC {
         { text = "Doesn't plate sink in this mud?", next = "sink" },
         { text = "What's the quarrel with Thralosh?", next = "thralosh" },
         { text = "Has your armor ever failed someone?", next = "failed" },
-        { text = "You said you wore plate in the war.", next = "war" },
+        { text = "Did you ever wear plate in the war, Grimnal?", next = "war" },
         { text = "Do you make any plate big enough for a tauren?", next = "tauren", when = { race = "Tauren" } },
         { text = "Will plate sit right on Forsaken bones?", next = "undead", when = { race = "Scourge" } },
         { text = "I fight at the front. What should I wear?", next = "warrior", when = { class = "WARRIOR" } },

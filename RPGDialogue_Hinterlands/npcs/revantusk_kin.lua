@@ -15,7 +15,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_cage", text = "You climbed all de way up here? Den you either be very brave or very lost, an' I be hopin' for brave." },
+    { id = "g_cage", when = { ["not"] = { questDone = TODO_QUEST("Return to Primal Torntusk") } }, text = "You climbed all de way up here? Den you either be very brave or very lost, an' I be hopin' for brave." },
+    { id = "g_home", when = { questDone = TODO_QUEST("Return to Primal Torntusk") }, text = "You find old Torntusk again, mon. My mate keeps me close since de cage, an' I find I don't mind it." },
     { id = "g_kidnap", when = { questActive = TODO_QUEST("Kidnapped Elder Torntusk!") }, text = "My mate sent you. Course she did; she never could leave a ting alone, an' dat be why I married her." },
     { id = "g_key", when = { questActive = TODO_QUEST("Recover the Key!") }, text = "De key, mon, you got de key? Dis cage be gettin' smaller every day, or I be gettin' bigger." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "An Alliance face at de top of Jintha'Alor. Strange days, but I be in no position to be choosy about my visitors." },
@@ -41,7 +42,7 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Return to Primal Torntusk") } }, key = true,
           text = "I be Elder Torntusk of de Revantusk, an' dis be not my hut. De Vilebranch came in de night an' brought me up here for deir priestess an' her altar, an' she be takin' her time about it." },
         { id = "h_found", tags = { "news" }, when = { questActive = TODO_QUEST("Kidnapped Elder Torntusk!") },
           text = "So my mate found where dey keep me. Good. Now hear me: de cage be locked, an' one of deir keepers carry de key, so dat be de next ting you need." },
@@ -57,17 +58,18 @@ P:NPC {
           text = "Hexx be dead! De one who wanted my blood on her altar, gone, an' you de one who did it. I tell de whole village, an' den I tell dem again, because old men be allowed." },
       },
       again = {
-        { id = "h_again", text = "What else? I got nowhere to be, as you see." },
+        { id = "h_again", text = "What else, mon? I got nowhere to be, as you see." },
         { id = "h_again2", text = "Ask, ask. Talkin' be better dan listenin' to de drums." },
       },
       choices = {
         { text = "What do the Vilebranch want with you?", next = "vile" },
         { text = "Tell me about the Revantusk.", next = "tribe" },
         { text = "You fought in the old Horde?", next = "war" },
-        { text = "Primal Torntusk is waiting for you.", next = "mate" },
+        { text = "Primal Torntusk is waiting for you.", next = "mate", when = { ["not"] = { questDone = TODO_QUEST("Return to Primal Torntusk") } } },
         { text = "What do you think of the Wildhammer?", next = "xwild", when = { faction = "Alliance" } },
         { text = "Who is this priestess who wants your blood?", next = "hexx" },
-        { text = "Hold on. I'll get you out.", next = "END" },
+        { text = "Hold on. I'll get you out.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Return to Primal Torntusk") } } },
+        { text = "Rest well, Elder.", next = "END", when = { questDone = TODO_QUEST("Return to Primal Torntusk") } },
         { text = "Hexx wanted you for her altar, Elder. Why you?", next = "dd_hexx", when = { questDone = TODO_QUEST("Wanted: Vile Priestess Hexx and Her Minions") } },
       },
     },
@@ -90,7 +92,7 @@ P:NPC {
     },
 
     tribe = {
-      lines = { { id = "tr_default", text = "We be few, an' we be stubborn, an' we live on de coast because de other tribes want us dead for keepin' faith with de Horde. De Witherbark call us weak an' de Vilebranch call us traitors, an' we call dem both worse." } },
+      lines = { { id = "tr_default", text = "We be few, an' we be stubborn, an' we live on the coast because the other tribes want us dead for keepin' faith with de Horde. The Witherbark call us weak an' the Vilebranch call us traitors, an' we call dem both worse." } },
       choices = {
         { text = "Why do they hate you so much?", next = "tribe_hate" },
         { text = "Why do the Revantusk stand with the Horde?", next = "horde" },
@@ -116,7 +118,7 @@ P:NPC {
     },
     war_regret = {
       big = true,
-      lines = { { id = "wr_default", text = "I regret de dead, an' I regret de warlocks dat led de Horde den, but I don't regret standin' with de orcs. Some of dem be de only friends I ever had who meant it." } },
+      lines = { { id = "wr_default", text = "I regret the dead, an' I regret the warlocks who led the Horde back then, but I don't regret standin' with the orcs. Some of dem be the only friends I ever had who meant it." } },
       choices = {
         { text = "The old Horde did terrible things. You should regret more.", next = "BACK", reply = "Maybe I should, an' maybe I do, on de long nights. But I don't regret de orcs, mon, an' dat be my answer.", fx = { align = { light = 1 } } },
         { text = "War is war. Nobody walks out of it clean.", next = "BACK", reply = "Ya, nobody, mon. I came out with blood on me hands an' a few friends still beside me, an' dat be more dan most.", fx = { affinity = 1, align = { light = -1 } } },
@@ -207,7 +209,7 @@ P:NPC {
   nodes = {
     w2_fletch = {
       lines = {
-        { id = "w2_fletch_l", text = "Gryphon feathers, mon, when de Wildhammer drop dem, 'cause de Vilebranch hate de birds more dan dey hate us. Dey see de feather comin' an' dey duck, an' a duckin' troll can't throw a spear." },
+        { id = "w2_fletch_l", text = "Gryphon feathers, mon, when the Wildhammer drop dem, 'cause the Vilebranch hate the birds more than they hate us. Dey see the feather comin' an' they duck, an' a duckin' troll can't throw a spear." },
       },
       choices = {
         { text = "Where do you find the feathers?", next = "w2_fletch2" },
@@ -216,7 +218,7 @@ P:NPC {
     },
     w2_fletch2 = {
       lines = {
-        { id = "w2_fletch2_l", text = "On de shore under de cliffs, where de birds fly over. Some nights a whole gryphon fall dere, shot by somebody, an' I take de feathers an' leave de rest for de crabs. De dwarves would not like dat, so you don't tell dem." },
+        { id = "w2_fletch2_l", text = "On de shore under the cliffs, where the birds fly over. Some nights a whole gryphon fall there, shot by somebody, an' I take the feathers an' leave the rest for the crabs. The dwarves would not like dat, so you don't tell dem." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -320,7 +322,7 @@ P:NPC {
     },
 
     wood = {
-      lines = { { id = "wo_default", text = "From de trees by de shore, where de Wildhammer don't fly so low. Feathers from de owls, when de hunters bring dem, an' from de seagulls when dey don't." } },
+      lines = { { id = "wo_default", text = "From the trees by de shore, where the Wildhammer don't fly so low. Feathers from the owls, when the hunters bring dem, an' from the seagulls when they don't." } },
       choices = {
         { text = "Seagull feathers. I'll take your word they fly true.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "Something else.", next = "BACK" },

@@ -191,7 +191,7 @@ P:NPC {
         { text = "What are you buying?", next = "BUSINESS" },
         { text = "You look like a man with news, Remy.", next = "news" },
         { text = "You don't sound like you're from Goldshire, Remy.", next = "home" },
-        { text = "You keep mentioning associates of yours.", next = "associates", when = { questDone = TODO_QUEST("Gold Dust Exchange") } },
+        { text = "Who are these associates of yours, Remy?", next = "associates", when = { questDone = TODO_QUEST("Gold Dust Exchange") } },
         { text = "I know a fence when I see one.", next = "fence", when = { class = "ROGUE" } },
         { text = "Who else buys dust around here? Talk.", tag = "Intimidate", next = "talks",
           when = { thread = { id = "elwynn_gold", beat = "b1_dust" } },

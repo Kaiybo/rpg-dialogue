@@ -669,7 +669,7 @@ P:NPC {
       choices = {
         { text = "That beast in Ashenvale nearly killed me.", next = "dd_hunt", when = { killed = { name = { "Ursangous", "Shadumbra", "Sharptalon" } } } },
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
-        { text = "What do you mean by balance?", next = "balance" },
+        { text = "What is the balance you teach your hunters?", next = "balance" },
         { text = "Choosing a companion must take care.", next = "companion" },
         { text = "Who else teaches hunters here?", next = "dorion" },
         { text = "How do I teach my companion new tricks?", next = "teach", when = { class = "HUNTER" } },

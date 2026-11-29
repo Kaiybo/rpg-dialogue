@@ -388,7 +388,7 @@ P:NPC {
         { text = "A good blade can save a Sentinel's life.", next = "BACK", reply = "It can. That is why I forge.", fx = { align = { light = 1 } } },
         { text = "A blade's just a tool for killing.", next = "BACK", reply = "Then use a rock. Leave my blades alone.", fx = { align = { light = -1 } } },
         { text = "Show me your weapons.", next = "BUSINESS" },
-        { text = "You sound angry about the orcs.", next = "angry" },
+        { text = "How do you feel about the orcs, Xai'ander?", next = "angry" },
         { text = "You blame more than the orcs, I think.", next = "blame" },
         { text = "You don't look kindly on humans either, smith.", next = "xhuman", when = { race = "Human" } },
         { text = "What weapon suits Ashenvale?", next = "suits" },

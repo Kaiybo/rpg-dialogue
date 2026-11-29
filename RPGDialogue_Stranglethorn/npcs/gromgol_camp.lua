@@ -663,7 +663,7 @@ P:NPC {
         { text = "Who eats at your fire?", next = "who" },
         { text = "Your pot looks older than the camp.", next = "pot" },
         { text = "Is there really no kodo in that pot?", next = "kodo", when = { race = "Tauren" } },
-        { text = "That root you use, mon, I know it.", next = "troll", when = { race = "Troll" } },
+        { text = "There's a Darkspear root in that stew, mon. I know the smell.", next = "troll", when = { race = "Troll" } },
         { text = "What do you miss cooking from Durotar?", next = "w8_dur" },
         { text = "Nargatt says it's his bread that feeds the jungle.", next = "x7_nargatt" },
         { text = "Who helps you at the fire?", next = "x7_help" },

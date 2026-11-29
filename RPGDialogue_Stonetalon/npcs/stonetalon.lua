@@ -1155,8 +1155,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Da spiders, for da venom, and da harpy feathers, for da curse, and da wyvern's tail, for da flavour, mon. Jin'Zil be better than Darsok at dis, and Darsok know it, even if he never say." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Da spiders, for da venom, and da harpy feathers, for da curse, and da wyvern's tail, for da flavour, mon. Ah, your {pet} be a fine beast, mon, and Jin'Zil promise not to put it in da pot, at least not today." },
+        { id = "xhuntcl_default", text = "The spiders, for da venom, and the harpy feathers, for the curse, and the wyvern's tail, for the flavour, mon. Jin'Zil be better than Darsok at dis, and Darsok know it, even if he never say." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The spiders, for da venom, and the harpy feathers, for the curse, and the wyvern's tail, for the flavour. Ah, your {pet} be a fine beast, mon, and Jin'Zil promise not to put it in the pot, at least not today." },
       },
       choices = {
         { text = "I'll hunt for you, but only what we need.", next = "BACK", reply = "Dat be fine, mon, Jin'Zil only need what he need anyway. Bring da venom and da feathers first.", fx = { align = { honor = 1 } } },
@@ -1377,7 +1377,7 @@ P:NPC {
     voljin = { { id = "tp_voljin", text = "Vol'jin be a good chief, and he lets Jin'Zil do his work without asking too many questions. That's the best kind of chief, if you ask me." } },
     the_elements = { { id = "tp_the_elements", text = "The spirits and the loa be different things, mon, and a witch doctor knows both. The spirits be the wind and the rain, and the loa be older and hungrier." } },
     zul_gurub = { { id = "tp_zul_gurub", text = "The Gurubashi be fools, trying to wake the blood god in Zul'Gurub. Hakkar don't care who feeds him, mon, and he'll eat the Gurubashi first." } },
-    _none = { { id = "tp_none", text = "Da spirits don't say, mon. Ask again tomorrow; maybe dey change dey minds." } },
+    _none = { { id = "tp_none", text = "Da spirits don't say, mon. Ask again tomorrow; maybe they change their minds." } },
   },
 }
 
@@ -1488,7 +1488,7 @@ P:NPC {
         { text = "Do you like it up here?", next = "rock" },
         { text = "The rock must have news of its own.", next = "news" },
         { text = "Want to hear how my last fight went?", next = "story" },
-        { text = "Is the wind on Sun Rock as friendly as you say, Jayka?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Is the wind on Sun Rock friendly to you, Jayka?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What troubles Sun Rock that magic might help with?", next = "xhcast", when = { class = { "PRIEST", "MAGE", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "Your inn must hear plenty of talk.", next = "xhrogue", when = { class = "ROGUE", race = { "Orc", "Troll", "Scourge" } } },
         { text = "Do many warriors rest at Sun Rock, Jayka?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },

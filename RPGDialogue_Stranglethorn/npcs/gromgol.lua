@@ -537,7 +537,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_wary", text = "Nimboya don't know you. Say what you come for, and say it quick." },
+    { id = "g_wary", text = "Nimboya don't know you, mon. Say what you come for, and say it quick." },
     { id = "g_back", when = { metBefore = true }, text = "You again, good. You keep coming back like this, maybe you be useful." },
   },
 
@@ -573,7 +573,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Somewhere north, in the Bloodscalp ruins, where they keep their captives close and their headhunters closer. Every time Nimboya come near, the drums start, so I need somebody who can get in without being heard." } },
+      lines = { { id = "xrogue_default", text = "Somewhere north, in de Bloodscalp ruins, where they keep their captives close and their headhunters closer. Every time Nimboya come near, the drums start, so I need somebody who can get in without bein' heard." } },
       choices = {
         { text = "I'll find him and bring him home.", next = "BACK", reply = "You do dat, and Nimboya sing your name at every fire from here to the Echo Isles. Bring him home whole, mon.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Rescues are risky. Maybe trade for him instead.", next = "BACK", reply = "Trade? Mon, the Bloodscalp don't trade, they take heads and keep 'em. Nimboya try talking once, and lose two good scouts.", fx = { align = { honor = -1 } } },
@@ -594,7 +594,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "The raptors and the panthers see everything, and the Bloodscalp hunt them, so the beasts know where the trolls camp. If you can listen to them the way your elders listen to the Earth Mother, maybe we find the boy before the Bloodscalp decide what to do with him." } },
+      lines = { { id = "xdruid_default", text = "De raptors and de panthers see everything, and the Bloodscalp hunt them, so the beasts know where the trolls camp. If you can listen to dem the way your elders listen to the Earth Mother, maybe we find the boy before the Bloodscalp decide what to do with him." } },
       choices = {
         { text = "Then I'll listen to the beasts, and we'll bring Yenniku home.", next = "BACK", reply = "Dat be good, mon, the beasts know more than any scout. Listen well, and we bring Yenniku home together.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The beasts owe us nothing. We find him with our own eyes.", next = "BACK", reply = "The beasts owe us nothing, true, but they talk to them who listen. Use your eyes, mon, but use your ears too.", fx = { align = { honor = -1 } } },
@@ -620,7 +620,7 @@ P:NPC {
       },
     },
     xorig_guru = {
-      lines = { { id = "xgu_default", text = "Gurubashi, you say. Then you know the jungle tribes better than Nimboya ever will, and you know why I don't turn my back on a jungle troll, even one wearing our colors. Tell me what the Bloodscalp do with their captives, and maybe I believe you ran." } },
+      lines = { { id = "xgu_default", text = "Gurubashi, you say. Den you know the jungle tribes better dan Nimboya ever will, and you know why I don't turn my back on a jungle troll, even one wearin' our colors. Tell me what the Bloodscalp do with their captives, and maybe I believe you ran." } },
       choices = {
         { text = "Nothing good. That's why I ran.", next = "BACK", fx = { affinity = 1 } },
         { text = "I owe you no proof, Nimboya.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -639,7 +639,7 @@ P:NPC {
     },
     hu_stance = {
       lines = {
-        { id = "hum_s_default", text = "The hunter Nesingwary come here to shoot our jungle's tigers and panthers for a book, and they hang the skins up like trophies. Nimboya hate them for it, but they don't bother Yenniku's captors either, so Nimboya don't have time for them yet." },
+        { id = "hum_s_default", text = "De hunter Nesingwary come here to shoot our jungle's tigers and panthers for a book, and dey hang the skins up like trophies. Nimboya hate them for it, but they don't bother Yenniku's captors either, so Nimboya got no time for them yet." },
       },
       choices = {
         { text = "Yenniku first. The humans can wait their turn.", next = "BACK", reply = "Dat be right, dat be the only right answer. Go and bring Nimboya those heads, and we talk about humans after.", fx = { align = { honor = 1 }, opinion = { humans = "distrust" } } },
@@ -649,10 +649,10 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bloodscalp", min = 30 } }, text = "The Bloodscalp camps be quieter since you start walking through them, mon, and quiet Bloodscalp be the best kind, while Nimboya keep looking for the boy." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage of the Horde. Your fire be welcome against the Bloodscalp, and Nimboya hope your eyes be sharp for one lost young troll among them." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde. Pray for Yenniku, then, because the Bloodscalp hold him somewhere in this jungle, and Nimboya need every voice that can reach the spirits." },
-        { id = "h_default", key = true,
+        { id = "h_kills", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") } }, tags = { "news" }, when = { killed = { name = "Bloodscalp", min = 30 } }, text = "The Bloodscalp camps be quieter since you start walking through them, mon, and quiet Bloodscalp be the best kind, while Nimboya keep looking for the boy." },
+        { id = "h_magecl", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "MAGE", faction = "Horde" }, text = "A mage of the Horde. Your fire be welcome against the Bloodscalp, and Nimboya hope your eyes be sharp for one lost young troll among them." },
+        { id = "h_hpriest", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde. Pray for Yenniku, then, because the Bloodscalp hold him somewhere in this jungle, and Nimboya need every voice that can reach the spirits." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") } }, key = true,
           text = "Yenniku, the chief's son, be lost in this jungle. I come from Orgrimmar to find him, and I don't go back without him." },
         { id = "h_hunt", tags = { "news" }, when = { questActive = TODO_QUEST("Hunt for Yenniku") },
           text = "The Bloodscalp got him, I think, so hunt them to the north and bring me their tusks. Show Nimboya you can make prey of them before we go further." },
@@ -668,16 +668,17 @@ P:NPC {
           text = "The chief's son's soul be free of Zanzil, because of you. The Darkspear will sing your name, and we carve your tale in stone so it never wash away." },
         { id = "h_trolkalar", when = { questDone = TODO_QUEST("Trol'kalar") },
           text = "Zengu send Trol'kalar down from Hammerfall, the humans' troll-killer sword, and now it hang here waiting for the Gurubashi. You had a hand in that too, I hear." },
-        { id = "h_dream", when = { metBefore = true }, text = "Nimboya dream of Yenniku last night, small, like when he was a boy. Nimboya wake up and sharpen the spear." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "A rogue. You could slip into the Bloodscalp camps and look for Yenniku, maybe, where a warrior like me only start a war." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Your power might frighten the Bloodscalp into giving up Yenniku, but I not risk the boy's life on a demon's temper." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter, mon. Your eyes be good in this jungle, and good eyes might find the tracks of Yenniku where mine see only mud." },
-        { id = "h_druidcl", when = { race = "Tauren", class = "DRUID", faction = "Horde" }, text = "A druid of the tauren, in this jungle. You know the beasts, and the beasts here know where the Bloodscalp hide Yenniku, if only they could tell us." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Saving Yenniku") }, text = "Yenniku be home with his people, mon, and his soul be his own again. Nimboya still sharpen the spear, but now it be for the Bloodscalp, not for the search." },
+        { id = "h_dream", when = { metBefore = true }, text = "Nimboya dream of Yenniku last night, small, like when he was a boy. Nimboya wake up and sharpen de spear, mon." },
+        { id = "h_roguecl", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "ROGUE", faction = "Horde" }, text = "A rogue. You could slip into de Bloodscalp camps and look for Yenniku, maybe, where a warrior like me only start a war." },
+        { id = "h_lockcl", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "WARLOCK", faction = "Horde" }, text = "Your power might frighten de Bloodscalp into givin' up Yenniku, but I not risk the boy's life on a demon's temper." },
+        { id = "h_huntcl", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "HUNTER", faction = "Horde" }, text = "A hunter, mon. Your eyes be good in this jungle, and good eyes might find the tracks of Yenniku where mine see only mud." },
+        { id = "h_druidcl", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, race = "Tauren", class = "DRUID", faction = "Horde" }, text = "A druid of de tauren, in dis jungle. You know the beasts, and the beasts here know where the Bloodscalp hide Yenniku, if only they could tell us." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead one with the Light, mon. I hear the Forsaken have strange priests now, but you be stranger still." },
       },
       again = {
-        { id = "h_again", text = "What else? Nimboya listening, but not for long." },
-        { id = "h_again2", text = "Ask, then, and I tell you what I can." },
+        { id = "h_again", text = "What else? Nimboya be listenin', but not for long." },
+        { id = "h_again2", text = "Ask, den, and I tell you what I can." },
       },
       choices = {
         { text = "What do you make of humans, Nimboya?", next = "hu_view" },
@@ -688,17 +689,19 @@ P:NPC {
         { text = "The Darkspear must miss this jungle.", next = "walls" },
         { text = "I'm Darkspear. Tell me what the chief needs.", next = "kin", when = { race = "Troll" } },
         { text = "His soul is free. Is it over?", next = "after", when = { questDone = TODO_QUEST("Saving Yenniku") } },
-        { text = "Could I track Yenniku through the jungle, Nimboya?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
-        { text = "What can a priest do for Yenniku, Nimboya?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Could my magic help find Yenniku, Nimboya?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "I'll help you find him.", next = "END", reply = "The loa smile on you, mon, and Nimboya too. Go careful, and come back with good news.", fx = { affinity = 2, align = { honor = 1 }, learn = { "yenniku" } } },
-        { text = "The spirits might know where Yenniku is.", next = "k_shaman", when = { class = "SHAMAN" } },
-        { text = "Where do you think the Bloodscalp hold Yenniku, Nimboya?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
-        { text = "Would you use a demon to rescue Yenniku, Nimboya?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
-        { text = "The jungle's beasts might lead us to Yenniku, Nimboya.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
-        { text = "Would the Light help you find Yenniku, Nimboya?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "Could I track Yenniku through the jungle, Nimboya?", next = "xhuntcl", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "HUNTER", faction = "Horde" } },
+        { text = "What can a priest do for Yenniku, Nimboya?", next = "xhpriest", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "PRIEST", race = { "Troll", "Scourge" } } },
+        { text = "Could my magic help find Yenniku, Nimboya?", next = "xmage", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "MAGE", faction = "Horde" } },
+        { text = "I'll help you find him.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") } }, reply = "The loa smile on you, mon, and Nimboya too. Go careful, and come back with good news.", fx = { affinity = 2, align = { honor = 1 }, learn = { "yenniku" } } },
+        { text = "The spirits might know where Yenniku is.", next = "k_shaman", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "SHAMAN" } },
+        { text = "Where do you think the Bloodscalp hold Yenniku, Nimboya?", next = "xrogue", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "ROGUE", faction = "Horde" } },
+        { text = "Would you use a demon to rescue Yenniku, Nimboya?", next = "xlock", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "WARLOCK", faction = "Horde" } },
+        { text = "The jungle's beasts might lead us to Yenniku, Nimboya.", next = "xdruid", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "DRUID", faction = "Horde" } },
+        { text = "Would the Light help you find Yenniku, Nimboya?", next = "xfpala", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "PALADIN", faction = "Horde" } },
         { text = "I was born Gurubashi, Nimboya. I ran from Hakkar's priests.", next = "xorig_guru", when = { origin = "troll_gurubashi_runaway" } },
-        { text = "Good hunting, but the chief's son is no business of mine.", next = "END", reply = "Then Nimboya wish you good hunting, mon, and maybe the loa change your mind. The boy still be out there waiting.", fx = { align = { honor = -1 } } },
+        { text = "Yenniku is free. I'm glad I could help.", next = "END", when = { questDone = TODO_QUEST("Saving Yenniku") }, reply = "Nimboya be glad too, mon, more than he can say. The Darkspear remember who stand with them.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I did it for the reward, not for the boy.", next = "END", when = { questDone = TODO_QUEST("Saving Yenniku") }, reply = "Then the reward be yours, mon, and the boy be free anyway. Nimboya don't care why, only that he be home.", fx = { align = { honor = -1 } } },
+        { text = "Good hunting, but the chief's son is no business of mine.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") } }, reply = "Then Nimboya wish you good hunting, mon, and maybe the loa change your mind. The boy still be out there waiting.", fx = { align = { honor = -1 } } },
       },
     },
 
@@ -738,7 +741,7 @@ P:NPC {
     },
     bloodscalp_cauldron = {
       lines = {
-        { id = "bc_default", text = "Kin'weelay keep a cauldron bubbling by the north gate, and the heads go in, and the heads talk. The Bloodscalp won't speak to us freely, so we force the truth from their dead lips." },
+        { id = "bc_default", text = "Kin'weelay keep a cauldron bubblin' by the north gate, and the heads go in, and the heads talk. De Bloodscalp won't speak to us freely, so we force the truth from their dead lips." },
       },
       choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
@@ -751,7 +754,7 @@ P:NPC {
 
     witherbark = {
       lines = {
-        { id = "w_default", text = "The Witherbark of the Hinterlands, far north past Tarren Mill, once stand with the Horde, and they betray Thrall. Betrayal must cost something, or everybody try it." },
+        { id = "w_default", text = "De Witherbark of the Hinterlands, far north past Tarren Mill, once stand with de Horde, and they betray Thrall. Betrayal must cost somethin', or everybody try it." },
       },
       choices = {
         { text = "What message do you want sent?", next = "witherbark_pike" },
@@ -829,7 +832,7 @@ P:NPC {
     echo_isles = { { id = "tp_echo_isles", text = "The Echo Isles be our home, mon, where the Darkspear lived before the sea witch drove us out. Nimboya hope to see them again someday, with Yenniku beside him." } },
     zul_gurub = { { id = "tp_zul_gurub", text = "The Gurubashi in Zul'Gurub be calling on Hakkar again, mon, the soulflayer, and that be bad for every troll in the world. The Darkspear remember what Hakkar did to our people." } },
     thrall = { { id = "tp_thrall", text = "The Warchief gave the Darkspear a home when we had none, mon, and Nimboya not forget that. We be his, and he be ours." } },
-    _none = { { id = "tp_none", text = "Nimboya got one thing on his mind, and that not it." } },
+    _none = { { id = "tp_none", text = "Nimboya got one thing on his mind, mon, and dat not it." } },
   },
 }
 
@@ -1034,7 +1037,7 @@ P:NPC {
     },
     reef_why = {
       lines = {
-        { id = "rw_default", text = "The tablet too big to move, but a shard of it can go home with me to Orgrimmar. We put it in a sacred place, so the young ones remember the might of Gri'lek in a land that never heard of him." },
+        { id = "rw_default", text = "De tablet too big to move, but a shard of it can go home with me to Orgrimmar. We put it in a sacred place, so the young ones remember the might of Gri'lek in a land that never heard of him." },
       },
       choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -1052,7 +1055,7 @@ P:NPC {
     },
     hope_eye = {
       lines = {
-        { id = "he_default", text = "A jewel from the heart of the jungle called the Mind's Eye, which I reshape into a soul gem, and singing shards from the basilisks of the Crystalvein Mine to bend it to my will. Then we take back what Zanzil stole." },
+        { id = "he_default", text = "A jewel from de heart of the jungle called the Mind's Eye, which I reshape into a soul gem, and singin' shards from the basilisks of the Crystalvein Mine to bend it to my will. Den we take back what Zanzil stole." },
       },
       choices = {
         { text = "Who has the Mind's Eye?", next = "hope_maizoth" },
@@ -1070,7 +1073,7 @@ P:NPC {
 
     marg = {
       lines = {
-        { id = "mg_default", text = "Ah, I see him now, bound to this world and boiling with rage, an orc spy with his task still undone. Nazeer back in Dustwallow want to know how he die, so let us have words with this angry orc." },
+        { id = "mg_default", text = "Ah, I see him now, bound to dis world and boilin' with rage, an orc spy with his task still undone. Nazeer back in Dustwallow want to know how he die, so let us have words with this angry orc." },
       },
       choices = {
         { text = "What does he say?", next = "marg_speaks" },

@@ -65,11 +65,13 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Lorekeeper Raintotem. Only the most valiant tauren are laid to rest at Red Rocks, the great warriors who founded and defended Thunder Bluff and those who gave their lives for their tribes, and I keep their names, though lately the Bristleback have been digging among them." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Sacred Burial") } }, key = true, text = "I am Lorekeeper Raintotem. Only the most valiant tauren are laid to rest at Red Rocks, the great warriors who founded and defended Thunder Bluff and those who gave their lives for their tribes, and I keep their names, though lately the Bristleback have been digging among them." },
         { id = "h_before", when = { questBefore = TODO_QUEST("A Sacred Burial") },
           text = "A foul menace has come onto our holy ground, {class}. A band of Bristleback interlopers is ravaging the grave sites, and I am too old and too far past my prime to drive them away, so they must be driven off by someone else." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("A Sacred Burial"), days = 3 } },
           text = "Well done. You have sent the Bristleback a clear message, and they will think twice before they dig on this hill again." },
+        { id = "h_after", when = { questDone = TODO_QUEST("A Sacred Burial") },
+          text = "I am Lorekeeper Raintotem. The Bristleback no longer dig among the graves at Red Rocks, and I can keep the names of the honored dead in peace again." },
         { id = "h_ceremony", when = { questActive = TODO_QUEST("Preparation for Ceremony") },
           text = "Eyahn sent you with the ceremony preparations? Good, then the dead will be honored properly, once the quilboar are gone from among them." },
         { id = "h_dd_rites", tags = { "news" }, when = { questDone = TODO_QUEST("Rites of the Earthmother") }, text = "Seer Graytongue tells me you have finished the Rites of the Earthmother, which few young ones carry so far. The dead here were the ones who walked those Rites before you, and they would have been glad of the company." },

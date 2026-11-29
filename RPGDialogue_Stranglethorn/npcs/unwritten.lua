@@ -62,7 +62,7 @@ P:NPC {
       },
     },
     w8_bone = {
-      lines = { { id = "w8_bone_a", text = "Dey do not speak, mon, dey fall, and de way dey fall is de whole of de tellin'. Raptor bones for de jungle, shark bones for de sea, and one old finger bone from a Gurubashi priest dat always points de same way, toward de city." } },
+      lines = { { id = "w8_bone_a", text = "Dey do not speak, mon, dey fall, and the way they fall is the whole of de tellin'. Raptor bones for the jungle, shark bones for the sea, and one old finger bone from a Gurubashi priest dat always points the same way, toward the city." } },
       choices = {
         { text = "Where did you get a Gurubashi priest's finger?", next = "w8_bone2" },
         { text = "Bones fall where they fall. That's chance.", next = "w8_bone2" },
@@ -106,7 +106,7 @@ P:NPC {
       },
     },
     before = {
-      lines = { { id = "b_default", text = "In de days of de old Gurubashi empire, when de Atal'ai priests called him into de world and he nearly devoured it. De other tribes broke de Atal'ai and drove dem into de swamp, and de empire never stood tall again." } },
+      lines = { { id = "b_default", text = "In de days of the old Gurubashi empire, when the Atal'ai priests called him into the world and he nearly devoured it. The other tribes broke de Atal'ai and drove them into the swamp, and the empire never stood tall again." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     outsiders = {
@@ -132,7 +132,7 @@ P:NPC {
     },
     yfear = {
       lines = {
-        { id = "yaltabi_yfear_d", text = "Dat de bones be right. Seein' is a heavy gift, mon. I saw de Atal'ai fall into de swamp before it happened, and I warned dem, and dey laughed. Now I see Zul'Gurub, and I wonder who will laugh dis time." },
+        { id = "yaltabi_yfear_d", text = "Dat the bones be right. Seein' is a heavy gift, mon. I saw the Atal'ai fall into the swamp before it happened, and I warned them, and dey laughed. Now I see Zul'Gurub, and I wonder who will laugh dis time." },
       },
       choices = {
         { text = "Do the bones ever lie?", next = "ylie" },
@@ -297,7 +297,7 @@ P:NPC {
         { id = "xxdestroy_0", text = "Some of my brothers say every Hakkari relic should be thrown into de sea. I say dey should be kept and studied, so we know de enemy's hand when we see it again. Which way do you lean?" },
       },
       choices = {
-        { text = "Keep them. Knowledge is a weapon too.", next = "BACK", reply = "Spoken like a relic-keeper. Maybe you will be one, someday.", fx = { align = { light = -1 } } },
+        { text = "Keep them. Knowledge is a weapon too.", next = "BACK", reply = "Spoken like a relic-keeper, mon. Maybe you will be one, someday.", fx = { align = { light = -1 } } },
         { text = "Destroy them. Some things are too foul to keep.", next = "BACK", reply = "Hm. Dere is wisdom in fear, sometimes. I will think on it.", fx = { align = { light = 1 } } },
       },
     },
@@ -330,7 +330,7 @@ P:NPC {
   topics = {
     hakkar = { { id = "tp_xhakkar", text = "De Soulflayer. I have held his priests' coins, and dey burn cold. Dat is all I need to know of him." } },
     zulgurub = { { id = "tp_xzulgurub", text = "De old Gurubashi capital. My fingers know its stones better dan I would like." } },
-    background = { { id = "tp_bg", text = "I am a Zandalar, blind since my youth, and a trader of old things." } },
+    background = { { id = "tp_bg", text = "I be a Zandalar, blind since my youth, and a trader of old tings." } },
     _none = { { id = "tp_none", text = "Dat, I cannot tell you by touch or by ear, stranger." } },
   },
 }
@@ -358,7 +358,7 @@ P:NPC {
   start = "hello",
   nodes = {
     w8_pay = {
-      lines = { { id = "w8_pay_a", text = "Charms for de shoulders, mon, and enchantments for de head and de legs, de old Zandalar work dat nobody else in dis world can make. But I do not hand dem out for one dead bat, so do not ask me today." } },
+      lines = { { id = "w8_pay_a", text = "Charms for the shoulders, mon, and enchantments for the head and legs, de old Zandalar work dat nobody else in this world can make. But I do not hand them out for one dead bat, so do not ask me today." } },
       choices = {
         { text = "What does it take, then?", next = "w8_pay2" },
         { text = "I'd fight Hakkar without any reward.", next = "w8_pay2", fx = { align = { order = -1 } } },
@@ -384,7 +384,7 @@ P:NPC {
     },
     d6_eye2 = {
       lines = {
-        { id = "d6_eye2_a", text = "Mud from de jungle and calluses from de blade, so you are no tourist from de goblin port. Dat is a good start, and de tribe likes a good start, but de chests open for what you do in de city, not for what I see on de beach." },
+        { id = "d6_eye2_a", text = "Mud from de jungle and calluses from the blade, so you are no tourist from the goblin port. Dat is a good start, and the tribe likes a good start, but the chests open for what you do in the city, not for what I see on de beach." },
         { id = "d6_eye2_sham", when = { class = "SHAMAN" }, text = "Dey are restless because de loa across de water are chained, and every spirit near Zul'Gurub can feel it. De headshrinkers sleep badly, and so do I, and dat is why de Zandalar pay well for every priest who falls." },
       },
       choices = {
@@ -438,8 +438,8 @@ P:NPC {
     bribe = {
       lines = { { id = "b_default", text = "A bribe, a gift, a fair trade, call it what you like, mon. You bleed for de tribe, and de tribe pays you back, and dat is older dan any of your kingdoms." } },
       choices = {
-        { text = "Fair enough. Honest pay for honest work.", next = "BACK", reply = "Now you talk like a trader! We will get along.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll take your gifts and fight how I please.", next = "BACK", reply = "So long as Hakkar's priests die, I do not care how pretty you do it.", fx = { align = { honor = -1 } } },
+        { text = "Fair enough. Honest pay for honest work.", next = "BACK", reply = "Now you talk like a trader, mon! We will get along.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll take your gifts and fight how I please.", next = "BACK", reply = "So long as Hakkar's priests die, I do not care how pretty you make it look, mon.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -458,7 +458,7 @@ P:NPC {
       },
       choices = {
         { text = "Arm them early. The danger is too great to wait.", next = "BACK", reply = "Hm. Dat is de soft way, but maybe de quick one too.", fx = { align = { order = -1 } } },
-        { text = "Trust must be earned. Your way is right.", next = "BACK", reply = "Yes. A blade given too soon is a blade turned on you.", fx = { align = { order = 1 } } },
+        { text = "Trust must be earned. Your way is right.", next = "BACK", reply = "Yes. A blade given too soon be a blade turned on you.", fx = { align = { order = 1 } } },
       },
     },
     xisle = {
@@ -482,7 +482,7 @@ P:NPC {
     zandalar = { { id = "tp_xzandalar", text = "De first of all trolls. We remember what de others have forgotten." } },
     hakkar = { { id = "tp_xhakkar", text = "De Soulflayer. Every chest I open is one more blade turned against him." } },
     background = { { id = "tp_bg", text = "I am de Zandalar's trader on Yojamba, and I keep de tribe's chests." } },
-    _none = { { id = "tp_none", text = "Not my business, friend. Ask Molthor." } },
+    _none = { { id = "tp_none", text = "Not my business, friend. Ask Molthor, he be de one who knows." } },
   },
 }
 
@@ -497,9 +497,9 @@ P:NPC {
     third = "{name} spoke with one of the Zandalar enforcers on Yojamba Isle.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and Molthor speaks your name with respect. Walk Yojamba freely, friend, and my spear stays at my side." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and Molthor speaks your name with respect. Walk Yojamba freely, friend, and dis spear stays at my side." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. One wrong step on dis sand, stranger, and you will be swimmin' home." },
-    { id = "g_default", text = "You stand on Zandalar ground now. Behave, and you will leave on your own feet." },
+    { id = "g_default", text = "You stand on Zandalar ground now. Behave, and you will leave on your own feet, mon." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Molthor says you are useful, so I will not throw you in de sea today." },
   },
   notice = {
@@ -560,7 +560,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I keep de peace on Yojamba, and I keep de Gurubashi spies off dis island. De priests of Hakkar would love to cut de throats of de ones who came here to stop dem." } },
-      again = { { id = "h_again", text = "Speak, if you must, and keep your hands away from your blade while you do it." } },
+      again = { { id = "h_again", text = "Speak, if you must, and keep your hands away from dat blade while you do it." } },
       choices = {
         { text = "Yojamba stands because the Zandalar keep strict order here.", next = "BACK", reply = "Yes. Without order, de Gurubashi spies would be sharpenin' knives in our tents by nightfall.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Rules don't win wars; fighters do, however they please.", next = "BACK", reply = "Fighters who please demselves die alone in de jungle, stranger. Here, we fight together, or we do not fight at all.", fx = { align = { order = -1 } } }, -- dp_stance
@@ -606,7 +606,7 @@ P:NPC {
         { id = "xxcaught_0", text = "We ask questions first, and we ask dem carefully. Some of my brothers want spies killed on sight, so de Gurubashi learn to fear dis place. What would you do with dem?" },
       },
       choices = {
-        { text = "Question them, then show mercy to the young.", next = "BACK", reply = "Mercy. Hm. Young spies grow up to be old ones, stranger.", fx = { align = { light = 1 } } },
+        { text = "Question them, then show mercy to the young.", next = "BACK", reply = "Mercy. Hm. Young spies grow up to be old ones, stranger, and de old ones be worse.", fx = { align = { light = 1 } } },
         { text = "Kill them on sight. Make the island feared.", next = "BACK", reply = "Fear keeps de beach quiet, yes. But it also keeps it empty.", fx = { align = { light = -1 } } },
       },
     },
@@ -632,7 +632,7 @@ P:NPC {
     hakkar = { { id = "tp_xhakkar", text = "De blood god. My spear has drunk de blood of his servants many times." } },
     zandalar = { { id = "tp_xzandalar", text = "De first and oldest of de troll peoples. Our island is far, but our reach is long." } },
     background = { { id = "tp_bg", text = "I am an enforcer of de Zandalar, sworn to guard dis camp." } },
-    _none = { { id = "tp_none", text = "I guard, I do not gossip. Ask Molthor." } },
+    _none = { { id = "tp_none", text = "I guard, I do not gossip. Ask Molthor, mon." } },
   },
 }
 
@@ -736,7 +736,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     priests = {
-      lines = { { id = "p_default", text = "Each one serves a different beast loa dat Hakkar has twisted, de bat, de snake, de spider, de panther and de tiger. Kill de priest, and de loa he chained might thank you for it." } },
+      lines = { { id = "p_default", text = "Each one serves a different beast loa dat Hakkar has twisted: bat, snake, spider, panther and tiger. Kill de priest, and the loa he chained might thank you for it." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     barbaric = {
@@ -1525,7 +1525,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "You walk soft for a stranger, mon. Se'Jib is busy, but he can talk while he works." },
-    { id = "g_back", when = { metBefore = true }, text = "You come back to Se'Jib. Good. Most who leave this camp do not." },
+    { id = "g_back", when = { metBefore = true }, text = "You come back to Se'Jib, mon. Good. Most who leave dis camp do not." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Tribal Leatherworking") }, text = "Ah, you be the one who wants the tribal way. Show Se'Jib you are ready, and he will show you everything." },
   },
   notice = {
@@ -1628,11 +1628,11 @@ P:NPC {
       choices = { { text = "That's one way to find stock. Something else.", next = "BACK" } },
     },
     jungle = {
-      lines = { { id = "j_default", text = "Dangerous for the soft ones. The Bloodscalp and Skullsplitter fight each other in the ruins, and the Gurubashi in the east fight everybody. Se'Jib keeps his head down and his fire small." } },
+      lines = { { id = "j_default", text = "Dangerous for de soft ones. The Bloodscalp and Skullsplitter fight each other in the ruins, and the Gurubashi in the east fight everybody. Se'Jib keep his head down and his fire small." } },
       choices = { { text = "Then I'll keep mine down too.", next = "BACK" } },
     },
     teach = {
-      lines = { { id = "t_default", text = "Se'Jib teaches only the ones who already know the basic cuts well. Master the craft, then come to Se'Jib, and he will teach you to make armour that moves like a panther." } },
+      lines = { { id = "t_default", text = "Se'Jib teach only the ones who already know de basic cuts well. Master the craft, then come to Se'Jib, and he teach you to make armour dat moves like a panther." } },
       choices = { { text = "I'll prove myself to you. Something else.", next = "BACK" } },
     },
   
@@ -1676,7 +1676,7 @@ P:NPC {
     echo_isles = { { id = "ysejib_tp_echo_isles", text = "De Echo Isles be home, once. De Darkspear left dem, but de spirits stay." } },
     loa = { { id = "ysejib_tp_loa", text = "De loa watch everyting. Even a tanner must keep dem happy." } },
 
-    background = { { id = "tp_bg", text = "Jungle troll, leatherworker, teacher of the tribal way. Nothing more you need to know." } },
+    background = { { id = "tp_bg", text = "Jungle troll, leatherworker, teacher of de tribal way. Nothin' more you need to know, mon." } },
     _none = { { id = "tp_none", text = "Se'Jib knows leather and jungle, mon. Ask somebody else about that." } },
   },
 }
@@ -2467,7 +2467,7 @@ P:NPC {
       },
     },
     w8_sea2 = {
-      lines = { { id = "w8_sea2_a", text = "Somethin' from de deep water dat did not care for singin', and I will say no more dan dat. Molthor says dey paid de first price of dis war, and every blade you bring de Hand honours what dey gave." } },
+      lines = { { id = "w8_sea2_a", text = "Somethin' from the deep water dat did not care for singin', and I will say no more dan that. Molthor says they paid the first price of dis war, and every blade you bring de Hand honours what they gave." } },
       choices = {
         { text = "Then I'll fight in their name too.", next = "BACK" },
         { text = "Something else.", next = "BACK" },

@@ -1,4 +1,4 @@
-# The children behind Grommash Hold  (keys: migi, mogra, puk)
+# The children behind Grommash Hold  (keys: migi, mogra, puk, brog_kid, thra)
 
 ## Sources
 - https://warcraft.wiki.gg/wiki/Migi (read: orc child behind Grommash Hold, Valley of Wisdom; son of Thatog; ends Favorite Food)

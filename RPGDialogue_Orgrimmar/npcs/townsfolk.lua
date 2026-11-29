@@ -2209,7 +2209,7 @@ P:NPC {
       },
     },
     strange = {
-      lines = { { id = "st_default", text = "A crab from the coast near Sen'jin, big as a shield, that a young hunter loved like a child. It snapped at every other beast and pinched me twice, but it let him scratch its shell, and I learned somethin' from that." } },
+      lines = { { id = "st_default", text = "A crab from the coast near Sen'jin, big as a shield, that a young hunter loved like a child. It snapped at every other beast and pinched me twice, but it let him scratch its shell, and I learned somethin' from dat." } },
       choices = {
         { text = "What did you learn?", next = "strange_learn" },
         { text = "Something else.", next = "BACK" },
@@ -2228,7 +2228,7 @@ P:NPC {
   topics = {
     echo_isles = { { id = "tp_isles", text = "Home, mon, and not home right now. We get it back one day." } },
     darkspear = { { id = "tp_darkspear", text = "The Darkspear have always loved beasts, mon, and the beasts love us back. I came to Orgrimmar because the Warchief wanted a troll to keep his stables." } },
-    voljin = { { id = "tp_voljin", text = "Vol'jin's raptor is the finest in the city, and he lets me feed it. I take that as a great honour." } },
+    voljin = { { id = "tp_voljin", text = "Vol'jin's raptor be the finest in the city, and he let me feed it. I take dat as a great honour." } },
     the_elements = { { id = "tp_the_elements", text = "The beasts and the spirits are close, and a good beast-keeper knows both. I talk to the spirits sometimes, when the animals are restless." } },
     _none = { { id = "tp_none", text = "I don't know that one, mon. Ask the beasts, maybe; they know more than they say." } },
   },

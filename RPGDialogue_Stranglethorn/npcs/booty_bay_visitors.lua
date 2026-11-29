@@ -21,7 +21,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "Come closer, stranger. De Zandalar do not shout across a crowded dock." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and de loa have not taken you yet. Dat is a good sign, though I would not lean on it." },
-    { id = "g_away", when = { away = 14 }, text = "Gone {away}, and Zul'Gurub has not slept one night of it. Tell me you have been sharpening your blade, at least." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, and Zul'Gurub has not slept one night of it. Tell me you have been sharpening your blade, at least, for de loa have not been idle." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You march with de Warchief, I see. Good, for his people have learned dat a blood god is no friend to anyone." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "A child of de northern kingdoms comes to speak with a troll, and freely. De world has changed more than my elders believed." },
   },
@@ -69,7 +69,7 @@ P:NPC {
     },
     op_trolls_distrust = {
       lines = {
-        { id = "optd_default", text = "Forgiven, for now. Doubt is cheaper than war, and Molthor would rather have your doubts and your sword than neither." },
+        { id = "optd_default", text = "Forgiven, for now. Doubt is cheaper than war, and Molthor would rather have your doubts and your sword dan neither." },
       },
       choices = { { text = "Something else.", next = "BACK" } },
     },
@@ -89,7 +89,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Ask, then. My people have kept de histories since before your kingdoms had names." },
         { id = "h_again2", text = "What more? De tide is slow tonight, and so am I." },
-        { id = "h_again3", text = "Speak. I have crossed an ocean to be listened to, so I will listen in return." },
+        { id = "h_again3", text = "Speak. I have crossed an ocean to be listened to, so I will listen in return, as de old ways ask." },
       },
       choices = {
         { text = "Who are the Zandalar, exactly?", next = "zandalar" },
@@ -116,7 +116,7 @@ P:NPC {
       },
     },
     zandalar_leave = {
-      lines = { { id = "zl_default", text = "Because a priest of de old ways reads de signs, and de signs have turned red. When de Gurubashi priests called Hakkar back into de world, every loa who still loves de trolls cried out, and de Zandalar heard them across de whole sea." } },
+      lines = { { id = "zl_default", text = "Because a priest of the old ways reads de signs, and the signs have turned red. When the Gurubashi priests called Hakkar back into dis world, every loa who still loves the trolls cried out, and the Zandalar heard them across the whole sea." } },
       choices = {
         { text = "Then tell me about this Hakkar.", next = "hakkar" },
         { text = "Something else, Emissary.", next = "BACK" },
@@ -134,7 +134,7 @@ P:NPC {
 
     hakkar = {
       lines = {
-        { id = "hk_default", text = "Hakkar de Soulflayer, de blood god, who once ruled de Gurubashi empire through his Atal'ai priests and fed on its people. De tribes rose against him and drove de Atal'ai into de swamps to de north, and for a long time we believed he was gone from dis world." },
+        { id = "hk_default", text = "Hakkar de Soulflayer, the blood god, who once ruled the Gurubashi empire through his Atal'ai priests and fed on its people. The tribes rose against him and drove de Atal'ai into the swamps to the north, and for a long time we believed he was gone from dis world." },
       },
       choices = {
         { text = "What happened to the Atal'ai?", next = "atalai" },
@@ -188,7 +188,7 @@ P:NPC {
 
     zg = {
       lines = {
-        { id = "zg_default", text = "De greatest city de Gurubashi ever built, and now de Soulflayer's own house. His high priests have taken on de aspects of de old beasts, de bat and de snake and de spider and de panther and de tiger, and they guard de way to him." },
+        { id = "zg_default", text = "De greatest city the Gurubashi ever built, and now the Soulflayer's own house. His high priests have taken on the aspects of the old beasts, bat and snake and spider and panther and tiger, and dey guard de way to him." },
       },
       choices = {
         { text = "Who stands closest to Hakkar?", next = "jindo" },

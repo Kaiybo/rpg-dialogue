@@ -185,7 +185,7 @@ P:NPC {
         { text = "What is Valor's Rest?", next = "rest" },
         { text = "What happened at Southwind?", next = "southwind" },
         { text = "Why does the Circle watch Silithus?", next = "watch" },
-        { text = "Who is this Umber you want me to see?", next = "umber", when = { questDone = TODO_QUEST("Hive in the Tower") } },
+        { text = "Who could open the book inside that chitin shell, Layo?", next = "umber", when = { questDone = TODO_QUEST("Hive in the Tower") } },
         { text = "Let me say the words over the dead of Southwind.", next = "priest", when = { class = "PRIEST" } },
         { text = "The land here is wounded. Can it heal?", next = "druid", when = { class = "DRUID" } },
         { text = "The Circle must mind the Horde being here.", next = "horde", when = { faction = "Horde" } },
@@ -272,7 +272,7 @@ P:NPC {
     },
 
     umber = {
-      lines = { { id = "u_default", text = "The Circle's archivist in Nighthaven. Touched, certainly, and he talks more than a flock of starlings, but brilliant; he's rescued books in worse shape than that shell. If anyone can open it without destroying what's inside, he can." } },
+      lines = { { id = "u_default", text = "Umber, the Circle's archivist in Nighthaven. Touched, certainly, and he talks more than a flock of starlings, but brilliant; he's rescued books in worse shape than that shell. If anyone can open it without destroying what's inside, he can." } },
       choices = {
         { text = "Touched?", next = "umber_touched" },
         { text = "Something else.", next = "BACK" },

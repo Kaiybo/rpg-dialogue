@@ -443,7 +443,7 @@ P:NPC {
         { text = "Force the magic in. The item will hold or it won't.", next = "BACK", reply = "It won't, usually, and then I'll have to apologise to the item.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me what you can.", next = "BUSINESS" },
         { text = "What does a beginner learn first?", next = "craft" },
-        { text = "You speak highly of Lavinia Crowe.", next = "crowe" },
+        { text = "What is Lavinia Crowe like to work beside, Malcomb?", next = "crowe" },
         { text = "Where do your materials come from?", next = "webb" },
         { text = "Why would a mage take to it faster?", next = "mage", when = { class = "MAGE" } },
         { text = "Do the apothecaries ever trouble you?", next = "d2_apoth" },
@@ -1836,7 +1836,7 @@ P:NPC {
         { text = "You don't look well at all.", next = "sick" },
         { text = "The chemists seem very taken with you.", next = "chemists" },
         { text = "You are a long way from Mulgore.", next = "home" },
-        { text = "The water was awake, you say.", next = "listen", when = { class = { "DRUID", "SHAMAN" } } },
+        { text = "Something of the water still clings to you, Thersa. I can hear it.", next = "listen", when = { class = { "DRUID", "SHAMAN" } } },
         { text = "Chemist Cuely painted a sky on your wall.", next = "w3_sky" },
         { text = "Who else was with you on that march?", next = "x3_hunters" },
         { text = "Have you ever seen the sea while awake, Thersa?", next = "x3_sea" },

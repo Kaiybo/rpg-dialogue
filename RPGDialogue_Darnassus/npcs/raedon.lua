@@ -65,7 +65,7 @@ P:NPC {
         { text = "That's a great deal of cloth.", next = "where" },
         { text = "Why should I give cloth away?", next = "why" },
         { text = "I'm a tailor. I could sew instead of giving.", next = "tailor_r", when = { profession = "Tailoring" } },
-        { text = "You say \"Alliance\" as though it tastes of something.", next = "alliance" },
+        { text = "Between us, Raedon, what do you make of the Alliance?", next = "alliance" },
         { text = "Is cloth from a human welcome here, quartermaster?", next = "xhuman_r", when = { race = "Human" } },
         { text = "Between kaldorei, Raedon, was joining the Alliance wise?", next = "xnelf_r", when = { race = "NightElf" } },
         { text = "Still counting the Alliance's share, Raedon?", next = "xsoft_r", when = { npcFlagBefore = "raedon_soft" } },
@@ -148,9 +148,9 @@ P:NPC {
       big = true,
       lines = {
         { id = "al_default", key = true,
-          text = "Does it? I'm a courteous elf, friend, so I'll put it courteously: I think the High Priestess made a mistake when she set our name beside Stormwind's, and I count the cost of it in cloth every day." },
+          text = "Between us? I'm a courteous elf, friend, so I'll put it courteously: I think the High Priestess made a mistake when she set our name beside Stormwind's, and I count the cost of it in cloth every day." },
         { id = "al_human", when = { race = "Human" },
-          text = "You've a sharp ear for a human. I'll be as courteous as you are, then: I think the High Priestess erred when she set our name beside your king's, and I count the cost of it in cloth every day." },
+          text = "You ask plainly, for a human. I'll be as courteous as you are, then: I think the High Priestess erred when she set our name beside your king's, and I count the cost of it in cloth every day." },
       },
       choices = {
         { text = "What cost? The Alliance sends you cloth as well.", next = "alliance_cost" },

@@ -16,8 +16,9 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "You can see me? Then listen, because I haven't long and there's something you must do." },
-    { id = "g_back", when = { metBefore = true }, text = "You've come back. Is there news? Tell me there's news." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Dead Man's Plea") } }, text = "You can see me? Then listen, because I haven't long and there's something you must do." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Dead Man's Plea") }, metBefore = true }, text = "You've come back. Is there news? Tell me there's news." },
+    { id = "g_after", when = { questDone = TODO_QUEST("Dead Man's Plea") }, text = "You came back from Stratholme, and Ysida's fate came back with you. Speak, then, while I can still hear you." },
     { id = "g_plea", when = { questActive = TODO_QUEST("Dead Man's Plea") }, text = "Tell me, is Ysida alive? Every moment you stand here, the Baron's clock runs down." },
     { id = "g_materials", when = { questActive = TODO_QUEST("Anthion's Strange Request") }, text = "Did you obtain the materials I asked for? I can't fight Theldren for you, but I can shape the means." },
     { id = "g_falrin", when = { questActive = TODO_QUEST("Anthion's Old Friend") }, text = "Falrin, in the library of Dire Maul. He'll be rude to you, but he's rude to everyone." },
@@ -36,13 +37,13 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Dead Man's Plea") } },
           text = "Anthion Harmon, or what's left of him. I'll give you the information you've come for, but more pressing matters are at hand: my beloved wife has been taken prisoner by Rivendare's undead scum." },
         { id = "h_locket", tags = { "news" }, when = { questDone = TODO_QUEST("Proof of Life") },
           text = "That locket... you found her! I can rest in peace at long last. Ask what you must, but make haste, because my time in this world is not long." },
         { id = "h_saved", tags = { "news" }, when = { questDone = TODO_QUEST("Dead Man's Plea") },
           text = "You went in after her. Whatever she told you, whatever she gave you, I'd know it before I go." },
-        { id = "h_dawn", when = { reputation = { faction = "Argent Dawn", min = "honored" } },
+        { id = "h_dawn", when = { ["not"] = { questDone = TODO_QUEST("Dead Man's Plea") }, reputation = { faction = "Argent Dawn", min = "honored" } },
           text = "You wear the Argent Dawn's favour. Ysida joined them against my wishes, and now she's in the Baron's hands, so forgive me if I'm not glad to see their colours." },
       },
       again = {
@@ -263,7 +264,7 @@ P:NPC {
         { text = "What is the Crystal of Zin-Malor?", next = "crystal" },
         { text = "Why do you stand apart from the lodge?", next = "lodge" },
         { text = "What happened to this forest?", next = "forest" },
-        { text = "You speak as if you carry your ancestors' guilt.", next = "guilt" },
+        { text = "Do you carry your ancestors' guilt, priestess?", next = "guilt" },
         { text = "Our peoples were one, once.", next = "kin", when = { race = "NightElf" } },
         { text = "I'll pray with you.", next = "pray", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "What are these sacred writings you keep?", next = "w9_books" },

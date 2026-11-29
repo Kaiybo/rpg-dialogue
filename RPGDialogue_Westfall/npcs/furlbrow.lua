@@ -169,7 +169,7 @@ P:NPC {
         { text = "Fear isn't a sin, Theodore.", next = "courage", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "I remember your pumpkins. Everyone did.", next = "pumpkins", when = { origin = "human_westfall_farmhand" } },
         { text = "Can I help?", next = "BUSINESS" },
-        { text = "I could get your deed back from the Defias.", next = "rogue", when = { class = "ROGUE" } },
+        { text = "I could get your deed back from the Defias.", next = "rogue", when = { ["not"] = { questDone = TODO_QUEST("Furlbrow's Deed") }, class = "ROGUE" } },
         { text = "Couldn't magic mend your wagon, Theodore?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "A warrior might have saved your farm, Theodore.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "What happened to your dog, Theodore?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },

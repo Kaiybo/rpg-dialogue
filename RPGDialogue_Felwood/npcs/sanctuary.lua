@@ -451,7 +451,7 @@ P:NPC {
       again = { { id = "h_again", text = "Yes? Ask, and I'll hold my stone from Mulgore while you do." } },
       choices = {
         { text = "Do the fel and the elements fight each other here, Greta?", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "You speak of the Shadow Council.", next = "council" },
+        { text = "Who are the Shadow Council, Greta?", next = "council" },
         { text = "Tempt me? How?", next = "tempt" },
         { text = "Tell me about the stone.", next = "stone", when = { metBefore = true } },
         { text = "The power here doesn't frighten me.", next = "warlock", when = { class = "WARLOCK" } },

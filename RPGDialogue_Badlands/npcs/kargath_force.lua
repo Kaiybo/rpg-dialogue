@@ -534,7 +534,7 @@ P:NPC {
         { text = "What do you do here?", next = "job" },
         { text = "How does a Darkspear end up in the Badlands?", next = "darkspear" },
         { text = "What do you think of the mountain?", next = "mountain" },
-        { text = "A few tents and a lot of dust, you said.", next = "force" },
+        { text = "How does the force here at Kargath run, Razal'blade?", next = "force" },
         { text = "What else walks the Badlands at night?", next = "night" },
         { text = "Night scouting is my trade as well.", next = "xrogue", when = { class = { "ROGUE", "HUNTER" } } },
         { text = "Sen'jin Village still stands, brother.", next = "home", when = { race = "Troll" } },

@@ -365,7 +365,7 @@ P:NPC {
         { text = "You don't sound like you're from Stormwind, Emma.", next = "home" },
         { text = "Is your name Felstone?", next = "felstone",
           when = { any = { { questActive = TODO_QUEST("Good Natured Emma") }, { questDone = TODO_QUEST("Good Natured Emma") } } } },
-        { text = "You sound like the north, Emma. I'm from Lordaeron too.", next = "north", when = { origin = "human_lordaeron_refugee" } },
+        { text = "Are you from the north too, Emma? I'm from Lordaeron.", next = "north", when = { origin = "human_lordaeron_refugee" } },
         { text = "The Silver Hand has always stood for common folk, Emma.", next = "silverhand", when = { class = "PALADIN" } },
         { text = "I'd wager plenty of thieves work these streets, Emma.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Did your Harold ever see a real fight, Emma?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -1135,6 +1135,7 @@ P:NPC {
       choices = {
         { text = "The big fish belongs to whoever saw it first, Billy. That's fair.", next = "BACK", reply = "That's me! I saw it first! I'll tell Adam you said so.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Druids don't wait their turn, Billy. I'll catch it first.", next = "BACK", reply = "Hey, that's not fair! I saw it first, and I'm telling Adam you cheated.", fx = { align = { honor = -1 } } },
+        { text = "You go sleek and quick, and the cold water stops feeling cold.", next = "BACK", reply = "It stops feeling cold? The canal's freezing even in summer! I'd be a seal every day if I could, and never have a bath again." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -1205,7 +1206,7 @@ P:NPC {
       choices = {
         { text = "Tell me about the biggest fish.", next = "fish" },
         { text = "I'd bet there are monsters in the sea.", next = "monsters" },
-        { text = "You keep talking about Adam.", next = "adam" },
+        { text = "Who's Adam, Billy?", next = "adam" },
         { text = "Want to see a real hunter's beast, Billy?", next = "pet", when = { class = "HUNTER", pet = { type = "Beast" } } },
         { text = "Why do you want to sneak up on Adam?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "What if I conjured you a fish, Billy?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -1401,7 +1402,7 @@ P:NPC {
         { id = "h_again2", text = "Yes? Quickly, please." },
       },
       choices = {
-        { text = "Do you need a hand?", next = "favor" },
+        { text = "Do you need a hand?", next = "favor", when = { ["not"] = { questDone = TODO_QUEST("Philmor's Favor") } } },
         { text = "What's the Gatehouse?", next = "gatehouse", when = { any = { { questActive = TODO_QUEST("Philmor's Favor") }, { questDone = TODO_QUEST("Philmor's Favor") } } } },
         { text = "I've seen ships here from all along the coast.", next = "ships" },
         { text = "Why are you short of dockhands?", next = "dockhands" },

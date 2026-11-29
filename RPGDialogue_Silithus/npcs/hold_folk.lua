@@ -119,7 +119,7 @@ P:NPC {
         { text = "Have you ever prayed for anything yourself, Noggle?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Would you rather I went and fought what stung you, Noggle?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Do you really not know what stung you, Noggle?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "You talk like a dying man, Noggle.", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Are you really dying, Noggle?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Why would I want your soul, Noggle? Have you priced it lately?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Farewell.", next = "END" },
       },

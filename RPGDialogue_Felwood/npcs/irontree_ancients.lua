@@ -241,7 +241,7 @@ P:NPC {
         { id = "h_again2", text = "What else, small one? Hm, hm. I have time, a great deal of it, more rings than you could count." },
       },
       choices = {
-        { text = "What is the quiver you speak of?", next = "quiver" },
+        { text = "What do you make for hunters, Hastat?", next = "quiver" },
         { text = "Why a blue dragon's sinew?", next = "sinew", when = { class = "HUNTER" } },
         { text = "You and Vartrus seem different.", next = "brothers" },
         { text = "What do you remember of Hyjal?", next = "hyjal" },

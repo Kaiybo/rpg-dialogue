@@ -601,9 +601,9 @@ P:NPC {
         { id = "h_again2", text = "Ask, and I'll answer if I can, while I whittle." },
       },
       choices = {
-        { text = "What do you say to them, when they wake?", next = "wake" },
+        { text = "What do you say to the newly risen, when they wake?", next = "wake" },
         { text = "What was Deathknell, before?", next = "before" },
-        { text = "You sound almost fond of the place.", next = "fond" },
+        { text = "Are you fond of this hill, Randolph, after so long?", next = "fond" },
         { text = "How old were you when you died?", next = "yold" },
         { text = "What's the hardest part of greeting the risen?", next = "yhardest" },
         { text = "Do you have family among the risen?", next = "yfamily" },
@@ -1081,7 +1081,7 @@ P:NPC {
       choices = {
         { text = "Why stay in Deathknell?", next = "stay" },
         { text = "What do you make of the newly risen?", next = "risen" },
-        { text = "You sound as though you miss your old life.", next = "miss" },
+        { text = "Do you miss your old life, Maquell?", next = "miss" },
         { text = "Whose household did you run?", next = "yhouse" },
         { text = "Do you have anyone left?", next = "yleft" },
         { text = "What would you change about Deathknell?", next = "ychange" },

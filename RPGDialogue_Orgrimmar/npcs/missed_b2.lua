@@ -1027,7 +1027,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey, {class}. Zendo'jian got stuff. Not the good stuff for you, though." },
     { id = "g_default", text = "Hey, {class}, come see what Zendo'jian has for ya. Shoma got the heavy ones, and I got the ones dat fly." },
     { id = "g_back", when = { metBefore = true }, text = "Ha, you be back! Either ya lost what I sold you or ya threw it and didn't go fetch it." },
-    { id = "g_troll", when = { race = "Troll" }, text = "A Darkspear at my rack! Good, now I can talk about spears with someone who won't ask why it isn't an axe." },
+    { id = "g_troll", when = { race = "Troll" }, text = "A Darkspear at my rack! Good, mon, now I can talk spears with someone who won't ask why it not be an axe." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = { "HUNTER", "ROGUE" } },
@@ -1096,7 +1096,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? I got all day and so does the rack." },
-        { id = "h_again2", text = "Ask me another, {class}." },
+        { id = "h_again2", text = "Ask me another, {class}. I got answers all day, ya." },
       },
       choices = {
         { text = "Why throw a perfectly good weapon away?", next = "throw" },
@@ -1135,7 +1135,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     lesson = {
-      lines = { { id = "ls_default", text = "Don't throw with your arm, throw with your hip, and let go a breath sooner than feels right. Go and ask Hanashi about it too, because he teaches it proper and I only show off." } },
+      lines = { { id = "ls_default", text = "Don't throw with your arm, throw with your hip, and let go a breath sooner than feels right. Go and ask Hanashi about it too, because he teach it proper and I only be showin' off." } },
       choices = { { text = "Hip, not arm. Something else.", next = "BACK" } },
     },
     y_left = {
@@ -1158,7 +1158,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "Darkspear, from the Echo Isles, and I hunted before I sold. Now I sell to the hunters and tell them they're doing it wrong." } },
+    background = { { id = "tp_bg", text = "Darkspear, from the Echo Isles, and I hunted before I sold. Now I sell to the hunters and tell dem they be doin' it wrong." } },
     echo_isles = { { id = "y_tp_ei", text = "De Echo Isles be home, mon. Zalazane be sittin' on it like a fat crab." } },
     shoma = { { id = "y_tp_shoma", text = "Shoma be a good orc. Serious as stone, but good." } },
     _none = { { id = "tp_none", text = "Don't know dat one, mon. If it can't be thrown or stabbed with, it's not my business." } },

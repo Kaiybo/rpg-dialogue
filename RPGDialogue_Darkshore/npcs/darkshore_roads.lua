@@ -194,8 +194,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Hold a moment on the road, {class}. You're headed toward Ameth'Aran, and I'd like a word before you go." },
-    { id = "g_back", when = { metBefore = true }, text = "Back from the ruins, or still working up the nerve? I'll not judge either way." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Fall of Ameth'Aran") } }, text = "Hold a moment on the road, {class}. You're headed toward Ameth'Aran, and I'd like a word before you go." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Fall of Ameth'Aran") }, metBefore = true }, text = "Back from the ruins, or still working up the nerve? I'll not judge either way." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") },
       text = "You read both tablets and came back with your wits. That's more than I managed." },
     { id = "g_outsider", when = { race = { "Human", "Dwarf", "Gnome" } }, priority = 5,

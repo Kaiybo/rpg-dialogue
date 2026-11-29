@@ -96,7 +96,7 @@ P:NPC {
         { text = "Show me your weapons.", next = "BUSINESS" },
         { text = "You promised me the truth about your stock.", next = "truth" },
         { text = "How's trade beside Gordon Wendham?", next = "gordon" },
-        { text = "You said a good many don't come back.", next = "gone" },
+        { text = "Do many of your customers fail to come back?", next = "gone" },
         { text = "What would you sell a warrior like me?", next = "notch", when = { class = "WARRIOR" } },
         { text = "Where do your weapons come from?", next = "d2_forges" },
         { text = "Who buys the most from you, these days?", next = "d2_buyers" },
@@ -596,7 +596,7 @@ P:NPC {
         { text = "Is today's armour worse than the old?", next = "work" },
         { text = "It was granite. How did you know?", next = "rock", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "What's the worst mending you've ever done?", next = "d2_mend" },
-        { text = "You mentioned James Van Brunt's forge.", next = "d2_vanbrunt" },
+        { text = "What do you make of James Van Brunt's forge?", next = "d2_vanbrunt" },
         { text = "Teach me to hear a cracked rivet.", next = "d2_hear", when = { profession = "Blacksmithing" } },
         { text = "I'll go and tighten my greave.", next = "END" },
       },
@@ -1235,7 +1235,7 @@ P:NPC {
     },
     w3_luck = {
       lines = {
-        { id = "w3_luck_1", text = "I do it every time, and I'd thank you not to make light of it. I never sell the last candle of a box, I step over the canal grate with my left foot, and I don't say the Lich King's name aloud, because I said it once in the old days and the very next week the plague came to my street." },
+        { id = "w3_luck_1", text = "I touch the counter twice every time, and I'd thank you not to make light of it. I never sell the last candle of a box, I step over the canal grate with my left foot, and I don't say the Lich King's name aloud, because I said it once in the old days and the very next week the plague came to my street." },
       },
       choices = {
         { text = "You think saying the name brought the plague?", next = "w3_name" },
@@ -1269,7 +1269,7 @@ P:NPC {
         { text = "Who buys the most from you?", next = "buyers" },
         { text = "What's in the jars?", next = "jars" },
         { text = "I can tell you what the ankh is like.", next = "ankh", when = { class = "SHAMAN" } },
-        { text = "You touched the counter twice before you spoke.", next = "w3_luck" },
+        { text = "Have you any little rituals for luck, Mordan?", next = "w3_luck" },
         { text = "Hannah Akeley says you laughed at her horseshoe once.", next = "x3_hannah" },
         { text = "What would you sell someone like me?", next = "x3_burn" },
         { text = "I'll not open anything. Farewell.", next = "END" },

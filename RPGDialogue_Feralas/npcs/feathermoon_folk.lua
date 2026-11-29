@@ -211,7 +211,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Thalanaar Delivery") } }, key = true,
           text = "Ginro Hearthkindle. I handle the stronghold's dispatches, which mostly means waiting for couriers and worrying about the ones who don't come back. One hasn't, and his name is Raschal." },
         { id = "h_before", when = { questBefore = TODO_QUEST("The Missing Courier") },
           text = "Raschal set out for Thalanaar a week ago. His plan was to row down the coast, then cross southern Feralas to keep clear of the Horde camp. I couldn't find his boat, but maybe you can, and it may hold a clue." },
@@ -223,6 +223,7 @@ P:NPC {
           text = "Quintis saw gnolls, so the Woodpaw camps in the south are where we start. Gnolls keep what they scavenge and fight over it, so if they found Raschal's packs, they'll still have them." },
         { id = "h_after", tags = { "news" }, when = { questRecent = { TODO_QUEST("Thalanaar Delivery"), days = 5 } },
           text = "Falfindel has his parcel, and that's Raschal's last errand finished, whatever became of him. Thank you, {name}. I'll write it in the log in his name." },
+        { id = "h_settled", when = { questDone = TODO_QUEST("Thalanaar Delivery") }, text = "Ginro Hearthkindle. I handle the stronghold's dispatches, and Raschal's last one reached Falfindel, thanks to you. I still look up when the door opens, though I know it won't be him." },
         { id = "h_dd_shalzaru", tags = { "news" }, when = { questDone = TODO_QUEST("Against Lord Shalzaru") }, text = "The dispatch about Lord Shalzaru crossed my table this morning, and your name was in it. It's a pleasant change to send good news to Darnassus for once." },
       },
       again = {
@@ -233,13 +234,14 @@ P:NPC {
       choices = {
         { text = "Tell me about Raschal.", next = "raschal" },
         { text = "Who are the Woodpaw?", next = "woodpaw" },
-        { text = "What's this about Quintis and cards?", next = "cards" },
+        { text = "Do you play cards here at Feathermoon, Ginro?", next = "cards" },
         { text = "How did the stronghold come to be here?", next = "stronghold" },
         { text = "What can I do?", next = "BUSINESS" },
         { text = "Your table is buried in dispatches.", next = "dispatches" },
-        { text = "I can read a trail. Where did Raschal land?", next = "trail", when = { class = { "ROGUE", "HUNTER" } } },
+        { text = "I can read a trail. Where did Raschal land?", next = "trail", when = { ["not"] = { questDone = TODO_QUEST("Thalanaar Delivery") }, class = { "ROGUE", "HUNTER" } } },
         { text = "Does Darnassus answer your reports?", next = "darnassus", when = { faction = "Alliance" } },
-        { text = "I'll keep an eye out for him.", next = "END" },
+        { text = "I'll keep an eye out for him.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Thalanaar Delivery") } } },
+        { text = "Raschal's errand is done, Ginro. Rest easy.", next = "END", when = { questDone = TODO_QUEST("Thalanaar Delivery") } },
       },
     },
 

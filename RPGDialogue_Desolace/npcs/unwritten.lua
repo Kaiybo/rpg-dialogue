@@ -473,7 +473,7 @@ P:NPC {
     third = "{name} spoke with a Shadowprey Guardian in Desolace.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, friend of Shadowprey. Your weapon can rest easy here, and so can you." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, friend of Shadowprey. Your weapon can rest easy here, mon, and so can you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep your weapon down. I be watchin' you, every step." },
     { id = "g_default", text = "Welcome to Shadowprey, mon. Keep your weapon down in de village and you and me be fine friends." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "You be a long way from Nijel's Point, stranger. Walk slow, talk soft, and do your business quick." },
@@ -486,7 +486,7 @@ P:NPC {
         { id = "y_y_hist", text = "I was a fisherman on de Echo Isles before de sea witch came. Thrall saved us, and Vol'jin brought us to Kalimdor. When he asked for guards for dis village, I came. De fish here be different, but de sea be de same." },
       },
       choices = {
-        { text = "Vol'jin chose well, bringing the Darkspear here.", next = "BACK", reply = "He did. Shadowprey be home now, thanks to him and Thrall.", fx = { align = { order = 1 } } },
+        { text = "Vol'jin chose well, bringing the Darkspear here.", next = "BACK", reply = "He did, mon. Shadowprey be home now, thanks to him and Thrall.", fx = { align = { order = 1 } } },
         { text = "The Darkspear should go back to the Echo Isles.", next = "BACK", reply = "De sea witch still waitin' there. You want to go? Keep walkin'.", fx = { align = { order = -1 } } },
         { text = "What happened with the sea witch?", next = "y_witch" },
         { text = "Something else.", next = "BACK" },
@@ -495,7 +495,7 @@ P:NPC {
     y_witch = {
       lines = {
         { id = "y_y_witch", text = "Zar'jira, a naga sea witch. She tried to drown us all on de Echo Isles, mon, and she nearly did. Dat be why I watch de water so close. Once a naga try to kill you, you never trust de tide again." },
-        { id = "y_y_witch_v0", when = { race = "Troll" }, text = "Zar'jira, mon. You know de story, ya. She nearly drowned us on de Echo Isles. I never trust de tide again after dat." },
+        { id = "y_y_witch_v0", when = { race = "Troll" }, text = "Zar'jira, mon. You know the story. She nearly drowned us on the Echo Isles, and I never trust de tide again after that." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -520,7 +520,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "I guard dis village and de docks for de Horde, and de sea gives us more trouble than de centaur do. De Kolkar come from de north, but de naga come from de water, and dat be worse." } },
+      lines = { { id = "h_default", text = "I guard dis village and the docks for the Horde, and the sea gives us more trouble than the centaur do. The Kolkar come from the north, but de naga come from the water, and that be worse." } },
       again = { { id = "h_again", text = "Anything else, mon? Ask quick, I got sand in my boots and de tide comin' in." } },
       choices = {
         { text = "Naga come here?", next = "naga" },
@@ -565,15 +565,15 @@ P:NPC {
       },
     },
     naga = {
-      lines = { { id = "n_default", text = "Out on Ranazjar Isle and up de coast at Sar'theris, ya. Dey watch de village at night, and some nights dey come close enough dat you hear dem breathin' in de surf." } },
+      lines = { { id = "n_default", text = "Out on Ranazjar Isle and up the coast at Sar'theris, ya. They watch the village at night, and some nights they come close enough that you hear dem breathin' in the surf." } },
       choices = {
-        { text = "Then push them back into the sea.", next = "BACK", reply = "Ya, mon, dat be de plan, if de Horde send us enough spears.", fx = { align = { order = 1 } } },
+        { text = "Then push them back into the sea.", next = "BACK", reply = "Ya, mon, that be the plan, if the Horde send us enough spears.", fx = { align = { order = 1 } } },
         { text = "Leave them be, if they leave you be.", next = "BACK", reply = "Dey never leave nobody be, but maybe you be luckier than me.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
     who = {
-      lines = { { id = "w_default", text = "De Horde sends orders from Orgrimmar by wind rider, and de innkeeper hears everything dat de fighters forget to say. Ask at de inn for de rest." } },
+      lines = { { id = "w_default", text = "The Horde sends orders from Orgrimmar by wind rider, and de innkeeper hears everything that the fighters forget to say. Ask at the inn for the rest." } },
       choices = { { text = "I'll ask there. Something else.", next = "BACK" } },
     },
     xlong = {
@@ -583,14 +583,14 @@ P:NPC {
       },
     },
     xwant = {
-      lines = { { id = "xxwant_d", text = "Dey want de coast, de shipwrecks and anything shiny. Some say dey be tied to de old elf queen, and some say dey just be hungry." } },
+      lines = { { id = "xxwant_d", text = "Dey want the coast, the shipwrecks and anything shiny. Some say they be tied to the old elf queen, and some say they just be hungry." } },
       choices = {
         { text = "Should the Horde drive them back into the sea?", next = "xdrive" },
         { text = "Something else.", next = "BACK" },
       },
     },
     xdrive = {
-      lines = { { id = "xxdrive_d", text = "Dat be de question de elders argue every night by de fire, mon." } },
+      lines = { { id = "xxdrive_d", text = "That be the question the elders argue every night by de fire, mon." } },
       choices = {
         { text = "Drive them back. The coast belongs to the Horde.", next = "BACK", reply = "Ha! Dat be de warrior talkin'. I like it, mon.", fx = { align = { order = 1 } } },
         { text = "Leave them alone. The sea is theirs.", next = "BACK", reply = "Maybe, mon, if dey leave us alone too. Dey don't, though.", fx = { align = { order = -1 } } },
@@ -604,14 +604,14 @@ P:NPC {
       },
     },
     xtroll = {
-      lines = { { id = "xxtroll_d", text = "De village be good, mon, de fish be fat and de huts be dry. But de loa say somethin' be stirrin' in de deep water, and I listen to de loa." } },
+      lines = { { id = "xxtroll_d", text = "The village be good, mon, the fish be fat and the huts be dry. But de loa say somethin' be stirrin' in the deep water, and I listen to the loa." } },
       choices = {
         { text = "Something else.", next = "BACK" },
       },
     },
   },
   topics = {
-    echo_isles = { { id = "tp_yecho_isles", text = "De Echo Isles, where de Darkspear lived before Thrall came. De sea witch nearly took dem." } },
+    echo_isles = { { id = "tp_yecho_isles", text = "The Echo Isles, mon, where de Darkspear lived before Thrall came. The sea witch nearly took them." } },
     voljin = { { id = "tp_yvoljin", text = "Vol'jin leads de Darkspear. He be wise, and he be patient." } },
     naga = { { id = "tp_xnaga", text = "Dey come from de sea at night. Watch de water." } },
     kolkar = { { id = "tp_xkolkar", text = "De Kolkar fight de other centaur more than us, mon." } },

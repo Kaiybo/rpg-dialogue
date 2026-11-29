@@ -425,7 +425,7 @@ P:NPC {
       },
       choices = {
         { text = "Where does the meat come from?", next = "meat" },
-        { text = "What's this about the tauren?", next = "tauren" },
+        { text = "What do you make of the tauren, Krond?", next = "tauren" },
         { text = "Any harpy on the menu?", next = "harpy" },
         { text = "Let me see what you've got.", next = "BUSINESS" },
         { text = "How did an orc butcher end up on a tauren mountain?", next = "how" },
@@ -595,7 +595,7 @@ P:NPC {
         { text = "Who buys from you?", next = "buyers" },
         { text = "Let me see your stock.", next = "BUSINESS" },
         { text = "What makes a harpy hard to shoot?", next = "harpies" },
-        { text = "You said there's no smith here. Why not?", next = "smith" },
+        { text = "Why is there no smith at Sun Rock?", next = "smith" },
         { text = "How long does a mountain ash bow take to make?", next = "w5_time" },
         { text = "Farewell, Borand.", next = "END" },
       },

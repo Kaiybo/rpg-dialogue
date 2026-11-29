@@ -832,7 +832,7 @@ P:NPC {
       },
       choices = {
         { text = "Why fish out here on the ice?", next = "ice" },
-        { text = "Something's troubling you.", next = "thief" },
+        { text = "Something's troubling you.", next = "thief", when = { ["not"] = { questDone = TODO_QUEST("Frosthowl") } } },
         { text = "Tell me about your husband.", next = "paxton" },
         { text = "What bait do the fish take here?", next = "bait", when = { profession = "Fishing" } },
         { text = "Who else lives out here by the lake?", next = "d0_neighbours" },

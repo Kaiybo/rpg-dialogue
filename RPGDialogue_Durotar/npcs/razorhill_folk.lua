@@ -231,7 +231,7 @@ P:NPC {
       },
       choices = {
         { text = "Thunder Ridge should be quieter now, Takrin.", next = "dd_darkstorm", when = { questDone = TODO_QUEST("Dark Storms") } },
-        { text = "What's this about recruits?", next = "recruit" },
+        { text = "Does anyone out on the Barrens road need recruits, Takrin?", next = "recruit" },
         { text = "What lies on the road west?", next = "road" },
         { text = "Tell me about Kargal Battlescar.", next = "kargal" },
         { text = "What does a scout actually do?", next = "scout" },
@@ -335,9 +335,9 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, friend! Bring de beast; I saved de good straw for it." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bring a beast or go smell somebody else's straw." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bring a beast, mon, or go smell somebody else's straw." },
     { id = "g_default", text = "Hey, mon, you bring me a beast or you just come to smell the straw?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Your beasts miss you, or maybe they miss my feed. Hard to tell." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again! Your beasts miss you, or maybe dey miss my feed. Hard to tell." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Ooh, look at {pet}! Come here, beautiful, let Shoja'my see your teeth." },
   },
 

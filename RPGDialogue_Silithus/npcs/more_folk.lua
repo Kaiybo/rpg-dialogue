@@ -17,8 +17,8 @@ P:NPC {
     third = "{name} met Rifleman Torrig, the dwarf who sends Alliance recruits from Cenarion Hold to the Ironforge Brigade's camp.",
   },
   greetings = {
-    { id = "g_default", text = "Are ye Marshal Bluewall's new recruits? Of course ye are, so what are ye waiting for?" },
-    { id = "g_back", when = { metBefore = true }, text = "Still here? The marshal's camp hasn't moved, and it won't come to you." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Report to Marshal Bluewall") } }, text = "Are ye Marshal Bluewall's new recruits? Of course ye are, so what are ye waiting for?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Report to Marshal Bluewall") }, metBefore = true }, text = "Still here? The marshal's camp hasn't moved, and it won't come to you." },
     { id = "g_active", when = { questActive = TODO_QUEST("Report to Marshal Bluewall") }, text = "Go on, then, down past the hives to the camp, and don't dry out on the way." },
     { id = "g_done", when = { questDone = TODO_QUEST("Report to Marshal Bluewall") }, text = "Ye made it to the marshal and back, did ye? Ye're tougher than ye look, and I mean that kindly." },
   },
@@ -164,7 +164,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "You are here for the Legion? Good. General Kirika needs blades and backs, and you look like you have both." },
-    { id = "g_back", when = { metBefore = true }, text = "You are still at the Hold. The general does not wait, grunt." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Report to General Kirika") }, metBefore = true }, text = "You are still at the Hold. The general does not wait, grunt." },
     { id = "g_active", when = { questActive = TODO_QUEST("Report to General Kirika") }, text = "South to the Legion's camp by Hive'Regal. Do not stop to look at the bugs; they will look back." },
     { id = "g_done", when = { questDone = TODO_QUEST("Report to General Kirika") }, text = "Kirika says you carry well and fight better. Lok'tar, warrior." },
   },
@@ -330,7 +330,7 @@ P:NPC {
         { text = "Chained? How do you know?", next = "chained" },
         { text = "Tell me of the war.", next = "war" },
         { text = "Why do you stay here?", next = "stay" },
-        { text = "You speak like a ghost, not a sentinel.", next = "ghost" },
+        { text = "Are you more ghost than sentinel now, Ralo'shan?", next = "ghost" },
         { text = "These ruins were a kaldorei post once.", next = "post" },
         { text = "Tell me of Staghelm's son.", next = "valstann", when = { race = "NightElf" } },
         { text = "What did the druids call upon in that war?", next = "dragons", when = { class = "DRUID" } },
@@ -661,7 +661,7 @@ P:NPC {
   },
   notice = {
     { id = "n_1", cat = "class", when = { class = { "PRIEST", "SHAMAN" } },
-      text = "Ya hear dem too, don't ya? De old dead of dis desert, whisperin' under de wind. Don't answer dem, mon, not ever." },
+      text = "Ya hear them too, don't you? The old dead of dis desert, whisperin' under the wind. Don't answer dem, mon, not ever." },
     { id = "n_2", cat = "race", when = { race = "Troll" },
       text = "A Darkspear, here at de end of de world! Sit by me, {g:brother|sister}. It be good to hear de islands in a voice again." },
     { id = "n_3", cat = "class", when = { class = "WARLOCK" },
@@ -671,9 +671,9 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "hello_default", key = true, text = "I be Shai, shadow priestess of de Orgrimmar Legion. De warriors fight de bugs at Hive'Regal, and I see to dem after, de ones dat can be mended and de ones dat can only be sung home." },
+        { id = "hello_default", key = true, text = "I be Shai, shadow priestess of the Orgrimmar Legion. The warriors fight the bugs at Hive'Regal, and I see to dem after, the ones that can be mended and the ones that can only be sung home." },
         { id = "hello_2", when = { questActive = TODO_QUEST("The Orgrimmar Legion Needs Mojo!") }, text = "De mojo be for de wards and de healin' both, mon. Widout it I be just an old troll with a rattle, and de Legion deserve better dan dat." },
-        { id = "hello_3", when = { faction = "Alliance" }, text = "Ya be in de wrong camp, mon, and de grunts know it. De Circle's truce holds here, so speak quick, and den go north to ya dwarves." },
+        { id = "hello_3", when = { faction = "Alliance" }, text = "Ya be in the wrong camp, mon, and the grunts know it. The Circle's truce holds here, so speak quick, and then go north to your dwarves." },
       },
       again = {
         { id = "hello_again1", text = "Someting more? De wounded can wait a breath." },
@@ -682,7 +682,7 @@ P:NPC {
       },
       choices = {
         { text = "What does a shadow priestess do in a war camp?", next = "work" },
-        { text = "You said the dead are thick here.", next = "dead" },
+        { text = "Are there many dead buried in this sand, Shai?", next = "dead" },
         { text = "How does the Legion fare at Hive'Regal?", next = "legion" },
         { text = "What do the spirits whisper?", next = "whisper", when = { class = { "PRIEST", "SHAMAN", "WARLOCK" } } },
         { text = "What do the loa say of this place?", next = "loa", when = { race = "Troll" } },
@@ -707,7 +707,7 @@ P:NPC {
     w9_ally2 = {
       lines = { { id = "w9_ally2_d", text = "He lived, and he went back to his rifles, and now and den I see him on de far dune, and he lifts a hand like a man who owes somebody. Dat be worth more dan de grumblin', and de loa be laughin' about it still." } },
       choices = {
-        { text = "Mercy is never wasted.", next = "BACK", fx = { align = { light = 1 } }, reply = "Dat be what de old priests said, mon, and de old priests weren't always fools." },
+        { text = "Mercy is never wasted.", next = "BACK", fx = { align = { light = 1 } }, reply = "That be what de old priests said, mon, and the old priests weren't always fools." },
         { text = "He'll still shoot at orcs tomorrow.", next = "BACK", fx = { align = { light = -1 } }, reply = "Maybe so, mon. But maybe a little slower, and slow can be enough." },
         { text = "Something else.", next = "BACK" },
       },
@@ -750,7 +750,7 @@ P:NPC {
     },
     dead_tongue = {
       lines = {
-        { id = "dead_tongue_default", text = "De elves' tongue, de old kind. I asked one of de Circle's druids what de words meant, and she went pale and said dey meant 'hold de line'. I didn't tell de grunts dat." },
+        { id = "dead_tongue_default", text = "The elves' tongue, the old kind. I asked one of the Circle's druids what the words meant, and she went pale and said dey meant 'hold the line'. I didn't tell the grunts that." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -770,8 +770,8 @@ P:NPC {
         { id = "legion_win_default", text = "Dey be orcs, so dey believe it loud. Some say we should stop waitin' on de druids and burn de hive ourselves, and some say de Warchief sent us to stand with de Circle and not to run ahead of it." },
       },
       choices = {
-        { text = "Stand with the Circle. A broken line helps no one.", next = "BACK", reply = "Dat be de Warchief's own word, mon, and I tink it be de wise one.", fx = { align = { order = 1 } } },
-        { text = "Burn it now. Waiting only feeds the swarm.", next = "BACK", reply = "Ya sound like de young ones. Maybe dey be right, and maybe dat's how de elves lost so many de first time.", fx = { align = { order = -1 } } },
+        { text = "Stand with the Circle. A broken line helps no one.", next = "BACK", reply = "That be the Warchief's own word, mon, and I tink it be the wise one.", fx = { align = { order = 1 } } },
+        { text = "Burn it now. Waiting only feeds the swarm.", next = "BACK", reply = "Ya sound like the young ones. Maybe dey be right, and maybe that's how the elves lost so many the first time.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -786,7 +786,7 @@ P:NPC {
     },
     whisper_other = {
       lines = {
-        { id = "whisper_other_default", text = "Someting old dat sleeps under de sand to de south, mon, behind dat great wall. De loa won't name it, and so I won't guess. I just keep de wards up and de fires lit." },
+        { id = "whisper_other_default", text = "Somethin' old that sleeps under the sand to the south, mon, behind that great wall. De loa won't name it, and so I won't guess. I just keep the wards up and the fires lit." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -794,7 +794,7 @@ P:NPC {
     },
     loa = {
       lines = {
-        { id = "loa_default", text = "Dey say dis be no place for de livin', and dey say we should hold it anyway. Dat's de loa for ya, mon, dey never give ya de easy road." },
+        { id = "loa_default", text = "They say dis be no place for the livin', and they say we should hold it anyway. That's de loa for you, mon, they never give you the easy road." },
       },
       choices = {
         { text = "Then we hold it.", next = "BACK" },
@@ -803,7 +803,7 @@ P:NPC {
     },
   },
   topics = {
-    knows = { { id = "tp_knows", text = "I know de dead, de wounded, and de mojo dat keeps one from becomin' de other. Ask, and I'll tell ya what be safe to tell." } },
+    knows = { { id = "tp_knows", text = "I know the dead, the wounded, and the mojo that keeps one from becomin' the other. Ask, mon, and I'll tell you what be safe to tell." } },
     background = { { id = "tp_background", text = "I be Darkspear. De Warchief's Legion marched to de desert, and dey needed someone who could talk to what don't breathe." } },
     silithid_hives = { { id = "tp_silithid_hives", text = "Hive'Regal be de one we watch. It hums at night, mon, like a big drum under de ground, and I don't like de rhythm." } },
     ahn_qiraj = { { id = "tp_ahn_qiraj", text = "Behind de wall? De spirits go very quiet when I ask about dat. I've learned to stop askin'." } },

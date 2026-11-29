@@ -170,7 +170,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Few walk this far from the road without a reason, and fewer still find my fire on purpose. I am Doan Karhan, and if you are not a warlock, I'll ask you to keep your distance from the circle." },
-        { id = "h_warlock", when = { class = "WARLOCK" },
+        { id = "h_warlock", when = { ["not"] = { questDone = TODO_QUEST("The Orb of Soran'ruk") }, class = "WARLOCK" },
           text = "One of us, and a long way from your masters. You've come about the orb, I expect, or you will once you've heard of it." },
         { id = "h_low", when = { class = "WARLOCK", maxLevel = 19 },
           text = "One of us, though not yet far enough along for what I'd ask of you. Come back when your voidwalker obeys you without being told twice, and we'll talk about the orb." },
@@ -191,7 +191,7 @@ P:NPC {
         { text = "Why live out here alone?", next = "alone" },
         { text = "Something is bound inside that circle.", next = "circle" },
         { text = "How hard are the fragments to take, and who bleeds for them?", next = "fragments", when = { class = "WARLOCK" } },
-        { text = "I'll find your fragments. Whatever it takes.", next = "BUSINESS", when = { class = "WARLOCK" } },
+        { text = "I'll find your fragments. Whatever it takes.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("The Orb of Soran'ruk") }, class = "WARLOCK" } },
         { text = "What would the orb do for me, exactly?", next = "use", when = { class = "WARLOCK" } },
         { text = "My voidwalker keeps drifting toward your orb case.", next = "void", when = { class = "WARLOCK", pet = { family = "Voidwalker" } } },
         { text = "You hoard the Legion's tools, Doan.", next = "light", when = { class = { "PALADIN", "PRIEST" } } },
