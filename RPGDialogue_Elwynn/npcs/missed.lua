@@ -757,7 +757,10 @@ P:NPC {
     },
     show = {
       lines = { { id = "s_default", text = "Real magic? Go on, then, but do it small, because Argus threw a bucket of water at the last person who made sparks near his coal. I'll believe it when I've seen it." } },
-      choices = { { text = "Small it is. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = {
+        { text = "[Cup a small glow in your palm] There, and nowhere near the coal.", next = "BACK", reply = "It's real, and it doesn't even flicker! Bo said magic was all tricks and mirrors. Wait till I tell him he's wrong.", fx = { affinity = 1 } },
+        { text = "Small it is. Something else.", next = "BACK", fx = { affinity = 1 } },
+      },
     },
     ygrown = {
       lines = {
