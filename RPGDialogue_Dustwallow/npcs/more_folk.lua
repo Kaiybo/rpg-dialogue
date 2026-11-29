@@ -1,6 +1,7 @@
 -- More of Dustwallow Marsh: "Stinky" Ignatz (bogbean leaves for Morgan Stern), Balos Jacken (the deserters at
 -- Lost Point), Privateer Groy (akiris reed at the Theramore docks), Gregor MacVince (horse breeder), Michael
--- (stable master) and Zulrg (Brackenwall's weaponsmith). Voice: bibles/more_folk.md
+-- (stable master) and Zulrg (Brackenwall's weaponsmith); later, Drazzit Dripvalve and Gizzix Grimegurgle (the
+-- Steamwheedle camp by the Stonemaul Ruins). Voice: bibles/more_folk.md
 local P = RPGDialogueAPI:Pack("rpgd.dustwallow")
 local TODO_NPC, TODO_QUEST = P.TODO_NPC, P.TODO_QUEST
 
@@ -2731,5 +2732,312 @@ P:NPC {
     alcaz = { { id = "tp_alcaz", text = "An island prison. That's all ye'll get from me, an' it's more than I should've said." } },
     shaw = { { id = "tp_shaw", text = "Ye'll never see him comin'. That's all I'll say." } },
     _none = { { id = "tp_none", text = "Couldnae tell ye, even if I knew, an' I'm no' sayin' I do." } },
+  },
+}
+
+---------------------------------------------------------------------------
+-- Drazzit Dripvalve (by the Stonemaul Ruins; the outpost that isn't built yet)
+---------------------------------------------------------------------------
+P:NPC {
+  key = "dw_drazzit", id = TODO_NPC("Drazzit Dripvalve"), name = "Drazzit Dripvalve",
+  bible = "bibles/more_folk.md", role = "questgiver", tier = "quest",
+  communities = {}, temper = { "harried", "chatty" }, values = { "profit", "practical" },
+  notices = { "purse", "craft" },
+
+  impression = {
+    first = "He talked about a town that doesn't exist yet as if he could see it.",
+    third = "{name} met Drazzit Dripvalve, a Steamwheedle goblin camped near the Stonemaul Ruins with plans for a trading outpost in the marsh.",
+  },
+
+  barks = {
+    { id = "b_plan", text = "Sign here, sign there, and mind the mud, because the mud's on the books too!" },
+  },
+
+  greetings = {
+    { id = "g_default", text = "A customer, out here! Come in, pal, come in, and mind the stake with the red rag, because that's the future warehouse." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, friend? Good, good, repeat business is the backbone of any outpost, even one that's mostly tents." },
+    { id = "g_goreclaw", when = { questActive = TODO_QUEST("WANTED: Goreclaw the Ravenous") }, text = "Is that raptor dead yet? No? Then go and make it dead, pal, because every day it lives costs me another engineer's worth of worry." },
+    { id = "g_goreclaw_done", when = { questDone = TODO_QUEST("WANTED: Goreclaw the Ravenous") }, text = "The raptor-slayer returns! The crew still talk about you, buddy, and they talk about you a lot more fondly than they talk about me." },
+  },
+
+  notice = {
+    { id = "n_engineer", cat = "craft", when = { profession = "Engineering" },
+      text = "Is that a wrench on your belt? An engineer, out here, and me with a whole outpost to put up and two engineers short! We should talk, pal, we really should." },
+    { id = "n_rich", cat = "purse", when = { money = { min = 300000 } },
+      text = "That's a fine heavy purse, friend, and I've got a fine empty plot of land that would look lovely with your name on the deed. Think about it, that's all I'm sayin'." },
+  },
+
+  start = "hello",
+  nodes = {
+    hello = {
+      hub = true,
+      narr = "He has a rolled-up chart under one arm and a muddy survey stake in the other hand, and he waves both at you.",
+      lines = {
+        { id = "h_default", key = true, text = "Drazzit Dripvalve, Steamwheedle Cartel, and you're standing right in the middle of the finest trading outpost in all of Dustwallow Marsh. It's not built yet, sure, but give me a few crates and a few good weeks and you won't recognise the place." },
+        { id = "h_alliance", when = { faction = "Alliance" }, text = "Drazzit Dripvalve, Steamwheedle Cartel, at your service and Theramore's too, if Theramore's buying. We're setting up a little outpost down here on the south road, and a town by the sea full of soldiers is exactly the kind of neighbour a goblin likes." },
+        { id = "h_horde", when = { faction = "Horde" }, text = "Drazzit Dripvalve, Steamwheedle Cartel, and don't look so suspicious, pal, because we sell to Brackenwall just as happily as to Theramore. That's the whole idea of the place: a neutral outpost right in the middle of the marsh, where anybody's coin is good." },
+      },
+      again = {
+        { id = "h_again", text = "What else can I do you for? Talk fast, friend, because I'm billing myself by the hour." },
+        { id = "h_again2", text = "Go on, go on, I've got a minute, and a minute's cheap today." },
+        { id = "h_again3", text = "Anything else? Ask now, because once the walls go up my rates go up with them." },
+      },
+      choices = {
+        { text = "What outpost? I see tents and mud.", next = "outpost" },
+        { text = "How are you getting supplies out here?", next = "supplies" },
+        { text = "You look like a goblin with a raptor problem.", next = "raptor" },
+        { text = "Who's the other goblin with the bandages?", next = "gizzix" },
+        { text = "Theramore sent me to talk business.", next = "BUSINESS", when = { questActive = TODO_QUEST("Mission to Mudsprocket") } },
+        { text = "I heard you could use some help down here.", next = "BUSINESS", when = { any = { { questActive = TODO_QUEST("Help Mudsprocket") }, { questActive = TODO_QUEST("Help for Mudsprocket") } } } },
+        { text = "I've brought some of your zeppelin cargo.", next = "BUSINESS", when = { questActive = TODO_QUEST("Delivery for Drazzit") } },
+        { text = "An engineer could put up a lot of walls for you.", next = "engineer", when = { profession = "Engineering" } },
+        { text = "Good luck with the mud, Drazzit.", next = "END" },
+      },
+    },
+    outpost = {
+      lines = {
+        { id = "o_default", text = "Tents and mud today, pal, but tomorrow it's a dock and a warehouse and an inn with real beds, all of it right here on the south road. We're calling it Mudsprocket, which I'll admit isn't pretty, but it's honest, and the mud was here first." },
+      },
+      choices = {
+        { text = "Why build here, of all places?", next = "outpost_why" },
+        { text = "Mudsprocket? You could have picked something grander.", next = "outpost_name" },
+        { text = "Something else, Drazzit.", next = "BACK" },
+      },
+    },
+    outpost_why = {
+      lines = {
+        { id = "ow_default", text = "Because there's Theramore to the north and Brackenwall to the west, and nobody standing between them selling anything, and that's a gap in the market you could sail a zeppelin through. Ratchet's too far, Gadgetzan's further, and every traveller on this road needs boots, food and a bandage." },
+      },
+      choices = {
+        { text = "Right next to the Stonemaul Ruins, though?", next = "outpost_stonemaul" },
+        { text = "Trading with both sides is how peace gets made.", next = "BACK", reply = "Well, I wouldn't put it on a banner, but sure, pal, nobody shoots a merchant who's selling them dinner. Peace is good for business, and business is good for me.", fx = { align = { order = 1 } } },
+        { text = "Trading with both sides just arms them both.", next = "BACK", reply = "Arms, armour, soup, socks, whatever they're buying, friend. If they want to stab each other, that's their overhead, not mine.", fx = { align = { order = -1 } } },
+        { text = "Let's go back a step.", next = "BACK" },
+      },
+    },
+    outpost_stonemaul = {
+      big = true,
+      lines = {
+        { id = "os_default", text = "The ogres left, pal, after the black dragons burned the place, so the land's cheap and the neighbours are quiet, which is a bargain any way you count it. The dragons are further east in the Wyrmbog, and I've put that down as a risk, not a reason." },
+      },
+      choices = {
+        { text = "You'd build on a place dragons burned?", next = "BACK", reply = "Lightning doesn't strike twice, friend, and I'm told dragons are the same, mostly. Anyway, it's all in the small print." },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    outpost_name = {
+      lines = {
+        { id = "on_default", text = "Grander costs extra, buddy, because a grand name means a grand sign, and a grand sign means paint. Mudsprocket fits on a small board, and the board's already cut." },
+      },
+      choices = { { text = "Hard to argue with that. Something else.", next = "BACK" } },
+    },
+    supplies = {
+      lines = {
+        { id = "su_default", text = "Badly, pal, very badly, because our supply zeppelin came down in the marsh before it ever reached us, tools, food, medicine and all. Moxie's out at the wreck now, salvaging what she can, and the rest of us are eating whatever the ogre catches." },
+      },
+      choices = {
+        { text = "The zeppelin crashed? What happened?", next = "supplies_crash" },
+        { text = "What ogre?", next = "supplies_ogre" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    supplies_crash = {
+      lines = {
+        { id = "sc_default", text = "What always happens, friend: somethin' went bang that wasn't supposed to go bang, and then the whole thing went down. Nobody's blaming the pilot, much, though I've sent him a bill for the cargo." },
+      },
+      choices = {
+        { text = "A bill? He nearly died.", next = "BACK", reply = "Nearly, pal, nearly, and nearly doesn't come out of the budget. Besides, the bill's how I show him I care.", fx = { trait = { kind = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    supplies_ogre = {
+      lines = {
+        { id = "so_default", text = "Big fella who hangs around the camp and hunts, and he'll share what he brings back if you beat him at dice. I've lost three dinners to him this week, and I'm starting to think he cheats better than I do." },
+      },
+      choices = { { text = "Never gamble with an ogre. Something else.", next = "BACK" } },
+    },
+    raptor = {
+      lines = {
+        { id = "r_default", text = "Sharp eyes, pal, and sharp's what I need. There's a raptor out at Bloodfen Burrow west of here, Goreclaw, they call him, and he's already killed two of my engineers, so I've put a bounty on his head." },
+      },
+      choices = {
+        { text = "Two engineers dead? That's terrible.", next = "raptor_engineers" },
+        { text = "Show me the bounty.", next = "BUSINESS", when = { questBefore = TODO_QUEST("WANTED: Goreclaw the Ravenous") } },
+        { text = "Something else, Drazzit.", next = "BACK" },
+      },
+    },
+    raptor_engineers = {
+      big = true,
+      narr = "He stops tapping the stake against his boot for a moment.",
+      lines = {
+        { id = "re_default", text = "It is, it really is, and I don't say that just because of what they cost to ship out here. Good kids, both of them, and one of 'em could fix a steam pump blindfolded, and now I've got two empty bunks and a raptor who thinks my crew is a buffet." },
+      },
+      choices = {
+        { text = "I'll kill it for them, not for your bounty.", next = "BACK", reply = "Well, you'll take the bounty anyway, pal, because it's already written down. But thanks, I mean that.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Raise the bounty and you'll get it done faster.", next = "BACK", reply = "Raise it? I already thought about tripling it, and the budget nearly fainted. You're a hard one, friend, and I respect that.", fx = { align = { honor = -1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    gizzix = {
+      lines = {
+        { id = "gz_default", text = "That's Gizzix Grimegurgle, our medic, and the busiest goblin in the marsh right now, what with the bugs and the bites and the bruises. If you've got a minute, he's got a job, and he'll likely tell you about it whether you want to hear or not." },
+      },
+      choices = { { text = "I'll find him. Something else.", next = "BACK" } },
+    },
+    engineer = {
+      lines = {
+        { id = "e_default", text = "Couldn't they just! I'm two engineers short and a whole crate of tools short, so if you've got a spare afternoon and a hammer, pal, I'll find you a wall that needs you. I can't pay you yet, mind, but I'll remember your name when I can." },
+      },
+      choices = {
+        { text = "A town's worth building. I'll lend a hand.", next = "BACK", reply = "Now that's the spirit of the Cartel! Well, the spirit of the Cartel is profit, but this is close.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I don't work for promises, Drazzit.", next = "BACK", reply = "Smart, pal, very smart, because neither do I. Come back when there's coin in the box.", fx = { align = { light = -1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+  },
+
+  topics = {
+    background = { { id = "tp_bg", text = "Steamwheedle man, born and raised, and I've run stalls in Ratchet and a warehouse in Gadgetzan. This is the first time they've let me build something from nothing, and I'm not going to let a swamp beat me." } },
+    advice = { { id = "tp_ad", text = "Stay out of Bloodfen Burrow until that raptor's dead, and stay out of the Wyrmbog altogether, because the things in there don't haggle." } },
+    _none = { { id = "tp_none", text = "Never heard of it, pal, and if I can't sell it or build on it, I'm not sure I want to." } },
+  },
+}
+
+---------------------------------------------------------------------------
+-- Gizzix Grimegurgle (the outpost's medic)
+---------------------------------------------------------------------------
+P:NPC {
+  key = "dw_gizzix", id = TODO_NPC("Gizzix Grimegurgle"), name = "Gizzix Grimegurgle",
+  bible = "bibles/more_folk.md", role = "questgiver", tier = "quest",
+  communities = {}, temper = { "harried", "blunt" }, values = { "practical", "duty" },
+  notices = { "weary", "profession" },
+
+  impression = {
+    first = "He was stitching someone's arm and looking at mine.",
+    third = "{name} met Gizzix Grimegurgle, the medic in Drazzit's camp near the Stonemaul Ruins, who has run out of bandages.",
+  },
+
+  greetings = {
+    { id = "g_default", text = "Unless you're bleeding, pal, give me a second, and if you are bleeding, give me two, because I'm out of the good bandages." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you, still in one piece! That's the best news I've had all day, and it didn't cost me a single stitch." },
+    { id = "g_active", when = { questActive = TODO_QUEST("Catch a Dragon by the Tail") }, text = "Any wyrmtail yet? I've got a fella here with a bite the size of my hat, so hurry it up, friend." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Catch a Dragon by the Tail") }, text = "My wyrmtail supplier! The crew are walking around without whimpering, and I owe that to you." },
+  },
+
+  notice = {
+    { id = "n_weary", cat = "weary", when = { durability = { max = 0.3 } },
+      text = "Look at the state of you, pal! Sit down before you fall down, because I've no cot to spare and I'm not carrying you." },
+    { id = "n_firstaid", cat = "profession", when = { profession = "First Aid" },
+      text = "You tie a bandage like you've done it before, which puts you ahead of half this crew. If you've got any linen on you, friend, I'll take it as a professional courtesy." },
+  },
+
+  start = "hello",
+  nodes = {
+    hello = {
+      hub = true,
+      narr = "He wipes his hands on an apron that was white once, a long time ago.",
+      lines = {
+        { id = "h_default", key = true, text = "Gizzix Grimegurgle, medic, surgeon, and whatever else this outfit needs that comes with a needle. Between the bugs, the bites and the busted fingers, I'm treating more patients than Drazzit has workers, and I'm doing it with an empty bag." },
+        { id = "h_healer", when = { any = { { class = "PRIEST" }, { class = "DRUID" }, { class = "SHAMAN" }, { class = "PALADIN" } } }, text = "Gizzix Grimegurgle, the camp medic, and you're a healer, so don't pretend you're not, because I can see it on you. Your sort can close a wound with a word, which is very nice, but I bill by the stitch and I'm out of thread." },
+      },
+      again = {
+        { id = "h_again", text = "Anything else? Make it quick, I've got a fella waiting with his foot in a bucket." },
+        { id = "h_again2", text = "What else, friend? I'm listening, and I'm also boiling water, so stand back." },
+      },
+      choices = {
+        { text = "What happened to your supplies?", next = "supplies" },
+        { text = "What's hurting your crew the most?", next = "patients" },
+        { text = "You've found something that helps, I take it.", next = "herb" },
+        { text = "I'm a healer. Can I help your patients?", next = "healer", when = { any = { { class = "PRIEST" }, { class = "DRUID" }, { class = "SHAMAN" }, { class = "PALADIN" } } } },
+        { text = "I know wyrmtail. Where does it grow?", next = "herbalist", when = { profession = "Herbalism" } },
+        { text = "I'll let you get back to it.", next = "END" },
+      },
+    },
+    supplies = {
+      lines = {
+        { id = "s_default", text = "Same place everything else went, pal: down in the marsh with the zeppelin. Every bandage, every tonic and every bottle of the good stuff was on that ship, and Moxie's still digging through the wreck for whatever survived." },
+      },
+      choices = {
+        { text = "Can't Theramore spare you some?", next = "supplies_theramore" },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
+    supplies_theramore = {
+      lines = {
+        { id = "st_default", text = "Maybe, friend, if I wanted to walk all the way north and haggle with a quartermaster who thinks goblins are a type of mould. And Brackenwall's no better, since the orcs keep their bandages for orcs, so it's me and the marsh, same as always." },
+      },
+      choices = {
+        { text = "Then ask them nicely. Neighbours should help each other.", next = "BACK", reply = "Nicely, he says! All right, pal, all right, I'll try nicely, and when that fails, I'll try a bill.", fx = { align = { order = 1 } } },
+        { text = "Don't beg. Make do with what the marsh gives you.", next = "BACK", reply = "Now that's goblin thinking, friend. Never pay for what you can pick for free.", fx = { align = { order = -1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    patients = {
+      lines = {
+        { id = "p_default", text = "Bugs, mostly, because the marsh flies bite and the bites go bad, and then come the raptor wounds from out near Bloodfen, which are worse. Throw in a few lads who tested a steam pump with their thumbs, and that's my week." },
+      },
+      choices = {
+        { text = "The raptor wounds? From Goreclaw?", next = "patients_raptor" },
+        { text = "Something else, Gizzix.", next = "BACK" },
+      },
+    },
+    patients_raptor = {
+      lines = {
+        { id = "pr_default", text = "From him and his pack, and they don't bite clean, pal, they tear. I patched up who I could, but two of 'em never made it back to my tent, and Drazzit's taking that harder than he lets on." },
+      },
+      choices = { { text = "I'm sorry. Something else.", next = "BACK", fx = { affinity = 1 } } },
+    },
+    herb = {
+      lines = {
+        { id = "h_herb", text = "I have, and it's called wyrmtail, which ought to tell you where it grows. It closes a wound and dulls the pain better than anything else in my bag, but I've used the last of it, and the rest is out in the Dragonmurk and the Wyrmbog, east of here." },
+      },
+      choices = {
+        { text = "What does it look like?", next = "herb_look" },
+        { text = "I'll gather you some wyrmtail.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Catch a Dragon by the Tail") } },
+        { text = "Back to the other matter.", next = "BACK" },
+      },
+    },
+    herb_look = {
+      lines = {
+        { id = "hl_default", text = "Coiled stalks, like a spring somebody forgot to finish, and here's the strange part, friend: they pulse when you look at them. Don't ask me why, because I'm a medic, not a philosopher, and it works, which is all I need." },
+      },
+      choices = {
+        { text = "Pulsing plants near a dragon's lair? Is that safe?", next = "herb_dragons" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    herb_dragons = {
+      big = true,
+      lines = {
+        { id = "hd_default", text = "Safe? Pal, nothing in this marsh is safe, and the plants that grow near the black dragons are probably the least of it. But my patients aren't getting any better while I wonder, so I'll use it and keep an eye out for any of them sprouting scales." },
+      },
+      choices = {
+        { text = "Use what works. Your patients can't wait.", next = "BACK", reply = "Exactly, friend, and I'll write it down if anything strange turns up. So far it's only the itching.", fx = { align = { light = -1 } } },
+        { text = "Dragon-tainted herbs could do more harm than good.", next = "BACK", reply = "Could, sure, and so could the marsh flies, and so could Drazzit's cooking. I'll be careful, I promise, but I'll not stop.", fx = { align = { light = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    healer = {
+      lines = {
+        { id = "he_default", text = "Help? Pal, you can heal the whole tent if you like, and I'll even stop talking while you do it, which is a rare gift. Just don't make a habit of it, because if the crew find out a prayer's cheaper than me, I'm out of a job." },
+      },
+      choices = {
+        { text = "Healing should never cost a thing.", next = "BACK", reply = "Spoken like someone who's never paid for thread, friend. Still, I'll not argue while you're working for free.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll heal them, and you'll owe me one.", next = "BACK", reply = "Now you're talking my language, pal! Put it on the account, and I'll pay you back in stitches.", fx = { align = { honor = -1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    herbalist = {
+      lines = {
+        { id = "hb_default", text = "An herbalist, out here, when I need one most! It grows in the Dragonmurk and the Wyrmbog east of camp, all coiled up like a spring, and you'll know it when it starts pulsing at you." },
+      },
+      choices = { { text = "I'll keep an eye out. Something else.", next = "BACK" } },
+    },
+  },
+
+  topics = {
+    background = { { id = "tp_bg", text = "I patched up dock workers in Ratchet for years, pal, so I've seen every way a body can break. Out here it's the same, only wetter." } },
+    advice = { { id = "tp_ad", text = "Keep your wounds clean and your boots dry, friend, and you'll see half as much of me as the rest of this crew." } },
+    _none = { { id = "tp_none", text = "No idea, pal, and unless it's bleeding, I haven't got the time to find out." } },
   },
 }

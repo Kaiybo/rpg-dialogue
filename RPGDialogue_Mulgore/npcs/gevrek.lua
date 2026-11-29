@@ -1,7 +1,7 @@
 -- Camp Gev'rek: the Windshapers' camp in Mulgore. Voice: bibles/mulgore.md
 -- Skyborne facts ONLY from the brief (§10). Where the brief is silent, she stays vague.
 local P = RPGDialogueAPI:Pack("rpgd.mulgore")
-local TODO_NPC = P.TODO_NPC
+local TODO_NPC, TODO_QUEST = P.TODO_NPC, P.TODO_QUEST
 
 P:NPC {
   key = "ayessa", id = TODO_NPC("Ayessa Dawnsinger"), name = "Ayessa Dawnsinger",
@@ -374,5 +374,268 @@ P:NPC {
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother is the land, and the Windshapers have always listened to her through the wind. We hear her clearly here, more clearly than we ever did in the sky." } },
     the_elements = { { id = "tp_the_elements", text = "The wind spirits are our oldest friends, and they carried us down from the sky when the isle itself was failing. We still follow them, though now we follow them across the plains." } },
     _none = { { id = "tp_none", text = "I don't know. Down here, there's so much I don't know yet." } },
+  },
+}
+
+-- Muln Earthfury: leader of the Earthen Ring, at Gev'rek with the Windshapers (Forever).
+-- warcraft.wiki.gg Forever section: Ayessa called on him when her island in Skywall was failing; through him
+-- the Windshapers joined the Earthen Ring and the Horde; he and Ring forces went to Skywall against Rohash.
+-- Gloomrise (a tauren burial ground) is beset by spiders whose venom raises the dead; "The Broodmother"
+-- (Valraxx, a red-skinned night elf druid turned spider, serving a "Wild King" in a "Pact"); "A Darker Truth"
+-- (he will ask the Cenarion Circle). Everything beyond that he does not know, and says so.
+P:NPC {
+  key = "muln_earthfury", id = TODO_NPC("Muln Earthfury"), name = "Muln Earthfury", title = "The Earthen Ring", gender = "male",
+  bible = "bibles/mulgore.md", role = "questgiver", tier = "major",
+  communities = { "gevrek" }, temper = { "calm", "patient" }, values = { "devout", "loyal", "wise" },
+  likesTone = "polite",
+  spiritSensitive = true,
+  notices = { "race", "class" },
+  impression = {
+    first = "He listens to the ground before he answers you, as if it might speak first.",
+    third = "{name} met Muln Earthfury of the Earthen Ring at Camp Gev'rek, where the dead of Gloomrise will not rest.",
+  },
+
+  barks = {
+    { id = "mu_b_ground", text = "The ground beneath Gloomrise is restless, and the ancestors do not sleep well when it is." },
+    { id = "mu_b_wind", text = "The Windshapers hear the sky, and we hear the earth. Between us, little in Mulgore goes unheard." },
+    { id = "mu_b_brood", when = { questActive = TODO_QUEST("The Broodmother") }, text = "The broodmother waits in the dark below Gloomrise. Walk carefully, and let your ancestors walk with you." },
+  },
+
+  greetings = {
+    { id = "mu_g_default", text = "Peace, traveler. Sit a moment by the fire, for the Earth Mother is in no hurry, and neither am I." },
+    { id = "mu_g_tauren", when = { race = "Tauren" }, text = "Child of the plains, you are welcome at Gev'rek. The Earth Mother walks with you here, even so close to troubled ground." },
+    { id = "mu_g_back", when = { metBefore = true }, text = "You have come back to the plateau. Good; the fire is warm, and the spirits remember your step." },
+    { id = "mu_g_done", when = { questDone = TODO_QUEST("The Broodmother") }, text = "The broodmother is dead, and Gloomrise breathes a little easier for it. Yet the earth tells me the true trouble has only begun." },
+  },
+
+  notice = {
+    { id = "mu_n_shaman", cat = "class", when = { class = "SHAMAN" },
+      text = "The elements stir when you pass, young shaman, and they are not afraid of you. That is the first thing the Earthen Ring looks for in anyone." },
+    { id = "mu_n_druid", cat = "class", when = { class = "DRUID" },
+      text = "A druid, and the green is strong in you. I may have need of your Circle's wisdom before long, so keep your ears open in Moonglade." },
+    { id = "mu_n_tauren", cat = "race", when = { race = "Tauren" },
+      text = "The ancestors at Gloomrise may be your own kin, so what is done to them is done to all the tribes. I will not ask you to stand aside." },
+    { id = "mu_n_scourge", cat = "race", when = { race = "Scourge" },
+      text = "You walk after death by your own will, and the dead of Gloomrise walk by another's. The difference matters to me, and I hope it matters to you." },
+  },
+
+  start = "hello",
+  nodes = {
+    hello = {
+      hub = true,
+      lines = {
+        { id = "mu_h_default", key = true,
+          text = "I am Muln Earthfury of the Earthen Ring. We came to this plateau to stand with the Windshapers, but the earth has given us other work, and it is grim work." },
+        { id = "mu_h_active", when = { questActive = TODO_QUEST("The Broodmother") },
+          text = "You go to face the broodmother, then. Strike where her brood is thickest, and do not let her venom touch your blood if you can help it." },
+        { id = "mu_h_done", when = { questDone = TODO_QUEST("The Broodmother") },
+          text = "You saw what Valraxx became when she died, and so did I. A night elf of the green, turned to a spider's shape and set loose among our dead, is not something I can let lie." },
+        { id = "mu_h_truth", when = { questDone = TODO_QUEST("A Darker Truth") },
+          text = "I have sent word to the Cenarion Circle, as I promised. The druids are slow to answer, like old oaks, but they will answer." },
+      },
+      choices = {
+        { text = "What troubles Gloomrise, Earthfury?", next = "mu_gloom" },
+        { text = "How did the Earthen Ring come to know the Windshapers?", next = "mu_sky" },
+        { text = "Shamans and skyborne sharing a camp. That's an odd herd.", next = "mu_camp" },
+        { text = "What did Valraxx turn out to be?", next = "mu_valraxx", when = { questDone = TODO_QUEST("The Broodmother") } },
+        { text = "The elements near Gloomrise feel wrong to me, elder.", next = "mu_shaman", when = { class = "SHAMAN" } },
+        { text = "My ancestors may lie at Gloomrise, Earthfury.", next = "mu_kin", when = { race = "Tauren" } },
+        { text = "A night elf druid did this? My people will want answers.", next = "mu_kaldorei", when = { race = "NightElf", questDone = TODO_QUEST("The Broodmother") } },
+        { text = "Walk with the Earth Mother, Earthfury.", next = "END", fx = { affinity = 1 } },
+      },
+      again = {
+        { id = "mu_h_again1", text = "Ask what you will. The fire has plenty of wood, and I have patience enough for both of us." },
+        { id = "mu_h_again2", text = "There is more on your mind, I think. Speak it, and let the wind carry off what does not matter." },
+        { id = "mu_h_again3", when = { race = "Tauren" }, text = "Go on, child of the plains. An elder who will not answer questions is only a stone with horns." },
+      },
+    },
+
+    -- Gloomrise chain: hub -> gloom -> venom -> brood
+    mu_gloom = {
+      lines = {
+        { id = "mu_gl_default", text = "Gloomrise is a burial ground, sacred to the tauren since before Thunder Bluff was raised. Now spiders crawl among the graves, and where they bite, the dead get up and walk." },
+      },
+      choices = {
+        { text = "How can a spider's bite raise the dead?", next = "mu_venom" },
+        { text = "Spiders don't usually care much for graves.", next = "mu_venom" },
+        { text = "Something else, elder.", next = "BACK" },
+      },
+    },
+    mu_venom = {
+      lines = {
+        { id = "mu_ve_default", text = "No spider born of the Earth Mother carries such a venom, so something has made them this way. It poisons the ground itself, and the spirits of the ancestors cannot find their rest while their bones are stirred." },
+        { id = "mu_ve_scourge", when = { race = "Scourge" }, text = "No spider of the plains carries such a venom, and I think you know better than most what it is to be raised without asking. The spirits at Gloomrise did not choose this, and they cannot find their rest." },
+      },
+      choices = {
+        { text = "Then who made them this way?", next = "mu_brood" },
+        { text = "It sounds like Scourge work to me.", next = "mu_brood" },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    mu_brood = {
+      lines = {
+        { id = "mu_br_default", text = "The spiders answer to a broodmother called Valraxx, who nests deep in Gloomrise, and while she lives her children will keep coming. The Ring can calm the spirits, but someone must go down and end her." },
+        { id = "mu_br_done", when = { questDone = TODO_QUEST("The Broodmother") }, text = "Valraxx was their mother, and you have already ended her, for which the ancestors are grateful. Her children wander without a will now, and the Ring is calming the spirits they disturbed." },
+      },
+      choices = {
+        { text = "The dead deserve their rest. I'll see it done.", next = "BACK",
+          reply = "Spoken like one who honors the ancestors, whoever your own may be. Go with the Earth Mother's strength, and come back to the fire when it is done.",
+          fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Bones are bones, elder. I'll do it for the living.", next = "BACK",
+          reply = "Then do it for the living, and the dead will thank you whether you listen or not. The reason is yours; I only ask that the work be done well.",
+          fx = { align = { honor = -1 } } },
+        { text = "Burn the whole nest and the graves with it.", next = "BACK",
+          reply = "No. Fire would cleanse the spiders, but it would also scorch the ancestors' resting place, and that is a wound the tribes would not forgive. We cut out the sickness and leave the body whole.",
+          fx = { affinity = -1 } },
+        { text = "Something else, Earthfury.", next = "BACK" },
+      },
+    },
+
+    -- Skywall chain: hub -> sky -> rohash
+    mu_sky = {
+      lines = {
+        { id = "mu_sk_default", text = "Ayessa Dawnsinger called to me across the winds when her island in Skywall began to fail. The Earthen Ring does not ignore a cry from the elemental planes, so I listened, and then I went." },
+      },
+      choices = {
+        { text = "You went into Skywall yourself?", next = "mu_rohash" },
+        { text = "And through you they came to the Horde.", next = "mu_horde" },
+        { text = "Something else, elder.", next = "BACK" },
+      },
+    },
+    mu_rohash = {
+      lines = {
+        { id = "mu_ro_default", text = "I did, with others of the Ring at my side. Rohash's winds were turned against the skyborne, and we stood with them until the storm could be faced, though it cost them dearly all the same." },
+      },
+      choices = {
+        { text = "Facing an elemental lord takes courage.", next = "mu_horde" },
+        { text = "That's enough of the sky for now.", next = "BACK" },
+      },
+    },
+    mu_horde = {
+      lines = {
+        { id = "mu_ho_default", text = "Their island was lost, and they needed ground beneath their feet. I brought Ayessa's words to Thunder Bluff, and the tauren opened their arms, as the Earth Mother would want. Now the Windshapers stand with the Ring and the Horde both." },
+        { id = "mu_ho_ally", when = { faction = "Alliance" }, text = "Their island was lost, and the tauren had ground to spare, so the Windshapers came to the Horde. You are of the Alliance, and I know that sits strangely with you, but a people adrift goes where the hands reach out." },
+      },
+      choices = {
+        { text = "The Horde was right to take them in.", next = "BACK",
+          reply = "I believe so too, and Ayessa has given us no reason to doubt it. A tribe grows stronger when it makes room at its fire.",
+          fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Strangers from the sky could bring trouble with them.", next = "BACK",
+          reply = "They may, for no people comes without its old quarrels. But the tauren were strangers once too, wandering the plains with the centaur at our heels, and someone made room for us.",
+          fx = { align = { order = -1 }, trait = { skeptical = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+
+    -- Observation about the camp
+    mu_camp = {
+      lines = {
+        { id = "mu_ca_default", text = "It is, and you are not the first to say so. The Windshapers listen to the wind and the Ring listens to the earth, but the elements are one family, and so are those who hear them. Ayessa and I understand each other well enough." },
+      },
+      choices = {
+        { text = "What does Ayessa make of Mulgore?", next = "mu_ayessa" },
+        { text = "Something else, elder.", next = "BACK" },
+      },
+    },
+    mu_ayessa = {
+      lines = {
+        { id = "mu_ay_default", text = "She worries her people will never feel the ground is home, and she worries the tauren will tire of them. Neither will happen, I think, but she carries a whole people on her back, and that makes any leader worry. Speak with her yourself; she is kinder than she lets on." },
+      },
+      choices = {
+        { text = "I'll go and speak with her.", next = "BACK" },
+        { text = "Let us talk of other things.", next = "BACK" },
+      },
+    },
+
+    -- After the Broodmother: hub -> valraxx -> pact -> circle
+    mu_valraxx = {
+      lines = {
+        { id = "mu_va_default", text = "When she died, her spider's shape fell away, and beneath it lay a night elf, red of skin and dressed as a druid of the wild. That one of the green would choose to defile the dead troubles me more than the spiders ever did." },
+      },
+      choices = {
+        { text = "Did she say who she served?", next = "mu_pact" },
+        { text = "A druid betraying nature. That isn't madness, it's purpose.", next = "mu_pact" },
+        { text = "Something else, Earthfury.", next = "BACK" },
+      },
+    },
+    mu_pact = {
+      lines = {
+        { id = "mu_pa_default", text = "She served one she called the Wild King, as part of something named only the Pact. The spiders and the risen dead were an experiment, she said, a test for some conflict still to come, and I do not know what that means. I like not knowing even less." },
+      },
+      choices = {
+        { text = "Who could help us find out?", next = "mu_circle" },
+        { text = "Then we'd best find this Wild King before he finds us.", next = "mu_circle" },
+        { text = "That's enough dark news for one day.", next = "BACK" },
+      },
+    },
+    mu_circle = {
+      lines = {
+        { id = "mu_ci_default", text = "The Cenarion Circle, I think. If one of their own has gone astray, the druids will know her name, or they will want to. I will ask them, and I will ask carefully, for they are proud and they will not like the question." },
+        { id = "mu_ci_druid", when = { class = "DRUID" }, text = "Your own Circle, druid. If one of its children has gone astray, the elders of Moonglade will know her name, or they will want to. I will ask them, and you may hear the asking before I hear the answer." },
+      },
+      choices = {
+        { text = "Ask openly. If the Circle is clean, it has nothing to hide.", next = "BACK",
+          reply = "That is a young bull's way, and sometimes it is the right one. But a proud people pushed too hard closes its gates, and I would rather they open them to us.",
+          fx = { align = { order = -1 } } },
+        { text = "Go gently. The Circle shouldn't answer for one traitor.", next = "BACK",
+          reply = "Just so. One sick tree does not make a rotten forest, and Hamuul Runetotem would say the same. I will go gently, and I will listen hard.",
+          fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Something else, elder.", next = "BACK" },
+      },
+    },
+
+    -- Gated: shaman
+    mu_shaman = {
+      lines = {
+        { id = "mu_sh_default", text = "They should, for the earth at Gloomrise is sick with venom and the spirits there are angry and afraid. Listen to them, young shaman, but do not take their anger into yourself. A shaman who drinks a spirit's rage becomes its weapon." },
+      },
+      choices = {
+        { text = "I'll soothe them before I strike anything.", next = "BACK",
+          reply = "Then you have learned the first lesson the Ring teaches. The elements remember those who were gentle with them when they were hurt.",
+          fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Their anger is strength. I'll put it to use.", next = "BACK",
+          reply = "Many young shamans think so, and some of them learn otherwise in time. Be careful, for the spirits will not always want to be put down again.",
+          fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Something else, elder.", next = "BACK" },
+      },
+    },
+
+    -- Gated: tauren
+    mu_kin = {
+      lines = {
+        { id = "mu_ki_default", text = "Then this is your fight before it is mine. The tribes have laid their dead on that hill for many generations, and every tauren who walks the plains carries a little of Gloomrise in their blood. When you go there, go as kin, not as a stranger with a blade." },
+      },
+      choices = {
+        { text = "I'll go as kin, and I'll go angry.", next = "BACK",
+          reply = "Anger is honest, and I will not tell you to bury it. Only let it serve the ancestors, and not the other way around.",
+          fx = { affinity = 1, standing = { gevrek = 1 } } },
+        { text = "I'd rather we spoke of other things.", next = "BACK" },
+      },
+    },
+
+    -- Gated: night elf after the Broodmother
+    mu_kaldorei = {
+      lines = {
+        { id = "mu_ka_default", text = "I do not blame your people for one who strayed, and I will not let others blame them either. But Valraxx wore the shape of the Circle's own magic, so the druids of your land must hear of this. Your word may carry farther in Darnassus than mine ever could." },
+      },
+      choices = {
+        { text = "I'll carry word to my people myself.", next = "BACK",
+          reply = "Then the Earth Mother and Elune will both be glad of you. Tell them a tauren asked, and that he asked with respect.",
+          fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "This shame belongs to my people. Let us handle it.", next = "BACK",
+          reply = "I understand the wish, and I honor it. But she struck at tauren dead, so I will be asking my own questions all the same, quietly.",
+          fx = { align = { honor = -1 } } },
+        { text = "Something else, Earthfury.", next = "BACK" },
+      },
+    },
+  },
+
+  topics = {
+    gloomrise = { { id = "mu_tp_gloomrise", text = "A sacred burial ground of the tauren, near the plateau. The dead there should sleep under the Earth Mother's hand, and they will again." } },
+    earth_mother = { { id = "mu_tp_earth_mother", text = "She is the land beneath us and the sky above, An'she by day and Mu'sha by night. Every shaman of the Ring learns to hear her first, before any element." } },
+    the_elements = { { id = "mu_tp_elements", text = "Earth, fire, water and air, and the spirit that binds them. The Earthen Ring exists to keep them in balance, and to listen when they cry out." } },
+    cenarion_circle = { { id = "mu_tp_circle", text = "Wise in the ways of the green, and slow to trust. Hamuul Runetotem walks among them, which is why I believe they will answer us." } },
+    cairne = { { id = "mu_tp_cairne", text = "The High Chieftain is the strength of the tauren, and he opened Mulgore to the Windshapers without a moment's doubt. The Earth Mother chose well in him." } },
+    _none = { { id = "mu_tp_none", text = "That, I do not know. The earth keeps many secrets, and it has not told me that one." } },
   },
 }
