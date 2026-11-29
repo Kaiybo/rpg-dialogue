@@ -1573,7 +1573,7 @@ P:NPC {
 
   notice = {
     { id = "n_miner", cat = "craft", when = { profession = { "Mining", "Engineering" } },
-      text = "A miner! Have you ever seen Gordunni cobalt? Nobody has, my friend, well, except the ogres, and that's the problem with the supply chain." },
+      text = "You know your ore! Have you ever seen Gordunni cobalt? Nobody has, my friend, well, except the ogres, and that's the problem with the supply chain." },
   },
 
   start = "hello",
