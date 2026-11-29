@@ -375,7 +375,7 @@ P:NPC {
         { text = "They say you left the Night Watch.", next = "watch" },
         { text = "How do I prove myself?", next = "prove" },
         { text = "What do you know about the worgen?", next = "worgen" },
-        { text = "Seen anything strange out there lately?", next = "ravenhill" },
+        { text = "Seen anything strange out there lately?", next = "ravenhill", when = { ["not"] = { questDone = TODO_QUEST("Raven Hill") } } },
         { text = "You look like a man who prays before he hunts.", next = "priest", when = { class = "PRIEST" } },
         { text = "Let me ride out with you.", next = "paladin", when = { class = "PALADIN" } },
         { text = "I've stood a watch or two myself.", next = "warrior", when = { class = "WARRIOR" } },
@@ -1420,7 +1420,7 @@ P:NPC {
       choices = {
         { text = "You don't sound fond of Stormwind.", next = "stormwind" },
         { text = "What does the Council do?", next = "council" },
-        { text = "Has Darkshire caught any criminals lately?", next = "ward" },
+        { text = "Has Darkshire caught any criminals lately?", next = "ward", when = { ["not"] = { questDone = TODO_QUEST("Crime and Punishment") } } },
         { text = "What would you do, in Stormwind's place?", next = "place" },
         { text = "My family sits in the House of Nobles.", next = "noble", when = { origin = "human_minor_noble" } },
         { text = "Ward's dead. Was that justice, or a message?", next = "justice", when = { questDone = TODO_QUEST("Crime and Punishment") } },

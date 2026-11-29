@@ -499,6 +499,7 @@ P:NPC {
   greetings = {
     { id = "g_pamela", when = { ["not"] = { questDone = TODO_QUEST("Auntie Marlene") } }, text = "Have you come from the east, from Darrowshire? Please, have you seen a little girl on the road?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Auntie Marlene") }, metBefore = true }, text = "Oh, you came back to me! Did you find... no, I'll let you speak first, as I promised myself I would." },
+    { id = "g_found", when = { questDone = TODO_QUEST("Auntie Marlene") }, text = "You came back to me. I've been sitting with what you told me about Pamela, and it's easier to bear with a little company." },
   },
 
   notice = {
@@ -597,6 +598,7 @@ P:NPC {
         { text = "Something terrible happened to Darrowshire, Marlene.", next = "xmage", when = { class = "MAGE" } },
         { text = "What frightens you most on Sorrow Hill, Marlene?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "I'll look for Pamela.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Auntie Marlene") } }, fx = { affinity = 3, trait = { kind = 1 } } },
+        { text = "Be at peace, Marlene.", next = "END", when = { questDone = TODO_QUEST("Auntie Marlene") } },
         { text = "What happened at Darrowshire?", next = "darrowshire" },
         { text = "Tell me about Pamela.", next = "pamela" },
         { text = "There's a strange gnome wandering about here.", next = "gnome", when = { questActive = TODO_QUEST("A Strange Historian") } },
@@ -1019,6 +1021,7 @@ P:NPC {
         { text = "What was Caer Darrow like before the Barovs fell, Eva?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Gandling is dead, Eva. The school has lost its master.", next = "xcl_scholo", when = { cleared = "Scholomance" } },
         { text = "I'll help you rest.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Kirtonos the Herald") } }, reply = "Rest? How kind you are, and how strange to hear it from the living. Go gently through the house, then, and if you find the master's guests below, do not let them keep you.", fx = { affinity = 2, trait = { kind = 1 }, align = { light = 1 } } },
+        { text = "Rest well, Eva. You've both earned it.", next = "END", when = { questDone = TODO_QUEST("Kirtonos the Herald") }, reply = "Thank you. Lucien says the same, in his way, which is to say nothing and bow very low.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Should Caer Darrow's gardens be burned clean or regrown?", next = "xdruid", when = { class = "DRUID" } },
         { text = "I'm here for the Scholomance, not for ghosts.", next = "END", reply = "Of course, {g:sir|madam}. Mind the stairs as you go, and mind what waits at the bottom of them.", fx = { affinity = -1, align = { light = -1 } } },
       },

@@ -134,6 +134,7 @@ P:NPC {
           text = "Go to the smithy in Goldshire. Hand Argus the note and stand there till he reads it, or he'll use it to light the forge." },
         { id = "h_return", tags = { "news" }, when = { questRecent = { TODO_QUEST("Return to Verner"), days = 3 } },
           text = "Shoes! Real shoes, from real iron, so he came through after all. Don't tell him I said so, or he'll be unbearable." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Return to Verner") }, text = "Osgood, the smith. The Guard still takes most of my iron, but Argus came through with enough to shoe the town's horses, so I've stopped complaining about him. Mostly." },
         { id = "h_scales", when = { questActive = TODO_QUEST("Underbelly Scales") },
           text = "I need underbelly scales from the black whelps that wander south of the lake. Argus wants paying, and scales are the only coin I've got." },
         { id = "h_gnolls", when = { questBefore = TODO_QUEST("A Baying of Gnolls") },

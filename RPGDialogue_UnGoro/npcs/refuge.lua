@@ -722,7 +722,7 @@ P:NPC {
   notice = {
     { id = "n_weary", cat = "weary", place = "before", when = { resSick = true },
       text = "Oh no, you got hurt down there too? Sit down and drink something, friend, it's on the expedition's account, because everybody keeps getting hurt down there." },
-    { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
+    { id = "n_lock_shadow", cat = "lock_shadow", when = { ["not"] = { questDone = TODO_QUEST("A Little Help From My Friends") }, class = "WARLOCK" },
       text = "Your shadow's darker than everyone else's, and it doesn't move quite right, and I don't know anything about magic, but I've been staring at the dark for days looking for Ringo! Please tell me you've seen him out there." },
   },
 

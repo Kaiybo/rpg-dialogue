@@ -1324,6 +1324,8 @@ P:NPC {
         { text = "Who would hire a company like ours out here?", next = "xpt_company", when = { party = { size = 4 }, faction = "Alliance" } },
         { text = "I'll see what I can find.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") } }, reply = "Splendid. Do hurry, though, because Alexi has a terrible habit of getting there first.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I won't help a man who'd murder his own brother.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") } }, reply = "Murder? It's an inheritance dispute, {class}, with very sharp edges. Off you go, then, and do mind the ghouls.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "Enjoy the fortune, Weldon. It's yours now.", next = "END", when = { questDone = TODO_QUEST("The Last Barov") }, reply = "I intend to, every copper of it, and I'll think of you fondly while I count.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "That fortune cost your brother his head, Weldon.", next = "END", when = { questDone = TODO_QUEST("The Last Barov") }, reply = "It cost him nothing he was still using, {class}. Do mind the ghouls on your way out.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Did your family really give Caer Darrow to the Cult?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What did your family's fall cost Lordaeron, Weldon?", next = "xapala", when = { class = "PALADIN" } },
         { text = "You'd hire a sword against your own brother.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },

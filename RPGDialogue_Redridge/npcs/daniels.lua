@@ -145,6 +145,7 @@ P:NPC {
           text = "Bring me all four bottles, mind, and don't drink them on the way. I'll know; I always know." },
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Dry Times"), days = 3 } },
           text = "Listen to that room. That's the sound of Lakeshire forgetting about orcs for an evening, and you did that." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Dry Times") }, text = "Daniels. I keep the bar, and thanks to you there's finally something behind it again. Pull up a stool, because the lager's cold and the room's in a better mood than it's been all year." },
         { id = "h_wiley", when = { metBefore = true },
           text = "Wiley's in the corner, if you're looking for him. Nobody's ever looking for Wiley, except the ones who are." },
         { id = "h_skyborne", when = { race = "Skyborne" },

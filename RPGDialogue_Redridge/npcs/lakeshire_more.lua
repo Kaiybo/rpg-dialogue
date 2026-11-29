@@ -550,6 +550,7 @@ P:NPC {
           text = "Did you look in the lake yet? Mom says there's nasty things down there, but you look like you've fought nasty things before, haven't you?" },
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Hilary's Necklace"), days = 5 } },
           text = "Hilary hasn't taken it off once since you brought it back, not even for bed, and Effsee keeps trying to bat it, so she sleeps with her hand on it." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Hilary's Necklace") }, text = "I'm Shawn, and that's Hilary, and that's her cat Effsee. Hilary got her necklace back, so now we just fish, and nobody's dropped anything in the lake since, not even once." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Wow, a real warrior! Hilary, look, it's a real warrior, with armour! Have you killed an orc? Have you killed lots of orcs?" },
         { id = "h_apriest", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") }, class = "PRIEST", faction = "Alliance" }, text = "Are you a priest? My mom says priests can talk to the Light, so could you ask it where Hilary's necklace went?" },
         { id = "h_druidcl", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") }, class = "DRUID", faction = "Alliance" }, text = "Are you really a druid? Hilary says druids can turn into seals and swim all day, and if that's true, you could find her necklace in no time!" },
@@ -575,6 +576,7 @@ P:NPC {
         { text = "Aren't you frightened of what walks with me, Shawn?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Did Hilary lose her necklace in the lake, Shawn?", next = "xdsham", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") }, class = "SHAMAN", faction = "Alliance" } },
         { text = "I'll keep an eye out for it.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") } }, fx = { affinity = 1 } },
+        { text = "Look after Hilary, Shawn.", next = "END", when = { questDone = TODO_QUEST("Hilary's Necklace") } },
       },
     },
 

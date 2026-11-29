@@ -188,6 +188,7 @@ P:NPC {
         { text = "Did the Blackrock shamans hurt you, Keeshan?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Rend Blackhand's Spire is broken, Corporal. They won't boast about it now.", next = "xcl_ubrs", when = { cleared = "Upper Blackrock Spire", faction = "Alliance" } },
         { text = "Let's get moving.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Missing In Action") } } },
+        { text = "Rest easy, Corporal.", next = "END", when = { questDone = TODO_QUEST("Missing In Action") } },
       },
     },
 

@@ -1145,6 +1145,8 @@ P:NPC {
         { text = "I'll look for the deeds.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") } }, reply = "Splendid. Find them, and the house of Barov will remember you, which is more than it remembers most.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Should the Barov lands be returned to the land itself?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "I won't do a Barov's dirty work, living or dead.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") } }, reply = "Then go and find dirtier work elsewhere. There's plenty of it in the Plaguelands.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "Enjoy the deeds, Alexi. They're yours now.", next = "END", when = { questDone = TODO_QUEST("The Last Barov") }, reply = "I shall, though I can't feel the paper any more, which takes some of the pleasure out of it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "You had your own brother killed, Alexi. I won't forget it.", next = "END", when = { questDone = TODO_QUEST("The Last Barov") }, reply = "Nor will I, and I find I sleep perfectly well, chiefly because I don't sleep at all.", fx = { affinity = -1, align = { honor = 1 } } },
       },
     },
     xmage = {
