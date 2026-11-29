@@ -85,6 +85,7 @@ P:NPC {
           text = "Kor'ghan know how to make the antidote, mon, and he be in the Cleft of Shadow in Orgrimmar. Hurry, because my legs already stopped listening to me." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Need for a Cure"), days = 3 } },
           text = "You saved my life, mon, plain and simple. Now Kor'ghan gonna march me through more of his rituals until I prove myself, more boars and more scorpid tails, so maybe I owe you less than I thought." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Need for a Cure") }, text = "Rhinag, mon, of the Darkspear. The venomtail poison be out of my blood, thanks to you, and now Kor'ghan got me huntin' boars to pay for bein' careless." },
         { id = "h_later", when = { questLater = { TODO_QUEST("Need for a Cure"), days = 7 } },
           text = "I carry the antidote everywhere now, mon, a little flask on a cord. Kor'ghan never said I told you so, but he didn't have to." },
       },
@@ -102,6 +103,7 @@ P:NPC {
         { text = "The farm seems quiet, apart from the scorpids.", next = "rh_quiet" },
         { text = "What will you do, once Kor'ghan's lessons are done?", next = "w2after" },
         { text = "Hold on, Rhinag.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Need for a Cure") } } },
+        { text = "Mind the venomtails, Rhinag.", next = "END", when = { questDone = TODO_QUEST("Need for a Cure") } },
       },
     },
     sting = {

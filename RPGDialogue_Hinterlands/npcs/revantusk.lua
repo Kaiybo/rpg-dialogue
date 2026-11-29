@@ -1540,6 +1540,7 @@ P:NPC {
           text = "Those Vilebranch thieves took my tools in the raid, the good set. Try the temples up in the northeast, or Skulk Rock, and bring them back, because they mean the world to me." },
         { id = "h_tools_done", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Vilebranch Hooligans"), days = 3 } },
           text = "My tools! I still can't believe you found them. I've been using them all day just to feel the weight of them in my hands again." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Vilebranch Hooligans") }, text = "Smith Slagtree, and I keep the forge for Revantusk, as an orc of the Horde should for allies who kept faith. My good tools are back on the bench where they belong, so nobody leaves this village with a split shield." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" },
           text = "The old Horde had warlocks, {class}, and every orc my age remembers what their fire cost us. Stand on the far side of the anvil and we'll get along fine." },
         { id = "h_roguecl", when = { ["not"] = { questDone = TODO_QUEST("Vilebranch Hooligans") }, class = "ROGUE", faction = "Horde" },

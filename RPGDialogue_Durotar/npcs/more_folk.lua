@@ -1581,6 +1581,7 @@ P:NPC {
           text = "You still have my bundle? Follow the road north and east to Razor Hill, and give it to Innkeeper Grosk at the inn. Tell him Ukor is sorry it took so long." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("A Peon's Burden"), days = 3 } },
           text = "Grosk has his bundle, then, and nothing spoiled? That's a weight off me twice over. You've been kinder to a peon than most would trouble to be." },
+        { id = "h_after", when = { questDone = TODO_QUEST("A Peon's Burden") }, text = "I am Ukor, and I'm only a peon, but Grosk had his bundle in the end, thanks to you. My legs are my own again, and I've learned to rest them before they quit on me." },
         { id = "h_later", when = { questLater = { TODO_QUEST("A Peon's Burden"), days = 7 } },
           text = "I've been up and down that road twice since you helped me, and I rest at the halfway rock now, the way I should have before. A peon learns slowly, but he learns." },
       },

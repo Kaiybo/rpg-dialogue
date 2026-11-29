@@ -223,6 +223,7 @@ P:NPC {
           text = "Quintis saw gnolls, so the Woodpaw camps in the south are where we start. Gnolls keep what they scavenge and fight over it, so if they found Raschal's packs, they'll still have them." },
         { id = "h_after", tags = { "news" }, when = { questRecent = { TODO_QUEST("Thalanaar Delivery"), days = 5 } },
           text = "Falfindel has his parcel, and that's Raschal's last errand finished, whatever became of him. Thank you, {name}. I'll write it in the log in his name." },
+        { id = "h_settled", when = { questDone = TODO_QUEST("Thalanaar Delivery") }, text = "Ginro Hearthkindle. I handle the stronghold's dispatches, and Raschal's last one reached Falfindel, thanks to you. I still look up when the door opens, though I know it won't be him." },
         { id = "h_dd_shalzaru", tags = { "news" }, when = { questDone = TODO_QUEST("Against Lord Shalzaru") }, text = "The dispatch about Lord Shalzaru crossed my table this morning, and your name was in it. It's a pleasant change to send good news to Darnassus for once." },
       },
       again = {
@@ -240,6 +241,7 @@ P:NPC {
         { text = "I can read a trail. Where did Raschal land?", next = "trail", when = { ["not"] = { questDone = TODO_QUEST("Thalanaar Delivery") }, class = { "ROGUE", "HUNTER" } } },
         { text = "Does Darnassus answer your reports?", next = "darnassus", when = { faction = "Alliance" } },
         { text = "I'll keep an eye out for him.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Thalanaar Delivery") } } },
+        { text = "Raschal's errand is done, Ginro. Rest easy.", next = "END", when = { questDone = TODO_QUEST("Thalanaar Delivery") } },
       },
     },
 

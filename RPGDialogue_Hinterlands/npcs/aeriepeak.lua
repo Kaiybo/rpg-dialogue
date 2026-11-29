@@ -806,6 +806,7 @@ P:NPC {
           text = "Rhapsody Shindigger's got a camp out east o' here, brewin' who knows what. Go see what he wants, because I'm no' goin'." },
         { id = "h_saved", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Saving Sharpbeak"), days = 3 } },
           text = "Sharpbeak hasnae left his mother's side since ye brought him back, an' Keenclaw let me near him this mornin', for the first time. I'll no' forget it." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Saving Sharpbeak") }, text = "Gryphon Master Talonaxe. I keep the aviary, an' the trolls keep tryin' tae get at the aeries, an' I keep stoppin' 'em. Young Sharpbeak's home wi' his mother, thanks tae ye, so I'm in a better temper than most days." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage, is it? The gryphons don't like the crackle o' the arcane, {class}, so stand downwind o' the nests if ye please." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },

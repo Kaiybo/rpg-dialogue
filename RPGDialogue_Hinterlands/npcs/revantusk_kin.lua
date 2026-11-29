@@ -16,6 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "g_cage", when = { ["not"] = { questDone = TODO_QUEST("Return to Primal Torntusk") } }, text = "You climbed all de way up here? Den you either be very brave or very lost, an' I be hopin' for brave." },
+    { id = "g_home", when = { questDone = TODO_QUEST("Return to Primal Torntusk") }, text = "You find old Torntusk again, mon. My mate keeps me close since de cage, an' I find I don't mind it." },
     { id = "g_kidnap", when = { questActive = TODO_QUEST("Kidnapped Elder Torntusk!") }, text = "My mate sent you. Course she did; she never could leave a ting alone, an' dat be why I married her." },
     { id = "g_key", when = { questActive = TODO_QUEST("Recover the Key!") }, text = "De key, mon, you got de key? Dis cage be gettin' smaller every day, or I be gettin' bigger." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "An Alliance face at de top of Jintha'Alor. Strange days, but I be in no position to be choosy about my visitors." },
@@ -68,6 +69,7 @@ P:NPC {
         { text = "What do you think of the Wildhammer?", next = "xwild", when = { faction = "Alliance" } },
         { text = "Who is this priestess who wants your blood?", next = "hexx" },
         { text = "Hold on. I'll get you out.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Return to Primal Torntusk") } } },
+        { text = "Rest well, Elder.", next = "END", when = { questDone = TODO_QUEST("Return to Primal Torntusk") } },
         { text = "Hexx wanted you for her altar, Elder. Why you?", next = "dd_hexx", when = { questDone = TODO_QUEST("Wanted: Vile Priestess Hexx and Her Minions") } },
       },
     },
