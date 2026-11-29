@@ -1074,7 +1074,7 @@ P:NPC {
         { text = "Oozes burn nicely, if you know the spell.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "I could fish your bag out of the ooze. Quick fingers.", next = "xrogue", when = { ["not"] = { questDone = TODO_QUEST("Digging Through the Ooze") }, class = "ROGUE", faction = "Alliance" } },
         { text = "What's waiting for me out by Ironbeard's Tomb?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
-        { text = "What do you say at the tomb, Sida?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
+        { text = "Do you say prayers at Ironbeard's Tomb, Sida?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Should the tomb be cleansed of the oozes for good, Sida?", next = "xapala", when = { class = "PALADIN" } },
         { text = "The oozes are spreading through the tomb. Should it be cleansed?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "What are those oozes at Ironbeard's Tomb, Sida?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },

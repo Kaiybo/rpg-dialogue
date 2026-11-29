@@ -56,7 +56,7 @@ P:NPC {
         { text = "You've got a goat eating your hat, Penny.", next = "goat" },
         { text = "Would you stable a ram from Dun Morogh?", next = "ram", when = { race = { "Dwarf", "Gnome" } } },
         { text = "My warhorse needs a good brushing. Can you help?", next = "warhorse", when = { class = "PALADIN", minLevel = 40 } },
-        { text = "Tell me more about Bramble the goat.", next = "e3_bramble" },
+        { text = "Is that a goat I see in your stable, Penny?", next = "e3_bramble" },
         { text = "Goodbye, Penny.", next = "END" },
       },
     },

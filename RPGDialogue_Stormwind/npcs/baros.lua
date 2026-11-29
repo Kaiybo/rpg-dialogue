@@ -358,7 +358,7 @@ P:NPC {
         { text = "Do you ever pray in the Cathedral you helped build?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What would justice look like for the Stonemasons, Architect?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Did you leave room for anything green when you drew the city, Architect?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "What lies beneath the Mage Quarter that even you won't map, Baros?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "What lies beneath the Slaughtered Lamb, Baros? Have you ever mapped it?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Would you like to know what the stone of this city thinks, Baros?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "What does an architect make of the night elves?", next = "bx_nelf" },
         { text = "You seem to have a grievance with Darnassus, Architect.", next = "bx_xnelf", when = { race = "NightElf" } },

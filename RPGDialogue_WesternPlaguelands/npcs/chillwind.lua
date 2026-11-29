@@ -1028,7 +1028,7 @@ P:NPC {
         { text = "Would the elements upset your work, Arbington?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "The Scholomance is finished, Arbington. Gandling is dead.", next = "xcl_scholo", when = { cleared = "Scholomance", faction = "Alliance" } },
         { text = "I'll get what you need.", next = "END", fx = { affinity = 1 } },
-        { text = "What have you read about the Scholomance that frightens you?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Have you read about the Scholomance, Arbington? What frightens you most?", next = "xapala", when = { class = "PALADIN" } },
         { text = "I'd guess warriors break a lot of your glassware, Arbington.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Why wouldn't the beasts go near Caer Darrow?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do your brews harm the land as well as the Scourge?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },

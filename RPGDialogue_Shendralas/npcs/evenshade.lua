@@ -160,7 +160,7 @@ P:NPC {
         { text = "Could these ruins be held against the Magram?", next = "xwarrior", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "What hides in these ruins that I should know of?", next = "xrogue", when = { class = { "ROGUE", "HUNTER" } } },
         { text = "The spirits of this land are uneasy, archmage.", next = "xshaman", when = { class = "SHAMAN" } },
-        { text = "You speak to me coldly, archmage. Why?", next = "prej", when = { prejudiced = true } },
+        { text = "Why do you hold my people's past against me, archmage?", next = "prej", when = { prejudiced = true } },
         { text = "Farewell, archmage.", next = "END" },
       },
     },

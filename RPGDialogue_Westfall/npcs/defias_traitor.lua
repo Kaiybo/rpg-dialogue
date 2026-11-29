@@ -130,7 +130,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, ask, but keep one eye on the road while you do." },
       },
       choices = {
-        { text = "Some of those men you drank with were friends of yours?", next = "dd_traitor_k", when = { killed = { name = "Defias", min = 40 } } },
+        { text = "Were any of the Defias I've killed friends of yours?", next = "dd_traitor_k", when = { killed = { name = "Defias", min = 40 } } },
 
         { text = "Why did you turn on them?", next = "why" },
         { text = "Something must be waiting for us in Moonbrook.", next = "moonbrook" },

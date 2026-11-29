@@ -541,7 +541,7 @@ P:NPC {
       again = { { id = "rd_again", text = "What else? Ask it out here, where the beasts can hear an' the guards cannae." } },
       choices = {
         { text = "How do I keep my beast loyal?", next = "loyal" },
-        { text = "What's this about falling down dead?", next = "feign", when = { minLevel = 24 } },
+        { text = "Is it true a hunter can learn to play dead, Grif?", next = "feign", when = { minLevel = 24 } },
         { text = "I've heard of an ancient who grows a bow in Felwood.", next = "rhok", when = { minLevel = 55 } },
         { text = "That's enough of the road. Something else.", next = "hello" },
       },

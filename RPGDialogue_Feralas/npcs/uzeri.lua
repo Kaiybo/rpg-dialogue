@@ -61,7 +61,7 @@ P:NPC {
         { text = "Binding spirits in jars is cruel, Uzer'i.", next = "shaman", when = { class = { "SHAMAN", "DRUID" } } },
         { text = "Is my companion's spirit safe from you?", next = "hunter", when = { class = "HUNTER" } },
         { text = "What work do you have?", next = "BUSINESS" },
-        { text = "Which jar holds the spirit that owes you money?", next = "w7_jar" },
+        { text = "Which of your jars has the best story, Uzer'i?", next = "w7_jar" },
         { text = "Later, witch doctor.", next = "END" },
       },
     },

@@ -846,7 +846,7 @@ P:NPC {
       choices = {
         { text = "Why does everyone here fear the volcano so much?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Is Un'Goro too dangerous for the expedition?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "You keep mentioning Ringo.", next = "ringo" },
+        { text = "Who is Ringo, Spraggle?", next = "ringo" },
         { text = "How do supplies even get here?", next = "supplies" },
         { text = "What brought you out here?", next = "gadgetzan" },
         { text = "Ringo must be glad to be home.", next = "ringo_after", when = { questDone = TODO_QUEST("A Little Help From My Friends") } },

@@ -604,7 +604,7 @@ P:NPC {
         { text = "Why not go to Darnassus yourself?", next = "go" },
         { text = "How did someone like you become a rogue?", next = "rogue" },
         { text = "Is this how all elves go courting?", next = "court", when = { race = { "Human", "Dwarf", "Gnome" } } },
-        { text = "What would you say to her, if you were brave?", next = "w_say" },
+        { text = "What would you say to Syurna, if you were brave?", next = "w_say" },
         { text = "Good luck with that.", next = "END" },
       },
     },

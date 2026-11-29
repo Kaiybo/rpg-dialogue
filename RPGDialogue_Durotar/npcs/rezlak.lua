@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "What happened to your caravans?", next = "caravans" },
         { text = "What's a goblin doing working for the orcs?", next = "orcs" },
-        { text = "Tell me about this Gazlowe.", next = "gazlowe" },
+        { text = "Who's your boss out here, Rezlak?", next = "gazlowe" },
         { text = "I'm Alliance. Why deal with me at all?", next = "alliance", when = { faction = "Alliance" } },
         { text = "I know engines. What's in the next shipment?", next = "toys", when = { profession = "Engineering" } },
         { text = "Let's talk business.", next = "BUSINESS" },
@@ -100,7 +100,7 @@ P:NPC {
       choices = { { text = "Something else, Rezlak.", next = "BACK" } },
     },
     gazlowe = {
-      lines = { { id = "gz_default", text = "Runs Ratchet, down on the coast past the Crossroads. Best boss I ever had, pal, and the only one who never set me on fire, so if you're ever in Ratchet, tell him Rezlak sent you, and tell him I'm working hard and worth every copper." } },
+      lines = { { id = "gz_default", text = "Gazlowe. He runs Ratchet, down on the coast past the Crossroads. Best boss I ever had, pal, and the only one who never set me on fire, so if you're ever in Ratchet, tell him Rezlak sent you, and tell him I'm working hard and worth every copper." } },
       choices = {
         { text = "I'll tell him you're working hard.", next = "BACK", fx = { affinity = 1, learn = { "steamwheedle" } } },
         { text = "I'll tell him what I see.", next = "BACK", fx = { learn = { "steamwheedle" } } },

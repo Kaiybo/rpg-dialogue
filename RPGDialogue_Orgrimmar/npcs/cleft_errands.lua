@@ -344,7 +344,7 @@ P:NPC {
       choices = {
         { text = "What is the Shattered Hand?", next = "hand" },
         { text = "Who is Tazan, and why must he die?", next = "tazan" },
-        { text = "You speak against the Warchief?", next = "thrall" },
+        { text = "Does the Shattered Hand stand against the Warchief, Therzok?", next = "thrall" },
         { text = "Kaplak sent me. What does the Hand want of me?", next = "kaplak", when = { class = "ROGUE" } },
         { text = "The Hand keeps its own counsel even from Shenthul?", next = "tz_shenthul" },
         { text = "Ratchet's pirates seem to worry you.", next = "tz_pirates" },

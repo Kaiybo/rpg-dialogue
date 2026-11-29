@@ -558,7 +558,7 @@ P:NPC {
         { text = "What happened at the Thandol Span?", next = "span" },
         { text = "Why couldn't you send word?", next = "word" },
         { text = "What are the Dark Irons doing in Dun Modr?", next = "darkiron" },
-        { text = "What's this about a fire spirit in the town?", next = "spirit" },
+        { text = "What are the Dark Irons up to in Dun Modr, Roggo?", next = "spirit" },
         { text = "I'm a hunter too. What rifle do you carry?", next = "gt_rifle", when = { class = "HUNTER" } },
         { text = "Did any of my kin from the mountain fall here?", next = "gt_kin", when = { race = "Dwarf" } },
         { text = "How do you keep your nerve out here?", next = "w8_nrv" },
