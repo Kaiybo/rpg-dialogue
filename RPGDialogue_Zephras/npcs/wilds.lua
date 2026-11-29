@@ -935,7 +935,7 @@ P:NPC {
       choices = {
         { text = "How does a gnome end up on a floating island?", next = "arrive" },
         { text = "Why live alone out here?", next = "alone" },
-        { text = "Something's wrong with this forest.", next = "forest" },
+        { text = "Something's wrong with this forest.", next = "forest", when = { ["not"] = { questDone = TODO_QUEST("Free the Hollows") } } },
         { text = "What are you building?", next = "build" },
         { text = "Teach me to engineer a proper camp.", next = "camp", when = { profession = "Engineering" } },
         { text = "Gnomeregan fell. Did you know?", next = "xgnome", when = { race = "Gnome" } },

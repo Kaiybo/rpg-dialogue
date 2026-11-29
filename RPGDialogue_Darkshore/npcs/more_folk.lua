@@ -765,7 +765,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Oh! Hello, hello, you're just the right height, I mean the right sort, for a field assistant. Have you got a minute and a strong stomach?" },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Buzzbox 525") } }, text = "Oh! Hello, hello, you're just the right height, I mean the right sort, for a field assistant. Have you got a minute and a strong stomach?" },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Splendid. Did the buzzbox hum at you, or click? It matters enormously which." },
     { id = "g_active", when = { questActive = TODO_QUEST("Buzzbox 827") }, text = "Six crawler legs into Buzzbox 827, on the shore south of the dock. Press the green stud, not the red. Definitely not the red." },
     { id = "g_done", when = { questDone = TODO_QUEST("Buzzbox 525") }, text = "Four boxes, four samples, and all the transmissions came through with only eleven percent static! That is a personal best." },
@@ -784,7 +784,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Wizbang Cranktoggle, inventor, at your service! I came to Darkshore to study the wildlife, because something here is making it sick, and I've built a network of buzzboxes to gather samples. Only I can't be at four boxes at once, and the wildlife keeps trying to eat me." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Buzzbox 525") } }, text = "Wizbang Cranktoggle, inventor, at your service! I came to Darkshore to study the wildlife, because something here is making it sick, and I've built a network of buzzboxes to gather samples. Only I can't be at four boxes at once, and the wildlife keeps trying to eat me." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Buzzbox 827") }, text = "Each buzzbox wants a different sample. Put the bits in the hopper, press the stud, and it sends me the readings and tells you where the next one is. It's all perfectly automatic, apart from the collecting." },
         { id = "h_done", when = { questDone = TODO_QUEST("Buzzbox 525") }, text = "The readings agree across all four species, crab to bear: the same contaminant, getting stronger toward the north and the furbolg dens. I've written it up for Thundris Windweaver in very small words. He was civil about it." },
       },
@@ -959,7 +959,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "You, traveler. Stop there, and listen. I have little time and less breath." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") } }, text = "You, traveler. Stop there, and listen. I have little time and less breath." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back down the road. I am still standing, as you see." },
     { id = "g_active", when = { questActive = TODO_QUEST("One Shot. One Kill.") }, text = "They are coming. Stand where I can see you, and do not let them reach me until this string is on." },
     { id = "g_done", when = { questDone = TODO_QUEST("One Shot. One Kill.") }, text = "Onaeya has my report, and you carried it. I owe you more than I have had the chance to say." },
@@ -978,7 +978,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Sentinel Aynasha. I was carrying word south to Maestra's Post when the Blackwood set on me. I have driven off two attacks, but my string has parted and I am down to my last arrows. A third is coming, and I cannot meet it alone." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") } }, text = "I am Sentinel Aynasha. I was carrying word south to Maestra's Post when the Blackwood set on me. I have driven off two attacks, but my string has parted and I am down to my last arrows. A third is coming, and I cannot meet it alone." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("One Shot. One Kill.") }, text = "Keep them off me while I restring. They will come up from the western trees, a few at first and then their leader. Kill him and the rest will break." },
         { id = "h_done", when = { questDone = TODO_QUEST("One Shot. One Kill.") }, text = "I had one arrow left for their chieftain, and you gave me the moment to place it. That is the whole of what happened here, and I have told it so to my commander." },
       },
@@ -990,12 +990,13 @@ P:NPC {
       choices = {
         { text = "How did the furbolgs catch a Sentinel?", next = "caught" },
         { text = "What word were you carrying south?", next = "word" },
-        { text = "You should fall back to Auberdine.", next = "retreat" },
+        { text = "You should fall back to Auberdine.", next = "retreat", when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") } } },
         { text = "That last shot was a fine one.", next = "xdone", when = { questDone = TODO_QUEST("One Shot. One Kill.") } },
-        { text = "Take half my quiver, Sentinel.", next = "xhunter", when = { class = "HUNTER" } },
+        { text = "Take half my quiver, Sentinel.", next = "xhunter", when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") }, class = "HUNTER" } },
         { text = "Sister, why were you sent alone?", next = "xnelf", when = { race = "NightElf" } },
-        { text = "What will you do, if we survive this?", next = "w_after" },
-        { text = "Hold fast, Sentinel.", next = "END" },
+        { text = "What will you do, if we survive this?", next = "w_after", when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") } } },
+        { text = "Safe roads, Sentinel.", next = "END", when = { questDone = TODO_QUEST("One Shot. One Kill.") } },
+        { text = "Hold fast, Sentinel.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") } } },
       },
     },
     caught = {
@@ -1113,7 +1114,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Hsst! Here, behind the stones. You are not one of them, are you? No. You are breathing too loudly." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, text = "Hsst! Here, behind the stones. You are not one of them, are you? No. You are breathing too loudly." },
     { id = "g_back", when = { metBefore = true }, text = "You came back for me. I had begun to compose what I would say to Elune about you if you did not." },
     { id = "g_active", when = { questActive = TODO_QUEST("Therylune's Escape") }, text = "Stay close, and strike the ones who chant first. I can walk, but I cannot run far." },
     { id = "g_done", when = { questDone = TODO_QUEST("Therylune's Escape") }, text = "I am out of that pit, and I have slept under open leaves again. I will not forget whose doing that was." },
@@ -1132,7 +1133,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Therylune. I came to the Master's Glaive to learn what the Twilight's Hammer wants with it, and I learned instead how quickly they notice a watcher. They have held me here for days. Help me reach the edge of the valley, and I can find my own way after." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, text = "I am Therylune. I came to the Master's Glaive to learn what the Twilight's Hammer wants with it, and I learned instead how quickly they notice a watcher. They have held me here for days. Help me reach the edge of the valley, and I can find my own way after." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Therylune's Escape") }, text = "We go up, out of the bowl, by the eastern path. They will try to stop us. Do not wait for me to tell you to strike." },
         { id = "h_done", when = { questDone = TODO_QUEST("Therylune's Escape") }, text = "The cult will have moved its sentries by now, and learned nothing else from losing me. I told the Sentinels all I saw. It was less than I went for, and more than I should like to know." },
       },
@@ -1147,9 +1148,10 @@ P:NPC {
         { text = "How were you caught?", next = "caught" },
         { text = "What did you tell the Sentinels?", next = "xdone", when = { questDone = TODO_QUEST("Therylune's Escape") } },
         { text = "The earth here is in pain. What lies beneath?", next = "xdruid", when = { class = { "DRUID", "SHAMAN" } } },
-        { text = "We'll go out the way I came in. Follow my steps.", next = "xrogue", when = { class = "ROGUE" } },
-        { text = "Who will you tell first, once you're free?", next = "w_tell" },
-        { text = "Be ready. I'll get you out.", next = "END" },
+        { text = "We'll go out the way I came in. Follow my steps.", next = "xrogue", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") }, class = "ROGUE" } },
+        { text = "Who will you tell first, once you're free?", next = "w_tell", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } } },
+        { text = "Stay clear of that valley, Therylune.", next = "END", when = { questDone = TODO_QUEST("Therylune's Escape") } },
+        { text = "Be ready. I'll get you out.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } } },
       },
     },
     glaive = {
@@ -1582,8 +1584,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Welcome, welcome! Thread, flux, spice, vials, all the wee necessaries. And if ye can swim, I've a proposition." },
-    { id = "g_back", when = { metBefore = true }, text = "Ah, it's yourself again. Buyin', or have ye been thinkin' about my proposition?" },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Deep Ocean, Vast Sea") } }, text = "Welcome, welcome! Thread, flux, spice, vials, all the wee necessaries. And if ye can swim, I've a proposition." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Deep Ocean, Vast Sea") }, metBefore = true }, text = "Ah, it's yourself again. Buyin', or have ye been thinkin' about my proposition?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Deep Ocean, Vast Sea") }, text = "The Silver Dawning and the Mist Veil, both sunk off the coast north o' here. The lockboxes are in the holds. Mind the murlocs." },
     { id = "g_done", when = { questDone = TODO_QUEST("Deep Ocean, Vast Sea") }, text = "Both lockboxes, and the seals no' even broken! Ye've saved a season's trade. I'll no' forget it." },
   },
@@ -1612,7 +1614,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Gorbold Steelhand, purveyor o' trade goods. I'm here on business for my family in Ironforge, and business was fine until two o' our ships went down off this coast inside a month. I've goods in both holds, locked in strongboxes, and no' a soul in Auberdine who'll dive for them." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Deep Ocean, Vast Sea") } }, text = "Gorbold Steelhand, purveyor o' trade goods. I'm here on business for my family in Ironforge, and business was fine until two o' our ships went down off this coast inside a month. I've goods in both holds, locked in strongboxes, and no' a soul in Auberdine who'll dive for them." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Deep Ocean, Vast Sea") }, text = "The wrecks lie in the shallows up the coast, past the Cliffspring. Each has a lockbox wi' my family's mark. Bring them both, and watch for the Greymist murlocs, they've made a home in the timbers." },
         { id = "h_done", when = { questDone = TODO_QUEST("Deep Ocean, Vast Sea") }, text = "The ledgers balance again, and my brother's stopped writin' me letters in red ink. I owe ye a debt that's no' on any invoice." },
       },

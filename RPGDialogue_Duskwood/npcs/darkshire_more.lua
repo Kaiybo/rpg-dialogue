@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "What's moving where it shouldn't, lately?", next = "raven" },
         { text = "Who needs supplies most these days?", next = "sven" },
-        { text = "Is there anyone you haven't seen in a while?", next = "hermit" },
+        { text = "Is there anyone you haven't seen in a while?", next = "hermit", when = { ["not"] = { questDone = TODO_QUEST("Translation to Ello") } } },
         { text = "Your family seems to have a hand in everything in Darkshire.", next = "family" },
         { text = "Do you walk under the Light, Elaine?", next = "light", when = { class = "PRIEST" } },
         { text = "About the hermit you sent me to...", next = "hermit_after", when = { questDone = TODO_QUEST("Translation to Ello") } },

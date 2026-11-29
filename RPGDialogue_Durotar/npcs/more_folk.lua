@@ -1546,7 +1546,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "Oh, hello there. Forgive me if I don't get up, because my legs stopped listening to me somewhere back on the road." },
-    { id = "g_back", when = { metBefore = true }, text = "It's you again. I'm still sitting here, as you can see, though the rock has got no softer." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("A Peon's Burden") }, metBefore = true }, text = "It's you again. I'm still sitting here, as you can see, though the rock has got no softer." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Peon's Burden") }, text = "You're the one who carried my bundle to Grosk! I slept a whole night through after that, and I've not done that since the founding." },
   },
   notice = {
@@ -1574,13 +1574,14 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Ukor, and I'm only a peon, but I like to be of use. I carried this bundle of food down from Razor Hill for the recruits, and when I got here they told me the valley has plenty." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Peon's Burden") } }, key = true, text = "I am Ukor, and I'm only a peon, but I like to be of use. I carried this bundle of food down from Razor Hill for the recruits, and when I got here they told me the valley has plenty." },
         { id = "h_before", when = { questBefore = TODO_QUEST("A Peon's Burden") },
           text = "You look as though you're leaving the valley. I walked all the way from Razor Hill with this food and nobody here needs it, and I don't think my legs will carry it back to Innkeeper Grosk." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("A Peon's Burden") },
           text = "You still have my bundle? Follow the road north and east to Razor Hill, and give it to Innkeeper Grosk at the inn. Tell him Ukor is sorry it took so long." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("A Peon's Burden"), days = 3 } },
           text = "Grosk has his bundle, then, and nothing spoiled? That's a weight off me twice over. You've been kinder to a peon than most would trouble to be." },
+        { id = "h_after", when = { questDone = TODO_QUEST("A Peon's Burden") }, text = "I am Ukor, and I'm only a peon, but Grosk had his bundle in the end, thanks to you. My legs are my own again, and I've learned to rest them before they quit on me." },
         { id = "h_later", when = { questLater = { TODO_QUEST("A Peon's Burden"), days = 7 } },
           text = "I've been up and down that road twice since you helped me, and I rest at the halfway rock now, the way I should have before. A peon learns slowly, but he learns." },
       },

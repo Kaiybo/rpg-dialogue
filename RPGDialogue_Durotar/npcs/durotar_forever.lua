@@ -893,7 +893,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true, text = "I am Pal'juh, and I'm going to be a shadow hunter, mon, though I'm not much of one today. I came to scout the crag on my own and my magic ran out at the wrong time, so I've been hiding here ever since." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Lost in the Shadows") } }, key = true, text = "I am Pal'juh, and I'm going to be a shadow hunter, mon, though I'm not much of one today. I came to scout the crag on my own and my magic ran out at the wrong time, so I've been hiding here ever since." },
         { id = "h_done", when = { questDone = QPJ }, text = "You got me out once, mon, and I came back in, I know. But I'm watching where the centaur sleep this time, so the next one Vornal sends in isn't walking in blind." },
       },
       again = {
@@ -907,7 +907,7 @@ P:NPC {
         { text = "What's a shadow hunter, anyway?", next = "shadow" },
         { text = "I'm a shadow-touched one myself. Want a lesson?", next = "xpriest", when = { class = { "PRIEST", "WARLOCK" } } },
         { text = "What did Vornal say when you got back?", next = "after", when = { questDone = QPJ } },
-        { text = "Let's get you out of here.", next = "BUSINESS" },
+        { text = "Let's get you out of here.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Lost in the Shadows") } } },
         { text = "Stay hidden. I'll be back.", next = "END" },
       },
     },
@@ -1289,7 +1289,7 @@ P:NPC {
         { text = "What's it like, keeping Razor Hill's barracks?", next = "barracks" },
         { text = "I hear the spirits of the dead. Shall I speak for yours?", next = "xshaman", when = { class = "SHAMAN" } },
         { text = "I died once. Nobody hung my sword on a wall.", next = "xforsaken", when = { race = "Scourge" } },
-        { text = "I'll bring their weapons home.", next = "BUSINESS" },
+        { text = "I'll bring their weapons home.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("For Honor") } } },
         { text = "I'll leave you to it.", next = "END" },
       },
     },

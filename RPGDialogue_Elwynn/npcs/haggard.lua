@@ -152,11 +152,12 @@ P:NPC {
 
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest? My eyes aren't what they were, but I know the smell of incense, so sit down; you're the first one up here in a month who isn't swearing." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. I served beside a few of your sort in the Second War, and they were the only ones who didn't sing on the march." },
-        { id = "h_default", text = "I'm Haggard, and I ran the Stormwind Guard once, back when I could read a duty roster. Now I sit here and listen to the loggers swear, and lately I can't even keep hold of my own badge." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Dead-Tooth Jack") } }, text = "I'm Haggard, and I ran the Stormwind Guard once, back when I could read a duty roster. Now I sit here and listen to the loggers swear, and lately I can't even keep hold of my own badge." },
         { id = "h_jack_before", when = { questBefore = TODO_QUEST("Dead-Tooth Jack") },
           text = "A fellow came up the path in the dark wearing a Stormwind tabard. I took him for Marshal Dughan and handed him my old badge. A lifetime in uniform, and I fell for that." },
         { id = "h_jack_active", tags = { "news" }, when = { questActive = TODO_QUEST("Dead-Tooth Jack") },
           text = "Dead-tooth Jack, the loggers call him, a Defias who camps out south like a badger in a hole. Get my badge back and I'll not ask how you did it." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Dead-Tooth Jack") }, text = "My badge is back on my coat where it belongs, dent and all. I still can't read a roster, but I'll not hand anything to a stranger in a tabard again." },
         { id = "h_jack_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Dead-Tooth Jack"), days = 3 } },
           text = "That's mine. I can feel the dent in the corner where a gnoll bit it, year of the bad winter. Don't tell anyone at the Keep how I lost it." },
         { id = "h_raven", key = true, when = { visited = "Darkshire" },

@@ -719,7 +719,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Marduke, magistrate of Caer Darrow, though there is no town left to hear my rulings. The Cult of the Damned made its school beneath us, and I have one case remaining on my docket, against its overseer." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("The Lich, Ras Frostwhisper") } }, key = true, text = "I am Marduke, magistrate of Caer Darrow, though there is no town left to hear my rulings. The Cult of the Damned made its school beneath us, and I have one case remaining on my docket, against its overseer." },
         { id = "h_before", when = { minLevel = 55, questBefore = TODO_QUEST("The Human, Ras Frostwhisper") }, text = "The lich Ras Frostwhisper cannot be killed as he is. I mean to rob him of his powers, return him to his mortal form, and then have him slain once and for all. For that I need a keepsake from his years among the living, and his home was Stromgarde." },
         { id = "h_found", when = { questDone = TODO_QUEST("The Human, Ras Frostwhisper"), questBefore = TODO_QUEST("The Lich, Ras Frostwhisper") }, text = "I had doubted that such an item could exist, and you have set it in my hand. Prepare yourself, {class}, because what I ask of you next will take you into the depths of that school." },
         { id = "h_done", when = { questDone = TODO_QUEST("The Lich, Ras Frostwhisper") }, text = "Ras Frostwhisper died a man, in the place where he chose to stop being one. The sentence is carried out, and the court of Caer Darrow thanks you, though the court is one old ghost." },

@@ -990,7 +990,7 @@ P:NPC {
           when = { thread = { id = "scarlet_path", beat = "b3_raleigh", state = { "stirring", "unfolding" } } } },
         { text = "I doubt the Crusade welcomes those who don't follow the Light.", next = "xdruid", when = { class = "DRUID" } },
         { text = "Why should a paladin join the Scarlet Crusade, Brother?", next = "xpt_anton", when = { party = { class = "PALADIN" }, faction = "Alliance" } },
-        { text = "I'll go to the valley.", next = "END", reply = "Then the Light go with you, friend, and may you find only quiet graves and nothing walking among them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll go to the valley.", next = "END", reply = "Then the Light go with you, friend, and may you find only quiet graves and nothing walking among them.", fx = { affinity = 1, align = { light = 1 } }, when = { ["not"] = { questDone = TODO_QUEST("Down the Scarlet Path") } } },
         { text = "Is there anything the Crusade refuses to forgive, Brother?", next = "warlock_an", when = { class = "WARLOCK" } },
         { text = "What would the Crusade want with someone like me, Brother?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Does the Crusade trust mages after Dalaran, Brother?", next = "xmage", when = { class = "MAGE" } },

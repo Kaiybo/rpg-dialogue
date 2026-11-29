@@ -16,8 +16,8 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back! By the Earth Mother, I knew you would. Sit, and I'll tell you my latest message." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. I've written a bottle about you, and it's not flattering." },
-    { id = "g_default", text = "Have you come to free me? Please say that you have, by the Earth Mother, because I've run out of bottles." },
-    { id = "g_back", when = { metBefore = true }, text = "You've returned! Is that gorilla king dealt with yet, or have you simply come to admire my predicament?" },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Message in a Bottle") } }, text = "Have you come to free me? Please say that you have, by the Earth Mother, because I've run out of bottles." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Message in a Bottle") }, metBefore = true }, text = "You've returned! Is that gorilla king dealt with yet, or have you simply come to admire my predicament?" },
     { id = "g_freed", when = { questDone = TODO_QUEST("Message in a Bottle") }, text = "Thank you again for your aid. May the winds always be at your back, and may the eternal sun shine upon your travels." },
   },
 
@@ -48,13 +48,14 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Message in a Bottle") } }, key = true,
           text = "I am Princess Poobah, and a great Skymane, the gorilla king Mukla, holds me captive on this wretched island, which is no way to treat a daughter of the plains. I threw messages in bottles toward the ships for days, and you're the first to answer." },
         { id = "h_bottle", tags = { "news" }, when = { questActive = TODO_QUEST("Message in a Bottle") },
           text = "You found one of my bottles! I knew my throwing arm was good for something. King Mukla is the beast who keeps me here, and as long as he lives, I'll never leave this beach." },
         { id = "h_free", tags = { "news" }, when = { questRecent = { TODO_QUEST("Message in a Bottle"), days = 3 } },
           text = "Free! Truly free, and on my way at last, like a kodo let out of the pen. I'll tell everyone I meet of your courage, or at least the ones who'll listen." },
-        { id = "h_horde", when = { faction = "Horde" },
+        { id = "h_after", when = { questDone = TODO_QUEST("Message in a Bottle") }, text = "I am free at last, and I've been composing the whole story for Thunder Bluff. You come out of it very well, by the Earth Mother, and that dreadful gorilla king does not." },
+        { id = "h_horde", when = { ["not"] = { questDone = TODO_QUEST("Message in a Bottle") }, faction = "Horde" },
           text = "Horde colours, how wonderful! I don't suppose Thunder Bluff knows I'm missing? No? Well, they will once I've told the story properly." },
       },
       again = {
@@ -68,7 +69,8 @@ P:NPC {
         { text = "How did you throw bottles all the way to the shore?", next = "bottles" },
         { text = "Mulgore's a long way from here, Princess.", next = "xtauren", when = { race = "Tauren" } },
         { text = "How do you pass the time on this island?", next = "w8_time" },
-        { text = "I'll see what I can do.", next = "END" },
+        { text = "Safe travels home, Princess.", next = "END", when = { questDone = TODO_QUEST("Message in a Bottle") } },
+        { text = "I'll see what I can do.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Message in a Bottle") } } },
       },
     },
 

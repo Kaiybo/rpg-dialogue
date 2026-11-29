@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Good. Keep your voice down, but I'm glad you're here." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak softly and stand back from me; the wolves have keener ears than you'd think." },
-    { id = "g_quiet", text = "Keep your voice down. The Council could walk through that door any moment." },
+    { id = "g_quiet", when = { ["not"] = { questDone = TODO_QUEST("Pyrewood Ambush") } }, text = "Keep your voice down. The Council could walk through that door any moment." },
     { id = "g_back", when = { metBefore = true }, text = "You came back to Pyrewood on purpose. Either you're brave, or you've come to help me finish the job." },
     { id = "g_ready", when = { questActive = TODO_QUEST("Pyrewood Ambush") }, text = "Be ready. They come in waves, and the Lord Mayor always arrives last, as if he were too important to die early." },
     { id = "g_done", when = { questDone = TODO_QUEST("Pyrewood Ambush") }, text = "The Council's chairs are still empty. I like them that way." },
@@ -63,11 +63,13 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Deathstalker Faerleia, on the Dark Lady's business. You've arrived just in time, because the Pyrewood Council will be back soon, Arugal's puppets every one, and I can't take them all by myself." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Pyrewood Ambush") } }, text = "Deathstalker Faerleia, on the Dark Lady's business. You've arrived just in time, because the Pyrewood Council will be back soon, Arugal's puppets every one, and I can't take them all by myself." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Pyrewood Ambush") },
           text = "Arugal has better things to do in his keep than mind a village, so he rules Pyrewood through its Council. Cut the Council down, and I think his worgen will turn on him." },
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Pyrewood Ambush"), days = 3 } },
           text = "You fought like a true disciple of the Dark Lady. With the Council dead, the Sepulcher has a chance to take this town and drive Arugal out of Shadowfang." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Pyrewood Ambush") },
+          text = "Deathstalker Faerleia, still on the Dark Lady's business. The Council's chairs are empty, and I'm keeping watch to see who Arugal sends to fill them." },
         { id = "h_sfk", tags = { "news" }, when = { cleared = "Shadowfang Keep" },
           text = "Arugal's dead, they're saying at the Sepulcher, and you were there. I'd hoped to do it myself, but I'll settle for having helped you get up the hill." },
         { id = "h_rogue", when = { class = "ROGUE", race = "Scourge" },
@@ -87,9 +89,10 @@ P:NPC {
         { text = "You look like you've been waiting here a long while.", next = "waiting" },
         { text = "Are there other deathstalkers watching Pyrewood?", next = "yorick" },
         { text = "I'm a deathstalker in training too.", next = "rogue", when = { class = "ROGUE", race = "Scourge" } },
-        { text = "I'm with you. Let them come.", next = "BUSINESS" },
+        { text = "I'm with you. Let them come.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Pyrewood Ambush") } } },
         { text = "Who taught you the deathstalker's trade?", next = "w3_taught" },
-        { text = "I'll leave you to your ambush.", next = "END" },
+        { text = "I'll leave you to your ambush.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Pyrewood Ambush") } } },
+        { text = "I'll leave you to your watch.", next = "END", when = { questDone = TODO_QUEST("Pyrewood Ambush") } },
         { text = "The Moonrage worgen were people once. Does that trouble you?", next = "dd_moonrage", when = { killed = { name = "Moonrage", min = 40 } } },
       },
     },

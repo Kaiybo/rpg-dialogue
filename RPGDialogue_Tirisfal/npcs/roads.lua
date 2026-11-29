@@ -384,7 +384,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_fight", text = "Well, look at this, a walking corpse with its chin up. Fancy a little wager, deadman?" },
+    { id = "g_fight", when = { ["not"] = { questDone = TODO_QUEST("A Rogue's Deal") } }, text = "Well, look at this, a walking corpse with its chin up. Fancy a little wager, deadman?" },
+    { id = "g_after", when = { questDone = TODO_QUEST("A Rogue's Deal") }, text = "Oh, it's you again, deadman. Don't gloat, because I've been beaten before, just not often, and never by a corpse." },
   },
 
   notice = {
@@ -434,7 +435,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Rogue's Deal") } }, key = true,
           text = "Calvin Montague, and don't wear the name out. I've a little coin and a lot of skill, and I'll wager you can't best me in a fair fight, deadman." },
         { id = "h_deal", tags = { "news" }, when = { questActive = TODO_QUEST("A Rogue's Deal") },
           text = "Ready, then? First to fall loses, and the loser pays. Try not to drop an arm on the way down." },
@@ -442,9 +443,9 @@ P:NPC {
           text = "Oh, it's you. Yes, you won, you needn't look so pleased, and no, you're not getting a rematch." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, out here? I'll not wager against anyone who throws lightning, thank you, so put your hands down." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, is it? I've heard your lot turn into cats, and I'll not fight a cat, because I've owned one and I know how that ends." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior, are you? Splendid, then here's a fair fight at last, and none of the sneaking about that the last deadman tried." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest! I've never fought one of you before, and they say you'll heal yourself in the middle of a fight, which seems rather like cheating." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead paladin? Now that's a fight worth a few coins, because I've never punched a holy corpse before and I'd like to find out whether it punches back." },
+        { id = "h_warcl", when = { ["not"] = { questDone = TODO_QUEST("A Rogue's Deal") }, class = "WARRIOR", faction = "Horde" }, text = "A warrior, are you? Splendid, then here's a fair fight at last, and none of the sneaking about that the last deadman tried." },
+        { id = "h_hpriest", when = { ["not"] = { questDone = TODO_QUEST("A Rogue's Deal") }, class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest! I've never fought one of you before, and they say you'll heal yourself in the middle of a fight, which seems rather like cheating." },
+        { id = "h_fpaladin", when = { ["not"] = { questDone = TODO_QUEST("A Rogue's Deal") }, class = "PALADIN", faction = "Horde" }, text = "A dead paladin? Now that's a fight worth a few coins, because I've never punched a holy corpse before and I'd like to find out whether it punches back." },
         { id = "h_dd_zombies", when = { killed = { name = "Zombie", min = 20 } },
           text = "I watched you cut through those shambling zombies down the hill, deadman. You've decent footwork, for a corpse, though I'd still take your coin in a fair fight." },
       },
@@ -456,7 +457,7 @@ P:NPC {
         { text = "I was a rogue before I died. Let's see who's faster.", next = "rogue", when = { class = "ROGUE" } },
         { text = "A living man seems out of place out here.", next = "why" },
         { text = "Why pick fights with the Forsaken?", next = "fights" },
-        { text = "What do I win, exactly?", next = "wager" },
+        { text = "What do I win, exactly?", next = "wager", when = { ["not"] = { questDone = TODO_QUEST("A Rogue's Deal") } } },
         { text = "Would you still want a fight against a mage, Montague?", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Keep pushing and you'll be fighting my demon, Montague.", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Do you really think you can beat a warrior, Montague?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },

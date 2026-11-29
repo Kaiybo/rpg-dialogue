@@ -173,7 +173,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Crane Operator Bigglefuzz, and I move more cargo in a day than any three crews in Ratchet, I say, any three. Had a little mishap this morning, as ya can see, but nothin' that can't be made right with a small investment of your time." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Trouble at the Docks") } }, text = "Crane Operator Bigglefuzz, and I move more cargo in a day than any three crews in Ratchet, I say, any three. Had a little mishap this morning, as ya can see, but nothin' that can't be made right with a small investment of your time." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Trouble at the Docks") },
           text = "The morning shipment from Booty Bay was huge, I say, huge, never seen so many crates. I tried to speed things up, unloaded a bit more than she could handle, and down it all came, and that menace Mad Magglish ran off with a bottle of ninety-nine-year-old port." },
         { id = "h_done", when = { questDone = TODO_QUEST("Trouble at the Docks") },
@@ -324,7 +324,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Wrenix the Wretched, entrepreneur, inventor, and the finest fence on this stretch of coast, and don't let the name put ya off, it's a family title. I specialize in reclaiming property from people who stole it first, which makes it barely stealing at all." },
-        { id = "h_rogue", when = { class = "ROGUE", questDone = TODO_QUEST("Wrenix of Ratchet") },
+        { id = "h_rogue", when = { ["not"] = { questDone = TODO_QUEST("Plundering the Plunderers") }, class = "ROGUE", questDone = TODO_QUEST("Wrenix of Ratchet") },
           text = "South along the coast you'll find the Tide Razor, the Southsea Freebooters' ship, and in the hold is the payoff, the Southsea treasure. Grab your tools from the apparatus first, because the last five went aboard without them, and look how that went." },
         { id = "h_done", when = { questDone = TODO_QUEST("Plundering the Plunderers") },
           text = "You came back, pal, with the goods and all your fingers! Either that's talent or the luckiest streak on the coast, and I'll put either one on my books." },

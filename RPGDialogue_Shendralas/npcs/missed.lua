@@ -38,7 +38,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "Knot Thimblejack, master tailor, currently between premises. I came here to sell the Gordok some formal wear, and it turns out ogres don't pay invoices, they just chain the supplier to the floor and call it a standing order." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Free Knot!") } }, text = "Knot Thimblejack, master tailor, currently between premises. I came here to sell the Gordok some formal wear, and it turns out ogres don't pay invoices, they just chain the supplier to the floor and call it a standing order." },
         { id = "h_free", when = { questDone = TODO_QUEST("Free Knot!") }, text = "Knot Thimblejack, free goblin, on account of you. I'm only waitin' for a quiet moment to slip out, so if there's anything you still want to know about these lugs, ask it quick." },
       },
       again = {
@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you a tailor's trick to get me past these ogres, Knot?", next = "suit" },
-        { text = "How do I get you out of those chains?", next = "chains" },
+        { text = "How do I get you out of those chains?", next = "chains", when = { ["not"] = { questDone = TODO_QUEST("Free Knot!") } } },
         { text = "What have you learned about the Gordok?", next = "gordok" },
         { text = "How did a tailor end up here?", next = "tailor" },
         { text = "I'm a tailor myself. Is the ogre suit good work?", next = "gt_stitch", when = { profession = "Tailoring" } },

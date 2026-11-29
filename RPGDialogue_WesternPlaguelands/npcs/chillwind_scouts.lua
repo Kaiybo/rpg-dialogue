@@ -47,7 +47,7 @@ P:NPC {
       lines = {
         { id = "h_dd_araj", tags = { "news" }, when = { killed = { name = "Araj" } },
           text = "So Araj the Summoner is dust, and I'm told you were there when he went. SI:7 has a file on that lich three fingers thick, and I'll enjoy writing the last page of it." },
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("The Eastern Plagues") } }, key = true,
           text = "Flint Shadowmore, SI:7, here at the King's pleasure, or the regent's, anyway. Somebody out in these lands has been killing my agents, and they call him the Blightcaller, and that's all I know about him so far." },
         { id = "h_found", tags = { "news" }, when = { questActive = TODO_QUEST("Flint Shadowmore"), metBefore = false },
           text = "So they sent you to me. Good; I need someone the Blightcaller hasn't seen yet, and I'd wager he hasn't seen you." },
