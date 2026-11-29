@@ -142,7 +142,7 @@ P:NPC {
   },
   notice = {
     { id = "n_drunk", cat = "drink", when = { drunk = true },
-      text = "You've found the cure for the cold, I see. Go easy on it, friend, because the snow outside is a hard bed for a man who can't find the door." },
+      text = "You've found the cure for the cold, I see. Go easy on it, friend, because the snow outside is a hard bed for anyone who can't find the door." },
     { id = "n_human", cat = "race", when = { race = "Human" },
       text = "Another human, this far north of anywhere! Tell me you've news from the Eastern Kingdoms, and I'll forgive you if it's old." },
   },

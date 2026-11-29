@@ -167,7 +167,7 @@ P:NPC {
     third = "{name} met Tenell Leafrunner of the Emerald Circle, who keeps watch at the Emerald Sanctuary.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, it's you. Your eyes are clear, as always. Come, the road has been quiet, and I'd welcome the company." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, it's you. Your eyes are clear, as always. Come, the road has been quiet, and I'd welcome the company." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stop there. I'll look you over twice, and then you may pass, and then you may keep walking." },
     { id = "g_default", text = "Hold there a moment. Good, your eyes are clear. One must look, in this wood." },
     { id = "g_2", when = { metBefore = true }, text = "You are back, and still yourself. I marked you down as likely to return, and I am glad to be right." },
@@ -326,7 +326,7 @@ P:NPC {
     third = "{name} met Nalesette Wildbringer, who tends hunters' beasts at Talonbranch Glade.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, old friend. Bring your companion close; I will look at it first, and then we may talk as long as you like." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, old friend. Bring your companion close; I will look at it first, and then we may talk as long as you like." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "If you have a beast to stable, I will see to it. I will see to it for the beast's sake, not yours." },
     { id = "g_default", text = "Ishnu-alah. If you have a beast with you, let me see its eyes and its paws before anything else." },
     { id = "g_2", when = { metBefore = true }, text = "You return. And how is your companion's appetite? That is the first thing to go, in this wood." },

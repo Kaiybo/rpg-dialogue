@@ -469,7 +469,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, the furless friend returns! Meilosh has saved the best work for you, and the tribe speaks well of you, very well." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, the furless friend returns! Meilosh has saved the best work for you, and the tribe speaks well of you, very well." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Meilosh will sell to you, because the elders say so. But Meilosh will watch your paws while you look." },
 
     { id = "g_rep1", when = { rep = { faction = "Timbermaw Hold", min = "Friendly" } }, text = "Ah, the furless friend! The tribe says you are welcome, so Meilosh will show you the good goods." },

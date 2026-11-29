@@ -1081,7 +1081,7 @@ P:NPC {
   },
   notice = {
     { id = "n_x1", cat = "light", when = { race = "Dwarf" },
-      text = "The Light keep you, master dwarf. I'm told your people's paladins learned it beside ours in the old war, and I've always thought well of you for that." },
+      text = "The Light keep you, {g:master|mistress} dwarf. I'm told your people's paladins learned it beside ours in the old war, and I've always thought well of you for that." },
     { id = "n_x2", cat = "light", when = { class = "WARLOCK" },
       text = "There's a shadow on you that didn't come from these woods. I'll pray for you all the same, and perhaps the harder for it." },
     { id = "n_light", cat = "light", when = { class = { "PRIEST", "PALADIN" } },
@@ -1557,7 +1557,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back by the same path, and I'm glad to read your tracks in the mud again, {class}. They're the only ones I like finding." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Your tracks are in my mud again. I'll read them, {class}, but I'll not be glad about it." },
-    { id = "g_y1", when = { class = "HUNTER" }, text = "Morning. You've noticed the mud already, I see, so we'll get on." },
+    { id = "g_y1", when = { class = "HUNTER" }, text = "Well met. You've noticed the mud already, I see, so we'll get on." },
     { id = "g_default", text = "Morning, or near enough. Step around that patch of mud, would you? I've not finished reading it." },
     { id = "g_2", when = { metBefore = true }, text = "Back again, and by the same path as last time. You're a creature of habit, {class}, and so is everything else that walks here." },
   },

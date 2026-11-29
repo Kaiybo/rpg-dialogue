@@ -1376,7 +1376,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, {class}. Your shield arm has held its place this time, and I'm proud of you for it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll teach you, as my oath requires, but stand straight and spare me the excuses." },
     { id = "g_default", text = "The Light be with you. Stand straight, if you would; the Cathedral's floor deserves better than a slouch." },
-    { id = "g_pal", when = { class = "PALADIN" }, text = "Come in, {class}. Your shield arm is dropping again, but we can fix that while we talk." },
+    { id = "g_pal", when = { class = "PALADIN" }, text = "Come in, {class}. Your shield arm is dropping, but we can fix that while we talk." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. I've been told I'm hard on my students, and I've decided to take it as praise." },
     { id = "g_tome", when = { questDone = DIVINITY, class = "PALADIN" }, text = "Duthorian tells me you finished the Tome of Divinity well. I expected nothing less, though I'm glad to hear it all the same." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 10, class = "PALADIN" }, text = "You carry yourself like a knight now, not a squire. I'd say I'm proud, but Grayson says I mustn't spoil you." },

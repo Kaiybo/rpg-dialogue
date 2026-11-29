@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_drink", cat = "drink", when = { drunk = true },
       text = "Is that MacKreel's finest I smell on ye, or some lesser brew? Either way, ye're among friends." },
     { id = "n_travel", cat = "travel", when = { mounted = true },
-      text = "Ye didnae jump that gap on a horse, did ye? By my beard, that's the bravest daft thing I've seen all year." },
+      text = "Ye didnae jump that gap on that beast, did ye? By my beard, that's the bravest daft thing I've seen all year." },
   },
 
   start = "hello",

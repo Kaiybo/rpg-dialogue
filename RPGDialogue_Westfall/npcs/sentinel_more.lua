@@ -1179,7 +1179,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ho, it's you. Stay clear of the fence line, unless you're here to fight gnolls." },
     { id = "g_default", text = "Ho there! Friend, by the look of you. Good, I've had enough of the other sort for one morning." },
     { id = "g_2", when = { metBefore = true }, text = "You again! Mind the patch by the fence; I've only just finished with a gnoll there." },
-    { id = "g_3", when = { timeOfDay = "night" }, text = "Who's that? Step into the torchlight. Ah, no gnoll, then. The gnolls like the dark, so I've stopped liking it." },
+    { id = "g_3", when = { timeOfDay = "night" }, text = "Who's that? Step into the torchlight. Ah, only a traveller. The gnolls like the dark, so I've stopped liking it." },
   },
   notice = {
     { id = "n_1", cat = "soldier", when = { class = { "WARRIOR", "PALADIN" } },

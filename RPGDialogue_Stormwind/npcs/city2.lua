@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The Silver Hand was raised to fight the darkness your craft serves. Say what you came to say, and don't expect a lord of the Hand to take yours." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I can smell the fel on you from across the hall. Stand there, and don't come a step nearer to my students." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've come here in good faith more often than I expected. My contempt for your craft hasn't changed, but I'll grant you a word." },
-    { id = "g_paladin", when = { class = "PALADIN" }, text = "The Light's protection on you today. Now, what have you learned since I saw you last?" },
+    { id = "g_paladin", when = { class = "PALADIN" }, text = "The Light's protection on you today. Now, what have you learned on the road?" },
     { id = "g_other", when = { ["not"] = { class = "PALADIN" } }, text = "The Light's protection on you. You'll find no lessons for your path here." },
     { id = "g_veteran", when = { class = "PALADIN", minLevel = 50 }, text = "You've come far. Far enough that we should speak about what comes next." },
   },

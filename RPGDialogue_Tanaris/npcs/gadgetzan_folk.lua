@@ -531,7 +531,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Lok'tar, friend. The best wyvern is yours, as always. Fly well and come back soon." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, friend. The best wyvern is yours, as always. Fly well and come back soon." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You want a wyvern. Take it. Don't expect me to wave you off." },
     { id = "o_horde_mixed", when = { gossip = { topic = "horde", stance = "mixed" } }, text = "Bera, the dwarf across the yard, says you told her the Horde wants a roof and a meal like anyone. She nodded at me twice this morning, so I suppose I owe you for it." },
     { id = "g_default", text = "You need a wind rider, or you need shade? Both are here; only one is free." },

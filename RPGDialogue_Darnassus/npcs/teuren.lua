@@ -30,7 +30,7 @@ P:NPC {
 
   notice = {
     { id = "n_beard", cat = "beard", when = { race = "Dwarf" },
-      text = "Now that is a beard with a history! I'll not touch a braid without your leave, but I'd dearly love to." },
+      text = "{g:Now that is a beard|Now those are braids} with a history! I'll not touch a braid without your leave, but I'd dearly love to." },
     { id = "n_marks", cat = "markings", when = { race = "NightElf", class = "DRUID" },
       text = "Your markings are fading at the edges. A druid's face should say what it means, so let me freshen them." },
     { id = "n_weather", cat = "weathered", when = { minLevel = 40 },

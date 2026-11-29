@@ -324,7 +324,7 @@ P:NPC {
     { id = "g_druid", when = { class = "DRUID" }, text = "Excuse me, friend. Word has come for you from Darnassus." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Good; there's more to learn." },
     { id = "g_done", when = { questDone = TODO_QUEST("Heeding the Call") }, text = "You've met Mathrengyl, and the bear walks with you now. I can see it in your shoulders." },
-    { id = "dr_g_hi", when = { class = "DRUID", minLevel = 20 }, text = "You've come back to Dolanaar, and you walk like a cat now as well as a bear. I'm glad you remember where you started." },
+    { id = "dr_g_hi", when = { metBefore = true, class = "DRUID", minLevel = 20 }, text = "You've come back to Dolanaar, and you walk like a cat now as well as a bear. I'm glad you remember where you started." },
   },
 
   notice = {
@@ -470,7 +470,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hello, friend, and hello to your companion! Come, let's see how you've both grown." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, friend, and hello to your companion! Come, let's see how you've both grown." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hello. Let's see your companion, and let's see how you've been treating it." },
     { id = "g_hello", text = "Hello, and hello to whoever's with you, if anyone is." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "And who is this? Hello, {pet}. Your hunter can wait a moment." },
@@ -1690,7 +1690,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Good day, friend. Your feet are sound today. I'm glad to see it." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Good day, friend. Your feet are sound today. I'm glad to see it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. You're favouring your left foot. Perhaps you kicked something you shouldn't have." },
     { id = "g_hello", text = "Good day. You are favouring your left foot, did you know? Sit down and tell me what you need." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Let me see how that last wound closed before we talk of anything else." },
@@ -1844,7 +1844,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome back to Dolanaar, friend! Whatever you've forgotten, I'll find it for you." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to Dolanaar, friend! Whatever you've forgotten, I'll find it for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Dolanaar. Whatever you've forgotten, I probably have. Pay for it, please." },
     { id = "g_hello", text = "Welcome to Dolanaar. Whatever you have forgotten to pack, I probably sell it." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon? You ran out of something. Let me guess: torches." },
@@ -2314,7 +2314,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome back, young one. You may touch the edge, friend. You know how." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, young one. You may touch the edge, friend. You know how." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome, young one. Do not touch the edge. I mean it." },
     { id = "g_hello", text = "Welcome, young one. Do not touch the edge to see whether it is sharp. It is." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and your blade with you. Let me see what you have done to it." },
@@ -2623,7 +2623,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, it's you, friend. Come, listen to this ring with me. It sings for you." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, friend. Come, listen to this ring with me. It sings for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hm? Oh. Forgive me. I was listening to a ring, and I'd rather go on listening." },
     { id = "g_hello", text = "Hm? Oh, forgive me. I was listening to a ring. You are welcome here; do sit, and mind the dust on that stone." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to the Glade. Good. I think I have remembered what I meant to tell you last time." },
@@ -2937,7 +2937,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome back, friend. Robes, shirts, and a little conversation, if you like." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. Robes, shirts, and a little conversation, if you like." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Robes, shirts, plain things. Buy what you need." },
     { id = "g_hello", text = "Welcome, friend. I have robes, shirts and good plain cloth, and nothing here will weigh on you the way mail does." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you have returned, and with a new tear at the cuff, I see. The forest has been at you again." },
@@ -3257,7 +3257,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Good day to you, friend! Bows, arrows, and a wink for my favorite customer!" },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Good day to you, friend! Bows, arrows, and a wink for my favorite customer!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. Bows, arrows and quivers. No winks today." },
     { id = "g_hello", text = "Good day to you! Bows, arrows and quivers, and a word of advice with each, whether you want it or not." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Tell me you still have all your arrows, and I shall know you are lying." },
@@ -3715,7 +3715,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome. It's always a pleasure to see you here." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome. It's always a pleasure to see you here." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. I am told some things about you. I'll try not to believe all of them." },
     { id = "g_hello", text = "Ishnu-alah, and welcome. I am told that somebody ought to say so to each new face, and I have taken the duty upon myself." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, we have met. You are welcome again, and that is a shorter speech, you will be glad to hear." },

@@ -4439,7 +4439,7 @@ P:NPC {
     { id = "g_default", text = "Cold enough to freeze the beard off a mountain goat, eh? Keep movin', friend, it's the only thing that keeps ye warm out here." },
   },
   notice = {
-    { id = "n_hunter", cat = "class", when = { class = "HUNTER" }, text = "Ah, a fellow who knows the business end of a rifle! If ye've a bear on a leash, keep it away from the rams." },
+    { id = "n_hunter", cat = "class", when = { class = "HUNTER" }, text = "Ah, someone who knows the business end of a rifle! If ye've a bear on a leash, keep it away from the rams." },
   },
   start = "hello",
   nodes = {

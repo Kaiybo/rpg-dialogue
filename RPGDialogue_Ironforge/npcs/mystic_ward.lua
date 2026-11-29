@@ -1095,7 +1095,7 @@ P:NPC {
     { id = "n_human", cat = "race", when = { race = "Human", class = "PRIEST" },
       text = "Cathedral robes, an' they've seen weather. The Light's no' fussy about where ye learned yer hymns, an' neither am I." },
     { id = "n_ne", cat = "race", when = { race = "NightElf", class = "PRIEST" },
-      text = "A priestess o' Elune, under the mountain! I've a message for yer kind more often than ye'd think, so check wi' me before ye leave." },
+      text = "A {g:priest|priestess} o' Elune, under the mountain! I've a message for yer kind more often than ye'd think, so check wi' me before ye leave." },
     { id = "n_lock_shards", cat = "lock_shards", when = { class = "WARLOCK", carrying = { id = 6265, min = 5 } },
       text = "The wards on the Hall are hummin' at somethin' in yer pack, an' I'm fairly sure it's soul shards. Mages store power in crystals as well, but ours didnae have tae die tae fill them, so I'd ask ye tae keep the bag closed." },
   },
@@ -1805,8 +1805,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "A mage, back again! Come in, come in, mind the frost, and I'll say it plainly: you're one of my favourite people to teach." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "A mage, back again. Mind the frost on the floor, and mind your step, because I'm not in a teaching mood today." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Come in, come in, mind the frost, and I'll say it plainly: you're one of my favourite people to teach." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Mind the frost on the floor, and mind your step, because I'm not in a teaching mood today." },
     { id = "g_advice", text = "Well met! Here's free advice, and I've run the numbers on it: make friends with a mage, because our sleeves are absolutely full of tricks, and roughly a third of them work as intended." },
     { id = "g_mage", when = { class = "MAGE" }, text = "A mage! Come in, come in, mind the frost on the floor; that was a demonstration." },
   },

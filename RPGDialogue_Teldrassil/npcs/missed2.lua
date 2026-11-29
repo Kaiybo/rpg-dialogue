@@ -15,7 +15,7 @@ P:NPC {
     third = "{name} met Melarith, a quiet resident of Dolanaar.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ishnu-alah, friend. Sit with me a while. Your company is always welcome." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. Sit with me a while. Your company is always welcome." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah, traveller. Sit if you must, but I'd prefer the quiet." },
     { id = "g_default", text = "Ishnu-alah, traveller. Sit a moment, if the road will allow it." },
     { id = "g_back", when = { metBefore = true }, text = "The road has brought you round again. I had wondered whether it would." },
