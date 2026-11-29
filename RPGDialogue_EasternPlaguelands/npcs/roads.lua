@@ -264,7 +264,7 @@ P:NPC {
 
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "You've got a beard like Papa's friend from the mountains! He used to let me pull it, but only a little." },
+      text = "You look like Papa's friend from the mountains! He used to let me pull his beard, but only a little." },
     { id = "n_lock_steed", cat = "lock_steed", when = { class = "WARLOCK", aura = { 5784, 23161 } },
       text = "Your horse is on fire! Is it hurting? It doesn't look like it's hurting, and its hooves are making the grass all black, and I think it's the most beautiful thing I ever saw." },
   },

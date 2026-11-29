@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "dp_rep_ad_r", when = { rep = { faction = "Argent Dawn", min = "Revered" } }, text = "The Light shines brightly on you, and the Dawn knows it. I'm glad you've come." },
     { id = "g_vigil", text = "Few come down here with their eyes open, and fewer still can see me. Be welcome, and speak softly; the stones remember everything." },
-    { id = "g_back", when = { metBefore = true }, text = "You've come down to the crypt again. I'm glad, for the living bring warmth even when they don't intend to." },
+    { id = "g_back", when = { metBefore = true }, text = "You've come down to the crypt again. I'm glad, for visitors bring warmth even when they don't intend to." },
     { id = "g_trial", when = { questActive = TODO_QUEST("The Balance of Light and Shadow") }, text = "The frightened ones are waiting on the road. Heal them and guard them both, and don't let pride tell you that one hand is enough." },
     { id = "g_away", when = { away = 14 }, text = "You were gone {away}. I counted the days by the prayers said above me, and there were fewer than there ought to have been." },
   },
