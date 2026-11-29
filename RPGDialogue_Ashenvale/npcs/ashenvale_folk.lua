@@ -179,7 +179,7 @@ P:NPC {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
       text = "A druid! You smell of the Moonglade, or of somewhere very like it. Have you come to help, or only to visit?" },
     { id = "n_form", cat = "form", when = { form = { "bear", "cat", "travel" } },
-      text = "You're wearing an animal, how lovely! The treants won't be fooled, though, they can smell an elf under any fur." },
+      text = "You're wearing an animal, how lovely! The treants won't be fooled, though, they can smell what's under any fur." },
   },
 
   start = "hello",

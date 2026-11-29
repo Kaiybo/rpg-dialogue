@@ -198,7 +198,7 @@ P:NPC {
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "Darkspear blood, I can see it in the tusks. Sen'jin's spirit be proud you came this far from the Echo Isles." },
-    { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
+    { id = "n_hunter", cat = "class", when = { class = "HUNTER", pet = { type = "Beast" } },
       text = "A hunter with a beast at the heel! {pet} would make short work of a creeper, so long as it don't mind the taste." },
   },
 

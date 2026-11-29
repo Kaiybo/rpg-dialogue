@@ -2897,7 +2897,7 @@ P:NPC {
     { id = "n_fel", cat = "pet", when = { pet = { family = "Felhunter" } },
       text = "Your felhunter's been sniffing at my shelf since you came in, because the grimoires have a little magic in the bindings. Pull him off before he eats a chapter." },
     { id = "n_priest", cat = "class", when = { class = { "PRIEST", "PALADIN" } },
-      text = "A priest. You'll not find anything here for you, but you may look, and I'll thank you not to mutter at the shelves." },
+      text = "One of the Light's own. You'll not find anything here for you, but you may look, and I'll thank you not to mutter at the shelves." },
     { id = "n_lock", cat = "class", when = { class = "WARLOCK" },
       text = "You've a steady hand on the leash, by the look of it, and that's rarer than talent and worth a good deal more." },
   },

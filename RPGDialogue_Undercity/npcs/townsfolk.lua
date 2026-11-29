@@ -1130,7 +1130,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back quietly, and I didn't hear you on the stair. That's the best greeting I know." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I heard you three corridors away. Say what you want and go back the same way." },
     { id = "g_hi", text = "You walk loudly. Most people do, but you don't have to." },
-    { id = "g_rogue", when = { class = "ROGUE" }, text = "Back for more lessons? Good, because the Dark Lady has more work than she has rogues." },
+    { id = "g_rogue", when = { class = "ROGUE" }, text = "Here for lessons? Good, because the Dark Lady has more work than she has rogues." },
   },
 
   notice = {

@@ -14,7 +14,7 @@ P:NPC {
     third = "{name} met Alaindia, who wanders the Temple Gardens of Darnassus selling reagents.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Elune-adore, friend. You found me easily this time. I am glad." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Elune-adore, friend. You found me easily this time. I am glad." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You have found me. Tell me what you need, and go." },
     { id = "g_default", text = "Elune-adore, {class}. You have found me, which is the difficult part, so tell me what you need." },
     { id = "g_back", when = { metBefore = true }, text = "We meet again, and on a different path. What have you run short of this time?" },
@@ -566,7 +566,7 @@ P:NPC {
     third = "{name} met Fyrenna, who sells food and drink on the Warrior's Terrace.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "There you are! I saved you a real meal. Sit and eat it all." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "There you are! I saved you a real meal. Sit and eat it all." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Have you eaten? Then pay and eat elsewhere." },
     { id = "g_default", text = "Well met, {class}. Have you eaten today? I mean a real meal, and not whatever you chewed on the road." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and looking thinner than when you left. Sit down, and I will find you something." },
@@ -705,7 +705,7 @@ P:NPC {
     third = "{name} met Huntress Ravenoak on patrol in Darnassus.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you. Ride beside me, friend; I'll answer what I can." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, you. Ride beside me, friend; I'll answer what I can." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep to the side. Ask while I ride." },
     { id = "g_default", text = "Keep to the side of the walkway, {class}. If you have something to ask, ask it while I ride." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Be brief, for I have the rest of the round still to make." },
@@ -1398,7 +1398,7 @@ P:NPC {
     third = "{name} spoke with a Darnassian Protector, one of the treants who walk the Cenarion Enclave.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hroom. The small one returns. Hello, little sapling. Hello, friend." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Hroom. The small one returns. Hello, little sapling. Hello, friend." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hroom. A small one. Walking too quickly. Hmm." },
     { id = "g_hello", text = "Hroom. A small one, walking very quickly. Hello, little sapling, hello." },
     { id = "g_back", when = { metBefore = true }, text = "Hmmm, you again. You have grown a little, I think, though it is hard to tell with your kind. You grow so fast, and so short." },

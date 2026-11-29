@@ -703,7 +703,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, it's you. Come in, they won't mind. They've grown used to your step, and so have I." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hush, please, and stay by the door. They've only just settled, and I'd rather you didn't unsettle them." },
     { id = "g_default", text = "Hush, hush, they've only just settled. Come in quietly, friend." },
-    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! I remember your {pet}, of course, I never forget a beast." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! I remember you, of course, though I remember the beasts better." },
   },
 
   notice = {

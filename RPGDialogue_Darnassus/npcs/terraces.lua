@@ -1585,7 +1585,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, hero! It's an honor to provide for you, truly!" },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome back, hero! It's an honor to provide for you, truly!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. It's an honor. Mostly." },
     { id = "g_honor", text = "Welcome! It's an honor to provide for adventurers; you're heroes in the making, every one of you." },
     { id = "g_back", when = { metBefore = true }, text = "Back for supplies? I knew you'd make it home again." },
