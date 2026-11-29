@@ -15,7 +15,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "Tread softly here, {class}. You are walking through what was my village until the Grimtotem came down the road." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the ashes. Tell me that you bring word from the east, for I have had none." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Kaya's Alive") }, metBefore = true }, text = "You have come back to the ashes. Tell me that you bring word from the east, for I have had none." },
     { id = "g_kaya", when = { questDone = TODO_QUEST("Kaya's Alive") }, text = "Earth Mother keep you, friend. My daughter breathes because of you, and there is no fire I own that you may not sit beside." },
   },
   notice = {
@@ -30,8 +30,8 @@ P:NPC {
       lines = {
         { id = "h_alive", tags = { "news" }, when = { questDone = TODO_QUEST("Kaya's Alive") },
           text = "Kaya is alive, and I had already begun to mourn her. I am Makaba Flathoof, and whatever else you ask of me today, you will be asking it of a grateful tauren." },
-        { id = "h_tauren", when = { race = "Tauren" }, text = "I am Makaba Flathoof, and this was Camp Aparaje. The Grimtotem burned it, young one, tauren putting the torch to tauren, and they carried my daughter Kaya away with them." },
-        { id = "h_default", text = "I am Makaba Flathoof, and these ashes were Camp Aparaje. The Grimtotem fell on us without warning and killed all they could reach, and my daughter Kaya has not been seen since that night." },
+        { id = "h_tauren", when = { ["not"] = { questDone = TODO_QUEST("Kaya's Alive") }, race = "Tauren" }, text = "I am Makaba Flathoof, and this was Camp Aparaje. The Grimtotem burned it, young one, tauren putting the torch to tauren, and they carried my daughter Kaya away with them." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Kaya's Alive") } }, text = "I am Makaba Flathoof, and these ashes were Camp Aparaje. The Grimtotem fell on us without warning and killed all they could reach, and my daughter Kaya has not been seen since that night." },
       },
       again = {
         { id = "h_again", text = "Ask what you will. I have nowhere to be but here." },

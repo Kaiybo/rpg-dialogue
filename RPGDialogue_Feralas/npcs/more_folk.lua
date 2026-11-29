@@ -1559,7 +1559,7 @@ P:NPC {
         { text = "Why should a kaldorei care for a Highborne's fate?", next = "why", when = { race = "NightElf" } },
         { text = "You call Telmius insufferable. Is that just him, or his people?", next = "quel" },
         { text = "I hear there are Highborne still living in Eldre'Thalas.", next = "shendralar" },
-        { text = "I'll look for him in Dire Maul.", next = "BUSINESS" },
+        { text = "I'll look for him in Dire Maul.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Elven Legends") } } },
         { text = "Good hunting, Scholar.", next = "END" },
       },
     },

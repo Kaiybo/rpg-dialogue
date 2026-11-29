@@ -17,7 +17,7 @@ P:NPC {
     third = "{name} met \"Stinky\" Ignatz, a nervous leaf-gatherer surrounded by raptors north of North Point Tower.",
   },
   greetings = {
-    { id = "g_default", text = "Oh, thank goodness, something that doesn't want to eat me! Stay close, would you? The raptors keep circling." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Stinky's Escape") } }, text = "Oh, thank goodness, something that doesn't want to eat me! Stay close, would you? The raptors keep circling." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! I don't suppose you'd stand between me and the reeds again? They've got teeth in them, those reeds." },
     { id = "g_active", when = { questActive = TODO_QUEST("Stinky's Escape") }, text = "Ready when you are, and the sooner the better. Just don't let me out of your sight, and shout if anything moves." },
     { id = "g_done", when = { questDone = TODO_QUEST("Stinky's Escape") }, text = "My rescuer! I still have all my fingers, and I count them every morning, and I think of you every time." },
@@ -32,7 +32,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "The name's Ignatz, though everyone calls me Stinky, and after a week in this bog you can probably guess why. The cook Morgan Stern sent me out for bogbean leaves, and the raptors have had me pinned here since noon." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Stinky's Escape") } }, text = "The name's Ignatz, though everyone calls me Stinky, and after a week in this bog you can probably guess why. The cook Morgan Stern sent me out for bogbean leaves, and the raptors have had me pinned here since noon." },
         { id = "h_active", when = { questActive = TODO_QUEST("Stinky's Escape") },
           text = "Right, the plan is that I pick and you keep the teeth off me, and then we both walk out of here alive. I'm very fond of that last part." },
         { id = "h_done", tags = { "news" }, when = { questDone = TODO_QUEST("Stinky's Escape") },
@@ -53,7 +53,8 @@ P:NPC {
         { text = "What else lives up here in the north marsh?", next = "marsh" },
         { text = "What's Morgan Stern like to work for?", next = "morgan" },
         { text = "How did you end up picking herbs for a cook?", next = "w7_how" },
-        { text = "Stay put. I've other business first.", next = "END" },
+        { text = "Mind the raptors, Ignatz.", next = "END", when = { questDone = TODO_QUEST("Stinky's Escape") } },
+        { text = "Stay put. I've other business first.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Stinky's Escape") } } },
       },
     },
     w7_how = {
@@ -348,7 +349,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "Groy, privateer, and I'm waiting on a shipment that should've been here days ago. Orcs are smarter than the couriers I get, and I've half a mind to hire an orc next time." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Akiris by the Bundle") } }, text = "Groy, privateer, and I'm waiting on a shipment that should've been here days ago. Orcs are smarter than the couriers I get, and I've half a mind to hire an orc next time." },
         { id = "h_active", when = { questActive = TODO_QUEST("Akiris by the Bundle") },
           text = "Huh, Bloads sent ya? He's got sense after all. Hand it over and let's see if it's the good stuff." },
         { id = "h_done", tags = { "news" }, when = { questDone = TODO_QUEST("Akiris by the Bundle") },
@@ -361,7 +362,7 @@ P:NPC {
         { id = "h_again2", text = "Speak up, and make it worth the breath. I didn't survive two shipwrecks to waste my afternoons on idle chatter." },
       },
       choices = {
-        { text = "What shipment are you waiting on?", next = "akiris" },
+        { text = "What shipment are you waiting on?", next = "akiris", when = { ["not"] = { questDone = TODO_QUEST("Akiris by the Bundle") } } },
         { text = "Who's this client of yours?", next = "client" },
         { text = "Privateer? On a Theramore dock?", next = "privateer" },
         { text = "I've come from Bloads in Booty Bay.", next = "bloads", when = { questActive = TODO_QUEST("Akiris by the Bundle") } },

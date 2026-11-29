@@ -651,7 +651,7 @@ P:NPC {
         { text = "Has Nethergarde tried to restore the land?", next = "druid_talk", when = { class = "DRUID" } },
         { text = "What exactly do you watch for?", next = "watch" },
         { text = "Who was Khadgar?", next = "khadgar" },
-        { text = "Are you waiting on anything from Stormwind?", next = "essays" },
+        { when = { ["not"] = { questDone = TODO_QUEST("Mazen's Behest") } }, text = "Are you waiting on anything from Stormwind?", next = "essays" },
         { text = "Does anything hunt from the sky out here?", next = "drake" },
         { text = "The Light feels thin in this place, Watcher.", next = "priest", when = { class = "PRIEST" } },
         { text = "Dalaran trained me. Does Nethergarde still answer to it?", next = "mage", when = { class = "MAGE" } },

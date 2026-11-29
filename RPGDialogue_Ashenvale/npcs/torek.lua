@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "g_pj_dead", when = { prejudiced = true }, text = "A Forsaken in my raiding camp. Thrall says you're Horde, so I'll say it too, but a warrior who can't bleed can't earn a scar, and I don't trust anyone who has nothing left to lose." },
     { id = "g_pj_over", when = { prejudiced = "overcome" }, text = "There you are! I've been telling the raiders you fight like an orc with a grudge, and they laughed, so I made them stop. I was wrong about the Forsaken, or at least about you." },
-    { id = "g_hello", text = "Lok'tar, {class}, come here! I've got a fight that needs one more blade, and there's honor enough in it for both of us." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Torek's Assault") } }, text = "Lok'tar, {class}, come here! I've got a fight that needs one more blade, and there's honor enough in it for both of us." },
     { id = "g_active", when = { questActive = TODO_QUEST("Torek's Assault") }, text = "Ready? My raiders are itching, and the elves won't wait forever to notice us." },
     { id = "g_done", when = { questDone = TODO_QUEST("Torek's Assault") }, text = "Silverwing burned, and Duriel Moonfire fell! I'm still picking splinters out of my arm, and I couldn't be happier." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and back with all your limbs? You're not trying hard enough, {class}, so come and bleed with us." },
@@ -92,8 +92,9 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_hunt", when = { questDone = TODO_QUEST("The Hunt Completed") }, text = "Senani says you finished her great hunt, the bear, the black saber and the hippogryph. Good. A warrior who can kill Ashenvale's beasts can kill the elves who hide behind them." },
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Torek's Assault") } }, key = true,
           text = "I'm Torek, and my raiders and I are about to hit the Silverwing Outpost to the west. Our target is its leader, Duriel Moonfire, and the scouts say it's thick with Sentinels, so the battle will be glorious, and we'll all come home with fresh scars." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Torek's Assault") }, text = "I'm Torek, and my raiders and I burned the Silverwing Outpost with you at our side. Duriel Moonfire is dead, my scars are healing, and I'm already itching for the next fight." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Torek's Assault") },
           text = "Stay close and keep my raiders alive, and when it's over, you report our success to Ertog Ragetusk. With luck, we'll all gain some good scars today." },
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Torek's Assault"), days = 3 } },
@@ -116,9 +117,10 @@ P:NPC {
         { text = "You seem eager for scars.", next = "scars" },
         { text = "Thrall wants peace. Is this wise?", next = "thrall" },
         { text = "I'm a warrior too, and I'd like to hear your plan.", next = "warrior_t", when = { class = "WARRIOR" } },
-        { text = "I'm with you.", next = "BUSINESS" },
+        { text = "I'm with you.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Torek's Assault") } } },
         { text = "You don't trust the Forsaken, Torek. Say it plainly.", next = "pj_torek", when = { prejudiced = true } },
-        { text = "Not today, Torek.", next = "END" },
+        { text = "Not today, Torek.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Torek's Assault") } } },
+        { text = "Lok'tar, Torek. Save me a place in the next raid.", next = "END", when = { questDone = TODO_QUEST("Torek's Assault") } },
       },
     },
 

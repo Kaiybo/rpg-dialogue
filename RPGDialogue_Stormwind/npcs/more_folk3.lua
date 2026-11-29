@@ -2501,7 +2501,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "hello_1", text = "Tyrion. I'm an associate of Elling Trias, from before he took up cheese, and I'm here on a matter that concerns the crown and one of its lords. This contraption beside me is the cleverest thing in the Keep, and I'm including the people." },
+        { id = "hello_1", when = { ["not"] = { questDone = TODO_QUEST("The Attack!") } }, text = "Tyrion. I'm an associate of Elling Trias, from before he took up cheese, and I'm here on a matter that concerns the crown and one of its lords. This contraption beside me is the cleverest thing in the Keep, and I'm including the people." },
         { id = "hello_2", when = { questActive = TODO_QUEST("Items of Some Consequence") }, text = "Tyrion. The spybot needs a disguise before it can walk past the guards, and I can't leave this garden to fetch the parts. So you're my legs. Be quick, and don't tell anyone what they're for." },
         { id = "hello_3", when = { questActive = TODO_QUEST("The Attack!") }, text = "Tyrion, and we've no time for introductions. Lescovar meets his contact in this garden today. My spybot will send the guards away, and then the two of them are yours. Wait for my signal." },
         { id = "hello_4", when = { questDone = TODO_QUEST("The Attack!") }, text = "Tyrion. Well, that was messier than my calculations, but the answer came out right. Lescovar won't be selling the kingdom's secrets to the Defias again. Trias and Shaw will want to hear it from you." },

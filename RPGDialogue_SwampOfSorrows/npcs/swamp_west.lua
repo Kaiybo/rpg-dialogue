@@ -49,7 +49,7 @@ P:NPC {
           text = "Dry wood, friend, sun-bleached driftwood from the eastern shore. The trees here are all sponge and rot, and an axle made of them would fold the first time I loaded it." },
         { id = "h_ship", when = { questActive = TODO_QUEST("Deliver the Shipment") },
           text = "The crates are with you, then. East along the road, south into the Blasted Lands, left at the next fork, and keep your eyes on the ridges, because the ogres sit up there and wait." },
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Deliver the Shipment") } }, key = true,
           text = "Watcher Biggs, of the Nethergarde caravan, or what's left of it, which is me and one wagon with a broken back. I'm guarding what remains until I can get it to the keep, and I mean to get it there." },
         { id = "h_after", when = { questDone = TODO_QUEST("Deliver the Shipment") },
           text = "The shipment reached Nethergarde because of you, and that means the lads didn't die for nothing. I'll be on the road myself once this wagon's whole, if the swamp lets me go." },

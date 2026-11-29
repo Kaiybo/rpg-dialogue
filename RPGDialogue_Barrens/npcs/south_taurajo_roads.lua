@@ -20,7 +20,7 @@ P:NPC {
   greetings = {
     { id = "g_hi", text = "Keep your eyes on the treeline if you're standing here, the Bristleback like to try their luck at dusk." },
     { id = "g_draught", when = { questActive = TODO_QUEST("Dogran's Captivity") }, text = "You've got the draught? Then go, and quickly, before his wounds take him first." },
-    { id = "g_back", when = { metBefore = true }, text = "You're back. Any word from the north, from the huts? No, I can see there isn't, or you'd have said it first." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Dogran's Captivity") }, metBefore = true }, text = "You're back. Any word from the north, from the huts? No, I can see there isn't, or you'd have said it first." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "It's the dark hours now, and that's when they move. Stay inside the firelight if you're staying." },
     { id = "g_away", when = { away = 14 }, text = "It's been a long while since you stood this watch with me. The hills haven't got any quieter." },
   },
@@ -55,10 +55,10 @@ P:NPC {
         { text = "What's the draught for?", next = "draught" },
         { text = "Tell me about Camp Taurajo.", next = "camp" },
         { text = "You haven't slept in a long while, by the look of you.", next = "sleep" },
-        { text = "Why can't the camp spare grunts to fetch him?", next = "spare" },
+        { text = "Why can't the camp spare grunts to fetch him?", next = "spare", when = { ["not"] = { questDone = TODO_QUEST("Dogran's Captivity") } } },
         { text = "I'm a healer. Tell me about his wounds.", next = "healer", when = { class = { "PRIEST", "SHAMAN", "DRUID", "PALADIN" } } },
         { text = "A tauren camp, and orcs on its wall. How does that sit?", next = "tauren", when = { race = "Tauren" } },
-        { text = "An orc doesn't leave an orc. Point me at that camp.", next = "orc", when = { race = "Orc" } },
+        { text = "An orc doesn't leave an orc. Point me at that camp.", next = "orc", when = { ["not"] = { questDone = TODO_QUEST("Dogran's Captivity") }, race = "Orc" } },
         { text = "I'll let you keep watch.", next = "END" },
       },
     },
@@ -181,7 +181,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Grunt Dogran, of the Crossroads, and of Camp Taurajo for all the good it did me. The Bristleback dragged me here after the raid, and they've been deciding what to do with me ever since." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Dogran's Captivity") } }, text = "Grunt Dogran, of the Crossroads, and of Camp Taurajo for all the good it did me. The Bristleback dragged me here after the raid, and they've been deciding what to do with me ever since." },
         { id = "h_drunk", when = { questDone = TODO_QUEST("Dogran's Captivity") },
           text = "That draught tastes like a kodo's bath, but there's strength in it, enough to limp out of here at least. The leg won't ever be right again, though, and I don't think the arm will either." },
       },
@@ -200,7 +200,8 @@ P:NPC {
         { text = "I can ease that leg, if you'll hold still.", next = "healer", when = { class = { "PRIEST", "SHAMAN", "DRUID", "PALADIN" } } },
         { text = "I know a thing or two about prices. Yours needn't be this one.", next = "warlock", when = { class = "WARLOCK" } },
         { text = "Lok'tar, brother. You're not dead yet.", next = "orc", when = { race = "Orc" } },
-        { text = "Hold on, Dogran, help is coming.", next = "END" },
+        { text = "Rest that leg, Dogran.", next = "END", when = { questDone = TODO_QUEST("Dogran's Captivity") } },
+        { text = "Hold on, Dogran, help is coming.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Dogran's Captivity") } } },
       },
     },
     zankaja = {

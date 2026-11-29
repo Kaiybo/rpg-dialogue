@@ -57,7 +57,7 @@ P:NPC {
         { text = "What threatens Theramore most?", next = "threats" },
         { text = "How do you deal with deserters?", next = "deserters" },
         { text = "What do you think of the Lady's peace with the Horde?", next = "peace" },
-        { text = "I'm looking into Hendel.", next = "BUSINESS" },
+        { text = "I'm looking into Hendel.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("The Missing Diplomat") } } },
         { text = "Your towers are spread very thin along that road.", next = "towers" },
         { text = "What do you look for in a soldier?", next = "recruit", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "You fought for Lordaeron before all this.", next = "lordaeron", when = { race = "Human" } },

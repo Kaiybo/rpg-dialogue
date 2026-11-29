@@ -116,7 +116,7 @@ P:NPC {
           text = "A druid, here? Then you've seen what the trolls do to the jungle, and maybe what the jungle does to us." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Colonel Kurzen wanted power he had no business holding, and look what it made of him. I'll talk to you, but I've a man with a bow watching you the whole time." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've kept your head where Kurzen lost his. Say your business; the bowman can rest." },
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Colonel Kurzen") } }, key = true,
           text = "Lieutenant Doren. We came into this jungle under Colonel Kurzen, and something took his mind, and his closest men with it. The rest of us broke away, and we mean to stop him." },
         { id = "h_secrets", tags = { "news" }, when = { questActive = TODO_QUEST("Jungle Secrets") },
           text = "Private Thorsen was our man inside the Colonel's camp, and someone gave him away. I want the name." },
@@ -131,6 +131,7 @@ P:NPC {
         { id = "h_roll", when = { metBefore = true }, text = "Called the roll this morning, and we're two short. They'll walk in by dusk or they won't, and I've stopped guessing which." },
         { id = "h_after", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Colonel Kurzen"), days = 3 } },
           text = "The men keep asking me what he said at the end. I tell them it doesn't matter, and I'd like to believe that myself." },
+        { id = "h_kurzen_dead", when = { questDone = TODO_QUEST("Colonel Kurzen") }, text = "Lieutenant Doren. Kurzen's dead, and this camp is still standing, which is more than I'd have wagered on a month ago. His men are still out in that jungle, though, and they'll need a reason to stop." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf with totems. Kurzen's men started hearing things in this jungle too, so I'll have to ask what you're hearing." },
       },
       again = {
