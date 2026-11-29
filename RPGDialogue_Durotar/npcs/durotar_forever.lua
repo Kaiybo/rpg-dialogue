@@ -27,7 +27,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again, and your knife's cleaner than last time. Sit down; I'll show you a cut I don't teach the peons." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Got a knife? Good. Use it somewhere else unless you're paying." },
     { id = "g_default", text = "Got a knife? Then you've got half of what you need, and I'll teach you the other half." },
-    { id = "g_skin", when = { profession = "Skinning" }, text = "Back with blood on your sleeves, I see. Show me your hands, and tell me you haven't been sawing at hides like a peon." },
+    { id = "g_skin", when = { profession = "Skinning" }, text = "Blood on your sleeves, I see. Show me your hands, and tell me you haven't been sawing at hides like a peon." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The boars are still out there, and they're still wearing good leather." },
   },
   notice = {
@@ -510,7 +510,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, my friend, come and see. A new flower grew by de rocks, just for you, mon." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah. A face. See what grows, if you must, but don't trample it." },
     { id = "g_default", text = "Ah, a new face. Come, mon, and see what grows in this red dirt." },
-    { id = "g_herb", when = { profession = "Herbalism" }, text = "You smell of peacebloom, mon, so you been listening to me. Good." },
+    { id = "g_herb", when = { profession = "Herbalism" }, text = "You smell of peacebloom, mon, so you been out pickin' already. Good." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. The herbs, they don't move, but you do, and that's how you learn them." },
   },
   notice = {

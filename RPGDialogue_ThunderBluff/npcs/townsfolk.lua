@@ -1159,7 +1159,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you. Good. You've proved you're not slow. Come, let's work." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I'm told you think the tauren are slow. Let's see how quick you are." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I've heard things about you that I don't like. Let's see how quick you are." },
     { id = "o_tau_soft", when = { gossip = { topic = "tauren", stance = "soft" } }, text = "I'm told you think the tauren are slow and sentimental. Perhaps we are, traveller, but we're still standing, and we're still kind to people who say so." },
     { id = "g_hi", text = "Mind the vials. Some of them are still warm." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Have you been practising, or only buying potions from merchants?" },
@@ -1405,7 +1405,7 @@ P:NPC {
     { id = "n_tree", cat = "form", when = { form = { "travel", "cat" } },
       text = "A druid in a beast's shape. You must cover so much ground that way, and see so many plants. Tell me what grows where you've been." },
     { id = "n_lock_taint", cat = "lock_taint", when = { taint = { min = 30 } },
-      text = "The peacebloom in my basket wilted when you leaned over it, and I've only seen that near the Burning Blade's camps. Please keep your hands to yourself in my garden, warlock, until whatever's in you settles." },
+      text = "The peacebloom in my basket wilted when you leaned over it, and I've only seen that near the Burning Blade's camps. Please keep your hands to yourself in my garden, friend, until whatever's in you settles." },
   },
 
   start = "hello",

@@ -420,7 +420,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Ursyn says good things of you, and I'm inclined to agree." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ursyn says you admire the Kirin Tor. I'd like to hear why, but I doubt you'll explain." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ursyn says things of you that I don't care for. I doubt you'll explain them." },
     { id = "o_kt_admire", when = { gossip = { topic = "kirin_tor", stance = "admire" } }, text = "Ursyn Ghull says you admire the Kirin Tor. They'd admire you right into a cell, if you were one of us, so think on that." },
     { id = "g_hi", text = "Mind the wards on the floor. They're not decorative, and I've no interest in scraping up another careless visitor." },
     { id = "g_back", when = { metBefore = true }, text = "Still unburned, I see. Your control must be improving, which is more than I expected of the living." },
@@ -1119,7 +1119,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Father Cobb speaks well of you. Come, let's talk." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Father Cobb tells me you pity the Scarlet Crusade. I'd like to know why." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Father Cobb tells me things about you. I'd like to know which of them are true." },
     { id = "o_sc_pity", when = { gossip = { topic = "scarlet_crusade", stance = "pity" } }, text = "Father Cobb tells me you pity the Scarlet Crusade. Pity them when they're tying you to the stake, and see how long it lasts." },
     { id = "g_hi", text = "Another visitor. State your business, and don't waste my time; I've already lost one life to fools." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Your devotion is noted." },

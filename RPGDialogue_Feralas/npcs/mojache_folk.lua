@@ -44,7 +44,7 @@ P:NPC {
           text = "That's a heavy sack. I'll send it to Orgrimmar with your name on it, and Belgrom can count them himself." },
         { id = "h_tauren", when = { race = "Tauren" },
           text = "I'll say this once, tauren: I've nothing against your people, only against the ones who'd see the Horde fall. If that sticks in your throat, take it up with the Grimtotem." },
-        { id = "h_dd_ogres", tags = { "news" }, when = { questDone = TODO_QUEST("The Ogres of Feralas") }, text = "Rok Orhan says you broke the Gordunni outpost for him. Ogres are fine work, but don't forget there are tauren in those hills who need killing more." },
+        { id = "h_dd_ogres", tags = { "news" }, when = { questDone = TODO_QUEST("The Ogres of Feralas") }, text = "Rok Orhan says you broke the Gordunni outpost for her. Ogres are fine work, but don't forget there are tauren in those hills who need killing more." },
       },
       again = {
         { id = "h_again", text = "What else? Out with it, {class}; I've horns to count and a report for Belgrom that won't write itself." },
