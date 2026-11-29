@@ -1,4 +1,4 @@
--- Outside Farholde's walls: Turner's Logging Camp and Wheeler's Grange. Voice: bibles/riverglades.md
+-- Outside Farholde's walls: Turner's Logging Camp, Wheeler's Grange and Eastwind Shore (Captain Bentcoin). Voice: bibles/riverglades.md
 local P = RPGDialogueAPI:Pack("rpgd.riverglades")
 local TODO_NPC, TODO_QUEST = P.TODO_NPC, P.TODO_QUEST
 
@@ -593,5 +593,215 @@ P:NPC {
     bolvar = { { id = "tp_bolvar", text = "Stormwind doesn't care about the fields out here, and it never has. We grow what we can, and we keep our heads down." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "Somebody said a gnome could fix the reapers, but no gnome's come this far east. I'd pay well for one, if I had anything to pay with." } },
     _none = { { id = "tp_none", text = "I'm a farmer, so ask me about weather, or about reapers even, but not that." } },
+  },
+}
+
+---------------------------------------------------------------------------
+-- Captain Bentcoin (Eastwind Shore)
+---------------------------------------------------------------------------
+P:NPC {
+  key = "rg_bentcoin", id = TODO_NPC("Captain Bentcoin"), name = "Captain Bentcoin", title = "Captain",
+  bible = "bibles/riverglades.md", role = "questgiver", tier = "quest",
+  communities = {}, temper = { "sly", "jovial" }, values = { "greedy", "practical" },
+  notices = { "class", "purse" },
+
+  impression = {
+    first = "He counted my purse with his eyes before he said hello.",
+    third = "{name} met Captain Bentcoin, a smuggler who keeps his boat and his business on Eastwind Shore, well away from anyone's flag.",
+  },
+
+  barks = {
+    { id = "b_shore", text = "Tide's turning, lads, so load it quick and load it quiet!" },
+  },
+
+  greetings = {
+    { id = "g_default", text = "Well now, a visitor on my bit of beach, and one who didn't come by boat. Speak up, friend, and tell me what you're buying." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again? Either you liked the company or you've found something worth selling, and I'm hoping it's the second." },
+    { id = "g_active", when = { questActive = TODO_QUEST("Smuggler's Special") }, text = "You've not finished my little errand yet, so don't stand about on the sand where folk can see you. Off you go, and quietly." },
+    { id = "g_done", when = { questDone = TODO_QUEST("Smuggler's Special") }, text = "There's my favourite pair of hands! You did that job clean, friend, and clean is a rare thing on this coast." },
+  },
+
+  notice = {
+    { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
+      text = "You walk soft and you keep your back to the water, which tells me you've done a bit of my sort of work. I'll not ask where, if you'll not ask me." },
+    { id = "n_rich", cat = "purse", when = { money = { min = 500000 } },
+      text = "That's a heavy purse to carry down a lonely shore, friend. I'd keep a hand on it, because not everyone round here is as honest as old Bentcoin." },
+  },
+
+  start = "hello",
+  nodes = {
+    hello = {
+      hub = true,
+      narr = "He sits on an upturned crate with a ledger on his knee, and he shuts it before you can read a line.",
+      lines = {
+        { id = "h_default", key = true, text = "Captain Bentcoin, master of the finest boat on Eastwind Shore, which isn't saying much, since it's the only one. I carry goods that other folk would rather not carry, and I carry them where other folk would rather not go." },
+        { id = "h_horde", when = { faction = "Horde" }, text = "Horde, is it? Put the axe away, friend, because I don't fly a flag and I don't take sides. Rog'mar's coin spends the same as Farholde's, and I've had a fair bit of both." },
+        { id = "h_human", when = { race = "Human", faction = "Alliance" }, text = "A Stormwind face out here, and not in Brotherhood colours either. I was a Stormwind lad myself once, before I learned there's better money on the water than under a king." },
+      },
+      again = {
+        { id = "h_again", text = "What else? Make it quick, because the tide won't wait and neither will I." },
+        { id = "h_again2", text = "Go on, then, ask away, though I'll charge for the good answers." },
+      },
+      choices = {
+        { text = "What sort of goods do you carry?", next = "cargo" },
+        { text = "You're a long way from any proper harbour.", next = "shore" },
+        { text = "Who else works this coast?", next = "coast" },
+        { text = "Does the Brotherhood know what you're doing out here?", next = "brotherhood" },
+        { text = "You've got a job for me, I hear.", next = "job", when = { any = { { questBefore = TODO_QUEST("Smuggler's Special") }, { questActive = TODO_QUEST("Smuggler's Special") } } } },
+        { text = "I know a smuggler's crate when I see one, Captain.", next = "rogue", when = { class = "ROGUE" } },
+        { text = "Rog'mar trades with you, then?", next = "horde", when = { faction = "Horde" } },
+        { text = "I'll leave you to your tide.", next = "END" },
+      },
+    },
+    cargo = {
+      lines = {
+        { id = "c_default", text = "Whatever pays, friend, and whatever nobody wants to see go past a customs house. Powder, cloth, wine, the odd crate I don't open, all of it moving up and down this shore while the soldiers are busy with their war." },
+      },
+      choices = {
+        { text = "Crates you don't open? That sounds like trouble.", next = "cargo_crates" },
+        { text = "Every war needs somebody moving the goods.", next = "BACK", reply = "Now there's a sensible head on your shoulders! Somebody's got to feed a war, and it may as well be someone who smiles while he does it.", fx = { align = { order = -1 } } },
+        { text = "Smuggling while the Brotherhood bleeds is a coward's trade.", next = "BACK", reply = "Coward's trade, is it? I'll have you know I've been shot at by better folk than you, and I'm still here, which is more than most heroes can say.", fx = { align = { order = 1 } } },
+        { text = "Another question.", next = "BACK" },
+      },
+    },
+    cargo_crates = {
+      lines = {
+        { id = "cc_default", text = "Trouble pays the best of anything, friend, and a man who opens every crate soon has no customers. I've a rule: I don't ask what's inside, and I don't ask who's buying, and I sleep like a baby." },
+      },
+      choices = {
+        { text = "Not even when it's bound for the cultists?", next = "cargo_hammer" },
+        { text = "Fair enough. Something else.", next = "BACK" },
+      },
+    },
+    cargo_hammer = {
+      big = true,
+      narr = "His smile slips for a moment, and he glances north toward Sunnyglade.",
+      lines = {
+        { id = "ch_default", text = "Now that's where old Bentcoin draws a line, and you can believe it or not as you please. The Twilight's Hammer don't pay in coin, they pay in promises, and I've seen what's left of the folk who took them." },
+      },
+      choices = {
+        { text = "Then even a smuggler has a conscience.", next = "BACK", reply = "Call it a conscience if it makes you feel better, friend. I call it good business, because dead men don't settle their accounts.", fx = { affinity = 1 } },
+        { text = "I'll keep my own lines, thanks. Something else.", next = "BACK" },
+      },
+    },
+    shore = {
+      lines = {
+        { id = "s_default", text = "That's the beauty of it, friend, because a proper harbour has a harbourmaster, and a harbourmaster has a ledger, and a ledger has my name in it. Eastwind Shore has sand and murlocs and nobody asking questions." },
+      },
+      choices = {
+        { text = "The murlocs don't bother you?", next = "shore_murlocs" },
+        { text = "The goblins at Powderfuse Port have a harbour.", next = "shore_port" },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
+    shore_murlocs = {
+      lines = {
+        { id = "sm_default", text = "They bother me every night, friend, but they can't count and they can't talk to the Brotherhood, so they're the best neighbours a man in my line could ask for. I lose a barrel of fish to them now and then and call it rent." },
+      },
+      choices = { { text = "Cheap rent. Something else.", next = "BACK" } },
+    },
+    shore_port = {
+      lines = {
+        { id = "sp_default", text = "They do, and they charge a docking fee, a mooring fee, a fee for standing on the pier and a fee for looking at it. I buy from the goblins when I must, but I'll not tie up under their noses and pay them for the privilege." },
+      },
+      choices = {
+        { text = "They'd say you're cutting into their trade.", next = "BACK", reply = "And they'd be right, which is why I do it from down here. A goblin respects a man who undercuts him, mostly, after he's done shouting." },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    coast = {
+      lines = {
+        { id = "co_default", text = "Pirates, mostly, the Eastsea lot, who've holed up in the ruins of Windstead like rats in an old barn. They take what they want from anyone on the water, and they'd take my boat too if I gave them half a chance." },
+      },
+      choices = {
+        { text = "You're not one of them?", next = "coast_pirates" },
+        { text = "What's at Windstead?", next = "coast_windstead" },
+        { text = "Something else, Captain.", next = "BACK" },
+      },
+    },
+    coast_pirates = {
+      lines = {
+        { id = "cp_default", text = "I'm a smuggler, friend, and there's a difference, though I'll grant you it's a thin one on a dark night. A pirate takes your cargo, and a smuggler carries it for you and takes only his fee." },
+      },
+      choices = {
+        { text = "Pirates or smugglers, the law should hang the lot.", next = "BACK", reply = "Then I'm glad the law's busy dying at Farholde. No offence meant, friend, but I like my neck the length it is.", fx = { align = { order = 1 } } },
+        { text = "A fair fee for honest carrying. I respect that.", next = "BACK", reply = "Honest carrying! I'll have that painted on the boat, friend, right under the name I'm not telling you.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    coast_windstead = {
+      lines = {
+        { id = "cw_default", text = "Old stones by a hidden lake, built by folk who ran from the orcs a long time ago. It was a good place to hide once, and the pirates have worked that out for themselves." },
+      },
+      choices = { { text = "Something else.", next = "BACK" } },
+    },
+    brotherhood = {
+      lines = {
+        { id = "br_default", text = "The Brotherhood knows a great many things it chooses not to see, friend, because Farholde needs powder and bandages and Stormwind sends neither. A starving keep doesn't ask too hard where its supplies came from." },
+      },
+      choices = {
+        { text = "So you're keeping Farholde alive?", next = "brotherhood_supply" },
+        { text = "I'll be telling the Knight Commander about you.", next = "brotherhood_tell" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    brotherhood_supply = {
+      lines = {
+        { id = "bs_default", text = "I'd not go that far, and I'd not want Demar Brant to hear you say it, either, because he'd rather starve than thank a smuggler. But some of what's in that keep came off my boat, and so did some of what's in Rog'mar." },
+      },
+      choices = {
+        { text = "Selling to both sides keeps the war going.", next = "BACK", reply = "The war was going long before I got here, friend, and it'll keep going long after. I just see it doesn't go hungry.", fx = { align = { honor = 1 } } },
+        { text = "Both sides need feeding. That's only business.", next = "BACK", reply = "Spoken like a proper merchant! You'd do well on the water, friend, if you can stand the smell of fish.", fx = { align = { honor = -1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    brotherhood_tell = {
+      lines = {
+        { id = "bt_default", text = "Tell him, then, and he'll nod and say he knows, and then he'll go back to his maps. That man has a hundred troubles bigger than one old captain on a beach." },
+      },
+      choices = { { text = "Fair point. Something else.", next = "BACK" } },
+    },
+    job = {
+      lines = {
+        { id = "j_default", text = "I do, and I call it my special, because it needs a special sort of person: quick, quiet and not too curious. The details are between you and me, friend, so lean in and keep your voice down." },
+        { id = "j_active", when = { questActive = TODO_QUEST("Smuggler's Special") }, text = "You've already got the job, friend, so stop talking to me about it out here in the open. Finish it quietly and come back to me." },
+      },
+      choices = {
+        { text = "Why not do it yourself?", next = "job_why" },
+        { text = "Quick and quiet suits me. Tell me the rest.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Smuggler's Special") } },
+        { text = "Let me think on it.", next = "BACK" },
+      },
+    },
+    job_why = {
+      lines = {
+        { id = "jw_default", text = "Because everyone on this coast knows my face, and nobody knows yours yet. That's worth more to me than you'd think, friend, and it won't last long, so let's make use of it." },
+      },
+      choices = {
+        { text = "All right, I'll take your special.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Smuggler's Special") } },
+        { text = "Not yet. Something else.", next = "BACK" },
+      },
+    },
+    rogue = {
+      lines = {
+        { id = "ro_default", text = "Ha! Course you do, and I'll wager you've opened a few you shouldn't have. Keep your fingers off mine, friend, and we'll get along fine, because I've a soft spot for folk in the trade." },
+      },
+      choices = {
+        { text = "Thieves keep faith with thieves. Your crates are safe.", next = "BACK", reply = "That's what I like to hear, though I'll count them after you've gone all the same.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Safe until someone pays me more than you.", next = "BACK", reply = "Now that's honest, and I can't fault you for it. I'd only ask that you tell me the price first, so I can match it.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    horde = {
+      lines = {
+        { id = "hz_default", text = "Rog'mar trades with anyone who doesn't try to rob them, and I'm careful never to try. Your folk drive a hard bargain and pay on time, which is more than I can say for the Stormwind crown." },
+      },
+      choices = { { text = "Good to know. Something else.", next = "BACK" } },
+    },
+  },
+
+  topics = {
+    background = { { id = "tp_bg", text = "Born in Stormwind, raised on the docks, and gone to sea the moment I could lift an oar. The rest I keep in the ledger, friend, and the ledger stays shut." } },
+    advice = { { id = "tp_ad", text = "Never stand on a beach after dark with a lantern, unless you want to meet the pirates or the murlocs, and I'd not wish either on you." } },
+    _none = { { id = "tp_none", text = "Never heard of it, friend, and if I had, I'd want paying before I said so." } },
   },
 }

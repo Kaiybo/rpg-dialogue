@@ -1,4 +1,4 @@
-# The Riverglades  (keys: demar, ashe, riftan, rowland, cady, wheatley, mayberry, alphonse, hurley, halligan, benjy, melbin, zizplink, gray, jazzle, fimbo, argo, gritta)
+# The Riverglades  (keys: demar, ashe, riftan, rowland, cady, wheatley, mayberry, alphonse, hurley, halligan, benjy, melbin, zizplink, gray, jazzle, fimbo, argo, gritta, rg_bentcoin)
 
 New Forever zone. Everything here was read on warcraft.wiki.gg and Blizzard's announcements on 2026-11-14 (LORE_NOTES.md, "The Riverglades"). The wiki's Forever pages are young; where they're silent, the characters are kept modest.
 
@@ -115,6 +115,11 @@ New Forever zone. Everything here was read on warcraft.wiki.gg and Blizzard's an
 
 ### Gritta Chumwater, fisherman (service)
 - Sells chum, lures, fish; blunt; the best fishing is off the river mouths. Notices: fishing skill.
+
+### Captain Bentcoin (quest)
+- Source: https://warcraft.wiki.gg/wiki/Captain_Bentcoin (human, neutral, level 44, Eastwind Shore; Smuggler's Special, no quest page yet). Everything else is authored, not canon, and kept modest.
+- Sly, jovial smuggler captain, no flag; "friend"; keeps a shut ledger; sells to Farholde and Rog'mar alike; won't carry for the Twilight's Hammer; scorns the Eastsea pirates at Windstead and the goblins' docking fees. Notices rogues and purses. Never names his boat. Stances: order (smuggling in wartime; hanging pirates), honor (supplying both sides; a rogue's loyalty).
+- What the Smuggler's Special actually is stays vague until the quest text is known.
 
 ## Voices (quick)
 - Demar: command, contempt for Stormwind, grief kept short.
