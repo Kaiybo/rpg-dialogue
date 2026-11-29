@@ -1,4 +1,4 @@
--- Moonglade folk with no conversation until now: Bessany Plainswind, a tauren of the Cenarion Circle in Nighthaven.
+-- Moonglade folk with no conversation until now: Bessany Plainswind, a tauren of the Cenarion Circle in Nighthaven, and Orokai, the ancient of lore by the lake.
 local P = RPGDialogueAPI:Pack("rpgd.moonglade")
 local TODO_NPC = P.TODO_NPC
 
@@ -313,5 +313,158 @@ P:NPC {
     lunar_festival = { { id = "tp_xlunar", text = "When the elders return to Moonglade. The wardens sleep little that week." } },
 
     _none = { { id = "tp_none", text = "Ask in Nighthaven, {class}. The wardens watch the paths, not the gossip." } },
+  },
+}
+
+---------------------------------------------------------------------------
+-- Orokai (ancient of lore; druid quests in Forever's Season of Discovery content)
+---------------------------------------------------------------------------
+P:NPC {
+  key = "mg_orokai", id = 216289, name = "Orokai",
+  role = "questgiver", tier = "quest",
+  communities = { "nighthaven" }, temper = { "serene", "patient" }, values = { "nature", "balance" },
+  impression = {
+    first = "An ancient of lore, bark grey with age, whose voice comes slowly, like sap rising.",
+    third = "{name} spoke with Orokai, an ancient of lore in Moonglade who mourns the lost young of his kind.",
+  },
+  greetings = {
+    { id = "g_default", text = "Be still a moment, small one. The glade speaks softly, and I have grown used to listening." },
+    { id = "g_druid", when = { class = "DRUID" }, text = "A child of the Circle. Come closer, druid, for the roots have told me your steps before your voice did." },
+    { id = "g_nelf", when = { race = "NightElf" }, text = "Kaldorei. Your mothers' mothers walked beneath my branches when they were saplings themselves, and still you come back to me." },
+    { id = "g_saplings", when = { questActive = TODO_QUEST("The Lost Saplings") }, text = "The water of Elune'ara does not keep, druid. My lost kin wait in the east, and every hour you linger, its blessing thins." },
+    { id = "g_saved", when = { questDone = TODO_QUEST("The Lost Saplings") }, text = "Four saplings who might have grown crooked now grow straight, because of you. I have not forgotten, and I will not." },
+    { id = "g_barrow", when = { questActive = TODO_QUEST("The Frigid Barrow") }, text = "Winterspring is cold to the heart as well as the bark. Go alone to the barrow, as I told you, and be gentle with what remains of Nandieb if you can." },
+  },
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", key = true, text = "I am Orokai. I have stood in this glade since before Nighthaven had a name, and I keep what the old ones taught me, so that the young ones do not have to learn it all again in pain." },
+        { id = "h_druid", when = { class = "DRUID" }, text = "I am Orokai, and I keep the lore of my kind for the Circle. Many druids pass me by on their way to the Keeper, but the wiser ones stop and ask what the trees remember." },
+      },
+      again = {
+        { id = "h_again", text = "Ask, small one. I have time enough for any question." },
+        { id = "h_again2", text = "The wind has turned, but I am still listening. What else?" },
+        { id = "h_again3", text = "Speak on. An ancient does not tire of talk, only of haste." },
+      },
+      choices = {
+        { text = "What is an ancient of lore?", next = "lore" },
+        { text = "You spoke of lost young ones. Who are they?", next = "lost" },
+        { text = "What do you remember of the old days?", next = "old" },
+        { text = "I found a rotten seed in the Quagmire.", next = "seed", when = { class = "DRUID" } },
+        { text = "I'm kaldorei. Do you remember my people's past?", next = "kaldorei", when = { race = "NightElf" } },
+        { text = "How does an ancient see a {race} like me?", next = "outsider", when = { faction = "Horde" } },
+        { text = "Farewell, Orokai.", next = "END" },
+      },
+    },
+
+    lore = {
+      lines = { { id = "lore_default", text = "We are the memory of the forest. Cenarius made the first of us, and the eldest of us were there when the Well of Eternity shattered, so what we have seen we keep, root and ring, and give to any druid who is patient enough to ask." } },
+      choices = {
+        { text = "Do ancients ever forget?", next = "lore2" },
+        { text = "Memory sounds like a heavy thing to carry.", next = "lore2" },
+        { text = "Something else, Orokai.", next = "BACK" },
+      },
+    },
+    lore2 = {
+      lines = { { id = "lore2_default", text = "We do not forget, but we can lose our way, which is worse. An ancient who stands too long in bitter ground drinks the bitterness up through his roots, and in time he remembers only his anger." } },
+      choices = {
+        { text = "Can such an ancient be brought back?", next = "lore3" },
+        { text = "That sounds like a warning, not a story.", next = "lore3" },
+      },
+    },
+    lore3 = {
+      lines = { { id = "lore3_default", text = "Sometimes, if someone reaches him before the rot reaches his heart. Too often no one does, and then the kindest thing left is to end his wandering and plant what remains in better soil." } },
+      choices = {
+        { text = "Every life deserves the chance to be healed.", next = "BACK", fx = { align = { order = -1 } }, reply = "A young heart's answer, and not a wrong one. Keep it, even when the rot makes it hard." },
+        { text = "Some things are kinder cut down than mended.", next = "BACK", fx = { align = { order = 1 } }, reply = "The forest agrees with you more often than I would like. A fallen tree feeds a hundred seedlings." },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+
+    lost = {
+      lines = { { id = "lost_default", text = "In times of unrest, seeds fall where they should not and take root in bitter earth. The ancients born of them wander, never knowing why the ground feels wrong beneath them, and the Eastern Kingdoms are full of such ground now." } },
+      choices = {
+        { text = "Why do so many fall in the east?", next = "lost2" },
+        { text = "Can nothing be done for them?", next = "lost2" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    lost2 = {
+      lines = { { id = "lost2_default", text = "War, and plague, and the long shadow of the Burning Legion's servants. Where the land is sick the young drink sickness, and the water of Elune'ara is one of the few gifts gentle enough to wash it from a sapling before it sets." } },
+      choices = {
+        { text = "I would carry that water for you.", next = "lost3", when = { class = "DRUID" } },
+        { text = "Why not send the Circle to save them all?", next = "lost3" },
+      },
+    },
+    lost3 = {
+      lines = { { id = "lost3_default", text = "The Circle is fewer than it was, and the world is very large. I can sense only those near enough to call to me, so I ask one druid at a time, and I am grateful for each one who answers." } },
+      choices = {
+        { text = "Then one at a time is how it's done.", next = "BACK", reply = "Yes. Patience is not slowness, small one; it is the refusal to give up." },
+        { text = "Something else, Orokai.", next = "BACK" },
+      },
+    },
+
+    seed = {
+      narr = "The ancient's branches creak as he leans down, and a smell of old leaves follows.",
+      lines = { { id = "seed_default", text = "Another lost youngling, then. That seed is young as my kind counts years, and it should never have been walking the Quagmire at all; it was born in bitter soil and wandered until the rot ate it from the inside." } },
+      choices = {
+        { text = "Are there others like it?", next = "lost2" },
+        { text = "It attacked me. I had no choice.", next = "seed2" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    seed2 = {
+      lines = { { id = "seed2_default", text = "I know, and I do not blame you. By the end he could not have known you from the bog that held him, and bringing me his seed is the last kindness anyone could do for him." } },
+      choices = {
+        { text = "I'm sorry it came to that.", next = "BACK", reply = "So am I. Let us see that it comes to that less often." },
+        { text = "Something else, Orokai.", next = "BACK" },
+      },
+    },
+
+    old = {
+      lines = { { id = "old_default", text = "I remember when this valley was quieter still, before the moonwell, before the Keeper made it a sanctuary. The druids slept in the Dream for thousands of years and I watched over their empty beds, and it was a very long and lonely watch." } },
+      choices = {
+        { text = "Were you glad when they woke?", next = "old2" },
+        { text = "Why did the druids sleep so long?", next = "old2" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    old2 = {
+      lines = { { id = "old2_default", text = "Glad, and afraid, for they woke because the Legion came back to Hyjal. The world called them home in fire, and many of those I had watched over so long never came back to their beds at all." } },
+      choices = {
+        { text = "The world needs druids awake and walking in it.", next = "BACK", fx = { align = { order = -1 } }, reply = "It does now. I am less certain it always will, but I am an old tree and slow to change." },
+        { text = "The Dream is where a druid's true work lies.", next = "BACK", fx = { align = { order = 1 } }, reply = "Malfurion would say so. Remember only that the Dream grows from the world, not the other way about." },
+        { text = "Something else, Orokai.", next = "BACK" },
+      },
+    },
+
+    kaldorei = {
+      lines = { { id = "kal_default", text = "I remember the Highborne's towers lit along the shore of the Well, and I remember the night the sky tore open above them. Your people paid for their pride with a continent, child, and they have spent ten thousand years learning to be gentle with what remained." } },
+      choices = {
+        { text = "Have we learned enough?", next = "kaldorei2" },
+        { text = "That was long ago. We are not them.", next = "kaldorei2" },
+      },
+    },
+    kaldorei2 = {
+      lines = { { id = "kal2_default", text = "No people ever learns enough, and that is no shame. I only ask that you keep the lesson close, so that your children do not have to learn it as your ancestors did, in fire and the sea." } },
+      choices = {
+        { text = "I will remember it, Orokai.", next = "BACK" },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+
+    outsider = {
+      lines = { { id = "out_default", text = "As a seed from another wind, carried far from where it fell. The glade does not ask which banner you march under, only whether you come here to grow or to burn, and so far you have done neither." } },
+      choices = {
+        { text = "I came to learn, not to burn anything.", next = "BACK", reply = "Then the glade will learn you in return. Walk gently, and it will make room." },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+  },
+  topics = {
+    nighthaven = { { id = "tp_nighthaven", text = "A young village, as I count things. Its lamps are pretty in the evening, and its people tread softly, which is all an old tree can ask." } },
+    remulos = { { id = "tp_remulos", text = "The Keeper is Cenarius's son and the glade's guardian. I was standing here before he made it his charge, and I am glad of his company." } },
+    _none = { { id = "tp_none", text = "That is a thing of the quick world, small one, and it moves too fast for my roots to follow. Ask someone with legs." } },
   },
 }
