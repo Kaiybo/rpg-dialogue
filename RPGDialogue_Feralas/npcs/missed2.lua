@@ -298,7 +298,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, my friend! Sit, sit. De tauren be slow, but you be good company." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey. Sit if you want. Don't expect much talk from me today." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey, mon. Sit if you want. Don't expect much talk from me today." },
     { id = "g_default", text = "Hey, {class}, come sit a while. De tauren be fine company, but dey take all day to finish one story." },
     { id = "g_back", when = { metBefore = true }, text = "Ha, you still be breathin'! Dis forest don't always give people back, mon." },
   },
@@ -316,7 +316,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? Ask quick, before de rain starts again and I go back under my leaf." },
-        { id = "h_again2", text = "Go on, I got nowhere to be." },
+        { id = "h_again2", text = "Go on, mon, I got nowhere to be." },
       },
       choices = {
         { text = "The jungle is worth seeing.", next = "BACK", reply = "It be! Dat's why I stay so long.", fx = { align = { light = 1 } } },
@@ -332,7 +332,7 @@ P:NPC {
     },
     w7_day = {
       lines = {
-        { id = "w7_day_l1", text = "I fish de river in de mornin', mon, and I nap in de afternoon when it rains, and in de evenin' I tell de tauren calves stories about de Echo Isles until dey fall asleep. Dey never fall asleep, though, dey just ask for more." },
+        { id = "w7_day_l1", text = "I fish de river in the mornin', mon, and I nap in the afternoon when it rains, and in the evenin' I tell the tauren calves stories about the Echo Isles until they fall asleep. Dey never fall asleep, though, they just ask for more." },
       },
       choices = {
         { text = "What stories do you tell?", next = "w7_day2" },
@@ -401,7 +401,7 @@ P:NPC {
         { id = "yyori_voljin_d", text = "Vol'jin be wantin' to take de isles back from Zalazane, and he need every spear. But I be afraid I'll see my uncle on de beach with dem empty eyes, and I don't know if I could put a spear in him. So I stay here, and I watch." },
       },
       choices = {
-        { text = "Go back. Your uncle deserves to be freed.", next = "BACK", reply = "Ya, you be right, mon. De spirits sayin' de same. I'll go soon.", fx = { align = { honor = 1 } } },
+        { text = "Go back. Your uncle deserves to be freed.", next = "BACK", reply = "Ya, you be right, mon. The spirits sayin' the same, and I'll go soon.", fx = { align = { honor = 1 } } },
         { text = "Stay. Nobody should have to face that.", next = "BACK", reply = "Dat be kind of you. I think de spirits will forgive me a while longer.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

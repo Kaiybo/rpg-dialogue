@@ -485,7 +485,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "Not resent, no, though they keep their distance from it the way water keeps its distance from fire. A priest who uses the shadow to heal is welcome among us, but one who uses it to hurt will find the earth less friendly under his feet." } },
+      lines = { { id = "xhpriest_default", text = "Not resent, no, mon, though they keep their distance from it the way water keeps its distance from fire. A priest who uses the shadow to heal is welcome among us, but one who uses it to hurt will find the earth less friendly under his feet." } },
       choices = {
         { text = "Then I'll heal with it, and the earth may judge me.", next = "BACK", reply = "Good, mon, and the earth will be kinder for it. Heal with the shadow if you must, and let the spirits see whose wounds you close.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The shadow is mine. The earth can keep its distance.", next = "BACK", reply = "Then the earth will keep its distance, mon, and you'll feel it under your feet. Careful how you walk.", fx = { align = { light = -1 } } },
@@ -504,7 +504,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "They do, quietly, and they tell me which hunters thank them and which only take. The scorpids and raptors of this land are hard and hungry because the land made them so, and a hunter who kills only what the camp needs keeps the balance the elements ask of us." },
+        { id = "xhuntcl_default", text = "Dey do, quiet-like, and they tell me which hunters thank them and which only take. The scorpids and raptors of this land are hard and hungry because the land made them so, and a hunter who kills only what the camp needs keeps the balance the elements ask of us." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, quietly, and they tell me which hunters thank them and which only take. Your {pet} walks easily beside you. The spirits like that, and so do I." },
       },
       choices = {
@@ -516,7 +516,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "They resent being forced, and the arcane forces where a shaman asks. Your power isn't evil, but it takes without thanks, and I'd ask you to learn a little gratitude for the land you're standing on." },
+        { id = "xmage_default", text = "Dey resent bein' forced, and the arcane forces where a shaman asks. Your power isn't evil, but it takes without thanks, and I'd ask you to learn a little gratitude for the land you're standing on." },
       },
       choices = {
         { text = "I'll give thanks, then. The land deserves it.", next = "BACK", reply = "That be all the spirits ask, mon. Pour a little water on the stones when you can spare it, and see what grows.", fx = { align = { order = 1 } } },
@@ -537,7 +537,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "That this land was hard long before the orcs and the Darkspear came, and that it respects those who don't try to soften it. Your people would plant a grove here, I think, and the land would let it die just to make its point." } },
+      lines = { { id = "dq_default", text = "Dat this land be hard long before the orcs and the Darkspear came, and that it respects those who don't try to soften it. Your people would plant a grove here, I think, and the land would let it die just to make its point." } },
       choices = {
         { text = "Respect the land as it is.", next = "BACK", reply = "That be the way, mon, and the land will respect you for it. Hard and honest, like us.", fx = { align = { order = 1 } } },
         { text = "Plant anyway. Even hard land can change.", next = "BACK", reply = "Try it, mon, but don't be surprised when the land says no. It be stubborn, like the orcs.", fx = { align = { order = -1 } } },
@@ -558,13 +558,13 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken who call on the Light. The elements around you be very still, mon, as though they listen for what you will do. So do I." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest. The elements don't answer you, I think, but something does, and I'll not pretend I can't feel it." },
+        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest. The elements don't answer you, I tink, but somethin' does, and I won't pretend I can't feel it." },
         { id = "h_default", key = true, text = "I be Swart of the Darkspear, and I teach those the elements will answer. If you got the gift, I help you hear it; if not, I can still tell you what the spirits say of this land, mon." },
         { id = "h_shaman", when = { class = "SHAMAN" }, text = "A shaman, good. Sit, mon, and let us see what the earth has taught you since we last spoke." },
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID" }, text = "A druid of the tauren! The spirits of Durotar be dry and harsh, but they speak plainly, and I suspect you hear them as well as any of my students." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "The elements don't answer you, mage, though they notice when you pull at them. The fire spirits around Razor Hill grumble whenever you pass." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "The spirits go quiet when you near, mon, the way birds go quiet when a hawk be overhead. I don't need the loa to tell me what you carry." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. The elements notice you, though you don't notice them, because the earth feels every step you take toward a fight." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior, ya. The elements notice you, though you don't notice dem, because the earth feels every step you take toward a fight." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter. The spirits of the beasts walk with you, and I can hear them complaining about the heat, as everyone does in Durotar." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "A rogue, come to a shaman's fire. The spirits don't mind you, but they always notice you, however quietly you walk." },
       },
@@ -598,14 +598,14 @@ P:NPC {
       choices = { { text = "Tell me more of Drek'Thar.", next = "ways_drek" } },
     },
     ways_drek = {
-      lines = { { id = "wd_default", text = "He is old and blind, and he still leads the Frostwolves in Alterac far to the north. I never met him, but every shaman owes him something." } },
+      lines = { { id = "wd_default", text = "He be old and blind, and he still lead the Frostwolves in Alterac far to the north. I never met him, but every shaman owes him something." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
   },
   topics = {
     _none = { { id = "tp_none", text = "The spirits told me nothing of that, mon, and I won't guess for them." } },
-    the_elements = { { id = "tp_the_elements", text = "The elements are not servants, and they are not gods. They are old and proud, and they answer best to those who ask politely and listen carefully." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief is a shaman before he is a warlord, and that is the best thing about him. He knows the land must agree to be lived on." } },
+    the_elements = { { id = "tp_the_elements", text = "The elements not be servants, mon, and they not be gods. They old and proud, and they answer best to those who ask politely and listen carefully." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief be a shaman before he a warlord, and dat the best thing about him. He knows the land must agree to be lived on." } },
     earth_mother = { { id = "tp_earth_mother", text = "The tauren call the land their mother, and I find that easy to understand. The spirits of earth in Durotar are hard and dry, but they are not unkind." } },
     burning_legion = { { id = "tp_burning_legion", text = "Our warlocks called on the demons and the spirits fell silent for a generation. Thrall brought them back, and I will not see us lose them again." } },
   },

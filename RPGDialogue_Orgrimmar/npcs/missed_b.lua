@@ -676,7 +676,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' else, mon? Ask while I water de little ones, dey like to hear a voice." },
-        { id = "h_again2", text = "Ask away. The plants aren't in any hurry, and neither am I." },
+        { id = "h_again2", text = "Ask away. The plants not be in any hurry, mon, and neither am I." },
       },
       choices = {
         { text = "Keeping green alive in this place is a kindness.", next = "BACK", reply = "Ah, you understand, mon. It be small, but it be good.", fx = { align = { light = 1 } } },
@@ -692,7 +692,7 @@ P:NPC {
       },
     },
     grow = {
-      lines = { { id = "gr_default", text = "With patience and a lot of carried water. The Drag gets no sun worth the name, so we grow the shade-lovers here and Jandi hauls the rest out to the light every morning like a mother with too many children." } },
+      lines = { { id = "gr_default", text = "With patience and a lot of carried water. The Drag get no sun worth the name, so we grow the shade-lovers here and Jandi hauls the rest out to the light every morning like a mother with too many children." } },
       choices = {
         { text = "That sounds like hard work for a few pots.", next = "pots" },
         { text = "Something else.", next = "BACK" },

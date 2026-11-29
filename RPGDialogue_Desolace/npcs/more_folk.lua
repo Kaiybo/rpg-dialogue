@@ -511,11 +511,11 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, mon! You come back! Sit, cast a line, and tell me what you been catchin'. De sea missed you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You want to learn fishin'? Fine. But I don't got patience for you today, so listen quick." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You want to learn fishin'? Fine, mon. But I don't got patience for you today, so listen quick." },
     { id = "g_hi", text = "Hey, mon, you come to fish? The sea be generous here, if you be patient." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Catch anything, or did the sea laugh at you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back again! Catch anything, mon, or did de sea laugh at you?" },
     { id = "g_back2", when = { metBefore = true }, text = "Back again, mon! The fish missed you, or maybe dey didn't, hard to tell with fish." },
-    { id = "g_away", when = { away = 14 }, text = "{away} gone! I caught three big ones while you were away, and you got to take my word for it." },
+    { id = "g_away", when = { away = 14 }, text = "{away} gone! I caught three big ones while you were away, mon, and you got to take my word for it." },
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
@@ -535,7 +535,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Ya? Keep your voice down, somethin' be nibblin'." },
         { id = "h_again", text = "What else, mon? The tide's comin' in." },
-        { id = "h_again2", text = "Ask, ask. I got all day, and so do the fish." },
+        { id = "h_again2", text = "Ask, ask. I got all day, mon, and so do de fish." },
       },
       choices = {
         { text = "Patience is the best bait.", next = "BACK", reply = "Ha! Dat be de first lesson, and you already know it. Good.", fx = { align = { order = 1 } } },
@@ -574,7 +574,7 @@ P:NPC {
     },
     w7_lost3 = {
       lines = {
-        { id = "w7_lost3_l1", text = "Ya, but mine be true, and dat's de difference, mon. Every fisher on dis dock got a story, and every one of dem be lyin' except me." },
+        { id = "w7_lost3_l1", text = "Ya, but mine be true, and that's the difference, mon. Every fisher on dis dock got a story, and every one of them be lyin' except me." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -592,7 +592,7 @@ P:NPC {
       lines = { { id = "is_default", text = "Today I say yes, because the fish be bitin'. Tomorrow I say no, because I miss home, and the day after I say dat a troll who can't be happy in two places can't be happy anywhere." } },
       choices = {
         { text = "Home is wherever the Darkspear stand.", next = "BACK", reply = "Ha! Dat be true, mon, and Vol'jin would say the same.", fx = { align = { order = 1 } } },
-        { text = "Home is wherever the fish bite.", next = "BACK", reply = "Now you talkin' like a real fisherman! Ha!", fx = { align = { order = -1 } } },
+        { text = "Home is wherever the fish bite.", next = "BACK", reply = "Now you talkin' like a real fisherman, mon! Ha!", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -629,7 +629,7 @@ P:NPC {
         { id = "naga_fight_d", text = "A few times, when dey come up the sand at night. Jinar'Zillen says leave dem be unless dey come first, and I say a neighbour who steals your catch already came first." },
       },
       choices = {
-        { text = "Jinar'Zillen's right. Don't start a war over fish.", next = "BACK", reply = "Ya, ya, dat's what a wise mon says. I be a hungry mon, and it's harder.", fx = { align = { order = 1 } } },
+        { text = "Jinar'Zillen's right. Don't start a war over fish.", next = "BACK", reply = "Ya, ya, that's what a wise one says. I be a hungry one, mon, and it's harder.", fx = { align = { order = 1 } } },
         { text = "You're right. Drive them off the coast.", next = "BACK", reply = "Ha! You and me, we take the isle tomorrow, ya? Bring a big net.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -657,7 +657,7 @@ P:NPC {
         { id = "skill_d", text = "Den you tell me, since you been everywhere: is there a better eatin' fish than a Desolace snapper off this dock? Think careful before you answer, mon, I be holdin' a knife." },
       },
       choices = {
-        { text = "None better. I'd swear to it.", next = "BACK", reply = "Ha! A liar, but a polite one. You can fish beside me any day.", fx = { affinity = 1, trait = { charming = 1 } } },
+        { text = "None better. I'd swear to it.", next = "BACK", reply = "Ha! A liar, mon, but a polite one. You can fish beside me any day.", fx = { affinity = 1, trait = { charming = 1 } } },
         { text = "Feralas has it beaten, I'm afraid.", next = "BACK", reply = "Bah, Feralas. You got no taste, but you got nerve, and dat's somethin'.", fx = { trait = { witty = 1 } } },
       },
     },
@@ -692,10 +692,10 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. You got de steady hand. Sit, and I show you de cut I teach nobody else." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You want to learn skinnin'? Pay de coin and watch de knife. Don't talk." },
-    { id = "g_hi", text = "You want to learn skinnin', or you just lookin' at my knife? Most people only look." },
+    { id = "g_hi", text = "You want to learn skinnin', mon, or you just lookin' at my knife? Most people only look." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, mon. Show me your hides, and I tell you what you did wrong." },
-    { id = "g_back2", when = { metBefore = true }, text = "You again. Show me what you skinned, and I tell you what you did wrong." },
-    { id = "g_away", when = { away = 14 }, text = "{away} gone. I hope you kept your knife sharper than your manners." },
+    { id = "g_back2", when = { metBefore = true }, text = "You again. Show me what you skinned, mon, an' I tell you what you did wrong." },
+    { id = "g_away", when = { away = 14 }, text = "{away} gone. I hope you kept your knife sharper dan your manners." },
   },
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
@@ -784,7 +784,7 @@ P:NPC {
     },
     hides = {
       lines = {
-        { id = "hides_d", text = "Lah'Mawhani buys the plain ones for her trade shelves, and the good scorpid goes up the road to Narv Hidecrafter at Ghost Walker Post. He's a tauren and he talks to the hide before he cuts it, but his work be better than mine, so I keep my mouth shut." },
+        { id = "hides_d", text = "Lah'Mawhani buys de plain ones for her trade shelves, and the good scorpid goes up the road to Narv Hidecrafter at Ghost Walker Post. He be a tauren an' he talks to the hide before he cuts it, but his work be better than mine, so I keep my mouth shut." },
       },
       choices = {
         { text = "And the hides nobody wants?", next = "hides_rest" },
@@ -810,7 +810,7 @@ P:NPC {
     },
     dry_lizard = {
       lines = {
-        { id = "dry_lizard_d", text = "You don't use an axe, for a start. Hit it on the head, hard, or have a friend do the killin' with somethin' blunt, and keep your spellcasters from settin' it on fire." },
+        { id = "dry_lizard_d", text = "You don't use an axe, mon, for a start. Hit it on de head, hard, or have a friend do the killin' with somethin' blunt, and keep your spellcasters from settin' it on fire." },
       },
       choices = {
         { text = "Blunt and unburned. Understood.", next = "BACK", fx = { affinity = 1 } },
@@ -2129,14 +2129,14 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you come back! Come in, dry off, and tell me what you be makin'. I give you de good thread today." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You drippin' on my floor again. Buy what you need and get out." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You drippin' on my floor again, mon. Buy what you need and get out." },
     { id = "g_hi", text = "Come in, come in, don't stand dere drippin' on my thread. What you be makin', and what you be missin'?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, mon! You used it all up already, or you just like my company?" },
     { id = "g_away", when = { away = 14 }, text = "{away} gone, and my shelves been full de whole time. I nearly forgot how to count your coin." },
   },
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
-      text = "A Darkspear face! Sit, tell me who your people are; I bet I know an auntie of yours." },
+      text = "A Darkspear face! Sit, tell me who your people be; I bet I know an auntie of yours." },
     { id = "n_craft", cat = "craft", when = { profession = { "Leatherworking", "Tailoring", "Blacksmithing", "Alchemy" } },
       text = "You got maker's hands, mon. Good, makers always come back, and dey never argue long." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
@@ -2157,7 +2157,7 @@ P:NPC {
       },
       choices = {
         { text = "A good craftsman buys good parts and wastes none.", next = "BACK", reply = "Dat be a smart one. You keep comin' back, mon.", fx = { align = { honor = 1 } } },
-        { text = "Cheap parts work just as well if you're careful.", next = "BACK", reply = "Den go buy cheap somewhere else, and see how long it last.", fx = { align = { honor = -1 } } },
+        { text = "Cheap parts work just as well if you're careful.", next = "BACK", reply = "Den go buy cheap somewhere else, mon, and see how long it last.", fx = { align = { honor = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "How do goods reach a village like this?", next = "reach" },
         { text = "Who buys from you here?", next = "buy" },
@@ -2310,7 +2310,7 @@ P:NPC {
     { id = "n_fish", cat = "craft", when = { profession = "Fishing" },
       text = "You got a fisher's burn on de back of your neck, mon. Dat's from lookin' down at de float all day, and I like you already." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
-      text = "A Darkspear! You grew up with salt in your hair like me, I can tell. Sit, sit." },
+      text = "A Darkspear! You grew up wit' salt in your hair like me, I can tell. Sit, sit." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
       text = "A shaman. Den you know de water got spirits in it, and you won't laugh at my charms like de orcs do." },
   },
@@ -2418,7 +2418,7 @@ P:NPC {
     },
     lui_more = {
       lines = {
-        { id = "lui_more_d", text = "Her, on a good day, and she never lets me forget it. But she fishes with my hooks, on my line, so I count half of hers as mine." },
+        { id = "lui_more_d", text = "Her, on a good day, an' she never let me forget it. But she fish with my hooks, on my line, so I count half of hers as mine, ya?" },
       },
       choices = {
         { text = "That seems fair.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -2427,7 +2427,7 @@ P:NPC {
     },
     bait = {
       lines = {
-        { id = "bait_d", text = "Shrimp from under de dock for de snapper, and a bit of bright cloth for de big ones dat hunt by sight. And fish de north side, mon, away from de wind riders; Thalon's beasts drop tings in de water you don't want on a hook." },
+        { id = "bait_d", text = "Shrimp from under the dock for the snapper, and a bit of bright cloth for de big ones that hunt by sight. And fish the north side, mon, away from the wind riders; Thalon's beasts drop tings in the water you don't want on a hook." },
       },
       choices = {
         { text = "North side. Thank you.", next = "BACK", fx = { affinity = 1 } },
@@ -2453,7 +2453,7 @@ P:NPC {
     },
   },
   topics = {
-    centaur = { { id = "tp_cen", text = "Dey don't come down to de water, mon, and dat's de best thing about dem. A centaur on a dock be a centaur in de sea." } },
+    centaur = { { id = "tp_cen", text = "They don't come down to de water, mon, and that's the best thing about them. A centaur on a dock be a centaur in the sea." } },
     background = { { id = "tp_bg", text = "I grew up on a boat, mon. I got more sea in me dan land, and I mean to keep it dat way." } },
     advice = { { id = "tp_ad", text = "Wet your line before you cast, and never whistle on de dock. One's for de knots and de other's for luck." } },
     _none = { { id = "tp_none", text = "Dat I don't know, mon. Ask up in de village; I only know what swims." } },
@@ -2473,36 +2473,36 @@ P:NPC {
     third = "{name} met Wulan, who sells cooking supplies at Shadowprey Village.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come here, little one. Sit. I will cook something proper for you, and you will eat it all." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Spices and salt. Pay for them and go. I have no time to fuss over you today." },
-    { id = "g_hi", text = "You look as though you have been eating out of your saddlebag. Come here, and let us see what can be done about that." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back. Did you use the herbs as I told you, or did you boil them?" },
-    { id = "g_away", when = { away = 14 }, text = "{away} on the road, and thinner for it. Sit down, child." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come here, little one. Sit. I be cookin' somethin' proper for you, and you gonna eat it all." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Spices and salt, mon. Pay for dem and go. I got no time to fuss over you today." },
+    { id = "g_hi", text = "You look like you been eatin' out of your saddlebag. Come here, an' let us see what can be done about dat." },
+    { id = "g_back", when = { metBefore = true }, text = "You come back. Did you use de herbs like I told you, or did you boil them?" },
+    { id = "g_away", when = { away = 14 }, text = "{away} on de road, and thinner for it. Sit down, child." },
   },
   notice = {
     { id = "n_cook", cat = "craft", when = { profession = "Cooking" },
-      text = "You carry a pan that has been properly blackened. I am glad to see somebody on this coast knows how to treat one." },
+      text = "You carry a pan dat been properly blackened. I be glad to see somebody on this coast know how to treat one." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "One of the tribes! Sikewa at the inn has gone too long without a proper Mulgore greeting, so go and say something to her, child." },
+      text = "One of de tribes! Sikewa at the inn gone too long without a proper Mulgore greetin', so go and say somethin' to her, child." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
-      text = "Darkspear, like me. I love our people dearly, and I will say again that not everything needs that much pepper." },
+      text = "Darkspear, like me. I love our people dearly, mon, and I say again dat not everything need so much pepper." },
   },
   start = "hello",
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "I am Wulan. Spices, salt, flour and oil, carried a long way and sold to people who mostly put them on fish. I have made my peace with the fish." },
-        { id = "h_cook", when = { profession = "Cooking" }, text = "I am Wulan, and you are a cook, so we shall get along. I keep the good spices under the mat, away from the damp, for those who will know the difference." },
-        { id = "h_tauren", when = { race = "Tauren" }, text = "I am Wulan. You are far from the plains, child, and Sikewa will tell you what she tells herself: the sea is only a very flat prairie, and you grow used to it." },
+        { id = "h_default", text = "I be Wulan. Spices, salt, flour and oil, carried a long way and sold to people who mostly put dem on fish. I made my peace with de fish." },
+        { id = "h_cook", when = { profession = "Cooking" }, text = "I be Wulan, and you be a cook, so we gonna get along. I keep de good spices under the mat, away from the damp, for those who know the difference." },
+        { id = "h_tauren", when = { race = "Tauren" }, text = "I be Wulan. You far from de plains, child, and Sikewa will tell you what she tell herself: the sea be only a very flat prairie, and you grow used to it." },
       },
       again = {
-        { id = "h_again", text = "What else, child? I am only sorting salt." },
-        { id = "h_again2", text = "Ask, and hand me that jar while you do." },
-        { id = "h_again3", text = "Yes, child? Out with it; the salt will not sort itself while you stand there thinking." },
+        { id = "h_again", text = "What else, child? I only be sortin' salt." },
+        { id = "h_again2", text = "Ask, mon, and hand me dat jar while you do." },
+        { id = "h_again3", text = "Yes, child? Out with it; de salt not gonna sort itself while you stand there thinkin'." },
       },
       choices = {
-        { text = "A good meal is worth the coin.", next = "BACK", reply = "It is. And I am glad someone remembers that.", fx = { align = { honor = 1 } } },
-        { text = "I'll eat from my saddlebag. Cheaper and quicker.", next = "BACK", reply = "And you will look like it, too. Buy your spices, or go.", fx = { align = { honor = -1 } } },
+        { text = "A good meal is worth the coin.", next = "BACK", reply = "It is, mon. And I be glad someone remember dat.", fx = { align = { honor = 1 } } },
+        { text = "I'll eat from my saddlebag. Cheaper and quicker.", next = "BACK", reply = "And you gonna look like it, too. Buy your spices, or go.", fx = { align = { honor = -1 } } },
         { text = "Let me see your supplies.", next = "BUSINESS" },
         { text = "How did you come to cook on this coast?", next = "came" },
         { text = "What does Shadowprey eat?", next = "eat" },
@@ -2516,8 +2516,8 @@ P:NPC {
     },
     w7_isles = {
       lines = {
-        { id = "w7_isles_l1", text = "Crab with lime and fire-pepper, boar on the spit, and mango so ripe you ate it over the sea so the juice fell in the water. We had green things there, child, more than we could eat, and I did not know to be grateful." },
-        { id = "w7_isles_l2", when = { race = "Troll" }, text = "You will remember, I think: crab with lime and fire-pepper, and the smoke of the boar-pits along the beach at dusk. Every Darkspear here can taste it still, and that is why they complain about my fish." },
+        { id = "w7_isles_l1", text = "Crab with lime and fire-pepper, boar on de spit, and mango so ripe you ate it over the sea so the juice fell in the water. We had green tings there, child, more than we could eat, and I did not know to be grateful." },
+        { id = "w7_isles_l2", when = { race = "Troll" }, text = "You remember, I tink: crab with lime and fire-pepper, and de smoke of the boar-pits along the beach at dusk. Every Darkspear here can taste it still, and dat be why they complain about my fish." },
       },
       choices = {
         { text = "Can you make anything like it here?", next = "w7_isles2" },
@@ -2527,10 +2527,10 @@ P:NPC {
     },
     w7_isles2 = {
       lines = {
-        { id = "w7_isles2_l1", text = "Something like it, once a season, when the caravan brings limes from Ratchet and Lui'Mala lands enough crab. I make it in the big pot at Sikewa's, and the whole village comes, and for one night nobody talks about the naga." },
+        { id = "w7_isles2_l1", text = "Somethin' like it, once a season, when de caravan brings limes from Ratchet and Lui'Mala lands enough crab. I make it in the big pot at Sikewa's, and the whole village come, and for one night nobody talk about de naga." },
       },
       choices = {
-        { text = "I'd like to be here for that.", next = "BACK", reply = "Then come back at midsummer, child, and come hungry." },
+        { text = "I'd like to be here for that.", next = "BACK", reply = "Den come back at midsummer, child, and come hungry." },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2553,7 +2553,7 @@ P:NPC {
     },
     came_trolls = {
       lines = {
-        { id = "came_trolls_d", text = "They laughed at my cooking for a year, and then one winter the fish ran thin and I showed them what can be done with roots and dried kodo. Nobody has laughed since, and Lui'Mala asks for the roots." },
+        { id = "came_trolls_d", text = "Dey laughed at my cookin' for a year, and then one winter the fish ran thin and I showed dem what can be done with roots and dried kodo. Nobody laughed since, mon, and Lui'Mala asks for the roots." },
       },
       choices = {
         { text = "You earned your place.", next = "BACK", fx = { affinity = 1 } },
@@ -2562,7 +2562,7 @@ P:NPC {
     },
     eat = {
       lines = {
-        { id = "eat_d", text = "Fish, and then fish, and on feast days a different fish. Snapper off the dock, clams when Drulzegar brings them in, and crab when the tide leaves any. I add what I can, so they do not all turn to scales." },
+        { id = "eat_d", text = "Fish, and den fish, and on feast days a different fish. Snapper off the dock, clams when Drulzegar brings them in, and crab when the tide leaves any. I add what I can, so dey don't all turn to scales." },
       },
       choices = {
         { text = "And the pepper?", next = "eat_pepper" },
@@ -2571,7 +2571,7 @@ P:NPC {
     },
     eat_pepper = {
       lines = {
-        { id = "eat_pepper_d", text = "My own people would put it in their water if I let them. I ration it, child, for their own good and because the caravan brings one sack a season, and they call me a tyrant to my face." },
+        { id = "eat_pepper_d", text = "My own people put it in dey water if I let them. I ration it, child, for their own good and because de caravan brings one sack a season, and they call me a tyrant to my face." },
       },
       choices = {
         { text = "A tyrant with the only pepper wins.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -2580,7 +2580,7 @@ P:NPC {
     },
     far = {
       lines = {
-        { id = "far_d", text = "Every grain of it. Flour from Mulgore by wind rider, salt and oil by the Gizelton caravan, and spice from wherever the goblins found it. When a wagon is lost to the Kolkar, the whole village eats plainer for a month." },
+        { id = "far_d", text = "Every grain of it, mon. Flour from Mulgore by wind rider, salt and oil by the Gizelton caravan, and spice from wherever de goblins found it. When a wagon be lost to the Kolkar, the whole village eat plainer for a month." },
       },
       choices = {
         { text = "That's a thin thread to hang a village on.", next = "far_thin" },
@@ -2590,17 +2590,17 @@ P:NPC {
     far_thin = {
       big = true,
       lines = {
-        { id = "far_thin_d", text = "It is, and I keep a second store under the inn floor that nobody knows about but Sikewa. When the caravan fails, I bring it out a little at a time and let them think I am only being clever with what is left." },
+        { id = "far_thin_d", text = "It is, an' I keep a second store under the inn floor dat nobody knows about but Sikewa. When de caravan fails, I bring it out a little at a time and let them think I only be clever with what be left." },
       },
       choices = {
-        { text = "You should tell them. They'd worry less.", next = "BACK", reply = "They would also eat it, child, by the second week. I know my village.", fx = { align = { order = -1 } } },
-        { text = "Wise. A hidden reserve is a village's backbone.", next = "BACK", reply = "So my mother taught me, in the wandering days. One sack that nobody counts is worth three that everybody does.", fx = { align = { order = 1 } } },
+        { text = "You should tell them. They'd worry less.", next = "BACK", reply = "Dey would also eat it, child, by de second week. I know my village.", fx = { align = { order = -1 } } },
+        { text = "Wise. A hidden reserve is a village's backbone.", next = "BACK", reply = "So my mother taught me, back when de Darkspear had no home but the boats. One sack nobody counts be worth three dat everybody does.", fx = { align = { order = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
     game = {
       lines = {
-        { id = "game_d", text = "Scorpid tail, split and roasted in its own shell, which is better than it has any right to be. Hyena I would not feed to a hyena. And never the kodo, child, not where Sikewa can smell it, not ever." },
+        { id = "game_d", text = "Scorpid tail, split and roasted in its own shell, which be better than it got any right to be. Hyena I would not feed to a hyena. And never de kodo, child, not where Sikewa can smell it, not ever." },
       },
       choices = {
         { text = "Never the kodo. I understand.", next = "BACK", fx = { affinity = 1 } },
@@ -2609,7 +2609,7 @@ P:NPC {
     },
     miss = {
       lines = {
-        { id = "miss_d", text = "She misses the smell of sweetgrass smoke more than she will say. Aboda brings me a twist of it when the riders come from Thunder Bluff, and I burn a little under the pot so the inn smells of home for her." },
+        { id = "miss_d", text = "She miss de smell of sweetgrass smoke more than she will say. Aboda brings me a twist of it when the riders come from Thunder Bluff, and I burn a little under de pot so the inn smell of home for her." },
       },
       choices = {
         { text = "That's a secret worth keeping.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -2618,7 +2618,7 @@ P:NPC {
     },
     sikewa = {
       lines = {
-        { id = "sikewa_d", text = "She runs the inn as if every guest were a calf with a cough. Trolls, orcs, the Forsaken who come through to that hut of Willow's; all of them get a blanket and a scolding." },
+        { id = "sikewa_d", text = "She run de inn like every guest be a calf with a cough. Trolls, orcs, the Forsaken who come through to dat hut of Willow's; all of dem get a blanket and a scolding." },
       },
       choices = {
         { text = "I'll brace myself for the scolding.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -2627,10 +2627,10 @@ P:NPC {
     },
   },
   topics = {
-    centaur = { { id = "tp_cen", text = "The Kolkar take one wagon in three from the caravan, child, and every one they take is a month of plain eating for this village. I have no kind word for them." } },
+    centaur = { { id = "tp_cen", text = "De Kolkar take one wagon in three from the caravan, child, and every one dey take be a month of plain eatin' for this village. I got no kind word for them." } },
     background = { { id = "tp_bg", text = "I am an Echo Isles cook on a dock at the edge of a dead land. I did not plan it, and I would not undo it." } },
-    advice = { { id = "tp_ad", text = "Dry your fish before you carry it inland, child. Nothing turns faster than a wet fish in Desolace heat." } },
-    _none = { { id = "tp_none", text = "I could not tell you. Ask Sikewa at the inn; travellers tell her everything." } },
+    advice = { { id = "tp_ad", text = "Dry your fish before you carry it inland, child. Nothin' turn faster dan a wet fish in Desolace heat." } },
+    _none = { { id = "tp_none", text = "I could not tell you, mon. Ask Sikewa at de inn; travellers tell her everything." } },
   },
 }
 
@@ -2650,7 +2650,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, mon, my favourite traveller! Come in, sit; I got de good torches, and you get de good price." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bags, waterskins, torches. Pay de price and keep movin', mon." },
     { id = "g_hi", text = "Hey, mon, come out of dat grey dust and into de sea air. You crossed Desolace to get here, so I already know half of what you need." },
-    { id = "g_back", when = { metBefore = true }, text = "Back at Tukk's, ya? Good, de land out dere eats supplies, and I be de one who sells dem again." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at Tukk's, ya? Good, the land out there eats supplies, and I be the one who sells dem again." },
     { id = "g_away", when = { away = 14 }, text = "{away}, mon! I thought de centaur had you. Sit, show me de pack, and we see what's left in it." },
   },
   notice = {
@@ -2700,7 +2700,7 @@ P:NPC {
     },
     w7_forget2 = {
       lines = {
-        { id = "w7_forget2_l1", text = "Deeper dan anybody who came back could tell me, mon. De centaur go in at de top and de purple water runs out at de bottom, and somewhere in between be de princess de dryads keep talkin' about, de one made of stone." },
+        { id = "w7_forget2_l1", text = "Deeper than anybody who came back could tell me, mon. The centaur go in at the top and de purple water runs out at the bottom, and somewhere in between be the princess the dryads keep talkin' about, the one made of stone." },
         { id = "w7_forget2_l2", when = { class = "ROGUE" }, text = "Deep, mon, and full of ledges a clever {class} could climb with a good rope and a better excuse. I don't ask what you be lookin' for down dere; I just sell you de rope." },
       },
       choices = {
@@ -2736,7 +2736,7 @@ P:NPC {
     },
     far = {
       lines = {
-        { id = "far_d", text = "Dat's de point of it, mon. De fish be thick here, de Horde wanted a dock on dis coast, and nobody else wanted de place. We got de sea in front and all dat dead land behind, and most days I only look at de sea." },
+        { id = "far_d", text = "Dat's the point of it, mon. The fish be thick here, the Horde wanted a dock on dis coast, and nobody else wanted the place. We got the sea in front and all that dead land behind, and most days I only look at the sea." },
       },
       choices = {
         { text = "How do your goods reach you?", next = "far_goods" },
@@ -2755,10 +2755,10 @@ P:NPC {
     far_centaur = {
       big = true,
       lines = {
-        { id = "far_centaur_d", text = "De Kolkar or de Magram or whoever be winnin' dat week, ya. Dey don't even use most of it, mon, dey just cut de packs open and leave it in de dust, and I find my own torches on de road goin' north." },
+        { id = "far_centaur_d", text = "The Kolkar or the Magram or whoever be winnin' that week, ya. They don't even use most of it, mon, they just cut de packs open and leave it in the dust, and I find my own torches on the road goin' north." },
       },
       choices = {
-        { text = "The Horde should guard that road properly.", next = "BACK", reply = "I been sayin' so to Vark Battlescar, and he says he got demons to think about first. He's right, and I'm still short of torches.", fx = { align = { order = 1 } } },
+        { text = "The Horde should guard that road properly.", next = "BACK", reply = "I been sayin' so to Vark Battlescar, and he say he got demons to tink about first. He be right, mon, and I'm still short of torches.", fx = { align = { order = 1 } } },
         { text = "Pay one clan to leave your packs alone.", next = "BACK", reply = "Ha, I thought of it! Den de other clans want payin' too, and now I'm feedin' every centaur in Desolace.", fx = { align = { order = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
@@ -2792,7 +2792,7 @@ P:NPC {
     },
     naga_drul = {
       lines = {
-        { id = "naga_drul_d", text = "I bring him a waterskin most evenings and set it down beside him, and he don't say thanks and I don't need him to. A troll who lost his whole crew gets to be quiet as long as he likes." },
+        { id = "naga_drul_d", text = "I bring him a waterskin most evenings an' set it down beside him, and he don't say thanks and I don't need him to. A troll who lost his whole crew gets to be quiet as long as he like, mon." },
       },
       choices = {
         { text = "That is kindly done.", next = "BACK", fx = { affinity = 1 } },
@@ -2804,13 +2804,13 @@ P:NPC {
         { id = "senjin_d", text = "Ahh, don't tell me dat, mon, now I got to sit down. De fish here be bigger, but nobody smokes dem right, and Wulan keeps tellin' me it's de pepper when I know it's de wood." },
       },
       choices = {
-        { text = "It's the wood. Always the wood.", next = "BACK", reply = "Thank you! Go tell Wulan, and stand back when you do.", fx = { affinity = 2 } },
+        { text = "It's the wood. Always the wood.", next = "BACK", reply = "Thank you, mon! Go tell Wulan, and stand back when you do.", fx = { affinity = 2 } },
         { text = "Something else.", next = "BACK" },
       },
     },
     kodo = {
       lines = {
-        { id = "kodo_d", text = "Heavy shot or broad arrows, and twice what you think. An old kodo can walk a long way with a quiver's worth in him, and it's a bad thing for you both if he does." },
+        { id = "kodo_d", text = "Heavy shot or broad arrows, mon, and twice what you tink. An old kodo can walk a long way with a quiver's worth in him, and dat be a bad thing for you both." },
       },
       choices = {
         { text = "I'll make it quick for the beast.", next = "BACK", fx = { trait = { kind = 1 } } },
@@ -2867,8 +2867,8 @@ P:NPC {
         { id = "h_again3", text = "Ya? Speak up, mon, de bellows be louder dan you." },
       },
       choices = {
-        { text = "A warrior should master one weapon well.", next = "BACK", reply = "Yes! Like a smith should master one craft. You understand.", fx = { align = { order = 1 } } },
-        { text = "Any weapon will do, so long as it's sharp.", next = "BACK", reply = "Den buy from somebody who makes everything badly. I make axes.", fx = { align = { order = -1 } } },
+        { text = "A warrior should master one weapon well.", next = "BACK", reply = "Yes! Like a smith should master one craft, mon. You understand.", fx = { align = { order = 1 } } },
+        { text = "Any weapon will do, so long as it's sharp.", next = "BACK", reply = "Den buy from somebody who make everything badly. I make axes.", fx = { align = { order = -1 } } },
         { text = "Show me your axes.", next = "BUSINESS" },
         { text = "Why only axes?", next = "only" },
         { text = "A forge by the sea must be hard to keep.", next = "sea" },
@@ -2943,7 +2943,7 @@ P:NPC {
       },
       choices = {
         { text = "A smith belongs where the need is greatest.", next = "BACK", reply = "Dat's how I see it, mon. I complain about de forge all day, and I'd not move it one step.", fx = { align = { light = 1 } } },
-        { text = "Your skill is wasted on fishers. Orgrimmar would pay more.", next = "BACK", reply = "Orgrimmar got a hundred smiths, and Shadowprey got me. I know which one misses me if I go.", fx = { align = { light = -1 } } },
+        { text = "Your skill is wasted on fishers. Orgrimmar would pay more.", next = "BACK", reply = "Orgrimmar got a hundred smiths, mon, and Shadowprey got me. I know which one miss me if I go.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2962,7 +2962,7 @@ P:NPC {
       },
       choices = {
         { text = "He'll put it to good use.", next = "BACK", fx = { affinity = 1 } },
-        { text = "An axe won't bring his crew back.", next = "BACK", reply = "No, it won't, and he knows it, and I know it. I made it anyway.", fx = { trait = { honest = 1 } } },
+        { text = "An axe won't bring his crew back.", next = "BACK", reply = "No, it won't, and he know it, and I know it. I made it anyway, mon.", fx = { trait = { honest = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -2999,6 +2999,6 @@ P:NPC {
     naga = { { id = "tp_naga", text = "De Slitherblade got scales, mon, and scales turn a thin edge. I grind my axes thicker behind de bite because of dem." } },
     background = { { id = "tp_bg", text = "I learned on de Echo Isles and finished learnin' in Durotar. I came here because dere was no smith, and a village with no smith is only waitin'." } },
     advice = { { id = "tp_ad", text = "Oil de head every night on dis coast, mon. De sea don't sleep, and neither does rust." } },
-    _none = { { id = "tp_none", text = "I don't know, and I got steel coolin'. Ask Sikewa, or Tukk, who never stops listenin'." } },
+    _none = { { id = "tp_none", text = "I don't know, mon, and I got steel coolin'. Ask Sikewa, or Tukk, who never stop listenin'." } },
   },
 }

@@ -179,7 +179,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid come to Sen'jin! The loa of the islands and your Earth Mother be old friends, I think, but Zalazane be twisting the spirits on the Echo Isles so bad that they barely know each other now." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "You move quiet as a raptor in the grass, mon. Zalazane's hexed ones never hear you coming, I bet." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior, mon. Good, because the hexed Darkspear on the Echo Isles still swing their spears, even when Zalazane be the one pullin' the strings." },
-        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Hexed", min = 20 } }, text = "Fewer of the hexed trolls stagger about the Echo Isles now, and my people say a stranger has been giving them rest. Zalazane will feel that, and he'll not like it." },
+        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Hexed", min = 20 } }, text = "Fewer of the hexed trolls stagger about the Echo Isles now, and my people say a stranger been givin' them rest. Zalazane gonna feel dat, and he won't like it, no." },
         { id = "h_echo", when = { origin = "troll_echo_isles" }, text = "You born on the isles, child, I remember, and you cry the whole way across the water when we leave. Now you come back with a weapon on your back, and Gadrin think maybe the isles be crying for you instead." },
       },
       choices = {
@@ -443,26 +443,26 @@ P:NPC {
     },
     watchout = {
       { id = "wo_1", text = "Watch the water near the Echo Isles, child, because the makrura crawl up out of the surf at night and dey pinch harder than they look." },
-      { id = "wo_2", text = "If you see a Darkspear walking stiff with his eyes gone dull, don't turn your back on him. Zalazane's hexes make puppets of our own." },
+      { id = "wo_2", text = "If you see a Darkspear walkin' stiff with his eyes gone dull, don't turn your back on him. Zalazane's hexes make puppets of our own." },
     },
     worries = {
       { id = "wy_1", text = "I worry I won't live to see the Echo Isles free, child. Old Gadrin got more yesterdays than tomorrows now." },
       { id = "wy_2", text = "I worry the young trolls be forgetting the old songs here in Durotar. The orcs be good friends, but dey don't sing to the loa." },
     },
     hopes = {
-      { id = "hp_1", text = "I hope to sit on the shore of the Echo Isles one more time and teach a new student, one with a good heart, before I join the ancestors." },
+      { id = "hp_1", text = "I hope to sit on the shore of the Echo Isles one more time, child, and teach a new student, one with a good heart, before the loa call me home." },
       { id = "hp_2", text = "I hope Vol'jin outlives all the trouble Zalazane made. He deserve to rule a people who be home, not waiting." },
     },
     favor = {
       { id = "fv_1", text = "Go to the Echo Isles, child, and bring an end to Zalazane. He was my student, and he should fall by a better hand than the one dat taught him." },
-      { id = "fv_2", text = "Come sit with old Gadrin now and then, and tell me what you see out in the world. My legs don't carry me far anymore." },
+      { id = "fv_2", text = "Come sit with old Gadrin now and then, and tell me what you see out in the world. My legs, dey don't carry me far no more." },
     },
     friendship = {
       { id = "fr_1", text = "Of course you be my friend, child. The loa brought you to my fire more than once, and the loa don't make mistakes like dat." },
       { id = "fr_2", when = { fondness = { best = "earned" } }, text = "You helped my people with your own two hands, mon, and old Gadrin don't forget a kindness. You be family now, whether you want it or not." },
     },
     never_told = {
-      { id = "nt_1", text = "When Zalazane first turned his hex on our own, I went to the Echo Isles alone to stop him, and I couldn't raise my hand against my own student. I came back and told Vol'jin I never found him." },
+      { id = "nt_1", text = "When Zalazane first turn his hex on our own, Gadrin go to the Echo Isles alone to stop him, and he couldn't raise his hand against his own student. He come back and tell Vol'jin he never found him." },
       { id = "nt_2", text = "I was there the night the sea witch came for Sen'jin, child, and I ran. Everybody think I was off the island, and I let dem think it." },
     },
     grievance = {
@@ -472,7 +472,7 @@ P:NPC {
       { id = "gv_tone", when = { grudge = "tone", tone = "blunt" }, text = "You be talking to Gadrin like he a boar in the road. The Darkspear keep their manners, even when they keep nothing else." },
     },
     amends = {
-      { id = "am1", text = "Help the Darkspear take back the Echo Isles, and Gadrin will think on it." },
+      { id = "am1", text = "Help the Darkspear take back the Echo Isles, and then Gadrin think on it, yes." },
       { id = "am_prejud", when = { grudge = "prejudice" }, text = "Gadrin be trying, child. Fight Zalazane's dead beside us, and maybe the loa make it easier." },
     },
     spite = {
@@ -487,15 +487,15 @@ P:NPC {
       { id = "tp_knows", text = "Old Gadrin hear everything eventually, because everybody come to the witch doctor sooner or later. Ask me about these, child." },
       { id = "tp_knows_warm", when = { disposition = { min = 65 } }, text = "You be good to this old man, so sit, and I tell you all of it, the long way round." },
     },
-    echo_isles = { { id = "tp_isles", text = "Every morning I look at the Echo Isles across the water, and every morning they still there, waiting for us." } },
+    echo_isles = { { id = "tp_isles", text = "Every morning I look at the Echo Isles across the water, and every morning they still there, waitin' for us." } },
     burning_blade = { { id = "tp_blade", text = "Orcs playing with demons, eh? Bad magic be bad magic, whoever play with it, and Orgnil in Razor Hill know that." } },
-    voljin = { { id = "tp_voljin", text = "Vol'jin was my best student, and he was never the quickest, but he always listened. He leads the Darkspear now, and I am prouder of him than of anything I ever did." } },
+    voljin = { { id = "tp_voljin", text = "Vol'jin be my best student, never the quickest, but he always listen. He lead the Darkspear now, and Gadrin be prouder of him than of anything he ever do." } },
     darkspear = { { id = "tp_darkspear", text = "The Darkspear were a small tribe, and the sea nearly ended us, and Thrall saved what was left. Now we be strong again, but we remember what it was to be few." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief took us in when nobody else would, and he never asked us to forget who we are. That is a rare kind of chieftain, and the trolls know it." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief take us in when nobody else would, and he never ask us to forget who we be. Dat be a rare kind of chieftain, and the trolls know it." } },
     the_elements = { { id = "tp_the_elements", text = "The spirits of the sea and sky talk to me still, though my ears be getting old. They say the Echo Isles are sick, and I believe them." } },
     zul_gurub = {
-      { id = "tp_zul_gurub", text = "The Gurubashi empire is dead, and the blood god's priests are trying to wake it again in Stranglethorn. The Darkspear want nothing to do with Hakkar, and I pray he stays asleep." },
-      { id = "tp_zul_gurub2", when = { race = "Troll" }, text = "You know the stories as well as I do, child, because your grandmother told them to you. Hakkar wants blood, and the Gurubashi are fools to give it." },
+      { id = "tp_zul_gurub", text = "The Gurubashi empire be dead, child, and the blood god's priests tryin' to wake it again in Stranglethorn. The Darkspear want nothin' to do with Hakkar, and Gadrin pray to the loa he stay asleep." },
+      { id = "tp_zul_gurub2", when = { race = "Troll" }, text = "You know the stories as well as I do, child, because your grandmother told them to you. Hakkar want blood, and the Gurubashi be fools to give it." },
     },
     _none = { { id = "tp_none", text = "Even an old witch doctor don't know everything, though he know most things, yes." } },
   },

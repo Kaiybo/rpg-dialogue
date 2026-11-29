@@ -327,7 +327,7 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! The elements walk with you, I can feel it from here, and they be glad to find another of us in this hard place." },
+      text = "A shaman, mon! The elements walk with you, I can feel it from here, and they be glad to find another of us in this hard place." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "Darkspear blood, like mine. The Witherbark down the hill be no cousins of ours, so don't you go feelin' sorry for them." },
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
@@ -385,17 +385,17 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" },
           text = "A druid of the Earth Mother come to Hammerfall! The spirits here be thin and tired, friend, but they be glad of anyone who listens to them." },
         { id = "h_default", key = true,
-          text = "I be Tor'gan, shaman of Hammerfall. The Warchief gave our people back their hope, and here in the ruins of the old prison I tend what's left of it like a small fire in the wind, for old Gor'mul most of all, who never left this camp." },
+          text = "I be Tor'gan, shaman of Hammerfall. The Warchief gave our people back dem hope, and here in the ruins of the old prison I tend what's left of it like a small fire in the wind, for old Gor'mul most of all, who never left this camp." },
         { id = "h_hammerfall", tags = { "news" }, when = { questRecent = { TODO_QUEST("Hammerfall"), days = 2 } },
-          text = "Ah, you speak of Gor'mul. He was a captive here when Thrall and Orgrim broke the camp, and when the earth shook he was left behind, and he never found his way out of that night." },
+          text = "Ah, you speak of Gor'mul, mon. He was a captive here when Thrall and Orgrim broke the camp, and when the earth shook he was left behind, and he never found his way out of dat night." },
         { id = "h_spirits", when = { questActive = TODO_QUEST("Raising Spirits") },
           text = "Take my amulet to Gor'mul and see if the raptor's strength can wake the warrior in him. If it don't, we try somethin' stronger." },
         { id = "h_guile", when = { questActive = TODO_QUEST("Guile of the Raptor") },
-          text = "The fleshstalkers to the south be cunning as well as strong, and their hearts carry both. Bring them, and I make an orb no despair can stand against." },
+          text = "The fleshstalkers to the south be cunning as well as strong, mon, and dey hearts carry both. Bring them, and I make an orb no despair can stand against." },
         { id = "h_magics", when = { questActive = TODO_QUEST("Foul Magics") },
           text = "Somebody summon demons at Northfold Manor; I felt it in my blood before I ever saw the place. Bring me the bloodstone amulets the Syndicate use, so I learn what they be callin'." },
         { id = "h_gormul_done", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Guile of the Raptor"), days = 3 } },
-          text = "Gor'mul spoke to me today, and not to curse me. When the raptor's fire fades I will sit with him and tell him what the Horde be now, and I think this time he will hear it." },
+          text = "Gor'mul spoke to me today, and not to curse me, praise de spirits. When the raptor's fire fades I sit with him and tell him what the Horde be now, and I tink this time he hear it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" },
           text = "You carry somethin' the spirits don't like, {class}, and they be whisperin' about it in my ear like gossips. Sit down, and let them have a good look." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" },
@@ -406,7 +406,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken, mon. The spirits whisper about your kind, and they can't decide whether you be a wonder or a wound, so maybe you tell me which." },
       },
       again = {
-        { id = "h_again", text = "What else be on your mind, friend?" },
+        { id = "h_again", text = "What else be on your mind, mon?" },
         { id = "h_again2", text = "Ask. The spirits got patience, and so do I." },
       },
       choices = {
@@ -430,7 +430,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Despair, mostly, and it take a long time, because despair be wet wood. The orcs here carry Doomhammer's death like a stone, and a quick fire would only scorch them, so I sit with them and wait for the spark to catch." } },
+      lines = { { id = "xmage_default", text = "Despair, mostly, mon, and it take a long time, because despair be wet wood. The orcs here carry Doomhammer's death like a stone, and a quick fire would only scorch them, so I sit with them and wait for the spark to catch." } },
       choices = {
         { text = "Patience heals. I'll remember that.", next = "BACK", reply = "Ya, remember it, mon. Wet wood burn slow, but it burn.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some wounds need a hot iron, not patience.", next = "BACK", reply = "Hot iron leave a scar, mon. Sometimes that be what's needed, but not for Gor'mul.", fx = { align = { light = -1 } } },
@@ -450,7 +450,7 @@ P:NPC {
     },
     gormul = {
       big = true,
-      lines = { { id = "gm_default", text = "Because the Horde be more than the strong ones, and a warrior lost in grief be still a warrior. If the shaman's gifts woke our people from the demon's curse, they can wake one tired orc." } },
+      lines = { { id = "gm_default", text = "Because de Horde be more than the strong ones, and a warrior lost in grief be still a warrior. If the shaman's gifts woke our people from the demon's curse, they can wake one tired orc." } },
       choices = {
         { text = "What have you tried?", next = "gormul_tried" },
         { text = "Everyone deserves a second chance, even him.", next = "BACK", reply = "Ya, everybody, mon. Gor'mul included.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -458,35 +458,35 @@ P:NPC {
       },
     },
     gormul_tried = {
-      lines = { { id = "gt_default", text = "An amulet of raptor talon first, and he threw it in the mud. Next I put the hearts of the fleshstalkers into an orb, because what he lacks be not strength, it be the cunning to find a reason." } },
+      lines = { { id = "gt_default", text = "An amulet of raptor talon first, mon, and he threw it in de mud. Next I put the hearts of the fleshstalkers into an orb, because what he lacks be not strength, it be the cunning to find a reason." } },
       choices = {
         { text = "And if that fails?", next = "gormul_fail" },
         { text = "Something else.", next = "BACK" },
       },
     },
     gormul_fail = {
-      lines = { { id = "gf_default", text = "Then I sit with him anyway. The spirits don't give up on us, so I don't see why I should give up on him." } },
+      lines = { { id = "gf_default", text = "Then I sit with him anyway, mon. The spirits don't give up on us, so I don't see why I should give up on him." } },
       choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     northfold = {
-      lines = { { id = "nf_default", text = "Traces of demon summonin', fresh, and a bloodstone amulet drained dry on the ground. The Syndicate hold that manor, and their dealings with dark magic trouble me more than their knives do." } },
+      lines = { { id = "nf_default", text = "Traces of demon summonin', fresh, and a bloodstone amulet drained dry on de ground. The Syndicate hold dat manor, and their dealings with dark magic trouble me more than their knives do." } },
       choices = {
         { text = "Thieves calling demons makes little sense.", next = "northfold_why" },
         { text = "Something else.", next = "BACK" },
       },
     },
     northfold_why = {
-      lines = { { id = "nw_default", text = "Desperate people reach for desperate power, and the Syndicate be very desperate to get their old lands back. I will learn their purpose in time, and I will tell you when I do." } },
+      lines = { { id = "nw_default", text = "Desperate people reach for desperate power, mon, and the Syndicate be very desperate to get dem old lands back. I learn their purpose in time, and I tell you when I do." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     sigil = {
-      lines = { { id = "si_default", text = "The prince of Stromgarde broke the Sigil of Thoradin into eleven pieces and gave them to his defenders. Bring me the pieces and I bind them whole again; Zengu does the rest, and he laughs while he does it." } },
+      lines = { { id = "si_default", text = "The prince of Stromgarde broke de Sigil of Thoradin into eleven pieces and gave them to his defenders. Bring me the pieces and I bind them whole again; Zengu do the rest, and he be laughin' while he do it." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     xhhunt = {
       big = true,
       lines = {
-        { id = "xhhunt_default", text = "The Syndicate scouts, before anything with fur. Raptors will bite you, but Syndicate men will sell word of where Hammerfall sleeps to whoever pays, and that's worse for all of us." },
+        { id = "xhhunt_default", text = "The Syndicate scouts, mon, before anything with fur. Raptors will bite you, but Syndicate men sell word of where Hammerfall sleeps to whoever pays, and dat be worse for all of us." },
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "The Syndicate scouts, before anything with fur, because they sell word of where Hammerfall sleeps to whoever pays. {pet} be a fine tracker, mon, so set it on the Syndicate trails first." },
       },
       choices = {
@@ -495,11 +495,11 @@ P:NPC {
       },
     },
     shaman = {
-      lines = { { id = "sh_default", text = "The Darkspear sailed with Thrall, and the old ways came back to us the same as to the orcs. When Drum Fel needed a shaman on these walls, I came, because somebody had to tend the spirits where so many of our people suffered." } },
+      lines = { { id = "sh_default", text = "The Darkspear sailed with Thrall from de Echo Isles, and the old ways came back to us the same as to the orcs. When Drum Fel needed a shaman on these walls, I came, because somebody had to tend the spirits where so many of our people suffered." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     xshaman = {
-      lines = { { id = "xs_default", text = "The raptor be strong and the raptor be cunning, and you ask for both together. Ask for only strength, and you get a beast that runs straight into the spear." } },
+      lines = { { id = "xs_default", text = "The raptor be strong and the raptor be cunning, mon, and you ask for both together. Ask for only strength, and you get a beast dat run straight into the spear." } },
       choices = { { text = "I'll remember.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } } },
     },
     forsaken = {
@@ -509,13 +509,13 @@ P:NPC {
   },
 
   topics = {
-    knows = { { id = "tp_knows", text = "I know the spirits, and a little of the people they watch. Ask." } },
-    background = { { id = "tp_bg", text = "Darkspear, shaman, and keeper of Hammerfall's small fire of hope.", next = "shaman" } },
-    advice = { { id = "tp_ad", text = "Never call on a spirit you won't thank afterward. They remember rudeness." } },
-    syndicate = { { id = "tp_syn", text = "Thieves who play with demons. Watch them closely.", next = "northfold" } },
+    knows = { { id = "tp_knows", text = "I know de spirits, and a little of the people they watch. Ask, mon." } },
+    background = { { id = "tp_bg", text = "I be Darkspear, a shaman, and de keeper of Hammerfall's small fire of hope.", next = "shaman" } },
+    advice = { { id = "tp_ad", text = "Never call on a spirit you won't thank afterward, mon. Dey remember rudeness a long time." } },
+    syndicate = { { id = "tp_syn", text = "Dey be thieves who play with demons. Watch them close, mon.", next = "northfold" } },
     the_elements = { { id = "tp_the_elements", text = "The spirits of Arathi are angry, mon, angry at the ogres and the Syndicate and the bad magic in the ground. I listen to them, and I try to calm them, and sometimes they listen back." } },
-    darkspear = { { id = "tp_darkspear", text = "The Darkspear are my people, and Vol'jin is my chief, and I came here to heal the orcs who need it. It's good work, mon, even if they don't always want to be healed." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief is a shaman, a true one, and the spirits speak to him like they speak to me. That's why I trust him, mon." } },
+    darkspear = { { id = "tp_darkspear", text = "The Darkspear be my people, and Vol'jin be my chief, and I came here to heal the orcs who need it. It be good work, mon, even if they don't always want to be healed." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief be a shaman, a true one, and the spirits speak to him like dey speak to me. Dat be why I trust him, mon." } },
     _none = { { id = "tp_none", text = "The spirits say nothin' about that, friend, and I don't make up what they don't say." } },
   },
 }

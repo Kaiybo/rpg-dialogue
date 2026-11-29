@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "You come back to old Bath'rah. De wind told me you would." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and still I watch, mon. Cyclonian be patient, and so be I." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "De fire in your eyes be brighter now. Maybe you be dat champion after all." },
-    { id = "g_cyclonian", when = { questActive = TODO_QUEST("Cyclonian") }, text = "Liferoot, Bloodscalp tusks and de essence of de exile, all on de parchment. Bring dem, and we summon." },
+    { id = "g_cyclonian", when = { questActive = TODO_QUEST("Cyclonian") }, text = "Liferoot, Bloodscalp tusks and de essence of de exile, all on the parchment. Bring them, and we summon." },
     { id = "g_summon", when = { questActive = TODO_QUEST("The Summoning") }, text = "I must have de whirlwind heart, so face de wind lord when you be ready." },
     { id = "g_totem", when = { questActive = TODO_QUEST("Spirit Totem") }, text = "Bear claws and spider eyes from de Plaguelands. Hurry, mon, for de spirits be tryin' to kill me." },
   },
@@ -30,14 +30,14 @@ P:NPC {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
       text = "A warrior, with fire in de eyes. You seek a weapon of great power, yes? I can see it before you say it." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! De elements be talkin' about you as you climb de path, and dey be talkin' kinder dan dey talk about me." },
+      text = "A shaman! De elements be talkin' about you as you climb de path, and dey be talkin' kinder than they talk about me." },
   },
 
   start = "hello",
   nodes = {
     opn_elements = {
       lines = {
-        { id = "opn_elements_q", text = "Dat be de question I been askin' de river for many seasons, and de river only answer with more water. De old orc warlocks commanded, and look what dey become. But de wind lord be a danger to everyone if nobody hold him. What you think, young one?" },
+        { id = "opn_elements_q", text = "Dat be de question I been askin' de river for many seasons, and de river only answer with more water. The old orc warlocks commanded, and look what they become. But the wind lord be a danger to everyone if nobody hold him. What you think, young one?" },
       },
       choices = {
         { text = "Ask, never command. That's the shaman's way.", next = "opn_elements_r_respect", fx = { affinity = 1, align = { light = 1 }, opinion = { the_elements = "respect" } } },
@@ -57,7 +57,7 @@ P:NPC {
     },
     opn_elements_r_respect = {
       lines = {
-        { id = "opn_elements_r_respect", text = "Yes, dat be de way, and I know it, and still I sit here with de wind lord's heart in my mind. Maybe one day I walk away from dis place. Not today." },
+        { id = "opn_elements_r_respect", text = "Yes, dat be de way, and I know it, and still I sit here with de wind lord's heart in my mind. Maybe one day I walk away from this place. Not today." },
       },
       choices = {
         { text = "Something else, Bath'rah.", next = "BACK" },
@@ -82,7 +82,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "I be Bath'rah, and dey call me de Windwatcher because I watch dis place for Cyclonian, de wind lord. I make weapons from his storm for great warriors, and de spirits here hate me for it, but still I wait for one great enough to face him." },
+          text = "I be Bath'rah, and dey call me de Windwatcher because I watch dis place for Cyclonian, de wind lord. I make weapons from his storm for great warriors, and the spirits here hate me for it, but still I wait for one great enough to face him." },
         { id = "h_windwatcher", tags = { "news" }, when = { questActive = TODO_QUEST("The Windwatcher") },
           text = "You have traveled far, and I see fire in your eyes. You seek a weapon of great power, yes? I can help you with your quest, and you can help me with mine." },
         { id = "h_heart", tags = { "news" }, when = { questReady = TODO_QUEST("The Summoning") },
@@ -124,7 +124,7 @@ P:NPC {
 
     cyclonian = {
       lines = {
-        { id = "cy_default", text = "A lord of de wind, bound in dis place long ago, and he be sleepin' under de stones by de river. Summon him with de right offerings, and he comes angry, and if you defeat him, his whirlwind heart be yours." },
+        { id = "cy_default", text = "A lord of de wind, bound in dis place long ago, and he be sleepin' under de stones by de river. Summon him with the right offerings, and he comes angry, and if you defeat him, his whirlwind heart be yours." },
       },
       choices = {
         { text = "Why would you want to summon him?", next = "cyclonian_why" },
@@ -154,7 +154,7 @@ P:NPC {
     },
     watch_lonely = {
       lines = {
-        { id = "wl_default", text = "De river talks, and de wind talks, and sometimes a warrior climbs up de path wantin' a weapon. Dat be enough company for a hermit, most days." },
+        { id = "wl_default", text = "De river talks, and de wind talks, and sometimes a warrior climbs up de path wantin' a weapon. That be enough company for a hermit, most days." },
         { id = "wl_warm", when = { disposition = { min = 65 } },
           text = "Some nights, yes. I left my people for de wind long ago, and de wind be a fine teacher but a poor friend." },
       },
@@ -163,7 +163,7 @@ P:NPC {
 
     spirits = {
       lines = {
-        { id = "sp_default", text = "De elemental spirits of dis place don't be likin' me any more, not since we started workin' with de wind lord's power. Dey know what we be up to, and dey been tryin' to kill me in my sleep." },
+        { id = "sp_default", text = "De elemental spirits of dis place don't be likin' me any more, not since we started workin' with de wind lord's power. Dey know what we be up to, and they been tryin' to kill me in my sleep." },
       },
       choices = {
         { text = "Then maybe you've gone too far.", next = "spirits_far" },
@@ -178,16 +178,16 @@ P:NPC {
       choices = {
         { text = "Should a shaman ever command the elements?", next = "opn_elements" },
         { text = "Then make peace with them. Ask their forgiveness.", next = "BACK", reply = "Dat be wise counsel, young one, wiser than I deserve, and maybe tonight I'll sit by de water and say sorry to de wind for once.", fx = { align = { light = 1 } } },
-        { text = "Spirits that turn on you deserve to be bound.", next = "BACK", reply = "Careful, young one, because dat be de thinkin' dat made de spirits angry in de first place, and dey hear everything said near dis river.", fx = { align = { light = -1 } } },
+        { text = "Spirits that turn on you deserve to be bound.", next = "BACK", reply = "Careful, young one, because dat be de thinkin' dat made the spirits angry in the first place, and they hear everything said near this river.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
 
     w_weapon = {
       lines = {
-        { id = "ww_default", text = "Den you must earn it de long way, mon. First you bring me what I need to call him, den you face Cyclonian when he comes, and only den do I put his whirlwind heart into de steel for you." },
+        { id = "ww_default", text = "Den you must earn it de long way, mon. First you bring me what I need to call him, den you face Cyclonian when he comes, and only den do I put his whirlwind heart into the steel for you." },
         { id = "ww_active", when = { questActive = TODO_QUEST("Cyclonian") }, text = "You be gatherin' already, so keep gatherin'. When de offerings be ready, I call him, and you better be standin' on your feet when de wind comes down." },
-        { id = "ww_heart", when = { questDone = TODO_QUEST("The Summoning") }, text = "You beat him! De heart be ready, and so be de forge, so bring me what de steel needs and I make you somethin' de wind will remember." },
+        { id = "ww_heart", when = { questDone = TODO_QUEST("The Summoning") }, text = "You beat him! De heart be ready, and so be de forge, so bring me what de steel needs and I make you somethin' the wind will remember." },
       },
       choices = {
         { text = "What is Cyclonian like to fight?", next = "w_weapon2" },
@@ -205,7 +205,7 @@ P:NPC {
     w_choose = {
       big = true,
       lines = {
-        { id = "wc_default", text = "De storm don't care, mon, it only want to be swung. An axe for de one who cleaves, a sword for de one who strikes quick, and a hammer for de one who wants de enemy to stay down, so tell me what kind of warrior you be." },
+        { id = "wc_default", text = "De storm don't care, mon, it only want to be swung. An axe for de one who cleaves, a sword for de one who strikes quick, and a hammer for de one who wants the enemy to stay down, so tell me what kind of warrior you be." },
       },
       choices = {
         { text = "An axe. Cleave through them all.", next = "BACK", reply = "De orc's choice, and de troll's too. Cyclonian will howl in it every time you swing.", fx = { align = { order = -1 } } },
@@ -236,16 +236,16 @@ P:NPC {
       { id = "dp_rg", text = "You walk soft and listen well, young one, and de spirits like dat about you. So do I." },
     },
     grievance = {
-      { id = "dp_gv", text = "You been unkind, and de wind remember unkindness longer dan men do. Think on dat." },
+      { id = "dp_gv", text = "You been unkind, and de wind remember unkindness longer dan men do. Think on that." },
     },
-    knows = { { id = "tp_knows", text = "I know de wind, de river and de weapons dat warriors carry. Ask, and old Bath'rah tell you." } },
+    knows = { { id = "tp_knows", text = "I know de wind, de river and the weapons that warriors carry. Ask, and old Bath'rah tell you." } },
     background = { { id = "tp_bg", text = "A hermit, a shaman and a maker of weapons. I watch, mostly." } },
     advice = { { id = "tp_ad", text = "Never fight de wind, young one. Bend with it, and strike when it turns." } },
     alterac = { { id = "tp_alterac", text = "Cold mountains, full of ogres, wizards and men with grudges. I keep to my river." } },
-    the_elements = { { id = "tp_the_elements", text = "De spirits of de wind and de stone be angry wit' me, young one, ever since I started watchin' dis place. Dey don't like what I be waitin' for, and I don't blame dem." } },
-    scourge = { { id = "tp_scourge", text = "De dead walk in de Plaguelands just east of here, mon, and dey come up de river sometimes. I send dem back down it, and I don't sleep much." } },
-    sunken_temple = { { id = "tp_sunken_temple", text = "De Atal'ai worship de blood god in their swamp temple, and dey be fools, every one. De feathers from their trolls be good for my voodoo, though, so I don't complain too loud." } },
-    darkspear = { { id = "tp_darkspear", text = "De Darkspear be clever trolls, mon, siding wit' de orcs and keepin' their heads. I be no Darkspear, but I tip my hat to dem." } },
+    the_elements = { { id = "tp_the_elements", text = "De spirits of de wind and de stone be angry with me, young one, ever since I started watchin' this place. They don't like what I be waitin' for, and I don't blame them." } },
+    scourge = { { id = "tp_scourge", text = "De dead walk in de Plaguelands just east of here, mon, and dey come up the river sometimes. I send them back down it, and I don't sleep much." } },
+    sunken_temple = { { id = "tp_sunken_temple", text = "De Atal'ai worship de blood god in their swamp temple, and dey be fools, every one. The feathers from their trolls be good for my voodoo, though, so I don't complain too loud." } },
+    darkspear = { { id = "tp_darkspear", text = "De Darkspear be clever trolls, mon, siding wit' de orcs and keepin' their heads. I be no Darkspear, but I tip my hat to them." } },
     _none = { { id = "tp_none", text = "De wind never told me dat one, mon. Ask somebody with more neighbours." } },
   },
 }

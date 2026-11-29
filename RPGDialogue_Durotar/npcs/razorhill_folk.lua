@@ -335,9 +335,9 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, friend! Bring de beast; I saved de good straw for it." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bring a beast or go smell somebody else's straw." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bring a beast, mon, or go smell somebody else's straw." },
     { id = "g_default", text = "Hey, mon, you bring me a beast or you just come to smell the straw?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Your beasts miss you, or maybe they miss my feed. Hard to tell." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again! Your beasts miss you, or maybe dey miss my feed. Hard to tell." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Ooh, look at {pet}! Come here, beautiful, let Shoja'my see your teeth." },
   },
 
