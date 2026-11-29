@@ -167,7 +167,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Bring your companion closer, friend. It remembers me, and I remember you both fondly." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Bring your companion closer, friend. It remembers me, and I remember you both fondly." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bring your companion, if you have one. I will see to it." },
     { id = "g_hello", text = "Bring your companion closer, please. I'd like to meet it properly." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. Your companion looks prouder than last time." },
@@ -459,7 +459,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Oh, it's you! Speak as loud as you like; I'll tell the priestesses you're with me." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Oh, it's you! Speak as loud as you like; I'll tell the priestesses you're with me." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Speak quietly. The priestesses frown, and so do I." },
     { id = "g_hello", text = "Oh, hello, and do speak quietly, because the priestesses frown at anything louder than a prayer." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, I see, which is a good start for anyone studying portals." },
@@ -631,7 +631,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, friend. Your belongings are exactly as you left them." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome back, friend. Your belongings are exactly as you left them." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to the vaults. Your belongings are safe. That is all." },
     { id = "g_hello", text = "Welcome to the vaults. Your belongings will be safe here for as long as you like." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. Your vault is exactly as you left it." },
@@ -772,7 +772,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come, friend! Try this one; I made it thinking of your arm." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Come, friend! Try this one; I made it thinking of your arm." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Try the draw, if you like. Then pay." },
     { id = "g_hello", text = "Come, come, try the draw on any of them. You'll know the right one when it fights back a little." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Did the last bow treat you well?" },

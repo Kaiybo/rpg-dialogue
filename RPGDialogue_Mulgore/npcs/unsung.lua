@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. You're always welcome in my circle. Come, let us train together." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The Chief speaks of you, and not all of it is good. I'll train you, but I'll watch you closely." },
     { id = "o_grim_redeem", when = { gossip = { topic = "grimtotem", stance = "redeemable" } }, text = "The Chief told me you think the Grimtotem could still come home. I hope you're right, though I'd keep my spear close while you wait." },
-    { id = "g_war", when = { class = "WARRIOR" }, text = "Come, young brave, and plant your hooves. Let us see what the plains have taught you since you last stood here." },
+    { id = "g_war", when = { class = "WARRIOR" }, text = "Come, young warrior, and plant your feet. Let us see what the plains have taught you so far." },
     { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "Walk with the Earth Mother, friend. You are not one of my braves, but you are welcome at my fire." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "A brave stands in front of his people and takes the blow himself. You send a demon to take it for you, and I've no respect for that." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I'll train any tauren who asks, but I won't train a demon's master. Ask your questions and leave my braves to their drills." },
@@ -441,7 +441,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome back, friend. The plains are good to you, and so, I think, are you to them." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You have returned. The plains will judge whether you've learned anything, as will I." },
-    { id = "g_druid", when = { class = "DRUID" }, text = "Welcome back, young druid. The plains have been good to you, I think, because you walk like you belong on them." },
+    { id = "g_druid", when = { class = "DRUID" }, text = "Welcome, young druid. The plains have been good to you, I think, because you walk like you belong on them." },
     { id = "g_other", when = { ["not"] = { class = "DRUID" } }, text = "Welcome, friend. The grass is green on the mesa this season, which is a good sign." },
   },
   notice = {
@@ -709,7 +709,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hah, you. Good. You're one of the few worth my time. Let's see what you've learned." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You again. Fine. Stand straight and show me you're worth training, because I've doubts." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Fine. Stand straight and show me you're worth training, because I've doubts." },
     { id = "o_dw_distrust", when = { gossip = { topic = "dwarves", stance = "distrust" } }, text = "I hear you think the dwarves would dig up the whole world. Good, because then you'll understand why my braves keep their axes sharp near Bael'dun." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior comes down from the mesa! Come here, and let us see whether Harutt taught you anything." },
     { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "Welcome to Bloodhoof, stranger. Keep your weapon sheathed in the village, as the bull keeps his horns low in the herd, and we will get along." },

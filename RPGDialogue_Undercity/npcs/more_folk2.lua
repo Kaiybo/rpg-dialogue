@@ -170,7 +170,7 @@ P:NPC {
 
   notice = {
     { id = "n_1", cat = "profession", when = { profession = "Alchemy" },
-      text = "You hold a vial by the neck, like a man who expects it to go off. Hold it by the body and trust it a little, and it will reward you nine times in ten." },
+      text = "You hold a vial by the neck, like someone who expects it to go off. Hold it by the body and trust it a little, and it will reward you nine times in ten." },
     { id = "n_2", cat = "class", when = { class = "WARLOCK" },
       text = "A warlock. Your kind are my best customers for anything that burns, and you never once ask what is in it." },
   },

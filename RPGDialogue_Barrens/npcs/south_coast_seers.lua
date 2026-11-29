@@ -166,7 +166,7 @@ P:NPC {
   },
 
   notice = {
-    { id = "n_pet", cat = "pet", when = { class = "HUNTER" },
+    { id = "n_pet", cat = "pet", when = { class = "HUNTER", pet = { type = "Beast" } },
       text = "{pet} keeps staring at the sea. Clever beast, it knows what's out there better than you do." },
   },
 

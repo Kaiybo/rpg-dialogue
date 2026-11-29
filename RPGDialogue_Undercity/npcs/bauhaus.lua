@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. I'll even spell your name correctly this time, out of fondness." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "One of the living. Spell your name, and then go." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Spell your name, and then go." },
     { id = "g_prej", when = { prejudiced = true }, text = "One of the living. How wonderful. You'll want to tell me your name, and then you'll spell it three different ways, and then you'll ask me why the census is so slow." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, my favourite living visitor. You spelled your name the same way twice, which in my office counts as a kind of friendship." },
     { id = "g_census", text = "The census office. Do state your business, preferably in fewer words than I would use." },

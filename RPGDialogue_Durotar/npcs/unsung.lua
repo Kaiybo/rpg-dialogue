@@ -777,8 +777,8 @@ P:NPC {
     third = "{name} met Thotar, who teaches Razor Hill's hunters to read the land and trust their beasts.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "A hunter with plains dust on you. Good. Sit and tell me everything you've tracked." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "A hunter. Tell me what you've tracked, and quickly." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Plains dust on you, friend. Good. Sit and tell me everything you've seen out there." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You walk loudly. Tell me what you want, and quickly." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, and with the dust of the plains on you. Come and tell me what you have been tracking." },
     { id = "g_other", when = { ["not"] = { class = "HUNTER" } }, text = "You walk loudly, stranger, and every beast in Durotar heard you coming." },
   },
@@ -1268,7 +1268,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend! Tai'jin be so glad to see you. Sit, sit." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah. A healer. Sit, if you must." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah. Sit, if you must, and say what you need." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Ah, a healer come to see Tai'jin! Sit down, sit down, and tell me what you be needing." },
     { id = "g_other", text = "Welcome, mon. If you be hurt, Tai'jin can see to it, and if not, you can still keep me company." },
     { id = "g_echo", when = { origin = "troll_echo_isles" }, text = "Another one from the isles, mon! You smell the sea on the wind from here too, don't you? Every night I tell myself we going back, and every morning I go mend orcs instead." },
@@ -1451,8 +1451,8 @@ P:NPC {
     third = "{name} met Un'Thuwa, the troll mage trainer of Sen'jin Village.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Another student, and a good one. Come in, friend, before you set something on fire." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Another student. Come in before you burn something." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend, come in, come in. Mind the candles, mon, because my students leave them burnin'." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in, if you must, and don't touch anything that glows." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Another student of the arcane, mon. Come in, before you set something on fire out there." },
     { id = "g_other", when = { ["not"] = { class = "MAGE" } }, text = "You not be a mage, I can tell, but you can still stand there and admire the hut." },
     { id = "g_primer", when = { origin = "orc_camp_primer" }, text = "So you be the orc who learn letters from a human guard's book, and then learn fire all alone! Come in, mon, because Un'Thuwa did near the same thing with an elf's scroll, and nobody ever believe either of us." },

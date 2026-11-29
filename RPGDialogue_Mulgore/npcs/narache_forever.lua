@@ -751,7 +751,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Walk in peace, friend. Camp Narache is glad of you, and so are the young ones." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Walk in peace, {class}, and keep it. The young ones of Narache are watching you, and learning." },
-    { id = "g_default", text = "Walk in peace, {class}. The young ones of Camp Narache are beyond me, and I keep the path safe for them." },
+    { id = "g_default", text = "Walk in peace, {class}. The young ones of Camp Narache are behind me, and I keep the path safe for them." },
     { id = "g_nottauren", when = { ["not"] = { race = "Tauren" } }, text = "A guest on Red Cloud Mesa. The young of Camp Narache rarely see outsiders, so forgive them if they stare." },
   },
   notice = {

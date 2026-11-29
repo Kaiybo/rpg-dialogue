@@ -2154,7 +2154,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "You bring scraps? Good, the forge is hungry." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Bring more dwarf iron, and I will make it Frostwolf iron." },
-    { id = "g_scraps", when = { questActive = TODO_QUEST("Armor Scraps (Horde)") }, text = "Armor scraps from the Stormpike dead, as many as you can carry. Dwarven iron is good iron, even on the wrong side." },
+    { id = "g_scraps", when = { questActive = TODO_QUEST("Enemy Booty") }, text = "Armor scraps from the Stormpike dead, as many as you can carry. Dwarven iron is good iron, even on the wrong side." },
   },
 
   notice = {

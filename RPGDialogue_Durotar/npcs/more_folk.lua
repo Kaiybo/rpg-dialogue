@@ -2212,7 +2212,7 @@ P:NPC {
     third = "{name} met Mai'ah, the Darkspear mage who trains young spellcasters in the Valley of Trials.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come closer, friend, I promise not to singe you. You be my favourite student." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come closer, friend, I promise not to singe you. You always be welcome here." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come closer. Don't worry, I won't singe you. Probably." },
     { id = "g_default", text = "Come closer, mon, I don't singe anybody on purpose. You got de look of somebody with a question." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Dere you are! I felt you comin' up de path, young one, you leak power like a cracked gourd. We fix dat first." },

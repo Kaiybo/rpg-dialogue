@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, friend! Sit; I've a new style just for you." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome back, friend! Sit; I've a new style just for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Sit down, if you must, and let me see what the wind has done to your hair." },
     { id = "g_default", text = "Welcome to my barbershop! Cuts, colours and more; have a seat and we'll get to work." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon? Either you loved it or you hated it, and I'm hoping for the first." },
