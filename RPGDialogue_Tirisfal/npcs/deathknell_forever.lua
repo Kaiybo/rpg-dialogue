@@ -30,6 +30,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_fish = {
+      lines = {
+        { id = "x3_fish_1", text = "Oh, very much, and it doesn't count against your two primary trades, which I always think is the best news a newcomer can hear! Brightwater Lake north of Brill is full of fish that don't seem to mind what walks along the shore, and a full creel sells to any innkeeper in the Glades." },
+      },
+      choices = {
+        { text = "Do the Forsaken even eat fish?", next = "x3_fish2" },
+        { text = "A trade that costs nothing. I'll consider it.", next = "BACK" },
+      },
+    },
+    x3_fish2 = {
+      lines = {
+        { id = "x3_fish2_1", text = "Some of us do, out of habit, and the apothecaries want the rest for oils and tinctures I'd rather not ask about. The living who come through Brill certainly eat them, too, so a Forsaken angler is never short of customers, even if he never tastes his own catch." },
+      },
+      choices = {
+        { text = "Practical. I'll bring a rod next time. Something else.", next = "BACK" },
+        { text = "The apothecaries want everything, don't they?", next = "BACK", reply = "Everything, and twice on market days! But they pay, which is more than the Scourge ever did for anything." },
+      },
+    },
+    x3_one = {
+      lines = {
+        { id = "x3_one_1", text = "First aid, I think, because binding a wound is the one thing I can do that makes someone's day better straight away. Now you must answer the same, {name}, or it isn't fair: if you could only keep one trade, which would you choose?" },
+      },
+      choices = {
+        { text = "Alchemy. The Apothecarium always needs more.", next = "BACK", reply = "Spoken like a true citizen of the Undercity! Mind your eyebrows, though, if you still have any.", fx = { trait = { practical = 1 } } },
+        { text = "Blacksmithing. Something solid, made by hand.", next = "BACK", reply = "A fine choice! Walter Mason would be thrilled, since a smith needs a miner, and he's never short of opinions about either.", fx = { trait = { proud = 1 } } },
+        { text = "I couldn't choose. Is that a bad sign?", next = "x3_one2" },
+      },
+    },
+    x3_one2 = {
+      lines = {
+        { id = "x3_one2_1", text = "Not at all, it's the best sign there is, because it means you like the world enough to want all of it. Start with a gathering trade and a making trade that use the same thing, herbs and potions or ore and anvils, and you'll soon find out which one you can't put down." },
+      },
+      choices = {
+        { text = "Herbs and potions it is, then. Another question, Clarence.", next = "BACK" },
+        { text = "Thank you, Clarence. I'll think it over.", next = "END" },
+      },
+    },
     w3_mine = {
       lines = {
         { id = "w3_mine_1", text = "First aid and cooking, both, which the others think is funny for a man who can't bleed properly or taste anything. But I can bind a Deathguard's arm on so it stays on, and I can cook a stew the orcs off the zeppelin come back for, so who's laughing?" },
@@ -68,6 +105,8 @@ P:NPC {
         { text = "Why does a dead man care about trades?", next = "why" },
         { text = "I've already taken up a trade.", next = "already", when = { any = { { profession = "Herbalism" }, { profession = "Mining" }, { profession = "Skinning" }, { profession = "Alchemy" }, { profession = "Blacksmithing" }, { profession = "Leatherworking" }, { profession = "Tailoring" }, { profession = "Engineering" }, { profession = "Enchanting" } } } },
         { text = "Which trades did you take up, Clarence?", next = "w3_mine" },
+        { text = "Is fishing worth learning, out here?", next = "x3_fish" },
+        { text = "If you could only keep one trade, which would it be?", next = "x3_one" },
         { text = "Thank you, Clarence. I'll be going.", next = "END" },
       },
     },

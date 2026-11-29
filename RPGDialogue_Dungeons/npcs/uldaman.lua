@@ -22,6 +22,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_hardest = {
+      lines = {
+        { id = "x6_hardest_l0", text = "A runed bracer for a Theramore captain who wanted it to stop arrows, which no enchantment can do, so I made it turn them, ever so slightly, which is far more difficult. It took me nine days, three arcane crystals and most of my patience." },
+      },
+      choices = {
+        { text = "Did it work?", next = "x6_hardest2" },
+        { text = "Turning instead of stopping. That's clever.", next = "x6_hardest2" },
+      },
+    },
+    x6_hardest2 = {
+      lines = {
+        { id = "x6_hardest2_l0", text = "He wrote to say an arrow meant for his throat took his ear instead, and that he was grateful, if lopsided. I consider that a success, and so does he, though his wife apparently does not." },
+      },
+      choices = {
+        { text = "An ear for a throat. Fair trade.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_guardian = {
+      lines = {
+        { id = "x6_guardian_l0", text = "I've felt him, which is enough. There's a stone keeper in the deepest chamber that the League calls Archaedas, and when I lay my hand on the walls near his hall I can feel something vast and patient waiting to be woken, so I take my hand away again." },
+      },
+      choices = {
+        { text = "Have the League tried to wake him?", next = "x6_guardian2" },
+        { text = "Wise to leave him sleeping.", next = "x6_guardian2" },
+      },
+    },
+    x6_guardian2 = {
+      lines = {
+        { id = "x6_guardian2_l0", text = "They've tried everything short of knocking, and I suspect they'll knock eventually. When they do, I'd very much like to be in the Badlands buying reagents, a long way from here." },
+      },
+      choices = {
+        { text = "I'll warn you if I'm going to knock.", next = "BACK", reply = "Please do. I'll pack my tea first." },
+        { text = "Something else, Annora.", next = "BACK" },
+      },
+    },
     w8_eat = {
       lines = { { id = "w8_eat_a", text = "Whatever I carry in from Kargath or the dwarven camp at the dig, and dried fruit, and a great deal of tea. The League's cooks leave a pot out by the entrance some nights, and I pretend it's for the troggs and take it anyway." } },
       choices = {
@@ -57,6 +93,8 @@ P:NPC {
         { text = "I'm a mage. Could I learn enchanting from you?", next = "xmage", when = { class = "MAGE" } },
         { text = "These are my people's halls. You're a guest.", next = "xdwarf", when = { race = "Dwarf" } },
         { text = "What do you eat, down here in the ruins?", next = "w8_eat" },
+        { text = "What's the hardest enchantment you've ever done?", next = "x6_hardest" },
+        { text = "Have you seen the guardian in the deep chamber?", next = "x6_guardian" },
         { text = "I'll leave you be.", next = "END" },
       },
     },

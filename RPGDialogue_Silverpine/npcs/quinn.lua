@@ -33,6 +33,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_stalk = {
+      lines = {
+        { id = "x3_stalk_1", text = "Goes where the Deathguard can't and comes back with what the High Executor needs to know, mostly about the worgen and the wizards at Ambermill. We're the Sepulcher's eyes, which is why it's so embarrassing that a farmer who's been dead for years caught me in his yard." },
+      },
+      choices = {
+        { text = "What's the hardest part of the work?", next = "x3_stalk2" },
+        { text = "Even the sharpest eyes get poked sometimes. Something else.", next = "BACK", reply = "That's kind of you, and I'm going to use it on Rane the next time she starts a lecture." },
+      },
+    },
+    x3_stalk2 = {
+      lines = {
+        { id = "x3_stalk2_1", text = "Keeping still, which I was never good at, alive or otherwise. Rane can lie in the ferns outside Pyrewood all night and count every worgen that slinks past, while I'm composing jokes about them before midnight." },
+      },
+      choices = {
+        { text = "Maybe the jokes keep you sane. Let's talk of something else.", next = "BACK" },
+        { text = "Perhaps scouting isn't your calling, Quinn.", next = "BACK", reply = "Don't you dare tell the Executor that, because he's been looking for an excuse to put me on bat duty with Karos." },
+      },
+    },
+    x3_cheer = {
+      lines = {
+        { id = "x3_cheer_1", text = "What else is there to be, lying up here with nothing to look at but rafters? Tell me something from outside, will you, because Rane only brings reports and the reports are all about worgen." },
+      },
+      choices = {
+        { text = "Renee at the Gallows' End still serves ale nobody can taste.", next = "BACK", reply = "Ha! Renee would sell ale to a gravestone if it paid, and I miss that common room more than I miss my leg.", fx = { affinity = 1 } },
+        { text = "There's not much to tell. What do you miss most?", next = "x3_cheer2" },
+        { text = "Ivar's still out there, hoeing nothing.", next = "BACK", reply = "Thank you for that, I'd nearly forgotten him for a whole minute." },
+      },
+    },
+    x3_cheer2 = {
+      lines = {
+        { id = "x3_cheer2_1", text = "Walking without thinking about it, which you never value until a dead farmhand takes a bite out of your shin. That, and the Sepulcher's crypts, believe it or not, because at least down there I'd have someone to complain to besides the rafters." },
+      },
+      choices = {
+        { text = "I'll listen to the complaining, then. Anything else?", next = "BACK" },
+        { text = "Rest, Quinn. I'll leave you to the rafters.", next = "END" },
+      },
+    },
     w3_walk = {
       lines = {
         { id = "w3_walk_1", text = "Walk the length of Ivar's farm in broad daylight, with my hood down, just to prove to myself that I can. After that, I'll go back to the Pyrewood watch with Rane, and I'll let her lecture me for an hour about farmyards." },
@@ -78,6 +115,8 @@ P:NPC {
         { text = "Let me look at that wound.", next = "wound", when = { class = { "PRIEST", "SHAMAN", "DRUID", "PALADIN" } } },
         { text = "What do you need?", next = "BUSINESS" },
         { text = "What will you do first, once you can walk?", next = "w3_walk" },
+        { text = "What does a deathstalker do, when he's on his feet?", next = "x3_stalk" },
+        { text = "You're cheerful, for a man with a chewed leg.", next = "x3_cheer" },
         { text = "Rest well, Quinn.", next = "END" },
       },
     },

@@ -29,6 +29,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_herbs = {
+      lines = {
+        { id = "q4_herbs_l", text = "Peacebloom an' silverleaf, for the minor healin' draughts, which is all Mistress Tally lets me make on my own. Earthroot when she's feelin' generous, an' I'm no' allowed near anythin' that glows, which I think is fair." },
+      },
+      choices = {
+        { text = "Where do the herbs come from?", next = "q4_herbs2" },
+        { text = "I gather those myself out in the hills.", next = "q4_herbs2", when = { profession = "Herbalism" } },
+        { text = "Nothing that glows. Wise. Something else?", next = "BACK" },
+      },
+    },
+    q4_herbs2 = {
+      lines = {
+        { id = "q4_herbs2_l", text = "Herbalists bring them in by the sack, an' my brother sends his weeds, an' Mistress Tally sorts the lot wi' one look. Silverleaf grows thin up here in the cold, so a good bundle fetches more in Ironforge than it would anywhere warmer." },
+        { id = "q4_herbs2_he", when = { profession = "Herbalism" }, text = "Then ye'll ken silverleaf grows thin in the cold, an' a good bundle fetches more in Ironforge than anywhere warmer. Bring Mistress Tally a clean sack, roots trimmed, an' she'll look at ye like ye're the best thing since the boilin' flask." },
+      },
+      choices = {
+        { text = "Good to know where the coin is.", next = "BACK", reply = "Aye, an' tell her I sent ye, so she thinks I'm useful." },
+        { text = "Your brother's weeds sound like trouble.", next = "BACK", reply = "Trouble, aye, but now an' then there's a fadeleaf in among the dandelions." },
+      },
+    },
+    q4_drinks = {
+      lines = {
+        { id = "q4_drinks_l", text = "Aye, an' that's my real value tae the shop, if I'm honest. The gnomes make fizzy concoctions that taste like a lightnin' storm, an' when a dwarf comes in askin' for somethin' proper, Mistress Tally sends him tae me." },
+      },
+      choices = {
+        { text = "So you're the shop's barman.", next = "q4_drinks2" },
+        { text = "What do you mix for a dwarf?", next = "q4_drinks2" },
+      },
+    },
+    q4_drinks2 = {
+      lines = {
+        { id = "q4_drinks2_l", text = "A drop o' good stout an' a pinch o' crushed mageroyal for the warmth, an' nae bubbles whatsoever. Mistress Tally says it's the only thing I make wi'out measurin', an' it's the only thing I've never got wrong." },
+      },
+      choices = {
+        { text = "Maybe you're a brewer at heart.", next = "BACK", reply = "Dinnae say that where my father can hear, he'll want me home by supper." },
+        { text = "Trust your hands, then.", next = "BACK", reply = "My hands, aye. My eyes for the measures, though, or Mistress Tally will have my apron.", fx = { affinity = 1 } },
+      },
+    },
     w2_danger = {
       lines = {
         { id = "w2_danger_l0", text = "The wee blue bottle at the top, which Mistress Tally says I'm no' tae touch until I've been here five years. It's no' labelled, an' she won't tell me what it is, an' I dream about it." },
@@ -63,6 +101,8 @@ P:NPC {
         { text = "Swiftthistle goes in after the boil.", next = "BACK", when = { profession = "Alchemy" }, reply = "That's what my nose said! I'll tell Mistress Tally a fellow alchemist agrees wi' me, an' then I'll duck.", fx = { affinity = 1 } },
         { text = "Do the gnomes treat you well?", next = "gnomes", when = { race = "Dwarf" } },
         { text = "What's the most dangerous thing on these shelves?", next = "w2_danger" },
+        { text = "What herbs are you grinding there?", next = "q4_herbs" },
+        { text = "The sign says potions and mixed drinks.", next = "q4_drinks" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -143,6 +183,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_partner = {
+      lines = {
+        { id = "q4_partner_l", text = "He whistles, an' I watch, an' between us there's no' a pocket in the city safe from the both of us. The thieves keep their eyes on the friendly one, which leaves the grim one tae look at their hands, an' that's me." },
+      },
+      choices = {
+        { text = "So you planned it that way?", next = "q4_partner2" },
+        { text = "He seems to enjoy the work more than you.", next = "q4_partner2" },
+      },
+    },
+    q4_partner2 = {
+      lines = {
+        { id = "q4_partner2_l", text = "Nobody planned it, it just fell out that way, an' we've kept a tally o' catches ever since. He's ahead by eleven this year, which he mentions every mornin', an' I'm the one who has tae write the reports, which he never mentions at all." },
+      },
+      choices = {
+        { text = "You'll catch him up.", next = "BACK", reply = "Aye, the auction steps are busy this week. Very busy." },
+        { text = "He sounds like he owes you a pint.", next = "BACK", reply = "Several, an' he's never once bought one. A Thunderbrew, mind." },
+      },
+    },
+    q4_purse = {
+      lines = {
+        { id = "q4_purse_l", text = "Once, my first week on the job, in the Commons, by a gnome nae taller than my belt. I caught him three streets later, an' he handed it back an' said I'd be good at this once I learned tae carry my coin where my eyes are. I've never forgotten it. An' you, have ye ever been robbed?" },
+      },
+      choices = {
+        { text = "Once, in Stormwind's Trade District.", next = "q4_purse2" },
+        { text = "Never. I keep a close watch.", next = "q4_purse2" },
+        { text = "I've done more lifting than losing, honestly.", next = "q4_purse2", when = { class = "ROGUE" }, fx = { affinity = -1 } },
+      },
+    },
+    q4_purse2 = {
+      lines = {
+        { id = "q4_purse2_l", text = "Then ye'll ken the feelin', or ye've been lucky. Keep yer coin on the side ye watch, an' if ye lose it here, come find me before the thief reaches the tram, for after that he's Stormwind's problem." },
+        { id = "q4_purse2_rg", when = { class = "ROGUE" }, text = "I'll pretend I didnae hear that, an' ye'll pretend ye've never set foot in my Commons. If ye ever lose yer own purse, mind, come find me before the thief reaches the tram." },
+      },
+      choices = {
+        { text = "I'll watch my coin.", next = "BACK", reply = "Good. An' watch everyone else's too, while ye're at it." },
+        { text = "I'll find you if I need you.", next = "BACK", reply = "Ye'll no' have tae look far. I'm always where the trouble is." },
+      },
+    },
     w2_hard = {
       lines = {
         { id = "w2_hard_l0", text = "The ones who steal tae eat. I can catch a hungry gnome refugee wi' his hand in a baker's basket as easy as any cutpurse, but I'd sooner no'. The law doesnae care why, an' I'm meant tae be the law." },
@@ -181,6 +259,8 @@ P:NPC {
         { text = "I'm no thief, I'll have you know.", next = "BACK", when = { class = "ROGUE" }, reply = "Then ye'll no' mind me watchin' yer hands while we talk. An honest soul has naethin' tae fear from a look." },
         { text = "Do you watch gnomes closer than dwarves?", next = "gnomes", when = { race = "Gnome" } },
         { text = "What's the hardest part of your work?", next = "w2_hard" },
+        { text = "How do you and Thief Catcher Thunderbrew work together?", next = "q4_partner" },
+        { text = "Has anyone ever lifted your purse?", next = "q4_purse" },
         { text = "Carry on, thief catcher.", next = "END" },
       },
     },
@@ -404,6 +484,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_tally = {
+      lines = {
+        { id = "q4_tally_l", text = "By eleven, an' I mention it every mornin', for it's the only time I ever see him smile, even if it's a sour one. He's the better thief catcher, mind, an' I'd never say so where he could hear, for he'd stop tryin' tae beat me." },
+      },
+      choices = {
+        { text = "Then why are you ahead?", next = "q4_tally2" },
+        { text = "He mentioned you never buy the pints.", next = "q4_tally2" },
+      },
+    },
+    q4_tally2 = {
+      lines = {
+        { id = "q4_tally2_l", text = "Because I count the ones he spots an' I catch, which he hasnae worked out yet. As for the pints, I'm savin' them for the day he finally wins, an' then I'll buy him a whole Thunderbrew cask, straight from my cousins, at family price." },
+      },
+      choices = {
+        { text = "That's a bit underhanded.", next = "BACK", reply = "Underhanded? I'm a thief catcher, friend. I learned from the best." },
+        { text = "He'll be pleased, eventually.", next = "BACK", reply = "Pleased? He'll be furious, an' then he'll drink it all. That's Farmountain." },
+      },
+    },
+    q4_steal = {
+      lines = {
+        { id = "q4_steal_l", text = "Coin, first, for it's light an' it doesnae have a name on it. After that, mithril bars from the Great Forge, an' gryphon feathers from the roost, which fetch a good price from fletchers who dinnae ask questions. An' once, a whole ram from the Military Ward stables, which took some explainin'." },
+      },
+      choices = {
+        { text = "A whole ram? How?", next = "q4_steal2" },
+        { text = "Who would buy a stolen ram?", next = "q4_steal2" },
+      },
+    },
+    q4_steal2 = {
+      lines = {
+        { id = "q4_steal2_l", text = "The thief walked it out the front gate past the guards, wearin' a stable-hand's apron an' whistlin', which ye'll notice is my trick. I caught him halfway tae Kharanos, for the ram wouldnae go a step further without a carrot, an' he'd brought none." },
+      },
+      choices = {
+        { text = "The ram caught him, really.", next = "BACK", reply = "Aye, an' I've told the ram so. It's had a carrot every week since." },
+        { text = "So whistling isn't always innocent.", next = "BACK", reply = "Never, friend. Never trust a whistlin' dwarf. Except me." },
+      },
+    },
     w2_cousins = {
       lines = {
         { id = "w2_cousins_l0", text = "Mind? Every Winter Veil they ask when I'm comin' home tae the vats, an' every Winter Veil I bring them a cutpurse story instead. Ragnar says I've wasted the family nose on the city." },
@@ -440,6 +556,8 @@ P:NPC {
         { text = "You smile at thieves?", next = "smile", when = { class = "ROGUE" } },
         { text = "Can you get me a Thunderbrew barrel?", next = "BACK", when = { race = "Dwarf" }, reply = "Nae, I cannae, an' if I could, I'd have one under my own bed. Ask Ragnar in Kharanos, an' tell him I said nae." },
         { text = "Do your Thunderbrew cousins mind that you don't brew?", next = "w2_cousins" },
+        { text = "Farmountain says you're ahead on catches.", next = "q4_tally" },
+        { text = "What do thieves in Ironforge steal most?", next = "q4_steal" },
         { text = "Good day, thief catcher.", next = "END" },
       },
     },
@@ -663,6 +781,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_tram = {
+      lines = {
+        { id = "q4_tram_l", text = "Long, dark and very loud, and partway through, the tunnel turns to glass and you can see fish looking in at you. I held my breath the whole first time, and a dwarf beside me laughed and told me the gnomes had built it, which didn't help as much as he thought it would." },
+        { id = "q4_tram_h", when = { race = "Human" }, text = "You'll have ridden it yourself, I'd think, so you know: long, dark and loud, and then the tunnel turns to glass and the fish look in. I held my breath the whole first time, and a dwarf laughed and told me the gnomes built it, which didn't help." },
+      },
+      choices = {
+        { text = "It's a marvel, though, you have to admit.", next = "q4_tram2" },
+        { text = "I'd rather walk the long way round.", next = "q4_tram2" },
+      },
+    },
+    q4_tram2 = {
+      lines = {
+        { id = "q4_tram2_l", text = "It is a marvel, and it's the reason half the regulars at Bruuk's know what Stormwind ale tastes like, and why they don't drink it. I've ridden it home twice and come back twice, and I'm starting to think the tram knows something about me that I don't." },
+      },
+      choices = {
+        { text = "Maybe it knows you belong here.", next = "BACK", reply = "Maybe. Don't tell my brother you said so." },
+        { text = "Or it's just a tram.", next = "BACK", reply = "Spoken like someone who's never had a fish stare at them." },
+      },
+    },
+    q4_songs = {
+      lines = {
+        { id = "q4_songs_l", text = "Old marching songs from the Second War, mostly, about Grim Batol and the Dragonmaw, and a long one about a thane who held a bridge alone that gets longer every time I hear it. By midnight they've moved on to the ones about rams, which I won't repeat." },
+      },
+      choices = {
+        { text = "Do you sing along?", next = "q4_songs2" },
+        { text = "I'd like to hear the bridge one.", next = "q4_songs2" },
+      },
+    },
+    q4_songs2 = {
+      lines = {
+        { id = "q4_songs2_l", text = "I've learned the chorus of the bridge song, and the first time I sang it, the whole tavern went quiet and then cheered like I'd won a war. Bruuk says no human has ever sung it in his tavern before, and he made me sing it twice more to be sure he hadn't dreamed it." },
+      },
+      choices = {
+        { text = "That's quite an honour, Tisa.", next = "BACK", reply = "I thought so too, until I learned it was mostly about the ale they'd drunk." },
+        { text = "Sing it for me sometime.", next = "BACK", reply = "Buy a round at Bruuk's some evening and you might get your wish.", fx = { affinity = 1 } },
+      },
+    },
     w2_home = {
       lines = {
         { id = "w2_home_l0", text = "Every time the tram bell rings, and every time I order another. My brother writes that the city's changed, with more guards and fewer friends, and I'm not sure I'd know my way to my own door." },
@@ -698,6 +853,8 @@ P:NPC {
         { text = "How did Bruuk's drinking contest end?", next = "contest", when = { race = "Dwarf" } },
         { text = "Do you pray to the Light up here?", next = "BACK", when = { class = "PRIEST" }, reply = "When I remember, and the Mystic Ward's a fine place for it. The dwarves pray louder than we do in Stormwind, but the Light hears them just the same." },
         { text = "Do you ever think of going home to Stormwind?", next = "w2_home" },
+        { text = "What's the tram ride like, coming up from Stormwind?", next = "q4_tram" },
+        { text = "What do the soldiers sing here at night?", next = "q4_songs" },
         { text = "Enjoy your ale, Tisa.", next = "END" },
       },
     },

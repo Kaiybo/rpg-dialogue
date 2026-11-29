@@ -35,6 +35,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_wear = {
+      lines = { { id = "x7_wear_l", text = "A plain brown coat, my friend, with a patch at the elbow! A master does not wear his masterpiece, for then he would only be a man in a cloak, and Bartolo is a man who makes cloaks, which is a far greater thing." } },
+      choices = {
+        { text = "That's very modest of Bartolo.", next = "x7_wear2" },
+        { text = "Or Bartolo can't afford his own prices.", next = "x7_wear2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_wear2 = {
+      lines = { { id = "x7_wear2_l", text = "Ha! Both, perhaps, but you will only ever hear Bartolo admit the first. And on the coldest night of winter, my friend, Bartolo wears one, at home, where nobody can see, and he sleeps like a king." } },
+      choices = {
+        { text = "Your secret is safe with me.", next = "BACK", reply = "Bartolo trusts you, for you have the face of a customer." },
+        { text = "Something else, Bartolo.", next = "BACK" },
+      },
+    },
+    x7_buyers = {
+      lines = { { id = "x7_buyers_l", text = "The militia at the north post, who freeze all night watching for the dead from Tarren Mill. Their captain buys one cloak a season and they pass it from man to man at the change of watch, which wounds Bartolo deeply." } },
+      choices = {
+        { text = "Why does it wound you?", next = "x7_buyers2" },
+        { text = "That's a soldier's sense, sharing it.", next = "x7_buyers2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_buyers2 = {
+      lines = {
+        { id = "x7_buyers2_l", text = "Because a Bartolo cloak should fit one man perfectly, not ten men badly! But they stand out there for Southshore, so Bartolo mends it for them for nothing, every spring, and tells no one, because it would be bad for business." },
+        { id = "x7_buyers2_t", when = { profession = "Tailoring" }, text = "You are a tailor, so you feel it too: a cloak should fit one man, not ten! But they stand out there for Southshore, so Bartolo mends it for nothing every spring, and you will tell no one, as one tailor to another." },
+      },
+      choices = {
+        { text = "Bartolo is kinder than he lets on.", next = "BACK", reply = "Bartolo is exactly as kind as he lets on, which is very kind indeed, as Bartolo always says.", fx = { affinity = 1 } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
     w3_complaint = {
       lines = {
         { id = "w3_complaint_1", text = "Complained? About a Ginsetti cloak? Once, a dwarf said it was too warm, which Bartolo took as the finest compliment of his career and had written on a sign, though the dwarf was very angry about it." },
@@ -81,6 +114,8 @@ P:NPC {
         { text = "Why do you talk about yourself like that?", next = "third" },
         { text = "I'm a tailor too, Bartolo.", next = "tailor", when = { profession = { name = "Tailoring" } } },
         { text = "Has anyone ever complained about a cloak?", next = "w3_complaint" },
+        { text = "What does Bartolo himself wear?", next = "x7_wear" },
+        { text = "Who buys most of your cloaks in Southshore?", next = "x7_buyers" },
         { text = "Farewell, great Bartolo.", next = "END" },
       },
     },

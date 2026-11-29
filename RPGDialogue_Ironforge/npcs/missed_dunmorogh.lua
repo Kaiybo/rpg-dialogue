@@ -343,6 +343,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_polish = {
+      lines = {
+        { id = "q4_polish_l", text = "Because clean today is rust tomorrow in Anvilmar. The caves breathe damp all winter, an' a rivet that's wet for a week is a rivet that snaps when a trogg leans on it, so I rub every ring wi' ram's grease from the Amberstills until it shines." },
+      },
+      choices = {
+        { text = "Ram's grease? Does it smell?", next = "q4_polish2" },
+        { text = "So that's why recruits smell of sheep.", next = "q4_polish2" },
+      },
+    },
+    q4_polish2 = {
+      lines = {
+        { id = "q4_polish2_l", text = "Like a wet ram on a warm day, an' the recruits complain for a week until they stop noticin'. Then they come back from their first season wi' sound rivets an' nae rust, an' they thank me, though never for the smell." },
+      },
+      choices = {
+        { text = "Sound rivets are worth a smell.", next = "BACK", reply = "Aye, an' I'll put that on a sign by the door." },
+        { text = "I'll grease mine, then.", next = "BACK", reply = "Every week, mind, no' every month. The valley's patient, an' so's the rust.", fx = { affinity = 1 } },
+      },
+    },
+    q4_buckles = {
+      lines = {
+        { id = "q4_buckles_l", text = "Let me see, then. Hm. Ye buckle tight at the shoulder an' loose at the belt, which tells me ye've been fightin' on yer feet an' runnin' after, or runnin' first an' fightin' after." },
+        { id = "q4_buckles_w", when = { class = { "WARRIOR", "PALADIN" } }, text = "Let me see, then. Hm. Shield arm buckled tighter than the other, worn on the inside, which means ye take the hits instead o' dodgin' them, the way a proper front-liner should." },
+      },
+      choices = {
+        { text = "Fair guess. I do a fair bit of running.", next = "q4_buckles2" },
+        { text = "And what should I change?", next = "q4_buckles2" },
+      },
+    },
+    q4_buckles2 = {
+      lines = {
+        { id = "q4_buckles2_l", text = "Loosen the shoulder a notch, so ye can lift yer arm without the mail pullin', an' tighten the belt, so it doesnae slip when ye run. Dinnae thank me, just dinnae come back wi' a broken strap an' blame my leather." },
+      },
+      choices = {
+        { text = "A notch here, a notch there. Done.", next = "BACK", reply = "Good. Now ye look like somebody who'll come back." },
+        { text = "I like it the way it is.", next = "BACK", reply = "Then I'll see ye again soon, wi' a broken strap." },
+      },
+    },
     w2_broken = {
       lines = {
         { id = "w2_broken_l0", text = "Mend it if I can, melt it if I cannae, an' keep the worst of it on that hook by the door. Every recruit who comes in sees it, an' every one asks, an' I tell them who was wearin' it." },
@@ -379,6 +416,8 @@ P:NPC {
         { text = "What do you make of the Frostmane?", next = "frost" },
         { text = "Do you have anything in my size?", next = "small", when = { race = "Gnome" } },
         { text = "What do you do with armour that comes back broken?", next = "w2_broken" },
+        { text = "Why polish mail that's already clean?", next = "q4_polish" },
+        { text = "Go on, then. What do my buckles tell you?", next = "q4_buckles" },
         { text = "Let me see what you have.", next = "END" },
       },
     },
@@ -468,6 +507,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_grundel = {
+      lines = {
+        { id = "q4_grundel_l", text = "Like hammer an' anvil, which is tae say noisily an' all day! He says a recruit needs armour first, for the troggs hit before ye can, an' I say a recruit needs a weapon first, for a dwarf in fine mail wi' nae axe is only a very shiny target." },
+      },
+      choices = {
+        { text = "So who's right?", next = "q4_grundel2" },
+        { text = "You both sound right to me.", next = "q4_grundel2" },
+      },
+    },
+    q4_grundel2 = {
+      lines = {
+        { id = "q4_grundel2_l", text = "We send the recruits tae each other, that's who's right. I tell them tae buy boots from Grundel, an' he tells them tae buy an axe from me, an' we both pretend tae grumble about it at supper." },
+      },
+      choices = {
+        { text = "That's a fine arrangement.", next = "BACK", reply = "It is, an' if ye tell him I said so, I'll deny it loudly." },
+        { text = "Boots first, then. He's very firm on boots.", next = "BACK", reply = "He's firm on everythin'. That's why his armour's good." },
+      },
+    },
+    q4_edge = {
+      lines = {
+        { id = "q4_edge_l", text = "A whetstone in yer pack an' five minutes at every fire, never longer. Folk sit an' grind for an hour like they're angry at it, an' they take off more steel than the troggs ever did, so short strokes, light hand, an' check it on yer thumb." },
+      },
+      choices = {
+        { text = "Where do I get a good whetstone?", next = "q4_edge2" },
+        { text = "I make my own sharpening stones.", next = "q4_edge2", when = { profession = "Blacksmithing" } },
+      },
+    },
+    q4_edge2 = {
+      lines = {
+        { id = "q4_edge2_l", text = "Any smith worth his apron can make ye a rough stone from a bit o' river rock, an' it'll do for the valley. Later ye'll want finer, but by then ye'll know what yer blade likes, an' a blade does have likes, whatever the gnomes say." },
+        { id = "q4_edge2_bs", when = { profession = "Blacksmithing" }, text = "Do ye now? Then ye'll ken a rough stone does for the valley, an' a finer one later, an' ye'll ken a blade has its likes, whatever the gnomes say. Bring me one o' yours sometime, an' I'll try it on my own thumb." },
+      },
+      choices = {
+        { text = "Short strokes, light hand. Got it.", next = "BACK", reply = "Good, an' never on a wet stone in the cold. It'll crack, an' so will yer temper." },
+        { text = "My blade likes troggs, mostly.", next = "BACK", reply = "Ha! Then it's a good dwarven blade, an' it's in good hands." },
+      },
+    },
     w2_back = {
       lines = {
         { id = "w2_back_l0", text = "All the time! A captain o' the Guard came in last month wi' the first axe I ever sold him, still sharp, an' asked me tae look at it. I nearly wept, an' then I charged him for the honin', for business is business." },
@@ -504,6 +580,8 @@ P:NPC {
         { text = "Do the Frostmane carry good steel?", next = "steel" },
         { text = "Where would a hunter buy a gun around here?", next = "gun", when = { class = "HUNTER" } },
         { text = "Do your old customers ever come back to see you?", next = "w2_back" },
+        { text = "How do you and Grundel get along, side by side?", next = "q4_grundel" },
+        { text = "How should I keep my edge sharp in the field?", next = "q4_edge" },
         { text = "Show me the rack.", next = "END" },
       },
     },
@@ -593,6 +671,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_name = {
+      lines = {
+        { id = "q4_name_l", text = "Eh? His name? Ye know, I've called him Shorty so long I cannae rightly remember, an' I was at his naming! It's somethin' long an' grand, wi' a 'Thane' in it somewhere, which is why I gave him the short one in the first place." },
+      },
+      choices = {
+        { text = "You really don't remember?", next = "q4_name2" },
+        { text = "That's a terrible thing to forget, Angus.", next = "q4_name2" },
+      },
+    },
+    q4_name2 = {
+      lines = {
+        { id = "q4_name2_l", text = "Oh, I remember fine, I just like watchin' him wait for me tae say it. He'll tell ye it's my revenge for a pie he burned twenty years ago, an' he'd be right, for it was a very good pie before he got at it." },
+      },
+      choices = {
+        { text = "Twenty years over a pie?", next = "BACK", reply = "Eh? Aye, a pie. Ye'd understand if ye'd smelled it." },
+        { text = "You two deserve each other.", next = "BACK", reply = "That's what the captain says, an' he doesnae mean it kindly either." },
+      },
+    },
+    q4_rifles = {
+      lines = {
+        { id = "q4_rifles_l", text = "Middlecamp says a mortar's a hammer for folk who cannae aim, an' Wheeler says it's a rifle for folk who cannae count, an' they're both wrong. Eh? No, I said they're both WRONG, for a rifle hits one trogg an' my mortar hits the six standin' beside him." },
+      },
+      choices = {
+        { text = "Do you ever compete with them?", next = "q4_rifles2" },
+        { text = "Six at once is hard to argue with.", next = "q4_rifles2" },
+      },
+    },
+    q4_rifles2 = {
+      lines = {
+        { id = "q4_rifles2_l", text = "Once, an' the captain made us stop, for there's nae fair way tae race a mortar against a rifle without somebody losin' a dummy an' a spotter. Klemmy still talks about it, though he only remembers the bit before the bang." },
+      },
+      choices = {
+        { text = "Poor Klemmy.", next = "BACK", reply = "Eh? Poor Klemmy? He's fine! He's always fine. Mostly." },
+        { text = "Who won?", next = "BACK", reply = "The mortar, obviously. Ask anyone but the riflemen." },
+      },
+    },
     w2_ear = {
       lines = {
         { id = "w2_ear_l0", text = "A wager wi' Shorty, that I could stand closer tae the mortar than him when she went off. I won by a full yard, an' I've been sayin' \"eh?\" ever since. Shorty paid up, mind, a whole barrel." },
@@ -628,6 +742,8 @@ P:NPC {
         { text = "What's the loudest shot you ever fired?", next = "loud" },
         { text = "Couldn't a scope help your aim?", next = "scope", when = { profession = "Engineering" } },
         { text = "How did you lose the hearing in your left ear?", next = "w2_ear" },
+        { text = "What's Shorty's real name, then?", next = "q4_name" },
+        { text = "What do the riflemen think of your mortar?", next = "q4_rifles" },
         { text = "Keep your powder dry.", next = "END" },
       },
     },
@@ -712,6 +828,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_powder = {
+      lines = {
+        { id = "q4_powder_l", text = "Steelgrill's Depot, by the cartload, an' Loslor Rudge signs for every keg, for he's that careful he'd count the grains if ye let him. I measure every charge again myself, mind, for Loslor's careful an' I'm the one standin' next tae the tube." },
+      },
+      choices = {
+        { text = "Do you trust Loslor's powder?", next = "q4_powder2" },
+        { text = "Measuring twice sounds wise, with Angus aiming.", next = "q4_powder2" },
+      },
+    },
+    q4_powder2 = {
+      lines = {
+        { id = "q4_powder2_l", text = "Wi' my life, which is exactly what I'm doin' every time I load her. Loslor's powder is dry, fine an' honest, an' the only time it's ever misbehaved is when somebody put a wee bit extra in for a wager, an' we'll no' say who." },
+      },
+      choices = {
+        { text = "It was you, wasn't it?", next = "BACK", reply = "I'll neither confirm nor deny, but Angus has been sayin' 'eh' ever since." },
+        { text = "Dry powder and an honest supplier. Good.", next = "BACK", reply = "The two best friends a gunner has, an' Angus is the third, on a good day." },
+      },
+    },
+    q4_load = {
+      lines = {
+        { id = "q4_load_l", text = "Ye want tae load her? Ha! Well, ye've a braver heart than most. Tell me first: have ye ever handled black powder, or are ye the sort who lights a fuse an' then looks for the instructions?" },
+      },
+      choices = {
+        { text = "I'm an engineer. I've handled plenty of powder.", next = "q4_load2", when = { profession = "Engineering" }, fx = { affinity = 1 } },
+        { text = "Never, but I'm willing to learn.", next = "q4_load2" },
+        { text = "I'm more the fuse-first sort, honestly.", next = "q4_load2", fx = { affinity = -1 } },
+      },
+    },
+    q4_load2 = {
+      lines = {
+        { id = "q4_load2_l", text = "Then here's how it goes: powder in, wad on top, shell after, gentle as ye'd lay a babe in a cradle, an' never stand in front o' the tube once the fuse is cut. That's the whole lesson, an' it's taken me thirty years tae learn the last part properly." },
+        { id = "q4_load2_en", when = { profession = "Engineering" }, text = "An engineer, grand! Then ye'll know the order: powder, wad, shell, gentle as a babe in a cradle, an' never in front o' the tube once the fuse is cut. Ye'd be surprised how many engineers forget that last part, for they're too busy lookin' at the shell." },
+      },
+      choices = {
+        { text = "I'll leave it to you, I think.", next = "BACK", reply = "Wise. Ye'd be surprised how many folk change their minds after the lesson." },
+        { text = "Never stand in front. Understood.", next = "BACK", reply = "Good. That's more than Angus ever learned." },
+      },
+    },
     w2_else = {
       lines = {
         { id = "w2_else_l0", text = "Bake, I suppose, like my mother. Loadin' a shell's no' so different from fillin' a pie: ye measure careful, ye pack it firm, an' if ye get it wrong, somebody's havin' a bad afternoon." },
@@ -747,6 +901,8 @@ P:NPC {
         { text = "Has the camp seen trouble from the pass?", next = "pass" },
         { text = "Which clan are you from, Shorty?", next = "clan", when = { race = "Dwarf" } },
         { text = "What would you do if you weren't on the mortar?", next = "w2_else" },
+        { text = "Where does your powder come from?", next = "q4_powder" },
+        { text = "Could I try loading the mortar?", next = "q4_load" },
         { text = "Carry on, Shorty.", next = "END" },
       },
     },
@@ -826,6 +982,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_pasture = {
+      lines = {
+        { id = "q4_pasture_l", text = "Some mornings, aye, when the camp's loud an' the mortar's coughin'. Rams are quiet company, an' they never once aimed a shell at me, though one did try tae eat my hat, which I took as affection." },
+      },
+      choices = {
+        { text = "Why did you leave?", next = "q4_pasture2" },
+        { text = "Rams sound like better friends than gunners.", next = "q4_pasture2" },
+      },
+    },
+    q4_pasture2 = {
+      lines = {
+        { id = "q4_pasture2_l", text = "The mountaineers came recruitin' an' said they needed eyes more than arms, an' I've got eyes. The rams are still up there wi' my cousin, an' when I go on leave, I go an' sit wi' them, an' it's the best sleep I get all year." },
+      },
+      choices = {
+        { text = "That sounds like a good leave.", next = "BACK", reply = "It is. Nae bangs, nae soot, an' nae Angus." },
+        { text = "The camp's lucky to have your eyes.", next = "BACK", reply = "Tell Angus that, an' maybe he'll aim a wee bit further from them.", fx = { affinity = 1 } },
+      },
+    },
+    q4_glass = {
+      lines = {
+        { id = "q4_glass_l", text = "Aye, go on, but mind the lens, for it's gnomish an' I'll never get another. Point it at the ridge there, past the tunnel mouth. What d'ye see?" },
+      },
+      choices = {
+        { text = "Snow. A lot of snow.", next = "q4_glass2" },
+        { text = "Something moved by those rocks.", next = "q4_glass2" },
+        { text = "A pair of troggs, digging near the tunnel.", next = "q4_glass2", when = { class = "HUNTER" } },
+      },
+    },
+    q4_glass2 = {
+      lines = {
+        { id = "q4_glass2_l", text = "That's the first lesson, then: snow's never just snow. Watch how it lies, an' a patch that's too smooth is somethin' that's been sittin' still, an' a patch that's been kicked about is somethin' that's moved on. I spotted three troggs that way last week before they knew I was lookin'." },
+      },
+      choices = {
+        { text = "I'll never look at snow the same way.", next = "BACK", reply = "Good. Out here, that's the difference between seein' an' bein' seen." },
+        { text = "Here, have your glass back.", next = "BACK", reply = "Thank ye. Careful, careful, that's the lot." },
+      },
+    },
     w2_post = {
       lines = {
         { id = "w2_post_l0", text = "Every time a shell lands too close, aye. But the truth is, I'm the only one who can see far enough tae spot for them, an' if I left, they'd be firin' blind. They'd hit the camp in a week." },
@@ -862,6 +1055,8 @@ P:NPC {
         { text = "What have you seen in the pass lately?", next = "lately" },
         { text = "Is that a gnomish spyglass?", next = "glass", when = { race = "Gnome" } },
         { text = "Have you ever thought of asking for another post?", next = "w2_post" },
+        { text = "Do you miss the high pastures and the rams?", next = "q4_pasture" },
+        { text = "May I have a look through your glass?", next = "q4_glass" },
         { text = "Keep your head down, Klemmy.", next = "END" },
       },
     },
@@ -945,6 +1140,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_clean = {
+      lines = {
+        { id = "q4_clean_l", text = "Maybe I am, in a way. The cold gets intae the lock an' the damp gets intae the barrel, an' a rifle that's been neglected for one night will misfire on the one mornin' it matters, so every evenin' I take her apart an' put her back together, slow." },
+      },
+      choices = {
+        { text = "Every evening? Even when you haven't fired?", next = "q4_clean2" },
+        { text = "Wheeler doesn't seem so careful.", next = "q4_clean2" },
+      },
+    },
+    q4_clean2 = {
+      lines = {
+        { id = "q4_clean2_l", text = "Especially then, for a rifle ye havenae fired is one ye've stopped watchin'. Wheeler cleans his once a week an' laughs at me, an' his has misfired twice this winter, which I've mentioned tae him only nine or ten times." },
+      },
+      choices = {
+        { text = "Only nine or ten?", next = "BACK", reply = "Eleven, if ye count the time I wrote it on his helm." },
+        { text = "Care is never wasted on a weapon.", next = "BACK", reply = "Aye, that's what my grandmother said, an' she's never misfired in her life." },
+      },
+    },
+    q4_hunt = {
+      lines = {
+        { id = "q4_hunt_l", text = "Shimmer Ridge for the rams an' the leopards, if ye've a steady hand, an' the slopes round Iceflow Lake for boar. Stay clear o' the Frostmane camps on the ridge, for the trolls hunt the same game an' they dinnae like sharin'." },
+      },
+      choices = {
+        { text = "I'm a hunter. What would you take with you?", next = "q4_hunt2", when = { class = "HUNTER" } },
+        { text = "Is the leopard worth the risk?", next = "q4_hunt2" },
+      },
+    },
+    q4_hunt2 = {
+      lines = {
+        { id = "q4_hunt2_l", text = "A snow leopard's hide is worth more than a month's pay, an' it'll take yer arm off for the trouble. Go up early, wi' the sun behind ye, an' take the shot before she knows ye're there, for a leopard ye've only wounded is a leopard that'll find ye." },
+        { id = "q4_hunt2_hu", when = { class = "HUNTER" }, text = "Then ye'll know already: go up early wi' the sun behind ye, an' let yer beast keep the trolls' wolves busy while ye take the shot. A snow leopard ye've only wounded is one that'll find ye, so take her clean or no' at all." },
+      },
+      choices = {
+        { text = "Clean or not at all. I'll remember.", next = "BACK", reply = "Good. Grandmother would approve." },
+        { text = "I'll stick to boar, I think.", next = "BACK", reply = "No shame in that. Boar ribs taste better anyway." },
+      },
+    },
     w2_taught = {
       lines = {
         { id = "w2_taught_l0", text = "My grandmother, wi' a rifle older than she was, on the slopes above Kharanos. She'd make me wait a whole minute between breaths before she'd let me squeeze. She said a hurried shot was a wasted ball." },
@@ -981,6 +1213,8 @@ P:NPC {
         { text = "I squeeze, never pull.", next = "BACK", when = { class = "HUNTER" }, reply = "Then ye're a proper shot, an' I'd stand ye a pint if Wheeler werenae watchin'. Keep it that way.", fx = { affinity = 1 } },
         { text = "Do you build your own rifle?", next = "rifle", when = { profession = "Engineering" } },
         { text = "Who taught you to shoot so carefully?", next = "w2_taught" },
+        { text = "You clean that rifle as if you were praying.", next = "q4_clean" },
+        { text = "Where's the best hunting near this camp?", next = "q4_hunt" },
         { text = "Good shooting, rifleman.", next = "END" },
       },
     },
@@ -1063,6 +1297,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_show = {
+      lines = {
+        { id = "q4_show_l", text = "Showin' off? Me? Ha! Well, aye, for Middlecamp, mostly, for there's nae finer sight in Dun Morogh than his face when I hit the dummy before he's finished breathin' out. An' the ravens, they watch, an' I like tae think they're impressed." },
+      },
+      choices = {
+        { text = "The ravens look unimpressed to me.", next = "q4_show2" },
+        { text = "Does Middlecamp ever show off back?", next = "q4_show2" },
+      },
+    },
+    q4_show2 = {
+      lines = {
+        { id = "q4_show2_l", text = "Never, an' that's what drives me daft. He just nods when he hits, like it's expected, an' goes back tae cleanin' that rifle like it's his granny. I'd give a month's pay tae see him cheer just once." },
+      },
+      choices = {
+        { text = "Maybe he cheers on the inside.", next = "BACK", reply = "Ha! Maybe. Somewhere very deep, under all that oil." },
+        { text = "Beat him by ten and he might.", next = "BACK", reply = "Ten! Now there's a goal. I'll tell him ye said so." },
+      },
+    },
+    q4_recruits = {
+      lines = {
+        { id = "q4_recruits_l", text = "Every one, blinkin' at the light an' clutchin' whatever Sten Stoutarm gave them, an' I make a wager wi' myself on which ones come back through as Mountaineers. I'm right more often than I'm wrong. Did ye come out o' Coldridge yerself?" },
+      },
+      choices = {
+        { text = "I did, not so long ago.", next = "q4_recruits2", when = { maxLevel = 15 } },
+        { text = "Years ago, Wheeler.", next = "q4_recruits2", when = { minLevel = 16 } },
+        { text = "No, I came by another road.", next = "q4_recruits2" },
+      },
+    },
+    q4_recruits2 = {
+      lines = {
+        { id = "q4_recruits2_l", text = "Then I'd have wagered on ye, an' I'd have won, for ye've the look o' somebody who keeps walkin'. The ones who stop at the tunnel mouth an' turn round are the ones I lose my coppers on, an' there's fewer o' them than ye'd think." },
+      },
+      choices = {
+        { text = "Glad I didn't cost you coppers.", next = "BACK", reply = "Ye've earned me a few, if anythin'." },
+        { text = "Don't bet on me yet.", next = "BACK", reply = "Too late, friend. I already have." },
+      },
+    },
     w2_worst = {
       lines = {
         { id = "w2_worst_l0", text = "Ha! Ye'll no' hear that from me. All right, then, one: I shot the hat clean off a visitin' thane in Kharanos, at a parade, aimin' for a pigeon. He kept the hat an' sent me the bill." },
@@ -1099,6 +1370,8 @@ P:NPC {
         { text = "Care to settle who's the better shot?", next = "challenge", when = { class = "HUNTER" } },
         { text = "Gnomes make better rifles than dwarves.", next = "BACK", when = { race = "Gnome" }, reply = "Better? Lighter, an' louder, an' more likely tae go off in yer hands, aye. I'll take Ironforge steel, thank ye." },
         { text = "What's the worst shot you've ever made?", next = "w2_worst" },
+        { text = "Who are you showing off for, out here?", next = "q4_show" },
+        { text = "You must see every recruit come out of that tunnel.", next = "q4_recruits" },
         { text = "Shoot straight, Wheeler.", next = "END" },
       },
     },

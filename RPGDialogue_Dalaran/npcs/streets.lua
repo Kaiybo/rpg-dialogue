@@ -502,6 +502,32 @@ Critter {
     { id = "g_back", when = { metBefore = true }, text = "*Butterscotch changes course without breaking stride and loops once around your ankles, then carries on as if she meant to all along.*" },
   },
   nodes = {
+    q7_fount = {
+      lines = { { id = "q7_fount_a", text = "*Butterscotch hops onto the rim of the fountain, leans down, and drinks with tiny quick laps, one paw raised to keep it out of the spray. A copper coin glints on the bottom, and she watches it as though it might swim.*" } },
+      choices = {
+        { text = "Drop a coin in yourself and see what she does.", next = "q7_fount2" },
+        { text = "Leave her to her drink.", next = "BACK" },
+      },
+    },
+    q7_fount2 = {
+      lines = { { id = "q7_fount2_a", text = "*The coin sinks with a plop. Butterscotch fishes for it with one paw, gets her whole leg soaked to the shoulder, and shakes it at you with great indignation before stalking off toward the greenhouse to dry.*" } },
+      choices = {
+        { text = "Sorry, Butterscotch. That one's not for catching.", next = "BACK" },
+      },
+    },
+    q7_lamp = {
+      lines = { { id = "q7_lamp_a", text = "*As the light goes, Butterscotch sits beneath one of the glowing street lamps, where the stones are faintly warm, and tucks her paws under her chest to wait.*" } },
+      choices = {
+        { text = "Wait with her to see what she's waiting for.", next = "q7_lamp2" },
+        { text = "Wish her a warm evening.", next = "BACK" },
+      },
+    },
+    q7_lamp2 = {
+      lines = { { id = "q7_lamp2_a", text = "*A young mage comes along the street renewing the lamps one by one, and as each globe flares brighter, Butterscotch moves on to sit beneath it. She follows him the whole length of the street, a ginger shadow one lamp behind.*" } },
+      choices = {
+        { text = "So that's how she makes her rounds at night.", next = "BACK" },
+      },
+    },
     w8_shd = {
       lines = { { id = "w8_shd_a", text = "*You crouch and pat your shoulder. Butterscotch considers the offer with her head on one side, then climbs your arm with surprising care, claws in, and settles across your shoulders like a warm ginger scarf.*" } },
       choices = {
@@ -577,6 +603,8 @@ Critter {
         { text = "Watch where she stops along the street.", next = "but_st1" },
         { text = "See whether she'll ride on your shoulder.", next = "w8_shd" },
         { text = "Notice the bell on her collar.", next = "w8_bell" },
+        { text = "Watch her stop at the fountain.", next = "q7_fount" },
+        { text = "Notice the street lamp she settles under at dusk.", next = "q7_lamp" },
         { text = "Walk alongside her for a little while.", next = "END", reply = "*She allows it for exactly one street, then slips under a merchant's cart and leaves you to find your own way.*" },
       },
     },
@@ -596,6 +624,32 @@ Critter {
     { id = "g_mage", when = { class = "MAGE" }, text = "*Frankie flattens his ears at the faint crackle of arcane on your fingers, then decides you're only another customer and closes his eyes.*" },
   },
   nodes = {
+    q7_broom = {
+      lines = { { id = "q7_broom_a", text = "*The moment the broom touches the floor of Wands and Wonder, Frankie drops from his shelf and stalks it, low and slow, as if it were a very large and very foolish rat.*" } },
+      choices = {
+        { text = "See if he catches it.", next = "q7_broom2" },
+        { text = "Step out of the way of the battle.", next = "BACK" },
+      },
+    },
+    q7_broom2 = {
+      lines = { { id = "q7_broom2_a", text = "*He pounces on the bristles and clings there, and the shopkeeper, without a word, sweeps the rest of the shop with Frankie riding along on the end of the broom like a tabby figurehead.*" } },
+      choices = {
+        { text = "That's the best-swept shop in Dalaran.", next = "BACK" },
+      },
+    },
+    q7_hole = {
+      lines = { { id = "q7_hole_a", text = "*There is a mouse hole in the skirting board behind the counter, plainly well used, and Frankie lies not three feet from it with his back turned, perfectly uninterested.*" } },
+      choices = {
+        { text = "Wait to see what comes out.", next = "q7_hole2" },
+        { text = "Leave the hole to Frankie.", next = "BACK" },
+      },
+    },
+    q7_hole2 = {
+      lines = { { id = "q7_hole2_a", text = "*A brown mouse slips out, crosses the floor in plain sight, and takes a crumb from beside Frankie's paw. Frankie looks at the ceiling. The shopkeeper murmurs that the wands have not been chewed since the two of them came to an understanding.*" } },
+      choices = {
+        { text = "A truce, then. Very diplomatic, Frankie.", next = "BACK" },
+      },
+    },
     w8_cls = {
       lines = { { id = "w8_cls_a", text = "*When the shopkeeper of Wands and Wonder draws the shutters, Frankie drops from his shelf and pads to the back room, where a basket sits beside a cold brazier.*" } },
       choices = {
@@ -688,6 +742,8 @@ Critter {
         { text = "Notice the singed patch on his tail.", next = "fra_singe1" },
         { text = "Watch what he does when a customer comes in.", next = "w8_cus" },
         { text = "Notice where he goes when the shop closes.", next = "w8_cls" },
+        { text = "Watch him when the shopkeeper starts sweeping.", next = "q7_broom" },
+        { text = "Notice the little hole behind the counter.", next = "q7_hole" },
         { text = "Pick up a wand and wave it for him.", next = "END", reply = "*Frankie lunges at the tip with both front paws, misses, and then pretends very hard that he was only stretching.*" },
       },
     },
@@ -707,6 +763,32 @@ Critter {
     { id = "g_back", when = { metBefore = true }, text = "*Haido lifts his chin a fraction as you come in, which is as much of a welcome as anyone gets.*" },
   },
   nodes = {
+    q7_coin = {
+      lines = { { id = "q7_coin_a", text = "*A guest counts silver onto the counter of A Hero's Welcome, and Haido watches every coin land, his head bobbing slightly with each one, like a clerk keeping the tally.*" } },
+      choices = {
+        { text = "Does he notice if one's missing?", next = "q7_coin2" },
+        { text = "Leave him to his accounts.", next = "BACK" },
+      },
+    },
+    q7_coin2 = {
+      lines = { { id = "q7_coin2_a", text = "*When the guest stops, Haido keeps staring at him, unblinking, until the man sighs, digs in his purse and sets down one more coin. Only then does Haido look away, and the innkeeper hides a smile in the ledger.*" } },
+      choices = {
+        { text = "Nobody short-changes this inn while Haido's on duty.", next = "BACK" },
+      },
+    },
+    q7_bell = {
+      lines = { { id = "q7_bell_a", text = "*A small brass service bell sits by Haido's elbow. The innkeeper has gone into the back, and a guest has been waiting at the counter for some while, shifting from foot to foot.*" } },
+      choices = {
+        { text = "Wait and see if someone rings it.", next = "q7_bell2" },
+        { text = "Ring it yourself.", next = "BACK" },
+      },
+    },
+    q7_bell2 = {
+      lines = { { id = "q7_bell2_a", text = "*Haido reaches out one white paw and presses the bell, once, with perfect precision. The innkeeper comes running from the kitchen, and Haido returns to his post as if nothing had happened.*" } },
+      choices = {
+        { text = "So that's who really runs the front desk.", next = "BACK" },
+      },
+    },
     w8_inn = {
       lines = { { id = "w8_inn_a", text = "*The innkeeper of A Hero's Welcome leans on the counter beside Haido to write in the ledger. Haido lifts one paw, sets it firmly on the open page, and waits.*" } },
       choices = {
@@ -780,6 +862,8 @@ Critter {
         { text = "Peek at the ledger under his elbow.", next = "hai_led1" },
         { text = "Watch how he treats the innkeeper.", next = "w8_inn" },
         { text = "Ask him for directions to a room.", next = "w8_dir" },
+        { text = "See what he does when a guest pays.", next = "q7_coin" },
+        { text = "Look at the brass bell on the counter.", next = "q7_bell" },
         { text = "Set a coin on the counter beside him.", next = "END", reply = "*Haido sniffs the coin, finds it is not fish, and pushes it off the counter onto the floor.*" },
       },
     },
@@ -799,6 +883,32 @@ Critter {
     { id = "g_back", when = { metBefore = true }, text = "*Kocha remembers you. She edges halfway out from behind the barrels before she loses her nerve.*" },
   },
   nodes = {
+    q7_steps = {
+      lines = { { id = "q7_steps_a", text = "*Boots sound on the cellar stairs, and Kocha's ears swivel toward them. For heavy, quick steps she vanishes deeper behind the casks, but for one slow, shuffling tread she only blinks.*" } },
+      choices = {
+        { text = "See who the slow steps belong to.", next = "q7_steps2" },
+        { text = "Stay still so you don't frighten her.", next = "BACK" },
+      },
+    },
+    q7_steps2 = {
+      lines = { { id = "q7_steps2_a", text = "*It is the old cook of A Hero's Welcome, who sets a fish head on the third step from the bottom without looking at the barrels and climbs back up, muttering to himself. Kocha waits until the door shuts before she creeps out to take it.*" } },
+      choices = {
+        { text = "She has at least one friend in the house.", next = "BACK" },
+      },
+    },
+    q7_dark = {
+      lines = { { id = "q7_dark_a", text = "*You shutter the lantern until only a thin line of light remains. In the dark Kocha's eyes are two green coins, and they move, slowly, out from behind the barrels and across the cellar floor toward you.*" } },
+      choices = {
+        { text = "Hold out a single finger.", next = "q7_dark2" },
+        { text = "Let the light back up gently.", next = "BACK" },
+      },
+    },
+    q7_dark2 = {
+      lines = { { id = "q7_dark2_a", text = "*Something cool and damp touches the tip of your finger, the briefest touch of a nose, and then the eyes are gone again behind the casks. It is, you suspect, the boldest thing she has done all year.*" } },
+      choices = {
+        { text = "That was very brave of you, Kocha.", next = "BACK" },
+      },
+    },
     w8_nest = {
       lines = { { id = "w8_nest_a", text = "*Behind the casks, in the deepest shadow, lies a neat little nest of sacking, a lost glove and three dry corks lined up in a row.*" } },
       choices = {
@@ -872,6 +982,8 @@ Critter {
         { text = "Set out a little dish of water near the casks.", next = "koc_dish1" },
         { text = "Notice what she's made a nest of.", next = "w8_nest" },
         { text = "Hum quietly while you wait.", next = "w8_hum" },
+        { text = "Watch her when someone comes down the cellar stairs.", next = "q7_steps" },
+        { text = "Lower your lantern and let the cellar go dark.", next = "q7_dark" },
         { text = "It's all right. Nobody's going to hurt you down here.", next = "END", reply = "*Kocha's ears turn toward your voice, and for the first time she lets you see her whole face before she slips away.*" },
       },
     },
@@ -890,6 +1002,32 @@ Critter {
     { id = "g_default", text = "*A small grey cat sits beside a plump orange one in the Dalaran Charter, and she gets up to greet you first.*" },
   },
   nodes = {
+    q7_rounds = {
+      lines = { { id = "q7_rounds_a", text = "*As the last clerk leaves the Dalaran Charter, Lulu rises and walks the room corner by corner, sniffing beneath each desk and along each wall, as if checking that nobody has been left behind.*" } },
+      choices = {
+        { text = "Follow her round.", next = "q7_rounds2" },
+        { text = "Let her finish in private.", next = "BACK" },
+      },
+    },
+    q7_rounds2 = {
+      lines = { { id = "q7_rounds2_a", text = "*Her last stop is beneath Misifus's ledge, where she sits and looks up until he gives one slow blink. Satisfied that everyone is accounted for, she trots back and curls up against Pancakes.*" } },
+      choices = {
+        { text = "The Charter's night watch, all in one small cat.", next = "BACK" },
+      },
+    },
+    q7_floor = {
+      lines = { { id = "q7_floor_a", text = "*Lulu comes at once, climbs into your lap, turns around twice, and then hops off again and trots purposefully away across the floor.*" } },
+      choices = {
+        { text = "See where she's gone.", next = "q7_floor2" },
+        { text = "Well, that was brief.", next = "BACK" },
+      },
+    },
+    q7_floor2 = {
+      lines = { { id = "q7_floor2_a", text = "*She comes back nudging Pancakes along ahead of her, step by grudging step, and does not stop until he is sitting squarely in your lap. Then she sits beside you with the air of someone who has made a proper introduction.*" } },
+      choices = {
+        { text = "Thank you, Lulu. He's very heavy.", next = "BACK" },
+      },
+    },
     w8_slp = {
       lines = { { id = "w8_slp_a", text = "*When Pancakes finally sprawls out for his nap, Lulu tucks herself into the curve of his round orange side and fits there exactly, like a cork in a bottle.*" } },
       choices = {
@@ -963,6 +1101,8 @@ Critter {
         { text = "Offer her something for herself, for once.", next = "lul_self1" },
         { text = "See where she sleeps.", next = "w8_slp" },
         { text = "Watch her greet another visitor.", next = "w8_vis" },
+        { text = "Watch her when the Charter closes for the night.", next = "q7_rounds" },
+        { text = "Sit down on the floor at her height.", next = "q7_floor" },
         { text = "Leave the two of them in peace.", next = "END", reply = "*Lulu blinks slowly at you, the polite way a cat says goodbye.*" },
       },
     },
@@ -980,6 +1120,32 @@ Critter {
     { id = "g_default", text = "*A very round orange cat lies beside Lulu in the Dalaran Charter, flattened out like his name.*" },
   },
   nodes = {
+    q7_trail = {
+      lines = { { id = "q7_trail_a", text = "*A faint line of pastry crumbs leads out of the Dalaran Charter, along the street, and ends at a baker's cart where a woman is arranging sweet rolls in neat rows.*" } },
+      choices = {
+        { text = "Ask the baker about the round orange cat.", next = "q7_trail2" },
+        { text = "Keep his secret and walk back.", next = "BACK" },
+      },
+    },
+    q7_trail2 = {
+      lines = { { id = "q7_trail2_a", text = "*The baker rolls her eyes before you have finished. 'He comes every morning and sits by the wheel until I break,' she says, 'and I always break, and then his little grey friend comes looking for him and scolds us both.'*" } },
+      choices = {
+        { text = "So the whole street is in on it.", next = "BACK" },
+      },
+    },
+    q7_lift = {
+      lines = { { id = "q7_lift_a", text = "*You get your hands under him and lift. Pancakes neither struggles nor helps; he simply goes boneless and pours out over your arms on both sides, heavier than any cat has a right to be.*" } },
+      choices = {
+        { text = "Set him down again, quickly.", next = "q7_lift2" },
+        { text = "Hold on and carry him a few steps.", next = "q7_lift2" },
+      },
+    },
+    q7_lift2 = {
+      lines = { { id = "q7_lift2_a", text = "*Back on the floor, Pancakes gives you a long, wounded look, as though you have insulted his dignity in front of the whole Charter. Then he rolls over and offers his belly, which seems to mean you are forgiven.*" } },
+      choices = {
+        { text = "Forgiven and rewarded. Lucky me.", next = "BACK" },
+      },
+    },
     w8_crm = {
       lines = { { id = "w8_crm_a", text = "*There are pastry crumbs caught in Pancakes's whiskers, and a faint smear of jam on one orange paw. He has plainly been somewhere he should not have been.*" } },
       choices = {
@@ -1064,6 +1230,8 @@ Critter {
         { text = "Ask Lulu's opinion of him.", next = "pan_lulu1" },
         { text = "Watch him try to climb onto a chair.", next = "w8_chr" },
         { text = "Notice the crumbs in his whiskers.", next = "w8_crm" },
+        { text = "Follow the trail of crumbs back to where they came from.", next = "q7_trail" },
+        { text = "Try to pick him up.", next = "q7_lift" },
         { text = "You're well named, aren't you?", next = "END", reply = "*Pancakes spreads himself out even flatter, as though to prove the point.*" },
       },
     },
@@ -1082,6 +1250,32 @@ Critter {
     { id = "g_default", text = "*A lean tom with a notched ear sits on a high ledge of the Charter, well apart from the other cats, and watches you climb toward him.*" },
   },
   nodes = {
+    q7_roof = {
+      lines = { { id = "q7_roof_a", text = "*As the light fades, Misifus leaves his ledge by a high window and goes out onto the roofs of the Charter, walking the ridge tiles with the steady pace of a sentry.*" } },
+      choices = {
+        { text = "Lean out to see where he stops.", next = "q7_roof2" },
+        { text = "Let him walk his post alone.", next = "BACK" },
+      },
+    },
+    q7_roof2 = {
+      lines = { { id = "q7_roof2_a", text = "*He settles on the highest chimney, facing the violet spires of the Citadel, and sits there without moving as the lamps come on below him, a small dark shape keeping watch over the whole city.*" } },
+      choices = {
+        { text = "On guard till morning, old soldier.", next = "BACK" },
+      },
+    },
+    q7_sleeve = {
+      lines = { { id = "q7_sleeve_a", text = "*You dangle the end of your sleeve below his ledge. Misifus looks at it, then at you, with an expression of deep disappointment, as though you have offered a veteran a child's toy.*" } },
+      choices = {
+        { text = "Keep dangling it.", next = "q7_sleeve2" },
+        { text = "Put your arm down, embarrassed.", next = "BACK" },
+      },
+    },
+    q7_sleeve2 = {
+      lines = { { id = "q7_sleeve2_a", text = "*He glances round to make certain no other cat is watching, then strikes once, quick as a blade, and hooks the cloth clean out of your fingers. By the time you look up, he is gazing at the door again as if nothing happened.*" } },
+      choices = {
+        { text = "Still quick, for an old soldier.", next = "BACK" },
+      },
+    },
     w8_mark = {
       lines = { { id = "w8_mark_a", text = "*The edge of Misifus's ledge is scored with old claw marks, deep and parallel, like the tally a soldier keeps on a barracks wall.*" } },
       choices = {
@@ -1165,6 +1359,8 @@ Critter {
         { text = "Sit down nearby and ignore him.", next = "mis_ign1" },
         { text = "See what he does when the other cats come near.", next = "w8_oth" },
         { text = "Look at the scratch marks on his ledge.", next = "w8_mark" },
+        { text = "See where he goes at dusk.", next = "q7_roof" },
+        { text = "Offer him the loose end of your sleeve to swat.", next = "q7_sleeve" },
         { text = "Toss him a bit of jerky.", next = "END", reply = "*He catches it out of the air, turns his back on you, and eats it facing the wall.*" },
       },
     },
@@ -1183,6 +1379,32 @@ Critter {
     { id = "g_default", text = "*A long-haired white cat occupies the best chair by the hearth in A Hero's Welcome, and nobody has dared ask her to move.*" },
   },
   nodes = {
+    q7_comb = {
+      lines = { { id = "q7_comb_a", text = "*A serving girl of A Hero's Welcome kneels by the hearth chair with a silver comb and works it through Miss Mojo's long white coat, stroke by careful stroke, while the lady sits as still as a painted portrait.*" } },
+      choices = {
+        { text = "See what happens when she's finished.", next = "q7_comb2" },
+        { text = "Leave Her Ladyship to her toilette.", next = "BACK" },
+      },
+    },
+    q7_comb2 = {
+      lines = { { id = "q7_comb2_a", text = "*When the girl is done, Miss Mojo leans over, sniffs the comb from end to end, and plucks one stray hair from it with her teeth, as if inspecting the work. Only then does she allow herself to be admired.*" } },
+      choices = {
+        { text = "Even her maid has to pass inspection.", next = "BACK" },
+      },
+    },
+    q7_fire = {
+      lines = { { id = "q7_fire_a", text = "*The fire beside the best chair has burned down to embers. Miss Mojo looks at the embers, then at the log basket, then at you, and holds that last look for rather a long time.*" } },
+      choices = {
+        { text = "Put a log on the fire for her.", next = "q7_fire2" },
+        { text = "Pretend you didn't notice.", next = "BACK" },
+      },
+    },
+    q7_fire2 = {
+      lines = { { id = "q7_fire2_a", text = "*The log catches, the warmth rises, and Miss Mojo turns her face toward it and gives you one slow, deliberate blink, which at this inn is very nearly a knighthood.*" } },
+      choices = {
+        { text = "At your service, my lady.", next = "BACK" },
+      },
+    },
     w8_cush = {
       lines = { { id = "w8_cush_a", text = "*You fetch a velvet cushion from a bench and hold it out. Miss Mojo regards it, then you, then the cushion again, with the look of a lady being offered a gift of uncertain taste.*" } },
       choices = {
@@ -1257,6 +1479,8 @@ Critter {
         { text = "Bow to her, properly.", next = "moj_bow1" },
         { text = "Offer her a cushion for the chair.", next = "w8_cush" },
         { text = "Watch how the inn's guests treat her.", next = "w8_gst" },
+        { text = "Watch the serving girl come to brush her.", next = "q7_comb" },
+        { text = "Notice that the hearth fire is burning low.", next = "q7_fire" },
         { text = "Mind if I share the fire?", next = "END", reply = "*Miss Mojo spreads herself across the whole chair and closes her eyes, which means you may have the floor.*" },
       },
     },
@@ -1276,6 +1500,32 @@ Critter {
     { id = "g_back", when = { metBefore = true }, text = "*Munchies is mid-pounce again, and the prairie dog is, once again, somewhere else.*" },
   },
   nodes = {
+    q7_fly = {
+      lines = { { id = "q7_fly_a", text = "*A butterfly with faintly glowing violet wings drifts up from the flowerbeds before the Citadel, and Munchies forgets the prairie dog entirely and leaps after it in great clumsy bounds.*" } },
+      choices = {
+        { text = "See if he catches this one.", next = "q7_fly2" },
+        { text = "Let the butterfly get away.", next = "BACK" },
+      },
+    },
+    q7_fly2 = {
+      lines = { { id = "q7_fly2_a", text = "*He does, for once, clapping it between both paws, and when he peeks inside, the butterfly bursts into a puff of harmless violet sparkles and is gone. Munchies sits staring at his empty paws, utterly betrayed by the magic of Dalaran.*" } },
+      choices = {
+        { text = "Never trust a butterfly in a city of mages.", next = "BACK" },
+      },
+    },
+    q7_steps = {
+      lines = { { id = "q7_steps_a", text = "*You sit on the warm steps and do nothing at all. After a while Munchies gives up his stalking, trots over and sits beside you, and the two of you watch the prairie dog together.*" } },
+      choices = {
+        { text = "Keep sitting quietly.", next = "q7_steps2" },
+        { text = "Scratch his ears and go.", next = "BACK" },
+      },
+    },
+    q7_steps2 = {
+      lines = { { id = "q7_steps2_a", text = "*The prairie dog, seeing that nobody is chasing it, waddles a little closer and sits up on the step below you to chew. Munchies looks at it, and it looks at him, and for a moment there is peace before the Violet Citadel.*" } },
+      choices = {
+        { text = "Maybe you two could be friends after all.", next = "BACK" },
+      },
+    },
     w8_peb = {
       lines = { { id = "w8_peb_a", text = "*You flick a small pebble across the grass. Munchies abandons the prairie dog at once and hurls himself after it, all legs and ears, and tumbles over it twice.*" } },
       choices = {
@@ -1349,6 +1599,8 @@ Critter {
         { text = "Notice the guards watching the chase.", next = "mun_gd1" },
         { text = "Roll a pebble across the grass for him.", next = "w8_peb" },
         { text = "See where he goes when he gives up.", next = "w8_quit" },
+        { text = "Watch him chase a glowing butterfly instead.", next = "q7_fly" },
+        { text = "Sit down on the Citadel steps and wait for him.", next = "q7_steps" },
         { text = "Leave the poor prairie dog alone, Munchies.", next = "END", reply = "*Munchies looks at you, then at the prairie dog, and the prairie dog looks back at you both, chewing.*" },
       },
     },
@@ -1367,6 +1619,32 @@ Critter {
     { id = "g_default", text = "*A fluffy calico lies in the exact centre of the bed upstairs, on the good pillow, as if the room were let in her name.*" },
   },
   nodes = {
+    q7_mirror = {
+      lines = { { id = "q7_mirror_a", text = "*Princess Nana leaps onto the dresser and gazes into the hand mirror for a long moment, turning her head one way and then the other, as if confirming that she is still the loveliest creature in the room.*" } },
+      choices = {
+        { text = "Tell her she looks very fine.", next = "q7_mirror2" },
+        { text = "Leave her to admire herself.", next = "BACK" },
+      },
+    },
+    q7_mirror2 = {
+      lines = { { id = "q7_mirror2_a", text = "*She accepts the compliment with a flick of her ear, then reaches out one paw and very deliberately tips the mirror face down, so that no other cat in the inn may use it.*" } },
+      choices = {
+        { text = "There can only be one princess, of course.", next = "BACK" },
+      },
+    },
+    q7_maid = {
+      lines = { { id = "q7_maid_a", text = "*A chambermaid comes in with fresh linen and stops at the sight of Princess Nana in the middle of the bed. The two regard each other with the weariness of an old and familiar battle.*" } },
+      choices = {
+        { text = "See who wins.", next = "q7_maid2" },
+        { text = "Slip out before it starts.", next = "BACK" },
+      },
+    },
+    q7_maid2 = {
+      lines = { { id = "q7_maid2_a", text = "*The maid sighs and makes the bed around her, sheet by sheet, and tucks the blanket in on every side until only a calico head shows above it. Princess Nana closes her eyes, plainly considering this the proper way to be served.*" } },
+      choices = {
+        { text = "Tucked in like royalty.", next = "BACK" },
+      },
+    },
     w8_pil = {
       lines = { { id = "w8_pil_a", text = "*You reach for the corner of the pillow. Princess Nana flattens herself into it, ears back, and makes a low, warning sound like a kettle just before it boils.*" } },
       choices = {
@@ -1440,6 +1718,8 @@ Critter {
         { text = "Try sitting on the very edge of the bed.", next = "nan_bed1" },
         { text = "Try to fluff the pillow under her.", next = "w8_pil" },
         { text = "Look out of the window she's been watching.", next = "w8_win" },
+        { text = "Notice the hand mirror lying on the dresser.", next = "q7_mirror" },
+        { text = "Watch her when the chambermaid comes to make the bed.", next = "q7_maid" },
         { text = "Fine, Your Highness. I'll sleep on the floor.", next = "END", reply = "*She curls up tighter on the pillow, satisfied that the matter of the bed is settled.*" },
       },
     },
@@ -1459,6 +1739,32 @@ Critter {
     { id = "g_herb", when = { profession = "Herbalism" }, text = "*Solus lifts his head and sniffs at your herb pouch with a connoisseur's interest.*" },
   },
   nodes = {
+    q7_rack = {
+      lines = { { id = "q7_rack_a", text = "*Bundles of herbs hang upside down from a rack above the counter of the Agronomical Apothecary, and Solus sits beneath them with his head tipped back, his tail twitching at every one that sways.*" } },
+      choices = {
+        { text = "Brush a bundle so it swings lower.", next = "q7_rack2" },
+        { text = "Leave the herbs where they hang.", next = "BACK" },
+      },
+    },
+    q7_rack2 = {
+      lines = { { id = "q7_rack2_a", text = "*A grey-green bundle swings down within reach, and Solus rises on his hind legs and hugs it with both paws, rubbing his cheek against it until a shower of dry leaves falls over him. He looks thoroughly pleased with himself.*" } },
+      choices = {
+        { text = "I'll let the apothecary find that one.", next = "BACK" },
+      },
+    },
+    q7_mortar = {
+      lines = { { id = "q7_mortar_a", text = "*The apothecary sets a mortar on the counter and begins to grind, and at every thump of the pestle Solus flinches, then creeps a little nearer, nose working, unable to stay away.*" } },
+      choices = {
+        { text = "See how close he gets.", next = "q7_mortar2" },
+        { text = "Steer him away from the counter.", next = "BACK" },
+      },
+    },
+    q7_mortar2 = {
+      lines = { { id = "q7_mortar2_a", text = "*Close enough to put his nose right over the bowl, at which point a puff of fine powder rises up and Solus sneezes three times in a row, backs off the counter and sits on the floor looking deeply wronged.*" } },
+      choices = {
+        { text = "That's what curiosity gets you, Solus.", next = "BACK" },
+      },
+    },
     w8_mint = {
       lines = { { id = "w8_mint_a", text = "*Solus sniffs the mint, sneezes, and then rubs his whole face against it until the leaves are crushed and he smells like a cup of tea.*" } },
       choices = {
@@ -1532,6 +1838,8 @@ Critter {
         { text = "Notice the apothecary's sigh as she sweeps up.", next = "sol_apo1" },
         { text = "Hold out a sprig of mint to him.", next = "w8_mint" },
         { text = "Wait for the sun to move.", next = "w8_sun" },
+        { text = "Watch him under the herb drying racks.", next = "q7_rack" },
+        { text = "Watch him when the apothecary starts grinding herbs.", next = "q7_mortar" },
         { text = "Share the sunbeam with him a while.", next = "END", reply = "*Solus shifts over just enough to make room, and you both sit there doing nothing in particular.*" },
       },
     },
@@ -1551,6 +1859,33 @@ Critter {
     { id = "g_drunk", when = { drunk = true }, text = "*Syrah sniffs the air as you come up the stairs, sneezes, and gives you the long look of a cat who has seen many customers in your state.*" },
   },
   nodes = {
+    q7_glass = {
+      lines = { { id = "q7_glass_a", text = "*There is a crash of glass in the bar below, and half of One More Glass jumps. Syrah does not; she only looks down at the shards on the floor, then across at the barkeep, as if to ask whose fault it was.*" } },
+      choices = {
+        { text = "See what she does next.", next = "q7_glass2" },
+        { text = "Leave her to judge the culprit.", next = "BACK" },
+      },
+    },
+    q7_glass2 = {
+      lines = { { id = "q7_glass2_a", text = "*She pads down the stairs and sits beside the broken glass, and every patron who comes near it finds a dark cat in the way until the barkeep comes with his broom. Then she goes back up to her rail without a backward glance.*" } },
+      choices = {
+        { text = "Keeping the customers safe. Good cat.", next = "BACK" },
+      },
+    },
+    q7_sniff = {
+      lines = { { id = "q7_sniff_a", text = "*Someone has left an empty glass on the landing, and Syrah sniffs its rim with great care, her whiskers spread wide, like a merchant judging a vintage.*" } },
+      choices = {
+        { text = "See whether she approves.", next = "q7_sniff2" },
+        { text = "Take the glass away from her.", next = "BACK" },
+      },
+    },
+    q7_sniff2 = {
+      lines = { { id = "q7_sniff2_a", text = "*She tastes the last red drop at the bottom, holds very still, and then pulls back with her ears flat and her mouth open in an expression of profound disgust. Evidently the house red does not meet her standards.*" } },
+      choices = {
+        { text = "Everyone's a critic in this bar.", next = "BACK" },
+        { text = "Funny. It tasted fine to me.", next = "BACK", when = { drunk = true } },
+      },
+    },
     w8_cls = {
       lines = { { id = "w8_cls_a", text = "*As the last patrons drift out of One More Glass, Syrah stretches along the rail and pads down the stairs to wind between the barkeep's legs while he stacks the stools.*" } },
       choices = {
@@ -1624,6 +1959,8 @@ Critter {
         { text = "Listen to the music with her.", next = "syr_mus1" },
         { text = "Watch her when the bar closes up.", next = "w8_cls" },
         { text = "Notice the cork she's batting at.", next = "w8_cork" },
+        { text = "Watch her when a glass breaks downstairs.", next = "q7_glass" },
+        { text = "Notice the empty wine glass she's sniffing.", next = "q7_sniff" },
         { text = "Let's not tell the barkeep I came up here.", next = "END", reply = "*Syrah closes her eyes. Whatever she sees up here stays up here.*" },
       },
     },
@@ -1642,6 +1979,32 @@ Critter {
     { id = "g_default", text = "*In the yard behind A Hero's Welcome, a cat lies asleep in a heap, wrapped twice round in the largest tail you have ever seen on a cat.*" },
   },
   nodes = {
+    q7_birds = {
+      lines = { { id = "q7_birds_a", text = "*Two sparrows drop into the yard behind A Hero's Welcome and hop across the stones toward Tailypo, closer and closer, until one of them is standing on the end of his enormous tail.*" } },
+      choices = {
+        { text = "Watch to see if he wakes.", next = "q7_birds2" },
+        { text = "Clap and scare them off.", next = "BACK" },
+      },
+    },
+    q7_birds2 = {
+      lines = { { id = "q7_birds2_a", text = "*The sparrow pecks at the tuft on the end of the tail and pulls out a few hairs for its nest, and Tailypo sleeps on. The birds fly off with their prize, and the tail curls a little tighter, as if it noticed even if the cat did not.*" } },
+      choices = {
+        { text = "Somewhere there's a nest lined with Tailypo.", next = "BACK" },
+      },
+    },
+    q7_rain = {
+      lines = { { id = "q7_rain_a", text = "*Tailypo sleeps beneath the eaves of the kitchen roof, exactly where the overhang ends, so that rain falls in a neat line a whisker's breadth beyond his nose.*" } },
+      choices = {
+        { text = "Wait for a gust to blow the drops his way.", next = "q7_rain2" },
+        { text = "Admire his choice of spot.", next = "BACK" },
+      },
+    },
+    q7_rain2 = {
+      lines = { { id = "q7_rain2_a", text = "*A gust sends a spatter of drops across the yard, and without waking, Tailypo unwinds his great tail and lays it over his nose like a blanket. When the gust passes, the tail goes back exactly where it was.*" } },
+      choices = {
+        { text = "A tail with a mind of its own.", next = "BACK" },
+      },
+    },
     w8_wake = {
       lines = { { id = "w8_wake_a", text = "*You wait a long time. A cart rattles past, a bell rings for supper, and a dog barks two streets away, and Tailypo sleeps through every bit of it.*" } },
       choices = {
@@ -1716,6 +2079,8 @@ Critter {
         { text = "See how far the tail reaches.", next = "tai_tail1" },
         { text = "Wait for him to wake.", next = "w8_wake" },
         { text = "Notice the kitchen door nearby.", next = "w8_door" },
+        { text = "Notice the sparrows landing near him.", next = "q7_birds" },
+        { text = "Check whether the rain reaches him.", next = "q7_rain" },
         { text = "Tiptoe away and let him sleep.", next = "END", reply = "*Tailypo snores, very faintly, and does not notice you were ever there.*" },
       },
     },
@@ -1735,6 +2100,32 @@ Critter {
     { id = "g_back", when = { metBefore = true }, text = "*Milo spots you from across the Exchange and yips, then runs at you so fast his back legs try to overtake his front ones.*" },
   },
   nodes = {
+    q7_cat = {
+      lines = { { id = "q7_cat_a", text = "*A ginger cat crosses the Exchange at a purposeful trot, and Milo bounds toward her, tail going, ears up, overjoyed at the prospect of a new friend.*" } },
+      choices = {
+        { text = "See how the cat takes it.", next = "q7_cat2" },
+        { text = "Call him back before it goes wrong.", next = "BACK" },
+      },
+    },
+    q7_cat2 = {
+      lines = { { id = "q7_cat2_a", text = "*Butterscotch stops, waits until he is close, and bops him once on the nose. Milo sits down hard, astonished, and then follows her at a very respectful distance all the way to the end of the Exchange, wagging the whole time.*" } },
+      choices = {
+        { text = "Love at first bop, Milo.", next = "BACK" },
+      },
+    },
+    q7_wheels = {
+      lines = { { id = "q7_wheels_a", text = "*Milo works his way around a merchant's cart, nose pressed to each wheel in turn, sniffing every road it has rolled over since it left home.*" } },
+      choices = {
+        { text = "See what he makes of the last one.", next = "q7_wheels2" },
+        { text = "Let him finish reading.", next = "BACK" },
+      },
+    },
+    q7_wheels2 = {
+      lines = { { id = "q7_wheels2_a", text = "*At a small cart with ticking brass gears, a gnome's clockwork barrow, he stops, sneezes, and backs away barking at it in a deeply suspicious voice. The barrow ticks at him, and Milo barks louder, quite sure it has insulted him.*" } },
+      choices = {
+        { text = "It's only a machine, Milo. Probably.", next = "BACK" },
+      },
+    },
     w8_nap = {
       lines = { { id = "w8_nap_a", text = "*After his rounds Milo flops down in the shade beneath a fruit stall, belly to the cool stones, and the fruit seller nudges a bowl of water toward him with her foot.*" } },
       choices = {
@@ -1818,6 +2209,8 @@ Critter {
         { text = "Let your own pet say hello.", next = "mil_pet1", when = { class = "HUNTER" } },
         { text = "Throw something for him to fetch.", next = "w8_fet" },
         { text = "See where he naps when he's tired.", next = "w8_nap" },
+        { text = "Watch him meet one of the city's cats.", next = "q7_cat" },
+        { text = "Notice how carefully he sniffs the cart wheels.", next = "q7_wheels" },
         { text = "Toss him a bit of bread.", next = "END", reply = "*Milo catches it, swallows it without chewing, and looks up at you as if you are the finest person in Dalaran.*" },
       },
     },

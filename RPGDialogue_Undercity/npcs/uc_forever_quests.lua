@@ -673,6 +673,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_voljin = {
+      lines = {
+        { id = "x3_voljin_1", text = "Vol'jin be a careful one, mon, and he say the islands be Darkspear land by every right the loa ever gave, but he don't want a war with Theramore over a beach. So he let the Raiders hold what we hold, and he don't ask how we do it, and we don't tell him about the barrels." },
+      },
+      choices = {
+        { text = "Would he stop you, if he knew?", next = "x3_voljin2" },
+        { text = "A careful chieftain. Something else, Rugbul.", next = "BACK" },
+      },
+    },
+    x3_voljin2 = {
+      lines = {
+        { id = "x3_voljin2_1", text = "He'd frown, mon, and Vol'jin's frown be worse than a Theramore sword, believe Rugbul. But he'd frown more if we lost the islands, so we keep winnin' and keep quiet, and the loa keep laughin', which be a good sign." },
+      },
+      choices = {
+        { text = "Win and keep quiet. A sound plan. Something else.", next = "BACK" },
+        { text = "Not today, Rugbul.", next = "END" },
+      },
+    },
+    x3_first = {
+      lines = {
+        { id = "x3_first_1", text = "Always, mon, it be the family way, and it be why there so few of us left to argue about it. But tell Rugbul true, {g:brotha|sista}: when trouble come at you, you a boom-first kind, or an ask-questions-first kind?" },
+      },
+      choices = {
+        { text = "Boom first. Ask the smoke afterwards.", next = "BACK", reply = "Ha! Dat be the Boomfirst way, mon, and you got a place in de Raiders any day you want it.", fx = { trait = { brave = 1 } } },
+        { text = "Questions first. Booms are hard to take back.", next = "BACK", reply = "Hmm, dat be wise, and my cousin would agree wit' you, if he still had both ears to hear it.", fx = { trait = { cautious = 1 } } },
+        { text = "De loa decide, mon, not me.", next = "BACK", when = { race = "Troll" }, reply = "Ah, a true Darkspear! Then de loa and Rugbul be agreein', 'cause de loa always say boom." },
+        { text = "What's the worst boom you've ever made?", next = "x3_first2" },
+      },
+    },
+    x3_first2 = {
+      lines = {
+        { id = "x3_first2_1", text = "De cove, last summer, when Rugbul packed de wreck wit' too much powder to keep the Theramore boys off it. De whole wreck go up and come down in pieces all over de beach, and both sides stop fightin' just to watch, and then everybody start laughin', mon, even de humans." },
+      },
+      choices = {
+        { text = "A truce made of splinters. Something else.", next = "BACK" },
+        { text = "Not today, Rugbul.", next = "END" },
+      },
+    },
     w3_boom = {
       lines = {
         { id = "w3_boom_1", text = "Barrels, mon, good goblin powder from Ratchet, and a long fuse if you be smart and a short one if you be my cousin. We roll dem down the beach at the Theramore camp and run back up de hill laughing, and nobody on de islands sleeps easy after." },
@@ -708,6 +746,8 @@ P:NPC {
         { text = "Why recruit in the Undercity?", next = "undercity" },
         { text = "Send me to the islands.", next = "BUSINESS", when = { minLevel = 30 } },
         { text = "How does a raider make things go boom, Rugbul?", next = "w3_boom" },
+        { text = "What does Vol'jin make of the fighting on the islands?", next = "x3_voljin" },
+        { text = "Are you always so quick to light the fuse?", next = "x3_first" },
         { text = "Not today, Rugbul.", next = "END" },
       },
     },

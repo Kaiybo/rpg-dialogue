@@ -21,6 +21,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_dogs = {
+      lines = {
+        { id = "x3_dogs_1", text = "Into the fields, most of them, when their masters stopped calling them home, and some came back as the hounds the Deathguard hunt now, rotted and wrong. The baker's terrier lasted longest, sleeping on the baker's grave by the wall, until one morning he simply wasn't there, and I hope he went somewhere kinder." },
+      },
+      choices = {
+        { text = "Do any animals still come to the graveyard?", next = "x3_dogs2" },
+        { text = "I hope so too. Let's talk of something else.", next = "BACK" },
+      },
+    },
+    x3_dogs2 = {
+      lines = {
+        { id = "x3_dogs2_1", text = "Crows, and the bats at dusk, and a fox that has made its den beneath the Hallers' stone and is raising cubs there this spring. I've told nobody but you, because the Deathguard would call it vermin, and I'd rather something in this ground was being born." },
+      },
+      choices = {
+        { text = "Your fox is safe with me. Something else, Doreen.", next = "BACK" },
+        { text = "A fox among the dead. That's a good sign.", next = "BACK", reply = "I think so too, though I've learned not to say so too loudly in Brill." },
+      },
+    },
+    x3_sew = {
+      lines = {
+        { id = "x3_sew_1", text = "Now and then, for the Deathguard, who come to me with their seams split and their sleeves half off, and I stitch what I can. It's not the same as a dress, and my fingers are stiff in the damp, but a needle still knows the way through cloth, and so do I." },
+      },
+      choices = {
+        { text = "What's the hardest thing you've mended?", next = "x3_sew2" },
+        { text = "I sew too. Tailoring keeps me fed.", next = "BACK", when = { profession = "Tailoring" }, reply = "Then you'll know what damp does to thread. Wax it, and keep the spool in your coat, not your pack." },
+        { text = "A needle's good company. Something else?", next = "BACK" },
+      },
+    },
+    x3_sew2 = {
+      lines = {
+        { id = "x3_sew2_1", text = "A Deathguard's tabard, burned half through by a Scarlet torch, with the Dark Lady's sigil on the breast that he'd sewn on himself, badly. He wanted the sigil kept, crooked as it was, so I rebuilt the tabard around it, and I see him wearing it at the gate still." },
+      },
+      choices = {
+        { text = "You kept what mattered to him. Something else.", next = "BACK" },
+        { text = "I'll leave you to your stones, Doreen.", next = "END" },
+      },
+    },
     w3_shrouds = {
       lines = {
         { id = "w3_shrouds_1", text = "A good many, back when I had needles and a shop. I see them come up from Deathknell sometimes, still in my stitching, and I know the hem before I know the face, and then I know the face, and I wish I didn't." },
@@ -87,6 +124,8 @@ P:NPC {
         { text = "Who were you in life?", next = "ylife" },
         { text = "Do you know whose graves these are?", next = "ygraves" },
         { text = "Did you sew any of the shrouds the risen wear?", next = "w3_shrouds" },
+        { text = "You said Brill had too many dogs. Where did they go?", next = "x3_dogs" },
+        { text = "Do you still take in sewing, Doreen?", next = "x3_sew" },
         { text = "I'll leave you to your stones.", next = "END" },
       },
     },
@@ -143,6 +182,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_dye = {
+      lines = {
+        { id = "x3_dye_1", text = "Because those are the dyes I can get, and because the Forsaken have decided they suit us, which saves me a great deal of argument. Black comes from oak galls and iron, and purple from a lichen the apothecaries sell me by the sack, though I've stopped asking where they scrape it from." },
+      },
+      choices = {
+        { text = "Does anyone ask for brighter colours?", next = "x3_dye2" },
+        { text = "Black and purple suit the Glades. Something else.", next = "BACK" },
+      },
+    },
+    x3_dye2 = {
+      lines = {
+        { id = "x3_dye2_1", text = "The living do, now and then, an orc who wants red or a troll who wants something to match his hair. I keep one bolt of good yellow wool under the counter for them, and it sells so seldom that I've come to think of it as a friend." },
+      },
+      choices = {
+        { text = "Keep your yellow friend safe. Something else, Constance.", next = "BACK" },
+        { text = "I'll take a yellow cloak, then.", next = "BACK", when = { race = "Troll" }, reply = "Will you? Then I'll cut it properly, and you'll be the only thing in Tirisfal anyone can see in the fog." },
+      },
+    },
+    x3_sleeves = {
+      lines = {
+        { id = "x3_sleeves_1", text = "I am, and I'll be honest, because nobody else will: that left cuff was mended by someone who learned from a book and gave up halfway through. Who did it, if you don't mind my asking, so I'll know whom to blame?" },
+      },
+      choices = {
+        { text = "I did it myself, in a hurry.", next = "BACK", reply = "Then you're forgiven, because a hurried mend is still a mend. Bring it here before it tears again and I'll show you a proper stitch.", fx = { trait = { honest = 1 } } },
+        { text = "A tailor in the city, and they charged plenty.", next = "BACK", reply = "Then they owe you an apology and part of the fee, and if it was Bowen, tell him I said so." },
+        { text = "Does a cuff really matter that much?", next = "x3_sleeves2" },
+      },
+    },
+    x3_sleeves2 = {
+      lines = {
+        { id = "x3_sleeves2_1", text = "It matters more than the robe, because it's the first thing to fray and the first thing anyone sees when you reach for your purse. A good cuff tells a merchant you can afford what you're buying, and a bad one tells him to raise the price." },
+      },
+      choices = {
+        { text = "I'll mind my cuffs from now on. Something else.", next = "BACK" },
+        { text = "Good day to you, Constance.", next = "END" },
+      },
+    },
     w3_bowen = {
       lines = {
         { id = "w3_bowen_1", text = "He does, and he'll have told you he dressed the court, which is very nearly true, and that I'm the apprentice, which is entirely true and he never lets me forget it. He fusses over a hem like a hen over an egg." },
@@ -175,6 +251,8 @@ P:NPC {
         { text = "Where do you find good cloth in Tirisfal?", next = "cloth" },
         { text = "Let me see your wares.", next = "BUSINESS" },
         { text = "Your brother Bowen tailors in the Undercity.", next = "w3_bowen" },
+        { text = "Your robes are mostly black and purple, I see.", next = "x3_dye" },
+        { text = "You're looking at my sleeves again.", next = "x3_sleeves" },
         { text = "Good day to you.", next = "END" },
       },
     },
@@ -261,6 +339,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_guards = {
+      lines = {
+        { id = "x3_guards_1", text = "Lawrence, because he leans toward whatever interests him, and the direction of his lean is better than a weathervane. Cyrus is the hardest, since he writes everything down and says nothing, though I've learned that when his quill stops moving, something worth knowing has just walked past." },
+      },
+      choices = {
+        { text = "What have you learned from Cyrus's quill?", next = "x3_guards2" },
+        { text = "A leaning man and a quiet quill. Something else.", next = "BACK" },
+      },
+    },
+    x3_guards2 = {
+      lines = {
+        { id = "x3_guards2_1", text = "Last week it stopped for a Forsaken in a good coat who asked the road to the monastery, of all places, and I followed the coat as far as the crossroads. I've not told the Executor yet, because I'd like to know where the coat went before I tell anyone it went there." },
+      },
+      choices = {
+        { text = "Careful, Jamie. Coats like that bite. Something else.", next = "BACK" },
+        { text = "That's worth telling Zygand now.", next = "BACK", reply = "Probably, and I will, once I'm sure it's worth more to him than a guess." },
+      },
+    },
+    x3_method = {
+      lines = {
+        { id = "x3_method_1", text = "By standing where people forget I'm standing, which is a gift of being dead and dressed in grey. Tell me, though, since you're asking: are you the sort who notices what's said, or the sort who notices who's listening?" },
+      },
+      choices = {
+        { text = "Who's listening. Always.", next = "BACK", when = { class = "ROGUE" }, reply = "Then we're in the same trade, more or less, and I'll mind my tongue around you.", fx = { trait = { cautious = 1 } } },
+        { text = "What's said. I take people at their word.", next = "BACK", reply = "Then I hope the people you meet deserve it, because in Brill that's a short list.", fx = { trait = { honest = 1 } } },
+        { text = "Does it matter which?", next = "x3_method2" },
+      },
+    },
+    x3_method2 = {
+      lines = {
+        { id = "x3_method2_1", text = "It's the whole difference between a gossip and a spy, and between living long and not. Mrs. Winters notices what's said and tells everyone, and I notice who's listening and tell almost no one, and between the two of us Brill gets the news it needs, eventually." },
+      },
+      choices = {
+        { text = "I'll start watching the listeners. Something else.", next = "BACK" },
+        { text = "I'll be on my way, Jamie.", next = "END" },
+      },
+    },
     w3_gossip = {
       lines = {
         { id = "w3_gossip_1", text = "Mrs. Winters at the general goods, and I mean that as the highest praise in my line of work. She hears everything, repeats it to everyone, and never asks for a copper, which makes her my greatest competitor and the only one I can't undercut." },
@@ -290,6 +405,8 @@ P:NPC {
         { text = "You're a spy, then.", next = "spy" },
         { text = "Who pays for what you know?", next = "pay", when = { class = "ROGUE" } },
         { text = "Who's the worst gossip in Brill?", next = "w3_gossip" },
+        { text = "Which of Brill's Deathguard is easiest to read?", next = "x3_guards" },
+        { text = "How do you hear things before anyone else?", next = "x3_method" },
         { text = "I'll be on my way.", next = "END" },
       },
     },

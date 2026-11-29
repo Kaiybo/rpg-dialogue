@@ -28,6 +28,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_first = {
+      lines = {
+        { id = "q4_first_l", text = "Rough blastin' powder an' a handful o' copper bolts, same as I did, an' same as every engineer in Khaz Modan. Then an arclight spanner, for ye'll want a proper tool before ye try anythin' wi' a fuse, an' after that ye can make yer first wee stick o' dynamite an' run." },
+      },
+      choices = {
+        { text = "Why the spanner before the dynamite?", next = "q4_first2" },
+        { text = "I've made all that already, Bronk.", next = "q4_first2", when = { profession = "Engineering" } },
+        { text = "Powder, bolts, spanner. Got it. Something else.", next = "BACK" },
+      },
+    },
+    q4_first2 = {
+      lines = {
+        { id = "q4_first2_l", text = "Because a dwarf who's made his own tool respects his work, an' a dwarf who respects his work doesnae light fuses for fun. Well, no' often. The ones who skip straight tae the dynamite are the ones Steelgrill sends me the repair bill for." },
+        { id = "q4_first2_en", when = { profession = "Engineering" }, text = "Have ye now? Then ye'll know a dwarf who's made his own spanner respects his work, an' doesnae light fuses for fun, mostly. Come back when ye're ready for somethin' wi' a bit more bang, an' we'll see what ye've learned." },
+      },
+      choices = {
+        { text = "Respect first, explosions later.", next = "BACK", reply = "Aye, that's the order. Write it on yer bench." },
+        { text = "I'm in it for the explosions, honestly.", next = "BACK", reply = "Ha! So was I. Just dinnae tell Beldin." },
+      },
+    },
+    q4_tankard = {
+      lines = {
+        { id = "q4_tankard_l", text = "Steadies the hand! A wee sip before the delicate work an' the shakes go right out o' my fingers, an' ye can laugh, but I've never once crossed a wire wi' a tankard nearby. The gnomes think it's a joke, an' the gnomes have more scorch marks than me." },
+      },
+      choices = {
+        { text = "That can't be safe.", next = "q4_tankard2" },
+        { text = "I think I'd shake more, not less.", next = "q4_tankard2" },
+      },
+    },
+    q4_tankard2 = {
+      lines = {
+        { id = "q4_tankard2_l", text = "One sip, mind, no' the tankard, for the tankard's for after. I learned that the hard way in the war, when a lad on my crew emptied his before mendin' a boiler, an' we all learned the difference between steady an' sozzled in the one bang." },
+      },
+      choices = {
+        { text = "One sip. I'll remember that.", next = "BACK", reply = "Good, an' if ye forget, ye'll remember the bang instead." },
+        { text = "Was the lad all right?", next = "BACK", reply = "Bald, but all right. His hair grew back. His pride never did." },
+      },
+    },
     w2_student = {
       lines = {
         { id = "w2_student_l0", text = "A self-loadin' rifle that loaded itself, aimed itself an' fired itself, all in the one motion, at me. It got the tankard right out o' my hand. I passed him for the aimin' an' failed him for the rest." },
@@ -64,6 +102,8 @@ P:NPC {
         { text = "What does Beldin Steelgrill make of you?", next = "beldin" },
         { text = "Does an engineer need a miner?", next = "ore", when = { profession = "Mining" } },
         { text = "What's the worst thing a student's ever built here?", next = "w2_student" },
+        { text = "What should a beginner build first?", next = "q4_first" },
+        { text = "Why the tankard at the workbench?", next = "q4_tankard" },
         { text = "I'll let you get back to it.", next = "END" },
       },
     },
@@ -151,6 +191,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_smelt = {
+      lines = {
+        { id = "q4_smelt_l", text = "Aye, for ore's nae use tae anyone till it's been through the fire. Copper on its own, then copper an' tin together for bronze, an' ye'll need a forge tae do it, which is why I keep sendin' folk back tae the Depot an' Kharanos wi' their bags full." },
+      },
+      choices = {
+        { text = "Why not just sell the raw ore?", next = "q4_smelt2" },
+        { text = "I already smelt my own copper.", next = "q4_smelt2", when = { profession = "Mining" } },
+        { text = "Fire and ore, then. Another question, Yarr.", next = "BACK" },
+      },
+    },
+    q4_smelt2 = {
+      lines = {
+        { id = "q4_smelt2_l", text = "Ye can, an' plenty do, but a miner who smelts knows his ore better, for the fire shows ye every flaw the rock was hidin'. A bad bar teaches ye more about where ye dug than a good one, an' the smiths pay better for bars than for rocks." },
+      },
+      choices = {
+        { text = "The fire tells the truth, then.", next = "BACK", reply = "Aye, the fire an' the stone. The only two things that never lie tae a miner." },
+        { text = "I'll take the better price.", next = "BACK", reply = "Sensible. The fire's for learnin', but the coin's for eatin'." },
+      },
+    },
+    q4_odd = {
+      lines = {
+        { id = "q4_odd_l", text = "A pick, {g:lad|lass}, an old one, buried in a copper seam near here, wi' a head shaped in a way nae smith has made in a thousand years. Somebody dug that seam long before Ironforge was a city, an' then they stopped, an' I've often wondered why." },
+      },
+      choices = {
+        { text = "What did you do with it?", next = "q4_odd2" },
+        { text = "Maybe the stone told them to stop.", next = "q4_odd2" },
+      },
+    },
+    q4_odd2 = {
+      lines = {
+        { id = "q4_odd2_l", text = "Gave it tae the Explorers' League, who were very excited an' wrote me a letter wi' long words in it. I like tae think the old miner heard the stone sigh an' stopped in time, for I'd rather believe he lived than that the roof caught him." },
+      },
+      choices = {
+        { text = "I'd like to believe that too.", next = "BACK", reply = "Then we'll believe it together, an' the stone can keep its own counsel." },
+        { text = "Or he simply ran out of copper.", next = "BACK", reply = "Aye, maybe, an' that's a happier ending still, in its way." },
+      },
+    },
     w2_fall = {
       lines = {
         { id = "w2_fall_l0", text = "The stone tells ye, if ye've the ears. It creaks first, a long, low sound like a door no one's opened in years, an' then little bits o' grit start fallin' on yer helmet like rain. When ye hear the creak, ye run." },
@@ -188,6 +265,8 @@ P:NPC {
         { text = "My family were never miners.", next = "BACK", when = { race = "Dwarf" }, reply = "Then ye've a whole mountain o' catchin' up tae do, {g:lad|lass}. Pick up a pick, an' the stone will forgive yer kin." },
         { text = "What ore should a smith look for?", next = "smithore", when = { profession = "Blacksmithing" } },
         { text = "How can you tell when a tunnel's about to fall?", next = "w2_fall" },
+        { text = "Do you teach smelting as well as mining?", next = "q4_smelt" },
+        { text = "What's the oddest thing you've ever struck with a pick?", next = "q4_odd" },
         { text = "Stone keep you, Yarr.", next = "END" },
       },
     },
@@ -408,6 +487,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_cask = {
+      lines = {
+        { id = "q4_cask_l", text = "It is, near enough! Elwynn oak, that, brought up the long road from the human lands, for there's nae tree in Dun Morogh straight enough tae stave a barrel. I've had her twenty years, an' she's held every brew the Barleybrews ever made an' never leaked a drop." },
+      },
+      choices = {
+        { text = "Why not use Ironforge iron for the barrels?", next = "q4_cask2" },
+        { text = "Twenty years with one cask is loyalty.", next = "q4_cask2" },
+        { text = "I'll let you two be. Something else, Keeg.", next = "BACK" },
+      },
+    },
+    q4_cask2 = {
+      lines = {
+        { id = "q4_cask2_l", text = "Iron! The ale would taste like a sword. Wood breathes, an' the brew breathes wi' it, an' every cask gives a bit o' itself tae what's inside, so an old cask makes better ale than a new one, the way an old friend makes a better evenin'." },
+      },
+      choices = {
+        { text = "That's very nearly poetry, Keeg.", next = "BACK", reply = "It's the ale talkin'. It always gets poetic about this time o' day." },
+        { text = "I'll take ale from the old cask, then.", next = "BACK", reply = "Good choice, an' the right one. She'll treat ye well." },
+      },
+    },
+    q4_tristane = {
+      lines = {
+        { id = "q4_tristane_l", text = "That she's the only one in Brewnall wi' her eyes on the hills instead o' the vats, an' we're lucky tae have her. She came down hard on me two winters back for leavin' my goats out in a storm, an' the wolves proved her right before mornin'." },
+      },
+      choices = {
+        { text = "Did you lose many?", next = "q4_tristane2" },
+        { text = "She seems a hard one to thank.", next = "q4_tristane2" },
+      },
+    },
+    q4_tristane2 = {
+      lines = {
+        { id = "q4_tristane2_l", text = "Two goats, an' she lost her dog the same night, which I've never forgotten. I send her a cup o' the warm stuff every evenin' now an' she pretends it's from the Barleybrews, an' that suits us both." },
+      },
+      choices = {
+        { text = "That's a kind thing to do.", next = "BACK", reply = "It's nae kindness, it's insurance. A lookout wi' cold hands misses things." },
+        { text = "Keep sending it.", next = "BACK", reply = "Aye, every night, as long as she's walkin' that road." },
+      },
+    },
     w2_strong = {
       lines = {
         { id = "w2_strong_l0", text = "Rejold's Old Cask, which he brews once every four years an' swears is made wi' nothin' but barley an' honey. I've watched grown Mountaineers sit down after one cup an' no' stand up till mornin'." },
@@ -445,6 +561,8 @@ P:NPC {
         { text = "Pour me another, Keeg!", next = "drunk", when = { drunk = true } },
         { text = "Night elves don't drink moonlight, you know.", next = "BACK", when = { race = "NightElf" }, reply = "No? Well, then I've been misinformed, an' I'll be glad tae see what ye do drink. Try the stout, an' sip it." },
         { text = "What's the strongest drink you've got?", next = "w2_strong" },
+        { text = "You lean on that cask like it's an old friend.", next = "q4_cask" },
+        { text = "What do you make of Tristane, always on the road?", next = "q4_tristane" },
         { text = "I'll take a look at your casks.", next = "END" },
       },
     },
@@ -529,6 +647,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_frostmane = {
+      lines = {
+        { id = "q4_frostmane_l", text = "Once, too close, at the bend in a snowstorm. A hunter o' theirs wi' blue skin an' tusks, crouched over a ram he'd brought down, an' he looked straight at me an' went back tae his kill as if I wasnae worth the trouble." },
+      },
+      choices = {
+        { text = "Why do you think he let you go?", next = "q4_frostmane2" },
+        { text = "You were lucky, Tristane.", next = "q4_frostmane2" },
+      },
+    },
+    q4_frostmane2 = {
+      lines = {
+        { id = "q4_frostmane2_l", text = "Because he'd food in his hands already, an' a troll wi' a full belly is a patient troll. That's what frightens me, if ye want the truth: they're no' mad beasts, they're hunters, an' they choose when tae come for us." },
+        { id = "q4_frostmane2_tr", when = { race = "Troll" }, text = "Because he'd food in his hands already, an' ye'll ken better than I do that a hunter wi' a full belly can wait. That's what frightens me about the Frostmane: they're no' mad beasts, they choose when tae come." },
+      },
+      choices = {
+        { text = "Then the village is right to keep watch.", next = "BACK", reply = "Aye, an' that's why I'm out here an' no' in Keeg's tavern." },
+        { text = "Maybe they'd rather leave you alone.", next = "BACK", reply = "Maybe. I'll no' bet the village on it." },
+      },
+    },
+    q4_tally = {
+      lines = {
+        { id = "q4_tally_l", text = "In a wee book, aye, by the window: carts, mountaineers, traders, an' strangers, an' which way they were goin' an' when. My father taught me that a road ye've counted is a road that cannae surprise ye, though it's surprised me plenty." },
+      },
+      choices = {
+        { text = "Am I in the book?", next = "q4_tally2" },
+        { text = "That's a lot of counting for one village.", next = "q4_tally2" },
+      },
+    },
+    q4_tally2 = {
+      lines = {
+        { id = "q4_tally2_l", text = "Ye are, as a stranger, {class}, comin' from the Kharanos road an' stoppin' tae talk, which is more than most do. Would ye rather I wrote ye down as a friend, or will ye keep bein' a stranger a while?" },
+      },
+      choices = {
+        { text = "Write me down as a friend.", next = "BACK", reply = "Done, then, an' in ink. Friends get counted twice when they come back.", fx = { affinity = 2 } },
+        { text = "A stranger suits me fine.", next = "BACK", reply = "Fair enough. Strangers are easier tae count anyway." },
+      },
+    },
     w2_trouble = {
       lines = {
         { id = "w2_trouble_l0", text = "Once, two winters back. A pack o' wolves came down off the hills in a storm, so hungry they ignored the fires, an' took two o' Keeg's goats an' a dog before the village woke. Naebody saw them comin'." },
@@ -563,6 +718,8 @@ P:NPC {
         { text = "What do you do once it's dark?", next = "night" },
         { text = "I could walk the road with you a while.", next = "walk", when = { class = { "WARRIOR", "PALADIN", "HUNTER" } } },
         { text = "Has the road ever brought trouble to Brewnall?", next = "w2_trouble" },
+        { text = "Have you ever seen the Frostmane up close?", next = "q4_frostmane" },
+        { text = "Do you keep a record of what passes on the road?", next = "q4_tally" },
         { text = "Keep a good watch.", next = "END" },
       },
     },
@@ -786,6 +943,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_ice = {
+      lines = {
+        { id = "q4_ice_l", text = "In spring, aye, when the sun's on it an' it starts tae sing. Ye'll hear it, a high wee groan under yer boots, an' that's the lake tellin' ye tae walk back the way ye came, slowly an' without arguin'." },
+      },
+      choices = {
+        { text = "Has anyone gone through?", next = "q4_ice2" },
+        { text = "Ice that sings. I'd run.", next = "q4_ice2" },
+      },
+    },
+    q4_ice2 = {
+      lines = {
+        { id = "q4_ice2_l", text = "A young mountaineer, three springs back, who thought he'd race a friend across. Gretta an' I had him out wi' a rope an' a ladder before he'd finished screamin', an' now he walks round the edge like a cat round a puddle, which is the right way." },
+      },
+      choices = {
+        { text = "Good thing you were there.", next = "BACK", reply = "We're always here. That's rather the point o' the Ganters." },
+        { text = "The lake taught him well.", next = "BACK", reply = "It teaches everyone, sooner or later. Better wi' a rope handy." },
+      },
+    },
+    q4_fish = {
+      lines = {
+        { id = "q4_fish_l", text = "Wee bright smallfish, mostly, that a beginner can catch wi' a bent nail, an' mud snappers down deep for them wi' more patience. An' the big one under the east shelf, o' course, but she's no' for catchin', whatever Gretta says." },
+      },
+      choices = {
+        { text = "What do the smallfish taste like?", next = "q4_fish2" },
+        { text = "I fish myself. Any advice for here?", next = "q4_fish2", when = { profession = "Fishing" } },
+      },
+    },
+    q4_fish2 = {
+      lines = {
+        { id = "q4_fish2_l", text = "Like snow an' butter, if ye cook them right off the hook. They're the fish every Dun Morogh bairn learns on, an' I've taught more young dwarves tae land one than I've had hot dinners, which Gretta says is why I'm so thin." },
+        { id = "q4_fish2_fi", when = { profession = "Fishing" }, text = "Fish the deep holes near the shelf at dusk, when the snappers come up, an' keep yer line short, for the cold makes it stiff. The smallfish ye can catch anywhere, but a fisher who's learned on Iceflow can fish any water in the world." },
+      },
+      choices = {
+        { text = "I'll try it at dusk.", next = "BACK", reply = "Softly, mind, an' dinnae stamp yer feet. They hear ye." },
+        { text = "Snow and butter. I'm hungry now.", next = "BACK", reply = "Then sit, an' wait. The lake feeds them that wait." },
+      },
+    },
     w2_think = {
       lines = {
         { id = "w2_think_l0", text = "Nothin' at all, an' that's the joy o' it. Ye watch the line, ye listen tae the ice settle, an' after a while ye forget there's troggs an' trolls an' wars. Then Gretta shouts that supper's ready, an' ye remember." },
@@ -822,6 +1016,8 @@ P:NPC {
         { text = "How did you meet Gretta?", next = "gretta" },
         { text = "How do you cook an Iceflow trout?", next = "cook", when = { profession = "Cooking" } },
         { text = "What do you think about, out here all day?", next = "w2_think" },
+        { text = "Is the ice ever unsafe out here?", next = "q4_ice" },
+        { text = "What else lives in Iceflow Lake?", next = "q4_fish" },
         { text = "I'll leave you to your line.", next = "END" },
       },
     },

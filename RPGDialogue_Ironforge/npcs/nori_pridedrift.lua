@@ -36,6 +36,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q4_recruits = {
+      lines = {
+        { id = "q4_recruits_l", text = "Every one, for they all come stumblin' out o' Anvilmar half asleep, an' the smell o' the pot finds them before Sten Stoutarm does. Dwarves an' gnomes both, these days, an' the gnomes always ask what's in it before they drink, while the dwarves ask after." },
+      },
+      choices = {
+        { text = "And what kind of recruit am I?", next = "q4_recruits2" },
+        { text = "The gnomes have the right idea.", next = "q4_recruits2" },
+        { text = "I'll leave the recruits to Sten. Something else.", next = "BACK" },
+      },
+    },
+    q4_recruits2 = {
+      lines = {
+        { id = "q4_recruits2_l", text = "Ye're the kind that stops tae talk tae the brew-dwarf, which means ye'll either do well or get lost lookin' for the troll caves. Sten says the ones who rush off wi'out a hot cup are the ones he has tae send search parties for, an' I believe him." },
+        { id = "q4_recruits2_low", when = { maxLevel = 6 }, text = "Ye're a fresh one, I'd wager, wi' the snow still meltin' off yer boots an' Anvilmar's dust on yer sleeves. Have a cup before ye go up the valley, for Sten sends search parties for the ones who rush off cold." },
+      },
+      choices = {
+        { text = "Then I'll take my time.", next = "BACK", reply = "Good. The troggs aren't goin' anywhere, more's the pity." },
+        { text = "I've been lost already, twice.", next = "BACK", reply = "Only twice? Then ye're ahead o' most, an' ye've earned yer cup.", fx = { affinity = 1 } },
+      },
+    },
+    q4_hot = {
+      lines = {
+        { id = "q4_hot_l", text = "Wool, an' speed, an' a wee bit o' cheatin'. I wrap every mug in a scrap o' boar felt before it leaves the pot, an' I run, which is why ye'll never see me walk anywhere in this valley." },
+      },
+      choices = {
+        { text = "What's the cheating part?", next = "q4_hot2" },
+        { text = "I did wonder why you were always out of breath.", next = "q4_hot2" },
+        { text = "Wool and running. Fair. Another question, Nori.", next = "BACK" },
+      },
+    },
+    q4_hot2 = {
+      lines = {
+        { id = "q4_hot2_l", text = "I brew it hotter than it ought tae be, so it's merely scaldin' by the time it gets where it's goin'. Durnan says the first sip takes the skin off his tongue, an' he's said it every mornin' for years, an' he's never once asked me tae change it." },
+      },
+      choices = {
+        { text = "That's not cheating, that's craft.", next = "BACK", reply = "Craft! I like that better. I'll tell Durnan it's craft next time he complains.", fx = { affinity = 1 } },
+        { text = "Poor Durnan's tongue.", next = "BACK", reply = "His tongue's tougher than his boots by now, an' twice as old." },
+      },
+    },
     w2_water = {
       lines = {
         { id = "w2_water_l0", text = "From the spring above Anvilmar, an' I'll no' use anythin' else. Snow-water's too flat, an' the stream by the troll caves tastes o' troll, which I'll no' describe tae ye." },
@@ -76,6 +115,8 @@ P:NPC {
         { text = "Couldn't a mage just warm the cup?", next = "mage", when = { class = "MAGE" } },
         { text = "I can run it for you.", next = "BUSINESS" },
         { text = "Where do you get your water for the mornbrew?", next = "w2_water" },
+        { text = "You must see every new recruit who comes through Anvilmar.", next = "q4_recruits" },
+        { text = "How do you keep the brew hot out in this snow?", next = "q4_hot" },
         { text = "I'll let you get on, Nori.", next = "END" },
       },
     },

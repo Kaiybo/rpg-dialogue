@@ -767,6 +767,8 @@ P:NPC {
         { text = "Does Sentinel Hill know you're out here?", next = "sentinel" },
         { text = "Who is Klaven Mortwake?", next = "mortwake" },
         { text = "What do you eat, out here in the grass?", next = "e3_rations" },
+        { text = "What's Shaw like to report to?", next = "q7_shaw" },
+        { text = "How do you stay hidden in open fields?", next = "q7_hide" },
         { text = "I was never here.", next = "END" },
       },
     },
@@ -857,6 +859,43 @@ P:NPC {
         { text = "Then go hungry, Kearnen.", next = "BACK" },
       },
     },
+    q7_shaw = {
+      lines = {
+        { id = "q7_shaw_l0", text = "Brief. He reads a report once, asks one question, and the question is always the thing you left out, so I've learned to put that in the first line." },
+      },
+      choices = {
+        { text = "What did he say about this tower?", next = "q7_shaw2" },
+        { text = "A hard master, then.", next = "BACK", reply = "A fair one. Hard is what the work is." },
+      },
+    },
+    q7_shaw2 = {
+      lines = {
+        { id = "q7_shaw2_l0", text = "Two words, the night I sent word of it: hold position. I've held it eleven days, and I'll hold it eleven more if that's what it takes, because Shaw never wastes an order." },
+      },
+      choices = {
+        { text = "Then I'll not waste your time either.", next = "BACK" },
+        { text = "Hold position. Understood. One more question.", next = "BACK" },
+      },
+    },
+    q7_hide = {
+      lines = {
+        { id = "q7_hide_l0", text = "Lie where the grass is longest after noon, and move only when the wind moves it. A body that stays still is a stone, and the Defias have walked past me nine times without looking down." },
+        { id = "q7_hide_l1", when = { class = "ROGUE" }, text = "You'll know most of it. Lie where the grass runs longest after noon and move only with the wind, and the Defias will walk past you as if you were a stone; they've done it to me nine times." },
+      },
+      choices = {
+        { text = "What's the hardest thing to hide from?", next = "q7_hide2" },
+        { text = "Nine times. That's nerve.", next = "BACK" },
+      },
+    },
+    q7_hide2 = {
+      lines = {
+        { id = "q7_hide2_l0", text = "The harvest watchers. They don't sleep and they don't look where men look, and they walk the fields in lines that cross right over me. I've learned their rounds the way I learned the guards', and I hate them more." },
+      },
+      choices = {
+        { text = "Then I'll knock a few down on my way back.", next = "BACK" },
+        { text = "Straw men with scythes. Grim company. Something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_background", text = "I work for Stormwind, in the part of it that doesn't wear a tabard. That's all there is to tell." } },
@@ -916,6 +955,8 @@ P:NPC {
         { text = "Who else guards the tower?", next = "others" },
         { text = "Has he tried to run?", next = "run" },
         { text = "What kind of wheat did you grow?", next = "e3_wheat" },
+        { text = "How's your wife faring on the hill?", next = "q7_wife" },
+        { text = "Do you think he'll keep his word?", next = "q7_word" },
         { text = "Keep a close watch, Protector.", next = "END" },
       },
     },
@@ -1005,6 +1046,43 @@ P:NPC {
         { text = "You'd best not fall, then.", next = "BACK" },
       },
     },
+    q7_wife = {
+      lines = {
+        { id = "q7_wife_l0", text = "She cooks with Heather at the inn now and knows the name of every child on this hill. She says I talk to the traitor more than I talk to her, which isn't true, because I don't talk to the traitor at all." },
+      },
+      choices = {
+        { text = "Does she talk to him?", next = "q7_wife2" },
+        { text = "Heather's lucky to have her.", next = "BACK" },
+      },
+    },
+    q7_wife2 = {
+      lines = {
+        { id = "q7_wife2_l0", text = "She gives him the heel of the loaf, the part he likes, and when I asked her why, she said a man who's turned his coat ought to taste something kind for it. I've not argued, but I've not stopped watching." },
+      },
+      choices = {
+        { text = "She has the kinder eye of the two of you.", next = "BACK" },
+        { text = "Keep watching, then. Something else, Protector.", next = "BACK" },
+      },
+    },
+    q7_word = {
+      lines = {
+        { id = "q7_word_l0", text = "You tell me, then, since you've looked at him. Will he lead us true, or into a ditch full of his old friends?" },
+      },
+      choices = {
+        { text = "True. He fears them more than us.", next = "q7_word2", fx = { trait = { kind = 1 } }, reply = "That's what Stoutmantle said, near enough." },
+        { text = "Watch him at every turn.", next = "q7_word2", fx = { trait = { cautious = 1 } }, reply = "Now you sound like me, and I'm glad of the company." },
+        { text = "I'd trust him as far as I trust myself.", next = "q7_word2", when = { class = "ROGUE" }, fx = { trait = { witty = 1 } }, reply = "And how far's that, I wonder?" },
+      },
+    },
+    q7_word2 = {
+      lines = {
+        { id = "q7_word2_l0", text = "Either way, he'll walk in front of whoever takes him, and I'll be at the gate until they come back. I was a farmer long enough to know you don't count a crop before it's in the barn." },
+      },
+      choices = {
+        { text = "Wise words, Protector.", next = "BACK" },
+        { text = "Then I'll leave you to your watch. One more thing.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_background", text = "A wheat farmer, with a spear. There's a great many of us in Westfall now." } },
@@ -1064,6 +1142,8 @@ P:NPC {
         { text = "What have you seen lately that worries you?", next = "worries" },
         { text = "Which farms are still worked?", next = "farms" },
         { text = "Do you ever see ships past the lighthouse?", next = "e3_lighthouse" },
+        { text = "Why has Westfall gone so dry?", next = "q7_dry" },
+        { text = "You know every farm by its roof, I hear.", next = "q7_roof" },
         { text = "Keep a sharp eye, Protector.", next = "END" },
       },
     },
@@ -1153,6 +1233,42 @@ P:NPC {
         { text = "Someone should find out who.", next = "BACK" },
       },
     },
+    q7_dry = {
+      lines = {
+        { id = "q7_dry_l0", text = "The water ran in ditches the farmers dug and cleared by hand, every spring, the whole length of the valley. With the farms empty, nobody clears them, and the silt's choked them, so the fields go to dust a little more each year." },
+      },
+      choices = {
+        { text = "And the dust devils?", next = "q7_dry2" },
+        { text = "Then the land needs its farmers back.", next = "BACK" },
+      },
+    },
+    q7_dry2 = {
+      lines = {
+        { id = "q7_dry2_l0", text = "They follow the dry, like crows follow a plough. I counted four this week, wandering the Molsen fields like lost cattle, and I'd swear they're bigger than last year's." },
+      },
+      choices = {
+        { text = "Something to tell Stoutmantle.", next = "BACK" },
+        { text = "Bigger every year. Grim. I've another question.", next = "BACK" },
+      },
+    },
+    q7_roof = {
+      lines = {
+        { id = "q7_roof_l0", text = "The Molsens had a red gable, the Furlbrows a chimney that leaned east, and the Saldeans have that patched thatch you can spot from the coast. I learned them as a boy, sitting on a fence counting smoke." },
+      },
+      choices = {
+        { text = "Do you keep a record?", next = "q7_roof2" },
+        { text = "A boy's game turned to good use.", next = "BACK" },
+      },
+    },
+    q7_roof2 = {
+      lines = {
+        { id = "q7_roof2_l0", text = "A book Stoutmantle keeps. When a roof goes dark I write the name in it, and when one lights again I cross the name out. I've crossed out one name this year, and I've written forty." },
+      },
+      choices = {
+        { text = "One crossed out is a start.", next = "BACK" },
+        { text = "Forty dark roofs. I'll ask about something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_background", text = "My family farmed by the Gold Coast Quarry. I learned the land from our roof, mending thatch, and I've been looking at it from above ever since." } },
@@ -1212,6 +1328,8 @@ P:NPC {
         { text = "Who do you stand watch with?", next = "with" },
         { text = "What's the best thing about Sentinel Hill?", next = "best" },
         { text = "You were a fair hand with a scythe?", next = "e3_scythe" },
+        { text = "Show me the tally on your gatepost.", next = "q7_tally" },
+        { text = "I've put down a few gnolls myself.", next = "q7_count" },
         { text = "Fight well, Protector.", next = "END" },
       },
     },
@@ -1301,6 +1419,43 @@ P:NPC {
         { text = "Master the sword first.", next = "BACK" },
       },
     },
+    q7_tally = {
+      lines = {
+        { id = "q7_tally_l0", text = "There, by the hinge, forty-three now. The shallow marks are the ones that ran, and the deep ones are the ones that nearly had me, and there are more deep ones than I'd like to admit." },
+      },
+      choices = {
+        { text = "Which was the closest?", next = "q7_tally2" },
+        { text = "Forty-three is a fine count.", next = "BACK" },
+      },
+    },
+    q7_tally2 = {
+      lines = {
+        { id = "q7_tally2_l0", text = "A big one with a notched ear, who came up out of the ditch where I wasn't looking. Gariel shouted, and I turned, and the blade went past my ear instead of through it, so that mark's got a little G beside it." },
+      },
+      choices = {
+        { text = "Gariel saved your life, then.", next = "BACK" },
+        { text = "A G for Gariel. Fitting. Something else?", next = "BACK" },
+      },
+    },
+    q7_count = {
+      lines = {
+        { id = "q7_count_l0", text = "Have you? How many, then? I'll scratch them on the post beside mine, so the gnolls know they're outnumbered." },
+      },
+      choices = {
+        { text = "Too many to count.", next = "q7_count2", fx = { trait = { brave = 1 } }, reply = "Then I'll scratch one big mark and call it many." },
+        { text = "A handful, along the river.", next = "q7_count2", reply = "A handful's honest, and the river ones are sly." },
+        { text = "None yet, honestly.", next = "q7_count2", when = { maxLevel = 12 }, reply = "None yet is how I started, and look at my post now." },
+      },
+    },
+    q7_count2 = {
+      lines = {
+        { id = "q7_count2_l0", text = "I'll cut yours with a different knife, so folk can tell whose are whose. Captain Danuvin says a gatepost is no place to keep accounts, but he's stopped twice to read it, so I don't believe him." },
+      },
+      choices = {
+        { text = "Keep the accounts, Dutfield.", next = "BACK" },
+        { text = "Danuvin's reading it. Good sign. One more thing?", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_background", text = "A reaper, at harvest, for any farm that'd hire me. There's no harvest now, so I reap gnolls." } },
@@ -1361,6 +1516,8 @@ P:NPC {
         { text = "What's Stoutmantle like to serve under?", next = "gryan" },
         { text = "What does the militia need most?", next = "need" },
         { text = "You kept the tally at the Moonbrook grain market?", next = "e3_tally" },
+        { text = "What would you read in me, at your door?", next = "q7_read" },
+        { text = "What's Captain Danuvin like?", next = "q7_dan" },
         { text = "Carry on, Protector.", next = "END" },
       },
     },
@@ -1448,6 +1605,44 @@ P:NPC {
       choices = {
         { text = "You may yet. Something else.", next = "BACK" },
         { text = "Best stay at the door, Gariel.", next = "BACK" },
+      },
+    },
+    q7_read = {
+      lines = {
+        { id = "q7_read_l0", text = "Boots worn from more roads than one, and hands that keep still while you wait, which means you've a plan and not a grievance. You looked at the stair before you looked at me, so you've been in a fight lately." },
+        { id = "q7_read_l1", when = { class = { "PRIEST", "PALADIN" } }, text = "Hands that keep still and eyes that go to the wounded before the door, so you'd heal before you'd fight. You looked at the inn's back room before you looked at me." },
+        { id = "q7_read_l2", when = { class = "ROGUE" }, text = "You came round the side, not up the path, and you counted the spears on the wall before you counted me. You'd have got past most doorkeepers." },
+      },
+      choices = {
+        { text = "You're right on every count.", next = "q7_read2", reply = "I usually am, and it's a lonely sort of gift." },
+        { text = "You're wrong this time, Gariel.", next = "q7_read2", reply = "Then you're a better liar than most, and I'll remember that too." },
+      },
+    },
+    q7_read2 = {
+      lines = {
+        { id = "q7_read2_l0", text = "Either way, you'd get in. Stoutmantle needs people with a plan, and a plan's worth more on this hill than another angry farmer, though Light knows we've plenty of those." },
+      },
+      choices = {
+        { text = "I'll try to be worth the door.", next = "BACK" },
+        { text = "A plan over a grievance. Fair. Something else?", next = "BACK" },
+      },
+    },
+    q7_dan = {
+      lines = {
+        { id = "q7_dan_l0", text = "He was a sergeant in the king's army, until the army left Westfall and he didn't. He says we're the worst-trained and best-hearted company he's ever served with, and he drills us as if the first part can be fixed." },
+      },
+      choices = {
+        { text = "Can it be fixed?", next = "q7_dan2" },
+        { text = "Best-hearted is worth something.", next = "BACK" },
+      },
+    },
+    q7_dan2 = {
+      lines = {
+        { id = "q7_dan2_l0", text = "Some of it. He's got Dutfield onto a halberd and Bialon off his temper, which I'd have called impossible a season ago. He's the only one on the hill who sleeps, and he does it sitting up in his boots at the foot of the stair." },
+      },
+      choices = {
+        { text = "That's a soldier's sleep.", next = "BACK" },
+        { text = "Boots on, by the stair. I'll ask you something else.", next = "BACK" },
       },
     },
   },

@@ -27,6 +27,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_nest = {
+      lines = {
+        { id = "x8_nest_1", text = "Nestor! Of course, we were three floors apart in Gnomeregan, back when there were floors. He's convinced the colossi are listening to the hives, and I'm convinced the colossi are a very large structural problem, and we've agreed to disagree over tea every few weeks." },
+      },
+      choices = {
+        { text = "What would you do with a colossus?", next = "x8_nest2" },
+        { text = "Two gnomes arguing over tea in a desert. Lovely.", next = "x8_nest2" },
+        { text = "Give Nestor my regards. Something else.", next = "BACK" },
+      },
+    },
+    x8_nest2 = {
+      lines = {
+        { id = "x8_nest2_1", text = "Measure it, first, so that Nestor doesn't sulk, and then calculate exactly how much powder it would take to topple it, purely as an academic exercise. The answer is more powder than exists in Kalimdor, which I find tremendously comforting." },
+      },
+      choices = {
+        { text = "Comforting? Why?", next = "BACK", reply = "Because it means nobody else could topple it either, and I like knowing where the limits are." },
+      },
+    },
+    x8_after = {
+      lines = {
+        { id = "x8_after_1", text = "Gnomeregan, naturally, or at least the parts of it that need to stop existing so that the rest can be cleaned. The High Tinker will need someone to clear the irradiated sections, and I've already drafted seventeen plans, eleven of them mildly survivable." },
+        { id = "x8_after_2", when = { race = "Gnome" }, text = "Gnomeregan, naturally, and you'll want to be there for it, fellow gnome! The irradiated sections will need clearing, and I've drafted seventeen plans for the High Tinker, eleven of them mildly survivable, which is a very good ratio." },
+      },
+      choices = {
+        { text = "Only eleven survivable?", next = "x8_after2" },
+        { text = "Blowing up home to save it. That's very gnomish.", next = "x8_after2" },
+      },
+    },
+    x8_after2 = {
+      lines = {
+        { id = "x8_after2_1", text = "Mildly survivable, which in demolition terms is practically a holiday. The others need refinement, by which I mean more distance between the engineer and the result, and I'm hoping the clockwork carrier can be persuaded to go uphill by then." },
+      },
+      choices = {
+        { text = "I'll stand well back.", next = "BACK" },
+      },
+    },
+
     gt_arcane = {
       lines = { { id = "gt_arcane_l", text = "I tried that first, naturally! The trouble is that the silithid tunnels drink up stray magic like sand drinks water, so a blast that would level a tower here barely scorches the walls. Powder doesn't care what the hive thinks of it." } },
       choices = { { text = "Something else.", next = "BACK" } },
@@ -52,6 +89,8 @@ P:NPC {
         { text = "As a mage, I wonder whether arcane blasts would serve better.", next = "gt_arcane", when = { class = "MAGE" } },
         { text = "Did you come here from Gnomeregan?", next = "gt_gnomer", when = { race = "Gnome" } },
         { text = "What's the worst explosion you've caused?", next = "w9_boom" },
+        { text = "Do you know Researcher Nestor at the Colossus?", next = "x8_nest" },
+        { text = "What will you blow up when the war is over?", next = "x8_after" },
         { text = "Mind the candles, Arcanist.", next = "END" },
       },
     },
@@ -143,6 +182,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_eat = {
+      lines = {
+        { id = "x8_eat_1", text = "Dried fruit and hard bread, nothing that smells, and water I carried in from the Hold in a skin rubbed with resin. I have not had a warm meal in three weeks, and I dream of the fish stew in Auberdine more nights than I like to admit." },
+      },
+      choices = {
+        { text = "Three weeks without a fire?", next = "x8_eat2" },
+        { text = "Dreaming of fish stew in a bug's nest. That's very mortal.", next = "x8_eat2" },
+        { text = "I'll let you rest. Let me ask something else.", next = "BACK" },
+      },
+    },
+    x8_eat2 = {
+      lines = {
+        { id = "x8_eat2_1", text = "A fire would bring every drone in the hive. I warm my hands on the walls instead, for the resin holds the day's heat into the night, and I try not to think about what made the walls or why they are warm." },
+      },
+      choices = {
+        { text = "Better not to think about it.", next = "BACK" },
+      },
+    },
+    x8_report = {
+      lines = {
+        { id = "x8_report_1", text = "That Hive'Zora is growing, that it is pushing north, and that something walks in it that should not exist. And that the silithid are not mindless, for they move as one when that tall shape passes, and mindless things do not bow." },
+        { id = "x8_report_2", when = { faction = "Alliance" }, text = "That Hive'Zora is growing and pushing north, and that something tall walks in it before which the drones bow. If your Brigade is planning an assault, tell Captain Blackanvil that the deepest chambers are not where they think they are." },
+      },
+      choices = {
+        { text = "Will she believe you?", next = "x8_report2" },
+        { text = "Bowing insects. That's a chilling detail.", next = "x8_report2" },
+      },
+    },
+    x8_report2 = {
+      lines = {
+        { id = "x8_report2_1", text = "She will, because she has read the same thing from Landion and from Jalia. Three scouts telling the same tale in three different hives is not a rumour, and Mar'alith knows the difference." },
+      },
+      choices = {
+        { text = "Then the knots on your wrist matter.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "Scout Azenel, of the Cenarion Circle. Commander Mar'alith wants to know what Hive'Zora is breeding, and somebody had to come inside to count, so here I am among the eggs." } },
       again = {
@@ -157,6 +233,8 @@ P:NPC {
         { text = "What frightens you most in here?", next = "y_fear" },
         { text = "Has anyone else come this far?", next = "y_others" },
         { text = "How do you keep count of what you see?", next = "w9_count" },
+        { text = "What do you eat, down here in the hive?", next = "x8_eat" },
+        { text = "What will you tell Commander Mar'alith?", next = "x8_report" },
         { text = "Elune guard you, scout.", next = "END" },
       },
     },
@@ -253,6 +331,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_meld = {
+      lines = {
+        { id = "x8_meld_1", text = "As long as I do not move, which in theory is forever and in practice is until my leg cramps. The longest I have held it was most of an afternoon, when a column of soldiers stopped to rest in this very chamber, and I counted every one of them." },
+        { id = "x8_meld_2", when = { race = "NightElf" }, text = "As long as you can stay still, as you know, child of Elune, which in theory is forever and in practice is until your leg cramps. My longest was most of an afternoon, while a column of soldiers rested in this chamber." },
+      },
+      choices = {
+        { text = "How many did you count?", next = "x8_meld2" },
+        { text = "An afternoon without moving. That's discipline.", next = "x8_meld2" },
+        { text = "Hold it well. I'll ask about something else.", next = "BACK" },
+      },
+    },
+    x8_meld2 = {
+      lines = {
+        { id = "x8_meld2_1", text = "Forty-one soldiers and three of the larger ones that walk on two legs. When they left, I wrote it all down and then lay on the floor for an hour, because my leg would not do what I asked of it." },
+      },
+      choices = {
+        { text = "The Circle owes you a good meal.", next = "BACK", reply = "The Circle owes me many things. A meal would be a fine start." },
+      },
+    },
+    x8_azen = {
+      lines = {
+        { id = "x8_azen_1", text = "Of course she does, she talks of nothing else when we meet, which is rarely. Azenel grew up on that coast, and I grew up in the forest, and every time we see each other we argue about which is better while the silithid march past overhead." },
+      },
+      choices = {
+        { text = "Which is better, then?", next = "x8_azen2" },
+        { text = "Arguing about home in a hive sounds like a comfort.", next = "x8_azen2" },
+      },
+    },
+    x8_azen2 = {
+      lines = {
+        { id = "x8_azen2_1", text = "The forest, obviously, though I would never tell her that she is wrong to her face, because she has a bow and excellent aim. When this is over, I have promised to eat her stew in Auberdine, and she has promised to sleep under the trees of Ashenvale with me watching for the Warsong." },
+      },
+      choices = {
+        { text = "A fair trade between scouts.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "Scout Landion, of the Cenarion Circle. Hive'Regal is the largest of the three hives and the nearest to the Scarab Wall, and the Commander wished to know why, so I was sent to stand in the dark and find out." } },
       again = {
@@ -267,6 +382,8 @@ P:NPC {
         { text = "Will the Circle attack the hive?", next = "y_attack" },
         { text = "Do you have anyone waiting for you?", next = "y_wait" },
         { text = "How do you tell the time down here?", next = "w9_time" },
+        { text = "How long can you hold a shadowmeld?", next = "x8_meld" },
+        { text = "Azenel says she dreams of Auberdine's fish stew.", next = "x8_azen" },
         { text = "Stay hidden, scout.", next = "END" },
       },
     },

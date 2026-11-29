@@ -27,6 +27,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Ha! Very well. Tell me the hardest fight you've had, and whether you won it." },
+      },
+      choices = {
+        { text = "A pack of wolves. I barely won.", next = "x5_ask2" },
+        { text = "A bandit lord. I won easily.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then you have more stories than I do, and I am jealous of every one. Someday I will have a story like that, and I'll tell it to every young grunt who'll listen." },
+      },
+      choices = {
+        { text = "You will, Fahrak.", next = "BACK" },
+        { text = "Save the rest for the fire. Another question.", next = "BACK" },
+      },
+    },
+    x5_father = {
+      lines = {
+        { id = "x5_father_default", text = "In the human camps, before Thrall freed us, of the sickness and the weariness. He never held an axe after he was taken, and he never knew the Horde was free again." },
+      },
+      choices = {
+        { text = "Is that why you want battle so much?", next = "x5_father2" },
+      },
+    },
+    x5_father2 = {
+      lines = {
+        { id = "x5_father2_default", text = "Yes. I want to fight for both of us, so that his name means something beyond the camps. A free orc should not die guarding wagons." },
+      },
+      choices = {
+        { text = "Guarding wagons honors him too.", next = "BACK", reply = "Maybe. But it doesn't feel like it.", fx = { align = { order = 1 } } },
+        { text = "Then go and find your battle.", next = "BACK", reply = "I will, when Ertog lets me.", fx = { align = { order = -1 } } },
+        { text = "I hear you. Let me ask something different.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Fahrak. I came to Ashenvale to fight elves, and instead I guard wagons and count logs, so forgive me if I am poor company." },
@@ -44,6 +80,8 @@ P:NPC {
         { text = "What is there to fight around here?", next = "fight" },
         { text = "Guarding wagons is honest duty.", next = "duty" },
         { text = "What would you do with a real battle?", next = "w_battle" },
+        { text = "Ask me about my battles, Fahrak.", next = "x5_ask" },
+        { text = "Your father died in the camps?", next = "x5_father" },
         { text = "Lok'tar, Fahrak.", next = "END" },
       },
     },
@@ -155,6 +193,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Den tell me, mon, you believe de spirits be real, or you t'ink dey be stories for children?" },
+      },
+      choices = {
+        { text = "They're real. I've seen them.", next = "x5_ask2" },
+        { text = "They're stories. Nothing more.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Dat be a good answer, whatever it be, because you said it straight. De spirits don't care what you believe, but dey do care if you be honest about it." },
+      },
+      choices = {
+        { text = "Then I'll be honest.", next = "BACK" },
+        { text = "Strange dreams. I've another question.", next = "BACK" },
+      },
+    },
+    x5_owl = {
+      lines = {
+        { id = "x5_owl_default", text = "Big as a wind rider, white as bone, and it sat on a stump and looked at me like it knew my name. I woke up cold, and when I went to de north gate, my offering be gone." },
+      },
+      choices = {
+        { text = "What do you think it was?", next = "x5_owl2" },
+      },
+    },
+    x5_owl2 = {
+      lines = {
+        { id = "x5_owl2_default", text = "De elves have a goddess of de moon, and dey say her owls watch de forest. Maybe it be one of hers, come to see who be cuttin' her trees." },
+      },
+      choices = {
+        { text = "Then we should leave the forest.", next = "BACK", reply = "Maybe, mon, but de orcs won't listen.", fx = { align = { light = 1 } } },
+        { text = "Owls don't stop axes.", next = "BACK", reply = "No, but dey remember who swung dem.", fx = { align = { light = -1 } } },
+        { text = "Let's leave the owl be for now.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_troll", when = { race = "Troll" }, text = "A Darkspear face among all these orcs, and about time. I be Framnali, and I been keeping an eye on this place for the tribe, since somebody has to watch what the watching don't see." },
@@ -174,6 +248,8 @@ P:NPC {
         { text = "You do not seem busy.", next = "busy" },
         { text = "Can the spirits here be calmed?", next = "spirits", when = { class = { "SHAMAN", "PRIEST" } } },
         { text = "What do you dream of, here?", next = "w_dream" },
+        { text = "Ask me what I believe, Framnali.", next = "x5_ask" },
+        { text = "Tell me about the white owl in your dream.", next = "x5_owl" },
         { text = "Stay out of the sun, Framnali.", next = "END" },
       },
     },
@@ -288,6 +364,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Very well, young one. If you could plant one thing in this forest, what would it be, and where would you put it?" },
+      },
+      choices = {
+        { text = "An oak, by the Splintertree gate.", next = "x5_ask2" },
+        { text = "Nothing. The forest doesn't need us.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Either answer has wisdom in it. An oak by the gate would remind every grunt of what we take, and leaving the forest alone would let it heal. I have done both, in my way." },
+      },
+      choices = {
+        { text = "Then let's both plant something.", next = "BACK" },
+        { text = "I'll think on that. May I ask more?", next = "BACK" },
+      },
+    },
+    x5_senani = {
+      lines = {
+        { id = "x5_senani_default", text = "She does. She hunts the old bear and the old cat, as the tauren have always done, and she thanks them both. She says the forest is grieving, and I believe her." },
+      },
+      choices = {
+        { text = "Why stay, if it grieves?", next = "x5_senani2" },
+      },
+    },
+    x5_senani2 = {
+      lines = {
+        { id = "x5_senani2_default", text = "Because Cairne's word holds us here, and because if we leave, there will be no one to plant behind the saws. The Earth Mother does not ask us to run from sorrow, only to tend it." },
+      },
+      choices = {
+        { text = "Then you're doing good work.", next = "BACK" },
+        { text = "Thank you. I have another question.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_tauren", when = { race = "Tauren" }, text = "It is good to see one of the Shu'halo so far from Mulgore. I am Har'alen, and I confess that I have missed the sound of our own speech among all this shouting." },
@@ -307,6 +418,8 @@ P:NPC {
         { text = "The Horde needs this lumber.", next = "lumber" },
         { text = "How does a druid serve here?", next = "druid", when = { class = "DRUID" } },
         { text = "What would you plant, if you could?", next = "w_plant" },
+        { text = "Ask me what I'd plant, Har'alen.", next = "x5_ask" },
+        { text = "Senani Thunderheart feels as you do?", next = "x5_senani" },
         { text = "Walk with the Earth Mother, Har'alen.", next = "END" },
       },
     },
@@ -422,6 +535,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Bored? Oh, terribly. Very well, then. When you die, and you will, would you rather rise as one of us, or stay quietly in the ground?" },
+      },
+      choices = {
+        { text = "I'd rise, if it meant I could fight on.", next = "x5_ask2" },
+        { text = "I'd stay in the ground, thank you.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "How refreshingly decided. Most of the living squirm when I ask, as if I were offering. I'm not, of course; the Dark Lady chooses, not I." },
+      },
+      choices = {
+        { text = "Unlife is still a kind of life.", next = "BACK", reply = "Spoken like someone who hasn't tried it.", fx = { align = { light = -1 } } },
+        { text = "The dead should rest.", next = "BACK", reply = "Some of us would agree, if we could.", fx = { align = { light = 1 } } },
+        { text = "Charming. Something else, then.", next = "BACK" },
+      },
+    },
+    x5_kaylisk = {
+      lines = {
+        { id = "x5_kaylisk_default", text = "She brings me a bowl of soup every evening and sets it in front of me, and I sit with it until it goes cold. She says it's good manners, and I suppose it is." },
+      },
+      choices = {
+        { text = "Why do you let her?", next = "x5_kaylisk2" },
+      },
+    },
+    x5_kaylisk2 = {
+      lines = {
+        { id = "x5_kaylisk2_default", text = "Because it reminds me of a kitchen I used to sit in, a long time ago, with a daughter who would never finish her soup. I don't feel it, but I remember that I would have." },
+      },
+      choices = {
+        { text = "That's kind of Kaylisk.", next = "BACK" },
+        { text = "Let's leave the past alone. Another question.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_scourge", when = { race = "Scourge" }, text = "I am Vera Nightshade, and you find me among allies who would rather I waited outside. We are useful to them, and they are useful to the Dark Lady, and I suppose that is as much friendship as our kind may expect." },
@@ -441,6 +590,8 @@ P:NPC {
         { text = "What do you observe?", next = "observe" },
         { text = "Does the Undercity miss you?", next = "undercity", when = { race = "Scourge" } },
         { text = "What do the living do that amuses you most?", next = "w_amuse" },
+        { text = "Ask me something, Vera. You must be bored.", next = "x5_ask" },
+        { text = "Innkeeper Kaylisk feeds you, even though you don't eat?", next = "x5_kaylisk" },
         { text = "I will leave you to your corner.", next = "END" },
       },
     },
@@ -557,6 +708,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Very well, friend. When you walk the forest here, what do you listen for, the birds or the wind?" },
+      },
+      choices = {
+        { text = "The birds. They tell me when something's near.", next = "x5_ask2" },
+        { text = "The wind. It carries every sound.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Both are wise, and both have saved my life. The birds go silent when an elf scout is near, and the wind carries the smell of a saber long before you see it." },
+      },
+      choices = {
+        { text = "Then I'll listen to both.", next = "BACK" },
+        { text = "Good advice. I've another question.", next = "BACK" },
+      },
+    },
+    x5_grove = {
+      lines = {
+        { id = "x5_grove_default", text = "They do. The trees there are old and straight, and the overseers want them for beams. I have asked them to leave it, for Garn's sake, and they have said they'll think about it, which means no." },
+      },
+      choices = {
+        { text = "What will you do if they cut it?", next = "x5_grove2" },
+      },
+    },
+    x5_grove2 = {
+      lines = {
+        { id = "x5_grove2_default", text = "I will stand in front of the saws, and they will have to move me. I have not decided if that would be wise or foolish, but I know it would be right." },
+      },
+      choices = {
+        { text = "Then I'll stand with you.", next = "BACK", reply = "Thank you, friend. The ancestors will remember.", fx = { align = { honor = 1 } } },
+        { text = "The Horde needs the wood, Feran.", next = "BACK", reply = "It does. But not that wood.", fx = { align = { honor = -1 } } },
+        { text = "Let's speak of lighter things.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_tauren", when = { race = "Tauren" }, text = "Ancestors watch over you, {g:brother|sister}. I am Feran Strongwind, and I keep this camp for the Warsong, though I think of it as keeping an orc from wandering off after her own machine." },
@@ -575,6 +762,8 @@ P:NPC {
         { text = "Gurda seems worried about her machine.", next = "gurda" },
         { text = "A tauren beside a shredder is a strange sight.", next = "strange" },
         { text = "What was Garn like?", next = "w_garn" },
+        { text = "Ask me what I watch for, Feran.", next = "x5_ask" },
+        { text = "Garn's grove. The Warsong want to cut it?", next = "x5_grove" },
         { text = "May the winds favor you, Feran.", next = "END" },
       },
     },
@@ -816,6 +1005,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Very well. What do you fear most in this forest, the elves, the furbolgs, or the things that come out of the barrow at night?" },
+      },
+      choices = {
+        { text = "The elves. They're everywhere.", next = "x5_ask2" },
+        { text = "The barrow things. They're unnatural.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then you're wiser than most of the living who walk past here. Fear keeps you alert, and alert keeps you alive, which is more than I can say for myself." },
+      },
+      choices = {
+        { text = "Fear is useful, then.", next = "BACK" },
+        { text = "Noted. I have another question.", next = "BACK" },
+      },
+    },
+    x5_dordanil = {
+      lines = {
+        { id = "x5_dordanil_default", text = "They send a runner every few days to ask whether we need anything, and the runner never comes closer than the edge of the clearing. Orcs are honest about their disgust, which I prefer to the courtesy of the living who smile and hold their breath." },
+      },
+      choices = {
+        { text = "Does it trouble you, being shunned by your own allies?", next = "x5_dordanil2" },
+      },
+    },
+    x5_dordanil2 = {
+      lines = {
+        { id = "x5_dordanil2_default", text = "Nothing troubles me, which is the whole of my condition. The Horde needs the Dark Lady's apothecaries, and the Dark Lady needs the Horde's axes, and neither side has to like the smell of the other for the bargain to hold." },
+      },
+      choices = {
+        { text = "The Horde is stronger with the Forsaken in it.", next = "BACK", reply = "So the Warchief judged. I hope the Warchief is right.", fx = { align = { order = 1 } } },
+        { text = "A bargain like that won't last.", next = "BACK", reply = "Few bargains do. This one need only outlast the Scourge.", fx = { align = { order = -1 } } },
+        { text = "Enough of the barrow. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Darkslayer Mordenthal. The apothecaries work, and I see that nothing living interrupts them, which in this forest means elves by day and worse things by night." },
@@ -833,6 +1058,8 @@ P:NPC {
         { text = "What worse things come by night?", next = "night" },
         { text = "Darkslayer is a heavy title.", next = "title" },
         { text = "What do you think of this forest?", next = "w_forest" },
+        { text = "Ask me what I fear, Darkslayer.", next = "x5_ask" },
+        { text = "How do the orcs of Splintertree treat your camp?", next = "x5_dordanil" },
         { text = "Guard it well, Darkslayer.", next = "END" },
       },
     },

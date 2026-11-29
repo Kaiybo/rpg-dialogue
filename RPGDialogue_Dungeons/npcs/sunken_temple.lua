@@ -18,6 +18,51 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_ancestor = {
+      lines = {
+        { id = "x6_ancestor_l0", text = "My teacher, a priestess of the Moon who taught me to sing the old songs on the shores of the Well, long ago. She fell in the war against the Legion, and I carried her song with me when the world broke, and I have sung it every Lunar Festival since." },
+      },
+      choices = {
+        { text = "Will you sing it for me?", next = "x6_ancestor2" },
+        { text = "Ten thousand years of the same song. That's devotion.", next = "x6_ancestor2" },
+      },
+    },
+    x6_ancestor2 = {
+      narr = "She hums a few low notes, and the stale air of the temple seems, for a moment, to clear.",
+      lines = {
+        { id = "x6_ancestor2_l0", text = "That is all of it I will give to these walls, child, for they were built for a blood god and do not deserve the rest. Come to the Moonglade one year, and I will sing it all, under the open sky where she taught it to me." },
+      },
+      choices = {
+        { text = "I'll come to the Moonglade.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask you something else, Elder.", next = "BACK" },
+      },
+    },
+    x6_whom = {
+      lines = {
+        { id = "x6_whom_l0", text = "Those who came before you and gave you something you still carry, a name, a craft, a kindness. Tell me, child, is there someone you honour, in the quiet of your own heart?" },
+      },
+      choices = {
+        { text = "My parents. They gave me everything.", next = "x6_whom2", fx = { trait = { kind = 1 } } },
+        { text = "Friends I've lost on the road.", next = "x6_whom2", fx = { trait = { brave = 1 } } },
+        { text = "No one. I made my own way.", next = "x6_whom3", fx = { trait = { independent = 1 } } },
+      },
+    },
+    x6_whom2 = {
+      lines = {
+        { id = "x6_whom2_l0", text = "Then remember them tonight, under the moon, and say their names aloud even if no one hears. The ancestors listen more closely than the living, and they are glad to be remembered by those who still walk the world." },
+      },
+      choices = {
+        { text = "I'll say their names tonight.", next = "BACK" },
+      },
+    },
+    x6_whom3 = {
+      lines = {
+        { id = "x6_whom3_l0", text = "No one walks alone, child, though some walk too fast to see who walks beside them. Look back once, on your next long road, and you may find someone there you did not know to honour." },
+      },
+      choices = {
+        { text = "Perhaps I will. Something else, Elder.", next = "BACK" },
+      },
+    },
     w8_grn = {
       lines = { { id = "w8_grn_a", text = "They do, though they do not speak to me, for they are troubled in their sleep and their eyes see something I cannot. Each festival I sing them an old kaldorei song from before the Sundering, and each year they listen a little less." } },
       choices = {
@@ -52,6 +97,8 @@ P:NPC {
         { text = "Do you remember the old kaldorei?", next = "yold" },
         { text = "Does Hakkar's evil touch the festival?", next = "yhakkar" },
         { text = "Do the green dragons here know you, Elder?", next = "w8_grn" },
+        { text = "Which ancestor do you honour most?", next = "x6_ancestor" },
+        { text = "Whom should I honour, Elder?", next = "x6_whom" },
         { text = "Farewell, elder.", next = "END" },
       },
     },

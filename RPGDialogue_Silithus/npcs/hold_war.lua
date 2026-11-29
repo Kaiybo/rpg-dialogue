@@ -32,6 +32,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_mar = {
+      lines = {
+        { id = "x8_mar_1", text = "She makes very little of it in words, and a great deal of it in maps. Mar'alith sends the scouts into the hives and reads their reports at night by a single candle, and she is the only one at the Hold who knows how bad things truly are." },
+      },
+      choices = {
+        { text = "Does she share what she knows?", next = "x8_mar2" },
+        { text = "A commander who reads by one candle. That's grim.", next = "x8_mar2" },
+        { text = "I'll leave her to her maps. Something else, Windcaller.", next = "BACK" },
+      },
+    },
+    x8_mar2 = {
+      lines = {
+        { id = "x8_mar2_1", text = "With me, and with the Arch Druid when he asks. With the soldiers, not yet, because a soldier who knows too much stops marching. I don't always agree with that, but I have kept the ledgers for her long enough to trust her silences." },
+      },
+      choices = {
+        { text = "Silence can be a kindness, sometimes.", next = "BACK" },
+      },
+    },
+    x8_gate = {
+      lines = {
+        { id = "x8_gate_1", text = "Then everything in my ledger becomes a single line: hold. The qiraji will come out, and the silithid with them, and every soldier in Silithus will be needed on the same dunes at the same time, Horde and Alliance alike." },
+        { id = "x8_gate_2", when = { minLevel = 55 }, text = "Then everything in my ledger becomes a single line: hold, and you'll be on it, {class}, since few at the Hold are as seasoned as you. The qiraji will come out with the silithid behind them, and every soldier in Silithus will stand on the same dunes." },
+      },
+      choices = {
+        { text = "Can the Hold stand against that?", next = "x8_gate2" },
+        { text = "Then the ledgers had better be ready.", next = "x8_gate2" },
+      },
+    },
+    x8_gate2 = {
+      lines = {
+        { id = "x8_gate2_1", text = "The Hold can stand for a while, and a while is all we need if the armies come in time. That is what the war effort is for: so that when the gates open, the reinforcements are already here and not still packing crates in Orgrimmar." },
+      },
+      choices = {
+        { text = "Then let's hope they're already here.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Field Duty") } },
@@ -56,6 +93,8 @@ P:NPC {
         { text = "Who are you fighting, exactly?", next = "enemy" },
         { text = "Where do I get gear for all this?", next = "gear", when = { questDone = TODO_QUEST("Field Duty") } },
         { text = "How do you keep all those lists straight?", next = "w9_lists" },
+        { text = "What does Commander Mar'alith make of the war?", next = "x8_mar" },
+        { text = "What happens if the gates of Ahn'Qiraj open?", next = "x8_gate" },
         { text = "Leave me out of your lists.", next = "END" },
       },
     },
@@ -166,6 +205,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_sides = {
+      lines = {
+        { id = "x8_sides_1", text = "Ravenholdt sells to whoever pays, friend, and whoever doesn't make the mistake of asking where else we've sold. It's not politics, it's craftsmanship: a good poison doesn't care whose blade it's on, and neither does a good rogue." },
+        { id = "x8_sides_2", when = { class = "ROGUE" }, text = "Ravenholdt sells to whoever pays, as you'll know, friend, being in the trade. A good poison doesn't care whose blade it's on, and a good rogue doesn't either, which is why the Manor outlasts every war that passes Alterac." },
+      },
+      choices = {
+        { text = "Isn't that dangerous for you?", next = "x8_sides2" },
+        { text = "Neutral steel is still steel.", next = "x8_sides2" },
+        { text = "Keep your trade secrets. I'll ask something else.", next = "BACK" },
+      },
+    },
+    x8_sides2 = {
+      lines = {
+        { id = "x8_sides2_1", text = "Terribly, which is half the fun. The other half is that both sides need us too much to do anything about it, so they glare at us and buy more. I've been glared at by kings, friend, and it's surprisingly good for business." },
+      },
+      choices = {
+        { text = "Being glared at by kings. That's a career.", next = "BACK", reply = "The finest kind. Pays better than the alternatives, too." },
+      },
+    },
+    x8_scorp = {
+      lines = {
+        { id = "x8_scorp_1", text = "The Stonelash and the Sand Skitterers, both, and I'm disappointed to report that neither is anything special. A nasty sting, a fever, a long sweaty night, but nothing that'd bring down a troll priest, which is why I need the venom from Zul'Gurub." },
+      },
+      choices = {
+        { text = "What makes Venoxis's venom better?", next = "x8_scorp2" },
+        { text = "A disappointed poisoner. That's a frightening thing.", next = "x8_scorp2" },
+      },
+    },
+    x8_scorp2 = {
+      lines = {
+        { id = "x8_scorp2_1", text = "He's turned himself into a serpent with a god's blood in him, friend, and anything with Hakkar's blood in it is more than mere poison. I mean to find out what it does in a vial before anyone has to find out what it does in a vein." },
+      },
+      choices = {
+        { text = "Careful, then. Some things bite back.", next = "BACK", reply = "Everything bites back, friend. That's what the gloves are for." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -186,6 +262,8 @@ P:NPC {
         { text = "Isn't poison a coward's weapon?", next = "coward" },
         { text = "Does Lord Ravenholdt know my name?", next = "ravenholdt", when = { class = "ROGUE" } },
         { text = "You're very cheerful for a poisoner.", next = "w9_cheer" },
+        { text = "Ravenholdt sells to both sides, doesn't it?", next = "x8_sides" },
+        { text = "Have you tried the local scorpid venom?", next = "x8_scorp" },
         { text = "I'll leave you to your vials.", next = "END" },
       },
     },

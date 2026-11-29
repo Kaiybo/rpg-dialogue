@@ -32,6 +32,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_chap = {
+      lines = {
+        { id = "x8_chap_1", text = "Every morning, love, a pot of broth with barley and whatever greens I can get, because the coughing lot can't keep down anything heavier. Sister Rowland says it's doing more good than half her prayers, though I suspect she says that to make me carry the pot up myself." },
+      },
+      choices = {
+        { text = "Is the coughing getting any better?", next = "x8_chap2" },
+        { text = "Broth and prayer together. That's a good pairing.", next = "x8_chap2" },
+        { text = "Bless you for it. Let's talk of something else.", next = "BACK" },
+      },
+    },
+    x8_chap2 = {
+      lines = {
+        { id = "x8_chap2_1", text = "A little, for the ones who came in early, and not at all for the ones who waited. That's the lesson I keep trying to teach the young ones, love: you come down off the line feeling poorly, you come straight to me or the Sister, and you don't play brave about it." },
+      },
+      choices = {
+        { text = "That's sense, and I'll heed it myself.", next = "BACK", reply = "See that you do. I'll have no heroes coughing in my dining hall." },
+      },
+    },
+    x8_skip = {
+      lines = {
+        { id = "x8_skip_1", text = "The Commander, mostly, who takes a bowl to his maps and forgets it's there until it's cold, and Bertrand, who eats standing on his scaffold like a man who's never heard of a table. And the new recruits sometimes, when they're too frightened of the ride to keep anything down." },
+      },
+      choices = {
+        { text = "How do you get them to eat?", next = "x8_skip2" },
+        { text = "You keep a close eye on everyone, don't you?", next = "x8_skip2" },
+      },
+    },
+    x8_skip2 = {
+      lines = {
+        { id = "x8_skip2_1", text = "The Commander I shame into it, the dwarf I bribe with dark ale, and the young ones I just sit with until the bowl's empty. Nobody ever won a fight on an empty belly, love, and I'll not have anybody in Farholde try it." },
+      },
+      choices = {
+        { text = "Farholde's lucky to have you watching.", next = "BACK" },
+        { text = "Shaming the Commander takes nerve.", next = "BACK", reply = "Nerve, love, and a ladle. He knows which one I'd use first." },
+      },
+    },
+
     -- Deeds pass: the scouts the player freed from the Twilight's Shroud.
     dd_cages = {
       lines = { { id = "dc_default", text = "They were, and some of them still are, though they'll mend. The youngest won't talk about the Shroud at all; he only eats and stares at the river, so I keep his bowl full and don't ask him anything." } },
@@ -74,6 +111,8 @@ P:NPC {
         { text = "Do you remember the siege?", next = "siege" },
         { text = "Let me see what you have.", next = "BUSINESS" },
         { text = "What's in the stew today?", next = "w9_stew" },
+        { text = "Do you send food up to Sister Rowland's chapel?", next = "x8_chap" },
+        { text = "Who doesn't eat at your counter, then?", next = "x8_skip" },
         { text = "Thanks, Cassandra.", next = "END" },
       },
     },

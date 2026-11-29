@@ -206,6 +206,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_prep = {
+      lines = {
+        { id = "x4_prep_1", text = "Paint first, mon, white across de eyes so de enemy see de skull before dey see de troll. Den a little rum poured out on de sand for Bwonsamdi, because he be watchin' every fight and it never hurt to say hello." },
+      },
+      choices = {
+        { text = "Does the offering help?", next = "x4_prep2" },
+        { text = "Rum for a loa of death. Fitting.", next = "x4_prep2" },
+        { text = "I'll make my own preparations. Something else.", next = "BACK" },
+      },
+    },
+    x4_prep2 = {
+      lines = {
+        { id = "x4_prep2_1", text = "Gruga still be breathin', mon, so somebody up dere likes him. De orcs laugh at de rum, until one of dem gets a bad wound, and den dey ask Gruga to pour some out for dem too." },
+      },
+      choices = {
+        { text = "Then I'll pour one out myself next time.", next = "BACK", reply = "Ha! Bwonsamdi gonna like you, mon. Not too much, I hope.", fx = { affinity = 1 } },
+        { text = "I'll trust my blade over a loa.", next = "BACK", reply = "Dat be fine too, mon. Bwonsamdi takes de doubters same as de believers." },
+        { text = "I'm Darkspear. I never fight without an offering.", when = { race = "Troll" }, next = "BACK", reply = "Of course you don't, cousin. We were raised right." },
+      },
+    },
+    x4_after = {
+      lines = {
+        { id = "x4_after_1", text = "Go home to Sen'jin Village and fish, mon, and sing de old song de right way for once, wit'out de rude verse about Theramore. Gruga been fightin' since he was a boy watchin' de Kul Tiras ships, and one day he'd like to see a quiet beach." },
+      },
+      choices = {
+        { text = "Do you think that day will come?", next = "x4_after2" },
+        { text = "You'll miss the fighting.", next = "x4_after2" },
+        { text = "A quiet beach sounds good to me too.", next = "BACK" },
+      },
+    },
+    x4_after2 = {
+      lines = {
+        { id = "x4_after2_1", text = "Maybe, maybe not, mon. Gruga think a troll who fights long enough forgets how to stop, and dat be the real danger. What about you, mon, what you gonna do when de fighting's done?" },
+      },
+      choices = {
+        { text = "Fight somewhere else. There's always a war.", next = "BACK", reply = "Ha! Den Gruga will see you on de next beach, mon.", fx = { trait = { brave = 1 } } },
+        { text = "Rest, and never pick up a blade again.", next = "BACK", reply = "A good dream, mon. Gruga hope you get it.", fx = { trait = { kind = 1 } } },
+        { text = "I haven't thought that far.", next = "BACK", reply = "Most don't, mon. Dat's how we all end up here." },
+      },
+    },
     w2song = {
       lines = {
         { id = "w2s_troll", when = { race = "Troll" }, text = "You know we do, mon, and you probably know the words better than half these orcs. Gruga leads the old fishing song from the islands, only we change the fish to humans, and the boats start rockin' before we even leave the dock." },
@@ -244,6 +284,8 @@ P:NPC {
         { text = "Who were the Darkspear before Thrall came?", next = "xpast" },
         { text = "I am a shaman. Do the spirits favour the islands?", when = { class = "SHAMAN" }, next = "xshaman" },
         { text = "Do the Raiders sing before they fight?", next = "w2song" },
+        { text = "How do you prepare before a battle?", next = "x4_prep" },
+        { text = "What will you do when the fighting's done?", next = "x4_after" },
         { text = "Another time, Gruga.", next = "END" },
       },
     },

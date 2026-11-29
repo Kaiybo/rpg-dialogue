@@ -31,6 +31,38 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_line = {
+      lines = { { id = "x7_line_l", text = "Leather, thick and soft both, and that I buy from Una on the middle rise, because she cures it slowly the old way. A helm that turns an axe will still crack the skull beneath it if the lining is poor." } },
+      choices = {
+        { text = "So Una saves as many lives as you do.", next = "x7_line2" },
+        { text = "Let me ask about something else, Orm.", next = "BACK" },
+      },
+    },
+    x7_line2 = {
+      lines = { { id = "x7_line2_l", text = "She would say more, and I would not argue with her, for she is older than me and has a sharper tongue. The iron takes the blow, the leather takes the shock, and the brave takes the credit, which is how it should be." } },
+      choices = {
+        { text = "The brave earns it by standing there.", next = "BACK", reply = "Just so. Neither iron nor leather has ever held a bridge alone." },
+        { text = "Something else, smith.", next = "BACK" },
+      },
+    },
+    x7_steel = {
+      lines = { { id = "x7_steel_l", text = "We were not, and many of us still are not. The orcs taught us to dig and smelt, and Brek Stonehoof teaches mining now on the High Rise, but most of my iron still comes up the Gold Road from Durotar." } },
+      choices = {
+        { text = "Then the orcs keep your forge alive.", next = "x7_steel2" },
+        { text = "I dig my own ore, as it happens.", next = "x7_steel2", when = { profession = "Mining" } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_steel2 = {
+      lines = {
+        { id = "x7_steel2_l", text = "They do, and I do not forget it when I strike. My father carved wood and bone, and I think he would be glad and a little sad to see his son beating out iron that came from the orcs' hills." },
+        { id = "x7_steel2_m", when = { profession = "Mining" }, text = "Then bring me what you dig, if it is good, and I will tell you honestly whether it is. My father carved wood and bone, and he would laugh to see his son judging ore like an orc." },
+      },
+      choices = {
+        { text = "He'd be proud of what you make.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let us speak of other things.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Orm Stonehoof, and I make helms, the kind that turn an axe and remind the one who wears it what it cost. The Earth Mother gives us iron, and I don't care to waste it on the unworthy." },
@@ -52,6 +84,8 @@ P:NPC {
         { text = "I work a forge as well, Orm.", next = "smith", when = { profession = "Blacksmithing" } },
         { text = "A warrior's helm should be earned, then.", next = "earn", when = { class = "WARRIOR" } },
         { text = "Who was the last to earn one of your helms?", next = "w5_last" },
+        { text = "What lines a helm, besides iron?", next = "x7_line" },
+        { text = "Your helms are steel, but tauren were never miners.", next = "x7_steel" },
         { text = "I'll leave you to the forge.", next = "END" },
       },
     },
@@ -155,6 +189,35 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_thrag = {
+      lines = { { id = "x7_thrag_l", text = "Better than he thinks and worse than he says, which is right for his age. He talks to the young ones without stopping, and they learn from him what they would be too frightened to ask me." } },
+      choices = {
+        { text = "Have you told him he's doing well?", next = "x7_thrag2" },
+        { text = "Something else, Karn.", next = "BACK" },
+      },
+    },
+    x7_thrag2 = {
+      lines = { { id = "x7_thrag2_l", text = "Once. He burned his hand the same afternoon because he was too busy grinning. I tell him with my silence now, and he has learned to hear it, mostly." } },
+      choices = {
+        { text = "He'd still like to hear it in words.", next = "BACK", reply = "Perhaps. When he makes his first proper blade, I will say it, and I will say it once." },
+        { text = "Silence is praise enough from you.", next = "BACK" },
+      },
+    },
+    x7_other = {
+      lines = { { id = "x7_other_l", text = "Tent stakes, harness rings for the kodo, and hooks for the lifts, which nobody ever thanks a smith for. Kuruk on the High Rise buys my stakes by the dozen, ever since a storm taught him what goblin iron is worth." } },
+      choices = {
+        { text = "Hooks for the lifts? I'd thank you for those.", next = "x7_other2" },
+        { text = "Plain work for a master smith.", next = "x7_other2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_other2 = {
+      lines = { { id = "x7_other2_l", text = "Plain work is most of the work. A sword is drawn a few times in a lifetime, but a lift hook carries every tauren on this bluff every single day, and if I make it badly, no sword will help them." } },
+      choices = {
+        { text = "Then the plain work matters most.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I'll ride the lift with more faith now.", next = "BACK", reply = "Good. Ride it with your eyes open anyway." },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Karn Stonehoof, and I teach the shaping of metal to anyone willing to sweat for it. Our people came late to the forge, but we have taken to it well, I think." },
@@ -171,6 +234,8 @@ P:NPC {
         { text = "Should I learn armour or weapons?", next = "special", when = { profession = "Blacksmithing" } },
         { text = "An orc taught you? Then you know the old ways.", next = "orc_forge", when = { race = "Orc" } },
         { text = "What do you say to a beginner who hits his own thumb?", next = "w5_thumb" },
+        { text = "How is Thrag coming along as a teacher?", next = "x7_thrag" },
+        { text = "Do you make anything besides weapons and armour?", next = "x7_other" },
         { text = "Farewell, Karn.", next = "END" },
       },
     },
@@ -408,6 +473,38 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_kodo = {
+      lines = { { id = "x7_kodo_l", text = "That's Old Thunder, and she has pulled more wagons down the Gold Road than any kodo alive, and now she's retired and furious about it. She bites because nobody asks her to haul anything any more." } },
+      choices = {
+        { text = "Why not let her haul again?", next = "x7_kodo2" },
+        { text = "I know the feeling. Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_kodo2 = {
+      lines = { { id = "x7_kodo2_l", text = "Her knees are gone, friend, and the road to the Crossroads would finish her. So I let her pull the water cart from the lake each morning, slowly, and she's a different beast for the rest of the day." } },
+      choices = {
+        { text = "Everyone needs work to be proud of.", next = "BACK", reply = "Kodo most of all. They're like old braves that way." },
+        { text = "Something else, Bulrug.", next = "BACK" },
+      },
+    },
+    x7_feed = {
+      lines = { { id = "x7_feed_l", text = "Grass and grain for the kodo, fish from the lake for the cats, and whatever the hunters of the Hunter's Hall have left over for the wolves and boars. The bats are the trouble, because they only want fruit, and fruit does not grow on a bluff." } },
+      choices = {
+        { text = "So where do you find fruit?", next = "x7_feed2" },
+        { text = "What does my companion like best?", next = "x7_feed2", when = { pet = true } },
+        { text = "Never mind the feeding.", next = "BACK" },
+      },
+    },
+    x7_feed2 = {
+      lines = {
+        { id = "x7_feed2_l", text = "From the Darkspear traders who come up from the Barrens, at a price I won't say aloud. A troll's bat once ate a whole basket of it and slept for two days, and its hunter blamed me." },
+        { id = "x7_feed2_p", when = { pet = true }, text = "{pet} likes whatever you are eating, I would guess, and you give it to them too often. Feed them what they would hunt themselves and they will stay sharp, friend; that's the whole trick of it." },
+      },
+      choices = {
+        { text = "Fair enough. Something else.", next = "BACK" },
+        { text = "I'll keep my own supper to myself, then.", next = "BACK", reply = "Ha! You won't, but it's kind of you to try." },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Bulrug, and I keep the stables on the Lower Rise, so if you have a companion who needs rest, I have room. Every beast here is fed before I am, and that has always been my rule." },
@@ -422,6 +519,8 @@ P:NPC {
         { text = "My companion doesn't like the stables.", next = "pet_stable", when = { class = "HUNTER" } },
         { text = "Would you stable a raptor?", next = "raptor", when = { race = "Troll" } },
         { text = "Which beast was hardest to settle up here?", next = "w5_hardest" },
+        { text = "Tell me about the kodo who bites.", next = "x7_kodo" },
+        { text = "What do you feed so many beasts?", next = "x7_feed" },
         { text = "Farewell, Bulrug.", next = "END" },
       },
     },

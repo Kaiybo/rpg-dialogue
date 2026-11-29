@@ -30,6 +30,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_dry = {
+      lines = {
+        { id = "x8_dry_1", text = "Pretty, mon, and very sad, which be a bad mix for a fisherman, because dey sing at de sea at sunset and de fish don't bite after. I took one of dem a basket of shellfish once, to be neighbourly, and she thanked me and put dem all back in de water." },
+      },
+      choices = {
+        { text = "Why would she do that?", next = "x8_dry2" },
+        { text = "A dryad freeing your catch. That's almost funny.", next = "x8_dry2" },
+        { text = "Leave the dryads to their singing. Ask you something else.", next = "BACK" },
+      },
+    },
+    x8_dry2 = {
+      lines = {
+        { id = "x8_dry2_1", text = "She said de little ones had done nothin' to her, mon, so who was she to eat dem? I said dey had done nothin' to me either and I was gonna eat dem anyway, and she looked at me like I was the saddest thing on de whole strand." },
+      },
+      choices = {
+        { text = "She might have a point, Jinar.", next = "BACK", reply = "Maybe, mon, but a point don't fill a belly. Now go fill me some traps." },
+        { text = "Some folk just don't understand a good supper.", next = "BACK", reply = "Ya, mon! Finally somebody talkin' sense on dis beach." },
+      },
+    },
+    x8_cent = {
+      lines = {
+        { id = "x8_cent_1", text = "Not often, mon, because de Magram and de Gelkis be too busy killin' each other up de valley to bother wit' trolls. Sometimes a Gelkis comes wit' a stone charm to trade for fish, and I take it, because a lazy troll don't pick sides in somebody else's war." },
+        { id = "x8_cent_2", when = { race = "Troll" }, text = "Not often, cousin, because de Magram and de Gelkis be too busy killin' each other up de valley. You know how it was on de isles: when two big tribes fight, de smart troll goes fishin' till it be over." },
+      },
+      choices = {
+        { text = "I've been running errands for one of the clans.", next = "x8_cent2" },
+        { text = "Not picking sides is a side too.", next = "x8_cent2" },
+      },
+    },
+    x8_cent2 = {
+      lines = {
+        { id = "x8_cent2_1", text = "Ah, so you be one of dem busy ones, mon, runnin' up and down de hills makin' one clan love you and de other hate you. Just don't bring dem here when dey come to settle it, eh? My hammock only holds one." },
+      },
+      choices = {
+        { text = "I'll keep them away from your hammock.", next = "BACK", reply = "Good, mon, dat be all a troll asks of de world.", fx = { affinity = 1 } },
+        { text = "No promises. Some fights find you anyway.", next = "BACK", reply = "Den I'll sleep wit' one eye open, which be very tirin', mon, so thanks for nothin'." },
+      },
+    },
+
     hu_view = {
       lines = {
         { id = "hum_v_default", text = "Humans? They swim like rocks, mon, all armor and no sense! I seen Kul Tiran sailors go over the side in the old days, and they sink before they even finish yelling." },
@@ -72,6 +111,8 @@ P:NPC {
         { text = "Is the water dangerous?", next = "danger" },
         { text = "I'll get your shellfish.", next = "BUSINESS" },
         { text = "Who gets the shellfish once you have them?", next = "w7_shell" },
+        { text = "What do you make of the dryads down the strand?", next = "x8_dry" },
+        { text = "Do the centaur ever come down to Shadowprey?", next = "x8_cent" },
         { text = "Farewell, Jinar'Zillen.", next = "END" },
       },
     },

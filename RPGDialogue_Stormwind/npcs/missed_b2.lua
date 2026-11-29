@@ -45,6 +45,8 @@ P:NPC {
         { text = "Mages should pay for the damage they cause.", next = "x_stance" },
         { text = "A dwarf would want stronger ale than this.", next = "x_dwarf", when = { race = "Dwarf" } },
         { text = "Erich says mages leave strange tips.", next = "e3_tips" },
+        { text = "What happens at closing time here?", next = "q7_close" },
+        { text = "I'm starving, Steven.", next = "q7_eat" },
         { text = "I'll find a seat. Thanks.", next = "END" },
       },
     },
@@ -127,6 +129,43 @@ P:NPC {
       choices = {
         { text = "Wise of you. Something else.", next = "BACK" },
         { text = "Bad luck is just superstition.", next = "BACK" },
+      },
+    },
+    q7_close = {
+      lines = {
+        { id = "q7_close_l0", text = "I count the mugs, Joachim counts the bottles, and Angus counts his grievances, and then we find out which apprentices are asleep under the benches. The masters at the Sanctum send someone round for the worst of them, usually with a lantern and a disappointed face." },
+      },
+      choices = {
+        { text = "Does an archmage ever come in himself?", next = "q7_close2" },
+        { text = "Counting grievances must take Angus a while.", next = "BACK", reply = "Till dawn, some nights, and he enjoys every one." },
+      },
+    },
+    q7_close2 = {
+      lines = {
+        { id = "q7_close2_l0", text = "Archmage Malin, on the last night of the month, for one glass of Joachim's red and a silver left under it. No apprentice has ever stayed past closing on that night, and I've never had to ask a single one to leave." },
+      },
+      choices = {
+        { text = "A useful sort of regular.", next = "BACK" },
+        { text = "Malin knows his effect, I'd wager. Something else.", next = "BACK" },
+      },
+    },
+    q7_eat = {
+      lines = {
+        { id = "q7_eat_l0", text = "Then you're in the right place, though you'll have to tell me how hungry, because Angus asks and he takes the answer personally. A bowl, a plate or the whole table?" },
+      },
+      choices = {
+        { text = "A bowl's plenty, thanks.", next = "q7_eat2", reply = "A bowl, then, and I'll not tell him you said only." },
+        { text = "The whole table, if he can manage it.", next = "q7_eat2", fx = { trait = { witty = 1 } }, reply = "He can, and he'll want to hear about it after." },
+        { text = "Tell Angus a fellow cook is asking.", next = "q7_eat2", when = { profession = "Cooking" }, reply = "Oh, you've done it now, friend, he'll come out of the kitchen to watch you eat." },
+      },
+    },
+    q7_eat2 = {
+      lines = {
+        { id = "q7_eat2_l0", text = "Angus has a mutton stew on tonight that he's been insulting for three hours, which means it's perfect. Take a seat by the window, away from the mages, because they argue over supper and things tend to fly." },
+      },
+      choices = {
+        { text = "By the window, then.", next = "BACK" },
+        { text = "Flying supper. Noted. One more question.", next = "BACK" },
       },
     },
   },
@@ -314,6 +353,8 @@ P:NPC {
         { text = "Manners are a courtesy, not a duty.", next = "x_stance" },
         { text = "I'm a warrior. Judge my greeting.", next = "x_war", when = { class = "WARRIOR" } },
         { text = "Do you remember the names of those you've judged?", next = "e3_names" },
+        { text = "I'll admit I nearly walked straight past you.", next = "q7_greet" },
+        { text = "Tell me about the trainers inside.", next = "q7_tr" },
         { text = "Good day, Master Wood.", next = "END" },
       },
     },
@@ -400,6 +441,43 @@ P:NPC {
         { text = "Truth should be enough, surely.", next = "BACK" },
       },
     },
+    q7_greet = {
+      lines = {
+        { id = "q7_greet_l0", text = "Most do. Tell me, then, and be honest: when you saw an old man before this door, what did you take him for?" },
+      },
+      choices = {
+        { text = "A doorman, I'm afraid.", next = "q7_greet2", reply = "An honest answer, and a common one." },
+        { text = "A veteran, by the way you stand.", next = "q7_greet2", fx = { trait = { curious = 1 } }, reply = "Then you look at a man's feet before his face, which is a soldier's habit." },
+        { text = "A beggar who'd found a good step.", next = "q7_greet2", fx = { trait = { witty = 1 } }, reply = "I have been called worse, by better recruits." },
+      },
+    },
+    q7_greet2 = {
+      lines = {
+        { id = "q7_greet2_l0", text = "Whatever you thought, you stopped and asked, and that is the lesson half the recruits never learn. A soldier who walks past what he doesn't understand will one day walk past an ambush in the same way." },
+      },
+      choices = {
+        { text = "Stop and ask. I'll remember it.", next = "BACK" },
+        { text = "A hard lesson, kindly given. I have another question.", next = "BACK" },
+      },
+    },
+    q7_tr = {
+      lines = {
+        { id = "q7_tr_l0", text = "Wu Shen teaches the blade as though it were a dance he resents, and Ilsa Corbin teaches the shield as though it were a wall she built herself. Between them they make soldiers out of farm boys in a season, which is quicker than I ever managed." },
+      },
+      choices = {
+        { text = "Do they listen to you?", next = "q7_tr2" },
+        { text = "A dance and a wall. Fine teachers.", next = "BACK" },
+      },
+    },
+    q7_tr2 = {
+      lines = {
+        { id = "q7_tr2_l0", text = "Ilsa disagrees with me on nearly everything, and she is right about half of it, which is a better proportion than most of my old students manage. Wu Shen agrees with everything I say and then does as he pleases, and his recruits live longer than mine did." },
+      },
+      choices = {
+        { text = "Then they've learned from you after all.", next = "BACK" },
+        { text = "Two good trainers is a blessing. Tell me something else.", next = "BACK" },
+      },
+    },
   },
   topics = {
     background = { { id = "tp_bg", text = "I have taught in Old Town since this quarter was rebuilt, and I shall stand here until I cannot." } },
@@ -449,6 +527,8 @@ P:NPC {
         { text = "Fine armour should go to whoever can pay for it.", next = "x_stance" },
         { text = "I'm a blacksmith. What do you look for in a link?", next = "x_smith", when = { profession = "Blacksmithing" } },
         { text = "Can I really mend mail by a campfire?", next = "e3_mend" },
+        { text = "Who are your neighbours in Old Town?", next = "q7_nb" },
+        { text = "What would you say I should wear?", next = "q7_wear" },
         { text = "Good day, Wilhelm.", next = "END" },
       },
     },
@@ -533,6 +613,44 @@ P:NPC {
       choices = {
         { text = "A decent burial for armour. Something else.", next = "BACK" },
         { text = "I'd keep it, shredded or not.", next = "BACK" },
+      },
+    },
+    q7_nb = {
+      lines = {
+        { id = "q7_nb_l0", text = "The Pig and Whistle on one side, which means my apprentices come back from lunch an hour late, and the Command Center across the way, which means half my customers come in straight from Master Wood's step, still standing far too straight." },
+      },
+      choices = {
+        { text = "Do the Langstons buy mail from you?", next = "q7_nb2" },
+        { text = "Customers standing straight are easier to fit.", next = "BACK", reply = "They are, and I've Master Wood to thank for that, though I'll not tell him." },
+      },
+    },
+    q7_nb2 = {
+      lines = {
+        { id = "q7_nb2_l0", text = "Jenn Langston brings round the ale order and leaves with a regular's coat to be mended, since half the barracks owes the Pig and Whistle and pays in coats. I've mended more tavern debts than I can count, and I'm owed a drink for every one." },
+      },
+      choices = {
+        { text = "A fair system, of a sort.", next = "BACK" },
+        { text = "You should collect those drinks. Something else.", next = "BACK" },
+      },
+    },
+    q7_wear = {
+      lines = {
+        { id = "q7_wear_l0", text = "Depends what you do with your hands. Tell me, what's on you now, under the road dust?" },
+      },
+      choices = {
+        { text = "Cloth, and a spell or two.", next = "q7_wear2", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, reply = "Then I can't sell you anything, but I can tell you to stay behind someone who wears mail." },
+        { text = "Leather, so I can move.", next = "q7_wear2", when = { class = { "ROGUE", "DRUID", "HUNTER" } }, reply = "Leather's honest, and it's quiet, which mail will never be." },
+        { text = "Mail, mostly, and plate where I can.", next = "q7_wear2", when = { class = { "WARRIOR", "PALADIN" } }, reply = "Good, then you know the joints are where you die, and that's where my mail goes." },
+        { text = "Whatever I could afford.", next = "q7_wear2", fx = { trait = { practical = 1 } }, reply = "That's what everybody's wearing, friend, whatever they tell you." },
+      },
+    },
+    q7_wear2 = {
+      lines = {
+        { id = "q7_wear2_l0", text = "Whatever you wear, keep it dry, keep it oiled, and never sleep in it if you can help it. Armour you've slept in three nights running starts to think it's your skin, and it rubs like it, too." },
+      },
+      choices = {
+        { text = "Dry, oiled and off at night. Noted.", next = "BACK" },
+        { text = "I'll take that advice. One more question.", next = "BACK" },
       },
     },
   },

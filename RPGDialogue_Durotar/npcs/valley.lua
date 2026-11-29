@@ -1242,6 +1242,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x4_source = {
+      lines = {
+        { id = "x4_source_1", text = "Razor Hill's forge, and the seconds Orgrimmar's smiths won't put on their own racks. A blade with a crooked guard still cuts boar, and a recruit can't tell the difference until he's sold enough hides to care." },
+      },
+      choices = {
+        { text = "So you sell them the rejects.", next = "x4_source2" },
+        { text = "A crooked guard still cuts. Fair enough.", next = "x4_source2" },
+        { text = "I'll check my guard. Something else.", next = "BACK" },
+      },
+    },
+    x4_source2 = {
+      lines = {
+        { id = "x4_source2_1", text = "I sell them what they can afford, which is different. When they come back from the Barrens with real coin, they can buy straight steel in the city and complain about my prices to someone else." },
+      },
+      choices = {
+        { text = "That's honest, in its way.", next = "BACK", reply = "It's business. Honest is extra, and I don't charge for it." },
+        { text = "You could warn them.", next = "BACK", reply = "I do. They never listen, because they want the axe." },
+      },
+    },
+    x4_scrub = {
+      lines = {
+        { id = "x4_scrub_1", text = "They do, and the peons find half of it when they clear the brush, and I buy it back from the peons for a copper and sell it to the next recruit for ten. The scorpids don't seem to mind either way." },
+      },
+      choices = {
+        { text = "That's a tidy profit.", next = "x4_scrub2" },
+        { text = "Selling the same axe twice?", next = "x4_scrub2" },
+        { text = "I'll hold on to mine. Something else.", next = "BACK" },
+      },
+    },
+    x4_scrub2 = {
+      lines = {
+        { id = "x4_scrub2_1", text = "Three times, once. An axe I sold in spring came back to me by midsummer and went out again before the harvest. Tell me, recruit, how many weapons have you lost so far?" },
+      },
+      choices = {
+        { text = "None. I take care of my steel.", next = "BACK", reply = "Then you're the first. Don't make a habit of it, or I'll go hungry.", fx = { trait = { cautious = 1 } } },
+        { text = "One or two. Maybe three.", next = "BACK", reply = "Honest, at least. Check the scrub behind the Den before you buy another.", fx = { trait = { witty = 1 } } },
+        { text = "That's none of your business.", next = "BACK", reply = "Everything you drop is my business, recruit.", fx = { trait = { reserved = 1 } } },
+      },
+    },
     w2wreck = {
       lines = { { id = "w2wk_default", text = "A practice axe with a scorpid still stuck to the head, alive, and the recruit holding it at arm's length asking whether I did repairs. I charged him for the axe and the scorpid both, and I sold the scorpid to Kagil for the plates." } },
       choices = {
@@ -1353,6 +1392,8 @@ P:NPC {
         { text = "I'd guess you don't sell freely to my sort.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Would you arm a Forsaken paladin, Kzan?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "What's the worst state a training weapon has come back in?", next = "w2wreck" },
+        { text = "Where do your weapons come from?", next = "x4_source" },
+        { text = "Your recruits must drop a lot of gear out in the scrub.", next = "x4_scrub" },
         { text = "Back to the scrub, then.", next = "END" },
       },
       again = {

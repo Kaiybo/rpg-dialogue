@@ -38,6 +38,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_food = {
+      lines = {
+        { id = "x6_food_l0", text = "Whatever the ruins give us, which is little. There is a spring beneath the eastern court that the qiraji do not know of, and we have eaten scarab and silithid more often than I will tell you, roasted on fires of their own broken shells." },
+      },
+      choices = {
+        { text = "Scarab. That's grim fare.", next = "x6_food2" },
+        { text = "A hidden spring kept you all alive.", next = "x6_food2" },
+      },
+    },
+    x6_food2 = {
+      lines = {
+        { id = "x6_food2_l0", text = "It is, and you learn to stop tasting it. The first thing I will do outside this wall is eat a moonberry and weep, I think, and my soldiers have promised not to tell the Sentinels that their general wept over fruit." },
+      },
+      choices = {
+        { text = "I'll not tell them either.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_finest = {
+      lines = {
+        { id = "x6_finest_l0", text = "Captain Ithrel, who carries the banner, and who has not missed a dawn watch in all our years here. She lost her sister at the Scarab Wall and has never once spoken of it, and she fights as though the sister were still at her shoulder." },
+      },
+      choices = {
+        { text = "Is there anyone you can send home first?", next = "x6_finest2" },
+        { text = "She sounds like a soldier worth following.", next = "x6_finest2" },
+      },
+    },
+    x6_finest2 = {
+      lines = {
+        { id = "x6_finest2_l0", text = "When this is finished, I will send her first, and she will refuse, and I will order her, and she will obey. That is the one order I have been saving all these years, and I mean to give it." },
+      },
+      choices = {
+        { text = "Then let's finish it.", next = "BACK" },
+        { text = "Something else, General.", next = "BACK" },
+      },
+    },
     w8_keep = {
       lines = { { id = "w8_keep_a", text = "By giving them a reason each morning, and the reason is always the same: the qiraji are still here, and so are we. Kaldorei have long lives and longer memories, and I remind them of every friend we lost at the Scarab Wall." } },
       choices = {
@@ -75,6 +111,8 @@ P:NPC {
         { text = "Cenarion Hold watches Silithus now. Did you know?", next = "hold", when = { class = "DRUID" } },
         { text = "I'd like to see what you have to trade.", next = "BUSINESS" },
         { text = "How do you keep your soldiers fighting after so long?", next = "w8_keep" },
+        { text = "What do your soldiers eat and drink in here?", next = "x6_food" },
+        { text = "Who's the finest soldier left among the Elite?", next = "x6_finest" },
         { text = "I'll keep moving.", next = "END" },
       },
     },

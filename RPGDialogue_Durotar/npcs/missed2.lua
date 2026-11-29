@@ -28,6 +28,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_buy = {
+      lines = {
+        { id = "x4_buy_1", text = "Jark in Razor Hill, when the turnips come up big enough to be worth his while, and the caravans that stop on the road for water. It isn't much, but it pays for seed and a little more, and nobody had to die for it." },
+      },
+      choices = {
+        { text = "Does Jark pay you fairly?", next = "x4_buy2" },
+        { text = "That's a better trade than most.", next = "x4_buy2" },
+        { text = "I'll buy some, if you sell. Something else.", next = "BACK" },
+      },
+    },
+    x4_buy2 = {
+      lines = {
+        { id = "x4_buy2_1", text = "Fairly enough, and he complains about goblins the whole time, which is a fair price for a fair price. I have been paid in worse ways for worse work, {class}." },
+      },
+      choices = {
+        { text = "Then this is the better life.", next = "BACK", reply = "It is. I only wish I had found it sooner." },
+        { text = "You don't sound like you miss the old work.", next = "BACK", reply = "I don't. I miss the young orc who did it, a little, before he learned what it cost." },
+      },
+    },
+    x4_ears = {
+      lines = {
+        { id = "x4_ears_1", text = "I spent many years listening for footsteps in the dark, and the habit stays. I knew you were coming before you came round the house, and I knew which foot you favour." },
+      },
+      choices = {
+        { text = "Which foot do I favour?", next = "x4_ears2" },
+        { text = "That must keep you from sleeping.", next = "x4_ears2" },
+        { text = "I'll walk more carefully, then. Something else.", next = "BACK" },
+      },
+    },
+    x4_ears2 = {
+      lines = {
+        { id = "x4_ears2_1", text = "The right, and you put your weight on the outside of it, like someone who has been running more than walking. A rogue would walk that way if he had been taught badly, and a hunter if he had been taught well." },
+      },
+      choices = {
+        { text = "I'm a rogue, and I was taught well enough.", when = { class = "ROGUE" }, next = "BACK", reply = "Then your teacher was in a hurry. Walk softer, and listen more." },
+        { text = "I'll take that as a compliment.", next = "BACK", reply = "Take it as advice. Compliments are for the young." },
+        { text = "You frighten me a little, old one.", next = "BACK", reply = "Good. Then you'll remember it." },
+      },
+    },
     w2first = {
       lines = { { id = "w2fs_default", text = "Turnips, from seed I traded off a Mulgore caravan. Every one of them came up the size of a pebble and as hard as one, and I ate them anyway, all winter, because I had planted them myself." } },
       choices = {
@@ -59,6 +98,8 @@ P:NPC {
         { text = "What do you think of Harroc?", next = "yharroc" },
         { text = "You were in the old Horde?", next = "yold", when = { race = "Orc" } },
         { text = "What was the first thing you planted here?", next = "w2first" },
+        { text = "Who buys what you grow?", next = "x4_buy" },
+        { text = "Your hearing is sharp for an old orc.", next = "x4_ears" },
         { text = "May your harvest be good, Rokar.", next = "END" },
       },
     },
@@ -146,6 +187,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_harpy = {
+      lines = {
+        { id = "x4_harpy_1", text = "Throw stones at them, and shout, and Rokar comes out with a stick and doesn't say anything at all, and somehow that's what scares them off. They want the seeds, mostly, and the shiny things, and once they took a whole bucket." },
+      },
+      choices = {
+        { text = "How does Rokar scare them without a word?", next = "x4_harpy2" },
+        { text = "A stick against harpies? Bold.", next = "x4_harpy2" },
+        { text = "I'll keep an eye out for them. Something else.", next = "BACK" },
+      },
+    },
+    x4_harpy2 = {
+      lines = {
+        { id = "x4_harpy2_1", text = "I don't know. He just stands there looking at them, and they look back, and then they fly off screaming. I asked him once what he does, and he said he remembers what he used to be, and they can tell." },
+      },
+      choices = {
+        { text = "He was something fearsome once.", next = "BACK", reply = "Everyone says so. I've only ever seen him plant turnips." },
+        { text = "Maybe you'll learn that look one day.", next = "BACK", reply = "I hope not. I don't think it's a good thing to remember." },
+      },
+    },
+    x4_city = {
+      lines = {
+        { id = "x4_city_1", text = "Once, with Rokar, to buy seed in the Drag. It was so loud I couldn't hear myself think, and everyone was in a hurry, and a goblin sold me a hat I didn't need. What is it like to live there?" },
+      },
+      choices = {
+        { text = "Loud and alive. You'd come to love it.", next = "x4_city2", fx = { trait = { charming = 1 } } },
+        { text = "Crowded. You're better off out here.", next = "x4_city2", fx = { trait = { kind = 1 } } },
+        { text = "I'm a farmer myself. I'd rather be here too.", when = { profession = "Herbalism" }, next = "x4_city2" },
+      },
+    },
+    x4_city2 = {
+      lines = {
+        { id = "x4_city2_1", text = "Rokar says the same thing, that the city is for the young and the land is for the patient. I think I'm still young enough to want the city, and patient enough to stay here until I know why." },
+      },
+      choices = {
+        { text = "That's wiser than you think.", next = "BACK", reply = "Rokar says that too. I'm starting to think he's right." },
+        { text = "Go when you're ready.", next = "BACK", reply = "I will. But not before the turnips come in." },
+      },
+    },
     w2dug = {
       lines = { { id = "w2dg_default", text = "A centaur arrowhead, black stone, older than anything I know of, and a boar's skull with a human knife still stuck in it. Rokar looked at the knife a long time and then told me to throw it in the river." } },
       choices = {
@@ -175,6 +254,8 @@ P:NPC {
         { text = "What does Rokar teach you?", next = "yteach" },
         { text = "Show me how to dig.", next = "ydig" },
         { text = "What's the oddest thing you've dug up?", next = "w2dug" },
+        { text = "What do you do when the harpies come down from the canyon?", next = "x4_harpy" },
+        { text = "Have you ever been to Orgrimmar?", next = "x4_city" },
         { text = "Keep digging, Harroc.", next = "END" },
       },
     },

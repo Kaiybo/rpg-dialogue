@@ -304,6 +304,41 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_lands = {
+      lines = { { id = "x7_lands_l", text = "Where they please, which is more than Cairne's people can say. There are Grimtotem in the passes of Stonetalon and on the high mesas of Thousand Needles, and in Feralas too, and none of them wait on an orc's permission to hunt." } },
+      choices = {
+        { text = "I've heard they're none too friendly to travellers.", next = "x7_lands2" },
+        { text = "And do they answer to Magatha?", next = "x7_lands2" },
+        { text = "Let us speak of something else.", next = "BACK" },
+      },
+    },
+    x7_lands2 = {
+      lines = {
+        { id = "x7_lands2_l", text = "They answer to the Grimtotem, and Magatha is the Grimtotem's voice in this city. As for travellers, a stranger who walks into our camps uninvited learns what the plains were like before anyone called them safe." },
+        { id = "x7_lands2_hi", when = { minLevel = 25 }, text = "You have walked through Stonetalon or the Needles yourself, I think, and seen our camps from a distance; wise of you to keep it a distance. Magatha is the Grimtotem's voice in this city, and the camps hear her well enough." },
+      },
+      choices = {
+        { text = "Then I'll keep my distance.", next = "BACK", reply = "Good. It is the one courtesy we ask." },
+        { text = "Threats don't frighten me, Cor.", next = "BACK", reply = "It was not a threat, stranger. It was a description." },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
+    x7_carve = {
+      lines = { { id = "x7_carve_l", text = "The Winterhoof paint their totems for anyone who walks past, and sell them to orcs for coin. A Grimtotem totem is carved for the ones who came before, and it is not a thing for strangers to stare at." } },
+      choices = {
+        { text = "Surely sharing your craft honours your ancestors.", next = "x7_carve2" },
+        { text = "What would a stranger see in one?", next = "x7_carve2" },
+        { text = "Fair enough. Something else.", next = "BACK" },
+      },
+    },
+    x7_carve2 = {
+      lines = { { id = "x7_carve2_l", text = "Our history, as we remember it, not as Cairne's council tells it. The old Winterhoof is a decent carver, I will grant him that, but he paints over what should be cut deep, and the young forget faster for it." } },
+      choices = {
+        { text = "Some things belong to a tribe alone.", next = "BACK", reply = "At last, a stranger who understands something.", fx = { align = { order = 1 } } },
+        { text = "A history hidden from others is soon forgotten.", next = "BACK", reply = "Better forgotten by strangers than twisted by them.", fx = { align = { order = -1 } } },
+        { text = "Let us leave the carvings.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Cor, of the Grimtotem. Our elder Magatha sits among Cairne's council, and we live here because she wishes it, not because we love these crowds." },
@@ -318,6 +353,8 @@ P:NPC {
         { text = "I'm tauren. Do you hate me?", next = "x_ta", when = { race = "Tauren" } },
         { text = "I'm an orc. Do the Grimtotem hate us?", next = "x_orc", when = { race = "Orc" } },
         { text = "What does a Grimtotem see when he watches these bridges?", next = "w5_bridges" },
+        { text = "Where do the rest of the Grimtotem live?", next = "x7_lands" },
+        { text = "Tah Winterhoof says you show your carvings to no outsider.", next = "x7_carve" },
         { text = "I'll walk softly.", next = "END" },
       },
     },
@@ -704,6 +741,36 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_rival = {
+      lines = { { id = "x7_rival_l", text = "Rashona Straglash in Orgrimmar gathers more, and she sends me word of it each season, very politely. Ralston Farnsley in the Undercity gathers less, but he counts every thread, and his ledgers are neater than mine." } },
+      choices = {
+        { text = "So it's a contest between you?", next = "x7_rival2" },
+        { text = "Something else, quartermaster.", next = "BACK" },
+      },
+    },
+    x7_rival2 = {
+      lines = { { id = "x7_rival2_l", text = "A friendly one, and it helps the Horde either way. When a hard winter comes to the Barrens, Rashona and I stop counting and send our bolts wherever the need is, and Farnsley sends his with a note saying exactly how many." } },
+      choices = {
+        { text = "Then let Thunder Bluff take the lead this year.", next = "BACK", reply = "Bring me enough wool and it might, friend. I would like to send Rashona that letter for once." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_where = {
+      lines = { { id = "x7_where_l", text = "Most cloth does, friend; it is taken from bandits and Scourge and worse. Tell me honestly, where did you take the last bundle you brought here?" } },
+      choices = {
+        { text = "From Defias and Syndicate thieves. They won't miss it.", next = "x7_where2", fx = { trait = { witty = 1 } } },
+        { text = "From the Scourge's dead. It felt wrong.", next = "x7_where2", fx = { trait = { cautious = 1 } } },
+        { text = "I'd rather not say where.", next = "x7_where2", fx = { trait = { discreet = 1 } } },
+      },
+    },
+    x7_where2 = {
+      lines = { { id = "x7_where2_l", text = "I wash every bolt in the lake below the bluff before it goes anywhere, three times, so whatever it was, it is the Horde's now. A brave's cloak should carry no memory but the brave's own." } },
+      choices = {
+        { text = "Cloth taken from enemies serves the Horde best.", next = "BACK", reply = "It does. The Horde makes good use of what its enemies leave behind.", fx = { align = { honor = -1 } } },
+        { text = "I'd sooner give cloth I came by honestly.", next = "BACK", reply = "A good thought, and the tribe will remember it. Cloth that is bought or woven counts double in my heart, if not on the ledger.", fx = { align = { honor = 1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Rumstag Proudstrider. I gather cloth for the Horde, wool and silk and mageweave and runecloth, and Thunder Bluff remembers every bundle given." },
@@ -718,6 +785,8 @@ P:NPC {
         { text = "I'm a tailor. What's needed most?", next = "x_tl", when = { profession = "Tailoring" } },
         { text = "I'm tauren. Do we give much?", next = "x_ta", when = { race = "Tauren" } },
         { text = "What's the largest donation you've ever recorded?", next = "w5_largest" },
+        { text = "Do the other cities' quartermasters gather as much as you?", next = "x7_rival" },
+        { text = "Some of my cloth came from strange places.", next = "x7_where" },
         { text = "Let's talk donations.", next = "END" },
       },
     },

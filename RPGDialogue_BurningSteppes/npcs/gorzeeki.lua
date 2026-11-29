@@ -32,6 +32,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_candle = {
+      lines = {
+        { id = "x8_candle_1", text = "Everything, chum, if you make it right! A Doomsday Candle's got black dragonscale in the wax and a wick soaked in ink I brewed myself, and when it burns, any demon that comes near feels like it's being cooked from the inside, which is very bad for them and very good for business." },
+      },
+      choices = {
+        { text = "Where'd you learn to make one?", next = "x8_candle2" },
+        { text = "Demon-cooking candles. Of course you'd sell those.", next = "x8_candle2" },
+        { text = "No candles for me today. Something else, Gorzeeki.", next = "BACK" },
+      },
+    },
+    x8_candle2 = {
+      lines = {
+        { id = "x8_candle2_1", text = "Trial and error, pal, mostly error, and the error part cost me two eyebrows and a very nice hat. Master Mor'zul supplied the demon to test it on, which he says was a privilege, and J'eevee watched from his jar and laughed the whole time." },
+      },
+      choices = {
+        { text = "J'eevee sounds like a tough critic.", next = "BACK", reply = "The toughest, pal, but he never asks for a refund, so I keep him." },
+      },
+    },
+    x8_steed = {
+      lines = {
+        { id = "x8_steed_1", text = "A horse from the Twisting Nether, pal, all fire and hooves and very bad manners, and master Mor'zul teaches warlocks how to call one up and keep it. My part's the inks and the parchment for the ritual, which is a very steady little line of work, I gotta say." },
+        { id = "x8_steed_2", when = { class = "WARLOCK" }, text = "A horse from the Twisting Nether, pal, and you'll want one, I can see it in your eyes. Master Mor'zul teaches the calling and the binding, and I do the inks and the parchment, which is the bit nobody remembers until it smudges." },
+      },
+      choices = {
+        { text = "What happens if the ink smudges?", next = "x8_steed2" },
+        { text = "A demon horse with bad manners. Sounds expensive.", next = "x8_steed2" },
+      },
+    },
+    x8_steed2 = {
+      lines = {
+        { id = "x8_steed2_1", text = "Then the circle breaks and the dreadsteed eats whoever drew it, pal, which is why I use the good stuff and charge accordingly. Master Mor'zul says I'm the only goblin he's ever met who takes quality control seriously, which I think was a compliment." },
+      },
+      choices = {
+        { text = "From Mor'zul, that's practically a medal.", next = "BACK", reply = "Ha! I'll have J'eevee polish it for me." },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -61,6 +98,8 @@ P:NPC {
         { text = "What do you brew for warlocks who need to pass unnoticed?", next = "xpotion", when = { class = "WARLOCK" } },
         { text = "A goblin should be selling, not serving.", next = "xgoblin", when = { race = { "Orc", "Troll", "Tauren", "Scourge" } } },
         { text = "What is this Altar of Storms, anyway?", next = "w9_altar" },
+        { text = "What does a candle have to do with demons?", next = "x8_candle" },
+        { text = "What exactly is a dreadsteed, pal?", next = "x8_steed" },
         { text = "I'll be on my way.", next = "END" },
       },
     },

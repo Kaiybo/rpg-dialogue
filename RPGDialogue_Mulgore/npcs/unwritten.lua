@@ -1145,6 +1145,38 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_lake = {
+      lines = { { id = "x7_lake_l", text = "It is the deepest water in Mulgore, {class}, and the kodo come down to drink from it every evening. The old tale says a bull kodo of stone stood in it once, so big that the first tribes thought it a hill, and the lake keeps its name." } },
+      choices = {
+        { text = "Is there any truth in the tale?", next = "x7_lake2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_lake2 = {
+      lines = { { id = "x7_lake2_l", text = "There is a great grey rock under the water at the west end, and if you squint at it from the shore, it has horns. My father said the Earth Mother put it there so we would never forget that a bull can be patient as stone, and I have tried to be." } },
+      choices = {
+        { text = "You've learned the lesson well, Hulfnar.", next = "BACK", reply = "Slowly, {class}. Like the stone, I learn slowly.", fx = { affinity = 1 } },
+        { text = "I'll look for its horns. Something else?", next = "BACK" },
+      },
+    },
+    x7_baine = {
+      lines = { { id = "x7_baine_l", text = "He is, and that is the High Chieftain's wish. Cairne sent his son to lead Bloodhoof so he would learn the village before the city, and Baine took it to heart; he knows my mother's weaving and my father's bad knee by name." } },
+      choices = {
+        { text = "Will he be a good chieftain one day?", next = "x7_baine2" },
+        { text = "I've worked for Baine. He's fair.", next = "x7_baine2", when = { race = "Tauren" } },
+        { text = "Something else, Hulfnar.", next = "BACK" },
+      },
+    },
+    x7_baine2 = {
+      lines = {
+        { id = "x7_baine2_l", text = "That is far off, and Cairne is strong yet, may the Earth Mother keep him. But Baine listens before he speaks, and in a tauren that is the first sign of a chieftain." },
+        { id = "x7_baine2_t", when = { race = "Tauren" }, text = "He is fair, cousin, and he remembers who helped him, which is the same thing in the end. Cairne is strong yet, may the Earth Mother keep him, but Baine listens before he speaks, and that is the first sign of a chieftain." },
+      },
+      choices = {
+        { text = "A chieftain should listen first.", next = "BACK", reply = "He should. Our people waited a long time for one who would." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Hulfnar Stonetotem, and I was born in a tent not twenty paces from here. My family is of the Stonetotem line, which is no kin to the Grimtotem, whatever the young ones joke." } },
       again = { { id = "h_again", text = "Something else, {class}? Ask; I have nowhere to be, and a tauren who is in no hurry is a tauren at peace." } },
@@ -1155,6 +1187,8 @@ P:NPC {
         { text = "What do you think of the Horde?", next = "xhorde" },
         { text = "You must know the land well, cousin.", next = "xland", when = { race = "Tauren" } },
         { text = "What do you do when there's no trouble?", next = "w7_quiet" },
+        { text = "Tell me about Stonebull Lake.", next = "x7_lake" },
+        { text = "Baine Bloodhoof seems to be everywhere in this village.", next = "x7_baine" },
         { text = "Walk with the Earth Mother.", next = "END" },
       },
     },

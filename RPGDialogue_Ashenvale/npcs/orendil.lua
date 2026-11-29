@@ -32,6 +32,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Forgive me, I was hoping you'd been near Bathran's Haunt, because I need a few strands of the hair-like moss that grows on the stones there. Have you passed that way?" },
+      },
+      choices = {
+        { text = "I've seen the ruins. The Forsaken were digging there.", next = "x5_ask2" },
+        { text = "Not yet. Where exactly is it?", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "North of here, near the Darkshore border, and you'll want to go carefully, for the stones are older than the road. If the Forsaken are there, then something in those ruins matters to them, and I'd rather they didn't find it first." },
+      },
+      choices = {
+        { text = "I'll go and bring you the moss.", next = "BACK" },
+        { text = "I'll keep watch for it. What else?", next = "BACK" },
+      },
+    },
+    x5_sentinels = {
+      lines = {
+        { id = "x5_sentinels_default", text = "Not sick, only worn. They stand the road day and night, and when the Thistlefur come down from the north or the orcs come up from the south, they fight, and then they stand the road again. Sleep is the medicine they need most, and it's the one I can't give them." },
+      },
+      choices = {
+        { text = "What do you give them instead?", next = "x5_sentinels2" },
+      },
+    },
+    x5_sentinels2 = {
+      lines = {
+        { id = "x5_sentinels2_default", text = "A tea of mageroyal and a little earthroot, to steady the hands, and an honest word, which they mostly don't want. I tell them the forest will still be here if they rest a night, and they tell me the orcs won't wait." },
+      },
+      choices = {
+        { text = "They're right. The orcs won't wait.", next = "BACK", reply = "No, they won't. But a tired arrow misses.", fx = { align = { order = -1 } } },
+        { text = "You're right. Rest is part of the fight.", next = "BACK", reply = "I'm glad someone agrees. Tell them, if they'll listen to you.", fx = { align = { order = 1 } } },
+        { text = "They need it. Another question, Orendil.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -60,6 +96,8 @@ P:NPC {
         { text = "Could my healing help the child?", next = "heal_o", when = { class = { "PRIEST", "PALADIN", "SHAMAN", "DRUID" } } },
         { text = "How can I help?", next = "BUSINESS" },
         { text = "Who taught you your healing?", next = "w_teach" },
+        { text = "You keep glancing at my pack. What do you need?", next = "x5_ask" },
+        { text = "The Sentinels here look tired. Are they sick too?", next = "x5_sentinels" },
         { text = "Goodbye, Orendil.", next = "END" },
       },
     },

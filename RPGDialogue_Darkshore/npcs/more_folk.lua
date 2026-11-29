@@ -185,6 +185,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_flour = {
+      lines = {
+        { id = "x5_flour_default", text = "From Menethil, mostly, on the human boats, and a little from Darnassus when the ferry has room. Our own people never grew much grain, so the dwarves laughed when I first asked for a sack, and then they sold me thirty." },
+      },
+      choices = {
+        { text = "And when the boats are late?", next = "x5_flour2" },
+      },
+    },
+    x5_flour2 = {
+      lines = {
+        { id = "x5_flour2_default", text = "Then I bake with acorn meal and moonberry, as my grandmother did, and the sailors complain that it tastes of the forest. I tell them that's what Kalimdor tastes of and they'd best get used to it." },
+      },
+      choices = {
+        { text = "I'd eat the acorn bread gladly.", next = "BACK" },
+        { text = "I'll ask the next sailor. Another question.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Oh, you've caught me. Have you come across from Menethil lately? I want to know if the harbour there's still standing, and if the swamp's still as wet as they say." },
+      },
+      choices = {
+        { text = "It's standing, and wetter than ever.", next = "x5_ask2" },
+        { text = "I came the other way, from Teldrassil.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Well, at least something stays the same, dear. When you see the sailors next, tell them Kyndri's still here and the bread's still warm, and that some of us are waiting on letters." },
+      },
+      choices = {
+        { text = "I'll tell them. Letters do get through.", next = "BACK", reply = "Bless you for saying it.", fx = { align = { light = 1 } } },
+        { text = "Don't count on the sailors to remember.", next = "BACK", reply = "No, but a baker can hope.", fx = { align = { light = -1 } } },
+        { text = "I'll pass it on. Something else?", next = "BACK" },
+      },
+    },
     inn = {
       lines = { { id = "in_default", text = "Every morning, dear. Innkeeper Shaussiy takes two baskets before the first boat, and Taldan pours the drink to go with them. Between the three of us and Allyndia at her stall, nobody leaves Auberdine hungry, which is more than I can say for where they're going." } },
       choices = {
@@ -240,6 +276,8 @@ P:NPC {
         { text = "Sugar in everything? That's a slander on Stormwind.", next = "xhuman", when = { race = "Human" } },
         { text = "I've sailed from Menethil myself. It's a hard crossing.", next = "xdwarf", when = { race = { "Dwarf", "Gnome" } } },
         { text = "Who are you waiting for, really?", next = "w_wait" },
+        { text = "Where does your flour come from, these days?", next = "x5_flour" },
+        { text = "Ask me something, Kyndri. You look like you want to.", next = "x5_ask" },
         { text = "Good day.", next = "END" },
       },
     },
@@ -497,6 +535,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_valdaron = {
+      lines = {
+        { id = "x5_valdaron_default", text = "Valdaron, two doors down, who sells thread and cloth and has opinions about both. He thinks a dyer should dye and leave the weaving to weavers, and I think a thread seller should sell thread and leave the opinions at home." },
+      },
+      choices = {
+        { text = "Do you two ever agree?", next = "x5_valdaron2" },
+      },
+    },
+    x5_valdaron2 = {
+      lines = {
+        { id = "x5_valdaron2_default", text = "About Grondal, always. We both think his lessons are too strict and we both go and stand at the back of them. Valdaron pretends he's there to sell needles." },
+      },
+      choices = {
+        { text = "Grondal must enjoy the audience.", next = "BACK" },
+        { text = "I'll leave you two to it. Something else.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Oh, I've been wondering since you walked in! Not the green, everyone wears green. A deep storm blue, I think, with a silver thread at the cuff, so the eye goes to your hands." },
+        { id = "x5_ask_c1", when = {class = "MAGE"}, text = "You'll want something that hides a scorch mark, so a dark violet, the kind that looks like dusk over the water. Nobody will see the burns." },
+      },
+      choices = {
+        { text = "That sounds handsome. I might come back for it.", next = "x5_ask2" },
+        { text = "I don't care much about colours.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Everyone cares about colours, dear, they only pretend not to. You'll see when you wear the right one and people start looking at you differently." },
+      },
+      choices = {
+        { text = "Maybe you're right.", next = "BACK" },
+        { text = "Something else, Shaldyn.", next = "BACK" },
+      },
+    },
     wearers = {
       lines = { { id = "we_default", text = "Thundris Windweaver has worn the same grey of mine for longer than I care to say, and will not hear of another. The priestesses who come up from Darnassus take the silver, and Grondal Moonbreeze, who teaches the tailors here, buys my offcuts for his students and tells them what I did wrong." } },
       choices = {
@@ -557,6 +631,8 @@ P:NPC {
         { text = "I serve the Temple. I'd wear Elune's silver gladly.", next = "xpriest", when = { class = "PRIEST" } },
         { text = "I pick herbs. Which flower gives the silver?", next = "xherb", when = { profession = "Herbalism" } },
         { text = "What's your favourite colour to dye?", next = "w_fav" },
+        { text = "Valdaron sells the thread, you said.", next = "x5_valdaron" },
+        { text = "What colour would you put me in?", next = "x5_ask" },
         { text = "Good day.", next = "END" },
       },
     },
@@ -639,6 +715,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Show me. Hmm, straight on the belly, ragged at the legs, and you took the tail when you shouldn't have. Better than most, worse than Hollee." },
+        { id = "x5_ask_c1", when = {profession = "Skinning"}, text = "You've done this before, and you know it, so I'll be harder on you than on anyone. The flank is good; the neck is rushed." },
+      },
+      choices = {
+        { text = "How do I fix the legs?", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Cut up and around, not across, and pull the hide toward you, not away. It's a small thing, but it's the difference between a hide I'll pay for and one I'll throw back." },
+      },
+      choices = {
+        { text = "I'll practise. Thank you.", next = "BACK" },
+        { text = "My hides are good enough.", next = "BACK" },
+      },
+    },
+    x5_bears = {
+      lines = {
+        { id = "x5_bears_default", text = "The thistle bears around the Cliffspring have gone foul, and their hides crack and peel no matter how long I brine them. The druids say it's the same sickness as the furbolgs, and that something in the hills is poisoning the land." },
+      },
+      choices = {
+        { text = "Should the sick ones be culled?", next = "x5_bears2" },
+      },
+    },
+    x5_bears2 = {
+      lines = {
+        { id = "x5_bears2_default", text = "Some say so, and some say they should be left to heal on their own. I only know I won't buy a sick hide, and I've told every hunter in Auberdine." },
+      },
+      choices = {
+        { text = "Cull them before it spreads.", next = "BACK", reply = "That's what the hunters say, and I can't say they're wrong.", fx = { align = { light = -1 } } },
+        { text = "Let the druids try to heal them first.", next = "BACK", reply = "I'd like that, if the druids have the time.", fx = { align = { light = 1 } } },
+        { text = "Hard choices. Another question.", next = "BACK" },
+      },
+    },
     hunters = {
       lines = { { id = "hu_default", text = "Every one, and I know them by their cuts. The Sentinels skin clean and fast, the dwarves skin as if they were mining, and the young ones off the boat from Teldrassil apologise to the animal first, which I don't discourage." } },
       choices = {
@@ -694,6 +806,8 @@ P:NPC {
         { text = "I work leather. What's the trick to thistle bear?", next = "xlw", when = { profession = "Leatherworking" } },
         { text = "I hunt these hills. Where are the clean beasts?", next = "xhunter", when = { class = "HUNTER" } },
         { text = "Who's the best skinner on this coast?", next = "w_best" },
+        { text = "Look at my hides, then. Am I a good skinner?", next = "x5_ask" },
+        { text = "Tell me more about the sick bears.", next = "x5_bears" },
         { text = "Good day.", next = "END" },
       },
     },
@@ -976,6 +1090,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_maestra = {
+      lines = {
+        { id = "x5_maestra_default", text = "A Sentinel outpost on Ashenvale's northern edge, where the road from Darkshore comes down into the forest. Delgren the Purifier holds it with too few Sentinels, and he needs every word I carry." },
+      },
+      choices = {
+        { text = "What word does she need?", next = "x5_maestra2" },
+      },
+    },
+    x5_maestra2 = {
+      lines = {
+        { id = "x5_maestra2_default", text = "That the Blackwood are mad, and that the madness is moving south toward the Thistlefur. If the furbolgs of Ashenvale go the same way, Maestra's Post will be fighting on two fronts, and it hasn't the Sentinels for one." },
+      },
+      choices = {
+        { text = "I'll carry the word myself if I must.", next = "BACK" },
+        { text = "They'll hear it. One more question.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Two days, though it feels like ten. I have slept in the roots of that tree with my bow across my knees, and eaten what I could find, and I have not let them pass. Ask me how I feel and I'll tell you that I am fine, because I must be." },
+      },
+      choices = {
+        { text = "You don't have to be fine with me.", next = "x5_ask2" },
+        { text = "Good. A Sentinel holds.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Thank you, either way. I'll be fine when I've slept, and until then I'll be what the road needs. That's what we're trained for." },
+      },
+      choices = {
+        { text = "Then rest, and let me hold for a while.", next = "BACK", reply = "I'll rest when they've stopped coming, and not before.", fx = { align = { honor = 1 } } },
+        { text = "Duty can kill you if you let it.", next = "BACK", reply = "It may, but not today, while you're here.", fx = { align = { honor = -1 } } },
+        { text = "Hold on. Something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") } }, text = "I am Sentinel Aynasha. I was carrying word south to Maestra's Post when the Blackwood set on me. I have driven off two attacks, but my string has parted and I am down to my last arrows. A third is coming, and I cannot meet it alone." },
@@ -995,6 +1145,8 @@ P:NPC {
         { text = "Take half my quiver, Sentinel.", next = "xhunter", when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") }, class = "HUNTER" } },
         { text = "Sister, why were you sent alone?", next = "xnelf", when = { race = "NightElf" } },
         { text = "What will you do, if we survive this?", next = "w_after", when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") } } },
+        { text = "What's at Maestra's Post?", next = "x5_maestra" },
+        { text = "How long have you been holding this road?", next = "x5_ask" },
         { text = "Safe roads, Sentinel.", next = "END", when = { questDone = TODO_QUEST("One Shot. One Kill.") } },
         { text = "Hold fast, Sentinel.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") } } },
       },
@@ -1131,6 +1283,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_sister = {
+      lines = {
+        { id = "x5_sister_default", text = "Ilyara, my elder, who serves the Sisters of Elune in Darnassus. She told me not to come here, and I came anyway, and now she'll be insufferable for a century. I'd give anything to hear her say it." },
+      },
+      choices = {
+        { text = "She'll be glad you're alive.", next = "x5_sister2" },
+      },
+    },
+    x5_sister2 = {
+      lines = {
+        { id = "x5_sister2_default", text = "She will, and then she'll be angry, and then she'll make me tea and pretend she isn't. That's how she has always been, and I wouldn't change her for the world." },
+      },
+      choices = {
+        { text = "Then let's get you home to her.", next = "BACK" },
+        { text = "Soon enough. One more question first.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Then tell me honestly, do you think I was foolish to come here alone? I've been asking myself for three days, and nobody else is here to ask." },
+      },
+      choices = {
+        { text = "Yes. You should have brought help.", next = "x5_ask2" },
+        { text = "No. Someone had to watch them.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "You may be right, or you may be kind, and I suppose I'll find out which once we're out of here. Either way, I learned what the cult is doing, and that has to count for something." },
+      },
+      choices = {
+        { text = "Courage counts more than caution.", next = "BACK", reply = "Then I'll tell Ilyara you said so.", fx = { align = { order = -1 } } },
+        { text = "Caution keeps you alive to be brave later.", next = "BACK", reply = "Ilyara would like you very much.", fx = { align = { order = 1 } } },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, text = "I am Therylune. I came to the Master's Glaive to learn what the Twilight's Hammer wants with it, and I learned instead how quickly they notice a watcher. They have held me here for days. Help me reach the edge of the valley, and I can find my own way after." },
@@ -1150,6 +1338,8 @@ P:NPC {
         { text = "The earth here is in pain. What lies beneath?", next = "xdruid", when = { class = { "DRUID", "SHAMAN" } } },
         { text = "We'll go out the way I came in. Follow my steps.", next = "xrogue", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") }, class = "ROGUE" } },
         { text = "Who will you tell first, once you're free?", next = "w_tell", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } } },
+        { text = "You mentioned a sister.", next = "x5_sister" },
+        { text = "Ask me anything. I'm listening.", next = "x5_ask" },
         { text = "Stay clear of that valley, Therylune.", next = "END", when = { questDone = TODO_QUEST("Therylune's Escape") } },
         { text = "Be ready. I'll get you out.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } } },
       },
@@ -1286,6 +1476,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_harlon = {
+      lines = {
+        { id = "x5_harlon_default", text = "Rivals? Pfah. He makes armour for the elves and I make it for anyone wi' coin, and we cannae agree on how hot a forge ought to be. He comes by of an evenin' and we argue till the fire's out." },
+      },
+      choices = {
+        { text = "What do you argue about, exactly?", next = "x5_harlon2" },
+      },
+    },
+    x5_harlon2 = {
+      lines = {
+        { id = "x5_harlon2_default", text = "Whether a blade ought to be quenched in moonwell water or plain sea water, mostly. He says the moonwell's holy and I say it's wet, and neither of us has budged in a decade." },
+      },
+      choices = {
+        { text = "Holy water won't make a blade better.", next = "BACK", reply = "That's what I keep tellin' him, aye!", fx = { align = { light = -1 } } },
+        { text = "Maybe the moonwell knows something.", next = "BACK", reply = "Och, ye're on his side, then. Well, I'll forgive ye.", fx = { align = { light = 1 } } },
+        { text = "Somethin' else, then.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Let me see yer hands. Hmm, rough but no' a smith's. A good short sword, I'd say, plain and heavy enough to take a knock, wi' no fancy guard to snag on yer cloak." },
+        { id = "x5_ask_c1", when = {race = "Dwarf"}, text = "Ye've the hands o' a hammer-swinger, {g:lad|lass}, so I'd make ye a mace, and I'd make it heavy, and ye'd thank me the first time a murloc came at ye." },
+      },
+      choices = {
+        { text = "No fancy guard at all?", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Fancy guards are for elves who like to look at their swords instead o' usin' them. Ye want somethin' that'll last, and that'll no' rust in this cursed damp." },
+      },
+      choices = {
+        { text = "Plain and lasting. That suits me.", next = "BACK" },
+        { text = "Somethin' else, Delfrum.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Delfrum Flintbeard, smith, late o' Ironforge. I came over on the boat thinkin' the elves might need a nail or two, and found they'd no' had a proper anvil in the town in ten thousand years. So I stayed, and I teach." },
@@ -1307,6 +1533,8 @@ P:NPC {
         { text = "My welds crack in the cold. Why?", next = "xsmith", when = { profession = "Blacksmithing" } },
         { text = "Harlon says you've made his armor better.", next = "xnelf", when = { race = "NightElf" } },
         { text = "What do you miss most about Ironforge?", next = "w_miss" },
+        { text = "You and Harlon Thornguard. Rivals?", next = "x5_harlon" },
+        { text = "What would ye forge for me?", next = "x5_ask" },
         { text = "Keep the fire hot, Delfrum.", next = "END" },
       },
     },
@@ -1442,6 +1670,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_cloak = {
+      lines = {
+        { id = "x5_cloak_default", text = "She wore it for three hundred years, and then she gave it back to me when she retired to Darnassus. It hangs in my workshop now, and I look at it on the mornings when my students frustrate me." },
+      },
+      choices = {
+        { text = "Why does it help?", next = "x5_cloak2" },
+      },
+    },
+    x5_cloak2 = {
+      lines = {
+        { id = "x5_cloak2_default", text = "Because it reminds me that good work outlasts its maker, if it's done well enough. My students will forget my lessons, but their robes will be worn long after." },
+      },
+      choices = {
+        { text = "Then your students are lucky to have you.", next = "BACK" },
+        { text = "A fine cloak. Another question.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "If you will allow me. Hmm, the hem is even, the shoulder is rushed, and you have used a knot where a backstitch would serve. A respectable effort, but not one I would put my name to." },
+        { id = "x5_ask_c1", when = {profession = "Tailoring"}, text = "You are trained, I see, which means I shall be harder on you than I would be on another. The collar is excellent, and the cuffs are not." },
+      },
+      choices = {
+        { text = "Respectable is good enough for me.", next = "x5_ask2" },
+        { text = "Teach me how to do it right, then.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Good enough is the beginning of every bad garment, but I will not lecture you further. Come to a lesson, if you have the time, and I shall show you the backstitch until you dream of it." },
+      },
+      choices = {
+        { text = "Perfection is worth the effort.", next = "BACK", reply = "So I believe, and so few of my students do.", fx = { align = { order = 1 } } },
+        { text = "Good enough has kept me alive.", next = "BACK", reply = "Perhaps. But it will not keep your seams together.", fx = { align = { order = -1 } } },
+        { text = "Something else, Grondal.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Grondal Moonbreeze, and I teach the cutting and sewing of cloth to those in Auberdine who will be corrected. I have taught it since before this town had a dock, and I have seen every mistake that can be made with a needle. I am told I mention them." },
@@ -1463,6 +1728,8 @@ P:NPC {
         { text = "Shaldyn says you're usually right. It annoys her.", next = "xshaldyn", when = { heardLine = "shaldyn.we2_default" } },
         { text = "Teach me that flame-proof hem.", next = "xmage", when = { class = { "MAGE", "WARLOCK" } } },
         { text = "Have you ever been satisfied with a garment?", next = "w_satisfied" },
+        { text = "The cloak you made for the captain. What became of it?", next = "x5_cloak" },
+        { text = "Look at my stitching, then.", next = "x5_ask" },
         { text = "Good day, Grondal.", next = "END" },
       },
     },
@@ -1776,6 +2043,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Aye, I'll ask. Why would any folk sit on a coast this rich in stone and never think to dig it? Ye've travelled, so tell me, is it the same everywhere in Kalimdor?" },
+      },
+      choices = {
+        { text = "The elves don't like to wound the earth.", next = "x5_ask2" },
+        { text = "The orcs dig plenty in the Barrens.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "That's as good an answer as any I've had. Kurdram says the elves think every rock's alive, and I say if it is, it doesnae mind a wee bit o' pickin'." },
+      },
+      choices = {
+        { text = "Every rock might be alive. Respect it.", next = "BACK", reply = "Ye sound like an elf, but aye, I'll tap it gentle.", fx = { align = { light = 1 } } },
+        { text = "Stone is stone. Dig it up.", next = "BACK", reply = "That's the spirit, {g:lad|lass}! Ye'd make a fine Stonehammer.", fx = { align = { light = -1 } } },
+        { text = "Somethin' else, Thelgrum.", next = "BACK" },
+      },
+    },
+    x5_furbolg = {
+      lines = {
+        { id = "x5_furbolg_default", text = "Aye, up north past the Cliffspring, near their old den. A fine wee seam o' copper, right under their feet, and they've gone so mad they attack anyone who comes near it. I've lost two customers to it this season." },
+      },
+      choices = {
+        { text = "Lost them? Dead?", next = "x5_furbolg2" },
+      },
+    },
+    x5_furbolg2 = {
+      lines = {
+        { id = "x5_furbolg2_default", text = "No, no, they came back wi' bruises and no ore, and they've gone back to Ironforge where the tunnels dinnae bite. I'd go myself if my knees were what they were." },
+      },
+      choices = {
+        { text = "I'll try the seam myself.", next = "BACK" },
+        { text = "Lucky customers. What else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Thelgrum Stonehammer. My kinsman Kurdram teaches the minin', and I sell what ye need to do it. We came over thinkin' a whole new continent must be full o' ore, and found the elves had never so much as scratched it." },
@@ -1796,6 +2099,8 @@ P:NPC {
         { text = "Stone does mind, sometimes. We listen for it.", next = "xnelf", when = { race = "NightElf" } },
         { text = "Any word of the League's dig up the coast?", next = "xdwarf", when = { race = { "Dwarf", "Gnome" } } },
         { text = "What's Kurdram like as a teacher?", next = "w_kurdram" },
+        { text = "Ye seem puzzled by this place. Ask me.", next = "x5_ask" },
+        { text = "The furbolgs sit on a copper seam?", next = "x5_furbolg" },
         { text = "Good day, Thelgrum.", next = "END" },
       },
     },

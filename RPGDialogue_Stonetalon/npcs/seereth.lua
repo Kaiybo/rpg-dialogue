@@ -32,6 +32,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_vale = {
+      lines = {
+        { id = "x8_vale_1", text = "Rage, mostly, and a dreadful heat. When the Venture Company's fire swept through, the fire spirits came with it and did not leave, and now they walk the burned ground looking for more to burn, and the earth beneath them cannot rest." },
+        { id = "x8_vale_2", when = { class = "SHAMAN" }, text = "Rage and heat, as you'll feel if you walk there. The fire spirits came with the goblins' blaze and never left, and they walk the black ground looking for more to burn. You may be able to reach them where I could not." },
+      },
+      choices = {
+        { text = "Can they be sent back?", next = "x8_vale2" },
+        { text = "Fire that won't leave. That's a wound that keeps burning.", next = "x8_vale2" },
+        { text = "I'll go to the Vale myself. Something else, Seereth.", next = "BACK" },
+      },
+    },
+    x8_vale2 = {
+      lines = {
+        { id = "x8_vale2_1", text = "Perhaps, by someone stronger than I am. Until then, the best I can do is make offerings at the edge of the Vale and ask the earth spirits to hold the line, and they do, a little, which is why the fire has not spread further." },
+      },
+      choices = {
+        { text = "The earth holds. That's something.", next = "BACK" },
+      },
+    },
+    x8_grim = {
+      lines = {
+        { id = "x8_grim_1", text = "They do, and they listen well, better than I do. But the Grimtotem hate every outsider, orc or tauren or goblin, and they would sooner the whole mountain burn than share it. I asked one of their shamans for counsel once, and he threw a stone at me." },
+      },
+      choices = {
+        { text = "Why do they hate outsiders so?", next = "x8_grim2" },
+        { text = "A stone is an answer of sorts.", next = "x8_grim2" },
+      },
+    },
+    x8_grim2 = {
+      lines = {
+        { id = "x8_grim2_1", text = "Pride, I think, and old grudges that the tauren of Thunder Bluff know better than I do. Magatha is a Grimtotem, I'm told, and she sits in Thunder Bluff, so perhaps not every Grimtotem throws stones. Or perhaps she throws them more quietly." },
+      },
+      choices = {
+        { text = "Quiet stones can hurt worse.", next = "BACK", reply = "They can, so if you ever stand before her, listen carefully to what she does not say." },
+      },
+    },
+
     dd_earthen = {
       lines = {
         { id = "dd_ea_default", text = "That something old was disturbed beneath Boulderslide, and that it is quieter now. The earth spirits don't think in days, as we do, so they speak of it as though it happened a moment ago and also long ago. You did well, though I fear the kobolds will keep digging as long as there are candles to light their way." },
@@ -74,6 +111,8 @@ P:NPC {
         { text = "I hear them too, Seereth.", next = "shaman_s", when = { class = "SHAMAN" } },
         { text = "What can I do?", next = "BUSINESS" },
         { text = "How do you sleep, with the spirits so loud?", next = "w5_sleep" },
+        { text = "What do the spirits feel in the Charred Vale?", next = "x8_vale" },
+        { text = "The Grimtotem hear the land too, don't they?", next = "x8_grim" },
         { text = "May the spirits calm, Seereth.", next = "END" },
       },
     },

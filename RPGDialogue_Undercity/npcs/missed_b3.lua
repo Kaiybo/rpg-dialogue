@@ -27,6 +27,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_houser = {
+      lines = {
+        { id = "x3_houser_1", text = "Every morning, over the roll, when he tells me who's ready and I tell him who's needed, and the two lists have never once matched. He thinks I take his recruits too soon and I think he keeps them too long, and we're both right, which is why the Deathguard still has any." },
+      },
+      choices = {
+        { text = "Do you ever agree on a recruit?", next = "x3_houser2" },
+        { text = "Two lists that never match. Something else, Sergeant.", next = "BACK" },
+      },
+    },
+    x3_houser2 = {
+      lines = {
+        { id = "x3_houser2_1", text = "Once this season, on Alyssa Blaye, who's ready and knows it and is very tiresome about it. Houser says she'll do and I say she goes to the Bulwark first, and neither of us has told her, because we'd like one more week of her thinking she has something to prove." },
+      },
+      choices = {
+        { text = "Let her think it a while longer. Something else.", next = "BACK" },
+        { text = "She'll make you proud, I'd wager.", next = "BACK", reply = "Pride's Houser's department, {class}. I'll settle for her name staying on the roll." },
+      },
+    },
+    x3_post = {
+      lines = {
+        { id = "x3_post_1", text = "Wherever you'd be wasted least, which depends on what you'd say if I asked. So I'm asking: put on the Deathguard's roll tomorrow, {class}, where would you want me to send you?" },
+      },
+      choices = {
+        { text = "The Bulwark, where the fighting is worst.", next = "BACK", reply = "Everyone says that until they've stood a night there. I'll mark you down anyway, and ask again after.", fx = { trait = { brave = 1 } } },
+        { text = "Silverpine. I'd hunt worgen for the Sepulcher.", next = "BACK", reply = "The Sepulcher's always short, and Hadrec would take you gladly, though the worgen would want a word first." },
+        { text = "The city gates. Someone must keep home safe.", next = "BACK", reply = "A sensible choice nobody makes, and the reason the gates are always the best-kept post I have.", fx = { trait = { cautious = 1 } } },
+        { text = "Where would you send me, Sergeant?", next = "x3_post2" },
+      },
+    },
+    x3_post2 = {
+      lines = {
+        { id = "x3_post2_1", text = "Brill, to begin with, because the road from Deathknell needs people who can think and the Scarlets there need people who can fight, and you look as though you might do either. After that, wherever the roll was shortest, which is always the Bulwark, so I'd only be putting off the inevitable." },
+      },
+      choices = {
+        { text = "Then I'll start with Brill. Something else.", next = "BACK" },
+        { text = "As you were, Sergeant.", next = "END" },
+      },
+    },
     w3_four = {
       lines = {
         { id = "w3_four_1", text = "A patrol on the road past Agamand Mills, sent to clear a farmhouse of the mindless dead. They found the dead, and the dead found a Scarlet scouting party already there, and only the horse came back." },
@@ -63,6 +101,8 @@ P:NPC {
         { text = "The Horde could send you soldiers.", next = "horde", when = { race = { "Orc", "Tauren", "Troll" } } },
         { text = "Who were you, before the Deathguard?", next = "sr_before" },
         { text = "You said four names fewer. What happened?", next = "w3_four" },
+        { text = "You and Houser must see a good deal of each other.", next = "x3_houser" },
+        { text = "Where would you post someone like me?", next = "x3_post" },
         { text = "As you were, Sergeant.", next = "END" },
       },
     },
@@ -146,6 +186,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_warlocks = {
+      lines = {
+        { id = "x3_warlocks_1", text = "One or two, who come and turn a medal over in their fingers to see whether anything stirs, and set it down disappointed. A pupil of Richard Kerwin's offered me a silver for the saint's medal that grows warm, and I told him it wasn't for sale, and he hasn't forgiven me." },
+      },
+      choices = {
+        { text = "What would a warlock do with a saint's medal?", next = "x3_warlocks2" },
+        { text = "Saints among warlocks. Odd company. Something else.", next = "BACK" },
+      },
+    },
+    x3_warlocks2 = {
+      lines = {
+        { id = "x3_warlocks2_1", text = "Test it, I suppose, to find what's left of the prayer and whether it can be bent to another use. I'd sooner it stayed in my drawer being uselessly holy, because somebody once wore it over their heart and believed, and that ought to count for something even here." },
+      },
+      choices = {
+        { text = "It counts for something. Something else, Silas.", next = "BACK" },
+        { text = "Let him have it. Belief doesn't last.", next = "BACK", reply = "Perhaps not, but neither does a warlock, in my experience, and the medal will outlast us both." },
+      },
+    },
+    x3_charm = {
+      lines = {
+        { id = "x3_charm_1", text = "Every people I've ever read of, and I'd dearly like to know more of the ones I haven't. Tell me, if you will, what do your people keep close when they're afraid of dying?" },
+      },
+      choices = {
+        { text = "A totem, carved for us by our elders.", next = "BACK", when = { race = "Tauren" }, reply = "Carved by an elder's hand? Then it holds the elder as much as the spirit, I'd think, and I'd guard it as you do." },
+        { text = "A fetish, blessed by the witch doctor.", next = "BACK", when = { race = "Troll" }, reply = "A fetish! I'd give a great deal to see one, though I suspect the loa would not care for my drawer." },
+        { text = "Our weapons. An orc keeps his blade close.", next = "BACK", when = { race = "Orc" }, reply = "A blade as a charm against death. That's the most honest charm I've ever heard of, and the only one that sometimes works." },
+        { text = "Nothing. Charms never saved anyone I knew.", next = "BACK", reply = "No, they seldom did. But people kept them anyway, and I'm more interested in the keeping than the saving.", fx = { trait = { skeptical = 1 } } },
+        { text = "Why do you want to know?", next = "x3_charm2" },
+      },
+    },
+    x3_charm2 = {
+      lines = {
+        { id = "x3_charm2_1", text = "Because every charm in this drawer is a small portrait of someone's fear, and when I know what a people feared, I understand them a little. The Lordaeron ones are all against plague and murrain and failed harvests, which tells you what we were afraid of, and that we were right to be." },
+      },
+      choices = {
+        { text = "A collector of fears. Something else, Silas.", next = "BACK" },
+        { text = "I'll leave you to them, Silas.", next = "END" },
+      },
+    },
     w3_find = {
       lines = {
         { id = "w3_find_1", text = "In the empty houses of Tirisfal, mostly, under floorboards and behind loose bricks where frightened people hid what they loved. The Scarlets find some before me and burn them as heathen, and the Scourge find some and simply walk past, and between the two I get the rest." },
@@ -179,6 +258,8 @@ P:NPC {
         { text = "Is any of this safe to touch?", next = "safe" },
         { text = "Which relic means the most to you?", next = "sz_dear" },
         { text = "Where do you find these relics?", next = "w3_find" },
+        { text = "Do the warlocks take an interest in your relics?", next = "x3_warlocks" },
+        { text = "Every people keeps something against death, I suppose.", next = "x3_charm" },
         { text = "I'll leave you to them.", next = "END" },
       },
     },
@@ -265,6 +346,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_snares = {
+      lines = {
+        { id = "x3_snares_1", text = "In the woods outside the gate, now and then, for rabbits I can't eat and sell to the living along the zeppelin road. It isn't the rabbit I want, it's the morning walk to check the line, because nobody from the city follows me there and nobody shouts." },
+      },
+      choices = {
+        { text = "What's the trick to a good snare?", next = "x3_snares2" },
+        { text = "A quiet morning walk. I understand that. Something else.", next = "BACK" },
+      },
+    },
+    x3_snares2 = {
+      lines = {
+        { id = "x3_snares2_1", text = "Set it where the animal already goes, never where you'd like it to go, and touch nothing near it with bare hands. The same is true of people, I've found, which is why I keep to this quarter, where everyone already goes where they're expected." },
+      },
+      choices = {
+        { text = "Snares and people. A fair comparison. Something else.", next = "BACK" },
+        { text = "I set traps myself.", next = "BACK", when = { class = "HUNTER" }, reply = "Then you'll know a trap set in anger never catches anything. Set them bored, and you'll eat." },
+      },
+    },
+    x3_safe = {
+      lines = {
+        { id = "x3_safe_1", text = "Safe isn't a word I use any more, but I'll grant it's quieter than a ditch with the Scourge passing over it. What about you, {class}: where's the last place you felt truly safe, if you don't mind my asking?" },
+      },
+      choices = {
+        { text = "Home, before I left it.", next = "BACK", reply = "Then hold on to that, and don't go back too soon, because places change faster than the memory of them.", fx = { trait = { honest = 1 } } },
+        { text = "Nowhere. I don't expect to.", next = "BACK", reply = "Good. That's the woods talking, and the woods kept me alive, so I'll not tell you to stop listening.", fx = { trait = { stern = 1 } } },
+        { text = "Why does the question matter to you?", next = "x3_safe2" },
+      },
+    },
+    x3_safe2 = {
+      lines = {
+        { id = "x3_safe2_1", text = "Because the ones who tell me they feel safe everywhere are the ones I wouldn't share a ditch with. You learn quickly, out there, that the person who stays a little afraid is the one who's still there in the morning." },
+      },
+      choices = {
+        { text = "A little fear, then. Something else.", next = "BACK" },
+        { text = "Walk safely, Susan.", next = "END" },
+      },
+    },
     w3_shout = {
       lines = {
         { id = "w3_shout_1", text = "I did, and I'll go on doing it. In the woods the Scourge came to noise like flies to a carcass, and I learned to hate a raised voice the way you'd hate the sound of a trap snapping." },
@@ -298,6 +416,8 @@ P:NPC {
         { text = "Tirisfal's game is poor hunting.", next = "hunter", when = { class = "HUNTER" } },
         { text = "What was Agamand Mills like, before?", next = "st_mills" },
         { text = "You flinched when someone shouted just now.", next = "w3_shout" },
+        { text = "Do you still set snares?", next = "x3_snares" },
+        { text = "Do you feel safe down here, after the woods?", next = "x3_safe" },
         { text = "Walk safely, Susan.", next = "END" },
       },
     },
@@ -381,6 +501,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_order = {
+      lines = {
+        { id = "x3_order_1", text = "By the year the author died, which the apothecaries find maddening and I find perfectly natural, since a book only stops changing once its writer does. It means the Dalaran treatises sit beside Lordaeron herbals of the same plague year, and the two disagree violently, which I enjoy more than I ought." },
+      },
+      choices = {
+        { text = "Where would your own notes go, then?", next = "x3_order2" },
+        { text = "By death year. Morbidly logical. Something else.", next = "BACK" },
+      },
+    },
+    x3_order2 = {
+      lines = {
+        { id = "x3_order2_1", text = "That's a question I've been avoiding, because by my own rule they'd go in the year I died, among the plague writings, and yet I'm still adding to them. I've settled on keeping them in my coat until the matter resolves itself, one way or another." },
+      },
+      choices = {
+        { text = "A shelf for the living dead. Something else, Theodore.", next = "BACK" },
+        { text = "Start a new shelf for the Forsaken.", next = "BACK", reply = "A shelf for authors who died and kept writing. Do you know, I think I shall. It will be a short shelf, for now.", fx = { trait = { curious = 1 } } },
+      },
+    },
+    x3_behind = {
+      lines = {
+        { id = "x3_behind_1", text = "Oh, please don't, since I'll only want to look and then I'll lose my place. But since you've offered, and since I'm curious, is there a red volume on the second shelf down, about this thick, with a broken clasp?" },
+      },
+      choices = {
+        { text = "There is, and the clasp is broken.", next = "BACK", reply = "Then it's still there, and nobody's taken it into the room with the cages. Thank you, truly; that's a treatise on grave moss, and I'd hate to lose it.", fx = { affinity = 1 } },
+        { text = "There's nothing there. The shelf is empty.", next = "BACK", reply = "Is it? You're teasing me, I can tell by the way you said it. I shall assume the volume is safe.", fx = { trait = { witty = 1 } } },
+        { text = "Why don't you just turn round?", next = "x3_behind2" },
+      },
+    },
+    x3_behind2 = {
+      lines = {
+        { id = "x3_behind2_1", text = "Because I promised myself, on my first day here, that I'd learn this shelf by heart before I learned anything else, and I'm on the last row. When I can name every spine without looking, I'll turn round, and I find I'm in no hurry to finish." },
+      },
+      choices = {
+        { text = "Take your time, then. Something else.", next = "BACK" },
+        { text = "I'll leave you to your shelf, Theodore.", next = "END" },
+      },
+    },
     w3_green = {
       lines = {
         { id = "w3_green_1", text = "A Dalaran herbal on peacebloom and its cousins, which some earlier reader has written all over in a very small, very angry hand. He disagrees with nearly every page, and I've begun to think he was right, which is a great nuisance when one is meant to be quoting the book." },
@@ -414,6 +571,8 @@ P:NPC {
         { text = "You never turn round, do you?", next = "turn" },
         { text = "What are you looking up today?", next = "tg_today" },
         { text = "What's in the green volume you left open?", next = "w3_green" },
+        { text = "How do you keep the shelf in order?", next = "x3_order" },
+        { text = "Shall I tell you what's on the shelf behind you?", next = "x3_behind" },
         { text = "I'll leave you to your shelf.", next = "END" },
       },
     },
@@ -500,6 +659,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_name = {
+      lines = {
+        { id = "x3_name_1", text = "Not yet, because Alyssa says you have to earn a name for your blade, and Eldin says naming it is sentimental and statistically pointless. I've been calling it \"Loaf\" in my head, which I'd never say out loud in front of the Sergeant, so please don't repeat it." },
+      },
+      choices = {
+        { text = "What would you call it, once you've earned it?", next = "x3_name2" },
+        { text = "Loaf is a fine name. Something else, Bosk.", next = "BACK" },
+      },
+    },
+    x3_name2 = {
+      lines = {
+        { id = "x3_name2_1", text = "Something brave, like the knights in the old songs, only I don't remember any songs, so I've been listening to the pit crowd instead. They shout \"Tyler\" mostly, which isn't a sword name, so I suppose I'll keep thinking until something comes to me." },
+      },
+      choices = {
+        { text = "It'll come in its own time. Something else.", next = "BACK" },
+        { text = "Keep \"Loaf\". It suits you both.", next = "BACK", reply = "You think so? Alyssa would never let me forget it. All right, Loaf it is, but only between us.", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x3_good = {
+      lines = {
+        { id = "x3_good_1", text = "Do you think so? You look like you've always known how to fight, so tell me true: were you ever as bad as me, at the start?" },
+      },
+      choices = {
+        { text = "Worse. I dropped my sword the first day.", next = "BACK", reply = "Truly? Then there's hope! I've only dropped mine twice, and once was only because Alyssa startled me.", fx = { trait = { kind = 1 } } },
+        { text = "No. Some are born to it.", next = "BACK", reply = "Oh. Well, I suppose somebody has to be, and I suppose it isn't me, so I'll just have to work harder.", fx = { trait = { proud = 1 } } },
+        { text = "What makes you think you're the worst?", next = "x3_good2" },
+      },
+    },
+    x3_good2 = {
+      lines = {
+        { id = "x3_good2_1", text = "Because the Sergeant says so every morning, and Alyssa says so when he isn't there, and even the dummy seems to think so, the way it leans. Eldin says I'm improving by about three parts in a hundred each week, which he meant kindly, though I've no idea if that's good." },
+      },
+      choices = {
+        { text = "Three in a hundred adds up. Keep at it. Something else.", next = "BACK" },
+        { text = "Keep at it, Bosk.", next = "END" },
+      },
+    },
     w3_mates = {
       lines = {
         { id = "w3_mates_1", text = "Well, I think, though Alyssa calls me \"Bread\" and Eldin keeps working out my odds of being killed and then not telling me. We sit together after drill, and they let me talk about dough, which I'm told is very boring." },
@@ -535,6 +731,8 @@ P:NPC {
         { text = "You drop your guard after each swing.", next = "guard", when = { class = { "WARRIOR", "ROGUE", "PALADIN" } } },
         { text = "How are you finding the training?", next = "tb_training" },
         { text = "How do you get on with Alyssa and Eldin?", next = "w3_mates" },
+        { text = "Have you named your sword yet, Bosk?", next = "x3_name" },
+        { text = "You'll get better, Bosk. Everyone does.", next = "x3_good" },
         { text = "Keep at it, Bosk.", next = "END" },
       },
     },
@@ -621,6 +819,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_grin = {
+      lines = {
+        { id = "x3_grin_1", text = "Because it's the only way I can tell I'm still in here, I think, when something hits me and I feel it in my teeth. In the Lich King's ranks nothing hurt and nothing mattered, and now a ghoul's claw rattles my jaw and I could laugh with the joy of it." },
+      },
+      choices = {
+        { text = "Does Edward understand that?", next = "x3_grin2" },
+        { text = "A strange sort of joy. Something else, Tyler.", next = "BACK" },
+      },
+    },
+    x3_grin2 = {
+      lines = {
+        { id = "x3_grin2_1", text = "He says he does, but he never grins, so I'm not sure he does. Edward keeps his face still like a man on parade, and I think he's afraid that if he lets anything out, all the rest of it will come out with it." },
+      },
+      choices = {
+        { text = "Maybe you grin for the both of you. Something else.", next = "BACK" },
+        { text = "Fight well, Tyler.", next = "END" },
+      },
+    },
+    x3_joy = {
+      lines = {
+        { id = "x3_joy_1", text = "Every bout, if I'm honest, and that frightens Edward more than the abomination does. What about you, {class}: do you go looking for the next fight because you need to, or because you like it?" },
+      },
+      choices = {
+        { text = "Because it needs doing. Nothing more.", next = "BACK", reply = "That's Edward's answer, near enough. You'd get on, the pair of you, standing very still together.", fx = { trait = { stern = 1 } } },
+        { text = "Because I love it, same as you.", next = "BACK", reply = "Ha! Then come down on the sand one day and grin with me, and we'll give Gossom something to shout about.", fx = { trait = { brave = 1 } } },
+        { text = "Is it wrong to love it?", next = "x3_joy2" },
+      },
+    },
+    x3_joy2 = {
+      lines = {
+        { id = "x3_joy2_1", text = "Malach says it's dangerous, not wrong, because a man who loves fighting forgets to stop. I tell him that's why I've got Edward, who never forgets anything, and he laughs, which he doesn't do often." },
+      },
+      choices = {
+        { text = "Then keep Edward close. Something else.", next = "BACK" },
+        { text = "Go on, Tyler. The gate's opening.", next = "END" },
+      },
+    },
     w3_best = {
       lines = {
         { id = "w3_best_1", text = "A Hillsbrad militia captain, a big grey-bearded man with a farmer's arms, who came out of that gate shouting his daughter's name and nearly took my head off with a hoe handle. Edward held him and I took him, and the rail cheered, and I didn't feel like cheering at all." },
@@ -678,6 +913,8 @@ P:NPC {
         { text = "Edward says you were a deserter.", next = "ydesert" },
         { text = "What will you do when you stop fighting?", next = "ystop" },
         { text = "Who's the best fighter Malach ever sent against you?", next = "w3_best" },
+        { text = "Why do you grin when something hits you?", next = "x3_grin" },
+        { text = "Do you ever fight just for the love of it?", next = "x3_joy" },
         { text = "Fight well, Tyler.", next = "END" },
       },
     },

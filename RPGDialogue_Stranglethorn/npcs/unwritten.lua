@@ -28,6 +28,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_isle = {
+      lines = { { id = "x7_isle_l", text = "Because from here we can see de smoke over Zul'Gurub, and because de sea is at our back, mon. If de Soulflayer rises before we are ready, de boats will take us home, and de jungle will not." } },
+      choices = {
+        { text = "So you're ready to flee?", next = "x7_isle2" },
+        { text = "A wise place for a watcher.", next = "x7_isle2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_isle2 = {
+      lines = { { id = "x7_isle2_l", text = "Ready, yes, willing, no. De Zandalar did not cross de sea to watch from de water; we came to give de tribes of de world a chance, and if dey take it, de boats will stay on de beach." } },
+      choices = {
+        { text = "Then I'll see that they stay there.", next = "BACK", reply = "De bones said you might say dat. I hope dey were right.", fx = { affinity = 1 } },
+        { text = "Something else, seer.", next = "BACK" },
+      },
+    },
+    x7_kin = {
+      lines = { { id = "x7_kin_l", text = "Falthir, who reads de old relics with his fingers, and Maywiki, who keeps de hexes and de charms. And de warriors, who say little and sharpen much, as warriors do." } },
+      choices = {
+        { text = "Do you all agree about Hakkar?", next = "x7_kin2" },
+        { text = "Falthir lost his eyes to an idol, he says.", next = "x7_kin2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_kin2 = {
+      lines = {
+        { id = "x7_kin2_l", text = "About Hakkar, yes; about what to do, never, mon, and dat is de Zandalar way. Falthir looked into de idol and it took his eyes, and I looked into de bones and dey gave me sight, and neither of us knows which is de better bargain." },
+        { id = "x7_kin2_tr", when = { race = "Troll" }, text = "About Hakkar, yes; about what to do, never, as your own Darkspear elders would understand. Falthir looked into de idol and it took his eyes, and I looked into de bones and dey gave me sight, and neither of us knows which is de better bargain." },
+      },
+      choices = {
+        { text = "Sight that shows you blood seems worse.", next = "BACK", reply = "Some nights I tink so too. Den I see a child of de tribes still alive, and I keep lookin'." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_bone = {
       lines = { { id = "w8_bone_a", text = "Dey do not speak, mon, dey fall, and the way they fall is the whole of de tellin'. Raptor bones for the jungle, shark bones for the sea, and one old finger bone from a Gurubashi priest dat always points the same way, toward the city." } },
       choices = {
@@ -60,6 +93,8 @@ P:NPC {
         { text = "What does the All-Seeing fear?", next = "yfear" },
         { text = "A Darkspear seeks your counsel, elder.", next = "BACK", when = { race = "Troll" }, reply = "Den sit, cousin. De Darkspear be small, but de Zandalar remember dat your tribe never bowed to Hakkar." },
         { text = "How do the bones speak to you, seer?", next = "w8_bone" },
+        { text = "Why did the Zandalar choose Yojamba Isle?", next = "x7_isle" },
+        { text = "Who else of the Zandalar is here with you?", next = "x7_kin" },
         { text = "I'll go to Zul'Gurub.", next = "END" },
       },
     },
@@ -154,6 +189,36 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_seer = {
+      lines = { { id = "x7_seer_l", text = "He sees, and I touch, friend, and we have argued about it for forty years. He tells me de Soulflayer rises, and I tell him de relics in my hands grow warmer every month, and den we both go quiet, because we have said de same ting." } },
+      choices = {
+        { text = "The relics grow warmer?", next = "x7_seer2" },
+        { text = "So you agree, in the end.", next = "x7_seer2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_seer2 = {
+      lines = { { id = "x7_seer2_l", text = "Like a stone left in de sun, but dey have been in de dark for a thousand years. A Hakkari coin should be cold as a grave, and de ones you bring me now are warm as a hand, and dat is all de vision I need." } },
+      choices = {
+        { text = "Then the danger is real.", next = "BACK", reply = "It is, friend. Bring me what you find, and I will tell you how close it is." },
+        { text = "Something else, Falthir.", next = "BACK" },
+      },
+    },
+    x7_isle = {
+      lines = { { id = "x7_isle_l", text = "Salt and wet sand, and de smoke of de cookfires, and under it all de jungle across de water, rotting and growing at once. When de wind turns from Zul'Gurub, it smells of blood, and dat is when I tell de others to sharpen their spears." } },
+      choices = {
+        { text = "You smell blood on the wind?", next = "x7_isle2" },
+        { text = "Do you miss seeing?", next = "x7_isle2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_isle2 = {
+      lines = { { id = "x7_isle2_l", text = "Old blood, from de altars, and a great deal of it. I do not miss seeing, friend; my eyes showed me pretty tings, and my fingers and my nose tell me true ones, and in dis place de true tings matter more." } },
+      choices = {
+        { text = "A fair trade, then.", next = "BACK", reply = "Not fair, but I have made it mine." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_buy = {
       lines = { { id = "w8_buy_a", text = "Not with coin, friend, because de Gurubashi do not trade with de Zandalar any more. Dey send a spy across de water now and den to steal a bijou back, and de Enforcer sends dem home with fewer fingers." } },
       choices = {
@@ -188,6 +253,8 @@ P:NPC {
         { text = "Are you a priest yourself?", next = "xpriest" },
         { text = "I am a troll too, though Darkspear.", next = "BACK", when = { race = "Troll" }, reply = "Darkspear. Yes, I smell de sea on you, and de islands. Your tribe has wandered far from de old ways, but your hands still remember dem." },
         { text = "Do the Gurubashi ever try to buy their relics back?", next = "w8_buy" },
+        { text = "What do you make of Al'tabim's visions?", next = "x7_seer" },
+        { text = "What does this island feel like to you?", next = "x7_isle" },
         { text = "Let me see what you have.", next = "END" },
       },
     },
@@ -1467,6 +1534,40 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_nes = {
+      lines = { { id = "x7_nes_l", text = "De humans who shoot de tigers for their heads and leave de rest for de flies? Se'Jib thinks dey are very good shots and very poor hunters, mon, and de jungle spirits think worse of them than Se'Jib does." } },
+      choices = {
+        { text = "They only want trophies, then.", next = "x7_nes2" },
+        { text = "Do you take what they leave behind?", next = "x7_nes2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_nes2 = {
+      lines = { { id = "x7_nes2_l", text = "When Se'Jib finds a tiger dey have left, Se'Jib takes de hide and says de words dey did not say, so de spirit is not angry with de whole jungle. It is not Se'Jib's kill, but somebody must give de thanks." } },
+      choices = {
+        { text = "A hunt without thanks is just killing.", next = "BACK", reply = "Now you speak like a troll of de old ways.", fx = { align = { light = 1 } } },
+        { text = "A kill is a kill. The spirits can't complain.", next = "BACK", reply = "Dey can, mon, and dey do, and it is always de next hunter who hears it.", fx = { align = { light = -1 } } },
+        { text = "Something else, Se'Jib.", next = "BACK" },
+      },
+    },
+    x7_tools = {
+      lines = {
+        { id = "x7_tools_l", text = "Raptor bone for de needles, ground thin on de river stones, and sinew from de same beast for de thread. Steel needles from de goblins tear de hide, because dey do not belong to it." },
+        { id = "x7_tools_lw", when = { profession = "Leatherworking" }, text = "You use steel, Se'Jib can see from your hands, and dat is fine for de basic cuts. For de tribal way, it is raptor bone ground thin on de river stones, and sinew from de same beast, because steel tears a hide it does not belong to." },
+      },
+      choices = {
+        { text = "The beast stitches itself, in a way.", next = "x7_tools2" },
+        { text = "Bone can't be as strong as steel.", next = "x7_tools2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_tools2 = {
+      lines = { { id = "x7_tools2_l", text = "Dat is it exactly, de beast holds itself together for you, and de leather remembers what it was. Bone breaks, yes, so Se'Jib makes a new needle for every hide, and keeps de old ones in a bag for luck." } },
+      choices = {
+        { text = "A bag of needles for luck. I like that.", next = "BACK", reply = "Se'Jib has three bags now. Luck be heavy, mon." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w8_paint = {
       lines = { { id = "w8_paint_a", text = "Marks of de beast, so de spirit knows whose skin it was, mon, and marks of de hunter, so it knows who to thank. Red from de jungle berries, black from de fire, and white from de bones Se'Jib grinds himself." } },
       choices = {
@@ -1503,6 +1604,8 @@ P:NPC {
         { text = "Do you get along with the orcs?", next = "yorcs" },
         { text = "I'm a leatherworker. What's your secret?", next = "BACK", when = { profession = "Leatherworking" }, reply = "No secret, mon. Cut with de grain, cure slow, and thank de beast. Most forget de last part." },
         { text = "What do you paint on your leather, and why?", next = "w8_paint" },
+        { text = "What do you think of Nesingwary's hunters?", next = "x7_nes" },
+        { text = "What do you sew tribal leather with?", next = "x7_tools" },
         { text = "I'll leave you to it.", next = "END" },
       },
     },
@@ -1595,6 +1698,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_fire = {
+      lines = { { id = "x7_fire_l", text = "Some gnome the Baron hires every year, pal, and every year he loses a different eyebrow. Last year one went sideways into the inn and set the bar on fire, and Skindle charged the gnome for the drinks that burned." } },
+      choices = {
+        { text = "That sounds dangerous.", next = "x7_fire2" },
+        { text = "Why hire him again?", next = "x7_fire2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_fire2 = {
+      lines = { { id = "x7_fire2_l", text = "Because he's cheap, pal, and nobody else will do it! The Baron says a festival without a little fire ain't a festival, and the insurance on this town's already so high it can't get any higher, so it's basically free." } },
+      choices = {
+        { text = "Goblin logic at its finest.", next = "BACK", reply = "Thanks, pal! I'm gonna tell the Baron you said that." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_night = {
+      lines = { { id = "x7_night_l", text = "Me? Best night of the year, pal! But never mind me, how about you, are you enjoying yourself, or are you one of those types who stands at the edge and judges?" } },
+      choices = {
+        { text = "I'm having a fine time, thanks.", next = "x7_night2", fx = { trait = { witty = 1 } } },
+        { text = "I'm keeping an eye on things.", next = "x7_night2", fx = { trait = { cautious = 1 } } },
+        { text = "I'll judge, if you don't mind.", next = "x7_night2", fx = { trait = { stern = 1 } } },
+      },
+    },
+    x7_night2 = {
+      lines = {
+        { id = "x7_night2_l", text = "Ha! Whatever floats your boat, pal, and in Booty Bay that's usually a crate of something stolen. Just don't fall in the water when the fireworks start; the sharks come in close for the noise, and they ain't on holiday." },
+        { id = "x7_night2_d", when = { drunk = true }, text = "Ha! You're half as drunk as me, pal, and that's a compliment. Just don't fall in the water when the fireworks start; the sharks come in close for the noise, and they ain't on holiday." },
+      },
+      choices = {
+        { text = "I'll stay well back from the edge.", next = "BACK", reply = "Smart! Smarter than me. I fell in twice last year." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     w8_club = {
       lines = { { id = "w8_club_a", text = "This beauty? Off a Bloodsail fella who tried to board us from a rowboat, pal, and he left in a hurry without it. I call her Margie, after my first sweetheart, who also hit very hard." } },
       choices = {
@@ -1624,6 +1760,8 @@ P:NPC {
         { text = "Who's the toughest pirate in town?", next = "xpirates" },
         { text = "Goblins and gnomes, eh? Any hard feelings?", next = "BACK", when = { race = "Gnome" }, reply = "Hard feelings? Nah, pal. You build rockets that go up, we build rockets that go boom. Different markets!" },
         { text = "Where'd you get that club, anyway?", next = "w8_club" },
+        { text = "Who makes the fireworks, anyway?", next = "x7_fire" },
+        { text = "So, pal, are you having a good night?", next = "x7_night" },
         { text = "You've had enough. I'm leaving.", next = "END" },
       },
     },

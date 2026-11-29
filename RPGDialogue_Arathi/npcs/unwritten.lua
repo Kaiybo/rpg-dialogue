@@ -21,6 +21,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_nials = {
+      lines = { { id = "q7_nials_l", text = "My supply officer, and the only man in Refuge Pointe who knows where every arrow is. Nials can make a week's rations last a fortnight and never lets the men see how close we come to the bottom of the barrel." } },
+      choices = {
+        { text = "He sounds indispensable.", next = "q7_nials2" },
+        { text = "Good to know. Something else.", next = "BACK" },
+      },
+    },
+    q7_nials2 = {
+      lines = { { id = "q7_nials2_l", text = "He is, and he knows it, which is the trouble. He's also the one who sentenced a sentry to feed a goat for a month after a false alarm, and that goat still follows him round the camp like a deserter looking for pardon." } },
+      choices = {
+        { text = "Every camp needs a goat.", next = "BACK", reply = "So Nials says. I suspect he's grown fond of it, though he'd hang before admitting it." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_camp = {
+      lines = { { id = "q7_camp_l", text = "It was. I stood on its walls as a girl in my first year of service, guarding orcs who'd long since stopped trying to escape. Then Doomhammer and the young warchief came, and the gates broke in a single night." } },
+      choices = {
+        { text = "What do you remember of that night?", next = "q7_camp2" },
+        { text = "Old history. Something else.", next = "BACK" },
+      },
+    },
+    q7_camp2 = {
+      lines = { { id = "q7_camp2_l", text = "That the prisoners didn't run when the gates fell; they stood up straight, every one of them, as if they'd only been waiting to remember how. I've fought orcs ever since, and I've never once forgotten that." } },
+      choices = {
+        { text = "That's a strange thing to admire in an enemy.", next = "BACK", reply = "Perhaps. But I'll take an enemy who stands up over one who crawls, every time." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     w2_maps = {
       lines = {
         { id = "w2_maps_l", text = "That we hold one hill and a farm or two, and everyone else holds the rest. The Syndicate have Stromgarde and Northfold, the ogres have Boulder'gor, the trolls have the eastern hills, and the Forsaken have Go'Shek and Hammerfall's goodwill." },
@@ -79,6 +107,8 @@ P:NPC {
         { text = "How long have you held Refuge Pointe?", next = "ylong" },
         { text = "What do you do when you're not commanding?", next = "yoff" },
         { text = "What do your maps tell you about the Highlands?", next = "w2_maps" },
+        { text = "Who is this Captain Nials you send people to?", next = "q7_nials" },
+        { text = "Hammerfall was a Stromgarde camp once, I hear.", next = "q7_camp" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -567,6 +597,35 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_goat = {
+      lines = { { id = "q7_goat_l", text = "It does, though it wasn't my choosing. I told Elsie about it in a letter, and she wrote back that its name is Sir Whiskers and that it's a knight now, so the whole camp calls it Sir Whiskers." } },
+      choices = {
+        { text = "What does Captain Nials think of that?", next = "q7_goat2" },
+        { text = "A fine name for a goat. Something else.", next = "BACK" },
+      },
+    },
+    q7_goat2 = {
+      lines = { { id = "q7_goat2_l", text = "He pretended not to hear it for a week. Then I caught him at the well, scratching it between the horns and calling it Sir Whiskers when he thought nobody was listening, so I reckon Elsie has won." } },
+      choices = {
+        { text = "Tell Elsie her knight is well.", next = "BACK", reply = "I will. She'll want to know if he's been brave, and I'll tell her he has." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_road = {
+      lines = { { id = "q7_road_l", text = "Quiet as far as the Thandol Span, and then it stops being a road at all. The Dark Iron dwarves blew the great bridge years back, and now you cross to the Wetlands on what's left of it, if your nerve holds." } },
+      choices = {
+        { text = "Why would the Dark Irons blow it?", next = "q7_road2" },
+        { text = "I'll keep my nerve. Something else.", next = "BACK" },
+      },
+    },
+    q7_road2 = {
+      lines = { { id = "q7_road2_l", text = "To cut Ironforge off from the north, the officers say, and it worked well enough. Stromgarde's aid used to come over that bridge, and now it comes by ship or not at all, mostly not at all." } },
+      choices = {
+        { text = "The Dark Irons are no kin of mine. I'm sorry for it.", next = "BACK", when = { race = "Dwarf" }, reply = "I know that, friend. Your Ironforge kin have had worse from them than we have." },
+        { text = "Then the Pointe really does stand alone.", next = "BACK", reply = "Near enough. That's why we hold on so tight." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     w2_night = {
       lines = {
         { id = "w2_night_l", text = "Cold, and loud with things that aren't there. Every owl sounds like a troll and every fox sounds like a Syndicate scout. I've learned to listen for the silence, because that's when something real is moving." },
@@ -616,6 +675,8 @@ P:NPC {
         { text = "What keeps you going?", next = "ygoing" },
         { text = "What's your daughter's name?", next = "ydaughter" },
         { text = "What's a night watch like on the hill?", next = "w2_night" },
+        { text = "That goat by the well must have a name.", next = "q7_goat" },
+        { text = "What's the road south from the Pointe like?", next = "q7_road" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -700,6 +761,35 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_stones = {
+      lines = { { id = "q7_stones_l", text = "They speak, but not kindly. The humans call those rings the Circles of Binding, and the earth beneath them hums like a drum that someone is holding down with both hands." } },
+      choices = {
+        { text = "What is being held down?", next = "q7_stones2" },
+        { text = "I'll keep away from them. Something else.", next = "BACK" },
+      },
+    },
+    q7_stones2 = {
+      lines = { { id = "q7_stones2_l", text = "I do not know, and the spirits will not say, which is the most troubling answer they can give. I gather no hides within sight of those stones, and I would ask you to walk carefully if your road takes you there." } },
+      choices = {
+        { text = "I'll heed your warning, Brumn.", next = "BACK", reply = "Good. Some things are bound for a reason, friend." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_east = {
+      lines = { { id = "q7_east_l", text = "So that An'she finds me first when he rises. On the plains, the whole tribe would greet him together, and here there is only me and the ogres' cookfires on the far hill." } },
+      choices = {
+        { text = "Do you still greet him alone?", next = "q7_east2" },
+        { text = "A good habit. Something else.", next = "BACK" },
+      },
+    },
+    q7_east2 = {
+      lines = { { id = "q7_east2_l", text = "Every morning, with a little water poured on the earth and a word for the Winterhoof far away. The old grunt from Hammerfall came once and stood beside me without speaking, and I think he was greeting something of his own." } },
+      choices = {
+        { text = "May An'she find us both tomorrow, brother.", next = "BACK", when = { race = "Tauren" }, reply = "He will, and he will be glad to see two of the herd where there was one." },
+        { text = "Perhaps I'll join you one morning.", next = "BACK", reply = "You would be welcome. Come before the light, and bring nothing but quiet." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     w2_hides = {
       lines = {
         { id = "w2_hides_l", text = "Raptor, for fire, because the beasts of the Highlands burn hot in the blood. Highland strider for wind. For earth, I go to the ogres' country and take the hides of the boars that dig there, though the ogres do not like it." },
@@ -758,6 +848,8 @@ P:NPC {
         { text = "Where is the Winterhoof tribe?", next = "ytribe" },
         { text = "Do the orcs of Hammerfall visit you?", next = "yorcs" },
         { text = "What hides do you use for your work?", next = "w2_hides" },
+        { text = "Do the elements speak at the standing stones on the hills?", next = "q7_stones" },
+        { text = "Your tent faces east, toward the sunrise.", next = "q7_east" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -1527,6 +1619,34 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q7_axe = {
+      lines = { { id = "q7_axe_l", text = "No. It belonged to the one under the cairn by the road, and I dragged it all the way here on one leg. I sharpen it every morning so it will be ready when I can walk to his grave." } },
+      choices = {
+        { text = "What was his name?", next = "q7_axe2" },
+        { text = "He'd be glad of that. Something else.", next = "BACK" },
+      },
+    },
+    q7_axe2 = {
+      lines = { { id = "q7_axe2_l", text = "Gorrak. He laughed too loud and snored worse, and he carried my crates when my arm was bad last winter without ever mentioning it. An axe on a cairn tells the spirits a warrior lies there, so they will come for him properly." } },
+      choices = {
+        { text = "Then I'll hope your leg mends quickly.", next = "BACK", reply = "So do I. Gorrak has waited long enough, and he was never patient." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_farm = {
+      lines = { { id = "q7_farm_l", text = "From the road, when we carried the crates past. Humans with ploughs and children, nothing in their hands but hoes, and they watched us go by the way you watch a storm you cannot stop." } },
+      choices = {
+        { text = "Did they ever do anything?", next = "q7_farm2" },
+        { text = "Farmers keep their heads down. Something else.", next = "BACK" },
+      },
+    },
+    q7_farm2 = {
+      lines = { { id = "q7_farm2_l", text = "Once a little girl waved at us from the fence, before her mother pulled her inside. Gorrak waved back. He said that was the first human who had ever greeted him without a weapon, and he talked about it all the way to Hammerfall." } },
+      choices = {
+        { text = "Small things matter, even in war.", next = "BACK", reply = "They do. I did not think so before the ridge." },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     w2_ridge = {
       lines = {
         { id = "w2_ridge_l", text = "Short. We were three grunts taking crates down to Hammerfall, and the bolt took me before I saw the crossbow. The other two dragged me behind a rock and held the road until the wind rider came." },
@@ -1591,6 +1711,8 @@ P:NPC {
         { text = "Lok'tar, brother. You'll fight again.", next = "BACK", when = { race = "Orc" }, reply = "Lok'tar. I will, if the doctor stops talking long enough to finish." },
         { text = "What will you do when you're healed?", next = "yhealed" },
         { text = "What was the fight on the ridge like?", next = "w2_ridge" },
+        { text = "That axe beside your cot isn't yours, is it?", next = "q7_axe" },
+        { text = "You said you've seen the Dabyrie farmers.", next = "q7_farm" },
         { text = "Hold on, soldier.", next = "END" },
       },
     },

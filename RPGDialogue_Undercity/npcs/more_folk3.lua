@@ -1194,6 +1194,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_hannah = {
+      lines = {
+        { id = "x3_hannah_1", text = "I did, and the same week a crate of my candles went up, and I've not laughed at anything of hers since. She has the Magic Quarter's custom and I have the travellers', and we keep to our own, but I'll admit I buy my salt from the same man she does, on the same day of the week." },
+      },
+      choices = {
+        { text = "Do you and Hannah ever talk?", next = "x3_hannah2" },
+        { text = "A respectful distance, then. Something else.", next = "BACK" },
+      },
+    },
+    x3_hannah2 = {
+      lines = {
+        { id = "x3_hannah2_1", text = "When a shipment's late we compare notes, and when a warlock's been rude to one of us, we warn the other. She calls it friendship and I call it trade, and I let her call it what she likes, since she's usually right about luck and I'm usually right about warlocks." },
+      },
+      choices = {
+        { text = "Sounds like friendship to me. Something else.", next = "BACK" },
+        { text = "I'll not open anything. Farewell, Thomas.", next = "END" },
+      },
+    },
+    x3_burn = {
+      lines = {
+        { id = "x3_burn_1", text = "That depends what you burn, so tell me plainly, and I'll tell you what you are. Runes, candles, ankhs, or nothing at all?" },
+      },
+      choices = {
+        { text = "Runes. I'd rather open a portal than walk.", next = "BACK", when = { class = "MAGE" }, reply = "Then you're the sort who burns a rune to cross a street. I'll sell you twenty, and judge you for every one." },
+        { text = "Candles, for my prayers.", next = "BACK", when = { class = "PRIEST" }, reply = "A priest of the Forgotten Shadow, or the other sort? Never mind. Candles are honest stock, and so is whoever lights them." },
+        { text = "Soul shards, mostly, which you don't sell.", next = "BACK", when = { class = "WARLOCK" }, reply = "No, I don't, and I'll not start. I'll sell you chalk, and you can find your souls somewhere else." },
+        { text = "Nothing. I fight with steel.", next = "BACK", reply = "Then you're my favourite sort of customer, the one who only comes in out of the rain. Stay as long as you like.", fx = { trait = { practical = 1 } } },
+        { text = "What does it matter what I burn?", next = "x3_burn2" },
+      },
+    },
+    x3_burn2 = {
+      lines = {
+        { id = "x3_burn2_1", text = "Because what a caster burns is the price they've agreed to pay, and I like to know who's paying what before I take their coin. A rune's paid in silver, a candle in patience, and the other things in a coin that doesn't come out of any purse." },
+      },
+      choices = {
+        { text = "Fair enough. Something else.", next = "BACK" },
+        { text = "I'll not open anything. Farewell.", next = "END" },
+      },
+    },
     w3_luck = {
       lines = {
         { id = "w3_luck_1", text = "I touch the counter twice every time, and I'd thank you not to make light of it. I never sell the last candle of a box, I step over the canal grate with my left foot, and I don't say the Lich King's name aloud, because I said it once in the old days and the very next week the plague came to my street." },
@@ -1231,6 +1270,8 @@ P:NPC {
         { text = "What's in the jars?", next = "jars" },
         { text = "I can tell you what the ankh is like.", next = "ankh", when = { class = "SHAMAN" } },
         { text = "Have you any little rituals for luck, Mordan?", next = "w3_luck" },
+        { text = "Hannah Akeley says you laughed at her horseshoe once.", next = "x3_hannah" },
+        { text = "What would you sell someone like me?", next = "x3_burn" },
         { text = "I'll not open anything. Farewell.", next = "END" },
       },
     },

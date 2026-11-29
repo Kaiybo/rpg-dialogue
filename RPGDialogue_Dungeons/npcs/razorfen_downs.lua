@@ -30,6 +30,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_after = {
+      lines = {
+        { id = "x6_after_l0", text = "Leave, quietly, the way I came, and go where my kind are needed next. I am not one for thanks, and the Barrens will be better off remembering the ones who fought beside me than the one who asked them to." },
+      },
+      choices = {
+        { text = "You'd vanish without a word?", next = "x6_after2" },
+        { text = "Where are your kind needed next?", next = "x6_after2" },
+      },
+    },
+    x6_after2 = {
+      lines = {
+        { id = "x6_after2_l0", text = "Wherever the dead creep where they should not, and lately that is too many places to count. I will not tell you more, for the less you know of me, the less the Coldbringer can take from you if he catches you." },
+      },
+      choices = {
+        { text = "Then I won't ask.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_kraul = {
+      lines = {
+        { id = "x6_kraul_l0", text = "Kin to it, but not the same. The Kraul to the north is the old warren of the quilboar, where Charlga Razorflank keeps her own dark rites, and the Downs were their sacred barrows until the Coldbringer made them his." },
+      },
+      choices = {
+        { text = "So the quilboar lost their own holy ground.", next = "x6_kraul2" },
+        { text = "Charlga serves the Scourge too?", next = "x6_kraul2" },
+      },
+    },
+    x6_kraul2 = {
+      lines = {
+        { id = "x6_kraul2_l0", text = "Charlga serves Charlga, as she always has, and she watches the Downs with envy and fear in equal measure. If the lich falls, the quilboar may come back to themselves, a little, and that is the most I hope for them." },
+      },
+      choices = {
+        { text = "A small hope, but a real one.", next = "BACK" },
+        { text = "Something else, Belnistrasz.", next = "BACK" },
+      },
+    },
     w8_watch = {
       lines = { { id = "w8_watch_a", text = "Since the cold first crept south from the barrows, and the thorns began to grey at their tips. I have watched quilboar die and rise, and I have counted every one, and the number grows each night." } },
       choices = {
@@ -58,6 +94,8 @@ P:NPC {
         { text = "There's something unnatural about you, Belnistrasz.", next = "sense", when = { class = { "MAGE", "DRUID", "PRIEST" } } },
         { text = "I'll help you destroy the idol.", next = "BUSINESS" },
         { text = "How long have you watched the Downs?", next = "w8_watch" },
+        { text = "What will you do once the idol is destroyed?", next = "x6_after" },
+        { text = "Is the Razorfen Kraul part of this as well?", next = "x6_kraul" },
         { text = "Not today.", next = "END" },
       },
     },

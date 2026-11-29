@@ -428,6 +428,35 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q7_pupil = {
+      lines = { { id = "q7_pupil_l", text = "One, a stubborn young woman who comes every evening with a candle and a list of words she has failed to pronounce. She is learning Darnassian from a dead man, which she finds romantic and I find exhausting, though I would miss her if she stopped." } },
+      choices = {
+        { text = "Is she any good?", next = "q7_pupil2" },
+        { text = "A loyal student. Something else.", next = "BACK" },
+      },
+    },
+    q7_pupil2 = {
+      lines = { { id = "q7_pupil2_l", text = "Her vowels are dreadful and her grammar is fearless, which is the right way round. In a century or so she will speak it better than most kaldorei, if she lives, and I have told her that, and she cried, which I had not expected." } },
+      choices = {
+        { text = "You've given her something to live for.", next = "BACK", reply = "I have given her homework. Mortals confuse the two very easily." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_hard = {
+      lines = { { id = "q7_hard_l", text = "The old troll tongues, whose words change their meaning with the speaker's rank. My people fought the trolls long before the young races woke, and we never troubled to learn their speech properly, which I now regret for purely scholarly reasons." } },
+      choices = {
+        { text = "Only scholarly reasons?", next = "q7_hard2" },
+        { text = "Even the Highborne have gaps. Something else.", next = "BACK" },
+      },
+    },
+    q7_hard2 = {
+      lines = { { id = "q7_hard2_l", text = "No. A people who will not learn their enemy's words cannot ask for peace in them, and we never did. The Kirin Tor sent me a carved troll stone last spring, and I have read three words of it, and one of them means blood." } },
+      choices = {
+        { text = "Then learn the rest. Understanding is worth the effort.", next = "BACK", reply = "Spoken like a scholar. I will try, though the stone does not seem to want me to.", fx = { align = { light = 1 } } },
+        { text = "Leave it. Some enemies only deserve your silence.", next = "BACK", reply = "Spoken like a Highborne. That is not a compliment, and I think you know it.", fx = { align = { light = -1 } } },
+        { text = "I wouldn't know where to start.", next = "BACK" },
+      },
+    },
     w8_tr = {
       lines = { { id = "w8_tr_a", text = "A door, as it happens, or the lintel of one, carried up from the ruins under the old city in three pieces. It says 'enter and be welcome', and below that, in a smaller and later hand, 'unless you are Harlan', and I have been laughing about it for a week." } },
       choices = {
@@ -471,6 +500,8 @@ P:NPC {
         { text = "Why would a kaldorei be glad to see you?", next = "xnightelf", when = { race = "NightElf" } },
         { text = "What did your people know of magic that we don't?", next = "xmage", when = { class = "MAGE" } },
         { text = "What are you translating at the moment?", next = "w8_tr" },
+        { text = "Do any of the Kirin Tor's apprentices study with you?", next = "q7_pupil" },
+        { text = "What language gives even you trouble?", next = "q7_hard" },
         { text = "I'll leave you to your reading.", next = "END" },
       },
     },

@@ -167,6 +167,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_others = {
+      lines = {
+        { id = "x6_others_l0", text = "They were taken one at a time, to the slaughterhouse past the square, and they never came back the same way. There was a miller from Hearthglen who sang to us at night until his voice gave out, and a girl younger than I am who told me her name was Lena and never said anything else." },
+      },
+      choices = {
+        { text = "Do you know what was done to them?", next = "x6_others2" },
+        { text = "You remembered their names. That matters.", next = "x6_others2" },
+      },
+    },
+    x6_others2 = {
+      lines = {
+        { id = "x6_others2_l0", text = "I heard enough through the walls to know I don't want to know, and I've decided that's allowed. I'll take their names out with me, all of them, and tell them to Anthion, and someone will light a candle for each one in a city that still has candles." },
+      },
+      choices = {
+        { text = "We'll light them together, if you like.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask you something else, Ysida.", next = "BACK" },
+      },
+    },
+    x6_baron = {
+      narr = "She looks away, toward the deeper streets, before she answers.",
+      lines = {
+        { id = "x6_baron_l0", text = "Courteous, which is the worst of it. He wore his armour like a nobleman wears a coat and spoke to me as if we were at a garden party, and he'd ask how I'd slept before he chose who would go to the slaughterhouse that day." },
+      },
+      choices = {
+        { text = "He was a noble of Lordaeron once.", next = "x6_baron2" },
+        { text = "Courtesy from a monster. That's cruel.", next = "x6_baron2" },
+      },
+    },
+    x6_baron2 = {
+      lines = {
+        { id = "x6_baron2_l0", text = "He told me so himself, as though I should be honoured. He said he'd made his choice before the plague came, that he gave his house to the Cult willingly, and that the Scourge had made him greater than any king, and he laughed when he said it." },
+      },
+      choices = {
+        { text = "Then he chose this. He'll answer for it.", next = "BACK" },
+        { text = "I'll remember that when I face him.", next = "BACK" },
+      },
+    },
     w8_sane = {
       lines = { { id = "w8_sane_a", text = "I recited the names of every street in Stratholme, from the gate to the cathedral, and then the names of the bakers on each one. When I forgot one, I cried, and when I remembered it, I started over." } },
       choices = {
@@ -200,6 +237,8 @@ P:NPC {
         { text = "May the Light give you strength, Ysida.", next = "light", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "What will you do, once you're free?", next = "yfree" },
         { text = "How did you stay sane in that cage?", next = "w8_sane" },
+        { text = "What happened to the others in the cages?", next = "x6_others" },
+        { text = "What is Baron Rivendare like, up close?", next = "x6_baron" },
         { text = "Let's get you out of here.", next = "END" },
       },
     },

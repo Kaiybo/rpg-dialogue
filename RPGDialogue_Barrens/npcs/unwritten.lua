@@ -434,6 +434,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_fetish = {
+      lines = {
+        { id = "x4_fetish_1", text = "De little kodo, mon, carved from a thorn root, for safe travel on de Gold Road. De grunts say dey don't believe in de loa, an' den dey buy two, one for dem an' one for de wolf." },
+      },
+      choices = {
+        { text = "Do the fetishes work?", next = "x4_fetish2" },
+        { text = "The grunts believe more than they say.", next = "x4_fetish2" },
+        { text = "I'll pass on the fetish. Something else.", next = "BACK" },
+      },
+    },
+    x4_fetish2 = {
+      lines = {
+        { id = "x4_fetish2_1", text = "Dey work if you believe, mon, an' if you don't, dey still make a good thing to hold when de centaur come over de hill. A grunt holdin' somethin' don't drop his axe, an' dat be magic enough." },
+      },
+      choices = {
+        { text = "I'll take one, then.", next = "BACK", reply = "Two, mon, one for you an' one for whoever walks beside you.", fx = { affinity = 1 } },
+        { text = "I'm Darkspear. I carve my own.", when = { race = "Troll" }, next = "BACK", reply = "Den carve me one, cousin, an' I'll sell it to de orcs for double." },
+        { text = "Clever business, troll.", next = "BACK", reply = "De loa be clever too, mon. Dey taught me." },
+      },
+    },
+    x4_wall = {
+      lines = {
+        { id = "x4_wall_1", text = "Orc grunts, mostly, an' a tauren brave or two who stand so still you forget dey be there. Thork sets de watches, an' he puts de troll where de wind blows hardest, 'cause he says I complain less dan de orcs." },
+      },
+      choices = {
+        { text = "Do you complain less?", next = "x4_wall2" },
+        { text = "Thork seems to know his people.", next = "x4_wall2" },
+        { text = "I'll take a turn on watch some night. Something else.", next = "BACK" },
+      },
+    },
+    x4_wall2 = {
+      lines = {
+        { id = "x4_wall2_1", text = "I complain more, mon, but quieter, so he don't hear it. De tauren don't complain at all, an' de orcs complain about everything, an' between us de wall gets watched. You ever stood watch on a wall?" },
+      },
+      choices = {
+        { text = "Many nights, and I'd do it again.", next = "BACK", reply = "Den you know de cold, mon, an' how loud de quiet gets.", fx = { trait = { brave = 1 } } },
+        { text = "Never. I'd rather be out on the road.", next = "BACK", reply = "Dat be where de trouble is, mon. Bring some back for me.", fx = { trait = { curious = 1 } } },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Grenthar, of de Darkspear. I watch the road for the Crossroads, and anything dat come over the hill with bad intent gets an axe to think about." },
@@ -450,6 +489,8 @@ P:NPC {
         { text = "Have you killed many raiders?", next = "xraiders" },
         { text = "Tell me about Zalazane.", next = "xzala", when = { race = "Troll" } },
         { text = "What do you do on the quiet nights?", next = "w5_quiet" },
+        { text = "Which of your fetishes sells best to the grunts?", next = "x4_fetish" },
+        { text = "Who else keeps this wall with you?", next = "x4_wall" },
         { text = "Stay sharp.", next = "END" },
       },
     },
@@ -2497,6 +2538,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_capt = {
+      lines = {
+        { id = "x4_capt_1", text = "Loud, for one thing, and he counts the shovels every night like we're like to eat them. Captain Hammertoe was a soldier before he was a digger, and he runs the excavation like a siege, with sentries and earthworks and a horn for every hour." },
+      },
+      choices = {
+        { text = "Is he good at it?", next = "x4_capt2" },
+        { text = "Sounds like he expects trouble.", next = "x4_capt2" },
+        { text = "I'll stay out of his sight. Something else.", next = "BACK" },
+      },
+    },
+    x4_capt2 = {
+      lines = {
+        { id = "x4_capt2_1", text = "He's good at keepin' us alive, which is the main thing out here. The tauren hate us, the quilboar hate everyone, and there's things comin' up out of the deep cuts that nobody's put a name to yet. I'd not want his job." },
+      },
+      choices = {
+        { text = "Things coming up out of the cuts?", next = "BACK", reply = "Aye, wee clicking things in the dark. The captain says they're beetles, and I say beetles don't come that size.", fx = { trait = { curious = 1 } } },
+        { text = "Then you're lucky to have him.", next = "BACK", reply = "Aye, I am, though I'd never tell him so." },
+      },
+    },
+    x4_horde = {
+      lines = {
+        { id = "x4_horde_1", text = "I'm a digger, {g:lad|lass}, not a rifleman, and you've no' drawn on me yet. If the Horde wanted me dead, there's easier ways than a chat by a trench, so I'll talk till you show me otherwise." },
+      },
+      choices = {
+        { text = "Not all dwarves think like you.", next = "x4_horde2" },
+        { text = "Fair enough. I've no quarrel with diggers.", next = "x4_horde2" },
+        { text = "Don't get too comfortable. Something else.", next = "BACK" },
+      },
+    },
+    x4_horde2 = {
+      lines = {
+        { id = "x4_horde2_1", text = "No, the captain'd have my beard for it. But I've seen tauren carry their dead past this dig with more grace than half the lords of Ironforge, and I'll not pretend I didn't. Should we be here at all, d'you think?" },
+      },
+      choices = {
+        { text = "No. This is tauren land. Leave it.", next = "BACK", reply = "Aye, I think it too, some nights. Then the pay comes, and I stop thinking.", fx = { align = { honor = 1 } } },
+        { text = "Dig where you like. The land belongs to whoever holds it.", next = "BACK", reply = "That's the captain's view, near enough. I'm no' sure I like it from your mouth.", fx = { align = { honor = -1 } } },
+        { text = "That's for kings to decide.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "We're diggin' for the Bael'dun works, under the old keep. The foreman says there's somethin' worth findin' down there, and I say he'd better be right, for my back's near broken." },
@@ -2512,6 +2592,8 @@ P:NPC {
         { text = "What's the worst thing you've dug up?", next = "xworst" },
         { text = "You're a long way from the mountain, cousin.", next = "xcousin", when = { race = "Dwarf" } },
         { text = "What do the diggers do when the shift ends?", next = "w5_shift" },
+        { text = "What's Captain Hammertoe like to dig for?", next = "x4_capt" },
+        { text = "You're talking to a Horde traveller. Doesn't that worry you?", next = "x4_horde" },
         { text = "I'll leave you to it.", next = "END" },
       },
     },
@@ -3508,6 +3590,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_kurall = {
+      lines = {
+        { id = "x4_kurall_1", text = "How to hold a stick like an axe, and how to stand so the wind doesn't knock me over, and how to tell a centaur's dust from a kodo's. Centaur dust comes fast and straight, and kodo dust just wanders around like it's lost." },
+      },
+      choices = {
+        { text = "Can you tell them apart?", next = "x4_kurall2" },
+        { text = "Guard Kurall sounds like a good teacher.", next = "x4_kurall2" },
+        { text = "I'll watch the dust too. Something else.", next = "BACK" },
+      },
+    },
+    x4_kurall2 = {
+      lines = {
+        { id = "x4_kurall2_1", text = "Mostly! Last week I shouted that centaur were coming and it was just three kodo and a very fat plainstrider. Kurall laughed so hard he had to sit down, but he said it's better to shout and be wrong than stay quiet and be right." },
+      },
+      choices = {
+        { text = "He's right about that.", next = "BACK", reply = "I know! So now I shout at everything. The guards are getting tired of it.", fx = { affinity = 1 } },
+        { text = "Next time, look twice first.", next = "BACK", reply = "That's what Mother said. She also said not to shout at the stables." },
+      },
+    },
+    x4_scary = {
+      lines = {
+        { id = "x4_scary_1", text = "A kodo stampede, when the herders lost them near the watch tower. The ground shook and Fang hid under my shirt and I held the tower post and didn't let go, even when I really wanted to run." },
+      },
+      choices = {
+        { text = "That was brave of you.", next = "x4_scary2" },
+        { text = "I'd have run, honestly.", next = "x4_scary2" },
+        { text = "I'm glad you're safe. Something else.", next = "BACK" },
+      },
+    },
+    x4_scary2 = {
+      lines = {
+        { id = "x4_scary2_1", text = "Guard Kurall said running is the worst thing, because kodo can't see small things running. What's the scariest thing you ever saw, {class}? Was it a dragon? I bet it was a dragon." },
+      },
+      choices = {
+        { text = "It was a dragon. A big one.", next = "BACK", reply = "I knew it! Was it red? I bet it was red. Fang, did you hear?", fx = { trait = { witty = 1 } } },
+        { text = "I don't talk about it, little one.", next = "BACK", reply = "Oh. Father says that too. Then he goes quiet for a long time.", fx = { trait = { reserved = 1 } } },
+        { text = "A centaur charge, at night.", next = "BACK", reply = "Did you hold the post? You have to hold the post. Kurall says so.", fx = { trait = { brave = 1 } } },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I'm Erk, and this is Fang. I catch fish in the lake for the guards, because Guard Kurall says a grunt can't stand watch on an empty belly." } },
       again = { { id = "h_again", text = "Do you want to hear more? I know lots of things." } },
@@ -3522,6 +3643,8 @@ P:NPC {
         { text = "Have you ever met the Warchief?", next = "xthrall" },
         { text = "I'm an orc too. What's your clan?", next = "xclan", when = { race = "Orc" } },
         { text = "Can Fang do any tricks?", next = "w5_tricks" },
+        { text = "What does Guard Kurall teach you?", next = "x4_kurall" },
+        { text = "What's the scariest thing you've ever seen?", next = "x4_scary" },
         { text = "Take care of yourself, Erk.", next = "END" },
       },
     },

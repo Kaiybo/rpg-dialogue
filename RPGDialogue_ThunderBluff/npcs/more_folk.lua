@@ -32,6 +32,47 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_wood = {
+      lines = { { id = "x7_wood_l", text = "Not from the living trees, if he is a Winterhoof. I walk the pine slopes below Windfury Ridge after the spring storms and take only what the wind has already brought down." } },
+      choices = {
+        { text = "The harpies on Windfury Ridge must make that dangerous.", next = "x7_wood2" },
+        { text = "Why only fallen wood?", next = "x7_wood2" },
+        { text = "Let me ask you something different.", next = "BACK" },
+      },
+    },
+    x7_wood2 = {
+      lines = { { id = "x7_wood2_l", text = "The wind gives it, so the wind has already blessed it, and a living tree still has its own story to finish. The harpies are a worry too, so I go with my nephew and his spear, and I do not linger." } },
+      choices = {
+        { text = "A living tree must still be cut, sometimes.", next = "BACK", reply = "For a lodge pole, perhaps, with the proper words said. For a totem, never; I will not carve one story over another.", fx = { align = { order = -1 } } },
+        { text = "Then your way is the right one.", next = "BACK", reply = "It is the Winterhoof way. Whether it is right, the ancestors will tell me when I join them.", fx = { align = { order = 1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_mine = {
+      lines = {
+        { id = "x7_mine_l", text = "That depends on you, and I do not know you well enough yet. Tell me, then, what does a stranger carry most heavily: the road behind, or the road ahead?" },
+        { id = "x7_mine_t", when = { race = "Tauren" }, text = "Your tribe would be at the base, as it always is, and the rest would be yours to choose. So tell me, child of the plains: what do you carry most heavily, the road behind or the road ahead?" },
+      },
+      choices = {
+        { text = "The road behind. I don't forget what I've lost.", next = "x7_mine2", fx = { trait = { stern = 1 } } },
+        { text = "The road ahead. There's so much still to see.", next = "x7_mine3", fx = { trait = { curious = 1 } } },
+        { text = "I'd rather not say, Tah.", next = "BACK", reply = "Then the totem would be plain wood for now, and that is no shame." },
+      },
+    },
+    x7_mine2 = {
+      lines = { { id = "x7_mine2_l", text = "Then a tortoise at the top, painted black, for the long memory that carries its house wherever it goes. Most who choose it think it a slow creature, but the tortoise outlives them all." } },
+      choices = {
+        { text = "A tortoise. I can live with that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_mine3 = {
+      lines = { { id = "x7_mine3_l", text = "Then an eagle at the top, painted white, for the one who sees far and stays nowhere long. I carve many eagles for the young, and most of them come home older and want a tortoise instead." } },
+      choices = {
+        { text = "Then I'll come back for the tortoise one day.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, carver.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Tah Winterhoof. I carve totems here on the High Rise, as the Winterhoof have done since we first raised tents on this bluff, and I paint them with what the land gives me." },
@@ -50,6 +91,8 @@ P:NPC {
         { text = "I walk with the spirits too, Tah.", next = "shaman", when = { class = "SHAMAN" } },
         { text = "These totems carry far more than decoration, don't they?", next = "druid", when = { class = "DRUID" } },
         { text = "Do you carve totems for those who have died?", next = "w5_dead" },
+        { text = "Where does a carver find wood in Mulgore?", next = "x7_wood" },
+        { text = "If you carved a totem for me, what would it show?", next = "x7_mine" },
         { text = "Earth Mother keep you, Tah.", next = "END" },
       },
     },
@@ -1312,6 +1355,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_dead = {
+      lines = { { id = "x7_dead_l", text = "It waits, as it would for anyone. Braves ride out to the Barrens and to Stonetalon and do not always return, and their vaults sit here sealed until I am certain." } },
+      choices = {
+        { text = "And when you are certain?", next = "x7_dead2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_dead2 = {
+      lines = { { id = "x7_dead2_l", text = "Then I go to the family, and we open it together. Chesmu thinks I should send for them sooner, because the living have need of a hide and a few coins, but a brave I gave up on once walked up the lift two winters late." } },
+      choices = {
+        { text = "The living need it more. Give it to the family.", next = "BACK", reply = "Chesmu would agree with you, and on hard winters I do. It is never an easy morning.", fx = { align = { order = -1 } } },
+        { text = "A trust is a trust. Keep it sealed.", next = "BACK", reply = "That brave who came back late thanked me with tears in his eyes. I have kept them sealed ever since.", fx = { align = { order = 1 } } },
+        { text = "Something else, Atepa.", next = "BACK" },
+      },
+    },
+    x7_ask = {
+      lines = { { id = "x7_ask_l", text = "Wonder? No, it is not my place to look. But I will ask, since you offer: what do you leave behind when you go into danger, friend, the things you need or the things you love?" } },
+      choices = {
+        { text = "The things I love. I can't bear to lose them out there.", next = "x7_ask2", fx = { trait = { cautious = 1 } } },
+        { text = "Neither. I carry everything with me.", next = "x7_ask2", fx = { trait = { brave = 1 } } },
+        { text = "Mostly junk I keep meaning to sell.", next = "x7_ask2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x7_ask2 = {
+      lines = {
+        { id = "x7_ask2_l", text = "Whatever it is, it is safe here, and I will not judge it. Old Chesmu once kept a single broken arrow for an orc for six years, and he paid his fee every season without a word." },
+        { id = "x7_ask2_lo", when = { minLevel = 50 }, text = "You have carried a great deal through a great deal, by the look of you, so I am glad some of it rests here. Old Chesmu once kept a single broken arrow for an orc for six years, and he paid his fee every season without a word." },
+      },
+      choices = {
+        { text = "Six years? For one arrow?", next = "BACK", reply = "It was the arrow that missed him at the Battle of Mount Hyjal, he said. Some things are worth more for what did not happen." },
+        { text = "I'll keep that in mind. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Atepa, and I keep the bank with Chesmu and Torn. The tribes carried all they owned on their backs once, and now that we have a home, someone must mind what is set down." },
@@ -1332,6 +1408,8 @@ P:NPC {
         { text = "Do you deal with the goblin banks?", next = "goblin", when = { race = { "Orc", "Troll", "Scourge" } } },
         { text = "What do the tribes leave in your keeping?", next = "keep" },
         { text = "Do you ever lend coin to those who need it?", next = "w5_lend" },
+        { text = "What happens to a vault when its owner doesn't come back?", next = "x7_dead" },
+        { text = "You must wonder what I keep in mine.", next = "x7_ask" },
         { text = "My thanks, Atepa.", next = "END" },
       },
     },
@@ -1470,6 +1548,38 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_break = {
+      lines = { { id = "x7_break_l", text = "I strike the name from the roll, and I do it myself, slowly, so that someone has honoured it at the end. Most guilds do not die in battle, friend; they die over who keeps the gold." } },
+      choices = {
+        { text = "Over gold? Not over honour?", next = "x7_break2" },
+        { text = "Let us speak of another thing.", next = "BACK" },
+      },
+    },
+    x7_break2 = {
+      lines = { { id = "x7_break2_l", text = "Honour is what they say in front of me, and gold is what they shout in the inn afterwards. A guild that shares its spoils by a rule written plainly at the start lasts longer than one that trusts in friendship alone." } },
+      choices = {
+        { text = "Then I'd write the rule down first.", next = "BACK", fx = { trait = { practical = 1 } } },
+        { text = "A guild that needs rules is already half broken.", next = "BACK", reply = "Perhaps, but I have seen the other half too, and it was not pretty." },
+        { text = "Enough of broken guilds.", next = "BACK" },
+      },
+    },
+    x7_alone = {
+      lines = {
+        { id = "x7_alone_l", text = "I do, because the answer tells me more than any signature. So tell me plainly: when the road turns bad, do you want others at your side, or do you trust only yourself?" },
+        { id = "x7_alone_g", when = { guild = true }, text = "You wear a banner, so I know your answer already, or think I do. But tell me plainly: did you join for the company, or because a lone hunter cannot take a dragon?" },
+      },
+      choices = {
+        { text = "Others at my side, always.", next = "x7_alone2", fx = { trait = { kind = 1 } } },
+        { text = "Only myself. Others get you killed.", next = "x7_alone2", fx = { trait = { cautious = 1 } } },
+      },
+    },
+    x7_alone2 = {
+      lines = { { id = "x7_alone2_l", text = "Either answer is honest, and that is all I ask. Remember that Cairne did not unite the tribes by being strong alone; he did it by being someone the others would follow, and that is the only charter that never needs my ink." } },
+      choices = {
+        { text = "I'll remember that, Krumn.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Fine words. Something else now.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Krumn, and I keep the charters of those who band together under one name. A guild is a tribe that chose itself, and I see that each is founded properly." },
@@ -1490,6 +1600,8 @@ P:NPC {
         { text = "The tribes were scattered once. I know that story.", next = "scattered", when = { race = "Tauren" } },
         { text = "My guildmates and I would honour Thunder Bluff.", next = "honour", when = { guild = true } },
         { text = "Which charter do you remember best?", next = "w5_charter" },
+        { text = "What happens to a charter when a guild breaks apart?", next = "x7_break" },
+        { text = "You keep asking whether I walk alone.", next = "x7_alone" },
         { text = "Farewell, Krumn.", next = "END" },
       },
     },
@@ -1625,6 +1737,36 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_reach = {
+      lines = { { id = "x7_reach_l", text = "By ledger and by wind rider! Orgrimmar, the Undercity and this house all share one block, so a hide I call here can be bought by an orc who never set hoof in Mulgore, and the goods follow by the Horde's own post." } },
+      choices = {
+        { text = "Then the Undercity sees every lot I sell?", next = "x7_reach2" },
+        { text = "Let me ask something else, Stampi.", next = "BACK" },
+      },
+    },
+    x7_reach2 = {
+      lines = { { id = "x7_reach2_l", text = "Every one! The Forsaken buy our herbs by the armful for their apothecaries, and I am told they are very particular about the roots. I do not ask what the roots become, and they do not tell me, and the block stays friendly." } },
+      choices = {
+        { text = "Better not to know.", next = "BACK", reply = "Exactly so! A wise auctioneer knows the price of everything and the purpose of nothing." },
+        { text = "Something else, quickly now.", next = "BACK" },
+      },
+    },
+    x7_neutral = {
+      lines = { { id = "x7_neutral_l", text = "They do, and in Booty Bay and Everlook too, where Horde and Alliance both bid at the same block. The Steamwheedle take a cut so fat it ought to have its own tent, but you will find dwarven ale and human silk there that never come to Mulgore." } },
+      choices = {
+        { text = "Trading with the Alliance at all feels wrong.", next = "x7_neutral2" },
+        { text = "Does a big cut keep you from bidding?", next = "x7_neutral2" },
+        { text = "Never mind the goblins.", next = "BACK" },
+      },
+    },
+    x7_neutral2 = {
+      lines = { { id = "x7_neutral2_l", text = "I bid there once, in Gadgetzan, for a bolt of Stormwind cloth, and lost to a gnome who shouted louder than I did, which no one has done before or since. The cloth did not know whose side it was on, friend, and neither did the gnome's coin." } },
+      choices = {
+        { text = "Coin is coin. The block should be open to all.", next = "BACK", reply = "So say the goblins, and they grow fat on it! I only wish I had their cut.", fx = { align = { order = -1 } } },
+        { text = "The Horde should trade with the Horde.", next = "BACK", reply = "And here, so it does, loudly. Still, I would like a rematch with that gnome.", fx = { align = { order = 1 } } },
+        { text = "Something else, Stampi.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Stampi, and this is the auction house of Thunder Bluff. Everything the Horde hunts, digs, stitches or finds comes across my block sooner or later." },
@@ -1645,6 +1787,8 @@ P:NPC {
         { text = "The elders can't approve of all this shouting.", next = "elders", when = { race = "Tauren" } },
         { text = "Who are your neighbours down here?", next = "neighbours" },
         { text = "What's the oddest lot you've ever called?", next = "w5_odd" },
+        { text = "How does a bid on the bluff reach Orgrimmar?", next = "x7_reach" },
+        { text = "I hear the goblins in Gadgetzan run their own auction.", next = "x7_neutral" },
         { text = "Good selling, Stampi.", next = "END" },
       },
     },
@@ -1783,6 +1927,36 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_wind = {
+      lines = { { id = "x7_wind_l", text = "To their riders, at least; the wind riders themselves would rather eat my rope than buy it. Tal keeps the roost just across the rise, and every flier who comes in from the Crossroads or Orgrimmar wants water and news before anything else." } },
+      choices = {
+        { text = "What news have the riders brought lately?", next = "x7_wind2" },
+        { text = "Water first, I'd agree. Something else, though.", next = "BACK" },
+      },
+    },
+    x7_wind2 = {
+      lines = { { id = "x7_wind2_l", text = "Centaur raids along the Gold Road, and the quilboar growing bold again in the south of the Barrens. A rider from Camp Taurajo said the Kolkar burned a supply wagon in sight of the gate, and he drank three skins of water before he would say another word." } },
+      choices = {
+        { text = "I've ridden the Gold Road myself. It's no safer than that.", next = "BACK", reply = "Then you will know to fill your skins at the Crossroads and not after.", when = { minLevel = 15 }, fx = { affinity = 1 } },
+        { text = "I'll keep clear of the Gold Road.", next = "BACK" },
+        { text = "Something else, Kuruk.", next = "BACK" },
+      },
+    },
+    x7_storm = {
+      lines = { { id = "x7_storm_l", text = "With good stakes driven deep into the rock and twice as much rope as I think I need. When the spring storms come up out of the south, the whole High Rise sounds like a drum, and every tent-keeper is out in the rain pulling lines." } },
+      choices = {
+        { text = "Have you ever lost one?", next = "x7_storm2" },
+        { text = "It sounds like a hard way to live.", next = "x7_storm2" },
+        { text = "Let us talk of something else.", next = "BACK" },
+      },
+    },
+    x7_storm2 = {
+      lines = { { id = "x7_storm2_l", text = "One, in my first year, when I trusted a goblin's iron stakes. They bent like grass, and my whole stock went over the edge into the lake below; the fish of Mulgore had very fine torches that spring." } },
+      choices = {
+        { text = "That's why you sell so much rope now.", next = "BACK", reply = "It is! I sell what I have learned, friend, and I learned rope the hard way." },
+        { text = "A sad tale, but funny. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Kuruk, and this is my tent. From here I can see the lodge of the High Chieftain, the weapon hall and the cook fires, so if I do not sell it, I can at least point at who does." },
@@ -1803,6 +1977,8 @@ P:NPC {
         { text = "How do the tribes take to Horde visitors?", next = "horde", when = { race = { "Orc", "Troll", "Scourge" } } },
         { text = "The view from your tent must be something.", next = "view" },
         { text = "What do the young braves buy before their first hunt?", next = "w5_braves" },
+        { text = "You must sell to the wind riders who land up here.", next = "x7_wind" },
+        { text = "How do you keep a tent standing in this wind?", next = "x7_storm" },
         { text = "Good day, Kuruk.", next = "END" },
       },
     },
@@ -1940,6 +2116,36 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_dye = {
+      lines = { { id = "x7_dye_l", text = "They did, a troll woman who came up from Sen'jin with a basket of shells to trade. The deep blue comes from a sea snail of the Echo Isles, and the orange from a root she would not name, though I have guessed it since." } },
+      choices = {
+        { text = "What did she take in trade?", next = "x7_dye2" },
+        { text = "A secret root? Tell me your guess.", next = "x7_dye2" },
+        { text = "Never mind the dyes, Tepa.", next = "BACK" },
+      },
+    },
+    x7_dye2 = {
+      lines = { { id = "x7_dye2_l", text = "She took my mother's recipe for kodo-wool felt, which no troll had ever asked for, and she laughed the whole time we bargained. As for the root, I think it is the same earthroot Pand uses in his poultices, boiled far longer than any healer would bother." } },
+      choices = {
+        { text = "A fair trade, by the sound of it.", next = "BACK", reply = "The fairest I ever made. She still wears the felt, I am told, on the coldest nights on the Echo Isles." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_cloak = {
+      lines = { { id = "x7_cloak_l", text = "A cloak for a young brave of Bloodhoof who comes home this moon from his first hunt. The border is the last thing I sew, and I cannot decide it, so you will help me: thunder clouds, or the rising sun?" } },
+      choices = {
+        { text = "Thunder clouds, for courage.", next = "x7_cloak2", fx = { trait = { brave = 1 } } },
+        { text = "The rising sun. An'she watches over the young.", next = "x7_cloak2", fx = { trait = { pious = 1 } } },
+        { text = "Ask his mother, not a stranger.", next = "x7_cloak2", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x7_cloak2 = {
+      lines = { { id = "x7_cloak2_l", text = "Then that is what he will wear, and I will tell him a traveller chose it, which he will like better than if I had. Una says I spend too long deciding borders, and she is right, but a border is what people see first when you walk away from them." } },
+      choices = {
+        { text = "I'd like to see it when it's finished.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Glad to help. Now, something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Tepa, and I teach the making of cloth and the sewing of it. Hide was all our people wore for a thousand years, and I mean to show the bluff that we can do more." },
@@ -1960,6 +2166,8 @@ P:NPC {
         { text = "My robes take a beating. How do I make them last?", next = "last", when = { class = { "MAGE", "PRIEST", "WARLOCK" } } },
         { text = "That loom looks older than the city.", next = "loom" },
         { text = "Do the hide workers on this rise tease you for your cloth?", next = "w5_tease" },
+        { text = "You said the Darkspear taught you two dyes.", next = "x7_dye" },
+        { text = "What's growing on the loom today?", next = "x7_cloak" },
         { text = "My thanks, Tepa.", next = "END" },
       },
     },
@@ -2096,6 +2304,40 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_next = {
+      lines = { { id = "x7_next_l", text = "Far, if they want the rest of it. Balai Lok'Wein sells the expert's manual at Brackenwall Village in Dustwallow Marsh, and Doctor Gregory Victor at Hammerfall in the Arathi Highlands teaches triage to those who have learned enough to deserve it." } },
+      choices = {
+        { text = "Hammerfall is a long way from Mulgore.", next = "x7_next2" },
+        { text = "I've rolled enough linen to be ready for that.", next = "x7_next2", when = { profession = { name = "First Aid", min = 150 } } },
+        { text = "Something else, Pand.", next = "BACK" },
+      },
+    },
+    x7_next2 = {
+      lines = {
+        { id = "x7_next2_l", text = "It is, and that is the point; the doctor tests you on wounds from a real battlefield, and the Arathi have no shortage of those. Go when your hands are steady, not when your pride says you are ready, because the two are seldom the same day." },
+        { id = "x7_next2_fa", when = { profession = { name = "First Aid", min = 150 } }, text = "Then your hands have earned it, and I will not keep you. The doctor is a Forsaken and does not waste words on praise, so if he says nothing at all, you have done well." },
+      },
+      choices = {
+        { text = "I'll go when my hands are ready, not before.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Enough of far places. Something else.", next = "BACK" },
+      },
+    },
+    x7_dead = {
+      lines = { { id = "x7_dead_l", text = "It is, and I was wrong about it at first. The Forsaken do not bleed as we do, but their flesh still tears and it does not mend on its own, so a binding has to hold it together far longer than any living wound." } },
+      choices = {
+        { text = "How did you learn the difference?", next = "x7_dead2" },
+        { text = "Why spend your linen on the dead?", next = "x7_dead2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_dead2 = {
+      lines = { { id = "x7_dead2_l", text = "A Forsaken courier came up from the Barrens with a centaur's spear through his arm and asked me, very politely, to sew it back on. Father Cobb showed me how they do it in the Undercity, with waxed thread and tight wrappings, and I have done it a dozen times since." } },
+      choices = {
+        { text = "Every wound deserves care, living or not.", next = "BACK", reply = "That is what I came to, though it took me longer than it should have.", fx = { align = { light = -1 } } },
+        { text = "Linen for the living should come first.", next = "BACK", reply = "When there is a choice to make, it does. There seldom is, on a quiet afternoon on Spirit Rise.", fx = { align = { light = 1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Pand Stonebinder. The shamans beside me mend with spirits and the priests with their strange Light, and I mend with clean linen and a steady hand, which works on days when nothing else will." },
@@ -2116,6 +2358,8 @@ P:NPC {
         { text = "How do the tribes treat a wound on the plains?", next = "plains", when = { race = "Tauren" } },
         { text = "Stonebinder is a curious name for a healer.", next = "name" },
         { text = "What do you do when someone is beyond your bandages?", next = "w5_beyond" },
+        { text = "Where does a healer go once you've taught them all you know?", next = "x7_next" },
+        { text = "A bandage on the dead must be a strange thing.", next = "x7_dead" },
         { text = "Thank you, Pand.", next = "END" },
       },
     },
@@ -3464,6 +3708,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_coal = {
+      lines = { { id = "x7_coal_l", text = "Not from Mulgore, that is certain! Taur buys it from the orcs who dig it in the hills by Orgrimmar, and it comes down the Gold Road on kodo-back, which is why we never waste a lump of it." } },
+      choices = {
+        { text = "Why not burn wood, like the old smiths?", next = "x7_coal2" },
+        { text = "So the war in the Barrens reaches your fire.", next = "x7_coal2" },
+        { text = "Enough about coal, Thrag.", next = "BACK" },
+      },
+    },
+    x7_coal2 = {
+      lines = { { id = "x7_coal2_l", text = "Mulgore has few trees to spare, and wood burns too cool for good steel anyway. When the centaur raid the Gold Road, the forge goes cold for a week and Karn sits by it saying nothing at all, which is worse than any shouting." } },
+      choices = {
+        { text = "Then the road must be kept open.", next = "BACK", reply = "Tell that to the Kolkar! The braves at Camp Taurajo do their best, and so do the grunts at the Crossroads." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_look = {
+      lines = {
+        { id = "x7_look_l", text = "Hand it here, and let me hold it the way it ought to be held. Tell me first, do you clean it every night, or only when you remember?" },
+        { id = "x7_look_w", when = { class = "WARRIOR" }, text = "A warrior's weapon! Hand it here, and let me feel the balance. Tell me first, do you clean it every night, or only when you remember?" },
+      },
+      choices = {
+        { text = "Every night, without fail.", next = "x7_look2", fx = { trait = { cautious = 1 } } },
+        { text = "When I remember, honestly.", next = "x7_look3", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x7_look2 = {
+      lines = { { id = "x7_look2_l", text = "I can tell, for the edge is bright and there is no rust in the fuller. You have nicked it near the guard, though, which means you are blocking with the wrong part, so turn the blade a finger's width the next time." } },
+      choices = {
+        { text = "A finger's width. I'll try it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x7_look3 = {
+      lines = { { id = "x7_look3_l", text = "I could tell that too, friend, and so will your enemy one day when it snaps. A little oil and a rag each night is cheaper than a new blade, and Karn would tell you the same in fewer words." } },
+      choices = {
+        { text = "Oil and a rag. Fine, fine.", next = "BACK" },
+        { text = "It's held this long, hasn't it?", next = "BACK", reply = "So did my first spearhead, right up until it didn't!" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Thrag Stonehoof, and I teach the first lessons of the forge while Karn teaches the rest. Every great smith on this bluff started with me or with someone like me, and I do not let them forget it." },
@@ -3486,6 +3769,8 @@ P:NPC {
         { text = "Where should a smith go after you?", next = "after", when = { profession = "Blacksmithing" } },
         { text = "What are you working on now?", next = "blade" },
         { text = "Which student do you remember best?", next = "w5_student" },
+        { text = "Where does the coal for this forge come from?", next = "x7_coal" },
+        { text = "Would you look over my weapon?", next = "x7_look" },
         { text = "Strike true, Thrag.", next = "END" },
       },
     },
@@ -8007,6 +8292,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_rite = {
+      lines = { { id = "x7_rite_l", text = "Every one of them, the morning before they ride down to Bloodhoof for the Rite of Strength. They sit very straight and pretend not to be frightened, and I braid a single cord of plains grass into the mane for luck." } },
+      choices = {
+        { text = "Does the cord do anything?", next = "x7_rite2" },
+        { text = "I remember my own rites in Mulgore.", next = "x7_rite2", when = { race = "Tauren" } },
+        { text = "Let's leave the rites there.", next = "BACK" },
+      },
+    },
+    x7_rite2 = {
+      lines = {
+        { id = "x7_rite2_l", text = "It reminds them that they are coming home, and a brave who means to come home is a little more careful with the quilboar. Baine Bloodhoof sat in my chair before his own rite, and he was the only one who asked for no cord at all." },
+        { id = "x7_rite2_t", when = { race = "Tauren" }, text = "Then you'll know how long that morning feels. Baine Bloodhoof sat in my chair before his own rite, and he was the only one who asked for no cord at all, because he said he'd come home whether he was lucky or not." },
+      },
+      choices = {
+        { text = "Luck is for those who need it.", next = "BACK", reply = "That's what Baine said, near enough. I braided one into his mane anyway, very small, and never told him." },
+        { text = "A kind thing you do for them. Something else.", next = "BACK" },
+      },
+    },
+    x7_shears = {
+      lines = { { id = "x7_shears_l", text = "Karn Stonehoof made them, and he made me wait a whole season for them. He said a blade that cuts hair is harder to make than one that cuts hide, because hair forgives nothing, and he is right, as he usually is." } },
+      choices = {
+        { text = "And what do you use on tusks?", next = "x7_shears2" },
+        { text = "Karn doesn't seem the type to make shears.", next = "x7_shears2" },
+        { text = "Something else, Edine.", next = "BACK" },
+      },
+    },
+    x7_shears2 = {
+      lines = { { id = "x7_shears2_l", text = "Files, a whole roll of them, from a Darkspear smith at Sen'jin who knows tusks better than any tauren ever will. Karn grumbled that I went to a troll for files, but he came round when he saw what they did to an orc's chipped tusk." } },
+      choices = {
+        { text = "The right tool from the right hands.", next = "BACK", reply = "Exactly so. Karn won't say it, but he thinks the same." },
+        { text = "I'll keep that in mind. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I groom manes and beards, braid in beads, do piercings, and reshape tusks and horns for anyone who asks. A tauren's mane tells the herd who they are before they say a word, so I like to get it right." },
@@ -8024,6 +8342,8 @@ P:NPC {
         { text = "Do my tusks need work?", next = "tusks", when = { race = { "Orc", "Troll" } } },
         { text = "Let's get to work.", next = "BUSINESS" },
         { text = "What's the strangest request you've had in that chair?", next = "w5_request" },
+        { text = "Do the young braves come to you before their rites?", next = "x7_rite" },
+        { text = "Those shears look sharper than any I've seen.", next = "x7_shears" },
         { text = "Maybe another day.", next = "END" },
       },
     },
@@ -8132,6 +8452,35 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_best = {
+      lines = { { id = "x7_best_l", text = "The bag patterns, without any doubt, linen first and then woollen. Every traveller who has ever stuffed a pack too full comes to me, and a tailor who can sew a good bag will never go hungry on these rises." } },
+      choices = {
+        { text = "Not robes? Not armour?", next = "x7_best2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_best2 = {
+      lines = { { id = "x7_best2_l", text = "Robes sell to mages and priests, and they're choosy about colour. A bag sells to everybody, the warriors most of all, and they buy it without once saying the word cloth aloud." } },
+      choices = {
+        { text = "Bags win wars nobody sings about.", next = "BACK", reply = "Ha! I'll stitch that on a sampler and hang it by the anvils." },
+        { text = "Something else, Boramu.", next = "BACK" },
+      },
+    },
+    x7_cloth = {
+      lines = { { id = "x7_cloth_l", text = "Linen and wool fall off half the creatures in Kalimdor, it seems. What do you do with it now, friend, sell it to the merchants, or keep it?" } },
+      choices = {
+        { text = "Sell it. Coin is lighter than cloth.", next = "x7_cloth2", fx = { trait = { practical = 1 } } },
+        { text = "I keep it. Someone will need it.", next = "x7_cloth2", fx = { trait = { kind = 1 } } },
+        { text = "I sew it myself.", next = "x7_cloth2", when = { profession = "Tailoring" } },
+      },
+    },
+    x7_cloth2 = {
+      lines = { { id = "x7_cloth2_l", text = "Then here is a better use for what you do not want: take it up to Pand Stonebinder on Spirit Rise. He rolls more bandages in a week than I sell patterns in a season, and he never has enough linen." } },
+      choices = {
+        { text = "I'll take some up to her.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Good to know. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I keep tailoring recipes for anyone who works cloth, tucked in among the armorers so the warriors remember someone has to make what goes under the plate. Look through them, and take what you can use." },
@@ -8149,6 +8498,8 @@ P:NPC {
         { text = "Any advice for a tailor?", next = "tailor", when = { profession = "Tailoring" } },
         { text = "Show me your patterns.", next = "BUSINESS" },
         { text = "Do the warriors ever buy from you, in the end?", next = "w5_warriors" },
+        { text = "Which pattern sells best in this shop?", next = "x7_best" },
+        { text = "I never know what to do with the cloth I find.", next = "x7_cloth" },
         { text = "Farewell.", next = "END" },
       },
     },
@@ -8242,6 +8593,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_night = {
+      lines = { { id = "x7_night_l", text = "Often. The bluff is quiet at night, and Mu'sha lights the lifts better than any lamp. I hear the kodo lowing down in Mulgore and the wind in the tent poles, and I do not mind it." } },
+      choices = {
+        { text = "Do you ever sleep standing?", next = "x7_night2" },
+        { text = "I don't sleep either. Nights are long.", next = "x7_night2", when = { race = "Scourge" } },
+        { text = "Let us speak of something else.", next = "BACK" },
+      },
+    },
+    x7_night2 = {
+      lines = {
+        { id = "x7_night2_l", text = "No, though my grandfather was said to. In the dark hours I count the lights in the lodges, and when the last one goes out, I know the bluff is safe until morning." },
+        { id = "x7_night2_s", when = { race = "Scourge" }, text = "Then we keep the same hours, you and I. I count the lights in the lodges, and when the last one goes out I know the bluff is safe; perhaps you count something too." },
+      },
+      choices = {
+        { text = "Counting lights is a good way to keep watch.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_calves = {
+      lines = { { id = "x7_calves_l", text = "They do. Hm. One tugged my tail last spring, and another sang the whole of the herding song at me, badly, from start to finish." } },
+      choices = {
+        { text = "And did you move?", next = "x7_calves2" },
+        { text = "You must find them a nuisance.", next = "x7_calves2" },
+        { text = "Let's leave the calves to it.", next = "BACK" },
+      },
+    },
+    x7_calves2 = {
+      lines = { { id = "x7_calves2_l", text = "No, but I let my ear twitch at the end of the song, and the singer ran home shouting that she had won. She had, a little. A calf who is not afraid of a guard grows into a brave who is not afraid of a centaur." } },
+      choices = {
+        { text = "Calves need their small victories.", next = "BACK", reply = "Hm. So do old guards, now and then." },
+        { text = "Something else, Arrgrah.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "My family has always been the kind that stands where it is put, and they named us for it. I stand in Thunder Bluff now, and I find the city moves around me well enough." },
@@ -8258,6 +8642,8 @@ P:NPC {
         { text = "Have you ever fought?", next = "fought" },
         { text = "Teach me to stand like you.", next = "stance", when = { class = { "WARRIOR", "PALADIN", "SHAMAN" } } },
         { text = "What would make you move from where you stand?", next = "w5_move" },
+        { text = "Do you stand here through the night as well?", next = "x7_night" },
+        { text = "The calves keep daring each other to make you move.", next = "x7_calves" },
         { text = "Earth Mother keep you.", next = "END" },
       },
     },

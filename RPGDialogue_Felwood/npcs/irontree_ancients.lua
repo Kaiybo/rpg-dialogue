@@ -376,6 +376,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_bro = {
+      lines = {
+        { id = "x8_bro_1", text = "Hrm. Vartrus is the eldest, and he carves the stave, and he thinks before he speaks for longer than you have been alive. Hastat makes the arrows, and he talks, small one, and talks, and I have stood beside him for ten thousand years and have never once had to speak first." },
+      },
+      choices = {
+        { text = "Do you mind his talking?", next = "x8_bro2" },
+        { text = "Three brothers and one bow. That's fitting.", next = "x8_bro2" },
+        { text = "Your brothers can wait. I've another question.", next = "BACK" },
+      },
+    },
+    x8_bro2 = {
+      lines = {
+        { id = "x8_bro2_1", text = "Hrm. Once I minded. Now it is like the creek that used to run past my roots: if it stopped, I would wake in the night and wonder what was wrong. Do not tell him so, or he will talk about it for a century." },
+      },
+      choices = {
+        { text = "Your secret is safe, Stoma.", next = "BACK", reply = "Hrm. Good. Silence keeps better than most things." },
+      },
+    },
+    x8_iron = {
+      lines = {
+        { id = "x8_iron_1", text = "Hrm. Things that were trees and are not trees now. The stompers walk where the old guardians stood, with fel in their bark and no memory in their roots, and the owls of the Ironbeak have gone mad with whatever the wood has fed them." },
+        { id = "x8_iron_2", when = { class = "HUNTER" }, text = "Hrm. Things you will hunt, hunter, and things you should not. The stompers were guardians once and remember nothing now, and the Ironbeak owls have gone mad. Shoot the owls from a distance, and do not let a stomper close." },
+      },
+      choices = {
+        { text = "Were the stompers your kin?", next = "x8_iron2" },
+        { text = "A wood that eats its own guardians. Grim.", next = "x8_iron2" },
+      },
+    },
+    x8_iron2 = {
+      lines = {
+        { id = "x8_iron2_1", text = "Hrm. Kin, as all trees are kin, though younger than I was. When you put one down, small one, do it quickly, and if you can, leave a seed where it falls. I do not know whether it helps, but it is what my brothers and I would do." },
+      },
+      choices = {
+        { text = "I'll leave a seed where I can.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Hrm. I am Stoma, an Ancient of Lore, dead at Hyjal with my brothers. Vartrus carves, Hastat talks, and I bind the string. A bow without a proper string is only a bent branch and a hope." },
@@ -393,6 +430,8 @@ P:NPC {
         { text = "My people remember those who fell at Hyjal.", next = "hyjal_kin", when = { race = "NightElf" } },
         { text = "The Circle in Moonglade would want word of you.", next = "druid_kin", when = { class = "DRUID" } },
         { text = "What did you do before Hyjal?", next = "w_before" },
+        { text = "Tell me about Vartrus and Hastat.", next = "x8_bro" },
+        { text = "What walks the Irontree Woods now?", next = "x8_iron" },
         { text = "I'll leave you to your silence.", next = "END" },
       },
     },

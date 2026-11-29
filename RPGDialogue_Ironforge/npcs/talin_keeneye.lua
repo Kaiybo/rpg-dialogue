@@ -35,6 +35,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q4_rifle = {
+      lines = {
+        { id = "q4_rifle_l", text = "A rifle, every time, an' I'll argue it wi' any elf who'll listen. A bow's a fine thing in a forest, but up here the wind takes an arrow sideways, an' a good dwarven barrel doesnae care what the wind thinks." },
+      },
+      choices = {
+        { text = "Where does a recruit learn to shoot like that?", next = "q4_rifle2" },
+        { text = "A rifle's loud. Doesn't it scare the game?", next = "q4_rifle2" },
+        { text = "I'll take your word for it. Something else.", next = "BACK" },
+      },
+    },
+    q4_rifle2 = {
+      lines = {
+        { id = "q4_rifle2_l", text = "Thorgas Grimson trains the hunters in Anvilmar, an' he'll teach ye tae shoot an' tae tame a beast both, if ye've the patience. Loud, aye, but a boar that's heard the shot is already down, so the noise only scares the ones ye meant tae leave alone." },
+        { id = "q4_rifle2_hu", when = { class = "HUNTER" }, text = "Ye'll have met Thorgas Grimson already, then, in Anvilmar, an' he'll have told ye the same as me. A boar that's heard the shot is already down, an' the noise only scares the ones ye meant tae leave alone." },
+      },
+      choices = {
+        { text = "I'll stick with what I know.", next = "BACK", reply = "Fair enough. The boars don't care what killed them, only that somethin' did." },
+        { text = "Maybe I'll visit Thorgas.", next = "BACK", reply = "Tell him Talin sent ye, an' he'll grumble, which means he's pleased." },
+      },
+    },
+    q4_meat = {
+      lines = {
+        { id = "q4_meat_l", text = "The meat goes up tae the kitchens in Anvilmar, the hides go tae whoever's tannin' that week, an' the tusks I sell tae the recruits who think they look fierce wearin' them. Nothin' goes tae waste, or the valley would stink tae Ironforge." },
+      },
+      choices = {
+        { text = "Do the kitchens ever turn any away?", next = "q4_meat2" },
+        { text = "I've seen a recruit with tusks on his helmet.", next = "q4_meat2" },
+        { text = "Practical. Ask you something else, Talin?", next = "BACK" },
+      },
+    },
+    q4_meat2 = {
+      lines = {
+        { id = "q4_meat2_l", text = "This year they've started sendin' it back, there's that much, so I've been smokin' haunches by the lake an' givin' them tae anyone headed for Kharanos. Can ye cook, yerself, or do ye just eat whatever's nearest?" },
+      },
+      choices = {
+        { text = "I can cook. Boar ribs are my specialty.", next = "BACK", when = { profession = "Cooking" }, reply = "Then ye're welcome at my fire any night, an' bring yer own salt, for I'm out.", fx = { affinity = 1 } },
+        { text = "I eat whatever's nearest, mostly.", next = "BACK", reply = "Ha! Then ye'll be eatin' boar for a long while in this valley." },
+        { text = "I'd burn water, Talin.", next = "BACK", reply = "Then stick tae huntin', an' leave the cookin' tae somebody wi' patience." },
+      },
+    },
     w2_young = {
       lines = {
         { id = "w2_young_l0", text = "Fewer boars an' more wolves, an' the wolves kept the boars honest. Somebody in Ironforge paid good coin for wolf pelts a few years back, an' the trappers took nearly all of them. Now look at the place." },
@@ -82,6 +122,8 @@ P:NPC {
         { text = "Could the troggs be pushing the boars down too?", next = "troggs", when = { questDone = TODO_QUEST("The Boar Hunter") } },
         { text = "I'll help thin them.", next = "BUSINESS" },
         { text = "What did the valley look like when you were young?", next = "w2_young" },
+        { text = "Rifle or bow, Talin? What does a dwarf hunter trust?", next = "q4_rifle" },
+        { text = "What happens to all the boars you bring down?", next = "q4_meat" },
         { text = "Good hunting, Talin.", next = "END" },
       },
     },

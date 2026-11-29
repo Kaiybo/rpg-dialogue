@@ -39,6 +39,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ink = {
+      lines = {
+        { id = "x5_ink_default", text = "Rarely, because I ask three times before I begin and twice more while I work. Once a young druid asked for the antlers of the Stag on her brow, and when I asked why, she told me it was to please her teacher, so I sent her away to think about it." },
+      },
+      choices = {
+        { text = "Did she ever come back?", next = "x5_ink2" },
+      },
+    },
+    x5_ink2 = {
+      lines = {
+        { id = "x5_ink2_default", text = "A century later, with leaves in her hair and a different teacher, and she asked for a single moon. I've never inked anything I was prouder of." },
+      },
+      choices = {
+        { text = "A mark should be your own choice.", next = "BACK", reply = "It should, and so should a haircut, but nobody listens to me about haircuts." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Truly? Then hold still and let me look. Your hair has been cut by someone in a hurry, probably with a knife, and probably by you." },
+        { id = "x5_ask_c1", when = {race = "Dwarf"}, text = "That beard has seen battle and rain and very likely ale, and I would oil it and braid it at the sides so it stops catching on your belt." },
+      },
+      choices = {
+        { text = "Guilty. A knife and a puddle.", next = "x5_ask2" },
+        { text = "I like it the way it is.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then I'll say no more, except that a good look is worth the time it takes, the same as good boots. Come back when you've an hour, and we'll see what can be done." },
+      },
+      choices = {
+        { text = "Maybe after the next long road.", next = "BACK" },
+        { text = "I'll think on it. Something else, Teuren.", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -60,6 +96,8 @@ P:NPC {
         { text = "Would you trim a dwarf's beard?", next = "xdwarf", when = { race = "Dwarf" } },
         { text = "You're staring, Teuren. Is something wrong with my hair?", next = "fl_stare", when = { flirt = true } },
         { text = "What's the hardest cut you've ever done?", next = "w_hard" },
+        { text = "Does inking a mark ever go wrong?", next = "x5_ink" },
+        { text = "What would you change about me, if I let you?", next = "x5_ask" },
         { text = "Farewell, Teuren.", next = "END" },
       },
     },

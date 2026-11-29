@@ -283,6 +283,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_orders = {
+      lines = {
+        { id = "q4_orders_l", text = "Spearheads an' axe blades for the Mountaineers, mostly, crates an' crates of them goin' out to Loch Modan, for the troggs there are worse than they've been in years. Da says when the orders pile up like this, it means somebody's frightened, an' he says it like it's a good thing for business but he doesnae smile." },
+      },
+      choices = {
+        { text = "Do they let you work on the orders?", next = "q4_orders2" },
+        { text = "War is good for smiths, I suppose.", next = "q4_orders2" },
+        { text = "Troggs everywhere, it seems. Something else, Groum.", next = "BACK" },
+      },
+    },
+    q4_orders2 = {
+      lines = {
+        { id = "q4_orders2_l", text = "I cut the rivets for the shield rims, which isnae nothin', for a shield wi' a loose rivet is a plate wi' a hole in it. Da checks every one I make an' throws back maybe one in ten, which he says is better than he managed at my age, though he only said it the once." },
+      },
+      choices = {
+        { text = "One in ten is good work, Groum.", next = "BACK", reply = "Ye think so? I'll keep that in my pocket for the next time he throws one at my head.", fx = { affinity = 1 } },
+        { text = "Next you'll be making the shields.", next = "BACK", reply = "Aye, an' then the axes, an' then the sword. One rivet at a time, Da says." },
+      },
+    },
+    q4_weapon = {
+      lines = {
+        { id = "q4_weapon_l", text = "Sorry, I cannae help it, every smith's apprentice does it. Ye can tell a lot from how an edge is wearin', where it's been used an' how the owner holds it, an' yours has seen more than the nails I make." },
+        { id = "q4_weapon_w", when = { class = { "WARRIOR", "PALADIN" } }, text = "Sorry, I cannae help it, an' yours is a fightin' blade, worn proper on the one side where ye block wi' it. Ye can tell a lot from an edge, an' that one's seen more than every nail I've ever made." },
+      },
+      choices = {
+        { text = "What does mine tell you?", next = "q4_weapon2" },
+        { text = "Look all you like. It's been through a lot.", next = "q4_weapon2" },
+      },
+    },
+    q4_weapon2 = {
+      lines = {
+        { id = "q4_weapon2_l", text = "That ye've been fightin' somethin' wi' hard hides, troggs or boar maybe, for the edge has rolled a wee bit near the tip. Da would tell ye tae have it dressed before it chips, an' then he'd tell me tae get back tae the bellows for lookin'." },
+      },
+      choices = {
+        { text = "Good eye. You'll make a smith yet.", next = "BACK", reply = "Dinnae tell Da ye said that, he'll say ye're spoilin' me.", fx = { affinity = 1 } },
+        { text = "It's done fine without dressing so far.", next = "BACK", reply = "So far, aye. That's what everybody says right up until it snaps." },
+        { text = "Back to the bellows, then, before he sees.", next = "BACK" },
+      },
+    },
     w2_burn = {
       narr = "He holds out his left forearm and points to a pale shiny streak.",
       lines = {
@@ -316,6 +355,8 @@ P:NPC {
         { text = "What do you want to make, one day?", next = "xs_dream" },
         { text = "I'm a smith too. Want a tip?", next = "xs_smith", when = { profession = "Blacksmithing" } },
         { text = "What's the worst burn you've had at the forge?", next = "w2_burn" },
+        { text = "What's the Great Forge busy making these days?", next = "q4_orders" },
+        { text = "You keep looking at my weapon.", next = "q4_weapon" },
         { text = "Back to the bellows with you.", next = "END" },
       },
     },
@@ -411,6 +452,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_kin = {
+      lines = {
+        { id = "q4_kin_l", text = "Aye, Innkeeper Firebrew, an' she keeps the beds an' the hearthstones while I keep the taps. Half the folk who come through that door bind their stones here, so wherever they wander, they come back tae the Stonefire, an' they come back thirsty." },
+      },
+      choices = {
+        { text = "Are the beds full these days?", next = "q4_kin2" },
+        { text = "So the hearthstones bring you custom.", next = "q4_kin2" },
+        { text = "Clever arrangement. Something else, Gwenna.", next = "BACK" },
+      },
+    },
+    q4_kin2 = {
+      lines = {
+        { id = "q4_kin2_l", text = "Full tae the rafters, wi' gnome families who've nowhere else since Gnomeregan, an' adventurers who snore in more languages than I knew existed. The innkeeper never turns a gnome away, coin or nae coin, an' I've stopped arguin' wi' her about it, because she's right." },
+      },
+      choices = {
+        { text = "That's a generous house.", next = "BACK", reply = "It is, an' it's the Firebrew way. Mind, the generosity stops at the taps, so drink up an' pay up." },
+        { text = "Charity doesn't pay for barrels.", next = "BACK", reply = "Nae, but the adventurers do, an' they pay twice for the privilege of snorin'." },
+      },
+    },
+    q4_tale = {
+      lines = {
+        { id = "q4_tale_l", text = "Do I? Ach, I collect them like some folk collect coins. Go on, then, tell me where ye've been, an' if it's good, I'll be tellin' it tae the next traveller as if I'd been there myself." },
+      },
+      choices = {
+        { text = "I fought troggs at Gol'Bolar Quarry.", next = "q4_tale2", fx = { affinity = 1 } },
+        { text = "I came up from Stormwind on the tram.", next = "q4_tale2", when = { race = "Human" } },
+        { text = "I came from Darnassus, across the sea.", next = "q4_tale2", when = { race = "NightElf" } },
+        { text = "I'd rather not say where I've been.", next = "q4_tale2" },
+      },
+    },
+    q4_tale2 = {
+      lines = {
+        { id = "q4_tale2_l", text = "Ha! I'll make it bigger in the tellin', mind, for a tale grows a wee bit every time it crosses this bar. By next week ye'll have fought a hundred of them wi' one hand an' a mug in the other." },
+        { id = "q4_tale2_ne", when = { race = "NightElf" }, text = "Across the sea, an' up through the Wetlands, an' all the way here tae a dwarf tavern! Yer folk always look at the ceilin' when they come in, as if they're missin' the trees, an' I'll be tellin' that one for weeks." },
+      },
+      choices = {
+        { text = "Make it two hands and no mug.", next = "BACK", reply = "Nae mug? Nobody in Ironforge would believe that part." },
+        { text = "Tell it true, Gwenna, or not at all.", next = "BACK", reply = "True it is, then, mostly. I'll only add the weather." },
+      },
+    },
     w2_regular = {
       lines = {
         { id = "w2_regular_l0", text = "Old Bruuk from up the Commons, who comes in for one ale after closin' his own tavern, so he can complain about mine. He's been doin' it twenty years, an' I've never once charged him." },
@@ -443,6 +524,8 @@ P:NPC {
         { text = "What's the worst brawl you've seen here?", next = "xw_brawl" },
         { text = "Got anything from Kharanos on tap?", next = "xw_dwarf", when = { race = "Dwarf" } },
         { text = "Who's your most regular customer?", next = "w2_regular" },
+        { text = "The innkeeper's your kin, you said?", next = "q4_kin" },
+        { text = "Want to hear a tale of my own?", next = "q4_tale" },
         { text = "Just a drink by the fire.", next = "END" },
       },
     },
@@ -533,6 +616,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_makers = {
+      lines = {
+        { id = "q4_makers_l", text = "Enchanters, mostly, them that can bind a wee bit o' magic intae a length o' wood, an' a few mages who need the coin more than they'll admit. I buy what's sound an' send back what's nae, an' I can tell the difference by the weight, which they find maddenin'." },
+      },
+      choices = {
+        { text = "By the weight? How?", next = "q4_makers2" },
+        { text = "I've made a wand or two myself.", next = "q4_makers2", when = { profession = "Enchanting" } },
+        { text = "I'll trust the weight. Something else.", next = "BACK" },
+      },
+    },
+    q4_makers2 = {
+      lines = {
+        { id = "q4_makers2_l", text = "A sound wand sits heavier at the tip than it ought, for that's where the power gathers. A bad one's even all along, like a stick, because that's all it is. Thirty years o' holdin' them an' never once castin' wi' one teaches ye things a mage never notices." },
+        { id = "q4_makers2_en", when = { profession = "Enchanting" }, text = "Then ye'll have felt it yerself, when the binding takes: the tip goes heavy, for that's where the power gathers. A bad one's even all along, like a stick, an' if ye bring me a sound one, I'll weigh it like any other." },
+      },
+      choices = {
+        { text = "A good shopkeeper knows his stock.", next = "BACK", reply = "Aye, an' a good wand seller knows nae tae point it at himself." },
+        { text = "I'll never hold a wand the same way.", next = "BACK" },
+      },
+    },
+    q4_silence = {
+      lines = {
+        { id = "q4_silence_l", text = "Some do. I let them, for a body who's hurried intae buyin' a wand is a body who's hurried intae usin' it. If they can stand a minute o' quiet in my shop, they can stand a minute o' thinkin' before they point it at somethin'." },
+      },
+      choices = {
+        { text = "Bingus must find that hard.", next = "q4_silence2" },
+        { text = "It's a lesson more mages could use.", next = "q4_silence2" },
+      },
+    },
+    q4_silence2 = {
+      lines = {
+        { id = "q4_silence2_l", text = "Bingus fills every silence I leave, the way water fills a hole, an' that's why we suit. Between the two o' us, a customer gets one good minute o' quiet an' one good minute o' prices, an' leaves wi' the right wand nine times in ten." },
+      },
+      choices = {
+        { text = "What happens the tenth time?", next = "BACK", reply = "They come back wi' nae eyebrows an' buy the right one. It all comes out even." },
+        { text = "A good partnership, then.", next = "BACK", reply = "Aye, though I'll deny it if Bingus asks." },
+      },
+    },
     w2_cust = {
       lines = {
         { id = "w2_cust_l0", text = "Young mages, mostly, who've been told a wand is a crutch an' want one anyway. Then priests, who want somethin' tae point at a trogg that isnae a prayer. An' now an' then a warlock, who never says what he's pointin' it at." },
@@ -567,6 +688,8 @@ P:NPC {
         { text = "Has a wand ever gone off in your hand?", next = "xh_off" },
         { text = "I'm a priest. What wand suits me?", next = "xh_priest", when = { class = "PRIEST" } },
         { text = "Who are your usual customers in the Mystic Ward?", next = "w2_cust" },
+        { text = "Who actually makes the wands you sell?", next = "q4_makers" },
+        { text = "You let silences sit. Your customers must squirm.", next = "q4_silence" },
         { text = "I'll look them over.", next = "END" },
       },
     },
@@ -657,6 +780,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_steel = {
+      lines = {
+        { id = "q4_steel_l", text = "Iron from the deep seams below the city, nae the surface stuff they sell in the Commons. I buy it from one miner who works alone an' doesnae talk, an' I've never asked where his seam is, an' he's never asked who buys my blades." },
+      },
+      choices = {
+        { text = "Does everyone down here work that way?", next = "q4_steel2" },
+        { text = "Deep iron must cost you dearly.", next = "q4_steel2" },
+        { text = "A fitting supplier. I'll ask something else.", next = "BACK" },
+      },
+    },
+    q4_steel2 = {
+      lines = {
+        { id = "q4_steel2_l", text = "Most do, in the Forlorn Cavern. The trainers here teach folk tae move quiet an' strike first, an' it'd be odd for the smith tae be the only loud thing in the place. As for the cost, deep iron holds an edge twice as long, so my customers come back half as often, an' that suits us both." },
+      },
+      choices = {
+        { text = "Quiet suits the place.", next = "BACK" },
+        { text = "Fewer visits means less business, surely.", next = "BACK", reply = "Fewer visits means fewer folk seein' them come here. They pay for that, gladly." },
+      },
+    },
+    q4_name = {
+      lines = {
+        { id = "q4_name_l", text = "Dinnae. I mean it kindly, for a name's a heavy thing tae hand a smith in this cavern, an' I'd only have tae carry it. Keep it in yer pocket where it belongs." },
+      },
+      choices = {
+        { text = "Why does it matter so much to you?", next = "q4_name2" },
+        { text = "Fine. Then I'll keep yours to myself, too.", next = "q4_name2" },
+      },
+    },
+    q4_name2 = {
+      lines = {
+        { id = "q4_name2_l", text = "Because the guards come askin', now an' then, who bought this blade or that one, an' I can tell them the truth: I never knew. A smith wi' nae names in his head is a smith wi' nothin' tae lie about, an' that's the only kind o' honest I can afford down here." },
+        { id = "q4_name2_rg", when = { class = "ROGUE" }, text = "Because the guards come askin' now an' then, an' ye'll understand better than most why I'd rather tell them the truth: I never knew. A smith wi' nae names in his head has nothin' tae lie about, an' that's the honest I can afford." },
+      },
+      choices = {
+        { text = "That's a clever kind of honesty.", next = "BACK", reply = "Clever or cowardly, depending who's askin'. I've stopped carin' which." },
+        { text = "Then I'll stay a stranger.", next = "BACK", reply = "Good. Strangers are my best customers." },
+      },
+    },
     w2_order = {
       lines = {
         { id = "w2_order_l0", text = "A blade wi' nae edge an' a point sharp enough tae shave a hair. The customer wouldnae say what it was for, an' I didnae ask, an' I've thought about it every day since." },
@@ -691,6 +852,8 @@ P:NPC {
         { text = "Who taught you to forge?", next = "xj_taught" },
         { text = "I need a quiet blade. No questions.", next = "xj_rogue", when = { class = "ROGUE" } },
         { text = "What's the strangest order you've filled?", next = "w2_order" },
+        { text = "Where does your steel come from?", next = "q4_steel" },
+        { text = "I could tell you my name, you know.", next = "q4_name" },
         { text = "I'll browse and ask nothing.", next = "END" },
       },
     },
@@ -788,6 +951,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_wool = {
+      lines = {
+        { id = "q4_wool_l", text = "Ram's wool, from Amberstill Ranch out on the road east o' Kharanos, an' there's nae warmer fleece in Khaz Modan. The Amberstills shear the rams that are too old tae ride, an' I buy every bale they'll sell me before the tailors in the Commons get a look." },
+      },
+      choices = {
+        { text = "Is ram's wool better than silk?", next = "q4_wool2" },
+        { text = "You outbid the tailors? That's ruthless.", next = "q4_wool2" },
+        { text = "Warm rams. Good to know. Something else, then.", next = "BACK" },
+      },
+    },
+    q4_wool2 = {
+      lines = {
+        { id = "q4_wool2_l", text = "For warmth, every time, an' for a caster's gloves, warmth is everything. Silk's pretty an' it takes an enchantment well, so Maeva loves it for the robes, but ye cannae cast a frost spell properly wi' frost already in yer fingers." },
+      },
+      choices = {
+        { text = "Wool for the hands, silk for the show.", next = "BACK", reply = "Exactly so, an' if ye ever tell Maeva I said silk was for show, I'll deny it." },
+        { text = "I'll take wool-lined, then.", next = "BACK", reply = "Good choice. Ye'll thank me in Dun Morogh.", fx = { affinity = 1 } },
+      },
+    },
+    q4_tall = {
+      lines = {
+        { id = "q4_tall_l", text = "I fit anybody who'll stand still, though the elves need a stool for me an' a ladder for the sleeves. Since the Kaldorei started comin' through Ironforge, I've learned there's twice as much cloth in a night elf glove as a dwarf's, an' they still want it tight at the wrist." },
+        { id = "q4_tall_ne", when = { race = "NightElf" }, text = "Ye're askin' for yerself, I can see that, an' aye, I'll fit ye, though I'll want a stool for the shoulders an' a ladder for the sleeves. Yer folk need twice the cloth in a glove that a dwarf does, an' ye all still want it tight at the wrist." },
+      },
+      choices = {
+        { text = "Why tight at the wrist?", next = "q4_tall2" },
+        { text = "Twice the cloth should mean twice the price.", next = "q4_tall2" },
+      },
+    },
+    q4_tall2 = {
+      lines = {
+        { id = "q4_tall2_l", text = "So the sleeve doesnae catch when they draw a bow or shape a spell, they tell me, an' that's sensible enough. The price is the same for everyone, mind, for I'll nae charge folk extra for growin' tall, even if I mutter about it after they leave." },
+      },
+      choices = {
+        { text = "That's fair of you.", next = "BACK", reply = "It's nae fair, it's simple. Different prices for different heights would need a whole new ledger." },
+        { text = "I'd mutter too, on that ladder.", next = "BACK", reply = "Ha! Ye'd fall off it, more like." },
+      },
+    },
     w2_worst = {
       lines = {
         { id = "w2_worst_l0", text = "A gnome mage who came in wearin' only a robe, in the dead o' winter, because he'd read that cloth \"conducts arcane energies better when unencumbered.\" His knees were blue, dear. Blue." },
@@ -822,6 +1023,8 @@ P:NPC {
         { text = "How did you start working for Maeva?", next = "xi_maeva" },
         { text = "I'm a mage. What am I forgetting?", next = "xi_mage", when = { class = "MAGE" } },
         { text = "What's the worst-dressed caster you've ever fitted?", next = "w2_worst" },
+        { text = "Where does all this wool come from?", next = "q4_wool" },
+        { text = "Do you fit taller folk, like the elves?", next = "q4_tall" },
         { text = "I'll see what you have.", next = "END" },
       },
     },

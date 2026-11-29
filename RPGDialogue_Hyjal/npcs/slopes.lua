@@ -369,6 +369,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_kaldorei = {
+      lines = {
+        { id = "x4_kaldorei_1", text = "Tolerate is precisely the word, and they choose it carefully. The druids who walk these slopes remember that my ancestors were Highborne exiles who sailed east after the Sundering, and ten thousand years is not long enough for a kaldorei to forget a grudge." },
+      },
+      choices = {
+        { text = "Do they ever speak with you?", next = "x4_kaldorei2" },
+        { text = "They're right to be wary of magic here.", next = "x4_kaldorei2" },
+        { text = "I'll leave the old grudges where they lie.", next = "BACK" },
+      },
+    },
+    x4_kaldorei2 = {
+      lines = {
+        { id = "x4_kaldorei2_1", text = "One does, an old Sentinel who brings me water and pretends she has not come to watch me. She told me once that the Well's power ruined her people and mine, and that a mountain like this one should never again feel arcane hands upon it. Is she right, do you think?" },
+      },
+      choices = {
+        { text = "She is. Some places should be left untouched.", next = "BACK", reply = "I fear you both may be right, which is a terrible thing for a scholar to admit.", fx = { align = { order = 1 } } },
+        { text = "Knowledge can't be forbidden forever.", next = "BACK", reply = "That is what every magister of my people has said, usually just before something went wrong.", fx = { align = { order = -1 } } },
+        { text = "I'd sooner hear what the mountain says.", next = "BACK" },
+      },
+    },
+    x4_notes = {
+      lines = {
+        { id = "x4_notes_1", text = "I send them to the Kirin Tor, who sit behind their great dome in Alterac and reply perhaps once a year, usually to ask for more detail. I suspect most of my letters are read by an apprentice and filed somewhere damp." },
+      },
+      choices = {
+        { text = "Why keep sending them?", next = "x4_notes2" },
+        { text = "The Kirin Tor have their own troubles.", next = "x4_notes2" },
+        { text = "I'll let you get back to writing. Something else.", next = "BACK" },
+      },
+    },
+    x4_notes2 = {
+      lines = {
+        { id = "x4_notes2_1", text = "Because someone ought to write down what this mountain remembers before it forgets. Tell me, when you travel, do you keep any record of what you see, or do you trust it all to memory?" },
+      },
+      choices = {
+        { text = "I keep a journal, every night.", next = "BACK", reply = "Excellent! Then you and I are the only two sensible people on this mountain.", fx = { trait = { curious = 1 } } },
+        { text = "Memory is enough for me.", next = "BACK", reply = "A pity. Memory is a poor archivist and an excellent liar.", fx = { trait = { reserved = 1 } } },
+        { text = "I'm a shaman. The earth keeps the record for me.", when = { class = "SHAMAN" }, next = "BACK", reply = "Then I envy you. My stones hum, but they will not tell me the whole of it.", fx = { affinity = 1 } },
+      },
+    },
     w2stone = {
       lines = {
         { id = "w2st_mage", when = { class = "MAGE" }, text = "Listening stones, though a magister of Dalaran would call them unremarkable rocks. I took each one from a different scar on this mountain, and if you lay your palm on them in turn, you will feel that each hums at its own pitch, rather like a badly tuned choir." },
@@ -436,6 +476,8 @@ P:NPC {
         { text = "What do the elements tell you here?", next = "elements" },
         { text = "Do you work alone?", next = "alone" },
         { text = "What are these stones you guard so closely?", next = "w2stone" },
+        { text = "Do the night elves tolerate a high elf on their mountain?", next = "x4_kaldorei" },
+        { text = "What becomes of all these notes of yours?", next = "x4_notes" },
         { text = "Good luck with your studies.", next = "END" },
       },
     },

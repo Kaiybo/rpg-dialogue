@@ -423,6 +423,34 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q7_crate = {
+      lines = { { id = "q7_crate_l", text = "Whatever the Basin gave up that day: iron from the mine, planks from the mill, horseshoes from the smithy and a sack or two of grain from the farm. Every crate's packed by a different hand, so no two look the same, and I've stopped being surprised by what I find." } },
+      choices = {
+        { text = "What's the strangest thing you've found?", next = "q7_crate2" },
+        { text = "Iron and oats. Something else, Sergeant.", next = "BACK" },
+      },
+    },
+    q7_crate2 = {
+      lines = { { id = "q7_crate2_l", text = "A Defiler's crate, taken off the field still sealed, with a skull painted on the lid and nothing inside but bone meal and a note in Gutterspeak. The quartermaster spread the meal on his turnips, and I'll admit they came up better than ever." } },
+      choices = {
+        { text = "The Forsaken feeding Stromgarde's turnips. That's justice.", next = "BACK", reply = "Of a sort. I didn't tell the refugees what they were eating with their stew." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q7_oslight = {
+      lines = { { id = "q7_oslight_l", text = "A hard one, and a stubborn one, with a voice that carries across the whole of the Pointe. He's sworn to take back the Highlands field by field, and he started with the Basin because a man can't retake a kingdom on an empty stomach." } },
+      choices = {
+        { text = "Do the men believe he can do it?", next = "q7_oslight2" },
+        { text = "A sensible place to start. Something else.", next = "BACK" },
+      },
+    },
+    q7_oslight2 = {
+      lines = { { id = "q7_oslight2_l", text = "Some do, and the rest believe in him, which isn't quite the same and works nearly as well. He eats what the soldiers eat and stands the cold watch once a week, and men will follow that a long way." } },
+      choices = {
+        { text = "That's how a commander should be.", next = "BACK", reply = "It is. I only wish Stormwind had a few more of his kind." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     w2_larder = {
       lines = {
         { id = "w2_larder_l", text = "Vikki Lonsav keeps the stores, and she's the only one in this camp who frightens me. She knows every sack of meal by its weight, and if a crate goes short she'll know whose boots it walked out in." },
@@ -463,6 +491,8 @@ P:NPC {
         { text = "Wars are won by fighting, not by counting crates.", next = "crates" },
         { text = "I'm with the Defilers. Why should I listen?", next = "horde", when = { faction = "Horde" } },
         { text = "Who else keeps the Pointe fed, Sergeant?", next = "w2_larder" },
+        { text = "What's actually inside one of those resource crates?", next = "q7_crate" },
+        { text = "What sort of man is Field Marshal Oslight?", next = "q7_oslight" },
         { text = "Carry on, Sergeant.", next = "END" },
       },
     },

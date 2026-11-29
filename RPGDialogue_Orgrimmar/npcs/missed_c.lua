@@ -28,6 +28,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_grim = {
+      lines = {
+        { id = "x4_grim_1", text = "You see more than most who stand in this hall. Magatha Grimtotem sits among the elders on Thunder Bluff and smiles at Cairne, while her hunters drive other tribes from the Stonetalon foothills. Cairne keeps her close, because he believes a hand that is held cannot strike." },
+      },
+      choices = {
+        { text = "Is Cairne right to keep her so close?", next = "x4_grim2" },
+        { text = "Then the danger sits at his own fire.", next = "x4_grim2" },
+        { text = "I'll leave the elders' quarrels to the elders.", next = "BACK" },
+      },
+    },
+    x4_grim2 = {
+      lines = {
+        { id = "x4_grim2_1", text = "He is my chieftain, and I will not call him wrong in a hall full of orcs. I will say that the Grimtotem believe the land belongs to the tauren alone, and that they count no orc as a friend. What would you do with such a neighbour, young one?" },
+      },
+      choices = {
+        { text = "Hold her to her word. Honor binds even the Grimtotem.", next = "BACK", reply = "That is Cairne's answer, and I pray it is the right one.", fx = { align = { honor = 1 } } },
+        { text = "Cast her out before she strikes the first blow.", next = "BACK", reply = "Many braves would agree with you, and they say it more quietly every year.", fx = { align = { honor = -1 } } },
+        { text = "I would not judge it from this far away.", next = "BACK" },
+      },
+    },
+    x4_road = {
+      lines = {
+        { id = "x4_road_1", text = "On foot, as my fathers walked it, down the Gold Road past the Crossroads and Camp Taurajo and up the long road into Mulgore. It takes many days, and I count none of them wasted, because a chieftain ought to see the land his braves are dying for." },
+      },
+      choices = {
+        { text = "What does that road look like these days?", next = "x4_road2" },
+        { text = "Surely a chieftain could ride.", next = "x4_road2" },
+        { text = "Let us speak of something nearer.", next = "BACK" },
+      },
+    },
+    x4_road2 = {
+      lines = {
+        { id = "x4_road2_1", text = "Busy and frightened, both at once. The Kolkar raid the caravans, the quilboar push north from Razorfen, and the grunts at the Crossroads sleep with their axes. Tell me, have you walked that road yourself?" },
+      },
+      choices = {
+        { text = "I have, and I fought for every mile of it.", next = "BACK", reply = "Then the land knows your step, and so do the centaur. Walk it carefully next time.", fx = { trait = { brave = 1 } } },
+        { text = "Not yet, though I mean to go.", next = "BACK", reply = "Go with water and with friends, and you will see the Earth Mother's wide country.", fx = { trait = { cautious = 1 } } },
+        { text = "I came up it from Mulgore myself, Chieftain.", when = { race = "Tauren" }, next = "BACK", reply = "Then you have seen the grass give way to dust, as I did. We are a long way from home, you and I.", fx = { affinity = 1 } },
+      },
+    },
     w2mourn = {
       lines = {
         { id = "w2m_tauren", when = { race = "Tauren" }, text = "Every one of them, and you would too if you had to carry their names home. When I return to Thunder Bluff I stand at the foot of the elder rise and speak each name aloud to the wind, so that the Earth Mother knows who has come back to her." },
@@ -60,6 +100,8 @@ P:NPC {
         { text = "Do you trust the orcs, Chieftain?", next = "xtrust" },
         { text = "I am a druid. What would you ask of me?", when = { class = "DRUID" }, next = "xdruid" },
         { text = "Do you mourn the braves who never come back?", next = "w2mourn" },
+        { text = "The Grimtotem trouble you more than the Alliance does, I think.", next = "x4_grim" },
+        { text = "How do you travel between Thunder Bluff and this city?", next = "x4_road" },
         { text = "Walk with the Earth Mother, Chieftain.", next = "END" },
       },
     },
@@ -160,6 +202,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_thrall = {
+      lines = {
+        { id = "x4_thrall_1", text = "I was a young rider then, and I saw the wolves drag him half-frozen into the village. Drek'Thar would not let us leave him in the snow, though many of us wanted to, because he wore the clothes of a human slave." },
+      },
+      choices = {
+        { text = "How did the clan come to accept him?", next = "x4_thrall2" },
+        { text = "You wanted him left to freeze, then.", next = "x4_thrall2" },
+        { text = "I've heard enough of old winters.", next = "BACK" },
+      },
+    },
+    x4_thrall2 = {
+      lines = {
+        { id = "x4_thrall2_1", text = "Slowly, and then all at once, when Drek'Thar named him the son of Durotan and showed us the blanket he was found wrapped in. He learned the spirits from our far seer and rode with a white wolf called Snowsong, and when he went south to free the camps, the best of our young ones went with him." },
+      },
+      choices = {
+        { text = "The clan gave the Horde its Warchief.", next = "BACK", reply = "We did, and we have not forgotten it, even if Orgrimmar sometimes has." },
+        { text = "I didn't know he rode a Frostwolf.", next = "BACK", reply = "Every Frostwolf knows it. Ask him about Snowsong some day, if you are ever brave enough to speak to him.", fx = { learn = { "alterac" } } },
+      },
+    },
+    x4_aid = {
+      lines = {
+        { id = "x4_aid_1", text = "Some, and never enough. The Warsong take the best warriors to Ashenvale, and the city keeps the rest behind its walls, so it is left to fighters like you to answer the horn." },
+      },
+      choices = {
+        { text = "Why doesn't the Warchief send more?", next = "x4_aid2" },
+        { text = "The Warsong's war matters too.", next = "x4_aid2" },
+        { text = "Let's talk of other things, Ambassador.", next = "BACK" },
+      },
+    },
+    x4_aid2 = {
+      lines = {
+        { id = "x4_aid2_1", text = "He sends what he can, and he has a whole land to hold with a young Horde. I do not blame him for it, but I have heard grunts in this valley say the Frostwolves chose the snow and may keep it. What do you say to that?" },
+      },
+      choices = {
+        { text = "The Warchief's own clan deserves the Horde's blood.", next = "BACK", reply = "Spoken like a Frostwolf. Come north, then, and prove it on the ice.", fx = { align = { honor = 1 } } },
+        { text = "Every clan must hold its own ground.", next = "BACK", reply = "That is how the clans died before Thrall, one valley at a time. I hope you learn better.", fx = { align = { honor = -1 } } },
+        { text = "I'll leave that to the Warchief.", next = "BACK" },
+      },
+    },
     w2wolf = {
       lines = {
         { id = "w2w_hunter", when = { class = "HUNTER" }, text = "You would understand it better than most, hunter. Every Frostwolf rider raises a pup from the kennels in the village, and the two of them grow up eating the same meat and sleeping in the same snow, until neither remembers which of them is the beast." },
@@ -191,6 +272,8 @@ P:NPC {
         { text = "Those furs must be a torment in this heat.", next = "furs" },
         { text = "I was born in the internment camps. Would the Frostwolves have me?", next = "camps", when = { race = "Orc" } },
         { text = "Tell me about the wolves your clan rides.", next = "w2wolf" },
+        { text = "Were you in the valley when Thrall came to the clan?", next = "x4_thrall" },
+        { text = "Does Orgrimmar send the Frostwolves any aid?", next = "x4_aid" },
         { text = "Not today, Ambassador.", next = "END" },
       },
     },

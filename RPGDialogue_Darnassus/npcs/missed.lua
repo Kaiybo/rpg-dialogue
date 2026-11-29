@@ -25,6 +25,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "I have three, and you may answer whichever you like. Where did you last sleep, what did it smell of, and did anyone there know where Darnassus was?" },
+      },
+      choices = {
+        { text = "Lakeshire. It smelled of fish and nobody knew.", next = "x5_ask2" },
+        { text = "Auberdine. It smelled of rain and kelp.", next = "x5_ask2" },
+        { text = "Ironforge. It smelled of coal smoke.", next = "x5_ask2", when = {race = "Dwarf"} },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "I shall write that down tonight beside the others. I have three hundred and twelve answers now, and someday I shall have enough to see the whole world without leaving this counter." },
+      },
+      choices = {
+        { text = "You should see it for yourself someday.", next = "BACK", reply = "Perhaps I will, when I have enough answers to know where to go first." },
+        { text = "Happy to help. What else?", next = "BACK" },
+      },
+    },
+    x5_golothas = {
+      lines = {
+        { id = "x5_golothas_default", text = "Quiet, which suits me, since I talk enough for both of us. He has been keeping tallies here since the house opened, and he can tell a fair bid from a foolish one by how the bidder writes the numbers." },
+      },
+      choices = {
+        { text = "And what does he say of you?", next = "x5_golothas2" },
+      },
+    },
+    x5_golothas2 = {
+      lines = {
+        { id = "x5_golothas2_default", text = "That I ask too much and sell too little, which is true, and that I will make a fair auctioneer in a few centuries, which I take as warm praise from him." },
+      },
+      choices = {
+        { text = "A few centuries isn't long, for your people.", next = "BACK" },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Silva'las, the newest of the four who keep this house. Every lot that crosses my counter has come from somewhere I have never stood, and I confess that is half of why I took the post." } },
       again = { { id = "h_again_x", text = "Ask on, friend. I have not yet run out of questions for you." },
@@ -42,6 +78,8 @@ P:NPC {
         { text = "I've sold things here from Ironforge.", next = "x_dw", when = { race = "Dwarf" } },
         { text = "Gnomeregan sends very little these days.", next = "x_gn", when = { race = "Gnome" } },
         { text = "Do the other auctioneers tease you for your questions?", next = "w_tease" },
+        { text = "Ask me your question, then. I can see you have one.", next = "x5_ask" },
+        { text = "What is Golothas like to work beside?", next = "x5_golothas" },
         { text = "Until next time.", next = "END" },
       },
     },
@@ -167,6 +205,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x5_melea = {
+      lines = {
+        { id = "x5_melea_default", text = "Hardly. She sells to those who mean to be struck and I sell to those who mean not to be seen, and many who come to her stall end at mine when they learn how loud mail is in a quiet wood. We send each other customers." },
+      },
+      choices = {
+        { text = "Which of you is right?", next = "x5_melea2" },
+      },
+    },
+    x5_melea2 = {
+      lines = {
+        { id = "x5_melea2_default", text = "Both, depending on the night. A Sentinel holding the bridge at Astranaar needs Melea's mail, and the scout who warned her the orcs were coming needed mine." },
+      },
+      choices = {
+        { text = "Strength holds the line. Silence just warns it.", next = "BACK", reply = "Spoken like a soldier, and I won't argue with a soldier's choice.", fx = { align = { honor = -1 } } },
+        { text = "The unseen scout saves more lives.", next = "BACK", reply = "I like to think so, though I'd never say it in front of Melea.", fx = { align = { honor = 1 } } },
+        { text = "Fair. Let me ask something else.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Your left boot is louder than your right, so the heel is wearing unevenly, and you roll your weight as people do who have walked a long road in the last month. And your belt buckle chimes when you turn." },
+        { id = "x5_ask_c1", when = {class = "ROGUE"}, text = "Very little, which is the point of you, and a little too much when you turned to look at the door. Your buckle chimed once." },
+      },
+      choices = {
+        { text = "What should I do about the buckle?", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Wrap it in a strip of soft leather, or buy one of bone. It is a small thing, but in the forest the small thing is what the nightsaber hears." },
+      },
+      choices = {
+        { text = "Good advice. I'll see to it.", next = "BACK" },
+        { text = "I'll keep my buckle. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Cyridan, and leather is my trade. Melea sells mail down the terrace for those who wish to be heard coming, and Vinasia sells cloth for those who do not expect to be struck, and I serve everybody in between." } },
       again = { { id = "h_again_x", text = "Speak softly, and ask what you like." },
@@ -184,6 +258,8 @@ P:NPC {
         { text = "I'd like boots that don't creak.", next = "x_lw", when = { profession = "Leatherworking" } },
         { text = "Druids wear leather too.", next = "x_dr", when = { class = "DRUID" } },
         { text = "How do you test whether a piece is quiet enough?", next = "w_test" },
+        { text = "Melea sells mail down the terrace. Rivals?", next = "x5_melea" },
+        { text = "You listened to me walk. What did you hear?", next = "x5_ask" },
         { text = "Go quietly, Cyridan.", next = "END" },
       },
     },

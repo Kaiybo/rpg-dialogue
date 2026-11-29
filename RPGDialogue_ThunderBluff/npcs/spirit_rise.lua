@@ -167,6 +167,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_siln = {
+      lines = { { id = "x7_siln_l", text = "Siln laughs at Tigor and at me, about equally, and the students like her best for it. She teaches the water and the healing, and she says I carve totems as if the spirits might judge the grain." } },
+      choices = {
+        { text = "Do they judge the grain?", next = "x7_siln2" },
+        { text = "So she keeps the peace between you two.", next = "x7_siln2" },
+        { text = "Something else, Beram.", next = "BACK" },
+      },
+    },
+    x7_siln2 = {
+      lines = { { id = "x7_siln2_l", text = "No, but a cracked totem fails in a fight, and the spirits don't patch it for you. Siln knows that perfectly well; she just likes to see my ears go back when she says it." } },
+      choices = {
+        { text = "She sounds like a good friend to have.", next = "BACK", reply = "The best on the rise, though I'll deny it if you tell her." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_earn = {
+      lines = {
+        { id = "x7_earn_l", text = "Fire, for most of the young ones. Earth comes first, from Seer Ravenfeather out near Camp Narache, and it is a gentle lesson; fire sends you across the Barrens into Durotar, and fire does not care how gentle you are." },
+        { id = "x7_earn_sh", when = { class = "SHAMAN" }, text = "You've walked some of it, so you tell me. For most it's fire: earth comes gently from Seer Ravenfeather near Camp Narache, and fire sends you across the Barrens into Durotar, where it does not care how gentle you are." },
+      },
+      choices = {
+        { text = "Why should fire be so hard?", next = "x7_earn2" },
+        { text = "The fire spirits nearly had me.", next = "x7_earn2", when = { class = "SHAMAN" } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x7_earn2 = {
+      lines = { { id = "x7_earn2_l", text = "Because fire is the element that wants to be used, and a shaman who enjoys using it too much is a danger to everyone near him. The trial teaches you to call it and to put it down again, and the second half is the hard part." } },
+      choices = {
+        { text = "Putting it down is the real strength.", next = "BACK", reply = "That's what I tell them. They nod, and then they set the grass on fire anyway, the first time.", fx = { affinity = 1 } },
+        { text = "Enough of trials. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Beram Skychaser. Tigor will teach you to listen to the spirits, and I'll teach you where to put the totem so the spirits can actually help, which is a lesson that's saved more lives than his." },
@@ -181,6 +214,8 @@ P:NPC {
         { text = "Our loa and the elements get along fine.", next = "troll_loa", when = { race = "Troll" } },
         { text = "Could a warrior make use of a totem?", next = "warrior_totem", when = { class = "WARRIOR" } },
         { text = "What's the worst totem placement you've ever seen?", next = "w5_worst" },
+        { text = "And what of Siln Skychaser?", next = "x7_siln" },
+        { text = "Which totem is hardest to earn?", next = "x7_earn" },
         { text = "Farewell, Beram.", next = "END" },
       },
     },
@@ -1627,6 +1662,36 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_winter = {
+      lines = { { id = "x7_winter_l", text = "Most days, wrapped in an old kodo hide that was my father's. The cold wind comes down from the north over Windfury Ridge, and the shaman sometimes bring me a bowl of something hot without saying a word." } },
+      choices = {
+        { text = "That's kind of them.", next = "x7_winter2" },
+        { text = "You'd be warmer by the inn fire.", next = "x7_winter2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_winter2 = {
+      lines = { { id = "x7_winter2_l", text = "I would, but the inn is full of talk, and up here the wind talks instead. Siln told me once that the winter wind carries the voices farthest, so if anyone is calling, this is the season I would hear it." } },
+      choices = {
+        { text = "Then keep listening, Gevreka.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, friend.", next = "BACK" },
+      },
+    },
+    x7_ask = {
+      lines = { { id = "x7_ask_l", text = "I could not tell you, {class}; I only hear my own. But stand here a moment with your eyes closed, and then tell me what you heard first." } },
+      choices = {
+        { text = "Children laughing, down on the lower rise.", next = "x7_ask2", fx = { trait = { kind = 1 } } },
+        { text = "Nothing. Only the wind.", next = "x7_ask2", fx = { trait = { skeptical = 1 } } },
+        { text = "Something far off. A voice, maybe.", next = "x7_ask2", fx = { trait = { curious = 1 } } },
+      },
+    },
+    x7_ask2 = {
+      lines = { { id = "x7_ask2_l", text = "Whatever it was, it is what you needed to notice today, or so the shaman say. I hear the herds, mostly, and on good days I hear them without listening for anything else." } },
+      choices = {
+        { text = "I hope you have more good days.", next = "BACK", reply = "So do I, friend. Walk gently down the bridges." },
+        { text = "Let us speak of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I come up to Spirit Rise most days to sit near the shaman and listen to the wind. The Skychasers do the real work of speaking with the spirits, but someone ought to listen when they are finished." },
@@ -1644,6 +1709,8 @@ P:NPC {
         { text = "What lies in the Pools of Vision below?", next = "pools" },
         { text = "Do the spirits speak to you, then?", next = "spirits_sham", when = { class = "SHAMAN" } },
         { text = "What did the shaman say, today, after they finished?", next = "w5_today" },
+        { text = "Do you sit up here through the winter too?", next = "x7_winter" },
+        { text = "What do you think the wind says to me?", next = "x7_ask" },
         { text = "Walk with the Earth Mother.", next = "END" },
       },
     },

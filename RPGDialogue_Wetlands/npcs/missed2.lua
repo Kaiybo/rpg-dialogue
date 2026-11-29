@@ -25,6 +25,49 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_tannery = {
+      lines = {
+        { id = "x6_tannery_l0", text = "Sometimes, when I'm caught, and I have to stir the salt vats with a big paddle that's taller than me. It smells awful, worse than a croc's breath, and Dad laughs and says I'll get used to it, but I never do." },
+      },
+      choices = {
+        { text = "You'll make a fine tanner someday.", next = "x6_tannery2" },
+        { text = "Is that why you hide in the tower?", next = "x6_tannery2" },
+      },
+    },
+    x6_tannery2 = {
+      lines = {
+        { id = "x6_tannery2_l0", text = "Maybe a bit! Up the tower it smells of sea and nothing else. Dad says the smell is how you know the leather's good, but I'd rather be a sailor and smell of rope and tar, like proper sailors." },
+      },
+      choices = {
+        { text = "Rope and tar is a fine smell.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_climb = {
+      lines = {
+        { id = "x6_climb_l0", text = "No you couldn't! The third rung's loose and the fifth one's slippery and there's a bit near the top where you have to lean right out. Can you really climb things, or are you just saying it?" },
+      },
+      choices = {
+        { text = "I climbed cliffs to get here.", next = "x6_climb2", fx = { trait = { brave = 1 } } },
+        { text = "Honestly, I'd rather keep my feet on the ground.", next = "x6_climb3", fx = { trait = { honest = 1 } } },
+      },
+    },
+    x6_climb2 = {
+      lines = {
+        { id = "x6_climb2_l0", text = "Cliffs! That's even better than towers. Don't tell Mum I said that, though, or Regina, because she'll tell Mum anyway, she always does." },
+      },
+      choices = {
+        { text = "I won't tell. Mind the loose rung.", next = "BACK" },
+      },
+    },
+    x6_climb3 = {
+      lines = {
+        { id = "x6_climb3_l0", text = "That's what Regina says. But you're grown, so you're allowed to be sensible, and nobody calls you a scaredy for it. I'll climb it for you, and you can watch." },
+      },
+      choices = {
+        { text = "No, thank you, Jesse. Stay on the ground.", next = "BACK", reply = "Aw. You sound just like Mum." },
+      },
+    },
     w8_hid = {
       lines = { { id = "w8_hid_a", text = "Gimlok, because he's so small he can fit behind the flour sacks in his dad's shop, but he always sneezes. And the cat at the Deepwater Tavern, which hides in the rafters and drops on people, and I'm going to learn how it does that." } },
       choices = {
@@ -55,6 +98,8 @@ P:NPC {
         { text = "Do you and Regina ever get along?", next = "yregina" },
         { text = "What do you think of the dwarves here?", next = "ydwarves" },
         { text = "Who else in the harbor is good at hiding?", next = "w8_hid" },
+        { text = "Do you ever help your dad at the tannery?", next = "x6_tannery" },
+        { text = "I could climb that wind tower easily.", next = "x6_climb" },
         { text = "Good luck hiding, Jesse.", next = "END" },
       },
     },
@@ -145,6 +190,50 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_where = {
+      lines = {
+        { id = "x6_where_l0", text = "Of course he is, he's always there. I'm counting to five hundred first, so he thinks I've looked everywhere else, and then I'm going to stand at the bottom and say his name in Mum's voice, and he'll come down so fast he'll forget the loose rung." },
+      },
+      choices = {
+        { text = "That's devious, Regina.", next = "x6_where2" },
+        { text = "Five hundred is a lot of counting.", next = "x6_where2" },
+      },
+    },
+    x6_where2 = {
+      lines = {
+        { id = "x6_where2_l0", text = "It's not devious, it's a plan, and plans are sensible. Brother Glorin says the Light likes people who think before they act, and I think a lot, so the Light must like me very much." },
+      },
+      choices = {
+        { text = "I'm sure it does. Something else?", next = "BACK" },
+        { text = "Go easy on him on the rungs.", next = "BACK", reply = "I always do. I'm not cruel, I'm just right." },
+      },
+    },
+    x6_rules = {
+      narr = "She looks you up and down very seriously, the way her mother does at the market.",
+      lines = {
+        { id = "x6_rules_l0", text = "I don't know yet. Do you?" },
+      },
+      choices = {
+        { text = "Always. Rules keep people safe.", next = "x6_rules2", fx = { trait = { honest = 1 } } },
+        { text = "Not always. Sometimes rules are wrong.", next = "x6_rules3", fx = { trait = { independent = 1 } } },
+      },
+    },
+    x6_rules2 = {
+      lines = {
+        { id = "x6_rules2_l0", text = "Good! Then you can tell Jesse that, because he won't listen to me, but he might listen to a grown-up with a sword. Tell him in a scary voice, please." },
+      },
+      choices = {
+        { text = "I'll try my scary voice.", next = "BACK" },
+      },
+    },
+    x6_rules3 = {
+      lines = {
+        { id = "x6_rules3_l0", text = "That's what Jesse says, but he only says it about the wind tower. I'll think about it, though, because Brother Glorin said once that rules are for helping people, so a rule that hurts people might be a bad one." },
+      },
+      choices = {
+        { text = "That's wise, for anyone your age or mine.", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
     w8_frd = {
       lines = { { id = "w8_frd_a", text = "Brother Glorin at the chapel, because he lets me help light the candles and he never says I'm too little. He says even a small light counts for a great deal in a dark place, and I think he means me." } },
       choices = {
@@ -175,6 +264,8 @@ P:NPC {
         { text = "Do you ever break the rules?", next = "ybreak" },
         { text = "What's it like being the tanner's daughter?", next = "ytanner" },
         { text = "Who's your best friend in Menethil?", next = "w8_frd" },
+        { text = "Is Jesse really up the wind tower right now?", next = "x6_where" },
+        { text = "Do you think I follow the rules?", next = "x6_rules" },
         { text = "I hope you find him, Regina.", next = "END" },
       },
     },
@@ -267,6 +358,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_complain = {
+      lines = {
+        { id = "x6_complain_l0", text = "Mud, mostly, and then me for not moving the mud fast enough. Captain Stoutfist walks the wall every morning and finds a new crack, and by noon I'm down at the bottom with a barrow and a pick and a fine view of the dwarves pointing at me." },
+      },
+      choices = {
+        { text = "Is Stoutfist hard to work for?", next = "x6_complain2" },
+        { text = "Someone has to fix the cracks.", next = "x6_complain2" },
+      },
+    },
+    x6_complain2 = {
+      lines = {
+        { id = "x6_complain2_l0", text = "Hard but fair, and he pays on the day, which is more than I can say for some in Stormwind. He knows every stone in that wall, and he knows I do too, so we argue about them like old friends." },
+      },
+      choices = {
+        { text = "A fair captain is worth the mud.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_deepwater = {
+      lines = {
+        { id = "x6_deepwater_l0", text = "Warm and loud, and the floor slopes a little more every year, so the dice all roll toward the hearth. Helbrek puts Stuart Fleming's fish in a stew that'll put hair on your chest, and he keeps a corner bed for me at half price because I fixed his cellar steps." },
+      },
+      choices = {
+        { text = "Is the stew any good?", next = "x6_deepwater2" },
+        { text = "Dice rolling to the hearth. That explains your luck.", next = "x6_deepwater2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_deepwater2 = {
+      lines = {
+        { id = "x6_deepwater2_l0", text = "It's hot, and in Menethil that's better than good. Murphy West claims it's the same stew Helbrek's been adding to for three years without once emptying the pot, and I've decided I don't want to know if he's right." },
+      },
+      choices = {
+        { text = "Better not ask, then.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     w8_hv = {
       lines = { { id = "w8_hv_a", text = "A cannon, off a ship that ran aground below the keep, and it took me, two dwarves and a very unhappy mule a whole afternoon. The dwarves argued about the angle the entire time, and the mule and I just got on with it." } },
       choices = {
@@ -301,6 +428,8 @@ P:NPC {
         { text = "Who's Murphy West?", next = "ymurphy" },
         { text = "What happens if the wall gives?", next = "ywall" },
         { text = "What's the heaviest thing you've ever shifted?", next = "w8_hv" },
+        { text = "What does the keep complain about most?", next = "x6_complain" },
+        { text = "What's life like at the Deepwater Tavern?", next = "x6_deepwater" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -393,6 +522,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_other = {
+      lines = {
+        { id = "x6_other_l0", text = "Algaz Station, on the Loch Modan side, wi' Captain Rockgar an' Hammerfall on the gate. We trade news through the carters, an' Hammerfall sends me a line in his ledger hand every week tae say who's gone through toward me, so I know who tae expect." },
+      },
+      choices = {
+        { text = "And if someone doesn't arrive?", next = "x6_other2" },
+        { text = "A ledger that runs both ends of a tunnel. Thorough.", next = "x6_other2" },
+      },
+    },
+    x6_other2 = {
+      lines = {
+        { id = "x6_other2_l0", text = "Then I send word back that they didnae, an' Brokk walks the tunnel lookin', an' most times he finds them sat in a side passage wi' a twisted ankle. The other times, we both write the name in the second book." },
+      },
+      choices = {
+        { text = "I hope my name stays out of that book.", next = "BACK", reply = "So do I, friend. Keep tae the main way." },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_look = {
+      lines = {
+        { id = "x6_look_l0", text = "Hands first, for a Dragonmaw spy can wear a cloak but he cannae hide orc knuckles. Then the skin, for a Dark Iron's got a grey tae him like cold ash, an' then the eyes, for a man who's lyin' to ye about where he's goin' looks at where he's goin'." },
+      },
+      choices = {
+        { text = "And what did you see in me?", next = "x6_look2" },
+        { text = "Ash-grey skin and orc knuckles. Hard to miss.", next = "x6_look2" },
+      },
+    },
+    x6_look2 = {
+      lines = {
+        { id = "x6_look2_l0", text = "A traveller who's done some fightin' an' means tae do more, an' who looked at me an' no' at the road when I spoke. That's all I need, so on ye go wi' my blessin'." },
+        { id = "x6_look2_l1", when = { race = "Dwarf" }, text = "A Bronzebeard wi' honest knuckles an' nae ash in yer face, an' who looked me in the eye. I'd let ye through wi'out the question, but the question's the job, so ye'll forgive me." },
+      },
+      choices = {
+        { text = "Thank you, Mountaineer. Something else first.", next = "BACK" },
+      },
+    },
     w8_mine = {
       lines = { { id = "w8_mine_a", text = "The quiet o' the deep seams, an' the smell o' stone that's never seen daylight, an' a pick that does what ye ask of it. Here it's fog an' orcs an' rain down the back o' the neck, an' a rifle that wants cleanin' every hour." } },
       choices = {
@@ -429,6 +594,8 @@ P:NPC {
         { text = "What's the worst you've faced here?", next = "yworst" },
         { text = "What do you think of Menethil?", next = "ymen" },
         { text = "What do you miss about mining in Loch Modan?", next = "w8_mine" },
+        { text = "Who holds the other end of the tunnel?", next = "x6_other" },
+        { text = "You look travellers over quickly. What for?", next = "x6_look" },
         { text = "Keep your watch, mountaineer.", next = "END" },
       },
     },
@@ -521,6 +688,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_rifle = {
+      lines = {
+        { id = "x6_rifle_l0", text = "Aye, wi' his lock on it, an' it fires flatter than any gun I've carried. There's a sort o' justice in killin' Dark Irons wi' their own steel, an' I'll admit I grin every time I pull the trigger." },
+      },
+      choices = {
+        { text = "Doesn't it feel strange, using their weapon?", next = "x6_rifle2" },
+        { text = "Their own steel turned on them. Fitting.", next = "x6_rifle2" },
+      },
+    },
+    x6_rifle2 = {
+      lines = {
+        { id = "x6_rifle2_l0", text = "The first time, aye, for the stock's carved wi' a fire rune I filed off the next day. Now it's just a rifle, an' a good one, an' it's mine. My old long-barrel's wrapped in oilcloth in the tent, waitin' for the day I carry it back over the Span." },
+      },
+      choices = {
+        { text = "That day will come.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x6_word = {
+      lines = {
+        { id = "x6_word_l0", text = "That we held, an' we're still holdin', an' every dwarf who died on that bridge died wi' his face tae the enemy. An' then I'd tell them tae send powder an' rifles an' a hundred more like us, an' quick, before the Dark Irons finish what they started." },
+      },
+      choices = {
+        { text = "I'll carry that word myself, if I go to Ironforge.", next = "x6_word2", fx = { trait = { kind = 1 } } },
+        { text = "Ironforge must already know what happened.", next = "x6_word2" },
+      },
+    },
+    x6_word2 = {
+      lines = {
+        { id = "x6_word2_l0", text = "Maybe they do, by now, for Menethil sends ships. But hearin' it in a captain's report isnae the same as hearin' it from a dwarf who was there, an' I'd like somebody in the High Seat tae hear it plain." },
+      },
+      choices = {
+        { text = "Then they'll hear it plain.", next = "BACK" },
+        { text = "I'll leave you to your watch, Roggo. One more thing.", next = "BACK" },
+      },
+    },
     w8_nrv = {
       lines = { { id = "w8_nrv_a", text = "I count the Dark Irons I can see on the wall, every hour, an' I write the number on a stone. When it goes down, I'm glad, an' when it goes up, I clean my rifle, an' either way my hands have somethin' tae do." } },
       choices = {
@@ -562,6 +765,8 @@ P:NPC {
         { text = "I'm a hunter too. What rifle do you carry?", next = "gt_rifle", when = { class = "HUNTER" } },
         { text = "Did any of my kin from the mountain fall here?", next = "gt_kin", when = { race = "Dwarf" } },
         { text = "How do you keep your nerve out here?", next = "w8_nrv" },
+        { text = "Ashlan says you're shooting a Dark Iron rifle now.", next = "x6_rifle" },
+        { text = "What would you tell Ironforge, if word could reach them?", next = "x6_word" },
         { text = "Shoot straight, Roggo.", next = "END" },
       },
     },

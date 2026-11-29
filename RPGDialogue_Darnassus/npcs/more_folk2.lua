@@ -37,6 +37,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_cazarez = {
+      lines = {
+        { id = "x5_cazarez_default", text = "Cazarez speaks with the bidders, which neither Golothas nor I enjoy, and he does it with a patience I have never mastered. He has a gift for telling a seller that his heirloom is worth very little without making an enemy of him." },
+      },
+      choices = {
+        { text = "And Silva'las? He seems eager.", next = "x5_cazarez2" },
+      },
+    },
+    x5_cazarez2 = {
+      lines = {
+        { id = "x5_cazarez2_default", text = "He is young, and he asks every outlander where they have been, and he writes the answers in a book he believes I do not know about. I have never told him that I read it, and I never shall." },
+      },
+      choices = {
+        { text = "Let him keep his book. It harms nobody.", next = "BACK" },
+        { text = "You should tell him. It would please him.", next = "BACK" },
+        { text = "Let us speak of other matters, Auctioneer.", next = "BACK" },
+      },
+    },
+    x5_fee = {
+      lines = {
+        { id = "x5_fee_default", text = "Because a seller who pays nothing to post a lot will post a hundred and sell none, and the house would choke on them. The deposit is small, and it is returned in part if the lot sells, so that only honest sellers lose by it." },
+      },
+      choices = {
+        { text = "It still feels like a tax.", next = "x5_fee2" },
+        { text = "Sensible. I'll budget for it.", next = "BACK" },
+      },
+    },
+    x5_fee2 = {
+      lines = {
+        { id = "x5_fee2_default", text = "It is a tax, of a kind, and I will not pretend otherwise. But the same rule binds the houses of Stormwind and Ironforge, and a bidder in Darnassus deserves the same fair house as a bidder anywhere." },
+      },
+      choices = {
+        { text = "A fair rule for all is worth a small fee.", next = "BACK", reply = "That is the whole of my belief, put more briefly than I could put it.", fx = { align = { order = 1 } } },
+        { text = "A free market wouldn't need such rules.", next = "BACK", reply = "A free market would be full of dust and broken promises. I prefer the rule.", fx = { align = { order = -1 } } },
+        { text = "Very well. Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Tolon, and with Golothas and Cazarez I keep the auction house. Everything that the terraces cannot use and somebody else might is brought to us. We find it a new owner, and the house keeps a small part for the trouble." },
@@ -56,6 +93,8 @@ P:NPC {
         { text = "How do our houses compare with yours?", next = "xout", when = { race = { "Human", "Dwarf", "Gnome" } } },
         { text = "Did our people always trade this way?", next = "xnelf", when = { race = "NightElf" } },
         { text = "What happens to lots that never sell?", next = "w_unsold" },
+        { text = "Tell me about Cazarez.", next = "x5_cazarez" },
+        { text = "Why does the house take a deposit at all?", next = "x5_fee" },
         { text = "Good day, Auctioneer.", next = "END" },
       },
     },
@@ -551,6 +590,41 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Then tell me truly, before you touch the wall: will you stand in the doorway and let them come to you, or will you go looking for the fight?" },
+      },
+      choices = {
+        { text = "I'll stand and hold the door.", next = "x5_ask2" },
+        { text = "I'll go looking for it.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then I know which blade to show you, and it is not the one your eyes went to first. The pretty one is too long in the grip for you, and the plain one by my knee will not betray you when you are tired." },
+      },
+      choices = {
+        { text = "Plain and honest. That suits me.", next = "BACK" },
+        { text = "I'll look at the plain one. Something else?", next = "BACK" },
+      },
+    },
+    x5_care = {
+      lines = {
+        { id = "x5_care_default", text = "Oil, and a dry scabbard of waxed leather, and never leave it standing point down on the bark. Teldrassil is a living tree, and its damp gets into steel faster than any sea air I've known." },
+      },
+      choices = {
+        { text = "Is that why the steel comes from outside?", next = "x5_care2" },
+      },
+    },
+    x5_care2 = {
+      lines = {
+        { id = "x5_care2_default", text = "Partly, and partly because our people never cared much for mines, and the great forges of Suramar went down with the Well. What I sell now is forged in Auberdine or Ironforge and finished here." },
+      },
+      choices = {
+        { text = "It's good steel, wherever it's from.", next = "BACK" },
+        { text = "Something else, Ealyshia.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Ealyshia Dewwhisper. Merelyssa beside me sells the lighter blades, and Glorandiir the axes. Mine are the long arms, the ones that end a fight in one stroke or leave you open if they do not." },
@@ -570,6 +644,8 @@ P:NPC {
         { text = "Watch my cut, then, and judge.", next = "xwar", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Which staff for a druid who fights?", next = "xdruid", when = { class = "DRUID" } },
         { text = "You said you fought beside humans and orcs.", next = "w_hyjal" },
+        { text = "You asked what I'd do with a blade. Ask me now.", next = "x5_ask" },
+        { text = "How do you keep a greatsword in this damp?", next = "x5_care" },
         { text = "Elune guide your arm, Ealyshia.", next = "END" },
       },
     },
@@ -704,6 +780,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Since you offer, I will. Hmm, you honed it recently, and well, but you favour one side, so the edge leans to the left like a crooked smile." },
+        { id = "x5_ask_c1", when = {class = "ROGUE"}, text = "Hmm, sharp and clean, and kept by someone who knows what a nick costs. You have the wrong oil on it, though; that is a smell I'd notice from across a room." },
+      },
+      choices = {
+        { text = "How do I fix it?", next = "x5_ask2" },
+        { text = "It cuts. That's all I need.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Count your strokes, the same number on each side, and use the coarse stone only when you must. It takes a week of patience and then you will never think about it again." },
+      },
+      choices = {
+        { text = "A week of patience. I can manage that.", next = "BACK" },
+        { text = "I'll try. What else should I know?", next = "BACK" },
+      },
+    },
+    x5_daggers = {
+      lines = {
+        { id = "x5_daggers_default", text = "Short blades for the scouts, mostly, who carry a glaive and a bow and still want something for close work in the dark. The Sentinels at Astranaar wear out a dagger a season, and they send me the broken ones with notes about what went wrong." },
+      },
+      choices = {
+        { text = "What do the notes usually say?", next = "x5_daggers2" },
+      },
+    },
+    x5_daggers2 = {
+      lines = {
+        { id = "x5_daggers2_default", text = "That the blade snapped on an orc's armor, which tells me nothing, because everything snaps on an orc's armor. I write back that they should stab where the armor is not, and they write back words I shall not repeat." },
+      },
+      choices = {
+        { text = "Good advice, if hard to follow.", next = "BACK", reply = "It's the only advice I have ever needed." },
+        { text = "Point taken. Another question.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Merelyssa. I sell the blades a person can actually move with, which sets me apart from Ealyshia and her great slabs, and from Glorandiir, who thinks an axe is a subtle instrument. We three share the terrace in perfect contempt." },
@@ -723,6 +835,8 @@ P:NPC {
         { text = "Who taught you about paired daggers?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "How should I grip it, then?", next = "xwar", when = { class = { "WARRIOR", "PALADIN", "HUNTER" } } },
         { text = "You said you were more dangerous once.", next = "w_once" },
+        { text = "Go on, test my edge. I can see you want to.", next = "x5_ask" },
+        { text = "What do the Sentinels buy from you?", next = "x5_daggers" },
         { text = "Stay sharp, Merelyssa.", next = "END" },
       },
     },
@@ -1221,6 +1335,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_smith = {
+      lines = {
+        { id = "x5_smith_default", text = "A dwarf smith in Auberdine, who forges for half of Darkshore and swears my axes are the only ones he makes that go up a tree. He sends them over on the boats with a note telling me which ones he is proudest of." },
+      },
+      choices = {
+        { text = "Do you agree with his choices?", next = "x5_smith2" },
+      },
+    },
+    x5_smith2 = {
+      lines = {
+        { id = "x5_smith2_default", text = "Almost never. He likes the heavy beards and the curved hafts, and our people want something lighter that does not swing them off balance. We argue by letter every season, and I think we both enjoy it." },
+      },
+      choices = {
+        { text = "A good rivalry keeps you both sharp.", next = "BACK" },
+        { text = "Keep arguing with him. What else?", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Let me look at you. Your arm is long and your shoulder is loose, so not one of the big double bits, which would only pull you over. A single bit with a long haft, I think, so that the weight does the work and you do not." },
+        { id = "x5_ask_c1", when = {race = "Dwarf"}, text = "Oh, I would never be so bold as to choose an axe for a dwarf, friend. You would only tell me what is wrong with whatever I picked." },
+      },
+      choices = {
+        { text = "You're right. The double bits always pull me.", next = "x5_ask2" },
+        { text = "I'd rather choose my own weapon.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "That is fair, and either way you have made an old axe merchant happy by asking. Most of my customers simply point at the biggest one and hand me their gold." },
+      },
+      choices = {
+        { text = "Then I'll take your advice to heart.", next = "BACK" },
+        { text = "I'll think on it. Something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Glorandiir. I sell axes in a city grown inside a tree, among a people who have never forgiven the axe for anything. Ealyshia and Merelyssa think I do it to be contrary. They are partly right about that." },
@@ -1240,6 +1390,8 @@ P:NPC {
         { text = "The balance is fair. The beard's a touch thin.", next = "xdwarf", when = { race = "Dwarf" } },
         { text = "Do the druids trouble you over this?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Have you ever used one of your axes in earnest?", next = "w_used" },
+        { text = "Who forges the axes you sell?", next = "x5_smith" },
+        { text = "What axe would you choose for me?", next = "x5_ask" },
         { text = "Good day, Glorandiir.", next = "END" },
       },
     },
@@ -1558,6 +1710,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_mythidan = {
+      lines = {
+        { id = "x5_mythidan_default", text = "We do not, because Mythidan sells to those who want a staff to strike with and I carve for those who want a staff to remember with. He thinks my carving is vanity and I think his staves are firewood, and we take our midday meal together every day." },
+      },
+      choices = {
+        { text = "What do you talk about over the meal?", next = "x5_mythidan2" },
+      },
+    },
+    x5_mythidan2 = {
+      lines = {
+        { id = "x5_mythidan2_default", text = "The wood, always. Whether the fallen boughs of Teldrassil will ever be as strong as the old oak of Ashenvale, which he says they will and I say they will not, not for another thousand years at least." },
+      },
+      choices = {
+        { text = "Young wood needs time. You're both right.", next = "BACK" },
+        { text = "Something else, Andrus.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Your lineage, first, if you will tell me your mother's line, and then your calling. Tell me plainly, what do you mean to be remembered for?" },
+      },
+      choices = {
+        { text = "For protecting those who couldn't protect themselves.", next = "x5_ask2" },
+        { text = "For the things I discovered on the road.", next = "x5_ask2" },
+        { text = "I don't care to be remembered.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then I should carve it plain and leave space above, because a staff should grow as its bearer does. I never carve the top third until I have known the bearer a century, and nobody has ever minded waiting." },
+      },
+      choices = {
+        { text = "Remembrance is a duty we owe each other.", next = "BACK", reply = "Then you would make a good apprentice, if you had a steadier hand.", fx = { align = { order = 1 } } },
+        { text = "A life should speak for itself.", next = "BACK", reply = "Perhaps, but lives are quiet and wood is not.", fx = { align = { order = -1 } } },
+        { text = "I'll come back when I have a story.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Andrus, and I carve staves for the druids and the learned of Darnassus. Mythidan, at the next stall, sells the kind one walks and fights with. Mine are for standing with, and for remembering who one is." },
@@ -1577,6 +1766,8 @@ P:NPC {
         { text = "What would you carve for a druid of the claw?", next = "xdruid", when = { class = "DRUID" } },
         { text = "And what is my staff for, to your eye?", next = "xmage", when = { class = { "MAGE", "WARLOCK" } } },
         { text = "What staff are you carving now?", next = "w_now" },
+        { text = "Mythidan sells staves too. Do you compete?", next = "x5_mythidan" },
+        { text = "What would you carve on a staff of mine?", next = "x5_ask" },
         { text = "Good day, Andrus.", next = "END" },
       },
     },
@@ -1713,6 +1904,41 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "A dull note at the shoulder, so there is padding beneath and good padding, and a sharp ring at the ribs, so there is nothing there but the plate. That is where a blade will find you first." },
+        { id = "x5_ask_c1", when = {class = "PALADIN"}, text = "Heavy plate, well kept, and a ring like a temple bell. Your Light may protect you, but your left side is thinner than your right, and I would not trust my life to the difference." },
+      },
+      choices = {
+        { text = "What should I do about it?", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Turn that side away from the enemy, or put a shield in front of it, which is the answer I give to every question. I am a shield merchant, after all, and I will not apologise for it." },
+      },
+      choices = {
+        { text = "A good answer for a shield merchant.", next = "BACK" },
+        { text = "I'll keep that side turned. Something else.", next = "BACK" },
+      },
+    },
+    x5_mathy = {
+      lines = {
+        { id = "x5_mathy_default", text = "A Sentinel captain named Mathielle, who holds a post at Maestra's in Ashenvale. She writes that the orcs know the shield on sight now and some of them will not come at her, which she finds very convenient." },
+      },
+      choices = {
+        { text = "A reputation is a kind of shield too.", next = "x5_mathy2" },
+      },
+    },
+    x5_mathy2 = {
+      lines = {
+        { id = "x5_mathy2_default", text = "It is, and the best kind, since it blocks before the blow is ever struck. But a reputation can be lost in one bad night, and an oak shield cannot, so she carries both." },
+      },
+      choices = {
+        { text = "Then let's both hope she never needs the oak.", next = "BACK" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Caynrus, and I sell shields. The three along the terrace sell the means of ending a fight, and I sell the means of living through one. They have the more exciting stalls. Mine has the more grateful customers." },
@@ -1732,6 +1958,8 @@ P:NPC {
         { text = "How do I stop raising it late?", next = "xwar", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Would you ever sell me one?", next = "xnone", when = { class = { "ROGUE", "HUNTER", "MAGE", "WARLOCK", "PRIEST", "DRUID" } } },
         { text = "Who taught you to make shields?", next = "w_teach" },
+        { text = "Rap my armor again. What did you hear?", next = "x5_ask" },
+        { text = "Who carries your toothed shield now?", next = "x5_mathy" },
         { text = "Stand fast, Caynrus.", next = "END" },
       },
     },
@@ -1866,6 +2094,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Then you'll want mail that fits at the neck and shoulder, because the Warsong swing high, and something that does not rattle when you lie in the ferns. Have you fought orcs before, or will this be your first time?" },
+      },
+      choices = {
+        { text = "My first. I've only heard stories.", next = "x5_ask2" },
+        { text = "I've faced them. They hit hard.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then I'll fit you snug at the collar and leave a little room at the waist, for the padding you'll want once you've been struck once. Come back after your first season and tell me where it chafed, as the Sentinels always did." },
+      },
+      choices = {
+        { text = "I'll take that offer.", next = "BACK" },
+        { text = "I'll keep it in mind. Something else.", next = "BACK" },
+      },
+    },
+    x5_vinasia = {
+      lines = {
+        { id = "x5_vinasia_default", text = "Vinasia sells cloth armor to the mages and priests, and she thinks mail is a kind of armour only an orc could love. We are friends, and she tells me that every evening before we close." },
+      },
+      choices = {
+        { text = "Is she right, about the orcs?", next = "x5_vinasia2" },
+      },
+    },
+    x5_vinasia2 = {
+      lines = {
+        { id = "x5_vinasia2_default", text = "In a way. The orcs wear mail better than we do, because they have the shoulders for it, and they forged better links than ours until the dwarves came. I've studied a Warsong hauberk a Sentinel brought me, and it was very fine work." },
+      },
+      choices = {
+        { text = "A good craftsman learns from the enemy.", next = "BACK", reply = "So I believe, and so I tell Vinasia, who rolls her eyes.", fx = { align = { honor = -1 } } },
+        { text = "Orc work has no place in Darnassus.", next = "BACK", reply = "It doesn't, and it is in my storeroom under a cloth, where nobody need look at it.", fx = { align = { honor = 1 } } },
+        { text = "Under a cloth. Fair. Something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Melea. I sold mail to the Sentinels for a long age, from the quartermaster's side of the table. Now I sell it from this side, to them and to anyone else who is going where the arrows are." },
@@ -1885,6 +2149,8 @@ P:NPC {
         { text = "How do I keep mail quiet?", next = "xhunter", when = { class = { "HUNTER", "WARRIOR", "ROGUE" } } },
         { text = "What's wrong with mixing links?", next = "xdwarf", when = { race = { "Dwarf", "Human", "Gnome" } } },
         { text = "What is it like, selling to people you once outfitted?", next = "w_sell" },
+        { text = "I'm bound for Ashenvale. What do I need?", next = "x5_ask" },
+        { text = "What about Vinasia and her cloth?", next = "x5_vinasia" },
         { text = "Good day, Melea.", next = "END" },
       },
     },
@@ -2566,6 +2832,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_treshala = {
+      lines = {
+        { id = "x5_treshala_default", text = "Treshala Fallowbrook keeps the rooms above the bank, and her son Heralath went south to the Barrens with a company of adventurers months ago. She asks every traveller if they have seen him, and every traveller says no." },
+      },
+      choices = {
+        { text = "If I see him, I'll tell him to write home.", next = "x5_treshala2" },
+        { text = "The Barrens is no place for a young elf.", next = "x5_treshala2" },
+      },
+    },
+    x5_treshala2 = {
+      lines = {
+        { id = "x5_treshala2_default", text = "That is kind, and she will want to thank you herself, so go up and introduce yourself to her. She'll give you his description, which is very long and mostly about his ears." },
+      },
+      choices = {
+        { text = "I'll go and see her.", next = "BACK" },
+        { text = "Something else, Ellandrieth.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Oh, nobody ever asks me that. Tell me, will you be passing through Auberdine? I would love some of the dried kelp they cure there, for a soup my mother used to make, but I know it's not easy to carry." },
+      },
+      choices = {
+        { text = "I'll be going that way. I'll look for some.", next = "x5_ask2" },
+        { text = "I'm afraid I'm heading elsewhere.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then I shall be glad either way, because you thought to ask. Most people only ask me where the bank is, and I don't mind telling them, but it's nice to be asked about something else for a change." },
+      },
+      choices = {
+        { text = "Kindness costs nothing to give.", next = "BACK", reply = "No, and I wish more people knew it.", fx = { align = { light = 1 } } },
+        { text = "Don't get your hopes up.", next = "BACK", reply = "Hope is free too, dear.", fx = { align = { light = -1 } } },
+        { text = "Thank you, dear. One more thing.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Ellandrieth. I sell the plain things that everybody needs and nobody remembers to bring. And since everyone must pass my stall to reach the auction house, I see the whole of Darnassus go by in a day." },
@@ -2585,6 +2888,8 @@ P:NPC {
         { text = "Truly, will the tree not fall?", next = "xout", when = { race = { "Human", "Dwarf", "Gnome" } } },
         { text = "Is it true we were happier in the forest?", next = "xnelf", when = { race = "NightElf" } },
         { text = "Who's the strangest person to pass your stall?", next = "w_strange" },
+        { text = "You mentioned Treshala upstairs.", next = "x5_treshala" },
+        { text = "What would you have me bring back for you?", next = "x5_ask" },
         { text = "Thank you, Ellandrieth. Farewell.", next = "END" },
       },
     },
@@ -2729,6 +3034,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_temple = {
+      lines = {
+        { id = "x5_temple_default", text = "The ones who have gone to ask after the missing, because the priestesses tell them gently and honestly what they know, and that is often very little. Those people sit a long time on my bench." },
+      },
+      choices = {
+        { text = "What do you say to them?", next = "x5_temple2" },
+      },
+    },
+    x5_temple2 = {
+      lines = {
+        { id = "x5_temple2_default", text = "Nothing, mostly. I put the cup in their hands and sit at the other end of the bench, so that they are not alone and not crowded. I learned it from my grandmother, who did the same for widows after the war against the Legion." },
+      },
+      choices = {
+        { text = "Sometimes the best thing is to say nothing.", next = "BACK" },
+        { text = "Let's talk about something happier.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Down to the Temple Gardens, if you haven't seen them by moonlight, and then to bed, because you look as though you haven't slept in a week. The road will be there after you've rested." },
+        { id = "x5_ask_c1", when = {maxLevel = 12}, text = "You're young yet, and new to the world, I think. Go to Dolanaar, if you haven't, and see Teldrassil from below before you leave it." },
+      },
+      choices = {
+        { text = "Rest can wait. There's work to be done.", next = "x5_ask2" },
+        { text = "You're right. I'm worn through.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then take a loaf for the road, whichever you choose, and come back when you've seen something worth telling me. I hear a great deal of sorrow on this bench, and I'd like to hear something good." },
+      },
+      choices = {
+        { text = "I'll bring you good news next time.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Dendrythis. I keep the food stall between the Temple and the bridges, and so I see everyone on their way to be advised and on their way back from it. The second lot are hungrier. I think that being told what to do must give one an appetite." },
@@ -2748,6 +3089,8 @@ P:NPC {
         { text = "Is the moonberry wine strong?", next = "xdwarf", when = { race = { "Dwarf", "Human", "Gnome" } } },
         { text = "How did you know where I'd been?", next = "xdruid", when = { class = "DRUID" } },
         { text = "What do you give someone who's had bad news?", next = "w_bad" },
+        { text = "Who comes from the Temple looking worst?", next = "x5_temple" },
+        { text = "You know where I've been. Where should I go next?", next = "x5_ask" },
         { text = "Thank you, Dendrythis.", next = "END" },
       },
     },
@@ -2891,6 +3234,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ulthir = {
+      lines = {
+        { id = "x5_ulthir_default", text = "Ulthir is the alchemist on the Craftsmen's Terrace, and he buys the same leaves I do, for different purposes. We have come to an understanding: he does not ask what I make, and I do not ask what he sells to adventurers who come back from Darkshore looking pale." },
+      },
+      choices = {
+        { text = "Does the Temple know about your arrangement?", next = "x5_ulthir2" },
+      },
+    },
+    x5_ulthir2 = {
+      lines = {
+        { id = "x5_ulthir2_default", text = "The Temple knows everything and says nothing, which is the most comfortable arrangement in this city. I keep my shelves honest, and the priestesses keep their eyes politely elsewhere." },
+      },
+      choices = {
+        { text = "Discretion is a virtue in your trade.", next = "BACK", reply = "It is the whole of my trade, friend." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Very well. Have you ever used poison on a living thing, and if you have, did you feel anything about it?" },
+      },
+      choices = {
+        { text = "Yes. I felt nothing. It's just a tool.", next = "x5_ask2" },
+        { text = "Never. I'd rather face them honestly.", next = "x5_ask2" },
+        { text = "Every day. I sleep fine.", next = "x5_ask2", when = {class = "ROGUE"} },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "I asked because I wanted to know what you would say, not because there is a right answer. I've found that those who feel nothing make the most careful students, and those who feel too much make the most careful healers." },
+      },
+      choices = {
+        { text = "A tool is only as good as its user.", next = "BACK", reply = "That is true, and I will hold you to it.", fx = { align = { light = -1 } } },
+        { text = "Some tools shouldn't be used at all.", next = "BACK", reply = "Then you would make a fine healer, and a poor customer.", fx = { align = { light = 1 } } },
+        { text = "Fair. Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Kyrai. I sell poisons to those whom this city has trained to use them, and to nobody else. Syurna, Erion and Anishar teach in these rooms, and the druids overhead have agreed not to ask what is kept in the cellar." },
@@ -2910,6 +3290,8 @@ P:NPC {
         { text = "How should I clean a coated blade?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "A healer's apprentice, you said?", next = "xalch", when = { profession = { "Alchemy", "Herbalism" } } },
         { text = "What's the most dangerous thing on your shelves?", next = "w_danger" },
+        { text = "You mentioned Ulthir. Who is he?", next = "x5_ulthir" },
+        { text = "Ask me something. You must want to.", next = "x5_ask" },
         { text = "I'll leave you to your vials.", next = "END" },
       },
     },
@@ -3228,6 +3610,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x5_ask = {
+      lines = {
+        { id = "x5_ask_default", text = "Then tell me. If your company stood in one place and wore one colour, what would it be guarding, or what would it be chasing?" },
+      },
+      choices = {
+        { text = "It guards the weak.", next = "x5_ask2" },
+        { text = "It chases glory.", next = "x5_ask2" },
+        { text = "It hunts whatever pays.", next = "x5_ask2" },
+      },
+    },
+    x5_ask2 = {
+      lines = {
+        { id = "x5_ask2_default", text = "Then I can begin. That is a good answer, whatever it is, because it is short and it is true, and a tabard needs only one true thing on it." },
+      },
+      choices = {
+        { text = "I'll come back when my company's ready.", next = "BACK" },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    x5_lysheana = {
+      lines = {
+        { id = "x5_lysheana_default", text = "Lysheana registers the guilds, and she keeps the records of every company that has ever been founded in Darnassus. She is very strict, and she will not register a guild whose name she cannot pronounce." },
+      },
+      choices = {
+        { text = "Has she ever refused a guild?", next = "x5_lysheana2" },
+      },
+    },
+    x5_lysheana2 = {
+      lines = {
+        { id = "x5_lysheana2_default", text = "Dozens. She refused one called the Shadow Thorns because there was already a Thorns in Stormwind, and another because the founder spelled Elune wrong on the charter. I think she enjoys it a little." },
+      },
+      choices = {
+        { text = "Rules keep things orderly.", next = "BACK", reply = "They do, and Lysheana keeps the rules.", fx = { align = { order = 1 } } },
+        { text = "She sounds like a petty tyrant.", next = "BACK", reply = "She is, and a fair one, and the two are not as different as you would think.", fx = { align = { order = -1 } } },
+        { text = "Something else, Ellaercia.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Ellaercia. Lysheana registers the guilds of Darnassus, Shalumon sells the cloth, and I design what is to be put on it. A tabard is a promise worn on the outside, and I try to see that the promise can be read." },
@@ -3247,6 +3666,8 @@ P:NPC {
         { text = "Draw me the something better.", next = "xhuman", when = { race = "Human" } },
         { text = "What reads at a hundred paces?", next = "xwar", when = { class = { "WARRIOR", "PALADIN", "HUNTER" } } },
         { text = "What's the worst design you ever refused?", next = "w_worst" },
+        { text = "Ask me what my company stands for.", next = "x5_ask" },
+        { text = "Tell me about Lysheana.", next = "x5_lysheana" },
         { text = "Thank you, Ellaercia. Farewell.", next = "END" },
       },
     },

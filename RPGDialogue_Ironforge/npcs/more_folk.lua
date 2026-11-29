@@ -32,6 +32,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_guards = {
+      lines = {
+        { id = "q4_guards_l", text = "Every one, and their shifts, and which of them hums when he thinks no one is listening. The Royal Guard change at the bell, and the young ones on the late watch have started bringing me a cup of something hot, which I suspect is against regulations." },
+      },
+      choices = {
+        { text = "They've adopted you.", next = "q4_guards2" },
+        { text = "What do the guards tell you?", next = "q4_guards2" },
+        { text = "Kind of them. I'll ask you something else.", next = "BACK" },
+      },
+    },
+    q4_guards2 = {
+      lines = {
+        { id = "q4_guards2_l", text = "Less than they think and more than they should, mostly about which thane has gone in angry and come out angrier. I keep it to myself, because a petitioner who repeats the stair's gossip doesn't stay on the stair for long." },
+      },
+      choices = {
+        { text = "Wise. Discretion keeps you welcome.", next = "BACK", reply = "It does, and so does knowing when to stop talking, which is now." },
+        { text = "You'd make a fine spy, Deliana.", next = "BACK", reply = "Hush. Say that a little louder and I'll be waiting in a cell instead of on a stair." },
+      },
+    },
+    q4_proof = {
+      lines = {
+        { id = "q4_proof_l", text = "Wear and tear, to begin with. Armour that's been through the Spire and the plagued city comes back scarred in ways a smith can't fake, and I want to see that before I spend a single copper of my contact's time. Where have you been, then?" },
+      },
+      choices = {
+        { text = "I've walked Stratholme's streets and come back out.", next = "q4_proof2", when = { minLevel = 55 }, fx = { affinity = 1 } },
+        { text = "Nowhere so grim yet, I'll admit.", next = "q4_proof2" },
+        { text = "That's my business, not yours.", next = "q4_proof2", fx = { affinity = -1 } },
+      },
+    },
+    q4_proof2 = {
+      lines = {
+        { id = "q4_proof2_l", text = "Then you know what I mean, or you will. The work I'm offering is for those who've already been tested and want their armour to remember it, and I won't pretend it's for anyone else, however much they offer to pay." },
+      },
+      choices = {
+        { text = "A fair standard. I'll meet it.", next = "BACK", reply = "Good. Come back with the proof, and the stair will still be here, and so will I." },
+        { text = "Seems a lot of fuss over armour.", next = "BACK", reply = "Armour is the only thing between you and the Scourge in those halls, so I'd call it the right amount of fuss." },
+      },
+    },
     w2_pass = {
       lines = {
         { id = "w2_pass_l0", text = "I watch the court. A great deal happens in front of a throne that never reaches the throne: thanes who don't speak to one another, envoys who are kept waiting longer than me, and a king who listens to more than he lets on." },
@@ -65,6 +103,8 @@ P:NPC {
         { text = "You look like you've been standing here a while.", next = "waiting" },
         { text = "I've found Anthion Harmon in Stratholme.", next = "anthion", when = { questActive = TODO_QUEST("In Search of Anthion") } },
         { text = "What do you do with yourself, waiting here so long?", next = "w2_pass" },
+        { text = "You said you know every guard on this stair.", next = "q4_guards" },
+        { text = "What would you need to see from me?", next = "q4_proof" },
         { text = "Good day, Deliana.", next = "END" },
       },
     },
@@ -166,6 +206,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_skulls = {
+      lines = {
+        { id = "q4_skulls_l", text = "Trogg, quilboar, a gnoll from Redridge, an' one I bought from a trader in the Badlands who swore it was an ogre mage. The guards like tae think they're trophies, but I keep them because a skull remembers the shape o' what thought inside it." },
+      },
+      choices = {
+        { text = "And the one at the end, with the horns?", next = "q4_skulls2" },
+        { text = "That's grim, even for this cavern.", next = "q4_skulls2" },
+        { text = "I'll take your word on the skulls. Next question.", next = "BACK" },
+      },
+    },
+    q4_skulls2 = {
+      lines = {
+        { id = "q4_skulls2_l", text = "That one I'll no' name, for I paid a great deal so that nobody would ask. I'll tell ye only that it came out o' Blackrock Mountain, an' that the candles burn a wee bit lower when I take it down tae dust it." },
+      },
+      choices = {
+        { text = "Then maybe stop dusting it.", next = "BACK", reply = "Aye, that's what my last apprentice said, an' he left. Practical lad." },
+        { text = "I'd like to know more about it, someday.", next = "BACK", reply = "Someday, maybe, when ye've earned it an' I've forgotten what it cost me.", fx = { affinity = 1 } },
+      },
+    },
+    q4_calder = {
+      lines = {
+        { id = "q4_calder_l", text = "Every week, for candles, chalk an' the wee things a summonin' circle needs that the Commons won't stock. Calder sends them up wi' a list an' a warnin', an' I fill the list an' ignore the warnin', which has worked for us both so far." },
+      },
+      choices = {
+        { text = "What's the warning?", next = "q4_calder2" },
+        { text = "I'm one of Calder's students.", next = "q4_calder2", when = { class = "WARLOCK" } },
+        { text = "Business is business. Something else, Gerrig.", next = "BACK" },
+      },
+    },
+    q4_calder2 = {
+      lines = {
+        { id = "q4_calder2_l", text = "That I'm no' tae sell them anythin' from the back shelves, no matter how they ask. Calder says a student who learns from a book before a teacher learns the wrong lessons first, an' I'll grant him that, though I sell them the candles extra dear for it." },
+        { id = "q4_calder2_wl", when = { class = "WARLOCK" }, text = "Then ye'll know the warnin' already: nothin' from the back shelves, however sweetly ye ask. Calder says a student who learns from a book before a teacher learns the wrong lessons first, an' I'll grant him that, so don't bother askin'." },
+      },
+      choices = {
+        { text = "Calder sounds sensible.", next = "BACK", reply = "Sensible for a warlock, which is a low bar, but he clears it." },
+        { text = "I'd ask anyway, given the chance.", next = "BACK", reply = "Aye, they all would. That's why the back shelves have a lock." },
+      },
+    },
     w2_book = {
       narr = "He nods at a small, plain volume chained to the bottom shelf.",
       lines = {
@@ -203,6 +282,8 @@ P:NPC {
         { text = "This cavern seems a dark place for a shop.", next = "cavern" },
         { text = "Why would a dwarf want warlock books?", next = "why", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "Which book in here is the most dangerous?", next = "w2_book" },
+        { text = "Whose skulls are those on the shelf?", next = "q4_skulls" },
+        { text = "Do Alexander Calder's students buy from you?", next = "q4_calder" },
         { text = "Good day, Gerrig.", next = "END" },
       },
     },
@@ -301,6 +382,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_method = {
+      lines = {
+        { id = "q4_method_l", text = "Patiently, and with a great many notebooks! I feed them bread, salt, copper filings and once a very small cheese, and I write down what each one does, which is mostly nothing, except the Dustwallow sample, which ate the cheese and then the label." },
+      },
+      choices = {
+        { text = "What did you learn from the cheese?", next = "q4_method2" },
+        { text = "I've worked with stranger reagents than slime.", next = "q4_method2", when = { profession = "Alchemy" } },
+        { text = "Fascinating, mostly. Something else, Laris.", next = "BACK" },
+      },
+    },
+    q4_method2 = {
+      lines = {
+        { id = "q4_method2_l", text = "That oozes prefer food that was once alive, which is exactly what my theory predicts, since they're the oldest living things there are! I've written it up for the Explorers' League twice, and they've sent back two very polite notes, which I'm choosing to read as encouragement." },
+        { id = "q4_method2_al", when = { profession = "Alchemy" }, text = "Then you'll appreciate this: oozes prefer reagents that were once alive, exactly as my theory predicts, and they curdle anything made from ore. I've written it up for the Explorers' League twice, and they've sent back two very polite notes, which I'm reading as encouragement." },
+      },
+      choices = {
+        { text = "Polite notes are a start.", next = "BACK", reply = "Precisely! The third note will be enthusiastic, I'm sure of it." },
+        { text = "Maybe the League needs better evidence.", next = "BACK", reply = "Then the Un'Goro samples will give it to them, and you'll be in the footnotes!", fx = { affinity = 1 } },
+      },
+    },
+    q4_peers = {
+      lines = {
+        { id = "q4_peers_l", text = "Not one, sadly, because everyone in Tinker Town is far too busy with Gnomeregan to think about where life begins. They say it began with the engineering, and I say it began in a puddle, and they say I smell like one, which is unkind and only partly true." },
+      },
+      choices = {
+        { text = "Gnomeregan is the bigger problem, Laris.", next = "q4_peers2" },
+        { text = "Every great idea gets laughed at first.", next = "q4_peers2" },
+      },
+    },
+    q4_peers2 = {
+      lines = {
+        { id = "q4_peers2_l", text = "Oh, it is, it is, and I'd never say otherwise, but somebody has to keep asking the big questions while everyone else fixes the leak. When they take the city back, they'll want to know why the oozes down there grew so big, and I'll be ready with the answer." },
+        { id = "q4_peers2_gn", when = { race = "Gnome" }, text = "Oh, it is, and you'll know that better than any dwarf, but somebody has to keep asking the big questions while the rest of us fix the leak. When we take the city back, we'll want to know why the oozes grew so big down there, and I'll have the answer." },
+      },
+      choices = {
+        { text = "Then keep asking, Laris.", next = "BACK", reply = "I shall, loudly, and with diagrams." },
+        { text = "Just keep the lids on.", next = "BACK", reply = "I've bought new lids, you'll be pleased to know. With latches!" },
+      },
+    },
     w2_escape = {
       lines = {
         { id = "w2_escape_l0", text = "Only once, and it was a very small one! It went under the door and down two flights of stairs, and a guard found it trying to climb into a forge. I like to think it was cold." },
@@ -333,6 +453,8 @@ P:NPC {
         { text = "Those jars smell terrible.", next = "jars" },
         { text = "Did Gnomeregan's oozes come from the radiation?", next = "gnomer", when = { race = "Gnome" } },
         { text = "Has an ooze ever escaped from your jars?", next = "w2_escape" },
+        { text = "How does one actually study a jar of slime?", next = "q4_method" },
+        { text = "Doesn't anyone in Tinker Town agree with you?", next = "q4_peers" },
         { text = "Goodbye, Laris.", next = "END" },
       },
     },
@@ -579,6 +701,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_earn = {
+      lines = {
+        { id = "q4_earn_l", text = "Once by the deed, an' once by the keepin'. Killin' Dark Irons at Ironband's proves ye can swing, but carryin' the blade a year without lettin' it rust proves ye deserve it, an' I've taken back more than one from a warrior who forgot the second part." },
+      },
+      choices = {
+        { text = "You took them back? They were paid for.", next = "q4_earn2" },
+        { text = "A neglected blade shames its maker.", next = "q4_earn2" },
+        { text = "I'll keep mine oiled. Something else.", next = "BACK" },
+      },
+    },
+    q4_earn2 = {
+      lines = {
+        { id = "q4_earn2_l", text = "Paid for wi' a deed, no' coin, an' a deed can be forgotten like anythin' else. I give them a new one when they come back sorry, which most do, for nae warrior wants tae tell the Hall of Arms that Tormus Deepforge took his sword for bein' a slob." },
+        { id = "q4_earn2_wa", when = { class = "WARRIOR" }, text = "Paid for wi' a deed, {class}, no' coin, an' ye'll know a deed can be forgotten. I give them a new one when they come back sorry, for nae warrior wants tae tell the Hall of Arms that Tormus Deepforge took his sword for bein' a slob." },
+      },
+      choices = {
+        { text = "I'd be too ashamed to come back.", next = "BACK", reply = "Then ye'd lose twice, which is worse. Pride's a poor whetstone." },
+        { text = "Fair. The Hall would never let them forget.", next = "BACK", reply = "Aye, an' that's my real price, if ye want the truth." },
+      },
+    },
+    q4_broken = {
+      lines = {
+        { id = "q4_broken_l", text = "Once, in forty years. A mace, snapped clean at the head, brought back by a lass from Thelsamar who'd hit a trogg so hard the iron gave before the skull did. I'd quenched it a breath too fast, an' I knew it the moment I saw the grain." },
+      },
+      choices = {
+        { text = "What did you do with it?", next = "q4_broken2" },
+        { text = "Even a master can make one mistake.", next = "q4_broken2" },
+      },
+    },
+    q4_broken2 = {
+      lines = {
+        { id = "q4_broken2_l", text = "Made her a new one, an' kept the broken head on my bench so I'd see it every mornin'. My grandmother would've melted it down an' never spoken of it again. What would ye have done, in my boots?" },
+      },
+      choices = {
+        { text = "Kept it, like you did. A smith should face his failures.", next = "BACK", reply = "Aye, an' I face it every day, an' it's made me slower an' better both.", fx = { align = { honor = 1 } } },
+        { text = "Melted it down. Nobody needs to see that.", next = "BACK", reply = "My grandmother would've liked ye. I'm no' sure I do, but she would have.", fx = { align = { honor = -1 } } },
+        { text = "I'm no smith. I couldn't say.", next = "BACK", reply = "Honest, at least. Most folk who aren't smiths have plenty tae say." },
+      },
+    },
     w2_taught = {
       lines = {
         { id = "w2_taught_l0", text = "My grandmother, at this very anvil. She'd strike once an' make me strike after, for a whole year, till my blow rang the same as hers. Only then did she let me near a blade." },
@@ -615,6 +776,8 @@ P:NPC {
         { text = "I've outgrown your grey iron, Tormus.", next = "outgrown", when = { class = "WARRIOR", minLevel = 25, questDone = TODO_QUEST("Grey Iron Weapons") } },
         { text = "Can you teach me a thing or two?", next = "smithtalk", when = { profession = "Blacksmithing" } },
         { text = "Who taught you to work iron?", next = "w2_taught" },
+        { text = "Why make warriors earn your blades twice?", next = "q4_earn" },
+        { text = "Has a blade of yours ever come back broken?", next = "q4_broken" },
         { text = "I'll leave you to it.", next = "END" },
       },
     },
@@ -840,6 +1003,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_gryphon = {
+      lines = {
+        { id = "q4_gryphon_l", text = "Ha, now there's a question tae start a fight in any tavern in Khaz Modan! A gryphon thinks for itself an' won't fly intae a mountain, but a gyrocopter doesnae bite ye, doesnae need feedin', an' doesnae look at ye like ye're dinner when ye're late with the oats." },
+      },
+      choices = {
+        { text = "The Wildhammer would say the gryphon, surely.", next = "q4_gryphon2" },
+        { text = "A machine that won't bite sounds better to me.", next = "q4_gryphon2" },
+        { text = "I'll stay out of that fight. Another question.", next = "BACK" },
+      },
+    },
+    q4_gryphon2 = {
+      lines = {
+        { id = "q4_gryphon2_l", text = "They would, loudly, an' Gryth Thurden up at the gryphon roost says the same every time I pass him. But I'll tell ye a secret: on a cold mornin' over the Steppes, wi' my engine coughin', I'd have traded every bolt in her for a bird that wanted tae get home as much as I did." },
+      },
+      choices = {
+        { text = "So the gryphon wins after all.", next = "BACK", reply = "Dinnae tell Gryth, or I'll never hear the end of it." },
+        { text = "Machines don't get tired, though.", next = "BACK", reply = "No, but they get shot, an' they don't care if ye live. That's the difference, in the end." },
+      },
+    },
+    q4_still = {
+      lines = {
+        { id = "q4_still_l", text = "No' since my knees went, an' the army doesnae lend gyrocopters tae old pilots who tell too many stories. I go out tae the airfield now an' then an' watch the young ones take off, an' I shout advice they cannae hear over the engines." },
+      },
+      choices = {
+        { text = "Do you miss it?", next = "q4_still2" },
+        { text = "They'd probably appreciate the advice anyway.", next = "q4_still2" },
+      },
+    },
+    q4_still2 = {
+      lines = {
+        { id = "q4_still2_l", text = "Every day, an' that's the truth under all the stories. Have ye ever been up yerself, friend, high enough tae see the whole of Dun Morogh laid out white below ye?" },
+      },
+      choices = {
+        { text = "On a gryphon, yes. It's like nothing else.", next = "BACK", reply = "Then ye know, an' ye'll forgive an old pilot for goin' on about it.", fx = { affinity = 1 } },
+        { text = "Never. I keep my feet on the ground.", next = "BACK", reply = "Then go, once, before ye're old. The ground'll still be there when ye come back." },
+        { text = "I've flown in a gyrocopter or two.", next = "BACK", when = { race = "Gnome" }, reply = "Course ye have, yer folk built half of them! Then ye know the sound an engine makes when it's happy.", fx = { affinity = 1 } },
+      },
+    },
     w2_landing = {
       lines = {
         { id = "w2_landing_l0", text = "Straight intae the roof o' the Thunderbrew Distillery, durin' the harvest festival, in front o' half o' Kharanos. I came through the ceilin' an' landed on a table, an' a dwarf handed me a mug before I'd stopped spinnin'." },
@@ -875,6 +1076,8 @@ P:NPC {
         { text = "I know my way around an engine.", next = "engine", when = { any = { { profession = "Engineering" }, { race = "Gnome" } } } },
         { text = "I've met your friends on the Flats.", next = "met", when = { questDone = TODO_QUEST("The Brassbolts Brothers") } },
         { text = "What was your worst landing?", next = "w2_landing" },
+        { text = "Gryphon or gyrocopter, Pilot? Which is better?", next = "q4_gryphon" },
+        { text = "Do you ever still go up?", next = "q4_still" },
         { text = "Farewell, Pilot.", next = "END" },
       },
     },
@@ -972,6 +1175,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_gates = {
+      lines = {
+        { id = "q4_gates_l", text = "Day an' night, an' the crews polish them like they're the crown jewels. Ye'll have walked past the big cannons at the gates o' Ironforge on the way in, an' I'll wager ye didnae look up, which is exactly what an attacker would do, right before he stopped walkin'." },
+      },
+      choices = {
+        { text = "Have they ever fired them since the war?", next = "q4_gates2" },
+        { text = "I did look up, actually. They're impressive.", next = "q4_gates2" },
+        { text = "I'll look next time. Ask you something else?", next = "BACK" },
+      },
+    },
+    q4_gates2 = {
+      lines = {
+        { id = "q4_gates2_l", text = "Once a year, at the turnin' o' winter, wi' nae shot in them, just tae shake the snow off the mountain an' remind the troggs who lives here. The whole Commons rattles, an' the gnomes in Tinker Town complain for a week, an' I sleep like a babe that night." },
+      },
+      choices = {
+        { text = "That sounds like a sight worth seeing.", next = "BACK", reply = "A sight an' a sound, an' ye'll feel it in yer teeth. Come in winter." },
+        { text = "The gnomes have a point.", next = "BACK", reply = "Eh? Speak up! Ach, never mind, I heard ye. They don't." },
+      },
+    },
+    q4_ears = {
+      lines = {
+        { id = "q4_ears_l", text = "Twenty years o' standin' beside a cannon when it goes off, that's how, an' we were supposed tae stuff our ears wi' wool, but wool's for sheep. By the end o' the Second War I could only hear the gun itself, an' some days I think it was the only thing worth hearin'." },
+      },
+      choices = {
+        { text = "Do you regret not using the wool?", next = "q4_ears2" },
+        { text = "That's a high price for a trade.", next = "q4_ears2" },
+      },
+    },
+    q4_ears2 = {
+      lines = {
+        { id = "q4_ears2_l", text = "Regret it? Some, aye, when my grandchildren whisper an' I miss it. I tell every young gunner in the Military Ward tae use the wool, an' they look at me like I've gone soft, which is what I'd have done at their age." },
+      },
+      choices = {
+        { text = "Keep telling them. Some will listen.", next = "BACK", reply = "Eh? Oh, aye. Some will, an' they'll be the ones who hear their grandchildren." },
+        { text = "They'll learn the hard way, like you did.", next = "BACK", reply = "That's the dwarven way, I'm afraid. We learn everythin' the loud way." },
+      },
+    },
     w2_gun = {
       lines = {
         { id = "w2_gun_l0", text = "A siege cannon on the west wall, so big it took four o' us tae load an' two tae aim. We fired it once in anger durin' the Second War, at a column o' orc wolf-riders comin' up the pass, an' they turned back." },
@@ -1006,6 +1246,8 @@ P:NPC {
         { text = "The Commons is a quiet post for a gunner.", next = "commons" },
         { text = "I mix my own powder.", next = "powder", when = { profession = "Engineering" } },
         { text = "What was the biggest gun you ever fired?", next = "w2_gun" },
+        { text = "Are the guns on the gates still manned?", next = "q4_gates" },
+        { text = "How did the guns take your hearing?", next = "q4_ears" },
         { text = "Farewell, Sheldonore.", next = "END" },
       },
     },

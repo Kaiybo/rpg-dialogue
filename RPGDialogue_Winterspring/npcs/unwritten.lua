@@ -21,6 +21,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_study = {
+      lines = {
+        { id = "x8_study_1", text = "The reflections of the moon on still water, and how to draw power from them, for the lake was very still in those days and the moon very bright. We called it a gift from Elune, and we used it to light our towers and to look at ourselves." },
+        { id = "x8_study_2", when = { class = "MAGE" }, text = "The moon on still water, and how to draw power from the reflection, child of Dalaran. You would have found it elegant, I think, and you would have been wrong to, as I was. We used it to light our towers and to look at ourselves." },
+      },
+      choices = {
+        { text = "To look at yourselves?", next = "x8_study2" },
+        { text = "Moonlight turned to vanity. That's a sad end.", next = "x8_study2" },
+        { text = "Leave the old studies. I'll ask another thing.", next = "BACK" },
+      },
+    },
+    x8_study2 = {
+      lines = {
+        { id = "x8_study2_1", text = "Yes, in mirrors of water, enchanted so that we were always beautiful in them. I spent years perfecting a reflection of my own face, and I cannot remember now what that face looked like. The lake took it when it froze, and I think the lake was right." },
+      },
+      choices = {
+        { text = "Perhaps it's better forgotten.", next = "BACK" },
+      },
+    },
+    x8_feel = {
+      lines = {
+        { id = "x8_feel_1", text = "A warmth I do not deserve, and then a longing I cannot answer. The living walk by the lake as if it were only ice, and I want to tell each of them what it was, and I want them never to know, and both wishes come at once." },
+      },
+      choices = {
+        { text = "Why would you want them never to know?", next = "x8_feel2" },
+        { text = "I'm here now. Tell me what it was.", next = "x8_feel2" },
+      },
+    },
+    x8_feel2 = {
+      lines = {
+        { id = "x8_feel2_1", text = "Because knowing what was lost is a weight, and I would not put it on anyone who has not earned it. But you came, and you asked, and so I will tell you this: it was beautiful, and we did not deserve it, and that is the whole of it." },
+      },
+      choices = {
+        { text = "Thank you for telling me.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Once, I was a Highborne sorceress of Kel'Theril. We served Queen Azshara and drew on powers we did not understand, and when the world broke, we paid for it. Now we remain here, bound to the lake." },
@@ -41,6 +78,8 @@ P:NPC {
         { text = "What would free you?", next = "yfree" },
         { text = "Is there anything left of the old magic here?", next = "ymagic", when = { class = "MAGE" } },
         { text = "Did you ever see Queen Azshara?", next = "w9_azshara" },
+        { text = "What did you study here, before the fall?", next = "x8_study" },
+        { text = "What do you feel when the living come to the lake?", next = "x8_feel" },
         { text = "Farewell, spirit.", next = "END" },
       },
     },
@@ -429,6 +468,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_hb = {
+      lines = {
+        { id = "x8_hb_1", text = "I see her, and she sees me, though we do not speak. In life I guarded the wells that her people poisoned with their pride, and now she grieves where I once stood watch. Each year I come, and each year she is still here, and I find that I can no longer hate her." },
+        { id = "x8_hb_2", when = { race = "NightElf" }, text = "I see her, child, and she sees me, though we do not speak. In life I guarded the wells her people poisoned with pride, and now she grieves where I stood watch. You are kaldorei, and you may find, as I did, that hate wears thin with the years." },
+      },
+      choices = {
+        { text = "Why can't you hate her?", next = "x8_hb2" },
+        { text = "Grief and guard, side by side. That's a strange peace.", next = "x8_hb2" },
+        { text = "Leave her to her grief. Let me ask something else.", next = "BACK" },
+      },
+    },
+    x8_hb2 = {
+      lines = {
+        { id = "x8_hb2_1", text = "Because she has done what I could not: she has remembered every day for ten thousand years. I come once a year and go away again, and she has never once left, and that is a kind of penance even an old Sentinel must respect." },
+      },
+      choices = {
+        { text = "Then perhaps that's forgiveness.", next = "BACK", reply = "Perhaps it is. I have not yet decided to call it that." },
+      },
+    },
+    x8_guard = {
+      big = true,
+      lines = {
+        { id = "x8_guard_1", text = "That is a question every Sentinel asks herself on her first watch, child, and her answer decides what kind of guard she will be. Tell me, what would you stand guard over until the end?" },
+      },
+      choices = {
+        { text = "My people, and those who can't defend themselves.", next = "BACK", reply = "Then you would have been welcome on my wall. Guard them well.", fx = { align = { honor = 1 } } },
+        { text = "Myself, first. Nobody else will.", next = "BACK", reply = "An honest answer, and a lonely one. I hope you find others worth guarding.", fx = { align = { honor = -1 } } },
+        { text = "What did you guard, Elder?", next = "x8_guard2" },
+      },
+    },
+    x8_guard2 = {
+      lines = {
+        { id = "x8_guard2_1", text = "The outer wells, as you know, and the families who drew from them. I did not guard the Highborne, and I did not guard the queen. I guarded the ones who carried water, and I have never once regretted the choice." },
+      },
+      choices = {
+        { text = "The ones who carry water. I'll remember that.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = { { id = "h_default", text = "I am Brightspear, an elder of the Kaldorei. I come to Kel'Theril each year at the festival, to remember what was lost here." } },
       again = { { id = "h_again", text = "Ask what you wish, child. The snow muffles the old voices, and I am glad of a living one." } },
@@ -441,6 +519,8 @@ P:NPC {
         { text = "Do you forgive them?", next = "yforgive" },
         { text = "What would you have me remember?", next = "yremember" },
         { text = "Why carry a spear, even in death?", next = "w9_spear" },
+        { text = "Do you see the Remorseful Highborne by the lake?", next = "x8_hb" },
+        { text = "What would you stand guard over, if you were me?", next = "x8_guard" },
         { text = "Farewell.", next = "END" },
       },
     },

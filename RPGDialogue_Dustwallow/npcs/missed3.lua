@@ -28,6 +28,40 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_draz = {
+      lines = { { id = "x7_draz_l", text = "The troll speaks for the Warchief here, and he speaks to the ogres more patiently than I could. He buys my brightest dye to paint the Horde's mark on the ogre tents, so that Mok'Morokk's people remember whose camp this is." } },
+      choices = {
+        { text = "Do the ogres need reminding?", next = "x7_draz2" },
+        { text = "Painting tents seems a soft way to keep order.", next = "x7_draz2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_draz2 = {
+      lines = { { id = "x7_draz2_l", text = "Ogres forget anything they cannot eat, {class}. The paint washes off in every rain, and Draz'Zilb has it painted again the next morning, and that is how you hold a swamp with words instead of axes." } },
+      choices = {
+        { text = "Words are cheaper than blood.", next = "BACK", reply = "And slower. But I have spilled enough blood to know the price of it." },
+        { text = "Something else, Ghok'kah.", next = "BACK" },
+      },
+    },
+    x7_axe = {
+      lines = { { id = "x7_axe_l", text = "Under the counter, wrapped in oilcloth so the swamp cannot rust it. I carried it through the Second War, and through the camps it was taken from me, and a human guard gave it back the day Thrall set us free." } },
+      choices = {
+        { text = "A human gave it back?", next = "x7_axe2" },
+        { text = "Then why sell thread, with an axe like that?", next = "x7_axe2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_axe2 = {
+      lines = {
+        { id = "x7_axe2_l", text = "He did. He said a warrior should leave with what he came with, and then he looked away while we walked out. I do not know his name, and I think of him more often than I would like." },
+        { id = "x7_axe2_o", when = { race = "Orc" }, text = "He did. You may have walked out of the camps yourself, so you know how few of them looked us in the eye. That one did, and said a warrior should leave with what he came with, and I think of him more often than I would like." },
+      },
+      choices = {
+        { text = "One good man doesn't wash away the camps.", next = "BACK", reply = "No. But he is the reason I will sell thread to a human, and not spit in his hand.", fx = { align = { honor = 1 } } },
+        { text = "He was a jailer. He earned no thanks.", next = "BACK", reply = "Perhaps. Still, I remember his face, and I have forgotten many of my own captains.", fx = { align = { honor = -1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     ybrack = {
       lines = {
         { id = "ybghokkah1", text = "A camp of mud and ogres, with a few orcs to keep order. It smells of wet fur and crocolisk, and the ogres sing at night. I have lived in worse places, and none of them sang." },
@@ -83,6 +117,8 @@ P:NPC {
         { text = "Did the camps make you weak, as some say?", next = "BACK", when = { race = "Orc" }, reply = "Some say that. They were not there. Lethargy is a sickness, not a choice, and I cured mine with a needle." },
         { text = "What do you think of Brackenwall?", next = "ybrack" },
         { text = "What's the hardest thing you've ever stitched?", next = "w7_stitch" },
+        { text = "What do you make of Draz'Zilb?", next = "x7_draz" },
+        { text = "Do you still keep your old axe?", next = "x7_axe" },
         { text = "Strength and honor, Ghok'kah.", next = "END" },
       },
     },
@@ -166,6 +202,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_pot = {
+      lines = { { id = "x7_pot_l", text = "One big pot, bigger than a troll, that Ogg'marr carried all the way from the old Stonemaul village on his back. Everything goes in, and the fire never goes out, and the ogres come and take with their hands until Ogg'marr hits them with the spoon." } },
+      choices = {
+        { text = "The fire never goes out?", next = "x7_pot2" },
+        { text = "You carried that pot all the way here?", next = "x7_pot2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_pot2 = {
+      lines = { { id = "x7_pot2_l", text = "Never, not since Brackenwall. When the black dragons burned the old village, Ogg'marr saved the pot first and his shoes second, and the ogres all said that was the right order. A village with no pot is just ogres in the mud." } },
+      choices = {
+        { text = "The pot first. That's real wisdom.", next = "BACK", reply = "Ha! Ogg'marr likes you. You understand what matters." },
+        { text = "Something else, Ogg'marr.", next = "BACK" },
+      },
+    },
+    x7_mine = {
+      lines = {
+        { id = "x7_mine_l", text = "For you? Ogg'marr has to look at you first. Tell Ogg'marr, little friend, what do you want most at the end of a long day: something hot, something big, or something you have never tasted?" },
+        { id = "x7_mine_tr", when = { race = "Troll" }, text = "For a troll? Ogg'marr knows already, but Ogg'marr will ask anyway, because it is polite. What do you want at the end of a long day: something hot, something big, or something you have never tasted?" },
+      },
+      choices = {
+        { text = "Something hot. This swamp chills the bones.", next = "x7_mine2", fx = { trait = { practical = 1 } } },
+        { text = "Something big. I'm starving.", next = "x7_mine2", fx = { trait = { brave = 1 } } },
+        { text = "Something I've never tasted.", next = "x7_mine3", fx = { trait = { curious = 1 } } },
+      },
+    },
+    x7_mine2 = {
+      lines = { { id = "x7_mine2_l", text = "Then crocolisk stew from the big pot, with a whole leg in it so you can hold it like a club. Krog eats it standing up, and you can too, because the stools in Brackenwall are for ogres and you will fall in." } },
+      choices = {
+        { text = "That sounds perfect, Ogg'marr.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I'll think about it. Something else.", next = "BACK" },
+      },
+    },
+    x7_mine3 = {
+      lines = { { id = "x7_mine3_l", text = "Ha! Brave one! Then Ogg'marr would give you the thing from the bottom of the pot that has been there since the old village. Ogg'marr does not know what it is any more, but it tastes like smoke and luck." } },
+      choices = {
+        { text = "Smoke and luck. I'll try it.", next = "BACK", reply = "Ogg'marr will watch you eat it. Ogg'marr is very curious too.", fx = { affinity = 1 } },
+        { text = "On second thought, something else.", next = "BACK" },
+      },
+    },
     ybest = {
       lines = {
         { id = "yboggmarr1", text = "Crocolisk tail, slow cooked, with mud mushrooms. Ogg'marr makes it for Krog when Krog is sad, and Krog stops being sad for a little while. Meat fixes most things, Ogg'marr thinks." },
@@ -221,6 +297,8 @@ P:NPC {
         { text = "What's the meat trolls like best?", next = "BACK", when = { race = "Troll" }, reply = "Raptor, with the bones in! Trolls crunch them, and Ogg'marr likes the sound. It sounds like happy." },
         { text = "What's the best meat in the swamp?", next = "ybest" },
         { text = "Where does Ogg'marr hunt for the meat?", next = "w7_hunt" },
+        { text = "How does Ogg'marr cook for so many ogres?", next = "x7_pot" },
+        { text = "Ogg'marr, what meat would you cook for me?", next = "x7_mine" },
         { text = "Keep your cleaver sharp.", next = "END" },
       },
     },
@@ -302,6 +380,39 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x7_game = {
+      lines = { { id = "x7_game_l", text = "Crocolisks in the deep water, raptors in the Bloodfen to the north, and the Darkfang spiders in the trees, which you will not see until one is on your back. The swamp hides everything except what it wants you to find." } },
+      choices = {
+        { text = "Which is the most dangerous?", next = "x7_game2" },
+        { text = "I've hunted Bloodfen raptors myself.", next = "x7_game2", when = { class = "HUNTER" } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_game2 = {
+      lines = {
+        { id = "x7_game2_l", text = "The raptors, because they hunt in packs and they track as well as I do. If you go to the Bloodfen, walk in the water where you can, and never sleep where the reeds are tall." },
+        { id = "x7_game2_h", when = { class = "HUNTER" }, text = "Then you know they hunt in packs and track as well as we do. Walk in the water when you go back, and never sleep where the reeds are tall; I have seen good hunters forget that once." },
+      },
+      choices = {
+        { text = "Water and short reeds. I'll remember.", next = "BACK" },
+        { text = "Something else, Kagoro.", next = "BACK" },
+      },
+    },
+    x7_ogres = {
+      lines = { { id = "x7_ogres_l", text = "Ogres walk everywhere and look at nothing, so every trail near Brackenwall is trampled flat by midday. I start before dawn, when only the swamp has been awake, and I am usually finished before the first ogre is." } },
+      choices = {
+        { text = "Do the ogres ever help?", next = "x7_ogres2" },
+        { text = "So you hunt while they sleep.", next = "x7_ogres2" },
+        { text = "Never mind the ogres.", next = "BACK" },
+      },
+    },
+    x7_ogres2 = {
+      lines = { { id = "x7_ogres2_l", text = "Once. An ogre followed me for a whole morning and pointed at every print, shouting the name of the beast, and he was right every time. Ogres are not stupid about food, {class}; they are only stupid about everything else." } },
+      choices = {
+        { text = "Then hire him.", next = "BACK", reply = "Krog suggested the same. The ogre wanted to be paid in meat, and Ogg'marr would not give up any." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     yends = {
       lines = {
         { id = "ybkagoro1", text = "I sit, and I wait, and I let the swamp speak. There is always another sign, if you have patience. Most do not, and they come back with nothing and a story about how the ground lied." },
@@ -357,6 +468,8 @@ P:NPC {
         { text = "Tell me about the Barrens.", next = "ybarrens" },
         { text = "What do you do when the trail ends?", next = "yends" },
         { text = "Who taught you to read tracks?", next = "w7_taught" },
+        { text = "What else is worth hunting in this marsh?", next = "x7_game" },
+        { text = "The ogres must make tracking hard for you.", next = "x7_ogres" },
         { text = "Good hunting, Kagoro.", next = "END" },
       },
     },

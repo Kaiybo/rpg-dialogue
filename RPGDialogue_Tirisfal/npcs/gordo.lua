@@ -33,6 +33,43 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x3_brill = {
+      lines = {
+        { id = "x3_brill_1", text = "Some of them is kind and some of them is busy, and Gordo cannot always tell which is which. The lady at the inn gave Gordo a bucket to sit on once, and it broke, but she said it was a very old bucket, so us thinks she was being nice." },
+      },
+      choices = {
+        { text = "Who isn't kind to you?", next = "x3_brill2" },
+        { text = "That sounds like kindness to me. Something else, Gordo.", next = "BACK" },
+      },
+    },
+    x3_brill2 = {
+      lines = {
+        { id = "x3_brill2_1", text = "The Deathguard by the gate says Gordo smells, which is true, because us is made of lots of old people and some of them was not washed. But he lets Gordo stand by the wall when it rains, so maybe he is kind and just bad at saying it." },
+      },
+      choices = {
+        { text = "Maybe he is. What else do you think about, Gordo?", next = "BACK" },
+        { text = "You smell fine to me, Gordo.", next = "BACK", reply = "You is very polite. Us will tell the left arm, because the left arm worries about it.", fx = { affinity = 1 } },
+      },
+    },
+    x3_strong = {
+      lines = {
+        { id = "x3_strong_1", text = "Gordo is very strong, but Master says strong is not the same as useful, so Gordo is learning useful now. Is you strong too, or is you the clever kind, like Master?" },
+      },
+      choices = {
+        { text = "Strong, Gordo, like you.", next = "BACK", reply = "Then us and you can carry things together! Gordo will take the heavy end, because Gordo is bigger.", fx = { trait = { brave = 1 } } },
+        { text = "The clever kind, I hope.", next = "BACK", reply = "Then you can count the lights in Brill for us, because one of us cannot count past four.", fx = { trait = { witty = 1 } } },
+        { text = "What's the difference between strong and useful?", next = "x3_strong2" },
+      },
+    },
+    x3_strong2 = {
+      lines = {
+        { id = "x3_strong2_1", text = "Strong is when you smash the fence, and useful is when you carry the fence posts to Master and nobody has to build a new fence. Us was made for smashing, by the bad ones, and now us is learning the other way, which is slower, but nobody cries after." },
+      },
+      choices = {
+        { text = "That's a wise thing to learn, Gordo. Something else.", next = "BACK" },
+        { text = "Goodbye, Gordo. Be useful.", next = "END" },
+      },
+    },
     w3_night = {
       lines = {
         { id = "w3_night_1", text = "Gordo sits on the hill and counts the lights in Brill, and us argues about the number, because one of us counts in twos and one of us cannot count at all. Gordo does not sleep, but sometimes the quiet ones in us hum, and that is nearly like sleeping." },
@@ -78,6 +115,8 @@ P:NPC {
         { text = "Someone must have made you, Gordo.", next = "made", when = { class = { "WARLOCK", "PRIEST", "MAGE" } } },
         { text = "I'll help you with the weeds.", next = "BUSINESS" },
         { text = "What do you do at night, Gordo?", next = "w3_night" },
+        { text = "Do the folk in Brill treat you kindly?", next = "x3_brill" },
+        { text = "You must be very strong, Gordo.", next = "x3_strong" },
         { text = "Goodbye, Gordo.", next = "END" },
       },
     },

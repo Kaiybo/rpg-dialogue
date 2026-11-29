@@ -36,6 +36,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_smell = {
+      lines = {
+        { id = "x6_smell_l0", text = "They don't, and they've told me so in every way a harbour town can, from letters to the harbormaster to a dead fish nailed to my door. I moved the vats out to the edge of the marsh years ago, downwind of everyone but the crocolisks, and they've never once complained." },
+      },
+      choices = {
+        { text = "A dead fish on the door? Who did that?", next = "x6_smell2" },
+        { text = "Downwind of the crocs. Fair revenge.", next = "x6_smell2", fx = { trait = { witty = 1 } } },
+      },
+    },
+    x6_smell2 = {
+      lines = {
+        { id = "x6_smell2_l0", text = "A sailor off a Kul Tiras ship, I always thought, who'd been told the tannery smell was the town's fault and wanted to make a point. I salted the fish and cured it with the next batch, and now it hangs over the vats for luck." },
+      },
+      choices = {
+        { text = "You cured the insult. That's a tanner's answer.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_where = {
+      lines = {
+        { id = "x6_where_l0", text = "South on the coast ships, mostly, to Stormwind's armourers and the bootmakers in the Trade District, and a good share to Booty Bay, where the goblins pay well and haggle worse. Now and then a bale goes all the way across the sea to Theramore, if a ship's going." },
+      },
+      choices = {
+        { text = "Do you ever see the finished goods?", next = "x6_where2" },
+        { text = "Booty Bay goblins paying well? That's new.", next = "x6_where2" },
+      },
+    },
+    x6_where2 = {
+      lines = {
+        { id = "x6_where2_l0", text = "Once, in Stormwind, I saw a captain of the Guard in a pair of boots I'd swear came from my own vats, and I very nearly stopped him in the street to ask. I didn't, because Andrea would never have let me hear the end of it." },
+      },
+      choices = {
+        { text = "You should have asked. He'd have been flattered.", next = "BACK" },
+        { text = "Pride in your work is fair. What else?", next = "BACK" },
+      },
+    },
     w8_keep = {
       lines = { { id = "w8_keep_a", text = "Boots for the children, mostly, because Jesse goes through a pair a season climbing things he shouldn't. The rest goes on the ships, and I keep the best skin of every batch for Andrea, though she says she has enough belts for three wives." } },
       choices = {
@@ -82,6 +118,8 @@ P:NPC {
         { text = "A hide must pass through many hands before market.", next = "trade" },
         { text = "Any tips for a working leatherworker?", next = "craft", when = { profession = { name = "Leatherworking" } } },
         { text = "What do you make from the leather you keep?", next = "w8_keep" },
+        { text = "Your neighbours can't love the smell of a tannery.", next = "x6_smell" },
+        { text = "Where do your hides end up, in the end?", next = "x6_where" },
         { text = "Good day, James.", next = "END" },
       },
     },

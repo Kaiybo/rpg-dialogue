@@ -27,6 +27,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_ink = {
+      lines = {
+        { id = "x3_ink_1", text = "I always will, I suspect, since a copyist's hands remember the quill long after the copyist is dead. I copy out Mistress Pruitt's lesson every evening word for word, then copy it again from memory and compare the two, which Victor thinks excessive and which has caught three of my mistakes this month." },
+      },
+      choices = {
+        { text = "What sort of mistakes?", next = "x3_ink2" },
+        { text = "Old habits make good students. Something else.", next = "BACK" },
+      },
+    },
+    x3_ink2 = {
+      lines = {
+        { id = "x3_ink2_1", text = "Small ones, a syllable dropped from a binding, a mark set in the wrong corner of the circle. On paper a small mistake costs a page and in the circle it costs a student, so I would rather make them all in ink, at my own table, where nothing is listening." },
+      },
+      choices = {
+        { text = "Make them in ink, then. Something else, Adrian.", next = "BACK" },
+        { text = "Pruitt should be proud of you.", next = "BACK", reply = "Should she? Please don't tell her, because she'll only set me harder work, and I'm barely keeping up as it is.", fx = { affinity = 1 } },
+      },
+    },
+    x3_seen = {
+      lines = {
+        { id = "x3_seen_1", text = "Only in Mistress Pruitt's circle, through the chalk, which is like seeing a bear through the bars of a cage and calling yourself a hunter. You have, I'd guess, out in the world, so tell me honestly: were you afraid?" },
+      },
+      choices = {
+        { text = "Afraid, yes. Anyone who isn't is a fool.", next = "BACK", reply = "That is very nearly what Mistress Pruitt says, only she adds that the fool is usually dead.", fx = { trait = { honest = 1 } } },
+        { text = "Not at all. They bleed like anything else.", next = "BACK", reply = "Do they? I'll write that down, though I suspect Mistress Pruitt would argue with the word \"anything\".", fx = { trait = { brave = 1 } } },
+        { text = "Why does it matter to you?", next = "x3_seen2" },
+      },
+    },
+    x3_seen2 = {
+      lines = {
+        { id = "x3_seen2_1", text = "Because I've spent all my learning on what a demon wants, and none on what it feels like to stand before one with no chalk between us. Mistress Pruitt says the fear is useful so long as it stays in your knees and out of your voice, and I'd like to know beforehand which part of me it will choose." },
+      },
+      choices = {
+        { text = "You'll find out soon enough. Something else.", next = "BACK" },
+        { text = "I'll leave you to your lesson, Adrian.", next = "END" },
+      },
+    },
     w3_practise = {
       lines = {
         { id = "w3_practise_1", text = "I chalk one on the floor of my room every night and say every word of the binding except the last. Nothing comes, of course, because nothing is called, but I've drawn the circle four hundred times now, and I could draw it in the dark." },
@@ -87,6 +124,8 @@ P:NPC {
         { text = "What would you summon first, given the chance?", next = "ywant" },
         { text = "Is Jezelle Pruitt a good teacher?", next = "ypruitt" },
         { text = "How do you practise without a circle of your own?", next = "w3_practise" },
+        { text = "You've ink on your fingers, Adrian.", next = "x3_ink" },
+        { text = "Haven't you ever seen a demon up close?", next = "x3_seen" },
         { text = "I'll leave you to your lesson.", next = "END" },
       },
     },
@@ -148,6 +187,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_blade = {
+      lines = {
+        { id = "x3_blade_1", text = "It's a practice blade, and it's been notched by every recruit since the Dark Lady took the city, so it's seen more battles than I have. Sergeant Houser says I'll get a real one when I've earned it, and I've asked him every morning for three weeks how close I am, and every morning he says \"closer.\"" },
+      },
+      choices = {
+        { text = "What would you want, if you could choose?", next = "x3_blade2" },
+        { text = "\"Closer\" beats \"no\". Something else.", next = "BACK" },
+      },
+    },
+    x3_blade2 = {
+      lines = {
+        { id = "x3_blade2_1", text = "An axe, a proper two-handed one like the orcs carry, because I hauled flour sacks all my life and my shoulders are good for nothing else. Houser says axes are for people who don't intend to block, and I said that was the general idea, and he made me run the canals twice." },
+      },
+      choices = {
+        { text = "Worth the run, I'd say. Something else, recruit.", next = "BACK" },
+        { text = "Learn to block anyway. You'll thank him later.", next = "BACK", when = { class = "WARRIOR" }, reply = "Light, you sound just like him. Fine, I'll learn to block, but I'm still getting the axe." },
+      },
+    },
+    x3_front = {
+      lines = {
+        { id = "x3_front_1", text = "I do, more than anything, and nobody here will tell me straight because they think it'll put me off. You've fought out there, so tell me, what's the first thing that surprises you in a real fight?" },
+      },
+      choices = {
+        { text = "How fast it's over.", next = "BACK", reply = "Fast? Houser drills us for an hour at a time. I'd better learn to do it all in a minute, then." },
+        { text = "The noise. Nobody warns you about the noise.", next = "BACK", reply = "The noise. Right. I'll ask Travist to shout at me while I drill, and he'll enjoy that far too much.", fx = { trait = { honest = 1 } } },
+        { text = "I'd rather you found out yourself.", next = "x3_front2" },
+      },
+    },
+    x3_front2 = {
+      lines = {
+        { id = "x3_front2_1", text = "That's what Houser says, word for word, and I'm starting to think every soldier in the world agreed on it before I was born. Fine, then, I'll find out, and when I do, I'll come and tell you whether you were right not to warn me." },
+      },
+      choices = {
+        { text = "I'll look forward to it. Something else.", next = "BACK" },
+        { text = "Back to your drill, recruit.", next = "END" },
+      },
+    },
     w3_list = {
       lines = {
         { id = "w3_list_1", text = "I know he does, and I've told him that if my name goes on it, he's to spell it right and write \"fought well\" next to it. He went very quiet when I said that, and then he wrote it down in the margin, to be ready." },
@@ -209,6 +285,8 @@ P:NPC {
         { text = "What are you afraid of, out there?", next = "yfear" },
         { text = "I'm a warrior. Want a tip?", next = "ytip", when = { class = "WARRIOR" } },
         { text = "Eldin keeps a list of recruits who don't come back.", next = "w3_list" },
+        { text = "That practice sword's notched to ruin.", next = "x3_blade" },
+        { text = "You'll want to know what a real fight is like.", next = "x3_front" },
         { text = "Back to your drill, recruit.", next = "END" },
       },
     },
@@ -270,6 +348,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_abom = {
+      lines = {
+        { id = "x3_abom_1", text = "The Apothecarium stitches them up from spares, I'm told, and Brother Malach takes the ones that came out wrong, too slow for the Deathguard or too fond of eating their handlers. They make a fine finish to a bout, since nothing in the pit has ever outlasted one, and I've lost money every time I said tonight would be the night." },
+      },
+      choices = {
+        { text = "Have Edward and Tyler ever beaten one?", next = "x3_abom2" },
+        { text = "Rejected abominations. A thrifty city. Something else.", next = "BACK" },
+      },
+    },
+    x3_abom2 = {
+      lines = {
+        { id = "x3_abom2_1", text = "Once, together, and the whole rail went silent before it roared, and Marla Fowler kissed me on the cheek by accident. I've never been so happy and so out of pocket in the same evening, since I'd bet on the abomination." },
+      },
+      choices = {
+        { text = "Happy and broke. The best kind of night. Something else.", next = "BACK" },
+        { text = "Then stop betting against your own lads.", next = "BACK", reply = "Never! If I bet on them, they'd lose, I'm certain of it, so I'm doing them a kindness." },
+      },
+    },
+    x3_pick = {
+      lines = {
+        { id = "x3_pick_1", text = "Go on, then, everybody else does, and they're all as wrong as I am. Edward or Tyler, friend, and say it loudly, so Chloe can hear you and scowl." },
+      },
+      choices = {
+        { text = "Edward. Reach and patience win.", next = "BACK", reply = "A sensible choice, and mine too, which means we're both doomed. Chloe, hear that? Another for Edward!" },
+        { text = "Tyler. He wants it more.", next = "BACK", reply = "Tyler! Chloe's going to adore you. Don't let her buy you a drink, though, because she'll want it back if he loses." },
+        { text = "The abomination, every time.", next = "BACK", reply = "Ha! You've been watching, then. Don't tell Brother Malach, or he'll change the odds on us.", fx = { trait = { witty = 1 } } },
+        { text = "Who's actually won the most bouts?", next = "x3_pick2" },
+      },
+    },
+    x3_pick2 = {
+      lines = {
+        { id = "x3_pick2_1", text = "That's the cruel joke of it, because I've kept the tally all season and they're dead even, eleven apiece. I'll never tell Chloe that, mind, because the day we both know it's even is the day we've nothing left to argue about." },
+      },
+      choices = {
+        { text = "Then keep the tally secret. Something else.", next = "BACK" },
+        { text = "Enjoy the show, Andrew.", next = "END" },
+      },
+    },
     w3_loud = {
       lines = {
         { id = "w3_loud_1", text = "Marla Fowler, and it's not close, friend, since she can make herself heard through three walls and a summoning. We've bet against each other every bout for a season, and we're so even that neither of us has made a copper, which is a great nuisance and the best fun I have." },
@@ -329,6 +445,8 @@ P:NPC {
         { text = "What did you do before you died?", next = "ylife" },
         { text = "Ever thought of fighting yourself?", next = "yfight" },
         { text = "Who shouts loudest at the rail?", next = "w3_loud" },
+        { text = "Where do they find abominations for the pit?", next = "x3_abom" },
+        { text = "Shall I tell you who'll win the next bout?", next = "x3_pick" },
         { text = "Enjoy the show.", next = "END" },
       },
     },
@@ -387,6 +505,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_route = {
+      lines = {
+        { id = "x3_route_1", text = "The inner ring, never the canals, because the canal walk is longer by forty paces and full of people who want to talk. I count the steps out of habit, three hundred and twelve from the auction house to the Apothecarium door, and if a day's count comes out different, I know someone has moved a crate." },
+      },
+      choices = {
+        { text = "And if someone has moved a crate?", next = "x3_route2" },
+        { text = "Three hundred and twelve. I'll test that. Something else.", next = "BACK" },
+      },
+    },
+    x3_route2 = {
+      lines = {
+        { id = "x3_route2_1", text = "Then I find out who, because nothing moves in the Undercity by accident, least of all near the Apothecarium. Usually it's a lazy courier, and once it was a Syndicate man with a crate of our glassware, and Master Faranell sent me a note of thanks that I keep in the satchel." },
+      },
+      choices = {
+        { text = "A sharp eye. Something else, Apothecary.", next = "BACK" },
+        { text = "Counting steps saved the Society, then.", next = "BACK", reply = "Counting steps saved a crate of glass, which the Society valued rather more than it valued the man." },
+      },
+    },
+    x3_plague = {
+      lines = {
+        { id = "x3_plague_1", text = "It should, since that is the purpose of a plague. The Society means it for the Scourge and for whoever else the Dark Lady names, and I carry it past the stalls in this satchel every day, so tell me plainly, since you've raised it: do you approve?" },
+      },
+      choices = {
+        { text = "If it kills the Scourge, brew it.", next = "BACK", reply = "A practical answer. Master Faranell would like you, and you should take care that he doesn't like you too much.", fx = { align = { light = -1 } } },
+        { text = "A plague is a plague. It can't be trusted.", next = "BACK", reply = "So my father said of his own cure, and he was right about his. Keep that doubt; the Society can't afford it, but someone should.", fx = { align = { light = 1 } } },
+        { text = "Who else would the Dark Lady name?", next = "x3_plague2" },
+      },
+    },
+    x3_plague2 = {
+      lines = {
+        { id = "x3_plague2_1", text = "That is not a question I answer, and not one I ask. I carry what I'm given and deliver it sealed, and what the Royal Quarter does with the finished work is spoken of above my head, which is where I prefer it." },
+      },
+      choices = {
+        { text = "Then I won't ask again. Something else.", next = "BACK" },
+        { text = "I won't keep you, Apothecary.", next = "END" },
+      },
+    },
     w3_royal = {
       lines = {
         { id = "w3_royal_1", text = "Twice a week, to the guards at the throne room door, who take the satchel and give me nothing back but a nod. I never go further, and I never look at the dreadlord, because he notices people who look at him." },
@@ -446,6 +601,8 @@ P:NPC {
         { text = "What's the worst thing you've carried?", next = "yworst" },
         { text = "Why won't you slow down?", next = "yslow" },
         { text = "Do you ever deliver to the Royal Quarter?", next = "w3_royal" },
+        { text = "Which way do you take between the quarters?", next = "x3_route" },
+        { text = "The New Plague frightens people, even here.", next = "x3_plague" },
         { text = "I won't keep you.", next = "END" },
       },
     },

@@ -35,6 +35,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_totem = {
+      lines = {
+        { id = "x4_totem_1", text = "One at a time, and each from a different teacher, because no single seer holds all the elements. Earth comes first and closest to home, and then the young shaman is sent away for fire, and later for water, so that the walking teaches them as much as the trials do." },
+      },
+      choices = {
+        { text = "Why send them so far away?", next = "x4_totem2" },
+        { text = "Earth first makes sense. It holds the rest.", next = "x4_totem2" },
+        { text = "I've walked far enough for one day. Something else.", next = "BACK" },
+      },
+    },
+    x4_totem2 = {
+      lines = {
+        { id = "x4_totem2_1", text = "Because a shaman who has only knelt by the fire at home knows nothing of what the elements are like beyond it. The young ones grumble about the long roads, and then they come back and tell me the rain sounds different in the Barrens." },
+      },
+      choices = {
+        { text = "I'm a shaman. I felt that difference on my own road.", when = { class = "SHAMAN" }, next = "BACK", reply = "Then you understand more than most of my students. Keep listening for it.", fx = { affinity = 1 } },
+        { text = "The road is a teacher too.", next = "BACK", reply = "The oldest one, and the least patient. It does not repeat its lessons." },
+        { text = "I'd rather learn it all at once.", next = "BACK", reply = "So did I, once. The Earth Mother only laughed." },
+      },
+    },
+    x4_kard = {
+      lines = {
+        { id = "x4_kard_1", text = "No, and that is why Thrall keeps us both. Kardris Dreamseeker remembers what the orcs lost to the warlocks, so she teaches caution first, and I teach patience, and Sian'tsu teaches the young trolls to laugh at both of us." },
+      },
+      choices = {
+        { text = "Which way is better?", next = "x4_kard2" },
+        { text = "Caution and patience aren't so different.", next = "x4_kard2" },
+        { text = "I'll learn from all three, then.", next = "BACK" },
+      },
+    },
+    x4_kard2 = {
+      lines = {
+        { id = "x4_kard2_1", text = "Neither is better alone. An orc who only fears the power will never reach for it, and a tauren who only waits may miss the moment the spirits offer it. Which would you rather have in a young shaman, friend, the fear or the patience?" },
+      },
+      choices = {
+        { text = "Fear. The orcs learned what happens without it.", next = "BACK", reply = "Kardris would embrace you for that answer. She has buried friends who lacked it.", fx = { align = { order = 1 } } },
+        { text = "Neither. The spirits answer whoever reaches boldly.", next = "BACK", reply = "Sometimes they do, and sometimes the reaching burns. I hope you are lucky.", fx = { align = { order = -1 } } },
+        { text = "Patience, I think.", next = "BACK" },
+      },
+    },
     w2hold = {
       lines = {
         { id = "w2hd_shaman", when = { class = "SHAMAN" }, text = "You can hear it yourself if you stand still, shaman. Under the drums there is a deeper beat in the stone, the earth answering every orc who stamps, and on the quiet nights I think it sounds almost glad." },
@@ -69,6 +109,8 @@ P:NPC {
         { text = "What is the Darkreaver Menace?", next = "dark", when = { class = "SHAMAN", minLevel = 55 } },
         { text = "Do you miss Thunder Bluff?", next = "home" },
         { text = "What does Grommash Hold sound like to the spirits?", next = "w2hold" },
+        { text = "How does a young shaman earn their totems?", next = "x4_totem" },
+        { text = "Do you and Kardris teach the same way?", next = "x4_kard" },
         { text = "Walk with the Earth Mother.", next = "END" },
       },
     },
@@ -1717,6 +1759,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_rage = {
+      lines = {
+        { id = "x4_rage_1", text = "It does, mon, and some nights de air down here smells of brimstone and burnt troggs. De Burning Blade cultists crawl in an' out of it like de city never noticed, and de young ones go in to fight dem and come out wit' cuts I got to clean." },
+      },
+      choices = {
+        { text = "What venoms come out of the chasm?", next = "x4_rage2" },
+        { text = "The city should seal it up.", next = "x4_rage2" },
+        { text = "I'll keep my distance from it. Something else.", next = "BACK" },
+      },
+    },
+    x4_rage2 = {
+      lines = {
+        { id = "x4_rage2_1", text = "None worth bottlin', but de cultists poison dere blades wit' somethin' cheap and nasty, and de wounds go black by mornin'. If you go down dere, mon, wash every cut in clean water before you sleep, and come see me if it smells." },
+      },
+      choices = {
+        { text = "I'll go down and see for myself.", next = "BACK", reply = "Den bring me one of dere blades, if you can, so I can learn what dey be usin'.", fx = { trait = { brave = 1 } } },
+        { text = "Black by morning. Thanks for the warning.", next = "BACK", reply = "A warning is cheaper dan an antidote, mon. Remember dat.", fx = { trait = { cautious = 1 } } },
+      },
+    },
+    x4_sting = {
+      lines = {
+        { id = "x4_sting_1", text = "Stung? Mon, I be more sting dan troll by now. De worst was a little spotted snake in de Echo Isles when I was a boy, and my grandmother sat on my chest and sucked de poison out while I screamed at her." },
+      },
+      choices = {
+        { text = "Did that start you on poisons?", next = "x4_sting2" },
+        { text = "Your grandmother sounds like a hard woman.", next = "x4_sting2" },
+        { text = "Enough snakes for one day.", next = "BACK" },
+      },
+    },
+    x4_sting2 = {
+      lines = {
+        { id = "x4_sting2_1", text = "It did. I wanted to know what could make a boy hurt so bad and live, and nobody could tell me, so I went and found out. What about you, mon, you carry venom on your own blade?" },
+      },
+      choices = {
+        { text = "I do. A rogue without poison fights fair, and loses.", when = { class = "ROGUE" }, next = "BACK", reply = "Ha! Den you be one of mine. Come back when Rhinag gets stung again and help me laugh at him.", fx = { affinity = 1 } },
+        { text = "Never. I fight with clean steel.", next = "BACK", reply = "Clean steel be honest, mon, and de grave be full of honest folk. Still, I respect it.", fx = { align = { honor = 1 } } },
+        { text = "When it's needed, I use whatever works.", next = "BACK", reply = "Now dat be a sensible answer. De venom don't care who be watchin'.", fx = { align = { honor = -1 } } },
+        { text = "I'll keep my answer to myself.", next = "BACK" },
+      },
+    },
     w2jar = {
       lines = { { id = "w2jr_default", text = "Dat one? Venom from de Deepmoss spiders of Stonetalon, mon, de kind dat lays an orc down for two days an' lets him hear everything while he lies dere. I keep it for study an' for nothin' else, an' de lid be sealed with wax for a reason." } },
       choices = {
@@ -1758,6 +1840,8 @@ P:NPC {
         { text = "The Darkspear knew poisons long before the Horde.", next = "troll", when = { race = "Troll" } },
         { text = "I'll see what needs doing.", next = "BUSINESS" },
         { text = "What do you keep in the black jar?", next = "w2jar" },
+        { text = "Ragefire Chasm opens just down the cleft from you.", next = "x4_rage" },
+        { text = "Have you ever been stung yourself, Kor'ghan?", next = "x4_sting" },
         { text = "I'll mind the jars, Kor'ghan.", next = "END" },
       },
     },
@@ -1851,6 +1935,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_young = {
+      lines = {
+        { id = "x4_young_1", text = "The quench, every one of them. They pull the blade glowing and plunge it before the color is right, because they want to see it finished, and then they wonder why it shatters on the first shield." },
+      },
+      choices = {
+        { text = "How do you teach patience to an orc?", next = "x4_young2" },
+        { text = "I'd want to see it finished too.", next = "x4_young2" },
+        { text = "I'll watch the color next time. Something else.", next = "BACK" },
+      },
+    },
+    x4_young2 = {
+      lines = {
+        { id = "x4_young2_1", text = "I make them break their own bad blades with a hammer, in front of the others. Nobody forgets the sound of their own work failing. Tell me, smith, do you hurry your work?" },
+      },
+      choices = {
+        { text = "I do, and I've broken blades for it.", next = "BACK", reply = "Honest, at least. Next time count to twenty before the quench, and count slowly.", fx = { trait = { brave = 1 } } },
+        { text = "Never. I'd rather be late than wrong.", next = "BACK", reply = "Good. Okothos will like you, then, which is more than most can say.", fx = { trait = { cautious = 1 } } },
+        { text = "I'm a blacksmith, and I wait for the straw color now.", when = { profession = "Blacksmithing" }, next = "BACK", reply = "Then someone taught you properly. Show me your next blade before you sell it.", fx = { affinity = 1 } },
+      },
+    },
+    x4_dark = {
+      lines = {
+        { id = "x4_dark_1", text = "Once, in the Second War, on armor we took from a dwarf who fought for no king we knew. The Dark Iron make the finest plate on this world, smith, and they make it in Blackrock Mountain under a fire lord's eye." },
+      },
+      choices = {
+        { text = "Fine work for a bad master.", next = "x4_dark2" },
+        { text = "Can their craft be learned?", next = "x4_dark2" },
+        { text = "I'd rather hear of Orgrimmar's forges.", next = "BACK" },
+      },
+    },
+    x4_dark2 = {
+      lines = {
+        { id = "x4_dark2_1", text = "Some say there are Dark Iron smiths who've broken from their emperor, the Thorium Brotherhood, and that they'll trade secrets with anyone bold enough to find them in the Searing Gorge. I'd go myself if these knees allowed it. Would you learn from such folk?" },
+      },
+      choices = {
+        { text = "A smith learns from anyone with better steel.", next = "BACK", reply = "Spoken like a true smith. The steel won't ask where you learned it.", fx = { align = { honor = -1 } } },
+        { text = "No. Their craft was made with slaves' blood.", next = "BACK", reply = "So was mine once, in the old Horde. I'll not argue, but I'll not agree either.", fx = { align = { honor = 1 } } },
+        { text = "I'd want to see them first.", next = "BACK" },
+      },
+    },
     w2fist = {
       lines = { { id = "w2fi_default", text = "A crucible cracked at a war forge in the Second War, and I caught the pour in my glove before it could reach the boy working the bellows. The glove burned through, and the name stuck, and the boy lived." } },
       choices = {
@@ -1890,6 +2014,8 @@ P:NPC {
         { text = "I carry what your kind makes. Does that count for anything?", next = "warrior", when = { class = "WARRIOR" } },
         { text = "I'll see what needs doing.", next = "BUSINESS" },
         { text = "How did you come by the name Moltenfist?", next = "w2fist" },
+        { text = "What do the young smiths get wrong most often?", next = "x4_young" },
+        { text = "Have you ever seen Dark Iron work up close?", next = "x4_dark" },
         { text = "I'll leave you to the anvil.", next = "END" },
       },
     },
@@ -2135,6 +2261,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_club = {
+      lines = {
+        { id = "x4_club_1", text = "Twice this year, and both times on Warsong grunts back from Ashenvale with leave in their pockets and the forest still in their eyes. They don't come home calm, those ones, and they don't like being told when they've had enough." },
+      },
+      choices = {
+        { text = "What set them off?", next = "x4_club2" },
+        { text = "I'd be wild too, after Ashenvale.", next = "x4_club2" },
+        { text = "I'll mind my manners. Next topic.", next = "BACK" },
+      },
+    },
+    x4_club2 = {
+      lines = {
+        { id = "x4_club2_1", text = "One thought a tauren had looked at him wrongly, and the other just wanted to hit something that wasn't a tree. I let them sleep it off in the back and never told their officers, though some say I should have." },
+      },
+      choices = {
+        { text = "Their officers should hear of it.", next = "BACK", reply = "Maybe. But a grunt who gets flogged for one bad night stops drinking here and starts drinking alone.", fx = { align = { order = 1 } } },
+        { text = "A soldier's bad night stays in the tavern.", next = "BACK", reply = "That's how I see it. The forest is punishment enough.", fx = { align = { order = -1 } } },
+        { text = "Hard to know what's right there.", next = "BACK" },
+      },
+    },
+    x4_story = {
+      lines = {
+        { id = "x4_story_1", text = "A story, and I'll take it in place of a tip. Half the news in this city comes through that door on the tongue of someone who's been somewhere I haven't." },
+      },
+      choices = {
+        { text = "What's the best story you've heard?", next = "x4_story2" },
+        { text = "You must hear a lot of lies.", next = "x4_story2" },
+        { text = "My stories aren't for sale. Something else.", next = "BACK" },
+      },
+    },
+    x4_story2 = {
+      lines = {
+        { id = "x4_story2_1", text = "A goblin swore a black dragon had flown over his boat off Dustwallow Marsh, and the grunts laughed him out, and then three of them went south to look and didn't come back. So where've you come from, then, before you walked in my door?" },
+      },
+      choices = {
+        { text = "From the Barrens, and it's as hot as they say.", next = "BACK", reply = "Hotter. Everyone says so, and everyone's wrong in the same direction.", fx = { trait = { witty = 1 } } },
+        { text = "From the front, and I won't talk about it.", next = "BACK", reply = "Then you're welcome to drink in silence. That's a story too.", fx = { trait = { reserved = 1 } } },
+        { text = "From the Echo Isles, mon, where de grog be better.", when = { race = "Troll" }, next = "BACK", reply = "Ha! Every troll says that, and every troll comes back for mine.", fx = { affinity = 1 } },
+      },
+    },
     w2gryshka = {
       lines = { { id = "w2gy_default", text = "Like a barrel and a tap, which is to say I do the work and she does the talking. She thinks the stairs are hers and the floor is mine, and the trouble is that the drunks fall down the stairs and land on my floor." } },
       choices = {
@@ -2166,6 +2332,8 @@ P:NPC {
         { text = "Trolls drink differently than orcs, I've noticed.", next = "troll", when = { race = "Troll" } },
         { text = "My people brew a milder cup than this.", next = "tauren", when = { race = "Tauren" } },
         { text = "How do you and Gryshka get on?", next = "w2gryshka" },
+        { text = "Ever had to use that club under the bar?", next = "x4_club" },
+        { text = "What do you get from every stranger who drinks here?", next = "x4_story" },
         { text = "That's all, Morag.", next = "END" },
       },
     },
@@ -2794,6 +2962,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x4_first = {
+      lines = {
+        { id = "x4_first_1", text = "Rough blasting powder, pal, and then rough dynamite, because nothin' teaches respect for a fuse like holding one. After that a copper tube, a pair of goggles, and you're on your way to bein' a liability somebody pays for." },
+      },
+      choices = {
+        { text = "Why dynamite before goggles?", next = "x4_first2" },
+        { text = "Holding a lit fuse sounds like a lesson.", next = "x4_first2" },
+        { text = "I'll start small. Tell me something else.", next = "BACK" },
+      },
+    },
+    x4_first2 = {
+      lines = {
+        { id = "x4_first2_1", text = "Because a kid who builds goggles first thinks he's safe, and a kid who builds dynamite first knows he isn't, and only one of those lives to make a profit. Also dynamite sells, and goggles mostly sit on a shelf lookin' clever." },
+      },
+      choices = {
+        { text = "I'm an engineer, and I still have all my eyebrows.", when = { profession = "Engineering" }, next = "BACK", reply = "Then you're either careful or new, pal, and I'm hoping it's careful.", fx = { affinity = 1 } },
+        { text = "Sound logic, in a goblin sort of way.", next = "BACK", reply = "That's the only kind of logic that pays rent, friend." },
+        { text = "I'd buy the goggles first anyway.", next = "BACK", reply = "Sure you would. Come back when you need new eyebrows." },
+      },
+    },
+    x4_guard = {
+      lines = {
+        { id = "x4_guard_1", text = "Love it? Pal, the grunts out front have a whole system now. They hear a bang, they count to five, and if nobody comes runnin' out on fire they go back to leanin' on their axes." },
+      },
+      choices = {
+        { text = "Have they ever shut you down?", next = "x4_guard2" },
+        { text = "That's a better system than most.", next = "x4_guard2" },
+        { text = "I'll stand back next time. Something else.", next = "BACK" },
+      },
+    },
+    x4_guard2 = {
+      lines = {
+        { id = "x4_guard2_1", text = "Once, after a little incident with a rocket and the roof of the leatherworkers' shop, and Nogg had to sweet-talk the captain for a week. Some folks say a city needs rules about this stuff, and some folks say rules are why the gnomes still live in a hole." },
+      },
+      choices = {
+        { text = "Rules keep the roofs on, Roxxik.", next = "BACK", reply = "Sure, sure, and roofs are overhead, and overhead is the enemy. But okay, I hear ya.", fx = { align = { order = 1 } } },
+        { text = "Progress needs room to blow things up.", next = "BACK", reply = "Now you're talkin'! Put that on a sign and I'll hang it over the bench.", fx = { align = { order = -1 } } },
+        { text = "I'll stay out of that one.", next = "BACK" },
+      },
+    },
     w2build = {
       lines = { { id = "w2bd_default", text = "A target dummy that hits back, pal! Spring-loaded arm, padded fist, the whole thing. I sold it to the Hall of the Brave for training, and Zel'mak broke its jaw on the first day, which I've invoiced him for." } },
       choices = {
@@ -2827,6 +3035,8 @@ P:NPC {
         { text = "I've been building for a while. What's next?", next = "expert", when = { profession = { name = "Engineering", min = 150 } } },
         { text = "The spirits don't care for black powder, I think.", next = "shaman", when = { class = "SHAMAN" } },
         { text = "What's the best thing you've ever built?", next = "w2build" },
+        { text = "What should a beginner build first?", next = "x4_first" },
+        { text = "The guards must love your test firing.", next = "x4_guard" },
         { text = "Try not to blow up, Roxxik.", next = "END" },
       },
     },

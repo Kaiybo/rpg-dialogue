@@ -554,6 +554,40 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_dye = {
+      lines = { { id = "x7_dye_l", text = "Black hides stains, and grey hides more, and the Dark Lady's purple is the only colour the deathguards will wear with any pride. I'd give a week's thread for a bolt of honest red, but the orcs keep all the red for themselves." } },
+      choices = {
+        { text = "Would the deathguards wear red?", next = "x7_dye2" },
+        { text = "Purple suits the Forsaken well enough.", next = "x7_dye2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_dye2 = {
+      lines = { { id = "x7_dye2_l", text = "Not a chance. I sewed a red lining into Samsa's cloak once, out of sheer boredom, and he wore it inside out for a month so nobody would see. It's still the best stitching I've done in this town." } },
+      choices = {
+        { text = "A secret lining. I like that.", next = "BACK", reply = "So does Samsa, though he'd never admit it under the Dark Lady's banner." },
+        { text = "Something else, Daryl.", next = "BACK" },
+      },
+    },
+    x7_need = {
+      lines = {
+        { id = "x7_need_l", text = "High collars, deep hoods and long sleeves, because the dead would rather not be looked at too closely, and the living would rather not look. And seams that don't rub, since we don't heal where cloth chafes." },
+        { id = "x7_need_s", when = { race = "Scourge" }, text = "You know it as well as I do: high collars, deep hoods, long sleeves, and seams that don't rub, since we don't heal where cloth chafes. I'd wager your own robes were cut by someone who didn't know that." },
+      },
+      choices = {
+        { text = "So you sew for comfort, not looks.", next = "x7_need2" },
+        { text = "Should the Forsaken hide what they are?", next = "x7_need2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_need2 = {
+      lines = { { id = "x7_need2_l", text = "I sew for what people ask, and most ask to be covered. A few of the younger dead want their bones showing through the cloth, as if it were a fashion, and I tell them the Scourge thought of it first." } },
+      choices = {
+        { text = "Let them wear what they like. They earned it.", next = "BACK", reply = "Perhaps. I'll still not cut a sleeve to show an elbow.", fx = { align = { order = -1 } } },
+        { text = "Dignity matters, even in death.", next = "BACK", reply = "That's the word I'd use, if I were less tired of using it.", fx = { align = { order = 1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_finest = {
       lines = {
         { id = "w3_finest_1", text = "The garrison's banner, which hangs over the inn: black field, the Dark Lady's sigil in silver thread, and every stitch done by lamplight over three weeks. High Executor Darthalia looked at it for a long while and said \"acceptable,\" which from her is a medal." },
@@ -592,6 +626,8 @@ P:NPC {
         { text = "Who do you work with in the town?", next = "town" },
         { text = "What should I learn after wool?", next = "next", when = { profession = "Tailoring" } },
         { text = "What's the finest thing you've sewn here?", next = "w3_finest" },
+        { text = "Why is everything in Tarren Mill dyed so dark?", next = "x7_dye" },
+        { text = "What do the Forsaken need from a tailor that the living don't?", next = "x7_need" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -695,6 +731,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_taste = {
+      lines = { { id = "x7_taste_l", text = "Salt, a little, and smoke, and that's about the end of it. I cook by smell and by memory, and by watching an orc's face, which is a more honest instrument than any tongue." } },
+      choices = {
+        { text = "Doesn't that make the work bitter?", next = "x7_taste2" },
+        { text = "You cook well for a man who can't taste.", next = "x7_taste2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_taste2 = {
+      lines = { { id = "x7_taste2_l", text = "Bitter is the one thing I can taste, as it happens. But a cook is someone who feeds people, not someone who eats, and I've the orcs and the sellswords to feed, so I'm a cook still, whatever the grave says." } },
+      choices = {
+        { text = "That's a good way to see it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, Derak.", next = "BACK" },
+      },
+    },
+    x7_south = {
+      lines = { { id = "x7_south_l", text = "I bought my fish at the Southshore market every week for twenty years. The fishmonger's wife used to put a crab in the basket for nothing, because she said I looked too thin to be a cook." } },
+      choices = {
+        { text = "Is she still there?", next = "x7_south2" },
+        { text = "Southshore would shoot you now.", next = "x7_south2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_south2 = {
+      lines = {
+        { id = "x7_south2_l", text = "She is, I'm told, and so are her sons, who'd put an arrow in me on sight. I don't blame them for it. I only wonder sometimes whether she still puts crabs in other men's baskets." },
+        { id = "x7_south2_a", when = { faction = "Alliance" }, text = "She is, and you've likely walked past her stall, so you'll know she's not changed much. Her sons would put an arrow in me on sight, and I don't blame them, but I do wonder whether she still puts crabs in other men's baskets." },
+      },
+      choices = {
+        { text = "Maybe she remembers you kindly.", next = "BACK", reply = "Maybe. The dead are allowed one comforting lie, I think." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_wolves = {
       lines = {
         { id = "w3_wolves_1", text = "Every evening, the scraps and the bones and whatever the orcs leave in the bowl, which isn't much. The wolves are better company than their riders, if I'm honest, because they eat what they're given and lick the pot afterwards." },
@@ -733,6 +802,8 @@ P:NPC {
         { text = "Your stew needs acid. A little sour apple.", next = "apple", when = { profession = "Cooking" } },
         { text = "I'll tell you honestly how it tastes.", next = "honest", when = { race = { "Orc", "Troll", "Tauren" } } },
         { text = "Do you feed the orcs' wolves too?", next = "w3_wolves" },
+        { text = "Can you even taste what you cook?", next = "x7_taste" },
+        { text = "Do you remember Southshore from before?", next = "x7_south" },
         { text = "I'll leave you to your pot.", next = "END" },
       },
     },
@@ -1850,6 +1921,36 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_snow = {
+      lines = { { id = "x7_snow_l", text = "It gets easier. Snow keeps a record of everyone who walks on it, and nobody can sweep it clean without leaving a broom mark. The hard weeks are the thaw, when the path is slush and every print fills in by noon." } },
+      choices = {
+        { text = "And has anyone tried to use the thaw?", next = "x7_snow2" },
+        { text = "So winter is your friend.", next = "x7_snow2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_snow2 = {
+      lines = { { id = "x7_snow2_l", text = "Every year. The Syndicate send someone in the thaw, as if I wouldn't think of it, and I spend those weeks on the ridge above the path instead of beside it. Last spring's man walked right under me, eating an apple." } },
+      choices = {
+        { text = "What did you do?", next = "BACK", reply = "Let him finish the apple. Then I asked him to turn round, and he did." },
+        { text = "Something else, Wolfe.", next = "BACK" },
+      },
+    },
+    x7_ogre = {
+      lines = { { id = "x7_ogre_l", text = "Once a season, a hunting party wanders down from the high passes and finds Simone's hedges. They're not subtle, so I hear them half a mile off, and I let the hedges do most of the arguing." } },
+      choices = {
+        { text = "The hedges stop ogres?", next = "x7_ogre2" },
+        { text = "Ogres must be easier to watch than the Syndicate.", next = "x7_ogre2" },
+        { text = "Never mind the ogres.", next = "BACK" },
+      },
+    },
+    x7_ogre2 = {
+      lines = { { id = "x7_ogre2_l", text = "They turn them. An ogre walks into a thorn wall, walks along it, walks into another, and goes home in a temper, convinced the hill moved. The Syndicate are worse, because they know the hill doesn't move, and that's when they come to me." } },
+      choices = {
+        { text = "So the hedges for brutes, and you for clever men.", next = "BACK", reply = "That's the arrangement. Simone has the easier half, and she'd tell you otherwise." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_long = {
       lines = {
         { id = "w3_long_1", text = "Eleven winters, if you count the one I spent mostly in a snowdrift. Lord Ravenholdt hired me on a handshake and a test, and I've never asked for a new contract, because the path never asks me for anything new either." },
@@ -1888,6 +1989,8 @@ P:NPC {
         { text = "The Syndicate must want this place badly.", next = "syndicate" },
         { text = "What gave me away on the upper path?", next = "path", when = { class = "ROGUE" } },
         { text = "How long have you watched this path?", next = "w3_long" },
+        { text = "What happens to your watch when the snow comes?", next = "x7_snow" },
+        { text = "Do the Crushridge ogres come near the house?", next = "x7_ogre" },
         { text = "I'll go on to the door.", next = "END" },
       },
     },
@@ -1992,6 +2095,38 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_kin = {
+      lines = { { id = "x7_kin_l", text = "A few, east in the Hinterlands, at a lodge called Quel'Danil. Rangers who came south before the fall and stayed. I have not visited them." } },
+      choices = {
+        { text = "Why not?", next = "x7_kin2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_kin2 = {
+      lines = { { id = "x7_kin2_l", text = "They would ask me what I do, and I would tell them nothing, and they would know it for an answer. Better they think of me as lost with the rest." } },
+      choices = {
+        { text = "They might welcome you anyway.", next = "BACK", reply = "Perhaps. I prefer to keep the perhaps." },
+        { text = "Some things are kinder left unsaid.", next = "BACK", reply = "Yes, and that is why I have not gone." },
+      },
+    },
+    x7_blade = {
+      lines = { { id = "x7_blade_l", text = "Silvermoon steel, from before. They are the last thing of that city I own. I sharpen them each night whether I have used them or not." } },
+      choices = {
+        { text = "Even when you have not used them?", next = "x7_blade2" },
+        { text = "I sharpen mine the same way.", next = "x7_blade2", when = { class = "ROGUE" } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_blade2 = {
+      lines = {
+        { id = "x7_blade2_l", text = "A habit is a kind of prayer. My people had many prayers once, and this is the one I kept." },
+        { id = "x7_blade2_r", when = { class = "ROGUE" }, text = "Then you understand. A habit is a kind of prayer, and this is the only one I kept." },
+      },
+      choices = {
+        { text = "A good prayer to keep.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else.", next = "BACK" },
+      },
+    },
     w3_lord = {
       lines = {
         { id = "w3_lord_1", text = "Precise. He keeps no more men than the house needs and pays them before they ask, and in eleven years I have never heard him raise his voice. Those he displeases simply find, one morning, that they are no longer expected at breakfast." },
@@ -2027,6 +2162,8 @@ P:NPC {
         { text = "Teach me to cross a floor as you do.", next = "board", when = { class = "ROGUE" } },
         { text = "We remember the parting differently.", next = "kin", when = { race = "NightElf" } },
         { text = "What is Lord Ravenholdt like?", next = "w3_lord" },
+        { text = "Are there other quel'dorei in these hills?", next = "x7_kin" },
+        { text = "Your blades are elven work.", next = "x7_blade" },
         { text = "I'll go quietly.", next = "END" },
       },
     },
@@ -2459,6 +2596,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_clan = {
+      lines = { { id = "x7_clan_l", text = "The Burning Blade, when that name still meant a blademaster and not a cultist. Now the name is worn by fools who serve demons in the caves beneath Orgrimmar and in the wastes of Desolace, and it shames me to hear it." } },
+      choices = {
+        { text = "Does the shame keep you from going home?", next = "x7_clan2" },
+        { text = "A name can be taken back.", next = "x7_clan2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_clan2 = {
+      lines = {
+        { id = "x7_clan2_l", text = "Some of it. A blademaster without a clan teaches where he is paid and asks no one to remember his masters. Perhaps the name will be clean again one day, if someone burns the cult out of it." },
+        { id = "x7_clan2_o", when = { race = "Orc" }, text = "You know what the Burning Blade cult is, then, and what it would mean to say the name in Orgrimmar. A blademaster without a clan teaches where he is paid, and perhaps one day the name will be clean again, if someone burns the cult out of it." },
+      },
+      choices = {
+        { text = "Then I'll burn some of it out myself.", next = "BACK", reply = "Do it cleanly. My masters would want it done cleanly.", fx = { affinity = 1 } },
+        { text = "Something else, blademaster.", next = "BACK" },
+      },
+    },
+    x7_why = {
+      lines = { { id = "x7_why_l", text = "I do not know. Tell me, and I will tell you if you are lying. Why do you fight?" } },
+      choices = {
+        { text = "To protect those who can't fight for themselves.", next = "x7_why2", fx = { trait = { kind = 1 } } },
+        { text = "Because I am good at it.", next = "x7_why2", fx = { trait = { stern = 1 } } },
+        { text = "For gold. It pays better than farming.", next = "x7_why2", fx = { trait = { practical = 1 } } },
+      },
+    },
+    x7_why2 = {
+      lines = { { id = "x7_why2_l", text = "You were not lying, I think. Good; any of those will hold you up for a while. When it stops holding you, come back and tell me the next reason, because every warrior needs more than one." } },
+      choices = {
+        { text = "What was your first reason?", next = "BACK", reply = "My clan. My second was the camps. My third is these sentries." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     w3_syndicate = {
       lines = {
         { id = "w3_syndicate_1", text = "Twice, on the path below, when they came at night thinking an old orc would be asleep. The first fight took two movements, the second took three, and I have been ashamed of that third movement ever since." },
@@ -2496,6 +2666,8 @@ P:NPC {
         { text = "Why not teach in Orgrimmar?", next = "horde", when = { race = "Orc" } },
         { text = "Show me what's wrong with my stance.", next = "stance", when = { class = { "WARRIOR", "ROGUE" } } },
         { text = "Have you fought the Syndicate yourself?", next = "w3_syndicate" },
+        { text = "Which clan taught you the blade?", next = "x7_clan" },
+        { text = "Why do you think I fight, blademaster?", next = "x7_why" },
         { text = "I'll leave you to your drill.", next = "END" },
       },
     },
@@ -2600,6 +2772,40 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_hunted = {
+      lines = { { id = "x7_hunted_l", text = "Twice a year, as reliably as the seasons, and always someone young. The Syndicate believe a famous name is worth more dead than alive, and they are, as usual, wrong about what things are worth." } },
+      choices = {
+        { text = "What becomes of the young ones?", next = "x7_hunted2" },
+        { text = "You sound almost fond of them.", next = "x7_hunted2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_hunted2 = {
+      lines = { { id = "x7_hunted2_l", text = "I send most of them home with a note for their masters, written in my best hand, which embarrasses them far more than a wound. One I kept, and Fahrad trained him, and he is the reason I sleep soundly on the east side of the house." } },
+      choices = {
+        { text = "Mercy makes better enemies into friends.", next = "BACK", reply = "Mercy makes them curious. Curiosity is the beginning of every good recruit.", fx = { align = { light = 1 } } },
+        { text = "You should have killed them all.", next = "BACK", reply = "And spend my leisure digging? No, I think not.", fx = { align = { light = -1 } } },
+        { text = "Something else, Carlo.", next = "BACK" },
+      },
+    },
+    x7_poison = {
+      lines = {
+        { id = "x7_poison_l", text = "None, if I can help it; poison is the sound of a plan going wrong slowly. But the house teaches it, so I carry the gentle kind that only makes a man sleep, and Ravenholdt sells the rest." },
+        { id = "x7_poison_r", when = { class = "ROGUE" }, text = "You carry your own, I see, from the vials at your belt. I prefer none, since poison is the sound of a plan going wrong slowly, but I carry the gentle kind that only makes a man sleep." },
+      },
+      choices = {
+        { text = "Sleep? An assassin carries sleep?", next = "x7_poison2" },
+        { text = "Who in the house makes it?", next = "x7_poison2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_poison2 = {
+      lines = { { id = "x7_poison2_l", text = "Most of my work is getting in and out without a quarrel, and a sleeping guard tells no tales and bears no grudge. Fahrad keeps the house's poisons under lock, and he weighs every vial when it comes back, which tells you a great deal about Fahrad." } },
+      choices = {
+        { text = "It tells me he trusts no one.", next = "BACK", reply = "It tells you he is still alive, which in this house amounts to the same thing." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_leisure = {
       lines = {
         { id = "w3_leisure_1", text = "I read poetry, the older the better, and I keep a rose in a pot that Simone Cantrell gave me with instructions I follow exactly. The rose has outlived two of my colleagues, which I take as a sign that it is better at its work than they were at theirs." },
@@ -2635,6 +2841,8 @@ P:NPC {
         { text = "Why is two blades a mistake?", next = "two", when = { class = "ROGUE" } },
         { text = "Zan says I opened his lock faster than you.", next = "zan", when = { heardLine = "hb_zan.try_1" } },
         { text = "How do you spend your leisure, Carlo?", next = "w3_leisure" },
+        { text = "Does the Syndicate ever send someone after you?", next = "x7_hunted" },
+        { text = "What poison do you favour, Carlo?", next = "x7_poison" },
         { text = "Enjoy your leisure, Carlo.", next = "END" },
       },
     },
@@ -2739,6 +2947,36 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_alterac = {
+      lines = { { id = "x7_alterac_l", text = "Walls, and the bones of a palace, and the Syndicate living in it like moths in a cloak. Ogres hold the lower streets, and the two quarrel over a kingdom that ended when its king sold it." } },
+      choices = {
+        { text = "You've walked there?", next = "x7_alterac2" },
+        { text = "A kingdom that betrayed its allies deserves its ruins.", next = "x7_alterac2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_alterac2 = {
+      lines = { { id = "x7_alterac2_l", text = "Once, at night, to see what grows in a ruin. The gardens of the old palace still put out roses, untended for years, and I took a cutting; it grows by Ravenholdt's east gate now, and it has thorns enough to please me." } },
+      choices = {
+        { text = "A traitor king's rose guarding a house of thieves.", next = "BACK", reply = "I thought so too. The plants do not care for our histories, and I find that restful." },
+        { text = "Something else, Simone.", next = "BACK" },
+      },
+    },
+    x7_help = {
+      lines = { { id = "x7_help_l", text = "Master Kang's sentries, when they have displeased him. He sends them to me to weed the terraces, and they learn more patience from the thistles than from his drills." } },
+      choices = {
+        { text = "Does Kang know that?", next = "x7_help2" },
+        { text = "Weeding seems a strange punishment for a sentry.", next = "x7_help2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_help2 = {
+      lines = { { id = "x7_help2_l", text = "He knows it very well; it is why he sends them. A sentry who has weeded a terrace on his knees knows every stone on it, and will see at once when one has moved." } },
+      choices = {
+        { text = "A clever arrangement for both of you.", next = "BACK", reply = "Kang and I agree on very little, but we agree on stones." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_lord = {
       lines = {
         { id = "w3_lord_1", text = "Every night, alone, on the one path the hedges will always let him take. He never speaks of what he thinks there, and I never ask, but he stops in the same place each time, by the moonpetal, and stays a little longer than a man of his trade ought to." },
@@ -2774,6 +3012,8 @@ P:NPC {
         { text = "The roots did not all consent?", next = "roots", when = { class = "DRUID" } },
         { text = "Myrokos says you two talk about nothing.", next = "myrokos", when = { heardLine = "hb_myrokos.silence2_1" } },
         { text = "Does Lord Ravenholdt walk your garden?", next = "w3_lord" },
+        { text = "What's left of Alterac City, up the mountain?", next = "x7_alterac" },
+        { text = "Who helps you tend so much ground?", next = "x7_help" },
         { text = "I'll keep to the worn moss.", next = "END" },
       },
     },
@@ -2878,6 +3118,36 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_bake = {
+      lines = { { id = "x7_bake_l", text = "Every morning, though the oven's my own now and not my father's. I bake an extra loaf for the militia at the north post, because those boys stand out there all night with nothing but cold tea and their nerves." } },
+      choices = {
+        { text = "Do they thank you for it?", next = "x7_bake2" },
+        { text = "That's a kind thing to do.", next = "x7_bake2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_bake2 = {
+      lines = { { id = "x7_bake2_l", text = "They do, the dears, and one of them told me it's the only reason he hasn't run home to Stormwind. I don't know if he was joking. I've started baking two." } },
+      choices = {
+        { text = "Then you're holding the north post as much as they are.", next = "BACK", reply = "Oh, go on with you. But I'll tell Hemmit you said so.", fx = { affinity = 1 } },
+        { text = "Something else, Tamara.", next = "BACK" },
+      },
+    },
+    x7_home = {
+      lines = { { id = "x7_home_l", text = "I suppose I was. Forgive me, it's only that everyone who passes through looks so far from home. Is there someone waiting for you, somewhere, love?" } },
+      choices = {
+        { text = "Yes, and I mean to get back to them.", next = "x7_home2", fx = { trait = { kind = 1 } } },
+        { text = "No. The road is all I have.", next = "x7_home2", fx = { trait = { stern = 1 } } },
+        { text = "That's my own business, I'm afraid.", next = "x7_home2", fx = { trait = { discreet = 1 } } },
+      },
+    },
+    x7_home2 = {
+      lines = { { id = "x7_home2_l", text = "Well, whatever the answer, you've a place by this fence when you pass, and a heel of bread if there's one going. It's not much, but it's what Southshore has." } },
+      choices = {
+        { text = "It's more than most places offer.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Thank you, Tamara. Something else.", next = "BACK" },
+      },
+    },
     w3_young = {
       lines = {
         { id = "w3_young_1", text = "Loud, and full of fish, and every autumn a fair on the green with music until the lamps ran out of oil. The orcs were in the camp up at Durnholde then, and we'd see the guards marching past on their way up, and we never once thought about what was inside." },
@@ -2913,6 +3183,8 @@ P:NPC {
         { text = "I'll stand by your fence a while.", next = "fence", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Tell me about Hemmit.", next = "hemmit" },
         { text = "What was Southshore like when you were young?", next = "w3_young" },
+        { text = "You were the baker's girl. Do you still bake?", next = "x7_bake" },
+        { text = "You keep looking at me as if you'd ask me something.", next = "x7_home" },
         { text = "Light keep you, Tamara.", next = "END" },
       },
     },
@@ -3189,6 +3461,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_crows = {
+      lines = { { id = "x7_crows_l", text = "Mind me? They sit on my shoulders while I hoe. A scarecrow works because a crow thinks it's a man, and I suppose I don't smell enough like one any more to be worth the fright." } },
+      choices = {
+        { text = "Do they eat your seed?", next = "x7_crows2" },
+        { text = "That must be a lonely thing to learn.", next = "x7_crows2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_crows2 = {
+      lines = { { id = "x7_crows2_l", text = "Half of it, the thieving beggars. But they're the only things in this valley that still come to me of their own accord, so I've taken to leaving a corner of the barley for them and calling it rent." } },
+      choices = {
+        { text = "A fair rent for the company.", next = "BACK", reply = "That's how I see it. Lydon says they carry the plague, and I say so do I." },
+        { text = "Something else, Craig.", next = "BACK" },
+      },
+    },
+    x7_grow = {
+      lines = {
+        { id = "x7_grow_l", text = "You tell me. Have you ever grown anything yourself, from seed to harvest, and watched it come up?" },
+        { id = "x7_grow_h", when = { profession = "Herbalism" }, text = "You pick herbs for a living, by the smell of your pack, so you'll know soil better than most. Have you ever grown anything yourself, though, from seed to harvest?" },
+      },
+      choices = {
+        { text = "Once, as a child. A row of beans.", next = "x7_grow2", fx = { trait = { kind = 1 } } },
+        { text = "No. I take what grows wild.", next = "x7_grow2", fx = { trait = { practical = 1 } } },
+        { text = "I've only ever burned fields, I'm afraid.", next = "x7_grow2", fx = { trait = { stern = 1 } } },
+      },
+    },
+    x7_grow2 = {
+      lines = { { id = "x7_grow2_l", text = "Well, then you know a field takes years to trust you. This one's had the plague in it, and a dead man's hands on it, so I reckon it's got longer to go than most, but the black barley comes up a little greener every spring." } },
+      choices = {
+        { text = "Then keep at it. It's coming back.", next = "BACK", reply = "That's the plan. I've nothing but time, and the field knows it.", fx = { affinity = 1 } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     w3_apples = {
       lines = {
         { id = "w3_apples_1", text = "One tree's still trying, at the bottom of the strip, by the old well. It gave me three apples last year, black at the core and sour as vinegar, and I picked them as if they were the finest in Lordaeron." },
@@ -3224,6 +3529,8 @@ P:NPC {
         { text = "Let me stand in your field a moment.", next = "feel", when = { race = "Tauren" } },
         { text = "The Hillsbrad farms still grow good crops.", next = "fields" },
         { text = "Will your apples ever come back?", next = "w3_apples" },
+        { text = "The crows don't seem to mind you at all.", next = "x7_crows" },
+        { text = "Do you think anything good can grow here again?", next = "x7_grow" },
         { text = "Good luck with the barley, Craig.", next = "END" },
       },
     },
@@ -3329,6 +3636,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_bell = {
+      lines = { { id = "x7_bell_l", text = "It could, if anyone pulled the rope, but nobody does. I rang it once, the night I rose, because I didn't know what else to do, and half the deathguards came running with their swords out." } },
+      choices = {
+        { text = "What did they say to you?", next = "x7_bell2" },
+        { text = "Why did you ring it?", next = "x7_bell2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_bell2 = {
+      lines = { { id = "x7_bell2_l", text = "Nothing kind. Darthalia had the rope tied up the next morning, and it's been tied ever since. I think I rang it so that someone would know I'd come back, and the only ones who came were dead too." } },
+      choices = {
+        { text = "Someone knew. That's something.", next = "BACK", reply = "I suppose it is. More than the living have managed, at any rate." },
+        { text = "Something else, Shara.", next = "BACK" },
+      },
+    },
+    x7_hears = {
+      lines = {
+        { id = "x7_hears_l", text = "I've been asking that since I rose, and you'd be the first to give me an answer. So go on: do you think anything hears them?" },
+        { id = "x7_hears_p", when = { class = "PRIEST" }, text = "You're a priest, so you're supposed to know, though I've found the priests know the least. Tell me honestly, then, not as the Undercity teaches it: does anything hear?" },
+      },
+      choices = {
+        { text = "Yes. I have to believe something does.", next = "x7_hears2", fx = { trait = { pious = 1 } } },
+        { text = "No. We're alone with what we do.", next = "x7_hears2", fx = { trait = { skeptical = 1 } } },
+        { text = "I don't know, and I won't pretend to.", next = "x7_hears2", fx = { trait = { cautious = 1 } } },
+      },
+    },
+    x7_hears2 = {
+      lines = { { id = "x7_hears2_l", text = "Hm. Well, whichever it is, you've given me more than the altar has this year. I'll keep saying the words in any case; it passes the night, and the Syndicate at Strahnbrad don't keep me nearly busy enough." } },
+      choices = {
+        { text = "Then say one for Tarren Mill.", next = "BACK", reply = "I say one for it every night. It's the one that comes easiest." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     w3_loft = {
       lines = {
         { id = "w3_loft_1", text = "On a clear day, the lights of Southshore down by the water, the ruin of Durnholde on its hill, and a thread of smoke over Strahnbrad that shouldn't be there. At night, the Syndicate's lanterns moving, and once, very far north, a light in Alterac that went out as I watched." },
@@ -3365,6 +3705,8 @@ P:NPC {
         { text = "Something's missing from your altar.", next = "altar", when = { class = "PRIEST" } },
         { text = "You wanted someone quiet. Why?", next = "quiet", when = { class = "ROGUE" } },
         { text = "What can you see from the bell loft?", next = "w3_loft" },
+        { text = "Does the church bell still ring?", next = "x7_bell" },
+        { text = "Do you think anyone hears your prayers?", next = "x7_hears" },
         { text = "I'll leave you to your watch.", next = "END" },
       },
     },
@@ -3471,6 +3813,36 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_sleep = {
+      lines = { { id = "x7_sleep_l", text = "I don't, but I sit out the nights in the old mill loft, where the wheel used to turn. You can see both roads from the hatch, and nobody else wants it, because the floor's half rotten and so am I." } },
+      choices = {
+        { text = "Doesn't Craig Hewitt mind?", next = "x7_sleep2" },
+        { text = "Both roads? So you're still keeping the toll, in a way.", next = "x7_sleep2" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x7_sleep2 = {
+      lines = { { id = "x7_sleep2_l", text = "Craig brings me a turnip now and then, which neither of us can taste, and we sit and watch the road together and don't talk. I count the carts out of habit, and I still feel cheated by every one that goes past free." } },
+      choices = {
+        { text = "Old habits keep you who you were.", next = "BACK", reply = "Or what's left of it. I'll take that and be glad." },
+        { text = "Something else, Hans.", next = "BACK" },
+      },
+    },
+    x7_list = {
+      lines = { { id = "x7_list_l", text = "Ha. That's a question I like. Tell me first who you'd write down, if you kept a list of your own, and I'll tell you if you're any good at it." } },
+      choices = {
+        { text = "Everyone who ever left me behind.", next = "x7_list2", fx = { trait = { stern = 1 } } },
+        { text = "Only the ones who helped. I'd owe them.", next = "x7_list2", fx = { trait = { kind = 1 } } },
+        { text = "I wouldn't keep one. It's poison.", next = "x7_list2", fx = { trait = { skeptical = 1 } } },
+      },
+    },
+    x7_list2 = {
+      lines = { { id = "x7_list2_l", text = "Mine's got both kinds on it, if you want the truth, and the second kind is shorter but I read it more often. A Southshore woman brought us bread at the worst of the plague, and her name's at the top, and I've never told a soul." } },
+      choices = {
+        { text = "You just told me.", next = "BACK", reply = "So I did. Well, you've a trustworthy face, for the living." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     w3_toll = {
       lines = {
         { id = "w3_toll_1", text = "The Durnholde guards, every one of them, riding down from the camps with their noses in the air and their purses shut. Blackmoore's men, they called themselves, as if that were a coin, and I let them through because I'd a family to think of." },
@@ -3506,6 +3878,8 @@ P:NPC {
         { text = "Give me those names.", next = "names", when = { class = "WARRIOR" } },
         { text = "Why do the Forsaken look at us sideways?", next = "sideways", when = { race = { "Orc", "Troll", "Tauren" } } },
         { text = "Who never paid your toll?", next = "w3_toll" },
+        { text = "Where do you sleep, now the tollhouse is gone?", next = "x7_sleep" },
+        { text = "Who do you think should be on my list?", next = "x7_list" },
         { text = "I'll leave you to your grudges.", next = "END" },
       },
     },
@@ -3609,6 +3983,39 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x7_beasts = {
+      lines = { { id = "x7_beasts_l", text = "They give me a wide berth, the way they would a dead thing in the road. The deer go round me by fifty paces, and a fox I watched for a whole week never once stopped looking at me sideways." } },
+      choices = {
+        { text = "Does that trouble a trapper?", next = "x7_beasts2" },
+        { text = "Animals know what's natural.", next = "x7_beasts2" },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_beasts2 = {
+      lines = { { id = "x7_beasts2_l", text = "It did, the first month. Now I use it: when the deer start going round something that isn't me, I know there's someone in the trees. The animals are the best sentries on this road, and they don't even know they're working for the Dark Lady." } },
+      choices = {
+        { text = "Clever use of a sad thing.", next = "BACK", reply = "That's most of unlife, if you ask me." },
+        { text = "Something else, Tara.", next = "BACK" },
+      },
+    },
+    x7_bow = {
+      lines = { { id = "x7_bow_l", text = "My old trapping bow, restrung with gut, because my fingers can't feel a fine string any more. It's a short bow, meant for marten, and it'll do for a man at forty paces if I've waited long enough to make the shot count." } },
+      choices = {
+        { text = "Forty paces isn't far.", next = "x7_bow2" },
+        { text = "I shoot too. Forty paces is honest range.", next = "x7_bow2", when = { class = "HUNTER" } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    x7_bow2 = {
+      lines = {
+        { id = "x7_bow2_l", text = "It's far enough if they don't know you're there. That's the whole of trapping, and the whole of watching: be where they'll be, before they think to look." },
+        { id = "x7_bow2_h", when = { class = "HUNTER" }, text = "It is, and you'll know the rest: be where they'll be, before they think to look. A long shot is a guess, and I've no more patience for guesses than the deer have." },
+      },
+      choices = {
+        { text = "Patience over distance. I'll remember.", next = "BACK" },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     w3_trap = {
       lines = {
         { id = "w3_trap_1", text = "A bear pit on the ridge above the falls, dug over a fortnight and covered so well I fell in it myself the morning I came to check. The bear came along that evening, looked down at me, and walked round." },
@@ -3644,6 +4051,8 @@ P:NPC {
         { text = "You'd have spooked those deer too, once.", next = "wind", when = { class = "HUNTER" } },
         { text = "Hans says you haven't blinked since spring.", next = "hans", when = { heardLine = "hb_zandin.town_1" } },
         { text = "What's the best trap you ever set?", next = "w3_trap" },
+        { text = "Do the animals still come near you?", next = "x7_beasts" },
+        { text = "What do you shoot with now?", next = "x7_bow" },
         { text = "I'll not block your view.", next = "END" },
       },
     },

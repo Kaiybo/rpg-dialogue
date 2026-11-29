@@ -20,6 +20,51 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_comar = {
+      lines = {
+        { id = "x6_comar_l0", text = "Aye, poor soul, he passes my fire most nights wi' his eyes on the road an' never stops to warm his hands. I leave a strip o' smoked croc on the waystone for him, an' it's always gone by morning, though I've never once seen him eat." },
+      },
+      choices = {
+        { text = "Do you think his wife is still out there?", next = "x6_comar2" },
+        { text = "That's a kindness, Einar, whatever you claim.", next = "x6_comar2" },
+      },
+    },
+    x6_comar2 = {
+      lines = {
+        { id = "x6_comar2_l0", text = "I think the marsh took her a long while back, an' I think he knows it somewhere he'll not look. There's a lesson in him for a stubborn dwarf, an' I'm not so thick I can't see it, thank ye." },
+      },
+      choices = {
+        { text = "Then don't wait as long as he has.", next = "BACK", reply = "Aye, aye. I heard ye. The traps first, though." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_sida = {
+      narr = "He goes very still, and pretends to look at a skin frame.",
+      lines = {
+        { id = "x6_sida_l0", text = "Have ye, now. An' how did she look, if ye don't mind me askin'?" },
+      },
+      choices = {
+        { text = "Well enough, but she watches the north road.", next = "x6_sida2", fx = { trait = { kind = 1 } } },
+        { text = "Angry. She's as stubborn as you are.", next = "x6_sida3", fx = { trait = { honest = 1 } } },
+        { text = "That's between the two of you, Einar.", next = "BACK", reply = "Aye, it is, an' ye're right to stay out of it. Most don't.", fx = { trait = { discreet = 1 } } },
+      },
+    },
+    x6_sida2 = {
+      lines = {
+        { id = "x6_sida2_l0", text = "Does she. Well, the north road's where I am, so maybe she's lookin' for the same thing I'm lookin' for, an' neither of us'll say. Thank ye for tellin' me, friend. It's more than I'd have dared to ask her." },
+      },
+      choices = {
+        { text = "Go to her, then.", next = "BACK" },
+      },
+    },
+    x6_sida3 = {
+      lines = {
+        { id = "x6_sida3_l0", text = "Ha! That's my Sida, an' I'd not want her any other way. If she's still angry she's still thinkin' about me, an' that's better than the other thing." },
+      },
+      choices = {
+        { text = "That's one way to see it. Something else.", next = "BACK" },
+      },
+    },
     w8_trap = {
       lines = { { id = "w8_trap_a", text = "Along the river bends where the bank's been worn smooth, for that's where they slide in an' out. I set them at dusk an' check them at dawn, an' I've learned tae check from a long way back, for a croc in a trap isnae a happy croc." } },
       choices = {
@@ -52,6 +97,8 @@ P:NPC {
         { text = "Who buys your hides?", next = "ybuy" },
         { text = "I'm a dwarf. Do you miss Ironforge?", next = "BACK", when = { race = "Dwarf" }, reply = "Some days. Mostly I miss the ale, an' the noise, an' Sida's cookin', though I'll nae say that last part tae her." },
         { text = "Where do you set your crocolisk traps?", next = "w8_trap" },
+        { text = "Do you know Comar, the man searching for his wife?", next = "x6_comar" },
+        { text = "I've been to Menethil. I've met Sida.", next = "x6_sida" },
         { text = "Farewell.", next = "END" },
       },
     },

@@ -177,6 +177,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_buyers = {
+      lines = {
+        { id = "q4_buyers_l", text = "The quarrymen at Gol'Bolar, when they've a quarry tae work in, an' the Thunderbrews' coopers, who go through hoop-drivers like Belm goes through stew. An' that pair o' gnomes in the shed by the distillery, who buy the oddest wee spanners an' never tell me what for." },
+      },
+      choices = {
+        { text = "Ozzie and Razzle, you mean?", next = "q4_buyers2" },
+        { text = "Do you ever ask what they're for?", next = "q4_buyers2" },
+      },
+    },
+    q4_buyers2 = {
+      lines = {
+        { id = "q4_buyers2_l", text = "Aye, them. I asked once, an' the wee one talked for an hour about fallout an' sponges an' gravy, an' I came away knowin' less than I started. Now I just make what they draw, an' they pay, an' every so often their roof comes off." },
+      },
+      choices = {
+        { text = "Good customers, then.", next = "BACK", reply = "Good enough. They never complain about the price, only the physics." },
+        { text = "Maybe don't stand too near the shed.", next = "BACK", reply = "I don't. Nobody in Kharanos does, after the kettle." },
+      },
+    },
+    q4_file = {
+      lines = {
+        { id = "q4_file_l", text = "A fine file, an' I'll tell ye why. Every tooth on it's cut by hand wi' a wee chisel, one blow at a time, hundreds o' them, an' if one's crooked the whole file drags. I make four a season an' I curse every one." },
+      },
+      choices = {
+        { text = "Why not let the gnomes build a machine for it?", next = "q4_file2" },
+        { text = "Hundreds of blows for one tool.", next = "q4_file2" },
+      },
+    },
+    q4_file2 = {
+      lines = {
+        { id = "q4_file2_l", text = "They offered, an' I said I'd think about it, which is dwarven for no. A machine would cut them even, aye, but I'd no' know them, an' a toolsmith who doesnae know his teeth is only a shopkeeper. Beldin breaks everythin' else I make, but he's never once broken a file." },
+      },
+      choices = {
+        { text = "That's a craftsman's answer.", next = "BACK", reply = "It's an old dwarf's answer. Same thing, mostly." },
+        { text = "The machine might be better, though.", next = "BACK", reply = "It might. I'll be dead before I find out, an' I'm in nae hurry." },
+      },
+    },
     w2_closed = {
       lines = {
         { id = "w2_closed_l0", text = "Sleep for a week, an' then wake up an' go knockin' on his door tae ask what's broken. Thirty years I've made that dwarf's tools, an' I'd no' know what tae do wi' a day that didnae have his name in it." },
@@ -211,6 +247,8 @@ P:NPC {
         { text = "Your apprentice gets a lot of blame.", next = "apprentice" },
         { text = "I work iron myself. Show me a spanner.", next = "smith", when = { profession = { "Blacksmithing", "Engineering" } } },
         { text = "What would you do if Steelgrill's Depot closed?", next = "w2_closed" },
+        { text = "Who else buys your tools, besides Steelgrill?", next = "q4_buyers" },
+        { text = "What's the hardest tool you make?", next = "q4_file" },
         { text = "Good day, Tharek.", next = "END" },
       },
     },
@@ -944,6 +982,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_solm = {
+      lines = {
+        { id = "q4_solm_l", text = "Glare? I look at him, an' he takes it as a glare, which tells ye somethin' about his conscience. Solm's a good dwarf, I'll grant him, an' he keeps his students honest in his own crooked way, but I cannae help countin' the candlesticks when he's been in the chapel." },
+      },
+      choices = {
+        { text = "Has anything ever gone missing?", next = "q4_solm2" },
+        { text = "His students and yours fight side by side.", next = "q4_solm2" },
+      },
+    },
+    q4_solm2 = {
+      lines = {
+        { id = "q4_solm2_l", text = "Never, no' once, an' that annoys me more than if it had. An' aye, his scouts have counted the troggs in more caves than I can name, so my paladins walk in knowin' what's waitin'. I've thanked him for it, once, an' he looked so surprised I've never done it again." },
+      },
+      choices = {
+        { text = "Thank him again. It might do you both good.", next = "BACK", reply = "Ha! Maybe. At the next Midsummer, when the fire makes us all soft." },
+        { text = "Keep counting the candlesticks.", next = "BACK", reply = "I will, an' he'll keep noticin'. It's our wee ritual." },
+      },
+    },
+    q4_why = {
+      lines = {
+        { id = "q4_why_l", text = "I'll ask it, an' I'll listen tae the answer, for that's the first lesson I give every recruit before I teach them a single prayer. Why the Light, {g:lad|lass}? What brought ye tae it?" },
+      },
+      choices = {
+        { text = "To protect those who can't protect themselves.", next = "q4_why2", when = { class = "PALADIN" }, fx = { affinity = 1 } },
+        { text = "My family has always served it.", next = "q4_why2", when = { class = "PALADIN" } },
+        { text = "I'm no paladin, but I'd hear your answer.", next = "q4_why2" },
+      },
+    },
+    q4_why2 = {
+      lines = {
+        { id = "q4_why2_l", text = "Mine was a human knight in a pass in the Second War, standin' in front o' wounded dwarves he didnae know an' shinin' like the sun. I didnae understand the Light that day, an' I'm no' sure I do now, but I knew I wanted tae stand where he stood." },
+        { id = "q4_why2_pa", when = { class = "PALADIN" }, text = "A good answer, an' the Light will test it, so hold it close. Mine was a human knight in a pass in the Second War, standin' in front o' wounded dwarves he didnae know. I didnae understand the Light that day, but I knew I wanted tae stand where he stood." },
+      },
+      choices = {
+        { text = "That's a fine reason.", next = "BACK", reply = "It's the only one I've ever needed, an' it fits in a sentence, which is rare for me." },
+        { text = "That was shorter than I expected.", next = "BACK", reply = "Ha! Dinnae tell Thran. He'll think I'm ill." },
+      },
+    },
     w2_short = {
       lines = {
         { id = "w2_short_l0", text = "Ha! That's a cruel question, an' a fair one. One word, at the Thandol Span in the Second War, wi' the orcs comin' over the bridge. \"Hold.\" An' they held, every one, an' I've never managed anythin' so good since." },
@@ -980,6 +1056,8 @@ P:NPC {
         { text = "You fought in the Second War yourself?", next = "war" },
         { text = "What should a young paladin fear most?", next = "fear", when = { class = "PALADIN" } },
         { text = "What's the shortest speech you've ever given?", next = "w2_short" },
+        { text = "Solm says you glare at him every morning.", next = "q4_solm" },
+        { text = "Will you ask me why I'd take up the Light?", next = "q4_why" },
         { text = "Farewell, Bromos.", next = "END" },
       },
     },
@@ -1068,6 +1146,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_cavern = {
+      lines = {
+        { id = "q4_cavern_l", text = "Answer is a strong word. Hulfdan Blackbeard an' Ormyr Flinteye down in the Forlorn Cavern send me the ones who are too green for the city, an' I send back the ones who've learned tae stand still, an' none o' us writes any of it down." },
+      },
+      choices = {
+        { text = "Why not write it down?", next = "q4_cavern2" },
+        { text = "So Anvilmar is the first step.", next = "q4_cavern2" },
+      },
+    },
+    q4_cavern2 = {
+      lines = {
+        { id = "q4_cavern2_l", text = "Because a list o' rogues is the most valuable thing a Dark Iron spy could steal, an' the easiest. What's no' written cannae be read. When ye go down tae the Cavern, tell Ormyr ye stood an hour in Anvilmar's shadows, an' he'll know what ye mean." },
+        { id = "q4_cavern2_rg", when = { class = "ROGUE" }, text = "Because a list o' rogues is the most valuable thing a Dark Iron spy could steal. When ye go down tae the Cavern, tell Ormyr ye stood an hour in Anvilmar's shadows, an' he'll know ye're one o' mine." },
+      },
+      choices = {
+        { text = "I'll remember the words.", next = "BACK", reply = "Remember them, an' forget where ye heard them." },
+        { text = "That's careful of you.", next = "BACK", reply = "Careful's the only way tae get old in this trade." },
+      },
+    },
+    q4_poison = {
+      lines = {
+        { id = "q4_poison_l", text = "No' here, an' no' yet. Poisons are taught tae rogues who've proved they can be trusted wi' a vial, an' that proof is earned far from Anvilmar, on a task ye'll be sent on when ye're older an' wiser than ye are now." },
+      },
+      choices = {
+        { text = "Why so careful with poisons?", next = "q4_poison2" },
+        { text = "Can't you tell me anything about it?", next = "q4_poison2" },
+      },
+    },
+    q4_poison2 = {
+      lines = {
+        { id = "q4_poison2_l", text = "Because a blade cuts one dwarf, an' a careless vial can kill a whole table. I've seen a young rogue lose his friends that way, an' himself after, an' I'll no' put that in anyone's hands before they're ready tae carry it." },
+      },
+      choices = {
+        { text = "That's wise, Solm.", next = "BACK", reply = "It's no' wisdom, it's memory. They're often the same." },
+        { text = "I'll be ready when the time comes.", next = "BACK", reply = "I hope so. Most think they are." },
+      },
+    },
     w2_caught = {
       lines = {
         { id = "w2_caught_l0", text = "Once, as a lad, by my own grandmother, wi' my hand in her biscuit tin. She didnae shout. She just sat me down an' made me eat every biscuit, one at a time, till I was sick. I've never stolen out o' greed since." },
@@ -1104,6 +1219,8 @@ P:NPC {
         { text = "What's the first thing you teach?", next = "first" },
         { text = "What would you have me unlearn?", next = "unlearn", when = { class = "ROGUE" } },
         { text = "Have you ever been caught?", next = "w2_caught" },
+        { text = "Do you answer to the trainers in the Forlorn Cavern?", next = "q4_cavern" },
+        { text = "When do you teach poisons?", next = "q4_poison" },
         { text = "Farewell, Solm.", next = "END" },
       },
     },
@@ -1640,6 +1757,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_night = {
+      lines = {
+        { id = "q4_night_l", text = "Cold enough tae freeze the words in yer beard, an' quiet enough tae hear the tunnel breathe. The wind goes through the pass like somebody blowin' across a bottle, an' every few hours somethin' scratches at the far end, an' ye learn which scratches tae worry about." },
+      },
+      choices = {
+        { text = "Which ones do you worry about?", next = "q4_night2" },
+        { text = "I'd be jumping at every one.", next = "q4_night2" },
+      },
+    },
+    q4_night2 = {
+      lines = {
+        { id = "q4_night2_l", text = "The slow ones. A wolf scratches quick an' goes away, but a trogg scratches slow, like it's thinkin', an' when ye hear that, ye light the lamp an' check yer powder. I've heard it twice this winter, an' both times it went back down." },
+      },
+      choices = {
+        { text = "Glad it went back down.", next = "BACK", reply = "So am I, an' so's the cask by my boot." },
+        { text = "I'll listen for the slow ones.", next = "BACK", reply = "Good. It's the only lesson the gate ever taught me for free." },
+      },
+    },
+    q4_marleth = {
+      lines = {
+        { id = "q4_marleth_l", text = "My sister? I've heard, an' I'll say this: if anybody asks, I was on the gate the whole time an' know nothin' about a barrel o' Scalder in anybody's cellar. Marleth's got more nerve than the rest o' the family put together." },
+      },
+      choices = {
+        { text = "Will the Thunderbrews come after her?", next = "q4_marleth2" },
+        { text = "You sound proud of her.", next = "q4_marleth2" },
+      },
+    },
+    q4_marleth2 = {
+      lines = {
+        { id = "q4_marleth2_l", text = "Ragnar will shout, an' Marleth will shout back, an' by Winter Veil they'll be drinkin' each other's ale an' pretendin' they're no'. That's how the feud's always gone, an' I'd no' change it, for it's the only fight in Dun Morogh where nobody gets hurt." },
+      },
+      choices = {
+        { text = "A fine sort of feud.", next = "BACK", reply = "The finest. Ye'll no' find a better one this side o' the mountains." },
+        { text = "Keep me out of it.", next = "BACK", reply = "Too late, if ye've been near either o' them. Everyone's in it." },
+      },
+    },
     w2_strange = {
       lines = {
         { id = "w2_strange_l0", text = "A gnome wi' a mechanical ram, the both o' them coated in frost an' singin'. The ram sang too, out o' a wee pipe in its head. They were bound for Thelsamar, an' I've heard nothin' o' them since, so I like tae think they're still singin'." },
@@ -1674,6 +1827,8 @@ P:NPC {
         { text = "A Barleybrew in the Mountaineers, not the brewery.", next = "family", when = { race = "Dwarf" } },
         { text = "Do the Dark Irons come this far north?", next = "dark_roads" },
         { text = "What's the strangest traveller you've let through the gate?", next = "w2_strange" },
+        { text = "What's this gate like at night?", next = "q4_night" },
+        { text = "Have you heard what Marleth's up to with the Thunderbrews?", next = "q4_marleth" },
         { text = "Keep a good watch, Mountaineer.", next = "END" },
       },
     },
@@ -4724,6 +4879,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_coal = {
+      lines = {
+        { id = "q4_coal_l", text = "Because iron's only iron till ye put coal in wi' it, an' then it's steel, an' steel's what every smith on the ring actually wants. A miner who smelts his own steel gets twice the price, an' flux for the smiths who want their bars clean, an' I've both by the sack." },
+      },
+      choices = {
+        { text = "So coal makes the steel.", next = "q4_coal2" },
+        { text = "I smith. How much coal per bar?", next = "q4_coal2", when = { profession = "Blacksmithing" } },
+      },
+    },
+    q4_coal2 = {
+      lines = {
+        { id = "q4_coal2_l", text = "A lump o' coal tae a bar o' iron, near enough, an' a hot forge tae marry them. Geofram'll tell ye there's an old way o' doin' it wi' charcoal an' patience, an' I'll tell ye my way's quicker, an' we'll both be right, which annoys him terribly." },
+      },
+      choices = {
+        { text = "Quicker sounds good.", next = "BACK", reply = "That's what I keep tellin' him. He keeps no' listenin'." },
+        { text = "I'll ask Geofram about the old way.", next = "BACK", reply = "Bring a stool. It's a long answer." },
+      },
+    },
+    q4_drill = {
+      lines = {
+        { id = "q4_drill_l", text = "I've tried one! Steam-driven, wi' a bit like a corkscrew, an' it went through a wall o' granite like a knife through butter. Then it went through the floor, an' the gnome holdin' it went wi' it, an' we had tae lower a rope." },
+      },
+      choices = {
+        { text = "Was he all right?", next = "q4_drill2" },
+        { text = "So you'd not use one again.", next = "q4_drill2" },
+      },
+    },
+    q4_drill2 = {
+      lines = {
+        { id = "q4_drill2_l", text = "Right as rain, an' he'd found a seam o' tin on the way down, which he was very pleased about. I'd use one again, aye, an' I sell the bits for them, but I keep a rope by the counter now, an' Geofram hasnae stopped laughin'." },
+      },
+      choices = {
+        { text = "Keep the rope handy.", next = "BACK", reply = "Always. Best tool in the shop." },
+        { text = "So the gnomes were right.", next = "BACK", reply = "About the drill, aye. About the floor, they're still arguin'." },
+      },
+    },
     w2_strange = {
       lines = {
         { id = "w2_strange_l0", text = "A miner brought me a pick head wi' teeth marks in it, last spring. Big teeth, in good steel. He wouldnae say where he'd been, only that he wasnae goin' back. I hung it behind the counter as a warnin'." },
@@ -4760,6 +4951,8 @@ P:NPC {
         { text = "What do miners buy that surprises people?", next = "surprise" },
         { text = "Here's your crate from Thelsamar.", next = "crate", when = { questActive = TODO_QUEST("Ride to Ironforge") } },
         { text = "What's the strangest thing anyone's brought back from a mine?", next = "w2_strange" },
+        { text = "Why do you sell coal at a mining counter?", next = "q4_coal" },
+        { text = "What do you make of gnomish mining drills?", next = "q4_drill" },
         { text = "Good day, Golnir.", next = "END" },
       },
     },
@@ -5728,6 +5921,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_bonnie = {
+      lines = {
+        { id = "q4_bonnie_l", text = "Aye. She talks enough for both o' us, so I've never needed tae. She takes my students' best hides for the soldiers an' sends the scarred ones on tae the shops, an' she's never once let a bad one through." },
+      },
+      choices = {
+        { text = "You sound proud of her.", next = "q4_bonnie2" },
+        { text = "The war's taking a lot of hides.", next = "q4_bonnie2" },
+      },
+    },
+    q4_bonnie2 = {
+      lines = {
+        { id = "q4_bonnie2_l", text = "I am. An' aye, it is. The herds will thin. I've told her, an' she's told the Field Marshal, an' he's told us both the war comes first. Maybe it does. The hills will remember, either way." },
+      },
+      choices = {
+        { text = "The hills will recover.", next = "BACK", reply = "In time. More than I've got, maybe." },
+        { text = "Then hunt carefully.", next = "BACK", reply = "Aye. That's all I teach." },
+      },
+    },
+    q4_sell = {
+      lines = {
+        { id = "q4_sell_l", text = "Sell them tae the leatherworkers, salted. Fimble pays fair for a clean hide, an' the auction hall pays daft for a rare one. Never throw one away." },
+      },
+      choices = {
+        { text = "I skin, but I don't work leather.", next = "q4_sell2", when = { profession = "Skinning" } },
+        { text = "Why never throw one away?", next = "q4_sell2" },
+      },
+    },
+    q4_sell2 = {
+      lines = {
+        { id = "q4_sell2_l", text = "Because a beast gave it. Wasting it's worse than leavin' the beast alive. Somebody, somewhere, wants that hide for boots, an' it's no' yer place tae decide they don't." },
+        { id = "q4_sell2_sk", when = { profession = "Skinning" }, text = "Then ye're half a trade. Fine. Salt them, sell them tae Fimble or the hall, an' let the leatherworkers do the rest. A beast gave it. Wastin' it's worse than leavin' the beast alive." },
+      },
+      choices = {
+        { text = "I'll sell every one.", next = "BACK", reply = "Good." },
+        { text = "That's a hard rule.", next = "BACK", reply = "It's a simple one. Simple isnae the same as easy." },
+      },
+    },
     w2_learn = {
       lines = {
         { id = "w2_learn_l0", text = "Hunting camp in the high snows, as a lad. My uncle. He'd make me take a hide off twice, once wrong and once right, so I'd know the difference." },
@@ -5764,6 +5994,8 @@ P:NPC {
         { text = "What beasts are worth skinning in Dun Morogh?", next = "beasts" },
         { text = "I was sent to you about a camp.", next = "camp", when = { questActive = TODO_QUEST("Camping 101: Skinning") } },
         { text = "Where did you learn to skin?", next = "w2_learn" },
+        { text = "Your sister Bonnie collects leather for the war.", next = "q4_bonnie" },
+        { text = "What should I do with hides I can't use?", next = "q4_sell" },
         { text = "Good day, Balthus.", next = "END" },
       },
     },
@@ -6146,6 +6378,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_nissa = {
+      lines = {
+        { id = "q4_nissa_l", text = "Nissa teaches first aid, an' she's the reason half the smiths on the ring still have all their fingers. She makes bandages o' linen an' wool an' teaches anybody who'll sit still, an' I send my burn salve over tae her table, for a bandage wi' salve on it works twice as well." },
+      },
+      choices = {
+        { text = "So you two work together.", next = "q4_nissa2" },
+        { text = "I've some first aid myself.", next = "q4_nissa2", when = { profession = "First Aid" } },
+      },
+    },
+    q4_nissa2 = {
+      lines = {
+        { id = "q4_nissa2_l", text = "Every day, an' we argue about which of us the smiths thank more, which is neither, for smiths dinnae thank folk, they bring them kettles. Between us, a dwarf can walk in burned an' bleedin' an' walk out swearin', which is how ye know he's mended." },
+      },
+      choices = {
+        { text = "Swearing as a sign of health. Very dwarven.", next = "BACK", reply = "Aye, it's the surest sign there is." },
+        { text = "I'll come to you both if I'm hurt.", next = "BACK", reply = "Do. An' bring a kettle, if ye've one.", fx = { affinity = 1 } },
+      },
+    },
+    q4_trays = {
+      lines = {
+        { id = "q4_trays_l", text = "Wi' trays o' soil from the hills an' gnomish lamps hung low, for the gnomes worked out a light that a seedling believes is the sun. It's no' the same, mind, an' the peacebloom grows pale an' sulky, but it grows, an' that's more than anybody said it would." },
+      },
+      choices = {
+        { text = "Pale and sulky, but alive.", next = "q4_trays2" },
+        { text = "The gnomes fooled the plants?", next = "q4_trays2" },
+      },
+    },
+    q4_trays2 = {
+      lines = {
+        { id = "q4_trays2_l", text = "Fooled them for a season, aye, an' then the plants learned better an' started leanin' toward the door. I like that about them. They know where the real sky is, even under a mountain, an' they keep leanin' till somebody carries them out." },
+      },
+      choices = {
+        { text = "So do you, I think.", next = "BACK", reply = "Aye. Ye've seen right through me, like the lamps." },
+        { text = "Carry them out, then.", next = "BACK", reply = "Every spring, I do. Every spring, they thank me by bloomin'." },
+      },
+    },
     w2_rare = {
       lines = {
         { id = "w2_rare_l0", text = "A single stalk o' silverleaf growin' out o' a crack in the ice near Iceflow Lake, in the dead o' winter, where nothin' should grow. I left it there. I go back every year tae see if it's still alive." },
@@ -6181,6 +6449,8 @@ P:NPC {
         { text = "What do the smiths come to you for?", next = "smiths" },
         { text = "What does an herbalist bring to a camp?", next = "camp", when = { questActive = TODO_QUEST("Camping 101: Herbalism") } },
         { text = "What's the rarest herb you've found in Dun Morogh?", next = "w2_rare" },
+        { text = "Who is Nissa Firestone, at the other table?", next = "q4_nissa" },
+        { text = "How do you grow anything under a mountain?", next = "q4_trays" },
         { text = "Good day, Reyna.", next = "END" },
       },
     },

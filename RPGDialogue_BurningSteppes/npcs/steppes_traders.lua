@@ -31,6 +31,45 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x8_coal = {
+      lines = {
+        { id = "x8_coal_1", text = "You'd think not, wouldn't you? I tried working over a lava vent my first summer here, and it ran so hot it burned the carbon right out of the iron, and I spent a week making the softest swords in Azeroth. So I burn coal like any honest smith and let the ground do the cooking for Gabrielle." },
+        { id = "x8_coal_2", when = { profession = "Blacksmithing" }, text = "You'd think not, and you'll know better, being a smith. I tried a lava vent my first summer, and it burned the carbon right out of the iron, so I spent a week making the softest swords in Azeroth before I went back to coal like an honest smith." },
+      },
+      choices = {
+        { text = "Where does your coal come from, then?", next = "x8_coal2" },
+        { text = "Soft swords and hot cheese. Quite a summer.", next = "x8_coal2" },
+        { text = "I'll leave the vents alone. Something else, Felder.", next = "BACK" },
+      },
+    },
+    x8_coal2 = {
+      lines = {
+        { id = "x8_coal2_1", text = "Borgus flies it in when he can, and the rest I buy off adventurers who've been digging in the Steppes. There's good seams out here if you don't mind a Blackrock patrol watching you dig, which most folk do, so coal's dearer than steel some months." },
+      },
+      choices = {
+        { text = "Coal dearer than steel. That's the Steppes for you.", next = "BACK" },
+      },
+    },
+    x8_kit = {
+      lines = {
+        { id = "x8_kit_1", text = "Let me look. Hold still, and don't pretend the nick on the edge was there when you bought it." },
+        { id = "x8_kit_2", when = { class = { "WARRIOR", "PALADIN" } }, text = "Let me look, and don't pull that face, I can see you've been blocking flat with that shield again. Hold still while I judge." },
+      },
+      choices = {
+        { text = "I keep it clean and sharp every night.", next = "BACK", reply = "Aye, I can tell. You'll live longer than most who come through here.", fx = { trait = { practical = 1 } } },
+        { text = "It works. I don't fuss over it.", next = "BACK", reply = "It works until it doesn't, and then it's too late to fuss. Bring it by tonight.", fx = { trait = { brave = 1 } } },
+        { text = "Is something wrong with it?", next = "x8_kit2" },
+      },
+    },
+    x8_kit2 = {
+      lines = {
+        { id = "x8_kit2_1", text = "Nothing a whetstone and an honest hour won't fix, though the grip's starting to loosen, and a loose grip turns a good blow into a bad one. Tighten it before you go up the mountain, and don't trust anyone at the Vigil who tells you otherwise." },
+      },
+      choices = {
+        { text = "I'll tighten it before I go.", next = "BACK" },
+      },
+    },
+
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -51,6 +90,8 @@ P:NPC {
         { text = "Who keeps the Vigil supplied?", next = "fs_supply" },
         { text = "What breaks most often up here?", next = "fs_breaks" },
         { text = "Who's the best fighter at the Vigil?", next = "w9_best" },
+        { text = "Do you even need coal, with the ground this hot?", next = "x8_coal" },
+        { text = "What do you think of what I fight with?", next = "x8_kit" },
         { text = "Later, Felder.", next = "END" },
       },
     },

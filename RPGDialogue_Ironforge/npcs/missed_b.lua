@@ -162,6 +162,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_school = {
+      lines = {
+        { id = "q4_school_l", text = "Gnomish, obviously, and Tinkmaster Overspark down the way will tell you why for an hour if you let him! Goblin engineering is mostly about making things explode on purpose, and gnomish engineering is about making things that might explode, but in very interesting ways." },
+      },
+      choices = {
+        { text = "That sounds like the same thing.", next = "q4_school2" },
+        { text = "I'm an engineer. Which should I choose?", next = "q4_school2", when = { profession = "Engineering" } },
+      },
+    },
+    q4_school2 = {
+      lines = {
+        { id = "q4_school2_l", text = "It isn't! Well, it is a bit. The goblins in Gadgetzan want results, and we want discoveries, and you have to pick one or the other, because no master will teach you both, which Jemma says is the only sensible rule in the whole profession." },
+        { id = "q4_school2_en", when = { profession = "Engineering" }, text = "Gnomish, if you like surprises and don't mind a few of them being on fire. Go and see Tinkmaster Overspark when you're skilled enough, but remember you can only walk one road, gnomish or goblin, and the other masters will never teach you after." },
+      },
+      choices = {
+        { text = "Discoveries over results, then.", next = "BACK", reply = "Exactly! That's the spirit, and the spirit of my left eyebrow." },
+        { text = "I'd rather have results.", next = "BACK", reply = "Then go to Gadgetzan, and bring me back one of their exploding sheep to study." },
+      },
+    },
+    q4_jemma = {
+      lines = {
+        { id = "q4_jemma_l", text = "Everything I do, with the time and the measurements and the result, which is usually 'smoke'. She says one day my notes will be worth more than my inventions, because they'll tell the next gnome what not to try, and I'm almost sure that's a compliment." },
+      },
+      choices = {
+        { text = "It is a compliment, of a sort.", next = "q4_jemma2" },
+        { text = "Do you ever read them yourself?", next = "q4_jemma2" },
+      },
+    },
+    q4_jemma2 = {
+      lines = {
+        { id = "q4_jemma2_l", text = "Sometimes, when I can't sleep, and I've found three things that worked by accident that I never noticed at the time. Jemma underlines those in red, and Master Springspindle says the red lines are the most valuable thing in the shop." },
+      },
+      choices = {
+        { text = "You two make a good team.", next = "BACK", reply = "We do. She'd never set anything off, and I'd never write anything down.", fx = { affinity = 1 } },
+        { text = "Read the red lines more often.", next = "BACK", reply = "Good idea! I'll write that down. No, I'll ask Jemma to." },
+      },
+    },
     w2_biggest = {
       lines = {
         { id = "w2_biggest_l0", text = "Professionally or personally? Professionally, a pressure tank on the fourth level of Gnomeregan, which was meant to happen, mostly. Personally, Jemma's sixth notebook, which was not, and she still hasn't forgiven me." },
@@ -196,6 +233,8 @@ P:NPC {
         { text = "Need a second pair of hands?", next = "help", when = { profession = "Engineering" } },
         { text = "Did you know my family in Gnomeregan?", next = "BACK", when = { race = "Gnome" }, reply = "Maybe! There were rather a lot of us, and I mostly knew the ones who lived near the steam vents. Tell me your clan someday and I'll check Jemma's notes." },
         { text = "What's the biggest thing you've ever blown up?", next = "w2_biggest" },
+        { text = "Gnomish engineering or goblin engineering, Trixie?", next = "q4_school" },
+        { text = "What does Jemma write in all those notebooks?", next = "q4_jemma" },
         { text = "I'll give you some room.", next = "END" },
       },
     },
@@ -807,6 +846,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_hides = {
+      lines = {
+        { id = "q4_hides_l", text = "From Balthus Stoneflayer's students, mostly, for Balthus teaches skinning over at Finespindle's Leather Goods and won't let a torn hide out of his sight. His sister Bonnie collects for the war effort now, and between the two of them, the good leather in this city is spoken for before it's dry." },
+      },
+      choices = {
+        { text = "So you compete with the war effort?", next = "q4_hides2" },
+        { text = "Good leather costs good coin.", next = "q4_hides2" },
+      },
+    },
+    q4_hides2 = {
+      lines = {
+        { id = "q4_hides2_l", text = "I try not to, which means I buy what Bonnie turns down, which means I've become very good at stitching around a scar. A hide with a scar on it has lived through something, I tell my customers, and so will you if you wear it." },
+      },
+      choices = {
+        { text = "That's a good sales line.", next = "BACK", reply = "It's also true, which is the best kind of sales line." },
+        { text = "I'll take the scarred one, then.", next = "BACK", reply = "Excellent choice. It's tougher, in my measured opinion.", fx = { affinity = 1 } },
+      },
+    },
+    q4_size = {
+      lines = {
+        { id = "q4_size_l", text = "Hold still, and look at the door, and breathe normally. Hmm, medium in the chest, long in the arm, and you'll want the shoulders cut loose, because you carry your weight forward like someone who's always about to run." },
+        { id = "q4_size_dw", when = { race = "Dwarf" }, text = "Hold still, and look at the door. Broad in the chest, short in the arm, and you'll want an extra hand of room at the waist, which is not a criticism, it's a dwarven measurement and a very common one." },
+        { id = "q4_size_ne", when = { race = "NightElf" }, text = "Hold still, and look at the door, and goodness, you'll have to look down at it. Long everywhere, narrow at the waist, and I'll need the ladder for your collar, which is the third time this month." },
+      },
+      choices = {
+        { text = "That's remarkably accurate.", next = "q4_size2" },
+        { text = "I'm not sure I like being measured by eye.", next = "q4_size2" },
+      },
+    },
+    q4_size2 = {
+      lines = {
+        { id = "q4_size2_l", text = "Nobody does, but everyone likes a jerkin that fits, and you can't have one without the other. I'm right about nine times in ten, and the tenth time I ask politely and pretend it was the light." },
+      },
+      choices = {
+        { text = "Nine in ten is impressive.", next = "BACK", reply = "Thank you. The tenth was the dwarf full of Thunderbrew." },
+        { text = "Then I'll come back for a fitting.", next = "BACK", reply = "Do, and I'll have the crate ready to stand on." },
+      },
+    },
     w2_fit = {
       lines = {
         { id = "w2_fit_l0", text = "A tauren envoy, once, passing through on Alliance business, and he wanted leather. I had to stand on two crates and a ladder, and I used every hide in the shop and three borrowed from Fimble." },
@@ -844,6 +921,8 @@ P:NPC {
         { text = "Do you sell anything for night work?", next = "nightwork", when = { class = { "ROGUE", "HUNTER" } } },
         { text = "Why should a dwarf wear leather?", next = "BACK", when = { race = "Dwarf" }, reply = "Because you'll walk twice as far in it, and you'll still be standing when the plate-wearers sit down for a rest. Try a jerkin, and see." },
         { text = "Who's the hardest customer you've ever had to fit?", next = "w2_fit" },
+        { text = "Where does your leather come from?", next = "q4_hides" },
+        { text = "Go on, then. What size am I?", next = "q4_size" },
         { text = "Thank you, Lissyphus.", next = "END" },
       },
     },
@@ -924,6 +1003,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_thorius = {
+      lines = {
+        { id = "q4_thorius_l", text = "Kind, an' tired, an' forever lookin' at the door for a letter from his brother Dorius, who's off diggin' in the Searing Gorge after somethin' called the Suntara Stones. Thorius keeps the museum here like a garden, an' I think it's the only thing that stops him worryin'." },
+      },
+      choices = {
+        { text = "Has Dorius written lately?", next = "q4_thorius2" },
+        { text = "The Searing Gorge is dangerous ground.", next = "q4_thorius2" },
+      },
+    },
+    q4_thorius2 = {
+      lines = {
+        { id = "q4_thorius2_l", text = "No' for a good while, an' Thorius has started readin' the old letters again, which is never a good sign in a dwarf. If ye're ever down in the Gorge, ask after Dorius's diggers for him, for he'll no' ask anyone himself." },
+      },
+      choices = {
+        { text = "I'll ask, if I go that way.", next = "BACK", reply = "Thank ye. He'd never say so, but it would mean the world.", fx = { affinity = 1 } },
+        { text = "Maybe no news is good news.", next = "BACK", reply = "Maybe. That's what I tell him, an' he looks at me like I'm a book wi' the last page torn out." },
+      },
+    },
+    q4_mug = {
+      lines = {
+        { id = "q4_mug_l", text = "Never, an' it's no' ale, before ye ask, for the curators would have my beard for bringin' ale near the books. It's tea, an' I pour it every mornin' an' forget it every mornin', an' by noon it's as cold as Dun Morogh." },
+      },
+      choices = {
+        { text = "Why pour it at all, then?", next = "q4_mug2" },
+        { text = "Tea, in Ironforge? Scandalous.", next = "q4_mug2" },
+      },
+    },
+    q4_mug2 = {
+      lines = {
+        { id = "q4_mug2_l", text = "Habit, from forty years o' Senate mornings, when ye needed somethin' in yer hand while the thanes argued. The mug reminds me there's a world outside the page, an' the cold tea reminds me how long I've been away from it." },
+      },
+      choices = {
+        { text = "A good reminder to keep.", next = "BACK", reply = "Aye. I'll keep forgettin' it, an' it'll keep remindin' me." },
+        { text = "Drink it warm once, for a change.", next = "BACK", reply = "Ha! Maybe tomorrow. I say that every day." },
+      },
+    },
     w2_surprise = {
       lines = {
         { id = "w2_surprise_l0", text = "A note in the margin of a Senate record from three hundred years back, in a clerk's hand: \"Thane Gorrum fell asleep again.\" The whole record's a dry account o' a tax dispute, an' that one line made the clerk come alive for me." },
@@ -958,6 +1073,8 @@ P:NPC {
         { text = "Which clan keeps the oldest records?", next = "clans", when = { race = "Dwarf" } },
         { text = "Do you read any arcane works?", next = "BACK", when = { class = "MAGE" }, reply = "A few, though I'll confess I mostly look at the pictures. The script makes my eyes water, an' I've no' the patience for footnotes." },
         { text = "What's the most surprising thing you've found in a book?", next = "w2_surprise" },
+        { text = "What's Curator Thorius like to work beside?", next = "q4_thorius" },
+        { text = "Do you ever finish that mug before it goes cold?", next = "q4_mug" },
         { text = "I'll leave you to your books.", next = "END" },
       },
     },
@@ -1041,6 +1158,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_silk = {
+      lines = {
+        { id = "q4_silk_l", text = "Does she now? Well, she's right, an' I'll no' be ashamed of it. Silk takes an enchantment better than wool, an' it moves when a mage moves, an' a caster who feels grand in her robe casts like she means it, which Ingrys calls nonsense an' I call experience." },
+      },
+      choices = {
+        { text = "Who's right, then?", next = "q4_silk2" },
+        { text = "Confidence does matter in a fight.", next = "q4_silk2" },
+      },
+    },
+    q4_silk2 = {
+      lines = {
+        { id = "q4_silk2_l", text = "Both of us, dear, which is why she's worked beside me all these years. My silk on the outside an' her wool on the inside, an' the mages o' the Mystic Ward go out warm an' bonny both, an' come back wi' fewer frostbitten fingers than any shop in the city." },
+      },
+      choices = {
+        { text = "A good partnership.", next = "BACK", reply = "The best. Dinnae tell her I said so, she'll want a raise." },
+        { text = "Silk outside, wool inside. I'll remember.", next = "BACK", reply = "Good, dear. That's the whole secret, in one sentence.", fx = { affinity = 1 } },
+      },
+    },
+    q4_colour = {
+      lines = {
+        { id = "q4_colour_l", text = "Because casters choose by colour first an' cut second, whatever they tell ye. Priests go for white an' cream, mages for blue an' violet, an' the warlocks always drift tae the black end an' pretend they're only lookin'." },
+      },
+      choices = {
+        { text = "And what does that tell you about them?", next = "q4_colour2" },
+        { text = "What colour would you put me in?", next = "q4_colour2" },
+      },
+    },
+    q4_colour2 = {
+      lines = {
+        { id = "q4_colour2_l", text = "That everyone wants tae look like what they think they are, dear, which is a kind o' prayer in itself. I've dressed shy priests in bold red an' watched them stand taller, so I always tell folk tae try one colour they'd never choose." },
+        { id = "q4_colour2_wl", when = { class = "WARLOCK" }, text = "That everyone wants tae look like what they think they are, dear, an' ye're already lookin' at the black end, I see. Try somethin' deep green for once, an' see whether the folk in the Mystic Ward still step aside for ye." },
+      },
+      choices = {
+        { text = "I'll try something unexpected.", next = "BACK", reply = "Good. Ye'll surprise yerself, an' that's worth the coin." },
+        { text = "I'll stick to what I know.", next = "BACK", reply = "Fair enough, dear. Most do, an' they look very nice in it." },
+      },
+    },
     w2_mend = {
       lines = {
         { id = "w2_mend_l0", text = "Scorched cuffs, dear, from the mages, an' muddy hems from the priests who will kneel in the road. Warlocks bring me singed collars an' never say how, an' I never ask. They tip well." },
@@ -1078,6 +1232,8 @@ P:NPC {
         { text = "Could you add pockets to my robe?", next = "pockets", when = { class = { "MAGE", "PRIEST", "WARLOCK" } } },
         { text = "Do you cut robes for gnomes?", next = "BACK", when = { race = "Gnome" }, reply = "I do, dear, an' I've a whole rail for the wee folk now. The mages from Tinker Town keep me busy wi' their hems." },
         { text = "What's the most common thing casters bring back to mend?", next = "w2_mend" },
+        { text = "Ingrys says you love silk a bit too much.", next = "q4_silk" },
+        { text = "Why hang the robes by colour?", next = "q4_colour" },
         { text = "Good day, Maeva.", next = "END" },
       },
     },
@@ -1159,6 +1315,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_bromiir = {
+      lines = {
+        { id = "q4_bromiir_l", text = "Aye, an' he'll tell ye he does it louder, which is a lie. Bromiir learned it from Thorgrum Flintbeard an' I learned it from my grandfather, an' we've argued for twenty years about whose knock came first an' who stole it from whom." },
+      },
+      choices = {
+        { text = "Who did steal it?", next = "q4_bromiir2" },
+        { text = "Two rival knocks. That's very dwarven.", next = "q4_bromiir2" },
+      },
+    },
+    q4_bromiir2 = {
+      lines = {
+        { id = "q4_bromiir2_l", text = "Raena says my grandfather an' Thorgrum drank together every feast day, an' likely they both got it from some older smith whose name nobody kept. Bromiir an' I agreed on that last winter, over three ales, an' then went back tae arguin' in the mornin'." },
+      },
+      choices = {
+        { text = "The argument's the real tradition.", next = "BACK", reply = "Aye, it is. It's kept us both honest, an' loud." },
+        { text = "I'll judge whose knock is louder.", next = "BACK", reply = "Then come back on a quiet day, an' bring cotton for yer ears." },
+      },
+    },
+    q4_knock = {
+      lines = {
+        { id = "q4_knock_l", text = "Stand still, then. Hm. Hear that? It's ringin', but there's a wee flat note under it, which means somethin's loose at the back, a strap or a rivet that's tired o' its job." },
+        { id = "q4_knock_cl", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "Stand still, then. Hm. That's cloth, so there's naethin' tae ring, an' I'm knockin' on ye for nothin' but the habit of it. Ye might think about a leather jerkin from Raena, for a trogg's club doesnae care about yer spells." },
+      },
+      choices = {
+        { text = "What should I do about it?", next = "q4_knock2" },
+        { text = "It's held up well enough so far.", next = "q4_knock2" },
+      },
+    },
+    q4_knock2 = {
+      lines = {
+        { id = "q4_knock2_l", text = "Have it seen tae before the next long road, by me or any smith at the Great Forge, an' dinnae wait for it tae fail, for armour always fails at the worst moment. That's the one rule my grandfather said twice." },
+      },
+      choices = {
+        { text = "I'll get it looked at.", next = "BACK", reply = "Good. An' come back so I can hear it ring true." },
+        { text = "You just want the business.", next = "BACK", reply = "Aye, I do. But I'd rather ye came back alive tae give it me." },
+      },
+    },
     w2_grand = {
       lines = {
         { id = "w2_grand_l0", text = "That a breastplate's no' finished when it's shaped, but when it's been struck. He'd hit every piece wi' a war hammer before it left the shop, an' if it dented, he'd melt it an' start again." },
@@ -1196,6 +1389,8 @@ P:NPC {
         { text = "My pauldron strap has stretched.", next = "strap", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Do you have plate in my size?", next = "BACK", when = { race = "Gnome" }, reply = "A few pieces, aye, but plate on a gnome is a heavy thing. Raena's leather might suit ye better, friend." },
         { text = "What did your grandfather teach you about armour?", next = "w2_grand" },
+        { text = "Bromiir Ormsen raps his breastplates too.", next = "q4_bromiir" },
+        { text = "Knock on my armour, then. How does it ring?", next = "q4_knock" },
         { text = "Good day, Mangorn.", next = "END" },
       },
     },
@@ -1277,6 +1472,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    q4_gossip = {
+      lines = {
+        { id = "q4_gossip_l", text = "Ha! Cheeky, but fair. Gwenna Firebrew at the Stonefire, for every traveller who comes through the tram tells her his whole life over a pint, an' then she tells me over the counter, an' between us there's no' a secret in the Commons that lasts past supper." },
+      },
+      choices = {
+        { text = "Do you ever keep anything to yourself?", next = "q4_gossip2" },
+        { text = "Remind me never to tell you a secret.", next = "q4_gossip2" },
+      },
+    },
+    q4_gossip2 = {
+      lines = {
+        { id = "q4_gossip2_l", text = "Aye, the ones that matter, an' that's the trick. A good blether shares what folk would want shared, an' keeps the rest, an' Gwenna an' I have kept more than we've told, though ye'd never believe it from the noise." },
+      },
+      choices = {
+        { text = "I believe you.", next = "BACK", reply = "Then ye're one o' the few, dear, an' I'll keep that tae myself." },
+        { text = "I'm not sure I do.", next = "BACK", reply = "Good. Ye're a sensible one, then." },
+      },
+    },
+    q4_scouts = {
+      lines = {
+        { id = "q4_scouts_l", text = "Soft boots an' oiled leather that doesnae creak, for a scout who creaks is a scout who's found, an' gloves wi' the fingertips cut so they can feel a bowstring. The hunters want it all in colours that disappear on a snowfield, which is harder than ye'd think." },
+      },
+      choices = {
+        { text = "I'm a hunter. What would you put me in?", next = "q4_scouts2", when = { class = "HUNTER" } },
+        { text = "How do you dye leather to match snow?", next = "q4_scouts2" },
+      },
+    },
+    q4_scouts2 = {
+      lines = {
+        { id = "q4_scouts2_l", text = "Ye bleach it in the cold an' rub it wi' chalk, an' even then it's more grey than white, but grey's what snow looks like in the shadows, which is where a scout wants tae be. Mangorn says I'm makin' ghosts, an' I say that's the idea." },
+        { id = "q4_scouts2_hu", when = { class = "HUNTER" }, text = "Grey, dear, chalked an' bleached in the cold, for snow's grey in the shadows where ye'll be lyin'. An' cut the gloves at the fingers, for ye'll want tae feel the string, an' yer beast won't mind what colour ye are." },
+      },
+      choices = {
+        { text = "Ghosts in grey leather. I like it.", next = "BACK", reply = "Good, then ye'll be my best-dressed ghost." },
+        { text = "I'll take whatever doesn't creak.", next = "BACK", reply = "That's all of it, dear. I'll no' sell leather that creaks." },
+      },
+    },
     w2_meet = {
       lines = {
         { id = "w2_meet_l0", text = "He came tae my father's tannery in Kharanos tae buy straps for his armour, an' he spent so long choosin' that my father charged him rent. Three months later he asked for my hand an' a dozen straps on the same day." },
@@ -1313,6 +1545,8 @@ P:NPC {
         { text = "Any word from the Military Ward?", next = "ward" },
         { text = "Does Dun Morogh bear hide hold up?", next = "bear", when = { class = { "HUNTER", "ROGUE" } } },
         { text = "How did you and Mangorn meet?", next = "w2_meet" },
+        { text = "Who's the biggest gossip in Ironforge, if not you?", next = "q4_gossip" },
+        { text = "What do hunters and scouts buy from you?", next = "q4_scouts" },
         { text = "Good day, Raena.", next = "END" },
       },
     },

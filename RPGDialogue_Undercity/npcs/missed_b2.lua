@@ -27,6 +27,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_pew = {
+      lines = {
+        { id = "x3_pew_1", text = "Third row from the front, left of the aisle, where my grandfather could be seen by the bishop and my grandmother could be seen by everyone else. I sat in it every holy day for forty years and heard not one word of the sermons, which I now regret, since I'd like to know what I was promised." },
+      },
+      choices = {
+        { text = "Do you still hold with the Light?", next = "x3_pew2" },
+        { text = "A pew without the sermon. Fitting. Something else.", next = "BACK" },
+      },
+    },
+    x3_pew2 = {
+      lines = {
+        { id = "x3_pew2_1", text = "I hold with manners, which the Light was very good at, and I am undecided on the rest, since it did not come when the prince did. Davitt says it's vulgar to discuss religion while walking, so I discuss it only while standing still, which is why we never stand still." },
+      },
+      choices = {
+        { text = "Manners will do for now. Something else, Reginald.", next = "BACK" },
+        { text = "The Light failed Lordaeron. Let it go.", next = "BACK", reply = "You sound like Selina. I shall let it go, then, as soon as somebody hands me something better to hold." },
+      },
+    },
+    x3_house = {
+      lines = {
+        { id = "x3_house_1", text = "Of course I do, since it's the only thing about a person one can look up. So, {class}, I must ask: of what house are you, or what clan, as I suppose your sort would say?" },
+      },
+      choices = {
+        { text = "My clan is my house, and it's an old one.", next = "BACK", when = { race = "Orc" }, reply = "An old clan! Then you understand precedence, and I shall treat you with the courtesy due to it. Do sit, if there were chairs." },
+        { text = "No house. I made my own name.", next = "BACK", reply = "Self-made. How dreadfully modern. I approve, quietly, and I'd thank you not to tell anyone I did.", fx = { trait = { proud = 1 } } },
+        { text = "That's private, Reginald.", next = "BACK", reply = "Quite right, and a gentleman never presses. I shall merely speculate, at length, with Davitt.", fx = { trait = { reserved = 1 } } },
+        { text = "Does it matter so much, down here?", next = "x3_house2" },
+      },
+    },
+    x3_house2 = {
+      lines = {
+        { id = "x3_house2_1", text = "More than ever, because down here we have lost everything else that told us who we were. A Forsaken may have no face and no pulse, but if he knows his grandfather's name, he knows he came from somewhere, and that is the beginning of manners." },
+      },
+      choices = {
+        { text = "A fair point, sir. Something else.", next = "BACK" },
+        { text = "Enjoy your walk, Reginald.", next = "END" },
+      },
+    },
     w3_uncle = {
       lines = {
         { id = "w3_uncle_1", text = "He calls everyone an idler who doesn't tally crates of linen for a living. I served the Crown in my own fashion, at court and in the chapel, and I don't see why the end of the world should oblige me to start counting bandages." },
@@ -60,6 +98,8 @@ P:NPC {
         { text = "Tell me about your companions.", next = "companions" },
         { text = "What became of the house near the palace?", next = "rg_house" },
         { text = "Your uncle the Senior Sergeant calls you an idler.", next = "w3_uncle" },
+        { text = "You kept a pew in the cathedral, you said.", next = "x3_pew" },
+        { text = "You ask about everyone's family, I've noticed.", next = "x3_house" },
         { text = "Enjoy your walk.", next = "END" },
       },
     },
@@ -146,6 +186,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_letters = {
+      lines = {
+        { id = "x3_letters_1", text = "Now and then a Deathguard back from the Bulwark comes looking for us with a notched sword and a story, and James listens to every word as though it were a confession. The best came from Silverpine, a blade that took a worgen's jaw clean off and needed nothing but a whetstone after." },
+      },
+      choices = {
+        { text = "And the worst?", next = "x3_letters2" },
+        { text = "A blade with a story. Something else, Richard.", next = "BACK" },
+      },
+    },
+    x3_letters2 = {
+      lines = {
+        { id = "x3_letters2_1", text = "A Deathguard who came back with only a hilt and a look on his face, and wouldn't say what had happened to the rest. James melted the hilt down himself that night and wouldn't tell me why either, and I've learned not to ask a Van Brunt about the swords that didn't come home." },
+      },
+      choices = {
+        { text = "Some failures don't bear talking about. Something else.", next = "BACK" },
+        { text = "I'll leave you to the fight.", next = "END" },
+      },
+    },
+    x3_other = {
+      lines = {
+        { id = "x3_other_1", text = "Hinges, mostly, and the iron bands for the Apothecarium's barrels, which pay better than swords and never come back broken. Samuel takes those orders and James pretends not to know about them, since he says a Van Brunt who makes a barrel hoop is a Van Brunt who has given up." },
+      },
+      choices = {
+        { text = "Which of them pays the family's way?", next = "x3_other2" },
+        { text = "Barrel hoops keep a forge lit. Something else.", next = "BACK" },
+      },
+    },
+    x3_other2 = {
+      lines = {
+        { id = "x3_other2_1", text = "The hoops, every month, and nobody's to tell James, since his swords are the family's pride and its pride has always cost more than it earned. I tell the fighters at this rail that every blade is Van Brunt steel, and I don't mention that the barrels are too." },
+      },
+      choices = {
+        { text = "Pride and hoops. A family business. Something else.", next = "BACK" },
+        { text = "The Apothecarium's barrels? What's in them?", next = "BACK", reply = "I make the hoops, I don't look in the barrels, and nobody who's wise looks in the barrels." },
+      },
+    },
     w3_shield = {
       lines = {
         { id = "w3_shield_1", text = "That's his fourth this season, and every one of them was Van Brunt work, which tells you how hard Malach's ghouls hit, not how soft our steel is. When one gives, I take it back to James and we look at where, and the next is thicker there." },
@@ -179,6 +255,8 @@ P:NPC {
         { text = "Why does Malach use human captives?", next = "captives" },
         { text = "How do you judge a blade by watching it fight?", next = "rv_judge" },
         { text = "Edward's shield has taken a beating.", next = "w3_shield" },
+        { text = "Do soldiers ever tell you how your blades held?", next = "x3_letters" },
+        { text = "Do the Van Brunts forge anything besides weapons?", next = "x3_other" },
         { text = "I'll leave you to the fight.", next = "END" },
       },
     },
@@ -265,6 +343,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_odds = {
+      lines = {
+        { id = "x3_odds_1", text = "Against the captives, even money, since you've the look of someone who's killed a man before and didn't enjoy it. Against the ghoul, two to one in your favour, and against the abomination I'd want to see you move first, so step back three paces and turn round, would you?" },
+      },
+      choices = {
+        { text = "I'll do no such thing, Riley.", next = "BACK", reply = "Then I'll put you at evens against the abomination and keep my coppers in my pocket, which is the safe bet.", fx = { trait = { proud = 1 } } },
+        { text = "Like this?", next = "BACK", reply = "Hm. Light on the left foot, heavy on the right. Three to one against, but I'd put a copper on you for the spirit of it.", fx = { trait = { witty = 1 } } },
+        { text = "How do you work out odds on a stranger?", next = "x3_odds2" },
+      },
+    },
+    x3_odds2 = {
+      lines = {
+        { id = "x3_odds2_1", text = "By the boots, the hands and where your eyes go when something moves behind you, which yours did just now, to the gate. A fighter who watches the gate lives longer than one who watches the crowd, and that's the one rule in my system that's never once been wrong." },
+      },
+      choices = {
+        { text = "I'll keep watching the gate. Something else.", next = "BACK" },
+        { text = "Good luck with your coppers, Riley.", next = "END" },
+      },
+    },
+    x3_coin = {
+      lines = {
+        { id = "x3_coin_1", text = "Not bread and not beer, which leaves a great deal more of it for foolishness. Reagents, bandages, a new jaw now and then from the apothecaries, and the rest goes on wagers, because a copper that does nothing in a purse is a copper that's died twice." },
+      },
+      choices = {
+        { text = "Do you ever save any?", next = "x3_coin2" },
+        { text = "A copper that's died twice. I like that. Something else.", next = "BACK" },
+      },
+    },
+    x3_coin2 = {
+      lines = {
+        { id = "x3_coin2_1", text = "A few silver, in a box under a loose flagstone I'll not describe, against the day I need a new arm. I check it every week, and every week I'm tempted to bet it on the abomination, and every week I don't, and that's the only discipline I've got left." },
+      },
+      choices = {
+        { text = "Then keep that discipline. Something else.", next = "BACK" },
+        { text = "I'd not tell anyone even that much.", next = "BACK", reply = "I haven't, have I? I said a loose flagstone, and there are thousands. You'd be at it for a year.", fx = { trait = { discreet = 1 } } },
+      },
+    },
     w3_longest = {
       lines = {
         { id = "w3_longest_1", text = "The abomination, last winter, eleven minutes by the bat handler's sandglass, and I had it at nine, so I lost two coppers to Gossom and I've not forgiven it. It kept getting up because nobody had told it that it was meant to fall over." },
@@ -298,6 +413,8 @@ P:NPC {
         { text = "Who do you bet against?", next = "against" },
         { text = "Did you ever win big, in life?", next = "rw_big" },
         { text = "What's lasted longest in the pit?", next = "w3_longest" },
+        { text = "What odds would you give on me, in the pit?", next = "x3_odds" },
+        { text = "What does a Forsaken even need coin for?", next = "x3_coin" },
         { text = "Good luck with your coppers.", next = "END" },
       },
     },
@@ -381,6 +498,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_cart = {
+      lines = {
+        { id = "x3_cart_1", text = "Brill to Andorhal and back, twice a week, with whatever the farms had and whatever the town wanted, and Tyler snoring in the back half the time. I had a mule called Patience who had none, and I'd give a fair bit to know where she ended up, since she outlived me by a good two days." },
+      },
+      choices = {
+        { text = "How do you know she outlived you?", next = "x3_cart2" },
+        { text = "A mule called Patience. Fitting. Something else.", next = "BACK" },
+      },
+    },
+    x3_cart2 = {
+      lines = {
+        { id = "x3_cart2_1", text = "Because I died on the Andorhal road with her harness still in my hand, and when I woke in Tirisfal months later, the first thing I did was look at my palm, and there was the strap mark. I like to think she kicked her way out and went home, because she always knew the way better than I did." },
+      },
+      choices = {
+        { text = "I hope she did. Something else, Robert.", next = "BACK" },
+        { text = "Cheer Tyler on for me, Robert.", next = "END" },
+      },
+    },
+    x3_cheer = {
+      lines = {
+        { id = "x3_cheer_1", text = "Somebody ought to be loyal to somebody in this city, or what was the point of getting our wills back? So tell me, friend: who's your Tyler, the one you'd shout yourself hoarse for?" },
+      },
+      choices = {
+        { text = "My comrades. The ones I fight beside.", next = "BACK", reply = "Good, that's the right answer, and I hope they know it. Tell them, now and then, while they can hear you.", fx = { trait = { kind = 1 } } },
+        { text = "The Dark Lady. She gave us everything.", next = "BACK", when = { race = "Scourge" }, reply = "Well, I'll not argue with that, though she's never once grinned up at me from the pit. Still, a fine choice." },
+        { text = "The Warchief, and the Horde behind him.", next = "BACK", when = { race = { "Orc", "Troll", "Tauren" } }, reply = "Thrall, is it? I've heard he fought in a pit himself once, before he freed your people, and I'd have cheered for him." },
+        { text = "No one, really. Is that so bad?", next = "x3_cheer2" },
+      },
+    },
+    x3_cheer2 = {
+      lines = {
+        { id = "x3_cheer2_1", text = "Not bad, friend, only cold, and we've cold enough down here already. Come and stand at the rail one afternoon and pick a fighter, any fighter, and shout for them, and see if you don't feel a bit warmer by the end of it." },
+      },
+      choices = {
+        { text = "Maybe I'll try that. Something else.", next = "BACK" },
+        { text = "Cheer him on for me, Robert.", next = "END" },
+      },
+    },
     w3_against = {
       lines = {
         { id = "w3_against_1", text = "Never, and I never will, friend, not if he faced the Lich King himself with a broken spoon. A man doesn't bet against his own, and Tyler's my own, whether he knows my name or not." },
@@ -415,6 +570,8 @@ P:NPC {
         { text = "This pit would be small by Orgrimmar's measure.", next = "orc", when = { race = "Orc" } },
         { text = "What did Tyler do in life?", next = "rb_tyler_life" },
         { text = "Have you ever bet against Tyler?", next = "w3_against" },
+        { text = "You drove a cart out of Brill, then?", next = "x3_cart" },
+        { text = "It's good of you, being so loyal to Tyler.", next = "x3_cheer" },
         { text = "Cheer him on for me.", next = "END" },
       },
     },
@@ -626,6 +783,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_bats = {
+      lines = {
+        { id = "x3_bats_1", text = "Nothing at all, which tells me a great deal, since a bat handler who talks only of the weather has been told to stop talking of his passengers. Michael Garrett has discussed nothing but the weather for a fortnight, and it hasn't rained in the Undercity since the city was dug." },
+      },
+      choices = {
+        { text = "Who's been flying, then?", next = "x3_bats2" },
+        { text = "Silence speaks. Something else, Selina.", next = "BACK" },
+      },
+    },
+    x3_bats2 = {
+      lines = {
+        { id = "x3_bats2_1", text = "Couriers from the Apothecarium, by the colour of the satchels, going south toward Hillsbrad and not coming back the same day. I don't know what they carry, and I've decided not to guess aloud, because the last person I heard guessing aloud now sweeps the Apothecarium floors." },
+      },
+      choices = {
+        { text = "A wise decision. Something else.", next = "BACK" },
+        { text = "Good day, Selina.", next = "END" },
+      },
+    },
+    x3_lady = {
+      lines = {
+        { id = "x3_lady_1", text = "Reginald swears to a great many things, and this one happens to be true, though he saw her from so far off that he bowed to a Deathguard first. I've seen her twice myself, both times at the hour the Royal Quarter's doors change their guard, and both times she was listening to someone, not speaking." },
+      },
+      choices = {
+        { text = "What did that tell you about her?", next = "x3_lady2" },
+        { text = "Reginald bowed to a guard. I'd pay to see that. Something else.", next = "BACK" },
+      },
+    },
+    x3_lady2 = {
+      lines = {
+        { id = "x3_lady2_1", text = "That she listens more than she speaks, which is the rarest thing in a ruler and the most dangerous. A queen who talks can be read, but one who listens is reading you, and I came away from both sightings feeling that I'd been the one observed." },
+      },
+      choices = {
+        { text = "Then she'd make a fine spy. Something else.", next = "BACK" },
+        { text = "That sounds like respect, Selina.", next = "BACK", reply = "It is, and it's fear, and I've never been able to tell the two apart in anyone worth knowing." },
+      },
+    },
     w3_davitt = {
       lines = {
         { id = "w3_davitt_1", text = "Only a small one, since he's a dear and very easy to embarrass. Every evening at Hallow's End, when we pass the Apothecarium, he slips a copper into the hand of that ghost child, Spoops, and asks her to tell him what the rats have been saying." },
@@ -686,6 +879,8 @@ P:NPC {
         { text = "What's the biggest secret you know?", next = "ysecret" },
         { text = "Do you sell what you hear?", next = "ysell" },
         { text = "Tell me one of Davitt's secrets.", next = "w3_davitt" },
+        { text = "What do the bat handlers tell you?", next = "x3_bats" },
+        { text = "Reginald swears he's seen the Dark Lady on the bridge.", next = "x3_lady" },
         { text = "Good day, Selina.", next = "END" },
       },
     },

@@ -28,6 +28,53 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x8_kodo = {
+      lines = {
+        { id = "x8_kodo_1", text = "Then you walked among the oldest dead in this land, and I hope you walked softly. The great kodos go there to lie down when they are ready, and they have done it for longer than anyone remembers, even in the years when the land was green." },
+        { id = "x8_kodo_2", when = { race = "Tauren" }, text = "Then you walked among your herds' grandmothers, and I think you felt it more than most. The great kodos go there to lie down when they are ready, and they have done so since long before the land turned grey." },
+      },
+      choices = {
+        { text = "Why there, of all places?", next = "x8_kodo2" },
+        { text = "The bones made the place feel peaceful, strangely.", next = "x8_kodo2" },
+        { text = "I'll leave the bones be. Tell me of something else.", next = "BACK" },
+      },
+    },
+    x8_kodo2 = {
+      lines = {
+        { id = "x8_kodo2_1", text = "Nobody truly knows, and I do not think the kodos would tell us if they could. I go there sometimes when Desolace feels too heavy, because it is the one place here where death looks like rest instead of ruin." },
+      },
+      choices = {
+        { text = "And the scavengers who pick at the bones?", next = "x8_kodo3" },
+        { text = "A good place to grieve, then.", next = "BACK" },
+      },
+    },
+    x8_kodo3 = {
+      lines = {
+        { id = "x8_kodo3_1", text = "The centaur gather the tusks and the hides for their own uses, and the bone-pickers come for whatever is left. I would scold them, but I have learned that the kodos never seemed to mind, and they are the ones whose bones they are." },
+      },
+      choices = {
+        { text = "That's a gentle way to see it. Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x8_see = {
+      lines = {
+        { id = "x8_see_1", text = "A traveller with grey dust on the boots and somewhere else to be, which is how everyone looks in Desolace. But you stopped to speak with a dryad about a dying land, and most do not, so I wonder what you carry that makes you listen." },
+        { id = "x8_see_2", when = { class = "DRUID" }, text = "I see my father's teaching sitting a little crooked on someone who is still learning it, which is no insult, because it sits crooked on my brother too. You stopped to listen to a dryad in a dying land, and that is the first lesson anyway." },
+      },
+      choices = {
+        { text = "A soft heart for wild places, I suppose.", next = "BACK", reply = "Then keep it soft, whatever the world tells you. The wild places have few enough friends.", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "Curiosity, mostly. I wanted to know why you stay.", next = "x8_see2" },
+      },
+    },
+    x8_see2 = {
+      lines = {
+        { id = "x8_see2_1", text = "Because leaving would mean deciding the land is finished, and I am not ready to decide that. My brother counts the wounds, and I count the three plants that live, and between the two of us someone in Desolace is still keeping score for the living." },
+      },
+      choices = {
+        { text = "Then I hope your count grows.", next = "BACK" },
+      },
+    },
+
     y_plant = {
       lines = {
         { id = "y_y_plant", text = "This morning, a seedling of mountain ash, from Feralas. Yesterday, a sprig of silverleaf. The day before, a thornroot. Most of them die by nightfall. I keep planting, because one of them, someday, will not." },
@@ -82,6 +129,8 @@ P:NPC {
         { text = "What of the centaur?", next = "y_centaur" },
         { text = "Should the Circle heal the land faster?", next = "y_stance" },
         { text = "Where do you find seeds in a land this dry?", next = "w7_seed" },
+        { text = "I crossed the Kodo Graveyard on the way here.", next = "x8_kodo" },
+        { text = "What do you see when you look at me?", next = "x8_see" },
         { text = "May your seeds take root.", next = "END" },
       },
     },

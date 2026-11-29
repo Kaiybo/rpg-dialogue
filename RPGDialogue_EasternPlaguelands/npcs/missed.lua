@@ -27,6 +27,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_lodge = {
+      lines = {
+        { id = "x3_lodge_1", text = "Quel'Lithien Lodge, where the rangers kept their hounds and the hunting parties from Silvermoon wintered. I stopped there on my way north and found the Scourge had made a den of it, and I will not tell you what they had done with the hounds." },
+      },
+      choices = {
+        { text = "Did any of the rangers come through it alive?", next = "x3_lodge2" },
+        { text = "A hunter's lodge with no hounds. That's a cruel thing.", next = "BACK", when = { class = "HUNTER" }, reply = "You would feel it more than most, with a beast at your heel. Keep yours close if you go that way, because the things in the lodge have a taste for them." },
+        { text = "Then I won't ask. Let's speak of something kinder.", next = "BACK" },
+      },
+    },
+    x3_lodge2 = {
+      lines = {
+        { id = "x3_lodge2_1", text = "None that I found, though the first lesson a ranger learns is how not to be found. I cut a mark into the lintel in the old hand-sign, the one that means \"I came home and waited,\" in case one of them passes after me." },
+      },
+      choices = {
+        { text = "That's a good thing to leave behind. Tell me something else.", next = "BACK" },
+        { text = "Only ghouls will ever read it, Adon.", next = "BACK", reply = "Perhaps, but ghouls do not read, so the mark will keep until someone comes who can. I have a great deal of time to be hopeful in.", fx = { trait = { skeptical = 1 } } },
+      },
+    },
+    x3_ask = {
+      lines = {
+        { id = "x3_ask_1", text = "Very little, and most of it concerns the Scourge, which I could tell you myself. You have travelled, though, so let me ask you something in return: have you seen any of my people, the quel'dorei, anywhere on your roads?" },
+      },
+      choices = {
+        { text = "Yes, at Quel'Danil Lodge in the Hinterlands.", next = "BACK", reply = "Quel'Danil, out among the Wildhammer hills? Then some of the rangers' kin made it south before the end, and I will hold on to that tonight.", fx = { affinity = 1 } },
+        { text = "Only a few, scattered through the human cities.", next = "BACK", reply = "Scattered is still alive, and alive is more than I had dared to count on. Thank you for that, truly." },
+        { text = "None, I'm afraid. Does that frighten you?", next = "x3_ask2" },
+        { text = "I haven't looked. I've had troubles of my own.", next = "BACK", reply = "An honest answer, and a fair one. Everyone in this land is carrying something, and I will not ask you to carry my worry as well.", fx = { trait = { honest = 1 } } },
+      },
+    },
+    x3_ask2 = {
+      lines = {
+        { id = "x3_ask2_1", text = "It frightens me less than the gate does, since an empty road may only mean the survivors stayed home. The Argent Dawn's people say a few elves still pass through Light's Hope with the caravans, and I make myself believe they are travelling north, and not away." },
+      },
+      choices = {
+        { text = "Then keep believing it. I'll ask about something else.", next = "BACK" },
+        { text = "I'll leave you to your watch, Adon.", next = "END" },
+      },
+    },
     yabroad = {
       lines = { { id = "yabroad_x", text = "In Dalaran, studying among the humans, and complaining of their cooking. The news came late, as news does, and by the time I had ridden north the forests were ash and the roads were full of things I once called neighbours." } },
       choices = {
@@ -67,6 +106,8 @@ P:NPC {
         { text = "What will you do if the gate never opens?", next = "ynever" },
         { text = "Who do you hope is still inside?", next = "yhope" },
         { text = "How do you pass the days here?", next = "w9_days" },
+        { text = "I passed an old elven lodge near Northdale, gone to ruin.", next = "x3_lodge" },
+        { text = "You can't hear much news, waiting up here.", next = "x3_ask" },
         { text = "I hope it opens for you.", next = "END" },
       },
     },

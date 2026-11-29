@@ -38,6 +38,47 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q4_jarven = {
+      lines = {
+        { id = "q4_jarven_l", text = "Jarven? He's the youngest o' that lot, so they stuck him on the cellar door, where he stands all day starin' at the casks like a hound at a butcher's window. Hand him a mug o' Thunder Ale an' he forgets the whole world, which is the only reason my plan works at all." },
+      },
+      choices = {
+        { text = "You almost sound fond of him.", next = "q4_jarven2" },
+        { text = "Won't he get the blame for the swapped barrel?", next = "q4_jarven2" },
+        { text = "Poor lad. Let me ask about something else.", next = "BACK" },
+      },
+    },
+    q4_jarven2 = {
+      lines = {
+        { id = "q4_jarven2_l", text = "Fond? Away wi' ye! Well, maybe a wee bit, for he's the only Thunderbrew who ever said my Scalder had a nice colour, though he whispered it. If old Ragnar shouts at him, I'll send him a barrel o' the good stuff tae make up for it, an' he'll never know who it came from." },
+      },
+      choices = {
+        { text = "Your secret's safe with me, Marleth.", next = "BACK", reply = "It'd better be, or I'll tell everyone in Kharanos ye cried at the bard last night.", fx = { affinity = 1 } },
+        { text = "A Barleybrew and a Thunderbrew. Your da would love that.", next = "BACK", reply = "Hush! Don't even say it aloud, the walls in this town have ears an' every one o' them drinks." },
+      },
+    },
+    q4_pour = {
+      lines = {
+        { id = "q4_pour_l", text = "Coin's coin, an' a thirsty throat's a thirsty throat, whatever height it sits at. The gnomes in Kharanos drink more than ye'd think for their size, an' the human hunters passin' through to Loch Modan always ask for somethin' weaker, which I pretend not tae hear." },
+      },
+      choices = {
+        { text = "What do the gnomes drink?", next = "q4_pour2" },
+        { text = "And what would you pour for me?", next = "q4_pour2" },
+        { text = "Fair enough. Back to Kharanos business, then.", next = "BACK" },
+      },
+    },
+    q4_pour2 = {
+      lines = {
+        { id = "q4_pour2_l", text = "The gnomes like it fizzy, an' they keep askin' me tae put bubbles in the Scalder, as if a brew was a contraption. As for ye, {g:lad|lass}, tell me what ye usually drink an' I'll tell ye what's wrong wi' it." },
+        { id = "q4_pour2_gn", when = { race = "Gnome" }, text = "Your folk like it fizzy, an' they keep askin' me tae put bubbles in the Scalder, as if a brew was a contraption wi' a valve on it. So what d'ye usually drink, an' how many bubbles does it have?" },
+      },
+      choices = {
+        { text = "Thunder Ale, mostly. It's everywhere.", next = "BACK", reply = "Everywhere, aye, like a cough in winter. Try somethin' wi' a family behind it next time.", fx = { affinity = -1 } },
+        { text = "Goldshire's finest, back in Elwynn.", next = "BACK", when = { race = "Human" }, reply = "Elwynn ale? That's barley water wi' ambition, {g:lad|lass}, an' I'll say it tae any human's face." },
+        { text = "Whatever's nearest, if I'm honest.", next = "BACK", reply = "Honest, an' a wee bit sad. Ye'll be wantin' a Scalder, then, for it's always nearest in here." },
+        { text = "Water, Marleth. I need my wits.", next = "BACK", reply = "Water! In Kharanos! I'll pretend I didnae hear that, for both our sakes." },
+      },
+    },
     w2_best = {
       lines = {
         { id = "w2_best_l0", text = "Honestly? My grandmother, an' she's been dead thirty years. The Barleybrews make the second best, an' the Thunderbrews make the most, which isnae the same thing, though ye'd never know it from the way they talk." },
@@ -78,6 +119,8 @@ P:NPC {
         { text = "My clan drinks Thunderbrew, Marleth.", next = "clan", when = { race = "Dwarf" } },
         { text = "Why pick me for the job, Marleth?", next = "fl_why", when = { flirt = true } },
         { text = "Who makes the best ale in Dun Morogh, honestly?", next = "w2_best" },
+        { text = "What's Jarven Thunderbrew like, under the guard's helmet?", next = "q4_jarven" },
+        { text = "Do you ever pour for anyone but dwarves?", next = "q4_pour" },
         { text = "I'll be on my way.", next = "END" },
       },
     },
@@ -506,6 +549,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q4_shed = {
+      lines = {
+        { id = "q4_shed_l", text = "Better than you'd expect, honestly, though Innkeeper Belm asked me very politely to stop venting the purple smoke toward his kitchen window. The dwarves here took in a lot of us after the fall, and they've only complained about the explosions twice, which by Tinker Town standards is practically affection." },
+      },
+      choices = {
+        { text = "Only twice? That's restraint.", next = "q4_shed2" },
+        { text = "What did you blow up, exactly?", next = "q4_shed2" },
+        { text = "I'll steer clear of the purple smoke. Something else?", next = "BACK" },
+      },
+    },
+    q4_shed2 = {
+      lines = {
+        { id = "q4_shed2_l", text = "A pressure valve, a kettle, and one very small corner of the roof, which Razzle insists was a structural improvement. The dwarves fixed the roof before we'd even finished apologizing, and then they asked if we could make the kettle explode again for the children, which I took as a compliment." },
+        { id = "q4_shed2_eng", when = { profession = "Engineering" }, text = "A pressure valve, a kettle, and a small corner of the roof, which you'll understand is three different failure modes in one afternoon. The dwarves fixed the roof before we'd finished apologizing, and they asked for the kettle again for the children." },
+      },
+      choices = {
+        { text = "Good neighbours are worth more than a roof.", next = "BACK", reply = "Exactly what I told Razzle, and Razzle said a roof keeps the rain off the gearbox, which is also true.", fx = { affinity = 1 } },
+        { text = "I'd want the kettle again too.", next = "BACK" },
+      },
+    },
+    q4_trial = {
+      lines = {
+        { id = "q4_trial_l", text = "Fallout samples, so far, in jars, which are very patient test subjects and never bite. Razzle thinks the next step should be a real leper gnome, caught alive outside the city, and I keep finding reasons to tighten one more bolt first." },
+      },
+      choices = {
+        { text = "Why do you keep putting it off?", next = "q4_trial2" },
+        { text = "You're afraid it won't work on them.", next = "q4_trial2" },
+        { text = "Jars it is, then. Ask you about something else?", next = "BACK" },
+      },
+    },
+    q4_trial2 = {
+      lines = {
+        { id = "q4_trial2_l", text = "Because if it fails on a jar, I've wasted a jar, and if it fails on a gnome, I've failed a gnome who might have been my neighbour. Razzle says every day we wait, more of them are lost anyway, and Razzle is usually right, which is very annoying." },
+      },
+      choices = {
+        { text = "Test it. Waiting helps no one down there.", next = "BACK", reply = "I know, I know, and I'll tell Razzle you agreed with him, which will make him insufferable for a week.", fx = { align = { light = -1 } } },
+        { text = "Take your time. A bad cure could be worse than none.", next = "BACK", reply = "Thank you, that's precisely the worry, though I suspect Razzle would call it an excuse with a monocle on.", fx = { align = { light = 1 } } },
+        { text = "I couldn't make that choice either.", next = "BACK" },
+      },
+    },
     w2_recomb = {
       lines = {
         { id = "w2_recomb_l0", text = "Recombobulating, obviously! It takes something that's been knocked out of true, a gear or a valve or an idea, and puts it back the way it was before, only slightly better. Razzle says that last part is optimistic." },
@@ -562,6 +645,8 @@ P:NPC {
         { text = "I lost my workshop in the city too.", next = "workshop", when = { race = "Gnome" } },
         { text = "Could magic scrub the radiation instead?", next = "magic", when = { class = { "MAGE", "WARLOCK" } } },
         { text = "What's the Recombobulator for?", next = "w2_recomb" },
+        { text = "How do the dwarves of Kharanos take to your shed?", next = "q4_shed" },
+        { text = "Who do you test the Gnogaine on?", next = "q4_trial" },
         { text = "I'll let you get back to work.", next = "END" },
       },
     },

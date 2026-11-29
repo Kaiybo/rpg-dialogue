@@ -25,6 +25,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_post = {
+      lines = {
+        { id = "x3_post_1", text = "Smugglers off the Darrowmere in the old days, and the odd drunk ferryman, and now and then a bear that swam over from the shore wanting the fishmonger's stall. It's a quiet posting, which is how a man likes it when he's got a wife at home." },
+      },
+      choices = {
+        { text = "And now? What do you watch for now?", next = "x3_post2" },
+        { text = "Bears and drunks. A peaceful post. Something else.", next = "BACK" },
+      },
+    },
+    x3_post2 = {
+      lines = {
+        { id = "x3_post2_1", text = "Now? I watch the keep, though I couldn't tell you what for, only that the lads on the wall have turned their cannon round to face it, and nobody gave that order. I keep meaning to ask the sergeant about it, when I see him." },
+      },
+      choices = {
+        { text = "Someone should ask. Tell me about something else.", next = "BACK" },
+        { text = "They turned it for good reason. Leave it facing the keep.", next = "BACK", reply = "Do you think so? Well, I'll not touch it, then. A cannon pointing the wrong way is a sergeant's worry, not mine." },
+      },
+    },
+    x3_mainland = {
+      lines = {
+        { id = "x3_mainland_1", text = "Have you, now? Then you'll have news, and nobody brings me any these days. My wife's cousin keeps a shop in Andorhal, near the granary, so tell me, how is the old town faring?" },
+      },
+      choices = {
+        { text = "Andorhal has fallen. The dead hold it now.", next = "BACK", reply = "Fallen? No, that can't be right, I'd have heard... I would have heard. I'll not tell my wife yet, friend, if it's all the same to you.", fx = { align = { honor = 1 } } },
+        { text = "It's faring well. The granary's full.", next = "BACK", reply = "That's good to hear, that is. I'll tell the wife tonight, when I find my way home.", fx = { align = { honor = -1 } } },
+        { text = "I'd rather not say. Why Andorhal?", next = "x3_mainland2" },
+      },
+    },
+    x3_mainland2 = {
+      lines = {
+        { id = "x3_mainland2_1", text = "Because the grain for the whole lakeshore came through Andorhal, and when the carts stopped coming, Lord Barov said it was only a blight on the wheat and nothing to fret over. I've been fretting anyway, quietly, the way a guardsman does." },
+      },
+      choices = {
+        { text = "Keep fretting. That's sense, not weakness. Something else?", next = "BACK" },
+        { text = "I'll leave you to your rounds, guardsman.", next = "END" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I keep the peace in Caer Darrow, same as every day, though the town's been terribly quiet of late. The Barovs keep to the keep and the folk keep to their houses, and nobody tells a guardsman why." } },
       again = { { id = "h_again", text = "Anything else, traveller? I've my rounds to walk." } },
@@ -39,6 +76,8 @@ P:NPC {
         { text = "What happened to the Barovs?", next = "barov" },
         { text = "Who lives in the keep now?", next = "keep" },
         { text = "Do you know a boy named Sammy?", next = "w9_sammy" },
+        { text = "What does a guardsman guard against, on an island?", next = "x3_post" },
+        { text = "I've just come across from the mainland.", next = "x3_mainland" },
         { text = "Carry on, guardsman.", next = "END" },
       },
     },
@@ -580,6 +619,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_hall = {
+      lines = {
+        { id = "x3_hall_1", text = "Executor Zygand, from the town hall, and Magistrate Sevren beside him, which makes two masters and one Deathguard to carry messages between them. The Executor wants the Scarlets driven out of the north and the Magistrate wants the roads kept and the accounts square, and both of them are right, which is the inconvenient part." },
+      },
+      choices = {
+        { text = "Do they ever disagree?", next = "x3_hall2" },
+        { text = "Two masters is one too many. What else, Deathguard?", next = "BACK" },
+      },
+    },
+    x3_hall2 = {
+      lines = {
+        { id = "x3_hall2_1", text = "Daily, though never in front of the town, because the Dark Lady does not care to see Forsaken quarrelling in the open. I find it easiest to do whatever Zygand asks and then tell Sevren it was his idea, and so far nobody has noticed." },
+      },
+      choices = {
+        { text = "Clever. Your secret's safe with me. Something else.", next = "BACK", fx = { trait = { discreet = 1 } } },
+        { text = "That sounds like a fine way to get yourself hanged.", next = "BACK", reply = "The Forsaken make poor candidates for hanging, friend, but I take your point and I'll keep doing it anyway." },
+      },
+    },
+    x3_agamand = {
+      lines = {
+        { id = "x3_agamand_1", text = "Agamand Mills, and abandoned is a kind word for them. The Agamands were the richest family in these parts, and now they walk their own fields among the Scourge, with the family crypt beneath thick with servants, which is why the Executor keeps sending young Forsaken up there with swords." },
+      },
+      choices = {
+        { text = "Did you know the Agamands, in life?", next = "x3_agamand2" },
+        { text = "I'll steer clear of the mills. Something else.", next = "BACK" },
+      },
+    },
+    x3_agamand2 = {
+      lines = {
+        { id = "x3_agamand2_1", text = "Only to tip my cap to when their carriage came through Brill, which it did often, and fast. Gregor Agamand once paid me a silver to clear a farmer's cart out of his road, and I find I resent it more now than I did at the time." },
+      },
+      choices = {
+        { text = "Death sharpens old grudges, it seems. Another question.", next = "BACK" },
+        { text = "I'll leave you to your post, Bartholomew.", next = "END" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Bartholomew, of the Deathguard. I keep the peace in Brill and tell newcomers where things are, since nobody else here has the patience for it." } },
       again = { { id = "h_again", text = "What else? I've nothing but time, and a great deal of road to watch." }, { id = "h_again2", text = "Ask away. The dead are better listeners than the living." } },
@@ -592,6 +667,8 @@ P:NPC {
         { text = "Do you ever see the living you knew?", next = "yseen" },
         { text = "A fellow Forsaken asks your counsel.", next = "BACK", when = { race = "Scourge" }, reply = "Then hear it: find a task and keep it. The ones who drift become what we fled." },
         { text = "What do you make of the Gallows' End?", next = "w9_inn" },
+        { text = "Who gives the orders in Brill?", next = "x3_hall" },
+        { text = "The mills north of town look abandoned.", next = "x3_agamand" },
         { text = "Farewell, Deathguard.", next = "END" },
       },
     },
@@ -702,6 +779,44 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_living = {
+      lines = {
+        { id = "x3_living_1", text = "More every month, since the Warchief made his pact with the Dark Lady: orcs with axes, trolls with grins, and now and then a tauren who has to stoop for the inn door. They eat, which plays havoc with my stores, because nobody in Brill thought to keep bread until the living came asking for it." },
+        { id = "x3_living_2", when = { race = { "Orc", "Troll", "Tauren" } }, text = "More every month, as you'd know, being one of them, and I mean no offence by it. You lot eat, which plays havoc with my stores, because nobody in Brill thought to keep bread until the living came asking for it." },
+      },
+      choices = {
+        { text = "Do the Forsaken welcome them?", next = "x3_living2" },
+        { text = "So the living cost you bread. Something else?", next = "BACK" },
+      },
+    },
+    x3_living2 = {
+      lines = {
+        { id = "x3_living2_1", text = "Welcome is a strong word; we tolerate one another, which in Brill is the warmest feeling going. The ones who stay on the road and fight the Scarlets earn a nod from the Deathguard, and the ones who complain about the smell earn a very long walk to the Undercity." },
+      },
+      choices = {
+        { text = "Fair terms, I'd say. What else, Morris?", next = "BACK" },
+        { text = "I'll try to earn the nod, then. Something else.", next = "BACK" },
+      },
+    },
+    x3_andorhal = {
+      lines = {
+        { id = "x3_andorhal_1", text = "Not willingly. Andorhal was where the grain came from, the grain that carried the plague into every larder in Lordaeron, and I counted the sacks and signed for them. The Scourge hold the town now, and I hear our own people and the Argent Dawn both send folk to burn what's left of the granaries." },
+      },
+      choices = {
+        { text = "Do you blame yourself for those sacks?", next = "x3_andorhal2" },
+        { text = "Nobody could have known what was in them.", next = "BACK", reply = "Kel'Thuzad knew, and somebody in Andorhal took his coin for the carts. Thank you, though, all the same." },
+      },
+    },
+    x3_andorhal2 = {
+      lines = {
+        { id = "x3_andorhal2_1", text = "Some nights, and then I remind myself that a clerk who refused to sign would only have been replaced by one who would, since the cult had a hundred willing hands in that town. So you tell me, since you're standing here: is a man who did his duty blind still guilty?" },
+      },
+      choices = {
+        { text = "No. You did your duty, and the cult did the rest.", next = "BACK", reply = "That's what the Executor tells me, more or less. I'd like to believe it on the days it's quiet.", fx = { align = { order = 1 } } },
+        { text = "Yes. Duty doesn't excuse what you put your name to.", next = "BACK", reply = "Hard, but I've said the same to myself. I'll keep standing this post, then, by way of paying it off.", fx = { align = { order = -1 } } },
+        { text = "I won't judge that. Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Morris, Deathguard of Brill. I watch the road and count the supplies, and lately the second job worries me more than the first." } },
       again = { { id = "h_again", text = "More? Fine, but be quick; the carts don't count themselves." }, { id = "h_again2", text = "Ask, then. I'll keep one eye on the road." } },
@@ -715,6 +830,8 @@ P:NPC {
         { text = "Who do you trust in the supply line?", next = "ytrust" },
         { text = "A priest of the Forsaken offers you guidance.", next = "BACK", when = { race = "Scourge", class = "PRIEST" }, reply = "Guidance, from the Shadow? I'll take it, and I'll be suspicious of it, which I think is the point." },
         { text = "What do the Deathguard do with deserters?", next = "w9_desert" },
+        { text = "You must get plenty of the living passing through Brill.", next = "x3_living" },
+        { text = "You died in Andorhal. Would you ever go back?", next = "x3_andorhal" },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -963,6 +1080,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_sisters = {
+      lines = {
+        { id = "x3_sisters_1", text = "Several, child, for the ancestors scattered us across the old kingdom like seeds on a hard wind. Moonstrike keeps her vigil at the very doors of Scholomance, which is braver than I could manage, and others stand in the east among the burned towns, where the plague first took root." },
+      },
+      choices = {
+        { text = "Do the elders speak to one another?", next = "x3_sisters2" },
+        { text = "Brave, all of you. Let me ask something else, elder.", next = "BACK" },
+      },
+    },
+    x3_sisters2 = {
+      lines = {
+        { id = "x3_sisters2_1", text = "In the way of spirits, which is to say through the travellers who carry our blessings from one post to the next. Each seeker who comes to me brings a little of Moonstrike's sorrow with them and leaves with a little of my patience, and so none of us is wholly alone." },
+      },
+      choices = {
+        { text = "Then I'm a messenger too. Something else, elder.", next = "BACK" },
+        { text = "I'll carry your patience on to her.", next = "BACK", when = { questActive = TODO_QUEST("Moonstrike the Elder") }, reply = "Then go carefully, child, for her doorstep is a darker place than mine. Tell her the grass still remembers us here." },
+      },
+    },
+    x3_honor = {
+      lines = {
+        { id = "x3_honor_1", text = "Whomever taught you to stand on your own feet, child, living or gone, for that is all an elder truly is. Tell me, whom do you carry with you when you walk these roads?" },
+      },
+      choices = {
+        { text = "My parents. Everything I am began with them.", next = "BACK", reply = "Then they walk beside you here, and the plague cannot touch that. Honour them by coming home.", fx = { trait = { kind = 1 } } },
+        { text = "No one, really. Is that so strange?", next = "x3_honor2" },
+        { text = "The Dark Lady, who gave me back my will.", next = "BACK", when = { race = "Scourge" }, reply = "A strange elder to carry, but she gave you a second life, and that is no small gift. I will not quarrel with your gratitude." },
+      },
+    },
+    x3_honor2 = {
+      lines = {
+        { id = "x3_honor2_1", text = "Not strange, only lonely, and loneliness is something this land knows well. Then honour the ones you have yet to meet, child, the farmers who once worked this grey soil, and you may find the festival gives you more elders than you knew you had." },
+      },
+      choices = {
+        { text = "I'll think on that. Something else, elder.", next = "BACK" },
+        { text = "Elune keep you, elder.", next = "END" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Meadowrun, an elder, and I stand here because the ancestors wished someone to bear witness to this broken land. Seekers who come to me carry honour from elder to elder through the festival." } },
       again = { { id = "h_again", text = "Ask, child. The dark does not hurry me." }, { id = "h_again2", text = "Speak your mind. The ancestors are listening as well." } },
@@ -975,6 +1129,8 @@ P:NPC {
         { text = "Are you afraid here, elder?", next = "yafraid" },
         { text = "A Forsaken pays respects. Will you accept them?", next = "BACK", when = { race = "Scourge" }, reply = "Gladly, child. You were made to walk against your will, and yet you came here to honour the dead. That is enough." },
         { text = "What will you tell the ancestors of this place?", next = "w9_tell" },
+        { text = "Are there other elders keeping watch in these lands?", next = "x3_sisters" },
+        { text = "Whom should I honour, at a festival like this?", next = "x3_honor" },
         { text = "Elune keep you, elder.", next = "END" },
       },
     },
@@ -1090,6 +1246,43 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x3_town = {
+      lines = {
+        { id = "x3_town_1", text = "Most of them do not, and I would not hurry them, though it grieves me to watch. When the Cult took the keep its shadow fell on the town as well, and so the guardsman walks his rounds and the children race their fountain, because the people simply went on being where they were." },
+      },
+      choices = {
+        { text = "Could you lead them on, as an elder?", next = "x3_town2" },
+        { text = "Some things are better left undisturbed. Something else, elder.", next = "BACK" },
+      },
+    },
+    x3_town2 = {
+      lines = {
+        { id = "x3_town2_1", text = "I have tried, young one, but a spirit must want to be led, and they are waiting for something that will never come, a ferry or a supper bell. Perhaps when the school is broken and the shadow lifts, they will look up and see the moon again, and go." },
+      },
+      choices = {
+        { text = "Then the school must fall. Let me ask of something else.", next = "BACK" },
+        { text = "I'll remember them when I cross the square. Another question.", next = "BACK" },
+      },
+    },
+    x3_gandling = {
+      lines = {
+        { id = "x3_gandling_1", text = "A man called Gandling, whom the students name Darkmaster, though I doubt he has been only a man for some time. He walks the halls at night as if he owned every soul in them, and I can feel the cold of him from all the way out here at the doors." },
+      },
+      choices = {
+        { text = "Does he know you keep vigil here?", next = "x3_gandling2" },
+        { text = "Elune's light outlasts any darkmaster, elder.", next = "BACK", when = { race = "NightElf" }, reply = "It does, little sister, but it must be carried in by someone. Remember that, if you ever pass those doors." },
+        { text = "Then someone should cut him down. Something else.", next = "BACK" },
+      },
+    },
+    x3_gandling2 = {
+      lines = {
+        { id = "x3_gandling2_1", text = "He knows, and it amuses him, I think, an old elf woman glowing on his doorstep like a forgotten lantern. But amusement is a kind of attention, and while he spends a little of it on me, he spends a little less on the children behind the windows." },
+      },
+      choices = {
+        { text = "A quiet sort of battle. Something else, elder.", next = "BACK" },
+        { text = "Elune keep your light, elder.", next = "END" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Moonstrike, and I am one of the elders the festival remembers. My spirit keeps watch at Scholomance, where the Cult of the Damned teaches its students to raise the dead." },
@@ -1105,6 +1298,8 @@ P:NPC {
         { text = "Do you see the students inside?", next = "ystudents" },
         { text = "A night elf honours you, elder.", next = "BACK", when = { race = "NightElf" }, reply = "Ishnu-alah, child of the moon. It warms me to see one of my own here, even in this dark place." },
         { text = "How do you keep the dark from touching you?", next = "w9_dark" },
+        { text = "The ghosts in the town below don't seem to know they're dead.", next = "x3_town" },
+        { text = "Who rules the school, inside those doors?", next = "x3_gandling" },
         { text = "Elune-adore, Elder.", next = "END" },
       },
     },

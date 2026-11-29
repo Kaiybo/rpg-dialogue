@@ -30,6 +30,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    q4_thorius = {
+      lines = {
+        { id = "q4_thorius_l", text = "Kin, an' the steadier of the two, for Thorius stayed in Ironforge keepin' the museum in the Hall of Explorers while Dorius went off chasin' stones. Dorius wrote tae him every week, an' Thorius wrote back every week tellin' him tae come home." },
+      },
+      choices = {
+        { text = "Will Thorius blame himself?", next = "q4_thorius2" },
+        { text = "Sounds like Thorius was right to worry.", next = "q4_thorius2" },
+        { text = "Let him rest a while. Ask ye another thing?", next = "BACK" },
+      },
+    },
+    q4_thorius2 = {
+      lines = {
+        { id = "q4_thorius2_l", text = "Aye, he will, for that's his way, an' it'll do him nae good. If ye see him, tell him Dorius was proud tae the end an' never once said 'ye were right', which is the most Stonetender thing a dwarf could do." },
+        { id = "q4_thorius2_dw", when = { race = "Dwarf" }, text = "Aye, he will, as any dwarf would, ye know that yerself. If ye see him, tell him Dorius was proud tae the end an' never once said 'ye were right', which is the most Stonetender thing a dwarf could do." },
+      },
+      choices = {
+        { text = "I'll tell him, word for word.", next = "BACK", reply = "Good. Mind ye say it wi' a straight face, or he'll know I said it.", fx = { affinity = 1 } },
+        { text = "I'm not sure he'll want to hear that.", next = "BACK", reply = "Maybe no', but he'll need tae, an' that's different." },
+      },
+    },
+    q4_name = {
+      lines = {
+        { id = "q4_name_l", text = "My name? It doesnae matter much now, friend, an' it's on a list in the Hall of Explorers if anyone goes lookin'. Tell them one of Dorius's diggers held out tae the last, an' they'll know which list tae check." },
+      },
+      choices = {
+        { text = "That's not much of a memorial.", next = "q4_name2" },
+        { text = "Names matter. Yours does too.", next = "q4_name2" },
+      },
+    },
+    q4_name2 = {
+      lines = {
+        { id = "q4_name2_l", text = "Ye're a stubborn one, I'll give ye that. But turn it round, now: what's yer own name, so I've somethin' tae say tae the lads when I see them again?" },
+      },
+      choices = {
+        { text = "I'll give you my name. Tell them it was an honour.", next = "BACK", reply = "{name}, is it? I'll tell them, an' they'll be glad o' the company, wherever they are.", fx = { affinity = 2 } },
+        { text = "Names are for the living. Save your breath.", next = "BACK", reply = "Hah. Fair enough, friend, though I've precious little breath left tae save.", fx = { affinity = -1 } },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Rise, Obsidion!") } },
@@ -56,6 +94,8 @@ P:NPC {
         { text = "Let me tend your wounds.", next = "wounds" },
         { text = "Let me pray over you, at least.", next = "xpray", when = { class = { "PRIEST", "PALADIN", "SHAMAN" } } },
         { text = "What were the Suntara Stones?", next = "w9_stones" },
+        { text = "Who is Thorius, to Dorius?", next = "q4_thorius" },
+        { text = "What's your name? Someone should remember it.", next = "q4_name" },
         { text = "Rest easy now. Your men are free.", next = "END", when = { questDone = TODO_QUEST("Rise, Obsidion!") } },
         { text = "Rest. I'll see to your men.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Rise, Obsidion!") } } },
       },

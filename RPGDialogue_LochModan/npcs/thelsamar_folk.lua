@@ -253,6 +253,42 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_where = {
+      lines = {
+        { id = "x6_where_l0", text = "The big island in the loch, where there's a ring o' standin' stones that the fishermen tie their boats tae an' never look at twice. I've seen them from the shore wi' a glass, an' the tops are carved, an' naebody in the League has ever been out tae read them." },
+      },
+      choices = {
+        { text = "Why hasn't anyone gone out there?", next = "x6_where2" },
+        { text = "Carved stones, and nobody's looked. That's a scandal.", next = "x6_where2" },
+      },
+    },
+    x6_where2 = {
+      lines = {
+        { id = "x6_where2_l0", text = "Nae boat, for one, since the fishing families have tied theirs up an' the crocolisks own the shallows, an' nae time, for Jern wants his letters carried. Ozmok says he'd row me out if the Captain gave him a mornin', an' I'm waitin' on that mornin' like a bairn waits for midwinter." },
+      },
+      choices = {
+        { text = "I hope that morning comes soon.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Ask Jern for the boat yourself.", next = "BACK", reply = "I have. He says islands aren't on the budget. Islands, Jern." },
+      },
+    },
+    x6_uthan = {
+      lines = {
+        { id = "x6_uthan_l0", text = "Do I know? He's got his ear tae the door every afternoon, an' the knot o' wood by the latch is worn smooth where he leans. I lend him what I can from my own shelf, for the lad's got a better head for runes than half the League." },
+      },
+      choices = {
+        { text = "Then why not take him on?", next = "x6_uthan2" },
+        { text = "He'll be a Leaguer one day, then.", next = "x6_uthan2" },
+      },
+    },
+    x6_uthan2 = {
+      lines = {
+        { id = "x6_uthan2_l0", text = "Because his father's name's on the Mountaineers' wall, an' a dwarf doesnae walk away from that lightly, an' I'll no' be the one tae pull him. When he's ready, he'll knock instead o' listenin', an' I'll have a brush waitin' for him." },
+      },
+      choices = {
+        { text = "A brush waiting. That's a good promise.", next = "BACK" },
+        { text = "Let me ask about something else, then.", next = "BACK" },
+      },
+    },
     w2_find = {
       narr = "He produces a smooth grey stone from his pocket and turns it in his fingers.",
       lines = {
@@ -291,6 +327,8 @@ P:NPC {
         { text = "What's the hardest part of running the post?", next = "tq_post" },
         { text = "Have you dug at Ironband's Excavation?", next = "tq_ironband" },
         { text = "What's the best find you've ever made yourself?", next = "w2_find" },
+        { text = "Where would you dig, if Jern let you go?", next = "x6_where" },
+        { text = "Mountaineer Uthan listens at your door, you know.", next = "x6_uthan" },
         { text = "Good luck with the post, Torren.", next = "END" },
       },
     },
@@ -414,6 +452,44 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    x6_mine = {
+      narr = "He holds out a hand, weighs your weapon on two fingers, and frowns at the balance point.",
+      lines = {
+        { id = "x6_mine_l0", text = "Fair work, an' carried well, but ye've let the edge go round at the tip, which means ye've been hackin' wi' it when ye should've been cuttin'. Take it tae Morhan an' tell him I said it wants a proper stone, no' a quick one." },
+        { id = "x6_mine_l1", when = { class = { "MAGE", "WARLOCK", "PRIEST" } }, text = "A staff, an' I'm no' a woodworker, so I'll only say this: the iron shoe on the foot's loose, an' a staff that rattles when ye plant it gives ye away in the dark. Morhan can set a new rivet in it for a few coppers." },
+        { id = "x6_mine_l2", when = { class = "ROGUE" }, text = "Light, sharp an' badly loved, for there's blood dried in the hilt wrap an' ye've no' changed it. A blade that slips in a wet hand is a blade that ends up in yer own leg, so wrap it fresh before ye go anywhere I'd no' want tae know about." },
+      },
+      choices = {
+        { text = "You're right. I'll see Morhan today.", next = "x6_mine2", fx = { trait = { practical = 1 } } },
+        { text = "It's served me well enough so far.", next = "x6_mine2", fx = { trait = { proud = 1 } } },
+      },
+    },
+    x6_mine2 = {
+      lines = {
+        { id = "x6_mine2_l0", text = "So far's the whole trouble wi' weapons, {g:lad|lass}: they serve right up until the one day ye need them most. I've buried two good soldiers who said the same thing tae me, an' I'd rather no' make it three." },
+      },
+      choices = {
+        { text = "Point taken, old smith. Ask you something else?", next = "BACK" },
+      },
+    },
+    x6_finest = {
+      lines = {
+        { id = "x6_finest_l0", text = "A war axe for a Mountaineer sergeant, the year before the Horde came over the mountains, wi' a haft o' Dun Morogh ash an' a head I folded eleven times. He carried it through the whole war an' brought it back tae me every spring tae be ground, till he couldnae any more." },
+      },
+      choices = {
+        { text = "What became of the axe?", next = "x6_finest2" },
+        { text = "Eleven folds. That's patience.", next = "x6_finest2" },
+      },
+    },
+    x6_finest2 = {
+      lines = {
+        { id = "x6_finest2_l0", text = "It hangs in the barracks over the door, for his family gave it tae the garrison when he died. Every young Mountaineer touches it on the way out, an' none o' them know who made it, an' that's as it should be." },
+      },
+      choices = {
+        { text = "Now I know, at least.", next = "BACK", fx = { affinity = 1 } },
+        { text = "A smith's work outliving the smith. Something else?", next = "BACK" },
+      },
+    },
     w2_worst = {
       lines = {
         { id = "w2_worst_l0", text = "A sword made by a goblin in Booty Bay, sold tae a farmer from Westfall, carried all the way here by his son. It bent when I tapped it on the bench, an' the lad cried, for his father had paid a season's wheat for it." },
@@ -451,6 +527,8 @@ P:NPC {
         { text = "You still keep an eye on Thelsamar's steel.", next = "town" },
         { text = "I've met Jordan Stilwell in Ironforge.", next = "metjordan", when = { any = { { class = "PALADIN" }, { profession = "Blacksmithing" } } } },
         { text = "What's the worst weapon you've ever been handed?", next = "w2_worst" },
+        { text = "What do you make of my weapon, then?", next = "x6_mine" },
+        { text = "What's the finest blade you ever made?", next = "x6_finest" },
         { text = "Good day, Bailor.", next = "END" },
       },
     },

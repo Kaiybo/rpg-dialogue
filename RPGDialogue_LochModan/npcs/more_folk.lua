@@ -33,6 +33,58 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_air = {
+      lines = {
+        { id = "x6_air_l0", text = "The whole o' Khaz Modan laid out like a map on a table, an' the things that move on it. Trogg bands on the hills, Dark Iron smoke round Dun Modr on the far side o' the Wetlands, an' once a column o' Dragonmaw marchin' east toward Grim Batol in the snow." },
+      },
+      choices = {
+        { text = "Did anyone act on what you saw?", next = "x6_air2" },
+        { text = "A map that moves. You must miss it.", next = "x6_air2" },
+      },
+    },
+    x6_air2 = {
+      lines = {
+        { id = "x6_air2_l0", text = "Sometimes, when the reports reached the right desk in Ironforge before the troggs moved on. Most o' what a scout sees is gone by the time he lands, but now an' then we turned a patrol away from an ambush, an' that's worth a hundred crashes." },
+      },
+      choices = {
+        { text = "Then your friend's flights saved lives.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    x6_flown = {
+      lines = {
+        { id = "x6_flown_l0", text = "Aye, go on then, for ye've got the look o' somebody who's wondered. Have ye been up in a machine, or on a gryphon, or are ye a sensible soul who keeps both feet on the ground?" },
+      },
+      choices = {
+        { text = "I've flown a gryphon. It was glorious.", next = "x6_flown2", fx = { trait = { brave = 1 } } },
+        { text = "Never. And I'd rather keep it that way.", next = "x6_flown3", fx = { trait = { cautious = 1 } } },
+        { text = "I helped build a gyrocopter in Tinker Town.", next = "x6_flown4", when = { race = "Gnome" } },
+      },
+    },
+    x6_flown2 = {
+      lines = {
+        { id = "x6_flown2_l0", text = "Glorious it is, though the Wildhammers would tell ye a gryphon has opinions an' a machine just has gears. When ye're ready tae try somethin' wi'out feathers, ask at Steelgrill's Depot in Dun Morogh an' tell them Hammerfoot sent ye." },
+      },
+      choices = {
+        { text = "Steelgrill's Depot. I'll remember.", next = "BACK" },
+      },
+    },
+    x6_flown3 = {
+      lines = {
+        { id = "x6_flown3_l0", text = "Ha! That's what my wife says, an' she's never once been wrong. Ye'll live longer than me, an' ye'll see less, an' that's a fair trade for most folk." },
+      },
+      choices = {
+        { text = "A fair trade indeed. Something else.", next = "BACK" },
+      },
+    },
+    x6_flown4 = {
+      lines = {
+        { id = "x6_flown4_l0", text = "Did ye now? Then it's yer folk I've tae thank for every hour I've spent up there, an' for the two times the engine caught fire. I mean that kindly; the fire's half the fun." },
+      },
+      choices = {
+        { text = "Fire is part of the design. Ask you something else?", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
     w2_fly = {
       lines = {
         { id = "w2_fly_l0", text = "A gnome at Steelgrill's Depot owed my da money an' paid him in lessons, an' my da sent me. First time up, I was sick over the side onto a yeti, an' I've loved it ever since." },
@@ -87,6 +139,8 @@ P:NPC {
         { text = "Do pilots and gryphon riders get along?", next = "dw_riders" },
         { text = "I'll keep your pilot's name in my prayers, Hammerfoot.", next = "dw_pray", when = { race = "Dwarf" } },
         { text = "How did you come to fly gyrocopters?", next = "w2_fly" },
+        { text = "What did the two of you see from the air?", next = "x6_air" },
+        { text = "Have I ever flown, you mean to ask?", next = "x6_flown" },
         { text = "Farewell, Hammerfoot.", next = "END" },
       },
     },
@@ -331,6 +385,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_boom = {
+      lines = {
+        { id = "x6_boom_l0", text = "Fond? I'm fond of controlled explosions, which are the best kind and also the rarest! Last spring I blasted a silt plug out of the third sluice with a charge measured to the gram, and the whole gate shuddered and opened, and Hinderweir only shouted at me for nine minutes." },
+      },
+      choices = {
+        { text = "Only nine minutes? That's practically praise.", next = "x6_boom2", fx = { trait = { witty = 1 } } },
+        { text = "Explosives near a dam seems a poor idea.", next = "x6_boom2" },
+      },
+    },
+    x6_boom2 = {
+      lines = {
+        { id = "x6_boom2_l0", text = "It is, which is exactly why I do it and nobody else does! The Dark Irons would bring a barrel and hope, and I bring a slide rule and a very small fuse. The difference between engineering and sabotage is mostly arithmetic." },
+      },
+      choices = {
+        { text = "Mostly arithmetic. That's reassuring, somehow.", next = "BACK" },
+        { text = "I'll leave you to your fuses. Something else?", next = "BACK" },
+      },
+    },
+    x6_view = {
+      lines = {
+        { id = "x6_view_l0", text = "From the top of the wall you can see the whole loch, the islands, Thelsamar's chimneys on the west shore and the smokehouse at the Farstrider Lodge on the east, and on a clear day the dust over Ironband's dig. At night the loch holds the moon so perfectly you could take a reading off it." },
+      },
+      choices = {
+        { text = "Can you see the troggs from up here?", next = "x6_view2" },
+        { text = "You sound like a poet, not an engineer.", next = "x6_view2" },
+      },
+    },
+    x6_view2 = {
+      lines = {
+        { id = "x6_view2_l0", text = "I can see their fires on the hills south of the dig, and I count them every night, and there are more of them than last season. I give the number to the wall guards, which is the closest thing to poetry I've ever done, and much less popular." },
+      },
+      choices = {
+        { text = "More fires each season. That's worth counting.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
     w2_fail = {
       narr = "He stops smiling, which on Deek looks almost like pain.",
       lines = {
@@ -368,6 +458,8 @@ P:NPC {
         { text = "You keep looking over the edge.", next = "edge" },
         { text = "How do the sluice gears work?", next = "gears", when = { any = { { profession = "Engineering" }, { race = "Gnome" } } } },
         { text = "What would happen if the dam ever failed?", next = "w2_fail" },
+        { text = "I hear you're rather fond of explosions.", next = "x6_boom" },
+        { text = "Tell me about this view of yours.", next = "x6_view" },
         { text = "Goodbye, Deek.", next = "END" },
       },
     },
@@ -462,6 +554,42 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    x6_pay = {
+      lines = {
+        { id = "x6_pay_l0", text = "Most do, an' the ones who dinnae, I chalk on the inside o' my basket lid, so they see their own name every time they buy. Droken's been on the lid since midsummer an' pays a week behind regular, so I've stopped mindin' an' started countin' it as savin's." },
+      },
+      choices = {
+        { text = "Chalk on the lid. That's gentle shaming.", next = "x6_pay2" },
+        { text = "And if someone never pays at all?", next = "x6_pay2" },
+      },
+    },
+    x6_pay2 = {
+      lines = {
+        { id = "x6_pay2_l0", text = "Only one never has, a lad at Algaz who fell in the second side tunnel last winter wi' three loaves owin'. I rubbed his name off an' left a loaf at Hammerfall's gate for him, an' I'll no' say more than that." },
+      },
+      choices = {
+        { text = "That was a kind thing to do.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I'm sorry. Let's talk of something else.", next = "BACK" },
+      },
+    },
+    x6_fog = {
+      lines = {
+        { id = "x6_fog_l0", text = "Oilcloth from Yanni's stall, double wrapped, an' the basket lined wi' straw that I change every second day. The fog off the loch gets intae everythin', an' a soft loaf is a loaf the Algaz lads throw back at me." },
+      },
+      choices = {
+        { text = "They'd throw bread at their baker?", next = "x6_fog2" },
+        { text = "Straw and oilcloth. Simple, and clever.", next = "x6_fog2" },
+      },
+    },
+    x6_fog2 = {
+      lines = {
+        { id = "x6_fog2_l0", text = "Only Brokk, an' he throws it tae make me laugh, an' then he pays for it twice. A road baker's customers are a rough lot, but they'd stand between me an' a trogg, an' I've seen them do it." },
+      },
+      choices = {
+        { text = "Rough but loyal. That's good custom.", next = "BACK" },
+        { text = "I'll buy a loaf before I go. What else?", next = "BACK" },
+      },
+    },
     w2_buy = {
       lines = {
         { id = "w2_buy_l0", text = "The Algaz lads, by a mile, for they've nae oven an' Rockgar's cookin' would put a trogg off his supper. I leave them the burnt ends free, an' they pretend tae complain about it." },
@@ -498,6 +626,8 @@ P:NPC {
         { text = "You must know every mountaineer by name.", next = "posts" },
         { text = "I bake a little myself.", next = "cook", when = { profession = "Cooking" } },
         { text = "Who buys the most bread on your round?", next = "w2_buy" },
+        { text = "Do the Mountaineers pay you on time?", next = "x6_pay" },
+        { text = "How do you keep bread dry in a loch fog?", next = "x6_fog" },
         { text = "Farewell, Greishan.", next = "END" },
       },
     },
