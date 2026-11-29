@@ -425,7 +425,7 @@ P:NPC {
         { text = "What do you make of the new harbor?", next = "harbor" },
         { text = "What's this job of yours?", next = "job", when = { ["not"] = { questDone = TODO_QUEST("Fishin' Time") } } },
         { text = "I'll do your job.", next = "BUSINESS", when = { any = { { questBefore = TODO_QUEST("Fishin' Time") }, { questActive = TODO_QUEST("Fishin' Time") } } } },
-        { text = "You talk to the fish, don't you?", next = "talk" },
+        { text = "Do you ever talk to the fish, Gilbert?", next = "talk" },
         { text = "You don't think much of Arnold Leland.", next = "arnold" },
         { text = "I'm a fisher myself, when I get the chance.", next = "xfisher", when = { profession = "Fishing" } },
         { text = "I'm from Lordaeron. We came south after the plague.", next = "xrefugee", when = { origin = "human_lordaeron_refugee" } },

@@ -298,7 +298,7 @@ P:NPC {
         { text = "Who is Krasus?", next = "krasus" },
         { text = "What's happening in Lethlor Ravine?", next = "ravine" },
         { text = "What is the Sign of the Earth?", next = "sign" },
-        { text = "Why won't you say more?", next = "secret" },
+        { text = "Why won't you tell me what you're really doing here?", next = "secret" },
         { text = "What's an elf doing out here alone?", next = "alone" },
         { text = "The Kirin Tor rarely send anyone this far south.", next = "x_mage", when = { class = "MAGE" } },
         { text = "My people know Dark Iron work when they see it.", next = "x_dwarf", when = { race = "Dwarf" } },

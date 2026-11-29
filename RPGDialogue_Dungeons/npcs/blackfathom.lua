@@ -64,7 +64,7 @@ P:NPC {
         { text = "The Argent Dawn reaches a long way.", next = "dawn" },
         { text = "I've seen what the Scourge do in the north.", next = "north", when = { faction = "Horde" } },
         { text = "Elune has not forgotten this place, sister.", next = "elune", when = { race = "NightElf" } },
-        { text = "I can feel that cold you mean.", next = "elune", when = { class = "PRIEST" } },
+        { text = "I can feel Elune's light lingering in these old temples.", next = "elune", when = { class = "PRIEST" } },
         { text = "What do you need from me?", next = "BUSINESS" },
         { text = "How long have you watched these waters alone?", next = "w8_alone" },
         { text = "I'll go on.", next = "END" },

@@ -417,7 +417,7 @@ P:NPC {
         { text = "Should the Alliance strike Splintertree before they strike us?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Do the hippogryphs fear druids who change shape near them?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Will your birds really throw me, Daelyshia?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "You keep watching the eastern sky, Daelyshia.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "Do you watch the eastern sky for something, Daelyshia?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Not today.", next = "END" },
       },
     },

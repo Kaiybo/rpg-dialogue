@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you find below?", next = "found" },
-        { text = "Who is this diplomat you mentioned?", next = "diplomat" },
+        { text = "Who is behind this sickness among the quilboar?", next = "diplomat" },
         { text = "A night elf alone this far south is unusual.", next = "alone" },
         { text = "I know the Scourge well. I was one of them.", next = "forsaken", when = { race = "Scourge" } },
         { text = "What did you learn of the quilboar before all this?", next = "boar" },
@@ -117,7 +117,7 @@ P:NPC {
       },
     },
     diplomat = {
-      lines = { { id = "di_default", text = "That is what the quilboar call him, an envoy from far away who came to their thorny halls bearing gifts of cold power. The Forsaken do not pass on their condition, from what I have seen, but this one grants undeath to those who ask." } },
+      lines = { { id = "di_default", text = "The quilboar call him the diplomat, an envoy from far away who came to their thorny halls bearing gifts of cold power. The Forsaken do not pass on their condition, from what I have seen, but this one grants undeath to those who ask." } },
       choices = {
         { text = "Then he's one of the Scourge.", next = "diplomat_scourge" },
         { text = "Something else.", next = "BACK" },
@@ -1614,7 +1614,7 @@ P:NPC {
         { text = "You must hear a lot from behind that counter.", next = "hear" },
         { text = "Who drinks more, the gnomes or the goblins?", next = "who" },
         { text = "A drink stand in a desert can't lose.", next = "desert" },
-        { text = "Kravel buys by the crate, you said.", next = "kravel", when = { race = "Dwarf" } },
+        { text = "Does Kravel Koalbeard buy his drink from you?", next = "kravel", when = { race = "Dwarf" } },
         { text = "What would you pour a tauren?", next = "tauren", when = { race = "Tauren" } },
         { text = "What do you pour after a crash?", next = "w7_crash" },
         { text = "Keep it cold, Riznek.", next = "END" },

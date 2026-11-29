@@ -742,7 +742,7 @@ P:NPC {
         { text = "Which white tiger did that knife skin, Jutak?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Do you have anything a druid could use, Jutak?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Did that hammer really belong to a knight of the Silver Hand, Jutak?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "You keep talking about some ceremonial knife, Jutak.", next = "xpriest", when = { class = "PRIEST" } },
+        { text = "Do you sell any ritual blades from the troll ruins, Jutak?", next = "xpriest", when = { class = "PRIEST" } },
         { text = "Why does that dagger of yours hum, Jutak?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Later.", next = "END" },
       },

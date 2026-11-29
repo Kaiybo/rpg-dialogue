@@ -54,7 +54,7 @@ P:NPC {
         { text = "Do you think we should tame the wild things here?", next = "tame" },
         { text = "My beast never seems thirsty.", next = "xhunter", when = { class = "HUNTER" } },
         { text = "Which beast does best in the Badlands?", next = "gt_best" },
-        { text = "You came from the Frostwolves, you said.", next = "gt_frost" },
+        { text = "Where were you before Kargath, Greth?", next = "gt_frost" },
         { text = "What do you feed the beasts out here?", next = "w9_feed" },
         { text = "I'll leave you to it.", next = "END" },
       },
@@ -99,7 +99,7 @@ P:NPC {
     },
     gt_frost = {
       lines = {
-        { id = "gt_frost_1", text = "I did, long ago, and I tended the wolves in the snow of Alterac. Thrall's people sent me south when Kargath needed someone who knew beasts, and I have been sweating ever since." },
+        { id = "gt_frost_1", text = "From the Frostwolves, long ago, where I tended the wolves in the snow of Alterac. Thrall's people sent me south when Kargath needed someone who knew beasts, and I have been sweating ever since." },
       },
       choices = {
         { text = "Do you miss Alterac?", next = "gt_miss" },

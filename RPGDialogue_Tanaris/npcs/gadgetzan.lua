@@ -2028,7 +2028,7 @@ P:NPC {
     },
     xpt_fizzgrimble = {
       big = true,
-      lines = { { id = "xpt_fizzgrimble_default", text = "I mean I've watched more companies break up over loot than over any monster, and it always starts at my tables after the third drink. The smart ones decide who gets what before they go out, and the rest end up asking me to hold a grudge for them, which I do, for a small fee." } },
+      lines = { { id = "xpt_fizzgrimble_default", text = "More than you'd think. I've watched more companies break up over loot than over any monster, and it always starts at my tables after the third drink. The smart ones decide who gets what before they go out, and the rest end up asking me to hold a grudge for them, which I do, for a small fee." } },
       choices = {
         { text = "We split everything evenly. That's the only fair way.", next = "BACK", reply = "Even's fair, friend, and it's also the fastest way to argue over who did nothing, but at least it doesn't end with my chairs broken.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whoever does the most work should take the most.", next = "BACK", reply = "That's how most of my broken chairs got broken, pal, so if you're going to say it, say it outside.", fx = { align = { honor = -1 } } },
@@ -2213,7 +2213,7 @@ P:NPC {
         { text = "Do you mind beasts at the Road Warrior, Fizzgrimble?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Do many of my kind drink at the Road Warrior, Fizzgrimble?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "What are people saying about Zul'Farrak tonight?", next = "xcl_zf", when = { cleared = "Zul'Farrak" } },
-        { text = "What do you mean, settle our shares?", next = "xpt_fizzgrimble", when = { party = { size = { min = 2 } } } },
+        { text = "Do many adventuring companies quarrel at your tables?", next = "xpt_fizzgrimble", when = { party = { size = { min = 2 } } } },
         { text = "Someone like me has stayed here before, Fizzgrimble?", next = "xalt_fizzgrimble", when = { alt = true } },
         { text = "You're very attentive tonight, Fizzgrimble.", next = "flirt", when = { flirt = true } },
         { text = "The Security Chief bought a round? For me?", next = "dd_andre", when = { questDone = TODO_QUEST("WANTED: Andre Firebeard") } },

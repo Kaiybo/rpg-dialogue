@@ -49,7 +49,7 @@ P:NPC {
         { text = "I'd guess a few cultist blades come through here.", next = "cult" },
         { text = "Any advice for a fellow smith?", next = "smith", when = { profession = "Blacksmithing" } },
         { text = "Fix my gear, Vargus.", next = "BUSINESS" },
-        { text = "Your father was a hunter, you said?", next = "father" },
+        { text = "What was your father, Vargus?", next = "father" },
         { text = "The stone giants. What do they break?", next = "giants" },
         { text = "Does the Brigade ever bring you their armor?", next = "w9_brig" },
         { text = "Thank you, Vargus.", next = "END" },
@@ -108,7 +108,7 @@ P:NPC {
       choices = { { text = "Good advice.", next = "BACK", fx = { affinity = 1 } } },
     },
     father = {
-      lines = { { id = "fa_default", text = "He was, of the Mulgore plains, and he could read a kill the way an elder reads the stars. He used to say the spear only tells you what you did, but the wound tells you what the beast was doing. I bring that to the anvil, and it has served me well." } },
+      lines = { { id = "fa_default", text = "He was a hunter of the Mulgore plains, and he could read a kill the way an elder reads the stars. He used to say the spear only tells you what you did, but the wound tells you what the beast was doing. I bring that to the anvil, and it has served me well." } },
       choices = {
         { text = "What does a broken strap tell you?", next = "father2" },
         { text = "So a smith is a kind of hunter.", next = "father2" },

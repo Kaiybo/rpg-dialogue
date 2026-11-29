@@ -94,7 +94,7 @@ P:NPC {
         { text = "Mugg is dead. What now?", next = "after_mugg", when = { questDone = TODO_QUEST("Eye of Mugg") } },
         { text = "Some of those orcs in the caves were Horde once.", next = "xorc", when = { race = "Orc" } },
         { text = "Krol'dok has ogres who think they can't die.", next = "xwarrior", when = { class = "WARRIOR" } },
-        { text = "Whose kill do you mean, twenty years ago?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "Who broke the old Horde's siege of Farholde, Krom'rosh?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "You don't seem to want my sort in your hall, Krom'rosh.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Are the spirits angry at us too?", next = "xshaman", when = { class = "SHAMAN" } },
         { text = "The Hammer seems to be poisoning the land.", next = "xland", when = { any = { { class = "DRUID" }, { race = "Tauren" } } } },

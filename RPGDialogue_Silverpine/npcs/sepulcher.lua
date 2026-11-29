@@ -746,7 +746,7 @@ P:NPC {
         { text = "I doubt you can explain what I do, Archmage.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What did the Kirin Tor get wrong about druids?", next = "druid_q", when = { class = "DRUID" } },
         { text = "The Sepulcher could use more steel and fewer spells, Dalar.", next = "xhwar", when = { class = "WARRIOR", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
-        { text = "You sound like a man whose warnings went unheard.", next = "warned" },
+        { text = "What did you try to tell the Kirin Tor, Archmage?", next = "warned" },
         { text = "I studied magic too. What would you teach me?", next = "mage", when = { class = "MAGE", race = "Scourge" } },
         { text = "An orc mage, Archmage. Go on, laugh.", next = "orcmage", when = { race = "Orc", class = "MAGE" } },
         { text = "Dalaran's mages at Ambermill. How do I duel them?", next = "m_duel", when = { class = "MAGE", faction = "Horde" } },
@@ -861,7 +861,7 @@ P:NPC {
       choices = {
         { text = "I'll get close to their wards and report back.", next = "BACK", reply = "Good. Report it all, and I'll tell you which parts will kill you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll get close, and whatever I find is mine.", next = "BACK", reply = "Mine, you say? Dalaran's wards keep a very good inventory. Report first, and then we'll discuss shares.", fx = { align = { order = -1 } } },
-        { text = "You sound like a man whose warnings went unheard.", next = "warned" },
+        { text = "What did you try to tell the Kirin Tor, Archmage?", next = "warned" },
       },
     },
   },

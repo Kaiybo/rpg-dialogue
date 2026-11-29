@@ -65,7 +65,7 @@ P:NPC {
         { text = "Who buys the most from you?", next = "buyers" },
         { text = "Show me a trick for mixing on the road.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "My people have brewed poisons since before Lordaeron.", next = "xtroll", when = { race = "Troll" } },
-        { text = "You mentioned Gwyn's mushrooms. Who's Gwyn?", next = "w3_gwyn" },
+        { text = "Who supplies the makings for your shelf, Patrice?", next = "w3_gwyn" },
         { text = "I'll go.", next = "END" },
       },
     },

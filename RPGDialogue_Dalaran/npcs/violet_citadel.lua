@@ -942,7 +942,7 @@ P:NPC {
         { text = "Your shelves are nearly bare.", next = "thin" },
         { text = "Who buys from the Kirin Tor?", next = "who" },
         { text = "Tell me about the Kirin Tor tabard.", next = "tabard" },
-        { text = "You said Antonidas trusted you with the stores.", next = "anton" },
+        { text = "Did Antonidas give you charge of the stores?", next = "anton" },
         { text = "Who decides where your stores go?", next = "ledger" },
         { text = "Have you any robes fit for a magus?", next = "xmage", when = { class = "MAGE" } },
         { text = "You'll trade with the Horde, then?", next = "xhorde", when = { faction = "Horde" } },

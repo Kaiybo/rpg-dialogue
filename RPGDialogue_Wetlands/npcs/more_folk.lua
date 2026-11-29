@@ -2508,7 +2508,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the floodgate.", next = "gate" },
-        { text = "You came to look at the sea wall, you said.", next = "wall" },
+        { text = "Did you come all this way to see the sea wall?", next = "wall" },
         { text = "Who else keeps this bench warm?", next = "bench" },
         { text = "You don't seem troubled by any of it.", next = "content" },
         { text = "What's the ale like here?", next = "ale" },

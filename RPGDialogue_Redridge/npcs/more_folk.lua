@@ -1115,7 +1115,7 @@ P:NPC {
         { text = "You must overhear a good deal from that chair.", next = "overhear" },
         { text = "What was your old shop on the lakefront like?", next = "d6_shop" },
         { text = "What's the strangest thing you've mended?", next = "d6_mend" },
-        { text = "You mentioned overhearing a gentleman.", next = "e3_gentleman" },
+        { text = "Have you noticed any odd gentlemen at the inn?", next = "e3_gentleman" },
         { text = "Good day, Franklin.", next = "END" },
       },
     },

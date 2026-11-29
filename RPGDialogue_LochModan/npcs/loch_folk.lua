@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "I'll walk with you to the dig.", next = "escort", when = { questActive = Q_AMBUSH } },
         { text = "You knew Saean well?", next = "saean" },
-        { text = "Why do you keep hauling, after all that?", next = "why" },
+        { text = "Why do you keep hauling for the dig, Miran?", next = "why" },
         { text = "What's Prospector Ironband like?", next = "ironband" },
         { text = "You seem nervous, Miran.", next = "nerves" },
         { text = "Dark Irons this close to Thelsamar? Should we worry?", next = "dw_di" },

@@ -67,7 +67,7 @@ P:NPC {
         { text = "What happened to the rest of the city?", next = "city" },
         { text = "Tell me about Quel'Serrar.", next = "quelserrar" },
         { text = "My people remember the Highborne's pride, Lorekeeper.", next = "kaldorei", when = { race = "NightElf" } },
-        { text = "I've felt the arcane hunger you speak of.", next = "hunger", when = { class = "MAGE" } },
+        { text = "I know the arcane hunger, Lydros. I feel it myself.", next = "hunger", when = { class = "MAGE" } },
         { text = "What do you need done?", next = "BUSINESS" },
         { text = "Which book here would you save first from a fire?", next = "w8_fire" },
         { text = "I'll leave you to your shelves.", next = "END" },
