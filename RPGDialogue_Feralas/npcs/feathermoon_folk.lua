@@ -211,7 +211,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Thalanaar Delivery") } }, key = true,
           text = "Ginro Hearthkindle. I handle the stronghold's dispatches, which mostly means waiting for couriers and worrying about the ones who don't come back. One hasn't, and his name is Raschal." },
         { id = "h_before", when = { questBefore = TODO_QUEST("The Missing Courier") },
           text = "Raschal set out for Thalanaar a week ago. His plan was to row down the coast, then cross southern Feralas to keep clear of the Horde camp. I couldn't find his boat, but maybe you can, and it may hold a clue." },
@@ -237,9 +237,9 @@ P:NPC {
         { text = "How did the stronghold come to be here?", next = "stronghold" },
         { text = "What can I do?", next = "BUSINESS" },
         { text = "Your table is buried in dispatches.", next = "dispatches" },
-        { text = "I can read a trail. Where did Raschal land?", next = "trail", when = { class = { "ROGUE", "HUNTER" } } },
+        { text = "I can read a trail. Where did Raschal land?", next = "trail", when = { ["not"] = { questDone = TODO_QUEST("Thalanaar Delivery") }, class = { "ROGUE", "HUNTER" } } },
         { text = "Does Darnassus answer your reports?", next = "darnassus", when = { faction = "Alliance" } },
-        { text = "I'll keep an eye out for him.", next = "END" },
+        { text = "I'll keep an eye out for him.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Thalanaar Delivery") } } },
       },
     },
 

@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_bar", text = "What'll it be? Don't say ale, because I'm nearly out of ale." },
+    { id = "g_bar", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") } }, text = "What'll it be? Don't say ale, because I'm nearly out of ale." },
     { id = "g_dry", when = { questActive = TODO_QUEST("Dry Times") }, text = "Any luck? Tell me there's a keg in that pack." },
     { id = "g_after", when = { questDone = TODO_QUEST("Dry Times") }, text = "My saviour! The good bottles are back on the shelf, thanks to you." },
     { id = "g_away", when = { away = 14 }, text = "Well, look who's back after {away}! Pull up a stool, and I'll find you something from the good shelf if there's anything left on it." },
@@ -137,7 +137,7 @@ P:NPC {
         { id = "dd_gath_d", when = { killed = { name = "Gath'Ilzogg" } },
           text = "They're saying Gath'Ilzogg's dead in Stonewatch Keep, and the soldiers have been singing about it badly all week. If you had a hand in that, friend, every one of those terrible songs is for you." },
 
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") } }, key = true,
           text = "Daniels. I keep the bar, or I did when there was something to keep, but the orcs hit the road and my shipment never came." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Dry Times") },
           text = "A proper bar needs four bottles: Thunderbrew lager from the Westfall hills, merlot from Stormwind, moonshine from Darkshire and sweet rum from Goldshire. Right now I've got none of them." },
@@ -150,12 +150,12 @@ P:NPC {
         { id = "h_skyborne", when = { race = "Skyborne" },
           text = "Do sky folk drink? I'd wager they do, and whatever they pour up there, down here you'll get whatever I've got left." },
         { id = "h_barrel", when = { metBefore = true }, text = "Back again! Lakeshire's had a hard year, so a familiar face at my bar is worth more than you'd think." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. You'll be wanting a drink, and I'll be wanting to give you one, and the Blackrock have made sure neither of us gets what we want." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. I've no drink to sell, but I'd gladly buy some meat for the table, because the soldiers are sick of bread." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! I've nothing to pour you, but I've a few regulars who could do with a kind word more than a drink." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "One of the Silver Hand, in my bar. I'd pour you something proper if the Blackrock had let a single cask through." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! You wouldn't know how to brew something from berries and moss, would you, because I've an empty cellar and I'm getting desperate." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I've a bar and very little behind it since the orcs cut the road. If your spirits can conjure ale, you're hired." },
+        { id = "h_warcl", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") }, class = "WARRIOR", faction = "Alliance" }, text = "A warrior. You'll be wanting a drink, and I'll be wanting to give you one, and the Blackrock have made sure neither of us gets what we want." },
+        { id = "h_huntcl", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") }, class = "HUNTER", faction = "Alliance" }, text = "A hunter. I've no drink to sell, but I'd gladly buy some meat for the table, because the soldiers are sick of bread." },
+        { id = "h_apriest", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") }, class = "PRIEST", faction = "Alliance" }, text = "A priest! I've nothing to pour you, but I've a few regulars who could do with a kind word more than a drink." },
+        { id = "h_apaladin", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") }, class = "PALADIN" }, text = "One of the Silver Hand, in my bar. I'd pour you something proper if the Blackrock had let a single cask through." },
+        { id = "h_druidcl", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") }, class = "DRUID", faction = "Alliance" }, text = "A druid! You wouldn't know how to brew something from berries and moss, would you, because I've an empty cellar and I'm getting desperate." },
+        { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I've a bar and very little behind it since the orcs cut the road. If your spirits can conjure ale, you're hired." },
       },
       again = {
         { id = "h_again", text = "Anything else? The stool's yours as long as you want it." },
@@ -166,7 +166,7 @@ P:NPC {
 
         { text = "Pour me whatever you've got.", next = "BUSINESS" },
         { text = "Heard anything?", next = "news" },
-        { text = "This bar looks drier than a Westfall field.", next = "dry" },
+        { text = "This bar looks drier than a Westfall field.", next = "dry", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") } } },
         { text = "Who's that in the corner?", next = "wiley" },
         { text = "Who keeps this place running?", next = "inn" },
         { text = "A dwarf brewed your lager, I hope.", next = "dwarf", when = { race = "Dwarf" } },

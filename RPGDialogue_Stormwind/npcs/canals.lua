@@ -1401,7 +1401,7 @@ P:NPC {
         { id = "h_again2", text = "Yes? Quickly, please." },
       },
       choices = {
-        { text = "Do you need a hand?", next = "favor" },
+        { text = "Do you need a hand?", next = "favor", when = { ["not"] = { questDone = TODO_QUEST("Philmor's Favor") } } },
         { text = "What's the Gatehouse?", next = "gatehouse", when = { any = { { questActive = TODO_QUEST("Philmor's Favor") }, { questDone = TODO_QUEST("Philmor's Favor") } } } },
         { text = "I've seen ships here from all along the coast.", next = "ships" },
         { text = "Why are you short of dockhands?", next = "dockhands" },

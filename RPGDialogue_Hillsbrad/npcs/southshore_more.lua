@@ -719,7 +719,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Hail, and well met. Got a moment for a man who sees plots in dead dogs?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Any news of my troublemakers?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Hints of a New Plague?") }, metBefore = true }, text = "Back again. Any news of my troublemakers?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Hints of a New Plague?") }, text = "My friends Quae and Kinelory went to Go'Shek Farm in Arathi, and it's been days, so please hurry." },
   },
 
@@ -815,12 +815,14 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, of all things, {class}, and a dwarf at that, which is a pairing I'd have bet against before today. Tell me, can the spirits smell what the Forsaken are brewing up the hill?" },
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Hints of a New Plague?") } }, key = true,
           text = "Phin Odelic. I lead a small group of adventurers looking into odd happenings around Hillsbrad, and lately there have been more odd happenings than I'm comfortable with. My cousin Ray's dog Stanley grew to a monstrous size, and two of my band, Quae and Kinelory, have gone quiet in Arathi." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Hints of a New Plague?") },
           text = "My cousin Ray had to put down his dog Stanley. The poor beast grew to an unnatural size and went for anyone who came near, and I don't believe for a moment that happened on its own." },
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Hints of a New Plague?"), days = 7 } },
           text = "So my two troublemakers are alive after all! Ha! Those two are irreplaceable, as friends and as company on the road, and I owe you for both of them." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Hints of a New Plague?") },
+          text = "Phin Odelic. Quae and Kinelory are back from Arathi, thanks to you, and now we're all chasing whatever the Forsaken are brewing at Tarren Mill." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue! Good, because my little band has plenty of curiosity and no stealth at all, and the Forsaken up at Tarren Mill always see us coming." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I left the Kirin Tor partly because they were too quick to judge people by their schools of magic, and I can guess yours. I'll give you a fair chance, but please keep whatever answers to you away from my friends." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
@@ -1249,11 +1251,13 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! I don't suppose you can ask the sea to send the turtles back, {class}, because my bisque hasn't been the same since the murlocs took the shore." },
-        { id = "h_default", key = true,
+        { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Soothing Turtle Bisque") }, class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! I don't suppose you can ask the sea to send the turtles back, {class}, because my bisque hasn't been the same since the murlocs took the shore." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Soothing Turtle Bisque") } }, key = true,
           text = "Chef Jessen. If there's one thing you'll learn in Southshore, it's that we cook better here than anywhere north of Stormwind, and my turtle bisque is the proof, since folk came all the way from Darkshire for it, back when I could still make it." },
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Soothing Turtle Bisque"), days = 5 } },
           text = "The bisque is back on the menu! Folk were queuing round the inn last night, and one old fisherman wept into his bowl, and I didn't charge him." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Soothing Turtle Bisque") },
+          text = "Chef Jessen. The turtle bisque is back in the pot where it belongs, and Southshore's queuing for it again, so you're welcome to a bowl." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue in my kitchen? Fine, but if you're after the turtle bisque recipe, it's in my head, and I don't sleep with my mouth open." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage! I won't be asking you to cook, because the last mage who tried turned my good stew into a bowl of ice." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
@@ -1261,7 +1265,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "A paladin! You'll be hungry, then, because I've never fed a knight yet who didn't ask for seconds and then thirds." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Now you'll eat properly, I hope, because a fighting {g:man|woman} can't live on hardtack, and Southshore has the best cooking north of Stormwind, whatever Darkshire says." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! Perhaps you can tell me what's happened to the turtles, for my bisque has been ruined by their absence." },
+        { id = "h_druidcl", when = { ["not"] = { questDone = TODO_QUEST("Soothing Turtle Bisque") }, class = "DRUID", faction = "Alliance" }, text = "A druid! Perhaps you can tell me what's happened to the turtles, for my bisque has been ruined by their absence." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "In my kitchen with that smell on you? Fine, but if whatever trails you so much as breathes on my stock pot, I'll cook it, and I'll serve it to Bilger, and he won't notice." },
       },
       again = {
@@ -1270,12 +1274,12 @@ P:NPC {
       },
       choices = {
         { text = "Show me what you're selling.", next = "BUSINESS" },
-        { text = "Why can't you make the bisque?", next = "bisque" },
+        { text = "Why can't you make the bisque?", next = "bisque", when = { ["not"] = { questDone = TODO_QUEST("Soothing Turtle Bisque") } } },
         { text = "That bisque must have something special in it.", next = "recipe" },
         { text = "Do folk really come from Darkshire?", next = "darkshire" },
         { text = "Good cooking hardly seems worth risking lives for.", next = "worth" },
-        { text = "I hunt. Where are the turtles you need?", next = "xhunter", when = { class = "HUNTER" } },
-        { text = "Why haven't you made your turtle bisque lately, Jessen?", next = "xrogue", when = { class = "ROGUE" } },
+        { text = "I hunt. Where are the turtles you need?", next = "xhunter", when = { ["not"] = { questDone = TODO_QUEST("Soothing Turtle Bisque") }, class = "HUNTER" } },
+        { text = "Why haven't you made your turtle bisque lately, Jessen?", next = "xrogue", when = { ["not"] = { questDone = TODO_QUEST("Soothing Turtle Bisque") }, class = "ROGUE" } },
         { text = "I heard a mage froze your stew, Jessen.", next = "xmage", when = { class = "MAGE" } },
         { text = "Do you cook for Southshore's mourners too, Jessen?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Did the Silver Hand ever eat at your table, Jessen?", next = "xapala", when = { class = "PALADIN" } },

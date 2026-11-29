@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_sweat", text = "Don't mind the sweat, mon. The poison makes it, not the weather, though the weather helps." },
+    { id = "g_sweat", when = { ["not"] = { questDone = TODO_QUEST("Need for a Cure") } }, text = "Don't mind the sweat, mon. The poison makes it, not the weather, though the weather helps." },
     { id = "g_active", when = { questActive = TODO_QUEST("Need for a Cure") }, text = "Kor'ghan in Orgrimmar's Cleft of Shadow can make the antidote, mon. I be counting the minutes, so you count them too." },
     { id = "g_saved", when = { questDone = TODO_QUEST("Need for a Cure") }, text = "Still alive, mon, thanks to you. Kor'ghan say I owe him forty boars for being careless, and he be counting, mon, out loud, every morning." },
     { id = "g_away", when = { away = 14 }, text = "{away} gone, mon, and I still be breathing, which you can take some credit for. Sit, if the boars let you." },
@@ -78,7 +78,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Rhinag, mon, of the Darkspear. I tend this hut by the farm and hunt what Kor'ghan tell me to hunt, and today it hunted me back." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Need for a Cure") } }, key = true, text = "Rhinag, mon, of the Darkspear. I tend this hut by the farm and hunt what Kor'ghan tell me to hunt, and today it hunted me back." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Need for a Cure") },
           text = "{name}, your timing be perfect, and I hope your feet be as quick. A venomtail stung me deep out by the farm, and I got maybe an hour before the poison finish what it started." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Need for a Cure") },
@@ -93,15 +93,15 @@ P:NPC {
         { id = "h_again2", text = "Talk to me, mon. It keep me awake." },
       },
       choices = {
-        { text = "Are you hurt, Rhinag?", next = "sting" },
+        { text = "Are you hurt, Rhinag?", next = "sting", when = { ["not"] = { questDone = TODO_QUEST("Need for a Cure") } } },
         { text = "Who is Kor'ghan to you?", next = "korghan" },
         { text = "What do you do out here?", next = "farm" },
-        { text = "Let me see if I can slow the poison.", next = "heal", when = { class = { "PRIEST", "SHAMAN", "DRUID" } } },
+        { text = "Let me see if I can slow the poison.", next = "heal", when = { ["not"] = { questDone = TODO_QUEST("Need for a Cure") }, class = { "PRIEST", "SHAMAN", "DRUID" } } },
         { text = "I'll see what needs doing.", next = "BUSINESS" },
         { text = "Why do you hunt boars for Kor'ghan?", next = "rh_rituals" },
         { text = "The farm seems quiet, apart from the scorpids.", next = "rh_quiet" },
         { text = "What will you do, once Kor'ghan's lessons are done?", next = "w2after" },
-        { text = "Hold on, Rhinag.", next = "END" },
+        { text = "Hold on, Rhinag.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Need for a Cure") } } },
       },
     },
     sting = {

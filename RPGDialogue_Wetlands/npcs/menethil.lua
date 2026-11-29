@@ -785,7 +785,7 @@ P:NPC {
         { text = "I could conjure you something to drink.", next = "xmage", when = { class = "MAGE" } },
         { text = "You must have had warriors aboard the Wave Mistress.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What's worth hunting around Menethil, Fitzsimmons?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Can your crew's spirits still be set free, Fitzsimmons?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Can your crew's spirits still be set free, Fitzsimmons?", next = "xapala", when = { ["not"] = { questDone = TODO_QUEST("Lifting the Curse") }, class = "PALADIN" } },
         { text = "The bay's spirits are restless. Do you hear them at night?", next = "xdruid", when = { class = "DRUID" } },
         { text = "What would a rogue find worth taking in Menethil, Fitzsimmons?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Do the drowned crews in the bay ever speak to you?", next = "xlock", when = { class = "WARLOCK" } },

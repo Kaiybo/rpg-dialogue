@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Another wanderer in the Crystal Vale. The wind brought you, mortal, whether you know it or not." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Have you brought me the bindings, or only your questions again?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Thunderaan the Windseeker") }, metBefore = true }, text = "You return. Have you brought me the bindings, or only your questions again?" },
     { id = "g_vessel", when = { questActive = TODO_QUEST("Examine the Vessel") }, text = "The vessel of his rebirth! Bring it to me, mortal, and let me look upon it." },
     { id = "g_risen", when = { questDone = TODO_QUEST("Thunderaan the Windseeker") }, text = "I have seen him. I have seen him with my own eyes, and I will never again be the man I was." },
   },
@@ -32,12 +32,14 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Thunderaan the Windseeker") } },
           text = "I am Highlord Demitrian, and I serve one who is older than existence. Thunderaan, Prince of Air, the Windseeker, lies imprisoned by the Firelord, his essence torn in two and bound away from the sky, and I have waited in this desert for the mortal who will set him free." },
         { id = "h_quest", when = { questActive = TODO_QUEST("Thunderaan the Windseeker") },
           text = "I have told you all that I know, mortal. It is you who must find the elementium, and it is you who must destroy the Firelord's corporeal form, and only then will the bindings answer to me." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Thunderaan the Windseeker"), days = 3 } },
           text = "Even in dreams I did not dare foresee that day. He rose, mortal, he rose and the sky answered him, and you struck him down and took his blade, and still I am grateful. Do you understand how strange that is?" },
+        { id = "h_after", when = { questDone = TODO_QUEST("Thunderaan the Windseeker") },
+          text = "I waited half my life in this desert for the one who would free him, and you came, and now the waiting is over. I find I hardly know what to do with my days, mortal, and the wind will not tell me." },
         { id = "h_horde_ally", when = { faction = "Horde" },
           text = "Horde, Alliance, I see neither. The wind does not ask which banner you carry, and neither does the Windseeker, so let us speak as mortals speak to mortals." },
       },
@@ -48,9 +50,9 @@ P:NPC {
       choices = {
         { text = "Who is Thunderaan?", next = "thunderaan" },
         { text = "What are you doing in a Twilight camp?", next = "camp" },
-        { text = "What do you need to free him?", next = "need" },
+        { text = "What do you need to free him?", next = "need", when = { ["not"] = { questDone = TODO_QUEST("Thunderaan the Windseeker") } } },
         { text = "Why would you want an elemental lord freed?", next = "why" },
-        { text = "I have the Bindings of the Windseeker.", next = "bindings", when = { cleared = "Molten Core" } },
+        { text = "I have the Bindings of the Windseeker.", next = "bindings", when = { ["not"] = { questDone = TODO_QUEST("Thunderaan the Windseeker") }, cleared = "Molten Core" } },
         { text = "The spirits of air speak of him too.", next = "shaman", when = { class = "SHAMAN" } },
         { text = "How did you first hear Thunderaan's voice?", next = "w9_voice" },
         { text = "I'll leave you to the wind.", next = "END" },

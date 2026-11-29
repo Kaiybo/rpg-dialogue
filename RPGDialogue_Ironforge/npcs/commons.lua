@@ -378,7 +378,7 @@ P:NPC {
       choices = {
         { text = "What would you want written about druids?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Why study the past?", next = "past" },
-        { text = "Is there a book you're hunting for, Librarian?", next = "titans" },
+        { text = "Is there a book you're hunting for, Librarian?", next = "titans", when = { ["not"] = { questDone = TODO_QUEST("Mythology of the Titans") } } },
         { text = "What happened to the Monastery?", next = "monastery", when = { any = { { heardLine = "mae_paledust.ti_default" }, { questActive = TODO_QUEST("Mythology of the Titans") } } } },
         { text = "I trained at an abbey myself.", next = "abbey", when = { origin = "human_abbey_novice" } },
         { text = "The books you'd lock away interest me most.", next = "k_lock", when = { class = "WARLOCK" } },

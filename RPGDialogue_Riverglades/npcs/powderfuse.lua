@@ -1125,7 +1125,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Table for one, buddy? Every table's for one, since nobody eats here in pairs, and the chowder's only got the one bone in it this week, which I'm calling a special." },
-    { id = "g_menu", text = "It's boar or fish, buddy, same as yesterday, same as forever, and same price, so at least it's consistent." },
+    { id = "g_menu", text = "It's boar or fish, buddy, same as yesterday, same as forever, and same price, so at least it's consistent.", when = { ["not"] = { questDone = TODO_QUEST("A Taste of the Sea") } } },
   },
 
   notice = {
@@ -1137,11 +1137,12 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Fimbo Greasemitz, and welcome to my cafe on the water, buddy! Today we have roast boar and roast fish, and tomorrow, roast boar and roast fish, and I'm dyin' inside, but the prices are very reasonable." },
+        { id = "h_default", key = true, text = "Fimbo Greasemitz, and welcome to my cafe on the water, buddy! Today we have roast boar and roast fish, and tomorrow, roast boar and roast fish, and I'm dyin' inside, but the prices are very reasonable.", when = { ["not"] = { questDone = TODO_QUEST("A Taste of the Sea") } } },
         { id = "h_stew", tags = { "news" }, when = { questActive = TODO_QUEST("A Taste of the Sea") },
           text = "For the stew I need murloc eyes and crab meat off the beaches, buddy. The eyes go in the pan fast, that's the secret, because it keeps the sea in 'em." },
         { id = "h_stew_done", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("A Taste of the Sea"), days = 3 } },
           text = "Seafood stew, on the menu, at two silver a bowl! Three customers tried it and two came back, which is the best return this cafe has ever done." },
+        { id = "h_after", when = { questDone = TODO_QUEST("A Taste of the Sea") }, text = "Fimbo Greasemitz, buddy, and the seafood stew's still on the board at two silver a bowl. Folk actually come back for it now, which I owe to you, so the first bowl's on the house, mostly." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "A fighter! You look hungry, buddy, and hungry is my favourite kind of customer, because hungry doesn't haggle. Boar or fish? I already know your answer." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Do you bless food, buddy? Because my boar could use a miracle, and I can't afford a priest." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter! Please, please tell me you've brought somethin' that isn't boar, because I'll pay good coin for it." },
@@ -1342,20 +1343,21 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Argo Brinewhistle, captain of the finest boat in the port, matey. *hic* Well, the finest boat with a monster problem, which is the only kind of boat I can afford." },
+        { id = "h_default", key = true, text = "Argo Brinewhistle, captain of the finest boat in the port, matey. *hic* Well, the finest boat with a monster problem, which is the only kind of boat I can afford.", when = { ["not"] = { questDone = TODO_QUEST("The Monster Surfaces") } } },
         { id = "h_monster", tags = { "news" }, when = { questActive = TODO_QUEST("The Monster Surfaces") },
           text = "Drop the bait by the fresh wreckage off the murloc islands, matey, not here, out there! When the monster comes up, you take its head for my stern, and I'll pay in rum till you can't stand." },
         { id = "h_done", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("The Monster Surfaces"), days = 3 } },
           text = "Look at 'er, up on my stern! Ugliest, finest figurehead on the whole coast, worth more than the boat, and drinks are on me, again, matey." },
+        { id = "h_after", when = { questDone = TODO_QUEST("The Monster Surfaces") }, text = "Argo Brinewhistle, matey, captain of the only boat on the coast with a sea monster's head on her stern. *hic* Folk row out from the docks just to look at her, and I charge 'em for the privilege." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "A fighter! *hic* You've got the arms for a harpoon, matey, and I've got a harpoon, slightly used, so that's fate, that is." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! *hic* Bless my boat, would you, matey? She's leaky, but she's got a good heart and a very reasonable mooring fee." },
-        { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter! Ever hunted somethin' with more teeth than a shark's grandmother? *hic* I have, matey, and I'm doing it now, on credit." },
+        { id = "h_huntcl", when = { ["not"] = { questDone = TODO_QUEST("The Monster Surfaces") }, class = "HUNTER" }, text = "A hunter! Ever hunted somethin' with more teeth than a shark's grandmother? *hic* I have, matey, and I'm doing it now, on credit." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Whoa, whoa! *hic* Don't sneak up on a sailor, matey, because we throw things, and then we charge you for 'em." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! *hic* Come to save my soul? It's pickled, matey, and probably mortgaged, but you're welcome to try." },
         { id = "h_hpriest", when = { class = "PRIEST", faction = "Horde" }, text = "A Horde priest on my dock! *hic* Never mind, matey, the monster doesn't care who's who, and neither do I, so long as you tip." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage! Can you freeze the sea? *hic* Just a bit, matey, just round my boat? I'd pay you in fish." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Is that a demon? *hic* Can it swim? Because I've got a job for somethin' that swims and bites, matey, and the pay's rum." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! *hic* Turn into a seal and go have a look at my monster for me, would you, matey? I'll make it worth your while, somehow." },
+        { id = "h_druidcl", when = { ["not"] = { questDone = TODO_QUEST("The Monster Surfaces") }, class = "DRUID" }, text = "A druid! *hic* Turn into a seal and go have a look at my monster for me, would you, matey? I'll make it worth your while, somehow." },
       },
       again = { { id = "h_again", text = "What else can I do for you, matey? *hic* Speak up, the rum's wearin' off and that costs money." } },
       choices = {
@@ -1364,14 +1366,14 @@ P:NPC {
         { text = "Tell me about your boat.", next = "boat" },
         { text = "I fish these waters too.", next = "fish", when = { profession = "Fishing" } },
         { text = "The sea spirits around here aren't happy, Argo.", next = "xshaman", when = { class = "SHAMAN" } },
-        { text = "A harpoon ought to kill your monster.", next = "xwarcl", when = { class = "WARRIOR" } },
+        { text = "A harpoon ought to kill your monster.", next = "xwarcl", when = { ["not"] = { questDone = TODO_QUEST("The Monster Surfaces") }, class = "WARRIOR" } },
         { text = "Why does your boat need a blessing?", next = "xapala", when = { class = "PALADIN" } },
         { text = "How do you hunt a sea monster?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Someone must have tried to steal your boat.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Why is your soul pickled, Argo?", next = "xpriest", when = { class = "PRIEST" } },
         { text = "Why would you want the sea frozen?", next = "xmage", when = { class = "MAGE" } },
         { text = "What job would you give my demon, Argo?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "Where would I find your monster?", next = "xdruid", when = { class = "DRUID" } },
+        { text = "Where would I find your monster?", next = "xdruid", when = { ["not"] = { questDone = TODO_QUEST("The Monster Surfaces") }, class = "DRUID" } },
         { text = "Cheers, Argo.", next = "END" },
       },
     },

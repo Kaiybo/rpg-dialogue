@@ -49,7 +49,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I be Hana'zua of the Darkspear, and a scorpid on the plateau taught me a lesson I didn't ask for. I hit him hard, but he hit me harder, and now I lie here waiting to see which of us the loa favor." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Sarkoth") } }, key = true, text = "I be Hana'zua of the Darkspear, and a scorpid on the plateau taught me a lesson I didn't ask for. I hit him hard, but he hit me harder, and now I lie here waiting to see which of us the loa favor." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Sarkoth") },
           text = "You there, {class}! I thought I would die out here with nobody to know it. A scorpid called Sarkoth did this to me on the plateau to the south, and he still be walking around with my honor on his claw." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Sarkoth") },

@@ -52,7 +52,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Talvash del Kissel, jeweler of great renown here in Ironforge. Well, former renown, I suppose, since a competitor's chicanery has left me without a copper to my good-though-currently-sullied name." },
+          text = "Talvash del Kissel, jeweler of great renown here in Ironforge. Well, former renown, I suppose, since a competitor's chicanery has left me without a copper to my good-though-currently-sullied name.", when = { ["not"] = { questDone = TODO_QUEST("Restoring the Necklace") } } },
         { id = "h_necklace", tags = { "news" }, when = { questActive = TODO_QUEST("The Shattered Necklace") },
           text = "Where did you get that? Let me see it. TdK, yes, that's my mark, and that's my setting, and the gems are gone, every one, and so is the paladin who bought it, I suppose." },
         { id = "h_price", tags = { "news" }, when = { questActive = TODO_QUEST("Lore for a Price") },

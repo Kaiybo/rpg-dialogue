@@ -127,7 +127,7 @@ P:NPC {
       lines = {
         { id = "h_druidx", when = { class = "DRUID" },
           text = "You've a kind way with beasts, I'll bet. I could use that; the wolves around here have taken a liking to my supplies." },
-        { id = "h_default", text = "Osgood, the smith. The Guard takes every scrap of iron I've got, and I'm meant to shoe the town's horses with what's left, which is nothing, unless Argus down in Goldshire takes pity on me." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Return to Verner") } }, text = "Osgood, the smith. The Guard takes every scrap of iron I've got, and I'm meant to shoe the town's horses with what's left, which is nothing, unless Argus down in Goldshire takes pity on me." },
         { id = "h_shoes", when = { questBefore = TODO_QUEST("The Price of Shoes") },
           text = "Smith Argus in Goldshire owes me, and he's got iron. If someone carried a note down to him, I might see horseshoes this side of winter." },
         { id = "h_shoes_active", tags = { "news" }, when = { questActive = TODO_QUEST("The Price of Shoes") },
@@ -145,9 +145,9 @@ P:NPC {
         { id = "h_argus", when = { heardLine = "argus.s_default" },
           text = "Argus told you never to let the apprentice near the quench? He learned that from me, though he'll never admit it." },
         { id = "h_horse", when = { metBefore = true }, text = "Shod a grey mare this morning, the best-tempered beast in Lakeshire and better company than most of its people. Don't tell Argus I said anything nice about anything." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. Your beast wouldn't need shoeing, I suppose, which is a mercy, because I've no iron to do it with." },
+        { id = "h_huntcl", when = { ["not"] = { questDone = TODO_QUEST("Return to Verner") }, class = "HUNTER", faction = "Alliance" }, text = "A hunter. Your beast wouldn't need shoeing, I suppose, which is a mercy, because I've no iron to do it with." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. If you've a blessing for horses, mine could use one, because I've stopped naming the foals." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. I'll not ask whether your horse needs shoeing, because I've no iron to shoe it with." },
+        { id = "h_apaladin", when = { ["not"] = { questDone = TODO_QUEST("Return to Verner") }, class = "PALADIN" }, text = "A paladin. I'll not ask whether your horse needs shoeing, because I've no iron to shoe it with." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. My forge is hot and empty; the Guard takes every scrap. Your fire spirits might like it better than I do." },
       },
       again = {

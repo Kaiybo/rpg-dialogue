@@ -1546,7 +1546,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "Oh, hello there. Forgive me if I don't get up, because my legs stopped listening to me somewhere back on the road." },
-    { id = "g_back", when = { metBefore = true }, text = "It's you again. I'm still sitting here, as you can see, though the rock has got no softer." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("A Peon's Burden") }, metBefore = true }, text = "It's you again. I'm still sitting here, as you can see, though the rock has got no softer." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Peon's Burden") }, text = "You're the one who carried my bundle to Grosk! I slept a whole night through after that, and I've not done that since the founding." },
   },
   notice = {
@@ -1574,7 +1574,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Ukor, and I'm only a peon, but I like to be of use. I carried this bundle of food down from Razor Hill for the recruits, and when I got here they told me the valley has plenty." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Peon's Burden") } }, key = true, text = "I am Ukor, and I'm only a peon, but I like to be of use. I carried this bundle of food down from Razor Hill for the recruits, and when I got here they told me the valley has plenty." },
         { id = "h_before", when = { questBefore = TODO_QUEST("A Peon's Burden") },
           text = "You look as though you're leaving the valley. I walked all the way from Razor Hill with this food and nobody here needs it, and I don't think my legs will carry it back to Innkeeper Grosk." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("A Peon's Burden") },
