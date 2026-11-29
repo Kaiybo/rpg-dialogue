@@ -555,7 +555,7 @@ P:NPC {
         { text = "Who buys from you?", next = "buyers" },
         { text = "Let me see your stock.", next = "BUSINESS" },
         { text = "What makes a harpy hard to shoot?", next = "harpies" },
-        { text = "You said there's no smith here. Why not?", next = "smith" },
+        { text = "Why is there no smith at Sun Rock?", next = "smith" },
         { text = "How long does a mountain ash bow take to make?", next = "w5_time" },
         { text = "Farewell, Borand.", next = "END" },
       },

@@ -60,7 +60,7 @@ P:NPC {
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Gordo's Task"), days = 3 } },
           text = "Master said doom weed, not gloom weed? Gordo was close! Doom and gloom is nearly the same word, and us thinks Master should be more clear." },
         { id = "h_doom", when = { questActive = TODO_QUEST("Doom Weed") },
-          text = "You is picking doom weed now? Gordo will stay on the road this time and not help, because Master says Gordo's helping is the problem." },
+          text = "You is picking doom weed now? Gordo will stay on the road this time and not help, because Master says us helping is the problem." },
         { id = "h_forsaken", when = { race = "Scourge" },
           text = "You is stitched back together too, only smaller and neater. Us likes your stitches, they is very tidy." },
         { id = "h_tauren", when = { race = "Tauren" },

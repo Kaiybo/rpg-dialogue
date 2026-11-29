@@ -248,7 +248,7 @@ P:NPC {
         { text = "What wounds do you see here?", next = "wounds" },
         { text = "Where can I learn more after you?", next = "further" },
         { text = "Who are your patients, mostly?", next = "fd_patients" },
-        { text = "You talk about bandages like engineering.", next = "fd_engine" },
+        { text = "Why would a gnome teach bandaging instead of engineering?", next = "fd_engine" },
         { text = "What's the worst wound you've ever patched?", next = "w8_wst" },
         { text = "Thanks, Fremal.", next = "END" },
       },

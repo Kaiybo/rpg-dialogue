@@ -521,7 +521,7 @@ P:NPC {
         { text = "Why must paladins earn their place?", next = "earn" },
         { text = "A conduit for fury? Isn't the Light mercy?", next = "fury" },
         { text = "Who was Captain Bandarion?", next = "garek" },
-        { text = "What's this task you spoke of?", next = "task", when = { questBefore = TODO_QUEST("Light's Justice"), minLevel = 15 } },
+        { text = "Have you a task for someone like me, Morbin?", next = "task", when = { questBefore = TODO_QUEST("Light's Justice"), minLevel = 15 } },
         { text = "Tell me about the Ruins of Lordaeron.", next = "ruins" },
         { text = "I have the limbs.", next = "BUSINESS", when = { questReady = TODO_QUEST("Light's Justice") } },
         { text = "For Lordaeron, Morbin.", next = "END" },

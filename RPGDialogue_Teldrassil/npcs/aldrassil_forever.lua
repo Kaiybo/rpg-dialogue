@@ -202,7 +202,7 @@ P:NPC {
         { text = "Where do the herbs grow?", next = "where" },
         { text = "Does picking harm the tree?", next = "harm" },
         { text = "What do I do with herbs once I have them?", next = "use" },
-        { text = "You talk about them like old friends.", next = "fond" },
+        { text = "Are the herbs like old friends to you, Eleyna?", next = "fond" },
         { text = "Do the plants ever speak to you?", next = "speak", when = { class = "DRUID" } },
         { text = "Nothing like this grows where I'm from.", next = "home", when = { race = { "Human", "Dwarf", "Gnome" } } },
         { text = "Farewell, Eleyna.", next = "END" },

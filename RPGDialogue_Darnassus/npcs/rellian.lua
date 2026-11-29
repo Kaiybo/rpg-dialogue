@@ -54,7 +54,7 @@ P:NPC {
       },
       choices = {
         { text = "What's wrong with the timberlings?", next = "sickness" },
-        { text = "You speak as if you know Denalan well.", next = "denalan" },
+        { text = "How well do you know Denalan, Rellian?", next = "denalan" },
         { text = "Must we really kill them?", next = "cull" },
         { text = "Could the Circle heal them in their dreaming?", next = "druid_r", when = { class = "DRUID" } },
         { text = "I've seen fel moss on the grells and furbolgs too.", next = "felmoss", when = { any = { { questDone = TODO_QUEST("Gnarlpine Corruption") }, { topicKnown = "fel_moss" } } } },

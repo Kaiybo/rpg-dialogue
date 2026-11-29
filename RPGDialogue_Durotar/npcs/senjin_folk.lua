@@ -437,7 +437,7 @@ P:NPC {
         { text = "What makes your gauntlets brutal?", next = "gauntlets" },
         { text = "Why satyr hooves?", next = "hooves", when = { minLevel = 25 } },
         { text = "How do you know Thun'grim Firegaze?", next = "thungrim" },
-        { text = "You say the spirits tell you things?", next = "spirits" },
+        { text = "Do the spirits really tell you things, Ula'elek?", next = "spirits" },
         { text = "I'm a warrior. Make me something worth wearing.", next = "xwar", when = { class = "WARRIOR" } },
         { text = "What's the hardest thing you ever forged?", next = "w2hardest" },
         { text = "I'll come back when I'm ready.", next = "END" },

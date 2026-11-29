@@ -579,7 +579,7 @@ P:NPC {
         { text = "Why does a gnome need a greatsword?", next = "gnome", when = { race = "Gnome", class = "WARRIOR" } },
         { text = "I held a corridor in Gnomeregan.", next = "rearguard", when = { origin = "gnome_rearguard" } },
         { text = "Do you fight the rogues for fun?", next = "rogues", when = { class = "ROGUE" } },
-        { text = "What do you mean, fire in my belly?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Does a mage need anger as well as skill, Ilsa?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Hunters seem too patient to carry anger, Ilsa.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do you see anger in everyone, Ilsa?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do you think priests carry anger, Ilsa?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -898,7 +898,7 @@ P:NPC {
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "I'd like to know what to practise.", next = "practise", when = { class = "WARRIOR" } },
-        { text = "What do you mean by the line?", next = "line" },
+        { text = "Who holds the line, Ander, in your view?", next = "line" },
         { text = "Do you keep count of the recruits who don't come back?", next = "list" },
         { text = "I've learned Defensive Stance. Teach me to hold with it.", next = "ag_defence", when = { class = "WARRIOR", minLevel = 10, maxLevel = 39 } },
         { text = "I've learned Shield Wall, Ander.", next = "ag_wall", when = { class = "WARRIOR", minLevel = 28 } },

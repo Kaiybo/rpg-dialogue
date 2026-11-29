@@ -290,7 +290,7 @@ P:NPC {
       again = { { id = "h_again", text = "What else, boss? Clock's tickin', and every tick costs me a copper, plus interest." }, { id = "h_again2", text = "More questions? Sure, pal, those are free, which is the only free thing on this beach." } },
       choices = {
         { text = "Must you fight the giants, Zorbin?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "You mentioned giants.", next = "b1_1" },
+        { text = "What giants are giving you trouble, Zorbin?", next = "b1_1" },
         { text = "Is your gizmo safe?", next = "b2_1" },
         { text = "Why set up shop here?", next = "b3_1" },
         { text = "I could improve that gizmo.", next = "x_1", when = { race = "Gnome" } },
@@ -709,7 +709,7 @@ P:NPC {
       again = { { id = "h_again", text = "What else? The ruins have waited ten thousand years to tell their story; they can wait while you ask." }, { id = "h_again2", text = "Speak, friend." } },
       choices = {
         { text = "Can the land around the ruins be healed?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "I don't know the ruins you mean.", next = "b1_1" },
+        { text = "Which ruins do you watch over, Angelas?", next = "b1_1" },
         { text = "What is Feathermoon like?", next = "b2_1" },
         { text = "You seem to know these woods well.", next = "b3_1" },
         { text = "Arcane magic needn't be dangerous.", next = "x_1", when = { class = "MAGE" } },

@@ -68,7 +68,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do they call you 'the Lost'?", next = "lost" },
-        { text = "You talk of doom like a man who's seen it.", next = "doom" },
+        { text = "What do you fear is coming, Theldurin?", next = "doom" },
         { text = "What are you guarding out here?", next = "scroll" },
         { text = "This place has the feel of a grave about it.", next = "agmond" },
         { text = "Shouldn't a priest tell you the stone is silent?", next = "xpriest", when = { class = { "PRIEST", "PALADIN" } } },

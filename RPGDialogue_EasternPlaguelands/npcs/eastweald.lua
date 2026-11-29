@@ -170,7 +170,7 @@ P:NPC {
         { text = "Do you blame Dalaran for not stopping the plague?", next = "xmage", when = { class = "MAGE" } },
         { text = "Does a paladin think less of someone who works unseen?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "I'd guess you still hunt these woods, Tirion.", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "Do you mean Eitrigg, Tirion?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
+        { text = "Do you remember an orc named Eitrigg, Tirion?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
         { text = "Does a paladin of the old Hand trust a shaman, Tirion?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "My companion is a paladin. What would you tell them?", next = "xpt_pala", when = { party = { class = "PALADIN" } } },
         { text = "I'll help you, Tirion.", next = "END", reply = "Thank you. The Light, or whatever's left of it in me, will walk with you.", fx = { affinity = 2, align = { light = 1, honor = 1 } } },

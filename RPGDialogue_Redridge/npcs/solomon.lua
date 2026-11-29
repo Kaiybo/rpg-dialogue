@@ -339,7 +339,7 @@ P:NPC {
         { text = "Someone in Stormwind may be reading your letters before the nobles do.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "There's a wizard's tower in the hills. Who holds it now?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Stormwind seems slow to answer your letters, Magistrate.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
-        { text = "Drakkisath is dead, Magistrate. Dragons stood behind the orcs, as you said.", next = "xcl_ubrs", when = { cleared = "Upper Blackrock Spire", faction = "Alliance" } },
+        { text = "Drakkisath is dead, Magistrate. Dragons did stand behind the orcs.", next = "xcl_ubrs", when = { cleared = "Upper Blackrock Spire", faction = "Alliance" } },
         { text = "Who is this other visitor in your record, Magistrate?", next = "xalt_solomon", when = { alt = true } },
         { text = "Your court seems cool toward the night elves.", next = "sol_nelf" },
         { text = "You resent my people, Magistrate. Why?", next = "sol_xnelf", when = { race = "NightElf" } },

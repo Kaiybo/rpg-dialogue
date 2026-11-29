@@ -578,7 +578,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin o' the Forsaken! Well, that's one fer the books, a dead {g:lad|lass} callin' down the Light, an' I'll no' pretend I'm no' curious, but hold yer smitin' till ye're out o' the workshop." },
       },
       choices = {
-        { text = "You sound jealous of Betina's gadget.", next = "dd_gambit", when = { questDone = TODO_QUEST("Dawn's Gambit") } },
+        { text = "Are you jealous of Betina's holy-vapour gadget, Smokey?", next = "dd_gambit", when = { questDone = TODO_QUEST("Dawn's Gambit") } },
         { text = "What does the plague do to the beasts out here?", next = "druid_q", when = { class = "DRUID" } },
         { text = "That compound smells dreadful.", next = "compound" },
         { text = "I'd guess they call you Smokey for a reason.", next = "name" },

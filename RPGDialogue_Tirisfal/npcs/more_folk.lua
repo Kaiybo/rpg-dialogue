@@ -370,7 +370,7 @@ P:NPC {
       },
     },
     wentback = {
-      lines = { { id = "wb_default", text = "I did, and it is the truth. Not everyone who wakes in the Shadow Grave wants what they wake to, and a few of them walk back to the earth and ask to be let lie, and the Dark Lady does not chain them the way the Lich King would have." } },
+      lines = { { id = "wb_default", text = "They do, and it is the truth. Not everyone who wakes in the Shadow Grave wants what they wake to, and a few of them walk back to the earth and ask to be let lie, and the Dark Lady does not chain them the way the Lich King would have." } },
       choices = {
         { text = "And you put them in your crypt.", next = "wentback2" },
         { text = "Something else.", next = "BACK" },
@@ -421,7 +421,7 @@ P:NPC {
         { text = "What's inside the crypt?", next = "crypt" },
         { text = "What do the living think of us?", next = "judged" },
         { text = "Who else keeps this graveyard?", next = "others" },
-        { text = "You said some rose and went back down.", next = "wentback" },
+        { text = "Do any of the risen ever go back into the ground?", next = "wentback" },
         { text = "This graveyard is busier than most towns.", next = "yard" },
         { text = "I remember being buried here, Caretaker.", next = "buried", when = { race = "Scourge" } },
         { text = "What do people say when they first rise?", next = "w3_words" },
@@ -1558,7 +1558,7 @@ P:NPC {
       },
     },
     barley = {
-      lines = { { id = "ba_default", text = "I did, on a good piece of land that drained well and caught the morning sun. It's all grey stubble now, and the last time I walked out to look at it there were duskbats roosting in what's left of my barn." } },
+      lines = { { id = "ba_default", text = "Barley, out past the Brightwater, on a good piece of land that drained well and caught the morning sun. It's all grey stubble now, and the last time I walked out to look at it there were duskbats roosting in what's left of my barn." } },
       choices = {
         { text = "A farmer should say plainly which mushrooms will kill the living.", next = "BACK", reply = "I do, every time. The Warchief's folk are our allies, and I'll not poison them by accident.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Let the living learn which ones are poison. It's not your concern.", next = "BACK", reply = "It's my concern when the Deathguard come asking why an orc fell over in the square. I'll warn them.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -1611,7 +1611,7 @@ P:NPC {
         { text = "Let me see the basket.", next = "BUSINESS" },
         { text = "Why mushrooms?", next = "why" },
         { text = "You wander a lot for a farmer.", next = "wander" },
-        { text = "You farmed barley out past Brightwater, you said.", next = "barley" },
+        { text = "What did you grow, Hamlin, before the mushrooms?", next = "barley" },
         { text = "Tell me about this cellar of yours.", next = "cellar" },
         { text = "Half the farms out there still have farmers on them.", next = "farmers", when = { minLevel = 5 } },
         { text = "Which of these would a living person enjoy most?", next = "w3_tasty" },

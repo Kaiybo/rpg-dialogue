@@ -613,7 +613,7 @@ P:NPC {
         { text = "Who buys fish in a forest of the dead?", next = "buyers" },
         { text = "Does the lake give up anything besides fish?", next = "haul", when = { profession = "Fishing" } },
         { text = "Does anything live in Lordamere besides fish?", next = "d2_deep" },
-        { text = "You keep your trade small on purpose, you said.", next = "d2_small" },
+        { text = "Why keep your trade so small, Killian?", next = "d2_small" },
         { text = "Living fishermen don't last long on this shore, I'd guess.", next = "d2_living", when = { race = { "Orc", "Troll", "Tauren" } } },
         { text = "I'll leave you to your lines.", next = "END" },
       },

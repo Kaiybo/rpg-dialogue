@@ -1205,7 +1205,7 @@ P:NPC {
       choices = {
         { text = "Tell me about the biggest fish.", next = "fish" },
         { text = "I'd bet there are monsters in the sea.", next = "monsters" },
-        { text = "You keep talking about Adam.", next = "adam" },
+        { text = "Who's Adam, Billy?", next = "adam" },
         { text = "Want to see a real hunter's beast, Billy?", next = "pet", when = { class = "HUNTER", pet = { type = "Beast" } } },
         { text = "Why do you want to sneak up on Adam?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "What if I conjured you a fish, Billy?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },

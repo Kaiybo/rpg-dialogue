@@ -745,7 +745,7 @@ P:NPC {
         { text = "Could a druid hold a line beside your warriors, Tarshaw?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Train me, Tarshaw.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "How do I keep the beast off our shaman?", next = "w_taunt", when = { class = "WARRIOR", minLevel = 10 } },
-        { text = "The Kul Tirans at Tiragarde fight in lines, you said.", next = "w_kul", when = { class = "WARRIOR" } },
+        { text = "How do the Kul Tirans at Tiragarde Keep fight?", next = "w_kul", when = { class = "WARRIOR" } },
         { text = "Those scars have a story behind them.", next = "scars" },
         { text = "What makes a good warrior?", next = "good" },
         { text = "Warriors and rogues can't fight well together.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },

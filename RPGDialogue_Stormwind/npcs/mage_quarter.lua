@@ -278,7 +278,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. Questions are the beginning of every discipline." },
       },
       choices = {
-        { text = "What do you mean, magic burns?", next = "burn" },
+        { text = "Is magic truly so dangerous, Master Dumas?", next = "burn" },
         { text = "I've heard of Archmage Xylem.", next = "xylem", when = { any = { { questActive = TODO_QUEST("Magecraft") }, { questDone = TODO_QUEST("Magecraft") }, { heardLine = "maginor.h_magecraft" } } } },
         { text = "Tell me about the Wizard's Sanctum.", next = "sanctum" },
         { text = "I'm not sure what a mage of my level should study.", next = "mage", when = { class = "MAGE" } },
@@ -318,7 +318,7 @@ P:NPC {
       },
     },
     burn = {
-      lines = { { id = "b_default", text = "Precisely what I say. Magic is a current, and it runs through everything; I wrote a book on the flows of it, which three people have read. Draw on it without discipline and it draws on you, and I've buried students who didn't believe me." } },
+      lines = { { id = "b_default", text = "It is. Magic is a current, and it runs through everything; I wrote a book on the flows of it, which three people have read. Draw on it without discipline and it draws on you, and I've buried students who didn't believe me." } },
       choices = {
         { text = "Then magic should be tightly controlled.", next = "burn_control", fx = { align = { order = 1 } } },
         { text = "Anyone should be free to learn it.", next = "burn_control", fx = { align = { order = -1 } } },
@@ -1434,7 +1434,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm ready for whatever comes next, Ursula.", next = "BUSINESS", when = { class = "WARLOCK" } },
-        { text = "What do you mean, corrupts the weak?", next = "weak" },
+        { text = "Does the arcane truly corrupt only the weak?", next = "weak" },
         { text = "Have you ever lost a student?", next = "student" },
         { text = "What should I be bleeding for next, Ursula?", next = "practise", when = { class = "WARLOCK" } },
         { text = "Is the power worth what it costs?", next = "price", when = { class = "WARLOCK" } },

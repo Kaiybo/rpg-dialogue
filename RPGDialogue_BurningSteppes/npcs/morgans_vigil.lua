@@ -835,7 +835,7 @@ P:NPC {
         { text = "How do you see the Blackrock orcs, Helendis?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Why did you come so far from Kalimdor?", next = "xpt_kaldorei", when = { party = { race = "NightElf" }, faction = "Alliance" } },
         { text = "What do you make of humans, Helendis?", next = "hu_view" },
-        { text = "You speak of us like mayflies, Helendis.", next = "hu_x", when = { race = "Human", ["not"] = { npcFlagBefore = "helendis_human_soft" } } },
+        { text = "Do humans seem like mayflies to you, Helendis?", next = "hu_x", when = { race = "Human", ["not"] = { npcFlagBefore = "helendis_human_soft" } } },
         { text = "Elune keep you, Helendis.", next = "END" },
       },
     },

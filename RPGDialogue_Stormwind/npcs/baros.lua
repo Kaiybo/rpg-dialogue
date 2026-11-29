@@ -344,7 +344,7 @@ P:NPC {
         { id = "h_again2", text = "Go on; the plans will keep, as they always do." },
       },
       choices = {
-        { text = "You sound as if you knew VanCleef.", next = "edwin", when = { any = { { deed = "dungeon:The Deadmines" }, { questActive = TODO_QUEST("The Unsent Letter") }, { heardLine = "gryan.l_known" } } } },
+        { text = "Did you know Edwin VanCleef well, Baros?", next = "edwin", when = { any = { { deed = "dungeon:The Deadmines" }, { questActive = TODO_QUEST("The Unsent Letter") }, { heardLine = "gryan.l_known" } } } },
         { text = "Tell me about the city.", next = "city" },
         { text = "You don't sound like you were born in the city.", next = "farm" },
         { text = "My family farmed Westfall too.", next = "westfall_kin", when = { origin = "human_westfall_farmhand" } },

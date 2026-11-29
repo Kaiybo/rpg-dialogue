@@ -146,7 +146,7 @@ P:NPC {
         { text = "You'd speak with someone like me, Your Grace?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Why should a paladin keep quiet at court, Your Grace?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What do the nobles mutter about the kaldorei, Your Grace?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "What would you say of me, Bishop, if not for the Church?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "Speaking for yourself, Bishop, what do you make of shamans?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'll leave you to your petitions.", next = "END" },
       },
     },

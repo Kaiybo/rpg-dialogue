@@ -240,7 +240,7 @@ P:NPC {
         { text = "What did you see in that shield?", next = "shield" },
         { text = "How did you end up in Theramore?", next = "how" },
         { text = "That harbor crane leans badly to one side.", next = "crane" },
-        { text = "Show me those schematics you mentioned.", next = "schematics", when = { profession = "Engineering" } },
+        { text = "I'm an engineer too. Have you any schematics worth seeing?", next = "schematics", when = { profession = "Engineering" } },
         { text = "Do you miss Khaz Modan out here?", next = "khaz", when = { race = { "Gnome", "Dwarf" } } },
         { text = "Good luck with the boredom, Caz.", next = "END" },
       },

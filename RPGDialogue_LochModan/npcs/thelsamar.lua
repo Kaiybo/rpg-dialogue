@@ -327,7 +327,7 @@ P:NPC {
         { text = "Those carts are behind me, Mountaineer. Mostly.", next = "xorig_smug", when = { origin = "dwarf_loch_smuggler" } },
         { text = "Kin should look after kin, Kadrell. What do you need?", next = "dw_kin", when = { race = "Dwarf" } },
         { text = "What do you make of humans, Mountaineer?", next = "hu_view" },
-        { text = "You talk as if Stormwind abandoned you, Mountaineer.", next = "hu_x", when = { race = "Human", ["not"] = { npcFlagBefore = "kadrell_human_soft" } } },
+        { text = "Do you feel Stormwind abandoned Loch Modan, Mountaineer?", next = "hu_x", when = { race = "Human", ["not"] = { npcFlagBefore = "kadrell_human_soft" } } },
         { text = "Thanks, Kadrell.", next = "END" },
       },
     },

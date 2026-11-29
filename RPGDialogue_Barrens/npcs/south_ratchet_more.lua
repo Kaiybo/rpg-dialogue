@@ -49,7 +49,7 @@ P:NPC {
         { text = "Why brew in a goblin town?", next = "ratchet" },
         { text = "What was trogg brew like?", next = "trogg", when = { questDone = TODO_QUEST("Chen's Empty Keg") } },
         { text = "Who drinks your ale, mostly?", next = "drinkers" },
-        { text = "Your mentor got out of a trogg cave alive, you said.", next = "mentor" },
+        { text = "Did your mentor ever get into real trouble, Drohn?", next = "mentor" },
         { text = "What do you brew with, so far from good grain?", next = "w5_grain" },
         { text = "I'll leave you to your barrel.", next = "END" },
       },
@@ -117,7 +117,7 @@ P:NPC {
       choices = { { text = "Thank the tauren, then. Something else.", next = "BACK" } },
     },
     mentor = {
-      lines = { { id = "mn_default", text = "He did, by rolling a barrel of trogg brew into their tunnel and walking out while they fought over it. He used to say it was the only time a bad beer saved a good brewer. He was a dwarf-sized orc with a laugh you could hear from the docks." } },
+      lines = { { id = "mn_default", text = "Once, in a trogg cave, and he got out alive by rolling a barrel of trogg brew into their tunnel and walking out while they fought over it. He used to say it was the only time a bad beer saved a good brewer. He was a dwarf-sized orc with a laugh you could hear from the docks." } },
       choices = {
         { text = "Is he still living?", next = "mentor2" },
         { text = "A barrel's a fine weapon, used right.", next = "mentor2" },

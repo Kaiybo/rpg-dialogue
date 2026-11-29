@@ -65,7 +65,7 @@ P:NPC {
         { text = "Why test anyone at all?", next = "why" },
         { text = "Tell me about the leap.", next = "leap" },
         { text = "Something must come after the tests.", next = "after" },
-        { text = "You said failing teaches the vastness of the Nether?", next = "nether" },
+        { text = "What happens to those who fail your tests, Dorn?", next = "nether" },
         { text = "I took the leap. Why did I live?", next = "lived", when = { questDone = TODO_QUEST("Test of Faith") } },
         { text = "I'm ready to be tested.", next = "BUSINESS" },
         { text = "Why do you live out here in the Nook, alone?", next = "w7_nook" },
@@ -135,7 +135,7 @@ P:NPC {
       choices = { { text = "That's a long road. Something else.", next = "BACK" } },
     },
     nether = {
-      lines = { { id = "n_default", text = "Did I? Then I meant it. Some who come here go on to see places no tauren has a name for, and some only learn how small they are, and both are lessons." } },
+      lines = { { id = "n_default", text = "They learn how vast the Nether is. Some who come here go on to see places no tauren has a name for, and some only learn how small they are, and both are lessons." } },
       choices = {
         { text = "That's not much of an answer.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "I'd rather be the first kind.", next = "BACK", fx = { trait = { brave = 1 } } },

@@ -447,7 +447,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, and I'll answer if I can, while I whittle." },
       },
       choices = {
-        { text = "What do you say to them, when they wake?", next = "wake" },
+        { text = "What do you say to the newly risen, when they wake?", next = "wake" },
         { text = "What was Deathknell, before?", next = "before" },
         { text = "You sound almost fond of the place.", next = "fond" },
         { text = "How old were you when you died?", next = "yold" },

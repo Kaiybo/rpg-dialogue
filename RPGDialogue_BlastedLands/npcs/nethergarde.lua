@@ -1552,7 +1552,7 @@ P:NPC {
       choices = {
         { text = "Why would you lecture me about the Horde?", next = "dd_honor", when = { faction = "Alliance", honorKills = { min = 100 } } },
         { text = "Who do you speak for, Ambassador?", next = "who" },
-        { text = "What do you mean, the wrong enemy?", next = "enemy" },
+        { text = "Who is the real enemy in these lands, Ambassador?", next = "enemy" },
         { text = "What threatens these lands, then?", next = "legion" },
         { text = "The garrison doesn't seem to welcome you here.", next = "garrison" },
         { text = "The Light stands against demons, whoever else does.", next = "priest", when = { class = { "PRIEST", "PALADIN" } } },

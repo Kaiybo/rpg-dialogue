@@ -361,7 +361,7 @@ P:NPC {
         { text = "Troll cooking would put fire in that pot.", next = "x_troll", when = { race = "Troll" } },
         { text = "Does feeding the soldiers feel like holy work, Morgan?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Who goes hungry in Theramore, Morgan?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "You sound as if something like mine has been in your kitchen before, Morgan.", next = "xlock", when = { class = "WARLOCK" } },
+        { text = "Has a warlock's servant ever been in your kitchen, Morgan?", next = "xlock", when = { class = "WARLOCK" } },
         { text = "I'll bring you what the pot needs.", next = "END", fx = { affinity = 2, standing = { theramore = 1 } } },
         { text = "I'd guess thieves raid your kitchen now and then, Morgan.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Do you resent conjured food, Morgan?", next = "xmage", when = { class = "MAGE" } },

@@ -2383,7 +2383,7 @@ P:NPC {
         { text = "Does Mystral Lake's water still serve for potions?", next = "xalch", when = { profession = "Alchemy" } },
         { text = "I can gather for you. What grows near here?", next = "xherb", when = { profession = "Herbalism" } },
         { text = "What's in the bitter tea that keeps them awake?", next = "tea" },
-        { text = "The orcs' road runs right past the Refuge, you said.", next = "road" },
+        { text = "Does the orcs' road run close to the Refuge?", next = "road" },
         { text = "What was your worst accident?", next = "w_worst" },
         { text = "Good brewing, Kylanna.", next = "END" },
       },

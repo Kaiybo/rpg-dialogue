@@ -57,7 +57,7 @@ P:NPC {
         { text = "Can I see that detector's workings?", next = "engineer", when = { profession = "Engineering" } },
         { text = "These ornaments were holy to my people once.", next = "troll", when = { race = "Troll" } },
         { text = "What do you need?", next = "BUSINESS" },
-        { text = "So tell me about this pillar you talk to.", next = "w9_pillar" },
+        { text = "Who keeps you company out here, Marvon?", next = "w9_pillar" },
         { text = "Good luck with the research.", next = "END" },
       },
     },

@@ -3394,7 +3394,7 @@ P:NPC {
         { text = "What does the Highlord want with adventurers?", next = "bolvar" },
         { text = "I served. Where's the army now?", next = "where", when = { origin = "human_city_guard" } },
         { text = "Would you take someone from Lordaeron?", next = "lordaeron", when = { origin = "human_lordaeron_refugee" } },
-        { text = "You say you never forget a name.", next = "e3_names" },
+        { text = "Do you ever forget a recruit's name, Justine?", next = "e3_names" },
         { text = "I'll be on my way, Justine.", next = "END" },
       },
     },
