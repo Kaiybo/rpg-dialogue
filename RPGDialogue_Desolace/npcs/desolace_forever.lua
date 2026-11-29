@@ -53,7 +53,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? Speak." },
-        { id = "h_again2", text = "Ask, ask. I've got nothing but time and hate in this place." },
+        { id = "h_again2", text = "Ask, ask. I got nothin' but time and hate in dis place." },
       },
       choices = {
         { text = "Who are the Hatefury?", next = "hatefury" },

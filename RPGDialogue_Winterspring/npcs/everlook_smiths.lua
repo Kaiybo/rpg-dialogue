@@ -21,7 +21,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "I am Kilram, master of the axe. Da rest of dem just be sharpening sticks." },
     { id = "g_back", when = { metBefore = true }, text = "You be back, mon. Still got all your fingers? Good, you be needin' dem for da axe." },
-    { id = "g_snake", when = { questActive = TODO_QUEST("Snakestone of the Shadow Huntress") }, text = "Vosh'gajin still be breathin' in Blackrock Spire. Every breath she take be one I owe her." },
+    { id = "g_snake", when = { questActive = TODO_QUEST("Snakestone of the Shadow Huntress") }, text = "Vosh'gajin still be breathin' in Blackrock Spire, mon. Every breath she take be one I owe her." },
     { id = "g_done", when = { questDone = TODO_QUEST("Snakestone of the Shadow Huntress") }, text = "Da shadow huntress be dead, and Kilram sleep good now. Knowledge be power, mon, and so be revenge." },
   },
 
@@ -29,7 +29,7 @@ P:NPC {
     { id = "n_troll", cat = "troll", when = { race = "Troll" },
       text = "A troll! Ya know how it is, mon, to be far from da warm sea in all dis snow. Kilram's bones be complainin' every mornin'." },
     { id = "n_smith", cat = "smith", when = { profession = "Blacksmithing" },
-      text = "Ya got da arms of a smith, mon. Ya already be thinkin' about da axe, Kilram can see it in your eyes." },
+      text = "Ya got the arms of a smith, mon. You already be thinkin' about da axe, Kilram can see it in your eyes." },
   },
 
   start = "hello",
@@ -39,7 +39,7 @@ P:NPC {
         { id = "h_dd_seril", when = { questDone = TODO_QUEST("Corruption") },
           text = "Seril's been grinnin' at his anvil like a fool, mon, and he tell me you be de one who took back his plans from dem bone soldiers in Stratholme. A sword still be no axe, but I give you respect for it all de same." },
         { id = "h_default", key = true,
-          text = "I am Kilram, master of da axe, and I teach da way of da axesmith to smiths who be worthy. Da axe be da oldest and da best of weapons, mon, and anybody who tell ya different be sellin' swords or hammers." },
+          text = "I am Kilram, master of da axe, and I teach the way of the axesmith to smiths who be worthy. The axe be the oldest and the best of weapons, mon, and anybody who tell you different be sellin' swords or hammers." },
         { id = "h_smith", when = { profession = "Blacksmithing", questBefore = TODO_QUEST("Snakestone of the Shadow Huntress") },
           text = "Ya want to learn da axe? Den ya do Kilram a favor first. Don't let her beauty fool ya; da shadow huntress Vosh'gajin be deadly and deranged, and she gave me dis scar. Ya can find her in Blackrock Spire." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Snakestone of the Shadow Huntress"), days = 3 } },
@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "ss_default", text = "Kilram be a smith, not a fool. Da Spire be full of orcs and dragons, and Kilram would die on da first stair. So I trade what I know for what I want, and some say dat be cowardly, and some say dat be smart." } },
       choices = {
         { text = "A man should settle his own scores.", next = "BACK", reply = "Hah, you sound like a young one who never lost a brother on a bad hunt, mon. Kilram settled plenty of scores before, and now he be old enough to pick which ones be worth dyin' for.", fx = { align = { honor = 1 } } },
-        { text = "Smart. Let others take the risk.", next = "BACK", reply = "Ya, you understand Kilram, and dat be why he still got both his hands for de anvil. Let de heroes climb dat Spire, and Kilram will sell dem de axes when dey come back down.", fx = { align = { honor = -1 } } },
+        { text = "Smart. Let others take the risk.", next = "BACK", reply = "Ya, you understand Kilram, and dat be why he still got both his hands for the anvil. Let the heroes climb that Spire, and Kilram will sell them the axes when they come back down.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -113,7 +113,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     learn = {
-      lines = { { id = "le_default", text = "Da axesmith's plans, mon: great axes, war axes, and Dawn's Edge, which be da finest axe a mortal smith can make. But ya choose da axe, ya don't choose da sword or da hammer. Seril and Lilith won't teach ya after." } },
+      lines = { { id = "le_default", text = "The axesmith's plans, mon: great axes, war axes, and Dawn's Edge, which be the finest axe a mortal smith can make. But you choose da axe, you don't choose the sword or the hammer. Seril and Lilith won't teach you after." } },
       choices = {
         { text = "I'll choose the axe.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
         { text = "I need to think about it.", next = "BACK", fx = { trait = { cautious = 1 } } },

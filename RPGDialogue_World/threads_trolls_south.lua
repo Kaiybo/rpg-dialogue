@@ -39,7 +39,7 @@ P:Thread {
     {
       id = "b1_gadrin", npc = "gadrin",
       when = { minLevel = 6, faction = "Horde", thread = { id = "darkspear_isles", notBeat = "b1_gadrin" } },
-      text = "You see the isles from the shore there, {class}, close enough to swim if a troll be foolish. Zalazane hold them with our own people, hexed so deep they don't know their mothers, and each one Gadrin can see from here be a Darkspear who still need to be brought home, one way or another.",
+      text = "You see de isles from the shore there, {class}, close enough to swim if a troll be foolish. Zalazane hold them with our own people, hexed so deep they don't know their mothers, and each one Gadrin can see from here be a Darkspear who still need to be brought home, one way or another, mon.",
       fx = { thread = { id = "darkspear_isles", beat = "b1_gadrin", state = "stirring" }, learn = { "echo_isles" } },
     },
     {
@@ -58,7 +58,7 @@ P:Thread {
     {
       id = "b4_gadrin", npc = "gadrin",
       when = { questDone = TODO_QUEST("Zalazane"), thread = { id = "darkspear_isles", notBeat = "b4_gadrin" } },
-      text = "You bring Gadrin his student's head, and the old man thank you for it, but listen to the drums on the isles tonight and tell me if they stop. The hexed still walk out there, {class}, because a curse that deep don't die with the one who cast it, and they still be our people under it.",
+      text = "You bring Gadrin his student's head, and de old man thank you for it, but listen to the drums on the isles tonight and tell me if dey stop. The hexed still walk out there, {class}, because a curse that deep don't die with the one who cast it, and they still be our people under it.",
       fx = { thread = { id = "darkspear_isles", beat = "b4_gadrin", state = "unfolding" } },
     },
     {

@@ -267,6 +267,9 @@ P:Pool {
     { id = "g_dd_deaths", when = { deaths = { min = 20 } }, text = "You look like something the spirit healer sent back with a note pinned to it. Sit by the fire; folk always come in cold after that sort of journey." },
     { id = "g_dd_drowned", when = { deathCause = "drowning" }, text = "You've the look of somebody who came out of the water the hard way. There are dry blankets upstairs and hot cider down here, and I'd start with the cider." },
     { id = "g_room", text = "Room, meal, or both?" },
+    { id = "g_tr_inn1", when = { npcRace = "Troll" }, text = "Room, meal, or both, mon? De fire be warm either way." },
+    { id = "g_tr_inn2", when = { npcRace = "Troll" }, text = "Come in, come in, and sit down before the road eats you up, ya?" },
+    { id = "g_tr_inn3", when = { npcRace = "Troll" }, text = "Welcome, traveler. Dis inn be small, but nobody ever left it hungry." },
     { id = "g_home", when = { homeInn = true }, text = "Welcome home. Your bed's as you left it." },
     { id = "g_away", when = { away = { min = 7, max = 44 } }, text = "Back after {away}, are you? Your room's been let twice since, but there's always another." },
     { id = "g_away_long", when = { away = 45 }, text = "It's been {away}, and I'd stopped keeping an eye on the door for you. Sit down, and tell me where you've been." },
@@ -322,6 +325,8 @@ P:Pool {
   lines = {
     { id = "l_ask", text = "Everyone at my bar has a view on the war these days, and they argue about it louder every night. What's yours, while you're standing there?" },
     { id = "l_default", text = "Warm fire, cold drink, soft bed: pick any two." },
+    { id = "l_tr_inn1", when = { npcRace = "Troll" }, text = "Everybody at my bar got a view on the war these days, mon, and dey argue louder every night. What be yours?" },
+    { id = "l_tr_inn2", when = { npcRace = "Troll" }, text = "Warm fire, cold drink, soft bed, mon: pick any two, and let the loa worry about the third." },
     { id = "l_warlock", when = { class = "WARLOCK" }, text = "Your sort keep odd hours and odder company. Pay up front, and keep the candles away from the curtains." },
     { id = "l_paladin", when = { class = "PALADIN" }, text = "A paladin under my roof! The drunks behave better when one of you is sitting by the fire." },
   },
@@ -401,6 +406,8 @@ P:Pool {
   id = "vendor", role = "vendor",
   greetings = {
     { id = "g_buying", text = "Buying or selling?" },
+    { id = "g_tr_ven1", when = { npcRace = "Troll" }, text = "Buyin' or sellin', mon?" },
+    { id = "g_tr_ven2", when = { npcRace = "Troll" }, text = "Come, look, and touch nothin' you don't mean to pay for, ya?" },
     { id = "g_rich", when = { money = { min = 1000000 } }, text = "Ah, a customer with weight in their purse." },
     { id = "g_away", when = { away = 7 }, text = "Back after {away}? The stock's changed a little since, so have a look." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Word is you've a pleasant way of talking. Good; I like a customer with manners." },
@@ -420,6 +427,8 @@ P:Pool {
     hello = {
       lines = {
         { id = "l_default", text = "Everything's priced fair, mostly." },
+        { id = "l_tr_ven1", when = { npcRace = "Troll" }, text = "Everything here be priced fair, mon. Mostly." },
+        { id = "l_tr_ven2", when = { npcRace = "Troll" }, text = "I got a little of everything and a lot of nothin' you need, ya. Have a look anyway." },
         { id = "l_poor", when = { money = { max = 100 } }, text = "Your purse sounds a bit light from here, friend, but look all you like, because looking's free and I've a good memory for faces that come back." },
         { id = "l_rogue", when = { class = "ROGUE" }, text = "Look with your eyes, if you please, and keep your hands where I can see them. Nothing personal; I say it to all your sort." },
       },
@@ -697,6 +706,8 @@ P:Pool {
     { id = "yg0", text = "Back for more, are you? Good. Let's see what you've forgotten since last time." },
     { id = "yg1", when = { band = "Greenhorn" }, text = "You're green yet, but everyone is once. Stand up straight and pay attention." },
     { id = "g_ready", text = "Ready to learn something?" },
+    { id = "g_tr_trn1", when = { npcRace = "Troll" }, text = "Ready to learn somethin', mon?" },
+    { id = "g_tr_trn2", when = { npcRace = "Troll" }, text = "Back again, ya? Good. Let's see what you forgot since last time." },
     { id = "g_away", when = { away = 7 }, text = "You've been away {away}. Let's see whether you've kept up your practice." },
     { id = "g_since", when = { levelsSince = 6 }, text = "You've come on a long way since I last taught you. Let's see what's left for me to show you." },
   },

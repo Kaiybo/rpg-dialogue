@@ -34,7 +34,7 @@ P:NPC {
       lines = {
         { id = "hum_v_default", text = "Humans? They swim like rocks, mon, all armor and no sense! I seen Kul Tiran sailors go over the side in the old days, and they sink before they even finish yelling." },
         { id = "hum_v_troll", when = { race = "Troll" },
-          text = "You remember the isles, eh, cousin? The Kul Tiran sailors went over the side in their armor and sank before they even finish yelling, and we laughed all the way to the reef." },
+          text = "You remember de isles, eh, cousin? The Kul Tiran sailors went over the side in dey armor and sank before they even finish yellin', and we laughed all the way to the reef." },
       },
       choices = {
         { text = "You fought them on the Echo Isles?", next = "hu_stance" },

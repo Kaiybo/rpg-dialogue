@@ -313,9 +313,9 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Bags, friend! I got de best bags for you, de ones with extra room!" },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bags. Pay, take, go." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bags, mon. Pay, take, go." },
     { id = "g_default", text = "Bags, mon, bags and sacks! You never got enough room for all your loot, trust me." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Your bags be full already, I bet." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again! Your bags be full already, I bet, mon." },
     { id = "g_low", when = { maxLevel = 14 }, text = "Hey, mon, you be new on dis road, I can tell by how little you carry. Dat changes fast out here, so buy de bag before you need it." },
     { id = "g_away", when = { away = 14 }, text = "Look who came back down de Gold Road! I kept your gossip warm, mon, dere be a whole season of it." },
   },
@@ -335,9 +335,9 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? Kalyimah got bags to sell an' all day to sell dem." },
-        { id = "h_again2", text = "Ask, ask, I love to talk." },
+        { id = "h_again2", text = "Ask, ask, mon. I love to talk." },
         { id = "h_again3", text = "You got more to ask, I got more to tell. Dat be a good trade, mon, and it costs you nothin'." },
-        { id = "h_again4", text = "Keep talkin', keep talkin'. A quiet stall be a poor stall." },
+        { id = "h_again4", text = "Keep talkin', keep talkin'. A quiet stall be a poor stall, ya know." },
       },
       choices = {
         { text = "A good bag is a traveler's best friend.", next = "BACK", reply = "It be, mon! You understand.", fx = { align = { order = 1 } } },
@@ -355,7 +355,7 @@ P:NPC {
       },
     },
     w5_left = {
-      lines = { { id = "w5_left_l", text = "Ah, dat be de sad corner, mon. Folk leave a sack wit' me while dey go to de Wailing Caverns or down de road to Ratchet, and some of dem never come back for it. I got six bags in dat corner, an' one be from last summer." } },
+      lines = { { id = "w5_left_l", text = "Ah, dat be the sad corner, mon. Folk leave a sack with me while they go to the Wailing Caverns or down the road to Ratchet, and some of dem never come back for it. I got six bags in that corner, an' one be from last summer." } },
       choices = {
         { text = "Have you looked inside them?", next = "w5_left2" },
         { text = "Something else.", next = "BACK" },
@@ -2149,7 +2149,7 @@ P:NPC {
     third = "{name} met Kil'hala, the troll tailoring trainer at the Crossroads.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend! Your seams be good now. Come, I teach you somethin' new." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend! Your seams be good now. Come, I teach you somethin' new, mon." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hold still. Dat seam be terrible. Who sewed it?" },
     { id = "g_default", text = "Hold still, mon, let me look at dat seam. Who sewed dis for you, a kodo? Come, sit, I teach you to do better." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "Ah, you sew. Show me your hands. Good, you got de needle scars, so you been doing it and not just talking." },
@@ -2174,8 +2174,8 @@ P:NPC {
         { id = "h_again3", text = "Go on. I got an eye on de needle and an ear for you." },
       },
       choices = {
-        { text = "A good seam takes patience.", next = "BACK", reply = "Dat be da whole secret, mon. Rush a seam and it rush apart on ya.", fx = { align = { order = 1 } } },
-        { text = "A seam is a seam.", next = "BACK", reply = "Den sew it yourself.", fx = { align = { order = -1 } } },
+        { text = "A good seam takes patience.", next = "BACK", reply = "That be the whole secret, mon. Rush a seam and it rush apart on you.", fx = { align = { order = 1 } } },
+        { text = "A seam is a seam.", next = "BACK", reply = "Den sew it yourself, mon.", fx = { align = { order = -1 } } },
         { text = "Teach me tailoring.", next = "BUSINESS" },
         { text = "What does a troll tailor make of orc clothing?", next = "orcs" },
         { text = "Where do you get cloth out here?", next = "cloth" },
@@ -2248,7 +2248,7 @@ P:NPC {
       choices = { { text = "Like at home. Something else.", next = "BACK" } },
     },
     first = {
-      lines = { { id = "fi_default", text = "To sit still. Most of dem come to me straight off de road wit' blood still on dem and dey can't sit for de length of one seam. Once dey can sit, I teach de bandage, because everybody in de Barrens needs bandages before dey need a shirt." } },
+      lines = { { id = "fi_default", text = "To sit still. Most of dem come to me straight off the road with blood still on them, and they can't sit for the length of one seam. Once dey can sit, I teach the bandage, because everybody in the Barrens needs bandages before they need a shirt." } },
       choices = {
         { text = "Sitting still is harder than it sounds.", next = "first2" },
         { text = "And after bandages?", next = "first2" },
@@ -2261,10 +2261,10 @@ P:NPC {
     },
   },
   topics = {
-    advice = { { id = "tp_ad", text = "Sew it twice, mon. De second seam be de one dat holds when de first one's thinking about it." } },
-    centaur = { { id = "tp_centaur", text = "Dey wear harness and nothing else. Good linen in de harness, though, I'll give dem dat." } },
+    advice = { { id = "tp_ad", text = "Sew it twice, mon. The second seam be the one that holds when the first one's thinkin' about it." } },
+    centaur = { { id = "tp_centaur", text = "Dey wear harness and nothin' else. Good linen in the harness, though, I'll give them that." } },
     echo_isles = { { id = "tp_isles", text = "My mother dyed cloth dere wit' a blue shell you can't find on dis coast. I've looked." } },
-    thrall = { { id = "tp_thrall", text = "He dresses plain for a chief. Black plate and a wolf skin. I'd not change it, it suits what he is." } },
+    thrall = { { id = "tp_thrall", text = "He dress plain for a chief, mon. Black plate an' a wolf skin. I'd not change it, for it suit what he is." } },
     quilboar = { { id = "tp_quilboar", text = "Dey weave thorn into everything dey wear. It's clever, and it's murder to unpick." } },
     _none = { { id = "tp_none", text = "Can't say, mon. If it don't hang on a body, I've not studied it." } },
   },
@@ -2284,7 +2284,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend. De shade be yours as long as you like." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Thread, vials, salt. Take your time, but buy." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Thread, vials, salt. Take your time, mon, but buy." },
     { id = "g_default", text = "Thread, vials, salt, spices and tools. Take your time, mon, de shade's free and I'm not going anywhere." },
     { id = "g_craft", when = { profession = { "Tailoring", "Alchemy", "Cooking", "Leatherworking", "Engineering", "Blacksmithing" } }, text = "You work a trade, I can see it. Good. Tell me which, and I'll tell you what everybody else in your trade bought dis week." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. I marked you coming in de east gate, and you look worse dan when you left." },
@@ -2309,7 +2309,7 @@ P:NPC {
       },
       choices = {
         { text = "A fair trade benefits both sides.", next = "BACK", reply = "Ya, mon. Both sides walk away smilin', and both come back next caravan.", fx = { align = { honor = 1 } } },
-        { text = "Trading is about getting the best deal.", next = "BACK", reply = "Den get it somewhere else.", fx = { align = { honor = -1 } } },
+        { text = "Trading is about getting the best deal.", next = "BACK", reply = "Den get it somewhere else, mon.", fx = { align = { honor = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "What do you learn from what people buy?", next = "buy" },
         { text = "You watch the gates as closely as the guards.", next = "gates" },
@@ -2409,7 +2409,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Watch what people carry out of a town. It tells you where dey think dey're going." } },
     oases = { { id = "tp_oases", text = "Too green, mon. Everybody who comes back from dem says de same, and den buys vials to prove it." } },
     centaur = { { id = "tp_centaur", text = "De Kolkar be north and west, and closer every month. I count de wounded, and de count goes one way." } },
-    quilboar = { { id = "tp_quilboar", text = "Razormane to de east, Bristleback to de south. Dey raid de farms and leave de town, so far." } },
+    quilboar = { { id = "tp_quilboar", text = "Razormane to the east, Bristleback to the south. Dey raid the farms and leave the town alone, so far." } },
     thrall = { { id = "tp_thrall", text = "He put dis town where four roads meet and told Thork to hold it. Easy to say from Orgrimmar." } },
     _none = { { id = "tp_none", text = "Dat didn't come past my mat, mon, so I can't tell you." } },
   },

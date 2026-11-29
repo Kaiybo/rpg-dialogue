@@ -1350,7 +1350,7 @@ P:NPC {
       lines = { { id = "y_alliance_d", text = "Dere be a dwarf rifleman on de next dune who keep wavin' at me, mon. I wave back. My sergeant say I be a fool and he gonna shoot me one day. What you think, wave or not?" } },
       choices = {
         { text = "Wave. Bugs are the enemy here.", next = "BACK", reply = "Ya, mon! I keep wavin'.", fx = { align = { light = 1 } } },
-        { text = "Don't. He's still Alliance.", next = "BACK", reply = "Hmph. Maybe. But he got a nice hat.", fx = { align = { light = -1 } } },
+        { text = "Don't. He's still Alliance.", next = "BACK", reply = "Hmph. Maybe, mon. But he got a nice hat.", fx = { align = { light = -1 } } },
       },
     },
     y_loa = {
@@ -1361,7 +1361,7 @@ P:NPC {
   topics = {
     echo_isles = { { id = "tp_xecho_isles", text = "Home, before Zalazane. Coconuts and sea, and no bugs." } },
     orgrimmar_legion = { { id = "tp_xorgrimmar_legion", text = "De Legion be Orgrimmar's own. We fight where Thrall sends us." } },
-    hive_regal = { { id = "y_tp_hr", text = "Hive'Regal be de big one, mon. De bugs dere march like soldiers." } },
+    hive_regal = { { id = "y_tp_hr", text = "Hive'Regal be the big one, mon. The bugs dere march like soldiers." } },
     zalazane = { { id = "y_tp_zal", text = "Zalazane got my sister. One day I throw an axe at him, mon." } },
     silithid = { { id = "y_tp_silithid", text = "Bugs be bugs, mon. Hit de joints and dey fall over." } },
     _none = { { id = "tp_none", text = "I don't know, mon. I just throw de axes." } } },
@@ -1907,7 +1907,7 @@ P:NPC {
     },
 
     w9_odd2 = {
-      lines = { { id = "w9_odd2_d", text = "De rockets went to de Legion, and two of dem went off in de crates on de way, so now de Legion got one less wagon. De fingers I gave back, mon, very politely, and I wash my hands every time I think about it." } },
+      lines = { { id = "w9_odd2_d", text = "The rockets went to the Legion, and two of dem went off in the crates on the way, so now the Legion got one less wagon. The fingers I gave back, mon, very politely, and I wash my hands every time I think about it." } },
       choices = {
         { text = "The Horde's generosity has strange shapes.", next = "BACK", reply = "Ya, mon, and I count every one of dem." },
         { text = "Something else.", next = "BACK" },
@@ -1967,7 +1967,7 @@ P:NPC {
       },
     },
     xshaman = {
-      lines = { { id = "xxshaman_d", text = "De spirits be restless, mon, dey say somethin' old be waking under de sand. Listen to dem close, and tell me if dey say when de gates will open." } },
+      lines = { { id = "xxshaman_d", text = "The spirits be restless, mon, dey say somethin' old be wakin' under the sand. Listen to them close, and tell me if they say when the gates will open." } },
       choices = {
         { text = "Something else.", next = "BACK" },
       },

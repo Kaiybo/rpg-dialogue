@@ -234,11 +234,11 @@ P:NPC {
         { id = "h_default", key = true,
           text = "We been tryin' ta leave dis mountain many a time, but we keep gettin' pulled back ta defend our brothas an' sistas. Our defenses be dwindlin', an' it be time we get ta restockin', startin' wit' arrows. Lots an' lots o' dem." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Feathers in Flight") },
-          text = "Dem big white owls in da valley, mon, dey got da long feathers for straight shootin'. Bring me a bundle an' da camp be shootin' straight again." },
+          text = "Dem big white owls in the valley, mon, they got the long feathers for straight shootin'. Bring me a bundle an' the camp be shootin' straight again." },
         { id = "h_done", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Feathers in Flight"), days = 3 } },
-          text = "Da fletchers been busy since ya brought dem feathers, an' da quivers be full for da first time in weeks. Ya did good, mon." },
+          text = "The fletchers been busy since you brought dem feathers, an' the quivers be full for the first time in weeks. You did good, mon." },
         { id = "h_tauren", when = { race = "Tauren" },
-          text = "A tauren, up in da cold. Ya people be friends o' da trees, so maybe ya can tell da trees we ain't here ta hurt nobody." },
+          text = "A tauren, up in da cold. Your people be friends of the trees, so maybe you can tell them we ain't here to hurt nobody." },
         { id = "h_forsaken", when = { race = "Scourge" },
           text = "A Forsaken, eh? Da dead walkin' to da west ain't so friendly as you, so don't go wanderin' dat way alone." },
       },
@@ -282,7 +282,7 @@ P:NPC {
     },
     threat = {
       lines = {
-        { id = "t_default", text = "Demons from Dae'gun, mostly, an' da dead from da west, an' sometimes da plants, if ya believe it. Dis mountain be fightin' everybody, mon, an' we just happen ta be standin' in da middle." },
+        { id = "t_default", text = "Demons from Dae'gun, mostly, an' the dead from the west, an' sometimes the plants, if you believe it. Dis mountain be fightin' everybody, mon, and we just happen to be standin' in the middle." },
       },
       choices = {
         { text = "Does anyone else hunt those demons?", next = "threat_yashiro" },
@@ -315,11 +315,11 @@ P:NPC {
       },
     },
     fletch2 = {
-      lines = { { id = "fl2_default", text = "Who knows, mon? But da young ones learn da songs while dey learn da arrows, an' dat way nothin' gets lost up here in da cold. A camp dat forgets its songs be just a bunch o' tired trolls wit' sticks." } },
+      lines = { { id = "fl2_default", text = "Who knows, mon? But the young ones learn the songs while they learn the arrows, an' that way nothin' gets lost up here in da cold. A camp that forgets its songs be just a bunch of tired trolls with sticks." } },
       choices = { { text = "Then keep singing. Something else.", next = "BACK" } },
     },
     came = {
-      lines = { { id = "cm_default", text = "Orders, mon, an' bad luck. We was sent ta watch da demons on da mountain an' report back, an' den da demons decided ta watch us back. Every time we try ta go, da mountain find a new way ta keep us, like it be lonely." } },
+      lines = { { id = "cm_default", text = "Orders, mon, an' bad luck. We was sent to watch the demons on the mountain and report back, an' den the demons decided to watch us back. Every time we try to go, the mountain find a new way to keep us, like it be lonely." } },
       choices = {
         { text = "Who sent you?", next = "came2" },
         { text = "The mountain doesn't seem to want anyone to leave.", next = "came2" },
@@ -337,7 +337,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_bg", text = "Darkspear, born on da islands, now freezin' on a mountain. Life be funny dat way, mon." } },
-    advice = { { id = "tp_ad", text = "Keep ya quiver full an' ya back ta da fire. Dat be all da wisdom I got." } },
+    advice = { { id = "tp_ad", text = "Keep your quiver full an' your back to the fire, mon. That be all the wisdom I got." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin be our chieftain, mon, and he don't send his Darkspear anywhere for nothin'. If he says freeze on a mountain, I freeze on a mountain." } },
     thrall = { { id = "tp_thrall", text = "Thrall saved de Darkspear when de sea witch and de murlocs nearly finished us. I owe him, even if I be owin' him from up here in de snow." } },
     echo_isles = { { id = "tp_echo_isles", text = "I miss da Echo Isles, mon, da warm water and da sun on my back. Up here, my back don't even remember what sun be." } },

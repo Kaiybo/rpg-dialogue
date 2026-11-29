@@ -656,7 +656,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Every weapon got a spirit, mon. Yours be grumpy, like you." },
     { id = "g_hi", text = "Every weapon got a spirit in it, mon, and some of them be sulking. Come and see." },
     { id = "g_troll", when = { race = "Troll" }, text = "A Darkspear! Good, you already know a spear be better than an axe, whatever the orcs say." },
-    { id = "g_back", when = { metBefore = true }, text = "You come back, and you brought that weapon with you again. It looks a little happier this time." },
+    { id = "g_back", when = { metBefore = true }, text = "You come back, and you brought that weapon with you again. It look a little happier dis time." },
     { id = "g_orc", when = { race = "Orc" }, text = "An orc come to ask the troll about weapons, eh? Don't worry, I won't tell Sayoc." },
   },
   notice = {
@@ -667,7 +667,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Hanashi, weapon master, and I teach the weapons the orcs forget about. A staff or a thrown blade saved more Darkspear on the islands than any axe ever did." },
+        { id = "h_default", key = true, text = "I be Hanashi, weapon master, and I teach the weapons the orcs forget about. A staff or a thrown blade saved more Darkspear on the islands than any axe ever did." },
         { id = "h_tauren", when = { race = "Tauren" }, text = "Hanashi, and you be a tauren, so you'll want to learn the staff or the mace, I think. Your people swing slow but hard, and that be no bad thing." },
         { id = "h_shaman", when = { class = "SHAMAN" }, text = "Hanashi, and you be a shaman, so you already hear the spirits in the stone and the wind. The spirit in your mace be quieter than those, but it be there if you listen." },
       },
@@ -698,7 +698,7 @@ P:NPC {
       },
     },
     islands = {
-      lines = { { id = "is_default", text = "Hard, and then very hard, because the murlocs came and the sea witch came after them. We learned to fight with anything we could hold, and the ones who couldn't learn didn't come to Durotar with us." } },
+      lines = { { id = "is_default", text = "Hard, mon, and then very hard, because the murlocs come and the sea witch come after dem. We learned to fight with anything we could hold, and the ones who couldn't learn didn't come to Durotar with us." } },
       choices = {
         { text = "You must miss the Echo Isles.", next = "islands_miss" },
         { text = "Something else.", next = "BACK" },
@@ -729,7 +729,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     sayoc = {
-      lines = { { id = "sa_default", text = "Sayoc thinks I'm a soft old troll who talks to sticks, and he tells me so every evening by the practice dummies. But I seen him whisper to that axe of his when he oils it, so I know better." } },
+      lines = { { id = "sa_default", text = "Sayoc tink I be a soft old troll who talk to sticks, and he tell me so every evening by the practice dummies. But I seen him whisper to that axe of his when he oils it, so I know better." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     thrown = {
@@ -779,9 +779,9 @@ P:NPC {
     third = "{name} met Xao'tsu, the pet trainer in Orgrimmar's Valley of Honor.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Bring your beast here, friend. Oh, it looks happy. You treat it well." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bring your beast here. Let me see it. And let me see you, because I wonder." },
-    { id = "g_hi", text = "Bring your beast here, let me see it. Oh, and you as well, I suppose." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Bring your beast here, friend. Oh, it look happy, mon. You treat it well." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bring your beast here. Let me see it, an' let me see you too, because I wonder." },
+    { id = "g_hi", text = "Bring your beast here, let me see it. Oh, an' you as well, I suppose." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Ah, {pet}! You be looking well, and you've been fed properly, I see." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, and so did your beast, which be the more important part. Let me have a look." },
     { id = "g_croc", when = { pet = { family = "Crocolisk" } }, text = "A crocolisk, and it already be looking at my ankles. Keep it fed, mon, because I still got the marks from the last one." },
@@ -848,7 +848,7 @@ P:NPC {
     z_points = {
       lines = { { id = "zp_default", text = "Because a beast's head only holds so much, mon, and it holds more the more it trusts you. A new beast has room for a bite and a growl, and a beast that would die for you has room for much more, so feed it and fight beside it, and its mind grows with its loyalty." } },
       choices = {
-        { text = "So loyalty is strength, for a beast.", next = "z_beast", reply = "For a beast, and for a hunter too, though hunters argue about it more.", fx = { affinity = 1 } },
+        { text = "So loyalty is strength, for a beast.", next = "z_beast", reply = "For a beast, mon, and for a hunter too, though hunters argue about it more.", fx = { affinity = 1 } },
         { text = "Back to the beast.", next = "z_beast" },
       },
     },
@@ -863,8 +863,8 @@ P:NPC {
       big = true,
       lines = { { id = "zg2_default", text = "Your beast protects whoever you tell it to, mon, and that be the hard part of being a hunter in a group. A beast that steals the fight from the warrior gets the whole pack on it, and then you be feeding a dead beast and apologizing to a live warrior." } },
       choices = {
-        { text = "Then I'll hold its growl and let the warrior lead.", next = "z_beast", reply = "Good, and your beast lives longer for it, and the warrior buys you a drink. Everyone wins.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My beast answers to me, not to a warrior's pride.", next = "z_beast", reply = "Then go into the deep places with only your beast, and see how far the two of you get. I'll keep a spot warm.", fx = { align = { order = -1 } } },
+        { text = "Then I'll hold its growl and let the warrior lead.", next = "z_beast", reply = "Good, mon, and your beast live longer for it, and the warrior buys you a drink. Everyone wins.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "My beast answers to me, not to a warrior's pride.", next = "z_beast", reply = "Den go into the deep places with only your beast, and see how far the two of you get. I'll keep a spot warm.", fx = { align = { order = -1 } } },
         { text = "Back to the beast.", next = "z_beast" },
       },
     },
@@ -892,18 +892,18 @@ P:NPC {
       },
     },
     worst = {
-      lines = { { id = "wo_default", text = "A crocolisk a young hunter brought up from the Barrens, and it bit everything in the valley, including me twice. The hunter thought it was very brave, and I thought it was very hungry." } },
+      lines = { { id = "wo_default", text = "A crocolisk a young hunter brought up from the Barrens, and it bit everything in the valley, including me twice, mon. The hunter thought it was very brave, and I thought it was very hungry." } },
       choices = {
         { text = "What happened to it?", next = "worst_after" },
         { text = "Something else.", next = "BACK" },
       },
     },
     worst_after = {
-      lines = { { id = "wa_default", text = "Once it learned it got fed every day, it calmed down and became the sweetest beast in the valley. The hunter was very disappointed, but the beast was much happier." } },
+      lines = { { id = "wa_default", text = "Once it learn it get fed every day, it calmed down and became the sweetest beast in the valley. The hunter was very disappointed, but the beast was much happier." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     happy = {
-      lines = { { id = "ha_default", text = "It tells you, if you watch. A happy beast fights close and comes when it's called, and a hungry one that's ignored long enough will walk off into the Barrens one night and never come back." } },
+      lines = { { id = "ha_default", text = "It tell you, if you watch. A happy beast fights close and comes when it's called, and a hungry one that's ignored long enough will walk off into the Barrens one night and never come back." } },
       choices = {
         { text = "Does that happen often?", next = "happy_more" },
         { text = "Something else.", next = "BACK" },
@@ -914,7 +914,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     kaja = {
-      lines = { { id = "ka_default", text = "Every time Kaja tests a new gun down in the Valley of Strength, every beast in the valley jumps out of its fur, and Kildar's wolves howl for an hour after. Jin'sora the bowyer complains about the noise for the sake of the bows, but I complain for the beasts, and mine be the better reason." } },
+      lines = { { id = "ka_default", text = "Every time Kaja tests a new gun down in the Valley of Strength, every beast in the valley jump out of its fur, and Kildar's wolves howl for an hour after. Jin'sora the bowyer complains about the noise for the sake of the bows, but I complain for the beasts, and mine be the better reason." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     prefer = {
@@ -930,11 +930,11 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     fd_cheap = {
-      lines = { { id = "fc_default", text = "Then don't be surprised when it looks at you the way you look at it. A beast keeps accounts too, it just keeps them quietly." } },
+      lines = { { id = "fc_default", text = "Den don't be surprised when it looks at you the way you look at it. A beast keeps accounts too, it just keeps them quietly." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     fd_none = {
-      lines = { { id = "fn_default", text = "Then go out to the Barrens and look for one that looks back at you. The right beast always does, and the wrong one only looks at your lunch." } },
+      lines = { { id = "fn_default", text = "Den go out to the Barrens and look for one that looks back at you. The right beast always does, and the wrong one only looks at your lunch." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     croc = {
@@ -1130,7 +1130,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? I got strings to wax." },
-        { id = "h_again2", text = "Ask quick, before Kaja fires off another one and I forget what I was saying." },
+        { id = "h_again2", text = "Ask quick, mon, before Kaja fire off another one and I forget what I was sayin'." },
       },
       choices = {
         { text = "Most hunters I've met seem to favor guns.", next = "guns" },
@@ -1155,11 +1155,11 @@ P:NPC {
       },
     },
     wood = {
-      lines = { { id = "wo_default", text = "Ashenvale, mostly, from what the Warsong bring back. The night elves would kill me for saying so, but their trees make the best bows on Kalimdor." } },
+      lines = { { id = "wo_default", text = "Ashenvale, mostly, from what the Warsong bring back. The night elves would kill me for sayin' so, but their trees make the best bows on Kalimdor." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     strings = {
-      lines = { { id = "st_default", text = "Sinew, twisted tight and waxed every morning before the sun touches it, and no shortcuts. A dry string sings flat and a wet one stretches, and either way your arrow lands somewhere you didn't ask it to." } },
+      lines = { { id = "st_default", text = "Sinew, twisted tight and waxed every morning before the sun touches it, and no shortcuts, mon. A dry string sings flat and a wet one stretches, and either way your arrow lands somewhere you didn't ask it to." } },
       choices = {
         { text = "Every single morning?", next = "strings_more" },
         { text = "Something else.", next = "BACK" },
@@ -1177,7 +1177,7 @@ P:NPC {
       },
     },
     kaja_miss = {
-      lines = { { id = "km_default", text = "I would never say that out loud, and you won't either, if you want to buy from me again. Who else would I argue with all day long?" } },
+      lines = { { id = "km_default", text = "I never say dat out loud, and you won't either, if you want to buy from me again. Who else would I argue with all day long?" } },
       choices = { { text = "Your secret's safe. Something else.", next = "BACK" } },
     },
     fired = {
@@ -1197,7 +1197,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK" } },
     },
     fi_brows = {
-      lines = { { id = "fb_default", text = "Ha! Then you've learned the lesson cheaper than most. Kaja's goblin suppliers lose their eyebrows every season, and Kaja calls it the cost of doing business." } },
+      lines = { { id = "fb_default", text = "Ha! Den you learn the lesson cheaper dan most. Kaja's goblin suppliers lose their eyebrows every season, and Kaja calls it the cost of doing business." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     hunter = {
@@ -1206,7 +1206,7 @@ P:NPC {
     },
     engineer = {
       big = true,
-      lines = { { id = "en_default", text = "Not so bad, says the one who builds them, while the rest of the valley picks the soot out of its ears. Tell me, gun-maker, what do you think a weapon should be?" } },
+      lines = { { id = "en_default", text = "Not so bad, says the one who builds them, while the rest of the valley picks the soot out of its ears. Tell me, gun-maker, what you tink a weapon should be?" } },
       choices = {
         { text = "Loud and frightening. Fear wins half the fight.", next = "BACK", reply = "Fear wins half, mon, but a misfire loses the other half. I'll keep my bow, thank you.", fx = { align = { order = -1 } } },
         { text = "Quiet and reliable. You've a point there.", next = "BACK", reply = "Ha! You hear that, valley? The gun-maker agree with Jin'sora. Quiet and reliable, mon.", fx = { affinity = 1, align = { order = 1 } } },

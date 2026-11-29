@@ -168,15 +168,15 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hey, mon, my friend! Denni'ka save the best cut for you, fresh from the hunt, no extra charge." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hungry, mon? Meat's fresh, mostly. Pay first, then eat. Denni'ka not trust you yet." },
     { id = "g_hi", text = "Hungry, mon? Denni'ka got meat fresh from the hunt, and only a little bit of spider in it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back for more? I knew you'd come back, they always do." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for more, mon? I knew you'd come back, dey always do." },
     { id = "g_back2", when = { metBefore = true }, text = "You came back, mon! And the spiders didn't get you, so dat's two good things." },
-    { id = "g_away", when = { away = 14 }, text = "{away} gone! I saved you nothin', but I got fresh." },
+    { id = "g_away", when = { away = 14 }, text = "{away} gone! I saved you nothin', mon, but I got fresh." },
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "An orc! You want it in big lumps, ya? I know, I know, I get the cleaver." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
-      text = "A Darkspear! Come, come, you get first pick before the tauren eat it all." },
+      text = "A Darkspear! Come, come, you get first pick before de tauren eat it all." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER", pet = { type = "Beast" } },
       text = "Your {pet} be lookin' at my meat the way it looks at you. Feed it, mon, before it decides." },
   },
@@ -189,7 +189,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Ya? Talk, mon, my hands know the work." },
         { id = "h_again", text = "What else, mon? The knife doesn't wait." },
-        { id = "h_again2", text = "Ask, ask. I keep cuttin' while you talk." },
+        { id = "h_again2", text = "Ask, ask, mon. I keep cuttin' while you talk." },
       },
       choices = {
         { text = "Show me your meat.", next = "BUSINESS" },
@@ -216,7 +216,7 @@ P:NPC {
       lines = { { id = "sh_default", text = "Ya, go talk to Xen'Zilla, he always needs more spears. And if you bring me any spider legs, I cook them up for you; they taste like crab, mostly." } },
       choices = {
         { text = "I'll help for the camp's sake.", next = "BACK", reply = "Good, mon, good! The camp remembers dat.", fx = { align = { light = 1 } } },
-        { text = "I'll help if the pay's good.", next = "BACK", reply = "Ha! Honest, at least. Xen'Zilla pay fair, I promise.", fx = { align = { light = -1 } } },
+        { text = "I'll help if the pay's good.", next = "BACK", reply = "Ha! Honest, at least. Xen'Zilla pay fair, mon, I promise.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

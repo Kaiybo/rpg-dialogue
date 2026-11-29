@@ -16,21 +16,21 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Well, well, friend. You came up this rock again. Good. Sit, and tell me what you need." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well, well. You came all the way up again. What do you want this time?" },
-    { id = "g_default", text = "Well, well. You come all the way up this rock to fight for the Horde on the Darkspear Islands, or just to look at a troll?" },
-    { id = "g_low", when = { maxLevel = 29 }, text = "Sorry, {class}, but you not ready for the islands yet. Go and get a few more fights behind you, then climb back up here." },
-    { id = "g_back", when = { metBefore = true, minLevel = 30 }, text = "You again. Good, the islands need you more than Borook needs the company, but he'll take both." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Well, well, friend. You came up dis rock again. Good. Sit, mon, and tell me what you need." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well, well. You came all de way up again, mon. What you want this time?" },
+    { id = "g_default", text = "Well, well. You come all de way up this rock to fight for the Horde on the Darkspear Islands, mon, or just to look at a troll?" },
+    { id = "g_low", when = { maxLevel = 29 }, text = "Sorry, {class}, but you not ready for de islands yet. Go and get a few more fights behind you, then climb back up here, mon." },
+    { id = "g_back", when = { metBefore = true, minLevel = 30 }, text = "You again. Good, mon, de islands need you more than Borook needs the company, but he'll take both." },
     { id = "g_tb", when = { reputation = { faction = "Darkspear Trolls", min = "honored" } }, text = "Vol'jin's people speak well of you, mon. Then come and fight for the place we came from." },
   },
 
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" }, place = "before",
-      text = "A Darkspear, up here among the tauren! Tell me true, does your stomach still turn when you look over the edge, or be it only mine?" },
+      text = "A Darkspear, up here among de tauren! Tell me true, does your stomach still turn when you look over the edge, or be it only mine?" },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
-      text = "Your elders tell me the land be sacred everywhere. Then the islands be sacred too, friend, and somebody should stand on them who respects that." },
+      text = "Your elders tell me de land be sacred everywhere. Then the islands be sacred too, friend, and somebody should stand on dem who respects that." },
     { id = "n_low", cat = "level", when = { maxLevel = 15 },
-      text = "So young, and already up on Hunter Rise asking about wars. Go and hunt plainstriders a while longer, little one." },
+      text = "So young, an' already up on Hunter Rise askin' about wars. Go and hunt plainstriders a while longer, little one." },
   },
 
   start = "hello",
@@ -39,7 +39,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true,
-          text = "Borook Gallfist, battlemaster for the Darkspear Raiders. Theramore's soldiers be crawling over our old islands, and Borook stands on this windy rock sending tauren to throw them off, which be a strange life for a troll." },
+          text = "Borook Gallfist, battlemaster for de Darkspear Raiders. Theramore's soldiers be crawlin' over our old islands, and Borook stands on this windy rock sending tauren to throw dem off, which be a strange life for a troll, mon." },
         { id = "h_low", when = { maxLevel = 29 },
           text = "Borook Gallfist, and Borook be sorry, {class}, but you not experienced enough to go to the Darkspear Islands yet. The jungle there don't care how brave you be, only how strong." },
         { id = "h_troll", when = { race = "Troll" },
@@ -47,7 +47,7 @@ P:NPC {
         { id = "h_dd_honor", when = { honorKills = { min = 100 } }, text = "Borook hears you been bloodying the Alliance, {rank}, and plenty of it. Good, mon, because the Raiders need fighters who already know what de other side looks like when it falls." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, this wind steals the words out of your mouth." },
+        { id = "h_again", text = "What else, mon? Talk fast, dis wind steals the words out of your mouth." },
         { id = "h_again2", text = "Go on, mon. Borook be listening, when the wind lets him." },
       },
       choices = {
@@ -63,7 +63,7 @@ P:NPC {
       },
     },
     w5_tauren = {
-      lines = { { id = "w5_tauren_l", text = "At first dey look at Borook like he be a strange bird blown up de cliff. Den dey hear about de islands, how Theramore's men burn de huts an' shoot de raptors, an' dey get quiet. Tauren know about bein' driven from home, mon." } },
+      lines = { { id = "w5_tauren_l", text = "At first dey look at Borook like he be a strange bird blown up the cliff. Then they hear about the islands, how Theramore's men burn the huts an' shoot the raptors, and they get quiet. Tauren know about bein' driven from home, mon." } },
       choices = {
         { text = "So they fight for the islands as their own?", next = "w5_tauren2" },
         { text = "Something else.", next = "BACK" },
@@ -118,7 +118,7 @@ P:NPC {
     },
     bluff = {
       lines = {
-        { id = "bl_default", text = "Because the tauren be the strongest fighters in the Horde, and they don't run when the tide comes in. So the Raiders sent Borook here to find them, on the top of a mountain, as far from the sea as a troll can get." },
+        { id = "bl_default", text = "Because de tauren be the strongest fighters in the Horde, and they don't run when the tide comes in. So the Raiders sent Borook here to find dem, on the top of a mountain, as far from de sea as a troll can get." },
       },
       choices = {
         { text = "The tauren don't mind fighting for troll land?", next = "bluff_tauren" },
@@ -128,7 +128,7 @@ P:NPC {
     bluff_tauren = {
       big = true,
       lines = {
-        { id = "bt_default", text = "Some do, and they tell me so, very politely. They say the Horde should mend what it has before it fights for what it lost, and Borook says a people who forget their old home forget themselves too. Who be right?" },
+        { id = "bt_default", text = "Some do, and dey tell me so, very politely. They say the Horde should mend what it has before it fights for what it lost, and Borook says a people who forget dey old home forget themselves too. Who be right, mon?" },
       },
       choices = {
         { text = "Your people's old home is worth fighting for.", next = "BACK", reply = "Ha, dat be what Borook wants to hear, mon. The Echo Isles still remember Darkspear feet, and one day they gonna feel them again.", fx = { align = { order = -1 } } },
@@ -147,7 +147,7 @@ P:NPC {
     },
     islands_now = {
       lines = {
-        { id = "in_default", text = "Theramore wants them and the Raiders want them, but nobody holds them for long. Some of our people never left the islands, and Borook would like to know they be safe before he goes back to complaining about the wind." },
+        { id = "in_default", text = "Theramore wants dem and the Raiders want dem, but nobody holds them for long. Some of our people never left de islands, and Borook would like to know they be safe before he goes back to complainin' about the wind." },
       },
       choices = {
         { text = "Then we'll go and make sure.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -156,7 +156,7 @@ P:NPC {
     },
     likes = {
       lines = {
-        { id = "lk_default", text = "The wind never stops, the ground be a long way down, and the tauren put grain in everything, even the meat. But they be kind, they keep their word, and nobody up here ever tried to sell Borook to a sea witch, so he can't complain much." },
+        { id = "lk_default", text = "De wind never stops, the ground be a long way down, and the tauren put grain in everything, even de meat. But dey be kind, they keep their word, and nobody up here ever tried to sell Borook to a sea witch, so he can't complain much, mon." },
       },
       choices = {
         { text = "You've complained quite a lot already.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -168,7 +168,7 @@ P:NPC {
   topics = {
     echo_isles = { { id = "tp_echo", text = "The Echo Isles be the new home, off Durotar, and Zalazane's madness sits on them now. The Darkspear Islands be the old home, out past the sea, and Borook would like his people to keep at least one of them." } },
     background = { { id = "tp_bg", text = "Borook be a Darkspear who left the islands young and ended up on a mountain. He fights for Vol'jin, and that be all he needs to say about himself." } },
-    advice = { { id = "tp_ad", text = "Never stand at the edge of anything in this town when the wind changes. Borook learned that one the hard way, and he still has the bruise." } },
-    _none = { { id = "tp_none", text = "Borook don't know about that. Ask a tauren, they'll tell you, slowly." } },
+    advice = { { id = "tp_ad", text = "Never stand at de edge of anything in this town when the wind changes. Borook learned dat one the hard way, mon, and he still got the bruise." } },
+    _none = { { id = "tp_none", text = "Borook don't know about dat, mon. Ask a tauren, they'll tell you, slowly." } },
   },
 }

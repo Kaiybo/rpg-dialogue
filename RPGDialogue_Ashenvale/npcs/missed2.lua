@@ -162,7 +162,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else you want, mon?" },
-        { id = "h_again2", text = "Ask. I got the whole day and a good patch of shade." },
+        { id = "h_again2", text = "Ask, ya. I got de whole day and a good patch of shade." },
       },
       choices = {
         { text = "The Darkspear belong in the Horde, same as the orcs.", next = "BACK", reply = "Dat be right. Thrall said so himself.", fx = { align = { order = 1 } } },
@@ -224,7 +224,7 @@ P:NPC {
         { id = "yyfra_means_d", text = "Dat de forest be angry, and dat it be watching. I could tell de overseers, and dey would laugh, or I could go out to de stump myself and leave something bigger. De loa don't like a troll who does nothing." },
       },
       choices = {
-        { text = "Tell the overseers. They need to know.", next = "BACK", reply = "Ya, dey need to. Dey won't listen, but I'll tell dem anyway.", fx = { align = { light = 1 } } },
+        { text = "Tell the overseers. They need to know.", next = "BACK", reply = "Ya, they need to. They won't listen, but I'll tell dem anyway.", fx = { align = { light = 1 } } },
         { text = "Go to the stump. Deal with it yourself.", next = "BACK", reply = "Ha! Dat be de troll way, mon. I'll go tonight, quiet-like.", fx = { align = { light = -1 } } },
         { text = "Something else.", next = "BACK" },
       },

@@ -142,7 +142,7 @@ P:NPC {
       choices = { { text = "Small mercies, then. Something else.", next = "BACK" } },
     },
     farm = {
-      lines = { { id = "f_default", text = "Rocktusk Farm raise boars for Orgrimmar's tables, and the scorpids come up out of the rocks to steal the feed. I keep them back, mostly, and today mostly wasn't enough." } },
+      lines = { { id = "f_default", text = "Rocktusk Farm raise boars for Orgrimmar's tables, and the scorpids come up out of the rocks to steal the feed. I keep dem back, mostly, and today mostly wasn't enough, mon." } },
       choices = {
         { text = "Honest work. Somebody has to do it.", next = "BACK", fx = { affinity = 1 } },
         { text = "Something else.", next = "BACK" },
@@ -160,8 +160,8 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "A Darkspear, a boar-keeper, and Kor'ghan's worst student this week. Ask me next week, mon, maybe it change." } },
     advice = { { id = "tp_ad", text = "Carry the antidote before you need it, mon, because by the time you need it, you can't walk to get it." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief's got the finest hammer in Durotar, and he's never once been stung by a venomtail. That's the kind of leader I want, one who doesn't step on scorpids." } },
-    darkspear = { { id = "tp_darkspear", text = "The trolls at Sen'jin know more about poisons than anybody in Durotar. I wish I'd asked one about venomtails before I got stung." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief got the finest hammer in Durotar, and he never once been stung by a venomtail. Dat be the kind of leader I want, one who don't step on scorpids." } },
+    darkspear = { { id = "tp_darkspear", text = "My people at Sen'jin know more about poisons dan anybody in Durotar, mon. I wish I asked one about venomtails before I got stung." } },
     centaur = { { id = "tp_centaur", text = "The Kolkar centaur brew poisons worse than any venomtail, mon, so I suppose I got stung by the gentle kind." } },
     _none = { { id = "tp_none", text = "Don't know that one, mon. My head be full of poison and boars right now." } },
   },
