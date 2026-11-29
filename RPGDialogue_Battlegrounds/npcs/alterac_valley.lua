@@ -794,7 +794,7 @@ P:NPC {
   notices = { "race" },
 
   impression = {
-    first = "He sees the valley as a ledger of ore, and the war as a delay.",
+    first = "She sees the valley as a ledger of ore, and the war as a delay.",
     third = "{name} spoke with Prospector Stonehewer about the mines of Alterac Valley.",
   },
 

@@ -739,7 +739,7 @@ P:NPC {
   key = "vizzklick", id = TODO_NPC("Vizzklick"), name = "Vizzklick",
   bible = "bibles/tanaris.md", role = "vendor", tier = "service",
   impression = {
-    first = "She thinks most adventurers dress like they lost to a sandstorm.",
+    first = "He thinks most adventurers dress like they lost to a sandstorm.",
     third = "{name} met Vizzklick, the cloth vendor in Gadgetzan.",
   },
   greetings = {

@@ -222,7 +222,7 @@ P:Views { topic = "southwind", views = {
     { id = "b", when = { race = "NightElf" }, text = "Ishnu-alah. It was your people's, and the sands swallowed it, and still they go back to tend it. That is the kaldorei way." },
   } },
   { id = "retake", text = "Someone ought to clear the cult out and give those spirits peace.", fx = { align = { light = 1 }, opinion = { southwind = "respect" }, trait = { brave = 1 } }, replies = {
-    { id = "a", text = "Layo Starstrike at Valor's Rest has tried more than once, and she'd welcome the help.", fx = { affinity = 1 } },
+    { id = "a", text = "Layo Starstrike at Valor's Rest has tried more than once, and he'd welcome the help.", fx = { affinity = 1 } },
     { id = "b", text = "Someone ought to, and maybe you're that someone. The Twilight's Hammer don't care whose bones they camp on." },
   } },
   { id = "doomed", text = "Building a village on the edge of the sands was asking for it.", fx = { align = { light = -1 }, opinion = { southwind = "doubt" }, trait = { skeptical = 1 } }, replies = {
