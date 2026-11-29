@@ -1135,6 +1135,7 @@ P:NPC {
       choices = {
         { text = "The big fish belongs to whoever saw it first, Billy. That's fair.", next = "BACK", reply = "That's me! I saw it first! I'll tell Adam you said so.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Druids don't wait their turn, Billy. I'll catch it first.", next = "BACK", reply = "Hey, that's not fair! I saw it first, and I'm telling Adam you cheated.", fx = { align = { honor = -1 } } },
+        { text = "You go sleek and quick, and the cold water stops feeling cold.", next = "BACK", reply = "It stops feeling cold? The canal's freezing even in summer! I'd be a seal every day if I could, and never have a bath again." },
         { text = "Something else.", next = "BACK" },
       },
     },

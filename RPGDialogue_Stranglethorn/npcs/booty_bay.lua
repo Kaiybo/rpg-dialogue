@@ -2989,6 +2989,7 @@ P:NPC {
       choices = {
         { text = "Pay your debts, Shaky, and you won't need a guard.", next = "BACK", reply = "Pay them? With what, my nerves? I'd pay if I could, honestly I would, and that's the whole trouble, isn't it.", fx = { align = { honor = 1 } } },
         { text = "I could hide you where nobody tracks, for the right price.", next = "BACK", reply = "Would you? Oh, would you, because I can't pay much, or anything, but I could owe you, and I'm very good at owing.", fx = { align = { honor = -1 } } },
+        { text = "Only gulls, a cat, and your own boots. Nobody large has come.", next = "BACK", reply = "My own boots? I've been frightening myself, then, pacing up and down. Oh, that's a relief, and also a bit embarrassing." },
         { text = "Something else.", next = "BACK" },
       },
     },
