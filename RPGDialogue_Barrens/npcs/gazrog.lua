@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_tower", text = "If you've come about the pay, the answer's still no. If you've come about raptors, talk." },
+    { id = "g_tower", when = { ["not"] = { questDone = TODO_QUEST("Stolen Silver") } }, text = "If you've come about the pay, the answer's still no. If you've come about raptors, talk." },
     { id = "g_heads", when = { questActive = TODO_QUEST("Raptor Thieves") }, text = "Bring me twelve raptor heads, {class}. I want to look the thieves in the eye." },
     { id = "g_silver", when = { questActive = TODO_QUEST("Stolen Silver") }, text = "The Raptor Grounds, south of Ratchet. If the silver's anywhere, it's in a nest down there." },
     { id = "g_paid", when = { questDone = TODO_QUEST("Stolen Silver") }, text = "The guards got paid, and they've stopped glaring at me. That's your doing." },
@@ -55,7 +55,7 @@ P:NPC {
         { text = "I've got work in me.", next = "BUSINESS" },
         { text = "Keeping the tower looks like a lonely post.", next = "tower" },
         { text = "What's down at the Raptor Grounds?", next = "grounds" },
-        { text = "What if the silver never turns up?", next = "w5_never" },
+        { text = "What if the silver never turns up?", next = "w5_never", when = { ["not"] = { questDone = TODO_QUEST("Stolen Silver") } } },
         { text = "Good luck with the lizards.", next = "END" },
       },
     },

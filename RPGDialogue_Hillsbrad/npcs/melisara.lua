@@ -53,12 +53,14 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("The Crown of Will") } }, key = true,
           text = "I am Melisara, lieutenant to Sharlindra and servant of the Dark Lady. You'll find I don't waste much time with idle chatter, so ask what you came to ask. The Crown of Will and the ogre Mug'thol are my concern today." },
         { id = "h_sent", tags = { "news" }, when = { questActive = TODO_QUEST("The Crown of Will") },
           text = "Sharlindra sent you? Very well. Mug'thol is an irritant, and we will deal with him quickly, thoroughly and without incident." },
         { id = "h_heads", when = { questRecent = { TODO_QUEST("The Crown of Will"), days = 5 } },
           text = "His lieutenants fell first, then Mug'thol himself, crown and all, and their heads now sit on pikes above Alterac. It is a fitting monument to those who defy the Dark Lady." },
+        { id = "h_after", when = { questDone = TODO_QUEST("The Crown of Will") },
+          text = "I am Melisara, lieutenant to Sharlindra. Mug'thol's head watches over Alterac from a pike now, so ask what you came to ask and be brief." },
         { id = "h_grave", when = { questActive = TODO_QUEST("The Grave Knight") },
           text = "A necromancer hides in the sewers beneath Dalaran, raising an army of undeath under the Kirin Tor's noses. I care nothing for the wizards, but he spits on everything the Forsaken stand for, so end him." },
         { id = "h_grave_done", tags = { "news" }, when = { questDone = TODO_QUEST("The Grave Knight") },

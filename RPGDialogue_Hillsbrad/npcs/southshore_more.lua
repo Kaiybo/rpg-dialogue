@@ -1042,10 +1042,10 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman, well I'll be! My granddaddy said a shaman could talk to beasts, {class}, so you tell these mountain lions to leave my horses be, and I'll think kindly of you forever." },
-        { id = "h_druidcl", when = { class = "DRUID" },
+        { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Costly Menace") }, class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman, well I'll be! My granddaddy said a shaman could talk to beasts, {class}, so you tell these mountain lions to leave my horses be, and I'll think kindly of you forever." },
+        { id = "h_druidcl", when = { ["not"] = { questDone = TODO_QUEST("Costly Menace") }, class = "DRUID" },
           text = "A druid! Now you're the one I want to talk to, because those mountain lions have been at my horses again, and I reckon you know what goes on in a lion's head." },
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Costly Menace") } }, key = true,
           text = "Darren Malvew, stablehand. Ain't nothin' irks me more than losin' these beautiful horses, and we've lost a heap to the undead, the Syndicate and every scoundrel in the hills. But the mountain lions are worse than all of 'em." },
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Costly Menace"), days = 5 } },
           text = "Now ain't that fine news about them lions! Should've found me a proper war hero from the start, and saved myself a dozen good horses." },
@@ -1058,7 +1058,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "Well, a paladin! My granddaddy shod horses for the Silver Hand, back when the knights still rode through Southshore, an' he said you could tell a paladin's mount by how calm it stood." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Now there's a warrior, an' I can tell by how you stand, 'cause you plant your feet like a draft horse. I mean that kindly, I swear on my granddaddy's grave." },
-        { id = "h_magecl", when = { class = "MAGE" }, text = "A mage, eh? You Dalaran folk can conjure up a whole feast, I hear, so maybe you can conjure me a fence the mountain lions can't jump." },
+        { id = "h_magecl", when = { ["not"] = { questDone = TODO_QUEST("Costly Menace") }, class = "MAGE" }, text = "A mage, eh? You Dalaran folk can conjure up a whole feast, I hear, so maybe you can conjure me a fence the mountain lions can't jump." },
       },
       again = {
         { id = "h_again", text = "Something more? You can talk while I brush; the mare won't mind." },

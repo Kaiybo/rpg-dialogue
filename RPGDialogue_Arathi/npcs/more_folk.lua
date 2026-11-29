@@ -245,10 +245,12 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Sunken Treasure") } }, key = true,
           text = "Doctor Draxlegauge, engineer, physician when required, and the reason half the Professor's machines still work. The treasure's been on the sea floor so long it's calcified into thick stone, but a little gnomish ingenuity goes a long way!" },
         { id = "h_gems_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Sunken Treasure"), days = 3 } },
           text = "The gems are with O'Breen, and the Captain will be very pleased, and just wait until word gets back to Fleet Master Seahorn! I've already started a paper on the goggles, though nobody here will read it." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Sunken Treasure") },
+          text = "Doctor Draxlegauge, engineer and occasional physician. The gems are up off the sea floor at last, and I'm already improving the goggles for the next poor soul who needs them." },
         { id = "h_engineer", when = { profession = "Engineering" },
           text = "An engineer! Come, come, and look at this coil, because I've had nobody to show it to but Lolo, and Lolo only asks whether it's edible." },
       },
@@ -258,7 +260,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about these goggles of yours.", next = "goggles" },
-        { text = "Why not go down for the gems yourself?", next = "swim" },
+        { text = "Why not go down for the gems yourself?", next = "swim", when = { ["not"] = { questDone = TODO_QUEST("Sunken Treasure") } } },
         { text = "How does a gnome end up with pirates?", next = "pirates" },
         { text = "What's in the cave up the hill?", next = "cave" },
         { text = "What happened to Gnomeregan, from your side?", next = "gnomeregan", when = { race = "Gnome" } },
@@ -1490,7 +1492,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Deep Sea Salvage") } }, key = true,
           text = "Nilzlix, first mate of the Harbinger, and keeper of the logs for what used to be three ships. Two of them ran aground on some sort of temple in the reef, and their charts and logs went down with them, which is my problem and could be your payday." },
         { id = "h_active", when = { questActive = TODO_QUEST("Deep Sea Salvage") },
           text = "The Maiden's Folly and the Spirit of Silverpine are both out past the rocks, you can see the masts. The charts and the logs will be in the captains' cabins, in the lockboxes, and the naga are swimming all over them, so mind yourself." },

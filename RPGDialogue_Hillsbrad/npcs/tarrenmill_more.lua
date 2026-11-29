@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "You're Horde, and your blood still runs warm. Good, because I need both, and the dead here fight for their Dark Lady, not for orcs." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "You're Horde, and that's enough for me, dead or not. I need help, and the rest of the dead here fight for their Dark Lady, not for orcs." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Speak plainly, {class}: is there any word of my brothers?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Gol'dir") }, metBefore = true }, text = "Back again. Speak plainly, {class}: is there any word of my brothers?" },
   },
 
   notice = {
@@ -117,7 +117,7 @@ P:NPC {
           text = "A priest. My band had no healer at Durnholde, and I've thought about that every night since, so whether you serve the loa or whatever the dead pray to, you're welcome at my fire." },
         { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } },
           text = "A mage. The Syndicate had spellcasters in Durnholde's ruins, and if you can burn theirs before they burn yours, I'll call you friend." },
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Gol'dir") } }, key = true,
           text = "I am Krusk. The Warchief sent a band of us from Durotar to retrieve something from Durnholde and to learn what this Syndicate is, and the humans caught us in the ruins with three times our number. I got away, and the others didn't, our leader Gol'dir among them." },
         { id = "h_rescue", tags = { "news" }, when = { questActive = TODO_QUEST("The Rescue") },
           text = "Drull and Tog'thar are held in Durnholde, southeast across the river. Get them out before the Syndicate decide they're not worth feeding." },
@@ -127,6 +127,8 @@ P:NPC {
           text = "The papers say Gol'dir's held in a Syndicate base north of here, up in Alterac. Find him, and give me the key afterward, because I want to undo his chains with my own hands." },
         { id = "h_goldir_done", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Gol'dir"), days = 3 } },
           text = "Gol'dir is free. He led us here, and he's been hauling stone for human thieves in Strahnbrad since, and the first thing he asked was who leads us now. I'm ashamed to say it's me." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Gol'dir") },
+          text = "I am Krusk. Gol'dir and my brothers are free, and we owe you that, but the Syndicate still owe us blood for Durnholde." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. If you'd been with my band at Durnholde, perhaps the humans wouldn't have caught us by surprise, and I'd have more friends left to drink with." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "I know the smell of what you serve. The old Horde's warlocks sold us to the demons once, and no orc who remembers the camps has forgotten it, so I'll be watching you." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior! At last, someone in this town who fights with a blade and still breathes air. Sit, and tell me you've come to help me pay back the Syndicate." },
@@ -154,7 +156,8 @@ P:NPC {
         { text = "You look like a man who means to go back to Durnholde.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "I could track the Syndicate at Durnholde for you, Krusk.", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Does the Light of the camps still trouble you, Krusk?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
-        { text = "I'll find your brothers.", next = "END", fx = { affinity = 2, standing = { tarren_mill = 1 } } },
+        { text = "Lok'tar, Krusk. Lead them well.", next = "END", when = { questDone = TODO_QUEST("Gol'dir") } },
+        { text = "I'll find your brothers.", next = "END", fx = { affinity = 2, standing = { tarren_mill = 1 } }, when = { ["not"] = { questDone = TODO_QUEST("Gol'dir") } } },
       },
     },
     ambush = {
@@ -232,7 +235,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Do you know what Southshore did to my master? Sit, and I'll tell you, and then you'll help me." },
-    { id = "g_back", when = { metBefore = true }, text = "You've returned. Every day his bones lie in their churchyard is another insult." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Helcular's Revenge") }, metBefore = true }, text = "You've returned. Every day his bones lie in their churchyard is another insult." },
   },
 
   notice = {
@@ -303,12 +306,14 @@ P:NPC {
       lines = {
         { id = "h_shamancl", when = { class = "SHAMAN" },
           text = "A shaman, come among the dead. Your kind speak with spirits, so perhaps you understand what I mean to do for my master better than the Deathguards do." },
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Helcular's Revenge") } }, key = true,
           text = "Novice Thaivand, apprentice to the great Helcular. He was nearly a lich when a mob from Southshore found his lair in the hills and butchered him, and then they buried him in their own churchyard as if he were one of their farmers. His three pyres still burn, though, and with them I mean to raise him." },
         { id = "h_rod", tags = { "news" }, when = { questActive = TODO_QUEST("Helcular's Revenge") },
           text = "The yeti took over his ritual lair in the Alterac hills, and one of the brutes must have his rod. Bring it to me before it's chewed into splinters." },
         { id = "h_done", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Helcular's Revenge"), days = 3 } },
           text = "They say Southshore's guards fought something in their churchyard, and that it called up the dead around it. I wish I had been there to see it, but I'll settle for hearing it from you." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Helcular's Revenge") },
+          text = "Novice Thaivand. My master walked again in Southshore's own churchyard, thanks to you, and I mean to learn every word of the rite that woke him." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. You could slip into Southshore far more easily than I can, and there are things buried in their graveyard that belong to my master." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. The peasants of Southshore struck down my master with pitchforks and torches, and I'd dearly love to see how they fare against real steel." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter. My master kept hounds once, great black beasts the peasants burned, most of them, along with him, and I've never forgiven them for that either." },
@@ -322,7 +327,7 @@ P:NPC {
       choices = {
         { text = "Raising Helcular binds his spirit against its will. Have you considered that?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Who was Helcular, that you serve him even now?", next = "helcular" },
-        { text = "What will you do when he rises?", next = "rising" },
+        { text = "What will you do when he rises?", next = "rising", when = { ["not"] = { questDone = TODO_QUEST("Helcular's Revenge") } } },
         { text = "Where are the pyres?", next = "pyres" },
         { text = "I know something of necromancy myself.", next = "warlock", when = { class = { "WARLOCK", "MAGE" } } },
         { text = "I was a priest of the Light once.", next = "priest", when = { class = "PRIEST", race = "Scourge" } },
@@ -330,7 +335,7 @@ P:NPC {
         { text = "You seem eager to set a warrior on Southshore's farmers.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "What happened to Helcular's hounds, Thaivand?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Should Helcular's hounds be freed or put down?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
-        { text = "Should I stop you from raising Helcular, novice?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
+        { text = "Should I stop you from raising Helcular, novice?", next = "xfpala", when = { ["not"] = { questDone = TODO_QUEST("Helcular's Revenge") }, class = "PALADIN", faction = "Horde" } },
         { text = "Good luck, novice.", next = "END" },
       },
     },
