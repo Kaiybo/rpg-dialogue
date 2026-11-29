@@ -406,7 +406,8 @@ P:NPC {
         { text = "Your sister sang. Tell me what she sang.", next = "sister", when = { race = "Troll" } },
         { text = "I can speak the rites for them, if you wish.", next = "xpriest", when = { class = { "PRIEST", "SHAMAN" } } },
         { text = "What will you do with the charms, once they're back?", next = "w_charms" },
-        { text = "I'll bring the charms back.", next = "END" },
+        { text = "I'll bring the charms back.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Troll Charm") } } },
+        { text = "Your kin's charms are home, Mitsuwa. Rest easy.", next = "END", when = { questDone = TODO_QUEST("Troll Charm") } },
       },
     },
     kin = {
@@ -479,8 +480,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "You! You look like you can swing a blade. Do you want to see a hydra die?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and Vorsha's still breathing. That bothers me more than you know." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } }, text = "You! You look like you can swing a blade. Do you want to see a hydra die?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") }, metBefore = true }, text = "Back again, and Vorsha's still breathing. That bothers me more than you know." },
     { id = "g_done", when = { questDone = TODO_QUEST("Vorsha the Lasher") },
       text = "Vorsha is dead! I've told it to every orc on this beach, and some of them twice." },
   },
@@ -496,7 +497,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } }, key = true,
           text = "I am Muglash. Vorsha the Lasher, the fiendish hydra that roams the seas, has taken too many of ours from these shores, and I mean to call her up and kill her, but I can't do it alone." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Vorsha the Lasher") },
           text = "The naga keep a brazier on the strand, and when it's lit, Vorsha comes. Guard my back while I get to it, then we fight her together, and if I fall, finish her and tell the runner at Zoram'gar." },
@@ -509,13 +510,14 @@ P:NPC {
       },
       choices = {
         { text = "Why do you hate this hydra so much?", next = "why" },
-        { text = "How do you call up a hydra?", next = "brazier" },
-        { text = "Wouldn't it be smarter to leave her be?", next = "leave" },
+        { text = "How do you call up a hydra?", next = "brazier", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
+        { text = "Wouldn't it be smarter to leave her be?", next = "leave", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
         { text = "What is Zoram'gar doing on this beach?", next = "outpost" },
         { text = "What will you do now she's dead?", next = "after", when = { questDone = TODO_QUEST("Vorsha the Lasher") } },
-        { text = "A shaman could ask the waters where she sleeps.", next = "shaman", when = { class = "SHAMAN" } },
+        { text = "A shaman could ask the waters where she sleeps.", next = "shaman", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") }, class = "SHAMAN" } },
         { text = "What was Gorlash like?", next = "w_gorlash" },
-        { text = "I'll help you kill her.", next = "END" },
+        { text = "I'll help you kill her.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
+        { text = "Good hunting, Muglash. Find yourself another hydra.", next = "END", when = { questDone = TODO_QUEST("Vorsha the Lasher") } },
       },
     },
     why = {

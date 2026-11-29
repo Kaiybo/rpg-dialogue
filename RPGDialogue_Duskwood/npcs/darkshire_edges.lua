@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "What happened to you, Mary?", next = "story" },
         { text = "Madame Eva sent me with a comb.", next = "comb", when = { questActive = TODO_QUEST("Ghost Hair Thread") } },
-        { text = "Do you still have your looking glass?", next = "glass" },
+        { text = "Do you still have your looking glass?", next = "glass", when = { ["not"] = { questDone = TODO_QUEST("The Insane Ghoul") } } },
         { text = "I'm not looking, Mary. I'm listening.", next = "listen" },
         { text = "What do you hear out here?", next = "hear" },
         { text = "I'll leave you in peace.", next = "END" },
@@ -203,8 +203,9 @@ P:NPC {
         { id = "dd_deaths_dodds", when = { deaths = { min = 15 } },
           text = "You've been killed out here more than once, I can tell, because there's a grey to you that the Watch learns to recognise. I've lost men who didn't come back from that, so I'm glad you keep doing it." },
 
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Eight-Legged Menaces") } }, key = true,
           text = "Watcher Dodds, Night Watch. This camp holds the crossroads so Darkshire can sleep at night, though nobody in Darkshire actually sleeps. Perhaps you've seen those spiders that have taken over the western border?" },
+        { id = "h_after", when = { questDone = TODO_QUEST("Eight-Legged Menaces") }, text = "Watcher Dodds, Night Watch. This camp holds the crossroads so Darkshire can sleep at night, and since you cleared the spiders off the western border, my men sleep a little too." },
         { id = "h_spiders_done", when = { questDone = TODO_QUEST("Eight-Legged Menaces") },
           text = "You're back, and not much worse for wear, it seems. The Night Watch is grateful, and I promised a reward, so it's yours with my thanks." },
         { id = "h_young", when = { maxLevel = 17 },
@@ -219,7 +220,7 @@ P:NPC {
       choices = {
         { text = "I've been clearing the roads for the Watch, Dodds.", next = "dd_dodds_w", when = { questDone = TODO_QUEST("The Night Watch") } },
 
-        { text = "What about the spiders?", next = "spiders" },
+        { text = "What about the spiders?", next = "spiders", when = { ["not"] = { questDone = TODO_QUEST("Eight-Legged Menaces") } } },
         { text = "Why can't the Watch handle them?", next = "manpower" },
         { text = "What's it like, holding this camp?", next = "camp" },
         { text = "What do you think of the commander?", next = "althea" },

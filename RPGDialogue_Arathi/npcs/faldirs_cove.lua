@@ -333,7 +333,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Argh, sit if ye want, the fire's free. Just don't ask me how I'm keepin'." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The naga were singin' in the water last night, an' I didnae sleep." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Drowned Sorrows") }, metBefore = true }, text = "Back again. The naga were singin' in the water last night, an' I didnae sleep." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the sea's still out there laughin' at me. Sit down, then." },
     { id = "g_active", when = { questActive = TODO_QUEST("Drowned Sorrows") }, text = "The Daggerspine raiders an' sorceresses are out along the shore. Kill them for my boys." },
   },

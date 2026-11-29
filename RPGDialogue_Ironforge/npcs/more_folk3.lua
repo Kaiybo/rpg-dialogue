@@ -23,7 +23,7 @@ P:NPC {
   greetings = {
     { id = "g_done", when = { questDone = TODO_QUEST("Ammo for Rumbleshot") }, text = "There's the one who saved my contract! Hegnar's stopped sendin' me rude notes, an' I've ye tae thank for it." },
     { id = "g_active", when = { questActive = TODO_QUEST("Ammo for Rumbleshot") }, text = "Have ye found that crate yet? It's by the Grizzled Den, where my fool courier dropped it an' ran." },
-    { id = "g_hi", text = "Powder, bolts an' fuses. An' if ye've a strong back an' nae fear o' wendigo, I've a job besides." },
+    { id = "g_hi", text = "Powder, bolts an' fuses. An' if ye've a strong back an' nae fear o' wendigo, I've a job besides.", when = { ["not"] = { questDone = TODO_QUEST("Ammo for Rumbleshot") } } },
     { id = "g_back", when = { metBefore = true }, text = "Ye're back. Buyin', or have ye come tae hear me complain about couriers again?" },
   },
   notice = {
@@ -64,7 +64,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "Loslor Rudge. I sell engineerin' supplies tae the Depot, an' I send shot up the hill tae Hegnar Rumbleshot, who sells guns out past Kharanos. Or I did, till my courier decided he kent a quicker road." },
+        { id = "h_default", text = "Loslor Rudge. I sell engineerin' supplies tae the Depot, an' I send shot up the hill tae Hegnar Rumbleshot, who sells guns out past Kharanos. Or I did, till my courier decided he kent a quicker road.", when = { ["not"] = { questDone = TODO_QUEST("Ammo for Rumbleshot") } } },
         { id = "h_active", when = { questActive = TODO_QUEST("Ammo for Rumbleshot") }, text = "The crate's sittin' in the snow near the Grizzled Den, southwest o' Kharanos, wi' wendigo all round it. Fetch it an' take it straight on tae Hegnar, for he's been waitin' long enough." },
         { id = "h_done", when = { questDone = TODO_QUEST("Ammo for Rumbleshot") }, text = "Hegnar got his shot, an' he says ye carried it better than any courier I've hired. I've half a mind tae offer ye the job, but ye look like ye've better things tae do." },
       },
@@ -541,7 +541,7 @@ P:NPC {
       again = { { id = "rd_again", text = "What else? Ask it out here, where the beasts can hear an' the guards cannae." } },
       choices = {
         { text = "How do I keep my beast loyal?", next = "loyal" },
-        { text = "What's this about falling down dead?", next = "feign", when = { minLevel = 24 } },
+        { text = "Is it true a hunter can learn to play dead, Grif?", next = "feign", when = { minLevel = 24 } },
         { text = "I've heard of an ancient who grows a bow in Felwood.", next = "rhok", when = { minLevel = 55 } },
         { text = "That's enough of the road. Something else.", next = "hello" },
       },

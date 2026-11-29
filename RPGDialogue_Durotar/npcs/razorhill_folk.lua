@@ -231,7 +231,7 @@ P:NPC {
       },
       choices = {
         { text = "Thunder Ridge should be quieter now, Takrin.", next = "dd_darkstorm", when = { questDone = TODO_QUEST("Dark Storms") } },
-        { text = "What's this about recruits?", next = "recruit" },
+        { text = "Does anyone out on the Barrens road need recruits, Takrin?", next = "recruit" },
         { text = "What lies on the road west?", next = "road" },
         { text = "Tell me about Kargal Battlescar.", next = "kargal" },
         { text = "What does a scout actually do?", next = "scout" },

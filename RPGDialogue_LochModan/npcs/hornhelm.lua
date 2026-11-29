@@ -97,7 +97,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about Ironband's dig.", next = "dig" },
-        { text = "Where has the blastpowder gone?", next = "powder" },
+        { text = "Where has the blastpowder gone?", next = "powder", when = { ["not"] = { questDone = TODO_QUEST("Protecting the Shipment") } } },
         { text = "Who reads Ironband's reports in Ironforge?", next = "stormpike" },
         { text = "I've heard about Saean.", next = "saean", when = { questDone = TODO_QUEST("Protecting the Shipment") } },
         { text = "I dig for the League too, Jern.", next = "league_kin", when = { origin = "dwarf_explorers_league" } },

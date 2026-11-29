@@ -216,7 +216,7 @@ P:NPC {
         { text = "What is Eldre'Thalas?", next = "eldre" },
         { text = "Did you travel alone?", next = "companion" },
         { text = "What do you hope to learn?", next = "learn" },
-        { text = "I'll search Dire Maul for him.", next = "BUSINESS" },
+        { text = "I'll search Dire Maul for him.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Elven Legends") } } },
         { text = "These scrolls came a long way with you.", next = "scrolls" },
         { text = "What sort of artifacts did Telmius carry?", next = "artifacts", when = { class = { "MAGE", "WARLOCK", "PRIEST" } } },
         { text = "What does the camp make of your search?", next = "camp", when = { race = "Tauren" } },

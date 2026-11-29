@@ -579,7 +579,7 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "hello_1", text = "Jason Mathers, fishmonger. I net this lake at dawn and sell what I take by noon, to Goldshire's inn and to whoever walks down the path. It was a quiet trade until the murlocs moved onto the east shore and took to the same waters." },
+        { id = "hello_1", when = { ["not"] = { questDone = TODO_QUEST("Slimy Menace") } }, text = "Jason Mathers, fishmonger. I net this lake at dawn and sell what I take by noon, to Goldshire's inn and to whoever walks down the path. It was a quiet trade until the murlocs moved onto the east shore and took to the same waters." },
         { id = "hello_2", when = { questDone = TODO_QUEST("Slimy Menace") }, text = "Jason Mathers, and you're the one who cleared the east shore for me. I've had three full nets this week and not one webbed footprint on my pier. I'd forgotten the lake could be this dull, and I've missed it." },
         { id = "hello_3", when = { questActive = TODO_QUEST("A Man About a Murloc") }, text = "Jason Mathers. I've said my piece on those murlocs, and you've the errand in hand. Go and see about it, and then come and tell me I was right." },
       },
@@ -590,7 +590,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see today's catch.", next = "BUSINESS" },
-        { text = "What trouble are the murlocs giving you?", next = "murlocs" },
+        { when = { ["not"] = { questDone = TODO_QUEST("Slimy Menace") } }, text = "What trouble are the murlocs giving you?", next = "murlocs" },
         { text = "You and Lee Brown share this pier.", next = "lee" },
         { text = "It's their lake as much as yours.", next = "theirs" },
         { text = "What's biting in Crystal Lake?", next = "biting", when = { profession = "Fishing" } },
@@ -945,7 +945,7 @@ P:NPC {
         { text = "Every soldier here deserves armour that actually holds.", next = "BACK", reply = "They do, and I fight for it. Not that it'll help much against what's out there.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the dented mail to raw recruits; they won't last anyway.", next = "BACK", reply = "That's the gloomiest thing I've ever heard, and I'm the garrison's gloomiest man. No.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me the armour.", next = "BUSINESS" },
-        { text = "Is it really as bad as you say?", next = "bad" },
+        { text = "Is the garrison as stretched as folk say, Quartermaster?", next = "bad" },
         { text = "What makes a good shield?", next = "shield" },
         { text = "Your gloom does the garrison no good.", next = "gloom" },
         { text = "What should I wear on the Westfall road?", next = "road", when = { class = { "WARRIOR", "PALADIN" } } },

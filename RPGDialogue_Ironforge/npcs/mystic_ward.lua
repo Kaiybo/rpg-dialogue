@@ -1558,7 +1558,7 @@ P:NPC {
     { id = "g_cough", text = "*cough* Well met, friend! Pay nae heed tae the holes in me; this priest 'ere's patchin' ol' Muiredon up a stitch at a time." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? I'm mendin', thank ya, slower than I'd like an' a great deal slower than Tiza'd like." },
     { id = "g_away", when = { away = 14 }, text = "*cough* Ye've been gone {away}, an' I'm still lyin' here gettin' stitched! Tiza says I'm mendin', but she says that every day." },
-    { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at ye, all grown fierce since ye last came by! Narm would've liked ye, an' I mean that as the highest praise I've got." },
+    { id = "g_grown", when = { ["not"] = { questDone = TODO_QUEST("The Symbol of Life") }, metBefore = true, levelsSince = 8 }, text = "Look at ye, all grown fierce since ye last came by! Narm would've liked ye, an' I mean that as the highest praise I've got." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The priests say ye've been doin' good turns about the city, friend. That's the stuff, an' it's better medicine than half Tiza's poultices." },
   },
 

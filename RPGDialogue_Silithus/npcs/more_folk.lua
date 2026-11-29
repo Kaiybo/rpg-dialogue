@@ -17,8 +17,8 @@ P:NPC {
     third = "{name} met Rifleman Torrig, the dwarf who sends Alliance recruits from Cenarion Hold to the Ironforge Brigade's camp.",
   },
   greetings = {
-    { id = "g_default", text = "Are ye Marshal Bluewall's new recruits? Of course ye are, so what are ye waiting for?" },
-    { id = "g_back", when = { metBefore = true }, text = "Still here? The marshal's camp hasn't moved, and it won't come to you." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Report to Marshal Bluewall") } }, text = "Are ye Marshal Bluewall's new recruits? Of course ye are, so what are ye waiting for?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Report to Marshal Bluewall") }, metBefore = true }, text = "Still here? The marshal's camp hasn't moved, and it won't come to you." },
     { id = "g_active", when = { questActive = TODO_QUEST("Report to Marshal Bluewall") }, text = "Go on, then, down past the hives to the camp, and don't dry out on the way." },
     { id = "g_done", when = { questDone = TODO_QUEST("Report to Marshal Bluewall") }, text = "Ye made it to the marshal and back, did ye? Ye're tougher than ye look, and I mean that kindly." },
   },
@@ -164,7 +164,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "You are here for the Legion? Good. General Kirika needs blades and backs, and you look like you have both." },
-    { id = "g_back", when = { metBefore = true }, text = "You are still at the Hold. The general does not wait, grunt." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Report to General Kirika") }, metBefore = true }, text = "You are still at the Hold. The general does not wait, grunt." },
     { id = "g_active", when = { questActive = TODO_QUEST("Report to General Kirika") }, text = "South to the Legion's camp by Hive'Regal. Do not stop to look at the bugs; they will look back." },
     { id = "g_done", when = { questDone = TODO_QUEST("Report to General Kirika") }, text = "Kirika says you carry well and fight better. Lok'tar, warrior." },
   },
@@ -330,7 +330,7 @@ P:NPC {
         { text = "Chained? How do you know?", next = "chained" },
         { text = "Tell me of the war.", next = "war" },
         { text = "Why do you stay here?", next = "stay" },
-        { text = "You speak like a ghost, not a sentinel.", next = "ghost" },
+        { text = "Are you more ghost than sentinel now, Ralo'shan?", next = "ghost" },
         { text = "These ruins were a kaldorei post once.", next = "post" },
         { text = "Tell me of Staghelm's son.", next = "valstann", when = { race = "NightElf" } },
         { text = "What did the druids call upon in that war?", next = "dragons", when = { class = "DRUID" } },

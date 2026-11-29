@@ -376,7 +376,7 @@ P:NPC {
         { text = "The Light's discipline is for the living. Shadow asks nothing.", next = "BACK", reply = "Shadow asks everything, eventually. It simply doesn't tell you first.", fx = { align = { light = -1 } } }, -- dp_stance
         { text = "The plague must have been a hard test.", next = "tested" },
         { text = "What do you think of the Dark Lady?", next = "lady" },
-        { text = "What is this sermon you're always finishing?", next = "sermon" },
+        { text = "Is there a sermon you've never finished, Father Lankester?", next = "sermon" },
         { text = "Father Lazarus seems to find it all funnier than you.", next = "lazarus" },
         { text = "My spirits answer me as surely as your Light, Father.", next = "loa", when = { race = "Troll" } },
         { text = "Train me, Father.", next = "BUSINESS", when = { class = "PRIEST" } },
@@ -409,7 +409,7 @@ P:NPC {
     },
 
     sermon = {
-      lines = { { id = "se_default", text = "I was writing it the week the grain came to the capital, on the subject of patience under trial, and I was halfway through the third part when the plague interrupted me. I woke years later with the pages still in my coat, and I have been finishing it ever since." } },
+      lines = { { id = "se_default", text = "There is. I was writing it the week the grain came to the capital, on the subject of patience under trial, and I was halfway through the third part when the plague interrupted me. I woke years later with the pages still in my coat, and I have been finishing it ever since." } },
       choices = {
         { text = "How long is it now?", next = "sermon_long" },
         { text = "Something else.", next = "BACK" },
@@ -803,7 +803,7 @@ P:NPC {
         { text = "I'd rather not get hit at all, Baltus.", next = "dodge", when = { class = { "ROGUE", "HUNTER" } } },
         { text = "Train me, Baltus.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "How do I get angrier in a fight?", next = "w_rage", when = { class = "WARRIOR" } },
-        { text = "What's this about a weapon with a storm in it?", next = "w_storm", when = { class = "WARRIOR", minLevel = 28 } },
+        { text = "Where does a warrior find a whirlwind weapon, Baltus?", next = "w_storm", when = { class = "WARRIOR", minLevel = 28 } },
         { text = "I'm at the top of my craft. Where's a real fight?", next = "w_sixty", when = { class = "WARRIOR", minLevel = 58 } },
         { text = "Farewell, Baltus.", next = "END" },
       },

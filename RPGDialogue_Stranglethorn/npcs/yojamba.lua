@@ -24,7 +24,7 @@ P:NPC {
   greetings = {
     { id = "dp_rep_zt_f", when = { rep = { faction = "Zandalar Tribe", min = "Friendly" } }, text = "De Zandalar count you a friend now, mon. Hakkar be our enemy, and you stand with us against him." },
     { id = "dp_rep_zt_r", when = { rep = { faction = "Zandalar Tribe", min = "Revered" } }, text = "De ancestors of Zandalar know your name, mon. Few outsiders ever be spoken of so." },
-    { id = "g_default", text = "You stand on Zandalari ground, stranger, so stand straight. De blood god has returned to dis world, and I have no time for anyone who has come only to look." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("The Heart of Hakkar") } }, text = "You stand on Zandalari ground, stranger, so stand straight. De blood god has returned to dis world, and I have no time for anyone who has come only to look." },
     { id = "g_back", when = { metBefore = true }, text = "You return to Yojamba. Good, for every blade dat comes back to dis island is one de Soulflayer has not taken." },
     { id = "g_hero", when = { questDone = TODO_QUEST("The Heart of Hakkar") }, text = "Slayer of de Soulflayer, you are welcome at my fire for as long as de Zandalar keep one on dis shore." },
   },
@@ -40,7 +40,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("The Heart of Hakkar") } }, key = true,
           text = "I am Molthor, de Hand of King Rastakhan, and I speak for de Zandalar on dis shore. De Gurubashi priests have called Hakkar de Soulflayer back into Zul'Gurub, and if he grows strong enough to leave it, every troll and every outsider in dis world will bleed to feed him." },
         { id = "h_hand", tags = { "news" }, when = { questActive = TODO_QUEST("The Hand of Rastakhan") },
           text = "You were sent by Ironboot, de dwarf prospector? He was wise to send you here. Speak with all of my people on dis isle, and heed dem, for de task before you is soaked in blood." },
@@ -50,6 +50,7 @@ P:NPC {
           text = "You carry de heart of Hakkar. I can feel it from here, beating where no heart should beat. Give it to me, quickly, before it learns your name." },
         { id = "h_heart_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("The Heart of Hakkar"), days = 3 } },
           text = "De Soulflayer's heart is in Zandalari hands, and de Spirit of Zandalar has been called down over dis whole coast. You did dat, and every troll who remembers de old empire will know it." },
+        { id = "h_after", when = { questDone = TODO_QUEST("The Heart of Hakkar") }, text = "I am Molthor, de Hand of King Rastakhan. De Soulflayer's heart is in Zandalari hands, but Zul'Gurub still hides his priests, and de Zandalar will keep watch on dis shore until de last of dem is gone." },
         { id = "h_cleared", when = { cleared = "Zul'Gurub" },
           text = "Hakkar is cast out of dis world, for now. My people will sing of it, but de Zandalar have long memories, and we remember dat gods do not stay dead." },
       },
@@ -305,7 +306,7 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Collection of Heads") } }, key = true,
           text = "Hakkar now dwells in Zul'Gurub, bathing in de power of our gods, and his high priests feed it to him. I want deir heads, all of dem, strung on one cord, so dat de king may see what his servants have done in his name." },
         { id = "h_heads", tags = { "news" }, when = { questActive = TODO_QUEST("A Collection of Heads") },
           text = "You have de sacred cord. Do not tie anything else to it, and do not let any of de heads touch de ground, for dey were priests once, however far dey fell." },

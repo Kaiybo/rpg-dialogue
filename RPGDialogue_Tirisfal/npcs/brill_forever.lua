@@ -57,7 +57,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like to train, Shari.", next = "BUSINESS", when = { class = "PALADIN" } },
-        { text = "Tell me about this new order.", next = "order" },
+        { text = "Do the Forsaken paladins have an order of their own, Shari?", next = "order" },
         { text = "Does the Light hurt you?", next = "burn" },
         { text = "How do the Forsaken treat paladins here?", next = "distrust" },
         { text = "What happened to Bareth Dawnstone?", next = "bareth", when = { any = { { questActive = TODO_QUEST("Seeking Refuge") }, { questDone = TODO_QUEST("Seeking Refuge") } } } },

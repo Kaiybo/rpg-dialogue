@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "You can see me, then. Good, because I have been shouting at furbolgs for days and they never listen." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Druid of the Claw") } }, text = "You can see me, then. Good, because I have been shouting at furbolgs for days and they never listen." },
     { id = "g_charm", when = { questActive = TODO_QUEST("The Sleeping Druid") }, text = "The shaman carry the charm on their belts. Bring me one, and let us see what holds my body to them." },
     { id = "g_body", when = { questActive = TODO_QUEST("Druid of the Claw") }, text = "My body is in the deepest chamber, wearing my claws and doing the shaman's bidding. Do not hesitate on my account." },
     { id = "g_free", when = { questDone = TODO_QUEST("Druid of the Claw") }, text = "Still here, a little longer, though the Dream pulls at me now. Thank you, friend; I can feel the way home." },
@@ -34,13 +34,14 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "I am Oben Rageclaw, a druid of the claw, and I was sleeping here with my brothers when the Gnarlpine shaman found a way to pull my spirit from my body. Now they walk it about the den and set it on anyone who comes in." },
+          when = { ["not"] = { questDone = TODO_QUEST("Druid of the Claw") } }, text = "I am Oben Rageclaw, a druid of the claw, and I was sleeping here with my brothers when the Gnarlpine shaman found a way to pull my spirit from my body. Now they walk it about the den and set it on anyone who comes in." },
         { id = "h_before", when = { questBefore = TODO_QUEST("The Sleeping Druid") },
           text = "The shaman carry a strange charm for their ritual, and I would like to examine one. If I can see how it was done, I may see how it can be undone." },
         { id = "h_charm_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("The Sleeping Druid"), days = 3 } },
           text = "This charm reeks of a vile enchantment, stronger than I hoped. I cannot break it from here, which leaves us only one cure, and you will not like it." },
         { id = "h_claw", tags = { "news" }, when = { questActive = TODO_QUEST("Druid of the Claw") },
           text = "Destroy my body, friend. While it lives, the shaman hold my spirit outside the Dream, and I would rather be free than whole." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Druid of the Claw") }, text = "My body is at rest, and I linger only a little while before the Dream takes me. The shaman will find no more druids to wear in this den." },
         { id = "h_free", tags = { "news" }, when = { questRecent = { TODO_QUEST("Druid of the Claw"), days = 3 } },
           text = "It is done, and I felt it go like a cold weight lifted from my chest. The Dream is calling, and I can answer it at last." },
         { id = "h_druid", when = { class = "DRUID" },

@@ -295,7 +295,7 @@ P:NPC {
       },
       choices = {
         { text = "Faith can't be as imprecise as you make out, Anastasia.", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
-        { text = "Crude, you say? Have you ever stood in a storm, Anastasia?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Do you think the elements crude, Anastasia? Have you stood in a storm?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Sentimental how, Anastasia?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Do the mages ever look down on hunters, Anastasia?", next = "xhhunt", when = { class = "HUNTER", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
         { text = "Death must have changed your magic.", next = "death" },

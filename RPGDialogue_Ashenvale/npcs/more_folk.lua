@@ -20,8 +20,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "You! Have you seen any loose pages blowing about? Paper, with pictures of gears on it?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Tell me you've found more pages, because the Lumber Camp is going to have my hide." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } }, text = "You! Have you seen any loose pages blowing about? Paper, with pictures of gears on it?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") }, metBefore = true }, text = "Back again. Tell me you've found more pages, because the Lumber Camp is going to have my hide." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Lost Pages") }, text = "Any pages yet? Every hour I sit here is an hour I'm not on duty." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Lost Pages") }, text = "The shredder runs! Mostly. Thanks to you, I can get back to work." },
   },
@@ -69,7 +69,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } }, key = true,
           text = "I'm Gurda Ragescar. I picked up a shredder from Ratchet for the Warsong Lumber Camp, where I'm supposed to be on duty, and they gave me a manual for it. On the way back, a gust of wind tore it out of my hands, and all I've got left is the cover." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("The Lost Pages") },
           text = "Twelve pages, three chapters. They could be anywhere by now, and the folk of this forest have been picking them up, I'd wager, so check what you take off them." },
@@ -83,15 +83,16 @@ P:NPC {
       },
       choices = {
         { text = "What's a shredder?", next = "shredder" },
-        { text = "Where might the pages have gone?", next = "pages" },
-        { text = "Can't you run the thing without a manual?", next = "manual" },
+        { text = "Where might the pages have gone?", next = "pages", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } } },
+        { text = "Can't you run the thing without a manual?", next = "manual", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } } },
         { text = "You seem more scared of your overseer than the elves.", next = "overseer" },
         { text = "That goblin in Ratchet saw you coming.", next = "goblin" },
         { text = "You can't read well, so I'll read them to you.", next = "xread", when = { questActive = TODO_QUEST("The Lost Pages") } },
         { text = "I'm an engineer. Let me look at this machine.", next = "xeng", when = { profession = "Engineering" } },
         { text = "A goblin sold you this? I know the type.", next = "xgoblin", when = { race = { "Troll", "Orc" } } },
         { text = "What will you do once the shredder runs?", next = "w_after" },
-        { text = "I'll keep an eye out.", next = "END" },
+        { text = "I'll keep an eye out.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } } },
+        { text = "Good luck with the shredder, Gurda.", next = "END", when = { questDone = TODO_QUEST("The Lost Pages") } },
       },
     },
 
@@ -182,8 +183,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Have you seen my brother Ruul? He walked into the forest days ago and has not returned." },
-    { id = "g_back", when = { metBefore = true }, text = "You've come back. Is there any word of Ruul?" },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") } }, text = "Have you seen my brother Ruul? He walked into the forest days ago and has not returned." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") }, metBefore = true }, text = "You've come back. Is there any word of Ruul?" },
     { id = "g_done", when = { questDone = TODO_QUEST("Freedom to Ruul") }, text = "My brother is safe because of you. The Earth Mother watched over you both, I think." },
   },
 
@@ -198,7 +199,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") } }, key = true,
           text = "I am Yama Snowhoof. My brother Ruul is a druid, and he walked into the forest to commune with it, as he often does, and he has not come back. I fear the Thistlefur furbolgs to the north, because they have turned cruel." },
         { id = "h_done", when = { questDone = TODO_QUEST("Freedom to Ruul") },
           text = "You found my brother. The Thistlefur captured him, thinking he was a bear, and starved him, which is terrible to hear, though many furbolgs are noble creatures. Thank you for bringing him out; he will likely sleep a long while after this." },
@@ -215,7 +216,8 @@ P:NPC {
         { text = "How do you pass the days at Splintertree?", next = "days" },
         { text = "The night elves must not welcome a tauren here.", next = "elves" },
         { text = "What do you cook for Ruul?", next = "w_cook" },
-        { text = "I'll watch for him.", next = "END" },
+        { text = "I'll watch for him.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") } } },
+        { text = "I'm glad Ruul is home safe, Yama.", next = "END", when = { questDone = TODO_QUEST("Freedom to Ruul") } },
       },
     },
 
@@ -1369,7 +1371,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Well met, friend! You've the look of someone who can handle a weapon, and I'm in sore need of one who can." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Supplies to Auberdine") } }, text = "Well met, friend! You've the look of someone who can handle a weapon, and I'm in sore need of one who can." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. The cart's still here and so am I, as you see." },
     { id = "g_active", when = { questActive = TODO_QUEST("Supplies to Auberdine") }, text = "Stay close on the road, and watch the trees. They've a habit of coming at us in threes." },
     { id = "g_done", when = { questDone = TODO_QUEST("Supplies to Auberdine") }, text = "Auberdine has its supplies and I still have my head. I count that a fine day's work, and half of it's yours." },
@@ -1388,7 +1390,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Feero Ironhand, at your service. I came north with Delgren the Purifier to break the Dark Strand, and I've a load of supplies that our friends in Auberdine are waiting on. The trouble is that the cult knows it, and I'll not get a mile up that road alone." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Supplies to Auberdine") } }, key = true, text = "Feero Ironhand, at your service. I came north with Delgren the Purifier to break the Dark Strand, and I've a load of supplies that our friends in Auberdine are waiting on. The trouble is that the cult knows it, and I'll not get a mile up that road alone." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Supplies to Auberdine") }, text = "We go north along the road toward Darkshore. They will ambush us, likely more than once, so keep your blade loose and don't wander from the cart." },
         { id = "h_done", when = { questDone = TODO_QUEST("Supplies to Auberdine") }, text = "They threw three ambushes at us and we walked through every one. Delgren says the Dark Strand will think twice about that road now, and I mean to make them think a third time." },
       },
@@ -1398,7 +1400,7 @@ P:NPC {
         { id = "h_again3", text = "Go on, I'm listening. The road isn't going anywhere, more's the pity." },
       },
       choices = {
-        { text = "What are you carrying to Auberdine?", next = "supplies" },
+        { text = "What are you carrying to Auberdine?", next = "supplies", when = { ["not"] = { questDone = TODO_QUEST("Supplies to Auberdine") } } },
         { text = "What brought a human to Ashenvale?", next = "delgren" },
         { text = "You'd walk that road alone if you had to.", next = "alone" },
         { text = "The Light sent you a long way from home.", next = "xpal", when = { class = { "PALADIN", "PRIEST" } } },
@@ -1565,7 +1567,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Name's Pixel, and I move goods to wherever goods are short, which right now is here. I've got a wagon of saw blades the Lumber Camp is screamin' for, and I've got a side order for satyr horns that pays better than the blades, so guess which one I'm excited about." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Satyr Horns") } }, key = true, text = "Name's Pixel, and I move goods to wherever goods are short, which right now is here. I've got a wagon of saw blades the Lumber Camp is screamin' for, and I've got a side order for satyr horns that pays better than the blades, so guess which one I'm excited about." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Satyr Horns") }, text = "The satyrs are up at Satyrnaar and Xavian, north-east of here, the ones with the hooves and the bad attitude. Sixteen horns, and don't ask me what the buyer wants 'em for, because I didn't." },
         { id = "h_done", when = { questDone = TODO_QUEST("Satyr Horns") }, text = "The horns shipped out on the last wind rider and the buyer paid in full, no questions, which is my favorite kind of buyer. Anything else you find with horns on, you know where I am." },
       },
@@ -4467,8 +4469,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "Oh! A traveller. Have you come down from Darkshore, by any chance? My sister went wandering that way, and she has not come home." },
-    { id = "g_back", when = { metBefore = true }, text = "It is you again! Have you any news from the north? No, I can see that you have not, or you would be saying it." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, text = "Oh! A traveller. Have you come down from Darkshore, by any chance? My sister went wandering that way, and she has not come home." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") }, metBefore = true }, text = "It is you again! Have you any news from the north? No, I can see that you have not, or you would be saying it." },
     { id = "g_active", when = { questActive = TODO_QUEST("Therylune's Escape") }, text = "You have seen her? You are with her? Then why are you here? Oh, please do not leave her alone among those dreadful people!" },
     { id = "g_done", when = { questDone = TODO_QUEST("Therylune's Escape") }, text = "My sister's friend! Therylune is safe, and it is your doing. I have not stopped dancing since I heard it, and I do not intend to." },
   },
@@ -4485,7 +4487,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_done", when = { questDone = TODO_QUEST("Therylune's Escape") }, text = "She is safe, she is safe! Therylune sent word by a wisp that you walked her out past every one of those cultists. I have scolded her by wisp already, and I shall do it again when she is home." },
-        { id = "h_default", key = true, text = "I am Therysil. This is Aessina's shrine, and my sisters and I tend it. All but Therylune, who cannot stay in one glade for a whole day. She went north to see the great sword in the earth, in Darkshore, and I have had the most awful feeling ever since." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, key = true, text = "I am Therysil. This is Aessina's shrine, and my sisters and I tend it. All but Therylune, who cannot stay in one glade for a whole day. She went north to see the great sword in the earth, in Darkshore, and I have had the most awful feeling ever since." },
       },
       again = {
         { id = "h_again", text = "What else? Oh, do ask, for it keeps me from fretting." },
@@ -4495,7 +4497,7 @@ P:NPC {
       choices = {
         { text = "Tell me about your sister.", next = "sister" },
         { text = "What is this shrine?", next = "shrine" },
-        { text = "What sort of awful feeling?", next = "feeling" },
+        { text = "What sort of awful feeling?", next = "feeling", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } } },
         { text = "Who else keeps the shrine with you?", next = "others" },
         { text = "Therylune is safe. I walked her out myself.", next = "safe", when = { questDone = TODO_QUEST("Therylune's Escape") } },
         { text = "I feel it too. A cold wind from the north.", next = "xdruid", when = { class = "DRUID" } },

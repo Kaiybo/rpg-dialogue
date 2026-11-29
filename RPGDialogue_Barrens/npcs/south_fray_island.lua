@@ -67,7 +67,7 @@ P:NPC {
         { text = "So Horde and Alliance both fight here.", next = "factions" },
         { text = "I'm a warrior, Klannoc. Put me to the test.", next = "test", when = { class = "WARRIOR" } },
         { text = "What does winning here teach me?", next = "w_berserk", when = { class = "WARRIOR", minLevel = 26 } },
-        { text = "Tell me about this troll in the north.", next = "w_windwatcher", when = { class = "WARRIOR", questDone = TODO_QUEST("The Affray") } },
+        { text = "Who could make me a weapon worthy of my new stance?", next = "w_windwatcher", when = { class = "WARRIOR", questDone = TODO_QUEST("The Affray") } },
         { text = "I'm ready for the grate.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "Bath'rah says Harlan went north to find something worth his axe.", next = "harlan_end",
           when = { class = "WARRIOR", thread = { id = "war_harlan", beat = "b3_bathrah", state = "unfolding" } } },

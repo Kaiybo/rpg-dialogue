@@ -20,8 +20,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_hello", text = "You came up the north road? Did you see a druid asleep under a tree, by any chance?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Any sign of him? No, of course not, why would there be." },
+    { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") } }, text = "You came up the north road? Did you see a druid asleep under a tree, by any chance?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") }, metBefore = true }, text = "Back again. Any sign of him? No, of course not, why would there be." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Sleeper Has Awakened") },
       text = "He's here, and awake, mostly, and it's your doing. Kerlonian hasn't stopped talking about you between naps." },
   },
@@ -37,13 +37,13 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") } }, key = true,
           text = "I am Liladris Moonriver. My beloved, Kerlonian Evershade, woke from the Emerald Dream months ago and set out to meet me here, and I've been waiting at Maestra's Post ever since." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("The Sleeper Has Awakened") },
           text = "You've found him, then, and he's dozing somewhere between here and Darkshore. Keep the horn of awakening close, and blow it whenever he nods off, and please don't let the furbolgs eat him on the way." },
         { id = "h_done", when = { questDone = TODO_QUEST("The Sleeper Has Awakened") },
           text = "He's sleeping in the back room right now, so speak softly, though I don't suppose a stampede of kodo would wake him. Thank you for bringing him home, with all my heart." },
-        { id = "h_druid", when = { class = "DRUID" },
+        { id = "h_druid", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") }, class = "DRUID" },
           text = "A druid, and awake! You've no idea how rare that seems to me just now. I'm waiting on one of your sort, who's been waking from the Dream for about three months and hasn't quite managed it." },
       },
       again = {
@@ -57,7 +57,8 @@ P:NPC {
         { text = "What's Maestra's Post like?", next = "post" },
         { text = "Was it worth the wait?", next = "after", when = { questDone = TODO_QUEST("The Sleeper Has Awakened") } },
         { text = "What will you two do now?", next = "w_now" },
-        { text = "I'll keep an eye out for him.", next = "END" },
+        { text = "I'll keep an eye out for him.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") } } },
+        { text = "Give Kerlonian my regards, when he wakes.", next = "END", when = { questDone = TODO_QUEST("The Sleeper Has Awakened") } },
       },
     },
 
@@ -236,7 +237,8 @@ P:NPC {
         { text = "I walk the Dream's edge myself, sister.", next = "xdruid", when = { class = "DRUID" } },
         { text = "You've never seen one of my kind, have you?", next = "xrace", when = { race = { "Dwarf", "Gnome", "Human" } } },
         { text = "Do you ever leave this well?", next = "w_leave" },
-        { text = "I'll come back with the pieces.", next = "END" },
+        { text = "I'll come back with the pieces.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Raene's Cleansing") } } },
+        { text = "Keep the well clean, Shael'dryn.", next = "END", when = { questDone = TODO_QUEST("Raene's Cleansing") } },
       },
     },
 
@@ -529,7 +531,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Ruuzel") } }, key = true,
           text = "I'm Talen. I was skimming my little boat over the drowned ruins of Zoram when the naga came up out of the water and tore at me, and I fled with what I could carry, which turned out not to include the one thing I came for." },
         { id = "h_statuette", tags = { "news" }, when = { questActive = TODO_QUEST("The Ancient Statuette") },
           text = "The ambush was along the coast to the north of here. The statuette's small and dark and very, very old, so look in the sand and among the wreckage, and look over your shoulder while you're at it." },
@@ -552,7 +554,8 @@ P:NPC {
         { text = "I know a little of Highborne wards.", next = "xmage", when = { class = { "MAGE", "WARLOCK" } } },
         { text = "The Explorers' League would pay well for this.", next = "xdwarf", when = { race = { "Dwarf", "Gnome" } } },
         { text = "What's the most beautiful thing you've found in Zoram?", next = "w_found" },
-        { text = "I'll see what I can find.", next = "END" },
+        { text = "I'll see what I can find.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Ruuzel") } } },
+        { text = "Good luck with that lock, Talen.", next = "END", when = { questDone = TODO_QUEST("Ruuzel") } },
       },
     },
 

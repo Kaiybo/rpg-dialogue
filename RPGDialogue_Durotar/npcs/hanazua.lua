@@ -49,13 +49,14 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I be Hana'zua of the Darkspear, and a scorpid on the plateau taught me a lesson I didn't ask for. I hit him hard, but he hit me harder, and now I lie here waiting to see which of us the loa favor." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Sarkoth") } }, key = true, text = "I be Hana'zua of the Darkspear, and a scorpid on the plateau taught me a lesson I didn't ask for. I hit him hard, but he hit me harder, and now I lie here waiting to see which of us the loa favor." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Sarkoth") },
           text = "You there, {class}! I thought I would die out here with nobody to know it. A scorpid called Sarkoth did this to me on the plateau to the south, and he still be walking around with my honor on his claw." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Sarkoth") },
           text = "You still hunting Sarkoth, mon? Look for the cracked claw, because that be my mark on him. Bring me that claw and I can die with something to show for my life." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Sarkoth"), days = 3 } },
           text = "You killed him, and you brought me the claw with my mark still in it. It be a small thing to be proud of, but it be mine, and I thank you for it." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Sarkoth") }, text = "I be Hana'zua of the Darkspear, and Sarkoth be dead, mon, with my mark still on his claw. The wound be stubborn, but now I lie here waitin' to heal, not waitin' to die." },
         { id = "h_later", when = { questLater = { TODO_QUEST("Sarkoth"), days = 7 } },
           text = "The wound be closing, slow, and Gornek, who run the valley, say I might hunt again before the rains. I tell him the next scorpid get a fair warning, mon." },
         { id = "h_troll", when = { race = "Troll" }, text = "A Darkspear face! Good, mon, because if I die here I'd rather a cousin be the one to tell the tribe how it went." },

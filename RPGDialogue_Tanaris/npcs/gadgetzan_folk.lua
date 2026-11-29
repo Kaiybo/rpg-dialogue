@@ -221,7 +221,7 @@ P:NPC {
         { text = "What happened with the beast that ate the deposit slip?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Doesn't it bother you to hold the Horde's gold, Gimblethorn?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Has someone tried to bank something cursed, Gimblethorn?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "Tell me about this other customer of yours, Gimblethorn.", next = "xalt_gimblethorn", when = { alt = true } },
+        { text = "Does someone close to me keep a box in your vault, Gimblethorn?", next = "xalt_gimblethorn", when = { alt = true } },
         { text = "That's all.", next = "END" },
       },
     },
@@ -1124,7 +1124,7 @@ P:NPC {
       },
       choices = {
         { text = "Do your guns frighten the desert beasts?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "That dune you shoot at must be sick of you by now.", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Do you really test every rifle on that dune out back, Blizrik?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Show me your guns.", next = "BUSINESS" },
         { text = "Guns in a town that bans fighting?", next = "peace" },
         { text = "Dwarven guns or goblin guns?", next = "rivals" },

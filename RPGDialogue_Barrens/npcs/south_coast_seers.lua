@@ -175,7 +175,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Mahren Skyseer, and I hunt where the land ends and the deep water begins. My brother Jorn teaches the young hunters at Camp Taurajo, and I teach the few who are willing to get wet." },
-        { id = "h_hunter", when = { class = "HUNTER", questDone = TODO_QUEST("Mahren Skyseer") },
+        { id = "h_hunter", when = { ["not"] = { questDone = TODO_QUEST("Isha Awak") }, class = "HUNTER", questDone = TODO_QUEST("Mahren Skyseer") },
           text = "A true hunter can stalk prey down any path, over mountains, through swamps and into the sea. Are you ready to tread farther down the hunter's path?" },
         { id = "h_heart", when = { questDone = TODO_QUEST("Isha Awak") },
           text = "Isha Awak's heart beat for you, and now something of him stays with you. I can see him behind your eyes, and one day, if you're patient, your eyes will learn to see as his did." },
