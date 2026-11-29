@@ -660,7 +660,7 @@ P:NPC {
   notice = {
     { id = "n_skin", cat = "craft", when = { profession = "Skinning" },
       text = "Your knife's been busy, I can see the stains. Wipe it after each cut, or the blade rusts and the next skin tears." },
-    { id = "n_pet", cat = "pet", when = { pet = { type = "beast" } },
+    { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Your companion watches my knife very closely. Tell it not to worry; I only skin what's already dead." },
     { id = "n_lock_armor", cat = "lock_armor", when = { class = "WARLOCK", aura = { 687, 696, 706, 1086, 11733, 11734, 11735 } },
       text = "That dark hide you wear was never skinned off anything the Earth Mother made, and I have skinned most of them. It moves when you breathe, and a hide that has stopped living should not do that." },

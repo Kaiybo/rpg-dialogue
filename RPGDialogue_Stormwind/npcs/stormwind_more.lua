@@ -28,7 +28,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and stronger, I see. You're one of the very few I'm pleased to see on these stairs." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Speak quickly, because the candles are dear and my patience with you is dearer." },
     { id = "g_default", text = "Speak, if you have something worth the breath; the candles down here are dear, and so is my patience." },
-    { id = "g_lock", when = { class = "WARLOCK" }, text = "Back again and still in one piece, which pleases me, because the weak ones rarely come back twice." },
+    { id = "g_lock", when = { class = "WARLOCK" }, text = "Still in one piece, I see, which pleases me, because the weak ones rarely stay that way for long." },
     { id = "g_other", when = { ["not"] = { class = "WARLOCK" } }, text = "You've taken a wrong turn at the top of the stairs. The ale is above us, and so is the door." },
     { id = "g_back", when = { metBefore = true, class = "WARLOCK" }, text = "I remember you. I remember everyone who comes down those stairs, and you'd do well to learn the same habit." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8, class = "WARLOCK" }, text = "You've grown stronger since you last stood here, and nothing has eaten you yet, so I'll allow myself to be pleased." },

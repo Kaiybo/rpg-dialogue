@@ -1109,7 +1109,7 @@ P:NPC {
   },
 
   notice = {
-    { id = "n_warrior", cat = "class", when = { class = "WARRIOR", minLevel = 20 },
+    { id = "n_warrior", cat = "class", when = { metBefore = true, class = "WARRIOR", minLevel = 20 },
       text = "There it is, the spirit I spoke of, grown since I last saw you. You've been knocked down and stood up again; I can see it in how you hold your shoulders." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
       text = "A priest. I have nothing to teach you, but I've owed my life to your kind more than once, so stay as long as you like." },
