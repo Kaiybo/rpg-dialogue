@@ -1084,7 +1084,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "It binds power into objects, and a demon is not an object, though yours is standing so still I could almost be fooled. Keep the two crafts apart, because I've seen a warlock's enchanted ring go very wrong, and I'd rather {pet} didn't take an interest in my rods." },
       },
       choices = {
-        { text = "I'll keep the crafts apart, as you say.", next = "BACK", reply = "Good, and you'll keep your fingers too. That ring took three of its owner's.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my demons well away from your enchanting, Lavinia.", next = "BACK", reply = "Good, and you'll keep your fingers too. I once saw an enchanted ring take three of its owner's.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every craft bends if you're willing to break it.", next = "BACK", reply = "Every craft bends, and some of them snap. I've seen the snapping, and I'd not recommend it.", fx = { align = { order = -1 } } },
         { text = "How does enchanting work?", next = "how" },
       },

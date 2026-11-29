@@ -1465,7 +1465,7 @@ P:NPC {
         { text = "What's worth making from Redridge hides?", next = "making", when = { profession = { "Leatherworking", "Skinning" } } },
         { text = "Do the hunters here sell to you?", next = "hunters", when = { class = "HUNTER" } },
         { text = "How do you keep leather from rotting by a lake?", next = "damp" },
-        { text = "Tell me about that black dye of yours.", next = "d6_dye" },
+        { text = "What goes into your black dye, Clyde?", next = "d6_dye" },
         { text = "Does the war make for good business?", next = "d6_war" },
         { text = "Does the smell of the tanning pit ever leave you?", next = "e3_smell" },
         { text = "Good day, Clyde.", next = "END" },

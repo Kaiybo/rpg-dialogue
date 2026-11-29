@@ -379,7 +379,7 @@ P:NPC {
         { text = "Could a spell draw the venom out?", next = "xmage", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "MAGE", faction = "Alliance" } },
         { text = "Can I do anything about the spiders, Iverron?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Is there a cure for the venom?", next = "xhuntcl", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "HUNTER", faction = "Alliance" } },
-        { text = "Shall I deal with the spiders that poisoned you, Iverron?", next = "xapala", when = { class = "PALADIN" } },
+        { text = "Did spiders do this to you, Iverron? Shall I deal with them?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Shall I try my healing on the venom, Iverron?", next = "xdruid", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "DRUID", faction = "Alliance" } },
         { text = "Are you afraid of my companion, Iverron?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Are you badly poisoned, Iverron?", next = "xdsham", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "SHAMAN", faction = "Alliance" } },

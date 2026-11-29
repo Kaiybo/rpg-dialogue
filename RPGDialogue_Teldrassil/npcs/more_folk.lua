@@ -54,7 +54,7 @@ P:NPC {
         { text = "What is the Council of the Forest?", next = "council" },
         { text = "You never stop walking, do you?", next = "patrol" },
         { text = "Why do Sentinels pray before they shoot?", next = "ne_pray", when = { race = "NightElf" } },
-        { text = "Tell me about this list you keep.", next = "w_list" },
+        { text = "Do you keep a list of those who harm the forest, Shayla?", next = "w_list" },
         { text = "I'll keep to the forest's laws.", next = "END" },
       },
     },

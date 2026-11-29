@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "You look like you've been stranded up here a while.", next = "stranded" },
         { text = "The Span looks like it was blown apart.", next = "span" },
-        { text = "Tell me about this moonshine.", next = "moonshine" },
+        { text = "Do you brew your own moonshine, Foggy?", next = "moonshine" },
         { text = "Who's Brewmeister Bilger to you?", next = "bilger" },
         { text = "How do I get back down?", next = "down" },
         { text = "Share that jug with a fellow dwarf?", next = "kin", when = { race = "Dwarf" } },

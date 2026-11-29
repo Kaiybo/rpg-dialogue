@@ -56,7 +56,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to your supplies?", next = "ambush" },
-        { text = "What's this about cleaning up after experiments?", next = "experiments" },
+        { text = "What sort of work keeps you busy, Blixie?", next = "experiments" },
         { text = "What's it like, serving Theocritus?", next = "master" },
         { text = "Why does a gnome work out here?", next = "gnomes" },
         { text = "I'll find your supplies.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Stolen Enchanting Supplies") } },

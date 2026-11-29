@@ -734,7 +734,7 @@ P:NPC {
         { text = "What is the Cult of the Damned, truly?", next = "cult" },
         { text = "How do you unmake a lich?", next = "plan" },
         { text = "What happened to your town?", next = "town" },
-        { text = "I've walked his halls. He's worse than you say.", next = "walked", when = { deed = "dungeon:Scholomance" } },
+        { text = "I've walked Gandling's halls, Magistrate. He's worse than you'd think.", next = "walked", when = { deed = "dungeon:Scholomance" } },
         { text = "Was any of this lawful, magistrate?", next = "law", when = { class = { "PALADIN", "PRIEST" } } },
         { text = "What do you rule on, with no town left?", next = "w9_court" },
         { text = "Court is adjourned, magistrate.", next = "END" },

@@ -1512,7 +1512,7 @@ P:NPC {
         { text = "What does a first mate do with no ship moving?", next = "mate" },
         { text = "What has this cost the Raiders so far?", next = "cost" },
         { text = "I can stay under longer than most. Where exactly?", next = "x_swim", when = { class = { "DRUID", "SHAMAN", "WARLOCK" } } },
-        { text = "A lockbox, you say. I'm good with locks.", next = "x_rogue", when = { class = "ROGUE" } },
+        { text = "If those logs are locked away, Nilzlix, I'm good with locks.", next = "x_rogue", when = { class = "ROGUE" } },
         { text = "Does Booty Bay know you're stuck here?", next = "x_goblin", when = { race = { "Goblin", "Gnome" } } },
         { text = "Keep your ledger dry, Nilzlix.", next = "END" },
       },

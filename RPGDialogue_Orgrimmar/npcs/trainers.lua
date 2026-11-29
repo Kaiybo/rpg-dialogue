@@ -991,7 +991,7 @@ P:NPC {
         { text = "How is a demon different from a hunter's beast, Zevrost?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "The Light must threaten your arts, Zevrost.", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "This is the magic that ruined the orcs.", next = "ruin" },
-        { text = "You talk like a merchant with something to sell.", next = "sell" },
+        { text = "What are you really selling down here, Zevrost?", next = "sell" },
         { text = "What is the Cleft of Shadow?", next = "cleft" },
         { text = "I'll go.", next = "END" },
       },

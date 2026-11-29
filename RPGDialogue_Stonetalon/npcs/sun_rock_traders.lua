@@ -385,7 +385,7 @@ P:NPC {
       },
       choices = {
         { text = "Where does the meat come from?", next = "meat" },
-        { text = "What's this about the tauren?", next = "tauren" },
+        { text = "What do you make of the tauren, Krond?", next = "tauren" },
         { text = "Any harpy on the menu?", next = "harpy" },
         { text = "Let me see what you've got.", next = "BUSINESS" },
         { text = "How did an orc butcher end up on a tauren mountain?", next = "how" },

@@ -1518,7 +1518,7 @@ P:NPC {
         { text = "Should druids guard this hold instead of soldiers?", next = "xdruid", when = { class = "DRUID" } },
         { text = "The hives make the earth itself tremble. Have you felt it?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Something seems wrong with the Commander.", next = "cmd" },
-        { text = "Tell me about this Deathclasp.", next = "deathclasp" },
+        { text = "Who is this Deathclasp on your wanted poster, Captain?", next = "deathclasp" },
         { text = "Keeping the peace here can't be easy.", next = "guard" },
         { text = "You can't see much through that blindfold.", next = "blindfold" },
         { text = "I move quietly. Does that worry you?", next = "rogue", when = { class = "ROGUE" } },

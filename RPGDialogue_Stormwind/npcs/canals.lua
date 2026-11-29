@@ -365,7 +365,7 @@ P:NPC {
         { text = "You don't sound like you're from Stormwind, Emma.", next = "home" },
         { text = "Is your name Felstone?", next = "felstone",
           when = { any = { { questActive = TODO_QUEST("Good Natured Emma") }, { questDone = TODO_QUEST("Good Natured Emma") } } } },
-        { text = "You sound like the north, Emma. I'm from Lordaeron too.", next = "north", when = { origin = "human_lordaeron_refugee" } },
+        { text = "Are you from the north too, Emma? I'm from Lordaeron.", next = "north", when = { origin = "human_lordaeron_refugee" } },
         { text = "The Silver Hand has always stood for common folk, Emma.", next = "silverhand", when = { class = "PALADIN" } },
         { text = "I'd wager plenty of thieves work these streets, Emma.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Did your Harold ever see a real fight, Emma?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },

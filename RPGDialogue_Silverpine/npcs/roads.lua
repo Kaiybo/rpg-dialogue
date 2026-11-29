@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll set it loose at night, when it hunts best.", next = "BACK", reply = "At night, then, and I'll be indoors. Do let me know which of them won.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I'll do it in daylight, openly, as you say.", next = "BACK", reply = "Thank you. I'd rather see your demon coming than hear it in the dark.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll try it in daylight, openly, and far from you.", next = "BACK", reply = "Thank you. I'd rather see your demon coming than hear it in the dark.", fx = { align = { honor = 1 } } },
         { text = "You seem afraid of the dark, for a deathstalker.", next = "afraid" },
       },
     },
