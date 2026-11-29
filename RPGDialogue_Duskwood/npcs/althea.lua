@@ -323,7 +323,7 @@ P:NPC {
         { text = "Gandling is dead, Commander. The Scholomance has lost its headmaster.", next = "xcl_scholo", when = { cleared = "Scholomance" } },
         { text = "I stood your wall before the Cathedral took me, Commander.", next = "xorig_nightwatch", when = { origin = "human_darkshire_watch" } },
         { text = "Darkshire seems to have opinions about night elves.", next = "al_nelf" },
-        { text = "You talk about the Sentinels as if you knew them, Commander.", next = "al_xnelf", when = { race = "NightElf" } },
+        { text = "Have you ever met the Sentinels of Ashenvale, Commander?", next = "al_xnelf", when = { race = "NightElf" } },
         { text = "Duskwood's dead rise, Commander. So did Lordaeron's.", next = "hu_alt", when = { race = "Human" } },
         { text = "What do your people fear most, Commander?", next = "hu_alt_x", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = "I'll keep to the lamplight.", next = "END" },
