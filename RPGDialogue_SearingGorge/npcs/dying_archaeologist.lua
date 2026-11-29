@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye came back, friend, an' I'm glad of it. Sit, if ye can bear the heat, an' I'll talk while I can." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I've not got long, an' I'd rather not spend it on ye." },
-    { id = "g_default", text = "Forget about me, friend, and help the others, for I've not got long and they've got longer to suffer." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Rise, Obsidion!") } }, text = "Forget about me, friend, and help the others, for I've not got long and they've got longer to suffer." },
     { id = "g_back", when = { metBefore = true }, text = "Ye came back, and I'm still here, more or less, which surprises me as much as it does ye." },
     { id = "g_freed", when = { questDone = TODO_QUEST("Release Them") }, text = "They're quiet now, the lads, and I can hear the fire again instead of their hammers. Thank ye for that." },
   },
@@ -32,7 +32,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Rise, Obsidion!") } },
           text = "I was with Dorius Stonetender's unit, digging for the Suntara Stones, and now I'm the only one left breathing, and not for long. The others are still working the altar, even dead, because the power of the Suntara won't let them stop." },
         { id = "h_justice", tags = { "news" }, when = { questActive = TODO_QUEST("Dwarven Justice") },
           text = "Thorius sent ye, didn't he, to see to Dorius's last wish? Then forget about me and free the others, for that's what he'd want and what I want too." },
@@ -56,7 +56,8 @@ P:NPC {
         { text = "Let me tend your wounds.", next = "wounds" },
         { text = "Let me pray over you, at least.", next = "xpray", when = { class = { "PRIEST", "PALADIN", "SHAMAN" } } },
         { text = "What were the Suntara Stones?", next = "w9_stones" },
-        { text = "Rest. I'll see to your men.", next = "END" },
+        { text = "Rest easy now. Your men are free.", next = "END", when = { questDone = TODO_QUEST("Rise, Obsidion!") } },
+        { text = "Rest. I'll see to your men.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Rise, Obsidion!") } } },
       },
     },
 

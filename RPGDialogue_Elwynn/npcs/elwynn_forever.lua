@@ -38,7 +38,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true, text = "I'm Blixie Fitzwink, in service to Master Theocritus of the tower just up the hill. I'm usually inside sweeping up after his experiments, but today I'm out here having the worst afternoon of my life." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Stolen Enchanting Supplies") } }, text = "I'm Blixie Fitzwink, in service to Master Theocritus of the tower just up the hill. I'm usually inside sweeping up after his experiments, but today I'm out here having the worst afternoon of my life." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Stolen Enchanting Supplies") },
           text = "The Master sent me down for a parcel of enchanting supplies, and on the way back a whole pack of gnolls jumped out at me. I dropped everything and ran, and I'm not proud of it, but I'm not a gnoll's supper either." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Stolen Enchanting Supplies") },
@@ -56,7 +56,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to your supplies?", next = "ambush" },
-        { text = "What's this about cleaning up after experiments?", next = "experiments" },
+        { text = "What sort of work keeps you busy, Blixie?", next = "experiments" },
         { text = "What's it like, serving Theocritus?", next = "master" },
         { text = "Why does a gnome work out here?", next = "gnomes" },
         { text = "I'll find your supplies.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Stolen Enchanting Supplies") } },
@@ -1379,7 +1379,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Oh, hello. Don't mind me, I'm only standing here working out how to tell the camp I've lost their tools." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Downstream") } }, text = "Oh, hello. Don't mind me, I'm only standing here working out how to tell the camp I've lost their tools." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Please tell me you've come with good news, I've had none all week." },
     { id = "g_active", when = { questActive = TODO_QUEST("Downstream") }, text = "Did you find the supplies? I've been watching the river all day, in case anything else floats past." },
     { id = "g_done", when = { questDone = TODO_QUEST("Downstream") }, text = "There's the hero of the riverbank! Still damp, or have you dried out yet?" },
@@ -1395,7 +1395,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true, text = "I'm Ormin Pelford, and I haul supplies from the trading post to Eastvale's logging camp, and I've done it a hundred times without a scratch. Today the wagon tipped, and everything went into the river." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Downstream") } }, text = "I'm Ormin Pelford, and I haul supplies from the trading post to Eastvale's logging camp, and I've done it a hundred times without a scratch. Today the wagon tipped, and everything went into the river." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Downstream") },
           text = "By the time I'd got the wagon upright, the axe and the saw and the toolbox were already floating off downstream. Between the murlocs and the wolves down there, I don't stand a chance of getting them back on my own." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Downstream") },

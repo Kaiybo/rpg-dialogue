@@ -263,7 +263,7 @@ P:NPC {
         { text = "Why can't you go yourself?", next = "self" },
         { text = "What would you have me do?", next = "BUSINESS" },
         { text = "A druid might do more inside than carry a vial.", next = "druid", when = { class = "DRUID" } },
-        { text = "You speak as one who remembers the first invasion.", next = "old", when = { race = "NightElf" } },
+        { text = "Talendria, are you old enough to remember the War of the Ancients?", next = "old", when = { race = "NightElf" } },
         { text = "Elune keep you, Talendria.", next = "END" },
       },
     },

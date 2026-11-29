@@ -25,7 +25,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "I am Antur Fallow, and I am on my Rite of Strength, or I should be. My father asked me to carry these furs to Bloodhoof Village, and I cannot do both before the sun sets." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Task Unfinished") } }, text = "I am Antur Fallow, and I am on my Rite of Strength, or I should be. My father asked me to carry these furs to Bloodhoof Village, and I cannot do both before the sun sets." },
         { id = "h_q", when = { questActive = TODO_QUEST("A Task Unfinished") }, text = "You have the furs? Then my father's trade is in good hands, and I can go and prove myself without shame." },
         { id = "h_done", when = { questDone = TODO_QUEST("A Task Unfinished") }, text = "My father sent word that the furs arrived. I owe you more thanks than I know how to give, so I will give you all of it." },
       },
@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "What is your Rite of Strength?", next = "rite" },
         { text = "Tell me about your father.", next = "father" },
-        { text = "Why not do one, then the other?", next = "choose" },
+        { text = "Why not do one, then the other?", next = "choose", when = { ["not"] = { questDone = TODO_QUEST("A Task Unfinished") } } },
         { text = "I walked the Rite myself, not long ago.", next = "tauren", when = { race = "Tauren" } },
         { text = "What will you do after the Rite?", next = "yafter" },
         { text = "Do you have friends at Narache?", next = "yfriends" },

@@ -269,7 +269,7 @@ P:NPC {
         { text = "My people have no love for the centaur.", next = "xtauren", when = { race = "Tauren" } },
         { text = "You have no love for the Horde, do you?", next = "xhorde", when = { faction = "Horde" } },
         { text = "Hratha is dead. Was it worth it?", next = "worth", when = { questDone = QUM } },
-        { text = "I'll kill Hratha for you.", next = "BUSINESS" },
+        { text = "I'll kill Hratha for you.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Khan Hratha") } } },
         { text = "I'll leave you to wait.", next = "END" },
       },
     },

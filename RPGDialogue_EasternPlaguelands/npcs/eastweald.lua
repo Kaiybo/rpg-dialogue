@@ -615,7 +615,7 @@ P:NPC {
         { text = "The land might be brought back, Blightcaller.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What would you have a paladin do in these fields, Blightcaller?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I'll clear the fields, Blightcaller.", next = "END", reply = "Good. Start with the ones nearest the road, and leave nothing standing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "You speak to me as if I were Amani, Blightcaller.", next = "prej", when = { prejudiced = true } },
+        { text = "Do you take every troll for an Amani, Blightcaller?", next = "prej", when = { prejudiced = true } },
         { text = "I'll hunt where I please, Blightcaller, not where you point.", next = "END", reply = "Then hunt somewhere I can't see you, and don't come back expecting thanks.", fx = { align = { order = -1 } } },
       },
     },

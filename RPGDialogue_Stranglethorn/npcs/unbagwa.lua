@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back, mon! De spirits be happy, and Unbagwa be happy too!" },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. De spirits be grumbling, and Unbagwa be grumbling too." },
     { id = "g_default", text = "Witch Doctor Unbagwa see you coming a long way off, mon, because the spirits whisper when strangers walk in Mistvale." },
-    { id = "g_back", when = { metBefore = true }, text = "You come back, mon! You got a fang for Unbagwa this time, or you just visitin'?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Stranglethorn Fever") }, metBefore = true }, text = "You come back, mon! You got a fang for Unbagwa this time, or you just visitin'?" },
     { id = "g_away", when = { away = 14 }, text = "You been gone {away}, mon, and the gorillas been loud the whole time. They miss you, maybe, or they just hungry." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "The spirits say somebody be happy with you, mon. Unbagwa happy too, so that be two." },
   },

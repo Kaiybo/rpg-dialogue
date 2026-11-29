@@ -395,11 +395,12 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Eyahn Eagletalon, and I prepare the ceremonies, for the living who are honored and for the dead who are remembered. Right now I'm making a headdress for my brother Ruul, who must stand before the High Chieftain and has no idea how to dress for it." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Preparation for Ceremony") } }, key = true, text = "I am Eyahn Eagletalon, and I prepare the ceremonies, for the living who are honored and for the dead who are remembered. Right now I'm making a headdress for my brother Ruul, who must stand before the High Chieftain and has no idea how to dress for it." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Preparation for Ceremony") },
           text = "I need feathers to finish my brother's headdress before he goes before Chief Bloodhoof, azure ones and bronze ones. The harpies of the Windfury north and northwest of the Bluff carry the finest, though they won't hand them over kindly." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Preparation for Ceremony"), days = 3 } },
           text = "Thank you, {name}. My part in the ceremony is nearly done now, and whenever Ruul stands before the chieftain wearing those feathers, a little of your work stands with him." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Preparation for Ceremony") }, text = "I am Eyahn Eagletalon. Ruul wore the headdress before the High Chieftain and stood straighter in it than I've ever seen him stand, so my next task is a ceremony for the dead, which is quieter work." },
         { id = "h_tauren_f", when = { race = "Tauren", gender = "female" },
           text = "A daughter of the plains, good. You'll know a well-sewn headdress when you see one, which is more than my brother does." },
         { id = "h_dd_windfury", when = { killed = { name = "Windfury", min = 30 } }, text = "You've been among the Windfury, I can tell by the down still stuck to your boots. If you ever bring a few good feathers back with you, I could use them, because the ceremonies never seem to have enough." },
@@ -413,7 +414,7 @@ P:NPC {
         { text = "What ceremonies do you prepare?", next = "ceremony" },
         { text = "Why harpy feathers, of all things?", next = "feathers" },
         { text = "Ruul tested me at Bloodhoof Village.", next = "tested", when = { questDone = TODO_QUEST("Dangers of the Windfury") } },
-        { text = "I'll get your feathers.", next = "BUSINESS" },
+        { text = "I'll get your feathers.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Preparation for Ceremony") } } },
         { text = "Your workshop smells of cedar and feathers.", next = "workshop" },
         { text = "Do the Windfury ever come near the bluff?", next = "windfury" },
         { text = "Has Ruul ever worn something you made without complaining?", next = "w5_ruul" },
@@ -547,11 +548,12 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I am Auld, of the Stonespire, and there aren't many of us left to say it. My people lived in the southern Barrens, in land we held holy, until too many enemies drove us out, and now the quilboar crone Charlga Razorflank squats on it. I don't forgive that as easily as some of the elders up here." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("A Vengeful Fate") } }, key = true, text = "I am Auld, of the Stonespire, and there aren't many of us left to say it. My people lived in the southern Barrens, in land we held holy, until too many enemies drove us out, and now the quilboar crone Charlga Razorflank squats on it. I don't forgive that as easily as some of the elders up here." },
         { id = "h_before", when = { questBefore = TODO_QUEST("A Vengeful Fate"), minLevel = 25 },
           text = "There's a crone named Charlga Razorflank in the thorns of Razorfen Kraul, raising a foul army of quilboar out of our old holy ground. She faces a vengeful fate, {name}, and I'd like you to be the one who brings it. Bring me her heart, so that I can die in peace." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("A Vengeful Fate"), days = 3 } },
           text = "Her heart, black and shrivelled, just as I imagined it. I'm told this should make me feel lighter, and some mornings it does, so I'll thank you for it." },
+        { id = "h_after", when = { questDone = TODO_QUEST("A Vengeful Fate") }, text = "I am Auld, of the Stonespire, and there aren't many of us left to say it. The crone is dead now, and our old holy ground has one fewer thief squatting on it." },
         { id = "h_dd_razorfen", tags = { "news" }, when = { killed = { name = "Razorfen", min = 40 } }, text = "The Razorfen are counting their dead, young one, and I'm told a good many of them are yours. I won't pretend that grieves me, because those thorns stand on Stonespire land." },
       },
       again = {
@@ -563,7 +565,7 @@ P:NPC {
         { text = "Who is Charlga Razorflank?", next = "charlga" },
         { text = "The elders must think you should forgive.", next = "forgive" },
         { text = "I've been to Razorfen Kraul.", next = "kraul", when = { cleared = "Razorfen Kraul" } },
-        { text = "I'll bring you her heart.", next = "BUSINESS" },
+        { text = "I'll bring you her heart.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("A Vengeful Fate") } } },
         { text = "I've thinned the Razorfen, Auld. Is it enough?", next = "dd_razorfen", when = { killed = { name = "Razorfen", min = 40 } } },
         { text = "The spirits must speak of your tribe still.", next = "spirits", when = { class = "SHAMAN" } },
         { text = "Our people don't forget their dead, elder.", next = "dead", when = { race = "Tauren" } },

@@ -1309,7 +1309,10 @@ P:NPC {
       lines = {
         { id = "bl_default", text = "Bless the bears, if ye like, but do it before, mind, for after, they're my business." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = {
+        { text = "[Bless the pot] Light bless this pot and the bears it feeds.", next = "BACK", reply = "Hmph. That's the first time anyone's blessed my pot. Come back at supper an' see if it worked.", fx = { affinity = 1 } },
+        { text = "Something else.", next = "BACK" },
+      },
     },
     cook = {
       lines = {

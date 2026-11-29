@@ -198,8 +198,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Orokk Omosh, last of the Omosh, and this hammer has passed through twenty pairs of Omosh hands. Mountains of iron our family has shaped, and it stops with Orokk, because Orokk has no kin left and no children to teach." },
-        { id = "h_smith", when = { profession = "Blacksmithing" },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Barbaric Battlements") } }, key = true, text = "Orokk Omosh, last of the Omosh, and this hammer has passed through twenty pairs of Omosh hands. Mountains of iron our family has shaped, and it stops with Orokk, because Orokk has no kin left and no children to teach." },
+        { id = "h_smith", when = { ["not"] = { questDone = TODO_QUEST("Barbaric Battlements") }, profession = "Blacksmithing" },
           text = "Orokk cannot let the secrets of Omosh die with him, so someone must carry the legacy, Omosh or not. Prove to Orokk that you are a blacksmith, and Orokk will teach you what his father taught him." },
         { id = "h_after", when = { questDone = TODO_QUEST("Barbaric Battlements") },
           text = "The bloodline will fade, but the legend of Omosh will go on in your forge. Orokk sleeps better now, and that is true." },
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the Omosh family.", next = "family" },
-        { text = "What would you have me prove?", next = "test", when = { profession = "Blacksmithing" } },
+        { text = "What would you have me prove?", next = "test", when = { ["not"] = { questDone = TODO_QUEST("Barbaric Battlements") }, profession = "Blacksmithing" } },
         { text = "What is the Omosh Dance of Joy?", next = "dance", when = { questDone = TODO_QUEST("Joys of Omosh") } },
         { text = "Who else works the forges here?", next = "neighbours" },
         { text = "I'm no smith. Could I learn?", next = "learn", when = { class = "WARRIOR" } },

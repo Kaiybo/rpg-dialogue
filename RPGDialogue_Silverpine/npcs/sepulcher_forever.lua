@@ -245,7 +245,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("A Frightened Request") } },
           text = "Praise to the Banshee Queen, it isn't often I have visitors out here. I'm Tabitha, and I'm waiting for my husband, though I'm beginning to fear I've waited too long." },
         { id = "h_before", when = { questBefore = TODO_QUEST("A Frightened Request"), minLevel = 16 },
           text = "It's my husband Edward. He hasn't come back from his weekly journey to the graveyard in the Lordaeron ruins, and it's been days, and I try not to worry, but I can't stop." },
@@ -253,6 +253,8 @@ P:NPC {
           text = "First my son, and now sweet Edward... Please, if you've found anything, tell me, whatever it is." },
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("A Frightened Request"), days = 3 } },
           text = "What I asked of you wasn't fair, and nobody would have blamed you for walking away. Thank you for going, and for telling me the truth, even though it's the truth I was afraid of." },
+        { id = "h_after", when = { questDone = TODO_QUEST("A Frightened Request") },
+          text = "I'm Tabitha, and I tend Edward's stone now beside our son's, and I talk to them both while I scrub. It isn't the ending I hoped for, but at least I know where he rests." },
         { id = "h_later", when = { questLater = { TODO_QUEST("A Frightened Request"), days = 7 } },
           text = "I still come out to the stones every morning. I suppose I'm waiting for two of them now, and I've stopped pretending otherwise." },
       },

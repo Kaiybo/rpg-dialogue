@@ -1196,7 +1196,7 @@ P:NPC {
   nodes = {
     w3_luck = {
       lines = {
-        { id = "w3_luck_1", text = "I do it every time, and I'd thank you not to make light of it. I never sell the last candle of a box, I step over the canal grate with my left foot, and I don't say the Lich King's name aloud, because I said it once in the old days and the very next week the plague came to my street." },
+        { id = "w3_luck_1", text = "I touch the counter twice every time, and I'd thank you not to make light of it. I never sell the last candle of a box, I step over the canal grate with my left foot, and I don't say the Lich King's name aloud, because I said it once in the old days and the very next week the plague came to my street." },
       },
       choices = {
         { text = "You think saying the name brought the plague?", next = "w3_name" },
@@ -1230,7 +1230,7 @@ P:NPC {
         { text = "Who buys the most from you?", next = "buyers" },
         { text = "What's in the jars?", next = "jars" },
         { text = "I can tell you what the ankh is like.", next = "ankh", when = { class = "SHAMAN" } },
-        { text = "You touched the counter twice before you spoke.", next = "w3_luck" },
+        { text = "Have you any little rituals for luck, Mordan?", next = "w3_luck" },
         { text = "I'll not open anything. Farewell.", next = "END" },
       },
     },

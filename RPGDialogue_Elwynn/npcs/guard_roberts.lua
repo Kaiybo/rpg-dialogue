@@ -15,13 +15,13 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, good to see you. Pull up a rock; I'd stand, but my leg's still not on speaking terms with me." },
+    { id = "dp_warm", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") }, metBefore = true, disposition = { min = 60 } }, text = "Ah, good to see you. Pull up a rock; I'd stand, but my leg's still not on speaking terms with me." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'm resting, and I'd rest better if you moved along." },
-    { id = "g_lake", text = "Don't mind me. I'm only resting my eyes, and my leg, and most of my ribs." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Come to see if I've got up yet? I haven't." },
+    { id = "g_lake", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") } }, text = "Don't mind me. I'm only resting my eyes, and my leg, and most of my ribs." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") }, metBefore = true }, text = "You again. Come to see if I've got up yet? I haven't." },
     { id = "g_healed", when = { questDone = TODO_QUEST("Garments of the Light") }, text = "Still a bit stiff, but I'm standing my post again, thanks to you. Well, sitting it, mostly." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I've counted every duck on this lake while you were away. There are eleven, if you were wondering." },
-    { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since you last found me lying here. I've not moved much, as you can see." },
+    { id = "g_grown", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") }, metBefore = true, levelsSince = 8 }, text = "You've grown since you last found me lying here. I've not moved much, as you can see." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk walking past say you've been doing good turns around Goldshire. That's the sort of news a man lying in the grass likes to hear." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I hear somebody in Goldshire's sore at you. I'd get up and keep the peace, but you can see how that'd go." },
   },
@@ -71,9 +71,10 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Guard Roberts, Stormwind Guard, on patrol. Lying-down patrol, for the moment, but I've a fine view of the lake and nobody's got past me yet." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") } }, text = "Guard Roberts, Stormwind Guard, on patrol. Lying-down patrol, for the moment, but I've a fine view of the lake and nobody's got past me yet." },
         { id = "h_quest", tags = { "news" }, when = { questActive = TODO_QUEST("Garments of the Light") },
           text = "Priestess Josetta sent you, didn't she? Somebody must have told her in Goldshire that I was lying out here. Go on, then, do your healing and your fortifying, and try not to look so pleased about it." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Garments of the Light") }, text = "On my feet and walking the lakeshore again, thanks to you and Josetta. I still sit down more than the sergeant would like, mind." },
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Garments of the Light"), days = 3 } },
           text = "I can breathe without wincing, and I'd forgotten what that was like. You've a gift, and I'll say so to Josetta if she asks." },
         { id = "h_paladin", when = { class = "PALADIN" },
@@ -86,10 +87,10 @@ P:NPC {
         { id = "h_again2", text = "Ask away. It takes my mind off the leg." },
       },
       choices = {
-        { text = "You look like you've taken a beating.", next = "hurt" },
-        { text = "Why hasn't anyone carried you to Goldshire?", next = "carried" },
+        { when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") } }, text = "You look like you've taken a beating.", next = "hurt" },
+        { when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") } }, text = "Why hasn't anyone carried you to Goldshire?", next = "carried" },
         { text = "What's there to watch out here?", next = "watch" },
-        { text = "Hold still. Let me heal you.", next = "heal", when = { class = { "PRIEST", "PALADIN", "DRUID", "SHAMAN" } } },
+        { text = "Hold still. Let me heal you.", next = "heal", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") }, class = { "PRIEST", "PALADIN", "DRUID", "SHAMAN" } } },
         { text = "Can I help?", next = "BUSINESS" },
         { text = "How are things in Goldshire these days?", next = "d6_gold" },
         { text = "What's on the far side of the lake?", next = "d6_lake" },

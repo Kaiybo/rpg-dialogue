@@ -200,7 +200,7 @@ P:NPC {
       },
       choices = {
         { text = "Why sell mining picks out here?", next = "picks" },
-        { text = "Tell me about this kitten.", next = "kitten" },
+        { text = "Is that a kitten you're selling, Xaphod?", next = "kitten" },
         { text = "What's a Booty Bay goblin doing in Stonetalon?", next = "bootybay" },
         { text = "Are you with the Venture Company?", next = "venture" },
         { text = "Let's see what you've got.", next = "BUSINESS" },

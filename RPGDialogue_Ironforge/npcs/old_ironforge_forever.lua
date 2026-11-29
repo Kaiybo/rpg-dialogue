@@ -39,7 +39,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true, text = "Afadra Dunwall, Lorekeeper of Ironforge. I keep the records of the Hall of Thanes below us, the tombs and the names in them, and right now I keep them from a safe distance, which I dislike." },
+        { id = "h_default", key = true, text = "Afadra Dunwall, Lorekeeper of Ironforge. I keep the records of the Hall of Thanes below us, the tombs and the names in them, and right now I keep them from a safe distance, which I dislike.", when = { ["not"] = { questDone = TODO_QUEST("The Restless Dead") } } },
         { id = "h_before", when = { questBefore = TODO_QUEST("The Restless Dead"), minLevel = 10 },
           text = "Something's disturbed the tombs in the Hall of Thanes, and the keepers swear they hear the dead walkin' in the vaults. I need someone with a strong arm and a short memory tae go down and settle things." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("The Restless Dead") },
@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "What is the Hall of Thanes?", next = "hall" },
         { text = "What woke the dead?", next = "woke" },
-        { text = "Why won't your keepers go below?", next = "keepers" },
+        { text = "Why won't your keepers go below?", next = "keepers", when = { ["not"] = { questDone = TODO_QUEST("The Restless Dead") } } },
         { text = "What do you make of the gnome by the stair?", next = "thom" },
         { text = "My kin might lie in those vaults. Who rests there?", next = "xkin", when = { race = "Dwarf" } },
         { text = "I can lay restless spirits to rest properly.", next = "xpriest", when = { class = { "PRIEST", "PALADIN" } } },
@@ -294,7 +294,7 @@ P:NPC {
         { text = "Why would Gadgetzan care about Ironforge's tombs?", next = "gadgetzan" },
         { text = "I know a fellow rogue when I see one, Thom.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "You're a gnome. Were you from Gnomeregan?", next = "xgnome", when = { race = "Gnome" } },
-        { text = "I'll find your heirlooms.", next = "BUSINESS" },
+        { text = "I'll find your heirlooms.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Important Heirlooms") } } },
         { text = "Goodbye, Thom.", next = "END" },
       },
     },
@@ -470,7 +470,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "My Thane... my mighty Thane cannot rest. Something holds him to the stone, an old grudge, older than the walls, and he will not let it go." },
+          text = "My Thane... my mighty Thane cannot rest. Something holds him to the stone, an old grudge, older than the walls, and he will not let it go.", when = { ["not"] = { questDone = TODO_QUEST("An Ancient Grudge") } } },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("An Ancient Grudge") },
           text = "*The ghostly figure stares past you, her lips moving, and only a low rasp comes out.* Please... he is still waiting. Help him rest." },
         { id = "h_after", when = { questDone = TODO_QUEST("An Ancient Grudge") },
@@ -482,7 +482,7 @@ P:NPC {
       },
       choices = {
         { text = "Who was your Thane?", next = "thane" },
-        { text = "What grudge holds him here?", next = "grudge" },
+        { text = "What grudge holds him here?", next = "grudge", when = { ["not"] = { questDone = TODO_QUEST("An Ancient Grudge") } } },
         { text = "Why are you still here?", next = "self" },
         { text = "What were your duties in these halls?", next = "d0_duties" },
         { text = "The halls around you are empty now.", next = "d0_empty" },

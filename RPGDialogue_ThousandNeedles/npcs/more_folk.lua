@@ -186,7 +186,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "I am Elu, apprentice to the wind rider master, which so far has meant carrying meat and sweeping. I am to recruit new wyverns for the masters, and I cannot leave the post to do it." },
+        { id = "h_default", text = "I am Elu, apprentice to the wind rider master, which so far has meant carrying meat and sweeping. I am to recruit new wyverns for the masters, and I cannot leave the post to do it.", when = { ["not"] = { questDone = TODO_QUEST("Wind Rider") } } },
         { id = "h_active", when = { questActive = TODO_QUEST("Wind Rider") }, text = "The Highperch wyverns nest on the tall spires to the west. Bring me their eggs, and we can raise the hatchlings here as wind riders, and I may at last be given one to train." },
         { id = "h_done", when = { questDone = TODO_QUEST("Wind Rider") }, text = "The eggs you brought are warm in the straw, and one of them moved this morning. Nyse says the first to hatch may be mine, if I do not drop it." },
       },
@@ -740,7 +740,7 @@ P:NPC {
         { text = "What do the spirits of this canyon say?", next = "spirits", when = { class = { "SHAMAN", "DRUID" } } },
         { text = "Which spire did my ancestors camp beneath?", next = "ancestors", when = { race = "Tauren" } },
         { text = "Tell me one of your stories.", next = "stories" },
-        { text = "Which name do you speak first each morning?", next = "w7_first" },
+        { text = "Whose name does a lorekeeper speak first each morning, Montarr?", next = "w7_first" },
         { text = "Keep the stories well, Montarr.", next = "END" },
       },
     },

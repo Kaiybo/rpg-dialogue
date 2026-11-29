@@ -170,7 +170,7 @@ P:NPC {
         { id = "dd_deaths_t", when = { deaths = { min = 10 } },
           text = "You've been carried off the field more than a few times by the look of you, friend. A soldier learns to pick fights, so pick yours better and I'll not have to write any letters." },
 
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. Good, because I've two men missing, and I've a feeling I'll need someone to say words before this is over." },
+        { id = "h_apriest", when = { ["not"] = { questDone = TODO_QUEST("Report to Thomas") }, class = "PRIEST", faction = "Alliance" }, text = "A priest. Good, because I've two men missing, and I've a feeling I'll need someone to say words before this is over." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, at my bridge! Marshal Dughan said he'd send help, and I'd stopped believing him, so I'm glad to be wrong." },
         { id = "h_default", text = "Guard Thomas, of the Stormwind Army. I hold this bridge, and east of here the forest stops being friendly." },
         { id = "h_concerns", tags = { "news" }, when = { questActive = TODO_QUEST("Further Concerns") },
@@ -204,7 +204,7 @@ P:NPC {
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know that smell, and I know what it means. Whatever walks with you stays across the river, and so do you, unless you've good reason." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "It's you again. You've done this bridge some good, so come across, though your friend still waits on the other side." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Prowler", min = 20 } }, text = "Fewer prowlers on the road these past nights, and the loggers say it's your doing. That's one less thing for me to watch from this bridge, and I'm grateful for it." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I asked Marshal Dughan for soldiers and got you, and you'll do. Can your spirits find my two missing men?" },
+        { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Report to Thomas") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I asked Marshal Dughan for soldiers and got you, and you'll do. Can your spirits find my two missing men?" },
       },
       again = {
         { id = "h_again", text = "Anything further, citizen?" },

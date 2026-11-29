@@ -102,9 +102,10 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "The Defias walked into this vineyard like they owned it, and now they mostly do, with my harvest sitting in their camp." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Milly's Harvest") } }, text = "The Defias walked into this vineyard like they owned it, and now they mostly do, with my harvest sitting in their camp." },
         { id = "q_harvest_active", when = { questActive = TODO_QUEST("Milly's Harvest") },
           text = "Every crate you bring back is a week of bread for us. Mind the ones with the knives." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Milly's Harvest") }, text = "The crates are home and the cellar smells of grapes again, though the Defias still skulk in the far rows. They'll not have another harvest of mine." },
         { id = "q_harvest_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Milly's Harvest"), days = 2 } },
           text = "You found them! I'd hug you if my hands weren't sticky to the elbow." },
         { id = "q_manifest", when = { questActive = TODO_QUEST("Grape Manifest") },
@@ -127,7 +128,7 @@ P:NPC {
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf, out here among the vines? If you can talk to grapes, tell them I'm coming back for them once the Defias are gone." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage! Can you burn out the Defias in my vineyard? Only, leave the grapes, if you can manage it." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Defias", min = 20 } }, text = "The Defias in my vineyard have gone quiet these last days, and I hear it's your doing. I'd sleep easier if you kept at it until there's none left to pick my grapes." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Can your spirits chase the Defias out of our vineyard? They've taken it, and I'm counting the weeks of lost bread." },
+        { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Milly's Harvest") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Can your spirits chase the Defias out of our vineyard? They've taken it, and I'm counting the weeks of lost bread." },
       },
       again = {
         { id = "h_again", text = "What else? You can talk while I sort these." },
@@ -147,7 +148,7 @@ P:NPC {
         { text = "Can I come at the Defias quietly through the vineyard?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Have the Defias hurt the vines, or only stolen the grapes?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Could a mage help get your harvest back, Milly?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "The Defias seem to have taken most of your harvest, Milly.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "The Defias seem to have taken most of your harvest, Milly.", next = "xdsham", when = { ["not"] = { questDone = TODO_QUEST("Milly's Harvest") }, class = "SHAMAN", faction = "Alliance" } },
         { text = "Good luck with the harvest.", next = "END" },
       },
     },

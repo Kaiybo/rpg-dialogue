@@ -67,7 +67,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. I'm listening to you and the sea both." },
       },
       choices = {
-        { text = "You speak of the sea like an old enemy.", next = "sea" },
+        { text = "Why do you hate the sea so, Katar?", next = "sea" },
         { text = "What are the murlocs doing on this coast?", next = "murlocs" },
         { text = "How do the patrols work?", next = "patrol" },
         { text = "The water spirits aren't cruel, Katar.", next = "xshaman", when = { class = "SHAMAN" } },

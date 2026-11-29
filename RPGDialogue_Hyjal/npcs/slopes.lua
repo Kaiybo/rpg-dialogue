@@ -231,8 +231,9 @@ P:NPC {
       lines = {
         { id = "h_dd_xarkul", when = { questDone = TODO_QUEST("Yashiro's Windwalk") },
           text = "Yashiro say you walked da wind wit' him an' cut down dat big demon in Dae'gun, mon. Fewer demons be meanin' fewer arrows, an' I be likin' dat arithmetic very much." },
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Feathers in Flight") } }, key = true,
           text = "We been tryin' ta leave dis mountain many a time, but we keep gettin' pulled back ta defend our brothas an' sistas. Our defenses be dwindlin', an' it be time we get ta restockin', startin' wit' arrows. Lots an' lots o' dem." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Feathers in Flight") }, text = "We been tryin' ta leave dis mountain many a time, but we keep gettin' pulled back ta defend our brothas an' sistas. Da quivers be full again thanks ta ya, mon, so maybe dis time we hold long enough ta get home." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Feathers in Flight") },
           text = "Dem big white owls in the valley, mon, they got the long feathers for straight shootin'. Bring me a bundle an' the camp be shootin' straight again." },
         { id = "h_done", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Feathers in Flight"), days = 3 } },

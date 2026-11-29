@@ -3099,7 +3099,7 @@ P:NPC {
 
     hello = {
       lines = {
-        { id = "h_default", text = "I'm Caitlin Grassman. I make potions for the guard and for the fishing boats, and my husband Ardin gathers the herbs for them. He went to look at some grasses at a dig, he said for a week, and it has been a good deal longer than a week." },
+        { id = "h_default", text = "I'm Caitlin Grassman. I make potions for the guard and for the fishing boats, and my husband Ardin gathers the herbs for them. He went to look at some grasses at a dig, he said for a week, and it has been a good deal longer than a week.", when = { ["not"] = { questDone = TODO_QUEST("Heartwoven") } } },
         { id = "h_active", when = { questActive = TODO_QUEST("Lost in the Thicket Things") }, text = "He'll be somewhere inside that excavation, near the tallest grass he can find, talking to it. Please look for him. He's cleverer than he sounds, but he has no sense of time at all." },
         { id = "h_heart", when = { questActive = TODO_QUEST("Heartwoven") }, text = "He wove this out of reeds? Oh, that foolish, dear man. He does that when he's frightened, he makes things with his hands. Then he's alive, and he's coming home." },
         { id = "h_done", when = { questDone = TODO_QUEST("Heartwoven") }, text = "I've hung the reed heart over the stove, where he'll see it and be embarrassed. Thank you for bringing him back to me, or as near as makes no difference." },

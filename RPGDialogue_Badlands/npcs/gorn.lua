@@ -34,15 +34,16 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Broken Alliances") } }, key = true,
           text = "Gorn, of Kargath, and old enough to remember when the Horde took gifts from the black dragons and called them allies. Two of those allies still sleep in chains in Lethlor Ravine, and I mean to see them dead." },
         { id = "h_ba1_active", tags = { "news" }, when = { questActive = TODO_QUEST("Broken Alliances") },
           text = "Tho'grun took our coin and then took the Sign of the Earth for himself. Go to Camp Boff and bring it back, and leave him where the buzzards can find him." },
         { id = "h_ba_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Broken Alliances"), days = 3 } },
           text = "Blacklash and Hematus are dead, and their chains are in my hands where they belong. Now the black dragonflight has two fewer friends among the Blackrock, and we can turn our eyes west, to the Spire." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Broken Alliances") }, text = "Gorn, of Kargath. Blacklash and Hematus are dead, and the old shame sits a little lighter on my shoulders. The orcs at the Spire still carry the rest of it, and I mean to see that paid as well." },
         { id = "h_tauren", when = { race = "Tauren" },
           text = "A tauren. Your people never bargained with the black dragons, so this isn't your shame to clean up, but I'll take your help gladly all the same." },
-        { id = "h_scourge", when = { race = "Scourge" },
+        { id = "h_scourge", when = { ["not"] = { questDone = TODO_QUEST("Broken Alliances") }, race = "Scourge" },
           text = "One of the Forsaken. You know something about being used by masters who don't care whether you live, so you'll understand why I want these drakes dead." },
         { id = "dd_whelps", when = { killed = { name = { "Scalding Whelp", "Scorched Guardian" }, min = 20 } },
           text = "You have been in Lethlor Ravine killing the black dragons' brood. Good. Every whelp you kill is one less mouth that will grow up to lie to the Horde the way its elders did." },

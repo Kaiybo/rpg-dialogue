@@ -401,7 +401,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_bar", text = "Aye, what is it? Speak up, friend, because my ears are full of sea salt and my nose is empty, and both have me in a temper." },
+    { id = "g_bar", when = { ["not"] = { questDone = TODO_QUEST("Up to Snuff") } }, text = "Aye, what is it? Speak up, friend, because my ears are full of sea salt and my nose is empty, and both have me in a temper." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Sit yerself down, and don't lean on that crate, because it's the last one I've got." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were ye? The Bloodsail took two more crates while ye were off, so ye picked a fine time to come home." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh? Aye, well, the Bloodsail steal from us both, so I'll call it a truce if you will." },
@@ -419,7 +419,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Up to Snuff") } }, key = true,
           text = "Deeg, of the Blackwater Raiders, and I keep this whole fleet in tobacco and snuff, or I did until the Bloodsail started taking my crates. A sailor without his pipe is a sailor ready to mutiny, so ye can guess how my week's been." },
         { id = "h_snuff", tags = { "news" }, when = { questActive = TODO_QUEST("Up to Snuff") },
           text = "Any luck with my snuff, then? The Bloodsail have it stashed somewhere along the coast, and every hour it sits in their damp holds it loses a little more of its kick." },
@@ -431,9 +431,9 @@ P:NPC {
           text = "A gnome, all the way down here! I'm Deeg, and I'll thank ye not to tinker with my snuff boxes, because the last gnome who did made one that sneezed back." },
         { id = "h_tauren", when = { race = "Tauren" },
           text = "Another tauren! The Fleet Master's one of yours, ye know, and he's the only one aboard who can't smoke a pipe without setting fire to his own nose ring." },
-        { id = "h_warrior", when = { class = "WARRIOR" },
+        { id = "h_warrior", when = { ["not"] = { questDone = TODO_QUEST("Up to Snuff") }, class = "WARRIOR" },
           text = "A fighter, by the look of ye, and that's what I need, since the Bloodsail don't give back stolen crates because ye ask them nicely. I'm Deeg, and I'll explain over a pinch." },
-        { id = "h_seen", when = { metBefore = true },
+        { id = "h_seen", when = { ["not"] = { questDone = TODO_QUEST("Up to Snuff") }, metBefore = true },
           text = "Still here, still grumbling, and still out of snuff, if ye were wondering. The Bloodsail have a lot to answer for." },
       },
       again = {
@@ -444,7 +444,7 @@ P:NPC {
       choices = {
         { text = "Why does a pirate fleet need so much snuff?", next = "snuff" },
         { text = "How does a dwarf end up a Blackwater Raider?", next = "origin" },
-        { text = "Something must have happened to your tobacco shipment.", next = "theft" },
+        { text = "Something must have happened to your tobacco shipment.", next = "theft", when = { ["not"] = { questDone = TODO_QUEST("Up to Snuff") } } },
         { text = "Who are the folk drinking in here?", next = "folk" },
         { text = "Can I have a pinch of that?", next = "pinch" },
         { text = "Do ye miss Ironforge, cousin?", next = "k_dwarf", when = { race = "Dwarf" } },
@@ -596,10 +596,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_window", text = "Who's that? Don't tell me, let me guess from yer boots, because I'm getting better at it, though I'd rather not have to." },
-    { id = "g_back", when = { metBefore = true }, text = "I know that step! Ye've been here before, and ye've a heavy left heel, so come sit by the window and tell me what ye see." },
+    { id = "g_window", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") } }, text = "Who's that? Don't tell me, let me guess from yer boots, because I'm getting better at it, though I'd rather not have to." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, metBefore = true }, text = "I know that step! Ye've been here before, and ye've a heavy left heel, so come sit by the window and tell me what ye see." },
     { id = "g_away", when = { away = 14 }, text = "That step's been gone {away}, by my count, and I count everything now that I can't watch it. Welcome back, whoever ye are." },
-    { id = "g_horde", when = { faction = "Horde" }, text = "Ye smell of Grom'gol's cookfires, so Horde, I'd guess. Sit down anyway, because a blind man can't afford to be choosy about his company." },
+    { id = "g_horde", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, faction = "Horde" }, text = "Ye smell of Grom'gol's cookfires, so Horde, I'd guess. Sit down anyway, because a blind man can't afford to be choosy about his company." },
+    { id = "g_after", when = { questDone = TODO_QUEST("Keep An Eye Out") }, text = "There's a face I can put to the footsteps now! Come and sit by the window, and I'll tell ye what I see for a change." },
   },
 
   notice = {
@@ -613,19 +614,19 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") } }, key = true,
           text = "Dizzy One-Eye, lookout for the Blackwater Raiders, though I'm not much of a lookout these days. The Bloodsail took my glass eye in an ambush, and now I'm sitting by a window I can't see out of, listening for ships." },
         { id = "h_eye", tags = { "news" }, when = { questActive = TODO_QUEST("Keep An Eye Out") },
           text = "Have ye found it? The Bloodsail have my eye somewhere about the Bay, and I'd know its glow anywhere, if I could see it, which I can't, which is the whole problem." },
         { id = "h_eye_done", when = { questDone = TODO_QUEST("Keep An Eye Out") },
           text = "There ye are! I can see ye now, and ye've a better face than I'd imagined from yer boots, so don't let anyone tell ye different. That's my beautiful eye working again, and I owe ye for every ship I spot." },
-        { id = "h_mage", when = { class = "MAGE" },
+        { id = "h_mage", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, class = "MAGE" },
           text = "A spellcaster! I can hear the magic on ye, humming like my old eye. Ye wouldn't happen to know how to enchant glass, would ye, just in case the Bloodsail keep it?" },
         { id = "h_hunter", when = { class = "HUNTER" },
           text = "A hunter, by the smell of yer beast, and ye've the sharpest eyes in any crowd, I'll wager. I'd trade ye a year's wages for one of 'em, and I'd only want the left one." },
         { id = "h_priest", when = { class = "PRIEST" },
           text = "A priest, from the way ye speak so gentle. I've asked the Light for my eyes back plenty of times, but it never answers, and I suppose it's busy." },
-        { id = "h_seen", when = { metBefore = true },
+        { id = "h_seen", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, metBefore = true },
           text = "Back again! I'd say it's good to see ye, but ye know how that is with me. It's good to hear ye, anyway." },
       },
       again = {
@@ -636,10 +637,10 @@ P:NPC {
       choices = {
         { text = "How did you lose your eyes?", next = "eyes" },
         { text = "Tell me about the glass eye.", next = "glass" },
-        { text = "Why are you called One-Eye if you have none?", next = "name" },
+        { text = "Why do they call you One-Eye, Dizzy?", next = "name" },
         { text = "You must hear plenty, sitting by the window.", next = "listen" },
-        { text = "Can a mage make you a new eye?", next = "xmage", when = { class = "MAGE" } },
-        { text = "Can the Light heal your sight, Dizzy?", next = "xpriest", when = { class = { "PRIEST", "PALADIN" } } },
+        { text = "Can a mage make you a new eye?", next = "xmage", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, class = "MAGE" } },
+        { text = "Can the Light heal your sight, Dizzy?", next = "xpriest", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, class = { "PRIEST", "PALADIN" } } },
         { text = "I'll let you get back to your listening.", next = "END" },
       },
     },
@@ -961,7 +962,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Show Me The Money!") } }, key = true,
           text = "Pix Xizzix, Undermine Trader, and I'm the newest, sharpest, most ambitious goblin in this port, pal. I've got gear, I've got goods, I've got repairs, and I've got two brothers who owe me money, so step right up." },
         { id = "h_money", tags = { "news" }, when = { questActive = TODO_QUEST("Show Me The Money!") },
           text = "Have you found those pirates yet, sweetheart? My brothers and I had every copper we'd saved in that chest, and I want it back with interest, or at least without bite marks." },

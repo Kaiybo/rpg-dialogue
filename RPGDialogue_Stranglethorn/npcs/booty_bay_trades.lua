@@ -843,7 +843,7 @@ P:NPC {
         { text = "Is there any cloth that won't burn?", next = "xmage", when = { class = "MAGE" } },
         { text = "What should a priest wear in this heat?", next = "xpriest", when = { class = "PRIEST" } },
         { text = "Will you stitch felcloth for me?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "Those patterns you copied belong to my people.", next = "k_troll", when = { race = "Troll" } },
+        { text = "Those sash patterns of yours are Darkspear work, Grarnik.", next = "k_troll", when = { race = "Troll" } },
         { text = "What do you think of Stormwind fashion?", next = "k_human", when = { race = "Human" } },
         { text = "Good day, Grarnik.", next = "END" },
       },
