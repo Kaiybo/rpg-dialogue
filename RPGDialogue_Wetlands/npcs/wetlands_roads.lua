@@ -827,7 +827,7 @@ P:NPC {
         { text = "I wonder if your dig is worth the lives it's cost.", next = "xapala", when = { class = "PALADIN" } },
         { text = "What's the strangest thing you've pulled out of the mud?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Has your dig turned up anything that hums, Whelgar? I'd like to know.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
-        { text = "What has your dig turned up that worries you, Whelgar?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "Has your dig turned up anything that troubles you, Whelgar?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "My clan has dug for the League since the War of the Three Hammers.", next = "dw_kin", when = { race = "Dwarf" } },
         { text = "Why would dwarves ever have built down here in the bog?", next = "dw_why" },
         { text = "I'll let you work.", next = "END" },

@@ -1668,7 +1668,7 @@ P:NPC {
         { id = "h_again3", text = "Aye? I'm listenin', wi' one ear on the tunnel." },
       },
       choices = {
-        { text = "Tell me about this Shimmer Stout.", next = "stout" },
+        { text = "What are you drinking out here, Barleybrew?", next = "stout" },
         { text = "Who is the stout for?", next = "kadrell" },
         { text = "What do you watch for at this gate?", next = "gate" },
         { text = "A Barleybrew in the Mountaineers, not the brewery.", next = "family", when = { race = "Dwarf" } },
@@ -1678,7 +1678,7 @@ P:NPC {
       },
     },
     stout = {
-      lines = { { id = "st_default", text = "Rejold's newest, brewed out at Brewnall Village wi' somethin' in it he'll no' name, even tae me. It's dark as a mine an' it sets yer head turnin', an' I've never had its like." } },
+      lines = { { id = "st_default", text = "Shimmer Stout, Rejold's newest, brewed out at Brewnall Village wi' somethin' in it he'll no' name, even tae me. It's dark as a mine an' it sets yer head turnin', an' I've never had its like." } },
       choices = {
         { text = "Better than Thunder Ale?", next = "stout_rival" },
         { text = "Something else.", next = "BACK" },

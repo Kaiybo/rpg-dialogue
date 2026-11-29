@@ -55,7 +55,7 @@ P:NPC {
         { text = "It would be simpler to just talk to Muigin.", next = "talk" },
         { text = "Who's this Marvon?", next = "marvon", when = { any = { { questActive = TODO_QUEST("Marvon's Workshop") }, { questActive = TODO_QUEST("Zapper Fuel") } } } },
         { text = "Do you want to go home?", next = "home" },
-        { text = "The pests are zapped. Will you talk to him now?", next = "patient", when = { questDone = TODO_QUEST("Bloodpetal Zapper") } },
+        { text = "The pests are zapped. Will you talk to Muigin now?", next = "patient", when = { questDone = TODO_QUEST("Bloodpetal Zapper") } },
         { text = "Dwarves don't get lost. Who's really to blame?", next = "dwarf", when = { race = "Dwarf" } },
         { text = "How long have you and Muigin been partners?", next = "partners" },
         { text = "What do you make of the crater itself?", next = "crater" },

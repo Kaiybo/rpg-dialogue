@@ -945,7 +945,7 @@ P:NPC {
         { text = "Every soldier here deserves armour that actually holds.", next = "BACK", reply = "They do, and I fight for it. Not that it'll help much against what's out there.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the dented mail to raw recruits; they won't last anyway.", next = "BACK", reply = "That's the gloomiest thing I've ever heard, and I'm the garrison's gloomiest man. No.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me the armour.", next = "BUSINESS" },
-        { text = "Is it really as bad as you say?", next = "bad" },
+        { text = "Is the garrison as stretched as folk say, Quartermaster?", next = "bad" },
         { text = "What makes a good shield?", next = "shield" },
         { text = "Your gloom does the garrison no good.", next = "gloom" },
         { text = "What should I wear on the Westfall road?", next = "road", when = { class = { "WARRIOR", "PALADIN" } } },

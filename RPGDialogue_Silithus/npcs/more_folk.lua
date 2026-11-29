@@ -330,7 +330,7 @@ P:NPC {
         { text = "Chained? How do you know?", next = "chained" },
         { text = "Tell me of the war.", next = "war" },
         { text = "Why do you stay here?", next = "stay" },
-        { text = "You speak like a ghost, not a sentinel.", next = "ghost" },
+        { text = "Are you more ghost than sentinel now, Ralo'shan?", next = "ghost" },
         { text = "These ruins were a kaldorei post once.", next = "post" },
         { text = "Tell me of Staghelm's son.", next = "valstann", when = { race = "NightElf" } },
         { text = "What did the druids call upon in that war?", next = "dragons", when = { class = "DRUID" } },

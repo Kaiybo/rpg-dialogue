@@ -409,7 +409,7 @@ P:NPC {
         { text = "What's the road to Nethergarde like?", next = "road" },
         { text = "Why does Darkshire supply Nethergarde?", next = "why" },
         { text = "I'd guessed you answered to the Night Watch.", next = "watch" },
-        { text = "I've walked that road. It's worse than you say.", next = "veteran", when = { questDone = TODO_QUEST("Supplies for Nethergarde") } },
+        { text = "I've walked the road to Nethergarde, Sorigal. It's worse than anyone says.", next = "veteran", when = { questDone = TODO_QUEST("Supplies for Nethergarde") } },
         { text = "Nethergarde's mages. What do they need so badly?", next = "mage", when = { class = "MAGE" } },
         { text = "Your crates go missing on the road. Who's taking them?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "An escort would see your crates safely to Nethergarde, Watchmaster.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },

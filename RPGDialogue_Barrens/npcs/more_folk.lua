@@ -4440,7 +4440,7 @@ P:NPC {
       },
       choices = {
         { text = "What draws you to felhounds?", next = "hound" },
-        { text = "You speak lightly of being dead.", next = "dead" },
+        { text = "Wytula, how did you come to be one of the Forsaken?", next = "dead" },
         { text = "Why study here and not in the Undercity?", next = "why" },
         { text = "What is the shard for?", next = "shard", when = { questActive = TODO_QUEST("Shard of a Felhound") } },
         { text = "Do the living in this room wear on you, sister?", next = "living", when = { race = "Scourge" } },

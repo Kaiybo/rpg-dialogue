@@ -1302,7 +1302,7 @@ P:NPC {
         { text = "Tell me about the repeating crossbow.", next = "crossbow", when = { profession = "Engineering" } },
         { text = "What's the oddest weapon an officer's asked for?", next = "d6_odd" },
         { text = "How do the Darnassian bows compare?", next = "d6_bows" },
-        { text = "Tell me about this stepladder of yours.", next = "e3_ladder" },
+        { text = "Is that a stepladder behind your counter, Lieutenant?", next = "e3_ladder" },
         { text = "Good day, Lieutenant.", next = "END" },
       },
     },

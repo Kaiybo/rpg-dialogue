@@ -2176,7 +2176,7 @@ P:NPC {
         { text = "Lie to your demon. It's only a tool, and tools don't need truth.", next = "BACK", reply = "Tools don't bite back, either, and demons do. You'll learn that lesson eventually.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your grimoires. I want the hungrier ones.", next = "BUSINESS", when = { class = "WARLOCK" } },
         { text = "Two demon trainers, in one small tavern.", next = "two" },
-        { text = "You speak to the demon before its master.", next = "speak" },
+        { text = "Do you always greet the demon before its master, Gina?", next = "speak" },
         { text = "Where do the books come from?", next = "books" },
         { text = "How will I know when my demon is ready for heavier chains?", next = "ready", when = { class = "WARLOCK" } },
         { text = "You keep the succubus books on the top shelf.", next = "succ", when = { class = "WARLOCK", minLevel = 16 } },

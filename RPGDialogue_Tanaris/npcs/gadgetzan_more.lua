@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me what you sell.", next = "BUSINESS" },
-        { text = "What's this about Razzeric's booster?", next = "booster" },
+        { text = "What are you building for Razzeric, Shreev?", next = "booster" },
         { text = "Tell me about the Mirage Raceway.", next = "raceway" },
         { text = "A goblin who believes in safety?", next = "safety" },
         { text = "Everything in here is labeled twice.", next = "labels" },
@@ -228,7 +228,7 @@ P:NPC {
     },
 
     booster = {
-      lines = { { id = "bo_default", text = "That booster is almost entirely seaforium explosives, pal, and I already modified it to deliver more of the payload on use. But Razzeric's never content unless he goes to eleven, and he wants the safety off, which is like asking me to take the bottom off a bucket." } },
+      lines = { { id = "bo_default", text = "His booster is almost entirely seaforium explosives, pal, and I already modified it to deliver more of the payload on use. But Razzeric's never content unless he goes to eleven, and he wants the safety off, which is like asking me to take the bottom off a bucket." } },
       choices = {
         { text = "Will you do it?", next = "bo_do" },
         { text = "Something else.", next = "BACK" },

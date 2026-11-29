@@ -1488,7 +1488,7 @@ P:NPC {
         { text = "Do you like it up here?", next = "rock" },
         { text = "The rock must have news of its own.", next = "news" },
         { text = "Want to hear how my last fight went?", next = "story" },
-        { text = "Is the wind on Sun Rock as friendly as you say, Jayka?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Is the wind on Sun Rock friendly to you, Jayka?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What troubles Sun Rock that magic might help with?", next = "xhcast", when = { class = { "PRIEST", "MAGE", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "Your inn must hear plenty of talk.", next = "xhrogue", when = { class = "ROGUE", race = { "Orc", "Troll", "Scourge" } } },
         { text = "Do many warriors rest at Sun Rock, Jayka?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },

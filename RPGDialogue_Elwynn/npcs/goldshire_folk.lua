@@ -2149,7 +2149,7 @@ P:NPC {
         { text = "Would you teach my beast new tricks, Darkheart?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do you ever fear the demons you keep, Darkheart?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "How can you keep demons beneath the inn the whole town drinks in?", next = "xapala", when = { class = "PALADIN" } },
-        { text = "Why keep a creature that bites you?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
+        { text = "Why would anyone keep an imp that bites, Cylina?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Your imp seems very fond of biting, Cylina.", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'll go.", next = "END" },
       },

@@ -4821,7 +4821,7 @@ P:NPC {
       },
       choices = {
         { text = "A good axe does honest work. I'll take one.", next = "BACK", reply = "Ha! Wise words, friend. An axe never lies to its wielder.", fx = { align = { honor = 1 } } },
-        { text = "Swords are the better weapon, whatever you say.", next = "BACK", reply = "Then go buy one of Kard's little needles, and see how it fells a tree.", fx = { align = { honor = -1 } } },
+        { text = "I'd take a sword over any of your axes, Delgo.", next = "BACK", reply = "Then go buy one of Kard's little needles, and see how it fells a tree.", fx = { align = { honor = -1 } } },
         { text = "Show me your axes.", next = "BUSINESS" },
         { text = "You don't think much of swords.", next = "swords" },
         { text = "Tell me about the Ragetotem tribe.", next = "tribe" },
@@ -6335,7 +6335,7 @@ P:NPC {
         { text = "Learning to keep quiet through a seam is good discipline.", next = "BACK", reply = "It is, and I am nearly there! Tepa will be proud.", fx = { align = { order = 1 } } },
         { text = "A tailor should talk while working. It passes the time.", next = "BACK", reply = "Oh, I agree! But do not tell Tepa I said so.", fx = { align = { order = -1 } } },
         { text = "Teach me what you can of tailoring.", next = "BUSINESS" },
-        { text = "Tepa says you talk while you count stitches.", next = "talk" },
+        { text = "Do you always talk while you count stitches, Vhan?", next = "talk" },
         { text = "Why did you take up tailoring?", next = "why" },
         { text = "What is Tepa like to learn from?", next = "tepa" },
         { text = "What can a tailor do for a camp?", next = "camp", when = { questActive = TODO_QUEST("Camping 101: Tailoring") } },

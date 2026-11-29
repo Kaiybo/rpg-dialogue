@@ -890,7 +890,7 @@ P:NPC {
         { text = "Your stores must go missing now and then.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Why shouldn't I waste arrows on buzzards, Grawl?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "Does a Forsaken paladin need your supplies, Grawl?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
-        { text = "Who's this Jarkal you mention?", next = "w9_jarkal" },
+        { text = "Who else keeps stores in Kargath, Grawl?", next = "w9_jarkal" },
         { text = "Nothing today.", next = "END" },
       },
     },

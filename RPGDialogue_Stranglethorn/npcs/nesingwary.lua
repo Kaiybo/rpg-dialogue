@@ -227,7 +227,7 @@ P:NPC {
         { text = "Is there any use for a warrior on a hunt, Nesingwary?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Is hunting together better sport than hunting alone, Hemet?", next = "xpt_nesingwary", when = { party = { class = "HUNTER" } } },
         { text = "I'll hunt for you.", next = "END", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Some of those cats you hunt are my kin, Nesingwary.", next = "k_druid", when = { class = "DRUID" } },
+        { text = "The great cats of this jungle are my kin, Nesingwary.", next = "k_druid", when = { class = "DRUID" } },
         { text = "My people hunted this jungle before yours had rifles.", next = "k_troll", when = { race = "Troll" } },
         { text = "There aren't many human hunters, they tell me.", next = "k_human", when = { race = "Human", class = "HUNTER" } },
         { text = "A rogue could make a good hunter, I'd think, Nesingwary.", next = "xrogue", when = { class = "ROGUE" } },

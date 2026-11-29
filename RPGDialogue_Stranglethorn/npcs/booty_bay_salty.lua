@@ -636,7 +636,7 @@ P:NPC {
       choices = {
         { text = "How did you lose your eyes?", next = "eyes" },
         { text = "Tell me about the glass eye.", next = "glass" },
-        { text = "Why are you called One-Eye if you have none?", next = "name" },
+        { text = "Why do they call you One-Eye, Dizzy?", next = "name" },
         { text = "You must hear plenty, sitting by the window.", next = "listen" },
         { text = "Can a mage make you a new eye?", next = "xmage", when = { class = "MAGE" } },
         { text = "Can the Light heal your sight, Dizzy?", next = "xpriest", when = { class = { "PRIEST", "PALADIN" } } },
