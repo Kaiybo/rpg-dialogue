@@ -1228,7 +1228,7 @@ P:NPC {
   },
 
   notice = {
-    { id = "n_pet", cat = "pet", when = { pet = { type = "beast" } },
+    { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Oh, look at that beauty at your heel! Good coat, clear eyes, nice manners, my friend, and somebody's been taking proper care of that one, which is worth more than gold, nearly." },
     { id = "n_rich", cat = "purse", when = { money = { min = 1000000 } },
       text = "Now there's a customer who could afford one of my finest! Ever thought about a pet worg, buddy? Very loyal, very fierce, very, very expensive." },

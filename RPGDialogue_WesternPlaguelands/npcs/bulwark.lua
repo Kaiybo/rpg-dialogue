@@ -1286,7 +1286,7 @@ P:NPC {
 
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "Another orc, then you know what it is to be a weapon someone else aimed. The Dawn aims at one thing only, and I like that about it." },
+      text = "Another orc. Then you know what it is to be a weapon someone else aimed. The Dawn aims at one thing only, and I like that about it." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
       text = "A shaman, so you'll feel how sick the spirits are here. Fight anyway, and they'll thank you for it when they're well again." },
     { id = "n_lock_taint", cat = "lock_taint", when = { taint = { min = 30 } },

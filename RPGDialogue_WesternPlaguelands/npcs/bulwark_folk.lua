@@ -360,7 +360,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, friend! Back again, and you smell of the living, which is a rare gift by this wall. What do you need?" },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, friend! Back again, and a welcome face, which is a rare gift by this wall. What do you need?" },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy your thread and move along, because I'd sooner talk to the Forsaken than to you." },
     { id = "g_default", text = "Thread, dye, salt, the lot. Buy something or move along, because the Forsaken don't like crowds at the wall." },
     { id = "g_orc", when = { race = "Orc" }, text = "Lok'tar! A proper orc, at last, and not another walking corpse. What do you need?" },

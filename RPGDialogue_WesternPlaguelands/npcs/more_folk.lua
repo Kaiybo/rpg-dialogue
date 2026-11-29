@@ -1027,7 +1027,7 @@ P:NPC {
     { id = "n_priest", cat = "class", when = { class = { "PRIEST", "PALADIN" } },
       text = "You look like the priest who comes over on the ferry. He gave me a sweet once. Have you got any sweets?" },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "You've got a beard like Mister Frostwake! He lets me work the bellows sometimes. Do you make horseshoes too?" },
+      text = "You look just like Mister Frostwake! He lets me work the bellows sometimes. Do you make horseshoes too?" },
   },
 
   start = "hello",

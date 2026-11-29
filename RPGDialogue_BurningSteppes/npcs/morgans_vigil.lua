@@ -611,7 +611,7 @@ P:NPC {
       text = "A druid. You'll feel it more than the others do, I think: the land here is in pain, and it has been for two hundred years." },
     { id = "n_form", cat = "form", when = { form = { "bear", "cat", "travel", "moonkin" } },
       text = "Cenarius's gifts, here of all places. Keep that shape near the ridge and the worgs will think twice before they come close." },
-    { id = "n_pet", cat = "pet", when = { pet = { type = "beast" } },
+    { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Your companion is calm in this heat, while the Blackrock's worgs snap at their own handlers. Treat it well; out here it may be the only one who watches your back." },
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
       text = "The shadow on you is old, older than you know, and I remember the Highborne wearing it before the Well burned. I hope it rests lighter on you than it did on them." },
