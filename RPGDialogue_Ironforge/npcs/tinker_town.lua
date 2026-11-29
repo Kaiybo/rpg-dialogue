@@ -316,7 +316,7 @@ P:NPC {
         { text = "I came back from the bottom of Gnomeregan, Tinkmaster.", next = "xcl_gnome", when = { cleared = "Gnomeregan", faction = "Alliance" } },
         { text = "I tried to wire the arcane into our machines, Tinkmaster.", next = "xorig_arcaneeng", when = { origin = "gnome_arcane_engineer" } },
         { text = "What do you make of the night elves, Tinkmaster?", next = "ne_elves", when = { ["not"] = { race = "NightElf" } } },
-        { text = "You keep glancing at me as if I'll break something.", next = "ne_x", when = { race = "NightElf", ["not"] = { npcFlagBefore = "overspark_soft" } } },
+        { text = "Do you think a night elf will break something in here?", next = "ne_x", when = { race = "NightElf", ["not"] = { npcFlagBefore = "overspark_soft" } } },
         { text = "Did Darnassus ever answer your letters, Tinkmaster?", next = "ne_xsoft", when = { npcFlagBefore = "overspark_soft" } },
         { text = "What do you make of humans, Tinkmaster?", next = "hu_view" },
         { text = "Do you think every human is after your blueprints, Tinkmaster?", next = "hu_x", when = { race = "Human", ["not"] = { npcFlagBefore = "overspark_human_soft" } } },

@@ -1635,7 +1635,7 @@ P:NPC {
         { text = "What is ghost-o-plasm, exactly?", next = "plasm" },
         { text = "Why would centaur buy their own ghosts?", next = "magram" },
         { text = "You're camped by a tauren holy place.", next = "graveyard" },
-        { text = "You said something about your sister.", next = "sister" },
+        { text = "Have you any family out here, Hornizz?", next = "sister" },
         { text = "How do those magnets work?", next = "magnet", when = { profession = "Engineering" } },
         { text = "The dead aren't merchandise, goblin.", next = "dead", when = { class = { "SHAMAN", "PRIEST", "PALADIN" } } },
         { text = "Who else is selling in the Kodo Graveyard?", next = "w7_rival" },

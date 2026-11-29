@@ -807,7 +807,7 @@ P:NPC {
   nodes = {
     w3_kelly = {
       lines = {
-        { id = "w3_kelly_1", text = "And he takes the credit for every good night in this house, love. I make the food, I carry the trays, I remember who wants what, and Kelly stands behind the bar polishing the same mug and accepting everyone's thanks." },
+        { id = "w3_kelly_1", text = "He pours, love, and he takes the credit for every good night in this house. I make the food, I carry the trays, I remember who wants what, and Kelly stands behind the bar polishing the same mug and accepting everyone's thanks." },
       },
       choices = {
         { text = "Do you two get on?", next = "w3_geton" },
@@ -896,9 +896,9 @@ P:NPC {
         { text = "What's the gossip in town?", next = "gossip" },
         { text = "Is it hard work, keeping this place fed?", next = "work" },
         { text = "Who are your regulars?", next = "d2_regulars" },
-        { text = "The soldiers tip in stories, you said.", next = "d2_stories" },
+        { text = "Do the soldiers ever tip you in stories, Neema?", next = "d2_stories" },
         { text = "Any decent ale in this house?", next = "d2_ale", when = { race = "Dwarf" } },
-        { text = "Barkeep Kelly only pours, you said.", next = "w3_kelly" },
+        { text = "What does Barkeep Kelly do around here, Neema?", next = "w3_kelly" },
         { text = "Thanks, Neema.", next = "END" },
       },
     },

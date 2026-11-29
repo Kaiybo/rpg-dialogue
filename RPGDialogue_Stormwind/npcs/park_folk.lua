@@ -69,7 +69,7 @@ P:NPC {
       },
       choices = {
         { text = "Train me, Priestess.", next = "BUSINESS", when = { class = "PRIEST" } },
-        { text = "You said a messenger came looking for me?", next = "msg_home", when = { race = "NightElf", class = "PRIEST" } },
+        { text = "Has a messenger from our order been looking for me?", next = "msg_home", when = { race = "NightElf", class = "PRIEST" } },
         { text = "Who was the priest asking after me?", next = "msg_cathedral", when = { race = "Human", class = "PRIEST" } },
         { text = "Who are the Priestesses of the Moon?", next = "sisterhood" },
         { text = "Why teach in a human city?", next = "stormwind" },

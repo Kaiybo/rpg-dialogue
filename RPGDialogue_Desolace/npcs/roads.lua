@@ -635,7 +635,7 @@ P:NPC {
       again = { { id = "h_again", text = "What else? Speak quickly, please." }, { id = "h_again2", text = "Ask, but softly." } },
       choices = {
         { text = "What happened to you?", next = "b1_1" },
-        { text = "You keep speaking of Vahlarriel.", next = "b2_1" },
+        { text = "Who is Vahlarriel Demonslayer?", next = "b2_1" },
         { text = "Are you hurt?", next = "b3_1" },
         { text = "The Light will see you home.", next = "x_1", when = { class = { "PALADIN", "PRIEST" } } },
         { text = "Should we burn this fortress down?", next = "s_1" },

@@ -320,7 +320,7 @@ P:NPC {
       },
       choices = {
         { text = "Raising Helcular binds his spirit against its will. Have you considered that?", next = "xhsham", when = { class = "SHAMAN" } },
-        { text = "You speak of Helcular as if he were someone great.", next = "helcular" },
+        { text = "Who was Helcular, that you serve him even now?", next = "helcular" },
         { text = "What will you do when he rises?", next = "rising" },
         { text = "Where are the pyres?", next = "pyres" },
         { text = "I know something of necromancy myself.", next = "warlock", when = { class = { "WARLOCK", "MAGE" } } },
@@ -502,7 +502,7 @@ P:NPC {
       },
       choices = {
         { text = "The hills are thick with game. Want me to clear some?", next = "xhhunt", when = { class = "HUNTER", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
-        { text = "Have you asked the spirits to find your sword, Humbert?", next = "xhsham", when = { class = "SHAMAN" } },
+        { text = "Have you asked the spirits for help, Humbert?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What do you know about Dun Garok's defenses, Humbert?", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "You seem to have lost your gear.", next = "lost" },
         { text = "What's at Dun Garok?", next = "dungarok" },

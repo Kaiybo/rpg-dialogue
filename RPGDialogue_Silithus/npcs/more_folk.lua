@@ -643,7 +643,7 @@ P:NPC {
       },
       choices = {
         { text = "What does a shadow priestess do in a war camp?", next = "work" },
-        { text = "You said the dead are thick here.", next = "dead" },
+        { text = "Are there many dead buried in this sand, Shai?", next = "dead" },
         { text = "How does the Legion fare at Hive'Regal?", next = "legion" },
         { text = "What do the spirits whisper?", next = "whisper", when = { class = { "PRIEST", "SHAMAN", "WARLOCK" } } },
         { text = "What do the loa say of this place?", next = "loa", when = { race = "Troll" } },
