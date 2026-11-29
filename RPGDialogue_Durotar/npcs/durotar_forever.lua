@@ -508,10 +508,10 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, my friend, come and see. A new flower grew by de rocks, just for you, mon." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah. A face. See what grows, if you must, but don't trample it." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ah. A face. See what grows, if you must, mon, but don't you be tramplin' it." },
     { id = "g_default", text = "Ah, a new face. Come, mon, and see what grows in this red dirt." },
     { id = "g_herb", when = { profession = "Herbalism" }, text = "You smell of peacebloom, mon, so you been out pickin' already. Good." },
-    { id = "g_back", when = { metBefore = true }, text = "You come back. The herbs, they don't move, but you do, and that's how you learn them." },
+    { id = "g_back", when = { metBefore = true }, text = "You come back, ya. The herbs, they don't move, but you do, and dat be how you learn them." },
   },
   notice = {
     { id = "n_herb", cat = "craft", when = { profession = { name = "Herbalism", min = 50 } },
@@ -583,7 +583,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Ask Zor'la another, mon. De peacebloom be listenin' too, so ask nice." },
-        { id = "h_again2", text = "Ask, ask. The herbs aren't going anywhere." },
+        { id = "h_again2", text = "Ask, ask, mon. The herbs not be goin' anywhere." },
       },
       choices = {
         { text = "What grows in Durotar?", next = "herbs" },
@@ -610,7 +610,7 @@ P:NPC {
     },
     find = {
       lines = {
-        { id = "fi_default", text = "Walk slow and look down, which most young orcs never do because they're too busy looking for something to fight. Silverleaf shines when the light hits it, and peacebloom is the white one the boars keep stepping on." },
+        { id = "fi_default", text = "Walk slow and look down, mon, which most young orcs never do because they're too busy looking for something to fight. Silverleaf shines when the light hits it, and peacebloom be the white one the boars keep stepping on." },
       },
       choices = {
         { text = "Then I'll walk slowly.", next = "BACK" },
@@ -638,7 +638,7 @@ P:NPC {
     },
     uses = {
       lines = {
-        { id = "u_default", text = "Potions, poultices, and medicine for the grunts who come back with arrows in them. An alchemist will pay for every leaf you pick, and a healer will bless you for it, so either way you don't go hungry." },
+        { id = "u_default", text = "Potions, poultices, an' medicine for the grunts who come back with arrows in them. An alchemist will pay for every leaf you pick, and a healer will bless you for it, so either way you don't go hungry, ya?" },
       },
       choices = {
         { text = "And the ones that kill?", next = "poison" },
@@ -657,7 +657,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I picked herbs on the Echo Isles before Zalazane took them. Now I pick them here, and they're smaller." } },
+    background = { { id = "tp_bg", text = "I picked herbs on the Echo Isles before Zalazane took them. Now I pick dem here, and they be smaller." } },
     advice = { { id = "tp_ad", text = "Walk slow and look down, mon. The ground tells you more than the sky." } },
     _none = { { id = "tp_none", text = "That's not a leaf or a root, mon, so Zor'la don't know it. Ask the grunts." } },
   },
@@ -682,7 +682,7 @@ P:NPC {
     { id = "g_active", when = { questActive = QPZ }, text = "Do you have the residue yet, mon? I need three, and don't you dare put one of those pendants round your neck while you're about it." },
     { id = "g_ready", when = { questReady = QPZ }, text = "I can see the glow on you from here, mon. Bring it over, quick, before it fades." },
     { id = "g_done", when = { questDone = QPZ }, text = "Ah, the one who freed three spirits for me. Come, sit, the fire is warm." },
-    { id = "g_away", when = { away = 14, questDone = QPZ }, text = "Gone {away}, and Zalazane made more pendants while you were gone. He never stops, that one." },
+    { id = "g_away", when = { away = 14, questDone = QPZ }, text = "Gone {away}, and Zalazane made more pendants while you were gone. He never stop, dat one." },
   },
   notice = {
     { id = "n_ench", cat = "craft", when = { profession = "Enchanting" },
@@ -709,8 +709,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? Ask quick, I've spells cooling." },
-        { id = "h_again2", text = "Go on, I'm listening, and the isles are still out there waiting." },
-        { id = "h_again3", when = { questDone = QPZ }, text = "Ask what you like. You've earned a little of my time." },
+        { id = "h_again2", text = "Go on, I be listenin', and the isles still out there waitin'." },
+        { id = "h_again3", when = { questDone = QPZ }, text = "Ask what you like, mon. You earned a little of my time." },
       },
       choices = {
         { text = "Who is Zalazane?", next = "zalazane" },
@@ -736,7 +736,7 @@ P:NPC {
     },
     leave = {
       lines = {
-        { id = "le_default", text = "Because Thrall's Horde gave us a home and a place among them, and Vol'jin owed them for saving us from the humans and the sea witch. We came to Durotar to build it with them, and Zalazane saw his chance while our backs were turned." },
+        { id = "le_default", text = "Because Thrall's Horde give us a home and a place among them, and Vol'jin owed them for saving us from the humans and the sea witch. We came to Durotar to build it with them, and Zalazane, he see his chance while our backs be turned." },
       },
       choices = {
         { text = "Then Thrall owes you help taking them back.", next = "owe" },
@@ -773,7 +773,7 @@ P:NPC {
     },
     pendants = {
       lines = {
-        { id = "pe_default", text = "He hangs them round his slaves' necks, wrapped up in binding spells, and they hold the mind in place like a rope holds a goat. Take one off a living troll and he fights you anyway, because the hex is in him by then, so the pendants only come off the dead." },
+        { id = "pe_default", text = "He hang dem round his slaves' necks, wrapped up in binding spells, and they hold the mind in place like a rope holds a goat. Take one off a living troll and he fights you anyway, because the hex is in him by then, so the pendants only come off the dead." },
       },
       choices = {
         { text = "So I have to kill your own people?", next = "kill" },
@@ -811,7 +811,7 @@ P:NPC {
     },
     isles_like = {
       lines = {
-        { id = "il_default", text = "Warm and green, with the sea on every side and fish jumping into your hands if you stood still. Not like this red dust, where even the scorpids look thirsty." },
+        { id = "il_default", text = "Warm and green, with the sea on every side and fish jumping into your hands if you stood still. Not like dis red dust, mon, where even the scorpids look thirsty." },
       },
       choices = {
         { text = "You'll see it again.", next = "BACK", fx = { affinity = 1 } },
@@ -860,7 +860,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I lived on the Echo Isles until Zalazane, and I've worked magic since I was small. Now I unpick his." } },
+    background = { { id = "tp_bg", text = "I lived on the Echo Isles until Zalazane, and I've worked magic since I was small. Now I be unpickin' his." } },
     advice = { { id = "tp_ad", text = "Never wear what you take off the dead, mon. Not on the isles, anyway." } },
     echo_isles = { { id = "tp_echo", text = "The Echo Isles are our home, mon, and Zalazane's now, until we take them back. Every troll on those beaches wears his chain." } },
     _none = { { id = "tp_none", text = "I don't know that one, mon. Ask Master Gadrin, he knows more than me about most things." } },

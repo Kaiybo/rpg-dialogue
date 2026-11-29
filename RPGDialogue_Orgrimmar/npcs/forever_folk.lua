@@ -192,7 +192,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well, look who come into the Hall. Mind yourself, because the brave here have long memories." },
     { id = "g_default", text = "Well, well, look who come into the Hall of the Brave. You ready to fight for the Horde on the old islands, mon?" },
     { id = "g_low", when = { maxLevel = 29 }, text = "Not yet, little {class}. The islands eat the young ones, so come back to Gruga when you got more fights behind you." },
-    { id = "g_back", when = { metBefore = true, minLevel = 30 }, text = "Back again, and still standing! The islands didn't get you yet, so let's go and give them another try." },
+    { id = "g_back", when = { metBefore = true, minLevel = 30 }, text = "Back again, and still standing! De islands didn't get you yet, mon, so let's go give dem another try." },
   },
 
   notice = {
@@ -232,7 +232,7 @@ P:NPC {
           text = "Gruga Bloodblade, and it be good to see a Darkspear face in this hall of orcs. The Raiders be fighting for the islands where our grandmothers were born, so you know what this be about." },
       },
       again = {
-        { id = "h_again", text = "What else you want to know? Ask fast, the boats don't wait." },
+        { id = "h_again", text = "What else you want to know? Ask fast, mon, the boats don't wait." },
         { id = "h_again2", text = "Go on, mon, Gruga got all day and nothing but war to talk about." },
       },
       choices = {
@@ -258,7 +258,7 @@ P:NPC {
     },
     enemy_before = {
       lines = {
-        { id = "eb_default", text = "When the Warchief first come to our islands, the Kul Tiras ships were already there, fighting our people on the shore. Now Theramore's soldiers walk the same beaches, and Gruga thinks some of them remember." },
+        { id = "eb_default", text = "When the Warchief first come to our islands, the Kul Tiras ships were already there, fighting our people on the shore. Now Theramore's soldiers walk the same beaches, and Gruga tink some of dem remember." },
       },
       choices = {
         { text = "Then we'll remind them how it ended.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -267,7 +267,7 @@ P:NPC {
     },
     ground = {
       lines = {
-        { id = "gr_default", text = "Jungle and black rock, with an old tower, the ruins, a camp and a cove full of broken ships. Whoever holds the most of them holds the islands, so don't go standing in one place admiring the view." },
+        { id = "gr_default", text = "Jungle and black rock, with an old tower, the ruins, a camp and a cove full of broken ships. Whoever holds the most of them holds the islands, so don't go standin' in one place admirin' the view, mon." },
       },
       choices = {
         { text = "Which is the hardest to hold?", next = "ground_hard" },
@@ -277,7 +277,7 @@ P:NPC {
     ground_hard = {
       big = true,
       lines = {
-        { id = "gh_default", text = "The cove, every time, because the tide comes in and the humans come with it. Some fighters say you hold your ground no matter what, and some say you fall back and take it again later. What kind of fighter be you?" },
+        { id = "gh_default", text = "The cove, every time, because the tide come in and the humans come with it. Some fighters say you hold your ground no matter what, and some say you fall back and take it again later. What kind of fighter be you?" },
       },
       choices = {
         { text = "I hold the line. Nobody gives up ground.", next = "BACK", reply = "Dat be the warrior's way, mon, and the cove need more like you. Hold it, and the tide break on you.", fx = { align = { order = 1 } } },
@@ -306,7 +306,7 @@ P:NPC {
     },
     xpast = {
       lines = {
-        { id = "xpast_default", text = "We were a small tribe being hunted by murlocs and a sea witch, and by humans too, until the Warchief's ships washed up on our shore. Sen'jin died for that meeting, and Vol'jin swore us to the Horde." },
+        { id = "xpast_default", text = "We be a small tribe, hunted by murlocs and a sea witch, and by humans too, until the Warchief's ships washed up on our shore. Sen'jin died for that meeting, and Vol'jin swore us to the Horde." },
       },
       choices = {
         { text = "What happened to Sen'jin?", next = "xsenjin" },
@@ -315,7 +315,7 @@ P:NPC {
     },
     xsenjin = {
       lines = {
-        { id = "xsenjin_default", text = "The sea witch took him, and Thrall could not save him, though he tried. Gruga was a boy then, and he remembers the drums for Sen'jin went all night, and in the morning we sailed for Kalimdor." },
+        { id = "xsenjin_default", text = "The sea witch take him, mon, and Thrall could not save him, though he try. Gruga be a boy then, and he remember the drums for Sen'jin go all night, and in the morning we sailed for Kalimdor." },
       },
       choices = {
         { text = "Then the islands are his grave as well.", next = "BACK", reply = "Dat they are, mon, and that be why the Raiders fight so hard.", fx = { learn = { "voljin" } } },
@@ -335,9 +335,9 @@ P:NPC {
   topics = {
     echo_isles = { { id = "tp_echo", text = "The Echo Isles be our home now, off the Durotar coast, when Zalazane's not sitting on them. The Darkspear Islands be the old home, far over the sea, and both of them be worth fighting for." } },
     background = { { id = "tp_bg", text = "Gruga fought for the Darkspear before he fought for the Horde, and now he gets to do both. Not much more to it than that, mon." } },
-    advice = { { id = "tp_ad", text = "Keep moving, keep your friends close, and never chase a human into the water. Gruga learned that last one the wet way." } },
-    darkspear = { { id = "tp_x_darkspear", text = "Small tribe, big hearts, long memory. The Darkspear don't forget a friend, and we never forget an enemy." } },
-    _none = { { id = "tp_none", text = "Gruga don't know about that. Ask him about the islands, he knows plenty about those." } },
+    advice = { { id = "tp_ad", text = "Keep moving, keep your friends close, and never chase a human into the water. Gruga learn dat last one the wet way." } },
+    darkspear = { { id = "tp_x_darkspear", text = "We be a small tribe with big hearts and long memory. The Darkspear don't forget a friend, and we never forget an enemy." } },
+    _none = { { id = "tp_none", text = "Gruga don't know about dat. Ask him about the islands, he knows plenty about those." } },
   },
 }
 
@@ -396,7 +396,7 @@ P:NPC {
           text = "Mon'ye, and a Darkspear never needs telling that what folk see and what be true are two different things. The witch doctors taught us that before we could walk, and I just found a way to make it pay." },
       },
       again = {
-        { id = "h_again", text = "Something else, or shall we get to the weaving?" },
+        { id = "h_again", text = "Somethin' else, mon, or shall we get to the weavin'?" },
         { id = "h_again2", text = "Ask, ask. Mon'ye don't charge for talking." },
       },
       choices = {
@@ -434,7 +434,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wy_default", text = "Because a warrior who loves the look of his armor stands taller in it, and a grunt standing tall has already half-won before the first swing. And because some folk spend their whole lives in hand-me-downs, and they deserve to look grand for once." },
+        { id = "wy_default", text = "Because a warrior who love the look of his armor stand taller in it, and a grunt standing tall has already half-won before the first swing. And because some folk spend their whole lives in hand-me-downs, and they deserve to look grand for once." },
       },
       choices = {
         { text = "That's kinder than I expected.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -509,7 +509,7 @@ P:NPC {
 
   topics = {
     background = { { id = "tp_bg", text = "A Darkspear girl from Sen'jin who learned the witch doctors' tricks and found a better use for them. That be all the story Mon'ye sells for free." } },
-    advice = { { id = "tp_ad", text = "Dress for the fight you want, but armor for the fight you'll get." } },
+    advice = { { id = "tp_ad", text = "Dress for the fight you want, mon, but armor for the fight you gonna get." } },
     echo_isles = { { id = "tp_echo", next = "senjin_isles", text = "Our islands, mon, with a madman on them. Every Darkspear knows the name Zalazane." }, { id = "tp_echo2", text = "The Echo Isles be close enough to see from Sen'jin and too far to swim home to, which be the cruellest distance there is." } },
     _none = { { id = "tp_none", text = "Mon'ye knows cloth and steel and how they look, mon, and not much else." } },
   },

@@ -427,8 +427,8 @@ P:NPC {
     third = "{name} met Grenthar, a Darkspear axe thrower on the walls of the Crossroads.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, friend! Stand where you like. Your ears be safe with me." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Don't stand in front of me." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, friend! Stand where you like, mon. Your ears be safe with me." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Don't you be standin' in front of me, mon." },
     { id = "g_default", text = "Hey, mon. Don't stand in front of me if you be wantin' to keep your ears." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, mon? Still got both ears, I see. Good." },
   },
@@ -436,7 +436,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", text = "Grenthar, of the Darkspear. I watch the road for the Crossroads, and anything that come over the hill with bad intent gets an axe to think about." },
+        { id = "h_default", text = "Grenthar, of de Darkspear. I watch the road for the Crossroads, and anything dat come over the hill with bad intent gets an axe to think about." },
         { id = "h_troll", when = { race = "Troll" }, text = "A Darkspear face out here! Sen'jin's children be scattered all over these plains now, but we still find each other." },
       },
       again = { { id = "h_again", text = "What else, mon? The road be quiet for now." } },
@@ -454,7 +454,7 @@ P:NPC {
       },
     },
     w5_quiet = {
-      lines = { { id = "w5_quiet_l", text = "Carve little fetishes outta wood, mon, an' sell dem to de grunts for luck. Dey don't believe in de loa, but dey buy two each. Some nights I throw axes at a post wit' de orcs, an' I win, an' dey stop buyin' fetishes for a week." } },
+      lines = { { id = "w5_quiet_l", text = "Carve little fetishes outta wood, mon, an' sell them to the grunts for luck. They don't believe in de loa, but they buy two each. Some nights I throw axes at a post with the orcs, an' I win, an' dey stop buyin' fetishes for a week." } },
       choices = {
         { text = "Do you ever let them win?", next = "w5_quiet2" },
         { text = "Show me how to throw like a Darkspear.", next = "BACK", when = { race = "Troll" }, reply = "Feet like dis, wrist loose, an' let de axe decide. Don't tell de orcs I teach you." },
@@ -480,7 +480,7 @@ P:NPC {
       },
     },
     isles = {
-      lines = { { id = "i_default", text = "Some of us went to Durotar with Thrall and some stayed, but my axes go where the Horde go. Thrall saved our tribe from the sea witch, so we keep his roads clear." } },
+      lines = { { id = "i_default", text = "Some of us went to Durotar with Thrall and some stayed, but my axes go where de Horde go. Thrall saved our tribe from de sea witch, so we keep his roads clear." } },
       choices = { { text = "That's a debt worth paying.", next = "BACK", fx = { affinity = 1 } } },
     },
     darkspear = {
@@ -502,7 +502,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde is one people now. They'll learn.", next = "BACK", reply = "Dat be de Warchief's dream, and I be holdin' him to it.", fx = { align = { order = 1 } } },
-        { text = "Trust is earned. Keep your own close.", next = "BACK", reply = "Ha, you talk like my grandmother, an' she be a wise old witch.", fx = { align = { order = -1 } } },
+        { text = "Trust is earned. Keep your own close.", next = "BACK", reply = "Ha, you talk like my grandmother, mon, an' she be a wise old witch.", fx = { align = { order = -1 } } },
       },
     },
     xraiders = {
@@ -3064,8 +3064,8 @@ P:NPC {
     third = "{name} talked with a Darkspear axe thrower at the Far Watch Post.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, friend! Keep your head low, but stay a while." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey. Keep your head low and keep movin'." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, friend! Keep your head low, mon, but stay a while." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey. Keep your head low, mon, an' keep movin'." },
     { id = "g_default", text = "Hey, mon, you be keepin' your head low on dis road. Alliance scouts like to sneak down from the north." },
   },
   start = "hello",
@@ -3107,7 +3107,7 @@ P:NPC {
       },
     },
     north = {
-      lines = { { id = "n_default", text = "Night elf scouts, mostly, and sometimes dem dwarves from Bael'dun, though dey usually come from de south. De elves be angry about de lumber camps, and dey have every right, but dat don't mean I let dem past." } },
+      lines = { { id = "n_default", text = "Night elf scouts, mostly, and sometimes dem dwarves from Bael'dun, though they usually come from the south. The elves be angry about the lumber camps, and they got every right, but dat don't mean I let them past." } },
       choices = {
         { text = "The Horde needs that wood.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Maybe we should leave the forest be.", next = "BACK", fx = { align = { order = -1 } } },
@@ -3147,7 +3147,7 @@ P:NPC {
         { id = "x_xelves", text = "Dey be fierce in de woods and dey hate us for de cuttin'. I don't blame dem much, but de Horde need timber to build, and dey won't share a single tree." },
       },
       choices = {
-        { text = "Their forest, their rules. We should respect that.", next = "BACK", reply = "Maybe, mon, but tell dat to de peons with de empty axes.", fx = { align = { light = 1 } } },
+        { text = "Their forest, their rules. We should respect that.", next = "BACK", reply = "Maybe, mon, but tell that to the peons with de empty axes.", fx = { align = { light = 1 } } },
         { text = "They had ten thousand years. Now it's our turn.", next = "BACK", reply = "Ha, you be a hard one. De loa like hard ones, sometimes.", fx = { align = { light = -1 } } },
       },
     },

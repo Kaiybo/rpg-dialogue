@@ -1457,7 +1457,7 @@ P:NPC {
   nodes = {
     xpt_yehkinya = {
       big = true,
-      lines = { { id = "xpt_yehkinya_default", text = "The ones about the Soulflayer, and how the Atal'ai tried to call him back with blood until the green dragons drowned their temple. A young troll should know those stories, so they know which gods to leave sleeping." } },
+      lines = { { id = "xpt_yehkinya_default", text = "De ones about the Soulflayer, and how the Atal'ai tried to call him back with blood until the green dragons drowned dey temple. A young troll should know dem stories, so they know which gods to leave sleepin'." } },
       choices = {
         { text = "Some gods should be forgotten. They brought only ruin.", next = "BACK", reply = "Some should, mon, and Hakkar most of all, but forgettin' is how the young ones end up singin' to him again.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Old gods are still gods. Troll tradition should be kept.", next = "BACK", reply = "Kept, ya, but kept like a poison in a sealed jar, mon, so nobody drinks it by mistake.", fx = { align = { light = -1 } } },
@@ -1468,7 +1468,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_st_default", text = "Then the Atal'ai have fewer voices to sing with, and a god with no singers is a god who sleeps. But listen to Yeh'kinya, mon, because the Gurubashi built more than one altar to the Soulflayer, and the ones in Stranglethorn are older and bigger than that drowned temple." } },
       choices = {
-        { text = "Then we finish it. Every altar to Hakkar should fall.", next = "BACK", reply = "Dat's de spirit, mon, and Yeh'kinya will tell you where de altars be, if you promise to break dem well.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then we finish it. Every altar to Hakkar should fall.", next = "BACK", reply = "That's the spirit, mon, and Yeh'kinya will tell you where de altars be, if you promise to break them well.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power like that shouldn't be wasted. Someone should study it first.", next = "BACK", reply = "Study it, mon? De Atal'ai studied it, and look where dey ended up, so Yeh'kinya will study it from very far away.", fx = { align = { light = -1 } } },
         { text = "Why do green dragons guard that temple?", next = "xcl_st2" },
       },
@@ -1520,12 +1520,12 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "The Soulflayer was cast down long ago, but his priests still sing to him in the Sunken Temple, and gods that are sung to have a way of listening. A warlock who deals in souls should know better than most what Hakkar would do with yours." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Soulflayer was cast down long ago, but his priests still sing to him in the Sunken Temple, and gods that are sung to have a way of listening. Your servant listens too, warlock, I can see it in its eyes, so ask yourself whose voice it would answer if Hakkar called." },
+        { id = "xlock_default", text = "De Soulflayer was cast down long ago, but his priests still sing to him in the Sunken Temple, and gods dat are sung to have a way of listenin'. A warlock who deals in souls should know better than most what Hakkar would do with yours." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "De Soulflayer was cast down long ago, but his priests still sing to him in the Sunken Temple, and gods dat are sung to have a way of listenin'. Your servant listens too, warlock, I can see it in its eyes, so ask yourself whose voice it would answer if Hakkar called." },
       },
       choices = {
-        { text = "Hakkar's priests should be destroyed.", next = "BACK", reply = "Ya, mon, every one of dem, and Yeh'kinya will dance on de ashes when it's done.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power is power. Even a dead god's.", next = "BACK", reply = "Dat's what de Atal'ai said, mon, right before Hakkar drank dem dry, so you think about dat.", fx = { align = { light = -1 } } },
+        { text = "Hakkar's priests should be destroyed.", next = "BACK", reply = "Ya, mon, every one of them, and Yeh'kinya will dance on de ashes when it's done.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Power is power. Even a dead god's.", next = "BACK", reply = "That's what the Atal'ai said, mon, right before Hakkar drank dem dry, so you think about it.", fx = { align = { light = -1 } } },
         { text = "Speak of something else, old one.", next = "BACK" },
       },
     },
@@ -1602,7 +1602,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? The spirits don't mind, and neither does Yeh'kinya." },
-        { id = "h_again2", text = "Sit, sit. The tide's slow, and so am I." },
+        { id = "h_again2", text = "Sit, sit, mon. De tide be slow, and so am I." },
       },
       choices = {
         { text = "What do the spirits of Tanaris say, Yeh'kinya?", next = "druid_q", when = { class = "DRUID" } },
@@ -1625,7 +1625,7 @@ P:NPC {
     },
     hakkar = {
       lines = {
-        { id = "hk_default", text = "Hakkar the Soulflayer, a blood god the old Gurubashi served long ago, until the tribes turned on his priests and his temple sank into a swamp far across the sea. There's a prophecy among my people that he'll come back one day." },
+        { id = "hk_default", text = "Hakkar the Soulflayer, a blood god de old Gurubashi served long ago, until the tribes turned on his priests and his temple sank into a swamp far across the sea. There be a prophecy among my people dat he come back one day." },
         { id = "hk_done", when = { questDone = TODO_QUEST("Screecher Spirits") }, text = "You've heard the start of it already, mon. Some trolls say his return means glory for our people, and others say it means the end of everything, and Yeh'kinya listens to both." },
       },
       choices = {
@@ -1653,7 +1653,7 @@ P:NPC {
       choices = { { text = "Something else.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
     },
     port = {
-      lines = { { id = "p_default", text = "Ships come here from every coast, and every ship carries rumours. A troll who listens at the docks hears more than one who sits in a jungle, and the goblins only care that I pay for my drink." } },
+      lines = { { id = "p_default", text = "Ships come here from every coast, mon, and every ship carry rumours. A troll who listen at de docks hears more than one who sits in a jungle, and the goblins only care that I pay for my drink." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     darkspear = {

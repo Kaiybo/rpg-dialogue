@@ -592,7 +592,7 @@ P:NPC {
     hello = {
       hub = true,
       lines = {
-        { id = "h_default", key = true, text = "Aza'bek, and I cook for de whole camp, from de crafters to de kodo drivers who come in off de road with dust in deir teeth. De Supply and Logistics feed de caravans, and somebody got to feed de Supply and Logistics, ya?" },
+        { id = "h_default", key = true, text = "Aza'bek, and I cook for the whole camp, from the crafters to the kodo drivers who come in off de road with dust in their teeth. The Supply and Logistics feed the caravans, and somebody got to feed the Supply and Logistics, ya?" },
       },
       again = {
         { id = "h_again", text = "What else you want, while de pot be bubbling?" },
@@ -630,7 +630,7 @@ P:NPC {
       },
     },
     camp = {
-      lines = { { id = "c_default", text = "De Durotar Supply and Logistics, and dey move everything de Horde need from Orgrimmar down de road and out to every camp in de Barrens. De crafters here sell deir best patterns only to folk who help de camp, so if you want de good stuff, you got to earn it first." } },
+      lines = { { id = "c_default", text = "De Durotar Supply and Logistics, and they move everything the Horde need from Orgrimmar down the road and out to every camp in the Barrens. The crafters here sell their best patterns only to folk who help de camp, so if you want the good stuff, you got to earn it first." } },
       choices = {
         { text = "Who should I talk to here?", next = "who" },
         { text = "Something else.", next = "BACK" },
@@ -687,7 +687,7 @@ P:NPC {
       choices = { { text = "Your secret's safe. Something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     tauren_me = {
-      lines = { { id = "tm_default", text = "I know, I know, and I keep a pot for Pawani already, so I keep a bowl for you too. Greens and bread and a little zhevra, and no kodo, I promise on my mother's pot." } },
+      lines = { { id = "tm_default", text = "I know, I know, an' I keep a pot for Pawani already, so I keep a bowl for you too. Greens and bread and a little zhevra, and no kodo, I promise on my mother's pot." } },
       choices = { { text = "Thank you, Aza'bek. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     forsaken = {
@@ -697,7 +697,7 @@ P:NPC {
   },
   topics = {
     zalazane = { { id = "tp_zalazane", text = "He took de Echo Isles and my mother's pot. I want de pot back most of all." } },
-    pepper = { { id = "tp_pepper", text = "More pepper fix most things. Not scorpid. Nothin' fix scorpid." } },
+    pepper = { { id = "tp_pepper", text = "More pepper fix most tings, mon. Not scorpid. Nothin' fix scorpid." } },
     _none = { { id = "tp_none", text = "I don't know dat, mon, but I know de stew be ready in an hour." } },
   },
 }
@@ -1102,13 +1102,13 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend! Your stitching be better now, mon. Come, I show you somethin' new." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Look at dat stitching. Bad, mon. Very bad." },
     { id = "g_default", text = "Ah, look at dat stitching on you, mon. We can do better, ya, much better." },
-    { id = "g_back", when = { metBefore = true }, text = "Back to Jim'bek! You finally decide to dress like you mean it?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back to Jim'bek! You finally decide to dress like you mean it, mon?" },
   },
   notice = {
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" },
       text = "Needle calluses on de thumb! A tailor, and you still wearing dat? Shame on you, mon." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
-      text = "A Darkspear cousin! You tell Aza'bek her pepper burn holes in my cloth, and she don't believe me." },
+      text = "A Darkspear cousin! You tell Aza'bek her pepper burn holes in my cloth, mon, 'cause she don't believe me." },
   },
   start = "hello",
   nodes = {
@@ -1166,7 +1166,7 @@ P:NPC {
       lines = { { id = "cu_default", text = "A Forsaken warlock from Undercity who come through every month and buy de black cloth by de bolt. She never smile, she never haggle, and she pay in gold, so she be my favourite customer in de whole world, mon." } },
       choices = {
         { text = "Good stitching is a craft worth learning.", next = "BACK", reply = "It be, mon! My mother taught me.", fx = { align = { order = 1 } } },
-        { text = "Stitching's just sewing holes together.", next = "BACK", reply = "Den go sew your own holes.", fx = { align = { order = -1 } } },
+        { text = "Stitching's just sewing holes together.", next = "BACK", reply = "Den go sew your own holes, mon.", fx = { align = { order = -1 } } },
         { text = "And your worst?", next = "customer_worst" },
         { text = "Something else.", next = "BACK" },
       },
@@ -1197,7 +1197,7 @@ P:NPC {
       lines = { { id = "cs_default", text = "Maybe, maybe not, mon, de goblins don't say and I don't ask. Some grunts say a Horde tailor should only use Horde cloth. What you think?" } },
       choices = {
         { text = "Good cloth is good cloth. Buy what works.", next = "BACK", reply = "Dat be what I say! A seam don't know who grew de silk.", fx = { align = { honor = -1 } } },
-        { text = "The grunts are right. Buy from your own.", next = "BACK", reply = "Hm, maybe, and maybe I try it, if Mulgore ever learn to grow silk.", fx = { align = { honor = 1 } } },
+        { text = "The grunts are right. Buy from your own.", next = "BACK", reply = "Hm, maybe, an' maybe I try it, if Mulgore ever learn to grow silk.", fx = { align = { honor = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

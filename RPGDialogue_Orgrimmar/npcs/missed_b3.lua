@@ -370,8 +370,8 @@ P:NPC {
     third = "{name} met Xan'tish, the Darkspear snake seller in the Valley of Spirits.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Don't step back, friend. They like you. They only bite the ones I don't like." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Don't step back so quick. They only bite the ones I don't like, so you might want to." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Don't step back, friend. Dey like you. They only bite the ones I don't like." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Don't step back so quick, mon. They only bite the ones I don't like, so you might want to." },
     { id = "g_default", text = "Don't step back so quick, {class}. They only bite the ones who be afraid, so stand easy and say hello." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, the brave one be back. The crimson one remembers ya, look how she lifts her head." },
     { id = "g_troll", when = { race = "Troll" }, text = "A Darkspear who doesn't flinch at my little ones. Dat's how I know you were raised right, cousin." },
@@ -456,7 +456,7 @@ P:NPC {
       },
     },
     gentle = {
-      lines = { { id = "gn_default", text = "The brown one, every time. She's as plain as dirt and twice as calm, and I've seen her fall asleep on an orc child's shoulder in the middle of the market." } },
+      lines = { { id = "gn_default", text = "The brown one, every time. She be plain as dirt and twice as calm, and I seen her fall asleep on an orc child's shoulder in the middle of the market." } },
       choices = { { text = "And the crimson?", next = "crimson" }, { text = "Something else.", next = "BACK" } },
     },
     crimson = {
@@ -471,11 +471,11 @@ P:NPC {
       },
     },
     flute = {
-      lines = { { id = "fl_default", text = "Truly. They can't hear the tune the way you do, but they feel it and they watch the swaying, and while they watch the flute they aren't watching my other hand." } },
+      lines = { { id = "fl_default", text = "Truly, mon. Dey can't hear the tune the way you do, but they feel it and they watch the swaying, and while they watch the flute they aren't watching my other hand." } },
       choices = { { text = "Clever. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     follow = {
-      lines = { { id = "fo_default", text = "They know who feeds them, same as hounds do. The orcs up this path used to jump on the benches when I walked by, and now the shamans only nod and lift their feet." } },
+      lines = { { id = "fo_default", text = "Dey know who feed them, same as hounds do. The orcs up this path used to jump on the benches when I walked by, and now the shamans only nod and lift their feet." } },
       choices = { { text = "Something else.", next = "BACK" } },
     },
     loa = {

@@ -55,11 +55,11 @@ P:NPC {
           text = "All three plans be ashes, mon, and the Kolkar must start over with nothing. You spared a lot of warriors a fight they didn't need, and that be the best kind of victory." },
         { id = "h_later", when = { questLater = { TODO_QUEST("Thwarting Kolkar Aggression"), days = 10 } },
           text = "The Kolkar still ride the ridge some nights, mon, but they ride like centaur with no plan. There will be blood before this be done, but less of it than there would have been." },
-        { id = "h_troll", when = { race = "Troll" }, text = "A cousin, good. Sit low beside me, and watch the ridge while we talk." },
+        { id = "h_troll", when = { race = "Troll" }, text = "A cousin, ya, good. Sit low beside me, and watch the ridge while we talk." },
       },
       again = {
         { id = "h_again", text = "What else, mon? Keep it soft." },
-        { id = "h_again2", text = "Ask, but ask quiet. The ridge got ears." },
+        { id = "h_again2", text = "Ask, but ask quiet, mon. The ridge got ears." },
       },
       choices = {
         { text = "What are the centaur planning?", next = "plans" },
@@ -130,10 +130,10 @@ P:NPC {
     background = { { id = "tp_bg", text = "A Darkspear scout, mon. I watch, I listen, and I come back, and most scouts only manage two of those." } },
     advice = { { id = "tp_ad", text = "Lower your voice, mon. The Kolkar hear a loud mouth from a mile off, and so do the vultures." } },
     echo_isles = { { id = "tp_isles", text = "I can see them from the shore, mon, but I don't look long. A scout keep his eyes on the danger in front of him." } },
-    centaur = { { id = "tp_centaur", text = "The Kolkar at the Crag think Durotar is empty because it's red and dry. They're wrong, and I've the battle plans to prove it, though I'd rather they never needed using." } },
-    darkspear = { { id = "tp_darkspear", text = "My people crossed the sea with Thrall, and we've been paying him back since. I'm Darkspear to my bones, and I watch the ridge so Sen'jin can sleep." } },
+    centaur = { { id = "tp_centaur", text = "The Kolkar at the Crag think Durotar be empty because it red and dry. Dey wrong, mon, and I got the battle plans to prove it, though I'd rather they never need usin'." } },
+    darkspear = { { id = "tp_darkspear", text = "My people cross the sea with Thrall, and we been payin' him back since. I be Darkspear to my bones, and I watch the ridge so Sen'jin can sleep." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin don't say much he don't mean, mon. When he tells me to watch the ridge, I watch the ridge, and I don't ask why." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief saved us from the murlocs and the humans both, back on the islands. A troll don't forget a debt like that, and a Darkspear don't let anyone else forget it either." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief save us from the murlocs and the humans both, back on the islands. A troll don't forget a debt like that, and a Darkspear don't let anyone else forget it either." } },
     _none = { { id = "tp_none", text = "That be nothing I scouted, mon. Ask somebody who sit by a fire, not in a bush." } },
   },
 }

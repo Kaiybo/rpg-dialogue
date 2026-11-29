@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back, mon! De spirits be happy, and Unbagwa be happy too!" },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. De spirits be grumbling, and Unbagwa be grumbling too." },
     { id = "g_default", text = "Witch Doctor Unbagwa see you coming a long way off, mon, because the spirits whisper when strangers walk in Mistvale." },
-    { id = "g_back", when = { metBefore = true }, text = "You come back! You got a fang for Unbagwa this time, or you just visiting?" },
+    { id = "g_back", when = { metBefore = true }, text = "You come back, mon! You got a fang for Unbagwa this time, or you just visitin'?" },
     { id = "g_away", when = { away = 14 }, text = "You been gone {away}, mon, and the gorillas been loud the whole time. They miss you, maybe, or they just hungry." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "The spirits say somebody be happy with you, mon. Unbagwa happy too, so that be two." },
   },
@@ -64,7 +64,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? The spirits be listening, and so be Unbagwa." },
-        { id = "h_again2", text = "Ask Unbagwa more, he don't mind." },
+        { id = "h_again2", text = "Ask Unbagwa more, mon, he don't mind." },
       },
       choices = {
         { text = "Who's the biggest gorilla in these parts?", next = "mokk" },
@@ -80,7 +80,7 @@ P:NPC {
 
     mokk = {
       lines = {
-        { id = "mo_default", text = "Mokk the Savage, the biggest, angriest gorilla in Mistvale, with a heart that cure the fever, so the old stories say. The goblins in Booty Bay want his heart, and Mokk want to keep it, and Unbagwa just want to watch." },
+        { id = "mo_default", text = "Mokk the Savage, de biggest, angriest gorilla in Mistvale, with a heart dat cure the fever, so the old stories say. The goblins in Booty Bay want his heart, and Mokk want to keep it, and Unbagwa just want to watch." },
       },
       choices = {
         { text = "Does the cure really work?", next = "mokk_cure" },
@@ -98,7 +98,7 @@ P:NPC {
     },
     mokk_cruel = {
       lines = {
-        { id = "mr_default", text = "Maybe, but Mokk kill plenty himself, and the jungle always eat something to feed something else. Unbagwa don't judge, Unbagwa just call." },
+        { id = "mr_default", text = "Maybe, but Mokk kill plenty himself, and de jungle always eat somethin' to feed somethin' else. Unbagwa don't judge, Unbagwa just call." },
       },
       choices = {
         { text = "The jungle's way is the right way.", next = "BACK", reply = "You hear the jungle talking, mon, Unbagwa can tell. Everything here eat and get eaten in the end, and the smart ones just pick when.", fx = { align = { order = 1 } } },
@@ -118,7 +118,7 @@ P:NPC {
     },
     calling_fight = {
       lines = {
-        { id = "cf_default", text = "You fight them, or they fight Unbagwa, and Unbagwa not good at fighting gorillas. If they get past you, they knock Unbagwa down, and you got to wait for Unbagwa to get back up before trying again." },
+        { id = "cf_default", text = "You fight dem, or they fight Unbagwa, and Unbagwa not good at fightin' gorillas. If they get past you, they knock Unbagwa down, and you got to wait for Unbagwa to get back up before tryin' again." },
       },
       choices = {
         { text = "I'll keep them off you.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -187,7 +187,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Never run from a silverback, mon. Walk slow, and look sorry." } },
     zul_gurub = { { id = "tp_zul_gurub", text = "The trolls of Zul'Gurub be no friends of the gorillas, mon, they hunt them for their blood magic. Unbagwa keep the gorillas safe from them, as best he can." } },
     the_elements = { { id = "tp_the_elements", text = "The spirits of the jungle be strong, mon, and Unbagwa hear them in the trees and in the rain. The gorilla spirits be the loudest, and the friendliest." } },
-    booty_bay = { { id = "tp_booty_bay", text = "Unbagwa went to Booty Bay once, and the goblins tried to buy a gorilla from him. Unbagwa not go back." } },
+    booty_bay = { { id = "tp_booty_bay", text = "Unbagwa went to Booty Bay once, and de goblins tried to buy a gorilla from him. Unbagwa not go back, mon." } },
     darkspear = { { id = "tp_darkspear", text = "The Darkspear be good trolls, mon, and they treat the jungle with respect. Unbagwa like them better than the Gurubashi." } },
     _none = { { id = "tp_none", text = "The spirits don't tell Unbagwa about that, so Unbagwa don't know." } },
   },

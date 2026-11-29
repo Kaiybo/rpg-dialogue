@@ -370,7 +370,7 @@ P:NPC {
     { id = "g_apprentice", when = { origin = "troll_witch_doctor_apprentice" }, text = "Ah, you got a witch doctor's hands, mon, all stained and careful. You grind roots for one of the old ones at Sen'jin, I bet, so you know already that nothing on my shelf be safe to boil if you don't know what it want first." },
     { id = "g_fl", when = { flirt = true, chance = 0.4, ["not"] = { npcFlagBefore = "hula_fl_no" } }, text = "Ooh, look what the road bring Hula'mahi today! Come in, mon, and stand where the light be good, because me want a proper look at you." },
     { id = "g_fl_yes", when = { flirt = true, chance = 0.5, npcFlagBefore = "hula_fl_yes" }, text = "There be my sweet one! Me been tellin' the herbs about you all week, mon, and every one of them be jealous." },
-    { id = "g_fl_no", when = { flirt = true, chance = 0.3, npcFlagBefore = "hula_fl_no" }, text = "Herbs and reagents only, me remember. Hula'mahi be on his best behaviour today, mostly." },
+    { id = "g_fl_no", when = { flirt = true, chance = 0.3, npcFlagBefore = "hula_fl_no" }, text = "Herbs and reagents only, me remember, mon. Hula'mahi be on his best behaviour today, mostly." },
   },
   notice = {
     { id = "n_herb", cat = "craft", when = { profession = "Herbalism" },
@@ -406,7 +406,7 @@ P:NPC {
       lines = { { id = "flt_default", text = "Large? Mon, me be lookin' up at you like you a mesa out on the plains, and me always did like the view from up high. You tauren be gentle as rain and big as a kodo, and that be a fine thing for a troll who like a challenge." } },
       choices = {
         { text = "Then I'll try not to step on you, Hula'mahi.", next = "fl_yes", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "hula_fl_yes" }, clear = { "hula_fl_no" } } } },
-        { text = "I'll stay down on the plains, thanks.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "hula_fl_no" }, clear = { "hula_fl_yes" } } }, reply = "Suit yourself, big one. The view still be fine from here." },
+        { text = "I'll stay down on the plains, thanks.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "hula_fl_no" }, clear = { "hula_fl_yes" } } }, reply = "Suit yourself, big one. De view still be fine from here." },
       },
     },
     fl_yes = {
@@ -545,10 +545,10 @@ P:NPC {
   },
   topics = {
     _none = { { id = "tp_none", text = "Hula'mahi not know that, mon. Ask Sergra Darkthorn; she know everything about this place." } },
-    darkspear = { { id = "tp_darkspear", text = "The Darkspear came over the sea with Thrall, and we been his people ever since. I sell to orc and tauren both now, but I still miss the sound of the waves." } },
+    darkspear = { { id = "tp_darkspear", text = "De Darkspear came over the sea with Thrall, mon, and we been his people ever since. I sell to orc and tauren both now, but I still miss de sound of the waves." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin keeps the Darkspear proud even out here in the dust, mon. I pray he takes back the Echo Isles before I get too old to go home." } },
     the_elements = { { id = "tp_the_elements", text = "The shaman buy my herbs to speak with the spirits, and the spirits seem to like them well enough. I never ask what they say about me." } },
-    ratchet = { { id = "tp_ratchet", text = "Ratchet sells the salt herbs from the coast, but they charge too much and half of them be dead already. Mine are fresher, and you can tell the goblins I said so." } },
+    ratchet = { { id = "tp_ratchet", text = "Ratchet sells de salt herbs from the coast, but they charge too much and half of dem be dead already. Mine be fresher, and you can tell the goblins I said so." } },
   },
 }
 
