@@ -314,7 +314,7 @@ P:NPC {
   greetings = {
     { id = "g_hi", text = "Have you come from the Barrens? Forgive me, I ask everyone, but I can't help it." },
     { id = "g_news", when = { class = "WARLOCK", questActive = TODO_QUEST("Blind Cazul") }, text = "Have you come with news of Dogran? He was to have returned days ago, and I've heard nothing at all." },
-    { id = "g_back", when = { metBefore = true }, text = "You came back. Did you hear anything at the Crossroads?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Love's Gift") }, metBefore = true }, text = "You came back. Did you hear anything at the Crossroads?" },
   },
 
   notice = {
@@ -368,7 +368,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "I'm Zankaja, and I watch the road from here because it's the only place in the city where I can see the wind riders come in from the Crossroads. My mate, Dogran, was sent there on a promotion, and he should have been home a week ago." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Love's Gift") } }, key = true, text = "I'm Zankaja, and I watch the road from here because it's the only place in the city where I can see the wind riders come in from the Crossroads. My mate, Dogran, was sent there on a promotion, and he should have been home a week ago." },
         { id = "h_active", when = { questActive = TODO_QUEST("News of Dogran") },
           text = "You'll go to the Crossroads for me? Ask Gazrog, he keeps the duty rolls there, and he'll know where Dogran was sent. He'd want me to know, whatever it is." },
         { id = "h_after", when = { questDone = TODO_QUEST("Love's Gift") },
@@ -380,13 +380,14 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about Dogran.", next = "dogran" },
-        { text = "Are you afraid for him?", next = "barrens" },
+        { text = "Are you afraid for him?", next = "barrens", when = { ["not"] = { questDone = TODO_QUEST("Love's Gift") } } },
         { text = "Why wait up here, on the bluffs?", next = "bluffs" },
         { text = "Did you believe Gan'rul?", next = "truth", when = { class = "WARLOCK", questDone = TODO_QUEST("Love's Gift") } },
         { text = "The wind riders come in tired from the south.", next = "zk_riders" },
         { text = "What do you do when you're not up here?", next = "zk_work" },
         { text = "Does anyone else wait up here with you?", next = "w2others" },
-        { text = "I hope he comes home soon.", next = "END" },
+        { text = "I'm sorry about Dogran.", next = "END", when = { questDone = TODO_QUEST("Love's Gift") } },
+        { text = "I hope he comes home soon.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Love's Gift") } } },
       },
     },
     dogran = {

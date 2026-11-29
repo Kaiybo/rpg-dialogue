@@ -16,8 +16,8 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend, you come back! Sit, mon, and tell me what the road be saying today." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I got enough trouble waiting on my Sha'ni without your kind of trouble too." },
-    { id = "g_default", text = "Hey, mon, you be coming from the west? You see any troll soldiers on the road, any word at all?" },
-    { id = "g_back", when = { metBefore = true }, text = "You be back, mon. Sit with me a while, I still be watching that road." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Krom'Grul") } }, text = "Hey, mon, you be coming from the west? You see any troll soldiers on the road, any word at all?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Krom'Grul") }, metBefore = true }, text = "You be back, mon. Sit with me a while, I still be watching that road." },
     { id = "g_away", when = { away = 14 }, text = "You been gone {away}, and I been standing right here every day of it, because the Warlord say I can't leave my post, and my feet be blistered to the bone from it." },
     { id = "g_grief", when = { questDone = TODO_QUEST("Krom'Grul") }, text = "You again, mon. I don't watch the road no more, so I don't know what I be doing out here." },
     { id = "g_word_kind", when = { word = "helped" }, text = "Kargath be saying you help people, mon. That be a good thing to be known for in a fort like this." },
@@ -56,7 +56,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Krom'Grul") } }, key = true,
           text = "Thal'trak Proudtusk, Kargath Expeditionary Force. My wife Sha'ni went out to the Burning Steppes more than three weeks ago, and nobody in her platoon been heard from since." },
         { id = "h_rock_active", tags = { "news" }, when = { questActive = TODO_QUEST("Dreadmaul Rock") },
           text = "You going to look for her, mon? She went to see what the Firegut ogres be doing up on Dreadmaul Rock, and that be where you start looking." },
@@ -66,7 +66,8 @@ P:NPC {
           text = "Keep the ring, throw it away, I don't care, mon. It don't mean nothing to me now, not without her." },
         { id = "h_later", when = { questLater = { TODO_QUEST("Krom'Grul"), days = 7 } },
           text = "I keep thinking I should write to her mother and father, mon, but I don't got the words yet. Maybe there be no words for it." },
-        { id = "h_troll", when = { race = "Troll" },
+        { id = "h_after", when = { questDone = TODO_QUEST("Krom'Grul") }, text = "Thal'trak Proudtusk, Kargath Expeditionary Force. Sha'ni be gone, mon, and I know it now, which they tell me be better than not knowing. I still sit here, because I don't know where else to sit." },
+        { id = "h_troll", when = { ["not"] = { questDone = TODO_QUEST("Krom'Grul") }, race = "Troll" },
           text = "A Darkspear, good. Sit with me, mon, because my wife be out past the mountains and I could use a voice that sound like home." },
       },
       again = {
@@ -76,10 +77,11 @@ P:NPC {
       choices = {
         { text = "Tell me about your wife.", next = "shani" },
         { text = "What took her out there?", next = "mission" },
-        { text = "Why don't you go after her yourself?", next = "post" },
+        { text = "Why don't you go after her yourself?", next = "post", when = { ["not"] = { questDone = TODO_QUEST("Krom'Grul") } } },
         { text = "What will you do now?", next = "after", when = { questDone = TODO_QUEST("Krom'Grul") } },
-        { text = "The spirits might know where she is.", next = "xspirit", when = { class = { "SHAMAN", "PRIEST" } } },
-        { text = "I'll keep my eyes open on the road.", next = "END" },
+        { text = "The spirits might know where she is.", next = "xspirit", when = { ["not"] = { questDone = TODO_QUEST("Krom'Grul") }, class = { "SHAMAN", "PRIEST" } } },
+        { text = "Rest a while, Thal'trak.", next = "END", when = { questDone = TODO_QUEST("Krom'Grul") } },
+        { text = "I'll keep my eyes open on the road.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Krom'Grul") } } },
       },
     },
 

@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Stand where I can see you, and speak low. Lakeshire carries voices across the water." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. Either you have news of the horns, or you've grown curious, and curiosity is a fine quality in our trade." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Horns of Nez'ra") }, metBefore = true }, text = "You return. Either you have news of the horns, or you've grown curious, and curiosity is a fine quality in our trade." },
     { id = "g_horns", when = { questActive = TODO_QUEST("Horns of Nez'ra") }, text = "Every Blackrock orc you cross, {name}. One of them carries the horns, and they don't know what they have." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of ours, or one who might be. Lucius speaks well of you, which he rarely does of anyone." },
   },
@@ -36,7 +36,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Horns of Nez'ra") } }, key = true,
           text = "I am Arantir. Many years ago, the Horns of Nez'ra were stolen from Ravenholdt Manor, and across continents and oceans I have searched for them. Now I learn that these insignificant beasts, the Blackrock, have had them all along." },
         { id = "h_horns_done", when = { questDone = TODO_QUEST("Horns of Nez'ra") },
           text = "To deny Ravenholdt the artifact would be to deny one's own existence, and you did not deny us. You may yet walk among the assassins of Ravenholdt, {name}, and that is no small thing to say." },
@@ -51,7 +51,7 @@ P:NPC {
         { text = "What are the Horns of Nez'ra?", next = "horns" },
         { text = "What is Ravenholdt?", next = "ravenholdt" },
         { text = "What brings a night elf to Lakeshire?", next = "elf" },
-        { text = "Can I help recover the horns?", next = "help", when = { class = "ROGUE" } },
+        { text = "Can I help recover the horns?", next = "help", when = { ["not"] = { questDone = TODO_QUEST("Horns of Nez'ra") }, class = "ROGUE" } },
         { text = "You and Lucius know each other?", next = "lucius" },
         { text = "What do you make of Lakeshire's defences?", next = "e3_lakeshire" },
         { text = "I'll leave you to your watching.", next = "END" },
@@ -166,7 +166,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "I think my necklace fell in the lake. My daddy got it for me, and he's gonna be mad now." },
+    { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") } }, text = "I think my necklace fell in the lake. My daddy got it for me, and he's gonna be mad now." },
     { id = "g_back", when = { metBefore = true }, text = "Hi again! Did you see any monsters in the lake? Shawn says there's lots." },
     { id = "g_done", when = { questDone = TODO_QUEST("Hilary's Necklace") }, text = "I'm wearing it, see? I'm never taking it off again, not even for baths, which Mama says is not allowed." },
   },
@@ -184,7 +184,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") } }, key = true,
           text = "I'm Hilary, and this is Effsee, she's my cat. We were fishing with Shawn all day, and my necklace fell in the lake, and now it's gone." },
         { id = "h_active", when = { questActive = TODO_QUEST("Hilary's Necklace") },
           text = "Shawn asked you to find it? He's so nice. Daddy says there are monsters in the lake, so did you beat up any monsters yet?" },
@@ -198,12 +198,12 @@ P:NPC {
         { id = "h_again2", text = "Do you want to know more stuff? I know lots of stuff." },
       },
       choices = {
-        { text = "Where did you lose it?", next = "lost" },
+        { text = "Where did you lose it?", next = "lost", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") } } },
         { text = "Tell me about Effsee.", next = "effsee" },
-        { text = "Will your daddy really be mad?", next = "daddy" },
+        { text = "Will your daddy really be mad?", next = "daddy", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") } } },
         { text = "What's it like, living in Lakeshire?", next = "lakeshire" },
-        { text = "The Light looks after lost things, Hilary.", next = "lightlost", when = { class = { "PRIEST", "PALADIN" } } },
-        { text = "Where I come from, we'd build something to fetch it.", next = "build", when = { race = { "Dwarf", "Gnome" } } },
+        { text = "The Light looks after lost things, Hilary.", next = "lightlost", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") }, class = { "PRIEST", "PALADIN" } } },
+        { text = "Where I come from, we'd build something to fetch it.", next = "build", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") }, race = { "Dwarf", "Gnome" } } },
         { text = "Have you told your father about the necklace?", next = "told", when = { questDone = TODO_QUEST("Hilary's Necklace") } },
         { text = "I have to go now, Hilary.", next = "END" },
       },

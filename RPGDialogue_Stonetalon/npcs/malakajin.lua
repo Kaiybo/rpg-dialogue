@@ -218,7 +218,7 @@ P:NPC {
       lines = {
         { id = "h_dd_forestmagic", when = { questDone = TODO_QUEST("Jin'Zil's Forest Magic") },
           text = "Jin'Zil been brewin' all week with what you brought him from the forest, and the whole cave smell like burnt herbs and wet fur. I don't know what he be makin', mon, but he be smilin' about it, and dat worries me." },
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Blood Feeders") } }, key = true,
           text = "Xen'Zilla, mon, hunter of Malaka'jin. The Stonetalon been good to us trolls, with plenty of game on the slopes, but lately we be feedin' guests we never invited." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Blood Feeders") },
           text = "The spiders come down from the Webwinder at night, mon, and they steal from the drying racks like they paid for the meat. Kill me some of them Deepmoss and the whole camp be in your debt." },
@@ -226,6 +226,8 @@ P:NPC {
           text = "Creepers and venomspitters, mon, north up the path where the webs get thick. Mind the spitters, because that venom burns going in and worse coming out." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Blood Feeders"), days = 3 } },
           text = "Last night not one leg came over the fence, mon, and the old women slept for the first time in a week. You got the thanks of Malaka'jin." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Blood Feeders") },
+          text = "Xen'Zilla, mon, hunter of Malaka'jin. The Stonetalon been good to us trolls, and since you thinned them Deepmoss, the drying racks stay full till morning." },
         { id = "h_troll", when = { race = "Troll" },
           text = "Ey, a Darkspear! Sit, sit, cousin, and tell me how things be in Sen'jin Village, because up here everything be rock and spider." },
       },
