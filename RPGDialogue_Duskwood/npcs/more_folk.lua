@@ -3385,3 +3385,217 @@ P:NPC {
     _none = { { id = "tp_none", text = "I've no figures on that. I don't speculate without figures, or I try not to." } },
   },
 }
+
+-- Hastings: the ghostly caretaker of Karazhan, standing outside the tower's front door in Deadwind Pass
+-- (Forever). There is no Deadwind pack, so he lives here. His Forever gossip: the Master does not abide
+-- uninvited guests; he's sorry you came so far to be turned away, and not even by the doorman; he is only
+-- there to greet a courier. Classic only: the Master stays unnamed, nothing of the tower's later history.
+P:NPC {
+  key = "dw_hastings", id = TODO_NPC("Hastings"), name = "Hastings", title = "The Caretaker", gender = "male",
+  bible = "bibles/more_folk.md", role = "citizen", tier = "quest",
+  communities = {}, temper = { "dry", "patient" }, values = { "dutiful", "loyal", "order" },
+  likesTone = "polite",
+  notices = { "class" },
+  impression = {
+    first = "He is polite, faded, and quite certain you are not coming in.",
+    third = "{name} met Hastings, the ghostly caretaker who turns visitors away at Karazhan's front door.",
+  },
+
+  barks = {
+    { id = "ha_b_door", text = "The Master does not receive visitors, I'm afraid. Do mind the steps on your way down." },
+    { id = "ha_b_courier", text = "Has anyone seen a courier on the road? No, I suppose not. Nobody ever has." },
+  },
+
+  greetings = {
+    { id = "ha_g_default", text = "Good evening, though in Deadwind it is always rather hard to tell. I'm afraid the Master does not abide uninvited guests." },
+    { id = "ha_g_back", when = { metBefore = true }, text = "Ah, you again. The answer has not changed since your last visit, and I suspect it will outlast us both." },
+    { id = "ha_g_dead", when = { ghost = true }, text = "Oh dear, you've joined the household's way of things, haven't you? I'm sorry for it, but even the dead need an invitation here." },
+  },
+
+  notice = {
+    { id = "ha_n_mage", cat = "class", when = { class = "MAGE" },
+      text = "A practitioner of the arcane, I see. The tower will notice you long before I do, and I'd not advise listening to anything it says." },
+    { id = "ha_n_warlock", cat = "class", when = { class = "WARLOCK" },
+      text = "You carry a certain smell of brimstone, if you'll pardon my saying so. The tower has had quite enough of that sort of company for one lifetime." },
+  },
+
+  start = "hello",
+  nodes = {
+    hello = {
+      hub = true,
+      lines = {
+        { id = "ha_h_default", key = true,
+          text = "I am so sorry you came all this way only to be turned back at the door, and not even by the doorman. I'm merely here to greet a courier, you see, and if you've no special delivery, you must go back the way you came." },
+        { id = "ha_h_low", when = { maxLevel = 30 },
+          text = "Goodness, you're young to have come through the pass alone, and I'm sorry to send you straight back down it. But the Master does not abide uninvited guests, and I'm only here to meet a courier." },
+      },
+      choices = {
+        { text = "Who is this Master of yours?", next = "ha_master" },
+        { text = "You said you aren't even the doorman?", next = "ha_doorman" },
+        { text = "I'm your courier. Open the door.", next = "ha_courier" },
+        { text = "You're a ghost. You can see right through your sleeve.", next = "ha_ghost" },
+        { text = "The Kirin Tor would pay dearly to study this tower.", next = "ha_mage", when = { class = "MAGE" } },
+        { text = "I'll go back the way I came, then.", next = "END" },
+      },
+      again = {
+        { id = "ha_h_again1", text = "Was there something more? I have all the time in the world, which is rather the trouble." },
+        { id = "ha_h_again2", text = "Do go on, though I warn you the door remains just as shut while we chat." },
+        { id = "ha_h_again3", text = "Yes? Ask away, so long as you ask from this side of the threshold." },
+      },
+    },
+
+    -- The Master: hub -> master -> absent -> leave
+    ha_master = {
+      lines = {
+        { id = "ha_ma_default", text = "The master of the house, of course, and it is not my place to bandy his name about on the doorstep. He was a very great man, and very busy, and he never cared for callers even when he was at home." },
+      },
+      choices = {
+        { text = "Was at home? Isn't he here now?", next = "ha_absent" },
+        { text = "A great man who hides in a tower sounds like trouble.", next = "ha_absent" },
+        { text = "Never mind your Master.", next = "BACK" },
+      },
+    },
+    ha_absent = {
+      lines = {
+        { id = "ha_ab_default", text = "He has been away a long while, longer than I care to count, and yet the house still keeps his rules. One does not stop laying the table simply because nobody has come down to dinner." },
+        { id = "ha_ab_mage", when = { class = { "MAGE", "WARLOCK" } }, text = "He has been away a long while, and you of all people will feel what he left behind in these walls. The house still keeps his rules, so I keep them too, as any decent servant would." },
+      },
+      choices = {
+        { text = "So you're guarding an empty house.", next = "ha_leave" },
+        { text = "Serving a master who's gone is a kind of loyalty, I suppose.", next = "ha_leave" },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
+    ha_leave = {
+      lines = {
+        { id = "ha_le_default", text = "Empty is not quite the word I'd choose, but I'll not argue with a guest on the steps. I only ask that you respect the house's wishes and leave it to its quiet, for your own sake more than mine." },
+      },
+      choices = {
+        { text = "A master's house deserves its rules kept. I'll respect them.", next = "BACK",
+          reply = "That is most gracious of you, and rarer than you might think. Most callers try the windows next.",
+          fx = { affinity = 2, align = { order = 1 } } },
+        { text = "No door keeps me out forever, ghost.", next = "BACK",
+          reply = "Many have said so, and I have swept up after a few of them. I do hope you're not one, because the house is not as forgiving as I am.",
+          fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Something else, Hastings.", next = "BACK" },
+      },
+    },
+
+    -- Not the doorman
+    ha_doorman = {
+      lines = {
+        { id = "ha_do_default", text = "Quite so, I'm the caretaker, and the door is not properly my concern at all. But there's nobody else to stand here these days, and it would be shameful to leave guests knocking with no one to tell them no." },
+      },
+      choices = {
+        { text = "What does a caretaker do in a place like this?", next = "ha_duties" },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    ha_duties = {
+      lines = {
+        { id = "ha_du_default", text = "I dust, I polish, I mind the cellars and the kitchens, and I make certain nothing in the house wanders where it oughtn't. That last has become rather the larger part of the work, I'm sorry to say." },
+      },
+      choices = {
+        { text = "Things in the house wander?", next = "ha_wander" },
+        { text = "It sounds like a lonely post.", next = "ha_wander" },
+        { text = "Let's leave the housework there.", next = "BACK" },
+      },
+    },
+    ha_wander = {
+      lines = {
+        { id = "ha_wa_default", text = "The house has a great many rooms and a long memory, and some of what it remembers walks about at night. I'll say no more on the doorstep, since a good servant does not air the household's troubles to strangers." },
+      },
+      choices = {
+        { text = "Then I'll leave the household's troubles to you.", next = "BACK" },
+        { text = "Something else, Hastings.", next = "BACK" },
+      },
+    },
+
+    -- The courier lie
+    ha_courier = {
+      lines = {
+        { id = "ha_co_default", text = "Are you indeed? How splendid, after all this time. Then you'll have the parcel with you, and you'll know the name of the one who sent it?" },
+      },
+      choices = {
+        { text = "No. I lied, and I'm sorry for it.", next = "ha_honest",
+          fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The parcel's coming later. Let me in to wait.", next = "ha_lie",
+          fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "Forget I said anything.", next = "BACK" },
+      },
+    },
+    ha_honest = {
+      lines = {
+        { id = "ha_ho_default", text = "Don't trouble yourself, for you're far from the first to try it, and quite the most courteous. I'd begun to hope, I confess, and that was foolish of me." },
+      },
+      choices = {
+        { text = "Who is this courier you're waiting for?", next = "ha_whowait" },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    ha_lie = {
+      lines = {
+        { id = "ha_li_default", text = "Then you may wait out here with me, which is where couriers wait. I've stood on these steps long enough to know a parcel from a pretext, I'm afraid." },
+      },
+      choices = {
+        { text = "Who is this courier you're waiting for?", next = "ha_whowait" },
+        { text = "Fair enough. Something else.", next = "BACK" },
+      },
+    },
+    ha_whowait = {
+      lines = {
+        { id = "ha_ww_default", text = "Someone bearing a special delivery for the house, which is all I was told and all I need to know. When they arrive, I shall open the door, and until then I shall not." },
+      },
+      choices = {
+        { text = "Then I'll leave you to your waiting.", next = "BACK" },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
+
+    -- Ghost observation
+    ha_ghost = {
+      lines = {
+        { id = "ha_gh_default", text = "I had noticed, thank you, though it is kind of you to mention it. The house keeps its servants on, you see, whether or not we're still breathing, and I find I don't much mind." },
+      },
+      choices = {
+        { text = "How long have you served here?", next = "ha_years" },
+        { text = "That's a grim sort of employment.", next = "ha_years" },
+        { text = "Something else, Hastings.", next = "BACK" },
+      },
+    },
+    ha_years = {
+      lines = {
+        { id = "ha_ye_default", text = "Since long before the pass grew so dreary and the ravens took the trees. I've lost count of the years, but never of the silver, which tells you something about a servant's priorities." },
+      },
+      choices = {
+        { text = "A servant who stays past death. That's real devotion.", next = "BACK",
+          reply = "You're very kind, though I think it is mostly habit by now. Someone must polish the silver, and I've never trusted anybody else to do it.",
+          fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You should have moved on. This place has you trapped.", next = "BACK",
+          reply = "Perhaps it has, and perhaps I prefer it. Moving on would mean leaving the house to look after itself, and I've seen what it gets up to.",
+          fx = { align = { light = -1 } } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+
+    -- Gated: mage
+    ha_mage = {
+      lines = {
+        { id = "ha_mg_default", text = "I don't doubt it, and I've turned away a few of their grey-bearded gentlemen in my time. The Master was not fond of Dalaran's interest in his affairs, and the house remembers his dislikes rather better than his likes." },
+      },
+      choices = {
+        { text = "Then the Kirin Tor can wait like everyone else.", next = "BACK",
+          reply = "Just so, and they're quite good at waiting, I've found. Better than most.",
+          fx = { affinity = 1 } },
+        { text = "Something else, Hastings.", next = "BACK" },
+      },
+    },
+  },
+
+  topics = {
+    karazhan = { { id = "ha_tp_karazhan", text = "The house is very old, very large, and not receiving visitors. I'd advise admiring it from the road." } },
+    deadwind = { { id = "ha_tp_deadwind", text = "Grey, dead and quiet, which is how the pass has been for as long as I can remember. The ravens are the only cheerful thing in it." } },
+    duskwood = { { id = "ha_tp_duskwood", text = "Darkshire lies west of here, I believe, and they still light their lamps. I find that very reassuring, from a distance." } },
+    _none = { { id = "ha_tp_none", text = "I'm sure I couldn't say. A caretaker minds the house and leaves the world's business on the doorstep." } },
+  },
+}
