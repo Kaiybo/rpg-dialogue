@@ -533,7 +533,7 @@ P:NPC {
         { id = "xmage_scourge", when = { race = "Scourge" }, text = "A dead mage, and I'll wager you still talk like a Dalaran scholar too. Come on then, scholar, I'll even let you have the first word, but only the one." },
       },
       choices = {
-        { text = "No spells, then. Fists only, as you say.", next = "BACK", reply = "A sporting mage! Come on, then, and we'll see how your nose likes a right hook.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Fists only, then, Calvin. No spells, on my honour.", next = "BACK", reply = "A sporting mage! Come on, then, and we'll see how your nose likes a right hook.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll fight with whatever I've got, Montague.", next = "BACK", reply = "Then I'll stay well out of range and keep my coin, thank you. I've no wish to be roasted.", fx = { align = { honor = -1 } } },
         { text = "Why pick fights with the Forsaken?", next = "fights" },
       },

@@ -2351,7 +2351,7 @@ P:NPC {
         { text = "Tell me about the Flintridges.", next = "family" },
         { text = "Who was Stalvan Mistmantle?", next = "stalvan" },
         { text = "What became of the estate?", next = "estate" },
-        { text = "You speak as if their deaths were your fault.", next = "fault" },
+        { text = "Do you blame yourself for what happened to the Flintridges, Folsom?", next = "fault" },
         { text = "Where should I look next?", next = "next", when = { questActive = TODO_QUEST("The Legend of Stalvan") } },
         { text = "I saw him ended, Folsom. He's gone.", next = "ended", when = { questDone = TODO_QUEST("The Legend of Stalvan") } },
         { text = "I know what it is to lose a household.", next = "household", when = { origin = { "human_lordaeron_refugee", "human_minor_noble" } } },
@@ -2413,7 +2413,7 @@ P:NPC {
     fault = {
       big = true,
       lines = {
-        { id = "fault_1", text = "I opened the door to him. I carried his bag up the stair and told the mistress he seemed a steady sort. A servant's whole craft is in judging who comes into a house, and I judged wrong, once." },
+        { id = "fault_1", text = "I opened the door to their murderer. I carried his bag up the stair and told the mistress he seemed a steady sort. A servant's whole craft is in judging who comes into a house, and I judged wrong, once." },
       },
       choices = {
         { text = "You couldn't have known. The guilt is his alone.", next = "BACK", reply = "So the priests have told me. It's easier to hear it from someone who has looked into the matter. Thank you.", fx = { align = { light = 1 }, affinity = 2 } },

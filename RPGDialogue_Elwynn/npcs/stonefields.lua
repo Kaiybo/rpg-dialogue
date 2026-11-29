@@ -462,7 +462,7 @@ P:NPC {
         { text = "Tommy Joe and Maybell are together now, Ma.", next = "dd_escape_ma", when = { questDone = TODO_QUEST("The Escape") } },
 
         { text = "You might talk to the Brackwells about their pig.", next = "brackwells" },
-        { text = "Tell me about this pig.", next = "princess" },
+        { text = "Ma, what's this I hear about the Brackwells' prize pig?", next = "princess" },
         { text = "The rest of the farm seems busy enough.", next = "farm" },
         { text = "What will you do with the collar?", next = "collar", when = { questDone = TODO_QUEST("Princess Must Die!") } },
         { text = "My pet could deal with her.", next = "hunter", when = { class = "HUNTER" } },

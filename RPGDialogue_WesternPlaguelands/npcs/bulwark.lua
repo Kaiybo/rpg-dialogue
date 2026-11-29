@@ -884,7 +884,7 @@ P:NPC {
       choices = {
         { text = "Did the counter agent work at Felstone?", next = "dd_felstone", when = { questDone = TODO_QUEST("Target: Felstone Field") } },
         { text = "Your counter agent sounds clever.", next = "agent" },
-        { text = "Tell me about this key.", next = "key" },
+        { text = "How does one get into the Scholomance, Dithers?", next = "key" },
         { text = "How's the knee?", next = "knee" },
         { text = "What's in your quickener?", next = "alch", when = { profession = "Alchemy" } },
         { text = "My knee aches too, Apothecary.", next = "x_forsaken", when = { race = "Scourge" } },

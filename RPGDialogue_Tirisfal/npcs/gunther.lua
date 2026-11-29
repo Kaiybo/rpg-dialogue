@@ -87,7 +87,7 @@ P:NPC {
         { text = "You have the look of a scholar.", next = "dalaran" },
         { text = "Who was Lillith Nefara?", next = "lillith", when = { questDone = TODO_QUEST("Proving Allegiance") } },
         { text = "I was Kirin Tor too, before I died.", next = "kirin", when = { class = "MAGE", race = "Scourge" } },
-        { text = "Necromancy, then. Is that what you study?", next = "necro", when = { class = { "WARLOCK", "PRIEST" } } },
+        { text = "Is it necromancy you study out here, Gunther?", next = "necro", when = { class = { "WARLOCK", "PRIEST" } } },
         { text = "The towers teach fire and frost, and little else.", next = "m_towers", when = { class = "MAGE" } },
         { text = "Teach me something the Kirin Tor never would.", next = "m_forbidden", when = { class = "MAGE", minLevel = 10 } },
         { text = "I'm a living mage, and I didn't bring a torch.", next = "m_living", when = { class = "MAGE", race = { "Orc", "Troll", "Tauren" } } },

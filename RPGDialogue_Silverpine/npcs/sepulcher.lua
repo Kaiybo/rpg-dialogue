@@ -751,7 +751,7 @@ P:NPC {
         { text = "An orc mage, Archmage. Go on, laugh.", next = "orcmage", when = { race = "Orc", class = "MAGE" } },
         { text = "Dalaran's mages at Ambermill. How do I duel them?", next = "m_duel", when = { class = "MAGE", faction = "Horde" } },
         { text = "A troll mage, taught without Dalaran's books.", next = "m_troll", when = { class = "MAGE", race = "Troll" } },
-        { text = "A tauren mage. Does that amuse you too?", next = "m_tauren", when = { class = "MAGE", race = "Tauren" } },
+        { text = "A tauren mage, Dalar. Does that amuse you?", next = "m_tauren", when = { class = "MAGE", race = "Tauren" } },
         { text = "I deal with the Nether, Archmage. Spare me the lecture.", next = "warlock", when = { class = "WARLOCK" } },
         { text = "I'd guess mages never trust rogues, Archmage.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "How should I hunt Arugal's worgen, Archmage?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },

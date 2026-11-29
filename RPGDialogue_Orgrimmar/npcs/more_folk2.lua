@@ -2664,7 +2664,7 @@ P:NPC {
         { text = "Shimra says your generosity will ruin you.", next = "generous" },
         { text = "You seem to know everyone in this valley.", next = "valley" },
         { text = "What does a traveler forget most often?", next = "forget" },
-        { text = "Tell me about this line on the floor.", next = "line" },
+        { text = "What's this painted line on the floor, Trak'gen?", next = "line" },
         { text = "I've little coin. What do I truly need?", next = "poor", when = { maxLevel = 12 } },
         { text = "Does Gryshka send her inn guests to you?", next = "tg_gryshka" },
         { text = "What do the veterans ask you for?", next = "tg_vets" },
@@ -2719,7 +2719,7 @@ P:NPC {
     },
     line = {
       lines = {
-        { id = "line_default", text = "Hah, she'll have told you her side. I gave away a crate of her thread once, to a tailor with children, and Shimra painted that line the next morning. The tailor paid in the end. The line stayed. I've come to like it, truly, since I always know where I stand." },
+        { id = "line_default", text = "Hah, that's Shimra's line, and she'll have told you her side. I gave away a crate of her thread once, to a tailor with children, and Shimra painted that line the next morning. The tailor paid in the end. The line stayed. I've come to like it, truly, since I always know where I stand." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },

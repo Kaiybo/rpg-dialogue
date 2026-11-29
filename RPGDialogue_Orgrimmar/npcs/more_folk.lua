@@ -2037,7 +2037,7 @@ P:NPC {
         { id = "h_again3", text = "Go on, then, while my arm rests." },
       },
       choices = {
-        { text = "Tell me about this hammer of yours.", next = "hammer" },
+        { text = "Is that a warhammer you're working on, Borgosh?", next = "hammer" },
         { text = "You swing everything you make yourself.", next = "swing" },
         { text = "Krathok chose armor. You chose the other road.", next = "krathok" },
         { text = "What makes a weapon feel right?", next = "balance" },

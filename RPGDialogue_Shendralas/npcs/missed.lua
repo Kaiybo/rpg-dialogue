@@ -46,7 +46,7 @@ P:NPC {
         { id = "h_again2", text = "Keep talkin', but watch the door for me." },
       },
       choices = {
-        { text = "What's this about an ogre suit?", next = "suit" },
+        { text = "Have you a tailor's trick to get me past these ogres, Knot?", next = "suit" },
         { text = "How do I get you out of those chains?", next = "chains" },
         { text = "What have you learned about the Gordok?", next = "gordok" },
         { text = "How did a tailor end up here?", next = "tailor" },

@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "Who are the Waterlords?", next = "lords" },
-        { text = "You speak as though you wage a war, Duke.", next = "war" },
+        { text = "Are the Waterlords at war with someone, Duke?", next = "war" },
         { text = "What do you want from mortals?", next = "mortals" },
         { text = "Something happened to your scouts in the east.", next = "plague" },
         { text = "The elements speak to me as well, Duke.", next = "shaman", when = { class = "SHAMAN" } },

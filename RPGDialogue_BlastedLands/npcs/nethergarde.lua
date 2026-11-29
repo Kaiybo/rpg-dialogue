@@ -1560,7 +1560,7 @@ P:NPC {
         { text = "You'd use people like me against the Legion, Ambassador?", next = "k_lock", when = { class = "WARLOCK" } },
         { text = "My people fought the Legion ten thousand years ago.", next = "k_elf", when = { race = "NightElf" } },
         { text = "My ancestors were Highborne, Ambassador.", next = "k_sky", when = { race = "Skyborne" } },
-        { text = "You speak like one of Dalaran's own, Ambassador.", next = "xmage", when = { class = "MAGE" } },
+        { text = "Are you one of Dalaran's own, Ambassador?", next = "xmage", when = { class = "MAGE" } },
         { text = "Every spy says that, Ambassador.", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Who should a warrior be fighting, then, Ambassador?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "You keep watching something south of the keep, Ambassador.", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },

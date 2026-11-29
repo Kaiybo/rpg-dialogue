@@ -339,7 +339,7 @@ P:NPC {
       choices = {
         { text = "Teach me, Torm. I'll listen closely.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "How should I stand behind a shield?", next = "w_shield", when = { class = "WARRIOR", minLevel = 10 } },
-        { text = "Tell me about this human on Fray Island.", next = "w_islander", when = { class = "WARRIOR", minLevel = 28 } },
+        { text = "Who tests warriors for the berserker's stance, Torm?", next = "w_islander", when = { class = "WARRIOR", minLevel = 28 } },
         { text = "Why does footwork matter so much?", next = "feet" },
         { text = "You're quieter than your cousin.", next = "sark" },
         { text = "How do you train footwork?", next = "drill" },

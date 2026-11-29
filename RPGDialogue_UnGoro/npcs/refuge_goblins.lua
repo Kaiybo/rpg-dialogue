@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "How did you end up stranded?", next = "stranded" },
-        { text = "Tell me about this flyer.", next = "flyer" },
+        { text = "What are you building down here, Shizzle?", next = "flyer" },
         { text = "Why not just walk out of the crater?", next = "walk" },
         { text = "Are you really that scared of pterrordax?", next = "scared" },
         { text = "Let me see your engine work.", next = "xeng", when = { profession = "Engineering" } },

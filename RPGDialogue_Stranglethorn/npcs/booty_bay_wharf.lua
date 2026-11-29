@@ -1359,7 +1359,7 @@ P:NPC {
         { text = "You must have a secret to a good auction.", next = "secret" },
         { text = "What's up for bid this morning?", next = "lots" },
         { text = "You and Graves can't be much alike.", next = "graves" },
-        { text = "Tell me about this famous ogre's axe.", next = "axe", when = { class = { "WARRIOR", "PALADIN" } } },
+        { text = "Is there anything on your block worth a fighter's coin, O'reely?", next = "axe", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Got anything from the old dwarven holds?", next = "dwarf", when = { race = "Dwarf" } },
         { text = "Does anything from the Gurubashi Arena come across your counter?", next = "w8_ar" },
         { text = "I've heard enough stories. Goodbye, O'reely.", next = "END" },
@@ -1409,7 +1409,7 @@ P:NPC {
     },
 
     axe = {
-      lines = { { id = "ax_default", text = "It's big and double-bladed, champ, and chipped on one side from the night an ogre mage up at the Mosh'Ogg mound fought three heroes at once with it. Or it fell off a cart in Grom'gol, I forget which story I'm usin' this week." } },
+      lines = { { id = "ax_default", text = "A famous ogre's axe, champ, big and double-bladed, and chipped on one side from the night an ogre mage up at the Mosh'Ogg mound fought three heroes at once with it. Or it fell off a cart in Grom'gol, I forget which story I'm usin' this week." } },
       choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 

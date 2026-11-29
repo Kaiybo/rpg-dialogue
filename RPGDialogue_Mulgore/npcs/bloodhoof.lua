@@ -1085,7 +1085,7 @@ P:NPC {
         { text = "The spirits might frown on hunting Mazzranache, Maur.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Your beast won't see me coming, Maur.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "A mage could simply blast the beast from afar.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
-        { text = "What is this beast you're after, Maur?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
+        { text = "Are you hunting something out on the plains, Maur?", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Will you want a blessing before you hunt Mazzranache, Maur?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Should a druid help you hunt Mazzranache, Maur?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "What I keep could help you track, Maur. Shall I loose it?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },

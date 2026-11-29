@@ -608,7 +608,7 @@ P:NPC {
         { text = "Your apprentices look like a handful.", next = "apprentices" },
         { text = "I'd welcome your advice on my practice, Elsharin.", next = "practise", when = { class = "MAGE" } },
         { text = "My people came from the Highborne too, long ago.", next = "skyborne", when = { race = "Skyborne" } },
-        { text = "Why do you speak to a kaldorei so carefully?", next = "kaldorei", when = { race = "NightElf" } },
+        { text = "Why do high elves tread so carefully around the kaldorei, Elsharin?", next = "kaldorei", when = { race = "NightElf" } },
         { text = "Do you teach gnomes differently?", next = "gnome", when = { race = "Gnome", class = "MAGE" } },
         { text = "The other teachers here seem a clever lot.", next = "others" },
         { text = "I'd wager your apprentices try to sneak out sometimes.", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },

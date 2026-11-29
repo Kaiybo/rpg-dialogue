@@ -194,7 +194,7 @@ P:NPC {
         { text = "Hammerfall bears a warrior's name, Gor'mul. I mean to honor it.", next = "xhwar", when = { class = "WARRIOR", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
         { text = "The spirits haven't abandoned you, Gor'mul. Will you let me ask them?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Who still threatens Hammerfall, Gor'mul?", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
-        { text = "Tell me about that night.", next = "night" },
+        { text = "Were you here the night Doomhammer fell, Gor'mul?", next = "night" },
         { text = "I'm surprised you stayed here.", next = "stayed" },
         { text = "What do you think of Tor'gan?", next = "torgan" },
         { text = "Thrall leads a new Horde now.", next = "thrall" },

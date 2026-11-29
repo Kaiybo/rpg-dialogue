@@ -233,7 +233,7 @@ P:NPC {
       choices = {
         { text = "Tell me about Raschal.", next = "raschal" },
         { text = "Who are the Woodpaw?", next = "woodpaw" },
-        { text = "What's this about Quintis and cards?", next = "cards" },
+        { text = "Do you play cards here at Feathermoon, Ginro?", next = "cards" },
         { text = "How did the stronghold come to be here?", next = "stronghold" },
         { text = "What can I do?", next = "BUSINESS" },
         { text = "Your table is buried in dispatches.", next = "dispatches" },

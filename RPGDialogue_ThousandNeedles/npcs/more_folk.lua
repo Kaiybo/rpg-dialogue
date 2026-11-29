@@ -740,7 +740,7 @@ P:NPC {
         { text = "What do the spirits of this canyon say?", next = "spirits", when = { class = { "SHAMAN", "DRUID" } } },
         { text = "Which spire did my ancestors camp beneath?", next = "ancestors", when = { race = "Tauren" } },
         { text = "Tell me one of your stories.", next = "stories" },
-        { text = "Which name do you speak first each morning?", next = "w7_first" },
+        { text = "Whose name does a lorekeeper speak first each morning, Montarr?", next = "w7_first" },
         { text = "Keep the stories well, Montarr.", next = "END" },
       },
     },

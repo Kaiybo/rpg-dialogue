@@ -235,7 +235,7 @@ P:NPC {
       choices = {
         { text = "A grunt's wounds are a mark of honor.", next = "BACK", reply = "They are. I wear mine proudly.", fx = { align = { honor = 1 } } },
         { text = "Getting hurt is just carelessness.", next = "BACK", reply = "Then you've never stood in a real fight.", fx = { align = { honor = -1 } } },
-        { text = "Who did that to you?", next = "who" },
+        { text = "Who gave you those wounds, Kor'ja?", next = "who" },
         { text = "You should be in the barracks, not on the road.", next = "barracks" },
         { text = "How many marines did you face?", next = "ymany" },
         { text = "What will you do when you heal?", next = "yheal" },

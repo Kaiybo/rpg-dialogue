@@ -3759,7 +3759,7 @@ P:NPC {
         { text = "I'm a gnome. I know a scheme when I see one.", next = "gnome", when = { race = "Gnome" } },
         { text = "You must have work for a warrior, Crank.", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "Who buys live animals out of Stranglethorn, Crank?", next = "xhuntcl", when = { class = "HUNTER" } },
-        { text = "I'm listening, so tell me the job.", next = "END", reply = "Wonderful, buddy, I knew you were a merchant at heart! Come back when you're ready and I'll have the details waiting.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Have you got a job for me, Crank? I'm listening.", next = "END", reply = "Wonderful, buddy, I knew you were a merchant at heart! Come back when you're ready and I'll have the details waiting.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I don't work for swindlers, Crank.", next = "END", reply = "Swindler is a strong word, buddy, I prefer entrepreneur. Off you go, then, and no hard feelings, mostly.", fx = { align = { honor = 1 } } },
         { text = "Those singing crystals are just quartz. I'm a mage.", next = "k_mage", when = { class = "MAGE" } },
         { text = "What deals aren't on the Baron's books, Crank?", next = "xrogue", when = { class = "ROGUE" } },
