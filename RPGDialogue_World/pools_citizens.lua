@@ -3842,7 +3842,7 @@ P:Pool {
       text = "The satyrs carry souls like that, I'm told, and the Jadefire ones laugh while they do it. You don't laugh, so I suppose that's something." },
     { id = "n_lock_steed", cat = "lock_steed", when = { class = "WARLOCK", aura = { 5784, 23161 } },
       text = "Your horse's burning hooves won't stand out in Felwood. Half the ground here smokes already, and the other half wants to." },
-    { id = "n_rc_orc", cat = "race", when = { race = "Orc" },
+    { id = "n_rc_orc", cat = "race", when = { race = "Orc", ["not"] = { npcRace = { "Troll", "Tauren", "Scourge", "Goblin" } } },
       text = "Felwood smells of the old blood, doesn't it? Every orc who comes here feels it in the gut, the same poison our fathers drank, so don't touch the water, and don't listen to the satyrs." },
     { id = "n_rc_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren in Felwood! Your people's druids weep to see what the demons did to this forest, and so would I, if I'd ever once seen it green." },
