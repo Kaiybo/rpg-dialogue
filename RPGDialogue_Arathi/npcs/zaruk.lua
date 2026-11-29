@@ -18,9 +18,9 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, {class}. Sit, and I'll pour you something; Hammerfall is a lonelier place than it looks." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say what you need and go, because I have no patience left for you today." },
     { id = "g_default", text = "Welcome, {class}. Sit, if you like; few in Hammerfall do." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The Lady said you might." },
-    { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the stones beneath Arathi have not stopped whispering. Did you hear them, where you went?" },
-    { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown strong, {class}. Strength is what the Lady asks of her allies." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Summoning the Princess") }, metBefore = true }, text = "You return. The Lady said you might." },
+    { id = "g_away", when = { ["not"] = { questDone = TODO_QUEST("Summoning the Princess") }, away = 14 }, text = "Gone {away}, and the stones beneath Arathi have not stopped whispering. Did you hear them, where you went?" },
+    { id = "g_grown", when = { ["not"] = { questDone = TODO_QUEST("Summoning the Princess") }, metBefore = true, levelsSince = 8 }, text = "You have grown strong, {class}. Strength is what the Lady asks of her allies." },
     { id = "g_theldurin", when = { questActive = TODO_QUEST("Theldurin the Lost") }, text = "Theldurin hides in the Badlands with the scroll he stole from us. Find him." },
   },
 
@@ -81,7 +81,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true,
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Summoning the Princess") } }, key = true,
           text = "I am Zaruk, and I keep a quiet corner of Hammerfall while others shout about Stromgarde. I serve a higher cause than this camp, and a Lady who sleeps beneath these hills, though Drum Fel has no need to hear that from either of us." },
         { id = "h_allies", tags = { "news" }, when = { questActive = TODO_QUEST("Myzrael's Allies") },
           text = "The Lady has informed me of your coming. If we are to bring her back to the surface, then we have much to discuss." },

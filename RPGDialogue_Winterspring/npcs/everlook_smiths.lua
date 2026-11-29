@@ -198,9 +198,10 @@ P:NPC {
         { id = "h_dd_kilram", when = { questDone = TODO_QUEST("Snakestone of the Shadow Huntress") },
           text = "The troll next door tells everyone you avenged him on the Shadow Huntress. I don't care for axes, but I respect a debt paid, and that one's been eating at him longer than he admits." },
         { id = "h_default", key = true,
-          text = "I'm Seril Scourgebane, and I train swordsmiths, if they're worth training. If I'm short with you, it's for a reason: the plans for the great blade Corruption have been stolen by the Black Guard, Baron Rivendare's own skeletal elite, and I'd like them back." },
+          when = { ["not"] = { questDone = TODO_QUEST("Corruption") } }, text = "I'm Seril Scourgebane, and I train swordsmiths, if they're worth training. If I'm short with you, it's for a reason: the plans for the great blade Corruption have been stolen by the Black Guard, Baron Rivendare's own skeletal elite, and I'd like them back." },
         { id = "h_smith", when = { profession = "Blacksmithing", questBefore = TODO_QUEST("Corruption") },
           text = "You want to learn the sword. Then go to Stratholme, find the Black Guard Swordsmith, who guards those plans with his undeath, and kill him. Bring me the insignia of the Black Guard, and I'll train you." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Corruption") }, text = "The Black Guard has lost its smith and I have my plans back, so I've no reason left to be short with you. I'll be short anyway, out of habit." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Corruption"), days = 3 } },
           text = "The insignia. You actually did it. It should be obvious by now that a sword is always the best choice, so come here and let me show you what a real smith can do." },
       },
@@ -360,9 +361,10 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true,
-          text = "Lilith the Lithe, hammersmith, and the best you'll find this side of the grave or the other. Within the Scarlet Bastion lies sweet Serenity, a hammer whose recipe I'd very much like, and the Crimson Hammersmith guards it with his life, which is the thing you'd need to take." },
+          when = { ["not"] = { questDone = TODO_QUEST("Sweet Serenity") } }, text = "Lilith the Lithe, hammersmith, and the best you'll find this side of the grave or the other. Within the Scarlet Bastion lies sweet Serenity, a hammer whose recipe I'd very much like, and the Crimson Hammersmith guards it with his life, which is the thing you'd need to take." },
         { id = "h_smith", when = { profession = "Blacksmithing", questBefore = TODO_QUEST("Sweet Serenity") },
           text = "Defeat the Crimson Hammersmith in Stratholme and bring me his apron, and I shall train you to become a hammersmith. Understand this, though: once you choose the hammer, the paths of the sword and the axe are closed to you for good." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Sweet Serenity") }, text = "Serenity is mine now, recipe and all, and the Crimson Hammersmith has no more use for an apron. I find myself in a very good mood, which ought to frighten you." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Sweet Serenity"), days = 3 } },
           text = "His apron! Still a little scorched, I see; the Crusade does love a fire. Come here, but not too close, and I'll teach you everything." },
         { id = "h_alliance", when = { faction = "Alliance" },

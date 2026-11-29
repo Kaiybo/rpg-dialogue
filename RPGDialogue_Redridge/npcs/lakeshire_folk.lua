@@ -934,7 +934,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_op_gnolls_driven", when = { gossip = { topic = "redridge_gnolls", stance = "driven" } }, text = "Verner tells me you think the gnolls were driven down off the mountains, same as I do. Well, Bellygrub's still eating my garden, but I'm glad somebody listens to an old woman." },
+    { id = "g_op_gnolls_driven", when = { ["not"] = { questDone = TODO_QUEST("An Unwelcome Guest") }, gossip = { topic = "redridge_gnolls", stance = "driven" } }, text = "Verner tells me you think the gnolls were driven down off the mountains, same as I do. Well, Bellygrub's still eating my garden, but I'm glad somebody listens to an old woman." },
     { id = "g_garden", text = "Step round the beds, dear, they're only just coming up. Lovely weather for it, if it holds." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! The tulips have opened, well, two of them have, and two's a start." },
   },
@@ -1032,7 +1032,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "I'm Martie Jainrose. I keep the garden by the lake and grow what the town needs: herbs for the healer, and flowers for nobody in particular, whenever that great boar Bellygrub leaves them standing." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("An Unwelcome Guest") } }, text = "I'm Martie Jainrose. I keep the garden by the lake and grow what the town needs: herbs for the healer, and flowers for nobody in particular, whenever that great boar Bellygrub leaves them standing." },
         { id = "h_boar", tags = { "news" }, when = { questActive = TODO_QUEST("An Unwelcome Guest") },
           text = "That great fat boar the Marshal calls Bellygrub has trampled the beds I'd dug for daffodils, and that's a whole season gone. Bring me his tusk, would you?" },
         { id = "h_boar_done", when = { questDone = TODO_QUEST("An Unwelcome Guest") },

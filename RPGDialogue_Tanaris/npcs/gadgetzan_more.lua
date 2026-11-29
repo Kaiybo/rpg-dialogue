@@ -1291,7 +1291,7 @@ P:NPC {
         { text = "Why wait here at Steamwheedle Port?", next = "port" },
         { text = "What would a goblin want in Blackrock?", next = "blackrock", when = { race = "Dwarf" } },
         { text = "Some debts get collected the hard way.", next = "hardway", when = { class = { "ROGUE", "WARLOCK" } } },
-        { text = "I'll look for your sister.", next = "BUSINESS" },
+        { when = { ["not"] = { questDone = TODO_QUEST("Yuka Screwspigot") } }, text = "I'll look for your sister.", next = "BUSINESS" },
         { text = "Who keeps knocking on your door?", next = "w9_cred" },
         { text = "Good luck with the creditors.", next = "END" },
       },

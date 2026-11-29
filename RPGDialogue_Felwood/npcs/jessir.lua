@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Ishnu-alah. Have you come up the road from Jaedenar? Forgive me, I ask everyone that." },
+    { id = "g_default", text = "Ishnu-alah. Have you come up the road from Jaedenar? Forgive me, I ask everyone that.", when = { ["not"] = { questDone = TODO_QUEST("Rescue From Jaedenar") } } },
     { id = "g_della", text = "Della, sit. Don't mind my wolf; she growls at strangers, but she doesn't mean a word of it." },
     { id = "g_wait", when = { questBefore = TODO_QUEST("Rescue From Jaedenar") }, text = "Still no word from Arko'narin and Trey, and they're days late now. I keep telling myself the road is simply slow." },
     { id = "g_arko", when = { questDone = TODO_QUEST("Rescue From Jaedenar") }, text = "Arko's on her way to Darnassus because of you. I can breathe again, a little." },
@@ -72,16 +72,17 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_kills", tags = { "news" }, when = { killed = { name = "Jaedenar", min = 30 } }, text = "You have killed a great many of Jaedenar's cultists and beasts, and every one of them stood between me and my friends once. I'm not proud of how glad that makes me, but I am glad." },
-        { id = "h_default", key = true, text = "I am Jessir Moonbow, and I came from Darnassus to meet two friends here, Arko'narin and a paladin named Trey Lightforge. They went into Jaedenar to see whether the Shadow Council has really returned, and they should have been back days ago." },
+        { id = "h_default", key = true, text = "I am Jessir Moonbow, and I came from Darnassus to meet two friends here, Arko'narin and a paladin named Trey Lightforge. They went into Jaedenar to see whether the Shadow Council has really returned, and they should have been back days ago.", when = { ["not"] = { questDone = TODO_QUEST("Rescue From Jaedenar") } } },
         { id = "h_rescue", tags = { "news" }, when = { questRecent = { TODO_QUEST("Rescue From Jaedenar"), days = 3 } },
           text = "You were the one who got Arko out of Shadow Hold? She ran through here with Trey's sword and wouldn't even stop for the druids to see to her wounds. She told me what you both found in there, and she didn't cry, which frightens me more than if she had." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Rescue From Jaedenar") }, text = "Arko'narin is home in Darnassus, and Trey is with the Light, or so I pray. I still catch myself watching the road from Jaedenar, but now it's only habit." },
         { id = "h_retribution", when = { questActive = TODO_QUEST("Retribution of the Light") },
           text = "The succubus Rakaiah is still in Shadow Hold, and so is what's left of Trey. Please be careful in there; I can't lose anyone else to that place." },
         { id = "h_remains", tags = { "news" }, when = { questRecent = { TODO_QUEST("The Remains of Trey Lightforge"), days = 3 } },
           text = "You brought him back. I'll see that he's sent home to his own people with the honors a Knight of the Silver Hand deserves, and Arko will know that his torturer is dead. That will matter to her more than she'll admit." },
         { id = "h_key", when = { questActive = TODO_QUEST("A Strange Red Key") },
           text = "A key made of bone, taken from a Shadow Council cultist? Then there's something locked away in Jaedenar that they want kept, and I can only think of one thing I'd lock up." },
-        { id = "h_apala", when = { class = "PALADIN", faction = "Alliance" },
+        { id = "h_apala", when = { ["not"] = { questDone = TODO_QUEST("Rescue From Jaedenar") }, class = "PALADIN", faction = "Alliance" },
           text = "A paladin of the Light, here in Felwood. Trey always said he'd be the only one of your order mad enough to come this far north, and I'd love to tell him he was wrong." },
         { id = "h_horde", when = { faction = "Horde" },
           text = "You're Horde, and I'll not pretend that's easy for me after Ashenvale. But the Shadow Council made your people suffer before they ever touched mine, so perhaps we want the same thing here." },
@@ -100,7 +101,7 @@ P:NPC {
         { text = "Plenty of kaldorei say humans can't be trusted.", next = "humans" },
         { text = "Some of your people look at me like a thief.", next = "xhuman", when = { race = "Human" } },
         { text = "What happened to Trey in there?", next = "trey", when = { questDone = TODO_QUEST("Rescue From Jaedenar") } },
-        { text = "Trey was of my order. I'll see him avenged.", next = "xpala", when = { class = "PALADIN" } },
+        { text = "Trey was of my order. I'll see him avenged.", next = "xpala", when = { ["not"] = { questDone = TODO_QUEST("The Remains of Trey Lightforge") }, class = "PALADIN" } },
         { text = "I've seen the Council's work. I am nothing like them.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "The Horde has its own debt with the Council.", next = "xhorde", when = { faction = "Horde" } },
         { text = "Farewell, Jessir.", next = "END" },

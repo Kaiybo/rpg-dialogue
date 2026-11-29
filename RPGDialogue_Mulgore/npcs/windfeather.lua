@@ -68,11 +68,13 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Brave Windfeather. I walk the road between Camp Narache and Grull's hunting camp, because the Bristleback like to ambush anyone who walks it alone, and their chief, Sharptusk Thornmantle, sends them." },
+        { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Break Sharptusk!") } }, key = true, text = "Brave Windfeather. I walk the road between Camp Narache and Grull's hunting camp, because the Bristleback like to ambush anyone who walks it alone, and their chief, Sharptusk Thornmantle, sends them." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Break Sharptusk!") },
           text = "{name}, I've heard of you, newcomer, and perhaps you're the one who will help us where others have failed. We tauren carved a home out of this land, but not without a cost, and the Bristleback of Brambleblade Ravine make us pay it again every day. Their chief is Sharptusk Thornmantle, and I want his head." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("Break Sharptusk!"), days = 3 } },
           text = "Justice was done today, {name}, and quickly. Let Sharptusk's head serve as a warning to every quilboar who'd threaten our home." },
+        { id = "h_after", when = { questDone = TODO_QUEST("Break Sharptusk!") },
+          text = "Brave Windfeather. Sharptusk Thornmantle is dead, thanks to you, but the Bristleback still lurk in the ravine, so I keep walking this road." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bristleback", min = 25 } }, text = "The Bristleback on the mesa are thinning out, and I can walk this road without a spear in both hands. I know who to thank for it." },
       },
       again = {
@@ -83,9 +85,9 @@ P:NPC {
         { text = "Who is Sharptusk Thornmantle?", next = "sharptusk" },
         { text = "How did the tauren win this land?", next = "cost" },
         { text = "Why walk the road alone?", next = "road" },
-        { text = "I'm a warrior. How do I fight a quilboar chief?", next = "fight", when = { class = "WARRIOR" } },
+        { text = "I'm a warrior. How do I fight a quilboar chief?", next = "fight", when = { ["not"] = { questDone = TODO_QUEST("Break Sharptusk!") }, class = "WARRIOR" } },
         { text = "What can I do?", next = "BUSINESS" },
-        { text = "What will you do when Sharptusk is gone?", next = "w7_after" },
+        { text = "What will you do when Sharptusk is gone?", next = "w7_after", when = { ["not"] = { questDone = TODO_QUEST("Break Sharptusk!") } } },
         { text = "Walk safely, Windfeather.", next = "END" },
       },
     },

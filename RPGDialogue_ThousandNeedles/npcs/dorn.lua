@@ -67,7 +67,7 @@ P:NPC {
         { text = "Something must come after the tests.", next = "after" },
         { text = "What happens to those who fail your tests, Dorn?", next = "nether" },
         { text = "I took the leap. Why did I live?", next = "lived", when = { questDone = TODO_QUEST("Test of Faith") } },
-        { text = "I'm ready to be tested.", next = "BUSINESS" },
+        { text = "I'm ready to be tested.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("Final Passage") } } },
         { text = "Why do you live out here in the Nook, alone?", next = "w7_nook" },
         { text = "Farewell, Dorn.", next = "END" },
       },

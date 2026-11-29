@@ -1098,7 +1098,8 @@ P:NPC {
   nodes = {
     hello = {
       lines = {
-        { id = "h_default", key = true, text = "Pilot Wizzlecrank, Venture Company, shredder division, and I'd like to make that formerly on all three counts. I got a machine, I got the plans in my boot, and I got a real strong wish to be anywhere that ain't this swamp." },
+        { id = "h_after", when = { questDone = TODO_QUEST("The Escape") }, text = "You came back to the fen, pal? I parked the shredder where the Company'll never look, but I still jump every time a foreman whistles, so keep your voice down." },
+        { id = "h_default", key = true, when = { ["not"] = { questDone = TODO_QUEST("The Escape") } }, text = "Pilot Wizzlecrank, Venture Company, shredder division, and I'd like to make that formerly on all three counts. I got a machine, I got the plans in my boot, and I got a real strong wish to be anywhere that ain't this swamp." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Ignition") },
           text = "Listen, listen, I'm gettin' out, and I'm takin' the shredder with me. Only the supervisor pulled all the keys last week on account of somebody else tryin' the same thing. Get me my key off Lugwizzle, and I'll make it worth your while." },
         { id = "h_active", tags = { "news" }, when = { questActive = TODO_QUEST("Ignition") },
