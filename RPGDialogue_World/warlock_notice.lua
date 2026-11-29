@@ -108,7 +108,7 @@ P:Pool {
 P:Pool {
   id = "lock_citizen_horde", role = "citizen", faction = "Horde",
   notice = {
-    { id = "n_lk_orc", cat = "class", when = { class = "WARLOCK", race = "Orc", zone = "Orgrimmar" },
+    { id = "n_lk_orc", cat = "class", when = { class = "WARLOCK", race = "Orc", zone = "Orgrimmar", ["not"] = { npcRace = { "Troll", "Tauren", "Scourge", "Goblin" } } },
       text = "My mother's skin went green from the fel, and it never came back to brown before she died. You chose this power, warlock; I hope you know better than our grandfathers did what it costs." },
     { id = "n_lk_cleft", cat = "class", when = { class = "WARLOCK", subzone = "Cleft of Shadow" },
       text = "The Cleft is no place to linger, even for your sort. The Burning Blade still whisper down here, and some of the faces you'd trust are the ones wearing their mark." },
@@ -124,7 +124,7 @@ P:Pool {
       text = "Your shadow-thing makes no sound when it moves, warlock. A creature that quiet in the camp makes the old warriors reach for their axes." },
     { id = "n_lk_felhunter", cat = "pet", when = { pet = { family = "Felhunter" } },
       text = "Keep your felhunter away from the shaman's hut. It looks at the totems the way a wolf looks at a lamb." },
-    { id = "n_lk_shards", cat = "carry", when = { class = "WARLOCK", carrying = SHARDS },
+    { id = "n_lk_shards", cat = "carry", when = { class = "WARLOCK", carrying = SHARDS, ["not"] = { npcRace = { "Troll", "Tauren", "Scourge", "Goblin" } } },
       text = "Your pack is heavy with stones that hum, and I know what's inside them. The old Horde carried bags like that, before the camps, and I've no wish to see them again." },
     { id = "n_lk_taint", cat = "taint", when = { taint = { min = 60 } },
       text = "The fire in you burns green, warlock; even I can see it, and I'm no shaman. Be careful it doesn't burn you down to nothing." },

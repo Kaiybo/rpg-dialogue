@@ -1320,7 +1320,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "Zengu hear plenty, mon, sittin' quiet while the orcs shout. Ask, and I tell you what I know." },
     },
-    yenniku = { { id = "tp_yenniku", text = "Yenniku be Nimboya's boy, taken by the Bloodscalp in the jungle, and that be bad business. Nimboya see to that, and Zengu see to this." } },
+    yenniku = { { id = "tp_yenniku", text = "Yenniku be Vol'jin's boy, taken by the Bloodscalp in the jungle, and that be bad business. Nimboya see to that, and Zengu see to this." } },
     echo_isles = { { id = "tp_isles", text = "The Echo Isles be home, and Zengu go back one day, mon, but first the sword, and then the rest." } },
     background = { { id = "tp_ba", text = "A Darkspear hunter, sent by the chief because I be patient, and stealing a sword out of a tomb take patience.", next = "why" } },
     advice = { { id = "tp_ad", text = "The Syndicate in Stromgarde wear masks, but their boots be loud. Listen for the boots, mon." } },

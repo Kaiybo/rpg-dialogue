@@ -1817,7 +1817,7 @@ P:NPC {
   },
   notice = {
     { id = "n_miner", cat = "craft", when = { profession = "Mining" },
-      text = "Ye've a pick on ye an' ore dust in yer beard. Sell the ore tae Tognus, or smelt it yerself an' sell him bars, for he pays better for bars." },
+      text = "Ye've a pick on ye an' ore dust on yer gloves. Sell the ore tae Tognus, or smelt it yerself an' sell him bars, for he pays better for bars." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.3 } },
       text = "That gear wants a smith, no' a supplier. Tognus is at the anvil, ten steps off, an' he'll no' let ye leave town like that." },
   },

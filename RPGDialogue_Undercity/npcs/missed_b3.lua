@@ -141,7 +141,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "You're back at my table. The charms haven't changed, and neither has my mind about them." },
   },
   notice = {
-    { id = "n_warlock", cat = "class", when = { class = "WARLOCK" },
+    { id = "n_warlock", cat = "class", when = { class = "WARLOCK", pet = { family = "Imp" } },
       text = "Your imp's eyes went straight to the third charm from the left. It did the same last time one of you came by, which is why that one will never be for sale." },
   },
   start = "hello",

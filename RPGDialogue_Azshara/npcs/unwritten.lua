@@ -132,7 +132,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You're a sight for sore eyes, friend. Sit down; the naga have been quiet, thanks to you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hold there. I know you, and I'd rather not. Say what you need, and then let me get back to the watch." },
+    { id = "g_disp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Hold there. I know you, and I'd rather not. Say what you need, and then let me get back to the watch." },
     { id = "g_default", text = "Hold there. Ah, you're no naga. Forgive me, friend; we're all a little jumpy since the wreck." },
     { id = "g_pal", when = { class = "PALADIN" }, text = "A {g:brother|sister} of the Light! Good. One more sword and one more prayer might be the difference out here." },
   },

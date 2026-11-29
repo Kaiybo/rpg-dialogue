@@ -156,7 +156,7 @@ P:NPC {
     { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter with a companion at heel, good. Let me see how you've been treating your friend." },
   },
   notice = {
-    { id = "n_pet", cat = "pet", when = { class = "HUNTER" },
+    { id = "n_pet", cat = "pet", when = { class = "HUNTER", pet = { type = "Beast" } },
       text = "{pet} is limping on a forepaw, and you haven't noticed. Look at it before you set out again." },
   },
   start = "hello",

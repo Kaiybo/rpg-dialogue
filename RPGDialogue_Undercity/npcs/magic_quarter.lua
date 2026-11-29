@@ -244,7 +244,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand, if you're staying. And keep well back from the inkwell; it's been hungry today." },
     { id = "g_default", text = "Sit, if you're staying, and don't touch the inkwell, because it isn't ink." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Let's see whether your last lesson stuck or rotted." },
-    { id = "g_woman", when = { gender = "female", class = "WARLOCK" }, text = "Ah, madam, your curses were the neatest in the quarter last time, and I've been waiting to see if you could keep it up." },
+    { id = "g_woman", when = { gender = "female", class = "WARLOCK" }, text = "Ah, madam, a warlock. I'd wager your curses are the neatest in the quarter, and I'd like to see one." },
   },
 
   notice = {

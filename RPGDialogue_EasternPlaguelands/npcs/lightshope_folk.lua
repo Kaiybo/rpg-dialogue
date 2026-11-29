@@ -221,7 +221,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. The bats like you, living one, and so do I, which is a stranger thing to say than you'd think." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. The bats like you, and so do I, which is a stranger thing to say than you'd think." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The bats will carry you, because I tell them to, though I've half a mind to tell them to drop you." },
     { id = "g_default", text = "The bats are fed and ready, if you're Horde. If you're not, the dwarf is over there." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "My bats won't carry you, living one, but Khaelyn's gryphons will. I'll still answer a question, if you've one worth asking." },
@@ -670,7 +670,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite crafter! The crate from Chillwind came through last night, and I put aside the best spools for you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite customer! The crate from Chillwind came through last night, and I put aside the best spools for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Take what you need, and pay for every spool, because I've not forgotten what you wasted last time." },
     { id = "g_default", text = "Thread, flux, vials and cloth, all hauled in from Chillwind past the Scourge. Take what you need, and don't waste it, because every crate costs some wagon driver a week of nightmares." },
   },

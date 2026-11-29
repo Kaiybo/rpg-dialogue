@@ -16,14 +16,14 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Greetin's, mon! Tiev be watchin' de water, and de water be watchin' back." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, brotha? De spirits remember you, and so does Tiev." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, {g:brotha|sista}? De spirits remember you, and so does Tiev." },
     { id = "g_sapta", when = { questActive = TODO_QUEST("Call of Water") }, text = "Ya have de sapta? Bring it here and we go down to de shrine together." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "Another one walkin' de water path! Come, come, Tiev knows dis road." },
   },
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "Tiev feels de totems on you, brotha. Earth, fire, maybe soon water, if you be patient." },
+      text = "Tiev feels de totems on you, {g:brotha|sista}. Earth, fire, maybe soon water, if you be patient." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "A Darkspear, so far from de Echo Isles! Vol'jin's people get everywhere, ya?" },
   },
@@ -33,7 +33,7 @@ P:NPC {
     w3_isles = {
       lines = {
         { id = "w3_isles_1", text = "Every mornin', mon, when de fog come in off de lake instead of de sun off de sea. Silverpine be cold and grey and full of wolves, and Tiev's toes never warm up, but de water here need help, and de loa don't send you where it be comfortable." },
-        { id = "w3_isles_2", when = { race = "Troll" }, text = "Every mornin', brotha, and you know how it be. De fog come in where de sun ought to, and de toes never warm, but de loa don't send us where it be comfortable, ya?" },
+        { id = "w3_isles_2", when = { race = "Troll" }, text = "Every mornin', {g:brotha|sista}, and you know how it be. De fog come in where de sun ought to, and de toes never warm, but de loa don't send us where it be comfortable, ya?" },
       },
       choices = {
         { text = "What would you do first, back home?", next = "w3_home" },
@@ -60,7 +60,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What else, mon? De tide don't hurry, and neither does Tiev." },
-        { id = "h_again2", text = "Ask away, brotha." },
+        { id = "h_again2", text = "Ask away, {g:brotha|sista}." },
       },
       choices = {
         { text = "What happened with the water spirit?", next = "spirit" },
@@ -126,7 +126,7 @@ P:NPC {
       lines = {
         { id = "sa_default", text = "A water sapta, from Islen, to let you see into de spirit world. Bring Tiev one as proof you be ready, and Tiev will put his bracers and de last drops of water on de brazier so you can speak to de spirit too." },
         { id = "sa_active", when = { questActive = TODO_QUEST("Call of Water") },
-          text = "Bring de sapta here, brotha, and don't worry none about seein' into de spirit world wit' it. Ol' Tiev know a trick or two about how de sapta magic works." },
+          text = "Bring de sapta here, {g:brotha|sista}, and don't worry none about seein' into de spirit world wit' it. Ol' Tiev know a trick or two about how de sapta magic works." },
       },
       choices = {
         { text = "What trick?", next = "sapta_trick" },

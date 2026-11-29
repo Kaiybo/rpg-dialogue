@@ -2190,7 +2190,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Robes, in the kaldorei manner. Buy." },
     { id = "g_hello", text = "Ishnu-alah. These are robes in the kaldorei manner, as they have been cut since before the Sundering. Stand straight, please, and let me look at you." },
     { id = "g_back", when = { metBefore = true }, text = "You return. You wear it well, but you have belted it too high. Allow me." },
-    { id = "g_nelf", when = { race = "NightElf" }, text = "A daughter or son of the forest. Good. I need not explain the drape to you, though I may need to remind you of it." },
+    { id = "g_nelf", when = { race = "NightElf" }, text = "A {g:son|daughter} of the forest. Good. I need not explain the drape to you, though I may need to remind you of it." },
   },
 
   notice = {

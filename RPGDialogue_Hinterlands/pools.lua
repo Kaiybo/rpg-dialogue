@@ -5,7 +5,7 @@ P:Pool {
   id = "guard_aeriepeak", role = "guard", community = "aerie_peak",
   barks = {
     { id = "b_gryphon", text = "Hear that screech? That's a happy gryphon, for the angry ones ye don't hear till it's too late." },
-    { id = "b_trolls", text = "Witherbark smoke over the hills again. By my beard, ye'd think they'd run out o' things tae burn." },
+    { id = "b_trolls", text = "Witherbark smoke over the hills again. Ye'd think they'd have run out o' things tae burn by now." },
     { id = "xb_falstad", text = "The thane's in a fine mood today, an' that means somebody's in trouble, an' it isnae me." },
     { id = "xb_wind", text = "Wind's from the west, so the gryphons'll be flyin' high an' the trolls'll be hidin' low." },
   },

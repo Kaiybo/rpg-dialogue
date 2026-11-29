@@ -27,7 +27,7 @@ P:NPC {
     { id = "n_strat", cat = "deeds", when = { deed = "dungeon:Stratholme" },
       text = "You've been inside and come out again. I couldn't manage that, as you can see." },
     { id = "n_stranger", cat = "stranger", when = { metBefore = false },
-      text = "A living face. It's been so long I'd almost forgotten how the living squint at a ghost." },
+      text = "A new face. It's been so long I'd almost forgotten how people squint at a ghost." },
     { id = "n_brd", cat = "deeds", when = { deed = "dungeon:Blackrock Depths" },
       text = "You've the soot of Blackrock on you. Then you may have passed Theldren's ring already and never known whose brother stood in it." },
   },

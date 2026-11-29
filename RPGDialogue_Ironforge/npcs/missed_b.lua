@@ -918,7 +918,7 @@ P:NPC {
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "Which clan are ye, {g:lad|lass}? Never mind, ye needn't say, but I've a shelf here on every hold in Khaz Modan if ye're ever curious about yer own beard." },
+      text = "Which clan are ye, {g:lad|lass}? Never mind, ye needn't say, but I've a shelf here on every hold in Khaz Modan if ye're ever curious about yer own clan." },
     { id = "n_mage", cat = "lore", when = { class = "MAGE" },
       text = "A mage in the Library, an' I'd guess ye read faster than I do. Leave some o' the books for the rest of us." },
   },

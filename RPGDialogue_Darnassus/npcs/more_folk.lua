@@ -809,7 +809,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Step up, friend. I've armor fitted for you already." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Step up, friend. I've armor fitted for you already." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Step up. Let me look. Hm." },
     { id = "g_hello", text = "Armor for the field, fitted properly. Step up and let me look at you." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. My work, or your luck?" },
@@ -953,7 +953,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Softly, friend, but welcome. They know you; they'll not mind." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Softly, friend, but welcome. They know you; they'll not mind." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Softly. They remember who woke them." },
     { id = "g_hello", text = "Softly, please. They sleep in the day, and they remember who woke them." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again. The little grey one asked after you. Well, she looked at the door, which is close enough." },
@@ -1589,7 +1589,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome, friend. Stand in the light. Yes, much better now. Come, sit." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome, friend. Stand in the light. Yes, much better now. Come, sit." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand in the light. Whoever cut that meant well. Poorly." },
     { id = "g_hello", text = "Welcome to my bench. Stand in the light a moment. Yes. Whoever cut that for you meant well." },
     { id = "g_back", when = { metBefore = true }, text = "You are back, and you have let the collar fray. Sit. We shall mend it while we talk." },
@@ -1763,7 +1763,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. Pick up the knife; I'll teach you more." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You again. Good. Pick up the knife; I'll teach you more." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "If you're squeamish, the Temple Gardens are that way." },
     { id = "g_hello", text = "If you have come to learn the knife, good. If you have come to be squeamish, the Temple Gardens are that way." },
     { id = "g_back", when = { metBefore = true }, text = "Back. Show me your last hide, or tell me honestly why you did not bring it." },
@@ -2104,7 +2104,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You found the door again. Good. Close it softly and sit." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You found the door again. Good. Close it softly and sit." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You found the door. Close it softly. Speak." },
     { id = "g_hello", text = "You found the door. Most do not. Close it behind you, if you would, and softly." },
     { id = "g_back", when = { metBefore = true }, text = "I heard you on the third stair. Better than last time. Come in." },
@@ -3137,7 +3137,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome, friend. You may lift what you like; you always put it back." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome, friend. You may lift what you like; you always put it back." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Please ask before you lift anything." },
     { id = "g_hello", text = "Welcome. Thread, salt, dye and wax, each in its place. Please ask before you lift anything, and I shall gladly fetch it for you." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it is you. I have put the coarse thread back where it was, since your last visit. Do not concern yourself." },
@@ -3309,7 +3309,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. You've learned properly. Sit; I'll teach you more." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend. You've learned properly. Sit; I'll teach you more." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Learn properly, or don't learn." },
     { id = "g_hello", text = "Ishnu-alah. I teach the working of leather to those who will take the time to learn it properly. Have you the time?" },
     { id = "g_back", when = { metBefore = true }, text = "You return. Show me what you have made since we last spoke, and do not hide the seams from me." },
@@ -3462,7 +3462,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome, friend! Sit at the bench; you're doing so well." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome, friend! Sit at the bench; you're doing so well." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome, then. There is a stool by the stretching frame, if you can sit without fidgeting." },
     { id = "g_hello", text = "Welcome, welcome. Come and sit at the bench. Have you ever held an awl before, or shall we begin with which end is which?" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you have come back to us! Good. Most of the craft is only coming back." },
@@ -3966,7 +3966,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Elune-adore, friend. You have answered well before. Sit, and learn." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Elune-adore, friend. You have answered well before. Sit, and learn." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Elune-adore. I must ask you something first." },
     { id = "g_hello", text = "Elune-adore. You wish to learn enchanting? Then I must ask you something first, and I hope that you will not be offended by it." },
     { id = "g_back", when = { metBefore = true }, text = "You have returned. I am glad. Did the last working hold, and did you feel well after it?" },

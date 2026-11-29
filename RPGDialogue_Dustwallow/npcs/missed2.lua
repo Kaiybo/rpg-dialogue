@@ -1145,7 +1145,7 @@ P:NPC {
     third = "{name} met Guard Kahil of the Theramore Guard's Blue Team.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Guard Kahil! Friend, you're back! Talk while I stretch, I'm happy to see you." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Guard Kahil! Friend, you're back! Talk while I stretch, I'm happy to see you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Guard Kahil. Talk while I stretch, or go." },
     { id = "g_default", text = "Guard Kahil, Blue Team! You'll have to talk while I stretch, {class}, or I'll stiffen up before the next bout." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! Did you see the last one? Jarad swung so hard he turned himself round." },
@@ -1281,7 +1281,7 @@ P:NPC {
     third = "{name} met Guard Narrisha of the Theramore Guard's Blue Team.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Guard Narrisha. Ah, you again. Ask your question, friend; I'll answer gladly." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Guard Narrisha. Ah, you again. Ask your question, friend; I'll answer gladly." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Guard Narrisha. You've been watching. Ask, and then go." },
     { id = "g_default", text = "Guard Narrisha. You've been watching from the rail a while, {class}, so you may as well ask what you came to ask." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Stand on the other side this time; the light's better for watching." },

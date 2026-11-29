@@ -15,7 +15,7 @@ P:NPC {
     third = "{name} met Mikal Pierce, a father of two who lives in Theramore.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend! Come in; the children have been asking after you." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Good day, friend! Come in; the children have been asking after you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. Mind the toys, and mind yourself." },
     { id = "g_default", text = "Good day to you, {class}. Mind your step coming in, for my son leaves his toys wherever he happens to drop them." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. The children asked after you, which means they want to hear about monsters." },
@@ -313,8 +313,8 @@ P:NPC {
     third = "{name} met Sara Pierce, a fearless little girl who lives in Theramore.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You came back! You're my favourite adventurer. Tell me a story, please!" },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. You again. Mama says I shouldn't talk to strangers." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You came back! You're my favourite adventurer. Tell me a story, please!" },
+    { id = "g_disp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Mama says I shouldn't talk to strangers." },
     { id = "g_default", text = "Are you a real adventurer? You look like one, because you're all muddy and you've got scratches." },
     { id = "g_back", when = { metBefore = true }, text = "It's you! Did you fight anything since last time, and did you win?" },
   },

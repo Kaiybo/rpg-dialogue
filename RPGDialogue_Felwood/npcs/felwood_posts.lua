@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. The hippogryphs know your scent now, and so do I. Where shall they carry you, away from this sorrow?" },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend. The hippogryphs know your scent now, and so do I. Where shall they carry you, away from this sorrow?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You want a hippogryph. Very well. Pay, mount, and hold on, and spare me the conversation." },
     { id = "g_default", text = "Ishnu-alah. The hippogryphs are rested, and they would be glad to leave this poisoned forest behind them, as would I." },
     { id = "g_horde", when = { faction = "Horde" }, text = "My hippogryphs fly for the Alliance, stranger, not for you. Your people keep their wind riders at Bloodvenom Post, away to the southwest." },
@@ -210,7 +210,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You're back, and still in one piece. Good. My wind riders like you, and they don't like many people." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You're back, and still in one piece. Good. My wind riders like you, and they don't like many people." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You. Say where you want to go and get on the beast. I've got no time for talk." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I drank the demon's blood with the rest of my clan, and I spent years in the camps paying for it. Take your green fire away from my wind riders." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've flown with me enough times that the riders don't snap at you now. I still won't smile at you, but I'll fly you." },

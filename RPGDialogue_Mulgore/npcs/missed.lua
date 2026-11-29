@@ -1023,7 +1023,7 @@ P:NPC {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
       text = "A warrior. Krang Stonehoof teaches your craft in the lodge behind me, and he will tell you what I am about to, which is that your grip is too tight." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.3 } },
-      text = "Your gear is in a poor state, and a warrior is judged by it. Mahnott Roughwound can mend it before it shames you in a fight." },
+      text = "Your gear is in a poor state, and a fighter is judged by it. Mahnott Roughwound can mend it before it shames you in a fight." },
   },
   start = "hello",
   nodes = {

@@ -286,7 +286,7 @@ P:NPC {
     third = "{name} met Ilyenia Moonfire, Darnassus' exacting weapon master.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Show me your stance. Good. You've improved, friend." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Show me your stance. Good. You've improved, friend." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Show me your stance. No. Again." },
     { id = "g_default", text = "You wish to learn a new weapon? Show me your stance first." },
     { id = "g_back", when = { metBefore = true }, text = "You return. I trust you have been practicing, for the Sentinels practiced for a thousand years before they called themselves ready." },

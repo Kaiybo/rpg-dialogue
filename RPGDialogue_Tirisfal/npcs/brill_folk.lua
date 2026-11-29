@@ -202,7 +202,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and sitting straight in the saddle now. The horses have noticed, and they're glad to see you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the hooves, take your lesson, and try not to frighten the beasts this time." },
     { id = "g_default", text = "Mind the hooves. They don't kick, but they don't look where they step either." },
-    { id = "g_mounted", when = { mounted = true }, text = "Sitting straighter than you did, I see. Your horse has noticed, even if you haven't." },
+    { id = "g_mounted", when = { mounted = true, metBefore = true }, text = "Sitting straighter than you did, I see. Your horse has noticed, even if you haven't." },
   },
 
   notice = {

@@ -303,7 +303,7 @@ P:NPC {
     third = "{name} met Tiyani, who sells food and drink at the Grove of the Ancients in Darkshore.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, friend. The ancients are listening, but they seem glad you're here." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Welcome back, friend. The ancients are listening, but they seem glad you're here." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Please speak softly. The ancients are listening, and they don't like you." },
     { id = "g_default", text = "Welcome to the Grove. Please speak softly; the ancients are listening." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Thirsty again? The dew is fresh this morning." },
@@ -447,7 +447,7 @@ P:NPC {
     { id = "g_quest", when = { questActive = TODO_QUEST("Starweave the Elder") }, text = "You seek the blessing of the elders. Come, and receive mine." },
   },
   notice = {
-    { id = "n_elf", cat = "race", when = { race = "NightElf" }, text = "A daughter or son of the kaldorei. Your ancestors are glad of you." },
+    { id = "n_elf", cat = "race", when = { race = "NightElf" }, text = "A {g:son|daughter} of the kaldorei. Your ancestors are glad of you." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "A dwarf on our shores. Your people's ships have been good friends to Auberdine." },
   },
   start = "hello",
@@ -578,7 +578,7 @@ P:NPC {
     third = "{name} spoke with an Auberdine Sentinel on watch over the village.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend of Auberdine. Mind the docks, though you know them well enough by now." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend of Auberdine. Mind the docks, though you know them well enough by now." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. I have my eye on you. Mind the docks and mind your step." },
     { id = "g_default", text = "Ishnu-alah. Welcome to Auberdine. Mind the docks; the boards are slick after rain." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. The shore has been quiet, which only makes me more careful." },

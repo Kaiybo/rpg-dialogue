@@ -239,7 +239,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Oh, it's you! Did you forget something? You always do, so I set some things aside for you." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Oh, it's you! Did you forget something? You always do, so I set some things aside for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Do you have everything? Then you don't need me. Please, go." },
     { id = "g_default", text = "Do you have everything? Water, bread, a spare bag? People always forget something before Darkshore." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, thank the Moon. I worry about everyone who leaves here underprepared." },
@@ -618,7 +618,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you. Your hands are steady now. Let me show you a blade worthy of them." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, you. Your hands are steady now. Let me show you a blade worthy of them." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You want a blade? Show me your hands first. No, I don't think so." },
     { id = "g_default", text = "You'll want a better blade than that if you're heading north. Let me see your hands." },
     { id = "g_back", when = { metBefore = true }, text = "Still alive, I see. Either you're good or your blade is, and I'd like to think it's the blade." },

@@ -366,7 +366,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and still carrying my steel with pride. Come, warrior, look over the new edges; I want a fighter's eye on them." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and still carrying my steel with pride. Come, {class}, look over the new edges; I want a fighter's eye on them." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy what you need, and keep your hands off my edges." },
     { id = "g_default", text = "Blades, axes and maces, and each will hold an edge through a troll's skull. Look, but do not touch the edges." },
     { id = "g_back", when = { metBefore = true }, text = "Back, and still in one piece, so the steel I sold you did its work." },

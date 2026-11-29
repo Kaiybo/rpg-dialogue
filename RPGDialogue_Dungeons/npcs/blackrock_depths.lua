@@ -30,7 +30,7 @@ P:NPC {
     { id = "n_smith", cat = "craft", when = { profession = { "Blacksmithing" } },
       text = "A smith, eh? Then ye'll want what's in my ledger, and ye'll know it's worth every core of fire it costs." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "A Bronzebeard in the Guzzler. Mind yer beard, {g:lad|lass}, because half the room would trade it for a round." },
+      text = "A Bronzebeard in the Guzzler. Mind yer {g:beard|braids}, {g:lad|lass}, because half the room would trade {g:it|them} for a round." },
   },
 
   start = "hello",
@@ -694,7 +694,7 @@ P:NPC {
 
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "A surface dwarf with a proper beard on him. If ye weren't a Bronzebeard I might be tempted, but a girl has her standards." },
+      text = "{g:A surface dwarf with a proper beard on him|A surface dwarf with proper braids and a proper scowl}. If ye weren't a Bronzebeard I might be tempted, but a girl has her standards." },
   },
 
   start = "hello",
@@ -1282,7 +1282,7 @@ P:NPC {
   temper = { "zealous", "suspicious" }, values = { "pious" },
   notices = { "race" },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Light has kept you whole in this heathen pit. I'll count you in my prayers tonight, stranger." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Light has kept you whole in this heathen pit. I'll count you in my prayers tonight, friend." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll pray for your soul, since no one else will, but keep your distance from my cell." },
     { id = "g_default", text = "Halt! Before you come one step nearer, tell me whether you are clean of the plague, stranger." },
     { id = "g_undead", when = { race = "Scourge" }, text = "Abomination! Even in this pit the Light sends me trials, and you are the foulest of them." },

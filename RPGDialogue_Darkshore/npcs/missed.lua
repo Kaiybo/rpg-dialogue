@@ -14,7 +14,7 @@ P:NPC {
     third = "{name} met Yalda, a soft-spoken resident of Auberdine.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. Come and watch the boats with me a while. You always notice the ones I miss." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend. Come and watch the boats with me a while. You always notice the ones I miss." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. I am watching the boats. Please, let me watch them in peace." },
     { id = "g_default", text = "Ishnu-alah, traveller. You have the look of someone just off a boat, or about to board one." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to Auberdine. Most pass through only once, so I am glad of it." },
@@ -143,7 +143,7 @@ P:NPC {
     third = "{name} met Ullanna, who sells trade supplies at the Grove of the Ancients in Darkshore.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend, softly now. The Ancient remembers you kindly, and so do I. What can I find for you?" },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend, softly now. The Ancient remembers you kindly, and so do I. What can I find for you?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Softly. The Ancient is thinking. Buy what you need, and please be quick about it." },
     { id = "g_default", text = "Ishnu-alah, and softly, please. The Ancient is thinking, and I would not like to be the reason he stops." },
     { id = "g_back", when = { metBefore = true }, text = "You are back at the grove, {class}. Onu has moved one root since you left, so it has been a busy season." },

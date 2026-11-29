@@ -407,12 +407,12 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "Keep walking, or state your business. The Dark Lady's gate is no place to loiter, so I would prefer you were brief." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I remember faces, living one, and yours has not rotted yet." },
+    { id = "g_back", when = { metBefore = true, ["not"] = { race = "Scourge" } }, text = "You again. I remember faces, living one, and yours has not rotted yet." },
     { id = "g_undead", when = { race = "Scourge" }, text = "Ah, one of our own, and still in one piece. The Dark Lady's blessing upon you, cousin." },
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" }, text = "Your kind still watch me as if I might bite. I have told them I only bite the Scarlet Crusade, but they never laugh." },
-    { id = "n_hurt", cat = "kit", when = { health = { max = 0.5 } }, text = "You are bleeding, living one. It is a habit we Forsaken gave up, and I cannot say I miss it." },
+    { id = "n_hurt", cat = "kit", when = { health = { max = 0.5 }, ["not"] = { race = "Scourge" } }, text = "You are bleeding, living one. It is a habit we Forsaken gave up, and I cannot say I miss it." },
   },
   start = "hello",
   nodes = {

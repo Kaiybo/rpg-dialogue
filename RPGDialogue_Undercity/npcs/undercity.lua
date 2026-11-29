@@ -1138,7 +1138,7 @@ P:NPC {
 
   notice = {
     { id = "n_alch", cat = "craft", when = { profession = { "Alchemy", "Herbalism" } },
-      text = "An alchemist, a kindred spirit! Well, a spirit, anyway, and we all have those here, but a kindred one! Let's compare tinctures some time." },
+      text = "A student of herbs and tinctures, a kindred spirit! Well, a spirit, anyway, and we all have those here, but a kindred one! Let's compare tinctures some time." },
     { id = "n_living", cat = "race", when = { race = { "Orc", "Tauren", "Troll" } },
       text = "One of the living, how wonderful! Your blood is so very full of possibilities... purely academically, of course." },
   },

@@ -471,7 +471,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Still alive, I see! I've crossed your name off my list for good. What can I teach you today, friend?" },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You again. I keep a list of names for the condolences, and yours is near the top. What do you want?" },
+    { id = "g_disp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I keep a list of names for the condolences, and yours is near the top. What do you want?" },
     { id = "g_default", text = "Here to hunt dragons? Leave me a name to send the condolences to." },
     { id = "g_back", when = { metBefore = true }, text = "Still alive! I'll keep your name off the list by the fire a while longer, then." },
   },
