@@ -18,7 +18,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "There you are, friend! I put a little extra by for you, as usual. Talonbranch is brighter with you about." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "There you are, friend! I put a little extra by for you, as usual. Talonbranch is brighter with you about." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You'll pay what everyone pays, and you'll check your own change. That's all I'll say." },
     { id = "g_default", text = "Welcome to Talonbranch, friend. Everything on my table came from outside Felwood, so it's safe to eat." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from Bloodvenom, and the Sentinels here will be watching you. Buy what you need and keep your weapons sheathed." },

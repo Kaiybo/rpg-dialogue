@@ -288,8 +288,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a warrior worth the name. Intae the yard wi' ye, an' let's see what the fightin' has taught ye." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye'll train, for the hall trains any warrior. But I'll be harder on ye than the rest, an' ye've earned that." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a fighter worth the name. Intae the yard wi' ye, an' let's see what the fightin' has taught ye." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye'll train, for the hall trains anyone who'll sweat. But I'll be harder on ye than the rest, an' ye've earned that." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Brimstone in my yard again. I know what ye are, an' I'll no' have my recruits thinkin' it's welcome here." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I fought orcs who had warlocks behind 'em, an' I'll no' forget how that went. What d'ye want?" },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've trained here an' kept yer beasts out o' my yard. I'll no' cheer for ye, but I'll stop growlin'." },

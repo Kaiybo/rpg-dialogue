@@ -1916,7 +1916,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Boar, or more boar. Make up your mind." },
     { id = "g_default", text = "What'll it be? I've boar, I've more boar, and I've a little strider if you're quick about it." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The same cut as before, or have you grown ambitious?" },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. If that beast of yours is hungry, say so now, and I'll see what I have in the scrap pail." },
+    { id = "g_hunter", when = { class = "HUNTER", pet = { type = "Beast" } }, text = "A hunter. If that beast of yours is hungry, say so now, and I'll see what I have in the scrap pail." },
   },
   notice = {
     { id = "n_thin", cat = "hunger", when = { maxLevel = 10 },

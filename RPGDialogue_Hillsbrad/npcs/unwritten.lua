@@ -1279,7 +1279,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_default", text = "Throm-ka, {class}. You come to the gates of Frostwolf country, and the Frostwolves will judge whether you belong." },
-    { id = "g_orc", when = { race = "Orc" }, text = "Lok'tar, brother. Frostwolf blood or not, an orc is welcome at these gates." },
+    { id = "g_orc", when = { race = "Orc" }, text = "Lok'tar, {g:brother|sister}. Frostwolf blood or not, an orc is welcome at these gates." },
   },
   start = "hello",
   nodes = {
@@ -2078,7 +2078,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. You've done right by us before, so stand where you like and keep the dead away." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Either grab a pick or get out of the way, because we've ore to haul and no time for you." },
     { id = "g_default", text = "If you're not here to dig, you're in the way. Unless you're here to guard; then stand over there." },
-    { id = "g_horde", when = { faction = "Horde" }, text = "Forsaken! To arms, lads, the dead are at the mine again!" },
+    { id = "g_horde", when = { faction = "Horde" }, text = "Horde! To arms, lads, they're at the mine again!" },
   },
   start = "hello",
   nodes = {

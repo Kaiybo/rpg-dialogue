@@ -21,7 +21,7 @@ P:NPC {
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "Ye're a dwarf, so ye were raised on the old tales same as I was. Tell me yer own grandmother never spoke of Greatfather Winter walkin' the peaks, and I'll call ye a liar to yer beard." },
+      text = "Ye're a dwarf, so ye were raised on the old tales same as I was. Tell me yer own grandmother never spoke of Greatfather Winter walkin' the peaks, and I'll call ye a liar to yer {g:beard|face}." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "A gnome, and welcome. Yer folk keep the feast with us these days, and ye deserve to hear what it meant before the goblins put a price on it." },
   },

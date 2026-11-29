@@ -176,7 +176,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you. Good. You're one of the few who comes here to learn instead of to gawk. Sit down." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "If you've come to stare again, the door is behind you. If you've come to learn, be quick." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "If you've come to stare, the door is behind you. If you've come to learn, be quick." },
     { id = "g_hi", text = "If you've come to stare at the warlocks, there's a better view from the top of the ramp." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Another one for the Cleft. Your imp's been talking about you, and none of it was flattering." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and on time, which already puts you ahead of most of my students." },

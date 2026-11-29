@@ -27,7 +27,7 @@ P:NPC {
 
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "Ironforge, by yer beard. Our clans have bled each other for centuries, but up here I've no time for it; do ye?" },
+      text = "Ironforge, by the look o' ye. Our clans have bled each other for centuries, but up here I've no time for it; do ye?" },
     { id = "n_smith", cat = "profession", when = { profession = { "Blacksmithing", "Enchanting" } },
       text = "A craftsman, then, an' ye'll understand us better than most. We were made tae forge, an' we forged for a tyrant, but now we choose." },
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },

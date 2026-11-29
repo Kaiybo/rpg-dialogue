@@ -540,8 +540,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Friend! I'd know your face in any crowd on this dock. Where are you bound today? I'll set you right." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Lost again? The boats are marked. Read the signs, and you won't need me." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Friend! I'd know your face in any crowd on this dock. Where are you bound today? I'll set you right." },
+    { id = "g_disp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Lost again? The boats are marked. Read the signs, and you won't need me." },
     { id = "g_hello", text = "Lost, friend? Everyone on this dock is lost for the first minute, and then I set them right." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the boards, are you? Coming or going this time?" },
   },
@@ -688,7 +688,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, it's you. Good. Pull up a crate; I'll show ye a trick wi' the pick that I don't show the soft ones." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, it's you. Good. Pull up a crate; I'll show ye a trick wi' the pick that I don't show the soft ones." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ye want to learn? Pay up and listen. I'll no' repeat myself today." },
     { id = "g_hello", text = "Ye want to learn the pick? Good, because nobody else in this soggy town does." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and with dirt on yer hands, I hope." },
@@ -839,7 +839,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Oh, it's you! Mind the springs, though you always do. Come in, come in, I've a new gadget to show you!" },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Oh, it's you! Mind the springs, though you always do. Come in, come in, I've a new gadget to show you!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hello. Mind the springs. And the cog. And please don't touch anything else." },
     { id = "g_hello", text = "Hello, hello! Mind the springs, they're loose, and so is the cog by your foot." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I've adjusted the whistle on the kettle, so if it screams, that's a success." },

@@ -1165,7 +1165,7 @@ P:NPC {
     { id = "n_warrior", cat = "class", when = { class = { "WARRIOR", "PALADIN" } },
       text = "Now that's a soldier's stance! Shoulders back, weapon ready, eyes on the horizon, which is more than I can say for SOME pirates around here." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
-      text = "A dwarf! At last, a proper soldier with a proper beard, and not one of these tall folk who hit their heads on the tents." },
+      text = "A dwarf! At last, a proper soldier with {g:a proper beard|proper braids}, and not one of these tall folk who hit their heads on the tents." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "Look at that kit, soldier! Torn, scorched and dented; that's the uniform of somebody who's been doing their job, so wear it with pride." },
     { id = "n_lock_shards", cat = "lock_shards", when = { class = "WARLOCK", carrying = { id = 6265, min = 10 } },

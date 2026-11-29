@@ -539,7 +539,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again! Fed and rested, the lot of them, and none bit me today. That must be your luck rubbing off." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You again! Fed and rested, the lot of them, and none bit me today. That must be your luck rubbing off." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Need a wind rider? Pay and go. And if one bites you, I won't be sorry." },
     { id = "g_default", text = "Need a wind rider? They're fed and rested, and only one of them bit me this morning." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The beasts know your smell now." },

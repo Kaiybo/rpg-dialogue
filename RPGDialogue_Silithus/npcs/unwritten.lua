@@ -514,7 +514,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hello, hello, my friend! You're the very person I hoped to see. I've measurements I simply must share with you." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. Hello. Mind the calipers, please, and do try not to touch anything this time." },
+    { id = "g_disp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello. Mind the calipers, please, and do try not to touch anything this time." },
     { id = "g_default", text = "Hello, hello! Mind the calipers. They're calibrated to a hair, and I've only got one hair left to calibrate them to." },
   },
   notice = {
@@ -631,7 +631,7 @@ P:NPC {
     third = "{name} met Colossus Researcher Eazel near the Colossus of Regal.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ye're back. Good. Ye're one of the few that's never looked at me like I'm about to light a fuse." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back. Good. Ye're one of the few that's never looked at me like I'm about to light a fuse." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Aye, it's ye. Say what ye want and let me get on, because I've no time for a long chat." },
     { id = "g_default", text = "Aye, I'm a Dark Iron, and no, I'm not here to set anything on fire. Say what ye want and let me get back to my rock." },
   },
@@ -1993,7 +1993,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Lok'tar, warrior. You've earned your place at my side. Come to fight with me today?" },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You. Have you come to fight, or to waste my time again?" },
+    { id = "g_disp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Have you come to fight, or to waste my time again?" },
     { id = "g_default", text = "Lok'tar ogar. Have you come to fight, or only to look?" },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Alliance. The bugs are a common enemy, so I'll not draw on you. Don't push me." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Horde Needs Your Help!") }, text = "Kai'jin sent you, and you answered. The Horde remembers those who carried its crates." },
@@ -2105,7 +2105,7 @@ P:NPC {
     third = "{name} found Cenarion Scout Jalia inside Hive'Ashi, watching the silithid.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, good, it's you. I always breathe a little easier when you're nearby. Stay quiet, though." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, good, it's you. I always breathe a little easier when you're nearby. Stay quiet, though." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Quietly! And stay back from me. I don't need anyone careless drawing the silithid my way." },
     { id = "g_default", text = "Quietly! The silithid hear more than you'd think." },
   },
