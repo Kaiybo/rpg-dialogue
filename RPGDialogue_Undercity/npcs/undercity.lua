@@ -1343,6 +1343,7 @@ P:NPC {
           text = "Apothecary Lydon writes from Tarren Mill that his Elixir of Pain behaved splendidly on its test subject, and that you fetched every ingredient. Lydon is a plodder, but he records his results, and yours are in them." },
       },
       choices = {
+        { text = "What is the Royal Apothecary Society, exactly?", next = "fr_society" },
         { text = "Does faith change the body, Master Apothecary?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Could your work and my totems serve the same fight, Faranell?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What do your notes say about the living, Faranell?", next = "druid_q", when = { class = "DRUID" } },
@@ -1364,6 +1365,54 @@ P:NPC {
       again = {
         { id = "h_again", text = "Yes, yes, what else? Quickly, the green flask is making that noise again!" },
         { id = "h_again2", text = "More questions! How delightful. Ask away, and don't touch anything." },
+      },
+    },
+    fr_society = {
+      lines = {
+        { id = "frs_default", narr = "He wipes his gloved hands on a stained cloth, clearly pleased to be asked.", text = "The Dark Lady's own alchemists. We study the plague that made us, so that we may one day unmake it, and turn it back upon the Scourge that spread it. Every vial on these benches is a step toward that day." },
+      },
+      choices = {
+        { text = "Unmake it? A cure for undeath?", next = "fr_so_cure" },
+        { text = "And turning it on the Scourge?", next = "fr_so_weapon" },
+        { text = "Any weapon against the Scourge is justified.", next = "fr_so_any", fx = { align = { light = -1 } } },
+        { text = "Some weapons are too terrible to make.", next = "fr_so_terrible", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    fr_so_cure = {
+      lines = {
+        { id = "frsc_default", text = "A cure, or something like one. We cannot make the dead live, but perhaps we can make the dead whole. Free of hunger, of rot, of the whispers that still come to some of us at night. It is a long road. I do not expect to walk to its end." },
+      },
+      choices = {
+        { text = "That's a worthy goal.", next = "BACK", reply = "Worthy, yes. Whether it is possible is another question entirely.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fr_so_weapon = {
+      lines = {
+        { id = "frsw_default", text = "The Scourge are bound by the plague as surely as we were made by it. Find the right poison and they may come apart at the seams. Our work is slow. Our test subjects are not always willing. But the Dark Lady's patience is longer than any mortal's." },
+      },
+      choices = {
+        { text = "Not always willing?", next = "BACK", reply = "Scourge prisoners, adventurer. Do not look so alarmed.", fx = { affinity = -1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fr_so_any = {
+      lines = {
+        { id = "frsa_default", narr = "His dry lips stretch into something like a smile.", text = "At last, someone who does not flinch. The living are so squeamish about methods. The Scourge has none at all, and that is why it is winning." },
+      },
+      choices = {
+        { text = "Then let's even the odds.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    fr_so_terrible = {
+      lines = {
+        { id = "frst_default", text = "Spoken like the living. You still believe the world keeps score. I assure you, the plague that killed Lordaeron was not terrible to the one who brewed it. It was merely effective." },
+      },
+      choices = {
+        { text = "That doesn't make it right.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rogue = {
