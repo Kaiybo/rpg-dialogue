@@ -140,6 +140,7 @@ P:NPC {
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Quietly. Half the camp's asleep and the other half pretends to be." },
       },
       choices = {
+        { text = "What do you make of Nesingwary's hunting camp?", next = "do_nes" },
         { text = "Why fight a war in a jungle that doesn't want you?", next = "druid_talk", when = { class = "DRUID" } },
         { text = "What happened to Kurzen?", next = "mind" },
         { text = "Why walk away? Why not stop him then and there?", next = "left" },
@@ -160,6 +161,54 @@ P:NPC {
       },
     },
 
+    do_nes = {
+      lines = {
+        { id = "don_default", narr = "He snorts and shakes his head.", text = "Hemet Nesingwary and his friends, shooting tigers and panthers for trophies while my men eat roots and watch for Kurzen's patrols. They have better rifles than the Stormwind army, and more whiskey. I'd trade a dozen of my soldiers' lives for one of their supply wagons." },
+      },
+      choices = {
+        { text = "Have you asked them for help?", next = "do_ne_help" },
+        { text = "Are they any use in a fight?", next = "do_ne_fight" },
+        { text = "Hunting for sport is a waste. They should fight Kurzen.", next = "do_ne_waste", fx = { align = { honor = 1 } } },
+        { text = "A man's free to hunt what he likes. Leave them be.", next = "do_ne_free", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    do_ne_help = {
+      lines = {
+        { id = "donh_default", text = "Once. Nesingwary was polite, offered me a drink, and told me his expedition was strictly non-military. Then he asked if I'd seen any spotted panthers on the way in. I said no. I've been bitter about it ever since." },
+      },
+      choices = {
+        { text = "That's understandable.", next = "BACK", reply = "Understandable, and petty. I'll own both.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    do_ne_fight = {
+      lines = {
+        { id = "donf_default", text = "Against a tiger, the best in the world. Against Kurzen's men? I've no idea, and I hope I never have to find out. Hunters who've only ever shot things that couldn't shoot back tend to learn some hard lessons." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    do_ne_waste = {
+      lines = {
+        { id = "donw_default", narr = "He brightens.", text = "Exactly what I've been saying! If you're headed down that road, tell Nesingwary the rebels would be glad of a few good rifles. He won't listen, but at least I'll know somebody said it." },
+      },
+      choices = {
+        { text = "I'll tell him.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    do_ne_free = {
+      lines = {
+        { id = "donfr_default", text = "Free, aye. That's what I deserted Kurzen for, I suppose: the freedom to choose. I just wish more men chose something useful with it." },
+      },
+      choices = {
+        { text = "That's fair.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     mind = {
       big = true,
       lines = {

@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Lieutenant Doren grumbles about Nesingwary's well-supplied hunters.
 - High Executor Darthalia speaks of the war in Alterac Valley.
 - Gar'Thok explains why the orcs settled the red rock of Durotar.
 - Neeru Fireblade explains why Thrall lets the Cleft of Shadow stand.
