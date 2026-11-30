@@ -278,7 +278,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, {class}! I've been practisin' my hammer work all week, and I was hopin' ye'd come by and see it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's ye. My da says I'm to be civil to everyone, so I'm bein' civil, but I'd sooner ye talked to him." },
-    { id = "g_default", text = "Mind the sparks, {class}! I'm Groum, and I'm only the apprentice, so if it's proper work ye need, ye'll want Master Bengus, for my da's only the apprentice after me." },
+    { id = "g_default", text = "Mind the sparks, {class}! I'm Groum, and I'm only the apprentice, so if it's proper work ye need, ye'll want Master Bengus. My da works the wee anvil beside me, and he's an apprentice too, though he started after I did." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! I've nae burned myself since ye were last here, and that's a personal best." },
   },
   notice = {
