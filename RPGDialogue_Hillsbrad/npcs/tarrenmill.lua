@@ -251,6 +251,7 @@ P:NPC {
         { id = "h_again2", text = "Continue. You are not dismissed yet." },
       },
       choices = {
+        { text = "What news from the Alterac Mountains?", next = "da_alterac" },
         { text = "Does the Earth Mother turn her back on the Forsaken?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Why fight over Southshore?", next = "why" },
         { text = "What are your orders, High Executor?", next = "orders" },
@@ -276,6 +277,54 @@ P:NPC {
         { text = "I served in the Hillsbrad militia, High Executor, against the dead.", next = "xorig_militia", when = { origin = "forsaken_hillsbrad_militia" } },
         { text = "I'll take my leave.", next = "END" },
         { text = "Southshore's soldiers keep coming at Tarren Mill, Executor.", next = "dd_honor", when = { honorKills = { min = 100 } } },
+      },
+    },
+    da_alterac = {
+      lines = {
+        { id = "daa_default", narr = "She turns toward the snow-capped peaks to the north, her voice as cold as they are.", text = "War, as always. The Stormpike dwarves have come digging into the valley, and the Frostwolf clan, who have lived there since before Thrall was born, refuse to be dug out. The Dark Lady sends what she can spare to the Frostwolves. Every corpse in that valley is one less Alliance soldier at my gates." },
+      },
+      choices = {
+        { text = "Why do the Stormpike want the valley?", next = "da_al_why" },
+        { text = "Do the Frostwolves welcome the Forsaken?", next = "da_al_welcome" },
+        { text = "Then send more. Crush the Stormpike.", next = "da_al_crush", fx = { align = { honor = -1 } } },
+        { text = "The Frostwolves' home is worth defending for its own sake.", next = "da_al_home", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    da_al_why = {
+      lines = {
+        { id = "daaw_default", text = "They claim they are hunting relics and iron. Perhaps they are. But a fortress at the head of that valley would look down on the whole of Hillsbrad, and I do not believe dwarves dig that deep for history." },
+      },
+      choices = {
+        { text = "A shrewd guess.", next = "BACK", reply = "I have had a long time to think. The dead do not sleep.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    da_al_welcome = {
+      lines = {
+        { id = "daawe_default", text = "Welcome is a strong word. Drek'Thar tolerates us, for the Warchief's sake. His wolves bristle when my deathguards pass. But he takes our swords, and he does not ask where we got them. That is enough." },
+      },
+      choices = {
+        { text = "An honest alliance, then.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    da_al_crush = {
+      lines = {
+        { id = "daac_default", narr = "Something like a smile tugs at her ruined lips.", text = "With pleasure, if I had the troops to spare. Southshore keeps most of my attention. Go yourself, if you are eager. The Frostwolves always need more blades, and they pay in honor." },
+      },
+      choices = {
+        { text = "Maybe I will.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    da_al_home = {
+      lines = {
+        { id = "daah_default", text = "Sentiment. Still, I lost my home to an army that came in the night and did not leave. I suppose I understand the wolves better than I would like." },
+      },
+      choices = {
+        { text = "That's a hard thing to share.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xorig_militia = {

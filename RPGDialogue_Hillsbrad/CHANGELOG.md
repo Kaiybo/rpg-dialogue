@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.48.0 (2026-11-30): Old Names, New Tales
+- New branches for major NPCs.
+
 ## 1.47.0 (2026-11-30): Something Else to Say
 - Back replies are whole sentences now; reply paging and warm/cold greetings for quest and service NPCs.
 
