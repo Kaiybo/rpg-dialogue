@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite accomplice, back at last! Sit down quick, for I've a fresh plan for those Thunderbrews an' it needs a clever pair o' hands." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep yer voice low an' yer boots quiet, for I've no' forgotten how loud ye were the last time." },
     { id = "g_default", text = "Well now, ye've an honest face an' quiet boots, an' that's exactly what I need. Come here, come here, I've a wee job for ye.", when = { ["not"] = { questDone = TODO_QUEST("Return to Marleth") } } },
     { id = "g_back", when = { metBefore = true }, text = "There's my accomplice! Sit down an' have a mug, for ye've earned one, or ye will have soon enough." },
     { id = "g_fl_eye", when = { flirt = true, chance = 0.4 },
@@ -222,6 +224,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's you. I'll grant ye're the only one who comes down here wi' a kind word, so ye can stay a while, but dinnae touch the barrels." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Ye've no' got a mug, an' ye're no' family, so tell me quick why I shouldnae throw ye back up the stair." },
     { id = "g_default", text = "Hmph. Who let ye down here? This cellar's family only, an' I don't recall ye bein' family." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Ye've not got a mug on ye, have ye? No? Then what good are ye?" },
   },
@@ -378,6 +382,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite taster! Come here, come here, I've a new batch that's almost good enough tae make ye weep, an' I want ye first." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd offer ye a taste, but ye pulled a face at the last one, an' I've no' forgotten it." },
     { id = "g_default", text = "Ah, a visitor! Have ye ever tasted a stout so good it made ye weep? No? Neither have I, but I mean to brew one." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I'm closer, I swear it. Taste this. No, wait, don't, it's not ready." },
   },
@@ -536,6 +542,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Perfect timing, I've got two ideas that haven't exploded yet, and I wanted you here when I try the third." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. I'm in the middle of something delicate, so please don't lean on the gearbox, and please do speak quickly." },
     { id = "g_default", text = "Hold that thought, hold it, I've nearly got this coupling seated. There! Now, what can I do for you, and please don't touch anything glowing." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! Good, good, I've had three new ideas since you were here, and two of them haven't exploded yet." },
   },

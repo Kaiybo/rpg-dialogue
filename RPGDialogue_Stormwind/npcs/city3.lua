@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my dear friend, how pleasant. Do sit, if you like; you are one of the few visitors who knows how to behave in a library." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I do hope you've learned to lower your voice, for the scholars here have had quite enough of adventurers for one season." },
     { id = "g_library", text = "Quietly, please. This is a library, not a market, whatever the Trade District has taught you." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you again, still adventuring, I see. How very tireless of you." },
   },
@@ -276,6 +278,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, it's you! Pull up a stool, friend, for ye're the one person in Old Town I'd rather drink wi' than fight." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. What're you lookin' at? I'm askin' properly this time, an' I'd like an answer before I lose my temper." },
     { id = "g_fist", text = "What're you lookin' at? No, go on, I'm askin'. I like to know what folk are lookin' at before I hit 'em." },
     { id = "g_back", when = { metBefore = true }, text = "You! Ha, pull up a stool, but mind the leg, I broke it on a fella last week." },
   },
@@ -504,6 +508,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, back again, an' wi' more dents, I'd wager. Bring them here, friend, for I'll always make time for a shield that's earned them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Shields an' mail, made right, an' if ye've come tae argue my prices, ye can take yer dents elsewhere." },
     { id = "g_shop", text = "Shields an' mail, made right. If it's got a dent, I'll take it out. If it's got a hole, I'll tell ye how ye got it." },
     { id = "g_back", when = { metBefore = true }, text = "Back wi' more dents, are ye? Let's see the damage, then." },
   },
@@ -729,6 +735,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Come in, then; you've been in and out of here a dozen times and nobody's died, which makes you my favourite visitor." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Quickly and quietly, please, for I've a Stockade to keep and I don't need you making my letters worse." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "No. No, not in my Stockade. The last warlock in these cells called up something that killed one of my guards, and I'm still writing the reports." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I know what you are, and I want you out of here before something follows you in. Say it quickly, please." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've been in and out of here a dozen times, and nobody's died. I'll take that, though I'd still like you nearer the door." },

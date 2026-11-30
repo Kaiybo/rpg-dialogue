@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My dear friend, my very best friend, back at last! Come, come, the wine has been waiting for you, and so have I, I confess." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my friend. Back again. Yes, yes, the wine is still here, though perhaps you'd care to pay for it this time." },
     { id = "g_wine", text = "My friend! You have the look of someone who knows a good glass of wine when it's put in front of them." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Did my sister treat you well? Tell everyone you meet, and tell them twice." },
     { id = "g_away", when = { away = 14 }, text = "My friend, you've been gone {away}! The wine has aged without you, and I confess it aged rather well, so you must come and taste it." },
@@ -274,6 +276,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and welcome. The cheddar remembers you, and so do I, fondly in both cases, which is more than most get." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The cheese is on the shelves, and the prices are marked, and I'll be watching you while you choose." },
     { id = "g_cheese", text = "Good day. If you're here for cheese, you're in the right place, and if you're here for anything else, you're still buying cheese." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The cheddar remembers you, and so do I." },
   },
@@ -889,6 +893,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hear ye, hear ye, a true hero returns! Well met, friend, for I've news to share, and you're the first I wanted to tell." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've news from near and far, but I'll not be shouting your name up and down the street, I'm afraid." },
     { id = "g_news", text = "Well met, hero! I've news from near and far, and a throat that's ready to tell it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Come for fresh news, or come to make some? Either suits me." },
   },
@@ -1145,6 +1151,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on the roost, {g:lad|lass}, an' the gryphons know ye now. Tell me where ye're bound, an' I'll pick ye the best of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Tell me where ye're bound, an' no, before ye ask, I'm human, an' I'll no' explain the name twice." },
     { id = "g_roost", text = "Need a gryphon, {g:lad|lass}? Tell me where you're bound, and I'll tell you if they know the way." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the roost! Good, you've learned not to walk." },
   },
@@ -1367,6 +1375,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come in, and you may touch the blue jars this time, for I've measured you up and you're steadier than most." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't touch the blue jars, or the green ones, and keep your elbows well away from my shelves." },
     { id = "g_shop", text = "Pestle's Apothecary. Don't touch the blue jars, and mind your elbows near the shelves." },
   },
 
@@ -1572,6 +1582,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to the Lionheart Armory, friend! For you, I'll take my time, and that's something I don't say to many." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again. Cloth, leather or mail, take your pick, and be quick about it, for I've other customers waiting." },
     { id = "g_armory", text = "Welcome to the Lionheart Armory! Cloth, leather or mail, we've got it, as long as you're quick." },
   },
 

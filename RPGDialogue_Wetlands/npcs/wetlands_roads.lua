@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've fought beside us, an' I'm glad tae see ye. I'll no' smile, for I never do, but ye're welcome at my fire." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep yer head down. I'll no' tell ye twice, an' I'll no' be pleased tae see ye if the Dark Irons put an arrow in ye." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Ye're a warlock, an' dinnae bother tellin' me otherwise. I've no use for yer kind." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I've buried too many friends burned by green fire tae make a welcome o' ye. Say yer piece." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've fought beside us an' kept yer dark arts tae yerself. I'll still no' smile, but that was never about ye." },
@@ -290,6 +292,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, an' I'm glad. Ye've done right by the Span an' its dead, an' I'll always have a word for ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye've come up the road again. I'm angry enough about the bridge wi'out ye addin' tae it, so say yer piece." },
     { id = "g_span", text = "Ye've come up the road from Menethil? Then ye've seen what's left of the bridge, and ye know why I'm angry." },
   },
 
@@ -495,6 +499,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! Come stand by me, friend, for ye've killed more raptors than any dwarf I know, an' I'm glad o' it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Watch the long grass, an' watch yerself. I've a grudge against every raptor in this marsh, an' I'm startin' one against ye." },
     { id = "g_dig", text = "Watch the long grass, friend. If it moves and ye didnae move it, run." },
   },
 

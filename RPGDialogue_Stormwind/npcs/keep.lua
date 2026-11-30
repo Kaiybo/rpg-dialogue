@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come in and sit, friend, and keep your voice low, for you're one of the few I trust in this whole Chamber." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice low, please. I'll hear what you've to say, but I'll be choosing my words carefully, as you should too." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I'll not pretend to welcome you in my own chamber. The Church calls what you do a sin, and so do I." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Every soul the Church has lost to the shadow began by thinking they could master it. Speak, and then go." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've proved more honest than I feared, I'll admit. I still won't bless your work, but you may sit." },
@@ -280,6 +282,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite treasure-hunter, back at last! Come and see the collection, for I've given your last find a case of its very own." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Do mind my cuffs, and do mind the cases, and do please be quick, for I've a lunch I'd rather not miss." },
     { id = "hum_g1", when = { race = "Human" }, priority = 5,
       text = "A fellow citizen of Stormwind! Splendid, because a foreigner sees only treasure in our collection, but a Stormwind eye sees heritage." },
     { id = "g_cuffs", text = "Do mind my cuffs, there's a dear; this outfit is newly tailored." },
@@ -568,6 +572,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and I'm glad to see you! Sit, sit, and help me draft another letter to the House, for you've a fine head on you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mark my words, the House will hear of your behaviour as well as the warlocks', if you're not careful." },
     { id = "g_prej", when = { prejudiced = true }, text = "I'm told you're a mason's whelp, and that your father's guild still thinks the crown owes it a fortune. You may speak, briefly, and keep your hands where my steward can see them." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You again, and I find I don't mind it. I said hard things about your father's trade, and you've carried yourself better than most lords on this floor." },
     { id = "g_house", text = "Mark my words, the House will hear of it! Oh, it's you; what is it?" },

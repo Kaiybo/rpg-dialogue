@@ -778,6 +778,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, I know that voice, an' I'm glad tae hear it. Sit beside me, friend, an' we'll pick up right where we left off." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "That voice. Ye've been here before, an' I remember how it went. Say what ye've come for, then, an' mind yer manners." },
     { id = "g_voice", text = "That's a step I don't know. Come closer and speak, so I can learn yer voice, for that's how I keep my visitors." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, I know that voice. Sit, sit, and tell me where we left off." },
   },
@@ -1168,6 +1170,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite explorer! Come in, come in, I've a new rubbing from Uldaman and you're the first I've wanted to show it to." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Touch nothing with a label, an' nothing without one, an' tell me quickly what ye've come about." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human in the Hall of Explorers! Welcome, welcome, and please don't tell me the titans built Stormwind; I've heard it three times this month." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "magellas_human_soft" }, priority = 10,
@@ -1713,6 +1717,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Sit down a moment, for ye're one o' the few who doesnae make me regret closin' the book." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've a page half read and nae patience for idle talk, so say what ye need and let me get back tae it." },
     { id = "g_busy", text = "What is it? I'm reading, I'm always reading, so make it quick." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Fine, then, say what ye came tae say." },
   },
@@ -2021,6 +2027,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! I've told the Senate about ye twice now, an' they're beginnin' tae believe me, so come an' keep yer reputation up." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say yer piece quickly, if ye please, for the troggs dinnae wait for idle talk an' neither do I." },
     { id = "g_prej", when = { prejudiced = true }, text = "A night elf at my quarry. Say your piece quickly, if you please; the troggs come up within the hour, and I'll not keep them waiting on ten thousand years of manners." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, you. I've told the senate twice now that at least one Kaldorei knows how to pull their weight, and they look at me as though I've grown a second beard." },
     { id = "g_quarry", text = "Watch yer footing, for the troggs come up out o' the quarry like water from a cracked pipe." },

@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and my heart is glad of it. You have been a true friend of the Horde, {class}, and a friend to my blood." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Speak plainly, {class}, and tell me if there is word of my brother, or leave me to my waiting." },
     { id = "g_default", text = "You're Horde, and your blood still runs warm. Good, because I need both, and the dead here fight for their Dark Lady, not for orcs." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "You're Horde, and that's enough for me, dead or not. I need help, and the rest of the dead here fight for their Dark Lady, not for orcs." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Gol'dir") }, metBefore = true }, text = "Back again. Speak plainly, {class}: is there any word of my brothers?" },
@@ -234,6 +236,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, and I'm glad. You've been a true friend to my master's memory, and I'll not forget it as long as I stand." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. Every day his bones lie in that churchyard is an insult, and you've done little enough to end it." },
     { id = "g_default", text = "Do you know what Southshore did to my master? Sit, and I'll tell you, and then you'll help me." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Helcular's Revenge") }, metBefore = true }, text = "You've returned. Every day his bones lie in their churchyard is another insult." },
   },
@@ -403,6 +407,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I'm glad! You're the one visitor who's never once looked at my empty belt, and I'm grateful for that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, yes, please don't look at my belt. I know there's nothing on it, and I don't need you to remind me." },
     { id = "g_default", text = "Ah, yes, please don't look at my belt; I know there's nothing on it." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Have you seen my sword? I'm asking everyone." },
     { id = "g_xknight", when = { origin = "forsaken_risen_knight" }, text = "You were a knight, weren't you, a real one, with an oath and everything? Then you'll understand a man missing his sword better than most, so if you see it, please do tell me." },
@@ -589,6 +595,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The lucky one returns! Come and tell me all about the humans you've put down, for you're my favourite visitor, and I don't say that lightly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Off to fight the humans, are you? Lucky you, I suppose, though I'm not sure I'd want you beside me in a fight." },
     { id = "g_default", text = "Off to fight the humans? Lucky you. I'm stuck here guarding a door." },
     { id = "g_back", when = { metBefore = true }, text = "The lucky one returns! How many humans did you put down today, hundreds I hope?" },
     { id = "g_xremember", when = { origin = "forsaken_scourge_remembered" }, text = "You remember marching with the Scourge? I don't, and some days I envy you, because at least you went places. Sorry, that came out wrong; it's this door, it does things to a person." },
@@ -767,6 +775,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still alive, and back again. I'm almost glad, which is more than I usually manage for the living or the dead." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're looking at me like you want something again. Out with it, then, and be quick, for I've little patience left." },
     { id = "g_default", text = "You're looking at me like you want something. Out with it, then." },
     { id = "g_back", when = { metBefore = true }, text = "Still alive? I'm almost impressed." },
   },

@@ -23,6 +23,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you again, an' I'm right glad! The gully's no' half so frightenin' when ye're about, friend, so stay a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the barrels, an' please dinnae sneak up on me like that, for I'm nervous enough already." },
     { id = "g_road", text = "Oh! Sorry, I thought ye were... never mind what I thought. Hello, friend, an' mind the barrels." },
     { id = "g_back", when = { metBefore = true }, text = "It's ye again, an' I'm glad of it, for the gully's no' half so frightenin' when there's two of us lookin' at it." },
     { id = "g_done", when = { questDone = Q_SHIPMENT }, text = "My escort! Ironband still talks about the day the powder came through, though he gives most o' the credit tae the powder." },

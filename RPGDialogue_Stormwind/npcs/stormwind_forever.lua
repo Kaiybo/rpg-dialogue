@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm glad of it, though I'm not sure I'd have said so once. Stand with me a while, if you like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You've a habit of turning up in this square, and I've not yet decided whether I like it." },
     { id = "g_default", text = "If you're collecting for the orphanage, I've already given this week. If you're not, I can't think what you want with me." },
     { id = "g_back", when = { metBefore = true }, text = "You again. You've a habit of turning up in this square, haven't you?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Delivering Closure") }, text = "You've a look on your face I've seen before, on men at doorsteps. Go on, then, say it." },
@@ -387,6 +389,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Pull up a crate, friend, for the fish aren't biting, but you're the best company these piers have had all week." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shh, don't stamp on the boards. The fish can hear you, and frankly, they don't like you any more than I do." },
     { id = "g_default", text = "Shh, don't stamp on the boards. They can hear you through the water, you know." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Pull up a crate. The fish aren't biting, but the company's good." },
     { id = "g_fisher", when = { profession = "Fishing" }, text = "Now there's a fisherman, I can see it in the way you look at the water." },
@@ -998,6 +1002,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, hello again! I've saved my place in chapter twelve just so I could talk to you, which my wife says is a rare honour." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm reading, and I'd rather not lose my place again, so if you could be quick about it, I'd be grateful." },
     { id = "g_default", text = "Oh! Sorry, I was miles away. Somewhere around chapter twelve, actually." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! I've finished that one, and started two more, which my wife says is a sickness." },
     { id = "g_active", when = { questActive = TODO_QUEST("Reading Room") }, text = "Any luck with that errand? No hurry, I've plenty to read while I wait." },

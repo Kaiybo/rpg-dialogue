@@ -629,6 +629,8 @@ P:NPC {
     third = "{name} climbed Sentinel Tower to honour Elder Skychaser at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the tower, little one, and the wind carries you gently up. The Earth Mother smiles on such faithful steps." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The wind is kind up here, little one, though I sense less kindness in you than I would wish." },
     { id = "g_default", text = "Ah, a visitor. You climbed a long way, little one, and I am glad of it." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Mu'sha's new moon rises, little one, and the elders walk again for the Lunar Festival. You climbed far to greet an old star-watcher, and the winds will carry the memory home." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the tower. The wind is kinder up here than down among the fields." },

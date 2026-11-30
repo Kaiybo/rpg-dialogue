@@ -16,6 +16,8 @@ P:NPC {
     third = "{name} met Myolor Sunderfury, the keeper of the Great Forge of Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've come back tae the Forge, an' it seems glad o' ye, for it's burnin' bright. Come stand by the rim a while, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye've come back. Mind the edge, an' mind yer manners, for the Forge takes no notice o' ye, an' neither will I." },
     { id = "g_default", text = "Mind the edge, {class}. The Forge has burned since before there was a city round it, an' it's never yet given back anythin' that fell in." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "A smith, an' I can tell by the way ye look at the fire an' no' at me. Come closer, then, an' feel what real heat is." },
     { id = "g_back", when = { metBefore = true }, text = "Ye've come back tae the fire. Most do, sooner or later." },
@@ -626,7 +628,7 @@ P:NPC {
   },
 }
 
--- Rotgath Stonebeard: apprentice blacksmith at the Great Forge; father of the smith Groum Stonebeard.
+-- Rotgath Stonebeard: apprentice blacksmith at the Great Forge; father of Groum Stonebeard, an apprentice a few years ahead of him.
 P:NPC {
   key = "if_rotgath", id = TODO_NPC("Rotgath Stonebeard"), name = "Rotgath Stonebeard", title = "Apprentice Blacksmith", gender = "male",
   bible = "bibles/missed_b.md", role = "blacksmith", tier = "service",
@@ -703,7 +705,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "Rotgath Stonebeard, apprentice blacksmith, an' aye, ye heard me right. My son Groum is a proper smith on this very ring, an' I'm learnin' the trade thirty years after he did, which he finds funnier than I do." },
+        { id = "h_default", text = "Rotgath Stonebeard, apprentice blacksmith, an' aye, ye heard me right. My son Groum's an apprentice on this very ring too, a few years ahead o' me, an' I'm learnin' the trade at three times his age, which he finds funnier than I do." },
       },
       again = {
         { id = "h_again", text = "What else? The iron needs tae heat anyway." },

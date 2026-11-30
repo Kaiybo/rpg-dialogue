@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's the one who knows how tae break a trogg! Come here, come here, for my heart's beatin' easier just seein' ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Unless ye've come tae clear my quarry, stand aside, for I've powder tae count an' tempers tae keep." },
     { id = "g_default", text = "Look at that, look at it! The troggs are smashin' another barrel o' my powder down in the quarry, an' I'm standin' up here like a statue watchin' it happen!" },
     { id = "g_back", when = { metBefore = true }, text = "Ye're back! Tell me ye've been down there breakin' trogg skulls, for nothin' else will calm me." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the troggs have dug another tunnel in that time. They've no respect for a survey line." },
@@ -208,6 +210,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm so glad! I've only lost two things since you were last here, which is a record, I think." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. Sorry, sorry, I don't mean to be rude, only I'm rather busy losing things, and you've distracted me before." },
     { id = "g_default", text = "Oh! Hello, hello, sorry, I didn't see you there, I was trying to remember everything I've lost and it's taking rather a long time." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Nobody comes back, usually. Well, the dwarves do, but they're paid to." },
   },

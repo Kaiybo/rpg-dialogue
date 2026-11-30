@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune be with you, friend. You return, and the Park feels a little gentler with you in it. Sit, if you've need of a listening ear." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Elune be with you. I will listen if you've something to say, though I confess I am a little more guarded with you than I once was." },
     { id = "g_default", text = "Elune be with you, {class}. The Park is quiet this evening, and so am I, if you've need of a listening ear." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Welcome to the shade, young priest. Your lessons will keep until you're ready for them." },
     { id = "g_home", when = { questActive = Q_HOME }, text = "Darnassus is a long road from here, I know, but Priestess Alathea won't keep her news forever." },
@@ -304,6 +306,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Afternoon, {name}! I was hoping you'd come by the well again; the children have been asking after you, and so have I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the wet stones, and mind your manners, for I've little ones to watch and no time for trouble." },
     { id = "g_default", text = "Afternoon, {name}. Mind the wet stones by the well; the children splash more than they drink." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "You walk like a soldier, {g:lad|lass}. My father would have liked the look of you." },
     { id = "g_back", when = { metBefore = true }, text = "Back by the well again? You'll have the Park gossiping about you next." },
@@ -500,6 +504,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm glad of it. You're the only one who's ever brought Kristy's parcels to me before Kelly could tear into them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "If you're selling, I'm not buying, and if you're buying, I'm not selling to you. That's about all I've got to say." },
     { id = "g_default", text = "If you're selling, I'm not buying, and if you're buying, I've nothing in until my sister Kristy's next parcel." },
     { id = "g_active", when = { questActive = Q_PELTS }, text = "Is that Kristy's knot on that parcel? Bring it here before Kelly sees it." },
     { id = "g_done", when = { questDone = Q_PELTS }, text = "The pelts sold in a week, every one. Kristy will be insufferable." },
@@ -719,6 +725,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Come here and tell me everything about where you've been, and I'll pretend to count pelts while you talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello. I'm supposed to be counting pelts, so I can't really talk, and Kimberly's watching, anyway." },
     { id = "g_default", text = "Oh, hello! Don't tell Kimberly you saw me; I'm supposed to be counting pelts." },
     { id = "g_nelf", when = { race = "NightElf" }, text = "Ishnu-alah! Did I say that right? Shailiea says I'm getting better." },
     { id = "g_done", when = { questDone = Q_PELTS }, text = "You're the one who brought Kristy's parcel! Was she well? Was it beautiful there?" },
@@ -915,6 +923,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune-adore. I saw your tracks on the east path this morning and hoped they meant you'd come by, and here you are." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've read your boot-prints all over my paths, and I'd thank you to keep to the gravel this time." },
     { id = "g_default", text = "Walk if you want to talk. I don't stand still well." },
     { id = "g_mounted", when = { mounted = true }, text = "Off the beast, please. It's tearing up my paths, and I read them every morning." },
     { id = "g_nelf", when = { race = "NightElf" }, text = "Elune-adore. You walk like Teldrassil still, and that's a comfort here." },

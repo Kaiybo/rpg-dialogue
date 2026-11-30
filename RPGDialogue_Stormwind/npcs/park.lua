@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return to the trees, and I find that I am glad of it, for you have learned to walk here gently." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. There is peace even within stone walls, if you look for it, though you seem to have brought very little with you." },
     { id = "g_prej", when = { prejudiced = true }, text = "Peace, {class}, though I'll ask you to keep your spells sheathed under these trees. The last time your kind of magic was loved this much, the sea swallowed my people's capital." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You again, and welcome. I've watched you walk the park without a spark at your fingers, and I find I've stopped bracing when you come near." },
     { id = "g_balance", text = "Even within stone walls, there is peace, if you look for it." },

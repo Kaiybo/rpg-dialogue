@@ -528,6 +528,8 @@ P:NPC {
     third = "{name} met Jason Mathers, a fishmonger on the pier at Crystal Lake.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. You're the one person on this pier I'd sooner talk to than Lee, which isn't saying much, but I mean it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Fresh fish, if you're buying, and if you're only looking, look quietly and leave Lee to his stories." },
     { id = "g_default", text = "Morning. Fresh off the lake, if you're buying. If you're only looking, look quietly, or Lee will give you the speech." },
     { id = "g_2", when = { metBefore = true }, text = "Back again. The fish haven't got any cheaper, nor any scarcer, which is about all I ask of a day." },
     { id = "g_3", when = { questActive = TODO_QUEST("A Net Disaster") }, text = "Any luck with what I asked? I've been fishing with a hand line since, like a boy, and Lee's enjoying it far too much." },

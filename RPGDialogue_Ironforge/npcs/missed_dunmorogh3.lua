@@ -149,6 +149,8 @@ P:NPC {
     third = "{name} met Narm Faulk, the paladin who fell to Dark Iron spies south of Helm's Bed Lake.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, {g:lad|lass}, an' I'm still breathin', thanks tae ye. The Light sent me a good friend when I needed one most." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. I've no' forgotten what ye did for me, but I've no' forgotten how ye've behaved since, either. Speak plainly." },
     { id = "g_default", text = "Steady, {class}, an' keep yer voice low. There are Dark Irons in these hills yet, an' I'm in nae state tae meet them twice in one day." },
     { id = "g_pal", when = { class = "PALADIN" }, text = "So it was yer hand that pulled me back. Light bless ye, {g:lad|lass}, for I was a long way down an' I'd stopped expectin' anyone tae come." },
     { id = "g_back", when = { metBefore = true }, text = "Ye've come back tae see if I'm still breathin'? I am, an' I mean tae keep at it." },
@@ -426,6 +428,8 @@ P:NPC {
     third = "{name} met Wagner Hammerstrike, who keeps the Harvest Festival at the Gates of Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a good face at the feast! Sit down, {class}, an' take the seat nearest the fireworks, for ye've earned the best view." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's food on the table an' a seat for all, but I'll ask ye tae keep yer hands off my crates." },
     { id = "g_default", text = "A good Harvest Festival tae ye, {class}! Take a seat at the table, an' spare a thought fer those who cannae." },
     { id = "g_active", when = { questActive = TODO_QUEST("Honoring a Hero") }, text = "Have ye been tae the tomb yet? It's a hard road north, I ken, but it's a road worth walkin' at this time o' year." },
     { id = "g_done", when = { questDone = TODO_QUEST("Honoring a Hero") }, text = "Ye went tae Uther's Tomb an' paid yer respects, I hear. That was well done, {class}, an' the Lightbringer would have thought so too." },

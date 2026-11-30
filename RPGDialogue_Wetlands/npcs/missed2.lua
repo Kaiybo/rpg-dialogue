@@ -676,6 +676,8 @@ P:NPC {
     third = "{name} met Roggo Harlbarrow, a rifleman of Longbraid's company at Dun Modr.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still breathin', an' I'm glad of it! Keep yer head down, friend, but come close; ye're the best company on this road." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep yer head down. I'll speak wi' ye if I must, but I've a rifle tae clean an' more trust in it than in ye." },
     { id = "g_default", text = "Keep yer head down, {class}. The Dark Irons hold the town ahead, an' they've sharp eyes on that wall." },
     { id = "g_back", when = { metBefore = true }, text = "Still breathin', I see. That's better than many who've walked up this road." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Spark of Freedom") }, text = "Is that fire spirit loose yet? I'll rest easier when the Dark Irons have one less slave tae burn us with." },

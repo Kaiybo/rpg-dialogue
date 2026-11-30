@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my Gauntlet champion! Pull up a stool, an' ye can sip from the good cask, for ye've earned it twice over." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, it's you. Pull up a stool if ye must, but I'll warn ye, the cask bites, an' it seems tae have taken against ye." },
     { id = "g_default", text = "Hah! Pull up a stool, friend, and mind the cask, for it's family an' it bites." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another, are ye? Most folk only need the one sip to learn their lesson." },
     { id = "g_run", when = { questActive = TODO_QUEST("The Rethban Gauntlet") }, text = "Why are ye standin' here? The clock's runnin', and so should you be!" },
@@ -237,6 +239,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. You've a good pair of hands and a quiet step, and I've come to appreciate both. Come in." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your hands where I can see them, friend, and I mean that rather more seriously than I did last time." },
     { id = "g_default", text = "Keep your hands where I can see them, friend, mostly for your sake." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Either you've something for me, or you've got a lot of free time." },
     { id = "g_mill", when = { questActive = TODO_QUEST("Alther's Mill") }, text = "That lockbox up at Alther's Mill won't open itself, unless the orcs got to it first." },
@@ -459,6 +463,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Hilary, look, it's my hero! I've been practising being brave every day, just like you showed me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. Hilary says I shouldn't talk to you, so I'm not going to, except I just did, so never mind." },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") } }, text = "Excuse me, {g:mister|ma'am}, are you busy? Could you help us, just a little bit, please?" },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Hilary, look, it's them again!" },
     { id = "g_done", when = { questDone = TODO_QUEST("Hilary's Necklace") }, text = "Hilary's still wearing it! I'm going to be a hero like you someday, I've decided." },

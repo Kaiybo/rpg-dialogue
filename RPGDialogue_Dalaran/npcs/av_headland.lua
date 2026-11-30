@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's a proper Stormpike soldier, back for another tour! Dun Baldar's glad o' ye, an' so am I, so come in." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The valley's still Ironforge's by right, an' I'll take any axe, but I'll be watchin' how ye swing yers." },
     { id = "g_default", text = "Hail, {race}! Ye've arrived just in time, for the Frostwolves are at it again." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another tour, soldier? Good. Dun Baldar needs every axe." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the valley's changed hands three times since. Get in there an' change it back." },
@@ -219,6 +221,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and gladly met! You have fought with honor beside my warriors, and the Frostwolves count you among their own." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Thrall calls you allies, so I will call you one, though I will not pretend I am glad of it." },
     { id = "g_prej", when = { prejudiced = true }, text = "One of the Banshee Queen's dead, walking into a Frostwolf camp. Thrall calls you allies, so I'll call you one too, but my wolves can smell what you are, and so can I." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ha, the dead one! You've fought beside my warriors without once looking at them like supper, and I've stopped asking the shaman to bless the ground after you leave." },
     { id = "g_default", text = "You come to fight for Frostwolf? Then stand straight, for you will be tested." },

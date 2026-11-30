@@ -793,6 +793,8 @@ P:NPC {
     third = "{name} met Gretta Ganter, who sells fishing supplies on the ice of Iceflow Lake.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, here's my favourite {class} back on the ice! Come an' sit, for Paxton's still tellin' yer tale tae every fish that'll listen." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again. Mind the hole, an' dinnae stand on my lines, for ye've got the look o' someone who'll tangle them." },
     { id = "g_default", text = "Mind the hole, {class}, it's deeper than it looks! Now, are ye here tae fish or only tae stand on our lake?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Frosthowl") }, text = "Have ye been up tae the Grizzled Den yet? That beast still has my sack o' fish, an' I want it back before it's eaten the lot." },
     { id = "g_done", when = { questDone = TODO_QUEST("Frosthowl") }, text = "Here's the {class} who took my fish back from a wendigo! Paxton's still tellin' the tale tae every trout in the lake." },

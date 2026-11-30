@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're back, and I'm so glad! Nothing's exploded since your last visit, and I'd like to think you're our good luck." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello again. Mind the scaffolding, please, and perhaps keep a little further from the rune circles this time." },
     { id = "g_default", text = "Welcome to Dalaran! Mind the scaffolding, please." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, hello again! Nothing's exploded since you were last here, so that's nice." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Oh! Um. Hello. Welcome, I suppose, if you're expected?" },
@@ -221,6 +223,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Winds be with you, friend, and welcome back. It is good to see a face I know, so far from home." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Wind's greetings. The portal to Stormwind is just there, and I would be glad if you made good use of it." },
     { id = "g_default", text = "Wind's greetings, friend, and welcome to the Sky Enclave's portal." },
     { id = "g_skyborne", when = { race = "Skyborne" }, text = "Winds be with you, {g:kinsman|kinswoman}. Stormwind is only a step away." },
   },
@@ -579,6 +583,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have stood by my seedlings many times, and not one of them has withered. Come in, friend, and sit among them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Say what you need, and go. My seedlings and I would rather have the air to ourselves." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "My people drowned a homeland the last time someone reached for the Legion. Keep that filth away from my seedlings and away from me." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I did not come to Dalaran to share the air with a demon-caller. Say what you need, and go." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have stood by my seedlings a dozen times, and not one of them has withered. I still don't like what you are, but I'll admit I was wrong about that much." },

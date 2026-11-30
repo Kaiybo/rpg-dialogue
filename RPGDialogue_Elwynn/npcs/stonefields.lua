@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, and welcome! There's a pie cooling just for you, and you've earned a slice, which is more than I say to most." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the sill, and keep your hands off the pies. I've not decided yet whether you're any better than that Maclure boy." },
     { id = "g_pie", text = "Mind the sill, there's pies cooling, so keep your hands off." },
     { id = "g_necklace", when = { questActive = TODO_QUEST("Lost Necklace") }, text = "Well? Has that Maclure boy confessed yet?" },
     { id = "g_after", when = { questDone = TODO_QUEST("Goldtooth") }, text = "My necklace, safe round my neck where it belongs. You're welcome in this kitchen any time." },
@@ -303,6 +305,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there you are, and welcome back! My cabbages and I are both glad to see you, though only I can say so." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you're here for the vegetables, there aren't many, and I'll not give the ones that are left to you." },
     { id = "hum_g1", when = { race = "Human" }, priority = 5,
       text = "Elwynn folk! Good, then you'll know a pig in the carrots is no laughing matter, whatever the Brackwells say." },
     { id = "g_field", when = { ["not"] = { questDone = TODO_QUEST("Princess Must Die!") } }, text = "If you're here for the vegetables, there aren't many left. Ask the pig." },
@@ -593,6 +597,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! I didn't do anything bad since you left, I promise, and if you've got any pie, I'll share, mostly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I didn't do it, whatever it is! And I'm not talking to you, because you didn't believe me last time either." },
     { id = "g_kid", text = "I didn't do it, whatever it is, I was here the whole time!" },
     { id = "g_pie", when = { questActive = TODO_QUEST("Back to Billy") }, text = "Is that my pie? Oh, gimme, gimme, gimme, I've been waiting all day!" },
     { id = "g_after", when = { questDone = TODO_QUEST("Goldtooth") }, text = "Told you it wasn't me! I told everybody, and nobody listened." },

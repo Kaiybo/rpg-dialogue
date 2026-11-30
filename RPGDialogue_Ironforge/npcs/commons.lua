@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's my favourite visitor! Come in, come in, I've had a new piece put up since ye were here, an' I'd love tae show ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The museum's free tae all, so look at what ye like, but please dinnae touch the glass this time." },
     { id = "g_tour", text = "Why, hello there! Would ye like a tour o' the museum? It's free, an' it's very educational." },
     { id = "g_grief", when = { questDone = TODO_QUEST("Suntara Stones") }, text = "Ah, it's you. Come in, come in; the museum's quiet today, an' I'm glad o' the company." },
   },
@@ -276,6 +278,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. I've set aside a book I thought ye might like, an' I'll whisper ye the shelf if ye promise tae bring it back." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Quietly, please, an' keep yer hands off the shelves, for I've only just put them right since yer last visit." },
     { id = "g_quiet", text = "Quietly, please; the books are listening. What are ye lookin' for?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? I've three new shelves since ye were here, an' nae room for a fourth." },
   },
@@ -858,6 +862,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a true friend o' Ironforge. Come in, I've a moment for ye, an' ye've earned more than a moment from this office." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes, it's you. The King's business keeps me busy, so say what ye've come tae say an' let me get back tae it." },
     { id = "g_hmm", text = "Hmm? Yes, what is it?" },
     { id = "g_honored", when = { reputation = { faction = "Ironforge", min = "honored" } }, text = "Ah, a friend o' Ironforge. Come in; ye've earned a straight answer." },
   },
@@ -1143,6 +1149,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite stone-hauler! Come an' see the memorial, for it's comin' along handsomely, an' I've been savin' the best bits for ye tae see." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the granite an' mind the chisels, an' if ye've nae stone tae bring me, please mind yer own business." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human in the Commons! Mind ye dinnae lean on my granite, {g:lad|lass}; it came all the way from Alterac, an' yer kin have done enough damage up there already." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "marblesten_human_soft" }, priority = 10,
@@ -1644,6 +1652,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, one o' my favourites, back from the dark! Come in an' shut the door, an' check it's shut, for the guards have big ears." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep yer voice down an' yer fingers tae yerself, for I know a pickpocket when I see one, an' ye've the look." },
     { id = "g_voice", text = "Quietly, now, for the guards have big ears. Wut is it?" },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one o' Blackbeard's chosen few! Come in, an' shut the door, an' check it's shut." },
   },

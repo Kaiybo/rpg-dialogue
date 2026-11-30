@@ -14,6 +14,8 @@ P:NPC {
     third = "{name} met Commander Amaren, who commands soldiers at Refuge Pointe in the Arathi Highlands.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I'm glad of it. You've been a good sword for the Pointe, {class}, and I've told my officers as much." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak plainly, {class}. I've no time for anything else, and less still for you, after what I've heard." },
     { id = "g_default", text = "Speak plainly, {class}. I've no time for anything else." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Good, I've work if you've a sword." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("Quae and Kinelory") }, text = "Quae's camp is south of here, beyond the stream. Find her, and find out what Kinelory has gotten herself into." },
@@ -754,6 +756,8 @@ P:NPC {
     third = "{name} met Brumn Winterhoof, a tauren who teaches elemental leatherworking in the Arathi Highlands.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, friend, and the Earth Mother smiles on you. Sit with me among the hides, for your company is welcome here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Walk gently among the hides, for they are drying, and I would rather you did not disturb them, or me." },
     { id = "g_default", text = "Walk gently, friend. The hides are drying, and so am I." },
     { id = "g_back", when = { metBefore = true }, text = "You return. The Earth Mother smiles on you." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("Elemental Leatherworking") }, text = "Bring me the elements' gifts, and I will teach you to bind them into leather." },

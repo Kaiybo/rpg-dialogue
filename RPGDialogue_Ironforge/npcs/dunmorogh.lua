@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I've kept your spot by the fire warm, and the kettle's on, so come and tell me where the road's taken you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The fire's free to anyone with cold hands, I suppose, so warm them and be on your way." },
     { id = "g_fire", text = "Ho there! Come and warm your hands; it's cold enough up here to freeze a greeting halfway out." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the fire! Sit yourself down, because snow's coming, and good company's better than a second blanket." },
   },
@@ -237,6 +239,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' this time I'm glad of it, for ye're the one recruit I've never had tae send home green." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ye're still green round the edges, if ye ask me, but I'll take what help I'm given, I suppose." },
     { id = "g_post", text = "Ye look sturdy enough, which is good, for I need sturdy, an' all I ever get is green." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, an' I don't suppose ye've any mail fer me? No? Then I've some fer ye." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' I've had naught but green recruits through here the whole time. Good tae see a face that's been about a bit." },
@@ -482,6 +486,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! My beard's been calm all mornin', an' now I know why, for there's trouble afoot only when ye're no' about." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. My beard's been itchin' since ye came up the path, an' I've learned tae trust it more than strangers." },
     { id = "g_camp", text = "The trolls are up to something, friend. I can feel it in my beard." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you. Better you than my apprentice, though anyone's better than my apprentice." },
   },
@@ -747,6 +753,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back tae Kharanos, friend. I'm glad tae see ye, an' gladder still that ye've survived my brother's company once again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Ye're welcome in Kharanos, I suppose, for it's a free town, but I'd thank ye tae keep yer business short." },
     { id = "g_kharanos", text = "Welcome to Kharanos. If ye've come up from Coldridge, ye've likely met my brother, an' ye have my sympathy." },
   },
 
@@ -977,6 +985,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite customer, back again! Sit ye down an' have a proper pour of the Thunderbrew, for ye've earned it twice over." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. I'll serve ye, since I serve all comers, but I'll thank ye no' tae say a word against my ale this time." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human in Kharanos! Have a proper ale, {g:lad|lass}, no' the watered stuff yer folk sell in Goldshire, an' try no' tae fall over." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "ragnar_human_soft" }, priority = 10,

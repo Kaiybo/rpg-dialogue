@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend. The Guild has taken note of you most favourably, and I'd have you at my table again, if you'll sit." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Guild has taken note of you, though not, I fear, in the way you might hope. Walk carefully in my halls." },
     { id = "dp_rep_rh_f", when = { rep = { faction = "Ravenholdt", min = "Friendly" } }, text = "The Guild has taken note of you, and favourably. You may walk my halls a little more freely now." },
     { id = "dp_rep_rh_r", when = { rep = { faction = "Ravenholdt", min = "Revered" } }, text = "Few earn the Guild's regard as you have. I'd have you at my table, and I don't say that often." },
     { id = "g_manor", text = "You found the manor, which means either someone sent you or you are better at walking quietly than you look." },
@@ -572,6 +574,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and my spirit lifts to see you. You have shown more honor than these chains have known, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another face at the bars, and one I know. Speak, and tell me whether you came to gloat this time, or to open this door." },
     { id = "g_chains", text = "Another face at the bars. Speak, then, and tell me whether you came to gloat or to open this door." },
   },
 

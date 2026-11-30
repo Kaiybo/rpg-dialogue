@@ -18,6 +18,8 @@ P:NPC {
     third = "{name} met Pilot Hammerfoot at the North Gate Outpost, a dwarf pilot grieving a lost comrade.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' I'm glad o' it, friend. Ye've been kinder tae me than I'd any right tae expect, wi' all my grievin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. If ye've news o' the hills, tell it, an' if ye've none, I'd rather sit wi' my own thoughts for a while." },
     { id = "g_hi", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pilot") } }, text = "Ye've come through the North Gate, then. Did ye see any wreckage out there, any sign o' a gyrocopter?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pilot") }, metBefore = true }, text = "Back again. Ye've the look o' someone who's been up in the hills; did ye see anythin' that glinted like a rotor?" },
     { id = "g_after", when = { ["not"] = { questDone = TODO_QUEST("A Pilot's Revenge") }, questDone = TODO_QUEST("The Lost Pilot") }, text = "Ye're back. I've been thinkin' on that bear every hour since ye brought me the news, an' I've no' slept much for it." },
