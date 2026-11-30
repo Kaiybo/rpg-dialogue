@@ -386,6 +386,7 @@ P:NPC {
         { id = "h_again2", text = "Ask away, I have ears to spare and hands that do not." },
       },
       choices = {
+        { text = "Do you ever feed those who can't pay?", next = "bo_feed" },
         { text = "Let me see what's on the fire.", next = "BUSINESS" },
         { text = "About Thatog's boy and his lunch.", next = "migi", when = { any = { { questActive = TODO_QUEST("Meal Appeal") }, { questActive = TODO_QUEST("Favorite Food") }, { questDone = TODO_QUEST("Favorite Food") } } } },
         { text = "What's your best cut?", next = "best" },
@@ -394,6 +395,54 @@ P:NPC {
         { text = "Do you hunt your own boars?", next = "bs_hunt" },
         { text = "What do the grunts on the wall eat?", next = "bs_grunts" },
         { text = "Keep the fire hot, Borstan.", next = "END" },
+      },
+    },
+    bo_feed = {
+      lines = {
+        { id = "bof_default", narr = "He turns a skewer over the coals and doesn't look up right away.", text = "Every night, after the market closes. The scraps and the ends go to the young ones in the Drag and the old grunts who can't work. I ate camp gruel for nine years, {class}. Nobody in Orgrimmar goes hungry while I have a fire lit." },
+      },
+      choices = {
+        { text = "What was the camp food like?", next = "bo_fe_camp" },
+        { text = "Doesn't it cost you?", next = "bo_fe_cost" },
+        { text = "Good. The strong should feed the weak.", next = "bo_fe_good", fx = { align = { light = 1 } } },
+        { text = "Charity makes people soft. Let them earn it.", next = "bo_fe_earn", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    bo_fe_camp = {
+      lines = {
+        { id = "bofc_default", text = "Grey. Grey porridge, grey bread, grey water. The humans fed us enough to keep us breathing and not a mouthful more. The first time I tasted roast kodo after the Warchief freed us, I wept like a whelp. I'm not ashamed of it." },
+      },
+      choices = {
+        { text = "Nor should you be.", next = "BACK", reply = "No. Now, you'll have a skewer, and you'll not argue.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bo_fe_cost = {
+      lines = {
+        { id = "bofco_default", text = "Some silver a week, and the grumbling of my wife, who keeps the purse. But the hunters bring me more meat than I can sell, and meat that rots helps nobody. Call it good business, if it makes you feel better." },
+      },
+      choices = {
+        { text = "I'll call it what it is: kindness.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    bo_fe_good = {
+      lines = {
+        { id = "bofg_default", narr = "He grins, tusks gleaming in the firelight.", text = "Ha! That's the Horde I fought to build. Come by after dark some night and help me hand it out. The young ones like a new face." },
+      },
+      choices = {
+        { text = "I might do that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bo_fe_earn = {
+      lines = {
+        { id = "bofe_default", text = "Earn it? With what, the strength they don't have from not eating? A whelp can't hunt on an empty belly. Feed them first, then tell them to work. That's the order of things." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     migi = {
