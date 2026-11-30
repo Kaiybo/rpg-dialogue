@@ -741,6 +741,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. I've been up here a long while; I can listen a while longer." },
       },
       choices = {
+        { text = "What was it like, to lose your immortality?", next = "tn_mortal" },
         { text = "Who leads your people, now that Malfurion sleeps?", next = "op_ask" },
         { text = "What lies beyond the glade?", next = "beyond" },
         { text = "Filling a phial seems a small errand for a first lesson.", next = "crown", when = { any = { { questActive = TODO_QUEST("Crown of the Earth") }, { questDone = TODO_QUEST("Crown of the Earth") } } } },
@@ -760,6 +761,54 @@ P:NPC {
         { text = "Do you hope every young one returns, Tenaron?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Tell me what our people were, before the Sundering.", next = "ne_were", when = { race = "NightElf", maxLevel = 15 } },
         { text = "I'll go when I'm ready.", next = "END" },
+      },
+    },
+    tn_mortal = {
+      lines = {
+        { id = "tnm_default", narr = "The old elf is quiet for a long moment, watching the leaves of Aldrassil turn in the wind.", text = "Strange, more than terrible. For ten thousand years I never counted my days. When Nordrassil gave its strength to stop Archimonde, the World Tree's blessing went with it. One morning I found a grey hair, and I laughed, and then I wept." },
+      },
+      choices = {
+        { text = "Do you regret the sacrifice?", next = "tn_mo_regret" },
+        { text = "How have your people changed?", next = "tn_mo_changed" },
+        { text = "A short life lived fully is worth more than forever.", next = "tn_mo_short", fx = { align = { light = 1 } } },
+        { text = "Your people should find a way to win it back.", next = "tn_mo_back", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    tn_mo_regret = {
+      lines = {
+        { id = "tnmr_default", text = "Never. The Legion would have taken the world. A few centuries of life in exchange for the whole of Azeroth is a bargain any of us would make again. But the young ones who never knew the old way do not always understand what was given." },
+      },
+      choices = {
+        { text = "Then tell them.", next = "BACK", reply = "That is why I sit on this branch and talk to everyone who climbs it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    tn_mo_changed = {
+      lines = {
+        { id = "tnmc_default", text = "We are in a hurry, now, which we never were. Young sentinels rush to Ashenvale, young druids rush to the Dream. Everyone wants to do a thousand years of work before the grey comes. I counsel patience, and they look at me as though I were a tree." },
+      },
+      choices = {
+        { text = "Patience is easier for the old.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    tn_mo_short = {
+      lines = {
+        { id = "tnms_default", narr = "He smiles warmly.", text = "Spoken like one of the younger races. Perhaps that is the gift in it, learning from humans and dwarves how to treasure a single season. I am still learning. It is a slow lesson for an old elf." },
+      },
+      choices = {
+        { text = "You'll get there.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    tn_mo_back = {
+      lines = {
+        { id = "tnmb_default", text = "Some would agree with you. The Archdruid planted Teldrassil in part for that very hope. But I have seen what happens when our people grasp too hard at power. The Well of Eternity was a reaching too far, and the world broke for it." },
+      },
+      choices = {
+        { text = "I hadn't thought of it that way.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     beyond = {
