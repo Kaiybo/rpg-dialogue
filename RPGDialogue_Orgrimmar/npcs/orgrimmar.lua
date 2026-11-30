@@ -1561,6 +1561,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Searing Blade", min = 20 } }, text = "The Searing Blade in the chasm beneath the city have lost many of their number, and I hear you were among those responsible. The Warchief's enemies have fewer places to hide now." },
       },
       choices = {
+        { text = "Why does the Warchief allow a place like the Cleft?", next = "ne_cleft" },
         { text = { normal = "You knew Fizzle Darkstorm, Neeru?", polite = "If I may ask, did you know Fizzle Darkstorm, Neeru?", blunt = "You knew Fizzle Darkstorm?" }, next = "dd_darkstorm", when = { questDone = TODO_QUEST("Dark Storms") } },
         { text = { normal = "Do you watch the Horde's priests as closely as its warlocks?", polite = "If I may ask, do you watch the priests as closely as the warlocks?", blunt = "Do you watch priests as close as warlocks?" }, next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = { normal = "What do you make of the Horde's warlocks, Neeru?", polite = "I'd value your view, sir. What do you make of the Horde's warlocks?", blunt = "What do you think of the warlocks?" }, next = "druid_q", when = { class = "DRUID" } },
@@ -1587,6 +1588,54 @@ P:NPC {
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "Such lovely manners, and in the Cleft of Shadow of all places. I do appreciate a guest who knows how to speak to someone of experience." },
         { id = "h_tone_polite2", when = { chance = 0.5, tone = "polite" }, text = "Courtesy costs so little and buys so much, my friend. Remember that, because the Warchief's hall runs on it more than he would ever admit." },
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "So very direct. The grunts in the Drag talk that way too, and you'll notice none of them are ever invited down here." },
+      },
+    },
+    ne_cleft = {
+      lines = {
+        { id = "nec_default", narr = "He smiles thinly, and the fire in the brazier behind him leans toward you.", text = "Because he is wise enough to know that what is forbidden only goes into the dark and grows. Better to keep the warlocks and the knives where he can see them, under the city, than out in the Barrens where nobody watches. The Cleft is a leash, friend. A long one." },
+      },
+      choices = {
+        { text = "Who holds the leash?", next = "ne_cl_leash" },
+        { text = "Don't the shamans object?", next = "ne_cl_shaman" },
+        { text = "The Horde should root out every warlock.", next = "ne_cl_purge", fx = { align = { order = 1 } } },
+        { text = "Every tool has its use, even dark ones.", next = "ne_cl_tool", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ne_cl_leash = {
+      lines = {
+        { id = "necl_default", text = "The Warchief, of course. And those he trusts to watch on his behalf. I am a humble keeper of the Cleft. I keep the peace, I listen, and I report what I hear. Some days that is a great deal." },
+      },
+      choices = {
+        { text = "A useful job.", next = "BACK", reply = "Useful, and unthanked. As the best jobs often are.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ne_cl_shaman = {
+      lines = {
+        { id = "necs_default", text = "Loudly, and often. They remember what the fel did to our people better than anyone. But the Warchief is a shaman himself, and still he lets the Cleft stand. That should tell you how carefully he weighed it." },
+      },
+      choices = {
+        { text = "It does.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ne_cl_purge = {
+      lines = {
+        { id = "necp_default", narr = "His smile does not move, but his eyes go flat.", text = "And send every one of them to the Burning Blade, who would welcome them with open arms? A fine plan for our enemies. Not so fine for the Horde." },
+      },
+      choices = {
+        { text = "I hadn't thought of that.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ne_cl_tool = {
+      lines = {
+        { id = "nect_default", text = "Exactly so. A blade can cut a throat or bread. It is the hand that matters, and the will behind it. Visit the Cleft any time you like. I suspect you will find it more honest than the market." },
+      },
+      choices = {
+        { text = "I just might.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warlock = {
