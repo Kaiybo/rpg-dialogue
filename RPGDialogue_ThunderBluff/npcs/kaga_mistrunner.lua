@@ -62,6 +62,7 @@ P:NPC {
         { id = "h_again_dead", when = { race = "Scourge" }, text = "Still here? Ask, then, and I'll answer you straight, even you." },
       },
       choices = {
+        { text = "Where does the name Mistrunner come from?", next = "km_name" },
         { text = "Where does your meat come from?", next = "trade" },
         { text = "You don't care for the Forsaken in the Pools?", next = "forsaken", when = { ["not"] = { race = "Scourge" } } },
         { text = "What did the Venture Company do to you?", next = "venture" },
@@ -74,6 +75,54 @@ P:NPC {
       },
     },
 
+    km_name = {
+      lines = {
+        { id = "kmn_default", narr = "She sets down her cleaver and wipes her hands on her apron.", text = "My grandmother's grandmother ran down plainstriders in the dawn mist along the Stonebull Lake, before the sun burned it off and the birds could see her coming. The tribe gave her the name, and every Mistrunner since has hunted at first light." },
+      },
+      choices = {
+        { text = "Do you still hunt at dawn?", next = "km_nm_dawn" },
+        { text = "Will your son carry the name on?", next = "km_nm_son" },
+        { text = "Old ways like that should be kept, always.", next = "km_nm_keep", fx = { align = { order = 1 } } },
+        { text = "Names change. Let him make his own.", next = "km_nm_change", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    km_nm_dawn = {
+      lines = {
+        { id = "kmnd_default", text = "Every morning but the ones when the lifts are frozen. My knees complain the whole way down the bluff, and I tell them to be quiet. The meat on this table was running yesterday at sunrise." },
+      },
+      choices = {
+        { text = "That's why it tastes so good.", next = "BACK", reply = "Flattery buys you nothing here, but I will cut you a thicker slice next time.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    km_nm_son = {
+      lines = {
+        { id = "kmns_default", text = "With that leg, he cannot run down anything faster than a kodo calf. He sits by the lake and carves now, and he is good at it. I tell myself a Mistrunner can be a different kind of runner." },
+      },
+      choices = {
+        { text = "He sounds like he's found his own way.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    km_nm_keep = {
+      lines = {
+        { id = "kmnk_default", text = "Now there is someone who was raised properly. Too many young bulls in this city care more for orc steel and goblin coin than for the names their mothers gave them." },
+      },
+      choices = {
+        { text = "The Earth Mother remembers, even if they don't.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    km_nm_change = {
+      lines = {
+        { id = "kmnc_default", narr = "She snorts, but she does not argue at once.", text = "Easy for you to say, with your legs whole and your name your own. But perhaps you are right. I would rather he carve a new name than carry an old one like a stone." },
+      },
+      choices = {
+        { text = "He'll make you proud either way.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     trade = {
       lines = {
         { id = "t_default", text = "My son hunts the plains for me, plainstrider and kodo and a boar when the quilboar haven't scared them all off. I cure it with salt from Ratchet, and I'll not pretend there's better salt anywhere in Kalimdor." },
