@@ -2,6 +2,9 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.120.0 (2026-11-30): Old Names, New Tales
+- No new files: /reload is enough.
+
 ## 0.119.0 (2026-11-30): Something Else to Say
 - Long reply lists now page: past six replies, "There's something else I wanted to ask." shows the rest.
 - Quest and service NPCs that had no mood greetings now greet you warmly or coldly by standing.
