@@ -254,7 +254,7 @@ P:NPC {
       choices = { { text = "That says enough. Something else.", next = "BACK" } },
     },
     pouches = {
-      lines = { { id = "p_default", text = "Fimble says nobody may make a boot until they've made a hundred pouches, because a pouch has every kind of seam in it. I'm past halfway, and Balthus has started calling me the Pouch Queen of Ironforge." } },
+      lines = { { id = "p_default", text = "Fimble says nobody may make a boot until they've made a hundred pouches, because a pouch has every kind of seam in it. I'm past halfway, and Bombus has started writing me down as the Pouch Queen of Ironforge." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
