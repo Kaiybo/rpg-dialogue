@@ -1,5 +1,8 @@
 # RPG Dialogue: Battlegrounds
 
+## 1.7.0 (2026-11-30): Promises Kept
+- Deeper conversations, fixes to small dialogue errors, and replies that no longer contradict quests you've finished. See the main changelog.
+
 ## 1.6.0 (2026-11-27): Every Voice Its Own
 Deeper conversations: new branches for the NPCs with the fewest, shopkeepers' and trainers' disposition lines written for each person, and repeated lines rewritten in each speaker's own voice. No new files in this pack.
 
