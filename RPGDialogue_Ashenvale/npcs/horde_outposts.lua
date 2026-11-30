@@ -64,6 +64,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, mon. I got time between da waves." },
       },
       choices = {
+        { text = "How did a Darkspear come to join the Earthen Ring?", next = "je_ring" },
         { text = "Why do the naga keep coming up the Zoram Strand?", next = "dd_naga", when = { questDone = TODO_QUEST("Naga at the Zoram Strand") } },
         { text = "What is the Earthen Ring?", next = "ring" },
         { text = "What's wrong in Blackfathom Deeps?", next = "deeps" },
@@ -76,6 +77,54 @@ P:NPC {
       },
     },
 
+    je_ring = {
+      lines = {
+        { id = "jer_default", narr = "He smiles and runs a hand through the shallow water at his feet.", text = "Slowly, mon. I grew up wit' da loa and da witch doctors on da Echo Isles. Den da orcs come, wit' Thrall and his shamans, an' I hear dem talk to da water like it be an old friend. I wanted dat. So I learn, an' I keep learnin'." },
+      },
+      choices = {
+        { text = "Do you still honor the loa?", next = "je_ri_loa" },
+        { text = "Was it hard, learning the orcs' way?", next = "je_ri_hard" },
+        { text = "Your people's old ways should come first.", next = "je_ri_old", fx = { align = { order = 1 } } },
+        { text = "Good. Take the best of every people's wisdom.", next = "je_ri_best", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    je_ri_loa = {
+      lines = {
+        { id = "jerl_default", text = "Every mornin', mon. Da loa an' da elements, dey not enemies. Da loa be old spirits wit' names. Da elements be older still, an' dey don't need names. I leave a little rum for both, an' nobody complain yet." },
+      },
+      choices = {
+        { text = "Smart way to keep the peace.", next = "BACK", reply = "Peace be cheap when it only cost a little rum, mon.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    je_ri_hard = {
+      lines = {
+        { id = "jerh_default", text = "Da orcs, dey teach by shoutin'. Da water, she teach by drownin' you if you don't listen. I be wet for a whole year before she answer me. But when she did, mon, it be worth every soakin'." },
+      },
+      choices = {
+        { text = "That's dedication.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    je_ri_old = {
+      lines = {
+        { id = "jero_default", text = "Vol'jin say da same, sometimes, an' he be right dat a troll should not forget who he be. But da Echo Isles teach me to listen to da spirits, an' da Ring teach me to listen better. Both be my way now." },
+      },
+      choices = {
+        { text = "That's fair.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    je_ri_best = {
+      lines = {
+        { id = "jerb_default", narr = "He laughs, a deep, warm sound.", text = "Now you talk like da Ring, mon! Orc, tauren, troll, all of us listen to da same spirits wit' different ears. If you ever want to walk dis road, come find me by da water." },
+      },
+      choices = {
+        { text = "I might, someday.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     ring = {
       lines = { { id = "ri_default", text = "We be shamans of many peoples, orc and troll and tauren, who keep da balance between da elements and da world. We don't fight for any warchief, only for da earth and sea and sky, and some in Orgrimmar think dat strange." } },
       choices = {
