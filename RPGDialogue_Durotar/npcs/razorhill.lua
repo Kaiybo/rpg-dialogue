@@ -168,6 +168,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Kul Tiras", min = 30 } }, text = "The Kul Tiras marines at Tiragarde Keep are short of men, my scouts tell me, and I know who to thank for it. Keep pressing them, and they'll be sailing home before winter." },
       },
       choices = {
+        { text = "Why did the orcs settle such a harsh land?", next = "gt_land" },
         { text = "What do you make of humans, Commander?", next = "hu_view" },
         { text = "Where does Razor Hill need a priest most, Commander?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "The spirits could help guard Razor Hill, Commander.", next = "xhsham", when = { class = "SHAMAN" } },
@@ -188,6 +189,54 @@ P:NPC {
       again = {
         { id = "h_again", text = "What else? Make it a report, not a story; deeds speak louder here." },
         { id = "h_again2", text = "Go on. The next runner from Sen'jin is due, and you have until he arrives." },
+      },
+    },
+    gt_land = {
+      lines = {
+        { id = "gtl_default", narr = "He scoops up a handful of red dirt and lets it run through his fingers.", text = "Because nobody else wanted it. The Warchief named it Durotar, for his father, and said a land this hard would keep us hard. No soft valleys to make us lazy, no rich fields to make our neighbours jealous. Just rock, scorpids, and the sea." },
+      },
+      choices = {
+        { text = "Was Thrall right?", next = "gt_la_right" },
+        { text = "What grows here, then?", next = "gt_la_grow" },
+        { text = "A people should earn their land, not take it.", next = "gt_la_earn", fx = { align = { honor = 1 } } },
+        { text = "The Horde should take the greener lands by force.", next = "gt_la_take", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gt_la_right = {
+      lines = {
+        { id = "gtlr_default", text = "He usually is, curse him. My grunts grumble about the heat every summer, and every summer they grow tougher. The young ones born here have never known a camp or a cage. They only know this red earth, and they love it." },
+      },
+      choices = {
+        { text = "That's worth a lot.", next = "BACK", reply = "It's worth everything. Now get back to work.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gt_la_grow = {
+      lines = {
+        { id = "gtlg_default", text = "Not much without sweat. Some grain in the valleys, cactus apples, and whatever the trolls coax out of the Echo Isles. We trade with the tauren for the rest. Hunger is a good teacher, if you survive the lessons." },
+      },
+      choices = {
+        { text = "Hard lessons.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gt_la_earn = {
+      lines = {
+        { id = "gtle_default", narr = "He grunts in approval.", text = "Aye. We took enough land that wasn't ours in the old days, and look where it got us. Pens and chains. This land we built with our own hands. Nobody will ever say we stole it." },
+      },
+      choices = {
+        { text = "That's something to be proud of.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gt_la_take = {
+      lines = {
+        { id = "gtlt_default", text = "The old Horde would have agreed with you, and we all know how that ended. The Warchief says we fight to defend, not to conquer. Until he says otherwise, Razor Hill holds what it has." },
+      },
+      choices = {
+        { text = "Understood.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warrior = {
