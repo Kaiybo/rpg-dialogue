@@ -15,6 +15,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - Jaina Proudmoore remembers her apprenticeship under Archmage Antonidas.
 - Muln Earthfury explains the Earthen Ring.
 - Nathanos Blightcaller tells how a human became a ranger lord of Quel'Thalas.
+- Naralex explains why he went down into the Wailing Caverns.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
