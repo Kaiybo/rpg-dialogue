@@ -205,6 +205,7 @@ P:NPC {
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "Straight to the point, eh? That's all right, friend; half my guests talk that way after a long road, and the other half after a third ale." },
       },
       choices = {
+        { text = "You must see a lot of green adventurers come through.", next = "fa_green" },
         { text = { normal = "Maybell and Tommy Joe are safe, Farley. I saw to it.",
                  polite = "Maybell and Tommy Joe are safe, Mister Farley. I was glad to see to it.",
                  blunt = "Maybell and Tommy Joe are safe. I made sure of it." }, next = "dd_escape", when = { questDone = TODO_QUEST("The Escape") } },
@@ -267,6 +268,54 @@ P:NPC {
     },
 
     -- Rumors: local news, word from nearby, reactions to the player's own deeds.
+    fa_green = {
+      lines = {
+        { id = "fag_default", narr = "He laughs and sets a mug down in front of you without being asked.", text = "Every day, friend. They come down from Northshire Abbey with a rusty sword and a borrowed shirt, eat my stew like they've never seen meat, and ask where the dragons are. I point them at the kobolds in the Fargodeep Mine and tell them to come back alive." },
+      },
+      choices = {
+        { text = "Do they all come back?", next = "fa_gr_back" },
+        { text = "Any of them go on to be heroes?", next = "fa_gr_heroes" },
+        { text = "Better to warn them off before they get hurt.", next = "fa_gr_warn", fx = { align = { order = 1 } } },
+        { text = "Let them find their own way. That's how heroes are made.", next = "fa_gr_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    fa_gr_back = {
+      lines = {
+        { id = "fagb_default", text = "Most do, with a few new scars and a story twice as tall as the truth. Some don't. I keep a candle in the window for a week after any who go quiet. Hogger's taken more than one I liked." },
+      },
+      choices = {
+        { text = "That's a kind thing to do.", next = "BACK", reply = "It's an inn, friend. Lighting the way home is half the job.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fa_gr_heroes = {
+      lines = {
+        { id = "fagh_default", text = "A few. There was a lad who couldn't hold his ale to save his life, came back two years later in plate with a lion on the shield. He paid off his old tab with interest. I've still got the coin, nailed above the bar." },
+      },
+      choices = {
+        { text = "Maybe I'll be the next one.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fa_gr_warn = {
+      lines = {
+        { id = "fagw_default", text = "I try, believe me. But you can't talk a youngster out of a sword once they've got the itch. Best I can do is feed them well, point them at something small, and tell them where the priests are." },
+      },
+      choices = {
+        { text = "That's more than most would do.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    fa_gr_free = {
+      lines = {
+        { id = "fagf_default", narr = "He nods, wiping the bar.", text = "Aye, maybe so. My father said the same, the day I told him I'd rather pour ale than plough fields. Every hero needs a first fight, and every hero needs a warm meal after. I just do the meal." },
+      },
+      choices = {
+        { text = "And you do it well.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     rumors = {
       lines = {
         { id = "r_default", text = "It's been a quiet week, which in Goldshire means three fights, a lost cow and one bard we asked to leave." },
