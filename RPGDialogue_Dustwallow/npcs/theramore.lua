@@ -291,7 +291,7 @@ P:NPC {
     },
     jp_an_fate = {
       lines = {
-        { id = "jpaf_default", text = "Arthas killed him when the Scourge took Dalaran, and Kel'Thuzad was raised from his ashes. I was already gone west, as the prophet urged. I have never decided whether leaving was wisdom or cowardice." },
+        { id = "jpaf_default", text = "He died defending Dalaran when the Scourge summoned Archimonde into its streets, and the demon struck him down himself. I was already gone west, as the prophet urged. I have never decided whether leaving was wisdom or cowardice." },
       },
       choices = {
         { text = "It was wisdom. Theramore is proof.", next = "BACK", fx = { affinity = 1 } },
