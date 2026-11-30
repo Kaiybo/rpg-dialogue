@@ -17,6 +17,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - Nathanos Blightcaller tells how a human became a ranger lord of Quel'Thalas.
 - Naralex explains why he went down into the Wailing Caverns.
 - Celebras the Redeemed wonders what he will do once free of Maraudon.
+- Kaga Mistrunner tells where her family name comes from.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
