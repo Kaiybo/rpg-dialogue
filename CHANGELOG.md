@@ -24,6 +24,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - Lord Victor Nefarius sneers at the Dark Iron dwarves beneath Blackrock Spire.
 - Marrosis speaks of tending the dead of Hyjal.
 - Azuregos speaks of Malygos and his grieving flight.
+- Itharius grieves for the four green dragons gone wrong in the Dream.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.

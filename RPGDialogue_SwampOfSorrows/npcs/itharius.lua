@@ -79,6 +79,7 @@ P:NPC {
         { id = "h_again3", text = "Speak on, mortal. I am listening." },
       },
       choices = {
+        { text = "I've heard of green dragons attacking travelers.", next = "it_four" },
         { text = "What happened in the sunken temple?", next = "temple" },
         { text = "Who is Eranikus?", next = "eranikus", when = { any = { { questActive = TODO_QUEST("The Essence of Eranikus") }, { questDone = TODO_QUEST("The Essence of Eranikus") } } } },
         { text = "Why keep so many whelps here?", next = "whelps" },
@@ -89,6 +90,54 @@ P:NPC {
       },
     },
 
+    it_four = {
+      lines = {
+        { id = "itf_default", narr = "His borrowed face goes very still, and for a moment the swamp itself seems to hold its breath.", text = "Ysondre, Lethon, Emeriss and Taerar. Four of Ysera's most trusted, who went too deep into the Dream and came back wrong. Now they step out through the great trees of the world and lay waste to whatever stands near." },
+      },
+      choices = {
+        { text = "What happened to them in the Dream?", next = "it_fo_what" },
+        { text = "Can they be saved?", next = "it_fo_save" },
+        { text = "If they can't be healed, they must be killed.", next = "it_fo_kill", fx = { align = { light = -1 } } },
+        { text = "They were your kin. There must be another way.", next = "it_fo_mercy", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    it_fo_what = {
+      lines = {
+        { id = "itfw_default", text = "Something stirs in a corner of the Dream that none of us understand. It whispers, and it twists what it touches. They went to fight it, and it won. That is all I know, and I would give a great deal to know less." },
+      },
+      choices = {
+        { text = "That's a frightening thought.", next = "BACK", reply = "It is. Guard your sleep, mortal, and pray it never notices you.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    it_fo_save = {
+      lines = {
+        { id = "itfs_default", text = "I do not know. The Lady of the Dream has not said, and I will not guess where she has not spoken. Until then, the druids watch the great trees in Ashenvale, Feralas, Duskwood and the Hinterlands, and warn whoever will listen." },
+      },
+      choices = {
+        { text = "I'll keep away from those groves.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    it_fo_kill = {
+      lines = {
+        { id = "itfk_default", narr = "Something old and sorrowful flickers behind his eyes.", text = "You say it so easily. I flew beside Emeriss for more years than your kingdoms have stood. But you are not wrong, and if it must be done, I would rather it be done by someone who understood what was lost." },
+      },
+      choices = {
+        { text = "I'll remember that, if it comes to it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    it_fo_mercy = {
+      lines = {
+        { id = "itfm_default", text = "There may be. I have watched over Eranikus for an age in the hope of one. But hope is a slow cure, and the Nightmare is not patient." },
+      },
+      choices = {
+        { text = "Then don't stop hoping.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     temple = {
       lines = {
         { id = "te_default", text = "The Atal'ai trolls sank their temple calling on their blood god, and Ysera sent some of my kin to guard against his return. The guardians watched too long and too close, and they were twisted, and now they serve the madness they were sent to stop." },
