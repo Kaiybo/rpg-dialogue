@@ -1011,6 +1011,7 @@ P:NPC {
         { id = "h_again2", text = "The river is patient, and so am I. Ask." },
       },
       choices = {
+        { text = "What do the waters say of the war in Ashenvale?", next = "rs_war" },
         { text = "What is the Falfarren river like?", next = "yriv_falfarren" },
         { text = "Do you know my family, Elder?", next = "yriv_kin", when = { race = "NightElf" } },
         { text = "What does the festival mean to the kaldorei?", next = "festival" },
@@ -1019,6 +1020,54 @@ P:NPC {
         { text = "The Horde takes this forest's trees. Does that grieve you?", next = "trees", when = { faction = "Horde" } },
         { text = "Is there a song you remember from before the Sundering?", next = "w_song" },
         { text = "Elune-adore, Elder.", next = "END" },
+      },
+    },
+    rs_war = {
+      lines = {
+        { id = "rsw_default", narr = "She tilts her head, as if listening to a song only she can hear.", text = "They carry sawdust now, and blood, and the taste of smoke from the Warsong camps. The rivers do not choose sides, young one. They only remember. And they remember that before the orcs came with axes, our own people cut the trees for the Well's sake." },
+      },
+      choices = {
+        { text = "Your own people? When?", next = "rs_wa_own" },
+        { text = "Will the war ever end?", next = "rs_wa_end" },
+        { text = "Then let the forest be shared, if both sides can heal it.", next = "rs_wa_share", fx = { align = { honor = 1 } } },
+        { text = "The forest is the kaldorei's. Drive the orcs out.", next = "rs_wa_drive", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    rs_wa_own = {
+      lines = {
+        { id = "rswo_default", text = "Long ago, when Queen Azshara's court drew on the Well, and the forests near the capital were stripped to build their towers. The rivers ran grey for a hundred years. We forget, because it is easier to blame the orcs. The water does not forget." },
+      },
+      choices = {
+        { text = "That's a hard truth.", next = "BACK", reply = "The hard ones are the ones the water keeps longest.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    rs_wa_end = {
+      lines = {
+        { id = "rswe_default", text = "Wars end when the ones fighting them grow tired, or grow wise. I have seen the first many times and the second very rarely. But I keep listening. One day the rivers may carry something else." },
+      },
+      choices = {
+        { text = "I hope they do.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    rs_wa_share = {
+      lines = {
+        { id = "rsws_default", narr = "She smiles softly.", text = "A gentle thought, and a rare one in this forest. The Sentinels would not thank you for it, nor the Warsong. But the trees might, if they could speak as the water does." },
+      },
+      choices = {
+        { text = "Maybe one day they will.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    rs_wa_drive = {
+      lines = {
+        { id = "rswd_default", text = "Many of my people would agree, and I understand them. But I am old, and I have seen my people be both the axe and the tree. I will not tell you that one side is all darkness. The water would know I was lying." },
+      },
+      choices = {
+        { text = "Fair enough, Elder.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     festival = {
