@@ -105,6 +105,7 @@ P:NPC {
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "You needn't call me elder at every turn, {class}. I am an old grunt who made bad choices, and plain words suit me better than titles." },
       },
       choices = {
+        { text = "Did you know Orgrim Doomhammer?", next = "ei_orgrim" },
         { text = { normal = "I've died often enough. What did dying teach you?", polite = "I've died more than enough, elder. What did dying teach you?", blunt = "I keep dying. What did dying teach you?" }, next = "dd_deaths", when = { deaths = { min = 20 } } },
         { text = { normal = "You've spoken with someone close to me, Eitrigg.", polite = "I believe you've spoken with someone close to me, elder.", blunt = "You talked with someone close to me." }, next = "xalt_eitrigg", when = { alt = true } },
         { text = { normal = "You left the Horde? Why?", polite = "With respect, elder, why did you leave the Horde?", blunt = "Why did you leave the Horde?" }, next = "leaving" },
@@ -117,6 +118,54 @@ P:NPC {
         { text = { normal = "You must hate my kind, since I was human once.", polite = "With respect, elder, you must hate my kind, since I was human once.", blunt = "I was human once, so you must hate my kind." }, next = "forsaken", when = { race = "Scourge" } },
         { text = { normal = "I fought under Doomhammer too, Eitrigg, and then sat in the camps.", polite = "I fought under Doomhammer too, elder, and then sat in the camps.", blunt = "I fought under Doomhammer too, then rotted in the camps." }, next = "xorig_doom", when = { origin = "orc_doomhammer_veteran" } },
         { text = { normal = "I'll leave you to the Warchief.", polite = "I'll leave you to the Warchief, elder, and thank you.", blunt = "I'll be off, then." }, next = "END" },
+      },
+    },
+    ei_orgrim = {
+      lines = {
+        { id = "eio_default", narr = "The old orc leans on the haft of his axe and is quiet for a breath.", text = "I marched under him when he was still Blackhand's second, and I watched him put Blackhand in the ground and take the Horde. He was the best warchief the old Horde ever had, and the only one who ever looked ashamed of what we were becoming." },
+      },
+      choices = {
+        { text = "Why ashamed?", next = "ei_or_shame" },
+        { text = "How did he die?", next = "ei_or_death" },
+        { text = "He killed his chieftain. That's no kind of honor.", next = "ei_or_traitor", fx = { align = { honor = 1 } } },
+        { text = "Blackhand was a puppet. Orgrim did what had to be done.", next = "ei_or_needed", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ei_or_shame = {
+      lines = {
+        { id = "eios_default", text = "He knew what Gul'dan was. He knew what the warlocks were doing to us, and he hunted them where he could. But he still needed their magic to win, and he hated himself for it. I saw it in his eyes every time a death knight rode past." },
+      },
+      choices = {
+        { text = "That sounds like Thrall.", next = "BACK", reply = "Aye. Thrall carries that hammer for a reason, pup.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ei_or_death = {
+      lines = {
+        { id = "eiod_default", text = "He broke out of the humans' prison, found the boy Thrall, and marched with him to free the camps. A paladin's lance took him in the back during the fighting at one of the camps, and he died with his armor and hammer passed to his chieftain's son. I'd call that a good death, as they go." },
+      },
+      choices = {
+        { text = "A good death, then.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ei_or_traitor = {
+      lines = {
+        { id = "eiot_default", narr = "He snorts.", text = "Plenty said the same, back then. But Blackhand was Gul'dan's hound, and Orgrim knew it. Sometimes honor means killing the chieftain before he kills the clan. I've had years in the mountains to think on that." },
+      },
+      choices = {
+        { text = "Fair enough, old one.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ei_or_needed = {
+      lines = {
+        { id = "eion_default", text = "Hmph. You'd have fit in the old Horde, then. Maybe that's a compliment, maybe not. Orgrim would have said the same, then cursed himself for it later." },
+      },
+      choices = {
+        { text = "I'll take it as one.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     leaving = {
