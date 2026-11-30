@@ -2,8 +2,10 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
-## 1.62.0 (2026-11-30): Something Else to Say
+## 1.63.0 (2026-11-30): Old Names, New Tales
 - Back replies that named the speaker are whole sentences now.
+
+## 1.62.0 (2026-11-30): Something Else to Say
 - Back replies are whole sentences now; reply paging and warm/cold greetings for quest and service NPCs.
 
 ## 1.61.0 (2026-11-30): Promises Kept
