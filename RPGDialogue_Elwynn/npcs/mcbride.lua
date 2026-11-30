@@ -256,6 +256,7 @@ P:NPC {
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "You can save the bowing for the brothers, recruit. Tell me what you need and I'll tell you what I can spare." },
       },
       choices = {
+        { text = "How did you come to be marshal of Northshire?", next = "mb_post" },
         { text = { normal = "I found Rolf's men by the lake, Marshal. I'm sorry.",
                  polite = "I found Rolf's men by the lake, Marshal. I'm truly sorry, sir.",
                  blunt = "Rolf's men are dead by the lake. I'm sorry." }, next = "dd_rolf", when = { questDone = TODO_QUEST("Discover Rolf's Fate") } },
@@ -333,6 +334,54 @@ P:NPC {
       },
     },
 
+    mb_post = {
+      lines = {
+        { id = "mbp_default", narr = "He straightens a little, as soldiers do when asked about their service.", text = "Twenty years in the Stormwind army, most of them in Lordaeron during the Second War. When I came home, the Highlord offered me a command at the front or a valley full of recruits and monks. I took the valley. I'd had enough of fronts." },
+      },
+      choices = {
+        { text = "Do you ever regret it?", next = "mb_po_regret" },
+        { text = "What's the hardest part of the job?", next = "mb_po_hard" },
+        { text = "Training the young is as honorable as any war.", next = "mb_po_honor", fx = { align = { honor = 1 } } },
+        { text = "A soldier belongs at the front, not minding monks.", next = "mb_po_front", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mb_po_regret = {
+      lines = {
+        { id = "mbpr_default", text = "Some nights, when word comes from the north and I'm reading it from a desk instead of a saddle. Then the morning comes, and a recruit who couldn't lift a shield in spring brings me a kobold's candle. I don't regret it then." },
+      },
+      choices = {
+        { text = "That's a good morning.", next = "BACK", reply = "The best kind. Now go make me another one.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mb_po_hard = {
+      lines = {
+        { id = "mbph_default", text = "Writing the letters. Every recruit who leaves this valley is somebody's child, and not all of them come home. I write to every family myself. The Highlord says I don't have to. I say I do." },
+      },
+      choices = {
+        { text = "You do, Marshal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mb_po_honor = {
+      lines = {
+        { id = "mbpho_default", text = "I've come round to that view, though it took me years. Any fool can swing a sword. Teaching a farm lad when to hold it back, that's the hard part, and the part that keeps him alive." },
+      },
+      choices = {
+        { text = "Wise words, Marshal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mb_po_front = {
+      lines = {
+        { id = "mbpf_default", narr = "His jaw tightens, but his voice stays level.", text = "I've been to the front, recruit. I've buried more friends than you've met. Every soldier who walks out of this valley alive and able is a front I don't have to hold myself. Mind your tongue." },
+      },
+      choices = {
+        { text = "Yes, Marshal. My apologies.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     kobolds = {
       lines = {
         { id = "k_default", text = "Laugh if you like, but they've moved into Echo Ridge Mine and they come out bolder every week. I'd rather do my laughing after." },
