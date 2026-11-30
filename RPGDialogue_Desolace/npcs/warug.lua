@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The strong one comes back to Warug! Sit, and tell Warug how many Gelkis cried today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Warug sees you, outsider. Warug has not decided yet if you are strong or only lucky, so speak quickly." },
     { id = "g_hostile", when = { reputation = { faction = "Magram Clan Centaur", max = "neutral" } }, text = "Go away, outsider! Warug does not talk to weaklings; the Magram only kill them." },
     { id = "g_friend", when = { reputation = { faction = "Magram Clan Centaur", min = "friendly" } }, text = "The Gelkis cry when they hear your name! Come, strong one, and talk with Warug." },
     { id = "g_shaka", when = { questActive = TODO_QUEST("Khan Shaka") }, text = "Khan Shaka of the Gelkis still prays to his mother, Theradras. Go and see if she saves him." },

@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to Do'gol! Good, because Do'gol likes a strong arm that does not complain about the smell of the forge." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Do'gol is busy hitting metal, so you talk quick, and you talk loud." },
     { id = "o_jaina_dist", when = { gossip = { topic = "jaina", stance = "distrust" } }, text = "Krog says you do not trust the human lady Jaina. Do'gol does not trust her either, but Do'gol trusts a good shield, so you buy one, yes?" },
     { id = "g_default", text = "Do'gol is busy hitting metal, so you talk loud." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Black Shield") }, text = "You have the spider sacs? Do'gol is waiting, and the shield is waiting, and nobody likes waiting." },

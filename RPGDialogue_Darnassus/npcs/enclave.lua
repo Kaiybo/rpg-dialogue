@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you didn't step in the dirt! At last, someone who understands what I'm building here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the dirt, please. You stepped in it last time, and it took me all evening to sort that pile again." },
     { id = "g_dirt", text = "Mind where you step, please. That pile is sorted, and so is that one." },
     { id = "g_back", when = { metBefore = true }, text = "You again! At last, someone who listens. Don't step in the dirt." },
   },
@@ -263,6 +265,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you wiped your boots. That puts you ahead of most of my students, so come in and say what you need." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're standing in my light again. If there's something you want, say it; otherwise, step aside." },
     { id = "g_cold", text = "You're standing in my light. Was there something?" },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Young rogue. Wipe your boots; the last one tracked Ashenvale mud across my floor and swore he'd never been here." },
   },
@@ -496,6 +500,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, hunter, and your companion looks well. That tells me more about you than any boast could." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come to the Enclave again. Speak plainly, and see that your companion is cared for; I'll know if it isn't." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Welcome to the Cenarion Circle, hunter. Is your companion fed and well?" },
     { id = "g_other", text = "You've come to the Enclave. Speak plainly, and I'll answer plainly." },
     { id = "g_road20", when = { class = "HUNTER", minLevel = 20, maxLevel = 39 }, text = "There you are, with your companion fat and your quiver light. Sit down and tell me where the road has taken you, hunter." },
@@ -855,6 +861,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Cenarius bless you, friend, and this time I mean every word. Your hands have healed more than they've harmed, and I've noticed." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Cenarius bless you, I'll say, because I say it to everyone, but I'll not pretend the words come easily." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Cenarius bless you, I say to everyone, though the words stick today. The groves I heal were burned by the masters you bargain with." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "I've watched you come and go, and no grove has blackened behind you yet. Cenarius bless you, then, and I'll try to mean it." },
     { id = "g_cenarius", text = "The blessings of Cenarius be yours, {class}." },

@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Elder Crone has spoken well of you, which is a rare honour. Come, there is always more work for those she favours." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, outsider. The Elder Crone remembers what you have said at her fire, and I remember it too." },
     { id = "o_mag_distrust", when = { gossip = { topic = "magatha", stance = "distrust" } }, text = "I hear you told the sage on the lower rise that the Elder Crone is a viper. She hears these things too, outsider, and she has a long memory." },
     { id = "o_cairne_admire", when = { gossip = { topic = "cairne", stance = "admire" } }, text = "The Elder Crone tells me you sang Cairne Bloodhoof's praises at her own fire. That was bold of you, and not very wise." },
     { id = "g_hi", text = "The Elder Crone is occupied, but I speak for her in small matters. Is yours a small matter?" },
@@ -205,6 +207,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Good; I was just about to plant some seeds, and I'd rather have someone to talk to while I dig." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Father's busy and so am I, so if you've come for something, ask for it quickly." },
     { id = "o_ne_hate", when = { gossip = { topic = "night_elves", stance = "hate" } }, text = "Father says you've no love for the kaldorei. I'd keep that quiet in Moonglade, if I were you, because they remember everything for ten thousand years." },
     { id = "g_hi", text = "If you're here for my father, he's thinking, which could take until An'she sets. If you're here for seeds, I'm faster." },
     { id = "g_back", when = { metBefore = true }, text = "You again, good. Did anything you planted come up, or did the Earth Mother have other ideas?" },

@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, {class}, and you're one of the few I'd trust near my strongbox. That's high praise from me these days, believe it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If it's about the pay, the answer's no, and if it's about anything else, I'd still rather you made it quick." },
     { id = "g_tower", when = { ["not"] = { questDone = TODO_QUEST("Stolen Silver") } }, text = "If you've come about the pay, the answer's still no. If you've come about raptors, talk." },
     { id = "g_heads", when = { questActive = TODO_QUEST("Raptor Thieves") }, text = "Bring me twelve raptor heads, {class}. I want to look the thieves in the eye." },
     { id = "g_silver", when = { questActive = TODO_QUEST("Stolen Silver") }, text = "The Raptor Grounds, south of Ratchet. If the silver's anywhere, it's in a nest down there." },

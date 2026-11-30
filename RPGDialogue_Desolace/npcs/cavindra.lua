@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, it's really you! I never thought I'd be glad to see anyone in this cursed place again, but I am." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's only you. I'm sorry, but I've no strength left for strangers' moods, so please say what you must." },
     { id = "g_default", text = "This place... it's cursed. Please, don't go further without listening to me first." },
     { id = "g_active", when = { questActive = TODO_QUEST("Legends of Maraudon") }, text = "The rod lies beyond the orange crystals, and the diamond beyond the purple. Please hurry; he's still in there." },
     { id = "g_done", when = { questDone = TODO_QUEST("Legends of Maraudon") }, text = "I have woken from a nightmare that I thought would never end. Thank you, thank you, a hundred times." },

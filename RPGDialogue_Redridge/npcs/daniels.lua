@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who's back! Pull up a stool, friend, and I'll find something from the good shelf for you, if there's anything left." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "What'll it be? Don't say ale, because I'm nearly out, and I'm not saving the last of it for you." },
     { id = "g_bar", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") } }, text = "What'll it be? Don't say ale, because I'm nearly out of ale." },
     { id = "g_dry", when = { questActive = TODO_QUEST("Dry Times") }, text = "Any luck? Tell me there's a keg in that pack." },
     { id = "g_after", when = { questDone = TODO_QUEST("Dry Times") }, text = "My saviour! The good bottles are back on the shelf, thanks to you." },

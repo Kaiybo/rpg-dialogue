@@ -15,6 +15,8 @@ P:NPC {
     third = "{name} met Okothos Ironrager, the master armorsmith in Orgrimmar's Valley of Honor.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to my forge, and I am not sorry to see it. Stand by the quench and talk, {class}, while the metal rests." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I am mid-heat and I do not stop for those who have given me no reason to, so be quick about it." },
     { id = "g_default", text = "Stand clear of the quench, {class}. I am Okothos Ironrager, and I do not stop a heat to make talk." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Show me your hands, and I will know whether you have been working or only wandering." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "You have a smith's burns on your forearms. Good, because then you and I have something to speak about." },
@@ -169,6 +171,8 @@ P:NPC {
     third = "{name} met Ox of the Mithril Order, at the forge in the Valley of Honor.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The forge is warmer for your coming back, friend. Sit by the heat a while, and tell me of the metal you have worked since." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Order is patient, but its patience is not endless, {class}. Say your business and I will hear it." },
     { id = "g_default", text = "Be welcome at the forge, {class}. I am called Ox, and I speak here for the Mithril Order." },
     { id = "g_back", when = { metBefore = true }, text = "The winds have carried you back to this valley. Sit, if the heat does not trouble you." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "It is good to see another of the tribes among so much stone and iron. May the Earth Mother warm your path here." },
@@ -580,6 +584,8 @@ P:NPC {
     third = "{name} met Ug'thok, an apprentice blacksmith at Saru Steelfury's forge who dreams of axes.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back! Come and see, I made an axe yesterday that sings when you swing it, and I saved it to show you first." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand back from the anvil, because Ug'thok is swinging the big hammer, and today he does not much mind where it lands." },
     { id = "g_default", text = "Ho, {class}! Ug'thok, apprentice smith. Stand back a pace, because I am swinging the big hammer today." },
     { id = "g_back", when = { metBefore = true }, text = "You are back! Come and look at this edge, and tell me it is not the best you have seen." },
   },

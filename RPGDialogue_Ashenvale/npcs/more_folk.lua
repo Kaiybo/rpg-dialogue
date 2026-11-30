@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, thank the ancestors, you're the only one around here who's ever actually found those pages." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Unless you've found more pages, I've no time to talk; the Lumber Camp's going to have my hide as it is." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } }, text = "You! Have you seen any loose pages blowing about? Paper, with pictures of gears on it?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") }, metBefore = true }, text = "Back again. Tell me you've found more pages, because the Lumber Camp is going to have my hide." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Lost Pages") }, text = "Any pages yet? Every hour I sit here is an hour I'm not on duty." },
@@ -183,6 +185,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, friend, and I'm glad. Ruul speaks well of you, and so do I; sit, and rest a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. If you've no word of my brother, then I'd ask you to let me keep watching the trees." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") } }, text = "Have you seen my brother Ruul? He walked into the forest days ago and has not returned." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") }, metBefore = true }, text = "You've come back. Is there any word of Ruul?" },
     { id = "g_done", when = { questDone = TODO_QUEST("Freedom to Ruul") }, text = "My brother is safe because of you. The Earth Mother watched over you both, I think." },
@@ -508,6 +512,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still in one piece! I'm almost disappointed the Gulch hasn't had you yet, but mostly I'm glad, I promise." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Brave or bored, I can't tell, but if you're buying, buy, and if you're not, let the next volunteer through." },
     { id = "g_hello", text = "Another volunteer for the Gulch. Brave, or just bored?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. The Gulch hasn't had you yet." },
     { id = "g_done", when = { questDone = TODO_QUEST("Sentinel Basic Care Package") }, text = "Did you enjoy the care package? I packed it myself, mostly." },
@@ -653,6 +659,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you've brought talismans before, not tales. I'm glad to see you, warrior; the field needs you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. If you've talismans, give them, and if you've only tales, take them somewhere else." },
     { id = "g_hello", text = "Beyond this tunnel is a field of strife. Are you here to fight in it?" },
     { id = "g_back", when = { metBefore = true }, text = "You return. Bring me talismans, not tales." },
     { id = "g_done", when = { questDone = TODO_QUEST("Vanquish the Invaders!") }, text = "Your exploits in Warsong Gulch ring through Ashenvale. Well done." },
@@ -1162,6 +1170,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return to the Refuge, and I am glad of it; there are few I would trust with what I carry." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to Silverwind. Say what you have come to say, and know that I have not yet decided whether to trust you." },
     { id = "g_hello", text = "Ishnu-alah. You have come to the Refuge by the lake road, and you look as though you can keep a confidence." },
     { id = "g_back", when = { metBefore = true }, text = "You return to Silverwind. Tell me you bring word, and not only weariness." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Howling Vale") }, text = "The Howling Vale lies to the north-east, past Raynewood. Have you been yet?" },
@@ -1355,6 +1365,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and by the same road, but this time I'm glad of it. Welcome back to Maestra's Post, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hold there. You again, and I've counted you every time you've passed, so state your business and move on." },
     { id = "g_hello", text = "Hold there a moment. State where you have come from, and then you may pass or stay as you please." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and by the same road. You are becoming a habit, traveler." },
     { id = "g_done", when = { questDone = TODO_QUEST("One Shot. One Kill.") }, text = "Aynasha is back on her feet and complaining about the bandages, which is how I know she is mending. You have my thanks for that." },
@@ -1521,6 +1533,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, friend! The Light must be smiling on us, because I was just thinking I could use a good companion on the road." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. The cart's still here, and so am I, though I'll admit I'd hoped for someone else to come along." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Supplies to Auberdine") } }, text = "Well met, friend! You've the look of someone who can handle a weapon, and I'm in sore need of one who can." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. The cart's still here and so am I, as you see." },
     { id = "g_active", when = { questActive = TODO_QUEST("Supplies to Auberdine") }, text = "Stay close on the road, and watch the trees. They've a habit of coming at us in threes." },
@@ -1696,6 +1710,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's back, my favourite customer! Pull up a crate, pal, and let's talk business; you always bring somethin' worth invoicing." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Business is business, pal, so if you're buyin', buy, and if you're not, you're blockin' my stock." },
     { id = "g_hello", text = "Hey, hey, a customer! Or a courier, I'm not fussy, pal, I've got work for both." },
     { id = "g_back", when = { metBefore = true }, text = "Look who's back! Tell me you brought me somethin' I can put on an invoice." },
     { id = "g_active", when = { questActive = TODO_QUEST("Satyr Horns") }, text = "Horns, friend, sixteen of 'em, and try to keep 'em in one piece. A chipped horn's a discounted horn." },
@@ -4856,6 +4872,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Good; you're one of the few who comes back to this post twice, and that's worth more to me than a hundred promises." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak quickly. I've a map with too many elves on it, and you're standing in my light again." },
     { id = "g_hello", text = "Speak quickly. I have a map with too many elves on it and not enough orcs, and you are standing in my light." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good. I can use anyone who comes back to this post twice." },
     { id = "g_active", when = { questActive = TODO_QUEST("Torek's Assault") }, text = "You are meant to be with Torek. If he has gone ahead without you, catch him up. He is brave enough for six orcs, and he counts about as well as one." },
@@ -5036,6 +5054,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It is you! Oh, I am so glad, friend; Therylune speaks of you every time she sends a wisp, and I could not be more grateful." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It is you again. I am too worried today for much talk, so please, say what you need quickly." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, text = "Oh! A traveller. Have you come down from Darkshore, by any chance? My sister went wandering that way, and she has not come home." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") }, metBefore = true }, text = "It is you again! Have you any news from the north? No, I can see that you have not, or you would be saying it." },
     { id = "g_active", when = { questActive = TODO_QUEST("Therylune's Escape") }, text = "You have seen her? You are with her? Then why are you here? Oh, please do not leave her alone among those dreadful people!" },

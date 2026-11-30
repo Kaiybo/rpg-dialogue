@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I remember you. The others never remember a face, but yours is one I'm glad to keep." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. I remember you, though I wish I didn't, because some memories are a burden I'd rather not carry." },
     { id = "g_default", text = "You can see me? Then you've come a long way, and through a great deal of darkness." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. The others never remember a face, but I do." },
     { id = "g_painting", when = { questActive = TODO_QUEST("Of Love and Family") }, text = "The Scarlet Bastion, behind the painting of our twin moons. Chip gently; it is my master work underneath." },
@@ -702,6 +704,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, and kept your word. A magistrate learns to value that above all else, and I value you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. A magistrate learns to distrust those who promise much, and I have learned to distrust you." },
     { id = "g_default", text = "Some were spared the anguish that memories provide. I was not, and so I have had time to think." },
     { id = "g_back", when = { metBefore = true }, text = "You have returned. Good. A magistrate learns to distrust those who promise and are not seen again." },
     { id = "g_keepsake", when = { questActive = TODO_QUEST("The Human, Ras Frostwhisper") }, text = "A keepsake of remembrance is a rare find, {class}. Have you been to Stromgarde?" },

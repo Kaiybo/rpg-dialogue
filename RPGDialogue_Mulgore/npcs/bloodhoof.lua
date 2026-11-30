@@ -595,6 +595,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The spirits stir gladly when you come, young one, and so do I. Sit in the lodge a while and let them know you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back to the spirit lodge. The spirits are restless at your step today, so speak softly and keep your business short." },
     { id = "g_spirit", text = "Peace, young one. Baine tends the village in this world. I tend it in the other." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back to the spirit lodge. The spirits remember your step." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, young one, and the spirits noticed your absence before I did. They are quieter now that your step is back on the plain." },
@@ -780,6 +782,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend! My knees told me good weather was coming, and here you are to prove them right for once." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, stand upwind if you'd be so kind, and say what you need, because an old herder's patience is thinner than it was." },
     { id = "g_prej", when = { prejudiced = true }, text = "Ah, one of the Forsaken. Forgive an old herder if he stands upwind of you; my people believe the dead should rest in the Earth Mother's arms, and seeing you walk about troubles the part of me that was taught it." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "It's good to see you, friend, and I mean it more than I did the first time. Whatever you are, you've the manners of the living, and that's more than I can say for some of the living." },
     { id = "g_plains", text = "Watch the sky over Mulgore for a while, the way the hawks do, and you'll see how many swoops there are this year." },
@@ -979,6 +983,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back with the rain, friend. Good; the tracks are fresh, and I'd rather hunt with you than with anyone else." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. The tracks are fresh, but I'll not share them with someone who'd spoil the hunt with careless feet." },
     { id = "g_rain", text = "Rain's coming; I can smell it on the wind. It's good for the grass, and bad for tracking." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the rain has come and gone a few times while you were gone. The tracks are fresh now, if you've a mind to hunt." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown stronger since we last spoke, and you walk like a hunter now instead of a calf. Perhaps one day you'll see that hide before I do." },
@@ -1184,6 +1190,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, friend, and I'm glad of it. The wells are still sick, but with your help they may yet be clean again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you've no news of the wells, then let me tend them; they need me more than you do." },
     { id = "o_peace_peace", when = { gossip = { topic = "peace", stance = "peace" } }, text = "I hear you told young Baine the peace is worth keeping. Peace is a fine thing until the wells run dry, traveller, so keep your spear sharp anyway." },
     { id = "g_wells", text = "Forgive me, my mind is on the wells. It's always on the wells lately, for the Earth Mother's water is sick." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Tell me the water runs clean somewhere, please." },
@@ -1380,6 +1388,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, it's good to see you, friend; Kyle's been better behaved since you helped, at least for a day or two." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, unless you've seen Kyle, I'd best go on looking for him, because he's run off again." },
     { id = "g_kyle", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") } }, text = "Oh! Hello, traveler, you haven't seen a dog, have you? He's brown and scruffy, and he never sits still, and he stole a whole fish off Kauth's rack last week." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Kyle's Gone Missing!") }, metBefore = true }, text = "You're back! Have you seen any sign of him, any at all?" },
     { id = "g_after", when = { questDone = TODO_QUEST("Kyle's Gone Missing!") },
@@ -1821,6 +1831,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! The fire is lit and there's room by it, friend, so sit and tell me where the road has taken you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my fire, are you? Well, sit if you must, but don't expect me to share my stories with you this time." },
     { id = "g_fire", text = "Earth Mother's blessing, traveler. Come and sit; the fire is big enough for two." },
     { id = "g_back", when = { metBefore = true }, text = "Back at my fire, are you? Good. Sit, and tell me where the road took you." },
   },

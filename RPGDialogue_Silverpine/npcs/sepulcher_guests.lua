@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. The roots under the Sepulcher grow a little easier when you walk here, and so do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Walk softly here, and speak softly too, because the roots are tired, and so, today, am I." },
     { id = "g_default", text = "Walk softly here, friend. The roots under the Sepulcher are older than its stones, and they are very tired." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "Earth Mother keep you, child of the plains. It does my heart good to hear hooves on this soil that aren't my own." },
     { id = "g_shell", when = { questActive = TODO_QUEST("Mura Runetotem") }, text = "You carry something from Tonga Runetotem at the Crossroads, I think. I can feel it from here, like warmth from a banked fire." },
@@ -229,6 +231,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, hello, my dear friend! Nothing for you in the satchel today, sadly, but I'm always delighted to see your face." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again. Nothing for you today, and nothing worth looking at, I promise, so do stop watching me like that." },
     { id = "g_default", text = "Hello, hello! Nothing for you today, I'm afraid, unless you're expecting a letter, and you don't look like someone who expects letters." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of the light-fingered sort. Keep your hands where I can admire them, friend, there's a dear." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Deathstalkers") }, text = "You've been watching me since you came in. I'm very dull, I promise you, and so is everything I carry." },

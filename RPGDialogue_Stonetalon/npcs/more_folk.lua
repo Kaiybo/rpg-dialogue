@@ -17,6 +17,8 @@ P:NPC {
     third = "{name} met Braug Dimspirit, the shaman by the Talondeep Path who gives the Test of Lore.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to my fire, and you've learned something since, I see. Sit, and let us see how much more you can carry." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Few come back to the mouth of the Talondeep Path, and fewer come back wiser, as you have not." },
     { id = "g_hi", text = "You stand at the mouth of the Talondeep Path. Few come here without a reason, so tell me yours." },
     { id = "g_back", when = { metBefore = true }, text = "You return to my fire. Sit, and let us see what you have learned since." },
     { id = "g_lore1", when = { questActive = TODO_QUEST("Test of Lore") }, text = "Dorn sent you. Now you stand before Braug, and your easy tests are behind you." },

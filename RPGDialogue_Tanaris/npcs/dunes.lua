@@ -10,6 +10,8 @@ P:NPC {
     third = "{name} met Prospector Ironboot at Steamwheedle Port in Tanaris.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' by my beard, I'm glad o' it! Shake the sand off an' come sit, friend, for I've a tale tae tell ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Shake the sand off yer boots, an' keep yer hands off my maps while ye're at it." },
     { id = "g_main", text = "Well met, friend! Shake the sand off yer boots before ye come any closer." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? The desert didn't swallow ye, then, and by my beard I'm glad of it." },
   },
@@ -218,6 +220,8 @@ P:NPC {
     third = "{name} met Tooga, a wandering turtle in the deserts of Tanaris.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Tooga sees you again! Tooga is very happy, and Tooga will walk a little faster now that you are here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Tooga sees you. Tooga is not sure you are kind to Tooga anymore, so Tooga will stay in his shell a while." },
     { id = "g_main", text = "Tooga sees you! Tooga is lost, and very hot, and very slow." },
     { id = "g_back", when = { metBefore = true }, text = "Tooga remembers you. You are kind to Tooga." },
   },
@@ -381,6 +385,8 @@ P:NPC {
     third = "{name} met Curgle Cranklehop, a gnome in Gadgetzan.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're back, how wonderful! I've finished three new experiments and I've been dying to tell somebody about them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. I'm rather in the middle of some science, so please don't stand in front of the scorpions." },
     { id = "g_main", text = "Oh! A visitor, how wonderful. Do you have a moment for some science? Five minutes, say, or seven if the scorpids cooperate?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I've been thinking about what we discussed, and I've revised my estimate by at least twelve percent." },
   },

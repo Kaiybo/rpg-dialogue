@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walk softly on the hill again, {class}. The names beneath these stones would thank you, if they could, and so I'll thank you for them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned to the graves. Walk softly, as you should have before, and say what you've come to say." },
     { id = "g_rocks", text = "Walk softly here, {class}. Every stone on this hill has a name beneath it." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Sacred Burial") }, text = "The Bristleback are among the graves still. Drive them off, and quickly." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Sacred Burial") }, text = "The hill is quiet again, as it should be. The honored dead thank you, and so do I." },

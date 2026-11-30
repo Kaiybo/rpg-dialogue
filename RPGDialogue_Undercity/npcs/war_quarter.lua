@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back to the candles, and I am glad of it. Sit, if you like; I've kept a little peace aside for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll hear you, as I hear everyone who comes to the candles, but I'll keep my peace for those who've earned it." },
     { id = "g_default", text = "Be at peace while you're here. It's in short supply in this city, so I keep a little of it by me." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back to the candles. Most people who do have something heavier on them than they let on." },
     { id = "g_sister", when = { class = "PRIEST", gender = "female", race = "Scourge" }, text = "Sister. Come in, and tell me whether the Light still finds you, out there in the dark." },

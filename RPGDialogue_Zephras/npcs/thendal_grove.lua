@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and the stones seem calmer for it. I'm glad to see you, truly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Stay clear of the stones, please, and tell me quickly what you need." },
     { id = "g_default", text = "Careful near the stones. The winds here are neither kind nor gentle any more." },
     { id = "g_rorian", when = { questActive = TODO_QUEST("Elemental Unrest") }, text = "Rorian sent you? Good. I could use another pair of hands." },
     { id = "g_agit", when = { questActive = TODO_QUEST("Agitators") }, text = "Is it done? The winds are still restless; I can feel them." },
@@ -238,6 +240,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gale's greetings, and welcome back! You're the only one who's ever made the pest problem feel smaller." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Pests everywhere, and now you again. What is it you want this time?" },
     { id = "g_default", text = "Pests, everywhere pests, riding every draught through the grove. Gale's greetings, and what can I do for you?" },
     { id = "g_infest", when = { questActive = TODO_QUEST("Infestation Investigation") }, text = "The cirrusflies are breeding at the eastern end of the grove. Don't let the swarm grow, and don't let them land on you." },
     { id = "g_queen", when = { questActive = TODO_QUEST("The Cirrusfly Queen") }, text = "Watch the big ones around the queen. The bigger they are, the meaner they get." },
@@ -420,6 +424,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Winds be with you, and welcome back! The Rangers are glad to see you, and I'm gladder than most." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Keep clear of the southwest paths, and tell me what you need." },
     { id = "g_default", text = "Keep clear of the southwest paths if you can. The ursera are restless, and the winds carry our scent straight to their den." },
     { id = "g_active", when = { questActive = TODO_QUEST("Aggressive Encroachment") }, text = "Cull the scrawny ursera outside the den, and bring me their claws." },
     { id = "g_done", when = { questDone = TODO_QUEST("Aggressive Encroachment") }, text = "The Rangers of the Grove are in your debt, and I mean that as surely as I mean the winds be with you." },
@@ -611,6 +617,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Winds be with you, and welcome back! You always seem to turn up with a pocket full of good fortune." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've no windstones for me, I'm afraid I've no time, with the pylons as they are." },
     { id = "g_default", text = "Hello there, and winds be with you! Have you seen any blue crystals lying about?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Harvesting Windstones") }, text = "The raw windstones are all over the grove; you can't miss them, they glow." },
     { id = "g_done", when = { questDone = TODO_QUEST("Harvesting Windstones") }, text = "Thank you again for those stones. Every one matters now, with the pylons failing and the isle's magic thinning year by year." },

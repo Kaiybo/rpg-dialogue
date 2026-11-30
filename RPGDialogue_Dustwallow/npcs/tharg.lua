@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The brave one is back! Tharg is happy, so come sit by Tharg, and Tharg will try not to fall asleep." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Tharg sees you again. Tharg does not get up for you, and Tharg is not sorry, so say what you want." },
     { id = "g_default", text = "Tharg see you, and Tharg not get up, because Tharg's knees are older than Tharg is." },
     { id = "g_active", when = { questActive = TODO_QUEST("Army of the Black Dragon") }, text = "The Firemane, the black dragon's army, still walk in Tharg's old village, so you go and make fewer of them." },
     { id = "g_done", when = { questDone = TODO_QUEST("Army of the Black Dragon") }, text = "The brave one comes back! Sit by Tharg, because Tharg likes you better than most of Brackenwall." },

@@ -662,6 +662,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met, and welcome back! The kind word's still free, friend, and today I've two of them for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Leather and repairs I'll do, but I'm afraid I'm short of kind words today." },
     { id = "g_shop", text = "Well met! Leather, repairs, or a kind word? The kind word's free, but mind the mould on the straps; it grows overnight in this damp." },
   },
 
@@ -1565,6 +1567,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My friend, you're back! Did you bring rocks? Please say you brought rocks, because I have buyers waiting." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Rocks or nothing, my friend, because I've no time for empty hands today." },
     { id = "g_ore", text = "You look like somebody who can carry rocks, my friend: valuable rocks, mysterious rocks, rocks I can sell to a dwarf for twice what they're worth!" },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, my friend! Did you bring rocks? A friend who comes back after that long usually brings rocks, or at least I like to think so, and I've already set the price." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is you talked somebody in camp into believin' something they shouldn't have, and I have to say I'm impressed! Never on me, of course, because I'm a goblin, and we invented that trick and we hold the patent." },

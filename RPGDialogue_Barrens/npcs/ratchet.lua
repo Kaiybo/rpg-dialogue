@@ -672,6 +672,8 @@ P:NPC {
     third = "{name} met Sputtervalve, a fretful goblin tinker in Ratchet.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, that's wonderful, I've got three new things that might work, two that probably won't, and one that's on fire, pal, so come and see." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. Well, the workshop's open, I suppose, but keep your hands off the samophlange, please, because I've had enough trouble this week." },
     { id = "g_rep1", when = { rep = { faction = "Ratchet", min = "Honored" } }, text = "The whole port's talking about you, and for once it's good talk. What can I do for you?" },
     { id = "g_hi", text = "Oh! A customer, or a helper, or maybe both, which would be best of all, pal, because a helper who pays is the rarest part in any workshop." },
   },
@@ -826,6 +828,8 @@ P:NPC {
     third = "{name} met Mebok Mizzyrix, a goblin peddler of tonics in Ratchet.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite customer! Step right up, friend, because I've a new bottle you'll love, and I'll not even tell you what's in it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, my bottles are for sale like always, but don't come complaining to me if they disagree with you." },
     { id = "g_hi", text = "Step right up, friend, step right up, because Mebok Mizzyrix has exactly what you need, even if you don't know it yet, and the price is a steal, mostly for me." },
   },
   notice = {
@@ -1007,6 +1011,8 @@ P:NPC {
     third = "{name} met Wharfmaster Dizzywig, who runs Ratchet's docks.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite friend of the docks! Your crates are always first off the boat, pal, and I make sure of that personally." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Your crate'll come off the boat when it comes off the boat, pal, and standing over me won't make it any faster." },
     { id = "g_rep1", when = { rep = { faction = "Ratchet", min = "Friendly" } }, text = "Good to see a friend of the docks. I'll make sure your crate doesn't end up in the harbour." },
     { id = "g_hu_human", when = { race = "Human" }, priority = 5,
       text = "A human on my wharf! Lemme guess, pal: your ship's got a hole, your captain's got a grudge, and nobody's got the mooring fee." },

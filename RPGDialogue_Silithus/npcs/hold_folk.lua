@@ -10,6 +10,8 @@ P:NPC {
     third = "{name} met Noggle Ficklespragg, a poisoned goblin at Cenarion Hold in Silithus.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, buddy! I feel a little less like death already, and I'm sure it's not just the antidote." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh, you again. Keep your voice down, buddy, my head's still poundin' and you're not helpin'." },
     { id = "g_main", text = "Ugh, another visitor. Unless you've got an antidote to sell, buddy, keep your voice down, because my head's charging me interest." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, buddy! Tell me you've brought somethin' that'll make me feel less like death, and tell me it's cheap." },
   },
@@ -170,6 +172,8 @@ P:NPC {
     third = "{name} met Jonathan the Revelator, a doomsayer at Cenarion Hold in Silithus.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, my friend, and the end is no closer for it! Come, listen, for you at least have ears to hear the truth." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return again, unbeliever! The bugs are under your feet, and you still won't listen, will you?" },
     { id = "g_main", text = "Hear me, traveler! The end draws near, and the bugs are already under your feet, so stop scratching and listen!" },
     { id = "g_back", when = { metBefore = true }, text = "You return! Have you come to hear the truth at last?" },
   },
@@ -340,6 +344,8 @@ P:NPC {
     third = "{name} met Krug Skullsplit, a Horde war-effort commander at Cenarion Hold.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you still carry your axe like a warrior. Good; the Horde needs more like you out here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Speak quickly, because the Horde has a war to prepare and I have little patience for talk." },
     { id = "g_main", text = "Lok'tar, warrior! Speak quickly; the Horde has a war to prepare." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Good, the Horde needs every blade, and half of mine are on their backs with the runs from bad oasis water, which is no death for an orc." },
   },
@@ -522,6 +528,8 @@ P:NPC {
     third = "{name} met Merok Longstride, an Alliance war-effort commander at Cenarion Hold.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again, friend! You're one of the few hands out here I'd trust with the front lines." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind where you sit, and mind your business, because I've a front line to keep." },
     { id = "g_main", text = "Well met, friend. You've come to the front lines, then, so mind where you sit; the scorpids got into the latrine trench again." },
     { id = "g_back", when = { metBefore = true }, text = "Good to see you again. The Alliance needs every hand it can get, and my last two went home with sunstroke and a scorpid in the boot." },
   },

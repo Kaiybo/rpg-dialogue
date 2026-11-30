@@ -610,6 +610,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, friend. Ye've been a help tae me an' tae Henze both, an' I'm glad tae see ye at the altar." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I've a friend tae worry about an' nae time for ye, so make it quick an' dinnae make me worry about ye too." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I know that stink, an' it's no' incense. Get away from the altar before I drag ye from it by the collar." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Henze nearly went into the dark for good, an' I'll no' have yer kind bringin' more o' it in here. Say what ye want an' be quick." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've kept yer filth out o' this hall every time ye came. Pray, if ye like, but I'm still watchin'." },
@@ -819,6 +821,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, love! Sit down a moment and have something to eat, for you're always welcome here, even when I'm rushed." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm in a hurry, as always, and thirty children won't wait for anyone, so be quick, if you please." },
     { id = "g_busy", text = "Sorry, love, I'm in a hurry, as always; children don't wait." },
     { id = "g_tome", when = { questActive = TODO_QUEST("The Tome of Divinity") }, text = "Did Duthorian send you? He does that, bless him." },
   },
@@ -1225,6 +1229,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come, stand where the light falls. You have kept faith with what I taught you, and I see it plainly on your face." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand in the light and let me see you, for I am not certain the Light sees you as clearly as it once did." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Come. Stand where the light from the windows falls. I like to see who I'm teaching." },
     { id = "g_other", when = { ["not"] = { class = "PRIEST" } }, text = "Do not turn your back on the Light, friend. It notices who keeps facing it." },
   },
@@ -2032,6 +2038,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've done the Light's work, and the Crusade remembers it. Come down, friend, for I've few enough allies in this city." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll speak with you because the Cathedral asks it of me, but I've seen your conduct and I don't trust it." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "In Lordaeron we'd have put you to the torch, and the Crusade would have sung while you burned. Speak quickly, and pray Stormwind stays soft." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Legion's craft brought the plague down on my homeland, and you carry it like a purse. I'll not soil my hands on you here." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done the Light's work despite yourself, and the Crusade notes such things. Don't mistake that for forgiveness." },

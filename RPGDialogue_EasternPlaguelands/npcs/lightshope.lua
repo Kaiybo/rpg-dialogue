@@ -497,6 +497,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, and the Light kept you, as I prayed it would. Sit, friend, and don't mind my face." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. Don't be alarmed by my face, and don't expect much warmth from it either." },
     { id = "g_hello", text = "Don't be alarmed by my face. The Light still hears me, whatever I've become." },
     { id = "g_xchapel", when = { origin = "forsaken_chapel_priest" }, text = "You preached in Lordaeron's chapels too, and the Light still answers you, though it hurts. It hurts me as well, friend, and I've come to think the hurting is how it tells us it's still there." },
     { id = "g_away", when = { away = 14 }, text = "You've returned after {away} away, and the Light kept you, as I prayed it would. Sit, and don't mind my face." },

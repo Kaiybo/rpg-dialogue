@@ -656,6 +656,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Well, I suppose you're the one person here I don't mind seeing, so come sit." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "What is it now? I'm busy, and you're not making it easier." },
     { id = "g_default", text = "What is it? Can't you see I'm busy?" },
     { id = "g_drink", text = "If you're going to stand there, stand there with a drink for me." },
   },
@@ -958,6 +960,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite pal's back! You're first in line for the next fight, buddy, ground floor and best seat." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. No fights today, pal, and no special favours for you when there are." },
     { id = "g_default", text = "No fights today, pal, but soon, very soon, and you can get in on the ground floor!" },
   },
 
@@ -1124,6 +1128,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite diner! Table for one, buddy, the best one by the window, and the chowder's on the boil." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you, buddy. Boar or fish, same as always, and don't complain about the chowder." },
     { id = "g_default", text = "Table for one, buddy? Every table's for one, since nobody eats here in pairs, and the chowder's only got the one bone in it this week, which I'm calling a special." },
     { id = "g_menu", text = "It's boar or fish, buddy, same as yesterday, same as forever, and same price, so at least it's consistent.", when = { ["not"] = { questDone = TODO_QUEST("A Taste of the Sea") } } },
   },
@@ -1329,6 +1335,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, matey, ye're back! *hic* Pull up a crate, the crate's free, and so's the good cheer for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. *hic* The crate's free, but the rum ain't, and neither's my good humour today." },
     { id = "g_default", text = "Ahoy, matey! *hic* Pull up a crate, and the crate's free, which is more than I can say for the rum." },
   },
 

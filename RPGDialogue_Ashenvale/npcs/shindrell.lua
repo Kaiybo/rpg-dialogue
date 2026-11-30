@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to Astranaar, friend. The naga are fewer and the Sentinels speak well of you, and I am glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Ashenvale has troubles enough without more, so state your business and keep to the paths." },
     { id = "g_hello", text = "Welcome to Astranaar. Ashenvale is still beautiful, but it is not the peaceful place it once was." },
     { id = "g_zoram", when = { questActive = TODO_QUEST("The Zoram Strand") }, text = "The naga on the Zoram Strand grow bolder every week. Thin them, and bring me proof." },
     { id = "g_venom", when = { questActive = TODO_QUEST("Pridewings of Stonetalon") }, text = "The pridewings nest around Mirkfallon Lake in Stonetalon. Every venom sac you take is one less for an orc's blade." },

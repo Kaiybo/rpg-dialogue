@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's you, an' welcome back. I was rough wi' ye once, but ye've more than earned a kind word from me since." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aye, what? I'm busy, an' if Malin sent ye, ye can wait yer turn, same as last time, an' the time before that." },
     { id = "g_default", text = "Aye, what? I'm busy, an' if Malin sent ye, ye can still wait yer turn." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. I was rough wi' ye last time, an' I'll own it, so let's start again." },
     { id = "g_away", when = { away = 14 }, text = "Och, ye've been gone {away}, an' Malin's had me runnin' about the whole while. Sit, then, an' tell me ye're here tae help." },
@@ -226,6 +228,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, good, you're back! I've filled ten more pages since you left, and I've saved the best ones to show you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello. If Skuerto barked at you, I won't apologise this time, because I think you might have deserved it." },
     { id = "g_default", text = "Oh, hello! If Skuerto barked at you on the way in, I do apologize; he's in the middle of something, as usual." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, good, you're back! I've filled three more pages since you left." },
   },

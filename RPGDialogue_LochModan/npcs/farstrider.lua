@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back at the lodge, an' welcome! Pull up a stool by the fire, friend, for I've a new croc story an' ye're the first tae hear it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Wipe yer boots, an' if ye've nothin' worth talkin' about, I'd rather ye kept yer seat warm quietly." },
     { id = "g_default", text = "Welcome tae the Farstrider Lodge. Wipe yer boots, an' if ye've killed somethin' worth talkin' about, I'm listenin'." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the lodge, eh? Pull up a stool by the fire an' tell me what ye've hunted." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away} an' come back in one piece, which is more than some o' my lodgers manage. Sit down an' tell me where ye've been." },
@@ -300,6 +302,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Daryl the Bold welcomes you back, friend, for you're the only one who's ever listened to my scar stories all the way through." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Daryl the Bold is very busy being bold, so if you could keep it short, that would be appreciated." },
     { id = "g_default", text = "Daryl the Bold, at your service, within reason, for a hunter of my standing has a reputation to look after." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Come for another lesson from Daryl the Bold, have you?" },
     { id = "g_away", when = { away = 14 }, text = "Oh, it's you, back after {away}. I'd assumed the buzzards got you, and I'd already composed a very moving speech." },

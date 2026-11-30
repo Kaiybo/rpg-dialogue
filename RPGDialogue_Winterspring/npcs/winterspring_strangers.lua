@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back! The spirits told me you might, and they were right; come in and close the door gently, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. The spirits are uneasy around you, and so am I, so close the door gently and be brief." },
     { id = "g_default", text = "Come in, come in, and close the door gently. The spirits around here are easily startled." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. The spirits mentioned you might; they're often right about such things." },
     { id = "g_duke", when = { questDone = TODO_QUEST("Duke Nicholas Zverenhoff") }, text = "Gregor Greystone tells me my little book proved useful to the Argent Dawn. I'm glad; it was lonely on my shelf." },
@@ -360,6 +362,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My dear friend, you've returned! Splendid, splendid, the road is never quite so pleasant without your company, I assure you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you again. Good morning, I suppose, though I confess my smile grows a little tired when I see your face." },
     { id = "g_default", text = "Good morning, good morning! Splendid weather for it, whatever it is you are out here doing." },
     { id = "g_back", when = { metBefore = true }, text = "You again! I do so enjoy a familiar face on a lonely road, and yours is very familiar now." },
     { id = "g_hunter_stave", when = { class = "HUNTER", questActive = TODO_QUEST("Stave of the Ancients") }, text = "Ah, a hunter, and alone, too. How very brave, and how very convenient." },

@@ -13,6 +13,8 @@ P:NPC {
     third = "{name} met Myriam Moonsinger, a night elf watching the Razorfen Downs for signs of the Scourge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back up the hill! I am glad, because watching the quilboar alone is a lonely duty." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice low and your business brief, because I am watching the camp below." },
     { id = "g_hi", text = "Keep your voice low. The quilboar below have sharp ears, and sharper spears." },
     { id = "g_back", when = { metBefore = true }, text = "You came back up the hill. Good; I have been alone with what I've seen for too long." },
     { id = "g_host", when = { questActive = TODO_QUEST("A Host of Evil") }, text = "How goes the hunt? Every one of them you put down is one fewer kneeling to that diplomat." },
@@ -169,6 +171,8 @@ P:NPC {
     third = "{name} met Elu, the wind rider apprentice at Freewind Post, who longs to begin his training.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've been hoping you'd come up the lift again, because nobody else listens to me about the riders." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm very busy sweeping, as you can see, so I hope this won't take very long." },
     { id = "g_hi", text = "Oh! You came up the lift. Did you see the riders from below? They look best from below, with the sun behind them." },
     { id = "g_back", when = { metBefore = true }, text = "You are back! Nyse still has not let me fly, in case you were wondering, and I know you were not." },
     { id = "g_eggs", when = { questActive = TODO_QUEST("Wind Rider") }, text = "Have you been to Highperch yet? Please mind the mothers; they are only guarding their young, and they are very good at it." },
@@ -354,6 +358,8 @@ P:NPC {
     third = "{name} met Wizlo Bearingshiner, a goblin tinker working at Whitereach Post.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite subcontractor! Pal, every time you walk in, my profit projections go up by twelve percent, I swear." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look, pal, time's money, and so far you've cost me more of both than you've made me." },
     { id = "g_hi", text = "Hey, hey, perfect timing, pal! I got a business proposition that needs somebody with two legs and no fear of large cats." },
     { id = "g_back", when = { metBefore = true }, text = "There's my favourite subcontractor! Tell me ya didn't come back empty-handed, because my overhead is killin' me." },
     { id = "g_gizmo", when = { questActive = TODO_QUEST("Hypercapacitor Gizmo") }, text = "The gizmo's in that cage with the panther, friend, right where I told ya. The cat's a liability, sure, but I already priced that in." },
@@ -529,6 +535,8 @@ P:NPC {
     third = "{name} met Moktar Krin, the orc who watches the silithid from Ironstone Camp.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I am glad of it. The swarm grows, but it grows slower when you are near." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are back. I have a camp to guard and tunnels to count, so speak quickly and then go." },
     { id = "g_hi", text = "Lok'tar. If Belgrom sent you, speak quickly; if he did not, tell me why you are standing in my camp." },
     { id = "g_back", when = { metBefore = true }, text = "You are back, and that is well. The swarm has not waited for you, and neither have I." },
     { id = "g_swarm", when = { questActive = TODO_QUEST("The Swarm Grows") }, text = "The dig is south-east of here, on the edge of the flats. Kill what crawls out of it, and bring me pieces to send to Orgrimmar." },

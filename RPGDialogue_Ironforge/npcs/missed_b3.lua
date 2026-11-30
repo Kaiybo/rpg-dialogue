@@ -926,6 +926,8 @@ P:NPC {
     third = "{name} met Uthrar Threx, the apprentice tailor at Stonebrow's Clothier in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! I've been savin' my best seam tae show ye, an' Poranna says it's nearly straight, which is high praise from her." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello. I'm countin' stitches, so if ye could just stand still an' no' talk for a bit, I'd be grateful." },
     { id = "g_default", text = "Oh! Hello. Give me a moment, for if I lose count o' these stitches Poranna will have somethin' tae say about it." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! I've finished a whole shirt since ye were here, an' both sleeves are the same length this time." },
     { id = "g_camp", when = { questActive = TODO_QUEST("Camping 101: Tailoring") }, text = "Ye're here for the camp lesson? Master Jormund said I could teach that one myself, so sit down an' I'll try no' tae prick ye." },

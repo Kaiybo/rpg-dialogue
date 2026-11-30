@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and your stance is better than when you left. Come, show me what the road has taught your feet." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Your feet are still wrong, and I suspect your manners are too. Stand by the wall until I have time for you." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "Feet first, then the blade. Show me your stance." },
     { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "This hall is for warriors, friend, though you may watch if you stand by the wall." },
   },
@@ -457,6 +459,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my recruit! You've been hitting things harder every time I see you, and I'll take credit for half of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Still hesitating, I'd wager, and I've no patience for hesitation, so either swing or stand aside." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "There's my recruit! Did you hit something today, and will you hit it harder tomorrow?" },
     { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "Not a warrior? That's a shame, because you've almost got the shoulders for it." },
   },
@@ -781,6 +785,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've stood your ground beside my students more than once, and I'm glad to see you. Shield up, chin down, and come in." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shield up and chin down, if you're staying. I'll not have you breaking my line or my students' nerve today." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "In the Second War a demon came through my shield line and killed the men behind it. I teach shields, not leashes, so say your piece." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Everyone in this hall holds the line for the people behind it. You'd send a demon to hold it, and I'd not trust it with a single soul." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've stood your ground beside my students more than once. I'll still not trust that creature at your heel, but you, perhaps, a little." },

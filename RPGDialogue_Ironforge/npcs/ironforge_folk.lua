@@ -304,6 +304,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, my good friend! The orphans of Stormwind speak of you, you know, and I'm always glad to see a kind face." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll ask you again about the orphans, as I ask everyone, though I expect I know your answer already." },
     { id = "g_orphans", text = "Friend! Have you a moment for the orphans of Stormwind?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! The orphans thank you for your attention, though they'd thank you more for linen." },
   },
@@ -535,6 +537,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's good to see you again, friend. Come in by the anvil and warm yourself, for the Light's work goes easier in good company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The anvil's warm enough for anyone, I suppose, but I've hammers on order and little time for talk today." },
     { id = "g_gate", text = "It's cold out here by the gates, but it's warmer by the anvil, so come closer." },
     { id = "g_fist", when = { questActive = TODO_QUEST("The Test of Righteousness") }, text = "You're here about the hammer? Good; bring me what I asked for and I'll do the rest." },
   },

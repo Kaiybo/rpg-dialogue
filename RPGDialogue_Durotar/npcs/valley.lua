@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! The new recruits could stand to see what one of us looks like after a little seasoning, so walk tall, {class}." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The valley has enough idlers, and I've no time to spare for one more, so move along." },
     { id = "g_road", text = "Fresh off the road, are you? Good. The Horde is a family, and it has room for you, if you earn it with your hands." },
     { id = "g_back", when = { metBefore = true }, text = "Still in the valley? Then you've still got work to do, so go on." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the valley's had a dozen new recruits through since. Go on and show them what one looks like after the road." },
@@ -608,6 +610,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and in one piece. Good. I'd trust you with what the Burning Blade are doing before I'd trust half the valley." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Tell me what you saw out there, and be quick, because the cult does not wait while you dawdle." },
     { id = "g_blade", text = "The Burning Blade crawl out of their caves after dark, and last week they cut a peon's throat over a sack of cactus apples. Help me put a stop to it." },
     { id = "g_back", when = { metBefore = true }, text = "You've been north? Tell me what you saw, all of it." },
     { id = "g_bb_unfolding", when = { thread = { id = "burning_blade", state = "unfolding" } }, text = "Orgnil Soulscar sent word from Razor Hill that the cult's orders come written in a careful, educated hand, and I suspect it belongs to someone in Orgrimmar. Tell me what else you've seen." },
@@ -800,6 +804,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it be you, de one who stay awake! Come, come, mon, you be de best ting I see in dis camp all day." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you not be workin', mon, you be as useless to me as my peons, and dey at least be sleepin' quietly." },
     { id = "g_peon", text = "You! You not be a peon, are you? Good, mon, because I got plenty of those, and they all be asleep." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, the one who can stay awake. A rare sight in dis camp, mon." },
   },
@@ -1008,6 +1014,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Here you are again! Sit down, I saved you a bowl from the good boar, and I'll even let you help with the pot." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The pot's not empty and I've no help coming, so either peel something or stand out of the way." },
     { id = "g_cook", text = "Hungry? Of course you are; everyone in this valley is hungry. The boar's a bit stringy, and I picked most of the scorpid out of it." },
     { id = "g_back", when = { metBefore = true }, text = "Here for seconds? Help me with thirds and we'll talk." },
   },

@@ -485,6 +485,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you! Back in the town hall, and just in time. Brill has missed you, and I've a desk full of work I'd trust only to you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're here for work, take it; if not, I've no time to spare for conversation." },
     { id = "g_hall", text = "Ah, you. There's work, and it's important, and it needs doing more than it needs discussing." },
     { id = "g_back", when = { metBefore = true }, text = "Back in the town hall? Excellent, because I've more for you." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the work has piled up on my desk in the meantime. I'm glad you're back, since I'd rather you did it than discussed it." },
@@ -696,6 +698,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best helper! Come in, come in, mind the bottles, and let me show you what I've brewed since you were last in Brill." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Careful where you put your hands, and don't touch anything, because I've little patience for clumsy helpers today." },
     { id = "g_lab", text = "Careful where you put your hands. Some of these bottles are only mostly safe." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my helper. Have you brought me something that still twitches?" },
     { id = "g_away", when = { away = 14 }, text = "Ah, my helper, back after {away}! I've been brewing all the while, and I have a great many new things for you to fetch." },
@@ -938,6 +942,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back, friend! Sit down, and tell me something that'll ruin an Agamand's day, because you always do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm thinking unkind thoughts about my old employers, and I'm in no mood to add you to the list." },
     { id = "g_tavern", text = "Good evening, friend, do sit. I'm just here thinking unkind thoughts about my former employers." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you've come back. Tell me something that'll ruin an Agamand's day." },
     { id = "g_xbrill", when = { origin = "forsaken_brill_farmer" }, text = "You farmed round Brill? Then you'll have tipped your cap to the Agamands on market day, same as me, and they never once tipped it back. Sit, and help me think unkind thoughts about them." },
@@ -1117,6 +1123,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. I noticed, and I was glad, which is more than I've felt about most things since I stopped feeling cold." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I don't notice much any more, and I'm not sure I want to notice you, so say what you came for." },
     { id = "g_tavern", text = "It's meant to be cold tonight, they tell me, though I can't feel it any more. You stop noticing, and then one day you notice that you've stopped." },
     { id = "g_xbrill", when = { origin = "forsaken_brill_farmer" }, text = "You farmed outside Brill, didn't you? I remember the barley carts coming in at harvest, and I remember the year the grain went grey, and I think about both more than I'd like." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, haven't you? I noticed, which surprised me, since I don't notice much any more." },
@@ -1591,6 +1599,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my pupil! The fire's lit and the kettle's warm, so sit and tell me where your road has taken you since we last met." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day. No, I'm still not with the Crusade, and I'll thank you not to look at me as though I were." },
     { id = "g_camp", text = "Good day. Before you ask: no, I'm not with the Crusade. I'm only passing through, on my way to the next stretch of wilderness." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my pupil! The fire's lit, so sit, if you like." },
   },

@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My careful friend, back again! Come, come, I've a new fragment from Ameth'Aran that I've been itching to show someone with sense." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, mind the notes on the table, and please don't touch the rubbings; I've only just got them in order." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human, in Darnassus! You'll want a guide, I expect, and a map, and someone to hold onto your notes for you." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "greywhisker_human_soft" }, priority = 10,

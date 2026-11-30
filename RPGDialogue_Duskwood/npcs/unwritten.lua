@@ -1625,6 +1625,8 @@ P:NPC {
     third = "{name} met Apothecary Faustin of the Royal Apothecary Society at Beggar's Haunt.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and how delightful. Do come in, friend, for you are one of the few living faces our humble haunt is pleased to see." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. How tiresome. Do keep your voice down, and do keep your hands off the brew, for it is not for you." },
     { id = "g_default", text = "A visitor to our humble haunt, how delightful. Do keep your voice down, the Night Watch has such sensitive ears." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Oh, dear. A living Alliance face in our little corner of Duskwood. I do hope you're lost, because the alternative is so tiresome." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The brew is coming along nicely, thank you for asking." },
@@ -1750,6 +1752,8 @@ P:NPC {
     third = "{name} met Deathstalker Zraedus at Beggar's Haunt in Duskwood.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and nobody followed you, I see. Good. You are one of the few I'd trust to keep our little haunt quiet." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'd hoped you'd forgotten the way here, but it seems the dead aren't the only ones who can't stay buried." },
     { id = "g_default", text = "Quietly, now. Nobody is supposed to know we're here, and I'd like to keep it that way." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "You've wandered somewhere you shouldn't have, living one. Walk away, and we'll both pretend this never happened." },
     { id = "g_back", when = { metBefore = true }, text = "You return. I hope nobody followed you." },

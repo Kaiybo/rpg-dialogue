@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer! Step up, buddy, I've been savin' the big rockets for you, and they're only a little bit dangerous." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, buddy. Keep the torch on the far side of the railing, and keep your opinions there too." },
     { id = "g_default", text = "Step up, buddy, step up, and keep that torch on the far side of the railing while you do it!" },
     { id = "g_back", when = { metBefore = true }, text = "Hey, it's my favourite customer, or my second favourite, since the Baron buys by the crate. What's it gonna be today, buddy?" },
     { id = "g_away", when = { away = 14 }, text = "Look who's back after {away}! I was startin' to think you'd gone off with a bang somewhere, and not one of mine, which would be a real waste." },
@@ -233,6 +235,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, chum, and welcome! I saved you the freshest catch of the day, and I only argued with it a little bit." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, chum. The fish are fresh, the prices ain't friendly, and neither am I today, so buy or shove off." },
     { id = "g_default", text = "Fish, chum, fresh this morning, and if it ain't fresh it's cured, and if it ain't cured it's bait. What'll it be?" },
     { id = "g_back", when = { metBefore = true }, text = "You again, chum. You buyin' this time, or just standin' in my smell for free?" },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, chum, and the catch has gone up two coppers a pound while you were out. Don't look at me, look at the sharks." },
@@ -413,6 +417,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, sweetheart! Come on down, mind the board, and tell me you've kept your line wet like I taught ya." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't whistle on my dock, and don't waste my time, sweetheart, because patience costs extra today." },
     { id = "g_default", text = "Come on down, sweetheart, mind the loose board, and don't whistle on my dock, because whistling scares off the luck." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, sweetheart! Did you keep your line wet and your thumbs crossed, like I told ya?" },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, sweetheart, and I bet you didn't fish once the whole time. I can see it in your wrists, they've gone all stiff." },
@@ -616,6 +622,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, boss, and welcome! Your beasts were the best company I've had all week, and you're not bad either." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, boss. Mind the bucket, mind the raptor, and mind your manners, because my beasts don't like you much." },
     { id = "g_default", text = "Stables, boss. Mind the bucket, mind the raptor, and mind your fingers, in that order." },
     { id = "g_back", when = { metBefore = true }, text = "You again, boss. Your beasts were better company than you, but I'll take both." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, boss. I hope whatever you left in my stalls didn't notice, 'cause I did." },
@@ -800,6 +808,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you, pal! Still got all your bits, I see, and that means the pad's fine, so tell everybody, will ya?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Stay off the pad, pal, because I'm not in the mood to scrape anybody off it today." },
     { id = "g_default", text = "Hey, pal, step right up, step right up, but not on the pad, not yet, the pad's warming up!" },
     { id = "g_back", when = { metBefore = true }, text = "Hey, it's you, pal, and you've still got all your bits! See, I told everybody the pad's fine." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, pal! You didn't take the pad, did ya? 'Cause if you did, and you just got here, that's a new record." },

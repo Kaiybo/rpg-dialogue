@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, {class}, and the sea seems quieter for it. Sit by the fire; there is always room for a friend of Shadowprey." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The elders of Shadowprey have long memories, and mine is longer than most, so speak carefully." },
     { id = "g_default", text = "Sit a moment, {class}. The sea is loud here, but it is cleaner than what comes up out of Mannoroc Coven." },
     { id = "g_active", when = { questActive = TODO_QUEST("Hand of Iruxos") }, text = "Find the red crystal in Thunder Axe Fortress, {name}, and strike it with the pick. Then the Demon Box will be yours to take." },
     { id = "g_done", when = { questDone = TODO_QUEST("Hand of Iruxos") }, text = "The Hand is out of the Blade's grip. The coven is quieter, and so are my dreams." },
@@ -204,6 +206,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Pull up a rock and tell me what you've been killing, because I've been bored stiff up here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've not forgotten our last talk, so if you want something, say it straight and be done." },
     { id = "g_default", text = "You climbed all the way up here, so you must want something. Good; so do I." },
     { id = "g_active", when = { questActive = TODO_QUEST("Vyletongue Corruption") }, text = "Fill the vial at the orange pool and pour it on the vines. Watch for what crawls out when the vines are cleansed, because Vyletongue still holds them." },
     { id = "g_done", when = { questDone = TODO_QUEST("Vyletongue Corruption") }, text = "Eight vines are clean now. It isn't much against all of Maraudon, but it's eight more than before." },
@@ -440,6 +444,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho, there you are! Sit by me, {class}, because the trolls have heard my stories three times and you've heard them only once." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you. I'll not pretend I'm glad, but a hunter keeps his manners even when the game is poor. What is it?" },
     { id = "g_default", text = "Ho, {class}! You have a hunter's walk, or you'd like to. Sit; I've stories, and nobody here wants to hear them again." },
     { id = "g_active", when = { questActive = TODO_QUEST("Hunting in Stranglethorn") }, text = "The horn, the horn! Have you taken it to Hemet yet? North of Grom'gol, in the jungle; you'll hear his rifle before you see his camp." },
     { id = "g_done", when = { questDone = TODO_QUEST("Hunting in Stranglethorn") }, text = "Hemet has my horn, and he knows I haven't forgotten him. I slept like a calf the night you told me." },

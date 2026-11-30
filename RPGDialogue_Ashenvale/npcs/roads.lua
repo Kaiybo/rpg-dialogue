@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've been through Forest Song a good many times now, and nothing's followed you. I'm glad to see you, friend, truly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I watch the canyon every night, and I'll be watching you too, so make this quick." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I watch Demon Fall Canyon every night, and you smell like what crawls out of it. Make this quick." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've been through Forest Song more than once and nothing followed you up from the canyon. That's something, though not much." },
     { id = "g_default", text = "Welcome to Forest Song, {class}, the last kind word you'll hear before Felwood." },
@@ -437,6 +439,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, friend! Good to see you back on the strand; the camp feels stronger with you in it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You found Zoram'gar, and I'll not stop you coming, but I'll be watching what you do here." },
     { id = "g_default", text = "Lok'tar, stranger. You found Zoram'gar, which means the elves didn't find you first." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the strand. Good, I can use every blade I can get." },
   },
@@ -619,6 +623,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, friend, and the Earth Mother smiles on it. Sit a while; I have little to give, but I have good company to share." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back, stranger. Speak, and I will listen, but I would ask you to tread more gently in these woods than before." },
     { id = "g_default", text = "Peace, stranger. You are not Thistlefur, and you have not come with a club, so the Earth Mother has sent me better company than I have had in many days." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Freedom to Ruul") }, metBefore = true }, text = "You came back to this cage. I hoped you would, though I tried not to count on it." },
     { id = "g_active", when = { questActive = TODO_QUEST("Freedom to Ruul") }, text = "When you are ready, open the door and walk beside me. I am slow now, and the Thistlefur will not let me go quietly." },

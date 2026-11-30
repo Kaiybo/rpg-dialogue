@@ -550,6 +550,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! The Light keep you, and keep you upwind of the farms, because I want you around a good while longer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The Light keep you, I suppose. Keep yourself upwind of the farms, too, and of me, while you're about it." },
     { id = "g_hu", when = { race = "Human" }, priority = 5,
       text = "Ah, one of our own! The Light's been short of human faces up here since the Crusade took most of them, so you're doubly welcome." },
     { id = "g_light", text = "The Light keep you, friend, and keep you upwind of the farms while it's at it." },
@@ -903,6 +905,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're back! I'm so glad; every time you visit I end up doing something brave by proxy, and I've missed it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the cauldron, and mind the bottles, and please, just stand still, because I'm nervous enough as it is." },
     { id = "g_busy", text = "Mind the cauldron, and mind the bottles, and actually, if you'd just stand right there and not move, I'd be ever so grateful." },
     { id = "g_back", when = { metBefore = true }, text = "You again! You're a terrible influence, you know. Every time you visit I end up doing something brave by proxy." },
     { id = "g_away", when = { away = 14 }, text = "Oh, you're back! It's been {away}, and I've done nothing brave at all in the meantime, which I'm rather ashamed of." },
@@ -1152,6 +1156,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the hired help returns, and the best of it. Any word of my brother? Tell me it's the good kind, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say it slowly, and keep your hands where I can see them, because I trust you about as far as my brother." },
     { id = "g_who", text = "Who sent you, and what's your business? Say it slowly, and keep your hands where I can see them." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") }, metBefore = true }, text = "Ah, the hired help returns. Any news of my brother? Good news, I mean, the kind where he's finally dead." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, which in my experience means you were either working or bought. Which was it?" },
@@ -1481,6 +1487,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met again, friend! The Dawn is glad of you, and so am I. Sit at my table; no steel, and no sour looks." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Well met, I suppose. Nobody draws steel at my table, whatever colors they wear, and that includes you." },
     { id = "dp_rep_ad_f", when = { rep = { faction = "Argent Dawn", min = "Friendly" } }, text = "You've done good work for the Dawn, friend. Keep bringing those scourgestones, and the Light will repay you." },
     { id = "g_dawn", text = "For the Dawn, friend, and whatever else you fight for, add that to it." },
     { id = "g_xknight", when = { origin = "forsaken_risen_knight" }, text = "You took the oath once, I think, back in Uther's day, and the Light still answers you. The Dawn doesn't ask what you are now, friend, only what you fight." },
@@ -1779,6 +1787,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Sit, friend, and tell me whatever you know of Northridge; I'd rather hear it from you than anyone." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. If you've news of Northridge, tell it plainly; if not, I'd rather wonder alone." },
     { id = "g_mill", text = "Good afternoon, or whatever this is, since the sky never seems to decide up here." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Any word from Northridge? Bad news counts too, for I'd rather know than wonder." },
   },

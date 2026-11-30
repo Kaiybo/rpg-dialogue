@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back, mon, an' still got all your fingers! Kilram glad to see you; come, I show you a real axe today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You be back, mon. Say what you need quick, because Kilram got axes to sharpen an' little time for talk." },
     { id = "g_default", text = "I am Kilram, master of the axe. Da rest of dem just be sharpening sticks." },
     { id = "g_back", when = { metBefore = true }, text = "You be back, mon. Still got all your fingers? Good, you be needin' dem for da axe." },
     { id = "g_snake", when = { questActive = TODO_QUEST("Snakestone of the Shadow Huntress") }, text = "Vosh'gajin still be breathin' in Blackrock Spire, mon. Every breath she take be one I owe her." },
@@ -174,6 +176,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Stand closer, if you like; you've earned that much, and I'll not cut you in half for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand there, as before, and not one step closer, or I'll make good on what I said." },
     { id = "g_default", text = "Back off, or I'll cut you in half." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Stand there, then, but not closer." },
     { id = "g_corr", when = { questActive = TODO_QUEST("Corruption") }, text = "The Black Guard Swordsmith still stands in Stratholme. Until he falls, we have nothing to talk about." },
@@ -343,6 +347,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Come a little closer than last time, {name}; I like you, and I'm only half as likely to fumble." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Stand back, {name}; I've measured the distance again, and you're well inside the swing of my hammer." },
     { id = "g_default", text = "Don't get too close, {name}. I'm liable to fumble and bash your brains open with the face of my hammer." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again. Same distance as before, please; I've measured it." },
     { id = "g_seren", when = { questActive = TODO_QUEST("Sweet Serenity") }, text = "The Crimson Hammersmith still has his apron, I take it. Off to the Bastion with you." },

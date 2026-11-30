@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back to the Hold. The Silverwing are glad to see you, and Elune is too." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to the Hold. Keep your blade ready and your voice low, for I have little patience today." },
     { id = "dp_rep_sw", when = { rep = { faction = "Silverwing Sentinels", min = "Honored" } }, text = "The Silverwing honour you, and Elune sees it. Stand with us in the gulch." },
     { id = "g_default", text = "Ishnu-alah, {class}. You stand within Silverwing Hold, so keep your blade ready and your voice low." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the Hold. Good, for the orcs have not tired of this gulch, and neither may we." },
@@ -198,6 +200,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The Outriders are glad to see you again! You fight like an orc, {class}, and that is high praise from us." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Pick up an axe or pick up a blade, and stop standing in my way." },
     { id = "dp_rep_wo", when = { rep = { faction = "Warsong Outriders", min = "Honored" } }, text = "The Outriders honour you. You fight like a true orc, whatever your blood." },
     { id = "g_default", text = "You stand in the Lumber Mill, {class}, so pick up an axe or pick up a blade, and do it fast." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Good, for the elves have not stopped shooting at my peons." },

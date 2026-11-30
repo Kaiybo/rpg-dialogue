@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The fire leaps a little higher when you come, {class}. Sit with me again, and let us talk of what the elements have shown you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back to my fire. Sit if you must, but the elements are quiet around you today, and so am I." },
     { id = "g_hi", text = "Sit by the fire a while, {class}. It has been burning since morning and it likes company." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "The earth is steady under you now, I can see it in the way you stand. Come, let us talk about what comes next." },
   },
@@ -165,6 +167,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, hero! I've run the rises twice today just to find you, and I've the freshest news in all of Kalimdor." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've news for everyone, hero, so listen if you like, but don't expect me to slow down for you." },
     { id = "g_hi", text = "Hear ye, hero, hear ye! I've fresh news from both continents and further besides, and it's yours for the listening!" },
     { id = "g_back", when = { metBefore = true }, text = "You again! I've run the rises twice since we last spoke, and there's fresh news, I promise." },
   },
@@ -335,6 +339,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, Private, and you came back with dirt on your boots! That's the closest thing to a compliment you'll get from me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, Private. Don't stand there admiring my dirt, because it still won't pile itself, and you're no help to it." },
     { id = "g_hi", text = "You there, Private! Don't just stand there admiring my dirt, it won't pile itself." },
     { id = "g_soil", when = { questActive = TODO_QUEST("Un'Goro Soil") }, text = "Twenty samples, Private, not nineteen, not twenty-one, and dirt from Un'Goro, not dirt from my own rise." },
   },

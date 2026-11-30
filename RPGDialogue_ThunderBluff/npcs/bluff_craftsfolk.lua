@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, {class}, and you carry yourself like one who has earned a good helm. Come, sit by the forge and let us talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand by the water if you must, but I'll not make anything for you until I see you've earned it." },
     { id = "g_hi", text = "Greetings, {class}. Stand by the water if the forge is too warm for you." },
     { id = "g_horn", when = { questActive = TODO_QUEST("Chimaeric Horn") }, text = "The Charred Vale is a long walk, and the matriarch is not easy prey. Come back when you carry her horn." },
   },
@@ -330,6 +332,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend! I've made a few new pieces I think you'll like, and the hides came up softer than ever this season." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The leather's for sale, so look it over and pay, but please, don't handle the hides that are drying." },
     { id = "g_hi", text = "Welcome to Hewa's Armory, friend. Mind the hides, some of them are still drying." },
     { id = "g_bundle", when = { questActive = TODO_QUEST("Ride to Thunder Bluff") }, text = "Is that a bundle of hides off the wind riders? Ah, wonderful, set it down here and let me see." },
   },

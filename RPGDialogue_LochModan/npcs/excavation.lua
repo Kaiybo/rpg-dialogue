@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' I'm glad! I've written ye down under assets, which is the shortest column in my whole ledger, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye're back. Mind the rope line an' the cart track, an' mind ye dinnae trip over my tallies again." },
     { id = "g_default", text = "Mind the rope line, friend, an' mind the cart track besides. I'm Magmar Fellhew, an' if ye're no' carryin' a pick, I'll guess ye've come about the troggs." },
     { id = "g_back", when = { metBefore = true }, text = "Ye're back! I've added four troggs tae the tally since ye left, an' I'd rather be addin' crates." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, by my count, an' I do count. The dig's no further along, if ye were wonderin', but the troggs are." },
@@ -241,6 +243,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's the one who stood wi' us! Pull up a barrel, friend, any but the red-marked one, for Huldar's always glad tae see ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Easy, there. The cart's full o' blastpowder, an' after the last time, I'd rather ye stood well back from it." },
     { id = "g_default", text = "Easy, there! This cart's full o' blastpowder, so if ye're plannin' tae swing anythin', swing it elsewhere." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you. Pull up a barrel, but dinnae sit on the one wi' the red mark." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' I've hauled this road six times since, same road an' same carts, wi' one less face." },

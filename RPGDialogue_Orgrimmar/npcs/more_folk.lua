@@ -22,6 +22,8 @@ P:NPC {
     third = "{name} met Sagorne Creststrider, the tauren shaman trainer in Grommash Hold.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the spirits stir gladly at your step. Sit, friend, and let us speak of the elements as old companions do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The spirits are wary of you today, and I am inclined to listen to them. Speak, and I will hear you." },
     { id = "g_default", text = "Be welcome under this roof, traveler. The Hold is loud, but the spirits are patient with noise, and so am I." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and the winds came with you. Sit a moment, if your feet will let you." },
     { id = "g_dark", when = { questActive = TODO_QUEST("The Darkreaver Menace") }, text = "You carry the weight of Scholomance on your shoulders already, I can see it. Darkreaver still waits in those halls, and the Earth Mother grows tired of waiting with him." },
@@ -1589,6 +1591,8 @@ P:NPC {
     third = "{name} met Nazgrel, the Frostwolf warrior who advises Thrall and commands the Warchief's guard in Grommash Hold.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. I watch you less closely than I watch most, and I find that I do not regret it. Speak freely." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "State your business in the Warchief's hall, and keep your hands where I can see them. I remember why I watch you." },
     { id = "g_rep1", when = { rep = { faction = "Orgrimmar", min = "Honored" } }, text = "The city trusts you, and so I watch you a little less closely. Do not make me regret it." },
     { id = "g_default", text = "State your business in the Warchief's hall, and keep your hands where I can see them while you state it." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I remember your face, and I remember that you gave me no cause to." },
@@ -1746,6 +1750,8 @@ P:NPC {
     third = "{name} met Kor'ghan, a Darkspear master of venoms in the Cleft of Shadow whose apprentice Rhinag lay poisoned outside the city.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back and breathin', mon! Dat make you one of de smart ones, and I be glad to see a smart one at my door." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't touch de jars, mon, and don't make me remind you, because I be runnin' short of patience and venom both." },
     { id = "g_default", text = "Don't touch de jars, mon. Dere be three kinds of people who touch my jars, and two of dem be dead." },
     { id = "g_active", when = { questActive = TODO_QUEST("Finding the Antidote") }, text = "You got de venom sacs yet? Four, mon, from de venomtails, and fresh, because Rhinag don't have till tomorrow." },
     { id = "g_back", when = { metBefore = true }, text = "You be back, and you be breathin'. So you listened about de jars." },
@@ -1922,6 +1928,8 @@ P:NPC {
     third = "{name} met Krathok Moltenfist, the master smith at the Burning Anvil who sets Orgrimmar's blacksmiths on the path of armor or of weapons.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the Burning Anvil, and I find I am glad of it. Come, show me what your hands have made since we last spoke." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If there is nothing in your hands worth looking at, there is nothing in this conversation worth having." },
     { id = "g_default", text = "The Burning Anvil. If you've come to buy, speak to the others, and if you've come to learn, show me your hands." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "A smith. There's scale on your forearms and a burn on your thumb, so you've at least stood near a fire. We'll see about the rest." },
     { id = "g_back", when = { metBefore = true }, text = "Back at my anvil. Have you made anything since that's worth my looking at?" },
@@ -2086,6 +2094,8 @@ P:NPC {
     third = "{name} met Borgosh Corebender, the Orgrimmar weaponsmith who dreams of forging a hammer worthy of a warchief.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. The hammer isn't finished, but I'll show you the head, since you're one of the few who'd understand it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand back from the swing, and don't ask me about the hammer, because I've no wish to talk about it with you." },
     { id = "g_default", text = "Stand back from the swing. I test what I make, and I don't look behind me when I do it." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "Another smith. Pick up that axe on the bench and tell me what's wrong with it, and then we'll see if we've anything to say to each other." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The hammer isn't finished, before you ask. It's never finished." },
@@ -3896,6 +3906,8 @@ P:NPC {
     third = "{name} met X'yera, a Darkspear priest who teaches in Orgrimmar's Valley of Spirits.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend come back! De spirits told me somebody good was on de way, and dis time dey were right, mon." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You be back. De spirits be quiet about you today, mon, and when dey be quiet, I be careful." },
     { id = "g_default", text = "Come in out of de sun, mon. De spirits be listenin' today, so say only what you would not mind dem repeatin'." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. De spirits told me someone was comin', but dey never say who, so I be pleased it was you." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "A priest. Den sit, and tell me who you have been prayin' to, because in dis lodge we do not take it for granted." },
@@ -4399,6 +4411,8 @@ P:NPC {
     third = "{name} met Sian'dur, a Darkspear huntress who trains hunters in Orgrimmar.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, de hunter come home from de wild! Your beast walk easy beside you now, mon, and dat tell me everyting I need to know." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You be back. Keep your beast close and your feet quiet, because I not be in de mood for noise today, mon." },
     { id = "g_default", text = "Hold dere, mon, and let me look at how you walk. You can learn a lot about a hunter before de bow ever comes off de shoulder." },
     { id = "g_back", when = { metBefore = true }, text = "Back from de wild, are you? You smell of it, and I mean dat kindly." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Now who be dis? Let {pet} come and sniff my hand, and we will see what it thinks of you." },
@@ -5350,6 +5364,8 @@ P:NPC {
     third = "{name} met Snang, a fussy young tailor who teaches beginners at Magar's Cloth Goods in Orgrimmar.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come here, let me see your seams. Ah, you've kept them straight, and that's more than most of my students manage." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, with a torn hem I'd wager. Stand still if you want me to listen, because I've no patience for sloppy stitching today." },
     { id = "g_default", text = "Stand still a moment. You've a thread loose at the shoulder, and I'll not be able to listen to you until it's gone." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again. You've torn that hem since I saw you. How do you people manage it?" },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "A tailor! Let me see your seams. No, the inside. Anybody can make the outside look right." },
@@ -5517,6 +5533,8 @@ P:NPC {
     third = "{name} met Kamari, a fierce leatherworker in Orgrimmar who hunts her own hides.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I can smell the wild on you. Good. Tell me what you've killed, and how clean you took the hide off." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You're standing on my best kill, and I'm in no mood to ask you twice to move." },
     { id = "g_default", text = "You're standing on my best kill. I tracked that beast, brought it down and took the hide off it with my own knife, and I only wish the centaur came apart so cleanly." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Have you killed anything worth skinning since?" },
     { id = "g_lw", when = { profession = "Leatherworking" }, text = "You work hides. Then tell me, do you buy them, or do you take them yourself?" },

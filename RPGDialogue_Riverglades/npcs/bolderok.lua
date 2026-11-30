@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Little friend comes back to Bolder'ok! Everybody move, and let friend sit by the fire with Clugfist." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Little one comes back. Clugfist listens, but Clugfist is not sure he likes you yet." },
     { id = "g_default", text = "Little one comes to Bolder'ok. Speak, and Clugfist listens." },
     { id = "g_friend", when = { questDone = TODO_QUEST("Jom-Jom's Escape") }, text = "Little one is back! Little one is friend, so Bolder'ok is happy." },
     { id = "g_hero", when = { townStanding = { town = "bolderok", min = 55 } }, text = "Bolder'ok knows this little one. Everybody move, and let friend sit by the fire." },
@@ -202,6 +204,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Little one is back! Jom-jom is so happy, and Jom-jom told everybody about you again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Jom-jom sees you again. Jom-jom is not sure, so Jom-jom will stand behind Clugfist." },
     { id = "g_default", text = "Jom-jom wants to go home now.", when = { ["not"] = { questDone = TODO_QUEST("Jom-Jom's Escape") } } },
     { id = "g_home", when = { questDone = TODO_QUEST("Jom-Jom's Escape") }, text = "Little one! Jom-jom is home, and Jom-jom told everybody about you." },
   },

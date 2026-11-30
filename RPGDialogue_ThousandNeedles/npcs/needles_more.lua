@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, pal, my favourite troublemaker! You came back, and I've got a whole new list of rivals that need embarrassin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. No loyalties, no refunds, and no favours for you, pal, so what's it gonna be?" },
     { id = "g_hello", text = "Step right up, pal, independent goblin, no team colors, no loyalties, and no refunds!" },
     { id = "g_pace", when = { questActive = TODO_QUEST("Keeping Pace") }, text = "Pozzik sent you, didn't he? You've got his garage grease on your boots. Say the word and I'll make a scene." },
     { id = "g_done", when = { questDone = TODO_QUEST("Zamek's Distraction") }, text = "Rizzle still doesn't know what hit him, and I've been dining out on it all week, pal." },

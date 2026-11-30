@@ -10,6 +10,8 @@ P:NPC {
     third = "{name} met Pao'ka Swiftmountain, a young tauren lost in the canyons of Thousand Needles.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm so glad, because every time I see you, I remember I'm not alone out here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm sorry, but I'm very tired and very frightened, so please don't be cross with me." },
     { id = "g_main", text = "Oh, you're not a centaur, thank the Earth Mother!" },
     { id = "g_back", when = { metBefore = true }, text = "You came back! I'm still here, sort of, if that's good news." },
   },
@@ -160,6 +162,8 @@ P:NPC {
     third = "{name} met Kanati Greycloud of Freewind Post in Thousand Needles.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. The mesas feel a little less lonely when you climb them, and the Earth Mother knows it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The wind blows many things up here, and not all of them are welcome, so speak your business." },
     { id = "g_main", text = "Peace, friend. You've come a long way up the mesas." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The wind keeps blowing you up here, same as the dust off the plains." },
   },
@@ -327,6 +331,8 @@ P:NPC {
     third = "{name} met Motega Firemane, a tauren at Freewind Post in Thousand Needles.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend! Freewind keeps a place for those who walk the Earth Mother's paths with honour, as you do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. I will speak with you, because Freewind asks it of me, but I have not forgotten our last meeting." },
     { id = "g_main", text = "Welcome, traveler. Come, but watch your step on the mesa edges." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Good; the Earth Mother keeps those who walk her paths, though she lets them get very dusty on the way." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The Grimtotem trade their honour for power they cannot hold, and so do you. I'll speak with you because Freewind needs help, not because I want to." },
@@ -487,6 +493,8 @@ P:NPC {
     third = "{name} met Razzeric, a goblin racer at the Mirage Raceway in Thousand Needles.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my number one fan! Ha, you came back, buddy, and I've got a whole new engine I'm dyin' to blow up for ya." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't touch the car, pal, and don't touch my tools, and don't say nothin' about the last race." },
     { id = "g_main", text = "Hey! You lookin' at my car, pal? Don't touch, it's still warm, and the last fella who touched it is still payin' off the burn ointment." },
     { id = "g_back", when = { metBefore = true }, text = "My biggest fan's back! Ha, I knew you'd come round, buddy, they always do once they've seen me crash." },
   },

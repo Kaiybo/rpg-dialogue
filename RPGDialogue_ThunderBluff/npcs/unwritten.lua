@@ -885,6 +885,8 @@ P:NPC {
     third = "{name} met Senior Sergeant Taiga, who recruits for the war effort in Thunder Bluff.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, soldier, and standing tall! The Horde needs more like you, and Thunder Bluff is proud to call you one of its own." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've come to help the war effort, do it, and if you haven't, stop blocking the banner." },
     { id = "g_default", text = "You there! The Horde needs strong arms and full wagons. Will you answer?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, soldier. Ready to do your part?" },
   },

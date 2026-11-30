@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back. I know your step, and it's the only one that doesn't frighten me, for you never look at me unkindly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh please, don't look at me! I know your step, and I don't want you here, so please go back down the hill." },
     { id = "g_default", text = "Oh please, don't look at me! I tore out these eyes with my own hands, but I can still feel your gaze!" },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. I know your step now, and you're the only one who comes up the hill without screaming." },
     { id = "g_comb", when = { questActive = TODO_QUEST("Ghost Hair Thread") }, text = "What is this, a comb? Is it truly for me?" },
@@ -165,6 +167,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You made it back! I count every face that comes down this road, and yours is always one I'm glad to count, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hail. Keep your torch high, and keep moving, for the woods don't like idlers, and neither, frankly, do I." },
     { id = "g_default", text = "Hail, {class}. Keep your torch high on this road; the woods don't like light, but they respect it." },
     { id = "g_back", when = { metBefore = true }, text = "You made it back. I count every face that comes back down this road, and yours is a welcome one." },
     { id = "g_spiders", when = { questActive = TODO_QUEST("Eight-Legged Menaces") }, text = "The spiders on the western border, the pygmy venom webs. Mind their bite; it softens a man up for the webs." },

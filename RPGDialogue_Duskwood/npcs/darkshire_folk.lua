@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've fought beside my family, and I'm glad to see you. Come in, friend, and sit down, for you've earned a place at our fire." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "State your business, and keep your hands where I can see them. I've not forgotten how you've carried yourself." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "My family hunts the things you call up. Stand in the doorway, where I can see both your hands and whatever walks behind you." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I've put down more of your kind's servants than I can count, and I'd as soon put down their master. Speak, and keep it short." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fought the dead beside my family and never turned that power on us. I'll keep a blade near, but you may sit." },
@@ -281,6 +283,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Out of the trees again, and in one piece. Good. Come in, friend, for you've the makings of a Night Watchman, I'll say." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Count your fingers, and then tell me what you've done that's worth my time, for I've a watch to keep." },
     { id = "g_hunt", text = "You have the look of someone who's swung a blade, but have you swung it at anything that swung back?" },
     { id = "g_back", when = { metBefore = true }, text = "Out of the trees again, are you? Count your fingers, and then tell me what you killed." },
   },
@@ -539,6 +543,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! Come in, come in, and mind the papers; actually, stand wherever you like, for you've always been very careful." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm? Oh, it's you. Stand there and don't move, please, because you knocked a stack of papers over last time." },
     { id = "g_busy", text = "Hm? Yes, yes, come in, and mind the papers, and those papers too... actually, just stand there, would you?" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you; I remember you, because you stood very still last time, and I appreciated that." },
     { id = "g_wait", when = { questActive = TODO_QUEST("Wait for Sirra to Finish") }, text = "Not yet, not yet, you can't rush a dead hand! Sit down; there's a stool under the books." },
@@ -830,6 +836,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'm so glad! The fog lifted for two whole hours last night, and I've been saving every star I saw to tell you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The canopy gives me twenty minutes of sky a night, and I'd rather not spend any of it on you." },
     { id = "g_sky", text = "Ah! Did you know there's a gap in the canopy right above this hut? Some nights it gives me twenty minutes of sky, and I don't waste them." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, good! The fog lifted for nearly an hour last night, and I saw three stars I'd never charted." },
   },
@@ -1063,6 +1071,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, and this time I mean it! Come in, the kitchen's warm and the pot's on, and I've saved you the best bowl." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The pot's on, and you can eat, I suppose, but mind the cleaver, for it seems to have taken against you." },
     { id = "g_op_red_hard", when = { gossip = { topic = "defias", stance = "hardline" } }, text = "Word round the Raven is you've no mercy for anyone who wore the Defias red. Fair warning, then: the lad who eats my crab cakes behind the inn wore it once, and he's harmless." },
     { id = "g_kitchen", text = "Come in, come in, the kitchen's warm and the pot's on! Mind the cleaver, though, because it's got a mind of its own." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite customer! Don't tell the others, because I say that to all of them." },
@@ -1298,6 +1308,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm truly glad of it. You've been more help to Darkshire than any envoy Stormwind has ever sent us." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're from Stormwind, I've a list, and if you've come to waste my time, I've a longer one." },
     { id = "g_op_watch_holding", when = { gossip = { topic = "night_watch", stance = "holding" } }, text = "The Lord Mayor tells me you think the Watch is enough, and he told me in that voice he uses when he's lost an argument. I've been enjoying it all week." },
     { id = "g_council", text = "If you're from Stormwind, I have a list for you, and if you're from anywhere else, a shorter one." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, good, which is more than the last three Stormwind envoys managed." },

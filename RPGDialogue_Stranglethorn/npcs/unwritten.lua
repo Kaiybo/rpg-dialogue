@@ -1239,6 +1239,8 @@ P:NPC {
     third = "{name} honoured Elder Starglade, whose spirit keeps watch before Zul'Gurub at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to an old spirit's vigil, and Elune's light seems brighter for it. Be welcome, friend, at the gates of Zul'Gurub." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I will greet you as the festival asks, traveller, though I sense little peace in your heart today." },
     { id = "g_default", text = "Be welcome, traveller. Few come to these gates with peace in their hearts, so I am glad of the company." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Even here, in the shadow of Zul'Gurub, the Lunar Festival finds me, and Elune's light with it. Sit with me a moment, child, and remember the ones who came before you." },
     { id = "g_back", when = { metBefore = true }, text = "You return to an old spirit's vigil. The moon remembers you, and so do I." },
@@ -1383,6 +1385,8 @@ P:NPC {
     third = "{name} climbed the roofs of Booty Bay to find Elder Winterhoof's spirit at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho, little one, you climbed up again! Come and sit with an old tauren on his goblin's roof, and watch the bay with me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You found my roof again, little one. Mind the gulls, and mind your manners, because I am not in a mood for jests today." },
     { id = "g_default", text = "Ho, you found me. Not many think to climb up here, and fewer manage it without falling into the bay." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon rises over the bay, and an old tauren stands on a goblin's roof to greet it. The ancestors laugh at that, I think, and they are glad you climbed up to find me." },
     { id = "g_back", when = { metBefore = true }, text = "Back on my roof again, little one? Mind the gulls; they think it belongs to them." },
@@ -1524,6 +1528,8 @@ P:NPC {
     third = "{name} sought out Se'Jib, the troll who teaches Tribal Leatherworking in Stranglethorn.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to Se'Jib again, mon. Good, because most who leave dis camp do not, and Se'Jib be glad to see a friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. Se'Jib be busy wit' his hides, mon, so talk if you must, but do not expect much from him." },
     { id = "g_default", text = "You walk soft for a stranger, mon. Se'Jib is busy, but he can talk while he works." },
     { id = "g_back", when = { metBefore = true }, text = "You come back to Se'Jib, mon. Good. Most who leave dis camp do not." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Tribal Leatherworking") }, text = "Ah, you be the one who wants the tribal way. Show Se'Jib you are ready, and he will show you everything." },

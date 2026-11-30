@@ -15,6 +15,8 @@ P:NPC {
     third = "{name} met Hank the Hammer of the Mithril Order, who tests Stormwind's smiths for the armorsmith's road.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. Let me see your hands, friend, for I'd wager they've done good work since you left my forge." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the sparks, and if you've come to talk instead of work, you'll find I've little time for it." },
     { id = "g_default", text = "Mind the sparks, friend. If you've come to look at the steel, look, and if you've come to talk about making it, pull up a stool." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Let me see your hands; a smith's hands tell me more than a smith's mouth ever does." },
     { id = "g_bracers", when = { questActive = TODO_QUEST("The Origins of Smithing") }, text = "Six golden scale bracers, I said, and I'll be checking every rivet. Galvan checked mine twice." },
@@ -161,6 +163,8 @@ P:NPC {
     third = "{name} met Royal Factor Bathrilor, who keeps Stormwind's census in City Hall.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back. I have a note of your visits, naturally, and I've marked you down as one of the census's most courteous callers." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. You again. I have a note of your last visit, naturally, and I've marked it down in rather less flattering terms." },
     { id = "g_default", text = "Welcome to the office of the Stormwind census. If you need information on our populace, I can assist you, within reason and the law." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. I've a note of your last visit, naturally; I keep notes of everything." },
     { id = "g_parcel", when = { questActive = TODO_QUEST("Better Late Than Never") }, text = "A parcel for an Emma Felstone, dated four years ago? Let me see it, and let me see what the records say." },
@@ -331,6 +335,8 @@ P:NPC {
     third = "{name} met Doc Mixilpixil, a gnome physician in the cellar beneath SI:7.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the squirrel is delighted, and so am I, which is two of us, statistically a majority! Come in, mind the mixtures." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Not now, the mixture's at a critical temperature, and the squirrel has advised me to be careful with you." },
     { id = "g_default", text = "Not now, not now, the mixture's at a critical temperature! Oh, it's a person. Come in, then, and don't touch the green one." },
     { id = "g_back", when = { metBefore = true }, text = "You again! The squirrel said you'd be back, and the squirrel is right roughly sixty-two percent of the time." },
     { id = "g_zanzil", when = { questActive = TODO_QUEST("The Touch of Zanzil") }, text = "Osborne sent you down, did he? Then it's Zanzil's touch you're carrying, and we've work to do before it spreads." },
@@ -495,6 +501,8 @@ P:NPC {
     third = "{name} met Clavicus Knavingham, the cloth quartermaster who gathers donations for Stormwind's stores.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, my generous friend! The stockpile's healthier for your visits, and the barracks are warmer, and I'm in a far better mood." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've brought cloth, I'll count it, and if you've brought only good wishes, I'm afraid they don't keep a soldier warm." },
     { id = "g_default", text = "Friend, Stormwind needs your assistance and your generosity! Our stockpile of textiles has run critically low, and every bolt helps." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back, friend! Have you brought cloth, or just good wishes? I'll take both, but the cloth spends better." },
     { id = "g_wool", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "Wool, wool, wool. The barracks wear through it faster than the sheep can grow it, so bring it in whenever you have it." },
@@ -644,6 +652,8 @@ P:NPC {
     third = "{name} met High Sorcerer Andromath of the Wizard's Sanctum in Stormwind.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to the Sanctum, friend. You have climbed my stair often enough now that the wards hum a little more kindly when you come." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have climbed the stair again. Speak quietly and briefly, for the wards dislike disturbance, and so, I find, do I." },
     { id = "g_default", text = "You have climbed a long stair, and I hope it was for a reason. Speak, and keep your voice low; the wards in this room are older than you are." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back to the Sanctum, and I trust the world has not undone you yet." },
     { id = "g_treatise", when = { questActive = TODO_QUEST("Ur's Treatise on Shadow Magic") }, text = "Morganth's tower stands in Redridge still, and so does the book he stole. Do not open it, whatever it whispers to you." },
@@ -792,6 +802,8 @@ P:NPC {
     third = "{name} met Donyal Tovald, a steward of the Royal Library in Stormwind Keep.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back to the Royal Library. You've never once reshelved a book yourself, which makes you my very favourite sort of reader." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak softly, and put nothing back on a shelf yourself, for I've only just repaired what happened the last time." },
     { id = "g_default", text = "Welcome to the Royal Library. Speak softly, please, and put nothing back on a shelf yourself; that's what I'm here for." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you've come back. I hope you're returning something rather than borrowing it." },
     { id = "g_reading", when = { questActive = TODO_QUEST("Reading Room") }, text = "You're here about the reading room? Good, good, it's in a terrible state and I haven't the hands for it." },
@@ -941,6 +953,8 @@ P:NPC {
     third = "{name} met Garion Wendell, the librarian of Stormwind's Wizard's Sanctum.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite contributor, back again! Your table's free and the lamp's trimmed, and I'm hoping you've a book under your arm." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've brought a book, I'll look at it, and if you haven't, please keep your voice down in the reading room." },
     { id = "g_x1", when = { class = "MAGE" }, text = "Ah, one of the Sanctum's own. Have you brought me a book, or have you come to ask for one?" },
     { id = "g_x2", when = { questDone = TODO_QUEST("Reading Room") }, text = "Welcome back to the reading room. Your table's free, and I've kept the lamp trimmed." },
     { id = "g_default", text = "Welcome to the Sanctum's library. Do you have a book for me? Everyone always seems to have a book for me, except when I ask." },

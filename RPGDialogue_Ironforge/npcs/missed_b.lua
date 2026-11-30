@@ -16,6 +16,8 @@ P:NPC {
     third = "{name} met Jemma Quikswitch, an apprentice engineer at Springspindle's Gadgets in Tinker Town.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so pleased! I've written your name in my notebook under 'reliable', which is the shortest list I keep." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Please don't touch the bench, because I've laid out forty-one gear teeth in order and I'd rather not count them twice." },
     { id = "g_default", text = "Oh, hello! Mind the bench, please, because I've forty-one gear teeth laid out in order and I only want to count them the once." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and I've filled eleven more pages since you left, so that's progress of a kind." },
     { id = "g_data", when = { questActive = TODO_QUEST("Data Hoarders") }, text = "You're here about the data, aren't you? Come in, come in, and please tell me you were careful with it." },
@@ -303,6 +305,8 @@ P:NPC {
     third = "{name} met Kelv Sternhammer, a warrior trainer in Ironforge's Hall of Arms.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in the hall, warrior, an' standin' like ye mean it. Ye've done well, an' I'll no' pretend I'm no' glad tae see it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye're back, an' still slouchin'. Feet apart, shoulders down, an' tell me quick what brings ye, for I've drills tae run." },
     { id = "g_default", text = "Ye're standin' in a drill hall, so stand like ye mean it. What brings ye tae the Hall of Arms?" },
     { id = "g_war", when = { class = "WARRIOR" }, text = "Feet apart an' shoulders down, warrior, an' the shield arm higher than that. Good, now tell me what ye've come tae learn." },
     { id = "g_back", when = { metBefore = true }, text = "Back in the hall, I see, an' still breathin', so somethin' I said must have stuck. Let's find out whether ye practised or only meant tae." },
@@ -535,6 +539,8 @@ P:NPC {
     third = "{name} met Krom Stoutarm, an Explorers' League digger who reads in the Library at Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Sit close, friend, for ye're one o' the few I'd trust tae keep their voice down about what I study." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind what ye say an' how loudly ye say it, for there are ears in this Library an' I'd rather keep my secrets." },
     { id = "g_default", text = "Keep yer voice down, friend, for the librarians have ears like bats. Were ye lookin' for a book, or for me?" },
     { id = "g_lock", when = { class = "WARLOCK", faction = "Alliance" }, text = "Ah, I know that smell o' brimstone, for I carry it myself. Sit down an' speak quietly, for no' everyone in this hall needs tae know our business." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Sit, then, an' mind what ye say near the curator." },
@@ -671,6 +677,8 @@ P:NPC {
     third = "{name} met Lago Blackwrench, a gnome warlock who keeps watch in Ironforge's Forlorn Cavern.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, and I'm genuinely pleased. You're one of the few who listened to my safety lecture and then actually followed it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I'll remind you that nothing should follow you down here, and that includes your manners, if you've left them anywhere." },
     { id = "g_default", text = "Good day. If you've lost your way to the fishing pool, it's behind you, and if you haven't lost your way, then I'm curious what you want with me." },
     { id = "g_lock", when = { class = "WARLOCK", race = "Gnome" }, text = "There you are, and about time too. I've been watching for young gnomes with that particular scorch on their sleeves, and you're the third this month." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and nothing has followed you down here, which I always check." },

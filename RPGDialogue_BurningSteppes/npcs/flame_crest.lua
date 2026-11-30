@@ -512,6 +512,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, back to make me rich! Come in, come in, buddy, and bring that charming face and something shiny." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, buddy. If you're not here to make me rich, I've a budget to balance and no time to chat." },
     { id = "g_default", text = "Welcome, welcome, my friend! Are you here to make me rich? Please say yes, because I've already budgeted for it." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite customer returns! Do you have anything shiny, buddy, or only your charming face, which I can't sell?" },
   },
@@ -724,6 +726,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, sweetie! I've got a new device, and you're the only one I trust to test it without breaking it, or yourself." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Don't touch anything on the bench, sweetie, because I'm not in the mood to rebuild it again." },
     { id = "g_default", text = "Hello, hello! Don't touch anything on that bench, sweetie, because some of it is very nearly stable and all of it is very nearly paid for." },
     { id = "g_back", when = { metBefore = true }, text = "It's you! I've got a new device and it needs testing, and you're so good at testing things, and you've hardly exploded at all!" },
   },
@@ -995,6 +999,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more, sweetheart? Course you are! For you, pal, I'll only charge you the price I charge my brother, and I hate him." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, pal. Prices went up, and they went up a little more when you walked in, so buy or move on." },
     { id = "g_default", text = "Supplies in hot demand at rock-bottom prices, pal! Well, rock-bottom for a volcano, and the volcano's not charging rent." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? Course you are, sweetheart, everybody runs out of blasting powder up here, and I'm the only one who sells it." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, pal, and blasting powder's gone up twice since! For you, though, I'll only charge the first increase, because loyalty's good for repeat business." },
@@ -1220,6 +1226,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite supplier, back again! Opus, say hello nicely, because this one brings the good stock and pays on time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Opus doesn't like you, and Opus is a very good judge of character, so make it quick, my friend." },
     { id = "g_op_quel", when = { gossip = { topic = "high_elves", stance = "distrust" } }, text = "Mathredis says you called his hunger a sickness, right to his face! He's been stalking around the camp ever since, pal, and I've had to charge double for my nerves." },
     { id = "g_default", text = "Welcome, welcome to Kibler's Exotic Pets, my friend! How can you help me today, and how much can you help me?" },
     { id = "g_back", when = { metBefore = true }, text = "My favourite supplier's back! Opus, say hello, and say it nicely, because this one pays." },
@@ -1441,6 +1449,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and with a libram, I hope. You have earned a little of my time, {race}, which is more than most can say." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are standing in my light again, {race}. Speak, or move aside, because I have work to do and you are not part of it." },
     { id = "g_default", text = "You are standing in my light, {race}; speak, or move aside and let me work." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and I wonder whether you've brought a libram or only more of my time to waste." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "I can smell brimstone on you over all this ash, warlock, which takes some doing in the Steppes. Stand downwind, if you would." },

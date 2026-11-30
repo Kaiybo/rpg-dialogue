@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite visitor, back at last! Come in, come in, and you may touch the small prototypes today, which I don't say to many." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Please don't pick anything up, or pat anything, and please do remember what happened to poor Techbot." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "Ah, a human! Please don't pick anything up, and please don't pat anything, myself included; I've had a trying week." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "overspark_human_soft" }, priority = 10,
@@ -536,6 +538,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank the gears, it's you! You're the only one who's ever come back from Gnomeregan with the cards still in one piece." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah. It's you. If you've brought punch cards, please hand them over carefully, and if you haven't, I'm rather busy grieving the rest." },
     { id = "g_data", text = "Are you here for the data mission? Please be here for the data mission." },
     { id = "g_back", when = { metBefore = true }, text = "Have you brought any punch cards up from Gnomeregan? Even a plain white one would cheer me up." },
   },
@@ -800,6 +804,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite visitor! Come in, come in, I've made a tiny improvement to the crucible, and you're the only one patient enough to admire it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please don't touch the crucible, or the anvil, or that, and especially not that, and then we'll get on fine." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human! Don't touch the crucible, please, and no, it isn't a toy, though thank you for asking before you didn't ask, if you see what I mean." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "klockmort_human_soft" }, priority = 10,
@@ -1167,6 +1173,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, comrade! The movement's stronger every time you come back, and I can feel it, right here where my hair used to be." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've come to join the cause, welcome, and if you've come to stare at my head, the door's behind you." },
     { id = "g_home", text = "Where troggs and leper gnomes roam stands our home, Gnomeregan! We must make our stand, friend!" },
     { id = "g_back", when = { metBefore = true }, text = "Back for orders? Good, because the movement needs everyone!" },
     { id = "g_gnomeregan_resolved", when = { thread = { id = "gnomeregan_lost", state = "resolved" } }, text = "The High Tinker stood up at the assembly and said the order was his too, and you could have heard a cog drop! The arguing's stopped, mostly, and the planning's started, which is much louder." },

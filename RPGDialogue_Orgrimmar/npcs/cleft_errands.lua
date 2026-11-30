@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Walk with me, friend; the Cleft is quieter with you beside me, and I've a few things I've been saving to say." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you again. Walk with me if you must, though I find I've little to share with you these days." },
     { id = "g_hi", text = "Walk with me a moment, would you? I think better on my feet, and this ramp is the only stretch of the Cleft nobody sells anything on." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and walking the same circle I walk. People will think we're plotting something." },
     { id = "g_done", when = { questDone = TODO_QUEST("Alliance Relations") }, text = "Keldran speaks well of you, and he barely speaks at all, so I'd listen when he does." },
@@ -189,6 +191,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Putanni, friend, and welcome back. You have done good work for the Hand, and I am pleased to see you whole and well." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Putanni. You are back, and I will hear you, but I will choose my words with care around you, as you have taught me to." },
     { id = "g_hi", text = "Putanni, {class}. Sit, if you like, since this business takes a little longer to explain than a sword stroke." },
     { id = "g_takata", when = { questDone = TODO_QUEST("Alliance Relations") }, text = "Takata's reports are good, and the Blade is bleeding in Desolace. You had a hand in that, so you're welcome here." },
   },
@@ -352,6 +356,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Kaplak's quiet one returns. Good. You've the makings of a fine blade, and I am glad to see you still keep your edge." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down and your business short, because the Hand has little use for those who disappoint it." },
     { id = "g_hi", text = "Keep walking, unless you've business with the Hand. If you do, keep your voice down while you tell me." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Kaplak said you'd come, and here you are, quieter than most. Good, because that's the first lesson and you've already learned it." },
   },
@@ -505,6 +511,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, here you be, climbin' my stairs again! Jes'rimon been waitin' for somebody worth de view, mon, and here you be at last." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You found de stairs again, mon. Jes'rimon still be sittin' here, but he not be expectin' much from you, and dat be your doin'." },
     { id = "g_hi", text = "Ah, you find the stairs, mon, and most folk never even look up. That be the first good sign." },
     { id = "g_tablet", when = { questActive = TODO_QUEST("Delivery to Jes'rimon") }, text = "That be Jediga's package you carryin', me can smell the Azshara salt on it from here. Come, come, set it down gentle." },
     { id = "g_fl", when = { flirt = true, chance = 0.4, ["not"] = { npcFlagBefore = "jr_fl_no" } }, text = "Jes'rimon been sittin' up here all day waitin' for somethin' worth the view, and here you be, climbin' the stairs like the loa heard me. Come in, come in, and mind the low beam." },

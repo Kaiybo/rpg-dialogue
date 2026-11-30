@@ -1638,6 +1638,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You walk gently in the Enclave now, and the roots seem easier for it. Come, sit with me a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. Walk softly, as I asked before; the roots of this tree remember every careless step." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human in the Enclave. Walk gently here; the roots of this tree remember every axe that crossed the sea." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "mathrengyl_human_soft" }, priority = 10,
@@ -2369,6 +2371,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, little star! Come in and sit by the pool; the moon has been waiting for you, and so have I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back, child. Elune's light falls on all, so sit if you must, but I'd ask you to be quiet in the Temple." },
     { id = "g_moon", text = "Even here under the branches, Elune's light finds you. Come in and sit by the pool." },
     { id = "g_back", when = { metBefore = true }, text = "There you are, little star. The moon remembers those who return." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, little star, and the pool has missed your reflection. Come and sit, and rest your tired feet." },
@@ -2664,6 +2668,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, good, come and look, one of the specimens twitched this morning, and I need someone sensible to tell me I'm not imagining it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands away from the specimens, please, because some of them bite and I'm not in the mood for bandaging anyone." },
     { id = "g_study", text = "Careful with the specimens. Some of them are only mostly dead." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Did you bring anything? Shells, stings or chitin, I'm not particular." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}! You must have seen something new out there, so tell me everything, and don't leave out the legs." },

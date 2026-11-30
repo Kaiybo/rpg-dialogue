@@ -509,6 +509,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Kneel down by the rows with me, friend; there are three new shoots since you left, and they seem to like you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful where you step. You trampled two of my shoots the last time, and I'd rather not replant them again." },
     { id = "g_seeds", text = "Careful where you step. Those little green shoots are the first things to grow in that soil in years." },
     { id = "g_dr_druid", when = { class = "DRUID" }, text = "A druid on Sun Rock, and just when the seedlings need a friend! Come and kneel by the rows, because I've been talking to them all morning and I'm not sure they understand my accent." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and while you were gone I counted eleven new shoots and only three lost. That's a good stretch, so mind your step." },
@@ -846,6 +848,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. Good; you're the most capable person I've hired in months, and I'll not pretend I'm not glad of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The work's unpleasant and the pay's fair, but I'll want to see that you're worth it before I give you more." },
     { id = "g_mage", text = "You've a capable look, and I've work for capable people. It's unpleasant work, but well paid." },
   },
 
@@ -1111,6 +1115,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend come back to Jin'Zil! Come in, come in, mon, an' I even fed de cages in your honour." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back, mon. Jin'Zil watches you, as before, so mind de cages an' say what you need quick." },
     { id = "g_cave", text = "Come in, come in, mon, and don't mind the cages; most of dem be empty. Most." },
     { id = "g_away", when = { away = 14 }, text = "Ah, you been gone {away}, mon, and Jin'Zil was starting to think you ran off to Darsok. Come in, come in, and don't mind the cages." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Jin'Zil hear somebody on the rock believed a story you told them, mon. A good trick, that, and Jin'Zil knows good tricks better than Darsok ever will." },
@@ -1598,6 +1604,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace, little one, and Elune's light upon you. The grove welcomes you gladly, as it welcomes few who walk this road." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned, little one. The grove is wary of you today, and so am I, so tread softly while you speak." },
     { id = "g_grove", text = "Peace, little one, and Elune's light upon you. This grove is old, and wise, and wary; tread softly and you'll find it kind." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, little one, and the grove has grown a little older while you were gone. Tread softly, and welcome back." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I heard someone on the peak was left angry after speaking with you, little one. Anger spreads like fire in dry timber, so I'd ask you to be careful." },

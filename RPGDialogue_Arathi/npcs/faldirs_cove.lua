@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, matey, back in the cove at last! Welcome aboard, friend, for you've been more help to the Harbinger than half my crew." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ahoy. Back in the cove, are you? Mind the rigging and mind the water, and mind that I've not forgotten your last visit." },
     { id = "g_default", text = "Ahoy, matey! Mind the rigging, and mind the water more, because the naga have been coming up out of it at low tide." },
     { id = "g_back", when = { metBefore = true }, text = "Back in the cove! The tide's still low and the naga are still angry, so welcome aboard." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and we're still stuck in this blasted cove. If you've come with a high tide in your pocket, I'll buy it." },
@@ -332,6 +334,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Sit by the fire, friend, for ye've done right by my boys, an' that's more than the sea ever did." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Argh, it's you. Sit if ye want, the fire's free, but dinnae ask me how I'm keepin', an' dinnae ask twice." },
     { id = "g_default", text = "Argh, sit if ye want, the fire's free. Just don't ask me how I'm keepin'." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Drowned Sorrows") }, metBefore = true }, text = "Back again. The naga were singin' in the water last night, an' I didnae sleep." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the sea's still out there laughin' at me. Sit down, then." },

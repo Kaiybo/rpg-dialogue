@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds brought you back to the Hold, friend, and I find I am truly glad of it. Sit with me, if the Warchief's errands allow." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned to the Hold. Speak plainly and briefly, please; the Warchief's guards are listening, and so, today, am I." },
     { id = "g_default", text = "Winds be with you, friend of the Horde. You may speak freely here, though the Warchief's guards will listen as freely." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned to the Hold, and the winds brought you back unharmed. Sit with me a while, if your errands allow it." },
     { id = "g_sky", when = { race = "Skyborne" }, text = "Winds be with you, child of Zephras. It eases my heart to see one of our own walk into this hall with a straight back." },

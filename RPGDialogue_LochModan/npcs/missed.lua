@@ -16,6 +16,8 @@ P:NPC {
     third = "{name} met Vyrin Swiftwind, the high elf innkeeper of the Farstrider Lodge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to us, friend, and I am glad. There is a seat by the fire, and I kept it warm for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have found your way back. There is a bed if you need one, and I will thank you to leave Daryl's stories to Daryl." },
     { id = "g_default", text = "Be welcome at the Farstrider Lodge, {class}. There is a bed if you need one, and a seat by the fire if you only need to stop walking for a while." },
     { id = "g_back", when = { metBefore = true }, text = "You have found your way back to us. The loch has a way of drawing hunters twice, I have noticed." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "You keep late hours. The dwarves are long abed, and it is only the elf and the owls awake to greet you." },

@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, friend o' the Brotherhood! Pull up a stool, an' I'll show ye a few things I keep for my best customers." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep yer voice down, an' tell me plainly what ye're buyin', for I've no time for idle talk." },
     { id = "dp_rep_tb_h", when = { rep = { faction = "Thorium Brotherhood", min = "Honored" } }, text = "Honoured by the Brotherhood, are you? Then perhaps we can do some real business, friend." },
     { id = "dp_rep_tb_e", when = { rep = { faction = "Thorium Brotherhood", min = "Exalted" } }, text = "Exalted among the Brotherhood! I've a few things in my pack that I don't show just anyone." },
     { id = "g_default", text = "Keep yer voice down, outsider. The Brotherhood does its trading here because the Emperor's guards are too busy drinking to notice." },
@@ -173,6 +175,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've come back for me, friend, an' that warms an old dwarf's heart. The stone keep ye, for ye've been a true friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again. I'm weary, an' this cell's cold, so say what ye've come tae say." },
     { id = "dp_rep_tb_f", when = { rep = { faction = "Thorium Brotherhood", min = "Friendly" } }, text = "The Thorium Brotherhood speaks for you, I hear. They've no love for the Dark Irons in this city, and neither do I." },
     { id = "g_default", text = "Another face that isn't a Dark Iron jailer. Thank the stone for small mercies, friend." },
     { id = "g_tale", when = { questActive = TODO_QUEST("Kharan's Tale") }, text = "Ye've come for the tale, then. Sit, if ye can find a dry patch, because it isn't a short one." },
@@ -348,6 +352,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Stand easy, {class}, and welcome back. You're the best friend a prisoner ever had, and I'll not forget it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Open the door if you're going to, and spare me the talk; I've waited long enough." },
     { id = "g_default", text = "Stand easy, {class}. If you've come through all that to reach this cell, you're the best news I've had in months." },
     { id = "g_break", when = { questActive = TODO_QUEST("Jail Break!") }, text = "Is it time? Then get this door open and keep close, because the Dark Irons won't let us walk out of here politely." },
   },
@@ -514,6 +520,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and that is honour indeed! Thrall chose well when he sent word to you, stranger." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Open the cell or leave me be, because I have no patience for idle talk." },
     { id = "g_default", text = "You are no Dark Iron, or I would already be at your throat. Speak, stranger." },
     { id = "g_going", when = { questActive = TODO_QUEST("What Is Going On?") }, text = "The warchief's word reached you, then. Good. Open this cell and stand with me when the Dark Irons come." },
   },
@@ -673,6 +681,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to an old ghost, mortal, and he is glad. Few of the living ever come back to hear me speak." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You can still see me, I suppose. Then hear me quickly, mortal, for I have little patience left." },
     { id = "g_default", text = "You can see me? Then hear me, mortal, before the forges drown out an old ghost's voice." },
     { id = "g_legacy", when = { questActive = TODO_QUEST("Dark Iron Legacy") }, text = "Ironfoe still hangs beneath the Golem Lord's hand, and my key with it. Bring it back to the dark, and my work will not be wasted." },
   },
@@ -839,6 +849,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite matchmaker! Sit down, sweetling, an' let me pour ye somethin' from the good barrel." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Have ye got my ingredients, love? No? Then don't block the bar." },
     { id = "g_default", text = "Well now, a new face in the Guzzler, and not one of the Emperor's sour-mouthed guards. Sit a while, sweetling, I don't bite unless I'm asked." },
     { id = "g_potion", when = { questActive = TODO_QUEST("The Love Potion") }, text = "Have ye got my ingredients, love? Rocknot isn't getting any sweeter on his own, and neither am I getting any younger." },
     { id = "g_back", when = { questDone = TODO_QUEST("The Love Potion") }, text = "There's my favourite matchmaker! Rocknot and I have been getting on famously, thanks to you." },

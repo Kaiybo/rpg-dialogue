@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you return to the Athenaeum. I find your company almost as agreeable as my books, which is rare praise." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I have shelved four centuries of verse since your last visit, and I did not miss the interruption." },
     { id = "g_default", text = "Mind the shelves. Some of these volumes are older than your kingdom, and all of them are better company." },
     { id = "g_foror", when = { questActive = TODO_QUEST("The Forging of Quel'Serrar") }, text = "You carry the task I set you. A blade like Quel'Serrar is not forged by those who dawdle in libraries." },
   },
@@ -157,6 +159,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahh, the small one returns. The roots remember your step kindly, and so does old Ironbark." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ahh, the small one again. You move quickly, small one, and I am not sure where you mean to go." },
     { id = "g_default", text = "Ahh. A small one, moving quickly. Everything moves quickly to me now." },
     { id = "g_zev", when = { killed = { name = "Zevrim Thornhoof" } }, text = "The satyr's hoofbeats have stopped. The roots feel lighter already, small one." },
   },
@@ -325,6 +329,8 @@ P:NPC {
     third = "{name} heard the Shen'dralar Ancient's grief in the halls of Dire Maul.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, stranger, and my people's sorrow seems lighter for it. Stay a while, and let an old spirit thank you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I have waited longer than you can know, stranger, and I have little patience left for idle visitors." },
     { id = "g_default", text = "You walk where the living have not walked in a very long time, stranger. Stay, and hear what became of the Shen'dralar." },
     { id = "g_madness", when = { questActive = TODO_QUEST("The Madness Within") }, text = "The demon still feeds, and the prince still sits in his hall. I cannot rest while either is true." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Madness Within") }, text = "You have done what my people could not do for themselves. Our treasure is yours, and so is my gratitude, for whatever a ghost's gratitude is worth." },
@@ -492,6 +498,8 @@ P:NPC {
   temper = { "precise", "aloof" }, values = { "knowledge" },
   notices = { "class" },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you bring a book, I trust. Your visits are among the few I do not mind." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. If you have no tome for me, outsider, then you have nothing the Shen'dralar want." },
     { id = "g_default", text = "You bring a book, I trust, and not merely muddy boots. The Shen'dralar do not part with their gifts for nothing." },
   },
   start = "hello",
@@ -608,7 +616,10 @@ P:NPC {
 P:NPC {
   key = "dg_javon", id = 14381, name = "Lorekeeper Javon", title = "Lorekeeper", role = "scholar", tier = "service",
   temper = { "dry", "patient" }, values = { "knowledge" },
-  greetings = { { id = "g_default", text = "Quietly, please. The books here are older than your kingdoms, and they do not care for shouting." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you return, and quietly too. The books and I are both glad of you, outsider, which is rare praise." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Quietly, please; the books do not care for shouting, and neither do I." },
+    { id = "g_default", text = "Quietly, please. The books here are older than your kingdoms, and they do not care for shouting." } },
   start = "hello",
   nodes = {
     x6_lydros = {
@@ -754,7 +765,10 @@ P:NPC {
 P:NPC {
   key = "dg_mykos", id = 14382, name = "Lorekeeper Mykos", title = "Lorekeeper", role = "scholar", tier = "service",
   temper = { "curious", "courteous" }, values = { "knowledge" },
-  greetings = { { id = "g_default", text = "Ah, a visitor. Come in, come in, and do mind the shelves on the left, they are older than they look." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite visitor returns! Come in, come in, and I'll show you the new shelf I've arranged." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Mind the shelves on the left, and please don't take anything down without asking." },
+    { id = "g_default", text = "Ah, a visitor. Come in, come in, and do mind the shelves on the left, they are older than they look." } },
   start = "hello",
   nodes = {
     x6_outsiders = {
@@ -903,7 +917,10 @@ P:NPC {
 P:NPC {
   key = "dg_shendralar_provisioner", id = 14371, name = "Shen'dralar Provisioner", role = "vendor", tier = "service",
   temper = { "cool", "businesslike" }, values = { "practical" },
-  greetings = { { id = "g_default", text = "You are an outsider, but your coin is not. What do you require?" } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and your coin is as welcome as ever. You may even find me a little less cool than usual." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Your coin is welcome, outsider, and that is all that is welcome. What do you require?" },
+    { id = "g_default", text = "You are an outsider, but your coin is not. What do you require?" } },
   start = "hello",
   nodes = {
     x6_precious = {
@@ -1050,7 +1067,10 @@ P:NPC {
 P:NPC {
   key = "dg_shendralar_zealot", id = 14369, name = "Shen'dralar Zealot", role = "guard", tier = "service",
   temper = { "cold", "vigilant" }, values = { "loyal", "tradition" },
-  greetings = { { id = "g_default", text = "You are permitted in the Athenaeum because the lorekeepers will it. Do not mistake that for welcome." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, outsider, and the lorekeepers speak well of you. That is enough for me to welcome you, a little." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The lorekeepers permit you here, outsider, but I do not, so mind yourself." },
+    { id = "g_default", text = "You are permitted in the Athenaeum because the lorekeepers will it. Do not mistake that for welcome." } },
   start = "hello",
   nodes = {
     x6_athenaeum = {
@@ -1199,6 +1219,8 @@ P:NPC {
   temper = { "surly", "bitter" }, values = { "vengeance", "craft" },
   notices = { "quest" },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'll admit I'm glad. You're the only one who's ever lifted a finger against those ogres for me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Can't you see I'm busy? Say what you want and go." },
     { id = "g_default", text = "Speak up, stranger. Can't you see I'm busy?" },
     { id = "g_anthion", when = { questActive = TODO_QUEST("Anthion's Old Friend") }, text = "Anthion sent you, you say? I thought he was dead. Well, I've heard stranger things in my life." },
   },
@@ -1356,6 +1378,8 @@ P:NPC {
   temper = { "serene", "wise" }, values = { "tradition", "memory" },
   notices = { "race", "quest" },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walk past ogres and old magic to find me once more, and I am glad. The mist is warmer when you come, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I will honour you as the festival demands, but an old spirit remembers how you came before." },
     { id = "g_default", text = "Welcome, traveller. You have come a long and dangerous way to honour an old spirit, and that is no small thing." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Mist and moonlight, and the Lunar Festival come round again. You walked past ogres and old magic to find an elder in these ruins, and that honor will be remembered." },
     { id = "g_done", when = { questDone = TODO_QUEST("Mistwalker the Elder") }, text = "Your coin of ancestry carries my blessing now. Go with it, and remember the elders who came before you." },

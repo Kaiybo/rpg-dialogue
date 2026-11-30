@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, you're back. The Kolkar have been bolder since you last left, {class}, and I'd sooner have you in the field than another green grunt." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've come to talk, talk quickly; I have a war on the centaur to run and no time for idlers." },
     { id = "g_duty", text = "We have our duties, {class}. Duties to the Horde." },
     { id = "g_bracers", when = { questActive = TODO_QUEST("Centaur Bracers") }, text = "The Kolkar marauders and stormseers camp around the Lushwater Oasis. Bring me a heap of their bracers as proof of the kills." },
     { id = "g_counter", when = { questActive = TODO_QUEST("Counterattack!") }, text = "The centaur are coming at us from the west. Hold the bunkers and keep killing them until their warlord, Krom'zar, shows his face." },

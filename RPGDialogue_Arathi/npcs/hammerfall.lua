@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I find I'm glad of it. You've the look of one who's earned a seat at my fire, so take it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "What do you want? There is nothing here worth the walk, and I've no patience left for those who waste my day." },
     { id = "g_prej1", when = { prejudiced = true }, text = "A Forsaken. I spent years behind a human fence in this valley, and some of the faces walking around the Undercity now used to stand on the other side of it." },
     { id = "g_prej2", when = { prejudiced = true }, text = "You smell of cellars, dead one. Say what you came to say, and don't come any closer than that post." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You again, dead one. I've stopped looking for a guard's face under yours, which is something, and you can thank your own patience for it." },
@@ -318,6 +320,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back, friend, and the spirits be glad, and so be Tor'gan. Sit, mon, and let them see how strong you grown." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. The spirits be listenin', mon, though they not be sayin' much good about you lately." },
     { id = "g_default", text = "Peace, friend. Even here, in the ruins of our people's prison, the spirits be listenin'." },
     { id = "g_back", when = { metBefore = true }, text = "You come back, good. The spirits said you would, or maybe I just hoped." },
     { id = "g_away", when = { away = 14 }, text = "The spirits say you been gone {away}, friend, and they be glad to see you walk back in. So be Tor'gan." },
@@ -533,6 +537,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I am glad. You have brought no harm to Hammerfall, and my husband speaks well of you, which he rarely does." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly, please. My husband has sharp ears, and I would rather he did not hear me speaking with you." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The bones went black the moment you came near, and I know what that means. Keep your demon away from my husband." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Gul'dan's warlocks sold my people to the demons once, and we paid for it in chains. I will not welcome their heir." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "The bones still go dark when you come, but you have brought no harm to Hammerfall. I will speak with you, and I will keep watching." },

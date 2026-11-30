@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Greetin's, mon! De water be glad to see you, and so be Tiev, because you always bring de good spirits with you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You be back. De water be watchin' you, mon, and Tiev be watchin' too, so mind how you walk." },
     { id = "g_default", text = "Greetin's, mon! Tiev be watchin' de water, and de water be watchin' back." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, {g:brotha|sista}? De spirits remember you, and so does Tiev." },
     { id = "g_sapta", when = { questActive = TODO_QUEST("Call of Water") }, text = "Ya have de sapta? Bring it here and we go down to de shrine together." },

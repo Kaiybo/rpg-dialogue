@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' in one piece, which pleases me. Sit, friend, an' tell me what ye saw, for yer reports are always worth hearin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Report, or move along. The keep's no place for loiterin', an' I'd rather ye loitered somewhere I cannae see." },
     { id = "g_default", text = "Report, or move along. The keep's no place for loiterin', an' the roof leaks on loiterers first." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, an' in one piece, unlike most o' the reports that come down that road." },
     { id = "g_algaz", when = { questActive = TODO_QUEST("The Algaz Gauntlet") }, text = "Come through Algaz, did ye? Then sit, an' tell me what ye saw, all of it." },
@@ -304,6 +306,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! I'm right glad tae see ye, friend, for ye've been kinder tae me an' Merrin than I can ever repay." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Have ye news from the dig? No? Then I'd thank ye no' tae stand there lookin' sorry for me." },
     { id = "g_default", text = "Have ye come from the east? Any word from the dig?", when = { ["not"] = { questDone = TODO_QUEST("In Search of The Excavation Team") } } },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("In Search of The Excavation Team") }, metBefore = true }, text = "You're back! Is there any news from the dig? Tell me there's news." },
     { id = "g_after", when = { questDone = TODO_QUEST("In Search of The Excavation Team") }, text = "There ye are! Merrin's last letter mentioned ye by name, an' I've no' stopped smilin' since." },
@@ -532,6 +536,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend! Pull up a chair, any but the broken one, and tell me what news you have, for I've saved you a beer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Pull up a chair if you must, though I'd take the broken one, if I were you. The beer's better than the company today." },
     { id = "g_default", text = "Pull up a chair, friend, and not that one, the leg's gone. The beer's better than the weather, at least." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Any word from across the sea?" },
   },
@@ -734,6 +740,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite landlubber, back again! Sit down, friend, and I'll tell you about the sea till you can smell the salt." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still on dry land, I see, and still not listening to a word I say about Kalimdor. Off with you, then, if you won't sail." },
     { id = "g_default", text = "Ah, a likely soul! Have you ever thought about the sea, friend? Kalimdor's waiting!" },
     { id = "g_back", when = { metBefore = true }, text = "Still on dry land? Shame on you, with Kalimdor just a voyage away!" },
     { id = "g_active", when = { questActive = TODO_QUEST("Fiora Longears") }, text = "Fiora Longears is waiting across the water in Auberdine! Off you go, and give her my love." },
@@ -954,6 +962,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, an' I'm glad! Come in, come in, for ye're the only one who's ever helped me wi'out askin' too many questions." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Have ye got my bag, or are ye just here tae poke yer nose in where it doesnae belong?" },
     { id = "g_default", text = "Oh! Oh, ye're a sturdy-lookin' sort. Ye don't happen to fight oozes, do ye?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Digging Through the Ooze") }, metBefore = true }, text = "You again. Have ye got my bag, or are ye just visitin'?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Digging Through the Ooze") }, text = "Any luck with that ooze? Any of them? They all look the same, I know." },

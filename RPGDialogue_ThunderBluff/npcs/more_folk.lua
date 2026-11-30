@@ -19,6 +19,8 @@ P:NPC {
     third = "{name} met Tah Winterhoof, who carves and paints totems at Winterhoof Totems on the High Rise.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I've found a little more red since. Sit among the shavings, friend, and see what I've carved." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Mind the drying poles, and mind your tongue as well; I've had enough careless visitors for one season." },
     { id = "g_hi", text = "Come in, and mind the drying poles. The paint on that one is still wet, and it is the last of my red." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Sit, if you can find a place among the shavings." },
     { id = "g_pig", when = { questActive = TODO_QUEST("Pigments for Paints") }, text = "Have you found the pigments? The totems stand pale and waiting, and so do I." },
@@ -8126,6 +8128,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Blessings of An'she, friend, and welcome back! The sun is brighter whenever you come to the Bluff, I think." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "An'she's blessings on you, as on everyone. I'll say no more than that, so take what you came for and go in peace." },
     { id = "g_default", text = "Blessings of An'she, friend. The sun is generous today, and so, I hope, are you." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "An'she has gone to rest and left the sky to Mu'sha, but I keep his blessings ready for whoever comes by in the dark." },
     { id = "g_active", when = { questActive = TODO_QUEST("Traditions of the Bluff") }, text = "Have you gathered everything? Nida's herbs, Nata's cedar, Mahu's sinew and Naal's flint, and then off the south cliff of Hunter Rise." },

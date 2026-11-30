@@ -441,6 +441,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the grove, and Elune's light seems kinder for it. Come, the Circle has need of friends like you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The grove has not forgotten your last visit, and neither have I, so speak and then go." },
     { id = "g_keeper", text = "You stand before a keeper of the grove, under Elune's eye. Speak carefully; my time is the Circle's, not mine." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The Legion burned my people's forests with the very fire you carry. Speak from where you stand, and come no nearer to the grove." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I will not call you welcome here, and I will not pretend to. Say what you must, and then go." },
@@ -653,6 +655,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, if it isnae my favourite scavenger! Pull up a crate, friend, an' tell me what wrecks ye've been pickin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, aye, it's you. I've wrecks tae pick an' no time tae waste, so tell me what ye're after." },
     { id = "g_busy", text = "Got a lot on out here, friend. Wrecks to pick, reagents to fetch, an' only the one of me." },
     { id = "g_away", when = { away = 14 }, text = "Well, look who's back! Ye've been gone {away}, an' I've picked three new wrecks clean that ye missed, so ye'll have tae make do wi' the stories." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk round the Point say ye've been doin' right by us, an' I'm glad tae hear it, because there's no' many as bother. Ye're welcome at my stall whenever ye like." },
@@ -869,6 +873,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, faithful friend, you've returned! The Light rejoices in a steady heart, and yours has proven steady indeed." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I pray for every soul who passes, friend, but I confess I pray harder for some than others." },
     { id = "g_light", text = "The Light be with you, friend. Have you come to take up the Crusade's cause? There's work for the faithful here." },
   },
 
@@ -1742,6 +1748,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you look well! Sit down, friend, the fish are biting and I've saved you a good spot." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Sit if you must, but please don't scare the fish; they're the only good company out here." },
     { id = "g_post", text = "Desolace isn't such a bad place, once you stop expecting the Earth Mother to grow anything in it. Sit down." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Are the centaur still out there? They always are." },
     { id = "g_away", when = { away = 14 }, text = "Ah, you've been gone {away}, and the fish have been biting the whole time, which is how I measure such things. Sit down and tell me where you went." },

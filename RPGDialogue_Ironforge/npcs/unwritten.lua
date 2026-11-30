@@ -928,6 +928,8 @@ P:NPC {
     third = "{name} met Apprentice Soren, a young dwarf scouting the Frostmane trolls in Coldridge Valley.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! I'm right glad, for every time ye come back I feel a bit braver about the Frostmane, honestly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I thought ye were a troll for a moment, an' I'm no' sure I'm much happier now I see it's no'." },
     { id = "g_default", text = "Oh! I thought ye were a troll for a moment. Sorry, it's been a long watch." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Did ye see any Frostmane on the way?" },
   },
@@ -1248,6 +1250,8 @@ P:NPC {
     third = "{name} met Bubulo Acerbus, who collects cloth for the Gnomeregan Exiles in Tinker Town.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my most faithful donor! I've a whole column of the ledger with your name in it, and the children in the workshops sleep warmer for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've wool, I'll weigh it and write it down, and if not, please don't lean on the ledger." },
     { id = "g_default", text = "Welcome, welcome! Are you carrying any wool by chance?" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, a returning donor! Or a prospective one, which is nearly as good." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "Wool is wonderfully warm, and we're still short. Every bolt counts, really." },
@@ -1557,6 +1561,8 @@ P:NPC {
     third = "{name} met Corporal Carnes, who collects iron bars for the Alliance war effort in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a face I'm glad to see! You've stacked more iron here than half the dwarves in the ward, and don't think I haven't noticed." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Bars on the stack if you've got them, and if you haven't, there's no point standing in my light." },
     { id = "g_default", text = "Iron, friend! The army runs on it, so do you have any?" },
     { id = "g_back", when = { metBefore = true }, text = "Good to see you again. The stack's taller, thanks to folk like you." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Iron Bars!") }, text = "Still gathering those bars? The smiths will melt down every one you bring." },
@@ -1721,6 +1727,8 @@ P:NPC {
     third = "{name} met Melnan Darkstone, who announces the Darkmoon Faire in Ironforge's Commons.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, if it isnae my favourite Faire-goer! Step right up, friend, for the Darkmoon Faire's been missin' ye somethin' terrible." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The Faire's open tae all, so off ye go, but dinnae expect me tae shout yer name from the rooftops." },
     { id = "g_default", text = "Step right up, step right up! The Darkmoon Faire has come to town!" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, a familiar face! Have ye seen the Faire yet, or are ye savin' it?" },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Darkmoon Faire") }, text = "Off to the Faire with ye! Silas Darkmoon is waitin', and so are the games." },
@@ -1870,6 +1878,8 @@ P:NPC {
     third = "{name} met Master Sergeant Fizzlebolt, who tracks the Alliance war effort in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! I'm pleased to report you've been the single most reliable contributor on my board, by a margin of eleven percent." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Report. Do you have supplies? If not, please step aside, because I've numbers to update and you're standing in front of the ladder." },
     { id = "g_default", text = "Report! Er, that is, hello. Do you have supplies for the effort?" },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. The figures are up two point four percent since your last visit." },
   },
@@ -2179,6 +2189,8 @@ P:NPC {
     third = "{name} met Wulmort Jinglepocket of Smokywood Pastures, who announces Greatfather Winter's arrival in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My best customer, back in time for the season! Come here, friend, I've set aside the good wrapping paper just for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Specials are on the board, prices are what they are, and I don't haggle in the season, pal." },
     { id = "g_default", text = "Season's greetings, friend! Greatfather Winter's here, and so are my specials!" },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you're back! Did you meet the big man yet?" },
     { id = "g_qactive", when = { questActive = TODO_QUEST("Greatfather Winter is Here!") }, text = "Go on, go see him! The big fellow's by the tree, and he's got presents for good kids, and I'm told for you." },
@@ -2465,6 +2477,8 @@ P:NPC {
     third = "{name} met Keeper Moonshade, who collects runecloth bandages for the Alliance war effort in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune-adore, friend. You return, and the crates feel fuller simply for your being here, for your bandages have always been well made." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Set down your bandages if you bring any, and I will count them, as I count everything else in this ward." },
     { id = "g_default", text = "Elune-adore. Do you bring bandages for the wounded to come?" },
     { id = "g_back", when = { metBefore = true }, text = "You return. The crates are fuller, but not yet full." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Runecloth Bandages!") }, text = "The bandages will be needed, sooner than the young ones believe. Bring what you can." },
@@ -2629,6 +2643,8 @@ P:NPC {
     third = "{name} met Master Nightsong, who collects purple lotus for the Alliance war effort in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return, and the lotus seems to bloom more readily when your hands are the ones that gather it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. If you bring lotus, set it down gently, and if you do not, I would ask you to leave me to my sorting." },
     { id = "g_default", text = "Ishnu-alah. Have you brought lotus, or only curiosity?" },
     { id = "g_back", when = { metBefore = true }, text = "You return. I hope the fields were generous." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Purple Lotus!") }, text = "Lotus is the slowest of our collections, I am sorry to say. Search the hills of the Hinterlands and the Feralas jungles." },
@@ -2938,6 +2954,8 @@ P:NPC {
     third = "{name} met Private Porter, who collects medium leather for the Alliance war effort in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's back! You're the only friend I've got this far north, and the only one who ever brings leather without being asked twice." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Leather on the stack, if you've any, and then you can go and be cold somewhere else, same as me." },
     { id = "g_default", text = "Leather, friend? I'm told the army can't march barefoot." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Good, my stack's looking thin." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Medium Leather!") }, text = "Still looking for leather? Hides from Arathi or the Wetlands are best." },
@@ -3102,6 +3120,8 @@ P:NPC {
     third = "{name} met Sarah Sadwhistle, who collects roast raptor for the Alliance war effort in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, my best cook! I can smell good roasting before you've even set the parcel down, and the soldiers are lucky to have you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Roasted raptor goes on the cart, and anything raw or burnt goes straight back out with you, I'm afraid." },
     { id = "g_default", text = "Oh, hello! Have you brought me any raptor? Roasted, not raw, please." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I hope you've been cooking." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Roast Raptor!") }, text = "Still cooking? Raptor from Arathi or the Wetlands roasts beautifully, just watch the bones." },
@@ -3410,6 +3430,8 @@ P:NPC {
     third = "{name} met Field Marshal Snowfall, who commands the Alliance war effort from Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's one I'm glad tae see! Ye've done more for the war effort than most o' my sergeants, {class}, an' I'll say so tae anyone." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, {class}. State yer business quickly, for the war effort has nae time for hangers-on." },
     { id = "g_default", text = "State yer business, {class}. The war effort waits for no one." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, eh? Good. We'll need every pair of hands." },
   },
@@ -3717,6 +3739,8 @@ P:NPC {
     third = "{name} met Mistina Steelshield, who collects cloth donations for Ironforge at the Great Forge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! I measured a bolt twice this mornin' and thought of ye both times, for ye're the one donor I never have tae chase." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If ye've cloth, set it on the table, and if ye haven't, the Forge has others waitin' for my attention." },
     { id = "g_default", text = "Good day, {g:lad|lass}! Any wool or silk to spare for the city?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Ye're becomin' one of my best donors." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "Still gatherin' wool? It keeps comin' off every gnoll and bandit in the Eastern Kingdoms, so ye'll find plenty." },
@@ -3882,6 +3906,8 @@ P:NPC {
     third = "{name} met Sergeant Stonebrow, who collects copper bars for the Alliance war effort in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my best digger! Look at that pile, would ye, an' a good half o' it's yer copper, so stand by it proud!" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Copper on the pile if ye've got it, an' if no', stop starin' at it an' get back tae diggin'." },
     { id = "g_default", text = "Copper! Bring me copper, and plenty of it!" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Look at that pile, would ye, just look at it!" },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Copper Bars!") }, text = "Still diggin'? Good, there's copper in every hill from here to Loch Modan." },
@@ -4045,6 +4071,8 @@ P:NPC {
     third = "{name} met Nurse Stonefield, who collects silk bandages for the Alliance war effort in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, dear. You're always so careful with your bandages, and the soldiers will be grateful for every one you've folded." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Set your bandages on the table, if you have any, and do try not to muddle my piles this time." },
     { id = "g_default", text = "Hello, dear. Have you any silk bandages for me?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Thank you, the soldiers will need every one." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Silk Bandages!") }, text = "Still wrapping? Silk bandages hold better than linen, and they'll be needed in the desert." },
@@ -4210,6 +4238,8 @@ P:NPC {
     third = "{name} met Bonnie Stoneflayer, who collects light leather for the Alliance war effort in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, {g:lad|lass}! I've kept a spot on the stack just for yer leather, for ye always bring the best-skinned bundles in the ward." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Leather on the stack, if ye've any, an' mind ye bring it clean this time, no' half the beast with it." },
     { id = "g_default", text = "Hello there, {g:lad|lass}! Got any leather for me?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I'll take whatever ye've brought." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Light Leather!") }, text = "Light leather's easy enough to come by, just skin anythin' with fur from Dun Morogh to Westfall." },
@@ -4289,23 +4319,23 @@ P:NPC {
       },
     },
     family = {
-      lines = { { id = "family_default", text = "Aye, the Stoneflayers have been skinnin' bears and boars in Dun Morogh since before Ironforge had a king. My brother Balthus still runs the tannery, and he's twice the skinner I am." } },
+      lines = { { id = "family_default", text = "Aye, the Stoneflayers have been skinnin' bears and boars in Dun Morogh since before Ironforge had a king. My brother Balthus teaches skinnin' in Finespindle's shop now, and he's twice the skinner I am, though ye'll be lucky to get three words out of him." } },
       choices = {
         { text = "Does Balthus help with the collection?", next = "balthus" },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
     balthus = {
-      lines = { { id = "balthus_default", text = "He sends me hides when he's got spare, though he grumbles about it. He'd rather sell them to the city's leatherworkers, who pay better than the war effort." } },
+      lines = { { id = "balthus_default", text = "His students send me their best hides, and I pass the scarred ones on to the shops. He worries the war will thin the herds, though, and he's said so, in about four words." } },
       choices = {
         { text = "Can you blame him?", next = "blame" },
         { text = "Back to what we were saying.", next = "BACK" },
       },
     },
     blame = {
-      lines = { { id = "blame_default", text = "Not really, he's got four bairns to feed. But I tell him the war won't wait for his profits, and he grumbles some more." } },
+      lines = { { id = "blame_default", text = "Not really, for he spent forty years in the high passes and knows the herds better than anyone. But I tell him the war won't wait for the bears to breed, and he goes quiet, which for Balthus is an argument." } },
       choices = {
-        { text = "Family comes before any war.", next = "BACK", reply = "Aye, that's what Balthus says.", fx = { align = { order = -1 } } },
+        { text = "The land comes before any war.", next = "BACK", reply = "Aye, that's near enough what Balthus says.", fx = { align = { order = -1 } } },
         { text = "Everyone must give to the war effort.", next = "BACK", reply = "Aye, that's what I tell him.", fx = { align = { order = 1 } } },
         { text = "One more thing, then.", next = "BACK" },
       },
@@ -4358,7 +4388,7 @@ P:NPC {
     },
   },
   topics = {
-    balthus = { { id = "ybonnie_tp_balthus", text = "Balthus Stoneflayer, my brother. He'll sell ye a hide at a fair price if ye flatter his beard." } },
+    balthus = { { id = "ybonnie_tp_balthus", text = "Balthus Stoneflayer, my brother. He teaches skinnin' at Finespindle's, and he says more with a knife than he'll ever say aloud." } },
     leather = { { id = "ybonnie_tp_leather", text = "Light leather's the humble stuff, but nothin' holds together without it, nae even an army." } },
 
     _none = { { id = "tp_none", text = "Nae idea, {g:lad|lass}. Ask somebody who doesnae spend all day with hides." } },
@@ -4375,6 +4405,8 @@ P:NPC {
     third = "{name} met Huntress Swiftriver, who collects spotted yellowtail for the Alliance war effort in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return, and I am pleased, for you are the only one here who seems to share my amusement at all this fish." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. If you bring fish, set it by the barrels, and if you bring only questions, I fear the barrels need me more." },
     { id = "g_default", text = "Ishnu-alah. Have you brought fish, or only questions?" },
     { id = "g_back", when = { metBefore = true }, text = "You return. The barrels are fuller, thanks to you." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Spotted Yellowtail!") }, text = "Spotted yellowtail runs in the warm southern seas, around Feralas and Tanaris. Cook them well before you bring them." },
@@ -4540,6 +4572,8 @@ P:NPC {
     third = "{name} met General Zog, the Horde envoy who carries the war effort's tallies to Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, {class}. You have shown more honor than most of your kind, and I will speak with you gladly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have no use for idle staring, and less for you. Speak your business, or move along." },
     { id = "g_default", text = "You stare, {class}. Most here do. Speak, or move along." },
     { id = "g_back", when = { metBefore = true }, text = "You again. You are braver than most of your kind." },
   },
@@ -4675,6 +4709,8 @@ P:NPC {
     third = "{name} met the Festival Loremaster, who keeps the old stories of the Midsummer Fire Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's a face I'd hoped tae see by the fire! Sit down, {g:lad|lass}, for I've saved ye the best tale I know." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll tell ye a tale if ye've the patience for one, but I'll no' waste my good ones on folk who dinnae listen." },
     { id = "g_default", text = "Welcome, welcome, {g:lad|lass}! The bonfires are lit and the summer's at its height, so pull up a stone and hear some old lore." },
     { id = "g_festival", when = { holiday = "midsummer" }, text = "Midsummer's here, {g:lad|lass}, and the fires burn in every city! There's nae a better night for a good tale." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more tales, are ye? Good, I've a cartload of them and nae enough ears." },
@@ -4982,6 +5018,8 @@ P:NPC {
     third = "{name} met Greatfather Winter in the Commons of Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho ho! There's my good friend, back by the tree! I always save a little extra cheer for you, and this year is no different." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you again. Everyone is welcome by the tree, little one, though I do hope you've been a bit kinder since we last spoke." },
     { id = "g_default", text = "Ho ho! Come in from the cold, little one, and warm yourself by the tree. There's room for everybody here." },
     { id = "g_festival", when = { holiday = "winterveil" }, text = "Happy Winter Veil, my friend! The snow is falling, the tree is lit, and I have been looking forward to seeing you all year." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you've come back to see old Greatfather Winter! I remember you, you know, I remember everyone who's been good." },

@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'll admit you've been useful. I still don't trust easily, but I'm glad of your hands here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll use your hands, but I'll not trust them, so say your piece and stand where I can see you." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Thrall broke the demon's hold on us, and you went looking for it again. I'll use your hands here, but I'll never trust them." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "My father died in the camps still sick for the blood Gul'dan's warlocks fed us. Don't stand so close." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fought for Valormok like any grunt, and your demon has kept its claws for the elves. I'll call you Horde, and don't expect more than that." },
@@ -291,6 +293,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and alive, and I'm glad of both. Sit, and tell me if you've brought anything worth trading." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Unless you've brought ale, or something I can sell, I've no time to talk, so be quick." },
     { id = "g_default", text = "Another face from Orgrimmar. Tell me you brought ale, because the last cask came by wind rider and arrived mostly as foam." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and alive, and I've a use for both of those things." },
     { id = "g_done", when = { questDone = TODO_QUEST("Stealing Knowledge") }, text = "My favourite partner in crime. How's the tablet trade treating you?" },

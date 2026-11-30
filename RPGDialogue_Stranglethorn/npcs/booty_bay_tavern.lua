@@ -510,6 +510,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Sit, then; you're the only one in this goblin tavern I don't mind sitting with, and I've had worse company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say it quickly, then, because I'm not here for the company, and certainly not for yours." },
     { id = "g_corner", text = "Something you want? Say it quickly, then, because an orc doesn't sit in a goblin tavern for the company." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Sit down if you're sitting, and keep your voice low." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "You're not riding with that marshal out of Desolace, are you? No, you haven't got the boots for it." },
@@ -938,6 +940,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, my friend, and welcome back to the tide. You are the one face in this cove I am always glad to see." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ishnu-alah. The bench is free if you want it, though I'd rather watch the tide alone today, if it's all the same to you." },
     { id = "g_flirt", when = { flirt = true, chance = 0.4 }, text = "You've come to watch the tide again, or so you'll tell me. I don't mind which, friend, because the view has improved since you arrived." },
     { id = "g_flirt_warm", when = { flirt = true, npcFlagBefore = "flirt_warm" }, text = "Ishnu-alah, my moonlit friend. I saved you the dry end of the bench, and I'll have you know I fought a gull for it." },
     { id = "g_flirt_cool", when = { flirt = true, npcFlagBefore = "flirt_declined", chance = 0.5 }, text = "Ishnu-alah. The bench is yours if you want it, and I promise to speak only of tides and pickpockets." },

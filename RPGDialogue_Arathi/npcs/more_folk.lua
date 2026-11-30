@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lolo sees a good friend! Lolo always happy when friend comes back to the cove, and Lolo watches very carefully for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Lolo sees you. Lolo is on the lookout, and Lolo will keep looking out, mostly at you." },
     { id = "g_default", text = "Lolo sees you! Always on the lookout, Lolo is." },
     { id = "g_back", when = { metBefore = true }, text = "Lolo sees a face Lolo knows! Welcome back to the cove, friend." },
     { id = "g_landho", when = { questActive = TODO_QUEST("Land Ho!") }, text = "Captain O'Breen is on the Harbinger, friend. Lolo would go with you, but Lolo is on watch." },
@@ -228,6 +230,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Wonderful, wonderful, I've recalibrated the goggles three times since you left, and I've been longing to show you the results." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the wires, please, and please don't touch the coil, which is only very nearly stable, as you know." },
     { id = "g_default", text = "Ah, hello! Mind the wires, please; that coil is very nearly stable." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Good, good, I've recalibrated twice since you left, so everything should only explode a little." },
     { id = "g_goggles", when = { questActive = TODO_QUEST("Sunken Treasure") }, text = "How are the goggles working? Adjustments can be made if necessary, and I'll need them back when you're done." },
@@ -407,6 +411,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, soldier, and welcome! Your name's filled more columns on my manifest than anyone's, and the larder's the better for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. If you've brought something from the Basin, I'll write it down, and if not, there's no column for idling." },
     { id = "g_default", text = "If you've come from the Basin, I'll want to know what you brought back." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, soldier? Good. I've a column on this manifest with nothing in it yet, and I'd like it filled." },
     { id = "g_crate", when = { questActive = TODO_QUEST("Arathi Basin Resources!") }, text = "Do you have the resource crate? The League can't fight a decent battle without it." },
@@ -607,6 +613,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The Defilers speak well of you, and so do I, which is rarer still. Come, friend, the crate is always welcome in your hands." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I'll take the crate if you've one, and nothing else, for I find your company less useful than your hauling." },
     { id = "g_default", text = "You've the look of someone who could carry a crate. That will do." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the Basin, or merely passing through? I prefer the first." },
     { id = "g_crate", when = { questActive = TODO_QUEST("Cut Arathor Supply Lines") }, text = "The crate, if you please. Every one I hold is one the League does not." },
@@ -1501,6 +1509,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite salvager! Sit down, pal, the logs are dry and the books are balanced, and that's all on your account." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Watch the ledger, pal, and watch your boots, because the last time you were here, it cost me a fresh bottle of ink." },
     { id = "g_default", text = "Whoa, whoa, watch the ledger, pal, the ink's still wet and it's the only dry thing I own." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Good, good, I was just adding up what this whole mess has cost us, and I could use the distraction." },
     { id = "g_active", when = { questActive = TODO_QUEST("Deep Sea Salvage") }, text = "Got my charts and logs yet, friend? Every tide they sit down there is a tide somebody else could find them." },

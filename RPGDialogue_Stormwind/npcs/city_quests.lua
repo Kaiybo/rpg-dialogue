@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Wonderful, because the drills are terrible listeners, and you're the only one who's ever laughed at the right places." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Yes, I know the name, and no, I don't want to hear your joke about it, so let's just get to business." },
     { id = "g_default", text = "Yes, yes, I know the name, everyone has a joke about the name, and I've heard all of them, so let's skip ahead to the part where you help me." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Good, I've been talking to the drills all morning, and they're terrible listeners." },
   },
@@ -286,6 +288,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return, and the young trees seem a little less lonely for it, as do I. Sit with me a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. This park is the one quiet corner of Stormwind, and I would ask you to keep it that way while you are here." },
     { id = "g_default", text = "Ishnu-alah, stranger. Stormwind is a loud city, and this park is the only corner of it where I can hear myself think." },
     { id = "g_back", when = { metBefore = true }, text = "You return. The trees here are young and a little lonely, and so am I, so sit a while." },
   },

@@ -3102,6 +3102,8 @@ P:NPC {
     third = "{name} met Caitlin Grassman, an alchemist in Menethil Harbor whose husband went missing at the excavation.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so glad! Come in out of the damp; the stew's on, and you're always welcome at my table." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I thought for a moment you might be Ardin, but you're not, and I've a batch on the boil." },
     { id = "g_done", when = { questDone = TODO_QUEST("Heartwoven") }, text = "It's you! He's promised he's on his way, and I've put the stew back on. Come in, come in." },
     { id = "g_active", when = { questActive = TODO_QUEST("Lost in the Thicket Things") }, text = "Have you found him? No, I can see you haven't yet. Forgive me, I ask everyone who comes through the door." },
     { id = "g_hi", text = "Oh! I thought you might be Ardin. Never mind me, come in out of the damp." },

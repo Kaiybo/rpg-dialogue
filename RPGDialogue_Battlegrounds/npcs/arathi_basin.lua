@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and Arathor is glad of it. Stand with us, friend, as you've always done." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your blade up near the hall, and keep your words short, because I'm on watch." },
     { id = "dp_rep_la", when = { rep = { faction = "League of Arathor", min = "Honored" } }, text = "The League honours you, and Arathor remembers its friends. Stand with us." },
     { id = "g_default", text = "Keep your blade up near the hall, {class}. The Defilers like to test the road from the Stables when they think we're all out at the flags." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and on your own feet, which is more than I can say for half the lads who rode out with you last time." },
@@ -204,6 +206,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Dark Lady is well served by it. Even the apothecaries speak well of you, which is rare." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Try not to die before you've made yourself useful, because the apothecaries are busy enough." },
     { id = "dp_rep_df", when = { rep = { faction = "The Defilers", min = "Honored" } }, text = "The Defilers honour you. The Dark Lady will hear of your deeds in the basin." },
     { id = "g_default", text = "Another body for the basin, {class}. Try to keep yours in one piece, since the apothecaries are busy enough." },
     { id = "g_back", when = { metBefore = true }, text = "Still breathing, or still walking, at any rate. Either will do for the Dark Lady's purposes." },

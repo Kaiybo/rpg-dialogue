@@ -441,6 +441,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite test subject returns! My notes on you are glowing, and I don't use that word lightly, given where we are." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll keep the table between us, if you don't mind, because my notes on you are not flattering." },
     { id = "g_prej1", when = { prejudiced = true }, text = "A troll! Fascinating regeneration, of course, though I'll keep the table between us. My people have been fighting yours since before your grandmother's grandmother, and I'm not sure the Darkspear have been told it's over." },
     { id = "g_prej2", when = { prejudiced = true }, text = "An orc, in the Blasted Lands, near the Portal your people came through. I'll mind my notes, if you don't mind, because the last orcs who visited Quel'Thalas burned the forest down." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, you again! I've been revising my notes on your kind, and you'll be pleased to know the revision is substantial." },
@@ -750,6 +752,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and your mind's still in one piece, I see. Good. I'll admit you're one of the few I'm glad to see out here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly. I'm observing, and the basilisk has only just stopped looking at me; I'd rather you didn't start it again." },
     { id = "g_op_orcs", when = { gossip = { topic = "orcs", stance = "redeemed" } }, text = "Kum'isha, the crystal collector, tells me you believe the orcs have changed. He spat after he said it, which for him is a kind of respect for your nerve." },
     { id = "g_default", text = "Quietly, please. I'm observing, and the basilisk has only just stopped looking at me." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Your mind's still in one piece, I trust?" },
@@ -1048,6 +1052,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still alive. The Scar hasn't had you, and I am glad of it. Come, warm your hands by the altar." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay where you are, because I'm in no mood for students today, and less for you." },
     { id = "g_default", text = "You are certainly a long way from home, {race}. Come closer; the demons won't bite while I'm watching." },
     { id = "g_back", when = { metBefore = true }, text = "Back again and still alive, so the Scar hasn't had you yet. Come and warm your hands; the altar gives off more heat than you'd like." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Another student who's found the edge of what the trainers will teach. Come closer, and keep your demon where I can see it." },

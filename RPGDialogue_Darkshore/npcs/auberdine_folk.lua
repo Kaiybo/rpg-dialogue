@@ -21,6 +21,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, thank the Titans, I've been jumping at every shadow since you left, and it's a relief to see a friendly face." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I thought you might be a golem for a moment, and I'm not sure which I'd have preferred." },
     { id = "g_hello", text = "Oh! You're not a golem, thank the Titans. Sorry, I've been jumpy ever since the dig." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Absent Minded Prospector") }, metBefore = true }, text = "Back again! Have you any word from the south? Please say you've word from the south." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Absent Minded Prospector") },
@@ -196,6 +198,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You've returned, and I'm glad of it; sit, mind the jars, and tell me what you've found." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. Mind the jars, and be brief, if you would; I have a great deal of work to do." },
     { id = "g_hello", text = "Ishnu-alah. You have the look of someone who travels far, and I have need of such a person." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Sit, if you like, but mind the jars." },
     { id = "g_argos", when = { questDone = TODO_QUEST("The Corruption Abroad") },
@@ -396,6 +400,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, {class}, and you look stronger for the road. Good; I'm glad to see you've made it this far." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still in Auberdine? The road to Astranaar isn't getting any shorter, and I'll not hold your hand along it." },
     { id = "g_hello", text = "Stand easy, {class}. The road south is long, but you look like you could walk it." },
     { id = "g_back", when = { metBefore = true }, text = "Still in Auberdine? The road to Astranaar isn't getting any shorter, friend." },
     { id = "g_done", when = { questDone = TODO_QUEST("Trek to Ashenvale") },

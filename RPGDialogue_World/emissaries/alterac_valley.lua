@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, {g:lad|lass}, an' welcome! The Guard's always glad o' ye, an' I'm gladder than most." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The valley's still cold an' the Guard's still busy, so what is it ye want?" },
     { id = "g_default", text = "Well met! If ye've a strong arm and a warm cloak, the Stormpike Guard has work for ye in the mountains." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, {g:lad|lass}? Good, because the valley hasn't gotten any warmer while ye were away." },
     { id = "g_marks", when = { carrying = { 20560, min = 3 } }, text = "I can hear those marks clinking from here! Ye've been earning yer keep up at Dun Baldar, and the Guard won't forget it." },
@@ -342,6 +344,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the wolves know your scent. Lok'tar, friend; the Frostwolf Clan is glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The dwarves have not stopped digging, so neither should you, and I have little time to talk." },
     { id = "g_default", text = "Lok'tar. If you have the stomach for the cold, the Frostwolf Clan has need of you." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Good, because the dwarves have not stopped digging since we last spoke." },
     { id = "g_marks", when = { carrying = { 20560, min = 3 } }, text = "You carry the marks of many victories in the valley. The clan will hear of it, and the wolves will know your scent." },

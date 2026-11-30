@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The spirits are easier when you are near, young one, and so am I. Sit with me, if you like, and listen to the mountain." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The earth still flinches when you step, young one. Speak if you must, but I would rather you did not sit." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The earth flinches where you step, young one, and so do I. Speak, but do not sit." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The orcs' shamans told me how the fel poisoned their world. I will not let it poison mine, so keep your demon away from my fire." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "The spirits have watched you a long while and found less to fear than I did. I will not fear you, then, but I will keep watching." },
@@ -230,6 +232,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the mountain's still quiet, but I don't mind it so much with you here. Stand by me a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand to the side, if you would. You're between me and the mountain, and I'd rather watch it than you." },
     { id = "g_default", text = "Stand to the side, if you would. You're between me and the mountain, and I like to keep an eye on it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Good; the mountain's been quiet, and I don't trust it when it's quiet." },
     { id = "g_away", when = { away = 14 }, text = "{away} gone. I counted the days, the way I count everything that leaves Kargath, and I'm glad the count came back." },

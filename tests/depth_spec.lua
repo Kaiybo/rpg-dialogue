@@ -138,7 +138,7 @@ describe("Deeper conversations", function()
     ok(not has(replies(ns), "Who are you?"):find("|cff", 4, true), "fresh ones are not")
   end)
 
-  it("shows up to six replies, dropping explored then unconditional ones first", function()
+  it("pages replies past six, explored last, exits on every page", function()
     local ns = boot()
     local node = { choices = {} }
     for i = 1, 6 do node.choices[i] = { text = "branch " .. i, next = "n" .. i } end
@@ -146,13 +146,17 @@ describe("Deeper conversations", function()
     node.choices[8] = { text = "bye", next = "END" }
     local ctx = ns.Context.New({ unit = "player" })
     local env = ns.Engine.NewEnv({ name = "x" }, ctx, {})
-    local out = ns.Engine.Choices(node, ctx, env, { explored = { n2 = true } })
-    eq(#out, 6)
-    local texts = {}
-    for _, e in ipairs(out) do texts[#texts + 1] = e.choice.text end
-    local joined = table.concat(texts, ",")
-    ok(not joined:find("branch 2"), "explored dropped first: " .. joined)
-    ok(joined:find("only for you"), "gated reply kept: " .. joined)
-    ok(joined:find("bye"), "exit kept: " .. joined)
+    local function page(n)
+      local out, pages = ns.Engine.Choices(node, ctx, env, { explored = { n2 = true }, page = n })
+      local texts = {}
+      for _, e in ipairs(out) do texts[#texts + 1] = e.choice.text end
+      return table.concat(texts, ","), pages, #out
+    end
+    local p1, pages, n1 = page(1)
+    eq(pages, 2)
+    eq(n1, 5)   -- four branches and the exit, a slot left for the "more" row
+    eq(p1, "branch 1,branch 3,branch 4,branch 5,bye")
+    eq((page(2)), "branch 6,only for you,branch 2,bye")
+    eq((page(3)), p1)
   end)
 end)

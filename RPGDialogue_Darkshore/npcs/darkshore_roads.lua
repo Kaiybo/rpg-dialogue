@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Down, friend, quickly! Good; I'm glad it's you, and I'll tell you what I've seen since you were last here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep low. You've come back, and you're making a great deal of noise about it, so say what you need quickly." },
     { id = "g_hello", text = "Down, quickly, before they see you from the tower! Good. Now, who sent you?" },
     { id = "g_back", when = { metBefore = true }, text = "Keep your head low, friend. They've doubled the watch on the tower since you were last here." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Tower of Althalaxx") },
@@ -194,6 +196,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back from the ruins, and still in one piece! I'm glad, {class}; you've more nerve than I had, and I'll admit it freely." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're headed for the ruins, go, and if not, keep to the road; I've a watch to keep." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Fall of Ameth'Aran") } }, text = "Hold a moment on the road, {class}. You're headed toward Ameth'Aran, and I'd like a word before you go." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Fall of Ameth'Aran") }, metBefore = true }, text = "Back from the ruins, or still working up the nerve? I'll not judge either way." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") },

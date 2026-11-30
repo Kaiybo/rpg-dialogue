@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar! There's the one I've been waiting for! Climb up, warrior, the vultures can wait, and I've a story or two for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you again. Keep it short, because I've Dark Irons to watch and no breath to waste on you today." },
     { id = "g_flirt", when = { flirt = true, chance = 0.4 }, text = "Lok'tar! Now there's a sight worth the climb; the vultures never looked half so fine, and they've had years to practise." },
     { id = "g_flirt_warm", when = { flirt = true, npcFlagBefore = "flirt_warm" }, text = "Ha! There's the one who promised me a drink by the fire! Theodora keeps asking why I've started oiling my tusks, and I keep telling her it's none of her business." },
     { id = "g_flirt_cool", when = { flirt = true, npcFlagBefore = "flirt_declined", chance = 0.5 }, text = "Ah, it's you. Don't fret, I'll keep my boasting for the Dark Irons today, and they never turn me down." },
@@ -498,6 +500,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Darling, you've come back! Sit by the fire and tell me something dreadful, because you always have the very best dreadful stories." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Do sit, darling, if you must, but I warn you, I'm not in the mood for anyone's company tonight." },
     { id = "g_op_necro", when = { gossip = { topic = "necromancy", stance = "hate" } }, text = "Vivian says you'd burn every necromancer in Lordaeron, darling. She's been reading by candlelight ever since, purely out of spite." },
     { id = "g_fire", text = "Oh, a new face at the fire! Sit, sit, darling, and you simply must tell me something dreadful, because it's been a dull week in the dust, and the dead do get so bored." },
     { id = "g_away", when = { away = 14 }, text = "Darling, you've been gone {away}, and it's been simply the dullest stretch of dust imaginable. Sit down and tell me everything dreadful." },
@@ -792,6 +796,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, my dear, how lovely! I wasn't startled at all, of course, but I'm very glad it was you and not the Dark Irons." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh! It's you. I'm perfectly composed, I assure you, though I'd be more composed if you kept your distance." },
     { id = "g_op_forsaken", when = { gossip = { topic = "forsaken", stance = "distrust" } }, text = "Theodora tells me you'd not turn your back on us. Very wise, my dear, though it does make conversation awkward." },
     { id = "g_fire", text = "Oh! You startled me, not that I'm easily startled, of course; I'm a Shadowmage of the Undercity, and the dead are very composed." },
   },
@@ -1134,6 +1140,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found me again, and you've kept quiet about it, which I value more than gold. Speak freely, {class}, as far as I ever allow." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You found me again. Speak low and speak quickly, because I've no wish to be overheard with you, of all people." },
     { id = "g_shadow", text = "You found me, and most don't, which is either good news for you or bad news for me. Speak low, {class}; a warrior shouts, but a scout of the Horde listens." },
   },
 

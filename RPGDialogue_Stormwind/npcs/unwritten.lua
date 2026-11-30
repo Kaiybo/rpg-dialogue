@@ -686,6 +686,8 @@ P:NPC {
     third = "{name} met Master Sergeant Maclure, who recruits for the Alliance war effort in Stormwind.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's one I'm glad to see! You've answered the call more than once, {class}, and the war effort's stronger for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Alliance needs help, but it needs help that sticks, so either stop and listen properly or keep walking." },
     { id = "g_default", text = "You there, {class}! The Alliance needs your help, and I mean that, so stop and listen a moment." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Good, the war effort can use every pair of hands that comes back twice." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Alliance Needs Your Help!") }, text = "There's one who answered the call. Keep it up; the quotas don't fill themselves." },
@@ -1541,6 +1543,8 @@ P:NPC {
     third = "{name} met Squire Rowe, Marshal Windsor's squire, at the gate of Stormwind.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm glad of it! You always bring a little hope with you, and I could do with some about the marshal." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Any word of the marshal? No? Then I'll ask you to step aside, for I'm watching the road." },
     { id = "g_default", text = "Good day, {class}. If you have word of Marshal Windsor, I beg you to tell me." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Any news? I ask everyone, so don't take it to heart." },
     { id = "g_rendezvous", when = { questActive = TODO_QUEST("Stormwind Rendezvous") }, text = "You've come from the marshal? Then he's alive, and he's coming, and I'll have Mercutio saddled before he reaches the bridge." },
@@ -1700,6 +1704,8 @@ P:NPC {
     third = "{name} stood with Marshal Reginald Windsor at the gates of Stormwind on the day of the Great Masquerade.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend. I'm proud to stand beside you, and I'd want no one else at my side when we go to the keep." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come. I need every sword I can get, so I'll take yours, but I'll be watching how you carry it today." },
     { id = "g_default", text = "You! You're the one who freed me from that pit, and you've come to see it through. Good, because today Stormwind learns what has been whispering in its king's ear." },
     { id = "g_back", when = { metBefore = true }, text = "Stand ready, friend. We go to the keep together, and we don't turn back." },
   },
@@ -2269,162 +2275,6 @@ P:NPC {
   },
 }
 
--- Duke August Foehammer: a dwarven duke of the Might of Kalimdor, stationed at Cenarion Hold in Silithus (Classic 1.9 Ahn'Qiraj war; the file sits in the Stormwind pack).
-P:NPC {
-  key = "sw_duke_foehammer", id = 15870, name = "Duke August Foehammer", gender = "male",
-  role = "noble", tier = "quest",
-  temper = { "loud", "proud" }, values = { "honor", "alliance" },
-  notices = { "race", "class" },
-  impression = {
-    first = "A broad dwarven warrior in fine plate, who carries a duke's title like a hammer.",
-    third = "{name} met Duke August Foehammer, a dwarven warrior of the Might of Kalimdor, at Cenarion Hold.",
-  },
-  greetings = {
-    { id = "g_default", text = "Ho there, {class}! Stand up straight; ye're in the presence o' the Alliance's finest, an' I mean meself." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Good, I like a face that doesnae run from a duke." },
-  },
-  notice = {
-    { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "A fellow {g:son|daughter} o' Khaz Modan! Tell me ye've brought a decent ale, because the humans' stuff is watered swill." },
-    { id = "n_warrior", cat = "class", when = { class = "WARRIOR" }, text = "A warrior, an' by the look o' that grip, a proper one. We'll get on fine." },
-  },
-  start = "hello",
-  nodes = {
-    ywar = {
-      lines = {
-        { id = "yswdukefoehammer1", text = "At the Thandol Span, an' later at Blackrock Spire, when we broke the Horde. I was a captain then, an' lost half me company in one charge. Magni made me a duke for the other half comin' home alive." },
-        { id = "yswdukefoehammer2", when = { race = "Dwarf" }, text = "Ye'll know the Span, then. Me grandfather built a piece o' it, an' I near died holdin' it. Funny how a bridge ties a family." },
-      },
-      choices = {
-        { text = "What do you remember most?", next = "yremember" },
-        { text = "Something else.", next = "BACK" },
-      },
-    },
-    yremember = {
-      lines = {
-        { id = "yswdukefoehammer3", text = "The smell o' the dragons the orcs rode, an' the heat. Me beard's never grown right on the left side since. I don't talk much about the rest, an' ye'll forgive me for that." },
-      },
-      choices = {
-        { text = "Something else.", next = "BACK" },
-      },
-    },
-    yfix = {
-      lines = {
-        { id = "yswdukefoehammer4", text = "Bind the kingdoms by oath again, as Terenas did. But the humans won't hear it, an' the elves have gone home. Some say the Alliance needs a strong king, an' some say every kingdom should fend for itself." },
-      },
-      choices = {
-        { text = "A strong king to bind them. Order wins wars.", next = "BACK", reply = "Aye, that's what I'd say if I were king. Thankfully, I'm not.", fx = { align = { order = 1 } } },
-        { text = "Every kingdom must choose freely. Forced loyalty breaks.", next = "BACK", reply = "There's sense in that, though I'd not say it too loud in Stormwind.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
-      },
-    },
-    hello = {
-      lines = { { id = "h_default", text = "Duke August Foehammer, warrior o' Ironforge an' commander in the Might o' Kalimdor. I've come to Cenarion Hold because the Qiraji are stirrin' behind that wall, an' somebody has to be ready when it opens." } },
-      again = { { id = "h_again", text = "Anythin' else? Out with it, then." }, { id = "h_again2", text = "Speak up, {g:lad|lass}. Me ears are full o' war drums." } },
-      choices = {
-        { text = "How did a dwarf become a duke?", next = "duke" },
-        { text = "What brings you to Silithus?", next = "why" },
-        { text = "What news from Ironforge?", next = "ironforge", when = { race = "Dwarf" } },
-        { text = "The Alliance seems divided these days.", next = "divided" },
-        { text = "You fought in the Second War?", next = "ywar" },
-        { text = "What would you do about the divisions?", next = "yfix" },
-        { text = "Any advice for a warrior?", next = "BACK", when = { class = "WARRIOR" }, reply = "Keep yer shield high, yer axe sharp, an' never trust a goblin wi' yer pay. That last one's the most important." },
-        { text = "What do ye make o' Cenarion Hold an' its druids?", next = "e3_hold" },
-        { text = "Is the name Foehammer your own, or the hammer's?", next = "q7_name" },
-        { text = "Ever fought in a shield wall with humans?", next = "q7_wall" },
-        { text = "Farewell, Duke.", next = "END" },
-      },
-    },
-    duke = {
-      lines = { { id = "d_default", text = "By fightin' harder than anyone else in the Second War, an' by bein' too stubborn to die. King Magni gave me the title, an' I've been earnin' it ever since." } },
-      choices = { { text = "A title well earned. Something else.", next = "BACK" } },
-    },
-    why = {
-      lines = { { id = "w_default", text = "The war at Ahn'Qiraj, an' nothin' less. Horde an' Alliance both are sendin' soldiers to stand with the Cenarion Circle, an' I'm here to see they're fit to fight when the gates open." } },
-      choices = {
-        { text = "You fight beside the Horde here?", next = "poor" },
-        { text = "Something else.", next = "BACK" },
-      },
-    },
-    poor = {
-      lines = { { id = "p_default", text = "Aye, an' it sticks in me craw. But the Qiraji'll eat orc an' dwarf alike, so for now we stand shoulder to shoulder an' settle our quarrels after." } },
-      choices = {
-        { text = "Orders are orders. We fight where we're sent.", next = "BACK", reply = "That's a soldier's answer, an' a good one. Ye'll do fine out here.", fx = { align = { order = 1 } } },
-        { text = "I'll not fight beside orcs, whatever the generals say.", next = "BACK", reply = "Then stay clear o' Silithus, {g:lad|lass}, because the bugs won't wait on yer feelings.", fx = { align = { order = -1 } } },
-      },
-    },
-    ironforge = {
-      lines = { { id = "i_default", text = "The forges still burn, an' Magni's keen on his digging at Uldaman an' all the titan business. The Dark Irons are stirrin' in the mountains, though, an' I don't like it." } },
-      choices = { { text = "I'll keep an eye on the Dark Irons. Something else.", next = "BACK" } },
-    },
-    divided = {
-      lines = { { id = "dv_default", text = "Aye, it is. Gilneas behind its wall, the elves gone home, Lordaeron dead. What's left o' us has to hold together, or the Horde'll pick us apart one at a time." } },
-      choices = { { text = "Then we must hold. Something else.", next = "BACK", fx = { affinity = 1 } } },
-    },
-    e3_hold = {
-      lines = {
-        { id = "e3_hold_l0", text = "Strange folk, the Circle, wi' their antlers an' their long silences, but they've held this sand longer than anybody else would have dared. They've night elves an' tauren sittin' at the same fire, an' if they can manage that, I can manage a few orcs." },
-        { id = "e3_hold_l1", when = { race = "NightElf" }, text = "Your folk's druids run the place, an' I'll say this tae yer face, they're braver than they look in their robes. They've tauren sittin' at the same fire as kaldorei, an' if they can manage that, an old dwarf can manage a few orcs." },
-      },
-      choices = {
-        { text = "Do the druids trust the Alliance?", next = "e3_hold2" },
-        { text = "A few orcs are easy. It's the bugs I'd worry about.", next = "BACK" },
-      },
-    },
-    e3_hold2 = {
-      lines = {
-        { id = "e3_hold2_l0", text = "About as far as they trust the Horde, which is tae say they count our soldiers an' theirs every mornin'. The Circle's elders send word that the Alliance is tae hold, an' hold we do, though I'd sooner take my orders from someone wi' a beard." },
-      },
-      choices = {
-        { text = "Ye'll find no beard among elves. Something else.", next = "BACK" },
-        { text = "Orders are orders, Duke.", next = "BACK" },
-      },
-    },
-    q7_name = {
-      lines = {
-        { id = "q7_name_l0", text = "The family's, {g:lad|lass}, back eight generations o' Ironforge stubbornness. The hammer's only had it since the Second War, when I broke a troll's skull at the Span wi' it an' some wag in me company said it had earned the name better than I had." },
-      },
-      choices = {
-        { text = "Is the hammer from Ironforge?", next = "q7_name2" },
-        { text = "Some wag after my own heart.", next = "BACK", reply = "He was, an' he got extra watches for a month, an' he laughed through every one o' them." },
-      },
-    },
-    q7_name2 = {
-      lines = {
-        { id = "q7_name2_l0", text = "Forged at the Great Forge by me own uncle, wi' a haft o' Dun Morogh ash that's been replaced three times. Me uncle says that makes it a new hammer, an' I say it's the same hammer wi' three new handles, an' we've argued it at every feast for twenty years." },
-      },
-      choices = {
-        { text = "It's the same hammer, Duke.", next = "BACK" },
-        { text = "That's a very dwarven argument. Something else.", next = "BACK" },
-      },
-    },
-    q7_wall = {
-      lines = {
-        { id = "q7_wall_l0", text = "Aye, many a time, an' they're braver than they're tall, which is sayin' a great deal for humans. Tell me, have ye ever stood in a line wi' a dwarf at yer shoulder?" },
-      },
-      choices = {
-        { text = "Many times. You're good to have close.", next = "q7_wall2", when = { minLevel = 30 }, fx = { trait = { brave = 1 } }, reply = "Good answer! Ye've been close enough tae smell us, then." },
-        { text = "I am the dwarf at someone's shoulder.", next = "q7_wall2", when = { race = "Dwarf" }, reply = "Then ye'll know the trick o' it, kin, an' I'll not lecture ye." },
-        { text = "Never yet, Duke.", next = "q7_wall2", reply = "Then ye've a treat comin', an' a sore shoulder." },
-      },
-    },
-    q7_wall2 = {
-      lines = {
-        { id = "q7_wall2_l0", text = "The trick is tae keep yer shield low enough tae cover the dwarf's head an' high enough tae cover yer own, which the humans learn by gettin' it wrong once. The dwarf will never tell ye he's sheltered under yer shield, mind, but he'll stand there the whole fight." },
-      },
-      choices = {
-        { text = "Low and high. I'll remember it.", next = "BACK" },
-        { text = "Your secret's safe, Duke. I've another question.", next = "BACK" },
-      },
-    },
-  },
-  topics = {
-    magni = { { id = "yswdukefoehammer5", text = "The King o' Ironforge. Gave me this title an' a headache." } },
-    thandol_span = { { id = "yswdukefoehammer6", text = "Where I near died holdin' a bridge. Me grandfather built a piece o' it." } },
-    background = { { id = "tp_bg", text = "Dwarf, warrior, duke, an' veteran o' more wars than I care to count." } },
-    _none = { { id = "tp_none", text = "How should I know? Ask a human; they love talkin'." } },
-  },
-}
-
 -- Grand Admiral Jes-Tereth: commander of Stormwind's fleet, who keeps her counsel in the keep.
 P:NPC {
   key = "sw_grand_admiral_jes_tereth", id = 1750, name = "Grand Admiral Jes-Tereth", gender = "female",
@@ -2436,6 +2286,8 @@ P:NPC {
     third = "{name} met Grand Admiral Jes-Tereth, who commands Stormwind's fleet, in Stormwind Keep.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, {class}, you have the admiral's attention, and gladly this time. You've proven yourself a sound vessel, and I've few enough of those." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Be brief, for I've a fleet to command and little patience for those who waste the admiral's time." },
     { id = "g_default", text = "You have the admiral's attention, {class}, which is not a thing I hand out lightly. Be brief." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Have you any reports, or are you merely sightseeing in the keep?" },
   },

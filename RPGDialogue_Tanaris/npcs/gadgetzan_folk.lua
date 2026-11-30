@@ -760,6 +760,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite tenderloin supplier! Sit down, buddy, the pan's hot and I'll fry you up somethin' special." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Got tenderloins? No? Then get out of my kitchen, pal, because I've got cookin' to do." },
     { id = "g_default", text = "Hungry? Course you're hungry, pal; everyone who smells my kitchen is hungry, even the Bruisers, and they pay with bruises, which I've stopped accepting." },
     { id = "g_chops", when = { questActive = TODO_QUEST("Dirge's Kickin' Chimaerok Chops") }, text = "Tenderloins! Tell me you brought tenderloins, buddy, because the pan's hot and my patience isn't, and I pay top copper for good ones." },
   },
@@ -1186,6 +1188,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's good to see you again, friend. Mind the sparks and pull up a stool; I've a new blade cooling." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the sparks, and please don't touch the work; I've lost enough to the desert as it is." },
     { id = "g_default", text = "Mind the sparks, friend. The desert dries everything, even fire, and I've lost two aprons and an eyebrow this month." },
     { id = "g_temper", when = { questActive = TODO_QUEST("Troll Temper") }, text = "Have the Sandfury given up their temper yet, or are they still guarding it with their lives?" },
   },
@@ -1440,6 +1444,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you come back to old Yeh'kinya, mon! Sit, sit, de spirits be happy to see you, and so be I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again, mon. De spirits be watchin' you close, and old Yeh'kinya be watchin' too." },
     { id = "g_default", text = "Ah, mon, sit with old Yeh'kinya a while. The sea is loud, but the spirits are louder." },
     { id = "g_bramble", when = { questActive = TODO_QUEST("Screecher Spirits") }, text = "You still carry my bramble, mon, so wave it over a dead screecher and see what rises." },
   },

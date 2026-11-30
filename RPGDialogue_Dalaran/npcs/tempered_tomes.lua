@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Winds be with you, and you're back! I've read four more books since, and I've saved my best opinions just for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Winds be with you. I'm reading, as you can see, so if you could be quick about whatever you want, I'd be grateful." },
     { id = "g_default", text = "Winds be with you! Have you read this one? You must!" },
     { id = "g_skyborne", when = { race = "Skyborne" }, text = "Winds be with you! Oh, it's so good to hear a voice from home." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! I've read four more books since, and I've opinions on all of them." },
@@ -197,6 +199,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Winds be with you, friend. It is good to see you again; you are one of the few who knows how to browse quietly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Winds be with you. Please browse quietly, as I asked the last time, and the time before that." },
     { id = "g_default", text = "Winds be with you. If you're here to browse, please browse quietly." },
     { id = "g_skyborne", when = { race = "Skyborne" }, text = "Winds be with you. Any news from Valanaar?" },
     { id = "g_horde", when = { faction = "Horde" }, text = "Winds be with you. The Kirin Tor say anyone may read here, so read." },
@@ -373,6 +377,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Winds be with you, friend! Come and sit; I've found a passage on the Highborne I've been wanting to read to someone kind." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Winds be with you. Forgive me, I was reading, and I'd rather go on reading than be disturbed just now." },
     { id = "g_default", text = "Winds be with you. Forgive me, I was far away." },
     { id = "g_skyborne", when = { race = "Skyborne" }, text = "Winds be with you, cousin. Sit, if you like; I'm only reading." },
     { id = "g_nightelf", when = { race = "NightElf" }, text = "Winds be with you. Forgive me for staring; you look like the pictures in my books." },

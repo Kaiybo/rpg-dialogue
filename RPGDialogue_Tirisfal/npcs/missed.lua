@@ -1130,6 +1130,8 @@ P:NPC {
     third = "{name} met Maximillion, who trains the Forsaken's warlocks in Deathknell.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, one of my better students returns. Come in, sit, and let us find out how much more you've learned to do properly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Sit at the back and say nothing, because I've a lesson to teach and little patience left for you." },
     { id = "g_default", text = "You've wandered into a lesson, {class}. Sit quietly at the back, or better still, don't sit at all." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Ah, one of mine. Come in, and let us find out whether death has left you with any talent worth the trouble of teaching." },
     { id = "g_scroll", when = { questActive = TODO_QUEST("Tainted Scroll") }, text = "You have my scroll, I see, and you had the sense to bring it rather than read it. That is a promising start." },

@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to Thalanaar, friend, and I am truly glad. Rest here; you have earned it many times over." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Thalanaar keeps its gates open, but I keep my own counsel, so tell me what you need." },
     { id = "g_hello", text = "Welcome to Thalanaar, traveler. Rest, if you can; the road east is long and dry." },
     { id = "g_crone", when = { questActive = TODO_QUEST("The Crone of the Kraul") }, text = "The crone still lives, then. Gather your companions, and be careful in the Kraul." },
     { id = "g_crone_done", when = { questDone = TODO_QUEST("The Crone of the Kraul") }, text = "Razorflank is dead, and Heralath and Lonebrow are answered. Thank you, {name}." },
@@ -252,6 +254,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the Grimtotem are still wailing over the last time. Good; get down here beside me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep low and keep quiet, because I'm watching the camp, not you." },
     { id = "g_hello", text = "Down, and quiet. The Grimtotem have ears, and some of them have good ones." },
     { id = "g_active", when = { questActive = TODO_QUEST("Doling Justice") }, text = "The Grimtotem raiders, naturalists and shamans are still down there, so neither of us is finished." },
     { id = "g_done", when = { questDone = TODO_QUEST("Doling Justice") }, text = "They felt that, all through the camp. I heard them wailing from up here." },

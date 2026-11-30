@@ -1588,7 +1588,11 @@ P:NPC {
     first = "I think she keeps count of everyone who skips the bandaging lesson.",
     third = "{name} met Michelle Belle, the Goldshire physician who teaches first aid beside Priestess Josetta.",
   },
-  greetings = { { id = "g_bandage", text = "If you're bleeding, sit, and if you're not, sit anyway and learn how to stop it." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and still in one piece! You're one of the few who actually listened about the linen, and I'm proud of you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look at the state of you again. Linen, a clean hand and five minutes, but I don't suppose you'll listen." },
+    { id = "g_bandage", text = "If you're bleeding, sit, and if you're not, sit anyway and learn how to stop it." },
+  },
   notice = {
     { id = "n_wounds", cat = "wounds", place = "before", when = { durability = { max = 0.25 } },
       text = "Look at the state of you! Linen, a clean hand and five minutes is all it takes, and most people won't spare the five minutes." },
@@ -2025,7 +2029,11 @@ P:NPC {
     first = "She keeps an imp that bites and likes it for that.",
     third = "{name} met Cylina Darkheart, the demon trainer in the Lion's Pride cellar, and her imp, which bites.",
   },
-  greetings = { { id = "g_demon", text = "Mind my imp, because he bites. I've told him not to, and he bites anyway." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and welcome. My imp actually stopped biting when you came down the stairs, which is a rare compliment from him." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. My imp has been glaring at you since you came down the stairs, and I'm inclined to let him." },
+    { id = "g_demon", text = "Mind my imp, because he bites. I've told him not to, and he bites anyway." },
+  },
   notice = {
     { id = "n_imp", cat = "pet", when = { pet = { family = "Imp" } },
       text = "Your imp and mine are glaring at each other, but leave them be; it's how they say hello." },
@@ -2255,7 +2263,11 @@ P:NPC {
     first = "His catch grew longer while he was still describing it.",
     third = "{name} met Lee Brown, the fishing trainer at Crystal Lake, who loves the dawn mist and a well-stretched story.",
   },
-  greetings = { { id = "g_lake", text = "Quiet now, or you'll scare the fish." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Another angler, and my favourite! Sit down and I'll tell you about the one I nearly caught yesterday; it was this big, no, bigger." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The lake's open to all, I suppose, but I'll not be sharing my best spot with you, not after last time." },
+    { id = "g_lake", text = "Quiet now, or you'll scare the fish." },
+  },
   notice = {
     { id = "n_fish", cat = "craft", when = { profession = "Fishing" },
       text = "Another angler! Crystal Lake's best at dawn, but don't tell anyone; well, you can tell them, since they won't get up." },
@@ -2439,7 +2451,11 @@ P:NPC {
     first = "She looked at my knife before me, and thought little of it.",
     third = "{name} met Helene Peltskinner, the skinning trainer by Crystal Lake, who insists every hide be taken with a sharp knife.",
   },
-  greetings = { { id = "g_hides", text = "Careful, those hides are drying. Is there something you need?" } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Show me your knife, and I'll wager it's sharp this time, for you've been listening to me, which few do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Show me your knife. Hm, still dull, I see, and you still haven't sharpened it, so I'll not waste my breath on you." },
+    { id = "g_hides", text = "Careful, those hides are drying. Is there something you need?" },
+  },
   notice = {
     { id = "n_skin", cat = "craft", when = { profession = "Skinning" },
       text = "Show me your knife. Hm, it's too dull, and hides tear when the knife's dull, so sharpen it tonight." },
@@ -2623,7 +2639,11 @@ P:NPC {
     first = "Her patience seems endless, though her opinions are not.",
     third = "{name} met Adele Fielder, the leatherworking trainer by Crystal Lake, who stitches and listens at the same time.",
   },
-  greetings = { { id = "g_leather", text = "Helene skins it and I stitch it, so do you want to learn the stitching half?" } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and welcome. Your seams have straightened since I last saw them, which is better than most manage by midsummer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Your seams are still crooked, I see, and I've only so much patience left for those who won't practise." },
+    { id = "g_leather", text = "Helene skins it and I stitch it, so do you want to learn the stitching half?" },
+  },
   notice = {
     { id = "n_lw", cat = "craft", when = { profession = "Leatherworking" },
       text = "Your seams are crooked, as everyone's are at first. They'll be straighter by midsummer, if you practise." },

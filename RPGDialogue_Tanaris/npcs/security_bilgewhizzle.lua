@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite non-thief is back in town! The bruisers know your face, pal, and they know to wave you through." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, pal. Keep your hands out of your sleeves and away from the crates, because I'm watching you." },
 
     { id = "g_rep1", when = { rep = { faction = "Gadgetzan", min = "Honored" } }, text = "My bruisers know your face, and they know to leave it alone. That's Gadgetzan's thanks, friend." },
     { id = "g_pj_rogue", when = { prejudiced = true }, text = "Hold it right there, pal, and keep your hands out of your sleeves. I know a pickpocket's walk when I see one, and the Water Company doesn't pay me to give anybody the benefit of the doubt." },

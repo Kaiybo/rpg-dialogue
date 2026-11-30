@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*cackles* You came back again! Oh, my favourite person, come in, come in; the kitten's grown, and so has the fungus." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*sniffs* Oh, it's you. Mind the kitten, mind the bottles, and mind your manners too, darling, because I'm busy." },
     { id = "g_laugh", text = "*cackles* Oh, a visitor! Mind the kitten, and mind the bottles, and mind everything, really." },
     { id = "g_back", when = { metBefore = true }, text = "*laughs* You came back, and nobody comes back! That's my favourite kind of person." },
     { id = "g_away", when = { away = 14 }, text = "*cackles* You've been gone {away}, and look, you came back again! The kitten's grown, the bottles have multiplied, and nobody else has come back at all." },
@@ -291,6 +293,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'll admit you've earned a place at my fire. Give your report, then sit a while, if you like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Give your report and keep it short; I've a post to hold and no time for those who waste it." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I saw what Gul'dan's warlocks made of my clan, and I won't watch it happen twice. Give your report and keep your demon out of my camp." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Thrall says we're free of the demon's blood now. Then why does it walk into my post with you?" },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done honest work for this post, and your pet's stayed quiet. I'm still watching you, but I'm watching the forest harder." },

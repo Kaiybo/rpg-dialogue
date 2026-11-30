@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to Astranaar, and the Sentinels speak well of you now. I am glad of it, and so, I think, is Darnassus." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. My orders concerning you are written, and I have read them again, so keep your business short." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Astranaar has buried enough Sentinels to the Warsong and their demon-blooded rage. I'll not shelter a demon-caller with a smile." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "My orders concerning your kind are written, and I read them twice this morning. Keep that creature leashed." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "My scouts report that your conduct here has been correct. Darnassus will hear that much, and nothing warmer." },

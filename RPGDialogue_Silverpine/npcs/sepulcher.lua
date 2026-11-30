@@ -404,6 +404,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still not rotted. Splendid; you're one of the few who doesn't make my reagents worse just by standing near them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't touch anything, and certainly not anything green, because I've little patience to spare in this damp." },
     { id = "g_lab", text = "Don't touch anything green, or anything that glows, or anything at all, really. The last deathguard who did is the stain by the door." },
     { id = "g_xcult", when = { origin = "forsaken_cult_remnant" }, text = "You were with the Cult before you died? Then you've seen what a properly made plague can do, so you'll understand why I'm so particular about my bottles." },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}, and the damp hasn't rotted you yet, I see. It's rotting my reagents, so do try to be useful." },
@@ -599,6 +601,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back! Do sit down; you're the only one here who listens, and I have a great deal to tell you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You may address me as Archmage, and you may be brief about it, because I'm in no mood for your company." },
     { id = "g_mage", text = "You may address me as Archmage, if you like. The Kirin Tor stopped doing so when I died, which I thought rude of them." },
     { id = "g_back", when = { metBefore = true }, text = "You again, good. You're the only one here who listens." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and nobody here has listened to a word I've said in all that time. Do sit down; I've been saving it all up for someone who still has ears." },
@@ -889,6 +893,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, I heard you were coming, and I'm glad. I hear most things, but I rarely hear anything as welcome as your step." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I heard you were coming. I hear most things, and I've heard a few about you that I didn't much care for." },
     { id = "g_shadows", text = "Ah, I heard you were coming. I hear most things." },
     { id = "g_xchapel", when = { origin = "forsaken_chapel_priest" }, text = "I hear you preached the Light in the old chapels, and that you still pray to it when you think nobody's listening. Somebody is always listening, but the Dark Lady tolerates it, and so shall I." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I heard a good deal of what you did while you were away. I hear most things, after all." },

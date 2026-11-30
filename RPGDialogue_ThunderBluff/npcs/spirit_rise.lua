@@ -1476,6 +1476,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, my friend. The Light is warmer when you come down these steps, and I am always glad of your company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The Light welcomes all, and so must I, but I'll ask you to be brief; my strength is not what it was." },
     { id = "g_default", text = "Welcome back to the Light, friend. Whatever brought you down these steps, you are welcome at my side." },
     { id = "g_paladin", when = { class = "PALADIN" }, text = "Welcome back to the Light, {class}. Do you require training, or only a moment's quiet among those who understand?" },
     { id = "g_other", when = { ["not"] = { class = "PALADIN" } }, text = "You may not be a paladin, but you may yet find solace in the Light, should you seek it." },

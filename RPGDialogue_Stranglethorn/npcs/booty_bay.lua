@@ -1503,6 +1503,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite customer! Pull up a chair, pal; for you, I might even read the small print out loud." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Hands where I can see 'em, pal, because I know what you're worth to me, and it's not much." },
     { id = "dp_rep_bb_f", when = { rep = { faction = "Booty Bay", min = "Friendly" } }, text = "Booty Bay likes you, pal, and that means I like you too, mostly." },
     { id = "g_hu_human", when = { race = "Human" }, priority = 5,
       text = "A human! Pull up a chair, pal, and keep a hand on your purse like you're doing already, because I can see you doing it and I'm a little hurt." },
@@ -1989,6 +1991,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who it is, my favourite player! Pull up a crate; you don't owe me a thing, and I'd like to keep it that way." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Pull up a crate if you like, but don't expect a friendly game, because I'm not in a friendly mood." },
     { id = "g_crate", text = "Pull up a crate, then. Are you any good at knucklebones? It doesn't matter much, since I'm better." },
     { id = "g_back", when = { metBefore = true }, text = "Look who it is! You don't owe me a thing, not yet anyway." },
   },
@@ -2237,6 +2241,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite contractor, back again! Listen, pal, I've got jobs I'd give nobody else, and I'll only skim a little off the top." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Look, I got contractors who don't cost me agents, pal, so unless you're payin', keep it short." },
     { id = "g_pitch", text = "You've the look of somebody who'd like to be rich, pal, and I can help with that for a fee, a small one, or medium at most, depending on the paperwork." },
     { id = "g_back", when = { metBefore = true }, text = "My favorite contractor is back! Don't tell the others I said so, because they'd want a raise." },
     { id = "g_away", when = { away = 14 }, text = "My favorite contractor, back after {away} away! I kept a few jobs warm for you, with only a small fee for the keeping, payable on completion." },
@@ -2729,6 +2735,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, are you? Sit down, sit down, friend, and I'll tell you about the sea giants, because you're the only one who listens." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Unless you've come with news of my chest or my crews, I've sea giants to brood on and no time for you." },
     { id = "g_giants", text = "Sea giants, three of 'em! You can ask me about them or not, for I'll tell you anyway." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are you? If you've found my chest, my cutlass or my sash, out with it; if not, sit down and I'll tell you the whole sorry tale again." },
   },
@@ -2968,6 +2976,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Thank goodness, I mean, really, you're the only face I'm actually glad to see around here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah! Oh, it's you. I thought you were somebody else, and I'm still not sure I'm glad you aren't." },
     { id = "g_jump", text = "Ah! Oh, it's only you; I thought you were... well, nobody, nobody in particular, so hello there." },
   },
 
@@ -3218,6 +3228,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, pal, and welcome. You've sunk more Bloodsail than half our crew, and Crazz don't forget a thing like that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Seen any red bandanas? No? Then I've got nothin' to say to you, and plenty of work to do." },
     { id = "g_bloodsail", text = "If you've seen a red bandana on the coast, tell me where, pal. I've been wanting a reason all week, and I've got powder going stale waiting for one." },
   },
 
@@ -3647,6 +3659,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Psst, it's you! Lean in, pal, I've got a new deal that's tailor-made for you, and only you, because you always deliver." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Psst. Oh, you. I got no deals for you today, pal, because the last one cost me more than it should've." },
     { id = "g_profit", text = "Psst, you there, yes, you, pal! Want to make some money? Course you do, everybody does, so lean in and keep your hands where the Bruisers can't see 'em." },
   },
 
@@ -3886,6 +3900,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "A toast to you, my friend, my good friend, my best friend! Sit down and drink with me, because you're the one who understands." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm drinkin', and I'm drinkin' alone, so unless you've brought my port, keep walkin'." },
     { id = "g_toast", text = "A toast! To you, stranger, and to whatever brought you here, unless it was trouble, in which case, to you anyway!" },
   },
 
@@ -4310,6 +4326,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Sit down, I'll cook you somethin', because I'm a cook, well, I was, and I'm still good at it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. I'm busy cookin', or thinkin' about cookin', so I've no time for talk today, sorry." },
     { id = "g_cook", text = "You hungry? I can cook, I'm a cook. Well, I was a cook, on a ship, two ships actually." },
   },
 
@@ -4511,6 +4529,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come on over, pal! I'm not catchin', and even if I was, you'd be the one I'd want to share it with, and that's a compliment." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Don't come too close, pal. I'm not catchin', but I'm not in the mood for company either." },
     { id = "g_sick", when = { ["not"] = { questDone = TODO_QUEST("Stranglethorn Fever") } }, text = "Don't come too close, pal, or do, I don't know if it's catching, and nobody else knows anything either, and they all charge for not knowing. Ugh." },
     { id = "g_after", when = { questDone = TODO_QUEST("Stranglethorn Fever") }, text = "Come on over, pal, I'm not catching anymore! Feels good to say that, and it doesn't cost a copper." },
   },
@@ -4773,6 +4793,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, pal, and welcome back! I've seen every crate and face off the boats this week, and yours is the first I was glad to see." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Watch your step on the boards and your purse on the docks, pal, and keep out of my way while you're at it." },
     { id = "g_docks", text = "Watch your step on the boards, pal, and your purse on the docks, not necessarily in that order, because the boards are cheaper to replace." },
   },
 

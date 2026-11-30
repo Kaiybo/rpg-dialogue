@@ -22,6 +22,8 @@ P:NPC {
     third = "{name} met Aka'rai, a Darkspear of Shadowprey Village who wants the Hatefury satyrs of Sargeron destroyed.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, de satyr-killer comes back to Shadowprey! Sit down by de fire, mon, it be yours as long as you want it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Shadowprey don't forget faces, and it don't forget grudges neither, so say why you here." },
     { id = "g_default", text = "You come to Shadowprey, mon, you come for a reason. Tell me yours." },
     { id = "g_active", when = { questActive = QAK }, text = "The Hatefury still dance up at Sargeron, mon. Go and stop the music." },
     { id = "g_ready", when = { questReady = QAK }, text = "You stink of satyr, mon, and that's the best smell I've had all week. Come, tell me." },
@@ -229,6 +231,8 @@ P:NPC {
     third = "{name} met Umarak, an old Kolkar centaur who wants Khan Hratha of the Maraudine dead.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, outsider, and an old Kolkar finds he is glad of it. Sit, and let us speak of fallen khans." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, outsider. My bones ache and my patience is thin, so tell me plainly why you have come." },
     { id = "g_default", text = "An outsider approaches me? I doubt we have much to discuss, unless you are here to aid an old Kolkar." },
     { id = "g_active", when = { questActive = QUM }, text = "Hratha still breathes. I can feel it in my bones, outsider, so go and change that." },
     { id = "g_ready", when = { questReady = QUM }, text = "You smell of the Valley of Spears. Tell me it is done." },

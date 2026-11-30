@@ -12,6 +12,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to me again, friend. I am still here, as always, but I am gladder of it when you visit." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. I am still bound to these pillars, and so I must listen to you, but I'd rather you were brief." },
     { id = "g_default", text = "Do not be afraid, traveller, though I know how I must look to you. I am only a shade, and these pillars hold me as surely as any cell." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to me, which no one has done in longer than I care to count. I am still here, as you see; I am always here." },
   },
@@ -217,6 +219,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the careful one returns! Come and look, {g:lad|lass}, I've found a carving I'm almost sure I haven't lost yet." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Mind the trench, and please don't shovel anything; I'd rather not lose another fragment to careless hands." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "Ah, a human! Mind the trench, {g:lad|lass}, and don't shovel anything until I've had a look at it first, if you please." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "remtravel_human_soft" }, priority = 10,
@@ -627,6 +631,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, little one, and the grove sings softly of it. Stand a while with me, and let the roots remember you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, young one, and you walk as quickly as before. The grove has not yet learned to trust your step." },
     { id = "g_default", text = "Young one, you walk quickly, as all your kind do. Stand a while and let the grove see you." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and the grove remembers your footsteps. That is no small thing, for it forgets most visitors." },
   },
@@ -865,6 +871,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, friend, and you weren't followed. Good; I'm glad of it, and glad of you, though I'll keep my voice low." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet, please! You came back, and you've likely brought the Blackwood with you, so say what you need and quickly." },
     { id = "g_default", text = "Quiet, friend, please! The Blackwood are just outside, and they'll hear us if we talk above a whisper." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, and you weren't followed, I hope. Good, then we can speak." },
   },
@@ -1053,6 +1061,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh! You're back, and I'm awake to see you, which is lovely. Sit, friend, and I'll try very hard not to doze off again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm? Oh, it's you. Forgive me if I nod off while you speak; I'm tired, and you've a way of making it worse." },
     { id = "g_default", text = "Hm? Oh, forgive me, I must have dozed off again, which happens rather a lot lately." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and I'm awake to see you, which is a fine change for both of us." },
   },
@@ -1249,6 +1259,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hrm. You return, small one, and your hands are empty, as before. Good; this grove is glad to see you again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hroom. You again. Halt there, small one, and show me your hands, because I have not yet decided to trust them." },
     { id = "g_default", text = "Hrm. Halt there, small one, and let me see your hands. Good. Empty hands are welcome in this grove." },
     { id = "g_back", when = { metBefore = true }, text = "Hroom. You again. You walked in by the road this time, and not through the brush, so you are learning." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Hrm. You are far from your own lands, small one, and these roots have long memories of axes. Keep yours on your back and we will have no quarrel." },

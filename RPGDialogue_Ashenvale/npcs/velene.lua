@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. You've proven yourself more than useful, and I'll admit that I am glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak quickly; the orcs are still cutting our trees, and I have work that won't wait for your idle talk." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human, in Ashenvale. Speak quickly; the orcs your kings set loose are still cutting our trees, and I have work." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "velene_human_soft" }, priority = 10,

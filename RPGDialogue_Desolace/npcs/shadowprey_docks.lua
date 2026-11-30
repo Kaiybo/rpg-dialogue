@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to de docks, mon, and dat be a good thing. Me crew would have liked you, I think." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it be you. De sea be lookin' at me all day, mon, so I got no patience left for you lookin' too." },
     { id = "g_default", text = "You be lookin' at the sea, mon? Don't. It looks back." },
     { id = "g_active", when = { questActive = TODO_QUEST("Other Fish to Fry") }, text = "The Slitherblade still be breathin'. Go fry dem, {class}, de myrmidons and de sorceresses and all de rest." },
     { id = "g_done", when = { questDone = TODO_QUEST("Other Fish to Fry") }, text = "You fried dem good, mon. Me crew be restin' a little easier, I think, though I don't sleep no better." },

@@ -24,6 +24,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, my friend! Your last gift of cloth kept a dozen Sentinels warm, and I've thought kindly of you every cold night since." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ishnu-alah. If you've cloth to give, I'll take it gladly, but I'll not pretend I've much else to say to you." },
     { id = "g_hello", text = "Ishnu-alah, friend, and a moment of your time, if I may. Have you any cloth to spare?" },
     { id = "g_wool", when = { questDone = TODO_QUEST("A Donation of Wool") }, text = "Your wool went to the Sentinels at Astranaar last week. They'll sleep warmer for it." },
     { id = "g_rune", when = { questDone = TODO_QUEST("A Donation of Runecloth") }, text = "Runecloth from you again? I keep a tally, friend, and your name is near the top of it." },

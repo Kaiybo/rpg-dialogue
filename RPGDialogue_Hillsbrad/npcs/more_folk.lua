@@ -1056,6 +1056,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and softer on the stair than ever. Come in, then; I've watched you improve, and I find I'm rather pleased about it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You were heard on the path, seen at the gate and counted on the stair, again. Say what you want, and keep your hands visible." },
     { id = "g_default", text = "You were heard on the path, seen at the gate and counted on the stair. Now that we've established what you are not, what do you want?" },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Softer than most, on the stair. Not soft enough, but I've trained worse into something useful." },
     { id = "g_boxes", when = { questActive = TODO_QUEST("Junkboxes Needed") }, text = "Junkboxes? Set them down. I'll know by the weight whether you've been greedy with them." },
@@ -3619,6 +3621,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, and I'm glad. Come in and shut the door, for the candles burn steadier when you're here, or so it seems to me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come in, if you must, and shut the door. I've few candles left and less patience, and you've cost me some of both." },
     { id = "g_1", text = "Come in, and shut the door, because the draught puts the candles out and I've few enough left." },
     { id = "g_2", when = { questActive = TODO_QUEST("Strahnbrad Mystery") }, text = "You've been to Strahnbrad? Tell me what you saw, and leave nothing out, however small it seemed." },
     { id = "g_3", when = { questDone = TODO_QUEST("Strahnbrad Mystery") }, text = "It's you. I've slept easier since, or I've sat easier, which is what we have in place of it." },
