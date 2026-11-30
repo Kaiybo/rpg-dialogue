@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Aurius in Stratholme thinks about life after the Baron.
 - Varimathras speaks of his dreadlord brothers, Detheroc and Balnazzar.
 - Elril Everlight in Booty Bay now carries a sword, not a hammer (user report).
 - Duke Hydraxis describes what it is to be water.
