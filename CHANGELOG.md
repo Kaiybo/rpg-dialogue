@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Neeru Fireblade explains why Thrall lets the Cleft of Shadow stand.
 - Drum Fel talks about the fight for Arathi Basin.
 - Rok Orhan talks about the uneasy truce with Feathermoon's Sentinels.
 - Sage Truthseeker talks about how the tauren keep their stories.
