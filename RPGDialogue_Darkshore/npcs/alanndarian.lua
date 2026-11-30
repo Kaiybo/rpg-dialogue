@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, {name}! Come and sit; the stew is nearly ready, and I always cook a little better with a friend to taste it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ishnu-alah. The stew's for those who pay, and for those who've brought strider meat, so which are you today?" },
     { id = "g_hello", text = "Ishnu-alah! Do you smell that? Fresh strider stew, my own recipe, and no, you can't have it for free, not even by Elune's grace." },
     { id = "g_strider", when = { questActive = TODO_QUEST("Easy Strider Living") }, text = "The pot is empty and I'm hungry, {name}! Strider meat, five good cuts, if you please." },
     { id = "g_cure", when = { questActive = TODO_QUEST("Gathering the Cure") }, text = "Earthroot and lunar fungus, and mind the moonkin in those caves. They've been short-tempered lately." },

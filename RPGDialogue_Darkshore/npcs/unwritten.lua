@@ -168,6 +168,8 @@ P:NPC {
     third = "{name} met Fiora Longears, Red Jack Flint's partner in Auberdine, who sends promising travelers deeper into Kalimdor.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who's back! You've still got salt in your hair, and I'm glad to see you, friend; tell me where Kalimdor's taken you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Another new face off the boat would be more interesting, I think, so say your piece and move along." },
     { id = "g_default", text = "Another new face off the boat! Welcome to Kalimdor, or at least the damp edge of it." },
     { id = "g_flint", when = { questActive = TODO_QUEST("Fiora Longears") }, text = "Red Jack sent you, didn't he? I can always tell. He picks the ones with salt still in their hair." },
     { id = "g_astra", when = { questActive = TODO_QUEST("Journey to Astranaar") }, text = "Still here, {name}? Astranaar is south, through the forest, and it won't come to you." },
@@ -480,6 +482,8 @@ P:NPC {
     third = "{name} honoured Elder Starweave in Auberdine at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, traveller, and welcome back. The moon brought you to me again, and I am glad of the company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The festival moon brings everyone, it seems, and I'll ask you to honor the old ways properly this time." },
     { id = "g_default", text = "Ishnu-alah, traveller. The festival moon has brought you to me." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The lanterns of Moonglade are lit once more, and I have walked back from the long sleep to stand among the living. Linger a while, and remember the old ways with me." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Elune smiles on those who remember." },

@@ -626,6 +626,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm so glad. Every time you come, Relara seems a little brighter, and so do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Please, speak softly. My daughter is sleeping, and I'd rather you didn't wake her, so be brief." },
     { id = "g_worried", when = { ["not"] = { questDone = TODO_QUEST("Fallen Sky Lake") } }, text = "Please, speak softly; my daughter is sleeping. At least, I hope she's sleeping." },
     { id = "g_back", when = { metBefore = true }, text = "Thank you for coming back. Every time someone comes back, I can breathe a little easier." },
   },
@@ -823,6 +825,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Papa said you might, and I hoped and hoped, and now you're here. Can I show you how fast I can walk now?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Papa says I have to be polite to everyone, so hello, but I'm tired, and I want to sleep now." },
     { id = "g_sleep", when = { ["not"] = { questDone = TODO_QUEST("Fallen Sky Lake") } }, text = "Is it morning yet? It's always dark when I wake up... is Papa here?" },
     { id = "g_better", when = { questDone = TODO_QUEST("Fallen Sky Lake") }, text = "Hello! I'm better now, and Papa says I mustn't run yet, but I'm going to run anyway, later." },
   },
@@ -1024,6 +1028,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back! I've crossed your name off my list every time you've come home, and that pleases me greatly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ishnu-alah. The roads out of Astranaar are long and not safe, so mind them, and mind your manners here." },
     { id = "g_road", text = "Ishnu-alah, traveller. The roads out of Astranaar are long and not as safe as they look, so mind them." },
   },
 
@@ -1435,6 +1441,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Light keep you, friend, and welcome back! There's work for the righteous everywhere, and I'm glad it's you who's come to share it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Light keep you, as it keeps all, but I'll be watching that you walk the righteous path while you're here." },
     { id = "g_light", text = "Light keep you, friend! Maestra's Post bids you welcome; it's a long way from home, but there's work for the righteous everywhere." },
     { id = "g_human", when = { race = "Human" }, text = "A human! You've no idea how good that is to see, this far into elf country." },
   },

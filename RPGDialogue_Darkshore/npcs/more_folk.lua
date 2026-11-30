@@ -879,6 +879,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Splendid, splendid, I've seventeen new readings and three of them are completely impossible, so come and help me make sense of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Mind the buzzboxes, please, because the last time you were here, two of them stopped humming altogether." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Buzzbox 525") } }, text = "Oh! Hello, hello, you're just the right height, I mean the right sort, for a field assistant. Have you got a minute and a strong stomach?" },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Splendid. Did the buzzbox hum at you, or click? It matters enormously which." },
     { id = "g_active", when = { questActive = TODO_QUEST("Buzzbox 827") }, text = "Six crawler legs into Buzzbox 827, on the shore south of the dock. Press the green stud, not the red. Definitely not the red." },
@@ -1073,6 +1075,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back down the road. I'm still standing, and I'm glad it was you who came; you shoot well, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have little breath to spare, so speak plainly, and then let me watch the trees." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") } }, text = "You, traveler. Stop there, and listen. I have little time and less breath." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back down the road. I am still standing, as you see." },
     { id = "g_active", when = { questActive = TODO_QUEST("One Shot. One Kill.") }, text = "They are coming. Stand where I can see you, and do not let them reach me until this string is on." },
@@ -1266,6 +1270,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back again! I'd composed a very long prayer of thanks to Elune about you, and I've decided to say all of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm grateful for what was done, I suppose, but I'd rather you stopped breathing so loudly." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, text = "Hsst! Here, behind the stones. You are not one of them, are you? No. You are breathing too loudly." },
     { id = "g_back", when = { metBefore = true }, text = "You came back for me. I had begun to compose what I would say to Elune about you if you did not." },
     { id = "g_active", when = { questActive = TODO_QUEST("Therylune's Escape") }, text = "Stay close, and strike the ones who chant first. I can walk, but I cannot run far." },
@@ -1851,6 +1857,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's yerself, an' a welcome sight ye are! Come in, {g:lad|lass}, an' tell old Gorbold what ye need; I've plenty o' wee necessaries." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's yerself again. The prices are as they were, so buy what ye need, an' spare me any more o' yer haggling." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Deep Ocean, Vast Sea") } }, text = "Welcome, welcome! Thread, flux, spice, vials, all the wee necessaries. And if ye can swim, I've a proposition." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Deep Ocean, Vast Sea") }, metBefore = true }, text = "Ah, it's yourself again. Buyin', or have ye been thinkin' about my proposition?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Deep Ocean, Vast Sea") }, text = "The Silver Dawning and the Mist Veil, both sunk off the coast north o' here. The lockboxes are in the holds. Mind the murlocs." },

@@ -582,6 +582,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again. I find you marginally less dreary than the other pilgrims, which is the highest praise I give anyone." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another visit from you, and how dreary that is. State your business, and then do try to leave quickly." },
     { id = "g_op_kirintor", when = { gossip = { topic = "kirin_tor", stance = "contempt" } }, text = "The Archmage says you called the Kirin Tor timid. He's been insufferable all week, so I hope you're pleased with yourself." },
     { id = "g_default", text = "Another pilgrim at my master's door, and how dreary you all are." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and wearing the same dreadful clothes, which is almost impressive." },

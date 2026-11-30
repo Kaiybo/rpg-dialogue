@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and my Sentinels have stopped reaching for their bows when you pass. I will admit that I am glad of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. My Sentinels have your face and a long memory for it, so say what you came to say and say it quickly." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "My Sentinels have your description and an order to loose at the first sign of a summoning. I would advise you to stand very still while we talk." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I lost a sister of the blade to a felhound in the war, and you keep their kind as pets. Speak quickly." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "My Sentinels report that you have kept your creature leashed on every visit. I have lowered their order from loose to watch, and that is all you will get from me." },
@@ -358,6 +360,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, warrior, and the Terrace speaks your name with respect now. Come, show me what resolve you've found since last we met." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. If you've come to watch, watch from the railing, and if you've come to train, show me resolve this time." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "I bid you greetings, warrior, for your name has been heard on the Terrace, and not unkindly." },
     { id = "g_other", text = "This is the Warrior's Terrace, and if you've come to watch, you may watch from over there by the railing." },
   },
@@ -720,6 +724,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My friend, back on the Terrace! I've been telling everyone about you, and now they believe me, so come, look at this elunite." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The forge is hot and I'm busy, so if you've come for steel, say so, and if not, mind the sparks on the way out." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human on the Warrior's Terrace! Tell me, do you know a good smith in Stormwind? I've a question about tempering that no kaldorei can answer." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "mathiel_human_soft" }, priority = 10,
@@ -1366,6 +1372,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite listener returns! Come closer, hero, because I've saved my very best proclamation just for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, hero. The news is the same for everyone, so listen if you must, and spare me any heckling this time." },
     { id = "g_hail", text = "Greetings and salutations, hero! I have news from both continents and points beyond." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more news? Excellent; I've three new proclamations since you passed." },
   },
@@ -1785,6 +1793,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so glad it is. Come in and sit; you're one of the few who still asks after Heralath." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's only you. I'm waiting for a messenger, so say what you need and let me get back to the window." },
     { id = "g_wait", when = { ["not"] = { questDone = TODO_QUEST("Mortality Wanes") } }, text = "Oh! I thought you might be a messenger. Forgive me; I'm always thinking that." },
     { id = "g_grief", when = { questDone = TODO_QUEST("Mortality Wanes") }, text = "It's you. Come in, if you like; I'm not as alone as I was, now that I have his work to finish." },
   },

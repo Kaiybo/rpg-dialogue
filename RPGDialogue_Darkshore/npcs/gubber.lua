@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you! Come sit on the beach with me, friend; the fish are bitin' today, an' it's always more fun with a pal." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, I'm fishin', so if you're gonna stand there, try not to scare off the grouper." },
     { id = "g_hello", text = "Hi there, I'm Gubber Blump, and I fish." },
     { id = "g_grouper", when = { questActive = TODO_QUEST("The Family and the Fishing Pole") }, text = "You caught any Darkshore grouper yet? They're good eating, but I think catching 'em is more fun." },
     { id = "g_crab", when = { questActive = TODO_QUEST("Fruit of the Sea") }, text = "Crab chunks from the reef crawlers, and the encrusted ones too. You can boil 'em, you can bake 'em, you can..." },

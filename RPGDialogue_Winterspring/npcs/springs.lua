@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! Come an' stand by the spring, friend; it's warmer wi' ye here, an' I've news about those furbolgs." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's yerself. Stand by the spring if ye must, but keep yer distance, for I've work tae do an' no' much patience." },
     { id = "g_springs", text = "Welcome, welcome! Come stand by the spring. It's the only warm water for miles, an' Winterspring has more secrets than snowflakes." },
   },
 
@@ -292,6 +294,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you come back to Mau'ari, an' de spirits be glad of it! Sit, mon, an' warm yourself; de cold be less cold with a friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back, mon. Sit if you must, but Mau'ari be cold an' tired, an' she not got much warmth for you today." },
     { id = "g_hello", text = "Ah, a visitor come all dis way to see Mau'ari! Smart, you are, or maybe lost, but either way, sit." },
   },
 

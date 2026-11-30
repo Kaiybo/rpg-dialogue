@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gorn's friend returns! Come in, come in, and warm yourself by the fires; the tribe is glad of you, and so is Gorn." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. Gorn sees you, and Gorn will listen, but the tribe does not yet speak your name at the fires." },
 
 
     { id = "g_rep2", when = { rep = { faction = "Timbermaw Hold", min = "Exalted" } }, text = "You are Timbermaw now in all but fur, and Gorn would fight anyone who says otherwise." },
@@ -278,6 +280,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the hold, friend, and Kernda is glad. Come in out of the corruption and rest by the fire a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. Kernda reads the totems, and Kernda reads you too, and Kernda does not yet like what she sees." },
 
     { id = "g_rep1", when = { rep = { faction = "Timbermaw Hold", min = "Honored" } }, text = "The tribe trusts you, and so Kernda trusts you. Come in out of the corruption and rest a while." },
     { id = "g_default", text = "What do you seek, {class}? Most who come this deep into the hold are looking for something." },

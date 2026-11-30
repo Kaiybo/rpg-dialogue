@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I've just found that companion document! Come in, come in, I've so many brilliant things to tell you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the bookshelves, please; I've only just put them in order, and you're standing far too close." },
     { id = "g_default", text = "Now where did I put that companion document? Oh, hello!" },
     { id = "g_shelves", text = "So many bookshelves, and so little time. Can I help you, or can you help me?" },
     { id = "g_chitin", when = { questActive = TODO_QUEST("Uncovering Past Secrets") }, text = "The chitin's coming along, slowly. Go and see Rabine, and come back to me later." },
@@ -206,6 +208,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to Nighthaven, friend, and Elune's light on you! I'm glad to see you've come for the festival again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome to Nighthaven, as all are welcome. I'd only ask that you honor the elders properly this year." },
     { id = "g_default", text = "Welcome to Nighthaven, and to the Lunar Festival. Elune's light on you." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Have you honored your elders yet? There's a coin of ancestry waiting with each of them." },
     { id = "g_omen", when = { questActive = TODO_QUEST("Elune's Blessing") }, text = "Omen still stirs under Lake Elune'ara. Gather your friends before you wake him." },

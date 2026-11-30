@@ -1545,6 +1545,8 @@ P:NPC {
     third = "{name} met Sentinel Dalia Sunblade at the Temple of the Moon.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, {class}. You return to the Temple steps, and I find that I am glad to see you; the city speaks well of you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand before the Temple and state your business plainly, because I have not forgotten how you stood here last." },
     { id = "g_rep1", when = { rep = { faction = "Darnassus", min = "Honored" } }, text = "The city trusts you, so I need not watch your hands. I find that I am glad of it." },
     { id = "g_default", text = "Ishnu-alah, {class}. You stand before the Temple of the Moon, so state your business, and state it truthfully." },
     { id = "g_back", when = { metBefore = true }, text = "You have returned. Tell me what you have seen since we last spoke." },

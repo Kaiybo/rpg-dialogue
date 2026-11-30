@@ -21,6 +21,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and still alive! I wrote to Orgrimmar about you, you know, and I said good things, which I don't do often." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I've got a whole border to watch, and now I've got to watch you as well, so keep moving and keep out of trouble." },
     { id = "g_prej", when = { prejudiced = true }, text = "Skyborne. I've got a whole border to watch, and now there's people coming down out of the sky that nobody told me about. Don't take it personally that I keep an eye on you." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You know, I wrote to Orgrimmar about you lot the first time you came through. I might write again and tell them you're all right, if I can find the ink." },
     { id = "g_watch", text = "Far Watch Post. If you're lost, the Crossroads is west, and if you're not, state your business." },
@@ -222,6 +224,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, {class}, and with your skin still whole. Good; there are few enough I trust to know what I know." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down and your distance as well; I'm not yet sure which side you'll end up serving." },
     { id = "g_default", text = "Come closer, {class}, and keep your voice down. The hills carry sound all the way to Thorn Hill." },
     { id = "g_seed", when = { questActive = TODO_QUEST("The Demon Seed") }, text = "Have you found the stone yet? The longer it stays whole, the more the cult on Dreadmist Peak draws from it." },
   },
@@ -400,6 +404,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "That's a tread I'm glad to hear on my mountain. Come, sit by the forge and tell an old blind smith what your armor has been through." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Those footsteps again. Say what you want, {class}, and be quick about it; an old smith has iron cooling and little patience for idle visitors." },
     { id = "g_default", text = "Footsteps on my mountain. Come closer, {class}, because my eyes gave up long ago and my ears do all the work now." },
     { id = "g_back", when = { metBefore = true }, text = "I know that tread, and that rattle of loose buckles. Sit, and let me hear what you've been hitting." },
     { id = "g_war", when = { class = "WARRIOR", metBefore = true }, text = "That's a warrior's walk, heavy on the heel. Uzzek's lot always walk like that, as if the ground owed them something." },
@@ -580,6 +586,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You stand straighter than you did, {class}. Good; it means you listened, and few enough of the young ones do that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, and still slouching. Say what you came to say, and then get out of my sight until you've learned to stand." },
     { id = "g_default", text = "Stand up straight when you come to me, {class}. Slouching gets you killed." },
     { id = "g_path", when = { questActive = TODO_QUEST("Path of Defense") }, text = "Well? Have you got what I sent you for, or have you come to tell me why not?" },
     { id = "g_ready", when = { questReady = TODO_QUEST("Path of Defense") }, text = "You've the horns, I can smell the lizard on you. Bring them here and let's have a look at your shield arm." },

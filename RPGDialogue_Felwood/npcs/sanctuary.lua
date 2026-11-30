@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to Felwood again, and I'm glad. Come and see; the seed I planted the morning you left has finally sprouted." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. Look past the sickness, if you can, and keep your business short; I've a great deal of planting to do." },
     { id = "g_green", text = "Ishnu-alah, traveler. Look past the sickness, if you can, for there's still green under it, as there was before the Legion ever came." },
     { id = "g_back", when = { metBefore = true }, text = "You came back to Felwood, when most don't once they've seen it. Thank you." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and while you were gone three of my seeds came up green, which I'll count as a welcome. Thank you for coming back to Felwood." },
@@ -314,6 +316,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still clean, I see, and still welcome. Come and sit; I've kept a little Mulgore calm here, and you're always welcome to share it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay on the path and don't touch anything that glows, as I told you; I'll be watching to see that you don't." },
     { id = "g_welcome", text = "The Emerald Circle welcomes you, and the Earth Mother with it. Stay on the path, and don't touch anything that glows." },
     { id = "g_back", when = { metBefore = true }, text = "Still clean? Good; Felwood gets into people, so watch for it." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'd like a look at your eyes before you come any closer, because Felwood has a way of following people home." },
@@ -528,6 +532,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend! Come and sit; I've a new salve to show you, and it's working better than I ever hoped." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's always more work than hands, but I'd rather your hands were somewhere else today." },
     { id = "g_hello", text = "The Earth Mother's blessing on you. Come and sit a moment; there's always more work than hands in Felwood." },
   },
 
@@ -779,6 +785,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've been watching the paths you walked, and they're cleaner than ever; come and see the salve's work." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay on the path, as I asked before, and keep your hands clear of the plants; I'll not have any more harm done here." },
     { id = "g_pj_lock", when = { prejudiced = true }, text = "Stay on the path, warlock, and keep your demon at your heel. This forest was poisoned by things like the one beside you, and the salve can't undo whatever you might carry back in." },
     { id = "g_pj_over", when = { prejudiced = "overcome" }, text = "I've been watching where you walk, and the plants you passed are as clean as the ones you didn't. I was wrong to think the curse followed you, and I'm sorry for it." },
     { id = "g_hello", text = "Ishnu-alah. These woods were beautiful once, for longer than your kingdoms have stood, so help me make them so again." },

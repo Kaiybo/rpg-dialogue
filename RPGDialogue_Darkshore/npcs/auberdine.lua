@@ -564,6 +564,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. The moss is thicker where you've helped, and I've grown glad to see you come back to Auberdine." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've work to do and sick ground to tend, so say what you need and let me get back to it." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human in Auberdine. You'll forgive me if I keep working; the ground here is sick, and your people's wars had a hand in it." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "terenthis_human_soft" }, priority = 10,
@@ -847,6 +849,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune keep you, friend, and welcome back! It's good to see a familiar face on this shore, especially one I like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Elune keep you, as she keeps everyone. Say what you need, please; the tide's brought in more trouble, and I'm busy." },
     { id = "g_temple", text = "The Temple of the Moon sent me to help Auberdine, though the sea, it turns out, has its own ideas about what help means." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the tide has brought in all sorts while you were away. Elune keep you, it's good to see a familiar face." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in the village has spoken warmly of you, and in a place this troubled, a kind word goes further than a poultice. Elune bless you for it." },
@@ -1050,6 +1054,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've walked this shore long enough that I've unstrung my bow for you. Welcome back, friend; I'm glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. My bow is strung, as it was before, and I'll keep it so while you're anywhere near my groves." },
     { id = "g_prejlock1", when = { class = "WARLOCK", prejudiced = true }, text = "I watch the groves for corruption, and here it walks up to my post on two legs. Keep your hands off your bag, demon-caller, because my bow is strung." },
     { id = "g_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've been up and down this shore and nothing has rotted behind you. I'll lower my bow, but I'll not put the arrow away." },
     { id = "g_pj_dwarf", when = { race = "Dwarf", prejudiced = true }, text = "Another dwarf off the boat. If you're bound for Remtravel's dig, remember that those ruins were our people's houses, and they are not a quarry for your Explorers' League." },
@@ -1344,6 +1350,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and you were gentle with my grief before. I'm glad to see you, friend, more than I expected." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. I cannot look at you kindly, but I'll listen, if you speak quickly and leave me to my mourning." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Anaya died in the war the Highborne brought down on us when they called the demons. You've taken up their trade, and I cannot look at you kindly." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've been gentle with my grief, more than I expected of one who keeps a demon. I'll speak with you, though I'll not forget what you are." },
     { id = "g_dock", text = "Hm? Pardon me; I was watching the water. Since the Sundering, it has never quite stopped surprising me." },

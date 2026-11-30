@@ -378,6 +378,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back! Sit, friend, and tell me how my brother is doing; I'd ask him myself, but he never says." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Mind the feathers on the mat, because I've already sorted them twice, and I'm not doing it again." },
     { id = "g_hi", text = "Mind the feathers on the mat, friend. They're sorted for the ancestors, though I know it doesn't look it." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you've come back. Sit, and tell me if the harpies are still screaming on the cliffs north of the Bluff." },
     { id = "g_active", when = { questActive = TODO_QUEST("Preparation for Ceremony") }, text = "Azure feathers and bronze ones, six of each. The Windfury keep the best of them, so you'll have to take them from the harpies themselves." },
@@ -531,6 +533,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, young one, and you still listen. That's rare enough that I'll tell you another story of the Stonespire, if you'll sit." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll tell you nothing about the past if you mean to tell me to forget it, so say your piece and go." },
     { id = "g_hi", text = "Hm. Another young one who'll tell me to let go of the past, as if the land forgets." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Well, you're still listening, and the young rarely sit still for an old one's stories." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Vengeful Fate") }, text = "Charlga's heart, {class}. Bring it here, and I'll die easier than I've lived." },
@@ -688,6 +692,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Show me your hands, friend, and I'll bet they've been working; you've a leatherworker's patience, I always said so." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Step over the hides, and mind where your hooves go this time; the kodo who gave them deserve better." },
     { id = "g_hi", text = "Come in, come in, and step over the hides. They're drying, and the kodo who gave them deserve better than a careless hoof." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Let me see your hands, and I'll tell you whether you've been working." },
     { id = "g_bag", when = { questDone = TODO_QUEST("Kodo Hide Bag") }, text = "Still carrying that kodo hide bag you made? Good. The first one's always ugly and always the one you keep." },

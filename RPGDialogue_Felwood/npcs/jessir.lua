@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back. My wolf doesn't growl at you any more, and I've stopped asking you about Jaedenar." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ishnu-alah. Have you come from Jaedenar? No? Then forgive me, but I've no wish to talk long today." },
     { id = "g_default", text = "Ishnu-alah. Have you come up the road from Jaedenar? Forgive me, I ask everyone that.", when = { ["not"] = { questDone = TODO_QUEST("Rescue From Jaedenar") } } },
     { id = "g_della", text = "Della, sit. Don't mind my wolf; she growls at strangers, but she doesn't mean a word of it." },
     { id = "g_wait", when = { questBefore = TODO_QUEST("Rescue From Jaedenar") }, text = "Still no word from Arko'narin and Trey, and they're days late now. I keep telling myself the road is simply slow." },

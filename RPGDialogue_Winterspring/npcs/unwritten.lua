@@ -15,6 +15,8 @@ P:NPC {
     third = "{name} met the Remorseful Highborne, a banshee who haunts the Ruins of Kel'Theril and regrets what her people did.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, mortal, and you still listen. I have waited so long for someone kind; please, come closer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, mortal. I have waited long for a listener, but I would rather wait longer than speak to you again." },
     { id = "g_default", text = "You can see me? Then hear me, mortal, for I have waited so long for someone to listen." },
     { id = "g_crystal", when = { questActive = TODO_QUEST("Tormented By the Past") }, text = "That light you carry... the crystal of Zin-Malor. Bring it closer, please. I have not seen it whole since I died." },
     { id = "g_wynd", when = { questActive = TODO_QUEST("Remorseful Highborne") }, text = "Go to Wynd Nightchaser at Starfall. Let him decide what becomes of the crystal, and of us." },
@@ -458,6 +460,8 @@ P:NPC {
     third = "{name} honored Elder Brightspear, a night elf ancestor among the ruins of Kel'Theril.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have found me again in the snow, friend, and that pleases me. Stand with me a while, and remember the wells as they were." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back to Kel'Theril. The snow is cold, and I am in no mood to be warmed by you today." },
     { id = "g_default", text = "Peace, traveler. The snow is cold, but the memory of this place is colder." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has come, and you found me even here. That pleases me." },
     { id = "g_honored", when = { questDone = TODO_QUEST("Brightspear the Elder") }, text = "You have honored me once. Carry it well, and keep warm." },

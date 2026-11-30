@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to my fire, and I'm glad of it. Sit, and tell me what the grass has shown you since we last spoke." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. I'll listen, as I listen to all who come here, but I'll ask that you listen to me in turn this time." },
     { id = "g_camp", text = "The Barrens look empty to those who don't know where to look. Sit; I'll show you where to look." },
     { id = "g_back", when = { metBefore = true }, text = "You return to my fire. Tell me what the grass showed you." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, so tell me what the grass showed you in all that time." },
@@ -304,6 +306,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*snort* Ah, the friend returns! Mangletooth knew you would come back, because Mangletooth always knows who keeps their deals." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*snort* You again. Mangletooth remembers you, and Mangletooth remembers who doesn't keep a bargain with the quilboar." },
     { id = "g_cage", text = "*snort* Come closer, come closer; Mangletooth doesn't bite, not through the bars." },
     { id = "g_back", when = { metBefore = true }, text = "*snort* You again, good. Mangletooth has a deal for you, because Mangletooth always has a deal." },
   },
@@ -508,6 +512,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, come, come! Let me see what your weapon's been up to since last time; I'm sure it's got a story to tell me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Show me the blade if you must, but I've a forge to tend, and your weapon's tale doesn't interest me much today." },
     { id = "g_forge", text = "Come, come. Let me see what you're carrying. Every weapon tells me something about the hand that holds it." },
   },
 

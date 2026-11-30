@@ -17,6 +17,8 @@ P:NPC {
     third = "{name} met Brave Wildrunner, a watchful brave who guards Bloodhoof Village.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back in Bloodhoof, friend, and the village is glad of it. Rest a while; I'll keep watch for both of us." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back in Bloodhoof. I'll be watching to see that you keep the peace here, as every visitor must." },
     { id = "g_hi", text = "Peace, traveller. If you are lost, I can point the way; if you are trouble, I can point the way out." },
     { id = "g_back", when = { metBefore = true }, text = "You are back in Bloodhoof. The village is quiet today, and I mean to keep it that way." },
     { id = "g_malah", when = { questActive = TODO_QUEST("Longwalker Malah") }, text = "Have you found Longwalker Malah yet? A longwalker never stays long in one place, so do not dawdle." },
@@ -200,6 +202,8 @@ P:NPC {
     third = "{name} met Lanka Farshot, the hunter trainer at Camp Narache.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, young one, and I hear that you've practised. Good; the plains will make a hunter of you yet." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Have you learned anything since we last spoke, or have you only come back to talk again?" },
     { id = "g_hi", text = "The plains are watching you, young one, and so am I." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Have you practised, or only talked about practising?" },
     { id = "g_note", when = { questActive = TODO_QUEST("Etched Note") }, text = "You have read my note. Good; then you are ready to learn, and I hear good things about you already." },
@@ -1065,6 +1069,8 @@ P:NPC {
     third = "{name} met Seer Ravenfeather, who prepares the shamans of Camp Narache for the Call of Earth.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to my fire, young one, and I am glad of it. The earth seems to welcome you; sit, and we will listen together." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. The earth is uneasy at your step, so speak slowly, and I will try to hear what it is telling me about you." },
     { id = "g_hi", text = "Peace, young one. Sit if you wish to talk, for the earth does not speak to those who are already walking away." },
     { id = "g_back", when = { metBefore = true }, text = "You have returned to my fire. Tell me what the land has shown you since." },
     { id = "g_call", when = { questActive = TODO_QUEST("Call of Earth") }, text = "The Bristleback shamans carry the salve you need, in Brambleblade Ravine. Do not come back to me with words in place of it." },
@@ -1249,6 +1255,8 @@ P:NPC {
     third = "{name} met Narm Skychaser, the shaman trainer of Bloodhoof Village.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the elements still favor you. Good; I had begun to think you might be one of the few worth my time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are back. The elements have not struck you down yet, which is more patience than I would have shown you." },
     { id = "g_hi", text = "The winds brought word of you before you arrived. They did not say whether you would be worth my time, so we shall find out." },
     { id = "g_back", when = { metBefore = true }, text = "You are back, and the elements have not struck you down. I count that as progress." },
     { id = "g_fire", when = { questActive = TODO_QUEST("Call of Fire") }, text = "Kranal Fiss waits for you in the Barrens, near the Crossroads. Fire is not known for its patience, so do not test his." },

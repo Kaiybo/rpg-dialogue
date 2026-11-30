@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace to you, friend, and welcome back to the Sanctuary. Sit a while; the Earth Mother is glad of your return, and so am I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The Earth Mother is patient, and so am I, but I'd ask you to speak plainly and quickly." },
     { id = "g_default", text = "Peace to you, traveler, and welcome to the Sanctuary. Sit a while; the Earth Mother is patient, and so am I." },
     { id = "g_active", when = { questActive = TODO_QUEST("Verifying the Corruption") }, text = "You have come back from Shatter Scar Vale. Tell me what the craters showed you, and leave nothing out, even the small things." },
     { id = "g_secrets", when = { questActive = TODO_QUEST("Culling the Corrupted") }, text = "The corrupted beasts still walk, I think. I do not ask this lightly, and I will not hurry you." },

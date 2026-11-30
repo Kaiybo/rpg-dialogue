@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, and with steady hands, I hope. The Argent Dawn could use a dozen more like you, and I'm glad of even one." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. The Hammer hasn't gone anywhere, and neither, it seems, have you, so say what you need quickly." },
     { id = "g_hello", text = "The Argent Dawn has need of steady hands, and Darnassus has fewer to spare than it admits. Are yours steady?" },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Good, because the Hammer has not gone anywhere while you were away." },
     { id = "g_active", when = { questActive = TODO_QUEST("Twilight Falls") }, text = "Any pendants yet? Every one you bring me is one less cultist chanting in that drowned temple." },
@@ -209,6 +211,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. Any interruption from these reports is a kindness, but yours is the one I'd hoped for most." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. If you've news from Ashenvale, I'll hear it, and if not, I've reports enough to keep me busy." },
     { id = "g_hello", text = "Ishnu-alah. If you've news from Ashenvale, I would hear it, and if you've none, I may have work for you." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. I have been reading the same three reports over and over, so any interruption is a kindness." },
     { id = "g_active", when = { questActive = TODO_QUEST("In Search of Thaelrid") }, text = "Have you found Thaelrid? No, you'd have said so at once. Go carefully, and go soon." },
@@ -392,6 +396,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I've three orders waiting and a fresh bolt of moonglow, so come in and lend me those clever hands." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've come to buy, buy, and if you've come to stand in my light, I'd ask you to move." },
     { id = "g_hello", text = "Mind the hides, they're drying. Are you here to buy, to help or to stand in my light?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? I've three more orders since you left, so I hope you've brought hands." },
     { id = "g_lw", when = { profession = "Leatherworking" }, text = "A leatherworker, by the calluses. Come here and let me see your stitching." },

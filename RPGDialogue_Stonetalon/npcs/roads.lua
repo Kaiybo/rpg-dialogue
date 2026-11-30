@@ -12,6 +12,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, pal, and nobody followed you, right? Good, good, come in, because I've got a new idea and you're the only one I trust with it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Psst, you again? Fine, come in, but don't touch anything, because I've already got a broken door and I'm not payin' for another." },
     { id = "g_default", text = "Psst, over here, and keep it down! The Venture boys have ears like bats and tempers like trolls, and one of 'em still owes me six silver for a gearbox." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and nobody followed you, right, pal? Good, because I'm not set up for visitors with axes, and the last ones broke a very expensive door." },
   },
@@ -192,6 +194,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, as the tide returns, and I am glad of it, mortal. The fires burn lower for your work, and the Duke remembers." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, mortal. Stand clear of that campfire, and stand clear of me, for the tide is uneasy around you today." },
     { id = "g_default", text = "Stand clear of that campfire, mortal, for I have a quarrel with it. The tide brings you to Sun Rock, and the tide brings nothing without purpose." },
     { id = "g_back", when = { metBefore = true }, text = "You return, as the tide returns, and the fires in the vale burn a little lower than when you left. The Duke will hear of it." },
   },
@@ -360,6 +364,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! Oh, thank the Earth Mother, I feel braver already just knowing you're near. Shall we go and see Sun Rock together?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I thought you might be Grimtotem for a moment, and I'm still not sure I'm glad you're not." },
     { id = "g_default", text = "You're not Grimtotem! Oh, thank the Earth Mother, I thought they'd found me." },
     { id = "g_back", when = { metBefore = true }, text = "It's you again! Please, are we leaving now? I'd like to see Sun Rock before nightfall." },
   },

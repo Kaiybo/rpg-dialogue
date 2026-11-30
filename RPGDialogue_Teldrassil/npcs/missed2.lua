@@ -497,6 +497,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back on purpose again! Either you like me or you've a terrible sense of direction, and I'm hoping it's the first." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice down. The furbolgs have good ears, and I'd rather they didn't hear me arguing with you." },
     { id = "g1", text = "Keep your voice down. The furbolgs in this hollow have good ears and worse tempers." },
     { id = "g_again", when = { timesTalked = { min = 1 } }, text = "You came back, and on purpose. Most people only find this hollow by mistake." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Elune's light reaches even down here, which is the only kind thing I can say about this place." },
@@ -663,6 +665,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Elune's grace on you, friend; the pain is quieter whenever you're near, and I'm not just saying so." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. I'm grateful for what was done, but I'm tired, so please say what you need and let me rest." },
     { id = "g_default", text = "Elune's grace, someone came. I was beginning to think no one would." },
     { id = "g_eased", when = { questDone = TODO_QUEST("Easing Suffering") }, text = "You came back. The pain is quieter now, thanks to you." },
   },

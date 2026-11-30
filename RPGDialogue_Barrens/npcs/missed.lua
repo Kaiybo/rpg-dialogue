@@ -17,6 +17,8 @@ P:NPC {
     third = "{name} met Brine, an orc shaman of the southern Barrens who guides young shaman toward the spirit of water.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You climbed my hill again, {class}, and you did it gladly, I think. Sit, and let the water's lessons settle in you a while longer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've climbed my hill again. Speak truly and speak quickly, because I've not forgotten how you spoke the last time." },
     { id = "g_default", text = "You climbed a long way to find one orc on a hill, {class}. Tell me why, and tell it truly, because I'll know if you don't." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "A shaman on my hill, and thirsty for more than drink. Islen sends them to me when they're ready, so we'll see whether she judged you well." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back up the hill. The water said you would, though it doesn't always say when." },
@@ -147,6 +149,8 @@ P:NPC {
     third = "{name} met Takar the Seer, a human hermit in the southern Barrens who looks through time for those who ask.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come, just as I'd hoped. I saw you on the road a little while ago and put an extra cup out for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back, {class}, though I saw this conversation coming and didn't much care for how it ends. Ask what you came to ask." },
     { id = "g_default", text = "There you are, {class}. I put the kettle on a little early, I'm afraid, but you've made good time across the grass." },
     { id = "g_lock", when = { class = "WARLOCK", faction = "Alliance" }, text = "Was the crossing hard, warlock? You've come a long way from the cellar under the Slaughtered Lamb, and I know who sent you and what you're after." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You may stand by the fire, but I'll ask you to keep your hands where I can see them. I've watched what your people do to lone travellers, and I'd rather not watch it twice." },
@@ -346,6 +350,8 @@ P:NPC {
     third = "{name} met Vrang Wildgore, a smith and trapper camped north-west of Dreadmist Peak, laid up with a wounded leg.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, {class}, and I'm glad of it; there's few enough who'll bother with a lame old smith out here by the peak." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Look over the steel if you must, but I've nothing to say to you beyond the price of it." },
     { id = "g_default", text = "Hail, {class}. I'd stand to greet you properly, but this cursed leg has other ideas today." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior, and with a sword arm that looks as if it's been used. I may have steel worth your coin, and I may have work for you as well." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The leg is no better, since I can see you looking at it." },
