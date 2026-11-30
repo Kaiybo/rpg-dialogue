@@ -466,10 +466,10 @@ P:NPC {
     },
     mu_ring_lead = {
       lines = {
-        { id = "mu_rl_default", text = "No one leads it the way a chieftain leads. The eldest of us speak at the fire, and I am one of those, but the Ring moves when the elements move. Thrall himself sits with us when he can, as a shaman and not as Warchief." },
+        { id = "mu_rl_default", text = "No one leads it the way a chieftain leads. The eldest of us speak at the fire, and I am one of those, but the Ring moves when the elements move. Even the Warchief, shaman that he is, sends word when the earth troubles him." },
       },
       choices = {
-        { text = "The Warchief listens to you, then?", next = "BACK", reply = "He listens to the elements. When we are wise, they and we say the same thing.", fx = { affinity = 1 } },
+        { text = "The Warchief consults you, then?", next = "BACK", reply = "He consults the elements. When we are wise, they and we say the same thing.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
