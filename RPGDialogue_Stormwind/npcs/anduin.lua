@@ -231,6 +231,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Do you have another question? I like questions, and hardly anybody asks me any." } },
       choices = {
+        { text = "Do you remember your mother, Your Majesty?", next = "an_mother" },
         { text = "Bolvar mentions me in council, Your Majesty?", next = "dd_anduin_e", when = { reputation = { faction = "Stormwind", min = "exalted" } } },
 
         { text = "You must miss your father terribly.", next = "father" },
@@ -257,6 +258,54 @@ P:NPC {
         { text = "What do you want your people to be, Your Majesty?", next = "hu_people", when = { race = "Human" } },
         { text = "What's it like being a human king, Your Majesty?", next = "hu_what", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = "Long live the king.", next = "END", fx = { affinity = 1 } },
+      },
+    },
+    an_mother = {
+      lines = {
+        { id = "anm_default", narr = "He looks down at his hands, and for a moment he is only a small boy on a very large chair.", text = "A little. Queen Tiffin. She sang to me in the garden, and she smelled like the lavender by the fountain. I was very small when she died. Sometimes I worry I only remember the stories people tell me about her." },
+      },
+      choices = {
+        { text = "What do the stories say?", next = "an_mo_stories" },
+        { text = "Does Highlord Bolvar talk about her?", next = "an_mo_bolvar" },
+        { text = "She watches over you, in the Light.", next = "an_mo_light", fx = { align = { light = 1 } } },
+        { text = "Memories fade. It's all right to let them.", next = "an_mo_fade", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    an_mo_stories = {
+      lines = {
+        { id = "anms_default", text = "That she was kind to everyone, even the servants nobody else noticed. That she laughed loudly, which the nobles thought was improper. Father used to say she was the only person who could make him put his sword down." },
+      },
+      choices = {
+        { text = "She sounds wonderful.", next = "BACK", reply = "I think she was. I try to be kind like her. It's harder than it sounds.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    an_mo_bolvar = {
+      lines = {
+        { id = "anmb_default", text = "Not much. His face goes quiet when I ask. Archbishop Benedictus says some grown-ups keep their sad things locked up so the rest of us don't have to carry them. I think that's very silly, but I don't tell Bolvar so." },
+      },
+      choices = {
+        { text = "That's kind of you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    an_mo_light = {
+      lines = {
+        { id = "anml_default", text = "That's what the Archbishop says too. I pray for her every night, and for Father. Sometimes I think I can feel somebody listening. I hope it's her." },
+      },
+      choices = {
+        { text = "I'm sure it is.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    an_mo_fade = {
+      lines = {
+        { id = "anmf_default", narr = "He frowns, and his chin juts out stubbornly.", text = "I don't want them to fade. A king should remember the people he's lost. That's what Father would say. I'll write them down, every one, so I can't forget." },
+      },
+      choices = {
+        { text = "That's a good idea, Your Majesty.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     father = {
