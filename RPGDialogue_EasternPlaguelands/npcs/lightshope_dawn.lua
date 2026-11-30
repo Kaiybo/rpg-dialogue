@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come down to the crypt again, and I am glad. You carry warmth with you, friend, even when you don't intend to." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Few come down here with their eyes open, and fewer still are welcome. Speak softly, and be brief." },
     { id = "dp_rep_ad_r", when = { rep = { faction = "Argent Dawn", min = "Revered" } }, text = "The Light shines brightly on you, and the Dawn knows it. I'm glad you've come." },
     { id = "g_vigil", text = "Few come down here with their eyes open, and fewer still can see me. Be welcome, and speak softly; the stones remember everything." },
     { id = "g_back", when = { metBefore = true }, text = "You've come down to the crypt again. I'm glad, for visitors bring warmth even when they don't intend to." },

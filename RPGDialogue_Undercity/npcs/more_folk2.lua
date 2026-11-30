@@ -1202,6 +1202,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return. Stand at the front, if you like; you're one of the few who doesn't feed the demons, and the students might learn from you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand at the back and keep your corrections to yourself; I have little patience for interruptions today." },
     { id = "g_1", text = "If you have come for the lecture, stand at the back and do not feed anything that appears in the circle." },
     { id = "g_2", when = { class = "WARLOCK" }, text = "A practitioner. You may stay for the lecture, and you may keep your corrections to yourself until the students have gone." },
     { id = "g_3", when = { metBefore = true }, text = "You return. The class begins again shortly, as it always does, and I am told repetition is the mother of learning." },
@@ -1389,6 +1391,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I heard your boots choose this direction, and I confess I was glad of it. Come closer, friend; Carendin speaks well of you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I heard your boots, and I recognised them. Say what you need, and then let me return to my work." },
     { id = "g_1", text = "You need not announce yourself, for I heard your boots choose this direction some time ago." },
     { id = "g_2", when = { class = "WARLOCK" }, text = "There is a small dark flame standing where you stand, so you are a warlock. Come closer, since Carendin said one would be along." },
     { id = "g_devourer", when = { questActive = TODO_QUEST("Devourer of Souls") }, text = "Carendin sent you, I think, about the succubus. Do not think less of me because my sight is gone, for I see what lies behind things now, more clearly than I ever did with eyes." },
@@ -1568,6 +1572,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite pair of hands, and all fingers still accounted for. Come in, dear; I've something new you might like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hands where I can see them, and I mean it, dear. I've counted my lockpicks twice since you were last here." },
     { id = "g_1", text = "Hands where I can see them, dear, since it's nothing personal and I say it to everyone." },
     { id = "g_2", when = { class = "ROGUE" }, text = "Another of Mennet's hopefuls. Let me see your fingers. Hm, long enough, and you've still got all of them, which puts you ahead of the last one." },
     { id = "g_3", when = { questActive = TODO_QUEST("Tools of the Trade") }, text = "You've the tools, you've had the lesson, and Ambermill's that way. I don't issue courage, so you'll have to bring your own." },
@@ -1746,6 +1752,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a face I am glad to see! Come and sit by me, friend; the floor and I are on good terms today, and so are we." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Forgive me if I do not rise, {class}. I am tired today, and too tired for much talk." },
     { id = "g_1", text = "Forgive me if I do not rise, friend, for the floor and I have reached an understanding today." },
     { id = "g_2", when = { race = "Tauren" }, text = "A face from home! Come and sit by me a moment, and let me smell the grass on you, if any of it has lasted this far." },
     { id = "g_3", when = { questActive = TODO_QUEST("Seeping Corruption") }, text = "The chemists say you are gathering something on my account. Walk carefully, then, and may the Earth Mother see you back." },

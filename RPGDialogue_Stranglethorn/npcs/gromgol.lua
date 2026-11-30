@@ -537,6 +537,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, mon, and good. You be de only one who come back for Yenniku's sake, and Nimboya be grateful." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Say what you come for, and say it quick, because Nimboya not be in de mood for you." },
     { id = "g_wary", text = "Nimboya don't know you, mon. Say what you come for, and say it quick." },
     { id = "g_back", when = { metBefore = true }, text = "You again, good. You keep coming back like this, maybe you be useful." },
   },
@@ -848,6 +850,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, de spirits remember your face, mon, and dey be very happy about it today, even if dey be rude about everyone else." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You be back. De spirits not be sayin' nice tings about you today, mon, and I find I believe dem." },
     { id = "g_spirits", text = "The spirits told me somebody coming, but they don't say who. Spirits be rude like that, mon." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, the spirits remember your face, and that be a fine thing, mostly." },
   },
@@ -1152,6 +1156,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to the quiet fire, and the spirits do not flee. Sit, then, closer than the edge this time; you have earned it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. The spirits go quiet when you walk into this camp, and so do I. Speak from where you stand." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I was young when Gul'dan's warlocks turned our shamans from the spirits, and the spirits did not answer us for a generation. Do not come near my fire." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The ancestors go quiet when you walk into this camp. Speak from where you stand." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "The spirits have not fled from you as I thought they would. Sit, then, at the edge of the fire." },

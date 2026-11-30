@@ -538,6 +538,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and the hum at the Pool of Tears seems quieter with you here. I'm glad, friend, truly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The swamp hums near the Pool of Tears, and I'd rather listen to it than to you." },
     { id = "g_temple", text = "You feel it too? The swamp hums near the Pool of Tears, because something old is awake down there." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the hum near the Pool of Tears has only grown louder. I'm glad someone came back to hear it with me." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told someone here caught you lying. Be careful with that, because whatever stirs beneath the Pool of Tears lies better than you ever could." },
@@ -820,6 +822,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! I'd stand still to talk with you, friend, and in this mud that's no small compliment." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I can't stand still here, and I won't stand still for you, so talk fast or let me run." },
     { id = "g_post", text = "I can't stand still in this place, because the mud's always trying to keep you, and an orc who stands still in Stonard sinks." },
   },
 
@@ -1041,6 +1045,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'm still coughing, but I'm glad to see you anyway. Sit, friend; Stonard's better for your visits." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't look at me like that; I'm still coughing, and I'm in no mood for your sympathy." },
     { id = "g_cough", text = "Don't look at me like that, it's only the swamp air in my chest, and everyone here coughs." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'm still coughing, before you ask. Everyone here coughs, so don't look at me like that." },
     { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been doing good for Stonard. That's more than the swamp air ever did for anyone, so thanks." },

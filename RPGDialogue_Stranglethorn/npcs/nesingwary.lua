@@ -560,6 +560,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there ye are, friend! Come in, an' mind the pages, though I ken ye always do. The master'll be glad tae see ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind where ye step, an' don't touch the master's book, for I've no wish tae chase pages after ye." },
     { id = "g_op_alliance", when = { gossip = { topic = "alliance", stance = "broken" } }, text = "Hemet says ye reckon the Alliance is a name an' nothin' more. He sulked over his supper about it, an' I had tae wash the plates, so I hope ye're happy." },
     { id = "g_pages", when = { ["not"] = { questDone = TODO_QUEST("The Green Hills of Stranglethorn") } }, text = "Mind where ye step, friend. If ye see a loose page anywhere, it's ours, so don't step on it; pick it up." },
     { id = "g_after", when = { questDone = TODO_QUEST("The Green Hills of Stranglethorn") }, text = "Mind where ye step, friend, for the master's book is whole again, an' I mean tae keep it that way." },
@@ -859,6 +861,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. Sit down, if you like; I'm restringing, but I'd rather do it with you here than without." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm busy restringing, so talk if you must, but I'm not much interested in listening." },
     { id = "g_bow", text = "Careful, I'm restringing. Talk if you like; I'll listen." },
   },
 
@@ -1117,6 +1121,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've returned. Just 'Sir', still, but for you, I might even say 'friend', which is rarer than a panther in Elwynn." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Just 'Sir', thank you, and I'd prefer to keep it formal between us." },
     { id = "g_sir", text = "Sir Erlgadin. Just 'Sir', thank you; I've given up the rest." },
   },
 

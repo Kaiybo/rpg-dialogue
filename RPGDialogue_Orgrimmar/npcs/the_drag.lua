@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you, my favourite browser! Come in, pal, I got new stock, and some of it isn't even stolen, which I'll swear to." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look quick, pal, buy quicker, and don't touch anything you can't afford, which from here looks like most of it." },
     { id = "g_hi", text = "If you're buyin', come in, and if you're browsin', browse faster." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again, the customer who thinks about it. Think quicker this time, pal, I got overhead." },
     { id = "g_necklace", when = { questActive = TODO_QUEST("Necklace Recovery") }, text = "You got my necklace yet? No? Then why are you standin' in my shop instead of Uldaman?" },

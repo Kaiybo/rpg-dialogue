@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and de loa have not taken you. Come closer, friend; de Zandalar are glad to see a blade dat stays sharp." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Come closer if you must, stranger, but de Zandalar do not forget dose who disappoint dem." },
     { id = "g_default", text = "Come closer, stranger. De Zandalar do not shout across a crowded dock." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and de loa have not taken you yet. Dat is a good sign, though I would not lean on it." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and Zul'Gurub has not slept one night of it. Tell me you have been sharpening your blade, at least, for de loa have not been idle." },
@@ -278,6 +280,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite scholar, back again! I've drawn three new maps, and I'll let you have the first look before anyone else, I swear." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. Browse if you must, but don't smudge the ink, and don't ask me where the treasure really is." },
     { id = "g_default", text = "Ah, a scholar! I can always tell, it's in the eyes, so step over and browse, and mind the ink, because it's still wet." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite scholar returns! I've restocked since you were here, and I've drawn three new maps, one of which is very nearly accurate." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, scholar, and I was startin' to think you'd followed one of my treasure maps, which I'd advise against, legally speaking." },
@@ -435,6 +439,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Sport, my favourite customer! I bet you've lost somethin', and I bet I've got it, and I'll give you a friendly price on it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you, sport. Whatever you lost, it'll cost you, and today it'll cost you a bit more than usual." },
     { id = "g_default", text = "Hey, sport, lose somethin'? Everybody loses somethin', and sooner or later it all washes up here." },
     { id = "g_back", when = { metBefore = true }, text = "Sport! Back again, and I bet you've lost somethin' else since I saw you, because everybody does." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, sport, which means you've dropped, sold or misplaced somethin' important by now, so let's check the shelves." },
@@ -591,6 +597,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, shipmate! You've still got all your fingers, and I've still got my wit, so let's sit in the shade and swap stories." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ahoy. You again, shipmate. I'm in no mood for jests about my name today, so keep 'em to yourself." },
     { id = "g_default", text = "Ahoy, shipmate! Come stand in the shade before the sun cooks you like it cooked me." },
     { id = "g_back", when = { metBefore = true }, text = "There's my shipmate again! You've still got all your fingers, so the reeds haven't bitten you yet." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, shipmate, and I'd half written you off as fish food, so you've cheered me up just by walking in." },
@@ -741,6 +749,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, partner, and still breathin'! I'd hire you on every caravan I've got if I could afford you, and I almost can." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Make it quick, partner, because every minute you stand here is feed I'm payin' for, and I don't pay for you." },
     { id = "g_default", text = "Make it quick, partner, because I've got wagons to load and every hour they sit here is an hour of feed I'm payin' for." },
     { id = "g_back", when = { metBefore = true }, text = "You again, partner, and still breathin'! That puts you ahead of six drivers I hired this year, rest their ledgers." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, partner, and I'd already written you into the ledger under losses, so you've done my accounts a favour by walkin' in." },
@@ -894,6 +904,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, passenger! The Fancy's sailing smooth, the chowder's hot, and I've saved you the best seat on the deck." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, passenger. Ticket's the same price as always, and the chowder's no better, so don't expect any favours." },
     { id = "g_default", text = "Welcome to the berth of the Maiden's Fancy, passenger! Have you tried the chowder yet? You should try the chowder." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, passenger! Either you missed the boat or you came back for the chowder, and I hope it's the chowder." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, passenger, and the Fancy's made the crossing four times while you were away. Kelsey Yance at the cook shop has changed his clams twice, too, so you've got some catching up to do." },

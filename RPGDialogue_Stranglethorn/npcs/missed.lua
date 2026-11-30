@@ -16,6 +16,8 @@ P:NPC {
     third = "{name} met Jang, the Fishmaster's apprentice at Booty Bay's fishing contest.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still counting honest. Good. You're one of the few on this dock I'd trust with a fish scale." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Count them yourself before you hand them over, because I'll know if you've slipped me four and a boot." },
     { id = "g_default", text = "Tastyfish in lots of five, pal, and I count 'em myself. Don't hand me four and a boot." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good, you count honest, and that puts you ahead of half this dock." },
   },
@@ -149,6 +151,8 @@ P:NPC {
     third = "{name} met Maywiki of Zuldazar, who speaks for the Zandalar tribe to druids and shaman on Yojamba Isle.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, here be one de spirits whisper about with fondness! Come and sit, child, for Maywiki has been waitin' to see you again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, and de spirits be quiet about you today. Maywiki will listen, but she will not pretend to be pleased." },
     { id = "g_default", when = { ["not"] = { class = { "DRUID", "SHAMAN" } } }, text = "De spirits did not send you to Maywiki, {class}, but sit if you like. Dere be others on dis isle who trade wit' your kind." },
     { id = "g_wild", when = { class = { "DRUID", "SHAMAN" } }, text = "Ah, here be one de wind was whispering about. Come and sit, child of de wild, for Maywiki has been waiting on you." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and de jungle has not eaten you yet. Dat is good, and de spirits be pleased wit' it." },

@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Stonard must be growing on you, and I'll admit you're growing on me, which is more than the swamp ever did." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Stonard's no comfort, and neither am I, so say what you want and let me get back to work." },
     { id = "g_default", text = "Another one through the swamp in one piece. That takes some nerve, and an orc respects nerve, so I'll say well done." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Stonard again? Then it must be growing on you, which is more than it's done for me." },
     { id = "g_tokkar", when = { questActive = TODO_QUEST("Lack of Surplus") }, text = "Tok'Kar's still waiting on that meat, so don't let the crocolisks have you first." },

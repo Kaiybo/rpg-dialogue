@@ -689,6 +689,8 @@ P:NPC {
     third = "{name} found the frightened paladin in the hills west of Deathknell, who would rather die than be Forsaken.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. You're the only one who's never looked at me like a monster, and I'm grateful, though I'm still afraid." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay back! I know you, but stay back anyway, please, I'm not ready to talk to anyone today." },
     { id = "g_default", text = "Get away from me, monster! Don't come any closer!" },
   },
   notice = {

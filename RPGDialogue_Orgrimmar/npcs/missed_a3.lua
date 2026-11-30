@@ -324,6 +324,8 @@ P:NPC {
     third = "{name} met Borstan, the meat vendor whose smoke hangs over the Drag.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! My best customer, back by the fire! Sit down and smell that, {class}, because I've saved you the end piece, and the end piece is the best." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're buying, buy, and if you're not, stand out of the smoke so the hungry ones can find me." },
     { id = "g_default", text = "Come closer, {class}, and smell that! You cannot fight on an empty belly, and you cannot have a full one anywhere better than here." },
     { id = "g_back", when = { metBefore = true }, text = "Ha, the smoke pulled you back! It does that to everyone, sooner or later." },
     { id = "g_done", when = { questDone = TODO_QUEST("Favorite Food") }, text = "The lunch bringer! Thatog's boy was here at midday again with three friends, and they ate like a raiding party." },
@@ -453,6 +455,8 @@ P:NPC {
     third = "{name} met Kor'geld, who sells alchemy supplies in the Drag.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again. Come in, and mind the shelves, though I know you will, because you're one of the few who ever does." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your elbows to yourself and your hands off the glass, {class}. I remember who breaks things in my shop." },
     { id = "g_default", text = "Mind your elbows near the shelves, {class}. Everything on them is glass, and none of it bounces." },
     { id = "g_back", when = { metBefore = true }, text = "You are back for more vials, I hope, and not to tell me the last ones leaked." },
   },
@@ -588,6 +592,8 @@ P:NPC {
     third = "{name} met Jhag, the young enchanter at Godan's Runeworks in the Drag.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I have learned three new runes since you left, and I cannot wait to tell you about every one of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you're back. Please don't touch the dust on the bench, I've only just sorted it, and Godan says I'm too trusting." },
     { id = "g_default", text = "Welcome to Godan's Runeworks, {class}! If you have come about enchanting, then you may start with me, and I will not waste your time." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Have you broken anything down into dust yet, and did it feel as strange as I said?" },
   },

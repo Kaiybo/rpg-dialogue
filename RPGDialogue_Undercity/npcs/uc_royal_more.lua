@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Dark Lady speaks well of you. I find that useful, and I find you useful, which is high praise from me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are standing in the Dark Lady's court. Speak quickly and to the point, or not at all." },
     { id = "g_hi", text = "You are standing in the Dark Lady's court. Speak quickly, and speak to the point." },
     { id = "g_crown", when = { questActive = TODO_QUEST("The Crown of Will") }, text = "My lieutenant Melisara waits for you in Tarren Mill, and the ogre Mug'Thol still wears the Dark Lady's crown. Why are you still here?" },
     { id = "g_done", when = { questDone = TODO_QUEST("The Crown of Will") }, text = "The Dark Lady has heard of you. Do not let it go to your head, because she hears of a great many people." },
@@ -167,6 +169,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come in, and don't bother with the maps; I've found a book I want to tell you about." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Take a map if you want one, but don't touch the books, I've only just put them in order." },
     { id = "g_hi", text = "If you're after a map, take one, they're all the same and they're all wrong. If you're after a book, now that's a different conversation." },
     { id = "g_tome", when = { questActive = TODO_QUEST("Tome of the Cabal") }, text = "The Tome of the Cabal! Have you found the rest of it? Tell me you've found the rest of it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Did you bring a book? No? Well, come in anyway, I've a map to ignore." },

@@ -1438,6 +1438,8 @@ P:NPC {
     third = "{name} met McGavan of the Mithril Order in Booty Bay.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the hammer arm looks stronger. Good. The Order speaks well of you, and I'm glad to say so." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Show me your hands, and then tell me why I should waste my time on you again." },
     { id = "g_default", text = "Good day. If you've come about the Order, show me your hands; if you haven't, the taverns are that way." },
     { id = "g_2", when = { metBefore = true }, text = "You're back. Has the hammer arm improved, or only the stories?" },
     { id = "g_3", when = { questActive = TODO_QUEST("The Mithril Order") }, text = "You have my word for Galvan. Go north, past the arena and the lake, and look for forge smoke south of the troll city's gates." },
@@ -1610,6 +1612,8 @@ P:NPC {
     third = "{name} met Riggle Bassbait, the fishmaster who runs Booty Bay's fishing tournament.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ladies and gentlemen, my favourite angler returns! Come on over, champ, and tell me you've got a tastyfish story for me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Look, pal, there's a contest to run and a line of anglers behind you, so either fish or move aside." },
     { id = "g_default", text = "Step right up, step right up! Riggle Bassbait, Fishmaster, home of the Stranglethorn Fishing Extravaganza, every Sunday, rain or pirates!" },
     { id = "g_2", when = { metBefore = true }, text = "Back again, champ! You've got the look of somebody who's been practisin' their cast." },
     { id = "g_3", when = { questDone = TODO_QUEST("Master Angler") }, text = "Ladies and gentlemen, a Master Angler walks among us! Sorry, pal, force of habit. Good to see ya." },
@@ -2137,6 +2141,8 @@ P:NPC {
     third = "{name} met Corporal Kaleb, the Rebel Camp's cook, in northern Stranglethorn.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Sit down, there's a bowl for you, and I made it with something other than boiled raptor for once." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. There's stew if you want it, but I've no time to chat, because the lads are hungry and the pot's still broken." },
     { id = "g_default", text = "Welcome to the Rebel Camp. If you're hungry, there's stew, and if you've eaten army stew before, you'll know not to ask what's in it." },
     { id = "g_2", when = { metBefore = true }, text = "Back again? There's a bowl for you, if you can face it." },
     { id = "g_3", when = { questActive = TODO_QUEST("Krazek's Cookery") }, text = "Any luck with Krazek? The lads have had boiled raptor three nights running, and the grumbling's getting organised." },

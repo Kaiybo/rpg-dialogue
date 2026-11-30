@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. I'll admit, I'm faintly amused to see you, and with me that's very nearly a welcome." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Be quick, because my circle's drawn and it doesn't care for interruptions, and neither, today, do I." },
     { id = "g_default", text = "If you've a question, be quick about it, because I've a circle drawn and it doesn't like to wait." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "A young warlock, and you look like you'd rather command something than be commanded. That's the first lesson, and you seem to have learned it on your own." },
     { id = "g_active", when = { questActive = TODO_QUEST("Piercing the Veil") }, text = "Three skulls from the Rattlecages by the old smithy, if you please, and not cracked ones, because a cracked skull leaks." },

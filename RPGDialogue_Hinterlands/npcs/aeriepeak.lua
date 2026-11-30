@@ -577,6 +577,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've been round my birds an' none o' them bolted, an' I'll admit I'm glad tae see ye. Come in, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep yer tools in yer pack, an' stand downwind o' the aviary. The birds dinnae like ye, an' neither do I." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human at the aviary! Keep yer hands tae yerself; my birds remember yer kind, an' they remember the dragonfire better." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "talonaxe_human_soft" }, priority = 10,
@@ -969,6 +971,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The spirits flinch less when ye come, an' I'll grant ye've done them no harm. Sit by my fire, then, a wee while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I cannae see ye well, but I can feel ye. Speak, an' then leave my fire, for the spirits dinnae want ye near." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The spirits are screamin', an' I know why. Ye're a warlock, an' ye've no friend among them, nor in me." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I cannae see ye well, but I can feel the fel on ye like a burn. Speak, an' then leave my fire." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "The spirits still flinch when ye come, but ye've done them no harm I can find. Sit, then, though I'll no' turn my back." },

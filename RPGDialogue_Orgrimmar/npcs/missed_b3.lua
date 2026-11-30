@@ -945,6 +945,8 @@ P:NPC {
     third = "{name} met Warcaller Gorlach, who walks Orgrimmar calling the Horde to its far fronts.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! {name}! You are back within the walls, and Orgrimmar is louder for it! The Horde's fronts have missed you, warrior." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Horde needs strong arms, {class}, and lately yours have been nowhere I could see them." },
     { id = "g_default", text = "You there, {class}! The Horde has need of strong arms, and I see two of them standing idle in front of me!" },
     { id = "g_back", when = { metBefore = true }, text = "Ha, {name}! You are back within the walls, so either the work is done or you have come for more of it!" },
     { id = "g_young", when = { maxLevel = 19 }, text = "Hail, young one! Grow strong in Durotar and the Barrens first, and then come and find me, because I will have a place to send you." },

@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye're one o' the useful ones, as I'd hoped. Welcome tae the Point, friend, an' this time I mean it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Everythin' that happens here is my responsibility, an' that includes keepin' a close eye on you." },
     { id = "g_point", text = "Welcome tae Thorium Point, where everything that happens is my responsibility, an' that includes you, now." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, good. Ye're either useful or lost, an' I'm hopin' useful." },
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "Ye've been gone {away}, an' everythin' that went wrong at the Point in that time was my responsibility too. Glad tae have ye back, then." },
@@ -374,6 +376,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' ye still dinnae stare! Come in, friend, an' take the good chair, for ye've earned it more than anyone here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, you again. Look down yer nose at the Dark Iron if ye must, but do it quick an' then leave me in peace." },
     { id = "g_prej1", when = { prejudiced = true }, text = "Och, Ironforge. Ye'll be wantin' tae look down yer nose at the Dark Iron, I expect, so go on an' do it quick, an' then I can sit back down." },
     { id = "g_prej2", when = { prejudiced = true }, text = "A Bronzebeard at Thorium Point. Yer kin threw a rock at me on the road last month, so forgive me if I keep one eye on yer hands." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ye're the Bronzebeard who doesnae stare. I've told the lads about ye, an' they didnae believe me, but it's true." },
@@ -616,6 +620,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah! I know that step, and I'm glad of it, friend! Come in, come in, and help me find the bottle, will ye?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Who goes there? Oh, I know that step, an' I'm no' sure I like it, so say yer business an' be off." },
     { id = "g_who", text = "Who goes there? No, don't tell me, I'll know ye by yer step... hmm, no idea at all. Who goes there?" },
     { id = "g_back", when = { metBefore = true }, text = "Ah! I know that step now, so welcome back, friend, for I never forget a footfall, mostly." },
     { id = "g_away", when = { away = 14 }, text = "I know that step, even after {away} away! Well, I think I do, so welcome back, friend." },
@@ -903,6 +909,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. You've been a friend to me against the Dark Iron, and I've few enough of those left." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've need of a strong arm, but I'm not sure yours is one I can rely on, so speak plainly." },
     { id = "g_vengeance", text = "Another traveler, good. I have need of someone with a strong arm and no love for the Dark Iron." },
   },
 

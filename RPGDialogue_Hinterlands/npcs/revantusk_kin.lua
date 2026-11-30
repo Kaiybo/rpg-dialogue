@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You find old Torntusk again, mon! Come, come, my mate say you be welcome, and I agree with her for once." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You climb all dis way again. My mate keep me close, mon, and I keep my distance from you, so speak quick." },
     { id = "g_cage", when = { ["not"] = { questDone = TODO_QUEST("Return to Primal Torntusk") } }, text = "You climbed all de way up here? Den you either be very brave or very lost, an' I be hopin' for brave." },
     { id = "g_home", when = { questDone = TODO_QUEST("Return to Primal Torntusk") }, text = "You find old Torntusk again, mon. My mate keeps me close since de cage, an' I find I don't mind it." },
     { id = "g_kidnap", when = { questActive = TODO_QUEST("Kidnapped Elder Torntusk!") }, text = "My mate sent you. Course she did; she never could leave a ting alone, an' dat be why I married her." },

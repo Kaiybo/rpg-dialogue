@@ -419,6 +419,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, warlock, and I find I have stopped watching your hands. That is as close to friendship as I come, so value it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm watching you, warlock, and I've not yet decided whether I'll need to hunt you. Speak carefully." },
     { id = "g_prej", when = { prejudiced = true }, text = "A warlock in Razor Hill. I'll be honest with you, because I'm honest with everyone I might have to kill: every Burning Blade cultist I ever buried started out telling me they could control it." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "I've watched you a long while now, warlock, and you've given me nothing to hunt. Few of your kind manage that, and I'll say so to anyone who asks." },
     { id = "g_watch", text = "Young orcs and trolls train here, and traders rest here, and nothing gets into Razor Hill that I don't allow. Our people drank demon blood once; I won't let the Blade pour it for us again." },
@@ -936,6 +938,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Throm-ka, friend! Sit down, and I mean it this time, because the fire's been waiting for you and so have I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Throm-ka. Sit if you like, or go if you'd rather. The road doesn't care, and today, neither do I." },
     { id = "g_fire", text = "Throm-ka. Sit, if you're not in a hurry. If you are, sit anyway; the road will keep." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are you? Sit down; the fire remembers you." },
   },

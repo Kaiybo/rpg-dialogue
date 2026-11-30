@@ -15,6 +15,8 @@ P:NPC {
     third = "{name} met Aturk the Anvil, a gruff armorsmith who misses the old wars and follows Thrall regardless.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Hmph. Pull up a stump, then, if you must, since you are better company than most who stand in my light." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say what you want and stand back, {class}, because I've no intention of stopping my hammer for you." },
     { id = "g_default", text = "Hmph. Another one come to stand in my light. Say what you want, {class}, and do not expect me to stop hammering for it." },
     { id = "g_back", when = { metBefore = true }, text = "You are back, are you? The plate is no closer to finished for your asking." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Old Ways") }, text = "The armorsmith returns. Your work was not shameful, and that is as much praise as you will get out of me today." },

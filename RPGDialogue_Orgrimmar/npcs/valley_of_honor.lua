@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back from the gulch with honor, and I respect that. The night elves know your face now, {class}, and they fear it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Either go to the gulch and earn something, or stop wasting my time with talk." },
     { id = "g_hi", text = "The gulch is always open, and the night elves are always waiting in it. Will you go and earn your honor, or aren't you going?" },
     { id = "g_back", when = { metBefore = true }, text = "You again. Either you liked the gulch or you've come to complain about it, and I only listen to one of those." },
     { id = "g_ranked", when = { pvpRank = 6 }, text = "I know that rank, {rank}. You've earned it the hard way, and the Sentinels know your face by now." },
@@ -172,6 +174,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The wolves know your scent now, and they're glad of it, and so am I. Come into the yard, {class}, and give them a scratch." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands to yourself and away from my wolves; they remember who treats them poorly, and so do I." },
     { id = "g_hi", text = "Mind the wolves, {class}. They know you're new, and they like to see if you'll flinch, the way any orc would." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, and the wolves remember you. That's either a good thing or a bad one, depending on how you smelled last time." },
     { id = "g_mounted", when = { mounted = true }, text = "Off the beast before you come into my yard, if you please. The wolves don't like strangers riding in on their own territory." },

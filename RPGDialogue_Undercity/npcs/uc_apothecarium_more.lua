@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back! Do come in, my patient's been asking after you. Well, groaning after you, but I take it as a compliment." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the bucket and state your business. My patient's ill again, and I've little time for anything else." },
     { id = "g_hi", text = "Mind the bucket, my patient's been ill again. Now, what can I do for you?" },
     { id = "g_vials", when = { questActive = TODO_QUEST("Seeping Corruption") }, text = "Have you filled the vials? Thersa's colour is going from grey to green, and I'd like the samples before she reaches blue." },
   },
@@ -178,6 +180,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back to the bench, and how lovely to see you! I've a new sample I'm dying to show you, and I mean that quite literally." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Careful of the jars, and do be brief; I've samples to test and none of them involve you." },
     { id = "g_hi", text = "Careful, that jar is alive, more or less. What brings you to my bench?" },
     { id = "g_slime", when = { questActive = TODO_QUEST("A Sample of Slime...") }, text = "Felwood samples? Put them by the testing equipment, and we'll see which of them are most corrupt." },
     { id = "g_back", when = { metBefore = true }, text = "Back to the bench! Mind your sleeve, the green one's been reaching for things since you left." },
@@ -334,6 +338,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the candidate returns, and with a book, I hope. You're the only one who listens, so come in and let me talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've come to tell me how strong you are, I'd rather you didn't. If not, be quick." },
     { id = "g_hi", text = "If you've come to borrow a book, I haven't any, and if you've come to steal one, I haven't any either." },
     { id = "g_test", when = { questActive = TODO_QUEST("Test of Lore") }, text = "Ah, the candidate. Have you brought the book, or have you come to tell me how strong you are again?" },
   },
