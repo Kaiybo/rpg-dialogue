@@ -164,6 +164,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bristleback", min = 30 } }, text = "The braves say the Bristleback have gone quiet in the hills since you went among them. My mother would have been proud of you, and so am I." },
       },
       choices = {
+        { text = "How long have you led Camp Narache, chief?", next = "hk_age" },
         { text = "Tell me about the Greatmother.", next = "greatmother" },
         { text = "I'm ready for the Rite of Strength, Chief.", next = "warrior", when = { class = "WARRIOR" } },
         { text = "Where should a hunter go first, Chief?", next = "hunter", when = { class = "HUNTER" } },
@@ -181,6 +182,54 @@ P:NPC {
       again = {
         { id = "h_again", text = "What else? The fire is warm, and I can spare a little of it." },
         { id = "h_again2", text = "Speak, young one. A chief listens before he sends." },
+      },
+    },
+    hk_age = {
+      lines = {
+        { id = "hka_default", narr = "He runs a hand down his grey mane and laughs softly.", text = "Longer than most of these calves have been alive. I led my first hunt on this mesa before Thunder Bluff had a single lodge on it. My horns ache when the rains come now, and the young braves pretend not to notice." },
+      },
+      choices = {
+        { text = "Will you ever step aside?", next = "hk_age_step" },
+        { text = "What has changed most, in all that time?", next = "hk_age_change" },
+        { text = "A camp needs an old chief's wisdom. Stay.", next = "hk_age_stay", fx = { align = { order = 1 } } },
+        { text = "Let the young lead. They have to learn sometime.", next = "hk_age_young", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    hk_age_step = {
+      lines = {
+        { id = "hkas_default", text = "When the Earth Mother tells me to, or when my legs do, whichever speaks first. Grull would make a fine chief, but he has his own village to keep at Bloodhoof, and I would not take that from him." },
+      },
+      choices = {
+        { text = "Then the camp is lucky to keep you.", next = "BACK", reply = "Lucky, or stuck with me. The calves have not decided which.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    hk_age_change = {
+      lines = {
+        { id = "hkac_default", text = "We stopped running. When I was young, every season meant packing the lodges and fleeing the centaur. Now the calves grow up in one place and think the plains have always been ours. I hope they never learn otherwise." },
+      },
+      choices = {
+        { text = "That's a good thing to have given them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    hk_age_stay = {
+      lines = {
+        { id = "hkst_default", text = "You are kind to an old bull. Wisdom is mostly remembering the mistakes you made when you were young, and I have plenty of those to remember. Perhaps that is worth something to them." },
+      },
+      choices = {
+        { text = "It's worth a great deal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    hk_age_young = {
+      lines = {
+        { id = "hkay_default", narr = "He nods slowly, without offense.", text = "True. And they will make mistakes I never would, and find answers I never thought to look for. That is the way of it. I only ask they let me watch a little while longer." },
+      },
+      choices = {
+        { text = "I'm sure they will.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warrior = {
