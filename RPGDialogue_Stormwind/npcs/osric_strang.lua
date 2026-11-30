@@ -70,6 +70,7 @@ P:NPC {
         { id = "h_again_nelf", when = { race = "NightElf" }, text = "Anything else, or are we done?" },
       },
       choices = {
+        { text = "You saw Stormwind burn. How was it rebuilt?", next = "os_rebuilt" },
         { text = "Lewis at Sentinel Hill sent me with this.", next = "lewis", when = { questActive = Q_IN } },
         { text = "Why call the shop Limited Immunity?", next = "shop" },
         { text = "You fought in the wars?", next = "war" },
@@ -84,6 +85,54 @@ P:NPC {
       },
     },
 
+    os_rebuilt = {
+      lines = {
+        { id = "osr_default", narr = "He sets down the gauntlet he was riveting and looks out at the white stone of Old Town.", text = "Stone by stone, by the Stonemasons' Guild, with Edwin VanCleef shouting orders from the scaffolds. Best masons this kingdom ever had. Then the nobles decided the bill was too high, and the masons walked out of the city with their hammers and a grudge." },
+      },
+      choices = {
+        { text = "And became the Defias.", next = "os_rb_defias" },
+        { text = "Did you know VanCleef?", next = "os_rb_vancleef" },
+        { text = "A debt is a debt. The House of Nobles should have paid.", next = "os_rb_pay", fx = { align = { order = -1 } } },
+        { text = "Nothing excuses turning brigand against your own king.", next = "os_rb_law", fx = { align = { order = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    os_rb_defias = {
+      lines = {
+        { id = "osrd_default", text = "Aye, and now they rob Westfall farmers who never owed them a copper. I've buried friends who fought the Horde for that city, and now the men who built its walls are cutting the throats of its people. There's no tidy end to that story." },
+      },
+      choices = {
+        { text = "No, there isn't.", next = "BACK", reply = "If you're headed to Westfall, wear something heavier than that. Come back and I'll see you right.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    os_rb_vancleef = {
+      lines = {
+        { id = "osrv_default", text = "Bought me an ale once, the day they set the last stone on the cathedral steps. Proud as a king, and twice as loud. I'd not have picked him for a killer. Shows what I know about men." },
+      },
+      choices = {
+        { text = "Anger changes people.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    os_rb_pay = {
+      lines = {
+        { id = "osrp_default", narr = "He grunts, and for a moment you think he'll argue.", text = "You'll not hear me defend the House of Nobles, friend. Half of them sat out the war in Lordaeron, and came back to haggle with the men who rebuilt their manors. Still, it doesn't make the Defias right." },
+      },
+      choices = {
+        { text = "Two wrongs, then.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    os_rb_law = {
+      lines = {
+        { id = "osrl_default", text = "That's the soldier's view, and I'm a soldier. But I've stood guard over men in chains for doing what their chiefs told them, and I've learned a grudge doesn't care much for law. Mind your purse in Westfall." },
+      },
+      choices = {
+        { text = "I'll be careful.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     lewis = {
       lines = {
         { id = "l_default", text = "Armor for the People's Militia, and as much as I can spare. Lewis has asked politely three times and the Keep has answered none of them, so I'll fill the order myself and send the bill to my conscience." },

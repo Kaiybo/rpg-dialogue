@@ -29,6 +29,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - Senator Barin Redstone grumbles about the cost of Stonewrought Dam.
 - Tavernkeep Smitts explains why he keeps the Scarlet Raven open.
 - Chief Hawkwind reflects on his long years leading Camp Narache.
+- Osric Strang remembers the rebuilding of Stormwind and the stonemasons who became the Defias.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
