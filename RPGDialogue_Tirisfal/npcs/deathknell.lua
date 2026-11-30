@@ -297,6 +297,7 @@ P:NPC {
           text = "Your spirit has made the walk back from the graveyard more than once, and I can feel the wear on it. The Dark Lady's gift does not fray easily, but it does fray." },
       },
       choices = {
+        { text = "Who were you, before you died?", next = "sv_before" },
         { text = "What does the shadow ask of a priest, Sarvis?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "You trust the shadow, Sarvis. Why not the spirits?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "This land needs cleansing, Sarvis.", next = "druid_q", when = { class = "DRUID" } },
@@ -315,6 +316,54 @@ P:NPC {
       again = {
         { id = "h_again", text = "More questions? Death has made you chatty. Go on." },
         { id = "h_again2", text = "Yes? I have eternity, more or less, so I suppose I can spare a minute." },
+      },
+    },
+    sv_before = {
+      lines = {
+        { id = "svb_default", narr = "He tilts his head, and something in his hollow eyes flickers like a candle in a draft.", text = "A priest of the Light, in a parish church near Brill. I baptized children, buried the old, and preached that the Light would never abandon the faithful. Then the plague came up the road, and I learned how much of a sermon is only hope." },
+      },
+      choices = {
+        { text = "Do you still remember the prayers?", next = "sv_be_prayers" },
+        { text = "What happened to your parish?", next = "sv_be_parish" },
+        { text = "The Light failed you. The shadow is truer.", next = "sv_be_shadow", fx = { align = { light = -1 } } },
+        { text = "Maybe the Light didn't fail. Maybe people did.", next = "sv_be_people", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sv_be_prayers = {
+      lines = {
+        { id = "svbp_default", text = "Every word. Sometimes they come to my lips on their own, and they taste of ash. I teach the shadow now, and it answers more reliably than the Light ever did. But the old words are still there, like a scar." },
+      },
+      choices = {
+        { text = "That must be strange.", next = "BACK", reply = "Strange is the only kind of normal left to us, child.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sv_be_parish = {
+      lines = {
+        { id = "svbpa_default", text = "Some of them walk the fields around Brill still, mindless. Some rose as I did, with their wits, and serve the Dark Lady. And some are buried in that churchyard, at rest. I envied those, once. I find I no longer do." },
+      },
+      choices = {
+        { text = "Why not?", next = "BACK", reply = "Because the dead at rest cannot take revenge. I can.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sv_be_shadow = {
+      lines = {
+        { id = "svbs_default", narr = "He nods, slow and satisfied.", text = "You learn quickly. The shadow promises nothing it cannot give. It does not ask for faith, only will. That is a bargain the dead can keep." },
+      },
+      choices = {
+        { text = "Then teach me.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sv_be_people = {
+      lines = {
+        { id = "svbpe_default", text = "A generous thought, and a dangerous one to say in this crypt. Perhaps you are right. It was a prince of the Light who brought the plague to our door. Either way, the Light was not there when we needed it." },
+      },
+      choices = {
+        { text = "I understand.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ne_sarvis = {
