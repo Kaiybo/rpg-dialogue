@@ -1464,6 +1464,7 @@ P:NPC {
         { id = "h_again2", text = "Speak. The satyrs won't wait while we talk, so neither will I for long." },
       },
       choices = {
+        { text = "Why does the Horde hold a post out in this wasteland?", next = "tk_post" },
         { text = "Maurin's magic is strange, Takata. Do you trust him?", next = "dd_spirits", when = { questDone = TODO_QUEST("The Burning of Spirits") } },
         { text = "Do the satyrs poison the land, Takata?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Who are the Burning Blade?", next = "blade" },
@@ -1484,6 +1485,54 @@ P:NPC {
         { text = "Would you take a paladin against the Burning Blade, Takata?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I scouted the Kolkar camps out of this post once, Takata.", next = "xorig_ghost", when = { origin = "tauren_ghost_walker_scout" } },
         { text = "I'll hunt with you.", next = "END", fx = { affinity = 2, learn = { "burning_blade" } } },
+      },
+    },
+    tk_post = {
+      lines = {
+        { id = "tkp_default", narr = "He looks out over the grey hills, where nothing grows but bone and thorn.", text = "Because the Burning Blade nests in Thunder Axe Fortress, not a day's march from here. Orcs who still drink the demons' blood, wearing our faces. Thrall sent us to watch them, and to cut them down whenever they put their heads out." },
+      },
+      choices = {
+        { text = "Orcs fighting orcs. That must be hard.", next = "tk_po_hard" },
+        { text = "What else is out here?", next = "tk_po_else" },
+        { text = "Traitors deserve no mercy. Burn them out.", next = "tk_po_burn", fx = { align = { honor = -1 } } },
+        { text = "Some of them might still be saved.", next = "tk_po_save", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    tk_po_hard = {
+      lines = {
+        { id = "tkph_default", text = "Hard? No. I knew some of those faces in the camps, and they knew what they were choosing. What's hard is the night watch, listening to them chant in the hills and knowing I once sang the same songs." },
+      },
+      choices = {
+        { text = "You chose differently. That matters.", next = "BACK", reply = "Maybe. The spirits will judge it, not me.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    tk_po_else = {
+      lines = {
+        { id = "tkpe_default", text = "Centaur clans tearing at each other, the Kolkar, the Gelkis and the Magram. Satyrs in the old night elf ruins. Kodo bones from horizon to horizon. Desolace is a land where everything is either hunting or dying." },
+      },
+      choices = {
+        { text = "Charming place.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    tk_po_burn = {
+      lines = {
+        { id = "tkpb_default", narr = "He grunts and nods once.", text = "That's how most of my grunts see it. I won't stop them. But mind, the Blade will burn you back twice as hot, and they don't care whose banner you march under." },
+      },
+      choices = {
+        { text = "Then I'll go prepared.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    tk_po_save = {
+      lines = {
+        { id = "tkps_default", text = "The Warchief thinks so too, and that's why he sent a soldier and not an executioner. If one of them ever walks down out of those hills with his weapon reversed, I'll give him water and hear him out. None has yet." },
+      },
+      choices = {
+        { text = "Maybe one will.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xorig_ghost = {
