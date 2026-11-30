@@ -949,6 +949,7 @@ P:NPC {
           text = "Your name comes up in the Royal Quarter more often than you might find comfortable. The Dark Lady thinks well of you, and I, of course, think whatever she thinks." },
       },
       choices = {
+        { text = "You had brothers, dreadlord. What became of them?", next = "va_bros" },
         { text = "You've been keeping notes on someone I know?", next = "xalt_varimathras", when = { alt = true } },
         { text = "What do you think of mortal priests, Varimathras?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Do you miss your hold on the orcs, dreadlord?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -967,6 +968,54 @@ P:NPC {
       again = {
         { id = "h_again", text = "Still here? How very persistent you are, so ask, then, and be quick about it." },
         { id = "h_again2", text = "Another question. The Dark Lady's servants are endlessly curious, I find." },
+      },
+    },
+    va_bros = {
+      lines = {
+        { id = "vab_default", narr = "His wings shift, and the shadows in the chamber deepen around him.", text = "Two, who ruled Lordaeron's ruins with me before the Dark Lady came. Detheroc she slew. Balnazzar fled, and now hides in a dead paladin's skin in Stratholme, playing Grand Crusader to a pack of zealots. I alone had the wisdom to kneel." },
+      },
+      choices = {
+        { text = "Do you mourn Detheroc?", next = "va_br_mourn" },
+        { text = "Does Balnazzar know you serve Sylvanas?", next = "va_br_know" },
+        { text = "Kneeling was the smart choice. Survival above all.", next = "va_br_kneel", fx = { align = { honor = -1 } } },
+        { text = "There's no honor in serving the one who killed your kin.", next = "va_br_honor", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    va_br_mourn = {
+      lines = {
+        { id = "vabm_default", text = "Mourn? Nathrezim do not mourn, mortal. We take note. Detheroc was arrogant and slow, and the banshee was neither. I noted that. It is why I am standing here, and he is not." },
+      },
+      choices = {
+        { text = "Cold.", next = "BACK", reply = "Cold is merely accurate, with the warmth removed.", fx = { affinity = -1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    va_br_know = {
+      lines = {
+        { id = "vabk_default", narr = "A thin smile curls beneath his horns.", text = "Oh, he knows. And he knows that if the Scarlet Crusade ever learned what truly leads them, they would burn him on his own pyre. We each hold a blade at the other's throat. It makes for a very civil family." },
+      },
+      choices = {
+        { text = "Charming family.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    va_br_kneel = {
+      lines = {
+        { id = "vabkn_default", text = "You understand, then. Pride is a luxury for those who expect to live forever. I am immortal, and still I chose to bend. Draw what lesson you like from that." },
+      },
+      choices = {
+        { text = "Lesson noted.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    va_br_honor = {
+      lines = {
+        { id = "vabh_default", narr = "His eyes glow brighter, and the temperature in the room seems to drop.", text = "Honor. You mortals and your little words. I serve the Dark Lady because she is strong, and because she let me live. Do not presume to lecture a demon on loyalty in his own throne room." },
+      },
+      choices = {
+        { text = "My apologies, dreadlord.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warlock = {
