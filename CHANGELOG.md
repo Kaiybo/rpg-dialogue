@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Lanka Farshot teaches the first lesson of the hunt: thank the beast.
 - Lokhtos Darkbargainer explains the Thorium Brotherhood's quiet rebellion.
 - Jeremiah Payson explains why he admires cockroaches.
 - Antur Fallow admits he wants to be a runner, not a trader.

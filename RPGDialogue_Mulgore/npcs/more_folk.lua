@@ -225,6 +225,7 @@ P:NPC {
         { id = "h_again2", text = "Ask your question. A hunter is patient, until he isn't." },
       },
       choices = {
+        { text = "What is the first lesson you teach a young hunter?", next = "la_lesson" },
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Walk me down the hunter's road, Lanka.", next = "l_road", when = { class = "HUNTER" } },
         { text = "What makes a good hunter?", next = "good" },
@@ -232,6 +233,54 @@ P:NPC {
         { text = "Why should a hunter serve the tribe?", next = "tribe" },
         { text = "How do I choose a beast to tame?", next = "tame", when = { class = "HUNTER" } },
         { text = "I'll be on my way, Lanka.", next = "END" },
+      },
+    },
+    la_lesson = {
+      lines = {
+        { id = "lal_default", narr = "She sets down the bow she was stringing and looks out over the grass.", text = "Before the first arrow, I teach them to thank the beast. A plainstrider gives its life so that a family eats. The hunter who forgets that becomes a butcher, and the Earth Mother does not walk beside butchers." },
+      },
+      choices = {
+        { text = "How do you thank it?", next = "la_le_how" },
+        { text = "Do all your students listen?", next = "la_le_listen" },
+        { text = "Every life taken deserves respect.", next = "la_le_respect", fx = { align = { light = 1 } } },
+        { text = "A beast is a beast. Thanks won't fill a belly.", next = "la_le_beast", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    la_le_how = {
+      lines = {
+        { id = "lalh_default", text = "Quietly. A hand on its flank, a few words for its spirit, and a promise that nothing of it will be wasted. The hide, the bone, the sinew, all of it has a use. That is the thanks the Earth Mother wants most." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", reply = "Good. Remember it when you are hungry and tired, too. That is when it matters.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    la_le_listen = {
+      lines = {
+        { id = "lall_default", text = "The young ones roll their eyes. Then one day they make a bad kill, and the beast suffers, and they come back to me very quiet. After that, they listen. The plains are a patient teacher, but not a gentle one." },
+      },
+      choices = {
+        { text = "That's a hard way to learn.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    la_le_respect = {
+      lines = {
+        { id = "lalr_default", narr = "She nods, approving.", text = "Then you already know the first lesson, and I can teach you the second. Aim for the heart, so the beast does not suffer. Respect without skill is only words." },
+      },
+      choices = {
+        { text = "Then teach me the second.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    la_le_beast = {
+      lines = {
+        { id = "lalb_default", text = "Thanks will not fill a belly, no. But a hunter who takes without thanks soon takes without need, and then the herds thin, and then nobody's belly is full. The Grimtotem hunt that way. Look how the land loves them." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     good = {
