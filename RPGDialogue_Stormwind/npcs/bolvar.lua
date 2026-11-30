@@ -316,6 +316,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. I have a moment, for once." },
       },
       choices = {
+        { text = "How fares the young king, Anduin?", next = "bv_anduin" },
         { text = "Westfall seems left to fend for itself.", next = "westfall" },
         { text = "What do you make of Lady Prestor?", next = "prestor" },
         { text = "The Church seems to have the crown's ear.", next = "church", when = { class = { "PRIEST", "PALADIN" } } },
@@ -343,6 +344,54 @@ P:NPC {
         { text = "Our people are tired, Highlord. The Alliance asks too much.", next = "hu_strain", when = { race = "Human" } },
         { text = "What are humans, at heart, Highlord?", next = "hu_what", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = "I'll take my leave, Highlord.", next = "END" },
+      },
+    },
+    bv_anduin = {
+      lines = {
+        { id = "bva_default", narr = "The Highlord's stern face eases for a moment.", text = "He is ten years old and sits a throne made for a grown man, and he does it with more grace than half the nobles who bow to him. He asks after his father every morning. I have yet to give him an answer worth hearing." },
+      },
+      choices = {
+        { text = "What do you tell him?", next = "bv_an_tell" },
+        { text = "Is he being taught to rule?", next = "bv_an_taught" },
+        { text = "Tell him the truth, however hard it is.", next = "bv_an_truth", fx = { align = { honor = 1 } } },
+        { text = "Let the boy keep his hope. Lie if you must.", next = "bv_an_hope", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    bv_an_tell = {
+      lines = {
+        { id = "bvat_default", text = "That his father's ship has not been found, and that Stormwind's best are searching still. Both of those things are true. What I do not tell him is how long it has been since the searching turned up anything at all." },
+      },
+      choices = {
+        { text = "That must weigh on you, Highlord.", next = "BACK", reply = "It does. But I would rather carry it than set it on a boy's shoulders.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bv_an_taught = {
+      lines = {
+        { id = "bvan_default", text = "Archbishop Benedictus sees to his letters and his prayers, and I see to his history and his sword arm, though he would much rather read than fence. Lady Prestor has taken a great interest in his schooling as well. The court finds her most helpful." },
+      },
+      choices = {
+        { text = "A gentle king is no bad thing.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    bv_an_truth = {
+      lines = {
+        { id = "bvatr_default", text = "You speak as Uther would have, and I have heard his voice in my own head more than once. Perhaps you are right. A king who learns that the world can be cruel at ten may be a wiser one at thirty." },
+      },
+      choices = {
+        { text = "Or a harder one. Go gently, Highlord.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bv_an_hope = {
+      lines = {
+        { id = "bvah_default", narr = "His jaw tightens.", text = "I will not lie to my king, however young he is. But I will choose which truths he hears today and which can wait until tomorrow. That is the whole art of a regent, I am learning." },
+      },
+      choices = {
+        { text = "That's fair, Highlord.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     westfall = {
