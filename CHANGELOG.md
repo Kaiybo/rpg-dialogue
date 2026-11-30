@@ -2,6 +2,16 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.118.0 (2026-11-30): Promises Kept
+No new files; a /reload is enough.
+- **Deeper still.** The 911 NPCs who still had the least to say each get two new conversation branches.
+- **Trolls sound like trolls.** About 180 troll NPCs are revoiced with a proper lilt and talk of the loa and the Echo Isles, and Horde guards and service folk greet troll players in kind.
+- **What's done stays done.** NPCs stop mourning a problem you already solved (Humbert's lost sword, the missing Lakota and more); once the quest is finished they say something new.
+- **Follow through.** When you offer to tell, show or bless someone, you can now actually do it (a druid can describe a moonwell to Thomas, among others).
+- **Replies that make sense.** About 200 replies that only fit one of an NPC's several greetings now fit whichever one you heard.
+- **New Forever NPCs:** Akeri Duskblade, Dorii Brightwhisper and Xyton Silverwind (Zephras), Captain Bentcoin, Drazzit Dripvalve, Gizzix Grimegurgle, Muln Earthfury, Hastings, Brog, Thra, Randal, and Orokai in Moonglade.
+- **Hundreds of small fixes** in every pack: greetings that assumed you'd met before, wrong genders, pet conditions that never fired, quest checks under the wrong title, questions that shifted alignment, and "a orc" now reads "an orc".
+
 ## 0.117.0 (2026-11-27): Every Voice Its Own
 No new files; a /reload is enough. A big writing pass over every pack.
 - **Deeper conversations everywhere.** About 2,700 NPCs who had the fewest things to talk about got new branches, roughly 7,400 new conversation nodes in all: their work, their neighbours, their town's troubles and the quests nearby, with some replies only certain races, classes or professions get.
