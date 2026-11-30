@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Sage Truthseeker talks about how the tauren keep their stories.
 - Tenaron Stormgrip remembers the night elves losing their immortality.
 - Archmage Xylem grumbles about his rival, the blue dragon Azuregos.
 - Master Apothecary Faranell explains the Royal Apothecary Society's work.
