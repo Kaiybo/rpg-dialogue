@@ -555,6 +555,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. Then we go hunting." },
       },
       choices = {
+        { text = "What do you know about the naga on this strand?", next = "mu_naga" },
         { text = "Why do you hate this hydra so much?", next = "why" },
         { text = "How do you call up a hydra?", next = "brazier", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
         { text = "Wouldn't it be smarter to leave her be?", next = "leave", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
@@ -564,6 +565,54 @@ P:NPC {
         { text = "What was Gorlash like?", next = "w_gorlash" },
         { text = "I'll help you kill her.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
         { text = "Good hunting, Muglash. Find yourself another hydra.", next = "END", when = { questDone = TODO_QUEST("Vorsha the Lasher") } },
+      },
+    },
+    mu_naga = {
+      lines = {
+        { id = "mun_default", narr = "He spits into the surf and grips his axe a little tighter.", text = "Snake-folk out of the sea, with too many arms and too much magic. They came up through the old ruins on the strand and dug in like ticks. They tend that brazier for Vorsha like priests tending a shrine, and they guard it the same way." },
+      },
+      choices = {
+        { text = "Where did they come from?", next = "mu_na_where" },
+        { text = "Do they serve the hydra?", next = "mu_na_serve" },
+        { text = "Wipe them off the strand. Every one.", next = "mu_na_wipe", fx = { align = { honor = -1 } } },
+        { text = "Kill the hydra first. Fight the naga only if they stand in the way.", next = "mu_na_focus", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mu_na_where = {
+      lines = {
+        { id = "munw_default", text = "The night elves at Astranaar say they were elves once, long ago, before the sea took their city. I don't know if that's true. I know they bleed, and that's all a grunt needs to know about anything." },
+      },
+      choices = {
+        { text = "Practical.", next = "BACK", reply = "Practical keeps you breathing on this beach, friend.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mu_na_serve = {
+      lines = {
+        { id = "muns_default", text = "Serve her, worship her, feed her, I don't know which. When the brazier burns, she comes, and they cheer. That tells me enough. If I kill her, maybe they'll lose heart and crawl back into the sea." },
+      },
+      choices = {
+        { text = "Here's hoping.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mu_na_wipe = {
+      lines = {
+        { id = "munwi_default", narr = "He grins wide, tusks and all.", text = "Now that's talk I like! But there's more of them than there are of us, and they come back with the tide. One beast at a time. Vorsha first, then the rest." },
+      },
+      choices = {
+        { text = "One beast at a time.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mu_na_focus = {
+      lines = {
+        { id = "munf_default", text = "That's a warrior's head on your shoulders. Gorlash would have said the same. He always told me to hunt the beast, not the birds that peck around it." },
+      },
+      choices = {
+        { text = "Wise man, Gorlash.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why = {
