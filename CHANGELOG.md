@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Hermit Ortell whispers about the cult's Wind Stones.
 - Gryan Stoutmantle explains the Defias harvest golems.
 - Lieutenant Doren grumbles about Nesingwary's well-supplied hunters.
 - High Executor Darthalia speaks of the war in Alterac Valley.

@@ -606,6 +606,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, go on. I've had nobody to talk to for months but my own echo." },
       },
       choices = {
+        { text = "What are those strange stones the cultists gather around?", next = "or_stones" },
         { text = "What did the Hammer want with the land here?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Larksbane sent me. I mean you no harm.", next = "peace", when = { questActive = TODO_QUEST("The Deserter") } },
         { text = "Why does the cult hunt you?", next = "hunted" },
@@ -625,6 +626,54 @@ P:NPC {
       },
     },
 
+    or_stones = {
+      lines = {
+        { id = "ors_default", narr = "He glances over his shoulder, then leans in close, smelling of sand and old fear.", text = "Wind Stones. The cult uses them to call up the elementals of the Abyssal Council, lesser ones first, then dukes, then the great lords themselves. Wear the right crest and speak the right words, and something answers. I wore the crest, once. I know the words." },
+      },
+      choices = {
+        { text = "Can you teach me the words?", next = "or_st_teach" },
+        { text = "Why do the cultists want elementals?", next = "or_st_why" },
+        { text = "Use their own stones against them. Summon and slay.", next = "or_st_use", fx = { align = { order = -1 } } },
+        { text = "Some doors should stay shut. Smash the stones.", next = "or_st_smash", fx = { align = { order = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    or_st_teach = {
+      lines = {
+        { id = "orst_default", text = "Teach you? I could. I won't, unless you bring me proof you're no friend of the Hammer. A cult crest, taken off a cultist who won't be needing it. Then we'll talk. Quietly, mind." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK", reply = "Fair has nothing to do with it. Careful keeps me alive.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    or_st_why = {
+      lines = {
+        { id = "orsw_default", text = "Power, and a master who promised it to them. The cult leaders never told the rest of us who that master was. Only that the faithful would be rewarded when the elements rose. I stopped believing in the reward long before I ran." },
+      },
+      choices = {
+        { text = "That's chilling.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    or_st_use = {
+      lines = {
+        { id = "orsu_default", narr = "His eyes gleam with sudden, nervous delight.", text = "Ha! Yes! Call their lords up and cut them down before the cult can bind them. They'd never see it coming. Oh, I'd pay to watch that. From a very safe distance." },
+      },
+      choices = {
+        { text = "From a safe distance, of course.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    or_st_smash = {
+      lines = {
+        { id = "orsm_default", text = "Smash them? You'd need a hammer bigger than the Twilight's own. They're bound into the bones of the desert. Break one, and the cult carves another. No, you have to cut off the hands that use them." },
+      },
+      choices = {
+        { text = "Then that's what I'll do.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     peace = {
       lines = { { id = "pe_default", text = "The dwarf. Fine, fine, then you're a friend, or near enough. Come in, and don't touch the scrolls; they're in an order, even if it doesn't look like it." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
