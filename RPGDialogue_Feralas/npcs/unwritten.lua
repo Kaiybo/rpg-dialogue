@@ -792,6 +792,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm Shay, and I like flowers, and Rockbiter likes sitting very still. That's why I keep getting lost, which isn't really getting lost, it's exploring." } },
       again = { { id = "h_again", text = "What else? I want to go see the purple ones by the ruins." } },
       choices = {
+        { text = "What do you want to be when you're grown?", next = "sh_grown" },
         { text = "Do you miss your mother when she's away?", next = "ysha_miss" },
         { text = "Who is Rockbiter?", next = "rockbiter" },
         { text = "These ruins aren't safe for you.", next = "safe" },
@@ -800,6 +801,54 @@ P:NPC {
         { text = "Ishnu-alah, little one. Does Elune watch over you?", next = "elune", when = { race = "NightElf" } },
         { text = "I can turn into a cat, you know.", next = "druid", when = { class = "DRUID" } },
         { text = "Off you go, then.", next = "END" },
+      },
+    },
+    sh_grown = {
+      lines = {
+        { id = "shg_default", narr = "She spins in a little circle, scattering petals from her hands.", text = "A druid! A flower druid, if that's a thing, and if it isn't I'll be the first. I'll know the name of every bloom in Feralas, and I'll grow them all over the ruins so the ogres sneeze." },
+      },
+      choices = {
+        { text = "Is a flower druid really a thing?", next = "sh_gr_thing" },
+        { text = "What does your mother think?", next = "sh_gr_mother" },
+        { text = "First learn to stay where you're told.", next = "sh_gr_stay", fx = { align = { order = 1 } } },
+        { text = "Go wherever the flowers take you, Shay.", next = "sh_gr_wander", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sh_gr_thing = {
+      lines = {
+        { id = "shgt_default", text = "Rockbiter says druids turn into bears and birds, not flowers. But I asked a tree once, and it didn't say no. That's practically a yes." },
+      },
+      choices = {
+        { text = "Practically.", next = "BACK", reply = "See? You understand. Rockbiter never understands.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sh_gr_mother = {
+      lines = {
+        { id = "shgm_default", text = "She says I can be anything, as long as I come home for supper. She's away a lot. When she comes back, I'm going to give her the biggest bunch of flowers in the whole forest." },
+      },
+      choices = {
+        { text = "She'll love them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sh_gr_stay = {
+      lines = {
+        { id = "shgs_default", narr = "She sticks out her tongue.", text = "You sound like Rockbiter. Fine, fine. I'll stay where I'm told. Until I see a purple one." },
+      },
+      choices = {
+        { text = "That's a start, I suppose.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sh_gr_wander = {
+      lines = {
+        { id = "shgw_default", text = "That's the best thing anyone's ever said to me! You can come too, if you like. But you have to be the one who explains it to Rockbiter after." },
+      },
+      choices = {
+        { text = "Deal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rockbiter = {
