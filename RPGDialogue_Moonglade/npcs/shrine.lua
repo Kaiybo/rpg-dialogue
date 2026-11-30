@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the shrine, young one, and you walk softly upon it. Cenarius's blessing on you, friend; you are welcome here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Walk softly and keep your hands from your weapons, because I remember how you stood here before." },
     { id = "g_default", text = "This shrine is sacred to the Cenarion Circle, stranger. Walk softly here, and keep your hands away from your weapons." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Cenarius's blessing on you, young one. I am Tajarri, and I keep this shrine in Keeper Remulos's name." },
     { id = "g_lake", when = { questActive = TODO_QUEST("Trial of the Lake") }, text = "The bauble from the lake crumbles if you dawdle. Swim quickly, and come to me while it's whole." },

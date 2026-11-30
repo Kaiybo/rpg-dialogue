@@ -2982,6 +2982,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a face I'm glad to wave through! Stand easy, friend, for you've done more for this city than most who pass under that gate." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep moving, citizen, and keep your business short, for the Valley's for heroes and I've not decided yet which you are." },
     { id = "g_default", text = "Move along, citizen, unless you've business with the army. The Valley's for heroes and for those of us who guard them." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Still in one piece, I see, and I can't say that for every face I've waved through this gate." },
     { id = "g_soldier", when = { class = { "WARRIOR", "PALADIN" } }, text = "Stand easy, soldier. Or don't; I like a fighter who keeps their guard up." },
@@ -3275,6 +3277,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've returned, precisely as I'd planned. Do come in; you're the one visitor whose arrival never throws my schedule off track." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, without an appointment. I'll see you, I suppose, but I'll be noting the interruption, and the last one too." },
     { id = "g_default", text = "Ah, a visitor. Do you have an appointment? No? Well, I'll make an exception, but write it down for next time." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back, exactly as I'd anticipated. I do like it when things go according to plan." },
     { id = "g_nef", tags = { "news" }, when = { questDone = NEF }, text = "The slayer of Nefarian! Stand there, if you please, so the recruits can see what a properly executed operation looks like." },

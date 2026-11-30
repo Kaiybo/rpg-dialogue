@@ -21,6 +21,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome! The fish still aren't biting, but you're always good company while they don't, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are you? Mind the rotten planks, and mind that I've not got a word to spare for you." },
     { id = "g_default", text = "Hooks, line, a bit of bait if the gulls haven't had it. Mind the planks by the post; they're rotten through." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are you? The fish aren't biting, but you're welcome to stand and watch them not bite." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "I can smell the brimstone on you from here. Buy what you need and keep whatever's in that pouch of yours in the pouch." },
@@ -273,6 +275,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. Come in, cousin, for you're one of the few customers I'm actually glad to see through that door." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Thread, cloth, dye and flux, all fairly priced. Look if you must, but the dead are patient shopkeepers, and I'm watching you." },
     { id = "g_default", text = "Thread, cloth, dye and flux, all of it fairly priced. Look as long as you like; the dead are patient shopkeepers." },
     { id = "g_orc", when = { race = "Orc" }, text = "An orc, of course. What is it you need, and how quickly can I find it for you?" },
     { id = "g_dead", when = { race = "Scourge" }, text = "Come in, cousin. It's good to deal with someone who doesn't flinch at my hands." },

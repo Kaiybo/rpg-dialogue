@@ -404,6 +404,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome home, friend, and welcome back! The gate still sticks, but the murlocs have learned to fear your name." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Watch the gate, because it sticks, and watch the murlocs, because I won't be watching them for you." },
     { id = "g_default", text = "Welcome home, friend. Watch the gate; it sticks." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and in one piece. That's more than the murlocs can say." },
     { id = "g_murloc", when = { questActive = TODO_QUEST("Murlocs at the Gates") }, text = "These murlocs just don't quit, do they? Keep at it." },
@@ -582,6 +584,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'll admit I'm glad of it. I've counted the crates twice, and they're fuller because of you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Unless you're carrying lumber, I've nothing to give you and no time to talk." },
     { id = "g_default", text = "Mind the crates. They're the only thing standing between us and starving, and I've counted them twice." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Unless you're carrying lumber, I'm afraid I've nothing to give you." },
     { id = "g_repairs", when = { questActive = TODO_QUEST("Making Repairs") }, text = "I need twelve pieces of good lumber from the root cellar in Shadowvale. I'll be here counting what we haven't got." },
@@ -762,6 +766,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oi, it's you! Good, good. The horses are fine, and so am I, and I've got a hammer and something that deserves it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oi. You again. I'm busy, the horses are fine, and I've nothing to say to you, so out with it." },
     { id = "g_default", text = "Oi, what do you want?" },
     { id = "g_back", when = { metBefore = true }, text = "Oi, you again. Horses are fine, before you ask." },
     { id = "g_active", when = { questActive = TODO_QUEST("The One That Got Away") }, text = "Did you find the damned thing yet? No? Then why are you standing here?" },
@@ -959,6 +965,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}! I'm always glad to see you, and the Light is glad as well, I think. I owe you more than I can repay." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Light's on my side, whatever you think of me, so say your piece and let me be on my way." },
     { id = "g_default", text = "Light bless you for finding me." },
     { id = "g_active", when = { questActive = TODO_QUEST("Seeking Refuge") }, text = "Prepare yourself; they'll see us from the road." },
     { id = "g_done", when = { questDone = TODO_QUEST("Seeking Refuge") }, text = "{name}! I owe you my unlife, and I haven't forgotten it." },
@@ -1124,6 +1132,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, recruit, and standing straighter than last time. Good. Maybe I'll tell you how I got my name someday." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand straight, recruit, and don't ask me any questions, because I'm in no mood to answer them." },
     { id = "g_default", text = "Why do they call me the Breaker? Trust me, you don't want to know." },
     { id = "g_back", when = { metBefore = true }, text = "Still standing, recruit? Good. Stand straighter." },
     { id = "g_active", when = { questActive = TODO_QUEST("As Above, So Below") }, text = "Bring me glowing bones, recruit, not dull ones and not nice ones, glowing ones." },
@@ -1485,6 +1495,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. Walk with me to the tower, if you like; it's a long way, and better shared with a friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The road's quiet, and I'd prefer it stayed that way, so say what you need and let me be." },
     { id = "g_default", text = "The road's quiet for now, though it rarely stays that way." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Walk with me a bit, if you like; I've a long way to the tower." },
   },
@@ -1661,6 +1673,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh! It's you, good. I mean, really good, because I've been hoping someone I trust would come up this way." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm doing my rounds, so if you need something, please say it quickly." },
     { id = "g_default", text = "Oh! Sorry, I didn't hear you come up." },
     { id = "g_back", when = { metBefore = true }, text = "It's you. Good, I mean, it's good to see someone I know up here." },
     { id = "g_discipline", when = { questActive = TODO_QUEST("Discipline") }, text = "Is that the Executor's rod? I've been doing my rounds, I swear it." },

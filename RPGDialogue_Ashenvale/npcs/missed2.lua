@@ -863,6 +863,8 @@ P:NPC {
     third = "{name} met Apothecary Falthis, a Forsaken apothecary gathering specimens at Bathran's Haunt in Ashenvale.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you have returned, and promptly. I find your competence refreshing, which is a thing I rarely say to anyone." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Do not step on the samples, and state your purpose briefly; I have little patience for the incompetent." },
     { id = "g_default", text = "Do not step on the samples. If the Horde has sent you, state your purpose, and if not, kindly stand somewhere less in my light." },
     { id = "g_concoction", when = { questActive = TODO_QUEST("Apothecary's Concoction") }, text = "You have my ingredients, I trust? The mixture will not wait, and neither, I assure you, shall I." },
     { id = "g_done", when = { questDone = TODO_QUEST("Apothecary's Concoction") }, text = "Ah, my assistant. The concoction is maturing nicely, and it has only killed two of the test rats so far." },

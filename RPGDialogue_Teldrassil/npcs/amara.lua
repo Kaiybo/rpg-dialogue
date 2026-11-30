@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, {class}, and the road seems safer for it. Elune's blessing on you, friend; walk beside us a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Keep to the road and your eyes on the trees, and spare me any trouble while you're here." },
     { id = "g_road", text = "Keep to the road, and keep your eyes on the trees beside it. The Gnarlpine like to watch before they strike." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Road to Darnassus") }, text = "Their den lies up the northern path, {class}. The road will not clear itself." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Road to Darnassus") }, text = "The merchants have stopped asking for escorts since you cleared the ambushers. Elune's light on you, {class}." },

@@ -1287,6 +1287,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The Light be wi' ye, friend. It does my heart good tae see ye, for ye've done more good than most I send out." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I'll hear ye, for that's my duty, but I've seen how ye carry yerself since, an' I'll be watchin'." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Dinnae come a step closer. I know what ye are, an' so does every paladin in this ward." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Demon-caller. I'll speak wi' ye because the King's law says I must, an' for no other reason." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've kept yer creatures away from my paladins, as I asked. That counts for somethin', though no' for much." },
@@ -1555,6 +1557,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look at ye, back again! *cough* I'm still mendin', an' ye're the best medicine I've had since this priest got his needle out." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*cough* Oh, it's you. I'm in nae shape for long talks, so say what ye need an' let a wounded dwarf rest." },
     { id = "g_cough", text = "*cough* Well met, friend! Pay nae heed tae the holes in me; this priest 'ere's patchin' ol' Muiredon up a stitch at a time." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? I'm mendin', thank ya, slower than I'd like an' a great deal slower than Tiza'd like." },
     { id = "g_away", when = { away = 14 }, text = "*cough* Ye've been gone {away}, an' I'm still lyin' here gettin' stitched! Tiza says I'm mendin', but she says that every day." },

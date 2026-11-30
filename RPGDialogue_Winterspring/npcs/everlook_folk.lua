@@ -214,6 +214,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Everlook still speaks well of you, friend, and so do I. Come and look; I've finally got the horn bench working." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful, careful! Nothing on that bench is finished, and you nearly knocked it over the last time, so stand well back." },
 
     { id = "g_rep1", when = { rep = { faction = "Everlook", min = "Honored" } }, text = "Everlook speaks well of you, friend, and in a town this cold, that's a warm thing to hear." },
     { id = "g_default", text = "Careful, careful! Nothing on that bench is finished, and some of it is cold enough to take your skin off." },
@@ -441,6 +443,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, traveller, and I'm glad. You're the only one up here who's ever asked me about Darrowshire." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. If you've news of Darrowshire, tell me, and if not, please leave me to my thoughts." },
     { id = "g_default", text = "Hello, traveller. If you've come from the east, I'd be grateful for any news at all." },
     { id = "g_searching", when = { questActive = TODO_QUEST("Sister Pamela") }, text = "Have you been to Darrowshire yet? Please, don't spare my feelings when you do." },
   },
@@ -703,6 +707,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and with a hide worth the trouble, I hope. You're the only ant I'll talk to willingly, so speak." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak quickly, ant, because I've little patience and less interest in anything you have to say." },
     { id = "g_default", text = "Another one wanting something, I see, so speak quickly or go." },
     { id = "g_hide", when = { questActive = TODO_QUEST("Pip Quickwit, At Your Service!") }, text = "You have a hide for me? Show it, and we'll see if it's worth the air you're breathing." },
   },
@@ -979,6 +985,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back, friend, and the snow has new tracks to keep. Walk with me, and we'll hunt together." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The snow carries tracks a long way, and I've not forgotten yours, so speak plainly." },
     { id = "g_default", text = "The snow carries tracks a long way. Have you come to hunt, or to watch?" },
     { id = "g_away", when = { away = 14 }, text = "You have been gone {away}, and the snow has covered your old tracks, but I am glad to see you making new ones." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown stronger since we last spoke, and I think now you would stand your ground when the bear charges, which is the only measure I trust." },

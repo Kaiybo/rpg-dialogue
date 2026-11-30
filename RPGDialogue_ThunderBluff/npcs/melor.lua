@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walk the rise quietly now, {class}, as a hunter should. I'm glad to see you back, and gladder that you've learned." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Walk quietly, and remember why you hunt; I've not yet seen that you understand it." },
     { id = "g_rise", text = "Walk quietly on this rise, {class}. Hunters can hear a careless hoof from the far end of it." },
     { id = "g_steelsnap", when = { questActive = TODO_QUEST("Steelsnap") }, text = "Steelsnap roams Thousand Needles, south of the Barrens. Find him, and remember why you're hunting him." },
     { id = "g_done", when = { questDone = TODO_QUEST("Steelsnap") }, text = "The Needles are cleaner without Steelsnap. That was your lesson, and you learned it well." },

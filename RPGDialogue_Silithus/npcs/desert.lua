@@ -867,6 +867,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' welcome! Grab a crate an' mind the monkey, friend, for I've a new glyph tae show ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Brann's still missin' an' I'm still busy, so tell me what ye want an' be quick." },
     { id = "o_mag_distant", when = { gossip = { topic = "magni", stance = "distant" } }, text = "Larksbane tells me ye think the king forgets his dwarves out here. Aye, well, I'd not say it in Ironforge, but I'll not argue with ye in this desert." },
     { id = "g_default", text = "Brann Bronzebeard's gone missing again, if ye're looking for him, and if ye're not, welcome." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Grab a crate, mind the monkey." },
@@ -1172,6 +1174,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, friend! Look up, look up, there's a bird I've been wantin' tae show ye, an' ye've come just in time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Sit down if ye must, an' don't block my view o' the sky while ye're at it." },
     { id = "o_el_distrust", when = { gossip = { topic = "explorers_league", stance = "distrust" } }, text = "Rutgar says ye called us treasure-hunters, friend! Well, we are, a bit, but don't tell him I said so, because he's awful touchy about it." },
     { id = "g_default", text = "Look up there, friend, higher than that, over the dunes! Ah, ye've gone and missed it." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again. Sit down, then, before I start shouting at the sky." },

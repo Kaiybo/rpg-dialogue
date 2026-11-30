@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and one o' my best! Good to see ye, soldier; the Alliance is better for yer work out here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's silithyst out there an' an extractor waitin', so get to it an' stop wastin' daylight." },
     { id = "g_default", text = "Another recruit! Good, the Alliance needs every able body, and the desert's been eating them." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more sand? Good {g:lad|lass}, there's always more silithyst out there." },
     { id = "g_scour", when = { questActive = TODO_QUEST("Scouring the Desert") }, text = "Find the silithyst, carry it to the extractor, and don't let a Horde scout take it off you on the way." },
@@ -156,6 +158,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye're one o' Kaldon's best! Come on, then, I've work fer a proper soldier like yerself." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Kaldon must be runnin' low on strays, so do yer work at the hive an' don't waste my time." },
     { id = "g_default", text = "Another of Kaldon's strays! Come on, then, let's see if you're good for anything." },
     { id = "g_duty", when = { questActive = TODO_QUEST("Field Duty") }, text = "You'll want your papers signed, aye? Do some proper work at the hive first, and then we'll talk." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Kaldon must like you, or he's run out of better ones." },
@@ -310,6 +314,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! The lads still talk about those broadswords, and I've not had a single complaint since." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've brought weapons, set them down, and if you've brought complaints, join the queue." },
     { id = "g_default", text = "If you've brought weapons, you're my new favorite. If you've brought complaints, join the queue." },
     { id = "g_arms", when = { questDone = TODO_QUEST("Arms for the Field") }, text = "My lads haven't said a word about dull blades since your broadswords came in. It's been lovely." },
   },
@@ -468,6 +474,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you've earned a word from me. Few of my soldiers fight as well as you do, warrior." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The dwarves haven't stopped, so neither do we, and neither should you be standing here." },
     { id = "g_default", text = "You're here. Good. There's no time to waste making small talk." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The dwarves haven't stopped, so neither do we." },
     { id = "g_scour", when = { questActive = TODO_QUEST("Scouring the Desert") }, text = "The silithyst won't walk to the extractor. Get out there, and kill any dwarf who tries to take it from you." },

@@ -144,6 +144,8 @@ P:NPC {
     third = "{name} honored Elder Thunderhorn, a tauren ancestor in Un'Goro Crater.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come again, little one, and the crater sings with joy! Come, the festival is better with an old friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, little one. The festival asks me to honour all who come, but I remember your last visit well." },
     { id = "g_default", text = "Welcome, little one. The crater is loud with life, but I can still hear you." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival! It is good to walk among the living again, even in this wild place." },
     { id = "g_honored", when = { questDone = TODO_QUEST("Thunderhorn the Elder") }, text = "You have honored me already. Go, and mind the devilsaurs." },

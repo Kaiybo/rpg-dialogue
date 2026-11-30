@@ -605,6 +605,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My friend, you came back! Nobody ever comes back, but you do, every time, so sit down, sit down, and I'll find us a drink." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Sit down, if you must. A drink and a tale is my price, though I don't suppose you'll be paying it this time." },
     { id = "g_nelf", when = { race = "NightElf" }, priority = 5,
       text = "A night elf! Sit down, sit down, and tell me whether it's true your people never get drunk, because I've a theory about it, and it's a sad one." },
     { id = "g_tale", text = "Sit down, sit down! A drink and a tale, that's my price. You bring the drink, I'll bring the tale." },
@@ -949,6 +951,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! The Light bless ye, an' I mean it this time, for ye're useful, an' ye wipe yer boots, which is rarer still." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You again. Aye, the Light bless ye, I suppose, now wipe yer feet an' say what ye want, for I've things on the fire." },
     { id = "g_busy", text = "Hmph, another one. Aye, aye, the Light bless ye, now what is it? I've three things on the fire an' two o' them are smokin'." },
     { id = "g_back", when = { metBefore = true }, text = "Back, are ye? Well, ye're useful, I'll give ye that, an' useful's rare round here." },
     { id = "g_away", when = { away = 14 }, text = "Hmph, gone {away} an' ye wander back in wi' half the bog on yer boots. Aye, the Light bless ye, now wipe yer feet." },
@@ -1312,6 +1316,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' I'm glad! I cannae get up, healer's orders, but sit beside me an' tell me what's goin' on in the north." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Don't mind me, I'm no' gettin' up, an' I'm no' in the mood for visitors either, healer's orders or no'." },
     { id = "g_bed", text = "Don't mind me, I'm no' gettin' up; healer's orders. My own orders are different, but she's got the bigger stick." },
     { id = "g_back", when = { metBefore = true }, text = "Ye're back! Any word from the north, any word at all?" },
   },
@@ -1571,6 +1577,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend, and welcome back. The work never stops, but it's lighter with you about, and I mean that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the rope, and the nets, and the crates, and mind your manners too, for you tripped over the lot of them last time." },
     { id = "g_hu", when = { race = "Human" }, priority = 5,
       text = "Mind the rope there, friend. You've the look of someone who came through Menethil the hard way once, going south with everyone else." },
     { id = "g_dock", text = "Careful of the ropes, and the nets, and the crates... actually, just stand still a moment, would you?" },
@@ -2176,6 +2184,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back, an' welcome! Mind the maps, but come in, for ye're the one visitor who never puts his elbows on them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful, careful, that's a map! Mind yer elbows, an' mind yer boots, for I've no' forgotten what ye did tae the last one." },
     { id = "g_maps", text = "Careful, careful, that's a map! They're all maps. Mind where ye put yer elbows." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, ye're back! Have ye found anythin' old, anythin' at all? I'm no' fussy, ye know." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}! Tell me ye've found somethin' old while ye were away, anythin' at all, fer I've been starin' at these maps the whole time." },
@@ -2467,6 +2477,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, good. Sit where you can see the door, as always, but sit close; I'd rather have you near than not." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Sit wherever you like, so long as it's not where I can see you. I've a door to watch." },
     { id = "g_bar", text = "Evening. Before you ask, no, I don't sell drinks; Helbrek does that, and I just stand here." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, good. Sit where you can see the door; everyone should." },
   },

@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still alive. Good; you're the only one who came looking for a prisoner instead of loot, and I remember that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down, and keep your business short, because I've a grudge to nurse and no time for yours." },
     { id = "g_cell", text = "Keep your voice down. The dogs upstairs have better ears than manners, and I've only just stopped listening to them." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Either you like this keep, or you've a grudge against it as long as mine." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Deathstalkers in Shadowfang") }, text = "Hadrec sent you, didn't he? I can tell, because you came looking for a prisoner instead of for loot." },
@@ -239,6 +241,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back! Oh, thank the Light, a friendly face. Sit, sit, and let me talk at you, because the worgen never listen." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I suppose any face is better than a furred one, though today I'm not entirely sure of that." },
     { id = "g_cell", text = "Oh, thank the Light, a face that isn't furred! Forgive me, I've not spoken to anyone in weeks who answered in words." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back! I was half afraid I'd dreamed you, which in this keep is not as pleasant as it sounds." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I still haven't finished my notes on the place, because the worgen keep interrupting." },

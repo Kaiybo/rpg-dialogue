@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm glad of it. Keep low, but come and sit; Kinelory's been pacing, and I'd rather talk to you than watch her." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep low, please. The orcs at Go'Shek don't look up often, and I'd rather they didn't look up because of you." },
     { id = "g_watch", text = "Keep low, please. The orcs at Go'Shek don't look up often, but when they do, they look up here." },
     { id = "g_back", when = { metBefore = true }, text = "You again, good. Kinelory, my partner, has been pacing, and I'd like someone else to talk to." },
   },
@@ -262,6 +264,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so glad! You're the one person who's never made me feel foolish for being frightened." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh! You startled me. I'm not sure I want your help this time, if I'm honest, though I suppose Quae would say I need it." },
     { id = "o_forsaken_pity", tags = { "news" }, when = { gossip = { topic = "forsaken", stance = "pity" } },
       text = "Quae says you think some of the Forsaken are still people! I, well, I think so too, sometimes, though I'd never say it to Quae, and I suppose you already have." },
     { id = "o_forsaken_hate", tags = { "news" }, when = { gossip = { topic = "forsaken", stance = "hate" } },
@@ -441,6 +445,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "A rescuer, and the very same one! Welcome back, welcome back, my odds of survival have just risen by a delightful sixty percent." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll take any weapon I can get, of course, though my odds of survival don't rise quite as much as they might." },
     { id = "g_gorge", text = "A rescuer! Or at least a person with a weapon, which at this point raises my odds of survival by a good forty percent, and I'll gladly take it." },
   },
 

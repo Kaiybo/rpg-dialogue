@@ -15,6 +15,8 @@ P:NPC {
     third = "{name} met Orphan Matron Battlewail, who keeps the orphanage in Orgrimmar's Drag.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! The little ones will be glad, because they still talk about you, and I'll admit I'm glad too, so wipe your boots." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Wipe your boots and lower your voice, because I have twenty children behind me and no patience for another." },
     { id = "g_default", text = "Wipe your boots before you come any closer, {class}. I have scrubbed this step twice today already." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The little ones still ask about the warrior who stood in my doorway, so you made an impression on somebody." },
   },
@@ -280,6 +282,8 @@ P:NPC {
     third = "{name} met Apothecary Jezel, a Forsaken collecting purple lotus for the Horde's war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, and I am almost pleased. You are one of the few who brings what I ask without a lecture on the subject." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have a ledger to keep and lotus to sort, so be brief, {class}, and do try to be useful." },
     { id = "g_default", text = "You have come to the war effort, or else you are lost. Either way, I could use purple lotus, {class}." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Purple Lotus!") }, text = "The lotus does not pick itself, I am sorry to say. Bring it soon, while the war still has a use for it." },
   },
@@ -435,6 +439,8 @@ P:NPC {
     third = "{name} met Bloodguard Rawtar, who collects lean wolf steaks for the war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! The grunts still speak of your steaks, {class}, and I've a place by my fire for you any time you want it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've no time for talk while the grunts go hungry, so bring me steaks or bring me nothing." },
     { id = "g_default", text = "You there, {class}! An army marches on its stomach, and right now its stomach is empty." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Lean Wolf Steaks!") }, text = "Where are my steaks? The grunts are already eating their boots." },
   },
@@ -588,6 +594,8 @@ P:NPC {
     third = "{name} met Chief Sharpclaw, a tauren collecting baked salmon for the war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to the old fisherman, {class}. The river is kind to those who return to it, and so am I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Bring salmon if you have it, young one, and spare me the rest; even my patience has a bottom to it." },
     { id = "g_default", text = "May the Earth Mother guide your steps, {class}. If she guides them toward a river, all the better." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Baked Salmon!") }, text = "The salmon swim where they will, young one. Take your time, but do not take too much of it." },
   },
@@ -708,6 +716,8 @@ P:NPC {
     third = "{name} met Doctor Serratus, a Forsaken collecting rugged leather for the war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my reliable pair of hands returns, still attached, I see. Splendid. You have no idea how rarely that happens, {class}." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Rugged leather, if you please, and quickly, because I have little use for those who waste a surgeon's time." },
     { id = "g_default", text = "Ah, a fresh pair of hands. Do try to keep them attached while you work for me, {class}." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Rugged Leather!") }, text = "Rugged leather, if you please, not the flimsy rubbish you find on rabbits." },
   },
@@ -834,6 +844,8 @@ P:NPC {
     third = "{name} met Healer Longrunner, a tauren collecting wool bandages for the war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back, and whole! I am always glad to see you unhurt, friend, for it means one fewer bandage, and one more pair of willing hands." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Bring bandages if you can, {class}, but do not stand between me and the work, please; there is a great deal of it." },
     { id = "g_default", text = "Peace to you, {class}. Are you wounded? No? Good, then perhaps you can help me tend the ones who will be." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Wool Bandages!") }, text = "The bandages will save lives, friend. Every one you bring is a warrior who comes home." },
   },
@@ -956,6 +968,8 @@ P:NPC {
     third = "{name} met Herbalist Proudfeather, a tauren collecting peacebloom for the war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "An'she's light found you again, friend. It warms an old meadow-heart to see you, and I hope your pack smells of peacebloom." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. If you have peacebloom, set it down; if not, the meadows are wide, and I would not keep you from them." },
     { id = "g_default", text = "An'she's light on you, {class}. Do you have a moment for an herbalist far from her meadows?" },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Peacebloom!") }, text = "The peacebloom grows nearly everywhere, friend, so do not let me keep you from it." },
   },
@@ -1078,6 +1092,8 @@ P:NPC {
     third = "{name} met Lady Callow, a Forsaken noblewoman collecting mageweave bandages for the war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and on time. How refreshing. I once had servants with half your manners, and I miss none of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You may approach, I suppose. I have no great expectations of you, {class}, and so far you have done little to change that." },
     { id = "g_default", text = "You may approach, {class}. I trust you have something useful to offer the war effort." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Mageweave Bandages!") }, text = "I am still waiting on those bandages, and I am not accustomed to waiting." },
   },
@@ -1200,6 +1216,8 @@ P:NPC {
     third = "{name} met Miner Cromwell, a Forsaken collecting copper bars for the war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and with your pick still on your shoulder. Good. Few of the living ever impress me, but you come close." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you've copper, set it down. If you haven't, I've no interest in your conversation, and I suspect you know why." },
     { id = "g_default", text = "Copper, {class}. That is what I want, and I expect you know where to find it." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Copper Bars!") }, text = "No copper yet? The hills are full of it, so go and dig." },
   },
@@ -1322,6 +1340,8 @@ P:NPC {
     third = "{name} met Sergeant Umala, an orc collecting thick leather for the war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and standing straight this time! That's more like it, {class}. Bring me your thick hides, and I'll be glad of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand straight, speak quickly, and don't bring me anything thin, because I'm in no mood for it today." },
     { id = "g_default", text = "Stand straight when you speak to me, {class}. I have no time for slouches or thin hides." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Thick Leather!") }, text = "Thick leather, I said, and I meant thick. Bring it soon." },
   },
@@ -1444,6 +1464,8 @@ P:NPC {
     third = "{name} met Stoneguard Clayhoof, a tauren collecting runecloth bandages for the war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The Earth Mother walks with you, friend, and brings you back to me. Stand among the crates with me a while; I am glad of the company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I guard these supplies with care, and I watch those who come near them with the same care. Speak your business." },
     { id = "g_default", text = "Be welcome, {class}. I guard these supplies and I gather more of them, so if you bring bandages, you are a friend." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Runecloth Bandages!") }, text = "The runecloth bandages, friend. Do not forget them." },
   },
@@ -1700,6 +1722,8 @@ P:NPC {
     third = "{name} met Bounty Hunter Kolark, a tauren tracker who has hunted bounties across the South Seas.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The hunter returns! Sit, friend, and tell me of your quarry, for I have a fine arrow put aside for someone who earns it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I trade with hunters who keep their word, {class}, and I am still deciding whether you are one of them." },
     { id = "g_default", text = "You have the look of someone who hunts, {class}. Sit, if you like, and we shall talk of quarry." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the hunt? Then tell me what you caught, or show me." },
   },
@@ -1826,6 +1850,8 @@ P:NPC {
     third = "{name} met Kruban Darkblade, an orc barker for the Darkmoon Faire.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I told the Faire's folk about you, {class}, and they say you'll have the best seat at the ring toss when it comes." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Faire is coming, and it does not care whether you like me, so read the flier and move along." },
     { id = "g_default", text = "Hear me, Orgrimmar! The Darkmoon Faire is coming, and you do not want to miss it, {class}!" },
   },
   start = "hello",
@@ -1948,6 +1974,8 @@ P:NPC {
     third = "{name} met Rilli Greasygob, a goblin who left the Venture Company for Nogg's shop in the Drag.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Thank goodness, I mean, really, you're the one person who walks in here I'm actually happy to see. Come in, come in." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Look, pal, I've got nothin' to say to anybody right now, not to you, and not to anybody who might be askin' about me." },
     { id = "g_default", text = "Oh, it's you! I mean, not you, just somebody, and I'm glad it's not somebody else, if you follow me." },
   },
   notice = {
@@ -2070,6 +2098,8 @@ P:NPC {
     third = "{name} met Zando'zan, a Darkspear rogue in the Cleft of Shadow.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, de shadows be smilin' when you walk in, {class}. Come, sit by Zando'zan, and tell me who you been sneakin' up on." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands where de light can see dem, mon, because Zando'zan be watchin' and he not be smilin'." },
     { id = "g_default", text = "Ya walk loud for someone in de Cleft, {class}. De shadows be hearin' every step." },
   },
   notice = {
@@ -2192,6 +2222,8 @@ P:NPC {
     third = "{name} met Mokvar, an orc in Grommash Hold who takes an interest in heroes and their armor.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. Few heroes come back to me with armor worth rebuilding, but you are one of them, {class}." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have a proposition for those who have earned it, and I am not yet sure you are among them." },
     { id = "g_default", text = "A moment, {class}. I have a proposition for someone who has seen the inside of Blackrock Spire." },
   },
   notice = {
@@ -2311,6 +2343,8 @@ P:NPC {
     third = "{name} met Great-father Winter, who brings the Feast of Winter Veil to Orgrimmar.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho ho, it's you again! Great-father Winter remembers the good ones, and you have been very good for the Horde this year, I think." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ho, ho. It's you. Great-father Winter is very busy, and he is told some people have been naughty, so step lively, please." },
     { id = "g_default", text = "Ho ho! Greetings of the season, {class}! Have you been a good member of the Horde this year?" },
   },
   start = "hello",
@@ -2428,6 +2462,8 @@ P:NPC {
     third = "{name} met Kaymard Copperpinch, a Smokywood Pastures goblin selling Winter Veil goods.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer, back for the season! For you, friend, I've set aside the good wrapping paper, and the prices are merry as ever." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look if you like, pal, but every minute you browse without buying is a minute of stall rent I'm not getting back." },
     { id = "g_default", text = "Happy Winter Veil, friend! Smokywood Pastures has the finest goods for the season, and I have the finest prices." },
   },
   start = "hello",
@@ -4000,6 +4036,8 @@ P:NPC {
     third = "{name} honoured Elder Darkhorn, a tauren spirit who returns to Orgrimmar at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to an old spirit, child, and my heart is glad of it. Few remember the elders so faithfully as you have done." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again, child. An old spirit will speak to anyone who honours the elders, but I do not think you came for that." },
     { id = "g_default", text = "Peace to you, child. Even in a city of iron and smoke, the ancestors find a place to stand." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon has turned, child, and an old matron has walked back across the long plains to stand by the Warchief's door. Come, sit with me while the city lights its lanterns." },
     { id = "g_back", when = { metBefore = true }, text = "You return to me. Good. A spirit is only as strong as those who remember her." },
@@ -4132,6 +4170,8 @@ P:NPC {
     third = "{name} heard the Lunar Festival Herald's call in Orgrimmar.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend! The elders have spoken well of you, and I am glad to see you walking toward the Valley of Wisdom again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Lunar Festival welcomes all, so go to the Valley of Wisdom, though I would not expect a warm welcome there." },
     { id = "g_default", text = "Hail, friend! The Lunar Festival has come, and all are welcome to celebrate it." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival is here at last! The elders have returned, and the Valley of Wisdom is full of light." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back! Have you visited the Valley of Wisdom yet?" },
@@ -4280,6 +4320,8 @@ P:NPC {
     third = "{name} listened to the Festival Talespinner at Orgrimmar's Midsummer fires.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My most faithful audience returns! Sit close to the fire, friend; I saved the best tale for you, and a dead man rarely saves anything." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you again. I shall tell you a tale if I must, though I cannot promise to put my heart in it, having lost it some years ago." },
     { id = "g_default", text = "Ah, an audience! Gather close, friend, the fire is warm and my tales are warmer." },
     { id = "g_festival", when = { holiday = "midsummer" }, text = "The Midsummer fires burn high tonight, friend. Even a dead man feels their warmth, and that is a tale in itself." },
     { id = "g_back", when = { metBefore = true }, text = "You return for another tale? You flatter a dead man's vanity." },

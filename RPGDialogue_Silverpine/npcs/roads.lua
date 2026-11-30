@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm glad, truly; these roads are long, and I'd much rather walk them with you than alone." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly, please. Every tree here has ears, and I'd rather they heard nothing of you, frankly." },
     { id = "g_road", text = "Quietly, please. Every tree in this forest has ears, and some of them have teeth as well." },
     { id = "g_xremember", when = { origin = "forsaken_scourge_remembered" }, text = "You remember the Scourge years, don't you? Then you'll remember how quietly the dead moved through these pines, so move like that again, please, because the worgen hear everything else." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and I've walked these roads alone the whole time, which I didn't enjoy one bit. Quietly now, though; the trees are listening." },
@@ -251,6 +253,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. You've a better tread than most, and I can tell a friend's from a worgen's at a distance." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're in my light again. Step to the side, slowly, and tell me why you're here, because I don't much care for you." },
     { id = "g_window", text = "You're in my light. Step to the side, slowly, and tell me why you're here." },
   },
 

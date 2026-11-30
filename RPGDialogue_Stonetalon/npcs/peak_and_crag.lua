@@ -345,6 +345,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you, pal! Keep it down, but I'm glad you came; you're the only one down here who don't work for Gerenzo." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep it down, pal, and keep movin'. I've got enough trouble with the foreman without you stirrin' up more." },
     { id = "g_default", text = "Keep it down, keep it down, pal, the foreman's got ears like a bat and a pay docket like a dragon." },
     { id = "g_orders", when = { questActive = TODO_QUEST("Gerenzo's Orders") }, text = "I'm diggin', I'm diggin'! Watch the tunnel, because if a patrol comes round that corner, we're both out of a job, and out of a lot more besides." },
     { id = "g_orders2", when = { questActive = TODO_QUEST("Gerenzo's Orders (2)") }, text = "You still here? Get that ore to Ziz, pal, because every minute it's in this mine is a minute somebody can ask me where it went." },

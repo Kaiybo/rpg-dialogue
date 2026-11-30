@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on the slope, and I'm glad of it! My gloves are torn again, but the thorns are fewer, and you had a hand in that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Watch your step, as I told you before. The thorns are busy, and I'd rather you didn't trample what I've already cleared." },
     { id = "g_default", text = "Watch your step, for most of what grows green on this slope wants to bite you, and what doesn't still remembers the Legion's rain." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the slope, are you? Look at my gloves, already torn again; the thorns have been busy since you left, and so have I." },
     { id = "g_done", when = { questDone = TODO_QUEST("Celastrus the Bitter") }, text = "There's the one who cut down Celastrus. The eastern hollow is greening already; go and look, when you've the time." },
@@ -195,6 +197,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, cousin, you come back! Sit, sit, an' tell Zet'gan a story; de mountain be lonely without a friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ey, mon. You got arrows or you got news? If you got neither, den I got no time for you today." },
     { id = "g_default", text = "Ey, mon. Ya got arrows, or ya got news?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, an' still breathin'. Dat makes ya lucky up here." },
     { id = "g_troll", when = { race = "Troll" }, text = "A Darkspear face! Come sit by da fire, cousin, an' tell me how da islands be." },

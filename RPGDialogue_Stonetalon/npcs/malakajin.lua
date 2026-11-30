@@ -229,6 +229,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, you come back, mon! Come close to de fire; I be gladder to see you than de spiders, an' dat be sayin' somethin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back, mon. Sit by de fire if you want, but you be quiet, because I be listenin' for de spiders." },
     { id = "g_hello", text = "Ey, come in close to the fire, mon, because the dark be where the spiders are." },
     { id = "g_active", when = { questActive = TODO_QUEST("Blood Feeders") }, text = "The Deepmoss still be crawlin' up the path, so you still got work, mon." },
     { id = "g_done", when = { questDone = TODO_QUEST("Blood Feeders") }, text = "De meat racks be full in the morning now, and dat be your doing, {name}." },
@@ -416,6 +418,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you come back, mon, an' all in one piece! Dat be because you careful, an' Ken'zigla always like a careful one." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Don't touch de pots, an' don't touch nothin' else either, because I be watchin' your hands today." },
     { id = "g_hello", text = "Don't touch the pots, mon. Anything else you can touch, but not the pots." },
     { id = "g_active", when = { questActive = TODO_QUEST("Ken'zigla's Draught") }, text = "Give Dogran half the draught, mon, then wait a night before the other half, and don't you forget." },
     { id = "g_done", when = { questDone = TODO_QUEST("Ken'zigla's Draught") }, text = "Word come back from Taurajo dat the grunt be walkin'. Good brew, mon, if I say so myself." },

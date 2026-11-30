@@ -626,6 +626,8 @@ P:NPC {
     third = "{name} met Rinling, a troll with the Darkmoon Faire who collects engineering parts.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my good friend be back! Come in, come in, Rinling always be happy to see clever hands like yours, mon." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Rinling be trading with anyone, but Rinling be countin' his parts twice while you be standin' here." },
     { id = "g_default", text = "Hey, come in, come in! Rinling be needin' clever hands and shiny parts, and you look like you got one or de other." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my friend be back! Tell Rinling you brought somethin' dat whirrs, mon." },
   },
@@ -919,6 +921,8 @@ P:NPC {
     third = "{name} met Chronos, the Forsaken of the Darkmoon Faire who never forgets.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome back to the Faire. I never forget a face, friend, though yours is one I'm actually glad to remember." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I never forget a face, as you know, and I've a particularly clear memory of yours, I'm afraid." },
     { id = "g_default", text = "Step closer, friend, and don't flinch, because the Faire makes room for every sort of face, even one like mine." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I told you I never forget, and I meant it, though I'll admit it's less a gift than a habit of the grave." },
   },

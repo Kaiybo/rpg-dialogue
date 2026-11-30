@@ -387,7 +387,7 @@ P:NPC {
 -- Mon'ye: Darkspear transmogrifier, Cleft of Shadow.
 ---------------------------------------------------------------------------
 P:NPC {
-  key = "monye", id = TODO_NPC("Mon'ye"), name = "Mon'ye", title = "Transmogrifier",
+  key = "monye", id = TODO_NPC("Mon'ye"), name = "Mon'ye", title = "Transmogrifier", gender = "female",
   bible = "bibles/forever_folk.md", role = "vendor", tier = "service",
   communities = { "orgrimmar" }, temper = { "smooth", "dry" }, values = { "cunning", "curious" },
   notices = { "gear", "race" },

@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' in one piece, which is worth a toast! Sit down, friend, for ye're the best news this road has had all week." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep yer head down. The Dark Irons have archers on the walls, an' I'll no' be pullin' ye out o' trouble again." },
     { id = "g_default", text = "Keep yer head down, friend, for the Dark Irons have archers on the walls. What brings ye tae Dun Modr, besides bad luck an' a bad map?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, an' in one piece, which on this road is a feat worth a toast." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' Dun Modr's still standin', just about. Any word o' reinforcements on yer travels?" },
@@ -269,6 +271,8 @@ P:NPC {
     third = "{name} met a captive fire elemental, chained by the Dark Iron dwarves at Dun Modr.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*The elemental flares a bright, steady red as you approach, and leans toward you in its chains like a hearth welcoming a cold traveller.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*The elemental gutters low and blue as you come near, hissing faintly, and turns its fiery face away from you in its chains.*" },
     { id = "g_default", text = "*The chained fire elemental gutters low and blue at your approach, then flares up red, as if it cannot decide whether you are another jailer.*" },
     { id = "g_quest", when = { questActive = TODO_QUEST("Spark of Freedom") }, text = "*The elemental leans toward you against its chains, and the heat of it presses on your face like an open forge.*" },
     { id = "g_done", when = { questDone = TODO_QUEST("Spark of Freedom") }, text = "*Only a scorched ring on the stones remains where the fire elemental was chained, still warm to the touch.*" },

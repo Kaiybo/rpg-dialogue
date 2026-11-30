@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. The cubs stopped hissing at you seasons ago, and now they come when you call; that's no small thing." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ishnu-alah. Keep your voice low near the cubs, as I told you before, because they still remember you." },
     { id = "g_default", text = "Ishnu-alah. Keep your voice low near the cubs, {class}, for they remember a loud stranger for a long time, as all of Elune's sabers do." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and the cubs didn't hiss at you this time. That's a start." },
   },
@@ -327,6 +329,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Salfa sees you, friend of Timbermaw, and Salfa is glad. Walk freely in the snow, and come warm yourself by the fire." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Salfa smells you again. You may pass, because the tribe says so, but Salfa will be watching where you walk." },
 
     { id = "g_rep1", when = { rep = { faction = "Timbermaw Hold", min = "Honored" } }, text = "Salfa smells the tribe's trust on you. Walk freely in the snow, friend of Timbermaw." },
     { id = "g_default", text = "You come out of the tunnel alive, so the Timbermaw have let you pass. Salfa will not argue with that." },
@@ -563,6 +567,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm glad of it. The altars stay quiet when you walk with me, and I've come to trust you, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll walk the altars with you if I must, but I'll not walk them lightly, and I'll be watching you." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Elune's altars in these hills were defiled once by those who bargained with demons. I'll not walk them lightly beside one of you." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've walked the hills with me and the altars stayed quiet. I'm still wary of you, but I'll take your company." },
     { id = "g_default", text = "Elune's light on you, traveller. Have you come to walk with me to the altar?" },
@@ -768,6 +774,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to Mazthoril, little one, and Malygos's children remember you kindly. That is no small thing for one so short-lived." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to the caves, mortal. My flight remembers you, and not fondly, so speak quickly and then leave." },
     { id = "g_default", text = "A mortal, in Mazthoril. You must be either brave or lost, and I suspect it's the second." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the caves, little one. Malygos's children remember those who come twice." },
   },
@@ -957,6 +965,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to hear more of Lorax's tale, and Lorax is glad. Sit, mortal; few would come back twice to a satyr." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, mortal. Lorax will speak, but Lorax will not forget how you treated him the last time you came." },
     { id = "g_default", text = "Don't draw your blade, mortal, I'm no friend to the satyrs you've been killing. Sit, and hear what Lorax has to say." },
     { id = "g_back", when = { metBefore = true }, text = "You came back to hear more of Lorax's tale, which is more than most would do for a satyr." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Keep your demon on a short chain, warlock, and don't let it near me. It knows what I am, and it will want to laugh." },

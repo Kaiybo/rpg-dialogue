@@ -13,6 +13,8 @@ P:NPC {
     third = "{name} met Morin Cloudstalker, who watches the roads of Mulgore.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to my stretch of road, friend, and I'm glad of it. The plains feel safer with you walking them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. The road is long and I am slow to trust, so say your piece, and I will think about it." },
     { id = "g_road", text = "The road is long and the plains are wide, traveler, and the Earth Mother watches both. Stand with me a moment." },
     { id = "g_back", when = { metBefore = true }, text = "You return to my stretch of road. The Earth Mother keeps you, I see." },
   },

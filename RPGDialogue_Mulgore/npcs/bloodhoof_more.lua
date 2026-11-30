@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back to old Skorn. Sit, young one, and let me tell you another story; you're the only one who ever listens." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak up if you want to be heard, and then let an old hunter rest; my stories are not for everyone." },
     { id = "g_default", text = "Come closer, young one. In my time I could hear the flutter of a prey's heart, but now you must speak up if you want your words heard." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. Sit by an old hunter a while; my stories have nowhere else to go." },
     { id = "g_cloak", when = { questActive = TODO_QUEST("The Demon Scarred Cloak") }, text = "That hide on your back, I know that hide. Earth Mother, let me look at it closely, young one." },
@@ -186,6 +188,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend! Good to see you; I've some new stitching that I think you'll want to see before anyone else does." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The leather's for sale like always, so look it over and pay, and keep your opinions on my stitching to yourself." },
     { id = "g_default", text = "Welcome, friend. Leather for the road, or are you just admiring the stitching?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Good, good, business is lively and I like a familiar face in it." },
     { id = "g_hides", when = { questActive = TODO_QUEST("A Bundle of Hides") }, text = "The hides go to Tak first, our wind rider master, and then up to Ahanu in Thunder Bluff. Don't let them get wet." },
@@ -359,6 +363,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back, {class}, and I be glad. Every friend I find out here makes dese plains feel less big." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. If you not be bringin' word of de young priests, then I be askin' you to let me look in peace." },
     { id = "g_default", text = "I be seekin' someone, {class}. Please, if you not be them, leave me to look." },
     { id = "g_back", when = { metBefore = true }, text = "You again, mon. I still be lookin', and the plains still be very big." },
     { id = "g_troll_priest", when = { race = "Troll", class = "PRIEST" }, text = "There you be! A Darkspear priest, at last, and me standin' here so long the tauren think I be a post." },

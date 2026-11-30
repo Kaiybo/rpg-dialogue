@@ -19,6 +19,8 @@ P:NPC {
     third = "{name} found Vorrel Sengutz dying on the Scarlet Crusade's interrogation table.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. Thank the Dark Lady, a face I can bear to look upon before the end." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Have you come to finish what Vishas began, or merely to watch me fade?" },
     { id = "g_default", text = "Not... not the interrogator. Thank the Dark Lady, someone else at last." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Living, and Alliance besides. Have you come to finish what Vishas started, or merely to watch?" },
   },

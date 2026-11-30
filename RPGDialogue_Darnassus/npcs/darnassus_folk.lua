@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on the Terrace, and your stance is better than ever. Good; I'll not have to start with the back foot this time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned, and your guard is still lazy on the left. Stand where I can see you and show me you've practised." },
     { id = "g_hello", text = "Stand where I can see your stance, {class}. Ah, yes, I see the work it needs, and we'll begin with the back foot." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned to the Terrace, and your stance is better, though your guard is still lazy on the left." },
     { id = "g_yorus", when = { questDone = TODO_QUEST("Yorus Barleybrew") },

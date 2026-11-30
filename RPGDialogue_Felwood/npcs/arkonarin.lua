@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, thank Elune! Keep your voice down, but I've never been so glad to see anyone in my life." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice down. You came back, but I'd rather it had been someone I could trust with the key." },
     { id = "g_default", text = "Keep your voice down! The cultists pass along this path near every night, and they have sharp ears." },
     { id = "g_key", when = { questActive = TODO_QUEST("A Strange Red Key") }, text = "Is that a key in your hand? Please, tell me that's a key." },
     { id = "g_ready", when = { questActive = TODO_QUEST("Rescue From Jaedenar") }, text = "Trey's sword first, then out. Stay close and don't stop for anything." },

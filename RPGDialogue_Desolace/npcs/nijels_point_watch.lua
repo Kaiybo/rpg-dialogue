@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again, {class}! The garrison's ledger looks a good deal healthier whenever you're about." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. State your business, if you please, because the Captain wants these numbers by dusk." },
     { id = "g_default", text = "I'm Corporal Melkins of the Nijel's Point garrison. If you're here about the bounty, I've the ledger right here." },
     { id = "g_active", when = { questActive = TODO_QUEST("Centaur Bounty") }, text = "I need fifteen ears, {class}, from any clan. I'm not fussy, only thorough." },
     { id = "g_done", when = { questDone = TODO_QUEST("Centaur Bounty") }, text = "Your name's in the ledger with a good number beside it. Captain Pentigast reads it every week, you know." },
@@ -219,6 +221,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to Nijel's Point, and the vines of Maraudon have one more friend for it. Sit with me a while, {class}." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have prayed over those vines longer than you have been alive, so say what you need and let me return to it." },
     { id = "g_default", text = "Ishnu-alah, {class}. You've the look of someone who might go where I cannot." },
     { id = "g_active", when = { questActive = TODO_QUEST("Vyletongue Corruption") }, text = "Fill the vial at the orange pool, then pour it on the vines. Be ready for what Vyletongue sends out of them." },
     { id = "g_done", when = { questDone = TODO_QUEST("Vyletongue Corruption") }, text = "Eight vines are healed. It is a small thing against all he has poisoned, but every healing is a word against him." },

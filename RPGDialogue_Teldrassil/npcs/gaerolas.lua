@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, friend, and the Sleeping are safer for every step you take. Forgive me if I don't rise to greet you properly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Forgive me if I don't rise, and forgive me further if I keep this short; the wound and the Sleeping both need me." },
     { id = "g_wound", text = "Forgive me if I do not rise. The furbolgs left me a reminder in my side." },
     { id = "g_corrupt", when = { questActive = TODO_QUEST("Gnarlpine Corruption") }, text = "Have you reached Athridas yet? Every hour we lose, the Sleeping lie closer to the Gnarlpine's claws." },
     { id = "g_relics", when = { questDone = TODO_QUEST("The Relics of Wakening") }, text = "Athridas tells me the relics are safe. I have slept a little better since, which is a strange thing for a warden to admit." },

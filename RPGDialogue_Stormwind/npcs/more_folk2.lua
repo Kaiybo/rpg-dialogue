@@ -2516,6 +2516,8 @@ P:NPC {
     third = "{name} met Wilder Thistlenettle, a dwarf miner who lost his brother and his company in the Deadmines.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye came back, an' I'm glad o' it. Pull up a stool, for there's few enough who'll sit wi' a sad old miner an' his brother's badge." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. There's stools enough, so take one if ye must, but I'd rather drink in peace than tell the story twice." },
     { id = "g_default", text = "Pull up a stool, if ye like. There's no shortage of them, as ye can see." },
     { id = "g_2", when = { metBefore = true }, text = "Ye came back. Most folk hear the story once and find somewhere else to drink." },
     { id = "g_3", when = { questActive = TODO_QUEST("Collecting Memories") }, text = "Have ye been down there yet? I see their faces every night, and I'd like to hold their cards and see the names instead." },
@@ -2701,6 +2703,8 @@ P:NPC {
     third = "{name} met Jorgen, who fishes by Stormwind's gates and watches who comes and goes.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, friend. Sit downwind, an' keep yer voice low, but sit close, for you're the one face on this bridge I don't mind." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind your shadow, an' mind your mouth, for you're scarin' the fish an' the folk who pass by both." },
     { id = "g_default", text = "Mind your shadow, friend, you're scarin' the fish. Not that it makes a deal of difference." },
     { id = "g_2", when = { metBefore = true }, text = "You again. Sit downwind, and don't talk loud." },
     { id = "g_3", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "You've got the look of somebody carryin' a letter. If it's for me, hand it over slow, like you're passin' me bait." },
@@ -5609,10 +5613,10 @@ P:NPC {
     },
     q7_nerv2 = {
       lines = {
-        { id = "q7_nerv2_l0", text = "Six gowns, all black, all paid for in advance, and not one fitting asked for. Georgio cut them from measurements written in a very elegant hand, and in twenty years I've never had a lady who didn't want to be fitted." },
+        { id = "q7_nerv2_l0", text = "Six gowns for the season, in the finest silk we have, and Georgio is to go up to the Keep himself for every fitting. Every noble house in the city will see those gowns, so every stitch had better be perfect." },
       },
       choices = {
-        { text = "That's strange for a lady of the court.", next = "BACK" },
+        { text = "A demanding client, then.", next = "BACK" },
         { text = "Paid in advance is paid. One more question, Master Cullen.", next = "BACK" },
       },
     },

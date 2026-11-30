@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Sit, if you like; you're one of the few people who never asks me about Agamand Mills, and I'm grateful for that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're looking for my father, he's over there. If you're looking for me, I'm not in the mood." },
     { id = "g_default", text = "If you're looking for my father, he's the one with the pipe and the long face. If you're looking for me, I can't think why." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Sit, if you like; the chairs here are no use to anyone who can't feel them." },
     { id = "g_letter", when = { questActive = TODO_QUEST("A Letter Undelivered") }, text = "You're holding something out to me. What is it, then? Don't make me guess." },
@@ -526,6 +528,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and walking the road like you belong on it. I trust you more than most, and I don't trust many." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep to the road and keep moving, because I don't trust strangers, and you've done little to change that." },
     { id = "g_default", text = "Keep to the road, and keep moving. That's the best advice I've got, and it's free." },
     { id = "g_emissary", when = { questActive = TODO_QUEST("The Argent Emissary") }, text = "Found that Argent fellow yet? Southeast, toward the city's outskirts, and keep your head down." },
     { id = "g_emdone", when = { questDone = TODO_QUEST("The Argent Emissary") }, text = "You found the emissary, then. I hope he was worth the walk." },

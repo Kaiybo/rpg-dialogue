@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, an' thank the stone for that! Sit, friend, for ye've been kinder tae me than I've any right tae ask." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Easy. Ye're no' a troll or an ogre, I can see that much, but I'm no' sure what else ye are, so speak plainly." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human in the Badlands. Ye'll be stayin' long, or are ye passin' through like the last one?" },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "ryedol_human_soft" }, priority = 10,
@@ -371,6 +373,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend returns! Come and see, I've made the most remarkable progress, and only two things have caught fire since you left." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm? Oh, you. Mind Servo and mind the glowing things, and do try not to argue with my theories today." },
     { id = "g_op_league", when = { opinion = { topic = "explorers_league", stance = "distrust" } }, text = "I heard you think some old vaults are best left shut! Nonsense, friend; nothing is ever best left shut, though I say that as someone missing two eyebrows." },
     { id = "g_camp", text = "Hm? Oh, a visitor! Mind Servo, he's harmless, roughly ninety percent of the time, and don't touch anything glowing, or humming, or warm." },
   },

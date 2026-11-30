@@ -186,6 +186,8 @@ P:NPC {
     third = "{name} met Thurman Schneider, the restless young apprentice at Larson Clothiers in the Mage Quarter.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Have you seen any dragons since you were here? Sit down and tell me, and I'll pretend I'm still hemming." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm doing hems, and Mistress Larson's watching, so unless you need a robe, I can't really stop." },
     { id = "g_default", text = "Hello. Are you here for a robe, because Mistress Larson does the robes, and I only do the hems and get told off." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again! Have you been anywhere good since, or just Stormwind?" },
     { id = "g_package", tags = { "news" }, when = { questActive = TODO_QUEST("Package for Thurman") }, text = "Is that from my mother? Oh no, it's my sewing kit, isn't it, and I'd only just told Mistress Larson I'd lost it." },

@@ -678,6 +678,8 @@ P:NPC {
     third = "{name} met Pa'zula, the Darkspear enchanter of Sen'jin Village who unpicks Zalazane's binding spells.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to Sen'jin, mon! For once my eyes be looking at you and not de Echo Isles, and dat be a fine thing." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I be busy with my work, mon, so say what you want and leave me to it." },
     { id = "g_default", text = "Welcome to Sen'jin, {class}. Forgive me if I look past you, mon, because my eyes always drift to the Echo Isles across the water." },
     { id = "g_active", when = { questActive = QPZ }, text = "Do you have the residue yet, mon? I need three, and don't you dare put one of those pendants round your neck while you're about it." },
     { id = "g_ready", when = { questReady = QPZ }, text = "I can see the glow on you from here, mon. Bring it over, quick, before it fades." },
@@ -878,6 +880,8 @@ P:NPC {
     third = "{name} met Pal'juh, a young Darkspear shadow hunter trainee stranded among the centaur of Kolkar Crag.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back, mon! I be careful dis time, I promise, and I be glad you came, because I trust you more dan Master Vornal." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I not be needin' rescue dis time, mon, so don't look at me like dat." },
     { id = "g_default", text = "Psst! Down here, mon, and keep your head low before the centaur see you." },
     { id = "g_active", when = { questActive = QPJ }, text = "We best hurry before more of them show up, mon." },
     { id = "g_done", when = { questDone = QPJ }, text = "Yes, I'm back in the crag, and yes, Master Vornal shouted. I'm being careful this time, mon, I swear it." },
@@ -1252,6 +1256,8 @@ P:NPC {
     third = "{name} met Turroc of the Razor Hill barracks, who honors the Horde warriors who fell at Tiragarde Keep.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, {name}, and welcome. The wall stands because of you, and I'll not forget it while I live." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak plainly and quickly. I've little patience left, {class}, and none at all for those who've wasted it." },
     { id = "g_default", text = "Speak plainly, {class}. I've no patience left for anything else." },
     { id = "g_active", when = { questActive = QTU }, text = "Have you done what I asked? The bow, the axe and the shield, and not one of them left in human hands." },
     { id = "g_done", when = { questDone = QTU }, text = "Look at the wall, {name}. Those warriors will always be remembered, and you made sure of it." },

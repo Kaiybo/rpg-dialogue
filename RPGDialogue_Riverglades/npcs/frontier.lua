@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm glad! Mind the stumps and come sit; I've no word of Curly, but I've missed the company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the stumps, and please don't make me more nervous than I already am." },
     { id = "g_default", text = "Mind the stumps." },
     { id = "g_curly", text = "You haven't seen Curly, have you? No, of course you haven't." },
   },
@@ -205,6 +207,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'll admit it's good to see you. Pick up a saw if you like; I'll even pay you for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've timber stacked to the eaves and no time for idle hands, so either work or move along." },
     { id = "g_default", text = "If you're buying timber, talk. If you're just standing around, there's an axe over there." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Pick up a saw or pick a direction." },
   },
@@ -418,6 +422,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back! Come on in, and mind the fence, but don't mind me, I'm just glad of the company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Careful by the fence, and careful with my patience while you're at it." },
     { id = "g_default", text = "Careful by the fence. Those reapers don't stay in the field." },
   },
 
@@ -615,6 +621,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite pair of hands, back on my bit of beach! Come, friend, I've a job that needs a clean worker." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't stand about on the sand where folk can see you, friend, and tell me what you want." },
     { id = "g_default", text = "Well now, a visitor on my bit of beach, and one who didn't come by boat. Speak up, friend, and tell me what you're buying." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Either you liked the company or you've found something worth selling, and I'm hoping it's the second." },
     { id = "g_active", when = { questActive = TODO_QUEST("Smuggler's Special") }, text = "You've not finished my little errand yet, so don't stand about on the sand where folk can see you. Off you go, and quietly." },

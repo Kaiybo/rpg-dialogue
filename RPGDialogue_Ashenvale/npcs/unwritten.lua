@@ -17,6 +17,8 @@ P:NPC {
     third = "{name} met Bolyun, who keeps a hidden camp in the hills southwest of the Shrine of Aessina.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found the path again, and I'm glad it was you who found it. Sit, friend; Harlown will be pleased you came." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You found the path, and I suppose I can't stop you, but keep your voice down while you're here." },
     { id = "g_default", text = "How did you find this place? No, don't tell me. Just keep your voice down." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I suppose you can find the path now whether I like it or not." },
   },
@@ -990,6 +992,8 @@ P:NPC {
     third = "{name} paid respects to Elder Riversong of the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, traveller, and welcome back. The waters of Ashenvale sing a little brighter when a friend returns to them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The waters remember every step, traveller, and I'd ask you to honor the old ways more carefully this time." },
     { id = "g_default", text = "Ishnu-alah, traveller. The festival has drawn you to an old elf's resting place, and you are welcome here." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival turns the year once more, and the tauren elders say the ancestors walk closest now. I am glad you sought me out." },
     { id = "g_back", when = { metBefore = true }, text = "Elune brings you back to me. Sit, and listen to the water with me a while." },
@@ -1773,9 +1777,13 @@ P:NPC {
     first = "A lean orc in light leathers, legs crusted in mud to the knee, shifts from foot to foot as though stopping is a kind of pain.",
     third = "{name} met a Warsong runner carrying word through Ashenvale.",
   },
-  greetings = { { id = "g_default", text = "Make it fast, friend. I've orders to carry, and the elves shoot at anything that stands still." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend! Good to see you; keep up, I've news to share, and I'd rather share it with you than anyone else on this road." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've orders to carry and no time to stop, so say it fast or say it to someone else." },
+    { id = "g_default", text = "Make it fast, friend. I've orders to carry, and the elves shoot at anything that stands still." },
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You, friend! I'll tell you the news as I run. Quick, keep up!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Make it fast. I've orders to carry." },
+  },
   start = "hello",
   nodes = {
     xlong = {
@@ -1912,9 +1920,13 @@ P:NPC {
     first = "A Warsong scout crouches in the shade of a great tree, a hand on his bow, his eyes never leaving the shadows between the trunks.",
     third = "{name} spoke with a Warsong scout in Ashenvale.",
   },
-  greetings = { { id = "g_default", text = "Quiet. The forest has ears, and most of them are pointed." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Good to see you back; stay close, and quiet, and we'll watch the shadows together." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet. You came back, and you came loud, so keep still or keep walking." },
+    { id = "g_default", text = "Quiet. The forest has ears, and most of them are pointed." },
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You. Good. Quiet now, but stay close. The forest is safer with you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Quiet. The forest has ears. So do I." },
+  },
   start = "hello",
   nodes = {
     xbecame = {
@@ -2052,9 +2064,13 @@ P:NPC {
     first = "A night elf Sentinel stands on the bridge to Astranaar, glaive at rest, her silver eyes measuring you against every stranger who has come before.",
     third = "{name} spoke with a Sentinel guarding Astranaar.",
   },
-  greetings = { { id = "g_default", text = "Elune's light upon you, traveller. You stand in Astranaar; keep your weapons sheathed." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune's light upon you, friend. Astranaar remembers those who've helped it, and you are welcome on this bridge." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to Astranaar. Keep your weapons sheathed and your business brief; I'll be watching you cross." },
+    { id = "g_default", text = "Elune's light upon you, traveller. You stand in Astranaar; keep your weapons sheathed." },
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Elune's light upon you, friend of Astranaar. Walk freely." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You stand in Astranaar. Keep your weapons sheathed. I am watching." },
+  },
   start = "hello",
   nodes = {
     xtown = {

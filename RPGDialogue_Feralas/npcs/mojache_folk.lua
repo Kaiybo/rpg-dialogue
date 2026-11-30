@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you still fight like an orc should. Good; I like a grunt who brings me horns." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Speak fast, and if you have no horns for me, don't speak at all." },
     { id = "g_hello", text = "Speak up, and speak fast. I have horns to count." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Grim Discovery") }, text = "Bring me twenty Grimtotem horns, and don't bring me calves' nubs. I'll know." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Grim Discovery") }, text = "Belgrom has your horns, and the Grimtotem have fewer heads. A good trade." },
@@ -219,6 +221,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back! Mind the scrolls, and sit, because I've a great deal more to tell you about Eldre'Thalas." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm rather in the middle of something, I'm afraid, so please don't knock over any of the piles." },
     { id = "g_hello", text = "Ah, a visitor! Mind the scrolls; that pile is Quel'Thalas, and that one is the Burning Steppes." },
     { id = "g_active", when = { questActive = TODO_QUEST("Elven Legends") }, text = "Any sign of Telmius in the halls? Even a footprint would do." },
     { id = "g_done", when = { questDone = TODO_QUEST("Elven Legends") }, text = "So the trail ends in Eldre'Thalas. I have been writing for days, and I may never stop." },

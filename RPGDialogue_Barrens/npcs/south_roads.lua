@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! I'd know your step anywhere, friend, after you walked me out of that cell. Every night I give thanks I'm not still rotting in Northwatch." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice down, whoever you are. I've had enough trouble from strangers since Northwatch, and I'm in no hurry to trust another one." },
     { id = "g_hush", text = "Quietly, please, because the guards come round every few minutes." },
     { id = "g_escort", when = { questActive = TODO_QUEST("Free From the Hold") }, text = "Lead on, and quickly, before they notice the empty cell. Ratchet is north up the coast, and I'll follow as close as your shadow." },
   },
@@ -152,6 +154,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned to my fire, and I find I don't mind it. Sit on that side, as before, and tell me what you've learned out on the plain." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've kept no fire for you, so take your business to the point and then leave me to my solitude." },
     { id = "g_fire", text = "Sit on that side of the fire, if you would, because this side is spoken for." },
     { id = "g_orb", when = { questActive = TODO_QUEST("The Orb of Soran'ruk") }, text = "You've come back. Show me what you've found, and we'll see how close the orb is to being whole." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "You came at night, which is when the circle is busiest, so walk carefully and say nothing to it." },

@@ -641,6 +641,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my sweetie, back again! Pull up a stool and let me fix you something, because you look starved, you do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you, sweetie. I'll feed you, because I feed everyone, but don't think I've forgotten our last talk." },
     { id = "g_hu_human", when = { race = "Human" }, priority = 5,
       text = "Hello, sweetie! You're a human, so I'll go easy on the pepper, but don't you dare leave half your plate like the last one did." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "sprinkle_human_soft" }, priority = 10,
@@ -974,6 +976,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, pal, and just in time! The pressure's holdin' steady, which I'm half convinced is your doing." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Take a number, pal, and if your business ain't Water Company business, take it elsewhere." },
     { id = "g_water", text = "Water Company business only, please, pal. If you're here about the pressure, take a number, and the numbers cost a copper now, Cartel's orders." },
     { id = "g_away", when = { away = 14 }, text = "Oh, it's you, back after {away}. The pressure dropped twice while you were gone, and each drop cost me a day's profit, so if you've come to complain about the water, you're late, and you'll have to take a number." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word reached the office that you helped the town while I had my head in a pipe, and I appreciate it, pal. Gadgetzan runs on water and favors, and both are in short supply and very expensive." },
@@ -1215,6 +1219,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, pal! I've got three new circles on the map and you're the first one I'd trust to check 'em." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Hands off the maps, pal, because they cost the Company a fortune and I don't trust you near them." },
     { id = "g_maps", text = "Careful with the maps, pal, because they cost the Company a fortune and every one of those circles is a place we used to have water." },
   },
 
@@ -1430,6 +1436,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best customer! Your vials are corked and waiting, pal, and I've had the rat keep an eye on them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy something or move along, pal, because I've reagents spoiling in this heat." },
 
     { id = "g_rep1", when = { rep = { faction = "Gadgetzan", min = "Honored" } }, text = "A respected face in Gadgetzan! Respect means fewer questions about what you want with my reagents." },
     { id = "g_shop", text = "Vials, phials, the good flasks, whatever you're after, pal, priced fair and corked tight. Don't mind the rat; that's Rose, and she's my assistant, unpaid." },
@@ -1664,6 +1672,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and with that look, I'd bet you've brought somethin' worth my while. Come in, pal, come in." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Whatever ya want, pal, the answer's probably no, and the price for a yes just went up." },
     { id = "g_shifty", text = "What do I do? A bit of this and a bit of that, pal, all of it profitable, and you can't have any." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away} and come back again, and I'd bet you didn't bring me anything worth buying, so prove me wrong if you can, chum." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is you pulled one over on somebody in town, and I'll admit I'm impressed, though I'm counting my coins while we talk, because professional courtesy only goes so far." },
@@ -2297,6 +2307,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank goodness! You're the only one round here who doesn't make me want to hide under a barrel." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. Keep your voice down, would ya? Some of the crooks are still lookin' for me." },
     { id = "o_bb_distrust", when = { opinion = { booty_bay = "distrust" } }, text = "Shh! Somebody said you called Booty Bay a nest of crooks, and some of those crooks are lookin' for me, so don't go mentionin' my name down there, okay?" },
     { id = "g_dock", text = "Who sent you? No, don't tell me, it was MacKinley in Booty Bay, because it's always MacKinley." },
   },
@@ -2516,6 +2528,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's my best customer! Pull up a crate, buddy, and let me show you the finest steel in all of Tanaris." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Hands off the anvil, pal, and off the stock, and off everything else while you're at it." },
     { id = "g_forge", text = "Welcome to the hottest forge in the hottest town in Kalimdor, pal, and don't touch the anvil, or anything else for that matter, because touching's a deposit." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Are you buying or mending, buddy, because I do both now, and you can ask me how, and I'll tell you for free, which is a first." },
   },

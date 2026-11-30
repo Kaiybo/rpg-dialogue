@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, friend, and I'm glad of it. Ashenvale still bites, but less so with you walking its roads." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. Ashenvale is a lush forest, but it bites, and I'll ask you to keep out of my herb beds this time." },
     { id = "g_hello", text = "Ashenvale is a lush forest and a pleasure to walk, friend, so long as you remember it bites." },
     { id = "g_hair", when = { questActive = TODO_QUEST("Bathran's Hair") }, text = "Bathran's Haunt lies north of here, toward Darkshore. The plant hides in the leaf litter, so look closely." },
     { id = "g_cure", when = { questActive = TODO_QUEST("Orendil's Cure") }, text = "Astranaar, friend, and quickly: the road south, then east. The child's father is waiting." },

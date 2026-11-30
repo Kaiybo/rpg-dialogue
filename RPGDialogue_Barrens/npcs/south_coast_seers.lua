@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The tide brought you back to me, {class}, and I'm glad of it. Sit by the water a while; the sea is in a gentle mood tonight." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back along my shore, I see. The water is uneasy around you today, so say what you need and let it settle." },
     { id = "g_hi", text = "Come and sit by the water, {class}. The tide is turning, and it's a good hour for talking." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "I felt you coming along the shore, little one. The water always tells me when a shaman is near." },
     { id = "g_felwood", when = { questActive = TODO_QUEST("Seeking Spiritual Aid") }, text = "You carry water from a moonwell, and it is sick. Greta Mosshoof sent you from Felwood, didn't she? Give it to me gently." },
@@ -161,6 +163,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Quiet, {class}, and come stand by me. The water is calm today, and I'd sooner share it with you than anyone else on this coast." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep still and keep quiet; the beasts in this water can tell a careless hunter from a mile off." },
     { id = "g_hi", text = "Quiet, {class}. Look at the water, there, past the rocks, and tell me what you see." },
     { id = "g_jorn", when = { questActive = TODO_QUEST("Mahren Skyseer") }, text = "My brother sent you, did he? Then you've earned Jorn's respect, and you have mine as well." },
   },

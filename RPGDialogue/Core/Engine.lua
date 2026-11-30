@@ -322,12 +322,13 @@ end
 local SPECIAL = { Persuade = true, Intimidate = true, Deceive = true }
 Engine.SPECIAL = SPECIAL
 
--- Visible choices for a node: { { choice, locked = bool }, ... } (at most MAX_CHOICES)
+-- Visible choices for a node: { { choice, locked = bool }, ... } (a page of at most MAX_CHOICES)
 -- Replies that leave the node rather than open a branch: never hidden as explored.
 local EXITS = { END = true, BUSINESS = true, BACK = true }
 function Engine.IsExit(nextId) return nextId == nil or EXITS[nextId] == true end
 
--- The replies to show for a node, at most Engine.MAX_CHOICES, in the writer's order.
+-- The replies to show for a node, a page of at most Engine.MAX_CHOICES (or opts.max), in
+-- the writer's order. Returns the page's entries and how many pages there are.
 --   opts.visited:  nodes already shown in this conversation. A reply leading to one is
 --                  hidden (asked and answered), unless it leads to a hub (opts.hubs: the
 --                  start node and nodes marked hub = true), to a rotating node (opts.rotating:
@@ -335,9 +336,9 @@ function Engine.IsExit(nextId) return nextId == nil or EXITS[nextId] == true end
 --                  says repeatable = true.
 --   opts.explored: nodes this NPC showed in earlier conversations. Those replies still
 --                  appear, marked explored.
--- When there are too many, explored branches drop first, then branches without
--- conditions (the ones everybody gets); exits and replies that exist because of who
--- the player is are kept.
+-- Paging (replaces dropping): when there are too many, the branches are split into pages
+-- (opts.page, 1-based, wrapping; explored ones go last), one slot is left free for the
+-- caller's "more" row, and the exits (END, BUSINESS, BACK, hubs) are on every page.
 -- Stances (0.33.0): a reply that shifts alignment is a statement the character makes, and
 -- the stances in one node are mutually exclusive. A question never shifts alignment.
 -- Once one stance in a node is taken (opts.stance: its text), the node's other stances are
@@ -391,20 +392,24 @@ function Engine.Choices(node, ctx, env, opts)
       end
     end
   end
-  local function dropLast(test)
-    for i = #out, 1, -1 do
-      if test(out[i]) then table.remove(out, i); return true end
-    end
-    return false
+  local max = opts.max or Engine.MAX_CHOICES
+  if #out <= max then return out, 1 end
+  local branches, exits = {}, {}
+  -- Page order: replies there because of who the player is, then the rest, then explored.
+  for _, e in ipairs(out) do
+    if e.exit then exits[#exits + 1] = e elseif not e.explored and e.choice.when then branches[#branches + 1] = e end
   end
-  while #out > Engine.MAX_CHOICES do
-    if not dropLast(function(e) return e.explored end)
-      and not dropLast(function(e) return not e.exit and not e.choice.when end)
-      and not dropLast(function(e) return not e.exit end) then
-      table.remove(out)
-    end
+  for _, e in ipairs(out) do
+    if not e.exit and not e.explored and not e.choice.when then branches[#branches + 1] = e end
   end
-  return out
+  for _, e in ipairs(out) do if e.explored then branches[#branches + 1] = e end end
+  local per = math.max(1, max - 1 - #exits)
+  local pages = math.max(1, math.ceil(#branches / per))
+  local page = ((opts.page or 1) - 1) % pages + 1
+  local shown = {}
+  for i = (page - 1) * per + 1, math.min(#branches, page * per) do shown[#shown + 1] = branches[i] end
+  for _, e in ipairs(exits) do shown[#shown + 1] = e end
+  return shown, pages
 end
 
 -- Coming back to a node already shown in this conversation (a reply with next = "BACK"):

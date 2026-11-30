@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, {class}. The spirits of the kodo rest easier when you are near, and so, I admit, do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You walk here again. The spirits are listening, and so am I, so mind what you say on this ground." },
     { id = "g_default", text = "Walk softly, {class}. The kodo come here to die, and their spirits are listening." },
     { id = "g_magram", when = { questActive = TODO_QUEST("Magram Alliance") }, text = "You've chosen the Magram, then. Every Gelkis you cut down is a word in the Magram's ear, and they are listening." },
     { id = "g_gelkis", when = { questActive = TODO_QUEST("Gelkis Alliance") }, text = "You walk with the Gelkis now. The Magram will learn to fear your name, and the Gelkis will learn to trust it." },

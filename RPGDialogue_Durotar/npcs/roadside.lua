@@ -14,6 +14,8 @@ P:NPC {
     third = "{name} met Misha Tor'kren, a widowed orc keeping a lonely hut in northern Durotar.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to the old hut. Sit by me, young one, and I'll even make the goat behave for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say what brings you and say it plainly, young one, because I've no patience left for anything else." },
     { id = "g_hut", text = "Few walk this far north, and fewer stop at my door. Say what brings you, young one, and say it plainly." },
     { id = "g_back", when = { metBefore = true }, text = "You came back to this old hut, then. Sit, if you can stand the smell of goat." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I know what you are, and I know the smell of it. The Shadow Council's warlocks made monsters of our clans once, so don't expect me to smile." },
@@ -242,6 +244,8 @@ P:NPC {
     third = "{name} met Margoz, an orc keeping watch over Skull Rock from a hut in the hills.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm glad of it. Lean in, keep your voice down, and tell me how many cultists you've sent to their ancestors." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down, and say what you want, because I've nothing to spare you today." },
     { id = "g_watch", text = "Keep your voice down, because the rock has ears. What do you want?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? The cultists haven't gone anywhere, if that's what you're wondering." },
   },

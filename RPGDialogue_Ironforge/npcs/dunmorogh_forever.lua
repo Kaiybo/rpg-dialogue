@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a friend o' Gozwin's, an' o' mine too! Come in by the fire, for ye're always welcome in this wee hall." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the draught an' keep yer voice low, for I've a patient here, an' I'll no' have him disturbed." },
     { id = "g_default", text = "Mind the draught, an' shut the door behind ye if ye've come in. I've a patient here." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Gozwin's colour's better today, an' he asked after ye, near enough." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Grund and Gozwin") }, text = "Any luck fetchin' what Gozwin needs? The lad's not gettin' warmer on wishes alone." },
@@ -196,6 +198,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm warm all the way through now, and I owe half of that to you, and the other half to Grund's fire." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello. I'm still thawing, and I'd rather not talk about it, so please do shut the door on your way out." },
     { id = "g_default", text = "Oh! Hello. Sorry, I'm still a bit, well, thawing." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Grund said you would, and Grund's never wrong about people." },
     { id = "g_after", when = { questDone = TODO_QUEST("Grund and Gozwin") }, text = "I can feel all ten toes again, and I owe a few of them to you!" },
@@ -381,6 +385,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on my hill, friend, an' welcome! The wind told me ye'd come, an' for once I'm glad it wasnae gossipin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, it's you. The fire's small an' honest, an' I'll share it, but dinnae expect me tae be glad o' yer company today." },
     { id = "g_default", text = "Greetings tae ye, friend. Pull up a rock; the fire's small but it's honest." },
     { id = "g_back", when = { metBefore = true }, text = "Back on my hill! The wind said ye'd be climbin' up, but the wind's a gossip." },
     { id = "g_visitor", when = { questActive = TODO_QUEST("A Visitor to Dun Morogh") }, text = "Ah, did Steelgrill send ye tae see who was burnin' a fire up here? Well, it's me, an' I'm friendly." },

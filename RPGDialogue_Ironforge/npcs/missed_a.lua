@@ -497,6 +497,8 @@ P:NPC {
     third = "{name} met Barrus, who promotes the Stranglethorn Fishing Extravaganza in Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my fellow angler! Tell me ye've been practisin' yer cast, for Stranglethorn's waters are full o' tastyfish just waitin' for a sure hand." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are ye? Take a flier if ye must, but dinnae stand there blockin' the folk who actually mean tae fish." },
     { id = "g_default", text = "Hold there, {class}! Have ye heard about the Fishin' Extravaganza down in Stranglethorn, or must I tell ye the whole glorious thing?" },
     { id = "g_back", when = { metBefore = true }, text = "Ye came back, so ye must be thinkin' about it. Good, for the tastyfish will nae wait for the timid." },
   },
@@ -1256,11 +1258,11 @@ P:NPC {
     },
     xm_orcs = {
       lines = {
-        { id = "xmo_default", text = "Most days. They're penned up in camps now, and some say they ought to be let go, that the fight's gone out of them. Maybe, but I remember the bridge." },
+        { id = "xmo_default", text = "Most days. The camps were broken years back, and that young warchief of theirs has carried them off across the sea to Kalimdor, and some say the fight's gone out of them. Maybe, but I remember the bridge." },
       },
       choices = {
-        { text = "Keep them penned. The Alliance can't take the risk.", next = "BACK", reply = "Aye, that's my thinkin', and I'll nae apologise for it.", fx = { align = { light = -1 } } },
-        { text = "Even orcs can change. The camps can't last forever.", next = "BACK", reply = "Ye've a kinder heart than mine, {class}. I hope ye're right, I truly do.", fx = { align = { light = 1 } } },
+        { text = "Never trust them. The Alliance should keep its guard up.", next = "BACK", reply = "Aye, that's my thinkin', and I'll nae apologise for it.", fx = { align = { light = -1 } } },
+        { text = "Even orcs can change. Let them keep their peace.", next = "BACK", reply = "Ye've a kinder heart than mine, {class}. I hope ye're right, I truly do.", fx = { align = { light = 1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },

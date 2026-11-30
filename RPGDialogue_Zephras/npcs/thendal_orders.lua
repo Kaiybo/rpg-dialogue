@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Winds guide you, friend, and welcome back. Come closer; I can read you well enough now, and I like what I see." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Winds guide you, I suppose. Stand where I can see you, and say what you came to say." },
     { id = "g_winds", text = "Winds guide you. Come closer; I can't read you from over there." },
     { id = "g_ho", when = { race = "Skyborne", faction = "Alliance" }, text = "Ah, the High Order's youngest. Say what you've come to say." },
     { id = "g_ws", when = { race = "Skyborne", faction = "Horde" }, text = "Winds guide you, {g:brother|sister} of the order. What do you need of me?" },
@@ -252,6 +254,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back! The High Order has noted your progress, and I must say I'm rather pleased with it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again. Mind the books, and say what you want, because I have reading to do." },
     { id = "g_default", text = "Greetings. Mind the books; they're older than you are." },
     { id = "g_ho", when = { race = "Skyborne", faction = "Alliance" }, text = "Well met, fellow initiate. The High Order has been watching your progress." },
     { id = "g_ws", when = { race = "Skyborne", faction = "Horde" }, text = "Ah. A Windshaper, in my corner of the grove. Greetings, I suppose." },
@@ -486,6 +490,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are. I heard you on the stair and was glad of it, which doesn't happen often." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I heard you coming two steps off, which tells me you've not been practising." },
     { id = "g_default", text = "You'd be surprised how many people walk straight past me. You didn't, which is a start." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "There you are. I heard you on the third step, which is two steps later than most." },
     { id = "g_ho", when = { race = "Skyborne", faction = "Alliance" }, text = "High Order robes in my corner? Mind the hem; shadows snag on bright cloth." },
@@ -645,6 +651,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite visitor returns! Come in, and you may even lean on the third shelf, just this once." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day. Mind the stack by your foot, and please don't touch anything; you've disturbed my order before." },
     { id = "g_default", text = "Good day. Mind the stack by your foot; it is in an order, even if it doesn't look like one." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Ah, my student. Come in, and please don't lean on the third shelf." },
     { id = "g_ws", when = { race = "Skyborne", faction = "Horde" }, text = "A Windshaper among my books? Come in, then; a book has never yet asked its reader which order they belong to." },
@@ -810,6 +818,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back to me, friend. Sit among the roots and tell me what the forest said to you today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Mind the roots as you come in, and mind your words while you're here." },
     { id = "g_default", text = "Well met, friend. Mind the roots as you come in; they were here long before the floor was." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Ah, you've come back to me. Sit, and tell me what the forest said to you today." },
     { id = "g_outsider", when = { ["not"] = { race = "Skyborne" } }, text = "A guest from below the clouds, here among the roots. Be welcome, and be easy." },

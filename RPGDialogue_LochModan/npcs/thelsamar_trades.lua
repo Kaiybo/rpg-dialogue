@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, my best student! Come in, come in, an' tell me what seam ye've found, for I'm always glad tae hear it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Brock's School o' Mining's open tae all, but I'll thank ye tae listen this time, an' no' just nod." },
     { id = "g_default", text = "I'm Brock Stoneseeker, o' Brock's School o' Mining an' Surveying, an' aye, the name on the sign is mine. Come in, an' wipe yer boots, for the students have only just swept." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Either ye've found a seam ye cannae make sense of, or ye've come tae tell me about one. Both are welcome." },
     { id = "g_away", when = { away = 14 }, text = "There ye are, after {away} away! I'd half decided ye'd fallen down a shaft somewhere, an' I was writin' ye intae my safety lecture." },

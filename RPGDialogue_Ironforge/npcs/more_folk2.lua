@@ -19,6 +19,8 @@ P:NPC {
     third = "{name} met Beldin Steelgrill, the siege engine technician who runs Steelgrill's Depot outside Kharanos.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! I've a crate o' tools that needs fetchin' an' nobody I'd trust with it but you. Come in an' mind the gears." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the gear train, an' dinnae touch my tools, for they're worn thin enough wi'out yer help." },
     { id = "g_hi", text = "Mind yer feet, there's a gear train on the ground there an' it cost more than yer boots. What can I do for ye?" },
     { id = "g_back", when = { metBefore = true }, text = "Back at the Depot, are ye? Good, for I've always somethin' that needs carryin' or fetchin'." },
     { id = "g_tools", when = { questActive = TODO_QUEST("Tools for Steelgrill") }, text = "Is that Tharek's crate under yer arm? Bless the man, I've been tightenin' bolts wi' my teeth since Tuesday." },
@@ -164,6 +166,8 @@ P:NPC {
     third = "{name} met Tharek Blackstone, an overworked toolsmith in Kharanos who makes most of Steelgrill's Depot's tools.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back, an' a sight for sore eyes ye are! Sit a minute, for my legs are done an' I'd rather talk tae you than Steelgrill's crates." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If Steelgrill sent ye, the tools are nae ready, an' if he didnae, I'm still workin', so be quick." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Aye, I'm still at it, an' the lamp's burnin' Beldin's coin. What d'ye need at this hour?" },
     { id = "g_hi", text = "If ye're from Steelgrill, tell him I'm workin' as fast as I can, an' if ye're no', I'm still workin' as fast as I can." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Good, I've another crate for the Depot an' my legs are done for the day." },
@@ -1298,6 +1302,8 @@ P:NPC {
     third = "{name} met Lomac Gearstrip, a suspicious gnome chemist in Tinker Town who makes the explosive NG-5.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still in one piece! Come in, then, a step closer than usual, because you're the one person I almost trust round my bench." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stop right there. You've been here before, and I've counted every jar since, so keep your hands where I can see them." },
     { id = "g_gnome", when = { race = "Gnome" }, text = "A gnome. Fine, you can come two steps closer than the others, but no further, and touch nothing." },
     { id = "g_hi", text = "Stop right there, and don't lean on that bench! Who sent you, and what did they tell you I had?" },
     { id = "g_back", when = { metBefore = true }, text = "You again, and still in one piece, which is more than I'd have wagered. What is it this time?" },
@@ -1451,6 +1457,8 @@ P:NPC {
     third = "{name} met Hands Springsprocket, a gnome supplier waiting at Coldridge Pass for someone to carry his crate to Kharanos.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank goodness, it's you! You're the only one who's ever braved that pass for me, and my toes are very grateful too." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm still stuck here with a crate and numb toes, so unless you're helping, I'd rather keep stamping in peace." },
     { id = "g_hi", text = "Hey! You look like a hearty sort. You wouldn't be planning on braving the pass, would you?" },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again! Still no mountaineer escort, in case you were wondering, and my toes have gone quite numb." },
     { id = "g_active", when = { questActive = TODO_QUEST("Supplies to Tannok") }, text = "You've still got the crate? Tannok Frosthammer, at the inn in Kharanos, and do keep it the right way up." },
@@ -1597,6 +1605,8 @@ P:NPC {
     third = "{name} met Tannok Frosthammer, the innkeeper's assistant in Kharanos, who worries about the trogg-held pass to Anvilmar.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend, welcome back! Yer seat by the fire's been waitin', an' so has a flagon wi' yer name on it, near enough." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's a bed upstairs if ye pay for it, an' the fire's for everyone, so take yer share an' leave the rest." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "It's late tae be out in the snow. Come in, there's a bed upstairs an' the fire's banked for the night." },
     { id = "g_hi", text = "Hello there! Come in, take a seat by the fire an' warm yerself wi' a flagon o' ale." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, an' welcome. Yer seat's still warm, near enough." },
@@ -1743,6 +1753,8 @@ P:NPC {
     third = "{name} met Mountaineer Barleybrew at the South Gate Outpost, who wants his brother's Shimmer Stout carried to a friend in Loch Modan.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Halt, wh... ach, it's you! Come intae the lantern light, friend, for a friendly face makes the cold watch a good deal shorter." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt. Ach, it's only you. State yer business an' keep walkin', for I've a gate tae watch an' nae time for chatter." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Who goes? Step intae the lantern light. Ach, a traveller. It's a cold night for the tunnel, friend." },
     { id = "g_hi", text = "Halt! Ach, ye're no trogg, so come ahead, then, an' tell me if ye're bound for Loch Modan." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Good, for it's a dull watch an' I've a thirst for talk." },
@@ -3257,7 +3269,7 @@ P:NPC {
 ---------------------------------------------------------------------------
 P:NPC {
   key = "mf_bimble", id = TODO_NPC("Bimble Longberry"), name = "Bimble Longberry", title = "Fruit Vendor",
-  bible = "bibles/more_folk.md", role = "vendor", tier = "service",
+  bible = "bibles/more_folk.md", role = "vendor", tier = "service", race = "Gnome",
   communities = { "ironforge", "gnomeregan" }, temper = { "sunny", "chatty" }, values = { "kind", "practical" },
   notices = { "hunger", "race" },
   impression = {
@@ -3544,7 +3556,7 @@ P:NPC {
 ---------------------------------------------------------------------------
 P:NPC {
   key = "mf_skolmin", id = TODO_NPC("Skolmin Goldfury"), name = "Skolmin Goldfury", title = "Bow Merchant",
-  bible = "bibles/more_folk.md", role = "vendor", tier = "service",
+  bible = "bibles/more_folk.md", role = "vendor", tier = "service", race = "Dwarf",
   communities = { "ironforge" }, temper = { "quiet", "patient" }, values = { "craft", "nature" },
   notices = { "class", "race" },
   impression = {

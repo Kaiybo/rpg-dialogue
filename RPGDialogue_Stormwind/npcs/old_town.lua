@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. Pull up a stool; the regulars will mind themselves, and you're good company in a tavern full of bad." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Sit in the corner and drink quiet, for I've not forgotten what sort you are, and neither have the regulars." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I lost my whole squad at Blackrock Spire to things your sort called up. Sit in the corner, drink, and don't talk to my regulars." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Every soldier in this tavern has a story about warlock fire, and none of them end well. Mind how you walk in here." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've drunk here quiet often enough that the regulars stopped staring. I haven't, but I've stopped reaching for a bottle to throw." },
@@ -330,6 +332,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, it's you! Sit down, friend, sit down, for I've never had a better fight than ours and never will, I'd wager." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't look at my mug, don't touch my mug, and don't think we're friends just because we've scrapped before." },
     { id = "g_mug", text = "What're you looking at? It's my mug, and you can't have it." },
     { id = "g_beaten", when = { questDone = TODO_QUEST("Beat Bartleby") }, text = "Oh, it's you. Fair fight, that was, I'll give you that, but you're still not having it again." },
   },
@@ -1177,6 +1181,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and your hand's nowhere near my purse. That's either good manners or good training, and I'm glad of either." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll keep one hand on my coin and one eye on you, friend, for I've not forgotten your last visit." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "You look like the sort I should keep an eye on my purse around. Good, that means you're learning." },
     { id = "g_other", when = { ["not"] = { class = "ROGUE" } }, text = "I don't think you want anything I teach, friend. Your own trainer's elsewhere." },
   },
@@ -1457,6 +1463,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come in, friend, and speak freely, for I've grown to trust you, and that's no small thing in Old Town." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak softly, friend. The wrong word in these rooms has cost men their throats, and I'm still deciding about yours." },
     { id = "g_quiet", text = "Speak softly in here, friend. The wrong word in these rooms has cost men their throats." },
   },
 

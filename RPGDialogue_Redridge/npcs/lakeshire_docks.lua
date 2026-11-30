@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, friend, and speak freely, for Lucius speaks well of you, and so now do I. Have you news of the horns?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand where I can see you, and speak low. I have not yet decided what you are, and the water carries more than voices." },
     { id = "g_default", text = "Stand where I can see you, and speak low. Lakeshire carries voices across the water." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Horns of Nez'ra") }, metBefore = true }, text = "You return. Either you have news of the horns, or you've grown curious, and curiosity is a fine quality in our trade." },
     { id = "g_horns", when = { questActive = TODO_QUEST("Horns of Nez'ra") }, text = "Every Blackrock orc you cross, {name}. One of them carries the horns, and they don't know what they have." },
@@ -197,6 +199,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hi! I'm still wearing it, see? I'm never ever taking it off, and I tell everybody you found it for me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hi. Shawn says you're a hero, but I don't think you are, so I'm going to go play over there instead." },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Hilary's Necklace") } }, text = "I think my necklace fell in the lake. My daddy got it for me, and he's gonna be mad now." },
     { id = "g_back", when = { metBefore = true }, text = "Hi again! Did you see any monsters in the lake? Shawn says there's lots." },
     { id = "g_done", when = { questDone = TODO_QUEST("Hilary's Necklace") }, text = "I'm wearing it, see? I'm never taking it off again, not even for baths, which Mama says is not allowed." },

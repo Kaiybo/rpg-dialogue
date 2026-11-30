@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Citizen, the court recognises you with pleasure. You may approach, and the Magistrate has asked me to note your good conduct." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Citizen, the court notes your return. You may state your matter briefly, and the court will be watching your conduct closely." },
     { id = "g_op_dragons", when = { gossip = { topic = "black_dragonflight", stance = "fight" } }, text = "The Magistrate's been in a fine temper since you told him the black dragons were real. He's writing his forty-somethingth letter, and he's humming." },
     { id = "g_court", text = "The Court of Lakeshire is in session whenever the Magistrate is at his desk, which is always, so state your matter." },
     { id = "g_back", when = { metBefore = true }, text = "Citizen, the court recognises you. You may approach." },
@@ -232,6 +234,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still walking, and welcome back! I swear there are fewer gnolls on the road every time you come through, and I'm grateful." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep to the bridge and keep to the road, and keep your opinions to yourself, if you don't mind." },
     { id = "g_bridge", text = "Keep to the bridge and keep to the road, because what's south of here bites." },
     { id = "g_back", when = { metBefore = true }, text = "Still walking? Good. I think there are fewer gnolls on the road this week, or I hope so." },
   },
@@ -449,6 +453,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and the road's quieter for it. Come on through, friend; you're one of the few I don't need to watch." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hold up. I know your face, and I'll still ask where you're headed, because I've not decided what to make of you." },
     { id = "g_road", text = "Hold up, where are you headed? The road's watched, but not as well as I'd like." },
     { id = "g_back", when = { metBefore = true }, text = "The road's been quiet. Too quiet, or just quiet; you can never tell out here." },
   },
@@ -664,6 +670,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, love! Sit anywhere you like, even the wobbly table if you want, for I'll always find a seat for my favourite." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Sit anywhere, then, though I'd try that wobbly table if I were you. I'll be round when I can, which may be a while." },
     { id = "g_inn", text = "Sit anywhere, love, I'll be right round. Anywhere but that table, mind, because it wobbles." },
     { id = "g_back", when = { metBefore = true }, text = "There you are, and I bet it's the same as last time. I remember, love; I always remember." },
   },
@@ -934,6 +942,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, dear! Step round the beds and come and see, for the tulips have opened, all of them, and I wanted you to know." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Step round the beds, if you please, and mind where your boots go, for I've only just replanted what you trampled." },
     { id = "g_op_gnolls_driven", when = { ["not"] = { questDone = TODO_QUEST("An Unwelcome Guest") }, gossip = { topic = "redridge_gnolls", stance = "driven" } }, text = "Verner tells me you think the gnolls were driven down off the mountains, same as I do. Well, Bellygrub's still eating my garden, but I'm glad somebody listens to an old woman." },
     { id = "g_garden", text = "Step round the beds, dear, they're only just coming up. Lovely weather for it, if it holds." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! The tulips have opened, well, two of them have, and two's a start." },
@@ -1167,6 +1177,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Sit down, sit down, for there's goulash on, and the guards have been singing your praises over every bowl of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "If you're here to eat, sit, and if you're here to complain, Gretchen will see to you, and you won't enjoy it." },
     { id = "g_pots", text = "If you're here to eat, sit; if you're here to help, wash your hands. If you're here to complain, Gretchen will see you out." },
     { id = "g_back", when = { metBefore = true }, text = "The goulash brought you back, or you've nowhere else to go. Either way, sit down." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and you look like you've lived on hardtack the whole time. Sit down and eat before you fall over in my kitchen." },

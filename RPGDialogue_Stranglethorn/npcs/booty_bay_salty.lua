@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite trouble, back again! Sit down, friend; I'll pour you a drink, and I'll even tell you the truth for once." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Sit if you must, but I've a sharp tongue tonight and I don't intend to blunt it for your sake." },
     { id = "g_flirt", when = { flirt = true, chance = 0.4 }, text = "Well, look who washed in on the tide, and looking far better than most of what the tide brings. Sit down before somebody uglier takes the stool." },
     { id = "g_flirt_warm", when = { flirt = true, npcFlagBefore = "flirt_warm" }, text = "There's my favourite trouble! I told Deeg you'd be back, and he bet me a pinch of snuff you'd lost your nerve." },
     { id = "g_flirt_cool", when = { flirt = true, npcFlagBefore = "flirt_declined", chance = 0.5 }, text = "Pull up a stool, friend. I'll mind my tongue tonight, which you should know is a great sacrifice for a pirate." },
@@ -401,6 +403,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Sit yerself down, friend, an' I'll pour ye a pinch of the good stuff, if the Bloodsail have left me any." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aye, you again. Speak up, an' then leave me be, because I've crates tae count an' no time for idle chatter." },
     { id = "g_bar", when = { ["not"] = { questDone = TODO_QUEST("Up to Snuff") } }, text = "Aye, what is it? Speak up, friend, because my ears are full of sea salt and my nose is empty, and both have me in a temper." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Sit yerself down, and don't lean on that crate, because it's the last one I've got." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were ye? The Bloodsail took two more crates while ye were off, so ye picked a fine time to come home." },
@@ -596,6 +600,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I know that step, and it's a welcome one! Come sit by the window, friend, and tell me what you've seen, since I can't." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know that step, and I've not missed it. Say what you want, and mind ye don't trip on anything on the way out." },
     { id = "g_window", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") } }, text = "Who's that? Don't tell me, let me guess from yer boots, because I'm getting better at it, though I'd rather not have to." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, metBefore = true }, text = "I know that step! Ye've been here before, and ye've a heavy left heel, so come sit by the window and tell me what ye see." },
     { id = "g_away", when = { away = 14 }, text = "That step's been gone {away}, by my count, and I count everything now that I can't watch it. Welcome back, whoever ye are." },
@@ -981,6 +987,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer! Come in, sweetheart, I've got new stock and I've been savin' the good prices for you, mostly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Look, pal, browsing's free, but my patience isn't, so either buy somethin' or let the paying folk through." },
     { id = "g_shop", text = "Hey, hey, a customer! Come on in, pal, everything's for sale and most of it's even legal." },
     { id = "g_back", when = { metBefore = true }, text = "Repeat business! That's what I like to see, sweetheart, so come on over and let's talk numbers." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, pal, and I've got new stock, new prices and a new sign, though the old sign was better and cost less." },

@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and the wells are still clean. I've stopped counting your steps, friend, and I'm glad of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay away from my wells, and say what you need from a distance; I'll not have them fouled any further." },
     { id = "g_prejlock1", when = { class = "WARLOCK", prejudiced = true }, text = "You'll stay well clear of the moonwells, demon-caller. One of them is fouled already, and I'll not have you near the others." },
     { id = "g_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've walked past my wells many times now and the water stayed clean. I'll stop counting your steps, though I'll keep counting the wells." },
     { id = "g_prej", when = { race = { "Human", "Dwarf", "Gnome" }, prejudiced = true }, text = "You've come a long way from your own lands to walk under Teldrassil. I'll ask you to keep to the paths, outsider, and to remember that this tree was planted for the kaldorei." },
@@ -298,6 +300,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, friend, and the forest is better for your help. Sit a while, and let us speak of gentler things." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. Speak plainly and quickly, as I asked before; I've no patience for anything else today." },
     { id = "g_druid", text = "Speak plainly, friend. The forest has troubles enough, and I've no patience for riddles today." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the Gnarlpine have not grown any gentler. Speak plainly, then, because I've no time for anything else." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since I first sent you among the Gnarlpine, and it shows. I hope the forest taught you that strength isn't the same as cruelty." },
@@ -539,6 +543,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you back on the path, friend. The groves need willing hands, and yours have proved the most willing of all." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. There's work for willing hands here, though I'll want to see that yours are willing before I share it." },
     { id = "g_groves", text = "Good to see the young taking a hand in guarding the groves. Come, I've work for willing hands." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the groves have missed your willing hands. Good to see you back on the path." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since you first took work from me, young one, and the Gnarlpine have noticed it before I did. I'm proud, if you'll allow an old elf to say so." },
@@ -792,6 +798,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and the young Sentinels speak well of you now. I'll admit I'm glad of that, more than I expected." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. The Sentinels are watching you, as I promised they would, so speak and then go." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I've made my decision about people who smell of sulphur, and you won't like it. You'll be watched from the moment you leave this tree." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Sentinels here are young, and I'll not have them learn what a demon looks like from you. Speak, and then go." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "My reports say you've done honest work around Dolanaar, so I've written you down as tolerated. That is further than most of your kind get." },
@@ -1259,6 +1267,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! The fire's small, but there's room for two, and I'd rather share it with you than with anyone else on this road." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. You can sit by the fire if you like, but I'm not in the mood for talk tonight." },
     { id = "g_fire", text = "Come and sit down. The fire's small, but it's honest, and there's room for one more." },
   },
 

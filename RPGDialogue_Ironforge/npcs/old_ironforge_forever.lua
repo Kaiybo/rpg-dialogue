@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, it's you. I've a ledger full o' problems an' you're the one visitor who tends tae solve them instead o' addin' tae them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If ye've a ghost story for me, save it, for I've had my fill o' frightened keepers this week." },
     { id = "g_default", text = "If ye've come tae gawp at the old stair, gawp quickly, for I've ledgers tae finish." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good; at least you came up the stair, while my keepers wait for the stair to come to them." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Restless Dead") }, text = "I don't have time for ghouls and ghosts, so I'm hopin' you've made some for me. Well?" },
@@ -253,6 +255,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite adventurer, back again! The cataloguing goes ever so much better when you're about, and I mean that sincerely, mostly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm busy appraising, er, cataloguing, so please keep your very capable-looking hands well away from the heirlooms." },
     { id = "g_default", text = "You there, adventurer! Yes, you, with the very capable-looking hands." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite adventurer! Well, my favourite this week, which is no small thing." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Important Heirlooms") }, text = "Any heirlooms yet? Shiny ones? Er, I mean, culturally significant ones?" },
@@ -454,6 +458,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*The attendant's pale face softens when she sees you, and she dips into a slow, careful curtsy, as she once did for her Thane.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*The attendant looks through you as if you were only another draught in the hall, and turns back to her long vigil.*" },
     { id = "g_default", text = "*A pale dwarf woman in a servant's apron turns toward you, slow as smoke, and her eyes take a long while to find you.*" },
     { id = "g_done", when = { questDone = TODO_QUEST("An Ancient Grudge") }, text = "*The attendant is fainter than before, almost gone, and for the first time she seems to be smiling.*" },
   },

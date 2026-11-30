@@ -514,6 +514,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I've a dozen questions saved up just for you! Sit, please, and mind the carvings." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Forgive me if I don't stop my work; the carvings won't read themselves, and you've interrupted before." },
     { id = "g_study", text = "Ah, a visitor. Forgive the mess; I've been staring at centaur carvings since An'she rose." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned! I hoped you might, because I've had questions piling up." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and my questions have been piling up the entire time! Sit down, please, I've a dozen carvings to ask you about." },
@@ -759,6 +761,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, wonderful, I've been dying to tell you about the egg, and you're the only one who listens." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. I suppose you haven't seen an egg either, have you? No, of course not." },
     { id = "g_egg", text = "You haven't seen an egg, have you, a very large one? No? Ah, well, it was worth asking." },
     { id = "g_back", when = { metBefore = true }, text = "There you are! I've been waiting to tell somebody, anybody, really." },
     { id = "g_away", when = { away = 14 }, text = "There you are after {away}! I've been waiting to tell somebody about the egg, anybody really, and you'll do nicely." },
@@ -1000,6 +1004,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. I'm not much for company, but I'll admit it's good to see a face I don't mind." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The stew's still kodo and grit, and I'm still not in the mood to talk, so what do you want?" },
     { id = "g_inn", text = "Sit if you like, but don't expect me to be good company; the Earth Mother hasn't given me much to be good company about." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Have you come with news, or just for the stew? It's kodo and grit today, and the grit's free." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and nothing has changed here, which is about what I expected. Sit if you like." },

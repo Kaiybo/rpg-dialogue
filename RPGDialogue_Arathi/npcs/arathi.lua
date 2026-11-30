@@ -1075,6 +1075,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend come back! Sit, sit, mon, Zengu always be glad to see a hunter with patience, and you be one of de best." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Zengu be patient, like a good hunter, but Zengu's patience be gettin' thin with you." },
     { id = "g_hunt", text = "Sit, sit. Zengu be patient, mon, like a good hunter always be." },
   },
 

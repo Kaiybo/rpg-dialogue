@@ -436,6 +436,8 @@ P:NPC {
     third = "{name} paid respects to Elder Skygleam of the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back. The stars are bright tonight, and I am glad to share them with you once more." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back to the old stones. The ancestors watch you closely tonight, and I'd ask you to honor them properly." },
     { id = "g_default", text = "Ishnu-alah. You have travelled far to find an old elf among old stones, and I thank you for it." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has come round again, and the ancestors gather near the ruins tonight. I am glad you came to honor them." },
     { id = "g_back", when = { metBefore = true }, text = "The stars bring you back to me. Come, look up with me a while." },
@@ -590,6 +592,8 @@ P:NPC {
     third = "{name} met Xiggs Fuselighter, a dwarven pilot of Ironforge who flies into Azshara.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend! She's purrin' like a cat today, an' I'd let ye stand closer to the rotor than most, if ye like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the rotor, an' mind yerself. I'll talk if ye need me to, but keep yer hands well off my gyrocopter." },
     { id = "g_default", text = "Mind the rotor, friend! She stops slow, and she's not fussy about what she chops." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? She's still in one piece, and so am I. Mostly." },
   },

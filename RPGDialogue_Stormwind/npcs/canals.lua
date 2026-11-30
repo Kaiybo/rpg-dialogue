@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to the Gallina Winery! For you I'll even let Roberto pour from the good barrel, though he'll count it twice." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the barrels, mind my brother's tickets, and mind that I'll be tallying everything you drink." },
     { id = "g_winery", text = "Welcome to the Gallina Winery. Mind the barrels by the door; Roberto counts them." },
     { id = "g_ticket", when = { questActive = TODO_QUEST("Wine Shop Advert") }, text = "Let me guess: my brother gave you a ticket. Of course he did." },
   },
@@ -230,6 +232,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm glad of it, though don't go telling anyone. Carry a bucket a ways with me, would you, and we'll talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've buckets to carry and no time for idle chatter, so either lend a hand or get out of my path." },
     { id = "g_water", text = "What? Can't you see I've buckets to carry? Speak up, then, and be quick about it." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Well, you're better company than the well, I'll give you that." },
   },
@@ -496,6 +500,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, dear, and welcome back! Mind the pins on the floor, and pull up a stool, for I'm always glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the pins and say what you need, for I've linen to cut and Corbett's lost the bolt again." },
     { id = "g_shop", text = "Come in, dear, and mind the pins on the floor. Corbett, where's that bolt of linen?" },
   },
 
@@ -1274,6 +1280,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and welcome. You're one of the few who reads the manifest before lifting a crate, and I do appreciate it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Anyone can work the harbor, as I've said, but if a crate falls on you, I'll not be weeping." },
     { id = "g_harbor", text = "Anyone can work the harbor, but if a crate falls on you, that's your own affair. Now, what is it?" },
   },
 

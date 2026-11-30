@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You find your way through the thorns once more, and I am glad. Few walk this path twice and live." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The dead are listening, and I have little time, so tell me what you need." },
     { id = "g_default", text = "You have found your way through the thorns, which means you are either very brave or very lost. I hope it's the first, because I have need of brave people." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Extinguishing the Idol") }, text = "When you are ready, tell me, and I'll begin. The ritual takes time, and the dead will not let me have it gladly." },
     { id = "g_done", when = { questDone = TODO_QUEST("Extinguishing the Idol") }, text = "The idol is cold and the brazier is quiet. You did well, and the Barrens will never know how well." },
@@ -181,6 +183,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank the Light! You've rescued me more times than I care to count, and I'm grateful for every one." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please, just cut the ropes quickly; I'm not in the mood for talk down here." },
     { id = "g_default", text = "Oh, thank the Light, a living face! Please tell me you've got a knife for these ropes and not for me." },
   },
 

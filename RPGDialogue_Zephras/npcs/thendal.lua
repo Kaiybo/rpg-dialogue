@@ -22,6 +22,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back to the greatfather tree, and I'm glad of it. The young speak well of you, and so do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Speak plainly, stranger, because I've the young to see to, and I keep my eyes on everyone." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "We came through ten thousand years without your sort of power, and we'll come through ten thousand more. Say your piece and keep away from the young." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I will not have a demon-caller near the children on the day they take their relics. State your business, stranger." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've walked this grove a good while, and not one of the young has come to harm by you. I'm still watching, mind, but I'll stop calling the rangers." },
@@ -329,6 +331,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds said you'd come back, and this time I'm glad they were right. Gale's greetings, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The winds told me you'd return. They didn't tell me why, so I'll ask you plainly." },
     { id = "g_winds", text = "The winds told me someone would come up the path today. They're not always right, but they were this time." },
     { id = "g_guest", when = { ["not"] = { race = "Skyborne" } }, text = "Gale's greetings, traveller. You've come a long way up to stand in our wind." },
     { id = "g_away", when = { away = 14 }, text = "The winds told me you'd been gone {away}, and they were right for once, so I'm curious to see what the time away has made of you." },
@@ -622,6 +626,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Oh, good, I've thought up a whole new way to fall with style, and you're just the one to try it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm busy keeping watch, so if you've come to complain again, do it quickly." },
     { id = "g_hi", text = "Well hello there! You look like someone who needs a bit of fun." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Either you liked the game or you've come to complain, and I'm happy either way." },
   },
@@ -803,6 +809,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Greetings, and welcome back! The pylon's steady, and so's my mood, now that you've come up the path." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Pardon me if I keep my eyes on the pylon; I find it more agreeable company." },
     { id = "g_watch", text = "Greetings, and pardon me for keeping my eyes on the pylon while we talk." },
     { id = "g_again", when = { metBefore = true }, text = "You again. The pylon hasn't moved, I'm pleased to say." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the pylon hasn't moved in all that time, I'm pleased to say, and I mean to keep it that way, so I'll go on watching it while we talk." },

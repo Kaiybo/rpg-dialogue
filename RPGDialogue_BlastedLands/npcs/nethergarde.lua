@@ -1838,6 +1838,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho there, friend! Pull up a crate an' have a sip, an' don't tell the Quartermaster, for ye're the only one I'd share it with." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ho. You again. I'm no' sharin' my mug today, an' I'm no' in the mood for talk, so be quick." },
     { id = "g_op_wildhammer", when = { gossip = { topic = "wildhammer", stance = "admire" } }, text = "Thadius says ye've a soft spot for the Wildhammer. Well, they brew a fair ale, I'll grant ye, for folk who live up trees an' talk tae birds." },
     { id = "g_default", text = "Ho there! Pull up a crate, an' don't tell the Quartermaster what's in my mug." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Good, I was runnin' out o' people tae drink with." },

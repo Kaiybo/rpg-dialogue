@@ -19,6 +19,8 @@ P:NPC {
     third = "{name} met Wenikee Boltbucket, a goblin scout from Ratchet keeping watch on the Venture Company.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank goodness! Get down here behind the rock, pal, you're the only company I've had all week that wasn't a Venture Company foreman." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back, and you're standing up in plain sight like a signpost, so either crouch down or go away before the Venture boys spot us both." },
     { id = "g_default", text = "Keep your voice down, would you? Some of us are trying to be invisible out here." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and still not followed, I hope. Get down behind the rock with me." },
   },
@@ -301,6 +303,8 @@ P:NPC {
     third = "{name} met Taskmaster Fizzule, a Dark Iron overseer at the Venture Co. tower who is not quite what he seems.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Good, I hoped it'd be you who came back. Keep your face blank and talk low; we've work to do under these goblins' noses." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back, and you've drawn the foreman's eye just standing there. Say what you need fast and get clear of the tower." },
     { id = "g_default", text = "Back to work, or move along. The Company doesn't pay me to chat with strangers." },
     { id = "g_back", when = { metBefore = true }, text = "You. Keep your face blank and your voice low, and we can talk." },
   },
@@ -1151,6 +1155,8 @@ P:NPC {
     third = "{name} met Captain Shatterskull of the Warsong, who holds the line at Mor'shan.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and good. I could use a blade like yours on this rampart, {class}; the Sentinels have been testing us again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're here to fight, fight, and if you're here to talk, take it elsewhere; I've a border to keep." },
     { id = "g_default", text = "State your business, and make it quick. The elves don't wait for introductions." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good, I could use another blade." },
   },
@@ -1431,6 +1437,8 @@ P:NPC {
     third = "{name} met Mupsi Shacklefridd, a goblin who mends wounds for coin outside Ratchet.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who's still walking! I'm almost disappointed, kid, you were one of my best repeat customers. What'll it be?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are ya? Fine, sit down and show me the wound, but the coin comes first with you, and I'm countin' it twice." },
     { id = "g_default", text = "Bleeding? Broken? Bitten? Sit down, and keep your coin purse where I can see it." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon? Either you're clumsy or you're brave, and both pay the same." },
   },
@@ -1849,6 +1857,8 @@ P:NPC {
     third = "{name} paid a visit to Elder High Mountain, one of the elders honoured at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there you are, young one! Sit by me again; an old bull's heart grows warm when a friend returns to his door." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned to an old bull's door. Sit if you must, young one, but I'll ask that you honor the old ones properly this time." },
     { id = "g_default", text = "Sit a while, young one. The festival brings many feet to an old bull's door, and I am glad of every one." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has come round, and the mountains I am named for seem closer tonight. Sit, young one, and honor the old ones with me." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and the moon has not even turned yet. Sit, sit." },
@@ -1978,6 +1988,8 @@ P:NPC {
     third = "{name} paid respects to Elder Moonwarden, one of the elders of the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, friend, and Elune's light seems a little brighter for it. Come, stand with an old Kaldorei and watch the moon." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back to the Crossroads. Elune's light falls on all of us alike, but I'll not pretend I'm glad to share it with you." },
     { id = "g_default", text = "Elune watches us tonight, friend, and so I watch her back. Come and stand in her light." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Elune's first moon of the year rises, and the festival with it. You walked a long road to honor an old Kaldorei, and I am grateful." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, the moon brings you back to me. That is a good sign." },
@@ -2106,6 +2118,8 @@ P:NPC {
     third = "{name} visited Elder Windtotem, honoured during the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the wind brought you back to this old grandmother! Sit, little one, and let me hear how the road has treated you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The wind brought you back, and it seems unhappy about it. Well, speak your piece, little one, and then let an old woman rest." },
     { id = "g_default", text = "The wind told me someone was coming, though it did not say who. Welcome, traveller." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Smell that sea wind, little one? It blows Moonglade's festival lights all the way here. Stay, and remember the old ones with me." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and the wind still at your back. Good, good." },

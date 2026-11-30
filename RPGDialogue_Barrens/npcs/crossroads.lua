@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you at the Crossroads again, {class}. The walls hold a little easier when people like you are walking the roads around them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the Crossroads, then. Mind the rules of my town while you're here; I'll be watching to see that you do." },
     { id = "g_home", text = "Make yourself at home at the Crossroads, {class}, and mind your own business while you do. The Horde shares its fire, not its secrets." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the road, I see. The Crossroads is glad of you, so don't let it go to your head." },
     { id = "g_away", when = { away = 14 }, text = "You've been off the roads for {away}, and the Crossroads held without you, as it always does. Still, it's good to see you back." },
@@ -346,6 +348,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again and still in one piece! I knew you were made of tougher stuff than most; the Barrens hasn't bested you yet." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. I'd hoped the Barrens might teach you some manners, but I see it's been too busy to bother." },
     { id = "g_road", text = "You're new here. Good; the Barrens eats the timid, and you don't look timid to me. Now prove it." },
     { id = "g_back", when = { metBefore = true }, text = "You made it back. Most do, the first few times, and then the Barrens gets serious." },
     { id = "g_away", when = { away = 14 }, text = "Well, look who's back after {away}! I had a bet going on whether the Barrens would keep you, and I've just lost it." },
@@ -632,6 +636,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. Few of them do once they learn what I'm asking. Sit, if you want, and watch the horizon with me a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you've no word of Olgra or the pigs who took her, then move aside; I'm watching the road and you're in my way." },
     { id = "g_horizon", text = "Hm? Who are you? Stand aside, I'm watching the horizon, and if they come I want to see them first." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Did you see the pigs out there? Did you see any sign of her?" },
     { id = "g_after", when = { questDone = TODO_QUEST("Lost in Battle") }, text = "She's found, and I know where she lies now. It isn't enough, but it's something." },
@@ -879,6 +885,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, friend, and the land seems a little quieter for it. Sit with me; there's always more to learn about the sickness in the oases." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. Speak plainly, and then let me get back to my work; the Barrens has troubles enough without more of them at my fire." },
     { id = "g_calm", text = "Peace, friend. The land is restless lately, like a herd before a storm, and all the more reason for us not to be." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Druid-kin, good. I need eyes that see the land the way the Earth Mother does, so sit, and I'll tell you what's wrong with it." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the land hasn't healed in that time, I'm sorry to say. Grass is slow to forgive. Sit, and I'll tell you what has changed." },
@@ -1175,6 +1183,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my one reasonable visitor! Come and look at these spores, {class}, they're doing the most fascinating things to each other under glass." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've come to sniff my jars and threaten me with Thunder Bluff, the line forms behind the eleven druids before you." },
     { id = "g_prej", when = { prejudiced = true }, text = "A tauren druid, at my stall again. Go on, then, smell the jars and frown and send another letter to the Arch Druid about what the wicked apothecary is doing to the grass." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You know, you're the only druid in the Barrens who's ever asked what I'm actually doing before telling me it's wrong. I find it unsettling, in a pleasant sort of way." },
     { id = "g_samples", text = "Ah, a pair of living hands, which is excellent, because mine shake a little these days and I need samples gathered." },
@@ -1457,6 +1467,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! My favourite errand-runner returns, and looking almost as dangerous as me. Almost, mind you, so don't let it go to your head." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Unless you've feathers for me, move along; I've a reputation to keep, and standing near you isn't helping it." },
     { id = "g_blade", text = "Need someone dead? I'm the best there is. Need someone dead quietly? That's still me, and I'm cheaper, too." },
     { id = "g_back", when = { metBefore = true }, text = "Ha, my favourite errand-runner. How many feathers today?" },
     { id = "g_fl", when = { flirt = true, chance = 0.4, ["not"] = { npcFlagBefore = "dar_fl_no" } }, text = "Well, well, the Crossroads just got a good deal prettier, and I'd know, because I've watched every road into it for years. Need someone dead, or just someone dashing?" },
@@ -1662,6 +1674,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, there's my best customer! The meat's fresh today, friend, or fresher than usual, and I'm glad it's you buying it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The meat's on the hook and the price is the price, so pick what you want and don't haggle." },
     { id = "g_meat", text = "Fresh meat! Well, recent meat. Stock up before you head out; the Barrens won't feed you kindly." },
     { id = "g_back", when = { metBefore = true }, text = "Hungry again? Course you are; everyone's hungry out here." },
   },

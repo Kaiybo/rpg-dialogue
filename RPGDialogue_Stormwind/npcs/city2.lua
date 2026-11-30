@@ -700,6 +700,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, an' I'll say I'm glad o' it. Ye've treated my steel right, an' that's more than most can claim. What'll it be?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Prices are what they are, an' finest craftsmanship isnae for haggling, so buy or move along." },
     { id = "g_anvil", text = "Finest craftsmanship on the continent, right here. It isnae cheap, but it's worth every coin." },
     { id = "g_task", when = { questActive = TODO_QUEST("Elmore's Task") }, text = "Argus sent ye? Then let's see what ye've brought me." },
   },
@@ -927,6 +929,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and I'm glad. Whisper, please, but come in, for the books seem to sleep a little easier when you're about." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shh, whisper, please, for the books are sleeping. And mind your sleeves, for you woke them very rudely last time." },
     { id = "g_hush", text = "Shh, whisper, please, because the books are sleeping." },
     { id = "g_book", when = { questActive = TODO_QUEST("An Old History Book") }, text = "Have you found it, the old history? Gently, gently, because it's older than both of us." },
   },
@@ -1138,6 +1142,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come in, have some cheddar, and keep your voice low, for you're one of the few I'd trust with anything but cheese." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Cheese. We sell cheese here, and that's all, and that's all you'll get from me today, friend." },
     { id = "g_cheese", text = "Cheese. We sell cheese, and that's all we do here: cheese." },
     { id = "g_diplomat", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "Keep your voice down and buy some cheddar. Look natural." },
   },

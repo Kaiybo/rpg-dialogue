@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Splendid, I've rebuilt the detonator and it's eleven percent less likely to go off by accident, so come and admire it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't touch the crate with the red stripe, or the blue one, or really any of them, please." },
     { id = "g_hello", text = "Oh, good, a visitor! Don't touch the crate with the red stripe. Or the blue one, actually." },
     { id = "g_respite", when = { questActive = TODO_QUEST("A Gnome's Respite") }, text = "Stop ten loggers and ten deforesters in the Crag! Every one you stop buys me an hour at the workbench." },
     { id = "g_lomac", when = { questActive = TODO_QUEST("An Old Colleague") }, text = "Lomac's in Tinker Town, in Ironforge. Be charming! He hates charming, but try anyway." },
@@ -235,6 +237,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back. Watch the valley with me a while; it feels less lonely with you here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Watch the valley or move along, as you please, but I'll ask you not to disturb my watch." },
     { id = "g_hello", text = "Ishnu-alah, {class}. Watch the valley with me a moment, if you've time, beneath Elune's patient eye." },
     { id = "g_embers", when = { questActive = TODO_QUEST("Enraged Spirits") }, text = "Bring me the smoldering embers of the Charred Vale's fire elementals, and the Vale may breathe again." },
     { id = "g_ancients", when = { questActive = TODO_QUEST("Wounded Ancients") }, text = "Bring me shrapnel from a wounded treant, {class}. Gaxim thinks the goblins' weapons poisoned them, and I'd like to know if he's right." },

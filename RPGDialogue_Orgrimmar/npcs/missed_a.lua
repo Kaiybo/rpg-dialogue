@@ -657,6 +657,8 @@ P:NPC {
     third = "{name} met Grinkle, the goblin drumming up anglers for the Stranglethorn Fishing Extravaganza.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite prospect, back again! Listen, pal, I told the whole Valley you'd win the Extravaganza someday, so you'd better not make a liar of me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Look, pal, I got fliers to hand out and real anglers to talk to, so either take one or step aside." },
     { id = "g_default", text = "Hey, hey, you there, {class}! You look like somebody with a strong casting arm and a free day, and have I got a proposition for you." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite prospect is back! Listen, pal, the fish aren't getting any smaller, so tell me you've been practising." },
   },
@@ -789,6 +791,8 @@ P:NPC {
     third = "{name} met Furmund, a tauren troubled by what the goblins have made of Winter Veil.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to the quiet side of the valley, friend. I hoped you would; the old story is better shared than kept." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I am not one for noise or chatter this Winter Veil, {class}, so speak if you must, but softly." },
     { id = "g_default", text = "Greetings to you this Winter Veil, {class}. Stand with me a moment, away from the noise of the stalls." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to the quiet side of the valley. I am glad of it, friend." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Reason for the Season") }, text = "You carry the old story with you now, and I can see it sits well. May it warm you longer than any goblin's cider." },
@@ -923,6 +927,8 @@ P:NPC {
     third = "{name} met Cenarion Emissary Blackhoof, who speaks for the Cenarion Circle in Orgrimmar.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds have brought you back to me, friend. The Circle has noticed your work, and so have I, and I am glad of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "We meet again. I will hear you, {class}, though the Circle has asked me to be careful whom I trust, and I am being careful." },
     { id = "g_default", text = "The winds have brought you to me, {class}, and I am glad of it. The Cenarion Circle has need of willing hands." },
     { id = "g_back", when = { metBefore = true }, text = "We meet again, friend. The sands have not grown quieter since we last spoke." },
   },

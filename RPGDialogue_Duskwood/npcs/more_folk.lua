@@ -3605,6 +3605,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good evening, and how lovely to see you again. The answer is still no, I'm afraid, but I do enjoy our little conversations." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you again. The answer has not changed, the Master does not abide uninvited guests, and I would ask you to leave now." },
     { id = "ha_g_default", text = "Good evening, though in Deadwind it is always rather hard to tell. I'm afraid the Master does not abide uninvited guests." },
     { id = "ha_g_back", when = { metBefore = true }, text = "Ah, you again. The answer has not changed since your last visit, and I suspect it will outlast us both." },
     { id = "ha_g_dead", when = { ghost = true }, text = "Oh dear, you've joined the household's way of things, haven't you? I'm sorry for it, but even the dead need an invitation here." },

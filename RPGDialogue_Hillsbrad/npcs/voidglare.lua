@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. You have legs and a brain, which puts you ahead of most of my assistants. Come in." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes? Be brief, for I am in the middle of something considerably more interesting than you, as I always am when you call." },
     { id = "g_default", text = "Yes? Be brief, for I am in the middle of something considerably more interesting than you." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good; I have errands, and you have legs." },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}, and Dalaran has not crumbled in your absence, much to my disappointment. What have you brought me?" },
@@ -213,6 +215,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again. I'd say I missed you, and for once I think I actually did, which is rather alarming for someone in my condition." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The Magus is busy, I'm busy, and you're about to be leaving, if I have any say in the matter." },
     { id = "g_default", text = "Hello, {name}. The Magus is busy, which means I'm busy, which means you're probably about to be busy." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. I'd say I missed you, but I've been told I've lost the knack for sincerity." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}. The Magus asked after you twice, which for him is practically a love letter." },

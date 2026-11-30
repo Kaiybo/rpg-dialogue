@@ -21,6 +21,8 @@ P:NPC {
     third = "{name} met Loslor Rudge, the engineering supplier at Steelgrill's Depot in Dun Morogh.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's the one who saved my contract! Come in, friend, for every time ye walk through that door, Hegnar's notes get a little kinder." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buyin' powder, or come tae waste my time like that fool courier o' mine? Make it quick, either way." },
     { id = "g_done", when = { questDone = TODO_QUEST("Ammo for Rumbleshot") }, text = "There's the one who saved my contract! Hegnar's stopped sendin' me rude notes, an' I've ye tae thank for it." },
     { id = "g_active", when = { questActive = TODO_QUEST("Ammo for Rumbleshot") }, text = "Have ye found that crate yet? It's by the Grizzled Den, where my fool courier dropped it an' ran." },
     { id = "g_hi", text = "Powder, bolts an' fuses. An' if ye've a strong back an' nae fear o' wendigo, I've a job besides.", when = { ["not"] = { questDone = TODO_QUEST("Ammo for Rumbleshot") } } },
@@ -482,6 +484,8 @@ P:NPC {
     third = "{name} met Grif Wildheart, the hunter trainer at Kharanos who sets Dun Morogh's young hunters their first taming.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye've come back tae the hill, an' quiet as a cat. The beasts know ye now, an' I'll say I'm glad o' it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. Ye walk loud, an' ye always have, so stand still an' let the hill decide whether it'll put up wi' ye." },
     { id = "g_hi", text = "Hrm, ye walk loud, so stand still a moment an' let the hill get used tae ye." },
     { id = "g_back", when = { metBefore = true }, text = "Ye again, an' quieter this time, which is good, for the hill notices." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Daera sent ye, I'd wager, so sit an' tell me what ye saw on the road up, an' I'll ken how much ye've got tae learn." },
@@ -1740,7 +1744,7 @@ P:NPC {
 ---------------------------------------------------------------------------
 P:NPC {
   key = "mf_gamili", id = TODO_NPC("Gamili Frosthide"), name = "Gamili Frosthide", title = "Cloth & Leather Armor Merchant",
-  bible = "bibles/more_folk.md", role = "vendor", tier = "service",
+  bible = "bibles/more_folk.md", role = "vendor", tier = "service", race = "Dwarf",
   communities = { "kharanos" }, temper = { "kindly", "fretful" }, values = { "kind", "practical" },
   notices = { "kit", "race" },
   impression = {

@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and walk with me gladly. The Council has spoken well of you, and I've taken your name off my list." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Walk with me if you must, but you're still on my list, and I've a long memory for names." },
     { id = "g_hello", text = "Halt a moment. The Council of the Forest has orders for those who walk this road." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Walk with me, then; I don't stop on this road." },
     { id = "g_zenn", when = { ["not"] = { questDone = TODO_QUEST("Seek Redemption!") }, questDone = TODO_QUEST("Zenn's Bidding") }, text = "The Council knows what you did for the satyr Foulhoof. We should speak." },
@@ -204,6 +206,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back in Shadowglen! Oh, I am glad, young one; I've been hoping someone kind would come by and keep me company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, I'm still here, as you see, though I'm rather busy, so do say what you need." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Dolanaar Delivery") } }, text = "Greetings, young one. Can you offer me aid? It's a small thing, I promise." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Shadowglen? I'm still here, as you see. The druids have kept me talking." },
     { id = "g_active", when = { questActive = TODO_QUEST("Dolanaar Delivery") }, text = "Is the package still in your pack? Keldamyr will be waiting, so don't dawdle too long." },
@@ -359,6 +363,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace to you, friend. Dolanaar is gladder for your return, and so am I, in my own quiet way." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Walk gently in Dolanaar, as I asked before, and we'll have no trouble between us." },
     { id = "g_hello", text = "Peace to you. Dolanaar welcomes those who walk gently." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Excuse me, friend. Word has come for you from Darnassus." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Good; there's more to learn." },
@@ -1195,6 +1201,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back, young one, and the glade sighs gladly at your step. Sit with me, and let the forest hear your voice again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. The glade is listening, young one, and it does not care for what it hears in your walk today." },
     { id = "g_hello", text = "Softly, young one. The glade is listening, and I should like to know what it hears when you walk in it." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to me. The forest remembers your step, and so do I." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Woodland Protector") }, text = "Have you the fel moss? Handle it with a leaf, never with your bare fingers." },
@@ -1386,6 +1394,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walk more quietly now. Good; the forest has noticed, and so have I, and you're welcome here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You still walk loudly. Stand there, with the wind behind you, and tell me what you need before the beasts hear you." },
     { id = "g_hello", text = "You walk loudly. That can be mended. What brings you to me?" },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Stand there, where the wind is behind you, and tell me what you smell." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Let me see how you carry your bow before you speak." },
@@ -4592,6 +4602,8 @@ P:NPC {
     third = "{name} met a Forest Wisp near the gates of Darnassus.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your light has returned to these roots. I am glad, walking one; the forest feels less lonely when you are near." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. Your light is unsettled today, walking one, and I would rather drift away than share it." },
     { id = "g_default", text = "You hear me, then. Few walking ones do, and fewer stop to listen." },
     { id = "yg_0", when = { race = "NightElf" }, text = "A kaldorei. Your light is familiar. Perhaps we walked these woods together, before I was what I am now." },
     { id = "yg_1", when = { class = "DRUID" }, text = "Little druid. The trees told me you would come. They are glad of it." },

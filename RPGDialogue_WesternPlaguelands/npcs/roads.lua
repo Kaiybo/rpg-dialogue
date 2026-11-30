@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back so soon, dearie? Come in, come in, and mind the bones. I've a little something brewing that I think you'll like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, dearie. Come in if you must, but mind the bones, because there's always room for more of them." },
     { id = "g_hut", text = "Come in, come in, and mind the bones by the door; they're nobody you'd know." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon, dearie? Either my work pleased you or it frightened you, and I'm not sure which I'd prefer." },
   },
@@ -187,6 +189,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, there you are, and right when I hoped you'd be! I've seen a great many of your tomorrows, and I like nearly all of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you, right on time, as usual. I know how this conversation ends, so let's not drag it out, shall we?" },
     { id = "g_ruin", text = "Oh, there you are! Right on time, or perhaps a little early; it's so hard to tell from in here." },
   },
 

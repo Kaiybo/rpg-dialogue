@@ -18,6 +18,8 @@ P:NPC {
     third = "{name} met Antur Fallow, a young tauren torn between her Rite of Strength and her father's errand.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm glad, truly. I've been thinking about what you said, and I think I know my path a little better now." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again. I'm still sitting here with my furs and my spear, and I don't need anyone telling me what to do with them." },
     { id = "g_default", text = "Greetings, traveller. Are you heading down to Bloodhoof Village, by any chance?" },
     { id = "g_back", when = { metBefore = true }, text = "You came back. I hoped you would, though I did not like to say so." },
   },
@@ -296,6 +298,8 @@ P:NPC {
     third = "{name} met Rinling, the troll who runs the Darkmoon Faire's shooting gallery.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, there be my favourite shooter! Step up, mon, and show dese tauren what a real good eye looks like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. De targets be there, de price be the same, so shoot or step aside for somebody else." },
     { id = "g_default", text = "Step up, step up, mon! The Faire be in town, and Rinling wants to see you smile." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, mon! You got a good eye, or you just like losin' to targets?" },
   },
@@ -583,6 +587,8 @@ P:NPC {
     third = "{name} paid respects to Elder Bloodhoof, an elder spirit honoured at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the young one returns! Sit by this cold fire with an old Bloodhoof, and let me see your face again in the moonlight." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back to the tents, young one. Stand with me if you must, but honor the old ones properly this time." },
     { id = "g_default", text = "The moon is full on the new year, young one, and the old ones walk among the tents again. Come, stand with me a while." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The moon has turned the year, young one, and the old hunters walk the plains again tonight. Come, sit by this cold fire, and let an old Bloodhoof see a living face." },
     { id = "g_back", when = { metBefore = true }, text = "You return to an old bull's fire. The Earth Mother smiles on those who remember twice." },
@@ -721,6 +727,8 @@ P:NPC {
     third = "{name} paid respects to Elder Dreamseer, an elder spirit honoured at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the dreamer returns to the dreamer. I dreamed of you again, young one, and in the dream you were welcome here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back, dreamer. I saw you in a dream, but it was not a kind one, so speak, and we will see whether it was true." },
     { id = "g_default", text = "Ah, a dreamer comes to the dreamer. Sit, if the wind allows it, and tell me what you have seen." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon of the year has risen over the dunes, dreamer, and it has carried me back among the living. You came a long way through the sand to find an old seer, and I dreamed that you would." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, which I dreamed you might. The dreams are not always wrong." },
@@ -859,6 +867,8 @@ P:NPC {
     third = "{name} paid respects to Elder Skyseer, an elder spirit honoured at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back to read the sky with me! Sit, {class}, and let an old seer show you the stars he loved best." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned, {class}. The sky is wide enough for both of us, I suppose, but I'll ask you to look up quietly this time." },
     { id = "g_default", text = "The sky is wide tonight, and every star in it is an old friend. Come, look up with me, {class}." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon hangs over the needles tonight, {class}, as bright as I ever saw it from the plains. The festival has brought me back to read one more sky, and I am glad you came to read it with me." },
     { id = "g_back", when = { metBefore = true }, text = "Back again under the same sky. It changes less than the living, which is a comfort." },
@@ -997,6 +1007,8 @@ P:NPC {
     third = "{name} paid respects to Elder Stonespire, an elder spirit honoured at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came through the snow again, young one, and an old stoneworker's heart is warmed by it. Stand with me, and let us remember together." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back through the snow. The stones remember everything, child, and they remember how you came before, so honor the old ones properly." },
     { id = "g_default", text = "Welcome, young one. The stones remember everything, and so do I, at least for tonight." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The moon has turned the year over these cold peaks, child, and the frost has not kept you away. An old stoneworker is glad to see a face that came through the snow to find him." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the stones, and they are glad of it, in their slow way." },
@@ -1458,6 +1470,8 @@ P:NPC {
     third = "{name} spoke with an Ancestral Spirit at Red Rocks in Mulgore.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the Red Rocks, child, and the old ones are glad of it. Stand still, and let us listen together a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to the Red Rocks. The stones are quiet around you today, child, and the dead are slow to trust those who disturb them." },
     { id = "g_default", text = "Be welcome, child of the Earth Mother. Few walk to the Red Rocks for anything but grief." },
     { id = "g_q", when = { questActive = TODO_QUEST("Rite of Wisdom") }, text = "You come walking the Rites of the Earthmother. Then stand still a moment and listen, for wisdom is mostly listening." },
   },

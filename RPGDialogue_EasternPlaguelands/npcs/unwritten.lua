@@ -615,6 +615,8 @@ P:NPC {
     third = "{name} met Archmage Angela Dosantos of the Brotherhood of the Light, who studies the floating citadel of Naxxramas.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, and I am glad. You have seen more of the Scourge than most, and I value your counsel." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I have little time for idle visits, so tell me what you've seen and let me work." },
     { id = "g_default", text = "You have the look of someone who has fought the Scourge and lived. Good, because I need people who know what it costs." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The citadel has not moved since you left, and I find that more troubling than if it had." },
     { id = "g_citadel", when = { questDone = TODO_QUEST("The Dread Citadel - Naxxramas") }, text = "You have been inside the citadel. Tell me nothing in passing; sit, and tell me all of it." },
@@ -928,6 +930,8 @@ P:NPC {
     third = "{name} honored Elder Windrun, a night elf ancestor who keeps his vigil near Crown Guard Tower.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You honour me again, traveller. The moon remembers you, and so do I, and I am glad to see you walking in peace." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again. Even the blighted grass remembers your step, traveller, and it does not remember it kindly." },
     { id = "g_default", text = "Peace, traveler. Even here, among the dead and the blight, the moon remembers us." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has come again. You have walked through the Plaguelands to honor an elder, and that is not a small thing." },
     { id = "g_honored", when = { questDone = TODO_QUEST("Windrun the Elder") }, text = "You honored me once already. Go well, and remember the old ones when the year turns again." },
@@ -1050,6 +1054,8 @@ P:NPC {
     third = "{name} met Emissary Gormok, who speaks for the Horde's war over the Plaguelands towers.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, warrior! You've done well on the towers, and the Horde remembers it. Stand with me a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Lok'tar. The towers need strong arms, not idle talk, and I've had enough of yours." },
     { id = "g_default", text = "Lok'tar. The Horde needs strong arms out on the towers, not standing around a chapel." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "The truce of this chapel holds, human-friend. Out on the towers, it does not." },
   },
@@ -1173,6 +1179,8 @@ P:NPC {
     third = "{name} met Emissary Whitebeard, who speaks for the Alliance's claim on the Plaguelands towers.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met again, friend! Ye've done good work on the towers, an' I'll buy ye a drink when the truce is over." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Chapel's under truce, so I'll be civil, but I'll no' pretend I'm glad tae see ye." },
     { id = "g_default", text = "Well met! The Alliance needs good folk on the towers, and ye look good enough to me." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Hmph. Chapel's under truce, so I'll be civil. Don't ask me about the towers, though." },
   },
@@ -1296,6 +1304,8 @@ P:NPC {
     third = "{name} found Master Craftsman Omarion caged inside Naxxramas, near death but still teaching.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm still here, a bit less of me, but enough to be glad to see you, friend. Truly glad." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. I'm still here, though not for long, and I'd rather spend the time on my work than on you." },
     { id = "g_default", text = "You're real? You're not one of them? Light be praised, then listen quickly, for I've not much time." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. I'm still here, if a bit less of me." },
   },
@@ -1417,6 +1427,8 @@ P:NPC {
     third = "{name} met Packmaster Stonebruiser, who supplies the Brotherhood of the Light at Light's Hope.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' welcome! Hand over the writ, an' I'll count it twice, but I'll smile while I do it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the crates. Writ or no writ, I'll count everything twice where ye're concerned." },
     { id = "g_default", text = "Mind the crates! If ye've a writ, hand it over. If ye haven't, find one." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. I hope ye brought something heavy." },
   },

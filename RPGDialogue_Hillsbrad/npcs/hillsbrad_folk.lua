@@ -23,6 +23,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm glad of it. You've been kind to an old woman, and I've not had much kindness lately." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Have you any news, or have you only come to stare at a grieving old woman?" },
     { id = "g_default", text = "What do you want, stranger?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Vorrel's Revenge") }, metBefore = true }, text = "You again. Have you any news, or have you only come to stare?" },
     { id = "g_done", when = { questDone = Q_VORREL }, text = "You brought me his ring. I wear it on a cord now, because my fingers aren't what they were." },

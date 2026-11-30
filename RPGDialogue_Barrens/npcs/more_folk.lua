@@ -22,6 +22,8 @@ P:NPC {
     third = "{name} met Kelm Hargunth, the Warsong Outriders' supply officer in the northern Barrens.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back from the gulch, and with blood still on your boots by the look of it. Good; the Warsong remember who keeps fighting." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Unless you've marks of honor to trade, you've no business at these wagons, {class}." },
     { id = "g_default", text = "Warsong supplies, for those who've fought for them. If you haven't been to the gulch yet, you've nothing to trade me." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the gulch? Show me what you've brought, then." },
     { id = "g_honored", when = { reputation = { faction = "Warsong Outriders", min = "honored" } }, text = "The Outriders know your name, and so do I. Come, the clan looks after its own." },
@@ -607,6 +609,8 @@ P:NPC {
     third = "{name} met Menara Voidrender, a human warlock who teaches students of both factions from the neutral port of Ratchet.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, {class}. You kept your hands off the lower shelves last time, which puts you ahead of nearly everyone who comes through that door." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand where you are and state your business, because I have decided how much of my evening you may have, and it is not much." },
     { id = "g_default", text = "You may come in, provided you touch nothing on the lower shelves. Some of it is fragile, and some of it is listening." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, one of ours. Leave your minion by the door, if you please, because mine dislikes competition and I dislike scorch marks." },
     { id = "g_gnome", when = { class = "WARLOCK", race = "Gnome" }, text = "A gnome who calls demons, and not a single scorch mark on you yet. Do sit, and tell me what Gnomeregan would have made of your choice of study." },
@@ -801,6 +805,8 @@ P:NPC {
     third = "{name} met Ruga Ragetotem, a tauren warrior at Camp Taurajo who sets a trial for the Horde's young fighters at the Field of Giants.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to Taurajo, warrior, and you carry yourself better than before. I am glad to see the lesson took root." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. Stand there, and show me that you have learned something since last we spoke, because I have yet to see it." },
     { id = "g_default", text = "Stand easy. You are among friends at Taurajo, and there are few enough places in the Barrens where that can be said." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior. You carry yourself as one who has won a few fights and has begun to wonder what the fighting is for. That is the right time to come to me." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the camp. Sit by the fire, and tell me what the road has taught you." },
@@ -955,6 +961,8 @@ P:NPC {
     third = "{name} met Kirge Sternhorn, a brave of Camp Taurajo who needed word carried north to Thork at the Crossroads.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back by the road again, and whole. Good; I'm glad to see a friendly face come up from the south." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. Tell me what you saw on the road, if anything, and then let me get back to watching it." },
     { id = "g_default", text = "Hail, traveler. You came in by the road, so tell me, did you pass anyone on it?" },
     { id = "g_back", when = { metBefore = true }, text = "You again, and whole. The road has been kinder to you than to some." },
     { id = "g_active", when = { questActive = TODO_QUEST("Journey to the Crossroads") }, text = "You still carry my word for Thork? North on the road, and do not stop for the quilboar, however they call to you from the hills." },
@@ -1124,6 +1132,8 @@ P:NPC {
     third = "{name} met Pilot Wizzlecrank, a Venture Company shredder pilot in the Sludge Fen who wanted to desert with his machine.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Psst! It's you, pal, it's really you! I knew you'd come back, ya never let a fella down, so lean close and listen." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Psst! Oh, it's you. Fine, fine, I'll talk, but keep walkin' and don't make me regret it, pal, because I've got enough regrets already." },
     { id = "g_default", text = "Psst! Hey, down here, the hatch, the hatch! Keep walkin' like you ain't talkin' to me, pal, and listen." },
     { id = "g_key", when = { questActive = TODO_QUEST("Ignition") }, text = "Ya got the key yet? Supervisor Lugwizzle, up on the control platform, the fella with the hat. Hurry it up, pal, I'm sweatin' through the seat." },
     { id = "g_go", when = { questActive = TODO_QUEST("The Escape") }, text = "She's turnin' over! Stay close and hit anything that looks at us funny, and I mean anything, pal, I ain't picky." },
@@ -1294,6 +1304,8 @@ P:NPC {
     third = "{name} met Grub, the orc who runs the cookhouse east of the Crossroads and wanted dig rats for his stew.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite customer! Sit down, sit down, Duhng's had the pot on since sunrise and you'll eat before you say a word." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The stew's on and you can pay for a bowl like anyone else, but don't expect a seat by the fire." },
     { id = "g_default", text = "Come in, sit, mind the low beam. Nobody leaves Grub's hungry, and nobody leaves without an opinion on the stew." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "You've a cook's hands, I can tell by the scars. Good! Then you'll know why I'm in a foul mood about my larder." },
     { id = "g_back", when = { metBefore = true }, text = "Back at my table! Duhng, another bowl. Sit, sit." },
@@ -4577,6 +4589,8 @@ P:NPC {
     third = "{name} met Acolyte Magaz, an orc warlock studying under Strahad Farsan in Ratchet.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Good. Step over the chalk carefully, as you did before, and we can talk without spoiling anything." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay outside the chalk and say what you want; I've not forgotten how careless you were the last time." },
     { id = "g_default", text = "Say what you want and stay outside the chalk. I'll not have a binding spoiled by a careless boot." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Another of the craft. Good. Then I need not explain why you should keep your voice down in this room." },
     { id = "g_active", when = { questActive = TODO_QUEST("Shard of an Infernal") }, text = "Have you the shard? It will still be warm, if it is a true one. Do not carry it against your skin." },
@@ -4740,6 +4754,8 @@ P:NPC {
     third = "{name} met Acolyte Wytula, a Forsaken warlock studying under Strahad Farsan in Ratchet.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. I find, rather to my surprise, that I am pleased to see you, and that is not a thing I say to the living often." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand to the left, as before, and do try to be brief; my patience died with the rest of me." },
     { id = "g_default", text = "A visitor. Do stand a little to the left, you are in my light, and I am told the living find the draught from the circle unpleasant." },
     { id = "g_mage", when = { class = { "MAGE", "PRIEST" } }, text = "Ah, you carry a great deal of magic about with you. How appetising you would be to the creatures I study. Do come in." },
     { id = "g_active", when = { questActive = TODO_QUEST("Shard of a Felhound") }, text = "You have not brought my shard yet, I see. No matter. I have a great deal of time, and you, presumably, have somewhat less." },
@@ -5200,6 +5216,8 @@ P:NPC {
     third = "{name} met Feegly the Exiled, a trogg outcast who covets a gem held by the dwarves of Bael Modan.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You! The not-dwarf comes back to Feegly! Feegly is so glad, because the not-dwarf is the only one who talks nice to Feegly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it is you again. Feegly remembers you, and Feegly does not like what Feegly remembers, so say your thing and go away." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A beard-one! No, no, do not call the others. Feegly is only sitting behind his rock, and Feegly is not stealing anything today." },
     { id = "g_default", text = "Psst! You, not-dwarf! Come close and talk quiet, because Feegly has a thing to say and the beard-ones have big ears." },
     { id = "g_find", when = { questActive = TODO_QUEST("Feegly the Exiled") }, text = "Somebody told you about Feegly? Good, good, then you came to help. Feegly knew a friend would come, if Feegly waited long enough behind this rock." },

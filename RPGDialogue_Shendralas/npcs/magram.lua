@@ -531,6 +531,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, outsider, and you've made yourself useful at the front. I am glad of it, more than I'd say aloud." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Make yourself useful or make yourself scarce, outsider, because I have pigs to kill." },
     { id = "g_default", text = "This is the front, outsider. Make yourself useful or make yourself scarce." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good; the pigs have not stopped, so I have not stopped needing hands." },
     { id = "g_hated", when = { reputation = { faction = "Magram Clan Centaur", max = "hostile" } }, text = "Half my warriors want your hide for a saddle blanket, outsider. The quilboar want it more, so for now you are useful to me." },
@@ -738,6 +740,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, outsider, and the bones hear it gladly. Come, sit low, and we will speak." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. Keep your voice low, outsider, and do not think that I have forgotten your last visit." },
     { id = "g_default", text = "Keep your voice low, outsider. The Magram have ears in the bones." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. Good; there is still more to see in that valley than I like." },
     { id = "g_hated", when = { reputation = { faction = "Gelkis Clan Centaur", max = "hostile" } }, text = "You have killed Gelkis, outsider, and I have not forgotten one of their names. Say your piece from there, where my spear can reach you." },

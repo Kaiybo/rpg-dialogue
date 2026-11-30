@@ -13,6 +13,8 @@ P:NPC {
     third = "{name} met Pa Maclure, head of the Maclure family, who will hear nothing good said of the Stonefields.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come on through the vines, then, for you've done right by my family, and I'll not forget that soon." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the vines, and I hope to the Light you've not been sneaking messages for the Stonefield lot." },
     { id = "g_vines", text = "Mind the vines. They're older than you and worth more, most likely." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Not come from the Stonefield place, I hope." },
   },

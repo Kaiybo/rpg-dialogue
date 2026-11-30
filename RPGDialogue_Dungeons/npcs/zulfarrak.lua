@@ -17,6 +17,8 @@ P:NPC {
     third = "{name} freed Sergeant Bly from the Sandfury cages atop Zul'Farrak's pyramid.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who's back! You're the only one who ever makes it up here in one piece, and I'm always glad of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Funny how you keep turning up, friend, so maybe keep your hands where I can see them." },
     { id = "g_default", text = "Well, look at that! Somebody actually made it up here with a sword and all their limbs." },
     { id = "g_rod", when = { questActive = TODO_QUEST("Divino-matic Rod") }, text = "Gadgetzan sent you for the rod, didn't they? Funny thing about that rod. Let's talk once these trolls stop trying to sacrifice us." },
   },
@@ -172,6 +174,8 @@ P:NPC {
     third = "{name} met Weegli Blastfuse, the goblin demolitionist caged with Sergeant Bly's crew in Zul'Farrak.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ooh, you're back! Did you bring blasting powder this time? Never mind, I've still got plenty in my boot." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm a little busy plannin' a big boom, so don't stand too close." },
     { id = "g_default", text = "Ooh, rescuers! Did you bring any blasting powder? No? That's fine, I've got plenty hidden in my boot." },
   },
   notice = {

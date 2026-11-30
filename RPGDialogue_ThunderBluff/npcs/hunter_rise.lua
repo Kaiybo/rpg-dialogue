@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend, and my armor held, by the look of you. Good; I like it when my work comes home in one piece." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak up over the anvils and say what you need, because I've no time to stand about." },
     { id = "g_hi", text = "Speak up, friend; the anvils don't stop for visitors, not even for the Earth Mother herself." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Did my armor hold, or have you come to complain?" },
     { id = "g_shield", when = { questActive = TODO_QUEST("The Black Shield") }, text = "Krog sent you up from Brackenwall with a shield? Let me see it, then, and hold it to the light." },

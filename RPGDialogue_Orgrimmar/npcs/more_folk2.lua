@@ -523,6 +523,8 @@ P:NPC {
     third = "{name} met Vehena, who collects cloth for the Darkspear tribe in Orgrimmar's Valley of Spirits.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My friend come back to me! Come, come, sit, and tell Vehena what you been doin', and if any of it left you with cloth." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You be back, mon. Put de cloth on de pile if you got some, and if you don't, de Valley of Spirits got other places to stand." },
     { id = "g_default", text = "Welcome, mon! Have you cloth in dat pack? No? Den you have ears, and I will put dem to work." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my friend comes back! Tell me you have been killin' somethin' dat wears clothes." },
     { id = "g_troll", when = { race = "Troll" }, text = "Cousin! Good, I need not explain to you why de tribe needs every thread it can get." },

@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, and I'm glad of it. You've done more for Dalaran than I'd any right to ask, and I'll not forget it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. I'll speak with you, since the Kirin Tor needs all the help it can find, but I'll choose my words with care." },
     { id = "g_default", text = "Well met, traveller. I wish I came to Southshore bearing better news." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Good; there are fewer of you willing to listen than I'd hoped." },
     { id = "g_sent", when = { questDone = TODO_QUEST("An Alarming Request") }, text = "Archmage Modera tells me you answered her call. The Kirin Tor won't say thank you aloud, so I'll say it for them." },
@@ -256,6 +258,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite subject! Sit, sit, I've written you up three times now, and every one of them flattering, I promise." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I've added you to my notes, though I'm afraid the latest entries are rather less flattering than the first." },
     { id = "g_default", text = "Ah, a visitor! Sit, sit, you'll be history someday, and I'd like your side of it first." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I've added you to my notes; nothing flattering yet, but there's time." },
     { id = "g_strahn", when = { questDone = TODO_QUEST("Strahnbrad Mystery") }, text = "There's my Strahnbrad correspondent! I've been through it all twice, and I'm still writing." },
@@ -502,6 +506,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's back! Sit down, friend, for your stool's still warm and I've a fresh bit of gossip I've been saving just for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The ale's Bilger's and the gossip's mine, and you'll pay for the first and not get any of the second." },
     { id = "g_default", text = "What'll it be, friend? The ale's Bilger's and the gossip's mine, and both are free with a coin." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Same as before, or are you feeling brave?" },
     { id = "g_talk", when = { questActive = TODO_QUEST("Talk of the Town") }, text = "Still on that little matter I asked about? No hurry, but don't let it go cold." },
@@ -718,6 +724,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and well met! You've been a true friend to my troublemakers, and I'm glad to see you, as always." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Any news of my troublemakers? No? Then I'll ask you to leave me to my worrying, if you please." },
     { id = "g_default", text = "Hail, and well met. Got a moment for a man who sees plots in dead dogs?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Hints of a New Plague?") }, metBefore = true }, text = "Back again. Any news of my troublemakers?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Hints of a New Plague?") }, text = "My friends Quae and Kinelory went to Go'Shek Farm in Arathi, and it's been days, so please hurry." },
@@ -952,6 +960,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, if it ain't you! Pull up a bale, friend, for I've got a minute for you, and the horses don't mind waitin' on a friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ain't got time to jaw, friend. Them horses won't brush themselves, and I'd rather brush them than talk to you." },
     { id = "g_default", text = "Ain't got time to jaw, friend, them horses won't brush themselves." },
     { id = "g_back", when = { metBefore = true }, text = "You again? Well, at least you ain't a mountain lion." },
     { id = "g_active", when = { questActive = TODO_QUEST("Costly Menace") }, text = "Well? Less jawin', more huntin', hero." },
@@ -1160,6 +1170,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more, and welcome! Sit down, friend, for there's always a bowl for my best customer, and you're it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hungry? I suppose you are. Sit down and eat, then, but don't expect the best of the pot today." },
     { id = "g_default", text = "Hungry? Course you are. Everyone's hungry who smells my kitchen." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more, are you? Good, I like a customer who knows what's what." },
     { id = "g_active", when = { questActive = TODO_QUEST("Soothing Turtle Bisque") }, text = "Any turtle meat yet? The pot's waiting, and so is half of Southshore." },
@@ -1358,6 +1370,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come and look at the horses, friend, and you may even touch them, for you've got the gentle hands they like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "These are the finest horses in Lordaeron, so look, but don't touch, and that goes for you twice over." },
     { id = "g_default", text = "These are the finest horses in Lordaeron, so look, but don't touch." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Have you come to buy, or only to admire?" },
   },

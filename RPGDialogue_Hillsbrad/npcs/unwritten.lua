@@ -309,6 +309,8 @@ P:NPC {
     third = "{name} met Deathstalker Lesh, a Forsaken scout who watches Hillsbrad Fields from Southpoint Tower.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and good. Keep low beside me, {class}; you're the one visitor who knows how to watch a field without being seen." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep low, {class}, and keep quiet. I've been at this post too long to have you ruin it with a careless step." },
     { id = "g_default", text = "Keep low, {class}. The farmers below have keen eyes and keener pitchforks, and I've been at this post too long to be spotted now." },
   },
   start = "hello",
@@ -463,6 +465,8 @@ P:NPC {
     third = "{name} met Sergeant Hartman, the Southshore soldier who sends volunteers to spoil the Forsaken's Hallow's End festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, {class}, back again! You've a sturdy look about you, and I'd trust you with any bucket on this green." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "{class}. Back again, are you? Mind the bucket and mind your manners, for I've Forsaken to watch for." },
     { id = "g_default", text = "Ah, {class}, you've a sturdy look about you. Hallow's End is here, and the Forsaken are up to their old tricks in Tirisfal." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from friends, Horde. Move along, before I call the guard." },
   },
@@ -1314,6 +1318,8 @@ P:NPC {
     third = "{name} met Voggah Deathgrip of the Frostwolf clan, who calls warriors to defend Alterac Valley.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Throm-ka, friend. You return to the gates of Frostwolf country, and the Frostwolves are glad of a warrior with your honor." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Frostwolves have judged you, and they find you lacking. Speak your business, and be quick." },
     { id = "g_default", text = "Throm-ka, {class}. You come to the gates of Frostwolf country, and the Frostwolves will judge whether you belong." },
     { id = "g_orc", when = { race = "Orc" }, text = "Lok'tar, {g:brother|sister}. Frostwolf blood or not, an orc is welcome at these gates." },
   },
@@ -1868,6 +1874,8 @@ P:NPC {
     third = "{name} met a strange snowman in the Alterac Mountains, who turned out to be a goblin frozen in snow.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Psst, pal, it's you! Thank the Cartel, you're the one person who ever stopped to help a goblin in a snowsuit. Come closer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Psst. Oh, it's you. Keep walkin', pal, and don't tell anybody the snowman talks, 'cause I can't afford the bad press." },
     { id = "g_default", text = "Psst! Hey, pal, yeah, you, the one with legs that work! Don't scream, I'm not a snowman, I just play one in a crisis." },
   },
   start = "hello",

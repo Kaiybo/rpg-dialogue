@@ -733,6 +733,8 @@ P:NPC {
     third = "{name} met Agent Kearnen of SI:7, keeping watch on a Defias tower in southern Westfall.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, and you came in quiet from the east again. Good work; crouch down here, out of the sightline, and we'll talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down and stay out of the sightline, because I'm not losing this post to your carelessness." },
     { id = "g_default", text = "Keep your voice down and step out of the sightline. Now, who told you where to find me?" },
     { id = "g_2", when = { metBefore = true }, text = "You again. You came in from the east this time. Better." },
     { id = "g_3", when = { class = "ROGUE", questActive = TODO_QUEST("Klaven's Tower") }, text = "You know the job. The tower's still there, and so is the chest. Don't come back to chat until it's open." },
@@ -1678,6 +1680,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm so glad! You've kept every vial upright so far, which makes you the best assistant I've ever had." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the vials, please, for I've not forgotten the sample you knocked over the last time you were here." },
     { id = "g1", text = "Mind the vials on the table, please. Each one is a different farm, and I'd rather not have to walk to them all again." },
     { id = "g2", when = { timeOfDay = "night" }, text = "Still awake? So am I. The samples don't care what hour it is, and neither, it seems, do I." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. Good; I've more questions than hands, and you've been useful to both." },

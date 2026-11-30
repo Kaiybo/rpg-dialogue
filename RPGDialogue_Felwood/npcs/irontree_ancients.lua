@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hmmm. You return, small one, and the forest's grief is a little lighter for it. Sit, and let us speak slowly together." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hrrm. You return, small one. I have not yet decided what you are, and I will take my time deciding, as an oak does." },
     { id = "g_kind_resolved", when = { class = "HUNTER", thread = { id = "hun_rhokdelar", state = "resolved" } }, text = "Hmmm. The one who carries the truth along with my wood. Have they forgiven you yet, small one? Forgiveness grows slowly, like oak." },
     { id = "g_kind_soured", when = { class = "HUNTER", thread = { id = "hun_rhokdelar", state = "soured" } }, text = "Hrrm. You return, and Winterspring still grieves its kind neighbour. I hope no one new has smiled at it, small one. I hope so, very much." },
     { id = "g_default", text = "Hmmm. Stand still, small one, stand still, and let me look at you. I have not seen many living things today that were not rotting." },
@@ -215,6 +217,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hm, hm. The small one returns, and still counting arrows, I hope. Good, good; I am glad to see you, little hunter." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm. You return, small one, and Vartrus has not spoken well of you, so I will wait before I decide anything." },
     { id = "g_default", text = "Hm, hm. Another small one among the dead trees. Vartrus will want to speak to you first, I expect, for my brother likes to be first, and he is very slow about it." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Hm. A hunter, and you count your arrows before you sleep, I can tell. Good, good. Then we will understand each other." },
     { id = "g_lamina", when = { questActive = TODO_QUEST("Ancient Sinew Wrapped Lamina") }, text = "The sinew of a grown blue dragon, small one, and not a whelp's. Hm. A whelp's would snap in the first winter, like a green twig." },
@@ -363,6 +367,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hrm. You return, small one, and you stand lightly on my roots now. Good; I am glad of you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hrm. You are standing on my roots again, small one. Move, and then say what you came to say." },
     { id = "g_default", text = "Hrm. You are standing on my roots, small one. They still feel it, though they are only memory now." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Hrm. A hunter. Show me your bowstring, and I will tell you what kind of hunter." },
     { id = "g_string", when = { questActive = TODO_QUEST("A Proper String") }, text = "Hrm. The sinew of a grown black dragon, small one. Nothing less will hold the stave's strength." },

@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Oh, I'm glad, even if you've no word of Kerlonian; sit with me a while and help me wait." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. No sign of him, I suppose, and no point asking, so say what you need and let me get back to waiting." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") } }, text = "You came up the north road? Did you see a druid asleep under a tree, by any chance?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") }, metBefore = true }, text = "Back again. Any sign of him? No, of course not, why would there be." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Sleeper Has Awakened") },
@@ -168,6 +170,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Hehe, I knew you would; come and sit by the moonwell, it's lovely and clean today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the water, please, and don't touch it; it's the only clean moonwell for miles." },
     { id = "g_hello", text = "Oh, a visitor! Mind the water, it's the only clean moonwell for miles and I like it that way." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Hehe, I hoped you would." },
     { id = "g_done", when = { questDone = TODO_QUEST("Raene's Cleansing") },
@@ -332,6 +336,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and Aessina's shrine is glad of you, as am I. Sit a while; the satyrs are fewer, thanks to you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. If you've brought horns, put them down, and if you've only brought questions, keep them short." },
     { id = "g_hello", text = "Step softly, this is Aessina's shrine. And if you've satyr blood on your boots, so much the better." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Did you bring me horns, or only questions?" },
     { id = "g_branch", when = { questDone = TODO_QUEST("The Branch of Cenarius") },
@@ -479,6 +485,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Welcome back to my so-called camp; nothing's tried to eat me since you left, and I've you to thank for that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you startled me. Well, you're back, and I suppose you'll want something, so say it quickly." },
     { id = "g_hello", text = "Oh! You startled me. Welcome, welcome, to what I'm generously calling a camp." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and nothing's tried to drag you into the sea. Good, good." },
     { id = "g_done", when = { questDone = TODO_QUEST("Ruuzel") },

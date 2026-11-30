@@ -682,6 +682,8 @@ P:NPC {
     third = "{name} met Master Sergeant Moonshadow, who gathers supplies in Darnassus for the Alliance war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, {name}! Your last donation filled half a crate, and I counted it twice for the pleasure of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've something for the stockpiles, put it down, and if not, please don't stand in front of my ledger." },
     { id = "g_default", text = "You there! Do you have anything to give for the war effort? Every bandage and bar of copper counts." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Alliance Needs Your Help!") }, text = "The Alliance needs your help, {name}. Have you brought anything for the stockpiles?" },
   },
@@ -818,6 +820,8 @@ P:NPC {
     third = "{name} met Dawnwatcher Selgorm, the Argent Dawn's representative in Darnassus.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Light be with you, my friend! It's a comfort to see a face I know in this quiet city; sit, and tell me any news you've heard." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Argent Dawn keeps watch for everyone, but I'll be watching you a little more closely than most." },
     { id = "g_default", text = "Light be with you, friend. The Argent Dawn keeps watch here, even this far from the plague." },
     { id = "g_bfd", when = { questActive = TODO_QUEST("Blackfathom Villainy") }, text = "You've come from Blackfathom Deeps? Then you have something to show me, I hope." },
   },
@@ -956,6 +960,8 @@ P:NPC {
     third = "{name} paid respects to Elder Bladeswift, an elder spirit honoured at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, {class}, and welcome back. An old warden is glad to stand beside one who honors the Sentinels so well." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Walk with me if you must, but an old warden remembers who honoured the fallen properly and who did not." },
     { id = "g_default", text = "Ishnu-alah, {class}. The moon is full and the year has turned, and an old warden walks again among his people." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has called me home again. Walk with me a moment, and honour the Sentinels who kept this land." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and I am still at my post. Old habits outlast even death." },
@@ -1121,6 +1127,8 @@ P:NPC {
     third = "{name} met a Lunar Festival Harbinger in Darnassus, who called the faithful to Moonglade.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, friend! The festival lanterns are brighter for every face that returns, and yours is one I hoped to see." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come again. The festival welcomes everyone, and so must I, but I'd ask you to honor the elders properly this time." },
     { id = "g_default", text = "The year turns, friend, and the moon is full over Teldrassil. Have you heard the call of the Lunar Festival?" },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has begun! The lanterns are lit in Moonglade, and the elders are waiting to be honoured." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Lunar Festival") }, text = "Valadar Starsong waits for you in Moonglade. Go when you are ready, and go with a light heart." },

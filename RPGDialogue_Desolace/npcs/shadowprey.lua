@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, my favourite swimmer! Sit down, mon, the sun be warm and the traps be full, so dere be no hurry." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it be you again. I be restin', mon, so if you want somethin', make it quick and make it easy." },
     { id = "g_hello", text = "Ey, mon! You look like somebody who likes to swim. I got just the thing for you." },
     { id = "g_back", when = { metBefore = true }, text = "My favorite swimmer comes back! The traps be full, mon, they always be full." },
   },

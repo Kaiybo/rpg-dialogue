@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' still in one piece, which pleases me no end. Sit down, friend, an' let me see ye properly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Sit down before ye fall down. I'll treat ye, as I treat everyone, but I'll no' be gentle about it today." },
     { id = "g_default", text = "Sit down before ye fall down. I'm Ghak Healtouch, an' if ye're bleedin', bleed on the floor an' no' the bandages, for they're clean." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, an' still in one piece, I see. That's more than I can say for most o' my regulars." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away} an' there's no' a scratch on ye that I can see. Either ye're careful or ye've been seein' another healer, an' I'll no' ask which." },

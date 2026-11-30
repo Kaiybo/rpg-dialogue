@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's you! Come up, friend, for I've a new story tae tell, an' ye're the only one who ever lets me finish them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "State yer business, an' be quick about it, for the kobolds don't wait, an' neither will I for the likes o' you." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I know that stink, an' it's no' the mines. Ye're a warlock, an' I'd sooner ye kept movin'." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I held this valley when the Horde came through wi' their warlocks, an' I've no' forgotten. What d'ye want?" },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've done honest work in this valley, I'll grant that. I'm still keepin' an eye on ye, mind." },
@@ -287,6 +289,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back at the gate, an' welcome! Ye've thinned more troggs than half my mountaineers, friend, an' I'll no' forget it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Keep yer weapon handy an' yer mouth shut, for the troggs dinnae knock, an' I'd rather hear them comin'." },
     { id = "g_tower", text = "Welcome to the south gate, friend. Keep yer weapon handy, for the troggs don't knock." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the gate, are ye? Good. The troggs have been busy, and so should you be." },
   },
@@ -508,6 +512,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's you, an' welcome. Ye've walked this road honest every time, an' I'll stop starin' at ye for good, I think." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt, an' let me see yer face. Aye, it's you, an' I'd sooner it was an orc, if I'm honest." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I know a warlock when I see one, an' I'm lookin' at one now. Keep walkin', or keep yer hands still." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The orcs that overran this valley in the war had yer sort wi' them, an' I watched what they did tae my friends. Speak fast." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've walked this road enough times wi'out callin' up anythin' foul. I'll stop starin', but I'll no' stop watchin'." },
@@ -730,6 +736,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've only lost one thing since you left, and I'm fairly sure it's in my pocket, so things are looking up!" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. I've lost my wrench, and my hammer, and my patience, and I'd rather not lose any more of my afternoon." },
     { id = "g_camp", text = "Oh! Oh, hello! Have you seen a wrench? Or a hammer? Or anything at all, really?" },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Splendid, and I've only lost two more things since you left." },
   },

@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, my good friend! The crew approves of you, the Captain approves of you, and the Threshwackonator approves of you most of all." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ahoy, I suppose. The Captain remembers you, and the Captain is not impressed, so state your business and mind the wreck." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "Ahoy, a human! Before you ask, yes, I am the captain, no, I'm not lost, and no, I don't want a biscuit." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "gelkak_human_soft" }, priority = 10,

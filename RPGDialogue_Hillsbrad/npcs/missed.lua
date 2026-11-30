@@ -342,6 +342,8 @@ P:NPC {
     third = "{name} met Elysa, held as Aliden Perenolde's mistress in the manor at Dandred's Fold.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you again, and I'm so glad. You've been kind to me when no one else has, and I'll always remember that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Please, I have nothing to do with what happens downstairs, and I'd rather not speak with you, if I can help it." },
     { id = "g_default", text = "W-what do you want? Please, I have nothing to do with what those men are about downstairs." },
     { id = "g_back", when = { metBefore = true }, text = "It's you again. Please say you've not come to change your mind about me." },
     { id = "g_after", when = { questDone = TODO_QUEST("Lord Aliden Perenolde") }, text = "He's dead, then. I heard it through the floor, and I'm ashamed of how glad I was." },
@@ -480,6 +482,8 @@ P:NPC {
     third = "{name} found Henchman Valik, a dying Syndicate man on Sofera's Naze who traded what he knew for a last drink.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm glad of it, which is a strange thing for a Syndicate man to say to his enemy. Sit with me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are you? Did you bring me something to drink, or have you only come to finish the job you started?" },
     { id = "g_default", text = "Urrgh, so this is how it goes, hurt and dying with the enemy standing over me. Well, get on with it, or sit down and listen." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Valik") }, metBefore = true }, text = "Back, are you? Did you bring me something to drink, or have you only come to finish the job?" },
     { id = "g_done", when = { questDone = TODO_QUEST("Valik") }, text = "Still here, as you see. That stout was the sweetest thing I ever tasted, and I'm making the memory last." },

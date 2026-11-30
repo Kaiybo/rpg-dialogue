@@ -14,6 +14,8 @@ P:NPC {
     third = "{name} met Makaba Flathoof, a tauren whose village at Camp Aparaje was burned by the Grimtotem.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back, friend, and my heart is lighter for it. Whatever you ask of me, you ask it of a grateful tauren." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back to the ashes. Say what you need, and then let me grieve in peace for what the Grimtotem took." },
     { id = "g_default", text = "Tread softly here, {class}. You are walking through what was my village until the Grimtotem came down the road." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Kaya's Alive") }, metBefore = true }, text = "You have come back to the ashes. Tell me that you bring word from the east, for I have had none." },
     { id = "g_kaya", when = { questDone = TODO_QUEST("Kaya's Alive") }, text = "Earth Mother keep you, friend. My daughter breathes because of you, and there is no fire I own that you may not sit beside." },

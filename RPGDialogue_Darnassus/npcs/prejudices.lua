@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came in by a different path today. Good; you're learning, and I find I'm glad to see you back in the shade." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came in the same way again. Say what you need and leave by a different path, or I'll stop speaking to you altogether." },
     { id = "g_default", text = "Keep to the shade if you want a word with me; I don't care to be seen talking in the open." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and you came in the same way as last time. Vary your path, or someone will learn it." },
     { id = "g_human", when = { race = "Human" }, priority = 5,
@@ -288,6 +290,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and your boots are clean. Come in, then, and mind the moss as you did before; you've learned something, at least." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay on the stones, keep off the moss, and keep your questions short; I've little patience left today." },
     { id = "g_default", text = "Mind the moss as you come in; it took longer to grow than you've been alive, most likely." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Your boots are cleaner this time, so you may come closer." },
     { id = "g_dwarf", when = { race = "Dwarf" }, priority = 5,

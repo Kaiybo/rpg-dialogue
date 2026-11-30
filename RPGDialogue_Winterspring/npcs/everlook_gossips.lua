@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, there's my favourite chum! Come here, pal, I've saved the best gossip in Everlook just for you, an' it's a juicy one." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, I've got news, pal, but I'm keepin' it to myself this time, so don't bother askin'." },
     { id = "g_default", text = "Hey there, pal, hey! You look like somebody who wants to hear who's been stealin' the inn's pickled herring, and I've got it on good authority, which is to say mine." },
     { id = "g_winna", when = { questActive = TODO_QUEST("A Strange One") }, text = "Did you meet Winna at Bloodvenom Post yet? No, no, don't tell me, chum, I want to imagine your face, and I'm savin' the story for a rainy day." },
     { id = "g_wildkin", when = { questActive = TODO_QUEST("Enraged Wildkin") }, text = "Found that survivor yet, pal? Starfall Village, west of here, you can't miss it, and I've got a whole page waiting for whatever you hear." },
@@ -217,6 +219,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, sweetie, you're back! I've been meaning to tell you something very important, and I'll remember it any moment now, I promise." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's still trouble in Winterspring, you know, and I've no time for chatting, so do say what you need." },
     { id = "g_default", text = "There's trouble in Winterspring, you know, sweetie! Oh, and hello, and you didn't come to buy anything, did you, because I've left the shop somewhere." },
     { id = "g_donova", when = { questActive = TODO_QUEST("Trouble in Winterspring!") }, text = "Donova Snowden, at the hot springs, that's who you want! I knew I'd remember." },
     { id = "g_done", when = { questDone = TODO_QUEST("Trouble in Winterspring!") }, text = "Donova says you've been a help with the furbolgs, sweetie. I knew you had the look of someone who appreciates the hills, and that's worth more than a pocketful of thorium, nearly." },

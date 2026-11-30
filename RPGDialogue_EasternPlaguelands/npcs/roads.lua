@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've done right by Darrowshire, and I owe you more than I can say. Come, sit, and tell me how you've fared." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I watched men like you open Darrowshire to the dead. Speak, if you must, but stay over there." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I watched men with that same darkness on them open Darrowshire to the dead. I can't help how I look at you, so don't ask me to." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Joseph died because the cult made deals with things in the dark. Speak, if you must, but stay over there." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done right by Darrowshire, and I owe you for that, whatever else you are. I'll still say a prayer when you go, though, and you needn't ask what for." },
@@ -259,6 +261,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to play! I knew you would, because you're my favourite, and you never play mean like the pale people do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I don't want to play with you today, because you didn't play nicely last time." },
     { id = "g_ruins", text = "Hello! Are you here to play? Nobody plays with me anymore, except the pale people, and they don't play nicely." },
   },
 
@@ -652,6 +656,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, hello, hello! I'm so glad you're back; I've got a new vial, and it's nearly sixty-five percent stable now." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Careful of the vials, and please be quick, because I'm in the middle of something very delicate." },
     { id = "g_bench", text = "Oh, hello! Careful of that vial, it's only mostly stable, by which I mean about sixty percent." },
   },
 

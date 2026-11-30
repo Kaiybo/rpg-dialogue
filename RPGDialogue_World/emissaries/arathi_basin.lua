@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and the League is glad of you, friend. Sit a moment; Arathor remembers those who fight for her." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The basin won't win itself back, so tell me what you need and get to it." },
     { id = "g_default", text = "The League of Arathor stands ready, {class}. The basin won't win itself back, and the Defilers are digging in while we talk." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still standing, which is the first thing I ask of anyone I send to Arathi. What do you need?" },
     { id = "g_marks", when = { carrying = { 20559, min = 3 } }, text = "Those are Arathi marks in your pack, unless my eyes have gone. Each mark stands for a stretch of the basin we held for a while, and I'm glad to take them." },
@@ -333,6 +335,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and in one piece. The Dark Lady values such persistence, and I confess I do as well." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Defilers keep a careful count of the useful, and I'm still deciding where to put you." },
     { id = "g_default", text = "The Defilers have need of you, living or otherwise. Speak, if you've come about Arathi." },
     { id = "g_back", when = { metBefore = true }, text = "Still breathing, I see, though most of the people I send to the basin come back in pieces, if they come back. What is it?" },
     { id = "g_marks", when = { carrying = { 20559, min = 3 } }, text = "You carry Arathi marks, and enough of them to be useful. The Defilers keep a careful count, and they'll count yours." },

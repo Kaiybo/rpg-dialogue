@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came in watching the back trail this time. Good. The Badlands haven't eaten you, and I'm glad of it, {class}." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind your back and don't waste my time; the coyotes are at the sacks, and you're no help to me standing there." },
     { id = "g_default", text = "You walked in from the west, and you didn't look behind you once. An orc who forgets the back trail dies with an arrow in it, so remember that next time." },
     { id = "g_back", when = { metBefore = true }, text = "Still breathing, I see, so the Badlands haven't eaten you yet. Give them time, {class}; this rock is patient, and it is hungry." },
     { id = "g_coyotes", when = { questActive = TODO_QUEST("Coyote Thieves") }, text = "The coyotes were at the sacks again last night, so I hope you've brought me jaws." },
@@ -298,6 +300,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back, mon! Jarkal always glad to see somebody with strong arms and a stronger stomach, and you got both." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't touch de jars, mon, and don't ask about de green one, because I not be in de mood." },
     { id = "g_default", text = "Mind the jars, mon, and don't touch the green one. It be thinking about exploding." },
     { id = "g_back", when = { metBefore = true }, text = "You be back! Jarkal always got more work for somebody with strong arms and a strong stomach." },
     { id = "g_reagents", when = { questActive = TODO_QUEST("Badlands Reagent Run") }, text = "Buzzard gizzards, coyote fangs and rock elemental shards, mon. The beasts be keeping them inside, so you got to go and take them." },

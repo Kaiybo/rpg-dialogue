@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have kept your hands off his things, and I am glad to see you. Come in, friend, and look, for you have earned that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say what you need from where you stand, and then leave me to my work among his belongings." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The Grand Magus died in this city at the hands of a demon lord, and you bargain with that lord's kin. Keep well back from the cases." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I will not have a warlock near his belongings. Say what you need from where you stand, and then leave me to my work." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have kept your hands off his things and your creatures out of this shop, every time. I don't like you, but I begin to think he'd have given you a hearing." },
@@ -236,6 +238,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' welcome, friend! Come an' pick somethin' up, for ye've the steadiest hands o' any visitor I've ever had." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Ye can look, but I'd rather ye didnae pick anythin' up this time, after what happened tae the last one." },
     { id = "g_default", text = "Come in, come in! Pick somethin' up, it's allowed in here." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "Well met, cousin! A dwarven face in the Exhibit always cheers me." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more history, are ye? Good, there's plenty of it." },
@@ -414,6 +418,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, friend. The cats have grown fond of you, and so, I find, have I. Sit, if you wish, and mind their tails." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come in, if you must. Mind the cats, for they are less patient than I am, and I am less patient than I was." },
     { id = "g_default", text = "Come in. Mind the cats; they are less patient than I am." },
     { id = "g_nightelf", when = { race = "NightElf" }, text = "Ishnu-alah, child of the forest. You may stop staring whenever you like." },
     { id = "g_skyborne", when = { race = "Skyborne" }, text = "Another of the cousins from the sky. Sit, if you wish." },

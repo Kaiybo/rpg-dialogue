@@ -484,6 +484,8 @@ P:NPC {
     third = "{name} met Grish Longrunner, a tauren runner at the Great Lift.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I am glad to see you safe. The road below has been cruel this season, traveller." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The lift is open to all, but I keep my own counsel about who rides it. What do you want?" },
     { id = "g_default", text = "Greetings, traveller. The lift is safe, but the road below it is not." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Has there been word from below?" },
   },
@@ -644,6 +646,8 @@ P:NPC {
     third = "{name} met Prate Cloudseer, the shaman who keeps the Call of Air in the Weathered Nook.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The wind sang your name before you reached the top, and I am glad it did. Sit, friend, and rest." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You climb to the high place again. The wind brought you here, but it did not tell me why, so speak." },
     { id = "g_default", text = "The wind told me someone was climbing. It did not tell me who. Sit, and let me look at you." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to the high place. The wind is pleased, I think." },
   },
@@ -2041,6 +2045,8 @@ P:NPC {
     third = "{name} paid respects to Elder Morningdew, an elder spirit honoured at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come to me again beneath the festival moon, and my heart is lighter for it. Elune keeps her friends, child." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Elune's light falls on all who come, so I will not turn you away, but I remember your last visit." },
     { id = "g_default", text = "Elune-adore, traveller. You find me in an odd place this year, among the dust and the engines." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The moon has turned the year again, and Elune's light reaches even this old seabed tonight. I am glad you came so far through the dust to find me." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and the salt flats are no quieter. Still, I am glad of the company." },
@@ -2378,6 +2384,8 @@ P:NPC {
     third = "{name} met \"Plucky\" Johnson, a human apprentice who turned himself into a chicken to hide from his master.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank goodness! I mean, bawk. You're the only one I can stand to see right now, honestly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Please keep your voice down, and please, please don't tell the Magus you've seen me. Bawk." },
     { id = "g_default", text = "Bawk. Bawk-bawk? ...Oh, all right, you've seen through it. Please keep your voice down." },
     { id = "g_back", when = { metBefore = true }, text = "It's you again. You haven't told the Magus where I am, have you? Bawk." },
   },
