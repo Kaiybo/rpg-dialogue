@@ -98,6 +98,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, I'm listening, though not for free forever." },
       },
       choices = {
+        { text = "Does your Emperor know you trade with outsiders?", next = "lo_traitor" },
         { text = "Who are the Thorium Brotherhood?", next = "brotherhood" },
         { text = "You trade under the Emperor's nose.", next = "nose" },
         { text = "What does the Brotherhood want with fiery cores?", next = "cores" },
@@ -107,6 +108,54 @@ P:NPC {
         { text = "How does an outsider start with the Brotherhood?", next = "lk_start" },
         { text = "Do you ever miss working the Emperor's forges?", next = "w8_frg" },
         { text = "I'll leave you to your bargains.", next = "END" },
+      },
+    },
+    lo_traitor = {
+      lines = {
+        { id = "lot_default", narr = "He glances at the drunken guards by the door, then back at you, and smiles thinly.", text = "If he did, I'd be hangin' from a chain over the Molten Span by supper. The Brotherhood broke from Thaurissan's court long ago. We serve the forge, not the Firelord, an' certainly not an Emperor who kneels to him." },
+      },
+      choices = {
+        { text = "So the Brotherhood are rebels?", next = "lo_tr_rebel" },
+        { text = "Why stay in Blackrock, then?", next = "lo_tr_stay" },
+        { text = "Turning on your own king is no honor.", next = "lo_tr_honor", fx = { align = { honor = 1 } } },
+        { text = "A king who bows to a fire god deserves betrayal.", next = "lo_tr_deserve", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    lo_tr_rebel = {
+      lines = {
+        { id = "lotr_default", text = "Rebels is a big word for a handful o' smiths an' smugglers. We trade, we forge, we keep our heads down. One day the Firelord's grip will slip, an' when it does, the Dark Iron will need someone who still remembers what a dwarf's forge is for." },
+      },
+      choices = {
+        { text = "I hope that day comes.", next = "BACK", reply = "Aye. Until then, buy somethin' an' keep yer voice down.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    lo_tr_stay = {
+      lines = {
+        { id = "lots_default", text = "Because the best forges in the world are here, under the mountain, an' a smith goes where the fire is. Also, because nowhere else would have us. The Bronzebeards would hang a Dark Iron on sight, Brotherhood or no." },
+      },
+      choices = {
+        { text = "That's a hard place to be.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    lo_tr_honor = {
+      lines = {
+        { id = "loth_default", narr = "His jaw tightens.", text = "Honor? Thaurissan's honor is a slave's collar with gold on it. My honor is in the anvil, an' that I've never broken. Mind yer judgments, outsider, in a tavern full o' Dark Iron." },
+      },
+      choices = {
+        { text = "My apologies.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    lo_tr_deserve = {
+      lines = {
+        { id = "lotd_default", text = "Quiet! Not so loud. But aye, there's more than one Dark Iron in this hall who'd raise a mug to that, if they weren't so frightened. Here, I'll knock a few copper off yer next purchase." },
+      },
+      choices = {
+        { text = "Much obliged.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     brotherhood = {
