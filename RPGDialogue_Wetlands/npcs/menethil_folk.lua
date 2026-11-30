@@ -53,7 +53,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep an eye on the dwarf.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -90,21 +90,21 @@ P:NPC {
       choices = {
         { text = "Mikhail says you've been watching his customers.", next = "defias_watch" },
         { text = "You're lying, Slim.", next = "defias_lie" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     defias_watch = {
       lines = { { id = "dw_default", text = "Everyone watches everyone in a tavern, it's the only entertainment Menethil has. All right, all right, I may have been listening, but listening's not a crime in Menethil, not yet." } },
       choices = {
         { text = "Then you won't mind answering a few questions.", next = "confess" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     defias_lie = {
       lines = { { id = "dl_default", text = "Of course I am, I'm a rogue in a dockside tavern, it's practically my job. But a lie's only a crime if it hurts somebody, and mine are mostly small and friendly." } },
       choices = {
         { text = "This one might have hurt a lot of people.", next = "confess" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -125,14 +125,14 @@ P:NPC {
       lines = { { id = "ck_default", text = "I sold a soldier passage on a boat, which I've done a dozen times for smugglers and runaway apprentices. The king's business was the Defias's doing, and I'm only the fool who held the door." } },
       choices = {
         { text = "Holding the door is enough.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     confess_who = {
       lines = { { id = "cw_default", text = "I don't know, and I made a point of not knowing, which is how you live long in my line of work. But the Defias don't pay like that out of their own pockets, and the man who handed me the silver had very clean hands." } },
       choices = {
         { text = "Clean hands, then. I'll remember.", next = "BACK", fx = { learn = { "defias" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -140,24 +140,24 @@ P:NPC {
       lines = { { id = "me_default", text = "Ships, friend, ships from everywhere and sailors who've just been paid. A man with quick fingers and a friendly face could do worse than a harbor town with one road out." } },
       choices = {
         { text = "One road out, and the Dragonmaw on it.", next = "menethil_road" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     menethil_road = {
       lines = { { id = "mr_default", text = "That's why I take boats. The Dragonmaw have never once picked my pocket, whereas the harbor guard manage it every time I come through." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "dragonmaw" } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "dragonmaw" } } } },
     },
 
     door = {
       lines = { { id = "do_default", text = "Because the door is where the air is freshest, the light is best, and the distance to the docks is shortest. Purely matters of health, I assure you." } },
       choices = {
         { text = "And if somebody comes through it looking for you?", next = "door_run" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     door_run = {
       lines = { { id = "dr_default", text = "Then I wish them a pleasant evening and step out for some of that fresh air. It's worked for years, friend, though I'll admit it didn't work on you." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 
     trade = {
@@ -166,7 +166,7 @@ P:NPC {
       choices = {
         { text = "Even a rogue needs lines he won't cross.", next = "BACK", reply = "I had them, friend, I swear I did, and I'd have sworn I'd never cross them. Then somebody waved a fat purse in front of one, and I couldn't see it any more.", fx = { align = { honor = 1 } } },
         { text = "Every job's just a job. Your mistake was getting caught.", next = "BACK", reply = "That's a cold way to see it, though I'll admit I thought the same a month ago. Getting caught isn't what keeps me up at night, though.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "Quick violence, careful linen. Noted.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -314,7 +314,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "Same way as all of us, I'm afraid: out of Gnomeregan in a hurry with only what I could carry. I had a lab full of inventions and a pocket full of bandages, and only one of those turned out useful." } },
       choices = {
         { text = "Do you miss your inventions?", next = "past_miss" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "gnomeregan" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "gnomeregan" } } },
       },
     },
     past_miss = {
@@ -327,11 +327,11 @@ P:NPC {
     },
     wounds = {
       lines = { { id = "wo_default", text = "Crocolisk bites, raptor scratches, Dragonmaw axe cuts, and a remarkable number of sailors who fell off the dock. The axes are the worst, because orcs keep their edges dirty on purpose." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "dragonmaw" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "dragonmaw" } } } },
     },
     further = {
       lines = { { id = "fu_default", text = "When I've taught you all I can, go and see Doctor Gustaf VanHowzen in Theramore, at the barracks. He's very particular and slightly unbearable, but he's the best there is." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
 
@@ -432,7 +432,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll practice the waiting.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -521,7 +521,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "The harbor ships go to Auberdine, and someone must speak for our people where the humans can hear us. Also the reeds here grow things I have never seen in Ashenvale, and I have not finished learning them." } },
       choices = {
         { text = "Do the dwarves treat you well?", next = "why_dwarves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_dwarves = {
@@ -534,7 +534,7 @@ P:NPC {
     },
     herbs = {
       lines = { { id = "he_default", text = "Kingsblood and liferoot in the wet ground, mageroyal along the roads, and fadeleaf where the shadows are thickest. The best of it grows near Dragonmaw lands, which I suspect is the marsh's way of testing us." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
   },
 
@@ -621,7 +621,7 @@ P:NPC {
       lines = { { id = "w8_lost2_a", text = "He said nothin' at all, which was worse than shoutin', an' then he paid his bill an' left. I've been the hardest stable master in the Wetlands ever since, an' if ye think I'm fierce about mud, that's why." } },
       choices = {
         { text = "Your beasts are lucky to have you.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -706,7 +706,7 @@ P:NPC {
       lines = { { id = "dr_default", text = "I don't, mostly. I bring straw in from Dun Morogh on the dwarven carts an' pay twice what it's worth, an' I've still not won a single argument wi' the rain." } },
       choices = {
         { text = "Why stay, then?", next = "dry_stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dry_stay = {
@@ -719,7 +719,7 @@ P:NPC {
     },
     trouble = {
       lines = { { id = "tr_default", text = "Leeches, foot rot an' the smell o' raptor on the wind, which sets the ponies kickin' all night. An' every time the Dragonmaw's war drums sound from the hills, I lose a day's work calmin' them down." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "dragonmaw" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "dragonmaw" } } } },
     },
   },
 
@@ -817,7 +817,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll mind the gulls.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -903,14 +903,14 @@ P:NPC {
       lines = { { id = "sp_default", text = "Off the end of this dock at dawn, before the gulls wake. Or up by the Thandol Span, if you don't mind the Dark Irons watching you bait your hook." } },
       choices = {
         { text = "Dark Irons don't scare me.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "thandol_span" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "thandol_span" } } },
       },
     },
     wreck = {
       lines = { { id = "wr_default", text = "Bits of the Third Fleet, some of it, or so the old sailors say. The fish love it down there, and the fishermen won't go near it, so you can guess which of us eats better." } },
       choices = {
         { text = "Why won't they go near it?", next = "wreck_why" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "third_fleet" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "third_fleet" } } },
       },
     },
     wreck_why = {
@@ -1012,7 +1012,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take better care of my straps.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -1097,7 +1097,7 @@ P:NPC {
     },
     rust = {
       lines = { { id = "ru_default", text = "Oil twice a day, wax once a week, an' a curse every hour on the hour. Leave a mail shirt out overnight in Menethil an' by mornin' it's the colour o' a carrot." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     buyers = {
       big = true,
@@ -1105,7 +1105,7 @@ P:NPC {
       choices = {
         { text = "Sell them your best. Courage deserves good mail.", next = "BACK", reply = "Aye, that's how I see it too, an' I'll fit it maself so the straps dinnae fail. If they're goin' tae Grim Batol, they'll need every link.", fx = { align = { honor = 1 } } },
         { text = "Fools pay full price. Sell them whatever's on the rack.", next = "BACK", reply = "That's a merchant's answer, an' a cold one. I'll no' send a dwarf intae Grim Batol in shoddy mail just tae make a quick coin.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "grim_batol" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "grim_batol" } } },
       },
     },
   },

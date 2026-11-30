@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Be sure before you blame, Bernice. Honesty matters.", next = "BACK", reply = "Honesty, is it? I'm being perfectly honest about who I think did it, thank you very much.", fx = { align = { honor = 1 } } },
         { text = "Trust your instinct. You're probably right.", next = "BACK", reply = "I know I am, and it's nice to hear somebody say it for once. Gramma says I'm too quick, but Gramma's soft.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "It's tired soil, not a curse. The Maclures aren't to blame.", next = "BACK", reply = "Tired soil? Well, I suppose that's what my husband always said, rest him. Don't tell Gramma I agreed.", fx = { align = { honor = 1 } } },
         { text = "Could be a curse. I'd not put it past a Maclure.", next = "BACK", reply = "That's what Gramma says, and I'll not be the one to argue with her. Mind you don't say it near the boy.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "I'll teach the kobolds a lesson, Auntie.", next = "BACK", reply = "Good, and you'll have a slice of pie for it. Goldtooth, the kobolds call him, and he's got my necklace.", fx = { align = { honor = 1 } } },
         { text = "I'll put a scare into that Maclure boy.", next = "BACK", reply = "Now you're talking sense, though I'd not have you hurt him, mind. Just a fright, so he keeps off my fence.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "I'll bring you the best boar I can find.", next = "BACK", reply = "That's what I like to hear, and I'll make the pie worth it. The Maclure boy can watch.", fx = { align = { honor = 1 } } },
         { text = "I'll bring whatever I catch. Boar's boar.", next = "BACK", reply = "Boar's boar, but some's tougher than others. Bring me a young one if you can.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "I'll leave your pie alone, Auntie. You have my word.", next = "BACK", reply = "I'll believe it when I see the pie still there tomorrow. You're welcome to try, though.", fx = { align = { honor = 1 } } },
         { text = "Every pie on a sill is an invitation, Auntie.", next = "BACK", reply = "An invitation, is it? Then I'll be sure to sit by the window with a rolling pin.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Gramma knows best. Bake it the old way, Auntie.", next = "BACK", reply = "Gramma will be pleased, and so will the pie. The old way it is.", fx = { align = { order = 1 } } },
         { text = "Let's try it. Old wives' tales shouldn't stop good bread.", next = "BACK", reply = "Old wives' tales, says you! Well, I'm willing, and if it tastes funny, I'll blame you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapriest = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "The truth first, then fair judgement. That's justice, Auntie.", next = "BACK", reply = "That's all I'm asking for, and it's nice to hear somebody say so. Go and find out for me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "He's only a boy. Let it go, whatever he did.", next = "BACK", reply = "I would, dear, if I knew he'd done nothing. But I'll have the truth first.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -181,14 +181,14 @@ P:NPC {
       },
       choices = {
         { text = "That's no answer.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     maclures_gramma = {
       lines = {
         { id = "mg_default", text = "Gramma's earned the right to be wrong. I'll keep the fence; she can keep the sermons." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     necklace = {
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "You seem very quick to blame Billy.", next = "necklace_billy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     necklace_billy = {
@@ -219,7 +219,7 @@ P:NPC {
       choices = {
         { text = "Will you teach me?", next = "pie_teach" },
         { text = "I cook too.", next = "pie_cook", when = { profession = "Cooking" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     pie_teach = {
@@ -276,7 +276,7 @@ P:NPC {
     },
     gnome2 = {
       lines = { { id = "gnome2_l", text = "Well, you build me one of the late models and I'll bake you a pie in it, and if the farm's still standing after, I'll bake you two." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 
@@ -346,7 +346,7 @@ P:NPC {
       choices = {
         { text = "I'll deal with the pig fairly, Ma. You'll have your crop back.", next = "BACK", reply = "That's all I'm asking, and I'll be grateful. She's by the Brackwell patch, eating somebody else's cabbages now.", fx = { align = { honor = 1 } } },
         { text = "A pig's a pig. Make bacon of it.", next = "BACK", reply = "Bacon, aye, and the best bacon in Elwynn, I'd wager. Just don't let the Brackwells see you do it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -364,7 +364,7 @@ P:NPC {
       choices = {
         { text = "I'll put her down and save your field.", next = "BACK", reply = "Good, and my carrots will thank you for it. Mind her hogs.", fx = { align = { honor = 1 } } },
         { text = "I'll put her down and take her for the inn.", next = "BACK", reply = "Tomas at the inn would be glad of her, and so would I. Just don't tell the Brackwells where she went.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -373,7 +373,7 @@ P:NPC {
       choices = {
         { text = "I'll kill her openly, Ma. No need for sneaking.", next = "BACK", reply = "Openly, then, and I'll not complain about the talk. Just get it done.", fx = { align = { honor = 1 } } },
         { text = "Quiet's best. Nobody needs to know who did it.", next = "BACK", reply = "That's how I'd want it, and I'll keep my mouth shut. Whoever's left over there can wonder.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -385,7 +385,7 @@ P:NPC {
       choices = {
         { text = "I'll use my own hands, Ma. It stays outside the fence.", next = "BACK", reply = "Good. An honest blade's the way I'd want it done, and I'll not look while you do it.", fx = { align = { light = 1 } } },
         { text = "It would make short work of her, Ma. Your loss.", next = "BACK", reply = "My loss I'll live with, so long as I don't have to watch. Keep it outside.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -501,7 +501,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep an eye out for them.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 }, learn = { "defias" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "defias" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "defias" } } },
       },
     },
 
@@ -518,7 +518,7 @@ P:NPC {
       lines = {
         { id = "pw_default", text = "Because my vegetables are better than anything on that pumpkin patch. I'd be flattered if I weren't starving." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     princess_pig = {
       lines = {
@@ -533,7 +533,7 @@ P:NPC {
       },
       choices = {
         { text = "Gramma schemes?", next = "farm_gramma" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     farm_gramma = {
@@ -547,7 +547,7 @@ P:NPC {
       lines = {
         { id = "c_default", text = "It's over the door. Any Brackwell pig that wanders this way can see it and think twice." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     hunter = {
       lines = {
@@ -561,7 +561,7 @@ P:NPC {
       },
       choices = {
         { text = "No, it isn't coming.", next = "BACK", fx = { affinity = 1, opinion = { westfall = "abandoned" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     druid = {
@@ -621,7 +621,7 @@ P:NPC {
       choices = {
         { text = "Tell the truth, Billy. Your ma will find out anyway.", next = "BACK", reply = "She will, she always does, but not if you don't tell her first. Please?", fx = { align = { honor = 1 } } },
         { text = "A little pie never hurt anyone. I won't tell.", next = "BACK", reply = "Really? You're the best! I'll save you a crust.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -642,7 +642,7 @@ P:NPC {
       choices = {
         { text = "Tell the truth, Billy, and let the grown-ups sort out the fox.", next = "BACK", reply = "I'll think about it, honest, but not if they shoot the fox. It's a nice fox.", fx = { align = { order = 1 } } },
         { text = "Keep the fox's secret. The grown-ups don't need to know.", next = "BACK", reply = "I knew you'd understand! The fox and me, we're friends now.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -651,7 +651,7 @@ P:NPC {
       choices = {
         { text = "I'll get the necklace back, and I'll keep your secret.", next = "BACK", reply = "You will? And you won't tell Ma? You're the best!", fx = { align = { honor = 1 } } },
         { text = "Tell your ma the truth, Billy, or I will.", next = "BACK", reply = "You wouldn't! Oh, all right, I'll tell her, but not till after supper.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -663,7 +663,7 @@ P:NPC {
       choices = {
         { text = "I'll bring the meat, Billy, but the pie's not yours.", next = "BACK", reply = "Oh, all right, but if there's a crust left over, can I have it? Just one?", fx = { align = { honor = 1 } } },
         { text = "Here's a bit of jerky. Now talk.", next = "BACK", reply = "Thanks! All right, all right, here's what I know, but you didn't hear it from me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -672,7 +672,7 @@ P:NPC {
       choices = {
         { text = "Magic isn't for pranks, Billy. It's dangerous.", next = "BACK", reply = "You sound like Pa. Fine, fine, but it would have been funny.", fx = { align = { order = 1 } } },
         { text = "A little prank never hurt anyone. I'll consider it.", next = "BACK", reply = "Really? Oh, please, please do, because a Stonefield going baa at supper would be the funniest thing in all of Elwynn.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapriest = {
@@ -690,7 +690,7 @@ P:NPC {
       choices = {
         { text = "The truth matters, Billy, even when it gets you in trouble.", next = "BACK", reply = "It does, I know, but it's hard. I'll try, I promise.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sometimes keeping quiet is the smart thing, Billy.", next = "BACK", reply = "That's what I keep telling Ma! She never listens.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -747,7 +747,7 @@ P:NPC {
     },
     sure_push = {
       lines = { { id = "sp_default", text = "It is too an answer, it's a Maclure answer, and you just don't speak Maclure." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
     },
 
     mine = {
@@ -784,7 +784,7 @@ P:NPC {
       lines = {
         { id = "mb_default", text = "She says she's counting grapes, but there aren't any grapes at the river, because I checked, twice." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "maybell_tommy" } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "maybell_tommy" } } } },
     },
 
     kobolds = {

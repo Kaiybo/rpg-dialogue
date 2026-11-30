@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "Doesn't that bother the Horde?", next = "w9_sides2" },
         { text = "An axe should fight for its own side.", next = "w9_sides2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -80,14 +80,14 @@ P:NPC {
       lines = { { id = "w9_sides2_d", text = "Maybe, but dis be Everlook, mon, and de goblins make de rules here, and de rule be that coin got no colors. Kilram think if every warrior on both sides carry one of my axes, den at least de fight be a fair one." } },
       choices = {
         { text = "That's a strange kind of fairness.", next = "BACK", reply = "It be de only kind Kilram can forge, mon." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     scar = {
       lines = { { id = "sc_default", text = "Vosh'gajin, da shadow huntress, who serve da Blackrock orcs up in da Spire now. She gave me dis with her blade and called it a love tap, mon, and den she laughed. I been waitin' a long time for somebody to pay her back for dat laugh." } },
       choices = {
         { text = "Why not go yourself?", next = "scar_self" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     scar_self = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "A man should settle his own scores.", next = "BACK", reply = "Hah, you sound like a young one who never lost a brother on a bad hunt, mon. Kilram settled plenty of scores before, and now he be old enough to pick which ones be worth dyin' for.", fx = { align = { honor = 1 } } },
         { text = "Smart. Let others take the risk.", next = "BACK", reply = "Ya, you understand Kilram, and dat be why he still got both his hands for the anvil. Let the heroes climb that Spire, and Kilram will sell them the axes when they come back down.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     axe = {
@@ -107,12 +107,12 @@ P:NPC {
       lines = { { id = "ri_default", text = "Seril be a grumpy human who think a sword be da answer to everything, and Lilith be a dead woman who dance when she think nobody watchin'. We all teach in da same little town, and we all think da others be wrong, and it be da best fun Kilram have all year." } },
       choices = {
         { text = "Do you ever work together?", next = "rivals_work" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rivals_work = {
       lines = { { id = "rw_default", text = "Once, when Malyfous needed help with a big order for da Brotherhood. Seril sharpened, Lilith hammered, Kilram did da hard part, and we not talk for a month afterwards. Was a good month." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     learn = {
       lines = { { id = "le_default", text = "The axesmith's plans, mon: great axes, war axes, and Dawn's Edge, which be the finest axe a mortal smith can make. But you choose da axe, you don't choose the sword or the hammer. Seril and Lilith won't teach you after." } },
@@ -123,14 +123,14 @@ P:NPC {
     },
     everlook = {
       lines = { { id = "ev_default", text = "Da goblins pay good, mon, and dey don't care what color your skin be. Kilram come north for one winter to make a fortune, and dat was a long time ago, and da fortune still be comin'." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     malyfous = {
       lines = { { id = "ml_default", text = "Malyfous Darkhammer, a Dark Iron dwarf who left his people and came up here to sell da best armor and da best materials in de north. He work for any who pay, mon, and he take orders from de Argent folk in de Plaguelands dat would make a smaller smith cry." } },
       choices = {
         { text = "A Dark Iron who left Thaurissan's people?", next = "malyfous2" },
         { text = "Then Everlook's forge does real work.", next = "malyfous2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     malyfous2 = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Is that why you stayed?", next = "snow2" },
         { text = "A troll who likes snow. I've seen everything now.", next = "snow2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     snow2 = {
@@ -231,7 +231,7 @@ P:NPC {
       lines = { { id = "na_default", text = "Because I earned it, in Lordaeron, when the plague came and my village came back from the dead. I cut my way out with a sword I'd forged myself, and I've been cutting the Scourge ever since, whenever my hands aren't busy at the anvil." } },
       choices = {
         { text = "Who did you lose?", next = "name_lost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     name_lost = {
@@ -242,7 +242,7 @@ P:NPC {
       lines = { { id = "co_default", text = "A great blade, black and heavy, forged with a craft the Black Guard should never have had. The plans were a smith's work, and the Scourge took them the way they took everything else in Lordaeron, and their swordsmith in Stratholme keeps them now." } },
       choices = {
         { text = "Why make a sword called Corruption?", next = "corruption_name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     corruption_name = {
@@ -251,12 +251,12 @@ P:NPC {
       choices = {
         { text = "Some craft is tainted. Leave it buried.", next = "BACK", reply = "Buried things have a way of digging themselves back up, and the Scourge never waited for anyone's permission. I'll keep my forge hot and my conscience my own, thank you.", fx = { align = { light = 1 } } },
         { text = "A weapon's a weapon. Use what works.", next = "BACK", reply = "Exactly so, and the dead I put this blade into will not be asking where the steel was learned. Bring me the materials, and I'll give you something they will fear.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sword = {
       lines = { { id = "sw_default", text = "Because a sword asks something of the one who holds it. An axe is for chopping, and a hammer is for smashing, but a sword needs a mind behind it, and the ones who win with swords win because they thought faster." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     rivals = {
       lines = { { id = "ri_default", text = "Kilram talks too much, and Lilith dances when she thinks I'm not looking, which is worse, because she's dead. They're both fine smiths, which I've never said aloud and never will again." } },
@@ -264,7 +264,7 @@ P:NPC {
     },
     strat = {
       lines = { { id = "st_default", text = "Then you've seen what the Baron has made of that city. I used to sell blades in its market. Now it's a slaughterhouse with a crown on top, and every soul that dies there gets up again to serve him." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "new_plague" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "new_plague" } } } },
     },
     wall = {
       lines = {
@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "Nothing here will come at you from behind.", next = "wall_safe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wall_safe = {
@@ -281,7 +281,7 @@ P:NPC {
       },
       choices = {
         { text = "That's fair.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     craft = {
@@ -290,7 +290,7 @@ P:NPC {
       },
       choices = {
         { text = "And the temper?", next = "craft_temper" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     craft_temper = {
@@ -299,7 +299,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll forge mine that way.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     light = {
@@ -308,7 +308,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Light and I see you clearly.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     home = {
@@ -317,7 +317,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "Did Winifred ever slap you?", next = "w9_name2" },
         { text = "That's oddly sentimental of you.", next = "w9_name2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -406,21 +406,21 @@ P:NPC {
       lines = { { id = "w9_name2_d", text = "Every Sunday, darling, and I never once forgave her, which is a lovely thing to have kept through the grave. Sentiment is all the dead have left, you see, and I choose to spend mine on grudges, because they're so much more durable than love." } },
       choices = {
         { text = "I'll be careful not to earn one.", next = "BACK", reply = "Oh, you'd be such fun to hold a grudge against. Stay just there." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dance = {
       lines = { { id = "da_default", text = "Because I can. When I first woke up in the grave, my legs wouldn't do anything but shuffle, and I spent a year teaching them to move properly again. Now they dance, and anyone who laughs gets the hammer, so nobody laughs." } },
       choices = {
         { text = "That's rather wonderful, Lilith.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     serenity = {
       lines = { { id = "se_default", text = "Because it's beautiful, darling, a hammer made by people who thought they were holy, and hit very hard because of it. The Scarlet Crusade burned my neighbours in life, and I want their best hammer in the hands of a Forsaken smith, for the joke of it." } },
       choices = {
         { text = "Revenge, then?", next = "serenity_rev" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     serenity_rev = {
@@ -429,27 +429,27 @@ P:NPC {
       choices = {
         { text = "Take their hammer. They've earned it.", next = "BACK", reply = "Now there's a living one with sense. Every blow I put into that hammer is one more Crusader who learns what it is to be hunted for what he is.", fx = { align = { light = -1 } } },
         { text = "Hate eats the hater. Make the hammer for its own sake.", next = "BACK", reply = "How very wise of you, and how very easy to say with a pulse. Still, a hammer made with care strikes truer than one made in a rage, so perhaps I'll take half your advice.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hammer = {
       lines = { { id = "ha_default", text = "Because a hammer doesn't care about your armor, darling, or your clever footwork, or your noble lineage. It simply arrives, and then everything underneath it is different. Seril's swords need thinking, and Kilram's axes need muscle, and my hammers need nothing at all but a good swing." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     everlook = {
       lines = { { id = "ev_default", text = "The goblins don't ask what you are as long as you pay rent, and nobody in Everlook burns the dead. After Lordaeron, that's practically a paradise, even with the snow." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     uc = {
       lines = { { id = "uc_default", text = "Never. The Apothecarium would want to measure my knees, and the Royal Guard would write me up for loitering. Down there everyone shuffles, darling, and I'll take the cold up here over the shuffle." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     seril = {
       lines = { { id = "lssr_default", text = "Seril is a living man who has spent his whole life killing the dead, and now he has to share a forge with one, and he takes it very well, considering. He glares, I smile, and every so often he asks my opinion on a temper, and I give it, and I'm right." } },
       choices = {
         { text = "Does he ever threaten you?", next = "seril2" },
         { text = "You enjoy needling him.", next = "seril2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     seril2 = {
@@ -468,7 +468,7 @@ P:NPC {
       choices = {
         { text = "Do you remember the town?", next = "before2" },
         { text = "Death gave you the hammer, then.", next = "before2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     before2 = {

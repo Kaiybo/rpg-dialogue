@@ -68,7 +68,7 @@ P:NPC {
         { text = "Gnomeregan was your folly. Stormwind had its own wars.", next = "BACK",
           reply = "Oh, it was a folly, I'll write that on any wall you like. But allies who only turn up for the inventions aren't allies, they're customers.",
           fx = { align = { honor = -1 }, opinion = { humans = "respect" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hu_x = {
@@ -82,7 +82,7 @@ P:NPC {
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "Perhaps gnomes shouldn't irradiate their own city.", next = "BACK",
           reply = "Perhaps not, and perhaps humans shouldn't let orcs burn theirs twice. We all have our little failures.", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hu_x_soft = {
@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take 'promising', Tinkmaster.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hu_x_fail = {
@@ -100,7 +100,7 @@ P:NPC {
         { id = "huxf_default", text = "Everyone says they would have, afterwards, and nobody came at the time. Words are cheap, {name}, and gnomes are rather good at pricing things." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
         { text = "Farewell, Tinkmaster.", next = "END" },
       },
     },
@@ -162,7 +162,7 @@ P:NPC {
       choices = {
         { text = "No one deserved Gnomeregan's fall. The earth isn't cruel.", next = "BACK", reply = "That's very kind of you, and I'd like to believe it, so I'll write it down on a card and pin it above my bench for the bad nights.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Maybe you did dig too deep. The earth remembers.", next = "BACK", reply = "Oh dear, that's exactly what I was afraid you'd say, and I'll be up until dawn now, recalculating every drill depth we ever logged.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -171,7 +171,7 @@ P:NPC {
       choices = {
         { text = "Those who held the doorways deserve to be honoured.", next = "BACK", reply = "They do, every one of them, and I've drawn up plans for a memorial with eleven moving parts, though the Assembly says ten would be more dignified.", fx = { align = { honor = 1 } } },
         { text = "Running was the clever choice. I don't blame you.", next = "BACK", reply = "That's generous of you, though it doesn't stop me feeling like a coward every time I pass the gate, but I'll try to hear it your way.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -183,7 +183,7 @@ P:NPC {
       choices = {
         { text = "Then your hound died a hero. I'll believe that too.", next = "BACK", reply = "Thank you, truly, and I'll engrave it on his charging plate, if I ever find it, which is a very small probability but not zero.", fx = { align = { honor = 1 } } },
         { text = "It was a broken machine, Tinkmaster. Build a better one.", next = "BACK", reply = "A better one, yes, I'm working on it, but you can't simply replace a hound who fetched your slippers for six years, even a clockwork one.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -192,7 +192,7 @@ P:NPC {
       choices = {
         { text = "Caution is wise after a disaster like Gnomeregan.", next = "BACK", reply = "Thank you! The younger gnomes keep calling me a coward for checking every rivet three times, and I keep telling them that's exactly how many rivets Gnomeregan didn't check.", fx = { align = { order = 1 } } },
         { text = "Caution builds nothing. Gnomeregan fell because it hesitated.", next = "BACK", reply = "Oh, that's a terrible thing to say, and possibly true, which makes it worse, so I'll be thinking about that all evening, thank you very much.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -203,7 +203,7 @@ P:NPC {
       choices = {
         { text = "I'll do good work and let the whispers fade.", next = "BACK", reply = "That's the spirit, and the whispers will fade, they always do, though it helps enormously if nothing catches fire in the meantime.", fx = { align = { light = 1 } } },
         { text = "Let the dwarves whisper. Their opinion changes nothing.", next = "BACK", reply = "It changes the rent, and the rent changes everything, so please be a little more careful for the sake of the rest of us in Tinker Town.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -211,7 +211,7 @@ P:NPC {
       choices = {
         { text = "Some things should stay natural, Tinkmaster.", next = "BACK", reply = "Perhaps, perhaps, and I'll admit a clockwork bear might frighten the real ones, but I'd still like to try, purely in the name of science.", fx = { align = { order = -1 } } },
         { text = "Invention has its place beside nature.", next = "BACK", reply = "Exactly, and I'm so glad you see it, because my mechanical squirrel and a real squirrel got along splendidly until one of them exploded.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapriest = {
@@ -332,7 +332,7 @@ P:NPC {
       choices = {
         { text = "Almost. It only explodes some of the time now.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "It works, Tinkmaster, and the mages know it.", next = "BACK", fx = { trait = { proud = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -362,7 +362,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring it back.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -400,7 +400,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe he was wronged.", next = "BACK", fx = { affinity = -1, trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -410,7 +410,7 @@ P:NPC {
       },
       choices = {
         { text = "You'll go home one day.", next = "BACK", fx = { affinity = 1, learn = { "gnomeregan", "troggs" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "gnomeregan" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "gnomeregan" } } },
       },
     },
     k_dwarf = {
@@ -420,7 +420,7 @@ P:NPC {
       choices = {
         { text = "Dwarven gear works the first time. That's elegance.", next = "BACK", reply = "Works the first time, yes, and then never does anything surprising ever again, which I suppose some people find comforting.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "You're right. Improbable is better.", next = "BACK", reply = "Oh, I knew you'd come round to it, a mind like yours could never be satisfied with a pipe that simply carries steam.", fx = { align = { order = -1 }, affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -463,7 +463,7 @@ P:NPC {
       },
       choices = {
         { text = "Write to them again, as one keeper to another.", next = "BACK", reply = "I might, at that. I'll leave out the roots this time and ask after their health, which is apparently how one starts with elves.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -490,7 +490,7 @@ P:NPC {
       },
       choices = {
         { text = "They may even answer.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ne_x_fail = {
@@ -498,7 +498,7 @@ P:NPC {
         { id = "nexf_default", text = "That's very poetic, and I'm sure it's true, but it's exactly the sort of thing the envoy said, and she still wouldn't tell us anything useful. I'll keep my workbench where it is, thank you." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
         { text = "Good day, Tinkmaster.", next = "END" },
       },
     },
@@ -508,7 +508,7 @@ P:NPC {
       },
       choices = {
         { text = "That's progress, Tinkmaster.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -561,7 +561,7 @@ P:NPC {
       choices = {
         { text = "I'll report properly, timestamps and all, Castpipe.", next = "BACK", reply = "Splendid, timestamps and all, you've no idea how happy that makes me, and I'll file your reports under the very best colour of folder.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The earth won't wait for paperwork, and neither will I.", next = "BACK", reply = "Oh dear, that's what everyone says until the reports go missing, and then nobody knows which tunnel collapsed, so please do try.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdruid = {
@@ -570,7 +570,7 @@ P:NPC {
       choices = {
         { text = "Recover your data, then help the lepers too.", next = "BACK", reply = "That's a kind thought, and Ozzie would be grateful, though I'm afraid the lepers rarely let you get near enough to help.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Take the data and seal the place. Some losses can't be mended.", next = "BACK", reply = "That's what part of me thinks too, but sealing it means admitting we'll never go home, and I'm not quite ready to sign that form.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -579,7 +579,7 @@ P:NPC {
       choices = {
         { text = "I'll lead the way and keep your engineers safe.", next = "BACK", reply = "Thank you, oh, thank you, and my engineers will thank you too, assuming they survive long enough to fill out the gratitude form.", fx = { align = { honor = 1 } } },
         { text = "I'll lead, if I get first pick of the salvage.", next = "BACK", reply = "First pick? Well, I suppose there's a form for that, somewhere, and I'll find it, provided the punch cards come to me first.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -591,7 +591,7 @@ P:NPC {
       choices = {
         { text = "I'll mark every tunnel and follow your procedure.", next = "BACK", reply = "Wonderful, you've no idea how rarely anyone says that to me, and I'll make a special folder just for your tunnel markings.", fx = { align = { order = 1 } } },
         { text = "I'll scout my own way. Procedures get people killed.", next = "BACK", reply = "Procedures get people killed less often than no procedures, according to my ledger, but I suppose that's not very comforting.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -600,7 +600,7 @@ P:NPC {
       choices = {
         { text = "I'll join your team and recover the data properly.", next = "BACK", reply = "Properly, you said properly, oh, I could hug you, but I won't, because that would be very irregular and there's a form for that too.", fx = { align = { order = 1 } } },
         { text = "I'll open the locks, but anything else I find is mine.", next = "BACK", reply = "Yours? Well, that's not quite how the salvage procedure works, but I'll make a note, and we'll discuss it after you've opened the locks.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -612,7 +612,7 @@ P:NPC {
       choices = {
         { text = "I'll leave it outside and follow your procedure.", next = "BACK", reply = "Thank you, that's very thoughtful, and the troggs down there will be quite enough excitement for everyone without adding an irradiated horror.", fx = { align = { light = 1 } } },
         { text = "Something irradiated and hungry sounds useful, Castpipe. I'll find out.", next = "BACK", reply = "Useful? Oh, I'd really rather you didn't, because I'd have to write the incident report, and I don't even know what heading it would go under.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -697,7 +697,7 @@ P:NPC {
       },
       choices = {
         { text = "I will.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -735,7 +735,7 @@ P:NPC {
       },
       choices = {
         { text = "Logical, apart from the crying.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -755,7 +755,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's take them from him.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -774,7 +774,7 @@ P:NPC {
       choices = {
         { text = "Parts feed people. Your cards don't.", next = "BACK", reply = "They do feed people, and I can't argue with that, but the cards might feed our children's children, and I'd like you to think about it.", fx = { align = { order = -1 } } },
         { text = "Next time I'll bring you the cards.", next = "BACK", reply = "Oh, would you, that would be wonderful, and I'll have the forms ready, and a little cake, because it's a very special occasion when somebody brings cards.", fx = { align = { order = 1 }, affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -852,7 +852,7 @@ P:NPC {
         { text = "They take your secrets and give you nothing back.", next = "BACK",
           reply = "Exactly, exactly! I'm starting a list, and the Goldshire fellow is at the top in red ink.",
           fx = { align = { light = -1 }, opinion = { humans = "distrust" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hu_x = {
@@ -866,7 +866,7 @@ P:NPC {
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "Small work for small people, I suppose.", next = "BACK",
           reply = "Oh, that's very witty, and also exactly what the Goldshire fellow said, so you're in good company.", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hu_x_soft = {
@@ -876,7 +876,7 @@ P:NPC {
       },
       choices = {
         { text = "All twelve stages. I promise.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hu_x_fail = {
@@ -884,7 +884,7 @@ P:NPC {
         { id = "huxf_default", text = "That's what they all say, right before they leave with a notebook and a wave. Come back in a month, and if you're still interested, I'll take you seriously." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
         { text = "Farewell, Klockmort.", next = "END" },
       },
     },
@@ -894,7 +894,7 @@ P:NPC {
       choices = {
         { text = "Then it's cheating. I'll not take ore the earth didn't offer.", next = "BACK", reply = "That's very principled of you, and Bengus will be delighted, though I'll admit I'm a little disappointed on behalf of my alloy.", fx = { align = { honor = 1 } } },
         { text = "Keep it quiet, and I'll lead you to every seam.", next = "BACK", reply = "Oh, splendid, I'll keep it as quiet as a gnome can, which isn't very quiet, but I'll try my very best to whisper.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
@@ -903,7 +903,7 @@ P:NPC {
       choices = {
         { text = "Build it to last. That's a worthy dream.", next = "BACK", reply = "Thank you, and I'll make it last, I promise, as soon as I've worked out what it is, which should only take another decade or two.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Things that last forever crowd out whatever comes after.", next = "BACK", reply = "Oh, that's a terribly deep thought, and I'll have to think about it, though I suspect the answer is to make it last only a very long time.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -912,7 +912,7 @@ P:NPC {
       choices = {
         { text = "I'll bring you every piece. Your work is worth it.", next = "BACK", reply = "Thank you, oh, thank you, and every piece will go on the wall with a little label, so I can see exactly where the troggs won.", fx = { align = { honor = 1 } } },
         { text = "I'll sell my scrap to whoever pays best.", next = "BACK", reply = "Well, I suppose that's fair, though I'll pay you in data and gratitude, which is rather less than the goblins offer.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -924,7 +924,7 @@ P:NPC {
       choices = {
         { text = "I'd carry a heavy barrel that never bends.", next = "BACK", reply = "A sensible choice, and a heavy barrel that never bends will be my next prototype, though I can't promise you'll still have shoulders afterwards.", fx = { align = { order = 1 } } },
         { text = "Light and quick suits me. I'll risk the bend.", next = "BACK", reply = "Oh, then you'll love my latest, which bends only very slightly, and only to the left, which I'm told some hunters prefer.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -933,7 +933,7 @@ P:NPC {
       choices = {
         { text = "I'll fetch the notes and bring them straight back.", next = "BACK", reply = "Thank you, that would be wonderful, and I'll put the kettle on for when you're back, because it's a very long walk to the old workshops.", fx = { align = { honor = 1 } } },
         { text = "I'll fetch them, but I'll read them first, Klockmort.", next = "BACK", reply = "Oh, well, I suppose I'd do the same, but please don't spill anything on them, because they're the only copy and the ink runs.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -942,7 +942,7 @@ P:NPC {
       choices = {
         { text = "Then we'll test it carefully, one step at a time.", next = "BACK", reply = "Splendid, and I'll fetch my spare eyebrows, I mean my spare anvil, and we'll proceed very cautiously this time, I promise.", fx = { align = { order = 1 } } },
         { text = "Melted anvils are a sign of progress, Klockmort.", next = "BACK", reply = "They are, aren't they, and I'm so glad someone else sees it, because Bengus keeps sending me bills for the anvils.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -972,7 +972,7 @@ P:NPC {
       choices = {
         { text = "Some things shouldn't be learned, Klockmort.", next = "BACK", reply = "Some things, yes, and that's very sensible, and I'll try to stop wondering, though my curiosity has never once listened to me.", fx = { align = { light = 1 } } },
         { text = "I'll test it for you, if you like.", next = "BACK", reply = "Oh, that's very generous of you, but Mathiel would never write to me again if he heard, and his letters are my favourite thing.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xcl_gnome = {
@@ -1066,7 +1066,7 @@ P:NPC {
       },
       choices = {
         { text = "That's fair, Klockmort.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -1095,7 +1095,7 @@ P:NPC {
       },
       choices = {
         { text = "How does fire-hardening work?", next = "furen_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     furen_how = {
@@ -1105,7 +1105,7 @@ P:NPC {
       choices = {
         { text = "Some secrets are better left in the coral.", next = "BACK", reply = "Perhaps, perhaps, but I'd love to know what it's doing all the same, and a secret left in the coral is a secret I can't sleep beside.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
         { text = "Then cut it open and find out.", next = "BACK", reply = "Cut it open, yes, and I've tried, but the coral keeps its secrets very well, so I'll need more samples and a much sharper chisel.", fx = { align = { light = -1 }, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -1134,7 +1134,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair, I'll slow the quench.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     k_plate = {
@@ -1196,7 +1196,7 @@ P:NPC {
       choices = {
         { text = "Count me in. Gnomeregan's people deserve their home back.", next = "BACK", reply = "Splendid, I'll put your name on the very large paper, right next to the third tunnel mouth, which is the most exciting one.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Sitting in a tunnel for gnomes isn't my calling, Gnoarn.", next = "BACK", reply = "Hmph, well, I suppose not everyone's cut out for a tunnel, but the troggs won't count themselves, so think about it again later.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1205,7 +1205,7 @@ P:NPC {
       choices = {
         { text = "Blame won't retake the city. Careful planning will.", next = "BACK", reply = "Careful planning, yes, and I've done plenty of it, on very large paper, but the anger is what gets me out of bed in the morning.", fx = { align = { order = 1 } } },
         { text = "Anger can be a weapon, Gnoarn. Keep it sharp.", next = "BACK", reply = "Exactly, and I've sharpened mine every single day since the leak, so the troggs had better be ready when I finally swing it.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1214,7 +1214,7 @@ P:NPC {
       choices = {
         { text = "I'll follow your plan step by step, Gnoarn.", next = "BACK", reply = "Wonderful, a warrior who reads plans, you're a rarer thing than a trogg with manners, and I'll mark your position in red.", fx = { align = { order = 1 } } },
         { text = "Plans fail at the door. I'll go in and adapt.", next = "BACK", reply = "Adapt, adapt, everyone wants to adapt, and nobody wants to read the very large paper, but very well, adapt quickly and come back alive.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1226,7 +1226,7 @@ P:NPC {
       choices = {
         { text = "I'll count them carefully and bring you the numbers.", next = "BACK", reply = "Splendid, and I'll add them to the chart, so I can work out exactly how many troggs I owe a terrible fate to.", fx = { align = { order = 1 } } },
         { text = "I'll stop counting and start thinning them out.", next = "BACK", reply = "Oh, well, I suppose that works too, and it'll make the counting much easier next time, so carry on with my blessing.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1235,7 +1235,7 @@ P:NPC {
       choices = {
         { text = "I'll scout for Gnomeregan. Your people deserve their home back.", next = "BACK", reply = "Thank you, oh, thank you, and every gnome in Tinker Town will hear about it when we march home through those gates.", fx = { align = { honor = 1 } } },
         { text = "I'll scout it, but the information will cost you, Gnoarn.", next = "BACK", reply = "Cost me? Well, I suppose that's fair, but the movement's very short of coin, so I'll pay you in gratitude and very large paper.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -1337,7 +1337,7 @@ P:NPC {
       choices = {
         { text = "Science will cure them.", next = "BACK", reply = "It will, I know it will, and Ozzie says we're only a few dozen failed tests away, which is very nearly no tests at all.", fx = { align = { light = -1 }, learn = { "gnomeregan" } } },
         { text = "They'll need prayer as much as science.", next = "BACK", reply = "Perhaps they will. Some days the lepers look like they need comfort as much as a cure, and I've no formula for comfort.", fx = { align = { light = 1 }, learn = { "gnomeregan" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     movement_cmd = {
@@ -1353,7 +1353,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep an eye out for him.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 

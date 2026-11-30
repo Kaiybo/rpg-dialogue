@@ -72,7 +72,7 @@ P:NPC {
       },
       choices = {
         { text = "Death cap? Isn't that poison?", next = "potion_poison" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     potion_poison = {
@@ -91,7 +91,7 @@ P:NPC {
       },
       choices = {
         { text = "And still you sent me there.", next = "cave_sent", when = { any = { { questActive = TODO_QUEST("Cave Mushrooms") }, { questDone = TODO_QUEST("Cave Mushrooms") } } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     cave_sent = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "You did right. Someone had to look.", next = "BACK", reply = "Thank you, though it does not make me feel much better about sending you. I am glad you came back to say so.", fx = { align = { honor = -1 } } },
         { text = "You should have warned me plainly first.", next = "BACK", reply = "Perhaps I should have, and I am sorry for it. I was frightened, and I let you walk in there half blind.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "That's wisdom, not cowardice.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm not sure what to say to him.", next = "onu_say" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     onu_say = {
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "Are you afraid?", next = "mortal_fear" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     mortal_fear = {
@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "We laugh because there isn't time not to.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xyears = {
@@ -186,7 +186,7 @@ P:NPC {
       choices = {
         { text = "Then we drive them out before it spreads.", next = "BACK", reply = "Then let it be done soon, and quietly, before the sickness reaches the deer at the shore. I will brew what I can for whoever goes.", fx = { align = { light = -1 } } },
         { text = "Let Onu advise us before anyone acts.", next = "BACK", reply = "Onu is wise, and he is old, and he will take his time about it. I'll brew in the meantime, and pray the water waits for him.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

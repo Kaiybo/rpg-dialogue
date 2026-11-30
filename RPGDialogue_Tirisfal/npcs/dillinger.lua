@@ -102,7 +102,7 @@ P:NPC {
       lines = { { id = "pm_default", text = "I miss the end of it, when the thing in front of you stops moving and you know it's done. Standing here, nothing is ever done, and the graves just keep filling." } },
       choices = {
         { text = "I'll bring you back the endings, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "Then killing him is a mercy. I'll give it cleanly.", next = "BACK", reply = "A mercy, then, and a clean one, which is more than the Scourge ever gave him. Do it quickly and don't stop to look at his face, because you'll only remember it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "He's Scourge. Mercy has nothing to do with it.", next = "BACK", reply = "You sound like the Dark Lady's orders, and perhaps that's the right way to sound. I only wish I could believe it as easily as you do.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ulag_after = {
@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "li_default", text = "Not from me, but some in town look at you the way a starving man looks at bread, and I'd be lying if I said they're only joking, so keep your business on the main street." } },
       choices = {
         { text = "I'll keep my axe close and my business short.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -167,7 +167,7 @@ P:NPC {
       lines = { { id = "ro_default", text = "Walk it if you like, but don't come running back here with something on your heels. If you must bring me anything from out there, bring me claws." } },
       choices = {
         { text = "The claws, then, and I'll keep it quiet.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

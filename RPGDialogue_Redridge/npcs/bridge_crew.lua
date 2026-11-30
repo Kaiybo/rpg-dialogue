@@ -31,7 +31,7 @@ P:NPC {
       choices = {
         { text = "Set each stone with care, Dmitri. The bridge deserves it.", next = "BACK", reply = "It does, and so do the folk who'll cross it after we're gone. Spoken like a dwarf who's set a few stones in {g:his|her} time.", fx = { align = { order = 1 } } },
         { text = "Stones are stones. Lay them faster and finish the bridge.", next = "BACK", reply = "Faster, is it? Lay them fast and you'll lay them twice, friend, once now and once when the first cart puts them in the lake.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "Stone that's well laid belongs there. Build it properly.", next = "BACK", reply = "That's what I keep telling the lads. A well-laid stone sits in the lake like it grew there.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Give the lake its shallows back. Build less, and build lighter.", next = "BACK", reply = "Lighter? You'd have this bridge float off in the first spring flood. No, it's stone or nothing.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -146,27 +146,27 @@ P:NPC {
       lines = { { id = "h2_default", fx = { learn = { "everstill_bridge" } }, text = "Because the orcs sank our tools, the gnolls carried off our iron, and the rains will flood the footings if we're not done before they come. A bridge is patient work, and nobody has given us any patience." } },
       choices = {
         { text = "Will you finish in time?", next = "hardest_time" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hardest_time = {
       lines = { { id = "ht_default", text = "The foreman says yes, and he's never been wrong yet. I'd say perhaps, and I've never been disappointed yet, so between us we're usually right." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     how = {
       lines = { { id = "hw_default", text = "You build a dam of timber round each footing, pump the water out, and lay the stone in the mud as fast as you can before the dam leaks. It always leaks, and that's why we're cold and wet from dawn to dark." } },
       choices = {
         { text = "Sounds miserable.", next = "how_misery" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     how_misery = {
       lines = { { id = "hm_default", text = "It is, but when the last stone goes in and the first cart rolls across, you forget every cold morning. I've walked across bridges I built thirty years ago, and they still feel like mine." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     crew = {
       lines = { { id = "c_default", text = "Trent's the strongest and grumbles the most, Jess is the youngest and talks the most, and Alex, Daniel and Matthew do the work and keep their heads down. I'm the one who tells them all when they've laid a stone crooked." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     who = {
       big = true,
@@ -174,7 +174,7 @@ P:NPC {
       choices = {
         { text = "Then the town should wall the bridge and guard it.", next = "BACK", reply = "That's what I've told Oslow for a year, and he agrees, and then the Marshal can't spare the men. Maybe you'll have better luck asking.", fx = { align = { order = 1 } } },
         { text = "Then strike the Blackrock first, before they strike again.", next = "BACK", reply = "Then go and strike them, and I'll set the stones faster for knowing you're up there. Just come back down in one piece.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -220,7 +220,7 @@ P:NPC {
       choices = {
         { text = "It's different, Jess. A shaman can stand for the Alliance.", next = "BACK", reply = "I knew it, and I told Trent, and he didn't believe me! I'm glad you're on our side, really I am.", fx = { align = { honor = 1 } } },
         { text = "Stories are stories. Judge for yourself who's dangerous.", next = "BACK", reply = "Judge for myself, oh, that's a lot of work, but I'll try. You seem nice, anyway, so that's a start.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -276,7 +276,7 @@ P:NPC {
       choices = {
         { text = "Stay with the crew, Jess. The bridge needs you here.", next = "BACK", reply = "You're right, they do, and I'd feel awful leaving them short-handed. Someday, though.", fx = { align = { order = 1 } } },
         { text = "Go and see them someday. Life's more than carrying stone.", next = "BACK", reply = "Someday, I will, and I'll bring Dmitri, and he'll complain the whole way. That'll be a fine day.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -314,27 +314,27 @@ P:NPC {
       lines = { { id = "w_default", text = "Because the orcs burned the bridge and I wanted to do something about it, and I'm no good with a sword. The foreman said a strong back was nearly as useful, so here I am." } },
       choices = {
         { text = "Nearly as useful?", next = "why_useful" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why_useful = {
       lines = { { id = "wu_default", text = "He said soldiers keep the orcs off the bridge, but somebody has to build it first, or there's nothing for the soldiers to guard. I think that was a compliment, but it's hard to tell with him." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     orcs = {
       lines = { { id = "o_default", text = "Only from across the lake, and only once close enough to see their faces. One of them shot an arrow at me, and it went into the plank next to my hand, and Dmitri made me keep the plank so I'd remember to keep my head down." } },
       choices = {
         { text = "That must have frightened you.", next = "orcs_fear" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "blackrock" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "blackrock" } } },
       },
     },
     orcs_fear = {
       lines = { { id = "of_default", text = "I was so frightened I dropped a whole bucket of mortar into the lake. The foreman was angrier about the mortar than the arrow, which made me feel better, somehow." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     oslow = {
       lines = { { id = "os_default", text = "He shouts a lot, but he's never once let anyone work on the edge without a rope. Trent says Oslow once bought him an ale for laying a straight stone, and I've been trying to lay a straight one ever since." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     adventure = {
       big = true,
@@ -342,7 +342,7 @@ P:NPC {
       choices = {
         { text = "Building is braver than fighting. Stay.", next = "BACK", reply = "Braver? I never thought of it like that, but maybe you're right. I'll stay, then, and build something that lasts.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Go, while you're young. The bridge will wait.", next = "BACK", reply = "You really think so? I'll think about it, honestly, though I'd miss the crew terribly.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "The Baron will answer.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Titus Rivendare was a lord of Lordaeron who sold himself to the Cult of the Damned for a promise of eternal life. Kel'Thuzad kept the promise, after his fashion. Now he is a death knight and he holds this city for the Scourge." } },
       choices = {
         { text = "Then he'll die a second time.", next = "rivendare2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     rivendare2 = {
@@ -88,25 +88,25 @@ P:NPC {
       choices = {
         { text = "Vengeance for the city is reason enough.", next = "BACK", reply = "Be careful with that word. Vengeance is how Arthas began. Let it be justice, or let it be nothing.", fx = { align = { light = -1 } } },
         { text = "This is about mercy for the dead.", next = "BACK", reply = "Yes. The people in these streets deserve to sleep. That is why I am here, and I am glad it is why you are here too.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     medallion = {
       lines = { { id = "m_default", text = "A holy relic, carried by one of my order who fell in these streets. It holds a blessing strong enough to turn a blade against the Baron. Find it among the dead, and bring it to me." } },
       choices = {
         { text = "And then?", next = "medallion2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     medallion2 = {
       lines = { { id = "m2_default", text = "Then I will consecrate it, and you will carry the Light into the Baron's hall. If I fall before then, take it anyway. The Light does not care whose hand holds it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     before = {
       lines = { { id = "b_default", text = "It was bright and crowded and loud, with merchants hawking grain on every corner. I bought my first sword two streets from here, from a smith whose name I cannot bear to remember." } },
       choices = {
         { text = "What happened the day it fell?", next = "culling" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     culling = {
@@ -115,30 +115,30 @@ P:NPC {
       choices = {
         { text = "Arthas did what had to be done.", next = "culling_side", reply = "Did he? Then look at what came of it, and tell me again.", fx = { align = { light = -1 } } },
         { text = "Nothing justifies murdering a city.", next = "culling_side", reply = "No, and the Light will not let me forget that the man who did it was one of ours.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     culling_side = {
       lines = { { id = "cs_default", text = "Whatever we believe about that day, the dead still walk these streets, and the Baron keeps them walking. That much we can end." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     paladin = {
       lines = { { id = "pa_default", text = "Gladly, for the Silver Hand was never meant to fight alone. When we reach his hall, stand where I can see you, and if I falter, take the Medallion and press on without me." } },
       choices = {
         { text = "Neither of us will falter.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     forsaken = {
       lines = { { id = "fo_default", text = "Then you know better than I what this city suffered. I will not pretend to trust your Dark Lady, but tonight we want the same thing, and the Light can sort the rest out later." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     alone = {
       lines = { { id = "a_default", text = "The Argent Dawn sends patrols, and the Scarlets send armies, but neither will set foot in the Baron's hall. I would rather die trying than wait outside another winter." } },
       choices = {
         { text = "Patience would serve you better.", next = "BACK", reply = "Perhaps. Patience is a virtue for those who have time. Look around you; the dead have all the time there is.", fx = { align = { order = 1 } } },
         { text = "Sometimes one sword has to go first.", next = "BACK", reply = "Then let mine be one of two. I am glad you came.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -213,14 +213,14 @@ P:NPC {
       choices = {
         { text = "That was clever.", next = "w8_sane2" },
         { text = "Did you forget many?", next = "w8_sane2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w8_sane2 = {
       lines = { { id = "w8_sane2_a", text = "Only three, by the end, and I'll find them again somewhere far away from here. Anthion will know the rest, because he knew every baker in the city by name, and every one of them knew him." } },
       choices = {
         { text = "Then let's get you to him.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -250,30 +250,30 @@ P:NPC {
       lines = { { id = "an_default", text = "Anthion was meant to meet me at the city gate the day the plague grain came. I never got there. If he's still out there, he must have searched for me for years." } },
       choices = {
         { text = "He never stopped looking.", next = "anthion2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     anthion2 = {
       lines = { { id = "an2_default", text = "Then I'll go to him. Tell him I'm coming home, and that I kept his ring hidden the whole time. They never found it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     captured = {
       lines = { { id = "c_default", text = "I hid in a cellar with my sister when the dead rose. They found her first. The Baron's men dragged me out and said I'd make an interesting pet." } },
       choices = {
         { text = "Rivendare will pay for that.", next = "BACK", reply = "I hope so. I hope he feels every bit of it, if things like him can still feel.", fx = { align = { light = -1 } } },
         { text = "You're safe now. That's what matters.", next = "BACK", reply = "You're kind. I'm trying to believe it.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     saw = {
       lines = { { id = "s_default", text = "The acolytes in the ziggurats chant at night, and the Baron grows stronger when they do. And there was a slaughterhouse. I don't want to talk about the slaughterhouse." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     before = {
       lines = { { id = "bf_default", text = "Beautiful, if you can believe it, with bells in the morning and bakers shouting on every street. Anthion and I used to walk by the King's Square on market days, and I'd pretend not to notice him buying flowers." } },
       choices = {
         { text = "What happened to the city?", next = "purge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     purge = {
@@ -281,16 +281,16 @@ P:NPC {
       choices = {
         { text = "He did what had to be done.", next = "BACK", reply = "Maybe so. But it was my street, and my sister, and I can't forgive it.", fx = { align = { order = 1 } } },
         { text = "Nothing excuses a massacre of the living.", next = "BACK", reply = "Thank you. Nobody ever says it plainly, and it needs to be said.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     forsaken = {
       lines = { { id = "fk_default", text = "Then you know what this city was, and what it became. I don't understand what you are now, but you opened the cage when the dead I knew only ever locked it, and I'll remember that." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     light = {
       lines = { { id = "lt_default", text = "I stopped praying in the cage, because I didn't think anyone was listening. Maybe someone was, after all, and maybe it was you they sent." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     yfree = {
       narr = "She turns a hidden ring over and over between her fingers.",

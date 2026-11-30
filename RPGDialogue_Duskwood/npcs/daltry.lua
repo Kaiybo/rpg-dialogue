@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Keep the records true, Daltry. Every one of them had a family.", next = "BACK", reply = "I will, then, every name I can find, even the ones nobody comes asking after. Somebody ought to remember them besides the wolves.", fx = { align = { order = 1 } } },
         { text = "Burn the ledger. Counting the dead won't bring them back.", next = "BACK", reply = "Burn it? I'd sooner burn my own fingers, which given my luck with candles is not out of the question. Somebody has to know who's gone.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -157,7 +157,7 @@ P:NPC {
       },
       choices = {
         { text = "A form for the walking dead. Only in Darkshire.", next = "records_form" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     records_form = {
@@ -177,7 +177,7 @@ P:NPC {
       choices = {
         { text = "I suppose I'm in there now.", next = "strangers_me" },
         { text = "Do you sell books as well?", next = "strangers_book" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     strangers_me = {
@@ -186,13 +186,13 @@ P:NPC {
         { id = "sm_hero", when = { townStanding = { town = "darkshire", min = 30 } },
           text = "You're in the other book now, the short one, for people the Watch speaks well of. It's mostly blank pages, I'm afraid." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     strangers_book = {
       lines = {
         { id = "sb_default", text = "Blank ones, to scholars, mages and anyone keeping a journal, and I remember every buyer for months back. It isn't a gift, just a ledger I keep in my head." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     census = {
@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "Where did the rest go?", next = "census_gone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
         { text = "Stormwind sent me to check your register against the Crown's.", tag = "Deceive", next = "census_padded",
           check = { pass = { any = { { disposition = { min = 55 } }, { class = "PRIEST" }, { origin = "human_minor_noble" } } } },
           fail = { next = "census_papers", fx = { affinity = -1 } } },
@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "raven_hill" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "raven_hill" } } },
       },
     },
 
@@ -223,7 +223,7 @@ P:NPC {
       },
       choices = {
         { text = "Could you match his handwriting?", next = "stalvan_hand" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "moonbrook" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "moonbrook" } } },
       },
     },
     stalvan_hand = {
@@ -232,7 +232,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring you one.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -242,7 +242,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll ask at the Cathedral for you.", next = "BACK", fx = { affinity = 2, standing = { darkshire = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     census_padded = {
@@ -262,14 +262,14 @@ P:NPC {
       },
       choices = {
         { text = "Worth a try.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gnome = {
       lines = { { id = "gn_default", text = "They need a great many things, starting with fewer entries in the missing column. But if you'd like to draw me up a cross-index, I'll happily pretend I understand it." } },
       choices = {
         { text = "Index the dead by where they were last seen.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

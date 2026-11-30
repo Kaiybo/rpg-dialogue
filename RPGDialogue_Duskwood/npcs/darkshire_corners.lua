@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "Who's gone missing lately?", next = "missing" },
         { text = "Why a curfew? The dead don't keep hours.", next = "curfew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     missing = {
@@ -76,11 +76,11 @@ P:NPC {
     },
     mi_back = {
       lines = { { id = "mib_default", text = "Some do, ragged and wide-eyed, and the first thing they ask for is a lamp. Sven Yorgen's the one who still won't come in, out in his camp by the western river, and I've given up shouting at him to try." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "sven_yorgen" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "sven_yorgen" } } } },
     },
     curfew = {
       lines = { { id = "cu_default", text = "No, but the worgen do, and they come out with the dark like it's a dinner bell. The council set the curfew after the Brightwood went quiet, and Councilman Millstipe asks me to read it twice a day as if repeating it makes the wolves listen." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "worgen" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "worgen" } } } },
     },
 
     watch = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Farmers with spears won't hold against the dead.", next = "wa_odds" },
         { text = "What do the Watch need most?", next = "wa_need" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     wa_odds = {
@@ -98,29 +98,29 @@ P:NPC {
           reply = "You'd have to ask Stormwind for those, and Stormwind hasn't answered a letter of ours in years." },
         { text = "Courage is enough. Townsfolk defend their own best.", next = "BACK", fx = { align = { order = -1 } },
           reply = "That's what I tell them when I ring the bell, and I almost believe it myself." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wa_need = {
       lines = { { id = "wan_default", text = "Lamp oil, arrows, and someone willing to walk the road to the Raven Hill cemetery at night. The commander posts the work on her board, and Watcher Backus will tell you plainly whether it's worth your neck." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "night_watch" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "night_watch" } } } },
     },
 
     sleep = {
       lines = { { id = "sl_default", text = "Ha! You've a sharp eye, friend, and you're right. I sleep with one boot on and the bell beside my pillow, because the night I take both boots off is the night the dead come knocking." } },
       choices = {
         { text = "Has anyone offered to take a night shift?", next = "sl_shift" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sl_shift = {
       lines = { { id = "sls_default", text = "Tavernkeep Smitts offered once, and he's got the lungs for it, but he rang the bell for a stray dog and half the town turned out in their nightshirts. Nobody's offered since, and I can't say I blame them." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 
     ironforge = {
       lines = { { id = "if_default", text = "I would if anyone sent me some! The only news from Ironforge that reaches Darkshire is the price of their ale and the odd gnome looking for a bench, like our Finbus. Bring me something cheerful from the mountain and I'll shout it from the well." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     funerals = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "The Light keeps every name. You do it honor.", next = "BACK", fx = { affinity = 1 },
           reply = "Thank you, {class}. I'll remember that the next time my voice cracks." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -143,14 +143,14 @@ P:NPC {
     },
     ab_more = {
       lines = { { id = "abm_default", text = "Nobody knows for certain, and nobody wants to say what they suspect. Somebody out there in the woods is sewing the dead together, friend, and the thought of it keeps me up more than the shouting does." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     listen = {
       lines = { { id = "li_default", text = "They listen when I shout about the dead, friend, and ignore me when I shout about the curfew. I've stopped taking it personally, mostly." } },
       choices = {
         { text = "I'll listen.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -227,14 +227,14 @@ P:NPC {
       choices = {
         { text = "Tell me about these lamps.", next = "bu_lamps" },
         { text = "Do snares hold a worgen?", next = "bu_snare" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     bu_lamps = {
       lines = { { id = "bul_default", text = "A doubled wick, a reflector of polished tin, and a little glass chimney so the rain can't drown it, which is roughly eleven percent brighter than the old lanterns and forty percent less likely to set your hat on fire. The Night Watch hang them on the road to the camps." } },
       choices = {
         { text = "Who pays for all that tin?", next = "bu_pay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     bu_pay = {
@@ -244,17 +244,17 @@ P:NPC {
           reply = "You sound like Herble! He'd adore you, and then he'd sell you something." },
         { text = "Give the poor folk lamps for free and bill the rich.", next = "BACK", fx = { align = { order = -1 } },
           reply = "Oh, I like that, though I suspect the rich would notice eventually." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     bu_snare = {
       lines = { { id = "bus_default", text = "Not for long, I'm sorry to say. A worgen chewed through my best spring-loaded snare in about the time it takes to say 'spring-loaded snare', so now I build them for the smaller things and leave the wolves to the Watch's arrows." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "worgen" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "worgen" } } } },
     },
 
     scorch = {
       lines = { { id = "sc_default", text = "Every scorch has a story, friend, and most of them end with me saying 'well, that's data.' That big black one on the corner was a flare I was making for the Watch, which worked beautifully, just a bit sooner than planned." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 
     gnome_home = {
@@ -269,7 +269,7 @@ P:NPC {
 
     scope = {
       lines = { { id = "sco_default", text = "A scope! Now that's proper work. Any engineer can fit one once they've learned the craft, and the better the glass, the farther you'll see, though in Duskwood fog you'll mostly see more fog, I'm afraid." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     why = {
@@ -285,24 +285,24 @@ P:NPC {
       lines = { { id = "whm_default", text = "Every day, friend, every single day. But I can't fight radiation with a wrench, and here I can fight the dark with lamps, and that will have to do until the High Tinker has a plan." } },
       choices = {
         { text = "What is the High Tinker planning?", next = "wh_tinker" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "gnomeregan" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "gnomeregan" } } },
       },
     },
     wh_tinker = {
       lines = { { id = "wht_default", text = "Mekkatorque doesn't tell a trainer in Darkshire his plans, friend, but the letters from Tinker Town say he's measuring, counting and building, which is what gnomes do when they're too angry to cry. One day we'll go back and throw Thermaplugg out on his ear." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "gnomeregan" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "gnomeregan" } } } },
     },
 
     viktori = {
       lines = { { id = "vi_default", text = "The star-viewing contraption? He wants a bronze tube and a looking glass and who knows what else, and he's asked me six times whether it will see through fog. It won't, I keep telling him, but he keeps hoping." } },
       choices = {
         { text = "Herble sells bronze tubes too.", next = "vi_herble" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     vi_herble = {
       lines = { { id = "vih_default", text = "He does, and at a price that would make a goblin blush. We're friends, of course, but I wouldn't buy a bolt from him without counting the threads first." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
   },
 
@@ -420,19 +420,19 @@ P:NPC {
         { text = "Poison is dishonorable. I'd rather fight fair.", next = "BACK", reply = "Then fight fair, and I hope Duskwood returns the courtesy. Should you change your mind after a night on the Raven Hill road, my corner will still be here.", fx = { align = { honor = 1 } } },
         { text = "Fair fights are for people who like losing.", next = "BACK", reply = "You'd be surprised how few people in Darkshire will say that aloud, though plenty of them buy as if they believed it. Mind the vials; they don't care whose hands they're in.", fx = { align = { honor = -1 } } },
         { text = "Why does the councilman object?", next = "wh_council" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wh_council = {
       lines = { { id = "whc_default", text = "Councilman Millstipe thinks a town that sells poison will be poisoned, which is a pretty sentiment from a man who's never had a worgen at his window. Commander Ebonlocke has buried enough of her Watch to be less particular." } },
       choices = {
         { text = "Does the commander buy from you herself?", next = "wh_commander" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wh_commander = {
       lines = { { id = "whcm_default", text = "That's a question I won't answer, friend, and you'll notice I didn't say no. Let's leave it that some of the Watch's arrows bite harder than they look." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "night_watch" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "night_watch" } } } },
     },
 
     teacher = {
@@ -445,7 +445,7 @@ P:NPC {
     },
     te_fate = {
       lines = { { id = "tef_default", text = "That's what the Watch wrote in their book, and I've never found a reason to argue with it. I still keep his scales, though, and I weigh every dose on them, so in a way he's still minding the shop." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     buyers = {
@@ -453,25 +453,25 @@ P:NPC {
       choices = {
         { text = "The Stormwind ladies worry me.", next = "BACK", fx = { trait = { skeptical = 1 } },
           reply = "They should, friend, but they're not my concern once they've paid." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
     trick = {
       lines = { { id = "tr_default", text = "Coat the blade thin and often rather than thick and once, because a heavy coat flakes off in the first parry. And keep your vials in a padded belt; I've seen a rogue break one against his own hip and spend the evening regretting it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { practical = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { practical = 1 } } } },
     },
 
     strange = {
       lines = { { id = "st_default", text = "Not strange, just far from home. Your folk don't come to Duskwood unless the Alliance sends them or the coin's good, and either way you'll want something in a vial before you go into those woods." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     undead = {
       lines = { { id = "un_default", text = "Not as well as on the living, since there's not much blood left to carry it. For the walking dead, fire and a heavy mace; for the worgen, though, a good poison slows them down nicely." } },
       choices = {
         { text = "Good to know.", next = "BACK", fx = { trait = { practical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     e3_scales = {

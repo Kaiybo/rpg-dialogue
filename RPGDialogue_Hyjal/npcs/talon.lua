@@ -109,19 +109,19 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Yes! Thank you! I'm going to write that down and leave it on the Skylord's perch, unsigned." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "You sound exactly like him, and the worst of it is that you might both be right." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "Well, that's what I've been doing, more or less, I just haven't told anyone about the second part." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "Careful, the owls will hear you, and they're terribly sensitive about it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "I know little of Aviana.", next = "aviana" },
         { text = "Where is your shrine?", next = "shrine" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     aviana = {
@@ -194,7 +194,7 @@ P:NPC {
         { text = "And the World Tree?", next = "aviana_seed" },
         { text = "Gods die. The living have to carry on.", next = "BACK", reply = "Maybe, but carrying on means remembering her, and I don't think the mountain would let us forget even if we tried.", fx = { align = { order = 1 } } },
         { text = "Then some of her fury lives on in you.", next = "BACK", reply = "I like to think so, and the elders frown when I say it, but every time a demon crawls out of that gorge, I feel her wings in my own.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     aviana_seed = {
@@ -203,7 +203,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a heavy thing to guard.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     shrine = {
@@ -212,7 +212,7 @@ P:NPC {
       },
       choices = {
         { text = "Everlook pays for owl feathers?", next = "supply" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -223,7 +223,7 @@ P:NPC {
       choices = {
         { text = "Someone must have opened that gorge.", next = "gorge_who" },
         { text = "And Malfurion himself?", next = "gorge_malf" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     gorge_who = {
@@ -234,7 +234,7 @@ P:NPC {
       choices = {
         { text = "The mountain needs hands. Let them come.", next = "BACK", reply = "Then you'd better be one of the hands that knows where the demons are, because I'm tired of hauling travellers out of the gorge by their packs.", fx = { align = { order = -1 } } },
         { text = "It should have stayed sealed until it healed.", next = "BACK", reply = "That's what I said to Omnuron, and he told me I was being timid, which is the first time anyone has accused me of being too careful.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     gorge_malf = {
@@ -242,7 +242,7 @@ P:NPC {
         { id = "gm_default", text = "He sleeps in the Emerald Dream, and his body lies in the barrow dens below Moonglade, and the Circle keeps his place for him. I'd like to think he'd be pleased with what we've done up here, though I'd also like to think he'd let me do it faster." },
       },
       choices = {
-        { text = "Something else.", next = "BACK", fx = { learn = { "malfurion" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "malfurion" } } },
       },
     },
 
@@ -256,7 +256,7 @@ P:NPC {
         { text = "Surely the tree could heal faster with help.", next = "tree_faster" },
         { text = "Some things should heal in their own time.", next = "BACK", reply = "That's what the elders say, and I suppose you're all right, but patience is easy to preach when you're not the one watching it wither.", fx = { align = { order = 1 } } },
         { text = "Then we push, and help it along.", next = "BACK", reply = "Now you sound like a Talon worth flying with, and if Omnuron asks, you can tell him I didn't put the idea in your head.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     tree_faster = {
@@ -265,7 +265,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's clearing the rot?", next = "work" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -277,7 +277,7 @@ P:NPC {
         { text = "Tell me about Thylaen.", next = "work_thylaen" },
         { text = "I didn't expect to see an orc up here.", next = "work_yashiro" },
         { text = "The dead at Mourning's Rest?", next = "work_mourning" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     work_thylaen = {
@@ -285,7 +285,7 @@ P:NPC {
         { id = "wt_default", text = "Thylaen tends the slopes and talks to the weeds like they're unruly children, which some of them are. There's a great thorn called Celastrus to the east that eats whatever it catches, and Thylaen has been wanting it gone for a long while." },
         { id = "wt_done", when = { questDone = TODO_QUEST("Celastrus the Bitter") }, text = "You already cut down Celastrus, so Thylaen likes you, though you'd never guess it. Go back; there's always another bramble." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     work_yashiro = {
       big = true,
@@ -295,14 +295,14 @@ P:NPC {
       choices = {
         { text = "An orc fighting demons on your mountain is a gift.", next = "BACK", reply = "Exactly, and I keep telling the Circle so, though they look at him the way they look at a fire somebody else lit.", fx = { align = { honor = 1 } } },
         { text = "I'd watch him. Orcs and demons have history.", next = "BACK", reply = "Oh, I watch him, and he knows it, and I think he likes it better that way, but he hasn't given me a single reason to worry yet.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     work_mourning = {
       lines = {
         { id = "wm_default", text = "There's an old battlefield to the west where the defenders camped below the summit, and now the dead there have got up again. A Wild God has taken an interest, a great vulture called Marrosis, and if you go, don't mention food; it gets irritable." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     omnuron = {
@@ -316,7 +316,7 @@ P:NPC {
         { text = "What do you really think of his caution?", tag = "Persuade", next = "omnuron_secret",
           check = { pass = { any = { { disposition = { min = 65 } }, { trait = "brave" }, { class = "DRUID" }, { questDone = TODO_QUEST("Yashiro's Windwalk") } } } },
           fail = { next = "omnuron_no", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     omnuron_disagree = {
@@ -327,7 +327,7 @@ P:NPC {
       choices = {
         { text = "He's right. Rash druids get killed.", next = "BACK", reply = "Maybe he is, and maybe I'll be the one they bury, but I'd rather that than watch the mountain lose another grove while we draw up plans.", fx = { align = { order = 1 } } },
         { text = "You're right. Act first, report later.", next = "BACK", reply = "Finally, someone who understands, but please don't say it near Omnuron, because he'll know exactly whose idea it was.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     omnuron_secret = {
@@ -336,7 +336,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     omnuron_no = {
@@ -353,7 +353,7 @@ P:NPC {
       choices = {
         { text = "I'd not have thought you'd trust a goblin.", next = "supply_goblins" },
         { text = "The Winterfall raid you?", next = "supply_winterfall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     supply_goblins = {
@@ -364,14 +364,14 @@ P:NPC {
       choices = {
         { text = "An honest bargain is worth respecting.", next = "BACK", reply = "It is, and Azzleby's earned it, though I'd never tell him so, because then he'd find a way to charge me for the compliment.", fx = { align = { honor = 1 } } },
         { text = "A goblin who asks nothing is hiding something.", next = "BACK", reply = "Maybe, but I've looked, and all I found was a goblin who likes gold more than questions, which is more than I can say for most visitors.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     supply_winterfall = {
       lines = {
         { id = "sw_default", text = "They used to be a peaceful tribe, by all accounts, and something has soured them. Now they take whatever comes through the passes, and I've lost more crates of Moonglade supplies to them than I like to count." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "furbolgs" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "furbolgs" } } } },
     },
 
     feathers = {
@@ -382,7 +382,7 @@ P:NPC {
       choices = {
         { text = "I'll only take what's been shed.", next = "BACK", reply = "Thank you, truly, because the owls know who's been kind to them, and they'll watch your back in the gorge even if you never see them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Arrows keep people alive. The owls will manage.", next = "BACK", reply = "They'd better manage, because if I catch you with a live one on your belt, you'll find out Aviana's children have friends with talons.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -395,7 +395,7 @@ P:NPC {
       choices = {
         { text = "I'll lay the dead to rest, gently.", next = "BACK", reply = "Good. Go gently with them; none of them asked to wake up like that, and nothing on this mountain deserves it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead can wait. The living fight first.", next = "BACK", reply = "Tell that to the dead, then, and see if they wait for you, because they've been very impatient up here so far.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -406,7 +406,7 @@ P:NPC {
       choices = {
         { text = "The Circle should send more. I'll tell them.", next = "BACK", reply = "Please do, and tell them loudly, because they only seem to hear me when I'm shouting, and I've nearly run out of voice.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget Nighthaven. I'll stay and work.", next = "BACK", reply = "That's the best thing I've heard all season, and I'll find you work before you change your mind, so don't change it.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xnelf = {
@@ -417,7 +417,7 @@ P:NPC {
       choices = {
         { text = "Teldrassil is our home now.", next = "BACK", reply = "I know it is, and I try to love it, but the summit was where our grandmothers sang, and Teldrassil still smells of sea to me.", fx = { align = { order = 1 } } },
         { text = "Hyjal will always be home. We should return.", next = "BACK", reply = "You feel it too? Good, then I'm not the only fool on the mountain. One day we'll stand on that summit, you and I, and wave everyone home.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuman = {
@@ -428,7 +428,7 @@ P:NPC {
       choices = {
         { text = "Then I'll see them properly buried.", next = "BACK", reply = "Would you? Find me before you go and I'll show you where their camp stood, because I think they'd want someone from their own land to say a word over them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead are dead. I'll fight what walks.", next = "BACK", reply = "Then fight it, and I'll be glad of you, but a few of those walking dead had names once, and somebody ought to remember them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -439,7 +439,7 @@ P:NPC {
       choices = {
         { text = "I bear this burden so others never have to.", next = "BACK", reply = "Perhaps you do, and I'd like to believe it, but the brambles only meant to drink the rain, and look at them now.", fx = { align = { light = 1 } } },
         { text = "Power's power. Your brambles don't scare me.", next = "BACK", reply = "They should, because they don't care what you think you are, and they'll grow straight through you the same as everything else.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhunter = {
@@ -450,7 +450,7 @@ P:NPC {
       choices = {
         { text = "I'll take only the corrupted ones.", next = "BACK", reply = "Then you'll have my blessing and Aviana's too, and I'll point you to the dens where the worst of them have gone to ground.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hunter takes what feeds the hunt.", next = "BACK", reply = "Then hunt elsewhere, or hunt the corrupted, because the clean beasts on this mountain have suffered enough without your appetite.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhorde = {
@@ -461,7 +461,7 @@ P:NPC {
       choices = {
         { text = "We fought here together. We can again.", next = "BACK", reply = "We did, and I remember it, even if Orgrimmar and Darnassus would both prefer I didn't, so I'm glad you remember too.", fx = { align = { honor = 1 } } },
         { text = "The Horde will hold its own ground.", next = "BACK", reply = "Then hold it, and stay off mine, and I won't have to decide whether I'm a Talon or a Sentinel when I see you on the slopes.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     kal_arch = {

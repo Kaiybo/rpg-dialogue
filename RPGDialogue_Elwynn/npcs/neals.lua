@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Honest failings are forgivable, Brother. The Light knows.", next = "BACK", reply = "Bless you for that, friend, and I'll note it in the tally under encouragement. It's a short column.", fx = { align = { light = 1 } } },
         { text = "The Light demands better, Brother. Try harder.", next = "BACK", reply = "I do try, friend, truly I do, and I'll try harder after a small cup. Purely to steady the hand.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "Save the last casks for the Brothers who've earned them.", next = "BACK", reply = "That's my thinking exactly, and I'll mark you down as a friend of the Abbey. The last casks are guarded.", fx = { align = { order = 1 } } },
         { text = "Pour freely, Brother. Wine's for drinking, not hoarding.", next = "BACK", reply = "A generous philosophy, friend, and I'd love to agree with it. But then what would I pour next year?", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my beast out of your stores, Brother.", next = "BACK", reply = "Bless you, and the cheese thanks you too. The potatoes have only just recovered.", fx = { align = { order = 1 } } },
         { text = "A bit of cheese won't be missed, Brother.", next = "BACK", reply = "It was missed, friend, by me, at supper. I've recorded it, and I'll record you if it happens again.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Your barrels are safe, Brother. I'd never rob the Abbey.", next = "BACK", reply = "I believe you, mostly, and I'll check the tally anyway. Old habits, you understand.", fx = { align = { honor = 1 } } },
         { text = "A barrel or two won't be missed by the Light.", next = "BACK", reply = "The Light might not, friend, but I would, and I keep a very careful tally. Kindly leave them be.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "I'll respect the brothers' wishes and keep to the surface.", next = "BACK", reply = "Thank you, and the brothers will thank you too, though they'll not say it. The upstairs wine's quite good.", fx = { align = { light = 1 } } },
         { text = "Coincidence or not, your wine was never mine to guard.", next = "BACK", reply = "Fair enough, friend, and I'll not hold you to it. But I'd still rather you drank upstairs.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -172,7 +172,7 @@ P:NPC {
       },
       choices = {
         { text = "And after the war?", next = "abbey_after" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     abbey_after = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "I'll remember him too.", next = "BACK", reply = "Thank you, friend, and he'd be glad of it. Light keep him.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Faol's long gone, so I'll save my thanks for the living.", next = "BACK", reply = "The living are grateful too, I'm sure. But I'll keep thanking him, and so will the Abbey.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wine = {
@@ -203,7 +203,7 @@ P:NPC {
         { id = "wm_saved", when = { questDone = TODO_QUEST("Grape Manifest") },
           text = "Saved, thanks to you! A full load of bushels in our stores. There'll be wine this year, and I'll be the first to tell you if it's any good." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "defias" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "defias" } } } },
     },
     library = {
       lines = {
@@ -218,14 +218,14 @@ P:NPC {
       lines = {
         { id = "lm_default", text = "He was only a boy then, struck down by more power than he could hold, and it took a hundred clerics to contain it. We kept him safe, but we couldn't keep him from what came after." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     library_locked = {
       lines = {
         { id = "ll_default", text = "There's a protected wing, for dangerous books. One went missing with a novice who ran off to the Defias, so now I lock the cellar as well, and twice over.",
           fx = { learn = { "defias" } } },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     faith = {
       big = true,
@@ -245,7 +245,7 @@ P:NPC {
       choices = {
         { text = "Then I'll be the one who walks in.", next = "BACK", reply = "Then the Light will be glad of you, and so will I. Walk in carefully, all the same.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
         { text = "Walking unarmed into a war sounds like foolishness to me.", next = "BACK", reply = "It was, I suppose, and they did it anyway. That's why we remember them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wine_caught = {
@@ -263,7 +263,7 @@ P:NPC {
         { id = "wr_default", text = "He said nothing? You wicked thing, you've had a full confession out of an old brother for free. Well, the Light saw it, and the Light has a sense of humour, or I'd have been struck down years ago." },
         { id = "wr_novice", when = { origin = "human_abbey_novice" }, text = "And you a novice of this very Abbey, too. I taught you to read the manifest, and this is the thanks I get, though I'll admit it was neatly done." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     wine_wise = {
       lines = {
@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "My mistake, Brother.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

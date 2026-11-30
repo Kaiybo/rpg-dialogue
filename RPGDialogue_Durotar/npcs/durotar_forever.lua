@@ -51,7 +51,7 @@ P:NPC {
         { id = "w2sc2_skin", when = { profession = "Skinning" }, text = "Hunger, mostly, the same teacher every orc my age had. You've a knife on your belt, so take it from me: a beast you only half use is a beast you killed for half a reason, and the land notices." },
         { id = "w2sc2_default", text = "Hunger, the same teacher every orc my age had. A beast you only half use is a beast you killed for half a reason, and I don't care to do that twice." },
       },
-      choices = { { text = "A good rule to live by.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "A good rule to live by.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     kg_racks = {
       lines = { { id = "kg_racks_l", text = "They are, and every one of them has to be turned twice a day or it cracks in this heat. Durotar's sun will cure a hide faster than any tanning pit, but it will ruin one just as quickly if you forget it." } },
@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "kg_racks2_l", text = "Huklah buys most of them to cut into jerkins and boots for the recruits, and whatever is left over goes up the road to Cutac in Razor Hill. Between the two of them, a mottled boar ends up walking out of this valley on somebody's feet." } },
       choices = {
         { text = "Then I'll bring my scraps to Huklah first.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     kg_gornek = {
@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "Do many recruits lose fingers, then?", next = "kg_gornek2" },
         { text = "He sounds like a hard master.", next = "kg_gornek2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kg_gornek2 = {
@@ -81,7 +81,7 @@ P:NPC {
       choices = {
         { text = "A hard teacher is a kind one, in the end.", next = "BACK", reply = "That's how the old ones say it, and I've come round to it myself. Soft lessons don't keep anyone alive out here.", fx = { align = { order = 1 } } },
         { text = "Recruits learn more from their own mistakes than his rules.", next = "BACK", reply = "Some do, and some don't get to make a second one. Still, I'll not pretend I listened to my own elders much.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     kg_pet = {
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "Waste nothing. Every part of the kill has a use.", next = "BACK", reply = "That's the skinner's creed, and I'm glad to hear it from a beginner. Take the plates and the meat, and the beast is honored.", fx = { align = { order = 1 } } },
         { text = "Take what sells and leave the rest for the vultures.", next = "BACK", reply = "The vultures will thank you, but the leatherworkers won't. Take a little more next time, and you'll earn a little more.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why = {
@@ -141,7 +141,7 @@ P:NPC {
       },
       choices = {
         { text = "And it sells, I'd imagine.", next = "sells" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sells = {
@@ -150,7 +150,7 @@ P:NPC {
       },
       choices = {
         { text = "Good, then I'll learn it the hard way.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     den = {
@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't sound fond of Thedda.", next = "thedda" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     thedda = {
@@ -167,7 +167,7 @@ P:NPC {
         { id = "td_default", text = "She means well, and she knows where every trainer in Durotar stands. I just think a recruit learns more by gutting a boar than by hearing about it, and that's all I'll say on it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
         { text = "I'll be on my way.", next = "END" },
       },
     },
@@ -217,7 +217,7 @@ P:NPC {
         { id = "w2fd2_miner", when = { profession = "Mining" }, text = "Never. You swing a pick, recruit, so you'll find your own one day, the piece that comes out of the rock like it was waiting for you. Keep it, whatever it's worth, because the next one might take you thirty years." },
         { id = "w2fd2_default", text = "Never. Every recruit who says I should melt it down gets a season of extra digging, and so far I've not had to say it twice." },
       },
-      choices = { { text = "I'll keep my eyes open.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'll keep my eyes open.", next = "BACK" }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     nz_dawn = {
       lines = { { id = "nz_dawn_l", text = "Since before dawn, recruit, because the rock is cooler then and so am I. By noon the cliff walls of this valley are hot enough to cook on, and a miner who works through the heat doesn't work long." } },
@@ -230,14 +230,14 @@ P:NPC {
       lines = { { id = "nz_dawn2_l", text = "I sit in the shade of the Den, sharpen picks and sell them to recruits who think they can mine at midday. Kagil laughs at me for it, but his hides don't fall on him if he gets dizzy." } },
       choices = {
         { text = "Then I'll mine at dawn and skin at noon.", next = "nz_dawn3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     nz_dawn3 = {
       lines = { { id = "nz_dawn3_l", text = "Ha! That's the first sensible plan I've heard from a recruit all season. Do that until Razor Hill, and then go and find Krunn at the forge there, because he'll teach you what I can't." } },
       choices = {
         { text = "Krunn at Razor Hill. I'll find him.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     nz_buried = {
@@ -245,7 +245,7 @@ P:NPC {
       choices = {
         { text = "Those days are over now.", next = "nz_buried2" },
         { text = "You never speak of the camps, I'd guess.", next = "nz_buried2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     nz_buried2 = {
@@ -253,14 +253,14 @@ P:NPC {
       choices = {
         { text = "The humans should pay for every one of those orcs.", next = "BACK", reply = "Plenty of orcs would agree with you. I'd rather the young ones build something than spend their lives collecting debts.", fx = { align = { honor = -1 } } },
         { text = "Better to honor them by mining safely.", next = "BACK", reply = "That's my way of it, and I'm glad someone else sees it. Six names, recruit, and none of them would want a seventh.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "internment" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "internment" } } },
       },
     },
     nz_notorc = {
       lines = { { id = "nz_notorc_l", text = "So I see, and I don't care what you are, so long as you listen to the stone. The rock in Durotar doesn't know who's swinging at it, and it falls on everyone the same." } },
       choices = {
         { text = "That's fair enough.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -293,7 +293,7 @@ P:NPC {
         { text = "Mining builds the Horde, one ore at a time.", next = "BACK", reply = "It does. Orgrimmar's walls came from rocks like these.", fx = { align = { order = 1 } } },
         { text = "Mining's work for peons, not warriors.", next = "BACK", reply = "Then go swing an axe and leave the ore to me.", fx = { align = { order = -1 } } },
         { text = "Anything better than copper nearby?", next = "better" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     better = {
@@ -302,7 +302,7 @@ P:NPC {
       },
       choices = {
         { text = "My hands don't shake.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     good = {
@@ -312,7 +312,7 @@ P:NPC {
       choices = {
         { text = "Strength matters most. Swing hard and the rock gives.", next = "BACK", reply = "Swing hard, and the rock gives, and sometimes the roof gives too. Listen first, young one, or you'll learn it the hard way.", fx = { align = { order = -1 } } },
         { text = "Patience matters most. Read the stone before you strike.", next = "BACK", reply = "That's the miner's wisdom, and it'll keep you breathing. The stone tells you everything, if you're quiet enough to hear.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     uses = {
@@ -321,7 +321,7 @@ P:NPC {
       },
       choices = {
         { text = "So I should learn blacksmithing too?", next = "smith" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     smith = {
@@ -330,7 +330,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's see your wares.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -369,7 +369,7 @@ P:NPC {
       choices = {
         { text = "Who in the valley should I meet first?", next = "th_everyone2" },
         { text = "That sounds like a busy life.", next = "th_everyone2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     th_everyone2 = {
@@ -383,7 +383,7 @@ P:NPC {
       lines = { { id = "th_everyone3_l", text = "Mind the thorns, and don't eat them raw, whatever the peons tell you. Foreman Thazz'ril's lazy peons eat them raw, and look at how much work they get done." } },
       choices = {
         { text = "I'll take that as a warning.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     th_second = {
@@ -391,21 +391,21 @@ P:NPC {
       choices = {
         { text = "Who teaches first aid around here?", next = "th_second2" },
         { text = "Fishing seems a waste in a desert.", next = "th_second2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     th_second2 = {
       lines = { { id = "th_second2_l", text = "Rawrk in Razor Hill teaches first aid, and he'll grumble at you while he does it. As for fishing, Durotar's coast is longer than you'd think, and the Darkspear at Sen'jin haven't gone hungry once since they came ashore." } },
       choices = {
         { text = "Rawrk and the coast. Good to know.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     th_dead = {
       lines = { { id = "th_dead_l", text = "Every trade is for the dead as well as the living, I'd think, though I've never asked one of you before. Your people brew a great deal of alchemy in the Undercity, I hear, so perhaps that would sit well with you." } },
       choices = {
         { text = "Perhaps. I'll think on it.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -438,7 +438,7 @@ P:NPC {
         { text = "Learning a trade makes the Horde stronger.", next = "BACK", reply = "It does! Every crafter is a gift to Durotar.", fx = { align = { order = 1 } } },
         { text = "A warrior doesn't need a trade.", next = "BACK", reply = "Then a warrior will buy everything at twice the price.", fx = { align = { order = -1 } } },
         { text = "And what's the difference between them?", next = "how_many" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     how_many = {
@@ -447,7 +447,7 @@ P:NPC {
       },
       choices = {
         { text = "Why only two?", next = "why_two" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     why_two = {
@@ -457,7 +457,7 @@ P:NPC {
       choices = {
         { text = "Pick what pays. Coin keeps a warrior alive.", next = "BACK", reply = "Coin's a fair reason, and I won't argue with it. Just make sure it's a craft you can stand to do every day.", fx = { align = { honor = -1 } } },
         { text = "Pick what serves the Horde best, and coin follows.", next = "BACK", reply = "That's a fine way to choose, and the Horde will be glad of it. Find the trainer for whatever you pick, and work hard enough that they remember your name.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     who = {
@@ -466,7 +466,7 @@ P:NPC {
       },
       choices = {
         { text = "Are they good teachers?", next = "teachers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     teachers = {
@@ -474,7 +474,7 @@ P:NPC {
         { id = "te_default", text = "Kagil is gruff and Norzsh is gruffer, but they know their work. Zor'la speaks softly and takes her time, and she'll tell you which leaf heals and which one kills, which is worth knowing whatever trade you take." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
         { text = "I'll go and see them.", next = "END" },
       },
     },
@@ -485,7 +485,7 @@ P:NPC {
       },
       choices = {
         { text = "Out in the hills, I think.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -534,14 +534,14 @@ P:NPC {
         { id = "w2ag2_herb", when = { profession = "Herbalism" }, text = "Dey do, mon, an' you seen it yourself, I think. Dig gentle round de root an' it comes up whole; yank it an' it snaps an' you get nothin'. Same as orcs, Zor'la say, but don't tell dem." },
         { id = "w2ag2_default", text = "Dey do, mon, an' dey heal better for it. Dig gentle round de root an' it comes up whole; yank it an' it snaps. Same as orcs, Zor'la say, but don't tell dem." },
       },
-      choices = { { text = "Your secret's safe.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Your secret's safe.", next = "BACK" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     zl_valley = {
       lines = { { id = "zl_valley_l", text = "I do, mon, and the valley needs both. The orcs are good at fighting and bad at picking, and the trolls are the other way round, so when they come to me together, I put them to work side by side and see who learns faster." } },
       choices = {
         { text = "And who usually learns faster?", next = "zl_valley2" },
         { text = "The orcs could learn patience from your people.", next = "zl_valley2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     zl_valley2 = {
@@ -549,7 +549,7 @@ P:NPC {
       choices = {
         { text = "The Horde is stronger when we learn from each other.", next = "BACK", reply = "Dat be true, mon. Thrall brought us here for dat, I think, and not only for the fighting.", fx = { align = { order = 1 } } },
         { text = "Every people should keep their own ways.", next = "BACK", reply = "Some ways, yes, mon. But a leaf don't care who picks it, and I teach it the same to everyone.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     zl_coven = {
@@ -557,21 +557,21 @@ P:NPC {
       choices = {
         { text = "The demons poison the soil itself?", next = "zl_coven2" },
         { text = "I've seen the imps. They're vile little things.", next = "zl_coven2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     zl_coven2 = {
       lines = { { id = "zl_coven2_l", text = "Whatever they touch, it sickens, slow but sure. Zureetha sends recruits in to clear the Vile Familiars, and I tell every one of them, mon, don't pick anything on the way out, no matter how pretty it looks." } },
       choices = {
         { text = "I won't touch a leaf near that cave.", next = "BACK", fx = { learn = { "burning_blade" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     zl_shaman = {
       lines = { { id = "zl_shaman_l", text = "Then you know the earth here is angry, mon, and tired too, from all the fighting the orcs did before they came. Go gentle with it, and it'll give you more herbs than it gives the others." } },
       choices = {
         { text = "I'll go gently, Zor'la.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -605,7 +605,7 @@ P:NPC {
         { text = "Every herb should be gathered with thanks.", next = "BACK", reply = "Dat be de way, mon. De earth gives, we thank.", fx = { align = { light = 1 } } },
         { text = "Herbs are weeds. Pull them and sell them.", next = "BACK", reply = "Den de earth stop giving, mon.", fx = { align = { light = -1 } } },
         { text = "How do I find them?", next = "find" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     find = {
@@ -614,7 +614,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll walk slowly.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     isles = {
@@ -625,7 +625,7 @@ P:NPC {
       choices = {
         { text = "The Darkspear should take the isles back by force.", next = "isles_take", fx = { align = { order = -1 } } },
         { text = "Vol'jin's wise to wait. The Horde needs Sen'jin strong.", next = "isles_take", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     isles_take = {
@@ -633,7 +633,7 @@ P:NPC {
         { id = "it_default", text = "Maybe so, mon, and maybe one day. Vol'jin knows the hour better than Zor'la does, and until then I grow what I can here and teach the young ones to do the same." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     uses = {
@@ -642,7 +642,7 @@ P:NPC {
       },
       choices = {
         { text = "And the ones that kill?", next = "poison" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     poison = {
@@ -651,7 +651,7 @@ P:NPC {
         { id = "po_rogue", when = { class = "ROGUE" }, text = "You ask like a rogue asks, mon, and I see your hands. I teach you which leaf is which, and what you do with it is between you and the loa." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
         { text = "I'll keep that in mind.", next = "END" },
       },
     },
@@ -733,7 +733,7 @@ P:NPC {
       choices = {
         { text = "Why did the Darkspear leave the isles at all?", next = "leave" },
         { text = "Can he be stopped?", next = "stop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     leave = {
@@ -742,7 +742,7 @@ P:NPC {
       },
       choices = {
         { text = "Then Thrall owes you help taking them back.", next = "owe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     owe = {
@@ -762,7 +762,7 @@ P:NPC {
       },
       choices = {
         { text = "That's slow work.", next = "slow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     slow = {
@@ -770,7 +770,7 @@ P:NPC {
         { id = "sl_default", text = "Slow and sure, mon. A raptor runs at its prey and gets a spear in the throat, while a tiger waits in the grass, and I mean to be the tiger." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     pendants = {
@@ -780,7 +780,7 @@ P:NPC {
       choices = {
         { text = "So I have to kill your own people?", next = "kill" },
         { text = "What happens if I wear one?", next = "wear" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     kill = {
@@ -791,7 +791,7 @@ P:NPC {
       choices = {
         { text = "Then I'll give them that mercy, and quickly.", next = "BACK", reply = "Thank you, mon, from me and from them. Cut the binding quick, and their spirits go home to the loa.", fx = { align = { light = 1 } } },
         { text = "A hexed troll is an enemy. Mercy doesn't come into it.", next = "BACK", reply = "An enemy now, ya, but they were family once. Do what you must, but I'll grieve them anyway, mon.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wear = {
@@ -808,7 +808,7 @@ P:NPC {
       },
       choices = {
         { text = "What was it like there?", next = "isles_like" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     isles_like = {
@@ -817,7 +817,7 @@ P:NPC {
       },
       choices = {
         { text = "You'll see it again.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     craft = {
@@ -828,7 +828,7 @@ P:NPC {
       choices = {
         { text = "That sounds a lot like Zalazane's magic.", next = "same" },
         { text = "Train me.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     same = {
@@ -839,7 +839,7 @@ P:NPC {
       choices = {
         { text = "Then power is only as good as who holds it.", next = "BACK", reply = "That be the whole lesson, mon, and you learned it fast. Zalazane hold it wrong, and now we all pay.", fx = { align = { light = 1 } } },
         { text = "Power is power. Learn his tricks and use them.", next = "BACK", reply = "Careful, mon, because that be how Zalazane started. Learn his tricks if you must, but don't learn his heart.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xtroll = {
@@ -848,7 +848,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll say their names.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmagic = {
@@ -857,7 +857,7 @@ P:NPC {
       },
       choices = {
         { text = "Crude, but effective.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -929,7 +929,7 @@ P:NPC {
         { id = "r_default", text = "Half right, mon. I saw plenty, and then my magic gave out and I couldn't hide myself any more, so now I'm a quiet troll stuck behind a rock with a head full of things to report." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     foolish = {
@@ -940,7 +940,7 @@ P:NPC {
       choices = {
         { text = "You were brave. The Horde needs that.", next = "BACK", reply = "Brave, ya, and stupid too, but the Horde can use both. Thanks for coming after me, mon.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Courage without discipline gets scouts killed.", next = "BACK", reply = "Ya, I know, I know, and my master will say the same. Next time I wait for the war party, mon, maybe.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     scout = {
@@ -952,7 +952,7 @@ P:NPC {
         { text = "Orgrimmar? Centaur can't take Orgrimmar.", next = "orgrimmar" },
         { text = "Who is Kolkanis?", next = "kolkanis" },
         { text = "Who knows about this?", next = "knows" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     orgrimmar = {
@@ -961,7 +961,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we strike them first.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kolkanis = {
@@ -970,7 +970,7 @@ P:NPC {
       },
       choices = {
         { text = "How do we get past him?", next = "route" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     route = {
@@ -980,7 +980,7 @@ P:NPC {
       },
       choices = {
         { text = "Lead the way.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     after = {
@@ -989,7 +989,7 @@ P:NPC {
       },
       choices = {
         { text = "And have you learned your lesson?", next = "lesson" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lesson = {
@@ -997,7 +997,7 @@ P:NPC {
         { id = "le_default", text = "Some of it, mon. I came back here, didn't I, but this time I told Master Vornal first, and I brought three times the magic I need. That's practically a tiger." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     knows = {
@@ -1006,7 +1006,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll get you out.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     vornal = {
@@ -1015,7 +1015,7 @@ P:NPC {
       },
       choices = {
         { text = "What does he mean by that?", next = "raptor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     raptor = {
@@ -1035,7 +1035,7 @@ P:NPC {
       choices = {
         { text = "The tiger. Patience wins hunts.", next = "BACK", reply = "The tiger, eh? You'd make a fine shadow hunter, mon. Sit still in the brush a whole night and tell me after if you still like the tiger.", fx = { align = { honor = -1 } } },
         { text = "The raptor. Charge in and meet the enemy head on.", next = "BACK", reply = "The raptor, eh? Ha! You and me both, mon, and look where it got me.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     shadow = {
@@ -1044,7 +1044,7 @@ P:NPC {
       },
       choices = {
         { text = "Curse it? Is that what ran out?", next = "magic" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     magic = {
@@ -1052,7 +1052,7 @@ P:NPC {
         { id = "m_default", text = "Curses and all the rest ran out, mon. A trainee only has so much, and I spent mine on a curse to weaken one big centaur and a shadow word to make another one regret chasing me, and then I had nothing left to hide with." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
         { text = "Rest, then. We'll go when you're ready.", next = "BUSINESS" },
       },
     },
@@ -1063,7 +1063,7 @@ P:NPC {
       choices = {
         { text = "Use it carefully. Shadow takes as much as it gives.", next = "BACK", reply = "Dat be the truth, mon, and I'll remember it. The shadow be hungry, and I don't want to feed it too much.", fx = { align = { light = 1 } } },
         { text = "Use it without fear. Fear is what makes it bite.", next = "BACK", reply = "Without fear? That be a brave way to hold it, mon. I'll think on it, when I'm not hidin' from centaur.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -1115,28 +1115,28 @@ P:NPC {
         { id = "w2rd2_hunter", when = { class = "HUNTER" }, text = "Not wise, no. But you've a beast that follows you, so you'll know there's a day when it stops being a pet and starts being half of you. I want that day to happen on a battlefield, not in a pen." },
         { id = "w2rd2_default", text = "Not wise, no. But there's a day when a beast stops being a pet and becomes half of you, and I want that day to happen on a battlefield and not in a pen at Rocktusk Farm." },
       },
-      choices = { { text = "Then may that day come.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Then may that day come.", next = "BACK" }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     sk_boars = {
       lines = { { id = "sk_boars_l", text = "They don't, because Morok'ra is too weak to frighten anything yet, and they know it. The farmers keep the sows penned away from him all the same, because a beast that's starved once never forgets the taste of hunger." } },
       choices = {
         { text = "What do you feed him, then?", next = "sk_boars2" },
         { text = "The farmers put up with you well enough.", next = "sk_boars2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     sk_boars2 = {
       lines = { { id = "sk_boars2_l", text = "Scraps from the butchering, which the farm gives me in exchange for keeping watch at night. Orgrimmar eats a lot of pork, and the farm feeds most of it, so there's always enough left over for one hungry beast." } },
       choices = {
         { text = "A fair trade for a night's watch.", next = "sk_boars3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sk_boars3 = {
       lines = { { id = "sk_boars3_l", text = "It is, and I'd watch for nothing if I had to. Once Morok'ra can fight, the farm gets two guards for the price of one, and I've told them so." } },
       choices = {
         { text = "Then they've got a bargain.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sk_scorpids = {
@@ -1144,14 +1144,14 @@ P:NPC {
       choices = {
         { text = "Is Rhinag all right now?", next = "sk_scorpids2" },
         { text = "Morok'ra could hunt them one day.", next = "sk_scorpids2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sk_scorpids2 = {
       lines = { { id = "sk_scorpids2_l", text = "Rhinag pulled through, thanks to Kor'ghan's antidote and a fast pair of legs. And yes, I'll set Morok'ra on the scorpids first when he's ready, because there's no better training than an enemy that can sting back." } },
       choices = {
         { text = "He'll earn his name on them.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -1184,7 +1184,7 @@ P:NPC {
         { text = "An injured beast should be put down.", next = "BACK", reply = "Not this one. Get away from it.", fx = { align = { light = -1 } } },
         { text = "You should have ended its pain.", next = "mercy" },
         { text = "It's lucky you found it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     mercy = {
@@ -1203,7 +1203,7 @@ P:NPC {
       },
       choices = {
         { text = "Breaking it? That sounds cruel to me.", next = "break" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ["break"] = {
@@ -1214,7 +1214,7 @@ P:NPC {
       choices = {
         { text = "Discipline makes it strong. You're doing right by it.", next = "BACK", reply = "It's slow, but it's right, and the beast knows it. Give it a month and it'll come to my whistle like a grunt to the dinner horn.", fx = { align = { order = 1 } } },
         { text = "Keep some of its wildness. That's where its courage lives.", next = "BACK", reply = "I'll keep it, don't worry, because a beast with no wildness is just a pet. The courage stays.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     farm = {
@@ -1222,7 +1222,7 @@ P:NPC {
         { id = "fa_default", text = "It raises boars, mostly, just down the road from Orgrimmar's gates, close enough to the city's guards to make the farmers feel safe. It feeds the city and gives me a quiet corner to work, and the swine don't mind Morok'ra so long as it's tied." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhunter = {
@@ -1230,7 +1230,7 @@ P:NPC {
         { id = "xh_default", text = "Yours follows you because it chose to, I'd guess, and mine will follow me because it has to, at first. Feed it yourself and never let anyone else, that's all I know, and it seems to be enough." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -1306,7 +1306,7 @@ P:NPC {
       choices = {
         { text = "Why not take it again?", next = "retake" },
         { text = "Who holds it now?", next = "holds" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     retake = {
@@ -1317,7 +1317,7 @@ P:NPC {
       choices = {
         { text = "Obey the Warchief. A quiet Durotar is a strong one.", next = "BACK", reply = "That's what I tell myself, every day, though it chafes. The Warchief knows best, and I'll trust him.", fx = { align = { order = 1 } } },
         { text = "Burn them out. Leaving them there dishonors our dead.", next = "BACK", reply = "That's what my heart says, and I've had to swallow it. Maybe one day Gar'Thok will say yes, and I'll be first to the shore.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     holds = {
@@ -1326,7 +1326,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you think of the admiral?", next = "admiral" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     admiral = {
@@ -1336,7 +1336,7 @@ P:NPC {
       choices = {
         { text = "He was an enemy, but he died bravely. I respect that.", next = "BACK", reply = "So do I, though it costs me to say it. He came to destroy us, but he died like a warrior, and that's worth something.", fx = { align = { honor = 1 } } },
         { text = "Brave or not, he got what he came for.", next = "BACK", reply = "He did, in the end, and the sea took him home. I'll not weep for him, but I won't spit on his grave either.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     fallen = {
@@ -1345,7 +1345,7 @@ P:NPC {
       },
       choices = {
         { text = "You were there?", next = "there" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     there = {
@@ -1355,7 +1355,7 @@ P:NPC {
       choices = {
         { text = "Do you still dream of it?", next = "dream" },
         { text = "That's not a debt. That's honor.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dream = {
@@ -1363,7 +1363,7 @@ P:NPC {
         { id = "dr_default", text = "Some nights. I hear the gate breaking and the singer still singing, and then I wake up in the barracks with forty grunts snoring around me. It's not the worst way to wake." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why = {
@@ -1374,7 +1374,7 @@ P:NPC {
         { text = "Honor the dead, and the living fight harder.", next = "BACK", reply = "They do, and that's why I hang every weapon I can find. That axe by the door belonged to a grunt who fell on Tiragarde's walls, and nobody passes it without nodding.", fx = { align = { honor = 1 } } },
         { text = "The dead don't care. Weapons belong in living hands.", next = "BACK", reply = "Maybe the dead don't, but the living do. A grunt sees his friend's blade on my wall and knows he won't be forgotten either.", fx = { align = { honor = -1 } } },
         { text = "Where will you hang them?", next = "wall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wall = {
@@ -1383,7 +1383,7 @@ P:NPC {
         { id = "wa_done", when = { questDone = QTU }, text = "Above the barracks door, where you saw them. The grunts touch the shield on the way out, for luck, though I've never told them to." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     orgnil = {
@@ -1392,7 +1392,7 @@ P:NPC {
           fx = { learn = { "burning_blade" } } },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     barracks = {
@@ -1402,7 +1402,7 @@ P:NPC {
       choices = {
         { text = "Who is Orgnil?", next = "orgnil" },
         { text = "What are they fighting for?", next = "for" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ["for"] = {
@@ -1410,7 +1410,7 @@ P:NPC {
         { id = "fo_default", text = "They fight for Durotar, a home of our own, after the camps and the chains. The Warchief gave us that, and every grunt who dies at Tiragarde dies keeping it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xshaman = {
@@ -1419,7 +1419,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell them.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xforsaken = {
@@ -1428,7 +1428,7 @@ P:NPC {
       },
       choices = {
         { text = "Then remember me when I fall again.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

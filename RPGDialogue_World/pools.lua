@@ -473,7 +473,7 @@ P:Pool {
       },
       choices = {
         { text = "So how do you set your prices?", next = "trade_prices" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     trade_prices = {
@@ -484,7 +484,7 @@ P:Pool {
       choices = {
         { text = "A fair price is the only kind worth charging.", next = "BACK", reply = "Fair to you and fair to me aren't always the same number, friend, but I take your meaning, and I'll try not to let the roads be my excuse too often.", fx = { align = { honor = 1 } } },
         { text = "Charge what folk will pay; that's what trade is.", next = "BACK", reply = "Spoken like someone who's stood behind a counter, and you're right that nobody pays more than they think a thing is worth, though they'll remember if you made them feel cheated.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     roads = {
@@ -495,7 +495,7 @@ P:Pool {
       },
       choices = {
         { text = "Caravans must go missing on roads like those.", next = "roads_caravan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     roads_caravan = {
@@ -544,7 +544,7 @@ P:Pool {
       choices = {
         { text = "And what have you been up to, then?", next = "player" },
         { text = "And what do you make of it all?", next = "gossip_you" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     -- Opinion pass: the merchant turns the question back on the player.
@@ -562,32 +562,32 @@ P:Pool {
         { text = "Thrall's peace makes the Horde look weak.", next = "gy_soft", when = { faction = "Horde" }, fx = { opinion = { warchief = "soft" }, align = { order = -1 } } },
         { text = "Better. Folk are trading with strangers instead of killing them.", next = "gy_peace", fx = { opinion = { peace = "for" }, trait = { kind = 1 } } },
         { text = "The peace won't last. Stock up on arrows.", next = "gy_fragile", fx = { opinion = { peace = "fragile" }, trait = { practical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gy_bolvar = {
       lines = { { id = "gyb_default", text = "It's enough for me too, most days. He's kept the bread coming in and the Defias out of the Trade District, and a merchant can't ask much more of a regent than that." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     gy_nobles = {
       lines = { { id = "gyn_default", text = "Between you and me, that's what my suppliers say too, and they pay the nobles' tolls every time they cross a bridge. I'll thank you not to repeat that I agreed." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     gy_chief = {
       lines = { { id = "gyc_default", text = "That's my thinking exactly. Since the fighting stopped, the caravans come in full and leave empty, which is the way a merchant likes it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     gy_soft = {
       lines = { { id = "gys_default", text = "Weak, maybe, but my customers are alive to buy things, and dead grunts don't. I'll take a weak-looking Horde with full purses, thank you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     gy_peace = {
       lines = { { id = "gyp_default", text = "A good sign for my ledger, anyway. I sold a dwarf's pick to a night elf last week and neither of them tried to kill the other, so the world must be improving." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     gy_fragile = {
       lines = { { id = "gyf_default", text = "Then I'd best order more arrows, hadn't I? You're not the first to say it this month, and that worries me more than any one customer's guess." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     player = {
       lines = {
@@ -609,7 +609,7 @@ P:Pool {
       choices = {
         { text = "Coin is coin, whoever's holding it.", next = "BACK", reply = "That's how I've always seen it, and my purse agrees, though I'd still not turn my back on some of the coin that comes through that door.", fx = { align = { order = -1 } } },
         { text = "Your own people should always come first.", next = "BACK", reply = "Maybe they should, and I'll not pretend there isn't a pull in that, but my own people don't always have the coin, and a stall can't live on loyalty alone.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     -- 0.80.0: politics, from behind the counter.
@@ -625,7 +625,7 @@ P:Pool {
         { text = "What does the war cost a merchant these days?", next = "v_pol_tax", when = { faction = "Alliance" } },
         { text = "Should we trade with the goblin cartels?", next = "v_pol_goblins", when = { faction = "Horde" } },
         { text = "Is peace with the other side good for trade?", next = "v_pol_peace" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     v_pol_tax = {
@@ -647,7 +647,7 @@ P:Pool {
       },
       choices = {
         { text = "What else are your customers arguing about?", next = "v_pol" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     v_pol_peace = {
@@ -668,7 +668,7 @@ P:Pool {
       },
       choices = {
         { text = "What else are your customers arguing about?", next = "v_pol" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     v_pol_goblins = {
@@ -689,7 +689,7 @@ P:Pool {
       },
       choices = {
         { text = "What else are your customers arguing about?", next = "v_pol" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

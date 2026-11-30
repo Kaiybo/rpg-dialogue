@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "Let the wild have it, Janice. It's time to rest.", next = "BACK", reply = "Rest? But there's the wheat to bring in, and John's not back yet. Perhaps a little rest, once the package comes.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Your family's farm should stay yours, even now.", next = "BACK", reply = "That's what Pa says, and he's always right about the farm. You're very kind to say so, {class}.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "Rest now, Janice. The Light will keep you warm.", next = "BACK", reply = "Warm? I'd like that more than anything. I'll just close my eyes for a moment, while I wait.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You must face what happened before the Light can help.", next = "BACK", reply = "Face what, {class}? I don't understand, and I don't like the way you're looking at me.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapala = {
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "It must be meant for someone dear.", next = "package_emma" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     package_emma = {
@@ -202,7 +202,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see it gets to her.", next = "BACK", fx = { affinity = 3, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     cold = {
@@ -230,7 +230,7 @@ P:NPC {
       },
       choices = {
         { text = "The harvest is over, Janice. Rest now.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -303,7 +303,7 @@ P:NPC {
       choices = {
         { text = "Sorrow, then. They deserve a gentle end.", next = "BACK", reply = "Thank you. Sorrow is a gentle thing to carry, and they will feel it, I think.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A quick end is mercy enough, whatever I feel.", next = "BACK", reply = "It is enough, and I won't ask more of you. A quick end is a gift in these lands.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapriest = {
@@ -312,7 +312,7 @@ P:NPC {
       choices = {
         { text = "Then let me ease your pain until she calls.", next = "BACK", reply = "Thank you. Your Light is kind, even if it cannot mend me, and I will take the ease it gives.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fight it a little longer. Give up nothing yet.", next = "BACK", reply = "I have fought a long time, priest, longer than you know. I will fight a little longer, since you ask.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -428,7 +428,7 @@ P:NPC {
       },
       choices = {
         { text = "You must have tried to heal it.", next = "tried" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tried = {
@@ -437,7 +437,7 @@ P:NPC {
       },
       choices = {
         { text = "That was brave.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wolves = {
@@ -447,14 +447,14 @@ P:NPC {
       choices = {
         { text = "Then I'll give it for you.", next = "BACK", reply = "Thank you. The Earth Mother will walk with you, and so, a little, will I.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "They're dangerous, and that's reason enough to kill them.", next = "BACK", reply = "That is reason enough for some. I would ask you to think of mercy, but I will not stop you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     alliance = {
       lines = {
         { id = "al_default", text = "No, we are not, and it gladdens me to hear one of your people say it. Our peoples have had their differences, but the land beneath us both is the same land, and it's dying." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 2 } } },
     },
     druid = {
       lines = {
@@ -468,7 +468,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell them, elder.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -523,7 +523,7 @@ P:NPC {
       choices = {
         { text = "I'll find her. You deserve to know.", next = "BACK", reply = "Thank you. I've waited so long, and it helps to know someone's looking.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some answers are better left unfound, Marlene.", next = "BACK", reply = "Perhaps they are, but I'd rather know than wonder. Please, if you're able.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -629,7 +629,7 @@ P:NPC {
       },
       choices = {
         { text = "He sounds like a good man.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     pamela = {
@@ -638,14 +638,14 @@ P:NPC {
       },
       choices = {
         { text = "I'll be the one who comes.", next = "BACK", fx = { affinity = 3, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     gnome = {
       lines = {
         { id = "gn_default", text = "She's a little gnome who wanders the ruins of Andorhal as if the dead weren't there at all, and she seems to remember the old days better than I do. I don't know who she is, only that she's kind, and she once left me a jar of honey on the step." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     pray = {
       lines = {
@@ -654,7 +654,7 @@ P:NPC {
       choices = {
         { text = "(Pray with her.)", next = "BACK", reply = "Thank you. I feel a little warmer, and I hope Pamela does too, wherever she is.", fx = { affinity = 3, align = { light = 1 } } },
         { text = "I'll look for Pamela, but I'm done with prayers.", next = "BACK", reply = "That's all right, love. Looking is a sort of prayer too, I think.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_hunter = {
@@ -663,7 +663,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find her trail, Marlene.", next = "BACK", fx = { affinity = 3, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -713,7 +713,7 @@ P:NPC {
       choices = {
         { text = "They're zealots, but they fight the Scourge. Leave them be.", next = "BACK", reply = "They do, I'll grant them that, but they'd sooner burn a dwarf than thank one. Leave them be, then, and keep out of their sight.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Zealots like that need tearing down, Scourge or not.", next = "BACK", reply = "They do, and you'd have my blessing if Stormwind would let me give it. Mind you don't get caught doing it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -819,14 +819,14 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about Hearthglen.", next = "hearthglen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hearthglen = {
       lines = {
         { id = "hg_default", text = "It's a pretty little town north of Andorhal, full of the Scarlet Crusade, with a keep of its own and more soldiers than it has any right to. Whatever they're guarding up there, they're guarding it hard.", fx = { learn = { "scarlet_crusade" } } },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     job = {
       lines = {
@@ -868,14 +868,14 @@ P:NPC {
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 2, trait = { discreet = 1 } } },
         { text = "Somebody in Stormwind, or somebody who sells cheese?", next = "cheese", when = { heardLine = "kirsta.w_default" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     job_later = {
       lines = {
         { id = "jl_default", text = "Nice try, but I've lost blood, not my wits. Clear that camp first, and then I'll know you're the sort who finishes what they start." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     x_forsaken = {
       lines = {
@@ -952,7 +952,7 @@ P:NPC {
       choices = {
         { text = "Burn them, Eva. Start again from ash.", next = "BACK", reply = "Burned it is, then, and I'll watch them go without a tear. The old roses deserved better.", fx = { align = { light = -1 } } },
         { text = "Regrow them. Even a corrupted garden can be saved.", next = "BACK", reply = "Could it be? I'd like to see that, very much, though I fear I won't be here to see it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1070,7 +1070,7 @@ P:NPC {
       lines = {
         { id = "lu_default", text = "Lucien was with me through all of it, and he never once let me see him afraid, which was the bravest thing I've ever known a man to do. He still stands as straight as he did in the hall, waiting for a bell that won't ring." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     house = {
       lines = {
@@ -1078,7 +1078,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Barov children?", next = "jandice" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     jandice = {
@@ -1089,7 +1089,7 @@ P:NPC {
         { text = "You can tell me, Eva. They can't punish you now.", tag = "Persuade", next = "jandice_truth",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = { "PRIEST", "PALADIN" } }, { trait = "kind" } } } },
           fail = { next = "jandice_proper", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     task = {
@@ -1099,7 +1099,7 @@ P:NPC {
       choices = {
         { text = "I'll see it done.", next = "BACK", reply = "Thank you. We'll be waiting, as we always have.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I'll kill the Butcher, but your bones can stay where they are.", next = "BACK", reply = "Then at least the Butcher will be gone, and that's something. Our bones can wait a little longer.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     pray = {
@@ -1115,7 +1115,7 @@ P:NPC {
       lines = {
         { id = "fo_default", text = "No, I can see that you're not, and I'm ashamed to have flinched. Whatever you are, you've come to help us, and the ones in the keep never did that." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 2 } } },
     },
     jandice_truth = {
       lines = {
@@ -1124,14 +1124,14 @@ P:NPC {
       choices = {
         { text = "Thank you for telling me.", next = "BACK", fx = { affinity = 2 } },
         { text = "Then perhaps neither should have it.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     jandice_proper = {
       lines = {
         { id = "jp_default", text = "Forgive me, {g:sir|madam}, but a good servant doesn't speak ill of the family, not even now. Lucien would never let me hear the end of it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     x_warlock = {
       lines = {
@@ -1140,7 +1140,7 @@ P:NPC {
       choices = {
         { text = "I'm nothing like them, Eva. Not yet.", next = "BACK", fx = { affinity = 1 } },
         { text = "Power isn't evil. Only what it's used for.", next = "BACK", fx = { affinity = -1, trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

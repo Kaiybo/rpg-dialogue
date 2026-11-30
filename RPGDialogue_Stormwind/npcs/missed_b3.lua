@@ -53,7 +53,7 @@ P:NPC {
       lines = { { id = "k_default", text = "That the old castle was destroyed by the Horde in the First War, and that the Keep was raised upon its ruins when our people came home. I want them to understand that every stone they walk on was laid by somebody who refused to give the city up." } },
       choices = {
         { text = "And what of the young king?", next = "king" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     king = {
@@ -69,7 +69,7 @@ P:NPC {
         { id = "b_default", text = "The Valley of Heroes, always. They stand beneath the statues with their mouths open, and for a moment even Twain is silent, and then I tell them each to prepare a report on one of those heroes and the spell is broken." },
         { id = "b_hero", when = { minLevel = 40 }, text = "The Valley of Heroes, though I think today it may be you. They have been whispering about your armour since the bridge, and I should be grateful if you would look suitably heroic for a moment longer." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     x_teach = {
       lines = {
@@ -77,7 +77,7 @@ P:NPC {
       },
       choices = {
         { text = "You were in the First War?", next = "x_teach2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_teach2 = {
@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "And you came back.", next = "x_teach3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_teach3 = {
@@ -207,7 +207,7 @@ P:NPC {
         { id = "ymikeysw2", when = { race = "Gnome" }, text = "Dad says gnomes make the best lamps, ones that don't even need oil. Is that true? He'd want to know." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yfriend = {
@@ -215,7 +215,7 @@ P:NPC {
         { id = "ymikeysw3", text = "Steven, because he wants to be a mage and he tells me about the Mage Tower. He says when he's a mage he'll turn Twain into something quiet. I'd like that, but I'd want him to be a toad, not a sheep." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ygrow = {
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "What are guards for?", next = "yguards" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yguards = {
@@ -234,7 +234,7 @@ P:NPC {
       choices = {
         { text = "Guards should punish rule-breakers. Fair is fair.", next = "BACK", reply = "That's right! I'm going to tell Dad you agreed with me.", fx = { align = { order = 1 } } },
         { text = "Guards protect everyone, even the annoying ones.", next = "BACK", reply = "Hmm. That sounds like what Dad would say. I'll think about it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -263,7 +263,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Because I walk in front of him, and he's got a stick he found by the canal. I told Miss Danna, and she said \"Twain, hands to yourself,\" and a stick isn't hands, so he didn't stop." } },
       choices = {
         { text = "Have you tried walking behind him?", next = "behind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     behind = {
@@ -436,7 +436,7 @@ P:NPC {
       lines = { { id = "he_default", text = "Alleria Windrunner, because she has a bow and she's an elf, or Kurdran Wildhammer, because he rode a gryphon. Everybody else is going to pick the ones with swords, and I don't want mine to be the same." } },
       choices = {
         { text = "What happened to those heroes?", next = "happened" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     happened = {
@@ -448,7 +448,7 @@ P:NPC {
         { id = "b_default", text = "The Cathedral, because the ceiling goes up so far you can't see the top properly. I asked if the paladins really train in there, and Miss Danna said the priests do as well, and they study great truths." },
         { id = "b_priest", when = { class = "PRIEST" }, text = "The Cathedral, where you come from! Is it true you study great truths in there, and are they written down, and could I read one?" },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     questions = {
       lines = { { id = "q_default", text = "Miss Danna says that too, but she always answers them. I think if you don't ask, you just have to believe whatever Twain tells you, and Twain makes things up." } },
@@ -533,7 +533,7 @@ P:NPC {
         { id = "ystevensw2", when = { class = "MAGE" }, text = "Do you know my cousin Jerod? He's an apprentice in the Mage Quarter. Is he any good?" },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yknow = {
@@ -542,7 +542,7 @@ P:NPC {
       },
       choices = {
         { text = "Would your parents let you study?", next = "yparents" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yparents = {
@@ -552,7 +552,7 @@ P:NPC {
       choices = {
         { text = "Ask your parents first, and respect their answer.", next = "BACK", reply = "All right. I'll ask at supper, when Dad's in a good mood.", fx = { align = { order = 1 } } },
         { text = "Ask the mages. Your gift is yours to follow.", next = "BACK", reply = "I'm going to! Tomorrow, before school, if I'm brave.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -581,7 +581,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Because it glows at the top, and there's a green garden all round it, and you go up a ramp that winds and winds. My cousin says there's a door at the top that goes somewhere else completely, and I want to know where." } },
       choices = {
         { text = "Do you want to be a mage?", next = "mage" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     mage = {
@@ -590,7 +590,7 @@ P:NPC {
     },
     keep = {
       lines = { { id = "k_default", text = "I know, and it's better than the drawings in the book, I did say so. But the king's only a boy like us, and he doesn't glow, so it isn't the same." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     inside = {
       lines = { { id = "i_default", text = "You've been in! Then the door's real, isn't it, and my cousin wasn't fibbing? I'm going to tell Twain, and he'll have to say sorry." } },
@@ -709,7 +709,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss him?", next = "ymiss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ymiss = {
@@ -719,7 +719,7 @@ P:NPC {
       choices = {
         { text = "It's bad. Say sorry to Mikey.", next = "BACK", reply = "Fine. Maybe. I'll say it tomorrow, if I remember.", fx = { align = { light = 1 } } },
         { text = "It's natural. Just find a better way to show it.", next = "BACK", reply = "Like what? Maybe I'll show him my dad's shark tooth instead.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ybooty = {
@@ -727,7 +727,7 @@ P:NPC {
         { id = "ytwainsw4", text = "It's a goblin town in Stranglethorn, and it's built in a mountain shaped like a skull. There are pirates and sharks, and goblins who sell everything. Justin's cousin says you can buy a parrot there that swears." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -756,7 +756,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Because he squeaks, and it's funny, and it's a very long walk. I only do it with the stick, so it doesn't count as hands, and Miss Danna only said hands." } },
       choices = {
         { text = "That's a clever excuse and a poor reason.", next = "excuse" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     excuse = {
@@ -903,7 +903,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Ones about the wars, with knights in them, and somebody always fights a hundred orcs by himself. I asked him how he knows, and he said his uncle told him, and his uncle sells onions." } },
       choices = {
         { text = "Do you believe them?", next = "believe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     believe = {
@@ -923,7 +923,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you think it was?", next = "x_big2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     x_big2 = {
@@ -1042,7 +1042,7 @@ P:NPC {
         { id = "ywilliamsw2", when = { class = "HUNTER" }, text = "Or a hunter, with a fast cat! Do you think a cat would let me ride it? Probably not, but I'd ask nicely." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yfamily = {
@@ -1050,7 +1050,7 @@ P:NPC {
         { id = "ywilliamsw3", text = "My mum works at the Pig and Whistle, and I live with her above the tavern. My dad was a soldier, but he died in the war. Mum says he was fast too, and that's where I get it from." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -1080,7 +1080,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Because she said I couldn't run as fast as her, and I said I could, and she said prove it. So I took Betsy, which is the doll, and now she has to chase me, and that proves it." } },
       choices = {
         { text = "And when you get tired?", next = "tired" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     tired = {
@@ -1228,7 +1228,7 @@ P:NPC {
       lines = { { id = "m_default", text = "Whatever the city's short of, an' these days that's everythin' wi' an edge on it. Horseshoes fer the cavalry in the mornin', gun barrels fer our own lads after noon, an' the odd hinge fer a human who canna find a smith o' his own." } },
       choices = {
         { text = "Gun barrels?", next = "barrels" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     barrels = {
@@ -1236,7 +1236,7 @@ P:NPC {
         { id = "b_default", text = "Aye, an' they're the hardest work in the shop. A barrel has tae be bored true or it bursts in yer face, an' I've nae wish tae explain that tae some {g:lad|lass}'s mother." },
         { id = "b_hunter", when = { class = "HUNTER" }, text = "Aye, an' ye'll know why they matter, carryin' what ye carry. Keep yer barrel clean an' dry, hunter, an' if it ever rings wrong when ye tap it, bring it tae a dwarf before ye fire it again." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     ironforge = {
       lines = { { id = "i_default", text = "Ha! There's nae comparin' it, {g:lad|lass}. The Great Forge runs on the mountain's own fire, an' here I've a bellows an' a chimney, but I'll say the humans gave us good stone tae build on an' never once complained about the noise." } },
@@ -1244,7 +1244,7 @@ P:NPC {
     },
     name = {
       lines = { { id = "n_default", text = "It is one, aye. My kin were riflemen as far back as there've been rifles, an' I'm the one who decided he'd rather make the things than point them. Somebody has tae, or the rest o' them would be throwin' rocks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     x_who = {
       lines = {
@@ -1252,7 +1252,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there much demand now?", next = "x_who2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_who2 = {
@@ -1261,7 +1261,7 @@ P:NPC {
       },
       choices = {
         { text = "Will Ironforge send more smiths?", next = "x_who3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_who3 = {

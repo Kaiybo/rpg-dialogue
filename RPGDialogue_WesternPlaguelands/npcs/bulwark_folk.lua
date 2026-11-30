@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Why do the stones matter so much?", next = "hs_stones2" },
         { text = "I'm Darkspear too. Do you miss the Echo Isles?", next = "hs_isles", when = { race = "Troll" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hs_stones2 = {
@@ -48,14 +48,14 @@ P:NPC {
       choices = {
         { text = "Then I'll bring Garush a sackful.", next = "BACK", reply = "Dat be de spirit! Bring them by the bagful, an' Hasana keep the good bandages ready for you.", fx = { affinity = 1 } },
         { text = "Stones for tokens. A fair trade.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hs_isles = {
       lines = { { id = "hsi_1", text = "Every mornin', mon, when de fog come down off de hills instead of de warm wind off de sea. But Vol'jin say we owe Thrall, an' Hasana say the whole world owe the Dawn, so here I be, freezin' my tusks for everybody." } },
       choices = {
         { text = "The sea will still be warm when you get back.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hs_barov = {
@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "And the Dawn lets him stay on the wall?", next = "hs_barov2" },
         { text = "Who else shares the wall with you?", next = "hs_werg" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hs_barov2 = {
@@ -71,14 +71,14 @@ P:NPC {
       choices = {
         { text = "Wise of you to count twice.", next = "BACK" },
         { text = "His brother Weldon is at Chillwind, I hear.", next = "BACK", reply = "Two brothers, two walls, an' both of dem want de same deeds. De loa must be laughin' at that family, mon." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hs_werg = {
       lines = { { id = "hsw_1", text = "Werg Thickblade, de orc wit' de leathers, mon, an' he sell to anybody slow enough to hear his pitch. Him an' Hasana trade stories at night, an' his be louder, but mine be truer." } },
       choices = {
         { text = "I'll go and hear Werg's version.", next = "BACK", reply = "Go, go, but don't believe de part about de abomination, mon. It was a ghoul, an' a small one." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "Do the loa mind?", next = "w9_holy2" },
         { text = "The priests might not like that view.", next = "w9_holy2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -124,7 +124,7 @@ P:NPC {
       lines = { { id = "w9_holy2_d", text = "De loa hate de Scourge more dan anybody, mon, because de dead belong to Bwonsamdi and the Lich King be stealin' from him. So Hasana figure the loa be laughin' every time a bottle of holy water break on a skeleton." } },
       choices = {
         { text = "Then the Dawn and the loa agree.", next = "BACK", reply = "For once, mon, everybody agree. Dat be rarer dan holy water." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -132,7 +132,7 @@ P:NPC {
       lines = { { id = "wy_default", text = "Because de Scourge don't care what tusks you got, mon, it eat everybody de same. De Dawn be the only ones fightin' it for everybody, an' Hasana like that kind of fight." } },
       choices = {
         { text = "Does your tribe mind?", next = "why_tribe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     why_tribe = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "You're right. The world first, banners second.", next = "BACK", reply = "Dat's it, mon, you see it plain. A banner don't mean much if dere's no ground left to plant it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Your tribe has a point. Loyalty starts at home.", next = "BACK", reply = "Loyalty start at home, sure, but home don't last long wit' de Scourge at de door. I'll keep my post here, mon.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "argent_dawn" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "argent_dawn" } } },
       },
     },
 
@@ -151,7 +151,7 @@ P:NPC {
       choices = {
         { text = "Wise. The apothecaries can't be trusted.", next = "BACK", reply = "Not much, mon, an' I'll keep my stores well away from dem. You do de same, eh?", fx = { align = { light = 1 } } },
         { text = "The apothecaries' work keeps this wall standing.", next = "BACK", reply = "Maybe it do, mon, but I still don't want dem near my crates. Wall can stand a little further from de vials.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "mn_default", text = "Mantles to put on your shoulders, mon, against fire, frost, shadow, nature an' de arcane. Revered with de Dawn, ten valor tokens, an' dey yours to buy from any of us quartermasters." } },
       choices = {
         { text = "I'll start collecting tokens.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -167,7 +167,7 @@ P:NPC {
       lines = { { id = "wr_default", text = "Bandages, mon, always bandages, an' de holy water for dem dat need to burn a ghoul in a hurry. De Forsaken don't buy the bandages, of course, they just stitch demselves back up an' keep walkin'." } },
       choices = {
         { text = "Handy trick, that.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -211,7 +211,7 @@ P:NPC {
       choices = {
         { text = "Can the land ever heal?", next = "bd_land2" },
         { text = "What do you hunt, in a land like this?", next = "bd_hunt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     bd_land2 = {
@@ -219,14 +219,14 @@ P:NPC {
       choices = {
         { text = "I'm a shaman. The earth spirits here are silent.", next = "BACK", when = { class = "SHAMAN" }, reply = "Then you feel it more than I do, and I am sorry for it. Speak to them anyway; silence is not the same as gone." },
         { text = "The Dawn is cleansing those farms, I hear.", next = "BACK", reply = "Then the Dawn does the Earth Mother's work, whatever they call it. I will tell them so, when I pass." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     bd_hunt = {
       lines = { { id = "bdh_1", text = "Nothing I would eat. The wolves here are sick and the bats are worse, so I hunt only what threatens the camp and I burn what I kill. It is a poor kind of hunting, and the spirits of those beasts deserve better." } },
       choices = {
         { text = "Burning them is the respectful thing here.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bd_rival = {
@@ -234,7 +234,7 @@ P:NPC {
       choices = {
         { text = "Will you race her to Hearthglen?", next = "bd_rival2" },
         { text = "Two hunters on one trail rarely end well.", next = "bd_rival2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     bd_rival2 = {
@@ -243,7 +243,7 @@ P:NPC {
       choices = {
         { text = "Work with her. The Scourge is everyone's enemy.", next = "BACK", reply = "That is a generous thought, and Cairne might share it. I will leave the trail open, and see whether she does the same.", fx = { align = { order = -1 } } },
         { text = "Get there first. Your duty is to the Horde.", next = "BACK", reply = "My duty is to the Horde, yes, and I will not forget it on the road. I will walk faster, then.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dd_scarlet = {
@@ -285,7 +285,7 @@ P:NPC {
       choices = {
         { text = "Will you join the Dawn?", next = "w9_dawn2" },
         { text = "Do they trust a Horde hunter?", next = "w9_dawn2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -293,7 +293,7 @@ P:NPC {
       lines = { { id = "w9_dawn2_d", text = "I carry their water already, and that is a kind of joining. When I have found what I came for, I may stay and hunt the plague's beasts for them, for the Earth Mother's land is sick here, and a hunter is a kind of healer too." } },
       choices = {
         { text = "The Dawn could use you.", next = "BACK", reply = "Then perhaps they will have me. I eat little, and I walk far." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -303,7 +303,7 @@ P:NPC {
       choices = {
         { text = "Use it against the Scourge. That's what it's for.", next = "BACK", reply = "That is my hope as well, and the Earth Mother would want it so. Let it take the Scourge until the old blood is washed from it.", fx = { align = { light = -1 } } },
         { text = "Bury it. Weapons made by murderers carry their stain.", next = "BACK", reply = "Perhaps you are right, and it carries their hatred with it. I will think on it on the road to Hearthglen.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },
     },
 
@@ -311,7 +311,7 @@ P:NPC {
       lines = { { id = "fs_default", text = "Politely, and from a distance. They smell of the grave and I smell of the plains, and we've agreed not to mention it." } },
       choices = {
         { text = "Do you trust them?", next = "forsaken_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     forsaken_trust = {
@@ -320,7 +320,7 @@ P:NPC {
       choices = {
         { text = "They're Horde. That should be enough.", next = "BACK", reply = "It should be, and for Cairne it is. I am slower, but I am trying, like the grass in spring.", fx = { align = { order = 1 } } },
         { text = "Trust is earned, not owed to a banner.", next = "BACK", reply = "That is how my people have always thought of it. Let them earn it, and I will give it freely.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -328,7 +328,7 @@ P:NPC {
       lines = { { id = "mu_default", text = "Every day, and most of all at dusk, when the plains would be turning gold. Here the dusk is grey, and so is the dawn, and so is everything in between." } },
       choices = {
         { text = "You'll see the plains again.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -336,7 +336,7 @@ P:NPC {
       lines = { { id = "hg_default", text = "Slowly, and at night, and around the long way through the hills. A tauren is not easy to hide, so I'll rely on the Scarlets looking for the dead instead of the living." } },
       choices = {
         { text = "Be careful. They hate the living too.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -413,7 +413,7 @@ P:NPC {
       choices = {
         { text = "Nothing like it here, I suppose.", next = "w9_best2" },
         { text = "You miss the Barrens.", next = "w9_best2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -421,7 +421,7 @@ P:NPC {
       lines = { { id = "w9_best2_d", text = "Here, the hides are grey and thin and they smell of the grave before I've even salted them. I miss the heat, aye, and the sound of the Crossroads at night, but the Horde needs leather at this wall, so the Barrens can wait for me." } },
       choices = {
         { text = "The Horde is lucky to have you here.", next = "BACK", reply = "Hrm. Tell that to the Forsaken. They never say it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -429,14 +429,14 @@ P:NPC {
       lines = { { id = "tr_default", text = "Bad, and the hides are worse. Every wolf in the Plaguelands has the rot in it, and the Forsaken buy nothing but thread, because they don't feel the cold enough to want fur." } },
       choices = {
         { text = "What should I skin, then?", next = "trade_skin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     trade_skin = {
       lines = { { id = "ts_default", text = "Anything that runs away from you instead of toward you, because it's still healthy. If it shambles, leave it be, and wash your hands after." } },
       choices = {
         { text = "Good advice. I'll remember it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -446,7 +446,7 @@ P:NPC {
       choices = {
         { text = "Thrall was right. The Forsaken are our kin now.", next = "BACK", reply = "Kin, aye, and kin are hard to love sometimes. Still, I'm here, and I'll sell to them.", fx = { align = { order = 1 } } },
         { text = "Thrall asks a lot. I'd have refused the straw.", next = "BACK", reply = "Hah! And then you'd be the one sweating in the Barrens and missing the cold. I'll take my straw.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -454,7 +454,7 @@ P:NPC {
       lines = { { id = "fs_default", text = "They pay on time and they never haggle, and few orcs manage either. But they smell like a week-old kill, and I've never once seen one eat." } },
       choices = {
         { text = "Does that bother you?", next = "forsaken_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     forsaken_stance = {
@@ -463,14 +463,14 @@ P:NPC {
       choices = {
         { text = "They hold the wall. That's all that matters.", next = "BACK", reply = "It is, for now, and that's enough for a grunt like me. I'll keep my tongue held.", fx = { align = { honor = -1 } } },
         { text = "A comrade's heart matters as much as his blade.", next = "BACK", reply = "It does, and that's what keeps me up at night. Still, they hold, and I'll hold with them.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     wall = {
       lines = { { id = "wl_default", text = "High Executor Derrington gives the orders, and he's fair enough for a man with no lips. Shadow Priestess Vandis I stay away from. The Argent Dawn's orc, Garush, shares my fire some nights, and we talk about anything but this place." } },
       choices = {
         { text = "An orc in the Argent Dawn?", next = "wall2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wall2 = {
@@ -478,35 +478,35 @@ P:NPC {
       choices = {
         { text = "He has the right of it.", next = "BACK", reply = "Maybe. Don't tell him I said maybe." },
         { text = "An orc fights for the Horde first.", next = "BACK", reply = "That's what I said. It sounded better before I'd watched what comes out of Andorhal." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     east = {
       lines = { { id = "ea_default", text = "Everything. Adventurers go out past the barricade with clean armor and come back with half of it, if they come back. The apothecary sends them to those cauldrons in the fields, and I sell the ones who return something to patch their boots." } },
       choices = {
         { text = "How many don't return?", next = "east2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     east2 = {
       lines = { { id = "ea2_default", text = "I stopped counting, and an orc who stops counting his dead has been somewhere too long. If you go out, stay off the road through Andorhal and don't sleep at Felstone Field. That's free, and it's worth more than my thread." } },
       choices = {
         { text = "I'll remember it. Throm-ka, Werg.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     camps = {
       lines = { { id = "cp_default", text = "Aye, in Lordaeron, not three days' ride from this wall. I was a whelp behind a human fence, and now I sell thread to dead humans on the same soil. The spirits have a hard sense of humour, {class}." } },
       choices = {
         { text = "Thrall broke those fences.", next = "BACK", reply = "He did, and I'd follow him into worse than this. That's why I'm still standing here.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     need = {
       lines = { { id = "nd_default", text = "Salt, more than you think, because nothing cures right in this damp. Heavy thread, and black dye to hide the stains. And if you're working rugged hides from the far hills, get your curing done before you cross back, or the rot gets into it at the wall." } },
       choices = {
         { text = "Show me the salt and thread.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -622,7 +622,7 @@ P:NPC {
       choices = {
         { text = "Nobody's noticed the woodpile shrinking?", next = "w9_keep2" },
         { text = "You talk to them?", next = "w9_keep2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -630,7 +630,7 @@ P:NPC {
       lines = { { id = "w9_keep2_d", text = "The Forsaken don't burn much wood, since they don't feel the cold, so the pile's been there since before the plague, and nobody counts it. By the time anyone does, the termites will be eating Crusade timber at Northridge, and the Bulwark's woodpile will be a small price for that." } },
       choices = {
         { text = "A fine trade, then.", next = "BACK", reply = "The best I've ever made. I'll take the blame happily when they find out." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -639,7 +639,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Because the Crusade builds everything from Northridge timber: their palisades, their siege towers, and the pyres they burn folk like me on. Take away the wood and Hearthglen starts to look very bare, and bare walls don't keep out the Dark Lady's armies." } },
       choices = {
         { text = "And the termites won't spread anywhere else?", next = "plan2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     plan2 = {
@@ -648,7 +648,7 @@ P:NPC {
       choices = {
         { text = "The land has suffered enough. Use them carefully.", next = "BACK", reply = "Carefully, then, though I can't promise the Society will be. I'll pass your view along, for whatever it's worth.", fx = { align = { light = 1 } } },
         { text = "Let them spread. These forests belong to the dead now.", next = "BACK", reply = "A cold sort of thought, and I can't say it's wrong. The forests haven't been anybody else's for years.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -657,14 +657,14 @@ P:NPC {
       lines = { { id = "sis_default", text = "They burned my sister on the green at Hearthglen while she was still breathing, because she'd nursed a plague victim and they called that taint. I came along a few weeks later in a cart of corpses, and by the time I woke up, they'd forgotten both our names." } },
       choices = {
         { text = "I'm sorry, Mickey.", next = "grudge2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     grudge2 = {
       lines = { { id = "g2_default", text = "Don't be sorry, be useful, because sorry never rotted a single beam. The Crusade remembers its enemies by their deeds, so I mean to give them a deed they'll remember." } },
       choices = {
         { text = "Then I'll help you give it to them.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -673,14 +673,14 @@ P:NPC {
       lines = { { id = "b_default", text = "It's the last wall between Tirisfal and the Plaguelands, and the Scourge test it every night with whatever they can drag out of Andorhal. High Executor Derrington holds the gate, the apothecaries work on the cauldrons, and the Argent Dawn has set up beside us, which some of the Deathguard don't care for." } },
       choices = {
         { text = "Why don't they care for the Argent Dawn?", next = "bulwark2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     bulwark2 = {
       lines = { { id = "b2_default", text = "Because plenty of the Dawn wear the Light on their sleeves, and the last people who did that in Lordaeron burned us. Garush is an orc and Hasana is a troll, though, so I think the Dawn's quarrel is with the Scourge and not with us." } },
       choices = {
         { text = "Do you trust them?", next = "bulwark3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bulwark3 = {
@@ -689,7 +689,7 @@ P:NPC {
       choices = {
         { text = "Light or no Light, they're welcome on the wall.", next = "BACK", reply = "That's the right attitude for a wall, and I'll hold you to it. A bad night doesn't care about the Light.", fx = { align = { light = 1 } } },
         { text = "Anyone who wears the Light will turn on us.", next = "BACK", reply = "Perhaps they will, and perhaps they won't. I'll watch them on a bad night and decide then.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 

@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Who buys mushrooms in the Plaguelands?", next = "wares_who" },
         { text = "What's actually in the grab bag?", next = "wares_bag" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     wares_who = {
@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "Food is food out here. I'd buy from you.", next = "wares_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     wares_stance = {
@@ -102,7 +102,7 @@ P:NPC {
       lines = { { id = "wb_default", text = "Things! Wonderful things, or at least things, from the rooms nobody's living in any more, and I'll swear on my book that most of it is clean. I only have one bag left, so I'd make up my mind quickly." } },
       choices = {
         { text = "You're selling dead men's belongings?", next = "wares_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wares_dead = {
@@ -120,14 +120,14 @@ P:NPC {
       choices = {
         { text = "You stayed to pay your bill?", next = "inn_bill" },
         { text = "Do you remember the people at the inn?", next = "inn_people" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     inn_bill = {
       lines = { { id = "ib_default", text = "Somebody had to! The innkeeper walked off with the ghouls and never wrote me a receipt, and that's been troubling me ever since, because a debt that nobody can collect is still a debt." } },
       choices = {
         { text = "That's oddly honourable, Augustus.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     inn_people = {
@@ -136,7 +136,7 @@ P:NPC {
       choices = {
         { text = "Then I'll remember them for you. That's a promise.", next = "BACK", reply = "Would you? Oh, that's lovely, that's the loveliest thing. I'll try to remember you remembering.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Forgetting might be a mercy. Let them go.", next = "BACK", reply = "A mercy, maybe, but I liked the girl who sang badly. I'll keep the bits I have.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -144,14 +144,14 @@ P:NPC {
       lines = { { id = "eg_default", text = "Egan! He came looking for the dead and found me instead, and since I wasn't the sort of dead he was looking for, he moved into the back room. He builds machines that hum and I sell mushrooms that don't, and we get along famously." } },
       choices = {
         { text = "He's trying to free the Stratholme spirits, isn't he?", next = "egan_work" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     egan_work = {
       lines = { { id = "ew_default", text = "He is, and he's very serious about it, and he tells me it's compassion that keeps him going and not hate, though I've heard him swear at the Scourge in his sleep. Go and see him if you're brave; he's always wanting someone to carry his blaster into the city." } },
       choices = {
         { text = "I'll go and find him.", next = "BACK", fx = { learn = { "stratholme" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "to_default", text = "Because something touched me, and I don't remember what, and it left fingerprints on the inside of my head! The Scourge called to me once, a great cold voice that wanted me to walk north, and I said I had a shop to run, and it stopped calling." } },
       choices = {
         { text = "You refused the Lich King's call?", next = "touched_call" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     touched_call = {
@@ -168,7 +168,7 @@ P:NPC {
       choices = {
         { text = "Then your madness saved you. Hold on to it.", next = "BACK", reply = "Then I'll hold on to it with both hands, and my feet too. Thank you, {class}.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "That wasn't madness. That was your own will.", next = "BACK", reply = "My will? Oh, I like that better than madness. I'll tell the dwarf.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -177,14 +177,14 @@ P:NPC {
       choices = {
         { text = "I'll fetch your book for you.", next = "BUSINESS", fx = { affinity = 1 } },
         { text = "Why does a receipt book matter so much?", next = "book_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     book_why = {
       lines = { { id = "bw_default", text = "Because it says who I was! Every sale I ever made is in there, every name and every copper, and when I read it I remember being a merchant instead of being whatever this is." } },
       choices = {
         { text = "Then I'll bring it back to you.", next = "BUSINESS", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -194,7 +194,7 @@ P:NPC {
       choices = {
         { text = "The Dark Lady freed us. We owe her our oaths.", next = "BACK", reply = "She did, and I'm very grateful, and I still don't want to fill in the forms. I'll send her a mushroom.", fx = { align = { order = 1 } } },
         { text = "Good for you. Nobody owns a free mind.", next = "BACK", reply = "That's it exactly! Nobody owns this mind, and nobody would want it, frankly.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlight = {
@@ -203,7 +203,7 @@ P:NPC {
       choices = {
         { text = "The Light would heal you, not unmake you.", next = "BACK", reply = "That's what they all say, {class}, right before something gets unmade. I'll keep my cracks.", fx = { align = { light = 1 } } },
         { text = "Your mind, your choice. I'll not push the Light on you.", next = "BACK", reply = "Thank you, that's very kind. I'll keep it the shape it is, then.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

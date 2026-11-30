@@ -76,14 +76,14 @@ P:NPC {
       lines = { { id = "w5_oldest_l", text = "That one on the end, with the grey in her mane. She has flown the routes from Sun Rock to the Crossroads more times than I can count, and she knows the winds better than I do. When she won't fly, I don't send anyone." } },
       choices = {
         { text = "What will happen when she's too old?", next = "w5_oldest2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w5_oldest2 = {
       lines = { { id = "w5_oldest2_l", text = "She'll stay here, on the rock, and eat too much and bite the young ones when they're foolish. A wind rider who has carried the Horde for twenty years has earned her perch. The young ones learn more from her bites than from me." } },
       choices = {
         { text = "A perch earned is a fine retirement.", next = "BACK", reply = "It is. And she'll still sting you if you stand too close, so mind that." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wild = {
@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "You'd take wild ones and break them?", next = "wild2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     wild2 = {
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "Wild things should be left wild. The ridges are theirs.", next = "BACK", reply = "Many of my people think so too, and I would never take one that did not wish to come. The ridges will keep their wild ones, as the Earth Mother intends.", fx = { align = { order = -1 } } },
         { text = "The Horde needs riders. Raise all the young ones you can.", next = "BACK", reply = "We raise all we can, but the young ones choose for themselves, and no one hurries a wind rider. The Horde will have to learn patience, as the plains did.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the riders you lost?", next = "harpies2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     harpies2 = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Keep your anger, Tharm. It'll sharpen your aim.", next = "BACK", reply = "Perhaps I will, and every harpy over the Charred Vale will feel it. The Earth Mother may forgive me for that.", fx = { align = { light = -1 } } },
         { text = "Maggran's right. Anger only clouds the eye.", next = "BACK", reply = "He usually is, and one day I may let it go. Not while those harpies still nest on the cliffs, though.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "Does everyone on the rock get along?", next = "orc2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     orc2 = {
@@ -146,7 +146,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll stay out of that argument.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "My beast has faced worse than a wyvern.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     shaman = {
@@ -167,7 +167,7 @@ P:NPC {
       choices = {
         { text = "The goblins must be driven out before the wind will settle.", next = "BACK", reply = "Maggran says the same, and the riders agree with him. Clear the goblins, and perhaps the wind will settle back into the trees.", fx = { align = { light = -1 } } },
         { text = "Give the land time and care, and the wind will follow.", next = "BACK", reply = "That is the old way of my people, and the land usually proves it true. I hope you are right, for my riders are tired of fighting the air.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dead = {
@@ -176,7 +176,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my stitches to myself.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -248,14 +248,14 @@ P:NPC {
       choices = {
         { text = "What changed his mind?", next = "w5_worst2" },
         { text = "My companion was hurt once. Patience brought him back.", next = "BACK", when = { class = "HUNTER" }, reply = "Then you know. Patience and quiet. Nothing else works." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_worst2 = {
       lines = { { id = "w5_worst2_l", text = "Nothing changed it. I sat by his pen every evening and said nothing, and brought him nothing, and one night he put his nose through the bars. That's all a beast needs, most times. Somebody who stays." } },
       choices = {
         { text = "Somebody who stays. That's a good rule.", next = "BACK", reply = "It's the only rule. People forget it more than beasts do." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     beasts = {
@@ -264,7 +264,7 @@ P:NPC {
       },
       choices = {
         { text = "You're afraid of spiders?", next = "spiders" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     spiders = {
@@ -273,7 +273,7 @@ P:NPC {
       },
       choices = {
         { text = "That's sensible, Gereck.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -283,7 +283,7 @@ P:NPC {
       },
       choices = {
         { text = "Who started the fires?", next = "fire2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     fire2 = {
@@ -294,7 +294,7 @@ P:NPC {
       choices = {
         { text = "Whoever did it should answer for it, whatever side they're on.", next = "BACK", reply = "They should, and I don't care what banner they carry. Some of these beasts came to me with burns on their paws.", fx = { align = { honor = 1 } } },
         { text = "Blame doesn't matter now. Sun Rock should look after its own.", next = "BACK", reply = "Sun Rock does what it can, and I'll keep doing my part. But somebody owes these beasts a debt, and an orc doesn't forget a debt.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -315,7 +315,7 @@ P:NPC {
       choices = {
         { text = "Mine walks with me by choice, and I honor that.", next = "BACK", reply = "Then you're a better hunter than most, {class}. I can see it in the way it watches you, even now.", fx = { align = { light = 1 } } },
         { text = "A beast follows the strongest. That's the way of things.", next = "BACK", reply = "Strength holds a beast for a while, but it doesn't keep it. I wore chains once, and the day they came off, I didn't stay.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     besseleth = {
@@ -323,7 +323,7 @@ P:NPC {
       choices = {
         { text = "Has anyone killed her?", next = "besseleth2" },
         { text = "A spider worth fearing, then.", next = "besseleth2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     besseleth2 = {
@@ -335,7 +335,7 @@ P:NPC {
       choices = {
         { text = "That sounds like an orc, honestly.", next = "kodo2" },
         { text = "Do you stable the caravan kodos too?", next = "kodo2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kodo2 = {

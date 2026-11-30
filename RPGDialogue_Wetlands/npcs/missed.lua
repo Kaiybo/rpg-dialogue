@@ -75,7 +75,7 @@ P:NPC {
       lines = { { id = "w8_led2_a", text = "The League's diggers, by a long road, for Whelgar's crew buy lamp oil by the cask an' pay by the season, if the raptors let them. Gruham is soft-hearted, aye, an' I married him for it, but I'll no' let it sink the shop." } },
       choices = {
         { text = "The shop's in good hands.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -102,20 +102,20 @@ P:NPC {
       lines = { { id = "g_default2", text = "Everythin' he shouldnae! He's down at the docks pokin' at crabs, or under the pier, or followin' the Halloran children up somethin' tall. He's half their size an' twice as stubborn, like his father." } },
       choices = {
         { text = "What worries you most?", next = "worry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     worry = {
       lines = { { id = "w_default", text = "The water, {g:lad|lass}. Dwarves sink like anvils, an' there are murlocs on the sandbars past the pier that would carry off a calf, never mind a boy. I've told him so till my beard... well, till Gruham's beard went grey." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     shop = {
       lines = { { id = "s_default", text = "Gruham said there was coin in a port where every ship needs rope an' every traveller forgets his waterskin, an' he was right, bless him. We came down from Dun Modr when Gimlok was a babe." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     home = {
       lines = { { id = "ho_default", text = "Aye, I do. I miss dry stockings an' a proper hearth cut from the rock, but trade's good an' the neighbours are kind, so I'll nae complain more than twice a day." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   
     ybefore = {
@@ -124,7 +124,7 @@ P:NPC {
         { id = "yderina_ybefore_v0", when = { race = "Dwarf" }, text = "Dun Modr, before the Dark Irons. Ye'll have kin who lost homes the same way, I'd wager. Gruham fixed our cart wi' his belt, an' he's held his trousers up wi' rope ever since." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yfuture = {
@@ -133,7 +133,7 @@ P:NPC {
       },
       choices = {
         { text = "Should you let him choose?", next = "ychoose" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ychoose = {
@@ -150,7 +150,7 @@ P:NPC {
         { id = "yderina_ydmaw_d", text = "No' in the town, thank the Light, but the roads are another matter. Our supply wagons come down from Dun Algaz, an' twice this year they've been late because o' raids. Gruham worries, an' then I worry for both of us." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -233,7 +233,7 @@ P:NPC {
       lines = { { id = "w8_murl2_a", text = "That's what everybody says! But it didnae eat me, so I think it was a nice one, or it wasnae hungry. I've been practisin' mrglglgl ever since in case I see it again, an' Regina says it's disgustin'." } },
       choices = {
         { text = "Stay away from the beach at low tide.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -260,20 +260,20 @@ P:NPC {
       lines = { { id = "c_default", text = "I race them along the pier, an' the fastest one gets a name. This one's called Magni, because he's the king o' the crabs an' he pinches hardest." } },
       choices = {
         { text = "Does the king know about that?", next = "king" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     king = {
       lines = { { id = "k_default", text = "I dinnae think so, an' ye mustnae tell him! Da says the king has a hammer as big as me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     play = {
       lines = { { id = "p_default", text = "Jesse an' Regina, the tanner's two. Jesse climbs the tower an' I cannae reach the first rung yet, but I'm a better hider than the both of them, because I fit in a barrel." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     mam = {
       lines = { { id = "m_default", text = "She's always lookin' for me, that's just how she is. I'll go home when I hear her the third time, because the third time is when she means it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   
     ybrave = {
@@ -282,7 +282,7 @@ P:NPC {
       },
       choices = {
         { text = "What did she do with it?", next = "yegg" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yegg = {
@@ -300,7 +300,7 @@ P:NPC {
         { id = "ygimlok_yscared_v0", when = { race = "Dwarf" }, text = "The deep water, because we sink. Ye're a dwarf, so ye know. An' the ghost ships Jesse tells about, full o' drowned sailors lookin' for boys." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ygrown = {
@@ -308,7 +308,7 @@ P:NPC {
         { id = "ygimlok_ygrown_d", text = "A sailor, on the Maiden's Virtue, all the way to Theramore. Mam says no. Da says maybe. I say I'll learn tae swim first, an' then they cannae stop me." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

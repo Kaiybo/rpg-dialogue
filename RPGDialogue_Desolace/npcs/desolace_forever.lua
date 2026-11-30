@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "What were they, before?", next = "before" },
         { text = "What's the Burning Blade doing with them?", next = "blade" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     before = {
@@ -85,7 +85,7 @@ P:NPC {
       },
       choices = {
         { text = "So the elves made them.", next = "elves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     elves = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "They chose demons. They deserve every horn.", next = "BACK", reply = "Ha, dat's my kind of answer, mon, and I'll drink to it, because every horn I break be one less for de elves to forget.", fx = { align = { light = -1 } } },
         { text = "Nobody deserves that. They were fools, but they were people.", next = "BACK", reply = "Maybe so, mon, and maybe dat's de worst part of it, because people made de choice, and people still pay for it.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     blade = {
@@ -105,7 +105,7 @@ P:NPC {
       },
       choices = {
         { text = "I've heard of them in Durotar.", next = "durotar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     durotar = {
@@ -113,7 +113,7 @@ P:NPC {
         { id = "du_default", text = "Then you know they're everywhere, mon, like rot under a log. Every one you kill here is one fewer there, and maybe one less knife at Thrall's back." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hate = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "You mean Zalazane?", next = "zalazane" },
         { text = "Hate isn't a plan.", next = "plan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     zalazane = {
@@ -133,7 +133,7 @@ P:NPC {
       },
       choices = {
         { text = "So you came here to fight something you could.", next = "fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     fight = {
@@ -141,7 +141,7 @@ P:NPC {
         { id = "fi_default", text = "Maybe so, mon. You're sharper than you look. A troll needs an enemy he can reach, or the hate eats him from the inside instead." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     plan = {
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "Let it go. Hate makes you careless.", next = "BACK", reply = "Careless? Mon, I been careful for years, and de hate never once made me trip, but I'll think on it, ya.", fx = { align = { order = 1 } } },
         { text = "Keep it burning. It keeps you sharp.", next = "BACK", reply = "Ya, mon, it does, and I'll keep it burnin' till Sargeron be ash and de satyrs be a story for children.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     shadowprey = {
@@ -161,7 +161,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the centaur trouble you?", next = "centaur" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     centaur = {
@@ -169,7 +169,7 @@ P:NPC {
         { id = "ce_default", text = "Sometimes, mon, but they're too busy killing each other to bother us much. Kolkar, Gelkis, Magram, they fight like crabs in a bucket, and that suits Shadowprey fine." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     desolace = {
@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "Why stay, then?", next = "stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     stay = {
@@ -186,7 +186,7 @@ P:NPC {
         { id = "st_default", text = "Because somebody has to, mon. If the Horde leaves Desolace to the satyrs and the Blade, then the rot spreads, and one day it's at Orgrimmar's gates." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarlock = {
@@ -195,7 +195,7 @@ P:NPC {
       },
       choices = {
         { text = "I am the master, not them. They learn that quickly.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xnelf = {
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't hesitate.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -284,7 +284,7 @@ P:NPC {
       choices = {
         { text = "What are the old caverns?", next = "caverns" },
         { text = "How do I fight him?", next = "fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     caverns = {
@@ -292,7 +292,7 @@ P:NPC {
         { id = "ca_default", text = "A holy place, outsider, or so the Maraudine say, and they will kill anyone who goes near it. I will not speak of what lies inside, because I do not know, and the ones who know do not come back to tell." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fight = {
@@ -300,7 +300,7 @@ P:NPC {
         { id = "fi_default", text = "Bring friends, outsider, because Hratha does not fight alone. His guard is strong and his advisor is clever, and Hratha himself roars to make his warriors braver, so silence him first if you can." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why = {
@@ -311,7 +311,7 @@ P:NPC {
         { text = "I'm sorry about your sons.", next = "sons" },
         { text = "What will you do, once he's dead?", next = "after" },
         { text = "Vengeance won't bring them back.", next = "vengeance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     after = {
@@ -319,7 +319,7 @@ P:NPC {
         { id = "af_default", text = "Lie down in the grass, outsider, and let it have me. I have nothing else left to wait for, and a Kolkar should not stand forever." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     worth = {
@@ -330,7 +330,7 @@ P:NPC {
       choices = {
         { text = "It was worth it. He earned his end.", next = "BACK", reply = "Then I will take your word for it, outsider, and I will sleep a third night, and perhaps a fourth.", fx = { align = { light = -1 } } },
         { text = "I did it, but I take no joy in killing for a grudge.", next = "BACK", reply = "That is a strange thing for a killer to say, but I think I understand it, and I will not ask more of you.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sons = {
@@ -338,7 +338,7 @@ P:NPC {
         { id = "so_default", text = "Sorry. You outsiders always say sorry, as though it were worth something. Keep it, and bring me the khan's death instead." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     vengeance = {
@@ -349,7 +349,7 @@ P:NPC {
       choices = {
         { text = "Some debts must be paid in blood. I'll pay it.", next = "BACK", reply = "Then pay it, outsider, and I will remember your name for as long as my old legs carry me.", fx = { align = { light = -1 } } },
         { text = "Forgiving would free you more than his death will.", next = "BACK", reply = "Perhaps it would, but I am too old to learn forgiveness now, and too tired to try.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     alone = {
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "Your clan abandoned you?", next = "abandoned" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     abandoned = {
@@ -369,7 +369,7 @@ P:NPC {
       choices = {
         { text = "The strong lead. That's the way of the world.", next = "BACK", reply = "You speak like a Kolkar, outsider, and I am not sure whether that pleases me or shames me.", fx = { align = { order = 1 } } },
         { text = "A clan that leaves its elders isn't worth much.", next = "BACK", reply = "Perhaps it is not, and perhaps that is why I want the khan dead, because he is the one who decided it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     clans = {
@@ -378,7 +378,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do the clans fight?", next = "clans_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     clans_why = {
@@ -386,7 +386,7 @@ P:NPC {
         { id = "cw_default", text = "Over land, over water, over which of us is truest to our ancestors. Every clan has its own story of where the centaur came from, and every story says the others are wrong." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xtauren = {
@@ -395,7 +395,7 @@ P:NPC {
       },
       choices = {
         { text = "Today, then, not tomorrow.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhorde = {
@@ -403,7 +403,7 @@ P:NPC {
         { id = "xh_default", text = "No. Your Warchief and his orcs drove the Kolkar out of Durotar and the Barrens, and his tauren friends dance on our graves. But Hratha is a closer enemy, and a Kolkar does not waste a weapon because he dislikes the hand that holds it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

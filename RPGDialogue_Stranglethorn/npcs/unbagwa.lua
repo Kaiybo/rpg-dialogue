@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe I'll go and see Zul'Gurub one day.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the cure really work?", next = "mokk_cure" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     mokk_cure = {
@@ -93,7 +93,7 @@ P:NPC {
       },
       choices = {
         { text = "Killing a beast for its heart seems cruel.", next = "mokk_cruel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     mokk_cruel = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "The jungle's way is the right way.", next = "BACK", reply = "You hear the jungle talking, mon, Unbagwa can tell. Everything here eat and get eaten in the end, and the smart ones just pick when.", fx = { align = { order = 1 } } },
         { text = "We don't have to live by the jungle's rules.", next = "BACK", reply = "Maybe you don't, mon, but the jungle not asking your permission. Unbagwa hope you keep that soft heart when a raptor be chewing on your boot.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "So I'll have to fight all of them.", next = "calling_fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     calling_fight = {
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep them off you.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -132,14 +132,14 @@ P:NPC {
       },
       choices = {
         { text = "The other tribes don't bother you?", next = "alone_tribes" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     alone_tribes = {
       lines = {
         { id = "at_default", text = "They think Unbagwa be crazy, mon, and that be the best protection a troll can have. Nobody want to bother the crazy witch doctor with the gorilla friends." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     danger = {
@@ -148,7 +148,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a strange kind of friendship.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -160,7 +160,7 @@ P:NPC {
       choices = {
         { text = "Then the trolls should face it together.", next = "BACK", reply = "Dat be the wise word, mon, and the spirits nod along. Trouble is the tribes too proud to hear it, so maybe the loa got to shout louder.", fx = { align = { honor = 1 } } },
         { text = "Let the tribes rot. Only the strong matter.", next = "BACK", reply = "Hah, you sound like the Gurubashi before they fall, mon, and look where all that strength get them. Unbagwa keep his own head down and his spirits close.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhunter = {
@@ -171,7 +171,7 @@ P:NPC {
       choices = {
         { text = "My beast fights fair. Let the apes come.", next = "BACK", reply = "Fair, mon, fair, Unbagwa like a beast with manners. Just remember Mokk don't fight fair, so keep it watching the trees.", fx = { align = { light = 1 } } },
         { text = "My beast will tear them apart. Mercy's wasted here.", next = "BACK", reply = "Ooh, you got a hungry one, mon! Good, good, because the apes got no mercy neither, and Unbagwa want that fang more than he want a nice fight.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

@@ -102,7 +102,7 @@ P:NPC {
       },
       choices = {
         { text = "Brave of you.", next = "BACK", reply = "Or foolish. On the plains they are the same thing, mostly." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w7_cougar3 = {
@@ -110,14 +110,14 @@ P:NPC {
         { id = "w7_cougar3_l1", text = "They were here before the bones were bones. I share the shade with them, and they share the plain with me." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bones = {
       lines = { { id = "b_default", text = "A kodo, the elders say, from a time when the herds were greater than any that walk the plains today. It lay down here long before the Hawkwind raised their tents, and no one has had the heart to move it." } },
       choices = {
         { text = "Why guard what is already dead?", next = "bones_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bones_why = {
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "Was it your fault?", next = "yfault" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yfault = {
@@ -160,7 +160,7 @@ P:NPC {
         { id = "ygreath_yspirit_v0", when = { race = "Tauren" }, text = "On still nights, I hear breath between the ribs. You are of the Earth Mother's people, so you will know I do not say this lightly. My mother says the old kodo dreams." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ytaught = {
@@ -168,7 +168,7 @@ P:NPC {
         { id = "ygreath_ytaught_d", text = "Brave Lightninghorn, before he took the road north. He made me stand on this mesa for a full day without speaking. I thought it was punishment. It was the first lesson." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -279,7 +279,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll come back.", next = "BACK", reply = "Good. I'll be on the road. I always am." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w7_say3 = {
@@ -287,14 +287,14 @@ P:NPC {
         { id = "w7_say3_l1", text = "It is all they will remember, so it had better be short. The long advice they learn on the road." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     road = {
       lines = { { id = "r_default", text = "North through the pass and down onto the plains of Mulgore, and then on to Bloodhoof Village beside Stonebull Lake. Beyond that the road climbs to Thunder Bluff itself, where Cairne Bloodhoof keeps the tribes together.", fx = { learn = { "cairne" } } } },
       choices = {
         { text = "Who should I look for at Bloodhoof?", next = "road_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     road_who = {
@@ -303,11 +303,11 @@ P:NPC {
     },
     pace = {
       lines = { { id = "p_default", text = "My mother named me for the storm, and I have tried to deserve it. A slow guard sees the same trouble as a quick one, only he sees it after it has already happened." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     trouble = {
       lines = { { id = "t_default", text = "Plainstriders mostly, which are more foolish than dangerous, and a cougar now and then where the rocks crowd the road. The Bristleback stay in their ravine, and I mean to keep it so." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   
     ycount = {
@@ -316,7 +316,7 @@ P:NPC {
         { id = "ylightn_ycount_v0", when = { race = "Tauren" }, text = "Two hundred and nine this season. You were one of them once, perhaps, and I would have knotted your name on my cord." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ylast = {
@@ -325,7 +325,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you tell her?", next = "ytell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ytell = {
@@ -342,7 +342,7 @@ P:NPC {
         { id = "ylightn_yrest_d", text = "When the road is empty, I sit by the pass and watch the sunset over the plains. My mother says I was born running, and I will die running. I hope she is wrong about the second part." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -454,7 +454,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell them I said hello.", next = "BACK", reply = "I will, tonight. They will be glad of it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_speak3 = {
@@ -462,14 +462,14 @@ P:NPC {
         { id = "w7_speak3_l1", text = "Perhaps not. But I need to tell it, and they are good listeners." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rites = {
       lines = { { id = "r_default", text = "We raise them on scaffolds so that An'she and the winds may take what the Earth Mother lent them. Nothing is hidden under stone, because nothing about a good life needs hiding.", fx = { learn = { "earth_mother" } } } },
       choices = {
         { text = "And their spirits?", next = "spirits" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     spirits = {
@@ -478,7 +478,7 @@ P:NPC {
     },
     disturb = {
       lines = { { id = "d_default", text = "Boars, mostly, and once a young brave who thought it a fine place to practise his war cry. I have more patience with the boars, since they know no better." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     forsaken = {
       lines = { { id = "f_default", text = "Then we understand one another, and I thank you for saying it. The elders say your people did not choose what was done to them, and I try to remember that when the wind brings me your scent." } },
@@ -491,7 +491,7 @@ P:NPC {
         { id = "yprouds_ywho_v0", when = { race = "Tauren" }, text = "My grandmother's, at the edge where the grass is tallest. You will know the songs of mourning, I think. I sing them to her at dusk, badly, as she taught me." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yseen = {
@@ -500,7 +500,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you believe them?", next = "ybelieve" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ybelieve = {
@@ -517,7 +517,7 @@ P:NPC {
         { id = "yprouds_yquil_d", text = "Only once, when a hungry boar led three of them past the eastern edge. They looked at the scaffolds, grunted, and left. Even the quilboar know this is not a place to quarrel." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -627,7 +627,7 @@ P:NPC {
       },
       choices = {
         { text = "I understand.", next = "BACK", reply = "Thank you. Few do, here." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_fight3 = {
@@ -635,14 +635,14 @@ P:NPC {
         { id = "w7_fight3_l1", text = "No. Nothing will. But it might let him rest, and me with him." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     quilboar = {
       lines = { { id = "q_default", text = "They are bristled, squealing raiders who dig their thorns into good land and call it theirs. They steal from our hunters and foul the ravine, and their shamans work some craft with the brambles that I do not understand." } },
       choices = {
         { text = "Who leads them?", next = "quilboar_lead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     quilboar_lead = {
@@ -655,7 +655,7 @@ P:NPC {
       choices = {
         { text = "The chief is right. The post matters more.", next = "BACK", reply = "I know that he is, and I stand here because I know it. I only wish knowing it made the standing easier.", fx = { align = { order = 1 } } },
         { text = "Better to strike them first than to wait.", next = "BACK", reply = "That is what my blood says as well, every single morning. Do not say it too loudly near the chief's tent.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     bloodied = {
@@ -669,7 +669,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it vengeance you want?", next = "yvengeance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yvengeance = {
@@ -687,7 +687,7 @@ P:NPC {
         { id = "yrunnin_yfam_v0", when = { race = "Tauren" }, text = "My mother and my sister. You will know how tauren families worry. They want me at this post, safe, and I understand why." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ywatch = {
@@ -695,7 +695,7 @@ P:NPC {
         { id = "yrunnin_ywatch_d", text = "The Bristleback come out at dusk, mostly young ones on raids. I have seen their scouts at the ravine's mouth, and I have counted them. There are more each week, which worries me more than I tell the chief." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -806,7 +806,7 @@ P:NPC {
       },
       choices = {
         { text = "Thank you, Cloudmane.", next = "BACK", reply = "Walk with the wind, and watch the sky." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w7_clouds3 = {
@@ -814,14 +814,14 @@ P:NPC {
         { id = "w7_clouds3_l1", text = "Your eyes will tell you it is raining when it is already raining. The clouds tell you before." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     north = {
       lines = { { id = "n_default", text = "Across the bridge and over the plain to the great lifts of Thunder Bluff, which you can see from here on a clear day. It is a half day's easy walk, and prairie wolves are the worst you should meet beside the road." } },
       choices = {
         { text = "And off the road?", next = "north_off" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     north_off = {
@@ -846,7 +846,7 @@ P:NPC {
       },
       choices = {
         { text = "You couldn't have known.", next = "yknown" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yknown = {
@@ -864,7 +864,7 @@ P:NPC {
         { id = "ycloudm_ystrangers_v0", when = { race = "Tauren" }, text = "More each season, and not all of them understand our ways as you do. I give them the same directions I would give you, for the road does not ask who walks it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ydwarves = {
@@ -872,7 +872,7 @@ P:NPC {
         { id = "ycloudm_ydwarves_d", text = "Bael'dun dwarves, digging into the earth beyond the western hills with machines that shake the ground. Baine has sent braves to watch them. They say the dwarves seek something buried, though none of us know what." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -952,7 +952,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep an ear out.", next = "BACK", reply = "Good. Two ears in the night are better than one." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_hear3 = {
@@ -960,7 +960,7 @@ P:NPC {
         { id = "w7_hear3_l1", text = "Probably. And probably the Bristleback are only hungry. I keep the watch for the times probably is wrong." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     watch = {
@@ -968,7 +968,7 @@ P:NPC {
       choices = {
         { text = "What do you make of Dawneagle?", next = "watch_dawneagle" },
         { text = "Strongbash doesn't seem much of a watchman.", next = "BACK", reply = "He watches people, not roads. Perhaps that is a kind of watch too, though I would not tell him so." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     watch_dawneagle = {
@@ -983,7 +983,7 @@ P:NPC {
       choices = {
         { text = "What do they take from the mine?", next = "mine_take" },
         { text = "Goblins never stop working, do they?", next = "BACK", reply = "Not when there is coin in it. I have never seen a goblin sleep, and I have looked." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     mine_take = {
@@ -1004,7 +1004,7 @@ P:NPC {
       lines = { { id = "gb_default", text = "They came with papers and smiles, and when we would not sell the land they began to dig it anyway. Now there is a hole in the hills to the east and their machines cut the trees that shade our hunting grounds." } },
       choices = {
         { text = "Why not drive them out?", next = "goblins_out" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     goblins_out = {
@@ -1013,7 +1013,7 @@ P:NPC {
     },
     night = {
       lines = { { id = "n_default", text = "The day watch sees herders and traders, and the night watch sees what waits until the herders and traders have gone to their fires. I would rather meet a thing in the dark with my eyes already used to it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     trust = {
       lines = { { id = "t_default", text = "I trust strangers exactly as far as I can see them, and at night that is not far. Do not take it as an insult, for the village sleeps easier because one of us is rude." } },
@@ -1094,7 +1094,7 @@ P:NPC {
       },
       choices = {
         { text = "That's loyal.", next = "BACK", reply = "It is only love, with a spear in its hand." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_leave3 = {
@@ -1102,7 +1102,7 @@ P:NPC {
         { id = "w7_leave3_l1", text = "Perhaps. But the Bluff has many braves, and only one of them stood here when Bloodhoof was four tents." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     young = {
@@ -1110,7 +1110,7 @@ P:NPC {
       choices = {
         { text = "That's a good lesson to give them.", next = "young_more" },
         { text = "I'd have thought you'd lie to comfort them.", next = "BACK", reply = "Lies only comfort until the first real danger. After that they cost lives." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     young_more = {
@@ -1125,7 +1125,7 @@ P:NPC {
       choices = {
         { text = "You don't seem to mind the crowds.", next = "busy_mind" },
         { text = "The Horde is a strange mix of peoples.", next = "BACK", reply = "It is, but no stranger than a herd of different beasts drinking at the same pool." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     busy_mind = {
@@ -1139,14 +1139,14 @@ P:NPC {
       lines = { { id = "orcs_help_d", text = "We remember, orc, and we will not forget. When the centaur had driven us nearly to the edge, Thrall and his people fought beside the High Chieftain and drove them back, and it was after that the tauren could rest here at last." } },
       choices = {
         { text = "The orcs were glad to help.", next = "BACK", reply = "I know it. And your people have been welcome here ever since." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     before = {
       lines = { { id = "b_default", text = "We were wanderers in the Barrens, following the kodo and running from the centaur, who killed us for sport and for our water. I stood guard over tents that were folded and gone by morning, year after year.", fx = { learn = { "centaur" } } } },
       choices = {
         { text = "And then Cairne brought you here.", next = "before_cairne" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     before_cairne = {
@@ -1162,7 +1162,7 @@ P:NPC {
     },
     others = {
       lines = { { id = "o_default", text = "They are good braves, every one, though Strongbash talks too much and Darksky not enough. I trained half of them, so I may say so." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -1271,7 +1271,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret is safe.", next = "BACK", reply = "Good. Let her keep falling." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_promise3 = {
@@ -1279,7 +1279,7 @@ P:NPC {
         { id = "w7_promise3_l1", text = "It is the start of it. The ones who fall forty times learn forty ways not to fall." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trainers = {
@@ -1290,7 +1290,7 @@ P:NPC {
       lines = { { id = "hd_default", text = "I am exactly as hard as the plains will be, and no harder. A swoop does not care that a young hunter was tired, and a gnoll will not wait while he remembers which end of the spear to hold." } },
       choices = {
         { text = "Did someone treat you the same?", next = "hard_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hard_who = {
@@ -1301,7 +1301,7 @@ P:NPC {
       lines = { { id = "br_default", text = "By completing the rites the elders set, and then by standing a watch without complaint until the village forgets that you were ever a calf. The first part takes a season, and the second takes the rest of your life." } },
       choices = {
         { text = "I walked those rites at Narache.", next = "BACK", when = { race = "Tauren" }, reply = "Then you know the beginning of it, and the plains will teach you the remainder. Stand straight while they do.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   
@@ -1311,7 +1311,7 @@ P:NPC {
         { id = "yironho_yweapon_v0", when = { class = "WARRIOR" }, text = "A spear of ironwood with a head of Thunder Bluff steel. You carry yourself like a warrior, so you will know that a weapon is only as good as the hand that learns it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yworry = {
@@ -1320,7 +1320,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you tell him?", next = "ytold" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ytold = {
@@ -1337,7 +1337,7 @@ P:NPC {
         { id = "yironho_yventure_d", text = "Once, at their camp to the north. They have machines that eat trees and spit out boards, and they laugh while they do it. I broke one of the machines with my spear, and the goblins ran. I do not regret it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -1454,7 +1454,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good name.", next = "BACK", reply = "I think so too. The fish has no opinion." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_swim3 = {
@@ -1462,14 +1462,14 @@ P:NPC {
         { id = "w7_swim3_l1", text = "He does, and I swim anyway. A brave must have one foolish thing she loves, or the watch becomes too heavy." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     swoops = {
       lines = { { id = "s_default", text = "They are great carrion birds with a wingspan wider than I am tall, and they have learned that the village means food. Most only steal fish from the drying racks, but the hungry ones will dive at a child or a hound." } },
       choices = {
         { text = "How do you drive off a bird that size?", next = "swoops_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     swoops_how = {
@@ -1485,7 +1485,7 @@ P:NPC {
     },
     young = {
       lines = { { id = "y_default", text = "I am, and Brave Ironhorn reminds me of it daily. I finished my rites two summers ago and asked for a spear the very same evening, because I could not think of anything I wanted more than to look after this place." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   
     yhero = {
@@ -1493,7 +1493,7 @@ P:NPC {
         { id = "yleapin_yhero_d", text = "Brave Rainchaser, who can read a night's passing in the mud. I follow her on my days off, and she pretends not to notice. She has taught me more about tracks than Yaw Sharpmane ever did." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yelse = {
@@ -1502,7 +1502,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you agree with Cairne?", next = "ycairne" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ycairne = {
@@ -1520,7 +1520,7 @@ P:NPC {
         { id = "yleapin_yswoop_v0", when = { race = "Tauren" }, text = "A swoop once took my brother's catch, and I chased it across the lake shore. You know how brothers are. He still teases me, and I still look for that bird." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -1636,7 +1636,7 @@ P:NPC {
       },
       choices = {
         { text = "Useful to know.", next = "BACK", reply = "It has kept this village safe more than once." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_gnoll3 = {
@@ -1644,14 +1644,14 @@ P:NPC {
         { id = "w7_gnoll3_l1", text = "It does. A frightened thing bites harder than a hungry one. That is why I watch them so closely." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     gnolls = {
       lines = { { id = "gn_default", text = "They are hyena-folk, cowardly alone and vicious in a pack, and they have taken the rocks to the west and south of the lake. They poach our game and leave the carcasses half eaten, which offends me more than the stealing." } },
       choices = {
         { text = "Why does the waste offend you more?", next = "gnolls_waste" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gnolls_waste = {
@@ -1667,7 +1667,7 @@ P:NPC {
     },
     name = {
       lines = { { id = "n_default", text = "The best tracking is done just after rain, when the ground is soft and everything that moves must sign its name. My mother followed the storms for that reason, and I was born at the edge of one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   
     yhard = {
@@ -1676,7 +1676,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do?", next = "ydo" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ydo = {
@@ -1694,7 +1694,7 @@ P:NPC {
         { id = "yrainch_yothers_v0", when = { race = "Tauren" }, text = "Well enough, as braves do. You know how it is, a village of quarrelling siblings who would die for one another." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yventure = {
@@ -1702,7 +1702,7 @@ P:NPC {
         { id = "yrainch_yventure_d", text = "Their machines leave tracks I cannot read, deep ruts and oil that kills the grass. I have followed them to their camps in the north, and I do not like what I found. Baine knows of it already." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -1781,7 +1781,7 @@ P:NPC {
       },
       choices = {
         { text = "You're tougher than most.", next = "BACK", reply = "I am only old. Old is a kind of tough." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w7_vira3 = {
@@ -1789,7 +1789,7 @@ P:NPC {
         { id = "w7_vira3_l1", text = "I could have. I did not. Vira is very good at her work, and I knew it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     young = {
@@ -1797,7 +1797,7 @@ P:NPC {
       choices = {
         { text = "What do you tell the frightened ones?", next = "young_fear" },
         { text = "I asked the same question, I think.", next = "BACK", reply = "Most do. The road is longer for the first time, and shorter every time after." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     young_fear = {
@@ -1812,7 +1812,7 @@ P:NPC {
       choices = {
         { text = "Where does the road lead, past Mulgore?", next = "road_barrens" },
         { text = "Orcs are always in a hurry.", next = "BACK", reply = "They are, and they arrive tired. We take our time and arrive ready." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     road_barrens = {
@@ -1826,14 +1826,14 @@ P:NPC {
       lines = { { id = "tracks_d", text = "I have learned a little of it, {class}. The plainstriders leave three toes, the wolves leave four, and the gnolls leave the marks of their boots and of what they have dragged behind them, and I know them all by now." } },
       choices = {
         { text = "You'd do well among the hunters.", next = "BACK", reply = "Perhaps, but I would miss the road. A watch is a hunter's patience without the kill." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     south = {
       lines = { { id = "s_default", text = "The road runs south across the plain and climbs to Red Cloud Mesa, where the Hawkwind keep Camp Narache and raise our young. West of the road the Palemane gnolls have a camp, and I keep them on their side of it." } },
       choices = {
         { text = "Do the gnolls test you often?", next = "south_gnolls" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     south_gnolls = {
@@ -1846,11 +1846,11 @@ P:NPC {
     },
     lightning = {
       lines = { { id = "li_default", text = "His road is always quiet, and he is never quiet on it. I am glad to hear it all the same, and I thank you for carrying the word down." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
     words = {
       lines = { { id = "w_default", text = "A rock does not need to say that it is a rock. I find that most things worth knowing about a brave can be seen by watching where he stands." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
   topics = {
@@ -1958,7 +1958,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like that.", next = "BACK", reply = "After my watch, then. Kauth will hold the coats." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w7_wrestle3 = {
@@ -1966,14 +1966,14 @@ P:NPC {
         { id = "w7_wrestle3_l1", text = "I did not! Well, a little, at the very end. But he had already won." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     inn = {
       lines = { { id = "i_default", text = "Innkeeper Kauth, as always, and Magrin Rivermane, who has had the same seat by the fire for longer than I have had this post. There are usually a few travellers from Orgrimmar as well, come to see what grass looks like." } },
       choices = {
         { text = "What does Magrin do all day?", next = "inn_magrin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     inn_magrin = {
@@ -1989,7 +1989,7 @@ P:NPC {
     },
     need = {
       lines = { { id = "n_default", text = "Not for our own, no. Travellers are another matter, for an orc and a Forsaken who have both had too much firewater will find something to disagree about, and it is easier to carry them out than to reason with them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   
     ythrow = {
@@ -1998,7 +1998,7 @@ P:NPC {
       },
       choices = {
         { text = "Should you have let them fight it out?", next = "yfight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yfight = {
@@ -2016,7 +2016,7 @@ P:NPC {
         { id = "ystrong_ywho_v0", when = { race = "Tauren" }, text = "Cairne himself, though he would never agree. Dawneagle, who refuses. And you, friend, for you have the build of a tauren who wrestled as a calf." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ystory = {
@@ -2024,7 +2024,7 @@ P:NPC {
         { id = "ystrong_ystory_d", text = "Magrin Rivermane, without a doubt. He has a story for every traveller and two for every brave. Ask him about the centaur war, if you have a whole evening to spare." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -2134,7 +2134,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope so too.", next = "BACK", reply = "Thank you. Bring me some good news, if you find any." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w7_best3 = {
@@ -2142,14 +2142,14 @@ P:NPC {
         { id = "w7_best3_l1", text = "Not so long. A runner remembers the good news longer than the bad, because the bad ones he tries to forget." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     news = {
       lines = { { id = "n_default", text = "The worst of it is the caravan that was struck on the plain east of the lake. The wagons still lie where they were broken, and I pass the place whenever I carry word to the pass, which is why I do not walk that stretch slowly." } },
       choices = {
         { text = "Who would attack a caravan in Mulgore?", next = "news_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     news_who = {
@@ -2161,13 +2161,13 @@ P:NPC {
     },
     east = {
       lines = { { id = "e_default", text = "Across the plain to the pass in the eastern hills, and through it into the Barrens, where Camp Taurajo keeps a fire for our people. From there an orc could show you the road north to the Crossroads and on to Orgrimmar." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     run = {
       lines = { { id = "r_default", text = "I am the one who runs to Thunder Bluff when the village needs the chieftain to know something before nightfall. I have done it in less than half the time the walk should take, and I am prouder of that than of anything I have done with a spear." } },
       choices = {
         { text = "Travel form would beat you there.", next = "BACK", when = { class = "DRUID" }, reply = "It would, and I have raced a druid to the lifts to prove it. I lost, but not by as much as he expected.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   
@@ -2176,7 +2176,7 @@ P:NPC {
         { id = "yswiftw_yfast_d", text = "From Bloodhoof to the lifts of Thunder Bluff in less time than it takes to boil a kettle of tea, or so the elders say. I carried word of the caravan attack. Cairne received me himself and thanked me with a cup of water." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ycaravan = {
@@ -2185,7 +2185,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you think it was?", next = "ythink" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ythink = {
@@ -2203,7 +2203,7 @@ P:NPC {
         { id = "yswiftw_yorg_v0", when = { race = "Orc" }, text = "Once, carrying a message. Your city is loud and red and hot, and your people shout like brothers. By the end of a week I was shouting too, and I missed it on the road home." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

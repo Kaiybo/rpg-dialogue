@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "Soft? They beat the Horde in the Second War.", next = "hu_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "Don't belittle them. That's how warriors die.", next = "BACK", reply = "Hmph. You sound like Belgrom, and I don't say that kindly. Fine, I'll watch for their footmen as closely as I watch the Kolkar.", fx = { align = { honor = 1 }, opinion = { humans = "respect" } } },
         { text = "They needed Gul'dan's help to win. They're nothing.", next = "BACK", reply = "That's how I see it, and the Kolkar agree with me, in their way. Go on and bring me bracers, and we'll talk about humans when there's one worth killing.", fx = { align = { honor = -1 }, opinion = { humans = "contempt" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -113,14 +113,14 @@ P:NPC {
       choices = {
         { text = "Better they stop. Fewer graves on both sides.", next = "BACK", reply = "Fewer graves for us, maybe, but the Kolkar don't count graves the way we do. Still, if they pull back from the oases, I'll take the quiet and keep my blade sharp for when it ends.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Let them charge, and we'll break them on the bunkers.", next = "BACK", reply = "That's the answer I wanted from you, {class}. Let them hit my bunkers head-on, and we'll stack their bracers higher than the pig pens.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "w_default", text = "The Kolkar used to be a rabble out here, raiding caravans and fighting each other over water. Then new leaders rose among them and started rallying the clans, and now they hold the oases and plan like soldiers." } },
       choices = {
         { text = "Where do the Kolkar come from?", next = "desolace" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     desolace = {
@@ -142,19 +142,19 @@ P:NPC {
     },
     ko_war = {
       lines = { { id = "kow_default", text = "Spoken like a young grunt, and I was one once. Desolace is a graveyard with five clans living in it, and you'd be fighting all of them at once, but I like your nerve." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     ko_hold = {
       lines = { { id = "koh_default", text = "That's my thinking, and it's why I'm sitting in a burrow and not leading a war band west. Keep the water, keep the road, and let them come to us." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     ko_divide = {
       lines = { { id = "kod_default", text = "Now there's a thought with teeth in it. The Gelkis and the Magram would cut each other's throats for less, and some of our people in Desolace already play them off each other." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ko_tauren = {
       lines = { { id = "kot_default", text = "I've heard the stories from your elders, and I'll not argue with them. Bring that anger to Krom'zar's banner and I'll make sure it lands where it should." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     camp = {
       lines = { { id = "c_default", text = "A burrow's a fine headquarters, {class}. Centaur can't charge into a hole in the ground, the pigs feed my scouts, and Lanti'gah keeps the place standing when I'm out. I've slept in worse, and so has every orc who fought in the old wars." } },
@@ -171,7 +171,7 @@ P:NPC {
       lines = { { id = "fi_default", text = "Get close and stay close, because a centaur at range is a centaur with a spear in your gut. They're strong in the charge and clumsy when they have to turn, so make them turn." } },
       choices = {
         { text = "Close and fast, then. I'll remember it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     stragglers = {

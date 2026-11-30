@@ -384,7 +384,7 @@ P:Pool {
         { text = "What happens when I dismiss you?", next = "dismiss" },
         { text = "What happens when you die?", next = "death" },
         { text = "Let's talk about soul shards.", next = "shards" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     b_test = {
@@ -511,7 +511,7 @@ P:Pool {
       },
       choices = {
         { text = "That's almost sweet, {npc}.", next = "binding", reply = "Don't you dare tell anyone, master.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "binding" },
+        { text = "Can we turn to something else?", next = "binding" },
       },
     },
     shards = {
@@ -659,7 +659,7 @@ P:Pool {
       choices = {
         { text = "The Light is weak. Power is all that matters.", next = "me", reply = "There it is, the reason I came when you called. Say it to a paladin sometime, and let me watch.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I still believe in the Light, in my way.", next = "me", reply = "A warlock who believes in the Light? How quaint, master, and how very useful to know.", fx = { affinity = -1, align = { light = 1 } } },
-        { text = "Something else.", next = "me" },
+        { text = "I had something else on my mind.", next = "me" },
       },
     },
 
@@ -779,7 +779,7 @@ P:Pool {
       },
       choices = {
         { text = "I don't have an apprentice.", next = "road", reply = "Not yet. When you do, you really must introduce me.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "road" },
+        { text = "Let me take this in another direction.", next = "road" },
       },
     },
     road_world = {
@@ -790,7 +790,7 @@ P:Pool {
       },
       choices = {
         { text = "You'd ruin it, given the chance.", next = "road", reply = "Only the good parts, master. I'd leave you the rest.", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "road" },
+        { text = "Can we turn to something else?", next = "road" },
       },
     },
     road_master = {
@@ -871,7 +871,7 @@ P:Pool {
       choices = {
         { text = "Their laws are made by cowards.", next = "BACK", reply = "Every law is, master. That's what laws are for, and why breaking them is such fun.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "They're right to fear us. I'm careful.", next = "BACK", reply = "Careful and wicked is my favourite combination.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     orcblood = {
@@ -882,7 +882,7 @@ P:Pool {
       choices = {
         { text = "That blood was a curse. We're free of it.", next = "BACK", reply = "Free, master? Then why are you holding my chain?", fx = { affinity = -1, align = { light = 1 } } },
         { text = "We were strong then. Stronger than now.", next = "BACK", reply = "Say that in front of Thrall, master, and I'll hold your coat.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     corpse = {
@@ -891,7 +891,7 @@ P:Pool {
       },
       choices = {
         { text = "The Dark Lady would approve of you, I think.", next = "corpse_lady" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     corpse_lady = {
@@ -900,7 +900,7 @@ P:Pool {
       },
       choices = {
         { text = "The Dark Lady would destroy you.", next = "BACK", reply = "Probably, but I'd flirt with her first.", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

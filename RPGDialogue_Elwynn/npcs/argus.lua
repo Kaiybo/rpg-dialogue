@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Good. Honest work should come from honest hands.", next = "BACK", reply = "That's how I've always worked, and I'm too old to change now. Hand me your blade.", fx = { align = { honor = 1 } } },
         { text = "My spirits could do it faster. Your pride slows you down.", next = "BACK", reply = "Faster, maybe, but I'll still be here mending whatever your spirits break, and charging you for it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Every tool has its place, and your steel keeps Goldshire safe.", next = "BACK", reply = "Kind of you to say, and I'll not argue it. Come back if you ever need that collar.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'd sooner trust claws than anything hammered out in a shed.", next = "BACK", reply = "Then you'll be back when the claws dull, and I'll not be sharpening those. My shed suits me fine.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "I'll take only what the wolves cost the farmers. No more.", next = "BACK", reply = "Good. The farmers on the Goldshire road will be glad of you, and I'll have the traps ready by morning.", fx = { align = { honor = 1 } } },
         { text = "Every pelt on that road is coin. I'll take them all.", next = "BACK", reply = "Then bring me the iron for the traps, at least. I'll not ask what you're doing with them.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "My blades won't touch an honest farmer, Argus.", next = "BACK", reply = "I'll take you at your word, and I'll put a good edge on it. Mind you keep it that way.", fx = { align = { honor = 1 } } },
         { text = "A blade's a blade, and who it cuts is my business.", next = "BACK", reply = "Then I'll sharpen it and not ask, and if the Marshal ever comes asking, I'll not have heard a thing.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "Steel and spells both keep Goldshire standing. I respect your trade.", next = "BACK", reply = "That's kind of you, and the tower should hear it too. Come back if you need a staff foot.", fx = { align = { honor = 1 } } },
         { text = "Steel's a blunt answer. A good spell does the work cleaner.", next = "BACK", reply = "Cleaner, maybe, until it fizzles in a kobold tunnel. Then you'll want my steel.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -193,7 +193,7 @@ P:NPC {
     },
     steel_apprentice = {
       lines = { { id = "sa_default", text = "Nothing, until he's in a hurry. A hurried quench cracks a blade where you'll never see it, and then it breaks in a fight, with my name on it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     shoes = {
       lines = {
@@ -201,12 +201,12 @@ P:NPC {
       },
       choices = {
         { text = "I'd guess he isn't paying for them.", next = "shoes_pay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     shoes_pay = {
       lines = { { id = "sp_default", text = "He will when he reads the note I'm nailing to the crate. Verner thinks friendship's a currency, and it is, just not mine." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     dwarf = {
       lines = { { id = "dw_default", text = "There it is, from every one of you: too fast, too cold, too human. I'll tell you what I tell them, which is show me your blade, then tell me about mine." } },
@@ -217,7 +217,7 @@ P:NPC {
     },
     priest = {
       lines = { { id = "pr_default", text = "Same as anyone. Heat, patience, and knowing when something can't be mended. You'd know that last one better than me, I'd guess." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 

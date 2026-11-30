@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "What do the quiet ones hum?", next = "w3_hum" },
         { text = "Counting lights sounds peaceful.", next = "BACK", reply = "It is peaceful, until the farmer in us says there is a fox in the field, and then Gordo has to go and look, and there is never a fox." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_hum = {
@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hum it with you sometime.", next = "BACK", reply = "Gordo will wait on the hill, then. Us is good at waiting, it is the only thing us is good at besides carrying." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -133,7 +133,7 @@ P:NPC {
       lines = { { id = "mk_default", text = "He does not hit Gordo, because Gordo is too big to hit, and he says thank you sometimes when he forgets to be busy. That is good enough for us." } },
       choices = {
         { text = "You deserve someone who says thank you more often.", next = "master_deserve" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     master_deserve = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Then thank you, Gordo. For the weeds, and for trying.", next = "BACK", reply = "Nobody ever thanks Gordo before. Gordo will carry the weeds very carefully now, so none of them get squished.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "You were made to work. Work is what you're for.", next = "BACK", reply = "Yes, Gordo is for work, and Gordo works. But Gordo thinks maybe work can be the nice kind sometimes, like weeds.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -165,14 +165,14 @@ P:NPC {
       lines = { { id = "ro_default", text = "Gordo sees the new dead walking from Deathknell, very wobbly, and the men in red hiding in the trees. The red men shoot arrows at Gordo, but the arrows is small." } },
       choices = {
         { text = "The Scarlet Crusade shoots at you, then.", next = "road_scarlet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     road_scarlet = {
       lines = { { id = "rs_default", text = "Every week, and they shout that Gordo is a monster. Gordo does not shout back, because Master says to stay on the road and not chase things into the trees." } },
       choices = {
         { text = "Good. Stay on the road, Gordo.", next = "BACK", fx = { affinity = 1, learn = { "scarlet_crusade" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -188,7 +188,7 @@ P:NPC {
       lines = { { id = "mde_default", text = "Gordo does not remember being made, only waking up already big. The Dark Lady's people say us was the Scourge's before, and now us belongs to Brill, which has better weeds." } },
       choices = {
         { text = "You belong to yourself now, Gordo.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

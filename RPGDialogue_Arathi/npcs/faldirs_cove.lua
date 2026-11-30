@@ -94,7 +94,7 @@ P:NPC {
       },
       choices = {
         { text = "Naga must want something in this cove.", next = "wreck_naga" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     wreck_naga = {
@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "Then we hold the cove and hold it hard.", next = "BACK", reply = "Hard it is, matey, and I'll want every blade I can find on the beach. Dig in behind the wreck timbers and let the scaly devils come to us.", fx = { align = { honor = 1 } } },
         { text = "Grab what gold you can and slip out after dark.", next = "BACK", reply = "Ha! You've the soul of a buccaneer, and I like it. But the Baron would hang me from my own yardarm for leaving half a wreck behind.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "And whose fault was it?", next = "seahorn_fault" },
         { text = "What will Seahorn do when he hears?", next = "ob_temper" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     seahorn_fault = {
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "Own it, Captain. Seahorn will respect you for it.", next = "BACK", reply = "Own it, aye, and I've owned worse. Seahorn respects a captain who doesn't hide behind his crew.", fx = { align = { light = 1 } } },
         { text = "Blame the gnome's machine. That's half true, anyway.", next = "BACK", reply = "Half true and all convenient, which is the best kind of excuse. Don't tell the Professor I agreed with you.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to Steelgut?", next = "crew_steelgut" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     crew_steelgut = {
@@ -158,14 +158,14 @@ P:NPC {
       },
       choices = {
         { text = "Two ships seems a high price for a pocketful of gold.", next = "treasure_worth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     treasure_worth = {
       lines = {
         { id = "tw_default", text = "Put like that, it sounds daft, doesn't it? But a pirate who comes home empty-handed is just a sailor who's lost his ship, and I'm not ready to be that." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     rogue = {
@@ -174,7 +174,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep that in mind.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do with her old crew?", next = "ob_prize" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ob_prize = {
@@ -215,7 +215,7 @@ P:NPC {
       choices = {
         { text = "You showed mercy, Captain, and you did right.", next = "BACK", reply = "That's what I told myself, rowing back alone. Nice to hear it from someone who isn't me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Baron's right. Ransom them or sink them.", next = "BACK", reply = "The Baron's always right, if you ask the Baron. I'll stand by my one oar, thank you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ob_code = {
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you pay the dead men's shares?", next = "ob_shares" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ob_shares = {
@@ -235,7 +235,7 @@ P:NPC {
       choices = {
         { text = "The code's the code. Pay them in full, Captain.", next = "BACK", reply = "That's the spirit! I'll count it out on the beach where the whole crew can watch, every copper of it.", fx = { align = { order = 1 } } },
         { text = "Codes are for fair weather. Look after your own first.", next = "BACK", reply = "My own crew is the code, matey, and they'd know if I bent it. I'll pay, and grumble while I do.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ob_bloodsail = {
@@ -245,7 +245,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's hope they stay busy elsewhere, Captain.", next = "BACK", fx = { learn = { "bloodsail" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ob_sides = {
@@ -258,7 +258,7 @@ P:NPC {
       choices = {
         { text = "Selling to both sides? That's just good sense.", next = "BACK", reply = "Glad you see it, matey. Horde silver spends the same as Alliance silver in Booty Bay, and nobody there asks which pocket it came from.", fx = { align = { honor = -1 } } },
         { text = "A man who sells to both sides is trusted by neither.", next = "BACK", reply = "Trusted by neither, paid by both, and alive to complain about it. I'll take that bargain every time.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ob_dwarf = {
@@ -304,7 +304,7 @@ P:NPC {
       choices = {
         { text = "Go to him and own it, Captain. Don't wait.", next = "BACK", reply = "You're right, and I know it. I'll go tonight, after a drink or two for courage.", fx = { align = { order = 1 } } },
         { text = "Leave him be. Grief keeps its own hours.", next = "BACK", reply = "It does, and dwarves keep longer hours than most. I'll give him his season, then.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -387,7 +387,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about your crew.", next = "ship_crew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ship_crew = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "They'll be avenged, Captain. I swear it.", next = "BACK", reply = "Avenged, ye say? Bless ye, but the sea took 'em, an' I cannae put a blade in the sea. I'll take the thought, though.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Mourn them, Captain. Vengeance won't bring them back.", next = "BACK", reply = "Aye, I'll mourn 'em, every one, an' I'll no' be done mournin' for a long while yet.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -408,7 +408,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd blame O'Breen, in your place.", next = "survive_blame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     survive_blame = {
@@ -424,14 +424,14 @@ P:NPC {
       },
       choices = {
         { text = "Where do they come from?", next = "naga_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     naga_where = {
       lines = {
         { id = "nw_default", text = "The deep, an' whatever's under that reef. O'Breen says it's a temple, an' I've no reason tae doubt him, for nothin' else could make the sea behave like that." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     dwarf = {
@@ -440,7 +440,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a fine story, Captain.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -469,7 +469,7 @@ P:NPC {
       },
       choices = {
         { text = "He'll give you another ship.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sg_code = {
@@ -478,7 +478,7 @@ P:NPC {
       },
       choices = {
         { text = "Even when it sinks you?", next = "sg_code_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sg_code_stance = {
@@ -489,7 +489,7 @@ P:NPC {
       choices = {
         { text = "The code's what makes a fleet. You were right to follow it.", next = "BACK", reply = "Aye, it is, an' I'd follow it again, even wi' the sea comin' over the rail. That's what a captain does.", fx = { align = { order = 1 } } },
         { text = "A code that drowns good sailors is a bad code.", next = "BACK", reply = "Maybe so, an' I've wondered it myself on the long nights. But I'll no' be the captain who broke it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sg_life = {
@@ -498,7 +498,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the cabin lad.", next = "sg_lad" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sg_lad = {
@@ -513,7 +513,7 @@ P:NPC {
         { id = "sbs_done", when = { questDone = TODO_QUEST("The Bloodsail Buccaneers") }, text = "Twice off the Cape, an' once against Keelhaul himself, an' I hear somebody's sent him an' Firallon both tae the bottom since. If that was ye, then I'll drink tae it, an' I havnae drunk tae anythin' in weeks." },
       },
       choices = {
-        { text = "Something else.", next = "BACK", fx = { learn = { "bloodsail" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "bloodsail" } } },
       },
     },
     sg_horde = {
@@ -522,7 +522,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like an orc.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sg_after = {
@@ -554,7 +554,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like the naga sorceresses. Tell O'Breen.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sg_saw_no = {

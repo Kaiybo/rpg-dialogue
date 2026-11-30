@@ -34,7 +34,7 @@ P:NPC {
       choices = {
         { text = "Then study them carefully, Denalan. Find the cause.", next = "BACK", reply = "I will, and I will not rest until I do, for the forest deserves to know what ails it. Your trust means a great deal, shaman.", fx = { align = { order = 1 } } },
         { text = "Burn them before the sickness spreads.", next = "BACK", reply = "And if the sickness is in the soil, shall we burn the whole tree? Fire is a poor cure for a sickness we do not yet understand.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapriest = {
@@ -43,7 +43,7 @@ P:NPC {
       choices = {
         { text = "Every living thing deserves pity, so I'll pray for them.", next = "BACK", reply = "Thank you, priest, and Elune bless you for it. They did not choose what they have become.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're walking trees, and I'll save my prayers for people.", next = "BACK", reply = "They were gentle growing things once, and they may be again. I will pray for them myself, then.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight them only when I must.", next = "BACK", reply = "That is all I ask, paladin, and more mercy than most travellers show. Every timberling saved is a seed I can study.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Twisted or not, they attack travelers, and I'll cut them down.", next = "BACK", reply = "They do, and I cannot ask you to bleed for my studies. Only bring me their seeds when you have done it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "I'll cut carefully and bring you what's left.", next = "BACK", reply = "Thank you, warrior, for that is more care than I expected from a blade. Every seed matters.", fx = { align = { order = 1 } } },
         { text = "Splinters are what happens. Study those.", next = "BACK", reply = "Splinters will tell me nothing, I am afraid. Try, at least, to leave me something whole.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it dangerous?", next = "dragons2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dragons2 = {
@@ -183,14 +183,14 @@ P:NPC {
           reply = "And frighten them, when they've only just lost forever? Perhaps you're right, but I'd want the truth whole before I gave them half of it.", fx = { align = { honor = 1 } } },
         { text = "Let them believe in the tree. Hope matters more.", next = "BACK",
           reply = "Hope matters a great deal to a people who've just learned they can die. I'll keep my doubts at the lake, then, and let the city keep its tree.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     timber = {
       lines = { { id = "t_default", text = "They are the tree's own children, yet many have turned angry and strange. I want to know whether the fault lies in them or in the soil they rose from." } },
       choices = {
         { text = "And what do you suspect?", next = "timber_sus" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     timber_sus = {
@@ -203,15 +203,15 @@ P:NPC {
     },
     timber_end = {
       lines = { { id = "te_default", text = "Study, and gather proof, and say nothing I cannot show. Help me with the seeds, and we may know soon enough." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, learn = { "cenarion_circle" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1, learn = { "cenarion_circle" } } } },
     },
     why = {
       lines = { { id = "w_default", text = "Because the city tends its gardens too carefully, and I need to see what grows when no one is watching. The lake shows me the truth of things." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     lake = {
       lines = { { id = "l_default", text = "It is a calm place, and its waters are clear, though the furbolgs near Ban'ethil grow restless. Dolanaar is close, should you need rest." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     druid = {
       lines = { { id = "d_default", text = "Then you feel what I feel, and I am glad not to be alone in it. Listen to the timberlings; they will tell you more than I can." } },
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "I will help you, Iverron. Rest now.", next = "BACK", reply = "Thank you, {class}, and I will rest, since the venom does not leave me much choice. Dirania will be glad of you.", fx = { align = { light = 1 } } },
         { text = "You should not have gone near the spiders.", next = "BACK", reply = "No, I should not have, and Dirania has said so at length. Please do not make me hear it twice today.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -328,7 +328,7 @@ P:NPC {
       choices = {
         { text = "Rest easy, and I'll help Dirania finish the antidote.", next = "BACK", reply = "Thank you, and I will try to rest, though the trees will not stop spinning. Dirania will be so glad of your help.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Wandering near that cave was your own fault, Iverron.", next = "BACK", reply = "It was, and Dirania has already told me so a dozen times. I would rather not hear it from a druid as well.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -350,7 +350,7 @@ P:NPC {
       choices = {
         { text = "After what they did to you, they had it coming.", next = "BACK", reply = "That's kind of you to say, though I'm not sure the spiders knew they were doing anything wrong. Still, I won't pretend I'm sorry.", fx = { align = { light = -1 } } },
         { text = "I took no pleasure in it. They're only beasts.", next = "BACK", reply = "That's what Dirania says too. She told me to hate the venom and not the spider, and I am trying.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -394,7 +394,7 @@ P:NPC {
       lines = { { id = "c_default", text = "I wanted to see the webwood spiders up close, for they're beautiful in a terrible way. One of them saw me first." } },
       choices = {
         { text = "Should the spiders be cleared out?", next = "cave_clear" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     cave_clear = {
@@ -407,15 +407,15 @@ P:NPC {
     },
     cave_end = {
       lines = { { id = "ce_default", text = "I think I'll keep my curiosity on the near side of the path next time. That's the only lesson I'm sure of." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     dirania = {
       lines = { { id = "d_default", text = "Dirania, a dear friend, and a far better healer than I am a scout. She'll scold me when I'm well, and I'll deserve every word." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     glen = {
       lines = { { id = "g_default", text = "Young druids, sentinels and a great many grells, which the elders say are leftovers of the Burning Legion. It's peaceful, mostly, if you stay away from caves." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     priest = {
       lines = { { id = "p_default", text = "Elune bless you for the thought, but Dirania says only the antidote will clear it. Your prayers are still welcome, though." } },
@@ -470,19 +470,19 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Spoken like someone who never saw what the Legion would have taken in payment. Still, I understand the ache, because I feel it every morning." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "That is what I tell my stews, and they seem to agree. Things that won't last should be done well." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "There are kaldorei who would call that a plan rather than a danger, and I don't share my kitchen with them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "Ha! A hundred years or so and done, and you still find time to cook badly. I salute you, my short-lived friend." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -490,7 +490,7 @@ P:NPC {
       choices = {
         { text = "Keep them alive, Zarrin. They matter.", next = "BACK", reply = "I will, and my mother would be glad to hear you say it. Every dish here has a story behind it.", fx = { align = { light = 1 } } },
         { text = "Old recipes are old. Try something new.", next = "BACK", reply = "I do try new things, but never in place of the old ones. Some tastes deserve ten thousand years.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapriest = {
@@ -499,7 +499,7 @@ P:NPC {
       choices = {
         { text = "Then let me say the blessing over the bread.", next = "BACK", reply = "Then please do, for the bread will be glad of it. My mother would have liked you very much.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bread's bread, and I'll eat it without the ceremony, thanks.", next = "BACK", reply = "You may, of course, though the bread will taste a little plainer without it. My mother would have sighed.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -508,7 +508,7 @@ P:NPC {
       choices = {
         { text = "Then I'll sit and eat properly, as your mother would want.", next = "BACK", reply = "Then sit, and I will bring you something worth the wait. My mother would be pleased.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll eat on the road, because rules about meals are for the comfortable.", next = "BACK", reply = "Then take something to eat on the road, at least, and think of my mother when you do. She would have pitied you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -517,7 +517,7 @@ P:NPC {
       choices = {
         { text = "Then I'll eat as they did, and remember them.", next = "BACK", reply = "Then they will be remembered, and that is all I ask. Eat well, warrior.", fx = { align = { light = 1 } } },
         { text = "Food's food. I don't need old stories with it.", next = "BACK", reply = "Then eat, and I will remember them for both of us. The food is still good without the stories.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -558,7 +558,7 @@ P:NPC {
       choices = {
         { text = "Keep the old recipes exactly as your mother made them.", next = "BACK", reply = "Exactly as she made them, though the druids would have words with me about the eggs. I will think about it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Old recipes should change when the forest needs them to.", next = "BACK", reply = "Perhaps they should, and the druids would agree with you. My mother would have argued, but she is not here to.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -570,7 +570,7 @@ P:NPC {
       choices = {
         { text = "Your elders are right to grumble about the likes of me.", next = "BACK", reply = "Perhaps they are, but my table is open, and my mother would have said the same. Sit and eat.", fx = { align = { order = 1 } } },
         { text = "Let them grumble. A guest is a guest.", next = "BACK", reply = "Exactly, and that is what my mother would have said too. Sit, and let them grumble.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -613,7 +613,7 @@ P:NPC {
       lines = { { id = "r_default", text = "A stew we made under the stars of Ashenvale, long before Teldrassil was planted. The ingredients are found here now, so the taste is a little different, but the heart is the same." } },
       choices = {
         { text = "Perhaps the old ways should change for a new land.", next = "recipe_change" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     recipe_change = {
@@ -626,15 +626,15 @@ P:NPC {
     },
     recipe_end = {
       lines = { { id = "re_default", text = "I keep the heart and change the herbs, and nobody has complained yet. Bring me the ingredients and judge for yourself." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     guests = {
       lines = { { id = "g_default", text = "Sentinels off their watch, druids back from the glades and travellers like you. Everyone eats, and that's why I always have work." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     before = {
       lines = { { id = "b_default", text = "We lived among the trees of Ashenvale and Hyjal, and there was no great tree to build on. I miss those forests, but Teldrassil is home now." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     cook = {
       lines = { { id = "c_default", text = "Patience, mostly, and fresh herbs. And never trust a recipe that says 'until done'." } },

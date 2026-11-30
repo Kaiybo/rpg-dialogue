@@ -51,7 +51,7 @@ P:NPC {
       lines = { { id = "li_default", text = "A few things off my list, which Charys Yserian puts up for me whenever I call. The last one on it is the hard one to find, and she always has it, so I don't shop anywhere else." } },
       choices = {
         { text = "What's the last thing on the list?", next = "last" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     last = {
@@ -72,7 +72,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the road that dangerous?", next = "x_father2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_father2 = {
@@ -81,7 +81,7 @@ P:NPC {
       },
       choices = {
         { text = "He writes to put your mind at ease.", next = "x_father3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_father3 = {
@@ -200,7 +200,7 @@ P:NPC {
         { id = "ypaigechaddis2", when = { class = "PRIEST" }, text = "Do you go to the Cathedral? I love the coloured windows. Are they magic?" },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ymommy = {
@@ -209,7 +209,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you like that?", next = "yhelp" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yhelp = {
@@ -219,7 +219,7 @@ P:NPC {
       choices = {
         { text = "Your mommy's right. Be what you want.", next = "BACK", reply = "I'm going to be a wizard and have a rabbit, and Gil can be a healer.", fx = { align = { honor = 1 } } },
         { text = "A healer's work is an honour. Learn it well.", next = "BACK", reply = "Mommy would like that. Maybe I can do both.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yrabbit = {
@@ -227,7 +227,7 @@ P:NPC {
         { id = "ypaigechaddis5", text = "A white one, with a pink nose, called Snowball. I'd teach him to sit and to fetch, and if he turns out to be a wizard too, I'd let him read my books, as long as he doesn't eat them." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -397,7 +397,7 @@ P:NPC {
       lines = { { id = "w_default", text = "A spell, plainly, because a spell can be tested a piece at a time and a potion has to be drunk whole before you learn anything. Suzanne says a potion keeps on a shelf and a spell doesn't, which is true and beside the point." } },
       choices = {
         { text = "What is it supposed to do?", next = "does" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     does = {
@@ -418,7 +418,7 @@ P:NPC {
       },
       choices = {
         { text = "What did Jennea say about your project?", next = "x_teach2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_teach2 = {
@@ -427,7 +427,7 @@ P:NPC {
       },
       choices = {
         { text = "By accident?", next = "x_teach3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_teach3 = {
@@ -564,7 +564,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Because anybody can drink a potion, and only a mage can cast a spell. If the thing is as useful as we hope, I'd like a farmer in Elwynn to have it too, and not only the people in that tower." } },
       choices = {
         { text = "What does Lisan say to that?", next = "lisan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     lisan = {
@@ -573,7 +573,7 @@ P:NPC {
     },
     long = {
       lines = { { id = "lo_default", text = "About a month here on the steps, and a good while before that in the library. We've walked the canals and the Trade District so many times over it that the fruit sellers have started greeting us by name." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     calm = {
       lines = { { id = "c_default", text = "Somebody has to be, or we'd have set fire to something by now. I was the middle child of five, and I learned very early that the one who waits until last usually gets listened to." } },
@@ -585,7 +585,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you have family by the water?", next = "x_name2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     x_name2 = {
@@ -594,7 +594,7 @@ P:NPC {
       },
       choices = {
         { text = "You should tell them.", next = "x_name3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_name3 = {

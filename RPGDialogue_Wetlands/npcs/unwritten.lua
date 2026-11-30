@@ -83,7 +83,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe go and speak to Sida.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -129,7 +129,7 @@ P:NPC {
     crocs = {
       lines = { { id = "crocs_default", text = "Good, if ye don't mind wet boots an' the odd missin' finger. The big ones lurk by the river, an' their hides fetch the best price from Halloran." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     road = {
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you go to Menethil?", next = "ygo" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ygo = {
@@ -168,7 +168,7 @@ P:NPC {
         { id = "yeinars_ybuy_d", text = "The tanner Halloran in Menethil, mostly, an' a goblin trader who comes through twice a year. Halloran's fair. The goblin's a thief, but he pays in silver, an' silver doesnae care who's fair." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -212,7 +212,7 @@ P:NPC {
       lines = { { id = "w8_chess2_a", text = "A dwarf from the Explorers' League beat me twice last summer, an' I've been practisin' against myself ever since, an' losin'. Rharen won't play because he says the pieces look at him funny, which, aye, I suppose they do." } },
       choices = {
         { text = "I'll play you one day.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -238,14 +238,14 @@ P:NPC {
       choices = {
         { text = "They should be driven out entirely.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Then let them have the hills.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     rharen = {
       lines = { { id = "r_default", text = "We get along like a forge and a bucket of water, which is to say loudly. He's a good dwarf in a fight, mind, and I'd not trade him, though I'll deny I said so." } },
       choices = {
         { text = "What do you argue about?", next = "argue" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     argue = {
@@ -255,13 +255,13 @@ P:NPC {
     xpass = {
       narr = "He slaps the rough stone of the gate with a gloved hand.",
       lines = { { id = "xpa_default", text = "Because if the Dragonmaw take Dun Algaz, they cut Ironforge off from Menethil and every ship to Kalimdor. There's not much glory in a tunnel, but there's a great deal of importance." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xraid = {
       lines = { { id = "xra_default", text = "Last spring, fifty of them came down from the hills at night, with wolves and torches. Rharen and I held the gate till dawn, and when the sun came up there were thirty fewer, and we'd both lost our hats." } },
       choices = {
         { text = "Do the Dragonmaw still have dragons?", next = "xdragons" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdragons = {
@@ -269,12 +269,12 @@ P:NPC {
       choices = {
         { text = "Then free the dragons, and break the Dragonmaw.", next = "BACK", reply = "Free a red dragon? Ye've more nerve than sense, friend.", fx = { align = { light = 1 } } },
         { text = "Kill any dragon that comes near. Simple as that.", next = "BACK", reply = "Aye, that's how I'd see it too, if I had the rifle for it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdwarf = {
       lines = { { id = "xdw_default", text = "Would ye? Then take Rharen's spot, and I'll finally get some peace. Mind, he'll tell ye I asked for it, and I didn't." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   
     yfam = {
@@ -283,7 +283,7 @@ P:NPC {
         { id = "ymounta_yfam_v0", when = { race = "Dwarf" }, text = "A sister in Kharanos and a mam who writes monthly. Ye'll know the kind of letter, {g:lad|lass}, all love and nagging. Rharen's got nobody, which is why he likes it here." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yquiet = {
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "Should Rharen go home?", next = "yrharen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yrharen = {
@@ -342,7 +342,7 @@ P:NPC {
       lines = { { id = "w8_tale2_a", text = "Both of us, a wee bit, for there was a lot o' screamin' that night an' some of it might've been mine. The raptor ran off as well, so whoever screamed, it worked, an' that's the only part that matters on a wall." } },
       choices = {
         { text = "A good story, either way.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -372,7 +372,7 @@ P:NPC {
       lines = { { id = "n_default", text = "Wet, which ye might have guessed from the name, and full of raptors, crocolisks and Dragonmaw. Stick to the road until Menethil and ye'll do fine." } },
       choices = {
         { text = "What's at Menethil?", next = "menethil" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     menethil = {
@@ -383,12 +383,12 @@ P:NPC {
       lines = { { id = "s_default", text = "He would say that, the old liar! I'll admit to the second-to-last, but the last one was his, and the bottom of his mug will testify to it." } },
       choices = {
         { text = "I believe you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlong = {
       lines = { { id = "xlo_default", text = "Six years, three months and a good many days, and Grugelm's been here for every one of 'em. We came out together from Ironforge, and we'll go home together, or not at all." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xdmaw = {
       narr = "He grins, but his hand drifts to the stock of his rifle.",
@@ -396,16 +396,16 @@ P:NPC {
       choices = {
         { text = "March on Grim Batol and end them.", next = "BACK", reply = "Grand idea, and I'll bring the stout. Grugelm can bring his scowl.", fx = { align = { order = -1 } } },
         { text = "Hold the pass. That's the job.", next = "BACK", reply = "Aye, that's the job, and we do it well. No need to go lookin' for trouble.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xtunnel = {
       lines = { { id = "xtu_default", text = "The road through the mountain to Loch Modan, dark and damp and full of echoes. Grugelm swears he heard a ghost in there once, but I think it was his own snoring." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xdwarf = {
       lines = { { id = "xdw_default", text = "Ha! Now there's a proper dwarf. There's a keg in the guardhouse, half full, and if Grugelm asks, ye never saw it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   
     yleave = {
@@ -414,7 +414,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you want revenge on the Dragonmaw?", next = "yrevenge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yrevenge = {
@@ -432,7 +432,7 @@ P:NPC {
         { id = "ymounta_ylike_v0", when = { race = "Dwarf" }, text = "The view, the quiet, and Grugelm's face when I drink his stout. Ye're a dwarf, so ye'll understand. A good post and a good friend are worth more than a hall." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -469,14 +469,14 @@ P:NPC {
       choices = {
         { text = "Who gets stuck with it?", next = "w8_job2" },
         { text = "A clean ship's a proud ship.", next = "w8_job2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w8_job2 = {
       lines = { { id = "w8_job2_a", text = "Whoever was last back from the Deepwater on shore leave, which is usually me, if I'm honest. I've started leaving the tavern early, and the barnacles have started missing me, I think." } },
       choices = {
         { text = "Leave the tavern earlier, then.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -504,7 +504,7 @@ P:NPC {
       lines = { { id = "d_default", text = "There's storms, and there's naga in the deep, and there's whatever sank the old fleet off the Wetlands coast. Most crossings we just get wet and bored, mind." } },
       choices = {
         { text = "Whatever sank the old fleet?", next = "fleet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fleet = {
@@ -516,24 +516,24 @@ P:NPC {
     },
     xcaptain = {
       lines = { { id = "xca_default", text = "Fair-minded, quick with a curse and quicker with a rope. He's sailed the Great Sea since before the Second War, and he says the sea's calmer than any city he's ever been in." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xmenethil = {
       narr = "He laughs and waves a hand at the half-sunk docks around him.",
       lines = { { id = "xme_default", text = "Wet, and sinking a little more every year, but the taverns are warm and the fish is fresh. The Dragonmaw keep the Mountaineers busy inland, so the docks are the safest place in the Wetlands." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xhorde = {
       lines = { { id = "xho_default", text = "Not a chance, friend. The Maiden's Virtue's an Alliance ship, and Lady Proudmoore may talk peace with the orcs, but the captain hasn't heard about it." } },
       choices = {
         { text = "Peace with the orcs is the right course.", next = "BACK", reply = "Maybe so, but tell it to the lads who lost family in the Second War.", fx = { align = { honor = 1 } } },
         { text = "Good. Orcs shouldn't set foot on our ships.", next = "BACK", reply = "That's how most of the crew sees it, and the captain too.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xelf = {
       lines = { { id = "xel_default", text = "Not us, but the Bravery does, out of the other pier, to Auberdine on Darkshore. Your folk are good passengers, quiet and polite, though they look at the sea like it owes them something." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   
     ylong = {
@@ -542,7 +542,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the ships?", next = "yships" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yships = {
@@ -551,7 +551,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you fight pirates next time?", next = "yfight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yfight = {
@@ -569,7 +569,7 @@ P:NPC {
         { id = "ymaiden_ymiss_v0", when = { race = "Human" }, text = "Southshore, where I grew up. You'll know the place, maybe. My mother's still there, but the road through Hillsbrad isn't safe with the Forsaken about." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -619,7 +619,7 @@ P:NPC {
       },
       choices = {
         { text = "Thank you, Aman.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -646,43 +646,43 @@ P:NPC {
     },
     who = {
       lines = { { id = "wh_default", text = "Those who shaped the mountains, and then left them. Their names are not for your tongue. Perhaps one day your people will dig deep enough to read them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     dig = {
       lines = { { id = "di_default", text = "The dwarves dig because they wish to know where they came from. It is a worthy wish, and a dangerous one. Some doors are shut for a reason." } },
       choices = {
         { text = "Every truth deserves to be uncovered.", next = "BACK", reply = "So the young always say. The old ones keep their doors shut.", fx = { align = { order = -1 } } },
         { text = "Some secrets are better left buried.", next = "BACK", reply = "Then you are wiser than most who come here.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlong = {
       narr = "The light within the shape dims and brightens, slowly, like a breath.",
       lines = { { id = "xlo_default", text = "Long enough to see the mountains wear down by a hand's width. Your kind count in summers, but I count in the slow turning of stone, and to me you are a spark that has only just struck." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xdiggers = {
       lines = { { id = "xdi_default", text = "They are eager, and loud, and they think the earth will give its secrets to whoever brings the biggest pick. The earth is not so generous, small one, and it does not like to be hurried." } },
       choices = {
         { text = "Then should they stop digging?", next = "xstop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xstop = {
       lines = { { id = "xst_default", text = "I do not tell them to stop, because they would not hear me. I tell you instead, and you may carry it or not, as you choose." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xwhat = {
       lines = { { id = "xwa_default", text = "A watcher, set in place, and that is all you need to know. A name is a small thing to give, and I have given it, so do not ask for more." } },
       choices = {
         { text = "Answers should be given freely, to all who ask.", next = "BACK", reply = "Then you would make a poor guardian, and an honest friend.", fx = { align = { order = -1 } } },
         { text = "A guardian keeps its silence. I respect that.", next = "BACK", reply = "You see the shape of things, small one. That is rare.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdwarf = {
       lines = { { id = "xdw_default", text = "And the stone remembers your people more kindly than you think. Dig carefully, child of the mountain, for not everything beneath you wishes to be found." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   
     yweary = {
@@ -691,7 +691,7 @@ P:NPC {
       },
       choices = {
         { text = "Who do you remember?", next = "ywho" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ywho = {
@@ -700,7 +700,7 @@ P:NPC {
         { id = "yaman_ywho_v0", when = { race = "Dwarf" }, text = "A child of your own people, long ago, who sat beside me a whole day and asked nothing. You have her look about you, small one, though that is likely only the stone in your blood." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yothers = {
@@ -709,7 +709,7 @@ P:NPC {
       },
       choices = {
         { text = "Should you have stopped him for good?", next = "ystop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ystop = {

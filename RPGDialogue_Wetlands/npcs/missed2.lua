@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "w8_hid2_a", text = "Only on Regina, and only a little, because she squeals and it's funny. Don't tell Mum I said rafters, though, because then she'll start looking up as well as everywhere else, and I'll have nowhere left." } },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -107,20 +107,20 @@ P:NPC {
       lines = { { id = "m_default", text = "She minds a lot, and she says it isn't safe, but she only knows when Regina tells on me. I told Regina she'd better not tattle, and she tattled anyway." } },
       choices = {
         { text = "Your mother might be right about the tower.", next = "right" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     right = {
       lines = { { id = "r_default", text = "That's what grown-ups always say. I only slipped the one time, and I landed fine, and my knee stopped bleeding before supper." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     scared = {
       lines = { { id = "s_default", text = "No! Well, a bit when the wind blows and the whole thing wobbles, but you can see the ships from up there, all the way out past the lighthouse." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     grown = {
       lines = { { id = "g_default2", text = "A sailor, up in the crow's nest, because that's the highest place there is. Dad wants me to be a tanner like him, but tanning smells awful and you never get to climb anything." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   
     ybest = {
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you make it up?", next = "ymade" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ymade = {
@@ -146,7 +146,7 @@ P:NPC {
         { id = "yjesseh_yregina_d", text = "Sometimes, when she's not tattling. She brings me bread when I'm in trouble and can't come to supper. Don't tell her I said that, she'll be insufferable." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ydwarves = {
@@ -155,7 +155,7 @@ P:NPC {
         { id = "yjesseh_ydwarves_v0", when = { race = "Dwarf" }, text = "Gimlok's my best friend, and the mountaineers let me hold a rifle once! You're a dwarf, so maybe you can tell me why dwarves never climb anything." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -246,7 +246,7 @@ P:NPC {
       lines = { { id = "w8_frd2_a", text = "It's not odd, it's sensible, and that's what I am. Jesse's friends are all boys who climb things, and mine are people who know where the bandages are, so we both have the right sort, really." } },
       choices = {
         { text = "That does sound sensible.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -273,20 +273,20 @@ P:NPC {
       lines = { { id = "t_default", text = "I have to, because it's the truth and because he might fall. He calls it tattling, but it isn't tattling if it's dangerous, and Mum says so too." } },
       choices = {
         { text = "He won't thank you for it.", next = "thank" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     thank = {
       lines = { { id = "th_default", text = "He never does. But he fell off it once and went all quiet and white, and I didn't like that at all, so I'd rather he was cross with me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     climb = {
       lines = { { id = "c_default", text = "Because it's not allowed, and because it wobbles. I'm not scared, I'm just sensible, and that's a different thing." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     harbor = {
       lines = { { id = "ha_default", text = "I like the ships, and I like Gimlok from the shop even though he's very small and smells of crabs. I don't like the tannery smell, but Dad says it's the smell of supper being paid for." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   
     ygrown = {
@@ -295,7 +295,7 @@ P:NPC {
         { id = "yregina_ygrown_v0", when = { class = "PRIEST" }, text = "A priest, like you! Somebody who knows how to fix people when they fall off things. Jesse says it's boring. Do you think it's boring?" },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ybreak = {
@@ -304,7 +304,7 @@ P:NPC {
       },
       choices = {
         { text = "Was that the right thing to do?", next = "yright" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yright = {
@@ -321,7 +321,7 @@ P:NPC {
         { id = "yregina_ytanner_d", text = "Smelly. Everything smells of hides, even my bread. But Dad makes the best leather in Menethil, and he says I have good hands for the work. I don't want to be a tanner, though." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -410,7 +410,7 @@ P:NPC {
       },
       choices = {
         { text = "A deterrent's still useful.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -437,20 +437,20 @@ P:NPC {
       lines = { { id = "b_default", text = "Everything in this town sinks, that's what. The ground's half water, so the road wants filling, the wall wants shoring and the ditch wants digging out again, and by the time I've done all three the first one's gone soft." } },
       choices = {
         { text = "Sounds like work that never ends.", next = "ends" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ends = {
       lines = { { id = "e_default", text = "It doesn't, and that's why I'll never be out of a job. Murphy West in the cellar thinks he's the clever one for staying dry, but nobody ever paid a man extra for sitting on a barrel." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tarrel = {
       lines = { { id = "t_default", text = "He told me I dig like a human, and he meant it as an insult. So now and then a bit of dirt goes his way off the end of my shovel, and he pretends not to notice, and we both enjoy ourselves." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     cheer = {
       lines = { { id = "c_default", text = "Why wouldn't I be? I've steady pay, a dry bed at the Deepwater, and a wall between me and the orcs that I helped shore up myself. Plenty in the north can't say as much." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   
     yhow = {
@@ -459,7 +459,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not tell her?", next = "ytell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ytell = {
@@ -476,7 +476,7 @@ P:NPC {
         { id = "ythomas_ymurphy_d", text = "Murphy West keeps the cellar stores dry and talks about it like he's a general. He and Tarrel and I play cards on Fridays. Murphy cheats, Tarrel complains, and I win anyway." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ywall = {
@@ -485,7 +485,7 @@ P:NPC {
         { id = "ythomas_ywall_v0", when = { race = "Dwarf" }, text = "Then the marsh comes in and the orcs after. Your Tarrel says a dwarf would've built it right the first time. He's probably right, but don't tell him." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -574,7 +574,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll swing one for you.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -603,20 +603,20 @@ P:NPC {
       lines = { { id = "t_default", text = "Dragonmaw orcs, in the side tunnels an' on the slopes above. They've a camp in the hills an' they'd love tae cut Menethil off from Ironforge, so we hold the towers an' shoot whatever shows its head.", fx = { learn = { "dragonmaw" } } } },
       choices = {
         { text = "Can you hold it?", next = "hold" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hold = {
       lines = { { id = "ho_default", text = "We've held it this long, an' we'll hold it longer. A dwarf wi' a rifle an' a wall tae lean on is worth five orcs in the open, an' I've the wall." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     loch = {
       lines = { { id = "l_default", text = "Up through the tunnels an' out above the loch, then down tae Thelsamar, where there's a bed an' a proper mug. It's a long climb, but it's dry, which is more than I can say for where ye're standin'." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     wet = {
       lines = { { id = "w_default", text = "Bog an' reeds all the way tae the sea. Stay on the road till ye reach Menethil, for the raptors hunt in the long grass an' they're quicker than they look." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   
     ylong = {
@@ -625,7 +625,7 @@ P:NPC {
         { id = "ymounta_ylong_v0", when = { race = "Dwarf" }, text = "Four years, since the Dragonmaw came back. Ye'll know how it goes, {g:lad|lass}: a miner one season, a mountaineer the next, an' never quite a miner again." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yworst = {
@@ -634,7 +634,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you blame yourself?", next = "yblame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yblame = {
@@ -651,7 +651,7 @@ P:NPC {
         { id = "ymounta_ymen_d", text = "Wet, sinkin', an' full o' humans who think dwarves can swim. The keep's sturdy, an' Captain Stoutfist's a proper dwarf, so it'll hold." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -738,17 +738,17 @@ P:NPC {
       lines = { { id = "w8_nrv2_a", text = "Fourteen on the wall at dawn, an' eleven now, so somebody's been busy or they've gone tae their supper. It's nae way tae live, ye're right, but it's how a rifleman lives till Longbraid says we go back in." } },
       choices = {
         { text = "May the count keep falling.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
     gt_rifle = {
       lines = { { id = "gt_rifle_l", text = "A Bronzebeard long-barrel, an' she's older than some o' the lads I served wi'. Keep yer powder dry in this swamp, hunter, for damp powder's killed more dwarves than any Dark Iron." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     gt_kin = {
       lines = { { id = "gt_kin_l", text = "Aye, a good many, an' I carved their names on a stone below the Span when the Dark Irons werenae lookin'. When ye're back in Ironforge, raise a mug for them, for I cannae go home yet." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -776,37 +776,37 @@ P:NPC {
       lines = { { id = "s_default", text = "They hit us from below an' behind, wi' powder charges laid under the bridge an' sappers on the stone. We were set tae watch the road, an' nobody was watchin' the cliffs.", fx = { learn = { "thandol_span", "dark_iron" } } } },
       choices = {
         { text = "And the company fell back here?", next = "fellback" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fellback = {
       lines = { { id = "f_default", text = "What was left of it, aye. Longbraid pulled us south tae Dun Modr an' then out of Dun Modr, an' now we sit in the reeds lookin' at our own walls wi' the enemy's fires behind them." } },
       choices = {
         { text = "How does Longbraid bear it?", next = "longbraid" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     longbraid = {
       lines = { { id = "lb_default", text = "They call him the Grim, an' he's earned it. He's nae smiled since the Span, but he's kept us fed an' fightin', an' I'd follow him back through that gate tomorrow." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     word = {
       lines = { { id = "w_default", text = "The road north was cut the moment the bridge was mined, an' the road south is three days o' bog wi' orcs in it. By the time a runner could have reached Ironforge, there was naught left tae save but ourselves." } },
       choices = {
         { text = "That isn't your fault.", next = "BACK", reply = "So Rhag tells me, an' Longbraid too. I'll believe it the day we take the town back.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     darkiron = {
       lines = { { id = "d_default", text = "Diggin' in, an' makin' ready tae finish the Span for good. They're sorcerers as much as soldiers, the Dark Irons, an' they drag fire up out o' the deep places an' chain it tae their will.", fx = { learn = { "dark_iron" } } } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     spirit = {
       lines = {
         { id = "sp_default", text = "They've a fire elemental bound in the town, a captive, an' they mean tae turn it on us or on the bridge. I'd sooner see the thing free an' gone than leave it in their hands, for a slave that burns is still a slave." },
         { id = "sp_done", when = { questDone = TODO_QUEST("Spark of Freedom") }, text = "It went off across the marsh like a fallin' star, an' good riddance tae its chains. I never thought I'd cheer for a ball o' fire." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
   topics = {
@@ -853,7 +853,7 @@ P:NPC {
       lines = { { id = "w8_slp2_a", text = "It did, and then it wandered off, and I think it was looking for food and decided I wasn't any. The inn costs money and I'd have to leave the wagon in the yard, where anybody could look at it, so no thank you." } },
       choices = {
         { text = "Nobody wants your wagon, Terl.", next = "BACK", reply = "You keep saying that, and I keep not believing you, and that's how I've still got it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -923,31 +923,31 @@ P:NPC {
       lines = { { id = "w_default", text = "I was up there attempting to, well, rescue a few relics from among the raptor bones, purely for safekeeping. The raptors have overrun the whole dig, and there's a big clever one the dwarves call Sarltooth who seems to run the pack.", fx = { learn = { "explorers_league" } } } },
       choices = {
         { text = "Rescue relics, or steal them?", next = "steal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     steal = {
       lines = { { id = "s_default", text = "That's a hard word for it! The dwarves ran off and left them, and a thing left lying in a swamp belongs to whoever is brave enough to pick it up, which so far has not been me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     orcs = {
       lines = { { id = "o_default", text = "The Dragonmaw are pushing out of the Angerfang Encampment in the east, and they've been raiding caravans on the road. I take the western track now, because my wagon would burn as well as anyone's.", fx = { learn = { "dragonmaw" } } } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     beasts = {
       lines = { { id = "b_default", text = "On my way down from Dun Algaz I watched a Mosshide gnoll wade into a lake after one of those great threshadons, with a spear. If you've never seen a dog try to fish for something ten times its size, friend, you have missed a treat." } },
       choices = {
         { text = "Who won?", next = "won" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     won = {
       lines = { { id = "wo_default", text = "The threshadon, by a wide margin, and it hardly seemed to notice it was in a fight. They also say a raptor matriarch nests deep in Raptor Ridge, but I've no plans to go and count her eggs." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     wagon = {
       lines = { { id = "wa_default", text = "That's exactly what someone who wanted it would say. It's mine, I paid for it, and everything I own in the world is under that canvas, so I'll thank you to admire it from there." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -1057,7 +1057,7 @@ P:NPC {
           reply = "I would like that. Some of the elders would sooner see the boats burned, but the elders were wrong about the Highborne too, once.", fx = { align = { order = 1 } } },
         { text = "The Kaldorei owe them nothing. Let them sink.", next = "BACK",
           reply = "Harsh words, but you are not the first to say them on this dock. I hope you meet a human worth changing your mind for.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     treat = {
@@ -1067,12 +1067,12 @@ P:NPC {
           reply = "Respect is earned slowly, and humans have so little time to spend on it. I would rather have their curiosity than their fear.", fx = { align = { honor = 1 } } },
         { text = "Laugh along with them. It costs you nothing.", next = "BACK",
           reply = "Perhaps you are right. I let a little girl pull my ear yesterday, and her mother nearly fainted, and I confess I enjoyed it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     home = {
       lines = { { id = "ho_default", text = "Word reached me that the trees in Darkshore are sickening, and that something walks the shore at night that should not. I am no Sentinel, but I can carry water and keep watch." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   
     yplan = {
@@ -1081,7 +1081,7 @@ P:NPC {
       },
       choices = {
         { text = "Should the Sentinels handle it?", next = "ysentinels" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ysentinels = {
@@ -1099,7 +1099,7 @@ P:NPC {
         { id = "ysyless_ysurprise_v0", when = { race = "Human" }, text = "Your children, especially. A boy asked me if I was a thousand years old, and when I said I was not, he seemed most disappointed in me." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ydwarves = {
@@ -1107,7 +1107,7 @@ P:NPC {
         { id = "ysyless_ydwarves_d", text = "They drink more than I thought possible and sing louder than I thought wise. A dwarf at the inn offered to teach me a song about a goat. I declined, and he sang it anyway, three times." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

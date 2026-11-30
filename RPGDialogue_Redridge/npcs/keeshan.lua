@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "I'm sorry, Keeshan. I'll prove I'm nothing like them.", next = "BACK", reply = "It's not you, I know that, and I'm ashamed of how I flinch. Give me time, and I'll learn which chanting means friends.", fx = { align = { honor = 1 } } },
         { text = "Then face the fear, Keeshan. It won't shrink on its own.", next = "BACK", reply = "Easy to say for someone who never sat in that cell. Still, you're right, and I'll try not to jump every time you speak to the wind.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -211,7 +211,7 @@ P:NPC {
       lines = { { id = "nu_default", text = "Enough to hold a keep and raid a town in the same week, with more coming down the Steppes pass. Lakeshire counts the raiders, but nobody's counting the camps." } },
       choices = {
         { text = "Then I'll count them.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -230,7 +230,7 @@ P:NPC {
       choices = {
         { text = "Some say Thrall's orcs aren't like the Blackrock. Do you believe that?", next = "op_orcs" },
         { text = "Say them to me, on the way down.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -253,14 +253,14 @@ P:NPC {
       lines = { { id = "wa_default", text = "Now you sound like a sergeant. Find me anything with an edge and I'll hold the left." } },
       choices = {
         { text = "The left's yours.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     after = {
       lines = { { id = "af_default", text = "Some nights I'm back on that rock until I wake and find I'm not, and every time it's a good surprise." } },
       choices = {
         { text = "It'll get easier.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     paladin = {
@@ -268,14 +268,14 @@ P:NPC {
       choices = {
         { text = "The Light was with you every day in that cave.", next = "BACK", reply = "Maybe it was, and maybe that's why I'm still breathing. I'll think on it while you walk in front.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You kept yourself alive. Take the credit.", next = "BACK", reply = "I'll take some, and leave the rest to whoever wants it. A soldier learns not to argue with being alive.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rogue = {
       lines = { { id = "ro_default", text = "Your shadow, is it? I'll try, though I've been sitting on a rock for weeks and my knees crack like kindling. If you hear me trip, that's your signal to start stabbing." } },
       choices = {
         { text = "I'll go slow.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

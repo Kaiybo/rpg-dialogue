@@ -50,7 +50,7 @@ P:NPC {
     },
     flirt_warm = {
       lines = { { id = "flw_default", text = "How gallant! I knew you'd say yes, darling, because I can always tell. Come and sit by the springs with me one evening, and we'll see whether you're still so brave once the sun goes down." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     flirt_lock = {
       lines = { { id = "fll_default", text = "Hush, you'll spoil it! Yes, it's a habit of my kind, and it's wasted on someone who keeps one of my sisters bound in a soul shard. Still, you went a little pink just now, darling, and I'm counting that as a win." } },
@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "wm_default", text = "Most people are dull, sweet. A devilsaur wants one thing and takes it without a single apology, and I've always had a soft spot for anything that honest about its appetites." } },
       choices = {
         { text = "So you admire the strong taking from the weak?", next = "why_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why_stance = {
@@ -113,7 +113,7 @@ P:NPC {
       lines = {
         { id = "wa_default", text = "How interesting you are. I'll remember that answer, darling, and one day I may ask you again just to see whether it's changed." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     precious = {
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "How did you tame him?", next = "precious_tame" },
         { text = "He doesn't look like any wolf from around here.", next = "precious_odd", when = { class = { "HUNTER", "DRUID" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     precious_tame = {
@@ -144,7 +144,7 @@ P:NPC {
       lines = { { id = "fm_default", text = "Animals are clever, darling. They know which things in the world are food and which things are worse than they are, and they don't need anyone to tell them the difference." } },
       choices = {
         { text = "Then what are you, Simone?", next = "fear_what" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     fear_what = {
@@ -171,7 +171,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "You've been following my tracks? How sweet. Trolls walk on the balls of their feet, darling, and I walk on something else entirely, but you weren't meant to notice that yet." } },
       choices = {
         { text = "Yet?", next = "tracks_yet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     tracks_yet = {
@@ -289,7 +289,7 @@ P:NPC {
       choices = {
         { text = "Do that again.", next = "w9_smell2" },
         { text = "Good dogs don't smoke.", next = "w9_smell2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -297,7 +297,7 @@ P:NPC {
       lines = { { id = "w9_smell2_d", text = "He trots to the edge of the steaming pool and lies down with his nose over the water, and the water hisses where his breath touches it. When you look back, Simone is watching you both, and Precious has rolled over for a belly rub as if nothing at all had happened." } },
       choices = {
         { text = "Who's a good... thing.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     good = {
@@ -316,7 +316,7 @@ P:NPC {
       lines = { { id = "xxowner_d", text = "Precious glances toward Simone, and his tail thumps the ground twice. When he looks back at you, his eyes hold yours for a moment too long, and then he pants and grins like any good dog." } },
       choices = {
         { text = "You're very loyal to her.", next = "xloyal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xloyal = {
@@ -330,19 +330,19 @@ P:NPC {
       narr = "His jaws close with a sound like a trap springing shut.",
       lines = { { id = "xxblink_d", text = "He doesn't. You watch for it, and he watches you watching, and still he does not blink. Then a fly lands on his nose, and he snaps it out of the air too fast to see." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xsit = {
       lines = { { id = "xxsit_d", text = "Precious sits at once, perfectly, and holds up one paw. It is warmer than any dog's paw should be, and it leaves a faint smell of ash on your glove." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarlock = {
       lines = { { id = "xxwarlock_d", text = "He goes very still, and the friendly look slides off his face like water. He does not growl. He just watches you, and waits, and you understand that this conversation is now between equals." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yfetch = {
@@ -351,7 +351,7 @@ P:NPC {
         { id = "yyfetch_d", text = "You throw a stick. Precious watches it land, then watches you, and does not move. After a moment the stick is lying at your feet, and you did not see him go." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ytreat = {
@@ -359,7 +359,7 @@ P:NPC {
         { id = "yytreat_d", text = "His tail sweeps the mud, eager and polite. When you offer a scrap of jerky he takes it delicately, and the jerky blackens and curls between his teeth before it disappears." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yhungry = {
@@ -377,7 +377,7 @@ P:NPC {
         { id = "yyhunter_d", text = "He looks at you, and you look at him, and the bond you share with beasts finds nothing there to hold. It is like reaching for water and touching smoke." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

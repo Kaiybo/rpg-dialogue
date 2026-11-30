@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "A few. I kept away from them out of respect.", next = "BACK", fx = { affinity = 1 } },
         { text = "Most were gone, Ealaane. I'm sorry.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     banaethal = {
@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "I hope everyone got out.", next = "resaan" },
         { text = "What's left of it now?", next = "ruins" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     resaan = {
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look for it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     heirloom = {
@@ -120,7 +120,7 @@ P:NPC {
         { id = "he_default", text = "So am I, more than I can say. It will go to the High Elder's keeping and then to some child coming of age, and some part of Resaan will go on with them, which is what he would have wanted." },
       },
       choices = {
-        { text = "Something else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } },
       },
     },
     ruins = {
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find out for myself.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     luminarian = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "How do you know his work?", next = "luminarian_mark" },
         { text = "A smith like that must have made something famous.", next = "twins" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     luminarian_mark = {
@@ -147,7 +147,7 @@ P:NPC {
         { id = "lm_default", text = "He left arcane markings on everything he made, small and easy to miss if you don't know to look. In Ban'aethal you grew up looking, because our magesmiths learned their craft from secrets handed down from his time." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     twins = {
@@ -158,7 +158,7 @@ P:NPC {
       choices = {
         { text = "Treasures like that belong to all your people.", next = "BACK", reply = "They do, and I'd want them in Valanaar, where everyone could see them. Bring them home, if you ever find them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whoever finds them should keep them. That's the way of things.", next = "BACK", reply = "That's an outsider's way of thinking, and I'll not blame you for it. But to us they'd be a memory, not a prize.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     refugees = {
@@ -168,7 +168,7 @@ P:NPC {
       choices = {
         { text = "It's hard to blame them.", next = "bandits" },
         { text = "How can I help?", next = "help" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     bandits = {
@@ -179,7 +179,7 @@ P:NPC {
       choices = {
         { text = "He lost everything. Show him mercy.", next = "BACK", reply = "That's what I'd want, if it were Resaan. But I'm not the one who has to sign it.", fx = { opinion = { zep_bandit = "mercy" }, affinity = 1, align = { light = 1 } } },
         { text = "He killed a Peacekeeper. The law must hold.", next = "BACK", reply = "It must, I suppose, or there's nothing left holding us together. I only wish it didn't feel so cruel.", fx = { opinion = { zep_bandit = "hang" }, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     help = {
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "I will.", next = "BACK", fx = { affinity = 1, standing = { zephras_isle = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     zephras = {
@@ -198,7 +198,7 @@ P:NPC {
           text = "Safer than Ban'aethal, but not safe. The orders have gone down to the mainland to look for answers, and I pray they find some before the edges of Zephras come any closer." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -273,7 +273,7 @@ P:NPC {
       choices = {
         { text = "What happened to the skystreams?", next = "skystreams" },
         { text = "Swimmers seems an odd name for a sailor.", next = "name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     skystreams = {
@@ -282,7 +282,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone will find a way back.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     name = {
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hold you to that.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     forest = {
@@ -301,7 +301,7 @@ P:NPC {
       choices = {
         { text = "Wraiths? Tell me more.", next = "wraith" },
         { text = "You're drunk, Swimmers.", next = "forest_doubt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wraith = {
@@ -310,7 +310,7 @@ P:NPC {
       },
       choices = {
         { text = "Where exactly did you see it?", next = "wraith_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wraith_where = {
@@ -321,7 +321,7 @@ P:NPC {
       choices = {
         { text = "I believe you. I'll go and look.", next = "BACK", reply = "Ha! At last, somebody with sense! Donaal, did you hear that? Somebody believes me!", fx = { affinity = 2, align = { order = -1 }, trait = { brave = 1 } } },
         { text = "The Peacekeepers said keep away. I'll listen to them.", next = "BACK", reply = "The Peacekeepers say a lot of things, and none of them have seen what I've seen. Suit yourself, friend, and pass the bottle.", fx = { affinity = -1, align = { order = 1 }, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     forest_doubt = {
@@ -330,7 +330,7 @@ P:NPC {
       },
       choices = {
         { text = "Can't argue with a man that loud.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     secret = {
@@ -341,7 +341,7 @@ P:NPC {
       choices = {
         { text = "People deserve the truth, even frightening truth.", next = "BACK", reply = "That's what I've been shouting for a week! Donaal, did you hear? The stranger agrees with me!", fx = { opinion = { zep_council = "secretive" }, affinity = 2, align = { order = -1 } } },
         { text = "The elders know best. Panic helps nobody.", next = "BACK", reply = "Panic? I'm not panicking, I'm drinking, which is entirely different. Pass the bottle, friend.", fx = { opinion = { zep_council = "trust" }, affinity = -1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xcame = {
@@ -354,7 +354,7 @@ P:NPC {
       },
       choices = {
         { text = "What's it like, sailing the skystreams?", next = "sailing" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     enough = {
@@ -363,7 +363,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope you sail again soon.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xpeace = {
@@ -381,7 +381,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe so. Get some sleep, Swimmers.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -444,7 +444,7 @@ P:NPC {
       lines = { { id = "w8_reg2_a", text = "Never, and I hope they never do, because they tip better when they're both sure they're right. As for the refugees, a bed's a bed, and an empty one earns nothing either way, so I'll thank you not to call it soft where Swimmers can hear." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -454,7 +454,7 @@ P:NPC {
       choices = {
         { text = "Those bandits got what they deserved.", next = "BACK", reply = "Maybe so. I'll only say that half my customers are refugees too, and some of them knew those bandits before they were bandits.", fx = { align = { light = -1 } } },
         { text = "I took no joy in it. I hope it was the last of them.", next = "BACK", reply = "So do I, friend, so do I. Sit by the fire a while; you look as if you need it more than you'll say.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -498,19 +498,19 @@ P:NPC {
     },
     mainland_yes = {
       lines = { { id = "mly_default", text = "That's what I tell myself when the beds are empty. A few more customers and a little less sky, and I'd call it a fair trade." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     mainland_no = {
       lines = { { id = "mln_default", text = "That's what Swimmers says, between drinks, and he's not wrong as often as he's loud. I'll keep the good room for our own folk, then, just in case." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     mainland_kt = {
       lines = { { id = "mlk_default", text = "So the High Order keeps telling everyone, usually at great length. I hope you're right, because the ones who've come back from Dalaran won't stop talking about the libraries." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     mainland_tauren = {
       lines = { { id = "mlt_default", text = "The Windshapers say the same, and the ones who've come back from Mulgore smell of grass and won't stop smiling. I'll take your word for it, and theirs." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     swimmers = {
       lines = {
@@ -518,7 +518,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the forest haunted?", next = "swimmers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     swimmers2 = {
@@ -527,7 +527,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go easy on him.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     food = {
@@ -535,7 +535,7 @@ P:NPC {
         { id = "fd_default", text = "Gustberry pie, if you've never had it, and a wedge of Pungent Skycheddar, which is better than it smells. The Red Delicious Stormapples come from the Windfield Orchard out in the lowlands, and they're the best thing on the island." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     crystal = {
@@ -544,7 +544,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go and listen.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -609,7 +609,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember the salt.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -645,7 +645,7 @@ P:NPC {
       choices = {
         { text = "Stew's worth more than stones these days.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "Only with friends, Nyalah.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     recipes = {
@@ -654,7 +654,7 @@ P:NPC {
       },
       choices = {
         { text = "What's missing from the old recipes?", next = "missing" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     missing = {
@@ -663,7 +663,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think they'd taste the same?", next = "missing2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     missing2 = {
@@ -674,7 +674,7 @@ P:NPC {
       choices = {
         { text = "Exactly. Let the old ways grow into new ones.", next = "BACK", reply = "That's it exactly, and you'd make a fine cook with that attitude. Have a bite of this.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "The old recipes should be kept exactly as they were.", next = "BACK", reply = "Then you'd be eating the same supper as a ghost, friend. I'll keep mine fresh, thank you.", fx = { affinity = -1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crab = {
@@ -683,7 +683,7 @@ P:NPC {
       },
       choices = {
         { text = "Why can't you reach them?", next = "crab_cut" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     crab_cut = {
@@ -692,7 +692,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think they're still out there?", next = "crab_hope" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     crab_hope = {
@@ -703,7 +703,7 @@ P:NPC {
       choices = {
         { text = "Keep hoping. Someone will reach them one day.", next = "BACK", reply = "That's what I'll do, every season, and I'll keep a crab on the fire for them. Thank you.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "It's kinder to accept they're gone.", next = "BACK", reply = "Kinder, perhaps, but not tastier. I'll keep cooking for them anyway.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     produce = {
@@ -712,7 +712,7 @@ P:NPC {
       },
       choices = {
         { text = "Who keeps the orchard?", next = "orchard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     orchard = {
@@ -720,7 +720,7 @@ P:NPC {
         { id = "or_default", text = "Alvarion and Aamelia Windfield. Bandits have given them a dreadful time lately, I hear, and an old wind construct that's wandered their fields for decades stepped in to help, if you can believe it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xnelf = {
@@ -729,7 +729,7 @@ P:NPC {
       },
       choices = {
         { text = "Sweet, with a little sharpness. It stains everything.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xleave = {
@@ -738,7 +738,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring you something back.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

@@ -76,7 +76,7 @@ P:Pool {
       },
       choices = {
         { text = "What's he brewing?", next = "boss_brew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     boss_brew = {
@@ -94,7 +94,7 @@ P:Pool {
       },
       choices = {
         { text = "What do the Wastewanders want?", next = "trouble_deep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     trouble_deep = {
@@ -112,7 +112,7 @@ P:Pool {
       },
       choices = {
         { text = "I'd hate to see what happens if it stops.", next = "water_stop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     water_stop = {
@@ -140,7 +140,7 @@ P:Pool {
         { id = "nt_default", text = "Every week, usually somebody fresh off the road with something to prove. They learn fast, pal, because the sand out back is full of people who learned slow." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
         { text = "I'll keep that in mind.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -150,7 +150,7 @@ P:Pool {
       },
       choices = {
         { text = "Sounds like a fair trade.", next = "BACK", fx = { trait = { greedy = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sides = {

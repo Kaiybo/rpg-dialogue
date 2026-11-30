@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "w_default", text = "I'm told they grew in earth the plague soaked through, and that makes them interesting to Apothecary Johaan. I don't ask what interesting means, because he'd tell me, and then I'd know." } },
       choices = {
         { text = "Doesn't that worry you?", next = "why_worry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     why_worry = {
@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "Whatever hurts the Scourge, I'll carry it.", next = "BACK", reply = "That's the spirit, corpse, and the apothecary will be glad of a pair of hands that doesn't ask questions. Take it up the hill and don't drop anything that sloshes.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to know what he's brewing first.", next = "BACK", reply = "You can ask him, but I'd stand well back while you do, because the Society doesn't care for curious couriers. Some of us find it easier not to know.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -84,21 +84,21 @@ P:NPC {
       choices = {
         { text = "Who lived there before the Crusade?", next = "sol_before" },
         { text = "Why don't the Deathguard take it back?", next = "sol_take" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sol_before = {
       lines = { { id = "sb_default", text = "Farmers, the same as everywhere in the Glades, and most of them are in the ground now or walking the fields without a thought in their heads. Some of the mindless out there still pull weeds, if you watch long enough, which is the worst thing I've seen in Tirisfal." } },
       choices = {
         { text = "That's grim, Simmer.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sol_take = {
       lines = { { id = "st_default", text = "Because Executor Zygand's got more Crusade than he's got Deathguard, and the farmhouse isn't worth what we'd lose taking it. Better to bleed them slowly, and steal their vegetables, and let them sit in their tower wondering who's next." } },
       choices = {
         { text = "Slow bleeding is a coward's war.", next = "sol_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sol_stance = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "A straight fight would end this sooner.", next = "BACK", reply = "Sooner, perhaps, and with a great many more corpses on our side of the ledger. I'll let you try it your way once you've seen what's waiting inside that tower.", fx = { align = { honor = 1 } } },
         { text = "Fair point. Let them bleed and wonder.", next = "BACK", reply = "Glad someone sees it. The Scarlets jump at every shadow up there, and every shadow we send them is one less Deathguard in the ground.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -115,19 +115,19 @@ P:NPC {
       lines = { { id = "p_default", text = "They walk the rows in pairs, and they talk to each other about the Light while they do it, which is loud. Wait for the sermon to start, take what you can carry, and don't stop to admire the pumpkins." } },
       choices = {
         { text = "And if they catch me?", next = "patrols_caught" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     patrols_caught = {
       lines = { { id = "pc_default", text = "Then you'll come back to Deathknell the long way, and Undertaker Mordo will say welcome back, and you'll try again. Dying's less of a setback for us than it is for them, and that's the one advantage I'll ever brag about." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     farmer = {
       lines = { { id = "f_default", text = "I think so, though I couldn't swear to it. I don't remember the farm or the people on it, but my hands know how to twist a pumpkin off the stem without bruising it, and somebody must have taught them that." } },
       choices = {
         { text = "Does it bother you, not remembering?", next = "farmer_mem" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     farmer_mem = {
@@ -136,7 +136,7 @@ P:NPC {
       choices = {
         { text = "You're more than what the plague left you.", next = "BACK", reply = "Kind words, and I'll wear them a while, though I doubt they'll fit for long. Whatever I am now, at least I know where I'm standing and who's coming down the road.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Forget him. The man who died is gone.", next = "BACK", reply = "That's the Undercity's answer and I suppose it's the right one. Still, I'd sooner you didn't say it with quite such ease, corpse.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -144,12 +144,12 @@ P:NPC {
       lines = { { id = "b_default", text = "Brill's the Dark Lady's first real town outside the Undercity, and it's busy for a place full of dead folk. Magistrate Sevren runs it, Executor Zygand guards it, and Renee at the Gallows' End feeds whoever still wants feeding." } },
       choices = {
         { text = "Who's worth knowing here?", next = "brill_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     brill_who = {
       lines = { { id = "bw_default", text = "Apothecary Johaan, if you don't mind his questions, and Coleman Farthing at the inn, if you don't mind his grudges. Deathguard Burgess by the hall wants Crusader rings, and Linnea out east wants the Scourge kept off her road, so nobody here is short of things for you to kill." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
 
@@ -197,14 +197,14 @@ P:NPC {
       lines = { { id = "ls_default", text = "More than my eyes do, in this fog. A horror drags one foot and a ghoul runs on all fours, and the bleeding ones make a sound like a wet sack, so I usually know what's coming a good while before I see it." } },
       choices = {
         { text = "And the spirits? They make no sound at all.", next = "listen2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     listen2 = {
       lines = { { id = "ls2_default", text = "No, but everything else goes quiet when one's near, the bats and the crickets and the wind in the grass. If the road ever falls silent while you're on it, {class}, don't stop to wonder why." } },
       choices = {
         { text = "I'll remember that when it goes quiet.", next = "BACK", reply = "Do. It's the one thing I tell every patrol, and the ones who come back are the ones who listened.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     walked = {
@@ -218,14 +218,14 @@ P:NPC {
       lines = { { id = "sr_default", text = "I've wondered that myself. The horrors are only meat and want cutting down, but the spirits at Balnir were a family once, and they wail as if they still know it. If your prayers can quiet them for good, that's more than my sword has managed." } },
       choices = {
         { text = "I'll say the words over them when I pass.", next = "BACK", reply = "Then you'll have done that farm the first kindness it's had since the plague. I'll listen for whether the wailing stops.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     company = {
       lines = { { id = "cm_default", text = "Hardly anyone. The couriers for the Bulwark ride through at a gallop without a word, and Gordo comes plodding along for his gloom weed and waves a hand the size of a shovel. I've grown fond of him, since he's the only one who slows down." } },
       choices = {
         { text = "An abomination for company. That's Tirisfal.", next = "BACK", reply = "He asks after my feet, which is more than the magistrate does. I'll take the company I'm given." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -262,14 +262,14 @@ P:NPC {
       lines = { { id = "p_default", text = "Bleeding horrors, which are what the Scourge stitches together when it has spare parts, and wandering spirits, which are what's left of the people who died out east. Neither of them think, and neither of them stop." } },
       choices = {
         { text = "How do they get through?", next = "past_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     past_how = {
       lines = { { id = "ph_default", text = "Through the woods to the south of the wall, and along the river, and sometimes straight past the gate while the defenders are busy with something larger. Sporadic, the reports call it, which is a clerk's word for not often enough to send help." } },
       choices = {
         { text = "Then I'll be the help that isn't sent.", next = "past_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     past_stance = {
@@ -278,7 +278,7 @@ P:NPC {
       choices = {
         { text = "The chain of command knows best. Hold the line.", next = "BACK", reply = "Spoken like someone who's never stood out here alone at dusk. I'll hold it, mind, but I'd like the chain of command to come and hold it with me some night.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Orders that leave you alone out here are bad orders.", next = "BACK", reply = "I'll not argue, though I'd never say so to the clerks in Brill. Put in a word for me at the Bulwark if you pass that way, for all the good it'll do.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -286,14 +286,14 @@ P:NPC {
       lines = { { id = "b_default", text = "A farmstead east of here that died in the plague and never got buried. The Scourge that slip past the Bulwark gather there, like water finds the low ground, and lately there are more of them in the yard than there ever were living folk." } },
       choices = {
         { text = "Why there, of all places?", next = "balnir_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     balnir_why = {
       lines = { { id = "bw_default", text = "I don't know, and nobody's paid me to find out. My guess is the place still smells of the plague, and the horrors go where it's strongest, the way a dog goes back to where it was fed." } },
       choices = {
         { text = "Should it be burned to the ground?", next = "balnir_burn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     balnir_burn = {
@@ -302,7 +302,7 @@ P:NPC {
       choices = {
         { text = "Burn it. Saving patrols matters more.", next = "BACK", reply = "I'd say the same after a long enough night, and I'll admit it tempts me. But somebody has to decide what makes us different from the Crusade, and it may as well be the farm.", fx = { align = { light = -1 } } },
         { text = "Leave it standing. We're not the Crusade.", next = "BACK", reply = "There's that answer again, and it sounds better from someone who's walked the road. Very well, it stands, and I'll keep patrolling past it until my feet fall off.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -310,14 +310,14 @@ P:NPC {
       lines = { { id = "bu_default", text = "A wall across the road east, where Tirisfal ends and the Plaguelands start. The Dark Lady's best hold it, Deathguard and apothecaries both, and they've held it since we took the Undercity, though nobody I know has ever slept a full night there." } },
       choices = {
         { text = "What lies beyond it?", next = "bulwark_beyond" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bulwark_beyond = {
       lines = { { id = "bbe_default", text = "The Plaguelands, and Andorhal, and the Scourge that still serve the Lich King, which is most of them. I've not been, and I've no plans to go, but you'll end up there one day if you keep growing at this rate." } },
       choices = {
         { text = "Then I'll see it for you, Linnea.", next = "BACK", fx = { affinity = 1, learn = { "andorhal" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "andorhal" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "andorhal" } } },
       },
     },
 
@@ -325,14 +325,14 @@ P:NPC {
       lines = { { id = "po_default", text = "Since Brill was retaken, near enough. Before that I was one of the mindless out east, and I only know that because I know the road too well for someone who's never walked it." } },
       choices = {
         { text = "You came down this road as Scourge?", next = "post_scourge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     post_scourge = {
       lines = { { id = "psc_default", text = "I think so, and I think that's why I stand here now. Every horror that comes down this road is somebody who didn't get lucky the way I did, and I'd like to be the one who ends it for them, rather than the Crusade." } },
       choices = {
         { text = "That's a kind way to see it.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -381,7 +381,7 @@ P:NPC {
       choices = {
         { text = "That's a soldier's reasoning.", next = "w3_soldier" },
         { text = "They need you alive for the tests.", next = "BACK", reply = "I know it, and I hate that I'm grateful for the bread anyway. The Light forgive me, I am grateful." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w3_soldier = {
@@ -396,7 +396,7 @@ P:NPC {
       lines = { { id = "sh_default", text = "It is cold down here, that is all. I held the line at the tower for two winters and I never once ran, and I will not have a corpse tell me I am afraid." } },
       choices = {
         { text = "How were you taken?", next = "shaking2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     shaking2 = {
@@ -410,7 +410,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "We are the ones who stayed when the kingdom fell, when the king's own son turned on us and the Alliance looked away. We hold the monastery and the towers and the northern farms, and every acre we hold is an acre the plague does not." } },
       choices = {
         { text = "And the farmers who shelter under you?", next = "crusade2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crusade2 = {
@@ -419,7 +419,7 @@ P:NPC {
       choices = {
         { text = "They are living folk. Killing them is wrong.", next = "BACK", reply = "Then there is one of you with a conscience, for what that is worth in a corpse. Say it to your Executor, and see how long he lets you keep it.", fx = { align = { light = 1 } } },
         { text = "They chose your side. They share your fate.", next = "BACK", reply = "There it is, the dead thing's creed, said plainly. I shall remember it when they bring the next vial, and I shall not be surprised.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     light = {
@@ -457,7 +457,7 @@ P:NPC {
       lines = { { id = "w_default", text = "They keep me for their potions. The apothecaries bring a new one every few days and watch to see whether I live, and so far I have, which seems to disappoint them." } },
       choices = {
         { text = "Do you know what they're testing?", next = "why_test" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_test = {
@@ -466,28 +466,28 @@ P:NPC {
       choices = {
         { text = "You'd do the same to us, given the chance.", next = "BACK", reply = "Perhaps I would, and the Light would forgive me for it, because you are already dead. But I've never held the vial, and I'll not be the one who tastes it for you.", fx = { align = { light = -1 } } },
         { text = "Nobody should be kept for poison tests.", next = "BACK", reply = "Then say so to the one with the ledger, if you dare. Nobody else here will, and I've started to wonder whether even the Light can hear me down this far.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     burn = {
       lines = { { id = "b_default", text = "Because the plague took everything and left these things wearing our neighbours' faces. Fire is the only mercy left for them, and the Light commands mercy, so we burn them, and I would burn you." } },
       choices = {
         { text = "Some of us chose to be free of the Scourge.", next = "burn_free" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     burn_free = {
       lines = { { id = "bf_default", text = "Free to do what? To brew plagues in a cellar and keep living men in chains for them? If that's your freedom, then you've only changed masters, and the new one's crueller." } },
       choices = {
         { text = "That's a fair hit.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     family = {
       lines = { { id = "f_default", text = "A sister, at the monastery, if she's still alive. Don't ask me her name, because I'll not give them anything they can use against her." } },
       choices = {
         { text = "I won't ask. I hope she's safe.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

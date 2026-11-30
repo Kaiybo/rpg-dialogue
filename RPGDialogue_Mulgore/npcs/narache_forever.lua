@@ -67,7 +67,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a fine way to see it.", next = "BACK", reply = "It is the only way that lets an old bull sleep at night." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_own3 = {
@@ -75,7 +75,7 @@ P:NPC {
         { id = "w7_own3_l1", text = "I mend my own boots, and Chaw Stronghide in Bloodhoof sends me a scrap now and then to keep my fingers honest. That is enough hand for me." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     narache = {
@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "What waits for them in Bloodhoof?", next = "narache_down" },
         { text = "Leaving home is the first trial.", next = "BACK", reply = "It is, and the one nobody prepares you for. You have a wise head for one so young." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     narache_down = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Smiths? The tauren never needed them before.", next = "need_smiths" },
         { text = "Hides and herbs. The old ways endure.", next = "BACK", reply = "They do. The Earth Mother does not change her gifts because we change our friends." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     need_smiths = {
@@ -112,7 +112,7 @@ P:NPC {
       lines = { { id = "druid_trade_d", text = "A druid more than anyone, for who better knows the herbs that grow and the hides the beasts give? The old druids say that a healer who cannot gather her own leaves has only learned half her path." } },
       choices = {
         { text = "Then I'll learn both halves.", next = "BACK", reply = "That is the spirit of the Earth Mother speaking, little one. Go well." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     what = {
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "And how do I choose?", next = "choose" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     choose = {
@@ -131,7 +131,7 @@ P:NPC {
       choices = {
         { text = "Choose whatever the tribe needs. What I want matters less.", next = "BACK", reply = "That is an old answer, and a good one, though a tired heart serves the tribe poorly. Find the work the tribe needs that you can also love, and you will do it well for many years.", fx = { align = { order = 1 } } },
         { text = "Choose what calls to you. The tribe will benefit anyway.", next = "BACK", reply = "I think so too, young one. A tauren who loves her work does it with care, and care is what the tribe needs most.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     many = {
@@ -139,7 +139,7 @@ P:NPC {
         { id = "m_default", text = "Two of the great trades at a time, and no more, because each asks a lifetime. If you leave one you lose what you learned, but cooking, fishing and first aid you may learn all together, for they keep a body alive." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     who = {
@@ -148,7 +148,7 @@ P:NPC {
       },
       choices = {
         { text = "What are they like?", next = "like" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     like = {
@@ -156,7 +156,7 @@ P:NPC {
         { id = "l_default", text = "Garan is gentle and talks to his plants, Nawka is quick and fierce and wastes nothing, and Vartha is as steady as the rock she cuts. Each of them is a good teacher, if you are willing to listen." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
         { text = "I'll go and see them.", next = "END" },
       },
     },
@@ -165,7 +165,7 @@ P:NPC {
         { id = "mo_default", text = "Many ask, little one, and I will say only that the Grayhoof name is an old one, and there are a great many of us on the plains. I am no hero, and I am content to sit here and help the young find their way." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look under the stones.", next = "BACK", reply = "And thank them, friend. The stones have kept a secret for you." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w7_rare3 = {
@@ -251,7 +251,7 @@ P:NPC {
         { id = "w7_rare3_l1", text = "Because a gatherer who is told where everything grows learns nothing about the land. One who searches learns its every fold, and is never lost on it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     herbs = {
@@ -260,7 +260,7 @@ P:NPC {
       },
       choices = {
         { text = "What are they used for?", next = "uses" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     uses = {
@@ -268,7 +268,7 @@ P:NPC {
         { id = "us_default", text = "Salves for the braves who come back from the quilboar with scratches, and potions for the alchemists in Thunder Bluff. Peacebloom and silverleaf together make a fine healing draught, if the hand that mixes them is patient." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     druids = {
@@ -277,7 +277,7 @@ P:NPC {
         { id = "dr_druid", when = { class = "DRUID" }, text = "When they pass through, and today one has, I think. Tell me, when you take the shape of the bear, do the herbs smell different to you?" },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     talk = {
@@ -287,7 +287,7 @@ P:NPC {
       choices = {
         { text = "Do the druids teach you?", next = "druids" },
         { text = "That's very kind of you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     thanks = {
@@ -298,7 +298,7 @@ P:NPC {
       choices = {
         { text = "Take only what you need, and the land provides.", next = "BACK", reply = "My grandmother would have liked you. Leave the rest to seed, and you will be gathering here when you are as old as she was.", fx = { align = { order = 1 } } },
         { text = "The land is wide. Take what you can carry.", next = "BACK", reply = "It is wide, and still it has edges, as my grandmother learned when the near hills went bare. Carry what you need, and let the land keep the rest.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     others = {
@@ -307,7 +307,7 @@ P:NPC {
       },
       choices = {
         { text = "And who uses what you gather?", next = "others_moodan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     others_moodan = {
@@ -315,7 +315,7 @@ P:NPC {
         { id = "others_moodan_d", text = "Moodan Sungrain takes my wild herbs for his loaves, and Seer Graytongue burns the dried earthroot when he speaks with the spirits. The rest goes down to Bloodhoof by the bundle, where the healers are always short." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     bristle = {
@@ -324,7 +324,7 @@ P:NPC {
       },
       choices = {
         { text = "Can the thorns be cleared?", next = "bristle_thorn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bristle_thorn = {
@@ -335,7 +335,7 @@ P:NPC {
       choices = {
         { text = "Even a thorn is the Earth Mother's.", next = "BACK", reply = "That is what I tell myself when I am picking them out of my hands. Thank you for saying it aloud.", fx = { align = { light = 1 } } },
         { text = "Burn them out. Your herbs matter more than their weeds.", next = "BACK", reply = "Fire on the mesa would take more than the brambles, friend. I will keep my knife and my patience.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     brew = {
@@ -344,7 +344,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell her.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     gran = {
@@ -353,7 +353,7 @@ P:NPC {
       },
       choices = {
         { text = "Word for word.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -432,7 +432,7 @@ P:NPC {
       },
       choices = {
         { text = "A brave beast.", next = "BACK", reply = "Braver than most braves I have met. Remember it, as they do." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w7_hides3 = {
@@ -440,7 +440,7 @@ P:NPC {
         { id = "w7_hides3_l1", text = "Not morbid. Honest. A skinner who forgets that the hide was once alive becomes careless, and carelessness wastes the gift." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     beasts = {
@@ -448,7 +448,7 @@ P:NPC {
         { id = "b_default", text = "Plainstriders and prairie wolves on the mesa, and the cougars in the hills, if you are brave enough. The battleboars of the Bristleback have tough hides too, but they bite back hard enough to break a young hunter's spear." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     waste = {
@@ -457,7 +457,7 @@ P:NPC {
       },
       choices = {
         { text = "Seems a lot of work for a wolf.", next = "work" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     work = {
@@ -468,7 +468,7 @@ P:NPC {
       choices = {
         { text = "You're right. Every part honors the beast.", next = "BACK", reply = "It does, and the wolf will rest easier for it. Come, I will show you how to take the sinew without spoiling the hide.", fx = { align = { light = 1 } } },
         { text = "A dead wolf doesn't care. Take the hide and move on.", next = "BACK", reply = "The wolf may not care, but the Earth Mother does, and so do I. Take the hide, then, but you will never learn the craft that way.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     thank = {
@@ -477,7 +477,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you say?", next = "words" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     words = {
@@ -485,7 +485,7 @@ P:NPC {
         { id = "wd_default", text = "Only that I am grateful, and that its hide will keep someone warm. You may say what you like, little one, so long as you mean it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     students = {
@@ -494,7 +494,7 @@ P:NPC {
       },
       choices = {
         { text = "And the other junior trainers?", next = "students_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     students_others = {
@@ -502,7 +502,7 @@ P:NPC {
         { id = "students_others_d", text = "Garan Sunstrider talks to his flowers and Vartha Rockmane talks to her rocks, and I am the only one of us whose work ever tried to bite back. They are good neighbours, though, and Garan's salve has saved my fingers more than once." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     knife = {
@@ -511,7 +511,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you say to a careless student?", next = "knife_careless" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     knife_careless = {
@@ -522,7 +522,7 @@ P:NPC {
       choices = {
         { text = "Shame teaches quickly.", next = "BACK", reply = "It does, and it leaves no scar on the hide. I will keep to my way.", fx = { align = { order = 1 } } },
         { text = "That's harsh for a calf's first mistake.", next = "BACK", reply = "The beast had only one life to give, little one. I think a calf can bear one long walk across the camp.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     beast = {
@@ -531,7 +531,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see to it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lw = {
@@ -539,7 +539,7 @@ P:NPC {
         { id = "lw_d", text = "Good, then you see the whole road from the beast to the boot. When you get down to Bloodhoof, show your work to Chaw Stronghide, and tell him Nawka says your cuts are clean, if they are." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -618,7 +618,7 @@ P:NPC {
       },
       choices = {
         { text = "A clever lesson.", next = "BACK", reply = "The Earth Mother teaches slowly. I only help her a little." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_stone3 = {
@@ -626,7 +626,7 @@ P:NPC {
         { id = "w7_stone3_l1", text = "It is, and that is the point. The work is the lesson; the rocks are only what we carry it in." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ore = {
@@ -634,7 +634,7 @@ P:NPC {
         { id = "o_default", text = "Copper, in the cliff walls of the mesa and in the hills around it, where the stone shows green. Further out on the plains you'll find more, and tin too, once your arm is strong enough." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tauren = {
@@ -643,7 +643,7 @@ P:NPC {
       },
       choices = {
         { text = "Why leave the deep places?", next = "deep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     deep = {
@@ -652,7 +652,7 @@ P:NPC {
       },
       choices = {
         { text = "Are there dwarves digging in Mulgore?", next = "baeldun" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     suit = {
@@ -660,7 +660,7 @@ P:NPC {
         { id = "su_default", text = "Because it asks for strength and patience, and a tauren has plenty of both. The stone does not care how quick you are, only how long you keep swinging." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     baeldun = {
@@ -668,7 +668,7 @@ P:NPC {
         { id = "bd_default", text = "At Bael'dun, to the west of Bloodhoof, where the Bael'dun dwarves tear at the earth looking for something they will not name. Our braves watch them, and I do not like what I hear of their digging." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     mind = {
@@ -679,7 +679,7 @@ P:NPC {
       choices = {
         { text = "Asking is right. Respect the earth and it provides.", next = "BACK", reply = "I think so too, and it is good to hear it from someone so young. The old miners on the bluffs ask before every strike, and their veins have never run dry.", fx = { align = { light = 1 } } },
         { text = "The earth is stone. Strike it and take what's there.", next = "BACK", reply = "It is stone, and stone is her bones, young one. Strike if you must, but you may find the veins run thinner for a careless miner.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     venture = {
@@ -688,7 +688,7 @@ P:NPC {
       },
       choices = {
         { text = "What should be done about them?", next = "venture_done" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     venture_done = {
@@ -699,7 +699,7 @@ P:NPC {
       choices = {
         { text = "I'd close it. The land should be made whole.", next = "BACK", reply = "Then you think as I do. I will remember that you said so.", fx = { align = { light = 1 } } },
         { text = "Leave it open. The ore's still good, whoever dug it.", next = "BACK", reply = "The ore is good, yes. I had hoped you would think of more than the ore.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     others = {
@@ -708,7 +708,7 @@ P:NPC {
       },
       choices = {
         { text = "And who takes your copper?", next = "others_copper" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     others_copper = {
@@ -716,7 +716,7 @@ P:NPC {
         { id = "others_copper_d", text = "It goes down to Bloodhoof for Mahnott Roughwound's blades and Harant Ironbrace's shield bosses. What they cannot use is carried up to the Stonehoof smiths in Thunder Bluff." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     veins = {
@@ -725,7 +725,7 @@ P:NPC {
       },
       choices = {
         { text = "It's true, though the quilboar guard some.", next = "BACK", reply = "Then I will stay on my mesa with my copper. It is quieter.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -786,7 +786,7 @@ P:NPC {
       choices = {
         { text = "Thunder Bluff from here must be a sight.", next = "edge_bluff" },
         { text = "I stopped and stared too.", next = "BACK", reply = "Everyone does. I still do, some mornings, and I've stood here for years." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     edge_bluff = {
@@ -801,7 +801,7 @@ P:NPC {
       choices = {
         { text = "Does it need much care?", next = "spear_care" },
         { text = "A spear that remembers. I like that.", next = "BACK", reply = "So do I, though I'd never say so to the other braves." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     spear_care = {
@@ -815,7 +815,7 @@ P:NPC {
       lines = { { id = "wolves_d", text = "Not these ones, {class}. The wolves on the mesa are lean and bad-tempered and they've learned to wait for stragglers, though Grull says a patient hunter could tame one in the end, if they had patience to spare." } },
       choices = {
         { text = "I've patience enough.", next = "BACK", reply = "Then try it below the mesa, where there's room to run if you're wrong." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     danger = {
@@ -824,23 +824,23 @@ P:NPC {
         { text = "Let the young face it alone. That's the trial.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "Good. The herd guards its calves.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Why are the quilboar so bold?", next = "quilboar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     quilboar = {
       lines = { { id = "q_default", text = "The Bristleback come up out of the Barrens, pushed by their own chieftains, and they plant their thorns wherever they stop. Chief Hawkwind sends the young to hunt them, so they learn that an enemy is something you can face." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     leaders = {
       lines = { { id = "l_default", text = "Chief Hawkwind, who was a great hunter before his hooves grew old, and Grull Hawkwind, his son, who sets the hunts. Seer Ravenfeather tends the spirits, and Brave Windfeather watches the high ground, and the rest of us do as we're told." } },
       choices = {
         { text = "And Cairne?", next = "cairne" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cairne = {
       lines = { { id = "c_default", text = "The High Chieftain was a calf on this very mesa, they say, and every young one hopes the same of themselves. When they pass their trials, they walk down the road to Bloodhoof Village, and then up to the bluff, and they never forget where they began." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "cairne" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "cairne" } } } },
     },
     trial = {
       lines = { { id = "t_default", text = "To hunt the plainstrider and the wolf, to drive back the quilboar, and to carry a message to Bloodhoof Village on your own hooves. A young tauren who does all of that has shown the herd they can walk alone, and that they will come home." } },
@@ -848,7 +848,7 @@ P:NPC {
     },
     bored = {
       lines = { { id = "b_default", text = "Some days, I admit it. But I was one of those calves once, and a brave watched this path for me, and I never even knew his name. I think of that, and the hours go by easier." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     mine = {
       lines = { { id = "m_default", text = "Then you know what it is to walk down from here and feel the whole world open in front of you. Come back up when you are old, and stand where I stand, and you'll understand the other half of it." } },

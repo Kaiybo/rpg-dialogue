@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Repeat it, Your Majesty. Listening is never a thing to be ashamed of.", next = "BACK", reply = "Thank you! I'll still say it quietly, though, because my tutor gets a sort of pained face and I don't like making people unhappy.", fx = { align = { light = 1 } } },
         { text = "Your tutor is right. Some things are better kept quiet at court.", next = "BACK", reply = "I suppose so. I'll keep it in my own head, then, where nobody can tell me off for it, and think about it when it's raining.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "A king should know what's done in his name, Your Majesty.", next = "BACK", reply = "That's what I said! Bolvar only sighed and told me I'd understand when I'm older, which is what grown-ups say when they've lost an argument.", fx = { align = { honor = 1 } } },
         { text = "Some things are better left in the dark, Your Majesty.", next = "BACK", reply = "Maybe you're right, but I don't like not knowing. I'll leave it to Bolvar for now, since he's very good at worrying for me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Power is only good when it serves others, Your Majesty.", next = "BACK", reply = "That's just what Bolvar says! He'll be pleased someone agrees with him, because I usually argue with him for fun.", fx = { align = { light = 1 } } },
         { text = "Power is its own reward, Your Majesty, so use it freely.", next = "BACK", reply = "I'm not sure that's right, because then what's it for? Bolvar says power used for nothing but itself is how the old warlocks started.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "It does. What I hold, I hold so it harms no one else.", next = "BACK", reply = "That's a relief, honestly. I'll tell the Archbishop you said so, though I don't think he'll believe me, because he never does when it's about the Lamb.", fx = { align = { light = 1 } } },
         { text = "It's power, Your Majesty. The timid fear it, and the clever take it.", next = "BACK", reply = "Oh. That sounds like something the Archbishop would warn me about, so I think I'll stand a little closer to the guards now, if that's all right.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xalt_anduin = {
@@ -297,16 +297,16 @@ P:NPC {
     },
     prayer_said = {
       lines = { { id = "ps_default", text = "Light, keep him safe wherever he is, and bring him home. There, I'll say it every night, and thank you. Only don't tell Lady Prestor, because she says prayers are for people without armies." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     bolvar = {
       lines = { { id = "bo_default", text = "Kind, and tired, though he thinks I don't notice he's tired. He reads me stories about my father when nobody's watching, and they're all about battles, but I like the ones where Father wins." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     prestor = {
       lines = { { id = "pe_default", text = "She's very clever, but she doesn't laugh much, so I try to make her laugh at dinner. It hasn't worked yet, though Bolvar laughs, so it's not all wasted." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
         { text = "You can tell me what you really think of her.", tag = "Persuade", next = "prestor_true",
           check = { pass = { any = { { disposition = { min = 60 } }, { class = "PRIEST" }, { trait = "kind" } } } },
           fail = { next = "prestor_proper", fx = { affinity = -1 } } },
@@ -344,7 +344,7 @@ P:NPC {
       },
       choices = {
         { text = "As you say, Your Majesty.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     teldrassil = {

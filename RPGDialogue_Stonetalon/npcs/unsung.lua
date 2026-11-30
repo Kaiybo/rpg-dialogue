@@ -47,11 +47,11 @@ P:NPC {
     },
     prej_teloren_why = {
       lines = { { id = "prej_teloren_why_default", text = "The Sentinels try, and the druids at the Talondeep path try, but the Venture Company has more machines than we have arrows. Every one we stop, they replace in a week from somewhere south of Ratchet." } },
-      choices = { { text = "I see. Let me answer you, then.", next = "prej_teloren" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I see. Let me answer you, then.", next = "prej_teloren" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     prej_teloren_calm = {
       lines = { { id = "prej_teloren_calm_default", text = "I'd like that more than I can say. Go down to Windshear Crag and break a few of their machines, and I'll stop looking at your gloves." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "The forest will grow back, given help.", next = "BACK", reply = "With help, yes, and with a great deal of time, which the kaldorei have and the goblins do not. I hope I live to see my birds fly over green again.", fx = { align = { light = 1 } } },
         { text = "Burn the goblins out before they burn the forest.", next = "BACK", reply = "I've wished it, on the worst mornings, and I'm not proud of that. But fire answering fire only leaves more ash for the druids to sweep.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "I'll find the path and tell you, nothing more.", next = "BACK", reply = "That is all I ask. I'll keep a bird watching that path from first light, and we'll see who uses it.", fx = { align = { honor = 1 } } },
         { text = "I'll find the scout, and he won't climb back down.", next = "BACK", reply = "I didn't ask for that, and I'd rather not hear of it. But I won't pretend to weep for a Venture scout, either.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "The old ways have a wisdom no spell replaces.", next = "BACK", reply = "They do, and the Keeper would agree with you. Look down as you fly, and you'll learn what the mountain is trying to say.", fx = { align = { order = 1 } } },
         { text = "Quicker roads will win out sooner or later, Teloren.", next = "BACK", reply = "Perhaps they will, and perhaps I'll be the last of the hippogryph masters. Until then, my birds still see more than any portal.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapriest = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Then I'll walk into it myself to find them.", next = "BACK", reply = "Then Elune go with you, because the smoke has swallowed braver hearts than ours. Wet a cloth before you go in.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If the smoke is that thick, I'll stay out.", next = "BACK", reply = "Wise, if not brave, and I'll not blame you for it. The druids would rather you lived to help another day.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "I'll go down and put a stop to the burning.", next = "BACK", reply = "Then the mountain has a friend, and it needs every one. I'll watch for you from the roost; a smoke-stained traveller is easy to spot.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The fires aren't my concern. I'm only passing through.", next = "BACK", reply = "Then pass through quickly, because the smoke follows travellers. I'll fly you onward when you're ready.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "I'll dismiss it before I fly.", next = "BACK", reply = "Thank you. My birds will carry you gently, now that they can't smell it.", fx = { align = { light = 1 } } },
         { text = "What walks with me rides where I ride.", next = "BACK", reply = "Then it will ride alone, because no hippogryph of mine will take it. Dismiss it, or walk down the mountain.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -176,7 +176,7 @@ P:NPC {
       },
       choices = {
         { text = "Can nothing stop the goblins?", next = "see2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     see2 = {
@@ -186,7 +186,7 @@ P:NPC {
       choices = {
         { text = "Then they must be stopped by force.", next = "BACK", reply = "Force, then, since nothing else has reached them. The Sentinels are ready, and the Keeper will not hold them back much longer.", fx = { align = { light = -1 }, learn = { "venture_company" } } },
         { text = "Heal what's burned first. The fighting can wait.", next = "BACK", reply = "You speak like the Keeper himself, and he'd be glad to hear it. Heal first, and let the Sentinels keep the saws away while you do.", fx = { align = { light = 1 }, learn = { "venture_company" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "venture_company" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "venture_company" } } },
       },
     },
     fly = {
@@ -195,7 +195,7 @@ P:NPC {
       },
       choices = {
         { text = "What becomes of the young birds, then?", next = "fly2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     post = {
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone ever tried to surprise you?", next = "post2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     post2 = {
@@ -215,7 +215,7 @@ P:NPC {
       choices = {
         { text = "Keep watching, and let the peace hold as long as it can.", next = "BACK", reply = "That is my hope, and I'm glad you share it. Sun Rock has kept to its rock so far, and I'd like it to stay that way.", fx = { align = { honor = 1 } } },
         { text = "Watching isn't enough. One day they'll come, so prepare.", next = "BACK", reply = "Perhaps they will, and I've told the Sentinels the same. Still, I would rather be ready and wrong than unready and right.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fly2 = {
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "Patient work. I respect that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     darkshore = {
@@ -235,7 +235,7 @@ P:NPC {
       },
       choices = {
         { text = "Why leave somewhere gentler for this?", next = "darkshore2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     darkshore2 = {
@@ -246,7 +246,7 @@ P:NPC {
       choices = {
         { text = "Duty belongs where it's needed most, not where it's easy.", next = "BACK", reply = "Spoken like a Sentinel, and Darnassus could use more like you. The Keeper will be glad of you, even if he only shows it by talking longer.", fx = { align = { order = 1 } } },
         { text = "I'd rather choose my own road than follow a summons.", next = "BACK", reply = "Then choose it, and I'll not think less of you. But the mountain will remember who came when it called.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     peakfolk = {
@@ -255,7 +255,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the Keeper like?", next = "peakfolk2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     peakfolk2 = {
@@ -264,7 +264,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go and hear him for myself.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

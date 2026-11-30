@@ -77,31 +77,31 @@ P:NPC {
       lines = { { id = "wr_default", text = "Naga, in the night. We heard singing, and then the hull went, and the sea came in so fast the lower decks never had a chance. The captain got most of us to the beach, and she hasn't forgiven herself for the ones she didn't." } },
       choices = {
         { text = "Why would the naga sink you?", next = "wreck_why" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "horizon_scout" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "horizon_scout" } } },
       },
     },
     wreck_why = {
       lines = { { id = "ww_default", text = "I've asked myself that every night since. We were carrying passengers and cargo, nothing a naga should want, unless it was something one of the passengers brought aboard. There was a funny blue stone rolling about on the forward stair, and I've wondered about it since." } },
       choices = {
         { text = "A blue stone?", next = "wreck_stone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wreck_stone = {
       lines = { { id = "ws_default", text = "Azsharite, the captain thinks, the crystal they dig out of the cliffs here. Somebody aboard was carrying it, and the naga came for it, or for whoever had it. I don't know who, and the ones who'd know are either dead or keeping quiet." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
 
     trapped = {
       lines = { { id = "tr_default", text = "Roland Geardabbler, a gnome passenger who knows magic, and three or four of the crew who were below when we sank. Roland put up a ward that lets them breathe, and he's been holding it ever since. I can't think how he sleeps, or if he does." } },
       choices = {
         { text = "And the other passengers?", next = "trapped_pass" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     trapped_pass = {
       lines = { { id = "tp_default", text = "Alexandra Blazen, a priestess, and a paladin named Patrick Mills came ashore with the captain, and a mage, Lindros, who's been very quiet about his business in Azshara. They all paid for passage, and none of them will say why they wanted to come here of all places." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     swim = {
@@ -120,7 +120,7 @@ P:NPC {
 
     why = {
       lines = { { id = "wy_default", text = "Our passengers paid well for a run up the coast of Azshara, and the captain doesn't ask questions when the gold's good. In hindsight, we should have asked a great many questions." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     ward = {
       lines = { { id = "wa_default", text = "That's what I hoped you'd tell me. Roland said he could hold it 'as long as the gears in his head keep turning', which isn't the sort of answer a sailor finds comforting." } },
@@ -258,7 +258,7 @@ P:NPC {
     },
     ward_sneeze = {
       lines = { { id = "ws_default", text = "It flickers, and everyone holds their breath, and then it comes back, and the bosun says something very rude. It's happened twice. I've stopped eating pepper." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 
     out = {
@@ -272,24 +272,24 @@ P:NPC {
     },
     out_end = {
       lines = { { id = "oe_default", text = "I'll stay, I think, because I put the ward up, and you finish what you start, my mother always said. Well, she said it about soup, but it applies." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     cargo = {
       lines = { { id = "ca_default", text = "I have theories! There's a lump of azsharite on the forward stair, which shouldn't be there, and I didn't bring it, and the crew swear they didn't either. That leaves the other passengers, and I've been too busy breathing for everyone to ask them." } },
       choices = {
         { text = "Which passenger, do you think?", next = "cargo_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cargo_who = {
       lines = { { id = "cw_default", text = "I don't like to accuse anyone, but the mage, Lindros, never once came to dinner, and he kept his trunk chained to his bunk. That's not proof of anything, of course; I chain my trunk too, but that's because my inventions try to get out." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
 
     crew = {
       lines = { { id = "cr_default", text = "Four of the crew, all asleep at the moment, because sleeping uses less air, and a ship's cat called Biscuit who refuses to be impressed by anything. They're good folk, and they've been very patient with a gnome they'd barely spoken to before the sinking." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     gnomer = {
       lines = { { id = "gn_default", text = "Gnomeregan's engineers are all in Ironforge, or still in Gnomeregan, which is worse, and none of them know I'm here. If you're ever in Tinker Town, do tell someone. I'd like to be rescued by a gnome, if I'm to be rescued at all." } },

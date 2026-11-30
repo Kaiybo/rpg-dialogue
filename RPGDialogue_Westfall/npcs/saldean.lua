@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "Staying took courage, Saldean. The land is lucky to have you.", next = "BACK", reply = "Lucky, is it? I don't know about luck, but I know about staying, and I'll keep doing it. My furrows thank you.", fx = { align = { honor = 1 } } },
         { text = "Staying was foolish. Your family's safety matters more.", next = "BACK", reply = "Salma's safe enough with me and my pitchfork. Leaving would've been safer for a season and foolish for a lifetime.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "I'll take them apart and burn every one.", next = "BACK", reply = "That's the way of it, and I'll bring the kindling. Watch the arms, they hit harder than you'd think.", fx = { align = { honor = 1 } } },
         { text = "Burn the whole field. It's quicker.", next = "BACK", reply = "Quicker for you, and it's a year's hunger for us. Take them apart by hand, or don't bother.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "I'll keep the beasts off your farm, Saldean.", next = "BACK", reply = "Then you're the first help I've had out here in a long while. Salma will want to feed you for it.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt where the game is, not where you need it.", next = "BACK", reply = "That's your right, I suppose, though the game's here because nobody's stopping it. Go on, then.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "Twenty, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     set_on = {
@@ -304,7 +304,7 @@ P:NPC {
       lines = { { id = "tk_default", text = "Could you? Then take them apart, the lot, in bits small enough to burn. And if you find out who wound them up, tell me first." } },
       choices = {
         { text = "Gladly. Machines shouldn't be cruel.", next = "BACK", fx = { affinity = 2, learn = { "harvest_watchers" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     neighbours = {
@@ -315,18 +315,18 @@ P:NPC {
       },
       choices = {
         { text = "Will they ever come back?", next = "ne_back" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "people_militia" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "people_militia" } } },
       },
     },
     ne_back = {
       lines = { { id = "nb_default", text = "If the fields are cleared, and if the thieves go, they might. Farmers live on ifs, and most years the ifs feed us." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     salma = {
       lines = { { id = "sa_default", text = "She's the best cook in Westfall, and the kindest. She'd feed a man in a red mask if he knocked politely. Don't tell her I know about that." } },
       choices = {
         { text = "She's fed Defias?", next = "salma_defias" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     salma_defias = {
@@ -347,7 +347,7 @@ P:NPC {
       lines = { { id = "ft_default", text = "Then help clear it and work it again. I've seed put by; what I haven't got is hands." } },
       choices = {
         { text = "You'll have mine, when it's clear.", next = "BACK", fx = { affinity = 2, standing = { westfall_farms = 2 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bless = {

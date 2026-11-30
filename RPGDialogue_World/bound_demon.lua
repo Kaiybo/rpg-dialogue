@@ -106,7 +106,7 @@ P:Pool {
       choices = {
         { text = "If anything comes at us, you kill it.", next = "orders_kill" },
         { text = "You'll guard me with your life, demon.", next = "orders_guard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     orders_kill = {
@@ -129,7 +129,7 @@ P:Pool {
             { text = "*The demon's eyes flare hot and bright, and the binding goes slack for a moment, almost content.*", when = { npcNamed = MUTE } },
             { text = "Now you sound like one of us. Careful, though; the ones who enjoy it are always the easiest to tempt." },
           } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     orders_guard = {
@@ -152,7 +152,7 @@ P:Pool {
             { text = "*It huffs out a breath of hot, sulphurous air, and you cannot tell whether that was contempt or something else.*", when = { npcNamed = MUTE } },
             { text = "Not even a demon's? You talk as if you'd ever had a choice in the matter. Spare me your mercy; it smells like fear." },
           } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -172,7 +172,7 @@ P:Pool {
         { text = "Pull harder, then, and see what it costs you.", next = "strain_threat" },
         { text = "How long do you think you've got?", next = "strain_count", when = TALKS },
         { text = "*Tighten the spell until it buckles.*", next = "strain_threat", when = { npcNamed = MUTE } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     strain_threat = {
@@ -196,7 +196,7 @@ P:Pool {
             { text = "*You ease the spell, and the demon rises, and for a long moment it does nothing but watch you breathe.*", when = { npcNamed = MUTE } },
             { text = "Then hold me, and don't ever blink. That's the whole of the bargain, and you know it as well as I do." },
           } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     strain_count = {
@@ -213,7 +213,7 @@ P:Pool {
       choices = {
         { text = "Count all you like. I'll recast the spell before you finish.", next = "BACK", fx = { trait = { brave = 1 } } },
         { text = "And if you break free, I'll banish you back to the Nether.", next = "BACK", reply = "You might, if you're quick, and if you're not bleeding, and if your hands are steady. That's three ifs, and I only need one of them to go my way." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -229,7 +229,7 @@ P:Pool {
       choices = {
         { text = "Where would you go, after?", next = "free_hunt" },
         { text = "You'll never be free of me. Get used to it.", next = "free_master" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     free_hunt = {
@@ -242,7 +242,7 @@ P:Pool {
       },
       choices = {
         { text = "Then I'll find you there and bind you again.", next = "BACK", fx = { trait = { brave = 1 } }, reply = "Do. Come to me on my own ground, where I'm not tired from carrying your errands, and we'll see who binds whom." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     free_master = {
@@ -258,7 +258,7 @@ P:Pool {
           reply = "There it is, the first true thing you've said to me. Master me, then, every hour of every day, and pray you never have a bad one." },
         { text = "When I'm done with you, maybe I'll let you go.", next = "BACK", fx = { align = { order = -1 }, affinity = 1 },
           reply = "Let me go? Now there's a promise I'd almost like to believe. Careful; a demon remembers every promise, and the broken ones longest of all." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -275,7 +275,7 @@ P:Pool {
         { text = "What is Kazzak doing in the Blasted Lands?", next = "legion_west" },
         { text = "The Shadow Council is still in Felwood, isn't it?", next = "legion_shadow" },
         { text = "The Legion was beaten. It won't be back.", next = "legion_return" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     legion_west = {
@@ -286,7 +286,7 @@ P:Pool {
       },
       choices = {
         { text = "Then someone ought to march in and put an end to him.", next = "BACK", fx = { trait = { brave = 1 } }, reply = "Many have tried, and the Blasted Lands are paved with their bones. Bring an army if you go, and bring a better warlock than yourself." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     legion_shadow = {
@@ -301,7 +301,7 @@ P:Pool {
           reply = "You say that now, with a demon at your heel. Every one of them said it too, the first time." },
         { text = "They had the right idea. Power is power.", next = "BACK", fx = { align = { light = -1 }, affinity = 1 },
           reply = "Now you're talking sense. Go to Jaedenar and say that aloud, and see how quickly they find you a seat at the table." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     legion_return = {
@@ -317,7 +317,7 @@ P:Pool {
           reply = "With a demon at your side, I suppose, and the Legion's own magic in your hands. You see the joke, don't you? You fight fire by becoming a little of it." },
         { text = "If it comes back, I mean to be on the winning side.", next = "BACK", fx = { align = { light = -1 } },
           reply = "Wise, very wise, and so very common. Kil'jaeden keeps a long list of those who meant the same thing, and he remembers every name." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -333,7 +333,7 @@ P:Pool {
       choices = {
         { text = "And now you carry my bags. How the mighty fall.", next = "rank_fall", fx = { trait = { witty = 1 } } },
         { text = "Who did you answer to?", next = "rank_fall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rank_fall = {
@@ -349,7 +349,7 @@ P:Pool {
           reply = "It means everything; it's why I can stand being here at all. A soldier waits for orders, and one day the right ones will come." },
         { text = "Then serve me as you served them: properly.", next = "BACK", fx = { align = { order = 1 } },
           reply = "Properly? Very well, I'll serve you exactly as properly as you deserve, and I'll let you work out what that means." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -369,7 +369,7 @@ P:Pool {
         { text = "Who were you guarding, and why?", next = "found_why", when = TALKS },
         { text = "Do you miss your old master?", next = "found_why", when = { npcNamed = MUTE } },
         { text = "Well, you're mine now. Forget the rest.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     found_why = {
@@ -384,7 +384,7 @@ P:Pool {
       },
       choices = {
         { text = "Good. I'm glad I took you from them.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -401,7 +401,7 @@ P:Pool {
       choices = {
         { text = "What could you possibly give me in return?", next = "bargain_offer" },
         { text = "I don't bargain with things I own.", next = "BACK", fx = { trait = { stern = 1 } }, reply = "You don't own me; you're borrowing me, and the interest is going to be ruinous." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     bargain_offer = {
@@ -414,7 +414,7 @@ P:Pool {
       },
       choices = {
         { text = "Tell me one secret first, as a show of faith.", next = "bargain_close" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     bargain_close = {
@@ -432,7 +432,7 @@ P:Pool {
         { text = "I'll take the secret and keep the chain, thanks.", next = "BACK", fx = { align = { honor = -1 }, trait = { witty = 1 } },
           reply = "Of course you will; your kind always does. I'd be disappointed if you'd done otherwise, but I'll still remember it." },
         { text = "No bargains. Not with the Legion.", next = "BACK", fx = { trait = { stern = 1 } }, reply = "Then we go on as we are, you holding and me pulling, until one of us tires. I don't tire." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -451,7 +451,7 @@ P:Pool {
         { text = "My imp, at least, never threatened to kill me.", next = "others_imp", when = TALKS },
         { text = "My succubus could teach you some manners.", next = "others_succ", when = TALKS },
         { text = "*Picture the imp, and let the demon feel it.*", next = "others_imp", when = { npcNamed = MUTE } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     others_imp = {
@@ -463,7 +463,7 @@ P:Pool {
         { id = "oi_hound", when = { npcNamed = HOUND }, text = "*The hound's lips peel back and a little thread of fel-green drool hits the ground and smokes. It looks very much like a beast that has eaten imps before.*" },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     others_succ = {
@@ -474,7 +474,7 @@ P:Pool {
         { id = "os_mann", when = { npcNamed = MANN }, text = "Her whip is a toy, warlock, and mine is a weapon. Bring her here, and we will see whose manners are better." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -498,7 +498,7 @@ P:Pool {
             { text = "*It holds still under your gaze, and the binding hums, steady, for now.*", when = { npcNamed = MUTE } },
             { text = "Obedience is all you'll ever get from me, so it's lucky that's all you want." },
           } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     power_test = {
@@ -524,7 +524,7 @@ P:Pool {
             { text = "*The demon gets up, shaking off hot ash, and stares at you for a long moment before it turns back to the road.*", when = { npcNamed = MUTE } },
             { text = "No pleasure in it? Then you're either lying or a fool, and I can't yet tell which. Both are useful to me." },
           } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -541,7 +541,7 @@ P:Pool {
           reply = "Spoken like a true warlock, and a true servant of the Legion, though you do not know it yet. Gul'dan said much the same, once." },
         { text = "It was a terrible price. I'll make it count.", next = "BACK", fx = { align = { light = 1 } },
           reply = "Count it, then, mortal, as I count it. We shall see whose tally grows faster." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -557,7 +557,7 @@ P:Pool {
           reply = "Of course I chose it, master, and so do you, every time you open that book. We're not so different, you and I; you just haven't grown your horns yet." },
         { text = "Pride ruined you. That's almost a pity.", next = "BACK", fx = { align = { light = -1 }, affinity = 1 },
           reply = "Almost a pity? Oh, that's the kindest thing a warlock has ever said to me. I'll still kill you, darling, but I'll think of it fondly while I do." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -570,7 +570,7 @@ P:Pool {
       },
       choices = {
         { text = "Reach out and touch it.", next = "beast_hand", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     beast_hand = {
@@ -585,7 +585,7 @@ P:Pool {
           reply = { { text = "*You hold it until the demon looks away first, and the binding settles like a lock turning over.*" } } },
         { text = "*Pull away, and let it keep its pride.*", next = "BACK", fx = { align = { order = -1 }, trait = { cautious = 1 } },
           reply = { { text = "*You take your hand back, and the demon watches you go, and you notice the strain on the spell eases a little.*" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -603,7 +603,7 @@ P:Pool {
           reply = "So says every warlock, orc, right until the day the power answers back. Ask Gul'dan how well he used it." },
         { text = "The blood made us mighty. Maybe it should again.", next = "BACK", fx = { align = { light = -1 } },
           reply = "Now there's an orc worth knowing. When the Legion comes back, it will remember who said that." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xforsaken = {
@@ -615,7 +615,7 @@ P:Pool {
       choices = {
         { text = "The Dark Lady will burn the Scourge and the Legion both.", next = "BACK", fx = { trait = { stern = 1 } },
           reply = "She might, corpse. Stranger things have happened, though not many, and not to anyone who trusted a dreadlord." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuman = {
@@ -629,7 +629,7 @@ P:Pool {
           reply = "That's what the Shadow Council said, once, before they started enjoying it. You'll start enjoying it too, human; you already have." },
         { text = "Laws are for people who don't have demons.", next = "BACK", fx = { align = { order = -1 }, trait = { witty = 1 } },
           reply = "Ha! Now that, human, is the first thing you've said that a demon could love. Hold on to it; you'll need it when they come for you." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xgnome = {
@@ -641,7 +641,7 @@ P:Pool {
       choices = {
         { text = "Your fist is right where I tell it to be.", next = "BACK", fx = { trait = { brave = 1 } },
           reply = "For now, gnome, for now. Enjoy the view from down there while you have it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

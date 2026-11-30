@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "Did you find any?", next = "w9_stones2" },
         { text = "Was it worth it?", next = "w9_stones2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "w9_stones2_d", text = "A corner of one, the size of my hand, with three words on it I couldnae read. The Hammer took it off me the day they took the rest, an' I'd give my last breath tae know what those three words said." } },
       choices = {
         { text = "Maybe I'll find it for you.", next = "BACK", reply = "Then read it aloud at my grave, friend. That'll do for me." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "Where is Dorius now?", next = "unit_dorius" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     unit_dorius = {
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "How does the relic help?", next = "altar_relic" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     altar_relic = {
@@ -154,7 +154,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll take the relic, whatever it costs.", next = "altar_choice" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     altar_choice = {
@@ -164,7 +164,7 @@ P:NPC {
       choices = {
         { text = "Their peace is worth the risk. I'll do it.", next = "BACK", reply = "Bless ye, friend, an' the lads will bless ye too, wherever they've gone. Go wi' the stone at yer back.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "I'll do it, but I'll keep the relic if it's useful.", next = "BACK", reply = "Keep it if ye must, but break whatever binds them first. I'll no' rest otherwise, an' I've no' long tae rest.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -174,7 +174,7 @@ P:NPC {
       },
       choices = {
         { text = "That name Obsidion sounds like nothing I'd care to meet.", next = "traitor_obsidion" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     traitor_obsidion = {
@@ -184,7 +184,7 @@ P:NPC {
       choices = {
         { text = "Lathoric dies for this. No mercy.", next = "BACK", reply = "Aye, an' I'll no' weep for him. Just mind the beast when its master falls.", fx = { align = { honor = -1 } } },
         { text = "He'll face Ironforge's justice if he yields.", next = "BACK", reply = "More than he gave us, an' more than I'd give him. But ye're a better soul than me, an' I'll no' argue.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -203,7 +203,7 @@ P:NPC {
       choices = {
         { text = "I'll pray for all of you, bound and dying alike.", next = "BACK", reply = "Thank ye, friend. That's a kindness I'll carry wi' me, wherever I'm goin'.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Prayers won't free your lads. Steel will.", next = "BACK", reply = "Aye, maybe, an' I'll no' fault ye for that. Take the steel, then, an' free them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

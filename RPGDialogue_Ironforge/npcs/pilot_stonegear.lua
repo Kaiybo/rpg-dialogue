@@ -78,14 +78,14 @@ P:NPC {
     trollplow_name = {
       lines = { { id = "tn_default", text = "Because that's what she does tae Frostmane, an' they know it. One look at her comin' up the road an' they scatter like snow off a roof." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },
     trollplow_armour = {
       lines = { { id = "ta_default", text = "No! Armour an' cannon both, an' that's where Bellowfiz an' I part ways. Some fools are strippin' armour off their engines tae make them lighter, an' I call that nonsense." },
       },
       choices = {
         { text = "Speed wins fights, so lighter is smarter.", next = "trollplow_debate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     trollplow_debate = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "You're right. Stand firm and let them break on you.", next = "BACK", reply = "Now ye're talkin', {g:lad|lass}, an' Trollplow would agree if she could talk, which she nearly can when the cannon's loaded.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'd still rather outrun trouble than stand in it.", next = "BACK", reply = "Ha, then ye'll never ride in Trollplow, an' that's yer loss, but run fast, because the shells always run faster.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     fizzer = {
@@ -103,7 +103,7 @@ P:NPC {
       },
       choices = {
         { text = "You two sound like friends, all the same.", next = "fizzer_friends" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fizzer_friends = {
@@ -116,26 +116,26 @@ P:NPC {
       },
       choices = {
         { text = "Spread thin how?", next = "brigade_thin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     brigade_thin = {
       lines = { { id = "bt_default", text = "Loch Modan, the Wetlands, Gnomeregan's doorstep, an' everywhere the Dark Irons are pokin' their heads up. There's more trouble than dwarves, an' that's the truth o' it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     incendicite = {
       lines = { { id = "i_default", text = "Safe? It's volatile stuff, an' it'll take yer eyebrows off if ye smelt it wrong. But done right, it'd make cannon shells that hit like a hammer from the Great Forge itself." },
       },
       choices = {
         { text = "Worth the risk, then.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     miner = {
       lines = { { id = "mi_default", text = "Do ye, now? Then ye'll know what I mean when I say there's ore in the Wetlands I'd give my left boot fer. Ask me about it when ye're ready fer a trip." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     sw_brigade = {
       lines = {

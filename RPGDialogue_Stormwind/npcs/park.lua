@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "The earth teaches us all. That's enough kinship for me.", next = "BACK", reply = "It is enough for me as well. Go with the earth beneath you, and with whatever spirits listen when you call.", fx = { align = { light = 1 } } },
         { text = "Our paths are different. Let them stay apart.", next = "BACK", reply = "As you wish, though I think the earth would laugh at us both for the distinction. Go in peace.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "I'll use it carefully, Sheldras, and remember the cost.", next = "BACK", reply = "That is all I ask, and more than most of your Quarter would give. Elune guide your hands.", fx = { align = { light = 1 } } },
         { text = "The arcane is a tool. The world can bear it.", next = "BACK", reply = "My ancestors said the same, the night before the Well tore the world apart. I hope you are wiser than they were.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Then I'll open my doors rarely, and close them firmly.", next = "BACK", reply = "Then perhaps this Park will forgive your coming, in time. I will hold you to your word.", fx = { align = { light = 1 } } },
         { text = "Whatever it once served, it serves me now, Sheldras.", next = "BACK", reply = "So they always seem, until they don't. I will not stand between you and your choices, but I will watch them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "I'll learn to fight with a calm heart.", next = "BACK", reply = "Then you will learn in a season what took me a century under Elune's moon. The Sentinels would welcome a warrior who carries it.", fx = { align = { order = 1 } } },
         { text = "My anger is my strength. I won't silence it.", next = "BACK", reply = "Then guard it well, and know it may one day guard you no longer. Rage has no loyalty.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapala = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Duty needs discipline, and discipline needs rest. You're right.", next = "BACK", reply = "You learn more quickly than most of your order. Rest tonight, then, and burn brightly tomorrow.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Evil doesn't rest, Sheldras, and neither will I.", next = "BACK", reply = "Then you will burn out, young paladin, and evil will have one less foe to fear. I hope you prove me wrong.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -255,7 +255,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Because the Alliance is a long word for a short friendship, and someone must stand in it and listen. The humans need to see that we're not ghosts in the trees, and I need to remember that walls aren't only prisons." } },
       choices = {
         { text = "Are you welcome here?", next = "city_welcome" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     city_welcome = {
@@ -264,14 +264,14 @@ P:NPC {
       choices = {
         { text = "The Alliance is stronger with you here.", next = "BACK", reply = "I believe it too, most days. Even the guards have stopped asking whether my cat bites.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Every people should keep to its own lands.", next = "BACK", reply = "Some of my own people would agree with you, and they would tell me to go home. But Teldrassil is far, and here the trees need tending.", fx = { affinity = -2, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     balance = {
       lines = { { id = "b_default", text = "The wolf and the deer, the storm and the calm, growth and decay, each answering the other. Nature doesn't take sides, young one; it keeps the scales level, and a druid's work is to help when they tip." } },
       choices = {
         { text = "Sometimes one side is simply evil.", next = "balance_evil" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     balance_evil = {
@@ -280,7 +280,7 @@ P:NPC {
       choices = {
         { text = "Some things are simply evil.", next = "BACK", reply = "Some things are, yes, and the Legion first among them. I only ask that you be certain before you name a thing so.", fx = { align = { light = 1 } } },
         { text = "Nothing is evil, only hungry.", next = "BACK", reply = "That is a generous view, and mostly true. But I have seen the Legion's work, and hunger does not explain it.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     moonglade = {
@@ -288,12 +288,12 @@ P:NPC {
         fx = { learn = { "cenarion_circle" } } } },
       choices = {
         { text = "Could I go there, not being a druid?", next = "moonglade_go" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     moonglade_go = {
       lines = { { id = "mg_default", text = "Anyone may walk there who comes in peace, though the road is long and passes through a sick forest. Bring nothing you'd be ashamed to set down, because Moonglade has a way of making you set things down." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     light = {
       lines = { { id = "l_default", text = "Elune is the Mother Moon, and your Light, I think, is something more like a promise. Both are kind to those who suffer, and both have been used as an excuse by those who caused it. I like your bell, at least." } },
@@ -310,7 +310,7 @@ P:NPC {
       },
       choices = {
         { text = "Why is my own shape the hardest?", next = "practise_own" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     practise_own = {
@@ -328,7 +328,7 @@ P:NPC {
     },
     war_tauren = {
       lines = { { id = "war_tauren_l", text = "Archdruid Hamuul Runetotem's people, and good druids, many of them. Meet one in Moonglade and you'll find the war matters much less there than it does in Ashenvale." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     skyborne = {
       lines = {
@@ -354,11 +354,11 @@ P:NPC {
     },
     others = {
       lines = { { id = "others_l", text = "The priests ring their bell for me, the mages ask if I can grow reagents faster, and the warriors in Old Town ask if I can turn into a bear for their tavern wagers. I've said no to all of it except the bell." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     human = {
       lines = { { id = "human_l", text = "Not for me; they were here before I came, planted by your grandparents' grandparents. I think your people built a city of stone and then grew lonely in it, and I find that hopeful." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 
@@ -418,7 +418,7 @@ P:NPC {
         { text = "Rip up whatever's useful; the forest will grow more.", next = "BACK", reply = "The forest grew for ten thousand years before you came along to rip it up, I'll remind you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll respect your secrets, Shylamiir, and help where I can.", next = "BACK", reply = "Good. That is the right beginning, and perhaps one day I will show you where the silverleaf grows.", fx = { align = { order = 1 } } },
         { text = "Crude spirits find what refined ones miss.", next = "BACK", reply = "Perhaps they do, and I have been unkind. Still, my secrets are mine until I know your hands.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -439,7 +439,7 @@ P:NPC {
       choices = {
         { text = "Magic shouldn't seep into living things. It's unnatural.", next = "BACK", reply = "You sound like a Sentinel, and they are not wrong. But the roots do not ask permission, and nor will I.", fx = { align = { light = 1 } } },
         { text = "Stranger is often stronger, Shylamiir. Let it grow.", next = "BACK", reply = "That is exactly what I think, and it is why the Circle frowns at me. Thank you for being on my side.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -448,7 +448,7 @@ P:NPC {
       choices = {
         { text = "A garden's owner deserves to be asked first.", next = "BACK", reply = "That is how my people were raised, and how I still try to live. The humans do not always return the courtesy.", fx = { align = { honor = 1 } } },
         { text = "A cutting isn't really theft. The plant won't mind.", next = "BACK", reply = "The plant may not, but its owner will, and some of them keep dogs. I prefer asking, and waiting, and asking again.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -457,7 +457,7 @@ P:NPC {
       choices = {
         { text = "I'll learn the herbs and carry my own.", next = "BACK", reply = "Good. Then you will not need to bleed in front of a priest who sighs at you.", fx = { align = { order = 1 } } },
         { text = "That's why we have priests and potions.", next = "BACK", reply = "And when the priest is dead and the potions broken, you will wish you had a pouch of earthroot. Learn them anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -469,7 +469,7 @@ P:NPC {
       choices = {
         { text = "We should take from the land only what we need.", next = "BACK", reply = "That is the kaldorei way, and the only way a forest lives long. I am glad to hear it said aloud in this city.", fx = { align = { light = 1 } } },
         { text = "The land is there to be used. Take what you can.", next = "BACK", reply = "Then the land will remember you as the orcs' axes are remembered in Ashenvale. Take care what you leave behind.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapala = {
@@ -478,7 +478,7 @@ P:NPC {
       choices = {
         { text = "Those plants belong to Dalaran. We should ask permission.", next = "BACK", reply = "You are welcome to ask, and the violet mages are welcome to ignore you, as they have ignored me. I admire your manners, at least.", fx = { align = { order = 1 } } },
         { text = "If the plants are there, I'll fetch them. Wards be hanged.", next = "BACK", reply = "I like you a great deal more than I expected. Mind the wards, paladin, for your Light will not stop them biting.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -524,7 +524,7 @@ P:NPC {
     grows = {
       lines = { { id = "g_default", text = "Elwynn's ordinary weeds, mostly, and peacebloom where the humans haven't trampled it, and a little silverleaf by the pond that I'm watching very closely. Every city park is an experiment nobody meant to run." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -539,13 +539,13 @@ P:NPC {
     },
     dalaran_more = {
       lines = { { id = "dm_default", text = "Something changed, something that drinks magic instead of water, perhaps. If it's dangerous, better that a herbalist understands it than a mage who only knows how to set it on fire." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     peacebloom = {
       lines = { { id = "pb_default", text = "In sunlight, near running water, and only where the ground has been left alone for a season. That's why there's so much in Elwynn and so little in Westfall now; a field that's been fought over forgets how to grow gentle things." } },
       choices = {
         { text = "That's sad, and true.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     e3_rootrot = {

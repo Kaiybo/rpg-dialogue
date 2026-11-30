@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "He walked from Gnomeregan?", next = "gnomeregan" },
         { text = "What was in the toolbag?", next = "found_bag" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     found_bag = {
@@ -83,7 +83,7 @@ P:NPC {
       },
       choices = {
         { text = "Was that drawing one of his designs?", next = "shotgun" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -102,13 +102,13 @@ P:NPC {
       lines = {
         { id = "gt_default", text = "Not a word, not o' the city. He talks about gears an' powder an' barrels, an' when I ask him about home he asks me whether I've any copper wire, so I've stopped askin'." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     gnomeregan_blame = {
       lines = {
         { id = "gb_default", text = "Say what ye like o' their tinkers, an' I've said worse when one o' them blew my eyebrows off at the Great Forge. The lad on that cot didnae decide anythin', though; he only ran." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     shotgun = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Show who?", next = "shotgun_who" },
         { text = "Will it actually work?", next = "shotgun_work" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     shotgun_who = {
@@ -128,14 +128,14 @@ P:NPC {
       choices = {
         { text = "A weapon won't give him back his home.", next = "BACK", reply = "No, it willnae, an' I've told him so, but it gives him a reason tae get out o' bed in the mornin', an' that's a start for a lad who's lost everythin'.", fx = { align = { honor = 1 } } },
         { text = "Good. Let him make the troggs pay.", next = "BACK", reply = "That's what he says, near enough, an' I'll no' stop him, but I'd like tae see him build somethin' that isnae meant tae kill, one o' these days.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     shotgun_work = {
       lines = {
         { id = "swk_default", text = "Work? I'll be honest wi' ye, I'm a dwarf, an' a dwarf likes his guns long an' his barrels thick. Still, if anyone can make a small gun shout loud, it's a gnome wi' a grudge." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     why = {
@@ -145,7 +145,7 @@ P:NPC {
       choices = {
         { text = "Your mother would be proud.", next = "BACK", fx = { affinity = 2 } },
         { text = "You can't save everyone, Grund.", next = "why_everyone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why_everyone = {
@@ -154,7 +154,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll help you save him.", next = "BUSINESS", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll sit with him a while.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -267,7 +267,7 @@ P:NPC {
         { id = "w2_miss_back_l0", text = "Once it's cleaned up, yes, and I'll bring Grund, and I'll show him the great gears turning. He says he'd rather see a good fire, but I think he'd like the gears. Everyone likes the gears." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -301,14 +301,14 @@ P:NPC {
       choices = {
         { text = "You were lucky Grund found you.", next = "snow_lucky" },
         { text = "Was anyone with you?", next = "snow_alone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     snow_lucky = {
       lines = {
         { id = "sl_default", text = "Lucky is a funny word for a gnome with no city and two frostbitten feet, but yes, I suppose I was. Grund says luck is just somebody bothering to look, and he bothered." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     snow_alone = {
       lines = {
@@ -316,7 +316,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep an ear out for Nibbet.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -327,14 +327,14 @@ P:NPC {
       choices = {
         { text = "What happens when it goes off in your pocket?", next = "gun_pocket" },
         { text = "Who's it for, really?", next = "gun_for" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gun_pocket = {
       lines = {
         { id = "gp_default", text = "That is the barrel problem, yes, and I'm working on it. Grund suggests not putting it in the pocket you're standing next to, which is a very dwarven solution." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     gun_for = {
       lines = {
@@ -350,7 +350,7 @@ P:NPC {
       lines = {
         { id = "gr_default", text = "He's the kindest person I've ever met, and he snores like a steam tonk, and he's fed me so much bread I may never fit through a door again. I'd follow him into a trogg cave with my pocket shotgun, once it exists." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     xeng = {
@@ -449,7 +449,7 @@ P:NPC {
       choices = {
         { text = "They're dwarves too. Why the hatred?", next = "dark_kin" },
         { text = "What do they want under Ironforge?", next = "dark_want" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dark_kin = {
@@ -459,7 +459,7 @@ P:NPC {
       choices = {
         { text = "Cousins can still come home, Earthseer.", next = "BACK", reply = "Ye've a gentle heart, an' I'll no' laugh at it, but I've watched Dark Irons burn too many villages tae leave the door open for them.", fx = { align = { light = 1 } } },
         { text = "They chose fire. Let them burn in it.", next = "BACK", reply = "Aye, an' I'll no' weep when they do, though I'll say a word tae the winds for the bairns among them who never got tae choose.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dark_want = {
@@ -468,7 +468,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we stop them in the tunnels.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -479,7 +479,7 @@ P:NPC {
       choices = {
         { text = "The Wildhammer and Bronzebeards get along now?", next = "why_clans" },
         { text = "Do you miss Aerie Peak?", next = "why_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why_clans = {
@@ -489,14 +489,14 @@ P:NPC {
       choices = {
         { text = "The clans should stand together. Old wars are over.", next = "BACK", reply = "That's what the King says, an' he means it, an' I'll drink to it at his table, but there's grudges in that city older than me granddad.", fx = { align = { order = 1 } } },
         { text = "Every clan should go its own way.", next = "BACK", reply = "Spoken like a Wildhammer, an' maybe ye've a bit o' the sky in ye after all, because it's the stone-bound lot who cannae bear to let us go.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     why_home = {
       lines = {
         { id = "wo_default", text = "I miss the gryphons screamin' at dawn an' the trees on the cliffs, an' I don't miss the trolls one bit. The Aerie's a hard place tae love an' an easy place tae miss." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     magni = {
@@ -505,14 +505,14 @@ P:NPC {
       },
       choices = {
         { text = "Why not go see him yourself?", next = "magni_visit" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     magni_visit = {
       lines = {
         { id = "mv_default", text = "Because if I walk intae the High Seat, I'll be there a week drinkin' an' tellin' lies, an' the Dark Irons'll be through the floor by the time I'm sober. Tell him his old friend Farsen sends his regards, an' he'll know what that means." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     farsight = {
@@ -521,14 +521,14 @@ P:NPC {
       },
       choices = {
         { text = "Is it safe?", next = "farsight_safe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     farsight_safe = {
       lines = {
         { id = "fss_default", text = "Safe as standin' on a hilltop in a storm, which is tae say safe if ye respect it. Ye'll come back tae yer own eyes when ye want tae, an' the worst that happens is a dizzy head." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     mountaineers = {
@@ -545,7 +545,7 @@ P:NPC {
       lines = {
         { id = "mh_default", text = "Their rifles at least, for a mountaineer's rifle should go home tae his kin, or hers. I'd go myself, but I've a watch tae keep an' my knees are older than my beard." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     xshaman = {
@@ -563,7 +563,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm proud of both bloods.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

@@ -144,7 +144,7 @@ P:NPC {
       },
       choices = {
         { text = "You must be very old.", next = "what_old" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     what_old = {
@@ -162,7 +162,7 @@ P:NPC {
       },
       choices = {
         { text = "What sickness rises in the waters?", next = "wounds_sick" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wounds_sick = {
@@ -173,7 +173,7 @@ P:NPC {
       choices = {
         { text = "Then I'll lance it. The land comes first.", next = "BACK", reply = "You speak as the marsh would speak, if it had a mouth. Go to the creepers, then, and let the mud take back what it gave.", fx = { align = { order = -1 } } },
         { text = "Perhaps the healers could cure them instead.", next = "BACK", reply = "Your healers mend flesh, small one, and these are not flesh but the marsh's own sickness risen up. I have waited long seasons for a cure that did not come.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "So you would have them killed?", next = "gnolls_kill" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     gnolls_kill = {
@@ -194,7 +194,7 @@ P:NPC {
       choices = {
         { text = "Balance is worth the blood. I'll do it.", next = "BACK", reply = "Then you understand more than most who pass under my branches. Be the storm, and the marsh will breathe easier when you are done.", fx = { align = { light = -1 } } },
         { text = "I'll do it, but I take no joy in it.", next = "BACK", reply = "Good, for joy in culling is how a storm becomes a blight. Carry your sorrow with you, small one, and the marsh will know the difference.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "Fire keeps people warm, Rethiel.", next = "fire_warm" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fire_warm = {
@@ -223,7 +223,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll listen, and I'll help it heal.", next = "BACK", fx = { affinity = 2, learn = { "cenarion_circle" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

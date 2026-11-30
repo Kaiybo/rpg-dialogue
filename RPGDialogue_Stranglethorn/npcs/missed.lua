@@ -72,17 +72,17 @@ P:NPC {
       lines = { { id = "w8_fish2_a", text = "Maybe, and maybe one Sunday I'll enter the contest and win it, and then who buys the losers' fish? Nobody, sweetheart, and that's a whole week's margin gone, so the rod stays in the back." } },
       choices = {
         { text = "Spoken like a true goblin.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
     gt_price = {
       lines = { { id = "gt_price_l", text = "Fair coin for five, and no haggling on contest day, because I've got a line of anglers behind you. Bring 'em fresh, though, since the boss can smell a two-day fish from the docks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     gt_goblin = {
       lines = { { id = "gt_goblin_l", text = "Not often, pal, because our kind are too busy sellin' bait to the people fishin'. You and I both know where the money in this bay is, and it ain't in the trophy." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     hello = {
       lines = { { id = "h_default", key = true, text = "Jang, Fishmaster's apprentice. The boss does the shoutin' and hands out the glory, and I buy up every tastyfish that didn't win, which is where the actual margin is." } },
@@ -107,14 +107,14 @@ P:NPC {
       lines = { { id = "b_default", text = "Because one guy wins and three hundred don't, sweetheart, and every one of those three hundred is standin' on my dock with a sack of fish and a sour face. I take 'em five at a time for fair coin, they leave happy, and they come back next Sunday." } },
       choices = {
         { text = "And what happens to all that fish?", next = "fish" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fish = {
       lines = { { id = "f_default", text = "The inn, the ships' cooks, and a fella in Ratchet who smokes 'em and won't say who buys it. By Monday mornin' I've sold every tail for more than I paid, and the boss still thinks the contest is the business." } },
       choices = {
         { text = "The contest is only the bait.", next = "bait" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bait = {
@@ -212,7 +212,7 @@ P:NPC {
       lines = { { id = "w8_hear2_a", text = "And some do not, yes, and de spirits keep dem, which is not de worst fate. Maywiki came back hearing and a little hungry both, and she has never once regretted it, though she still cannot look at a mango." } },
       choices = {
         { text = "I'll keep my mangoes away from you.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -242,14 +242,14 @@ P:NPC {
       lines = { { id = "s_default", text = "Dey do not say, dey scream. De loa of dis land be bound by de priests of Hakkar, tiger and snake and bat and all de rest, and deir power is poured into de Blood God like water into a pit." } },
       choices = {
         { text = "Can a bound loa be freed?", next = "freed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     freed = {
       lines = { { id = "f_default", text = "When de priest dat holds it falls, de binding breaks, and de loa goes home angry. I would not wish to be standing in dat temple when it happens, but I would very much like someone to be." } },
       choices = {
         { text = "And you would like it to be me.", next = "me" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     me = {
@@ -264,7 +264,7 @@ P:NPC {
       lines = { { id = "a_default", text = "De Hakkari carry tokens of deir god, coins and bijous and stranger things, and each one is a small piece of his strength. Bring dem out of de city and into Zandalari hands, and you weaken him while my people learn your worth." } },
       choices = {
         { text = "And what does your tribe give in return?", next = "reward" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     reward = {

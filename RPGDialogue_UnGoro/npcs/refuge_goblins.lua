@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "Who were you working for?", next = "employer" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     employer = {
@@ -170,7 +170,7 @@ P:NPC {
       choices = {
         { text = "Then they owe you. Make them pay when you're out.", next = "BACK", reply = "Make 'em pay? Pal, I'm gonna send 'em an invoice so big it'll need its own zeppelin. Liability works both ways, I figure.", fx = { align = { honor = -1 } } },
         { text = "You signed it. A deal's a deal, even a bad one.", next = "BACK", reply = "Yeah, yeah, a deal's a deal, and I'm the sucker who signed it. Next time I'm readin' the back of the paper too.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     flyer = {
@@ -179,7 +179,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anything you've built ever flown?", next = "flown" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     flown = {
@@ -190,7 +190,7 @@ P:NPC {
       choices = {
         { text = "Take your time and test it properly.", next = "BACK", reply = "Test it properly, sure, pal, if the pterrordax give me the time. Patience is cheap, but rescue's expensive.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Strap in and light it. That's the goblin way.", next = "BACK", reply = "That's the spirit, pal, that's how my cousin lost his eyebrows! Give me a week and I'll light it, maybe.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     walk = {
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "I could escort you.", next = "escort" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     escort = {
@@ -208,7 +208,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair. I'll fetch the scales instead.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     scared = {
@@ -217,7 +217,7 @@ P:NPC {
       },
       choices = {
         { text = "There's no shame in being afraid.", next = "scared_shame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     scared_shame = {
@@ -228,7 +228,7 @@ P:NPC {
       choices = {
         { text = "Courage is facing fear. You'll find yours.", next = "BACK", reply = "You think so, pal? Maybe I'll find it under a crate somewhere. I'll let you know.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Smart. Let the fools do the fighting.", next = "BACK", reply = "Now that's sound business advice, pal! Fools fight, and smart goblins sell 'em the bandages.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xeng = {
@@ -237,7 +237,7 @@ P:NPC {
       },
       choices = {
         { text = "Your gearing's sound. Your fuel line worries me.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -309,7 +309,7 @@ P:NPC {
       choices = {
         { text = "So you're in business together?", next = "w9_gib2" },
         { text = "That sounds like collusion.", next = "w9_gib2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -317,7 +317,7 @@ P:NPC {
       lines = { { id = "w9_gib2_d", text = "Collusion's a strong word, friend, I prefer \"regional cooperation.\" The scientists need blades and supplies, we supply both, and if anybody wants to undercut us, they're welcome to haul a cart down the ramp past the raptors themselves." } },
       choices = {
         { text = "Fair enough.", next = "BACK", reply = "See? You get it, pal. You'd do great in the Cartel." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dd_devilsaur = {
@@ -336,7 +336,7 @@ P:NPC {
       },
       choices = {
         { text = "And the little off the top?", next = "top" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     top = {
@@ -347,7 +347,7 @@ P:NPC {
       choices = {
         { text = "It's still skimming. They trust you.", next = "BACK", reply = "Trust is the most valuable thing I've got, friend, which is why I only skim a little. But you're makin' me feel bad about it, and I don't like that.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Overhead's overhead. Everyone takes a cut.", next = "BACK", reply = "Exactly, friend, that's how the world works! Everybody takes a cut, and mine's very modest.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     worth = {
@@ -356,7 +356,7 @@ P:NPC {
       },
       choices = {
         { text = "Isn't selling eggs a little cruel?", next = "eggs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     eggs = {
@@ -367,7 +367,7 @@ P:NPC {
       choices = {
         { text = "Leave the nests alone. This place should stay wild.", next = "BACK", reply = "Wild, sure, friend, but wild doesn't pay the bills. Fine, fine, I'll ease off the nests a bit, for my conscience.", fx = { align = { order = 1 } } },
         { text = "The crater's huge. A few eggs won't matter.", next = "BACK", reply = "That's what I keep sayin'! There's a million raptors out there, and nobody's countin' eggs but me.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     scientists = {
@@ -376,7 +376,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ramp = {
@@ -384,7 +384,7 @@ P:NPC {
       choices = {
         { text = "The dinosaurs take a toll?", next = "ramp2" },
         { text = "And you give receipts? I doubt it.", next = "ramp2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ramp2 = {
@@ -396,7 +396,7 @@ P:NPC {
       choices = {
         { text = "Do you ever feel bad about it?", next = "williden2" },
         { text = "Someone should tell him what you're doing.", next = "williden2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     williden2 = {
@@ -477,7 +477,7 @@ P:NPC {
       choices = {
         { text = "Why not drop the price?", next = "w9_worst2" },
         { text = "An axe does sound better.", next = "w9_worst2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -485,7 +485,7 @@ P:NPC {
       lines = { { id = "w9_worst2_d", text = "Sell axes, or drop the price on a quality spear? Friend, I'd sooner drop the spear on my foot. No, I wait, and sooner or later somebody comes back from the jungle missin' a chunk of shoulder, and that's the fella who buys a spear." } },
       choices = {
         { text = "That's dark, Gibbert.", next = "BACK", reply = "That's retail, pal. Same thing, mostly." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     best = {
@@ -494,7 +494,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever fought a devilsaur?", next = "devilsaur" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     devilsaur = {
@@ -505,7 +505,7 @@ P:NPC {
       choices = {
         { text = "Smart. Dead merchants don't sell many swords.", next = "BACK", reply = "That's what I say too, friend! A dead merchant's got no inventory and no customers.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "You should know the beasts your blades are meant for.", next = "BACK", reply = "Know 'em, sure, friend, from a safe distance under a crate. I know they're big, and that's all the research I need.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     business = {
@@ -514,7 +514,7 @@ P:NPC {
       },
       choices = {
         { text = "So you overcharge them?", next = "prices" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     prices = {
@@ -525,7 +525,7 @@ P:NPC {
       choices = {
         { text = "Then your prices are honest enough.", next = "BACK", reply = "Glad you see it my way, friend! Honest prices for a dishonest walk, that's my motto.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A captive market is still robbery, Gibbert.", next = "BACK", reply = "Robbery? Friend, I walked those swords down a ramp past three kinds of teeth. Call it hazard pay and we're square.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     shizzle = {
@@ -533,7 +533,7 @@ P:NPC {
         { id = "s_default", text = "I did, and he owes me a sword for it, which he will never pay, because the sword's in the propeller now, sorta. I like the kid, though, and if that flyer ever gets off the ground, I want it in writing that I was an investor." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     kid = {
@@ -541,7 +541,7 @@ P:NPC {
       choices = {
         { text = "What's he missing this time?", next = "kid2" },
         { text = "A goblin with a dream. That's half of Gadgetzan.", next = "kid2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     kid2 = {
@@ -560,7 +560,7 @@ P:NPC {
       choices = {
         { text = "The whole jungle moving?", next = "down2" },
         { text = "A merchant should know his customer's work.", next = "down2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     down2 = {

@@ -41,7 +41,7 @@ P:NPC {
         { text = "Mix the faulty parts in with the good ones. Nobody checks.", next = "BACK", reply = "Everybody checks, especially when the faulty part explodes, and then they check very loudly.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The storm isn't a battery. I'll not misuse it.", next = "BACK", reply = "That's a pity for my readings but probably a kindness to my workshop, which has survived four lightning tests already and would like to retire.", fx = { align = { honor = 1 } } },
         { text = "I'll test it for you. Forgiving eyebrows and all.", next = "BACK", reply = "Splendid, and I'll put the insulated gloves on the counter for you, though I'll warn you the last volunteer still smells faintly of burnt pudding.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Careful work is the best anyone can ask for.", next = "BACK", reply = "Exactly so, and I wish more of my customers agreed, because a careful engineer is worth three clever ones and about nine cheap ones.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "No blast is ever clean. The land remembers every one.", next = "BACK", reply = "Hmm, I suppose the land would have very good records, then, and I'll take that as a note on my error margins, though I still think mine are cleaner than most.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "A whetstone, then. I'll trust plain steel.", next = "BACK", reply = "A sensible choice, and plain steel has a ninety-nine percent record of not exploding in its owner's hand, which is better than my best powder manages.", fx = { align = { order = 1 } } },
         { text = "Sell me the powder anyway. I'll learn quickly.", next = "BACK", reply = "Learn quickly, {g:he|she} says, as if that's how powder works, but very well, I'll sell it, and I'll keep the bandages within arm's reach of the till.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "I'll pay for good parts, mounted straight.", next = "BACK", reply = "Now that's a customer after my own heart, and I'll sell you the parts and send you to a good engineer, so the bear stays where it belongs.", fx = { align = { order = 1 } } },
         { text = "A cheap scope and a good eye will do.", next = "BACK", reply = "A good eye compensates for roughly four percent of a bad scope, by my figures, so do let me know how the bear takes the other ninety-six.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "They'll open chests in Gnomeregan, nothing more.", next = "BACK", reply = "Splendid, that's what I wrote on the receipt, and I'd much rather read it there than in the guards' reports.", fx = { align = { honor = 1 } } },
         { text = "The guards and I have an understanding. I avoid them.", next = "BACK", reply = "Well, I'll not ask what sort, and I'll not remember your face, which is a service I don't charge for, but please don't make me regret it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "I'll use your parts for engineering, Gearcutter, on my word.", next = "BACK", reply = "Thank you, truly, because I've only just got the last smell out of the curtains, and I'd like the next month to smell of oil and brass.", fx = { align = { light = 1 } } },
         { text = "What I do in the dark is my own business.", next = "BACK", reply = "Of course it is, and the smell is my business, so we'll both keep to our own affairs, and you'll kindly open the window before you leave.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapriest = {
@@ -167,14 +167,14 @@ P:NPC {
       },
       choices = {
         { text = "What's wrong with wheels?", next = "need_wheels" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     need_wheels = {
       lines = {
         { id = "nw_default", text = "Nothing at all, as far as I can tell, but Springspindle thinks he's going to replace them with something better. I sell him the parts and I don't ask what for, because the answer usually takes an afternoon." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     parts = {
@@ -191,7 +191,7 @@ P:NPC {
       lines = {
         { id = "da_default", text = "Only if you're careless, and most engineers are, at first. Measure your powder, keep your sleeves rolled and never light a fuse indoors, and you'll lose far fewer eyebrows than the rest." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
 
@@ -241,7 +241,7 @@ P:NPC {
         { text = "Sell it untested. The buyer will find the bugs for you.", next = "BACK", reply = "The buyer finds them, yes, usually while flying through the air, and then I get the letters.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll ask it plainly and tell you whatever it says.", next = "BACK", reply = "Oh, would you, that's wonderful, and I'll record its answer very precisely, especially if it says anything about carts, which I suspect it will.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Oh, it adores carts. You'd best give up now.", next = "BACK", reply = "Nonsense, nobody adores carts, people simply put up with them because they don't know there's anything better, and soon there will be.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdruid = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "Change for its own sake is wasted effort.", next = "BACK", reply = "Wasted? Only in the short term, and only if you don't count the data, which is the part everybody forgets when they're laughing at me.", fx = { align = { order = 1 } } },
         { text = "Keep inventing. Someone has to replace the wheel.", next = "BACK", reply = "Thank you, at last, someone with vision, and I'll name the first prototype after you if it survives the first test, which most don't.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -259,7 +259,7 @@ P:NPC {
       choices = {
         { text = "Wheels work well enough. I'll keep my own legs.", next = "BACK", reply = "Your legs are fine prototypes, I'll grant you, but they get tired, and mine only go backwards, so between us we've a very balanced army.", fx = { align = { order = 1 } } },
         { text = "Build it. I'd ride a walking cannon gladly.", next = "BACK", reply = "Oh, splendid, I'll put your name on the waiting list, which is currently very short, mostly because the last volunteer is still recovering.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -271,7 +271,7 @@ P:NPC {
       choices = {
         { text = "Measure away, if my beast agrees to it.", next = "BACK", reply = "Splendid, I'll fetch the measuring tape, and if your beast objects to my calipers, I'll take that as data too, from a safe distance.", fx = { align = { honor = 1 } } },
         { text = "Pay me first. My beast isn't free for study.", next = "BACK", reply = "Pay? Well, I suppose that's fair, and I can offer you a fascinating mention in my next paper, which I'm told is worth something to somebody.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -280,7 +280,7 @@ P:NPC {
       choices = {
         { text = "Then we'll solve it again, safely, from the beginning.", next = "BACK", reply = "From the beginning is the only way, and the safest, and I've already started on page one, though page one has been rewritten eleven times.", fx = { align = { order = 1 } } },
         { text = "Explosions are only data. Turn it up and see.", next = "BACK", reply = "Spoken like a gnome at heart, and I'll do it, but you'll stand behind the blast shield with me, because data is only useful if someone survives to write it down.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -292,7 +292,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my little companion well clear of your demonstrations.", next = "BACK", reply = "Thank you, very thoughtful, and I'll mark your companion down as cleared of suspicion until the next unexplained explosion, at least.", fx = { align = { light = 1 } } },
         { text = "My little friend probably improved it, Springspindle.", next = "BACK", reply = "Improved it? It turned it into a crater, which I suppose is an improvement in depth, but not in any of the directions I was hoping for.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -369,7 +369,7 @@ P:NPC {
       },
       choices = {
         { text = "How close are you?", next = "wheel_close" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wheel_close = {
@@ -396,14 +396,14 @@ P:NPC {
       lines = {
         { id = "sc_default", text = "Only very briefly, and only if the device misfires, which is hardly ever. I've been a chicken three times myself, and I'm none the worse for it, apart from a fondness for seeds." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     hurt = {
       lines = {
         { id = "hu_default", text = "Hurt is a strong word, but I have lost both eyebrows, one boot and the use of my left ear for a week. My apprentice says I've also lost my sense of caution, but he's an apprentice, so what does he know?" },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     k_tinker = {
@@ -468,7 +468,7 @@ P:NPC {
         { text = "Water down the potions a little. The effect is close enough.", next = "BACK", reply = "Close enough is how somebody ends up with green skin for a fortnight, and I've seen it happen.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "It's the respect that matters, not the words, Tally.", next = "BACK", reply = "Oh, that's lovely, and I'll try respect next time instead of the words, though I'm not quite sure how you measure it in a phial.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "It's probably the soil. Sentiment doesn't keep herbs fresh.", next = "BACK", reply = "It might well be, and I've taken soil samples to check, but I still say a word over my peacebloom now, just in case.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -477,7 +477,7 @@ P:NPC {
       choices = {
         { text = "I'll carry plenty and save them for need.", next = "BACK", reply = "Good, because the warriors who save them are the ones who come back to buy more, and I'd like to see you back here, healthy and spending.", fx = { align = { order = 1 } } },
         { text = "I'll drink them freely. That's what they're for.", next = "BACK", reply = "They are, I suppose, but please don't drink them all before you've even reached Loch Modan, or you'll be very healthy and very broke.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -489,7 +489,7 @@ P:NPC {
       choices = {
         { text = "I'll pick carefully and leave the roots to regrow.", next = "BACK", reply = "Wonderful, and the hills will thank you, and so will I, because it means there'll be earthroot next season and the season after that.", fx = { align = { honor = 1 } } },
         { text = "I'll pick the hills bare and sell the lot to you.", next = "BACK", reply = "Well, I'll buy what you bring, I suppose, but if the hills are bare next year, I'll be selling very thin potions and blaming you for it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xrogue = {
@@ -498,7 +498,7 @@ P:NPC {
       choices = {
         { text = "Healing's the better art, Tally. I respect your choice.", next = "BACK", reply = "Thank you, really, and I'll tell my students a rogue said so, which might make them pay a bit more attention in class.", fx = { align = { honor = 1 } } },
         { text = "A poison and a potion are the same art, Tally.", next = "BACK", reply = "They might be, technically, but I'd rather my reagents ended up in someone's healing than someone's soup, so I'll keep my shelves as they are.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -507,7 +507,7 @@ P:NPC {
       choices = {
         { text = "I'll drink it gladly and help you improve it.", next = "BACK", reply = "Oh, splendid, I'll pour you a glass, and if you could tell me which part tastes most like not-berries, that would help my notes enormously.", fx = { align = { order = 1 } } },
         { text = "Taste doesn't matter. Just make it stronger.", next = "BACK", reply = "Stronger I can do, though the last batch made a dwarf hiccup bubbles for an hour, so I'll need to adjust the ratios slightly first.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -604,7 +604,7 @@ P:NPC {
       },
       choices = {
         { text = "Carefully, Tally. I'd like you in one piece.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -614,21 +614,21 @@ P:NPC {
       },
       choices = {
         { text = "Someone must have mixed them up by now.", next = "drinks_mixed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     drinks_mixed = {
       lines = {
         { id = "dm_default", text = "Only once, and he turned a lovely shade of blue for an afternoon, and now he only orders the blue drinks, so I think he enjoyed it. That's why the shelves are labeled in very large letters now." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     herbs = {
       lines = {
         { id = "he_default", text = "Peacebloom and silverleaf grow all over Dun Morogh, if you look under the snow by the roads. Earthroot likes rocky ground, so try near the hills, and if you go to Loch Modan, you'll find more around the lake." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     useful = {

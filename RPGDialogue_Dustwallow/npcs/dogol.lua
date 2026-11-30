@@ -80,7 +80,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair enough.", next = "BACK", reply = "Do'gol is glad somebody understands about the legs." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_iron3 = {
@@ -88,14 +88,14 @@ P:NPC {
         { id = "w7_iron3_l1", text = "Fitting, yes. A Theramore sword becomes a Horde shield, and the shield stops the next Theramore sword. Do'gol thinks this is very funny, and Krog says Do'gol should not say it near the humans." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     shield = {
       lines = { { id = "s_default", text = "It is a good shield, heavy and strong, the kind Do'gol would make if Do'gol had better iron. Somebody important carried it, and somebody important dropped it in the burned inn, and that is all a shield can say by itself." } },
       choices = {
         { text = "Who do you think carried it?", next = "shield_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     shield_who = {
@@ -111,14 +111,14 @@ P:NPC {
       choices = {
         { text = "Then the truth should be found, whoever it hurts.", next = "BACK", reply = "Do'gol thinks so too, but Do'gol is not good at finding things that are not food. Maybe small friend can find it, and Do'gol will carry anything heavy.", fx = { align = { order = 1 } } },
         { text = "Let the humans think what they like. It's no matter.", next = "BACK", reply = "Is matter to Krog, because humans look at Krog like Krog burned their beds. Do'gol does not like when humans look at Krog that way.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     craft = {
       lines = { { id = "c_default", text = "Everybody makes axes, because axes are easy to love. A shield keeps you alive long enough to use the axe, and nobody thanks it, so Do'gol thanks it every day." } },
       choices = {
         { text = "Who wears your shields?", next = "craft_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     craft_who = {
@@ -147,14 +147,14 @@ P:NPC {
       lines = { { id = "sm_default", text = "No secret, only more hitting. Heat it more than you think, hit it more than you think, and never let anybody else quench it for you, because they will do it wrong." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     warrior = {
       lines = { { id = "wa_default", text = "Heavy enough to stop an ogre's club and light enough to lift all day, which is a hard thing, so most smiths pick one and lie about the other. Do'gol does not lie about shields." } },
       choices = {
         { text = "I'd rather carry weight than die light.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

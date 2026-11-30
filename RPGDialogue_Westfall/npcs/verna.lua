@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "I'll be gentle with her, Verna. She deserves kindness.", next = "BACK", reply = "Bless you, dear, she does, and she'll know it from your hands. She's been more patient with us than we've any right to.", fx = { align = { light = 1 } } },
         { text = "She's old. Spirits won't fix tiredness.", next = "BACK", reply = "No, I suppose not, and I know she's old, dear. But a kind word costs nothing, and she's given us everything she had.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "I'll help you take your farm back.", next = "BACK", reply = "Oh, dear, don't say that unless you mean it, because Theodore will start packing tonight. But thank you, truly, thank you.", fx = { align = { honor = 1 } } },
         { text = "The farm's gone, Verna. Make a home here.", next = "BACK", reply = "I know, dear, I know it, I just haven't said it aloud. Here or there, as long as we're together, I'll make it a home.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -231,7 +231,7 @@ P:NPC {
       lines = { { id = "th_default", text = "He's ashamed, and he's frightened, and he's sure the one makes the other worse. Be gentle with him, dear; he was brave once, and he'll remember how." } },
       choices = {
         { text = "Brave once? When?", next = "theodore_brave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     theodore_brave = {
@@ -239,14 +239,14 @@ P:NPC {
       lines = { { id = "tb_default", text = "The night they came, he had me out the back door before he'd his own boots on. He's forgotten that part, but I haven't." } },
       choices = {
         { text = "You should tell him.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     blanchy_look = {
       lines = { { id = "bl_default", text = "Would you? She's not lame, I think, just worn to the bone, so mind her back legs." } },
       choices = {
         { text = "She's old and tired, nothing worse. Oats will help.", next = "BACK", fx = { affinity = 2, learn = { "old_blanchy" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     pray = {

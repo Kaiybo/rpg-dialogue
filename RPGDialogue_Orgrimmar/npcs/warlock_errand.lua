@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "Isn't that how pride begins?", next = "caution" },
         { text = "So I'm not really your star pupil.", next = "star2", when = { class = "WARLOCK" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     star2 = {
@@ -99,7 +99,7 @@ P:NPC {
       lines = { { id = "he_default", text = "They do, and they're half right, which is what makes it sting. I learned this craft from the Shadow Council's leavings and hid it in the camps, and I won't pretend the knowledge came from anywhere clean." } },
       choices = {
         { text = "So how are we different from them?", next = "heirs2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     heirs2 = {
@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "dr_default", text = "Mor'zul Bloodbringer in the Burning Steppes knows a ritual that tears a dreadsteed out of the Nether, and it needs a circle deep in Dire Maul and a band of friends willing to hold the walls while you work. I've never done it, and I'll confess I envy you." } },
       choices = {
         { text = "You've never tried? Why not?", next = "dread2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dread2 = {
@@ -197,14 +197,14 @@ P:NPC {
         { id = "w2bw2_lock", when = { class = "WARLOCK" }, text = "Because a gift that is noticed becomes a bargain, warlock, and you of all people should understand the difference. I would rather owe him nothing and let him feel he owes me nothing either." },
         { id = "w2bw2_default", text = "Because a gift that is noticed becomes a bargain, and I have made enough bargains for one lifetime. Let the boy think he does it unseen; that is a kind of power too, and it costs him nothing." },
       },
-      choices = { { text = "A strange sort of kindness.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "A strange sort of kindness.", next = "BACK" }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     cz_ganrul = {
       lines = { { id = "cz_ganrul_l", text = "He does, when they need something he can't be bothered to explain. Gan'rul teaches the binding of demons, and I teach the cost of it, and the young ones generally like his lessons better." } },
       choices = {
         { text = "Do you and Gan'rul agree on much?", next = "cz_ganrul2" },
         { text = "His lessons sound more useful.", next = "cz_ganrul2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     cz_ganrul2 = {
@@ -212,7 +212,7 @@ P:NPC {
       choices = {
         { text = "Power is only a tool. The wielder decides its use.", next = "BACK", reply = "So Gan'rul says, and so every warlock says in his first year. Come back in your tenth and tell me again.", fx = { align = { light = -1 } } },
         { text = "Every debt to the Nether comes due eventually.", next = "BACK", reply = "Ah. You listened, which is rarer than talent. Pay it in small coin while you can, warlock.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     cz_hear = {
@@ -220,7 +220,7 @@ P:NPC {
       choices = {
         { text = "What do they say about Ragefire?", next = "cz_hear2" },
         { text = "You should tell the Warchief's guards.", next = "cz_hear2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     cz_hear2 = {
@@ -258,7 +258,7 @@ P:NPC {
       lines = { { id = "bl_default", text = "I looked at something I was told not to look at, a long time ago in Draenor, and it looked back at me. I'll say no more than that, because some things should die with the one who saw them." } },
       choices = {
         { text = "Was it worth it?", next = "blind2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     blind2 = {
@@ -271,19 +271,19 @@ P:NPC {
       choices = {
         { text = "Then I'll pay it myself, and no one else.", next = "BACK", reply = "Then you're wiser than most who come to me, and braver. Pay it yourself, and pay it gladly.", fx = { align = { honor = 1 } } },
         { text = "Let others pay. That's what the wise do.", next = "BACK", reply = "That's what the wise do, and it's what the fools do too. The difference is whether the bill ever comes back to you.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     zankaja = {
       lines = { { id = "zk_default", text = "In the bluffs of Orgrimmar, west of the wind rider tower, lives Zankaja, and she waits for the return of her mate. He went to the Crossroads and hasn't come home, and her heart is full of exactly the sort of devotion a succubus craves." } },
       choices = {
         { text = "So her grief is the bait.", next = "bait" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     bait = {
       lines = { { id = "ba_default", text = "I'd use whatever works, and so will you, or you'll go back to Gan'rul with empty hands. Go and speak with her, help her if you can, and see how tightly she holds on to him." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     succubus = {
       lines = { { id = "su_default", text = "Because a succubus feeds on wanting, and nothing in this world is wanted so badly as the beloved who isn't there. Bring her a token of love that's real, and she will come to it like a moth to a lamp." } },
@@ -291,7 +291,7 @@ P:NPC {
     },
     dark = {
       lines = { { id = "dk_default", text = "Light and dark are all the same to me now, {class}, and the Cleft is quieter than the Valley of Strength. The young ones come to me for answers, and I'm too old to go looking for them anywhere else." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
 
@@ -340,14 +340,14 @@ P:NPC {
     },
     w2others2 = {
       lines = { { id = "w2ot2_default", text = "A little. When a rider comes in, we watch each other's faces as well as the sky, and if the news is bad for one of us, the other is already there. The bluffs are less lonely with two." } },
-      choices = { { text = "I'm glad you have her.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'm glad you have her.", next = "BACK" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     zk_riders = {
       lines = { { id = "zk_riders_l", text = "They do, and I've learned to tell from how they fly whether the news is good. A wind rider that comes in low and slow is carrying the wounded, and one that comes in high and fast is carrying orders." } },
       choices = {
         { text = "Who looks after the wind riders here?", next = "zk_riders2" },
         { text = "That's a sharp eye you've developed.", next = "zk_riders2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     zk_riders2 = {
@@ -362,14 +362,14 @@ P:NPC {
       choices = {
         { text = "So you watch and work at once.", next = "zk_work2" },
         { text = "Do you like the work?", next = "zk_work2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     zk_work2 = {
       lines = { { id = "zk_work2_l", text = "I like it well enough, because every saddle I stitch carries someone home. Dogran used to tease me that I'd stitch his name into one of them, and I never told him I already had." } },
       choices = {
         { text = "That's a fine thing to have done.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -400,7 +400,7 @@ P:NPC {
       lines = { { id = "do_default", text = "He's loud and he laughs too much, and he was so proud of that promotion that he wore his new pauldron to supper. I was sad when he left, of course, but I didn't let him see it, because I didn't want to spoil it for him." } },
       choices = {
         { text = "What did he give you before he left?", next = "pendant" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     pendant = {
@@ -413,12 +413,12 @@ P:NPC {
       choices = {
         { text = "Grunts serve where they're sent. He'd want you proud.", next = "BACK", reply = "He would, wouldn't he, and I'm trying to be. Thank you for saying it.", fx = { align = { order = 1 } } },
         { text = "No promotion is worth leaving you alone up here.", next = "BACK", reply = "That's what I keep thinking, and I hate myself for it. He'd be ashamed to hear me say so.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     bluffs = {
       lines = { { id = "bl_default", text = "From here I can see every wind rider that comes in from the south, and every runner on the road. The other grunts' mates wait in the Valley of Strength, but they gossip, and the wind tells me more." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     truth = {
       big = true,

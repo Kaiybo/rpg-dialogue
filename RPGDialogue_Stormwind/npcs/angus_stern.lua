@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "And can you?", next = "recluse_please" },
         { text = "Who else eats here, besides wizards?", next = "recluse_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     recluse_please = {
@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "Has a wizard ever complained about a dish?", next = "recluse_complaint" },
-        { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },
     recluse_complaint = {
@@ -116,14 +116,14 @@ P:NPC {
         { text = "The soldiers deserve the best table more than the nobles.", next = "recluse_soldiers", fx = { align = { order = -1 } } },
         { text = "The nobles keep the city running. They've earned a good meal.", next = "recluse_soldiers", fx = { align = { order = 1 } } },
         { text = "Which of them do you prefer to cook for?", next = "recluse_soldiers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     recluse_soldiers = {
       lines = { { id = "rs_default", text = "I've no opinion on who deserves it, only on who appreciates it, and those aren't always the same people. A soldier eats as though he mightn't eat again, and there's no higher compliment a chef can be paid." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -136,7 +136,7 @@ P:NPC {
       choices = {
         { text = "What sort of recipes is he after?", next = "morgan_menu" },
         { text = "Morgan's the only nephew, then?", next = "henry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     morgan_menu = {
@@ -147,7 +147,7 @@ P:NPC {
         { text = "Charging nobles a fortune for peasant stew? That's brilliant.", next = "morgan_stew", fx = { align = { honor = -1 } } },
         { text = "That seems a bit dishonest, Chef.", next = "morgan_stew", fx = { align = { honor = 1 } } },
         { text = "Will they really pay that much for stew?", next = "morgan_stew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     morgan_stew = {
@@ -164,7 +164,7 @@ P:NPC {
       choices = {
         { text = "The quilboar mounds? He's in real danger there.", next = "henry_danger" },
         { text = "Goldthorn tea? I've heard of it, I think.", next = "henry_tea" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     henry_danger = {
@@ -175,7 +175,7 @@ P:NPC {
         { text = "Young folk should chase what they love. You were right.", next = "henry_blame", fx = { align = { order = -1 } } },
         { text = "A cook belongs at his stove. You shouldn't have encouraged him.", next = "henry_blame", fx = { align = { order = 1 } } },
         { text = "Does his mother really blame you?", next = "henry_blame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     henry_blame = {
@@ -183,14 +183,14 @@ P:NPC {
       },
       choices = {
         { text = "If I see him, I'll tell him.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     henry_tea = {
       lines = { { id = "ht_default", text = "Then you've heard more than I have, because he won't write down how it's made. He says it would steady a man's nerves through anything, and if he ever comes home with a pot of it, I mean to drink the lot before the next banquet." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -201,7 +201,7 @@ P:NPC {
       choices = {
         { text = "All that for the nobles, though?", next = "lengths_nobles" },
         { text = "What's the farthest you've sent for an ingredient?", next = "lengths_far" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     lengths_nobles = {
@@ -211,7 +211,7 @@ P:NPC {
       choices = {
         { text = "It does. Good food should feed everyone.", next = "BACK", reply = "And what would you have me do, ladle my truffle velouté out of a cart in Old Town? I'd be bankrupt by Tuesday and the stew would still be better.", fx = { align = { light = 1 } } },
         { text = "Not at all. Excellence goes where the coin is.", next = "BACK", reply = "Ha! At last, someone who understands that a soufflé cannot be made for everyone or it isn't a soufflé, it's porridge.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     lengths_far = {
@@ -222,7 +222,7 @@ P:NPC {
       choices = {
         { text = "Why not serve something that keeps?", next = "lengths_keeps" },
         { text = "Who's the banquet for this time?", next = "lengths_birthday" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     lengths_keeps = {
@@ -230,7 +230,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a hard way to live, Chef.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     lengths_birthday = {
@@ -238,7 +238,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'd better not get the lime wrong.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -249,7 +249,7 @@ P:NPC {
       choices = {
         { text = "Then let someone else carry part of it.", next = "sleep_help" },
         { text = "What happens if a banquet goes wrong?", next = "sleep_wrong" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sleep_help = {
@@ -259,14 +259,14 @@ P:NPC {
       choices = {
         { text = "A master who trusts no one trains no one.", next = "BACK", reply = "Morgan tells me the same thing, and look at him, gathering recipes in Theramore instead of standing at my side. Perhaps I've proved your point, curse you.", fx = { align = { order = -1 } } },
         { text = "Quite right. A kitchen needs one firm hand.", next = "BACK", reply = "Thank you! Write that on a card and pin it above the scullery door, because my staff seem to believe a kitchen runs itself.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sleep_wrong = {
       lines = { { id = "sw_default", text = "Then the noble tells his friends, and his friends tell theirs, and by the end of the week the House of Nobles is dining at the Keep instead. I've seen better chefs than me ruined by one cold pie, and I don't intend to be the next." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -277,7 +277,7 @@ P:NPC {
       choices = {
         { text = "You'd never tell them? Why not?", next = "kitchen_praise" },
         { text = "Has anything ever caught fire back there?", next = "kitchen_fire" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     kitchen_praise = {
@@ -285,14 +285,14 @@ P:NPC {
       },
       choices = {
         { text = "That's a bit stingy, Chef.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     kitchen_fire = {
       lines = { { id = "kf_default", text = "Not the kitchen, but the dining room, twice, both times a guest showing off a spell to the lady across the table. This is the Mage Quarter, my dear; I keep a bucket of sand beside every third chair and nobody thinks it's strange." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -304,7 +304,7 @@ P:NPC {
       choices = {
         { text = "The bandits have hurt your supplies?", next = "larder_westfall" },
         { text = "The goblins overcharge you for spice?", next = "larder_goblins" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     larder_westfall = {
@@ -315,14 +315,14 @@ P:NPC {
       choices = {
         { text = "The crown should send soldiers and clear Westfall.", next = "BACK", reply = "They ought to have done it a year ago, before my onions became a luxury. Tell that to the Keep, would you? They don't listen to cooks.", fx = { align = { order = 1 } } },
         { text = "The crown cheated those farmers first. No wonder they turned.", next = "BACK", reply = "Hush, not so loud in my dining room, the nobles eat here! Though I'll grant you, a man doesn't burn a farm he was paid fairly for.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     larder_goblins = {
       lines = { { id = "lg_default", text = "Robbed blind, smiling all the while, and they send a little card with every crate that says thank you for your custom. I keep the cards; I mean to frame them one day as a warning to young chefs." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -341,7 +341,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe the memory's better than the pie ever was.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -361,7 +361,7 @@ P:NPC {
       choices = {
         { text = "Westfall will come back. Farmers don't give up their land.", next = "BACK", reply = "From your mouth to the Light's ear, because I've a menu built on Westfall corn and I'm not rewriting it for anyone's barley.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's finished. The People's Militia can't save it alone.", next = "BACK", reply = "Then I'll be buying my onions from Lakeshire at bandit prices for the rest of my days. You've ruined my evening, but thank you for the truth.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdwarf = {
@@ -378,7 +378,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring you something worth cooking, Chef.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {

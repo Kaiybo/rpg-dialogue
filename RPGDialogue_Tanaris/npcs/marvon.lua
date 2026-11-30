@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "What do the carvings show?", next = "w9_pillar2" },
         { text = "You need more company, Marvon.", next = "w9_pillar2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -77,14 +77,14 @@ P:NPC {
       lines = { { id = "w9_pillar2_d", text = "A hydra with more heads than I can count, rising out of a pool while trolls bow down to it, and a gong at the bottom like the one they say hangs in Zul'Farrak. If I'm right, they rang it to call the beast, and if I'm wrong, I've spent a month talking to a decorative rock." } },
       choices = {
         { text = "I'd keep away from that gong.", next = "BACK", reply = "Oh, I mean to, buddy! I study gongs, I don't ring 'em." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     crash = {
       lines = { { id = "c_default", text = "A small crash, a gentle one, as crashes go, and only one small explosion! The engines quit over the dunes, and the ground came up faster than my calculations, and here I am." } },
       choices = {
         { text = "That zeppelin looks past saving.", next = "crash_salvage" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     crash_salvage = {
@@ -95,7 +95,7 @@ P:NPC {
       lines = { { id = "gz_default", text = "Nobody knows, which is exactly why I want it, pal! The trolls made their hydra idols from it, and it doesn't behave like any stone or metal I've ever cut, and it's everywhere out here if you've got the eyes for it, and nobody's cornered the market yet." } },
       choices = {
         { text = "Do you mean to study it, or sell it?", next = "gahz_sell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     gahz_sell = {
@@ -127,12 +127,12 @@ P:NPC {
       choices = {
         { text = "Leave some doors shut, Marvon.", next = "BACK", reply = "You sound like my mother, and she was right about most things, so maybe I'll keep that stone wrapped up in a sock for a while longer.", fx = { align = { light = 1 } } },
         { text = "Fortune favors whoever opens the door first.", next = "BACK", reply = "That's what worries me, friend, because whoever opens it first might also be the first one eaten, and I've got a lot of plans for this face.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ratchet = {
       lines = { { id = "r_default", text = "My assistant, Liv Rizzlefix, who's probably reorganising all my shelves while I'm gone. My friend Larion was meant to come visit, but last I heard he'd gone and got himself lost in Un'Goro." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     engineer = {
       lines = { { id = "e_default", text = "Certainly! A resonator in the crown, a sensing coil round the brim, and a little bell that rings when you're close. The bell is the only part that works every time, but it's a very good bell, and the bell alone cost me six gold." } },

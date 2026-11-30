@@ -38,7 +38,7 @@ P:NPC {
         { text = "Do you regret it?", next = "w8_spy2" },
         { text = "A clerk with a good memory. Dangerous.", next = "w8_spy2" },
         { text = "I'm a rogue. We've all started in a ditch.", next = "w8_spy2", when = { class = "ROGUE" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w8_spy2 = {
@@ -48,7 +48,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope you get your dull life back.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "What were you watching the tower for?", next = "secret" },
         { text = "A spy's life is cheap. You knew the risk.", next = "who_risk" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     who_risk = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Every life is worth saving, even a spy's.", next = "BACK", reply = "Even a spy's? Light bless you, friend, though I'm not sure the orcs agree. You're kinder than I deserve.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Then you'd better make your secret worth something.", next = "BACK", reply = "I mean to, friend, believe me. It's the only coin I've got left, and I'll spend it carefully.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me now and I'll speak for you.", next = "secret_push" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     secret_push = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "Smart. Keep your bargain until it pays.", next = "BACK", reply = "It will, if I hold it long enough. You understand the trade better than you let on.", fx = { align = { honor = -1 } } },
         { text = "Hoarding the truth won't save you. Honesty might.", next = "BACK", reply = "Honesty? Friend, honesty got me caught in the first place. I'll keep my secret a while longer.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -140,7 +140,7 @@ P:NPC {
       lines = {
         { id = "gw_default", text = "What I saw, of course, and what Stormwind's planning, which I don't know and they don't believe. They're waiting for someone with rank to come and question me properly, and I'm waiting too, and we're all getting very bored." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     brew = {
@@ -170,7 +170,7 @@ P:NPC {
       choices = {
         { text = "Nobody deserves to die like that, not even a spy.", next = "BACK", reply = "Not even a spy, no, but the Forsaken won't see it that way. Thank you, friend, for that much.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "I've warned you. What you do now is your own affair.", next = "BACK", reply = "My own affair, aye, and a short one by the sound of it. Thank you for the warning, at least.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "I'll carry word to Darkshire.", next = "BACK", fx = { affinity = 2 } },
         { text = "Can't you escape?", next = "escape" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     escape = {
@@ -191,7 +191,7 @@ P:NPC {
       choices = {
         { text = "Then wait. Stormwind may yet bargain for you.", next = "BACK", reply = "Wait, then, and pray Stormwind remembers me. It's a thin hope, but it's all I've got.", fx = { align = { order = 1 } } },
         { text = "I'd risk the bridge. Waiting gets you hanged.", next = "BACK", reply = "You'd risk it, would you? Then you've never seen a crocolisk up close. I'll wait, thanks.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

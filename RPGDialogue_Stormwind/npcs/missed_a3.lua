@@ -56,16 +56,16 @@ P:NPC {
       lines = { { id = "e_default", text = "Elly says the same, and rather more sharply. You try listening to the same war story forty nights running and laughing in the right place every time, and then tell me it isn't work." } },
       choices = {
         { text = "Whose story is that?", next = "story" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     story = {
       lines = { { id = "s_default", text = "Old Aedis Brom's, usually, with Christoph Faral beside him correcting the details. The two of them walk in from the canals every day, and I'd honestly miss them if they stopped." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     who = {
       lines = { { id = "w_default", text = "Soldiers from the barracks, dockhands, and the odd quiet fellow from the building across the square that nobody asks about. We serve them all the same, and Dashel Stonefist sees to anyone who forgets his manners." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     long = {
       lines = { { id = "l_default", text = "Since Old Town was put back together after the war, and it was one of the first doors to open. Folk needed walls and they needed bread, but my family reckoned they needed a place to sit together just as badly." } },
@@ -77,7 +77,7 @@ P:NPC {
       },
       choices = {
         { text = "How many tankards are on the hooks now?", next = "x_hard2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     x_hard2 = {
@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "Who were they?", next = "x_hard3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_hard3 = {
@@ -206,7 +206,7 @@ P:NPC {
         { id = "ydonnastormwind2", when = { race = "Dwarf" }, text = "Tom says the dwarf smiths are the best in the city. Is that true? He wants to go to Ironforge one day." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ylive = {
@@ -214,7 +214,7 @@ P:NPC {
         { id = "ydonnastormwind3", text = "In Old Town, next to the barracks, where my dad used to be a guard before he got hurt in the war. He mends harnesses now, and he says I'm the fastest of all his children, and he's right." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yfriends = {
@@ -224,7 +224,7 @@ P:NPC {
       choices = {
         { text = "Give him a chance. Kindness makes friends.", next = "BACK", reply = "Fine. But only if he gives Betsy back first, and carries her properly.", fx = { align = { light = 1 } } },
         { text = "Don't trust him. He took what's yours.", next = "BACK", reply = "That's what I think! I'm not being friends with a thief.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -252,7 +252,7 @@ P:NPC {
     },
     why = {
       lines = { { id = "w_default", text = "Because he's horrible, and because I said boys can't play with her. He said he didn't want to anyway, and then he took her, so that shows what a fibber he is." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     catch = {
       lines = { { id = "c_default", text = "I'm going to get Betsy back, and then I'm going to tell his mum, and then I'm going to tell my mum. He'll be sorry for a whole week, at least." } },
@@ -263,11 +263,11 @@ P:NPC {
     },
     sorry = {
       lines = { { id = "s_default", text = "Then I'll only tell one mum. Well, maybe I won't tell any, if he carries Betsy all the way home and says sorry to her as well." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     betsy = {
       lines = { { id = "b_default", text = "She's got yellow wool hair and a blue dress my gran sewed, and one of her eyes is a button because the first one fell off. She doesn't like being run with, it makes her dizzy." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     x_fast = {
       lines = {
@@ -400,7 +400,7 @@ P:NPC {
       lines = { { id = "n_default", text = "Lakeshire is holding with a garrison half the size it needs, and Stonewatch Keep has already fallen to them. Beyond that lie the Burning Steppes and Blackrock Mountain itself, and nobody I've sent that far has brought back a comforting report.", fx = { learn = { "blackrock" } } } },
       choices = {
         { text = "Why not send more troops?", next = "troops" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     troops = {
@@ -409,7 +409,7 @@ P:NPC {
     },
     gate = {
       lines = { { id = "g_default2", text = "Because the riders come in through this gate, and I'll hear them before any courtier softens the words. A report that has passed through three antechambers is no longer a report, only an opinion." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     fought = {
       lines = { { id = "f_default", text = "Then tell me plainly what you saw, whether they were disciplined or a rabble. I ask every fighter who comes down from Redridge, and most of them tell me the orcs fight like an army with someone clever behind it." } },
@@ -424,7 +424,7 @@ P:NPC {
       },
       choices = {
         { text = "Can it be retaken?", next = "x_keep2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_keep2 = {
@@ -433,7 +433,7 @@ P:NPC {
       },
       choices = {
         { text = "Who leads the orcs there?", next = "x_keep3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_keep3 = {
@@ -556,7 +556,7 @@ P:NPC {
         { id = "ygilchaddis2", when = { class = "PRIEST" }, text = "Mum says priests can heal people without powders. Is that true? It would save her a lot of walking." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ybig = {
@@ -565,7 +565,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a big responsibility, Gil.", next = "yresp" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yresp = {
@@ -575,7 +575,7 @@ P:NPC {
       choices = {
         { text = "Magic needs care and discipline. Your mum is right.", next = "BACK", reply = "Oh. Then I'll be careful. Mostly.", fx = { align = { order = 1 } } },
         { text = "Magic should be a joy. Learn it your way.", next = "BACK", reply = "Yes! I'm going to tell Paige you said so.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -603,7 +603,7 @@ P:NPC {
     },
     where = {
       lines = { { id = "w_default", text = "To Ancient Curios, where Mum buys her powders and things from the lady with the jars. It smells funny in there, but there's a bunny, so I don't mind once we've got there." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     fizzles = {
       lines = { { id = "f_default", text = "He's the bunny at the shop, but he wasn't always a bunny. He was a great wizard, the greatest one, and then a spell went wrong with a big bang, and now he's got ears." } },
@@ -614,11 +614,11 @@ P:NPC {
     },
     fizzles2 = {
       lines = { { id = "f2_default", text = "Nobody told me, I worked it out, because he looks at the spell books like he's reading them. Paige says rabbits look at everything like that, but she doesn't know about wizards." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     paige = {
       lines = { { id = "p_default", text = "That's because she gets to look in the dress shops on the way, and I don't get anything. When I'm big I'm going to live right next door to wherever I'm going." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     x_rabbit = {
       lines = {
@@ -748,7 +748,7 @@ P:NPC {
       choices = {
         { text = "Alchemists already brew a water-breathing draught.", next = "known", when = { profession = "Alchemy" } },
         { text = "Why does Lisan want to be taller?", next = "taller" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     known = {
@@ -757,11 +757,11 @@ P:NPC {
     },
     taller = {
       lines = { { id = "t_default", text = "She says it's for reaching the high shelves in the library. I think it's because a certain apprentice in the upper tower is very tall, but you didn't hear that from me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     teachers = {
       lines = { { id = "te_default", text = "They know we sit here and talk, and they think that's all it is. We walk the canals and the Trade District when we need to think, and nobody has asked us yet what we're thinking about." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     advice = {
       lines = { { id = "a_default", text = "That's what Suzanne says, and she'll be unbearable now that someone who's actually cast in the field agrees with her. You're probably both right, though I did so want it to be grand." } },
@@ -773,7 +773,7 @@ P:NPC {
       },
       choices = {
         { text = "Who did think of it first?", next = "x_name2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_name2 = {
@@ -782,7 +782,7 @@ P:NPC {
       },
       choices = {
         { text = "That's generous of her.", next = "x_name3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     x_name3 = {

@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "What sort of leader is Longhorn?", next = "orders_longhorn" },
         { text = "Freewind seems well run for a place on a pillar.", next = "BACK", reply = "It has to be. One careless night up here and you lose a brave over the edge." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     orders_longhorn = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "How many fires now?", next = "view_fires" },
         { text = "The harpies don't bother the lift?", next = "view_harpies" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     view_fires = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "Hold the line. Let Longhorn decide.", next = "BACK", reply = "Then I will hold, and I will carry the message, and may the Earth Mother make Longhorn wise and quick.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Don't wait for orders. Strike them first.", next = "BACK", reply = "My heart wants it too, but a brave who strikes without orders can start a war, and Freewind has enough of those already.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     grimtotem = {
@@ -143,7 +143,7 @@ P:NPC {
       choices = {
         { text = "The tribes should stay united.", next = "BACK", reply = "That is what Cairne wants, and I want it too, though I fear the Grimtotem have never truly wanted it at all.", fx = { affinity = 1, align = { light = 1 }, learn = { "grimtotem" } } },
         { text = "Let them go, if they want to.", next = "BACK", reply = "Perhaps it would be better, but if they leave, they will not leave quietly, and the plains will bleed for it.", fx = { align = { light = -1 }, learn = { "grimtotem" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "grimtotem" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "grimtotem" } } },
       },
     },
   },

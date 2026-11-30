@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "He sounds like a good commander.", next = "BACK", reply = "He is. Hard, but good. Like a decent axe." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_belgrom3 = {
@@ -128,7 +128,7 @@ P:NPC {
         { id = "w7_belgrom3_l1", text = "Not blindly. I watch. But a Horde where every grunt argues every order is a Horde that loses, and I saw enough losing in the camps." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dd_ogres = {
@@ -146,14 +146,14 @@ P:NPC {
       lines = { { id = "be_default", text = "He's never told me, and I've never asked twice. Belgrom has his reasons and his temper, and only a fool goes poking at either one." } },
       choices = {
         { text = "You must have a guess.", next = "belgrom_guess" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     belgrom_guess = {
       lines = { { id = "bg_default", text = "My guess is the Grimtotem spit on the Warchief's name once too often, and Belgrom took it personally. He takes most things personally; it's how he got where he is." } },
       choices = {
         { text = "That's a dangerous trait in a leader.", next = "belgrom_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     belgrom_stance = {
@@ -162,7 +162,7 @@ P:NPC {
       choices = {
         { text = "A soldier follows orders. That's how the Horde holds together.", next = "BACK", reply = "That's right, and that's why the Horde still stands, while the Alliance argues about every order they're given.", fx = { align = { order = 1 } } },
         { text = "A soldier should know why he kills.", next = "BACK", reply = "I know why. The Grimtotem killed our people, and that's reason enough for any grunt who's buried a friend.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -170,14 +170,14 @@ P:NPC {
       lines = { { id = "gr_default", text = "A tauren tribe that never joined Cairne's people and never wanted the Horde. They think the land belongs to them alone, and they put spears in anyone who disagrees, orc or tauren." } },
       choices = {
         { text = "Where are they in Feralas?", next = "grimtotem_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     grimtotem_where = {
       lines = { { id = "gw_default", text = "Up in the north of the hills, in a compound of their own, caging beasts and chanting at the sky. You'll smell the smoke before you see them." } },
       choices = {
         { text = "I'll find them.", next = "BACK", fx = { trait = { brave = 1 }, learn = { "grimtotem" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -185,7 +185,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "Because a horn can't be faked, and a tauren doesn't give his up while he's breathing. One horn, one Grimtotem; that's arithmetic even a grunt can do." } },
       choices = {
         { text = "That's grim, Krueg.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -193,7 +193,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "They don't love it, and Hadoken Swiftstrider looks at my sacks like I've filled them with his cousins. But the Grimtotem have raided these braves too, and nobody here is sorry to see them fewer." } },
       choices = {
         { text = "Be gentle with the tauren here.", next = "BACK", fx = { affinity = -1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -272,14 +272,14 @@ P:NPC {
       lines = { { id = "wh_default", text = "Because the artifacts he carried are older than my people's memory of the Earth Mother, and an old tauren would like to understand the world a little better before he joins her. Also because I am stubborn, which my students call patience to my face." } },
       choices = {
         { text = "And what do they call it behind your back?", next = "why_back" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     why_back = {
       lines = { { id = "wb_default", text = "Something about an old kodo who won't stop walking. They are not wrong, though I prefer to think of it as a long pilgrimage." } },
       choices = {
         { text = "A good pilgrimage, then.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -287,14 +287,14 @@ P:NPC {
       lines = { { id = "el_default", text = "A great elven city, older than any city now standing, broken in the war that shattered the world. The ogres squat in its courtyards, and older things haunt its halls, and somewhere in there my elf went to ground." } },
       choices = {
         { text = "Who built it?", next = "eldre_built" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     eldre_built = {
       lines = { { id = "eb_default", text = "The Highborne, the elves of the old queen's court, who loved magic more than their own people. Those who survived their own folly went east, and Telmius's ancestors among them, I believe." } },
       choices = {
         { text = "Fascinating.", next = "BACK", fx = { trait = { curious = 1 }, learn = { "highborne" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -302,7 +302,7 @@ P:NPC {
       lines = { { id = "co_default", text = "For a time I travelled with a night elf scholar called Runethorn, who was hunting the same elf for her own reasons. We parted at the sea, politely, each sure the other would get there second." } },
       choices = {
         { text = "Who got there first?", next = "companion_race" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     companion_race = {
@@ -311,7 +311,7 @@ P:NPC {
       choices = {
         { text = "Knowledge belongs to everyone. Share it.", next = "BACK", reply = "That is my own heart speaking, and I am glad to hear it from you, though I must still answer to the Horde.", fx = { align = { order = -1 } } },
         { text = "Keep it for the Horde. That's your duty.", next = "BACK", reply = "You are right, and I will keep it, though the scholar in me will grieve every page I do not share.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -319,7 +319,7 @@ P:NPC {
       lines = { { id = "le_default", text = "How the elves bent magic to their will, and what it cost them. A people who understand that cost may avoid paying it twice, and the Horde has paid it once already." } },
       choices = {
         { text = "A wise reason.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     scrolls = {
@@ -328,7 +328,7 @@ P:NPC {
       },
       choices = {
         { text = "What did the goblin know of elves?", next = "scrolls_goblin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     scrolls_goblin = {
@@ -337,7 +337,7 @@ P:NPC {
       },
       choices = {
         { text = "So you were close behind him even then.", next = "scrolls_close" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     scrolls_close = {
@@ -345,7 +345,7 @@ P:NPC {
         { id = "b_scrolls_close_default", text = "Close in miles, and years behind in time, which is the sorrow of all scholarship. The ashes of his fire were cold long before I was born, and still I knelt and felt them." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     artifacts = {
@@ -354,7 +354,7 @@ P:NPC {
       },
       choices = {
         { text = "Things like that are dangerous in the wrong hands.", next = "artifacts_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     artifacts_danger = {
@@ -363,7 +363,7 @@ P:NPC {
       },
       choices = {
         { text = "Then read them carefully, Sage.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     camp = {
@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "A camp needs its thinkers too.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -449,7 +449,7 @@ P:NPC {
       },
       choices = {
         { text = "She sounds lovely.", next = "BACK", reply = "She is, though she smells of fish most days." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w7_names3 = {
@@ -457,14 +457,14 @@ P:NPC {
         { id = "w7_names3_l1", text = "Everything that carries you deserves a name. You'd want one too, if you spent your life flying strangers over the Gordunni." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     danger = {
       lines = { { id = "da_default", text = "The Sentinels' hippogryphs sometimes come too close over the coast, and the riders want to fight them. I don't let them, but it takes a firm hand on the reins." } },
       choices = {
         { text = "Why not let them fight?", next = "danger_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     danger_stance = {
@@ -473,7 +473,7 @@ P:NPC {
       choices = {
         { text = "You're right. Keep the peace in the sky.", next = "BACK", reply = "Thank you, friend. I have flown these clouds for twenty summers, and the riders who go looking for fights are the ones I end up singing for.", fx = { align = { light = 1 } } },
         { text = "The braves are right. Teach the elves a lesson.", next = "BACK", reply = "Perhaps they are, but it is my wind riders who would bleed for the lesson, and I will not give it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     rain = {
@@ -481,14 +481,14 @@ P:NPC {
       choices = {
         { text = "That sounds like fun.", next = "BACK", fx = { affinity = 1 } },
         { text = "Wind riders eat fish?", next = "rain_fish" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rain_fish = {
       lines = { { id = "rf_default", text = "They eat anything that doesn't fly faster than they do, and in Wildwind Lake that's most things. I've pulled one out of the water by its tail with a whole fish in its mouth, very proud of itself and soaked to the bone." } },
       choices = {
         { text = "How do you dry off a wet wind rider?", next = "rain_care" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rain_care = {
@@ -500,31 +500,31 @@ P:NPC {
     },
     routes = {
       lines = { { id = "ro_default", text = "North to Thunder Bluff, east over the canyons to Freewind, and onward from there to most of the Horde's perches. The flight over the Thousand Needles is the prettiest in Kalimdor, and I'll argue with anyone who says otherwise." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     how = {
       lines = { { id = "ho_default", text = "I climbed the tower in Thunder Bluff as a calf and wouldn't come down until Tal let me feed one. He let me feed one every day for six years, and then he handed me the reins and told me to go somewhere wetter." } },
       choices = {
         { text = "Tal taught you, then?", next = "how_tal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     how_tal = {
       lines = { { id = "ht_default", text = "Tal taught half the wind rider masters in Kalimdor, though he'd tell you the riders taught us and he only watched. When I came to Feralas he sent the first three riders himself, and they're still the best in the roost." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     mulgore = {
       lines = { { id = "mu_default", text = "Only the open sky, because here the trees grow so tall it's like flying inside a lodge. But Mulgore never smelled like this after the rain, and I wouldn't trade it back." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     fk = {
       lines = { { id = "fk_default", text = "It's the smell, friend, no offence meant, and they'll have forgotten it by the time you land. Hold on tighter than you think you need to, because a nervous rider likes to roll once or twice to see whether you fall off." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     hunter = {
       lines = { { id = "hu_default", text = "Hunters ask me that every week, and the answer is still no! A wind rider carries the whole Horde, not one hunter, and it would pine if it could only fly for one of you." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

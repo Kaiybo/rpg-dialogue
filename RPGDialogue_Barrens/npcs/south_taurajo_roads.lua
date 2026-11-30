@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "ra_default", text = "He led a few of us to one of their camps, and we walked into more Bristleback than we'd been told there'd be. He was hurt bad, and the rest of us fought our way out, and we tried to go back for him, but his wounds were festering and we didn't dare move him." } },
       choices = {
         { text = "You left him there.", next = "guilt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     guilt = {
@@ -78,7 +78,7 @@ P:NPC {
         { text = "How many steps is it?", next = "guilt2" },
         { text = "You did what had to be done. Let it rest.", next = "BACK", reply = "Easy for you to say, and maybe I'll learn to say it myself one day. Until then I'll keep counting those steps, because somebody ought to remember the one I left.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "A grunt doesn't leave his own behind. Ever.", next = "BACK", reply = "Don't you think I know that, grunt? I've told myself the same every night since, and it cuts just as deep coming from you.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     quilboar = {
@@ -87,11 +87,11 @@ P:NPC {
     },
     draught = {
       lines = { { id = "dr_default", text = "A healing draught from the trolls at the Malaka'jin, at the foot of the Stonetalon Mountains, strong enough to get a broken grunt on his feet. The first runner we sent for it never came back, and the trolls say goblins did him in on the road." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "venture_company" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "venture_company" } } } },
     },
     camp = {
       lines = { { id = "ca_default", text = "Tauren built it and tauren run it, and they let a handful of us orcs keep the watch, which suits me, because they cook better than any orc I've known. It's the last real camp before the road runs south to the Needles, so everyone passes through sooner or later." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     guilt2 = {
       lines = { { id = "gu2_default", text = "Three hundred and forty, from the last ridge to the hut where he fell. I walked it twice, coming out, with a grunt on each shoulder. I could walk it now with my eyes shut, and most nights I do, lying on my back." } },
@@ -106,23 +106,23 @@ P:NPC {
       choices = {
         { text = "You held your post. That was the harder duty.", next = "BACK", reply = "That's what Kirge Sternhorn tells me, and he's a brave who's buried friends. I hear it. I don't yet believe it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd have gone for him and damned the post.", next = "BACK", reply = "So would I, a year ago. Then I learned what it is to be the one they left the wall to.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sleep = {
       lines = { { id = "sl_default", text = "A few hours, between watches. Byula at the inn leaves a bowl out for me, and I eat it cold because I forget it's there. I'll sleep when someone tells me which way it went for him, one way or the other." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     spare = {
       lines = { { id = "sp_default", text = "Count us. Six orcs and the camp's own braves, and the braves have the hunters and the kodo herds to guard as well as the gate. Jorn Skyseer is the one the camp listens to, and he'd send every one of them if I asked. That's why I don't ask." } },
       choices = {
         { text = "So it falls to whoever passes through.", next = "spare2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     spare2 = {
       lines = { { id = "sp2_default", text = "It does, and I'm ashamed to say it. The Horde's spread thin across this whole land, and half its work gets done by travellers with a blade and an hour to give. If you're one of those, I'll not forget it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     healer = {
       lines = { { id = "he_default", text = "His left leg was opened to the bone by a boar-spear, and the right arm was crushed under a thornweaver's club. Both had turned by the time we were driven off. If the draught gets him standing, you may be able to do the rest, and I'd be in your debt for trying." } },
@@ -212,7 +212,7 @@ P:NPC {
       lines = { { id = "za_default", text = "I know she is, up on the bluff in Orgrimmar watching the wind riders come in. She's young and beautiful and she deserves better than what's left of me, and I've been lying here working out how to tell her that." } },
       choices = {
         { text = "She gave you a pendant, didn't she?", next = "pendant" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     pendant = {
@@ -221,11 +221,11 @@ P:NPC {
     },
     raid = {
       lines = { { id = "ra_default", text = "I led the raid, and I counted wrong, and that's all of it. Logmar wanted to wait for more grunts and I told him we didn't need them, so this leg is my own doing." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     logmar = {
       lines = { { id = "lo_default", text = "He would, the fool, and it was my call, not his. Tell him from me that he got the others out, and that's more than I managed, and he can stop counting steps." } },
-      choices = { { text = "I'll tell him.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'll tell him.", next = "BACK", fx = { affinity = 1 } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     choice = {
       big = true,
@@ -234,7 +234,7 @@ P:NPC {
         { text = "What last fight do you have in mind?", next = "choice2" },
         { text = "Live, Dogran. Let her decide what she can bear.", next = "BACK", reply = "She'd decide to keep me, that's the trouble, and she'd wear herself down to bone doing it. Still, you speak like someone who's lost people, and I'll think on what you've said.", fx = { align = { honor = -1 } } },
         { text = "A warrior's death is your right. I'll honour it.", next = "BACK", reply = "Thank you, {class}, because that's more than most would give a broken grunt. Carry that pendant to her, and let her remember me as I was before this camp.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     choice2 = {
@@ -250,19 +250,19 @@ P:NPC {
       choices = {
         { text = "That choice is hers to make. Go home and let her.", next = "BACK", reply = "You'd have me limp through the gates on one leg and see her face fall? ...Maybe. Spirits help me, maybe. Leave me to think on it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A warrior's death is yours by right. Take it.", next = "BACK", reply = "Lok'tar ogar. That's all I wanted someone to say. Take the pendant to her, and say only that I fell well.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     alive = {
       lines = { { id = "al_default", text = "Not from kindness. Their thornweaver comes and mutters over me and takes a little blood each time, for what I don't know. I think I'm meant for something at Razorfen, when I'm weak enough to be carried and strong enough to last the road." } },
       choices = {
         { text = "What happens at Razorfen?", next = "alive2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     alive2 = {
       lines = { { id = "al2_default", text = "I don't have their tongue, but I know one word they keep saying, and it's the crone's name, Charlga. Every time they say it they look south and then at me. I've decided I won't be making that journey, whatever else happens." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "razorfen" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "razorfen" } } } },
     },
     watch = {
       lines = { { id = "wa_default", text = "I have, and I've made what use of it I can. Two guards on this hut, changed at dusk and again at moonrise. The geomancers sleep in the far hut and wake slow. If Logmar ever gets his reinforcements, tell him to come at moonrise, from the east, with the wind." } },
@@ -272,7 +272,7 @@ P:NPC {
       lines = { { id = "he_default", text = "Do what you like with it. I'll not scream, I've done all of that I'm going to. But be honest with me after. If it won't bear weight again, I want to hear it from someone who knows, and not from my own fear." } },
       choices = {
         { text = "It will bear you, in time, with a staff.", next = "BACK", reply = "A staff. Hah. My father used one at the end, and nobody thought the less of him. I'd forgotten that.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     warlock = {
@@ -354,7 +354,7 @@ P:NPC {
       lines = { { id = "w5_before_l", text = "Green in the hollows, gold on the slopes, with springs where the hills folded together. My grandmother's grandmother is buried on the ridge above Bael Modan. I cannot visit her now without walking past a dwarf with a rifle." } },
       choices = {
         { text = "Could there ever be peace with them?", next = "w5_before2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w5_before2 = {
@@ -362,14 +362,14 @@ P:NPC {
       choices = {
         { text = "If they stop blasting, offer them peace. Grief needn't become war.", next = "BACK", reply = "You are kinder than I have the strength to be today. But I will keep the offer open.", fx = { align = { light = 1 } } },
         { text = "Drive them out of the hills. They had their chance.", next = "BACK", reply = "I have thought it many nights. And each morning I remember how many of my people that would cost.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     tribe = {
       lines = { { id = "tr_default", text = "We were few, and we buried our dead in the hills where the dwarves dig now, and we hunted the plains between here and the Needles. The centaur scattered us long ago, and the last of us joined Cairne at Bloodhoof, but I came back, because someone should." } },
       choices = {
         { text = "Why come back alone?", next = "alone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     alone = {
@@ -382,12 +382,12 @@ P:NPC {
       choices = {
         { text = "Then they've earned what comes. Drive them out.", next = "BACK", reply = "They have, and the spirits of my ancestors will not rest until the hills are quiet again. Walk with me in this, and the dwarves will learn what the Earth Mother's anger looks like.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Try once more, with the Horde behind you.", next = "BACK", reply = "The Horde stands behind me already, and the dwarves still laughed. I respect a peaceful heart, young one, but some ground has been walked over too many times to forgive.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dig = {
       lines = { { id = "di_default", text = "Silver, they say, and old things buried by older peoples, and the Explorers' League pays well for both. They don't care what else they dig up along the way." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "explorers_league" } } } },
     },
     blast = {
       big = true,
@@ -395,7 +395,7 @@ P:NPC {
       choices = {
         { text = "Answer fire with fire. They started this.", next = "BACK", reply = "They did, with dynamite on sacred ground, and the earth has not forgotten. Bring fire to their machine, and let the smoke carry my tribe's memory to the sky.", fx = { align = { honor = -1 } } },
         { text = "Burn the machine, but spare the diggers if we can.", next = "BACK", reply = "You have a gentle spirit, and the Earth Mother loves those who spare where they can. Burn the machine, then, and let the diggers run home and tell their masters what they saw.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     khaz = {
@@ -403,7 +403,7 @@ P:NPC {
       choices = {
         { text = "What does he write about the bones?", next = "khaz2" },
         { text = "Dwarves record everything. It's their way.", next = "khaz2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     khaz2 = {
@@ -422,7 +422,7 @@ P:NPC {
       choices = {
         { text = "Then you're doing what the High Chieftain can't.", next = "bluff2" },
         { text = "One tauren alone can't hold back a dwarven dig.", next = "bluff2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     bluff2 = {

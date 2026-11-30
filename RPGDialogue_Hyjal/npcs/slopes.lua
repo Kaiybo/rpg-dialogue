@@ -42,7 +42,7 @@ P:NPC {
       choices = {
         { text = "How do you cut them without getting caught?", next = "w2scar2" },
         { text = "I'd have let it burn and kept cutting.", next = "w2scar2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w2scar2 = {
@@ -50,7 +50,7 @@ P:NPC {
         { id = "w2s2_herb", when = { profession = "Herbalism" }, text = "You pick herbs, so you'll know the trick already: watch the stems, not the leaves. A poisoned bramble goes dark at the joint just before it moves, and that's your one breath to step back and cut low at the root." },
         { id = "w2s2_default", text = "Watch the stems, not the leaves. A poisoned bramble darkens at the joint the breath before it lashes, and if you step back then and cut low at the root, it has nothing left to swing with." },
       },
-      choices = { { text = "I'll watch the joints. Thank you.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'll watch the joints. Thank you.", next = "BACK", fx = { affinity = 1 } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -87,14 +87,14 @@ P:NPC {
       },
       choices = {
         { text = "Why does it eat the dead?", next = "celastrus_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     celastrus_dead = {
       lines = {
         { id = "cd_default", text = "Because there are plenty of them on this mountain, and the fel taught the plants to be hungry. A healthy thorn takes rain and sun, but a poisoned one takes whatever wanders too close, and I have found deer bones knotted in its roots." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     fel = {
       lines = {
@@ -102,7 +102,7 @@ P:NPC {
       },
       choices = {
         { text = "Those brambles look past saving.", next = "fel_saved" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fel_saved = {
@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "Cut them out. The mountain comes first.", next = "BACK", reply = "Good. Gloves are on the stump by the path, and don't hesitate when the thorns start to twist, because they won't.", fx = { align = { light = -1 } } },
         { text = "Even weeds deserve a chance at healing.", next = "BACK", reply = "They might, and in a gentler season I'd agree with you, but the mountain hasn't got that many seasons left to spare on mercy for brambles.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     regrow = {
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "That's worth fighting for.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xburn = {
@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "Then I'll cut, slowly and carefully.", next = "BACK", reply = "Then you understand the slope, and you'll be slower than the fire and far more use, so take the blade and mind the roots.", fx = { align = { order = 1 } } },
         { text = "Then burn deeper. Fire solves most things.", next = "BACK", reply = "Fire solves what it touches and nothing beneath, which is exactly the problem, and I'd rather you didn't try it anywhere near my slope.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlight = {
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll bless the ground and cut the thorns.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     years = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Three is better than none.", next = "years2" },
         { text = "Does it ever feel hopeless?", next = "years2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     years2 = {
@@ -162,7 +162,7 @@ P:NPC {
       choices = {
         { text = "An odd alliance, a druid's helper and a troll camp.", next = "zetgan2" },
         { text = "Do you trust them?", next = "zetgan2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     zetgan2 = {
@@ -229,7 +229,7 @@ P:NPC {
     },
     w2home2 = {
       lines = { { id = "w2h2_default", text = "I tell da camp we will, every night, an' I say it loud so I be believin' it too. A troll can live a long time on a good joke an' a warm promise, mon, an' up here dat be most of what we got left." } },
-      choices = { { text = "Then I'll help keep that promise.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Then I'll help keep that promise.", next = "BACK", fx = { affinity = 1 } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -267,7 +267,7 @@ P:NPC {
       choices = {
         { text = "Then you're right to stay. No one gets left.", next = "BACK", reply = "Dat be da only way I know, mon. Good ta hear somebody else say it, too, 'cause some days I think I be da last fool on dis mountain who believes it.", fx = { align = { honor = 1 } } },
         { text = "Sometimes you cut your losses to save the rest.", next = "BACK", reply = "Maybe you be right, an' the trolls who say dat be alive and warm in Durotar, but I couldn't look dem in the eye after, so here I stay.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     owls = {
@@ -276,14 +276,14 @@ P:NPC {
       },
       choices = {
         { text = "The druids won't like it.", next = "owls_druids" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     owls_druids = {
       lines = {
         { id = "od_default", text = "Da bird-druids? Nah, dey don't like nothin' we do. But I only want what da owls throw away, an' if dat be too much for 'em, dey can come fletch our arrows demselves." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     threat = {
       lines = {
@@ -291,14 +291,14 @@ P:NPC {
       },
       choices = {
         { text = "Does anyone else hunt those demons?", next = "threat_yashiro" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     threat_yashiro = {
       lines = {
         { id = "ty_default", text = "Da blademaster, yeah, we know him. He don't stay long, an' he don't eat much, but every time he come by, da demons stay away from da camp for a week. I'd give him all da arrows he want, if he used arrows." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xtroll = {
       big = true,
@@ -308,7 +308,7 @@ P:NPC {
       choices = {
         { text = "We endure. That's the Darkspear way.", next = "BACK", reply = "Ya, we do, cousin, and hearin' it from one of our own puts a little warmth back in dese old bones, so maybe I stand a while longer.", fx = { align = { order = 1 } } },
         { text = "Leave when you can. Pride won't keep you warm.", next = "BACK", reply = "You not be wrong, cousin, and my knees be agreein' with you every mornin', but the loa know I can't leave dem fools on dis mountain alone.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fletch = {
@@ -316,7 +316,7 @@ P:NPC {
       choices = {
         { text = "Do the songs really help?", next = "fletch2" },
         { text = "Old warriors still serving. That's a good camp.", next = "fletch2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     fletch2 = {
@@ -328,7 +328,7 @@ P:NPC {
       choices = {
         { text = "Who sent you?", next = "came2" },
         { text = "The mountain doesn't seem to want anyone to leave.", next = "came2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     came2 = {
@@ -421,12 +421,12 @@ P:NPC {
       choices = {
         { text = "Which one hums the loudest?", next = "w2stone2" },
         { text = "They look like ordinary rocks to me.", next = "w2stone2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w2stone2 = {
       lines = { { id = "w2st2_default", text = "The grey one at the end, which I chipped from near the roots below Nordrassil. It does not hum so much as grieve, if a stone can do such a thing, and I confess I keep it at arm's length when I sleep." } },
-      choices = { { text = "Perhaps it remembers the battle.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Perhaps it remembers the battle.", next = "BACK" }, { text = "I have another question for you.", next = "BACK" } },
     },
     xorigin = {
       narr = "He polishes a small crystal on his sleeve while he speaks.",
@@ -435,18 +435,18 @@ P:NPC {
         { text = "The elements deserve respect, not commands.", next = "BACK", reply = "Quite so. They answer courtesy far more readily than they answer force.", fx = { align = { light = 1 } } },
         { text = "The elements are tools. Use them and move on.", next = "BACK", reply = "Tools, {g:he|she} says. They will remember that, and so shall I.", fx = { align = { light = -1 } } },
         { text = "Do you miss your homeland?", next = "xhome" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhome = {
       lines = { { id = "xhome_default", text = "I miss what it was. The letters I receive grow shorter and sadder each year, and I have not the courage to go back and read the rest in person." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xfavorite = {
       lines = { { id = "xfavorite_default", text = "Earth, as my title suggests. Fire is loud and water is moody, but earth remembers. Put your hand on a stone here and, if you are patient, you can feel the old war still trembling in it." } },
       choices = {
         { text = "Should we listen to the elements, or command them?", next = "xcommand" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xcommand = {
@@ -458,13 +458,13 @@ P:NPC {
     },
     xkrixix = {
       lines = { { id = "xkrixix_default", text = "He was ambitious, and ambition in a goblin is a fuse waiting for a spark. I suspect he found something valuable and decided to keep it. I hope that is all he found." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xshaman = {
       lines = { { id = "xshaman_default", text = "Everything, I suspect, though you may not be able to put it into words. Tell me, when you call upon earth, does it answer as a servant or as a friend? I have wondered that for a century." } },
       choices = {
         { text = "As a friend, when I ask properly.", next = "BACK", reply = "Then I have been asking improperly for a very long time. Fascinating." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -489,7 +489,7 @@ P:NPC {
       lines = { { id = "e_default", text = "That they are restless, and that the scars of the war against the Legion run deep in the stone. The demons' corruption lingers in Darkwhisper Gorge, and the earth itself seems to remember it." } },
       choices = {
         { text = "Should the corruption be purged?", next = "purge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     purge = {

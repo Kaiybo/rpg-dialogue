@@ -134,7 +134,7 @@ P:NPC {
       lines = { { id = "pw_default", text = "Every day, and I wish I didn't. Farmers, mostly, and soldiers, and once a little girl's shoe, which I kept, because I couldn't throw it in." } },
       choices = {
         { text = "You care more than you let on.", next = "pit_care" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     pit_care = {
@@ -143,7 +143,7 @@ P:NPC {
       choices = {
         { text = "Then the dead are in good hands. Thank you.", next = "BACK", reply = "Shh, I said not to spread it. But thank you, all the same.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "They're just bodies, Alen. Stop thinking about it.", next = "BACK", reply = "I try, believe me, and it never works. I keep a list of the ones I recognise, and it's getting long.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -151,14 +151,14 @@ P:NPC {
       lines = { { id = "eg_default", text = "A dwarf with a head full of gears and a heart full of hate for the Scourge, which is the right way round, if you ask me. He's been working on a way to set the souls of the dead loose from what's holding them, and he's closer than anybody else." } },
       choices = {
         { text = "Where do I find him?", next = "egan_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     egan_where = {
       lines = { { id = "ew_default", text = "He walks the eastern Plaguelands near Stratholme, testing his contraptions on anything that glows. If you hear swearing in Dwarven coming out of a ruin, that's him." } },
       choices = {
         { text = "I'll find him.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -166,14 +166,14 @@ P:NPC {
       lines = { { id = "jo_default", text = "Because nobody else would do it, and the Dawn feeds me, and the pit never asks how my day went. Also I lost a bet, but that's a longer story and it doesn't make me look good." } },
       choices = {
         { text = "Tell me the bet.", next = "job_bet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     job_bet = {
       lines = { { id = "jb_default", text = "No. Some things a man takes to his grave, and seeing as I work next to one, I'll be keeping it close." } },
       choices = {
         { text = "Then I'll leave the graves to you.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -181,7 +181,7 @@ P:NPC {
       lines = { { id = "so_default", text = "Hate them? No. The ones in Stratholme chose the fire over the Scourge, and they're still stuck walking the streets for their trouble, and that's not right by anyone's reckoning." } },
       choices = {
         { text = "Then let's set them free.", next = "BUSINESS", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -189,7 +189,7 @@ P:NPC {
       lines = { { id = "bl_default", text = "If it makes you feel better, go on, and say one for me while you're at it. Not that I think the Light listens much out here, but it can't hurt, and the smell won't get any worse." } },
       choices = {
         { text = "Light keep them, and you, Alen.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

@@ -239,7 +239,7 @@ P:NPC {
       choices = {
         { text = "Then remember the stand. His honour is still his.", next = "BACK", reply = "That's what I hope, too. The stand was his, whatever came after.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "What he became matters too. Truth over comfort.", next = "BACK", reply = "It does, and I won't pretend otherwise. But the stand came first, and I'd like that remembered too.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapriest = {
@@ -248,7 +248,7 @@ P:NPC {
       choices = {
         { text = "Then I'll say the words for each of them.", next = "BACK", reply = "Thank you. Some of them will hear, I think, and it might be enough.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead have waited this long. The living come first.", next = "BACK", reply = "They do, and I'd never say otherwise. But a few words cost the living very little.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -345,7 +345,7 @@ P:NPC {
       choices = {
         { text = "Some stories are kinder left unfinished.", next = "BACK", reply = "Some are, but this one has waited long enough for its ending. I'd like Carlin to have it.", fx = { align = { order = -1 } } },
         { text = "The dead deserve the true account.", next = "BACK", reply = "They do, and that's why I'm here. Bring me the Annals, and we'll give them one.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = "darrowshire" } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = "darrowshire" } },
       },
     },
     who = {

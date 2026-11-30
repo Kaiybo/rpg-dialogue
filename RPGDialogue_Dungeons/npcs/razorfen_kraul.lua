@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "w8_prof2_a", text = "Bored in a week and back on the road in two, sure, but this time I'm takin' the long way round the Kraul and payin' for guards. Guards are a cost, and dead importers are a much bigger cost, which I've only just started to appreciate." } },
       choices = {
         { text = "Guards are a good investment.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -56,14 +56,14 @@ P:NPC {
       choices = {
         { text = "Will Gazlowe forgive a late delivery?", next = "wx_ratchet2" },
         { text = "Heroically tied to a post. I'll vouch for that.", next = "wx_ratchet2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     wx_ratchet2 = {
       lines = { { id = "wxr2_1", text = "Gazlowe forgives anything with a good enough story attached, and pal, this story's got pigs, thorns and a mystery rescuer, so I'm sellin' it to the whole dock. You want a cut of the telling rights, we can talk." } },
       choices = {
         { text = "Keep the rights. Just get out alive.", next = "BACK", reply = "Now there's a deal I can afford, pal, and I can't afford much right now.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wx_maze = {
@@ -71,14 +71,14 @@ P:NPC {
       choices = {
         { text = "Which way leads out?", next = "wx_maze2" },
         { text = "I'm a druid. These thorns grew from Agamaggan's blood.", next = "BACK", when = { class = "DRUID" }, reply = "From a dead god's blood? Pal, that is the last thing I needed to know while I'm tied to one. Thanks, I guess." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wx_maze2 = {
       lines = { { id = "wxm2_1", text = "Up and toward the light, which is my whole plan, and it's a good plan, because the quilboar like it dark and their shamans like it darker. Keep me between you and the walls, pal, and if you hear a horn, run first and ask questions in Ratchet." } },
       choices = {
         { text = "Toward the light it is. Stay close.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -102,39 +102,39 @@ P:NPC {
       lines = { { id = "c_default", text = "I took a shortcut through the southern Barrens to save two days on a delivery to Ratchet, and two days is real money, friend. Turns out the quilboar charge a toll, and the toll is you." } },
       choices = {
         { text = "That shortcut cost you a lot more.", next = "BACK", reply = "Don't I know it, and I'm writin' the whole thing off as a learning expense.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     goods = {
       lines = { { id = "g1_default", text = "Fine spirits, a few crates of fireworks, some very delicate Kalimdor curios, and none of it insured, because insurance is for people who plan on bad luck." } },
       choices = {
         { text = "Fireworks, around the quilboar?", next = "fireworks" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fireworks = {
       lines = { { id = "f_default", text = "Yeah, one of 'em lit a crate to see what it did, and now he's missin' most of his bristles and calls himself a holy man. I think I may have started a religion, and nobody's paying me royalties." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     quilboar = {
       lines = { { id = "q_default", text = "Near as I can tell, the old crone Charlga thinks I'm some kind of offering to their big dead boar god, Agamaggan. I'm too stringy for that, and I told 'em so, but they don't speak Goblin and they sure don't speak reason." } },
       choices = {
         { text = "The quilboar are just defending their home.", next = "BACK", reply = "Sure, sure, and I'm just a guy who'd like to defend my neck. We can both have our principles, pal.", fx = { align = { order = -1 } } },
         { text = "Those savages need to be cleared out.", next = "BACK", reply = "Now you're talkin' my language, and I'd pay to see it, if I had anything left to pay with.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "charlga" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "charlga" } } },
       },
     },
     nerve = {
       lines = { { id = "n_default", text = "Nerve's free, and that's the only thing in the Barrens that is. Anyway, somebody's gotta bring rum to Ratchet, and if it ain't me, it's some Venture Company creep." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     past = {
       lines = { { id = "ps_default", text = "Sure you could've, and I'd have hated you for it all the way to the altar. But you didn't, and that tells me you're the kind of operator who knows a good return when one's tied to a post." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     debts = {
       lines = { { id = "db_default", text = "Owe? Owe is a strong word, pal. I prefer to call it a long-term arrangement with flexible terms, and the terms get a whole lot more flexible if I'm dead, so think of savin' me as protectin' their investment." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
 

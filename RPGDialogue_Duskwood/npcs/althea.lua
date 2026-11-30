@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "Put me on the roster, Commander. I'll keep the watch properly.", next = "BACK", reply = "You're on it, then, from dusk tonight. Keep your eyes on the cemetery road and your ears on whatever you listen to.", fx = { align = { order = 1 } } },
         { text = "I'll listen my own way and report when I choose.", next = "BACK", reply = "Then you'll report to me all the same, whatever you choose, because this is my town. I don't keep anyone who doesn't.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -336,7 +336,7 @@ P:NPC {
       choices = {
         { text = "Any night you need me, Commander.", next = "BACK", fx = { affinity = 2, standing = { darkshire = 1 } } },
         { text = "I've other oaths now, but I'll do what I can.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -361,7 +361,7 @@ P:NPC {
       },
       choices = {
         { text = "Who is he?", next = "woods_fel" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "raven_hill" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "raven_hill" } } },
       },
     },
     woods_fel = {
@@ -372,7 +372,7 @@ P:NPC {
       choices = {
         { text = "Could Darkshire burn its dead, so Fel can't raise them?", next = "op_dead" },
         { text = "Then I'll leave Fel to Sven, for now.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -401,7 +401,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd guess the pay is poor.", next = "watchers_pay" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "night_watch" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "night_watch" } } },
       },
     },
     watchers_pay = {
@@ -434,7 +434,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it make him easier to kill, knowing?", next = "morladim_know" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     morladim_know = {
@@ -443,7 +443,7 @@ P:NPC {
       },
       choices = {
         { text = "I understand.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -453,7 +453,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd wager he knows you think that.", next = "ello_know" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ello_know = {
@@ -485,7 +485,7 @@ P:NPC {
       choices = {
         { text = "Then they'll get the truth.", next = "BACK", reply = "Good, and they'll thank you for it in their own way, which is mostly silence. Watchers don't say much anymore.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
         { text = "Sometimes a kind lie is what lets a man sleep.", next = "BACK", reply = "It might, for a night, and then it'd cost him every night after. Tell them the truth, priest, or tell them nothing.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -495,7 +495,7 @@ P:NPC {
       },
       choices = {
         { text = "And if they match?", next = "stalvan_match" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     stalvan_match = {
@@ -504,7 +504,7 @@ P:NPC {
       },
       choices = {
         { text = "Send me.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 }, learn = { "stalvan" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -543,7 +543,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair, Commander.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     warrior = {
@@ -601,7 +601,7 @@ P:NPC {
       lines = { { id = "ws_default", text = "Nobody gave a name, which is the point. Smitts poured for him three nights running, and on the fourth there were Dark Riders on the Raven Hill road for the first time in a year." } },
       choices = {
         { text = "I'm not him.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

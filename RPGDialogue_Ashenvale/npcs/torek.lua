@@ -49,7 +49,7 @@ P:NPC {
       lines = { { id = "pj_torek2_default", text = "Only what gets said round the fire, that the Forsaken keep vats of sickness under the Undercity and don't like questions about them. Maybe it's grunt talk, but I've never known a grunt invent something that frightened him." } },
       choices = {
         { text = "I'll keep my own eyes open. Thanks for the warning.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     op_ask = {
@@ -67,19 +67,19 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "So would I, and so did I, but freedom doesn't build walls. We build them, out here, with Warsong lumber." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "Ha! You and half my raiders. Keep it in the barracks, though, because there's a runner from Orgrimmar in town." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "The Warsong make lumber, and lumber makes Orgrimmar, and I don't see Thrall sending it back." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "It's enough for me most days. On the other days I remember that Durotan never had to feed a city." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     dd_hunt = {
       lines = {
@@ -132,7 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "The forest isn't ours to take.", next = "why_forest" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     why_forest = {
@@ -143,7 +143,7 @@ P:NPC {
       choices = {
         { text = "Then we'll finish it together.", next = "BACK", reply = "Together, then, and we'll make a song of it. Lok'tar, {class}.", fx = { align = { light = -1 } } },
         { text = "There must be another way than burning their homes.", next = "BACK", reply = "Maybe there is, and if you find it, tell the Warchief. Until then, I've got trees to guard.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -153,7 +153,7 @@ P:NPC {
       },
       choices = {
         { text = "You respect them.", next = "duriel_respect" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     duriel_respect = {
@@ -164,7 +164,7 @@ P:NPC {
       choices = {
         { text = "Respect your enemy, and fight them fairly.", next = "BACK", reply = "Aye, and that's the orc way, the old way. Duriel would agree, I think, if she didn't want me dead.", fx = { align = { honor = 1 } } },
         { text = "Respect gets you killed. Hit them while they sleep.", next = "BACK", reply = "It gets you killed slower than a Sentinel's arrow, I'll grant. But I'd rather die knowing I fought well.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -174,7 +174,7 @@ P:NPC {
       },
       choices = {
         { text = "What's your best scar?", next = "scars_best" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     scars_best = {
@@ -194,7 +194,7 @@ P:NPC {
       choices = {
         { text = "Some say Thrall's gone soft. What do you think?", next = "op_ask" },
         { text = "It's a thin line, Torek.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     warrior_t = {

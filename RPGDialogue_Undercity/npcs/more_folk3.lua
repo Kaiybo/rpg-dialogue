@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Is Van Brunt's steel good?", next = "d2_forges2" },
         { text = "A strong opinion of goblins.", next = "d2_forges2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d2_forges2 = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "Is his better?", next = "d2_buyers2" },
         { text = "Benijah sounds like a fair rival.", next = "d2_buyers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d2_buyers2 = {
@@ -77,7 +77,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll try it.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "You send customers to a rival?", next = "truth2" },
         { text = "An honest merchant, in this city.", next = "truth2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     truth2 = {
@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "Keep it. Someone should remember them.", next = "BACK", reply = "Then I shall. It's little enough, a chalk mark.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Scrape it off. You sell swords, not graves.", next = "BACK", reply = "Maybe so. I'll think on it, though I expect I'll go on marking.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     gone3 = {
@@ -206,7 +206,7 @@ P:NPC {
       choices = {
         { text = "Do they come back?", next = "d2_stalk2" },
         { text = "That takes nerve.", next = "d2_stalk2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_stalk2 = {
@@ -225,7 +225,7 @@ P:NPC {
       choices = {
         { text = "What did you do?", next = "d2_worst2" },
         { text = "He must have felt a fool.", next = "d2_worst2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d2_worst2 = {
@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see what you've got.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -275,7 +275,7 @@ P:NPC {
       choices = {
         { text = "And if it's too tight?", next = "fit2" },
         { text = "That sounds like experience talking.", next = "fit2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fit2 = {
@@ -306,7 +306,7 @@ P:NPC {
       choices = {
         { text = "I would. Care is a discipline, not a feeling.", next = "BACK", reply = "Good. I wish I could sew that into the lining.", fx = { align = { order = 1 } } },
         { text = "Why bother? It's only a skin over bones.", next = "BACK", reply = "That skin's the only thing between the bones and a Scourge axe. But suit yourself.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     gusset = {
@@ -371,7 +371,7 @@ P:NPC {
       choices = {
         { text = "Paladins, in the Undercity?", next = "d2_buyers2" },
         { text = "The Bulwark must go through a lot of plate.", next = "d2_buyers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_buyers2 = {
@@ -390,7 +390,7 @@ P:NPC {
       choices = {
         { text = "Who was it made for?", next = "d2_heavy2" },
         { text = "It sounds like a monument.", next = "d2_heavy2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_heavy2 = {
@@ -399,7 +399,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep polishing it.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_tauren = {
@@ -408,7 +408,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll think on it.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -441,7 +441,7 @@ P:NPC {
       choices = {
         { text = "Pride is half of courage.", next = "polish2" },
         { text = "Shine doesn't stop an axe.", next = "polish2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     polish2 = {
@@ -472,7 +472,7 @@ P:NPC {
       choices = {
         { text = "Something large hit me, and I stayed standing.", next = "dent2" },
         { text = "I was slow, and the armour wasn't.", next = "dent2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dent2 = {
@@ -537,7 +537,7 @@ P:NPC {
       choices = {
         { text = "Why keep the cleaver?", next = "d2_mend2" },
         { text = "Tough plate to hold that.", next = "d2_mend2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_mend2 = {
@@ -556,7 +556,7 @@ P:NPC {
       choices = {
         { text = "You approve of them?", next = "d2_vanbrunt2" },
         { text = "High praise, from you.", next = "d2_vanbrunt2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_vanbrunt2 = {
@@ -565,7 +565,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell him you said so.", next = "BACK", reply = "Do, and he'll ignore it, as he always has." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_hear = {
@@ -574,7 +574,7 @@ P:NPC {
       },
       choices = {
         { text = "Ten thousand rivets.", next = "BACK", reply = "At least. I'd count them, but I lost count in the first year." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -606,7 +606,7 @@ P:NPC {
       choices = {
         { text = "What happened to them?", next = "guard2" },
         { text = "No armour could have stopped that day.", next = "guard2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     guard2 = {
@@ -638,7 +638,7 @@ P:NPC {
       choices = {
         { text = "What would you make, given the time?", next = "work2" },
         { text = "War doesn't leave time for fitting.", next = "BACK", reply = "No. It never did, and I fitted them anyway." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     work2 = {
@@ -703,7 +703,7 @@ P:NPC {
       choices = {
         { text = "Can you get them the fruit?", next = "d2_living2" },
         { text = "The tauren are wise to ask.", next = "d2_living2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_living2 = {
@@ -722,7 +722,7 @@ P:NPC {
       choices = {
         { text = "Do the apothecaries ever turn any away?", next = "d2_meat2" },
         { text = "A careful city, in its way.", next = "d2_meat2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_meat2 = {
@@ -731,7 +731,7 @@ P:NPC {
       },
       choices = {
         { text = "Sensible of you both.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_hound = {
@@ -740,7 +740,7 @@ P:NPC {
       },
       choices = {
         { text = "Pepper and red powder, then.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -772,7 +772,7 @@ P:NPC {
       choices = {
         { text = "Does it wear on you?", next = "eunice2" },
         { text = "She told me she wrote down your mother's recipes.", next = "eunice2", when = { heardLine = "uc_eburch.t2_default" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     eunice2 = {
@@ -803,7 +803,7 @@ P:NPC {
       choices = {
         { text = "No. A memory is worth a few coppers.", next = "BACK", reply = "I think so. I sell a good many memories, by the ounce.", fx = { align = { light = 1 } } },
         { text = "Yes. The dead should let the past lie.", next = "BACK", reply = "Perhaps. But they keep buying, and I'll not be the one to refuse them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     pepper = {
@@ -869,7 +869,7 @@ P:NPC {
       choices = {
         { text = "Do you ever wonder?", next = "d2_demand2" },
         { text = "Sounds exhausting.", next = "d2_demand2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_demand2 = {
@@ -888,7 +888,7 @@ P:NPC {
       choices = {
         { text = "And when it all runs out?", next = "d2_late2" },
         { text = "You plan better than most.", next = "d2_late2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_late2 = {
@@ -897,7 +897,7 @@ P:NPC {
       },
       choices = {
         { text = "Don't tell him that.", next = "BACK", reply = "Never. He'd only worry that I was ill." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d2_tailor = {
@@ -906,7 +906,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take some now.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -938,7 +938,7 @@ P:NPC {
       choices = {
         { text = "What is the city making now?", next = "read2" },
         { text = "You'd make a fine spy.", next = "read2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     read2 = {
@@ -969,7 +969,7 @@ P:NPC {
       lines = { { id = "crates2_1", text = "Everything, and always in his favour. Forty spools become thirty-eight, a gross of vials becomes eleven dozen. I write and complain, and he sends a letter full of regret and a bill for the letter. I've begun ordering a tenth more than I need, and it comes out exactly right." } },
       choices = {
         { text = "You've priced in the goblin.", next = "BACK", reply = "One must. It's cheaper than arguing with one." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     bartlett = {
@@ -1034,7 +1034,7 @@ P:NPC {
       choices = {
         { text = "Do the dead even eat bread?", next = "d2_norman2" },
         { text = "Norman sounds a decent sort.", next = "d2_norman2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     d2_norman2 = {
@@ -1053,7 +1053,7 @@ P:NPC {
       choices = {
         { text = "You've good neighbours, then.", next = "d2_care2" },
         { text = "Everyone needs minding sometimes.", next = "d2_care2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d2_care2 = {
@@ -1062,7 +1062,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll try not to look.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_horde = {
@@ -1071,7 +1071,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it safe?", next = "BACK", reply = "Everything on this stall is. I'd not sell anything to a warm stomach that I'd be ashamed of." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -1103,7 +1103,7 @@ P:NPC {
       choices = {
         { text = "What do they ask you?", next = "risen2" },
         { text = "That's kinder than this city's known for.", next = "risen2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     risen2 = {
@@ -1134,7 +1134,7 @@ P:NPC {
       lines = { { id = "travellers2_1", text = "A troll lad, a fortnight since, back from Hillsbrad with his arm in a sling and a story about a yeti that got longer every time he told it. He sat on that crate an hour. Jonathan Chambers came over from his bag stall to listen, and Jonathan never leaves his bags." } },
       choices = {
         { text = "A good story is worth an hour.", next = "BACK", reply = "It's worth more than the rope I sold him, and I told him so." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     drink = {
@@ -1240,7 +1240,7 @@ P:NPC {
       choices = {
         { text = "You think saying the name brought the plague?", next = "w3_name" },
         { text = "Trolls would call that respecting the spirits.", next = "BACK", when = { race = "Troll" }, reply = "Would they? Then trolls have sense. Not many down here would agree with you." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w3_name = {
@@ -1280,7 +1280,7 @@ P:NPC {
       choices = {
         { text = "You're joking.", next = "tongs2" },
         { text = "That's a sensible habit, then.", next = "tongs2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tongs2 = {
@@ -1311,7 +1311,7 @@ P:NPC {
       lines = { { id = "jars_1", text = "Nothing alive, whatever you've heard. Fish oil. Ash from a lightning-struck oak. Grave dust, which I'll admit is easy to come by here. And one jar I was sold as dragon's breath, which I've never opened and never shall." } },
       choices = {
         { text = "Why keep it, if you'll never open it?", next = "jars2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     jars2 = {
@@ -1384,7 +1384,7 @@ P:NPC {
       choices = {
         { text = "Why does he keep going?", next = "d2_hobb2" },
         { text = "A man after your own heart.", next = "d2_hobb2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_hobb2 = {
@@ -1403,7 +1403,7 @@ P:NPC {
       choices = {
         { text = "And if that fails?", next = "d2_worstcase2" },
         { text = "That's grim planning.", next = "d2_worstcase2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_worstcase2 = {
@@ -1421,7 +1421,7 @@ P:NPC {
       },
       choices = {
         { text = "Then show me what you've got.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -1453,7 +1453,7 @@ P:NPC {
       choices = {
         { text = "Does it never turn out better than you feared?", next = "worst2" },
         { text = "That's a hard way to have learned it.", next = "worst2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     worst2 = {
@@ -1484,7 +1484,7 @@ P:NPC {
       lines = { { id = "doan_1", text = "She would. She buys my flux at a fair price and marks it up a copper for the walk. I mark up her dye a copper for the same. We've been robbing each other evenly for a year, and I'd miss it if she stopped." } },
       choices = {
         { text = "That's nearly friendship.", next = "BACK", reply = "Don't say so where she can hear. She'd raise the price." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     roads = {
@@ -1549,7 +1549,7 @@ P:NPC {
       choices = {
         { text = "Does it?", next = "d2_popular2" },
         { text = "Blue might be a hard sell, here.", next = "d2_popular2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d2_popular2 = {
@@ -1568,7 +1568,7 @@ P:NPC {
       choices = {
         { text = "And when the list gets shorter?", next = "d2_return2" },
         { text = "You enjoy this work.", next = "d2_return2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_return2 = {
@@ -1577,7 +1577,7 @@ P:NPC {
       },
       choices = {
         { text = "A good way to mourn.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d2_troll = {
@@ -1586,7 +1586,7 @@ P:NPC {
       },
       choices = {
         { text = "Not too much at all.", next = "BACK", reply = "Then I'll sketch it tonight. Come back and tell me if I've done it justice." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -1618,7 +1618,7 @@ P:NPC {
       choices = {
         { text = "What becomes of the book when a company ends?", next = "colours2" },
         { text = "That's a great many strips of cloth.", next = "colours2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     colours2 = {
@@ -1648,7 +1648,7 @@ P:NPC {
       lines = { { id = "cheer2_1", text = "Some mornings. I wake, so to speak, and there's the green light and the smell, and I think, oh, Merill. Then somebody comes along to found a company, all nervous and proud, and wants to know if blue goes with bone. And it does, you know. It really does." } },
       choices = {
         { text = "The city's better for you.", next = "BACK", reply = "What a nice thing to say! I'll pin that in the book as well." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     drakul = {
@@ -1713,7 +1713,7 @@ P:NPC {
       choices = {
         { text = "Who held the door?", next = "d2_best2" },
         { text = "Three ghouls is a tall order.", next = "d2_best2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_best2 = {
@@ -1732,7 +1732,7 @@ P:NPC {
       choices = {
         { text = "And the ones who don't?", next = "d2_drill2" },
         { text = "Old habits, sergeant.", next = "d2_drill2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_drill2 = {
@@ -1741,7 +1741,7 @@ P:NPC {
       },
       choices = {
         { text = "Then keep shouting.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_pole = {
@@ -1750,7 +1750,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me, then.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -1782,7 +1782,7 @@ P:NPC {
       choices = {
         { text = "Did you hold it?", next = "soldier2" },
         { text = "Militia against the Scourge is no fair fight.", next = "soldier2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     soldier2 = {
@@ -1812,7 +1812,7 @@ P:NPC {
       lines = { { id = "lucian_1", text = "A nephew, Lucian, down in the Rogues' Quarter with the knife-and-shadow lot. He's a good lad, but he went quiet after he rose, and took up with Mennet Carkad's people. I'd rather he'd carried a pike, where I could see who he was fighting." } },
       choices = {
         { text = "The Deathstalkers serve the Dark Lady too.", next = "lucian2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     lucian2 = {
@@ -1877,7 +1877,7 @@ P:NPC {
       choices = {
         { text = "What became of the Barovs?", next = "d2_house2" },
         { text = "You speak fondly of nobles.", next = "d2_house2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_house2 = {
@@ -1896,7 +1896,7 @@ P:NPC {
       choices = {
         { text = "Why not move to Brill?", next = "d2_taste2" },
         { text = "You seem to manage, regardless.", next = "d2_taste2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_taste2 = {
@@ -1905,7 +1905,7 @@ P:NPC {
       },
       choices = {
         { text = "A small consolation.", next = "BACK", reply = "A small one, yes, but small consolations are the only kind left in Lordaeron." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_mage = {
@@ -1914,7 +1914,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take a look.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -1945,7 +1945,7 @@ P:NPC {
       choices = {
         { text = "How do you know the histories are true?", next = "history2" },
         { text = "A dead man's crest is a grim ornament.", next = "history2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     history2 = {
@@ -1976,7 +1976,7 @@ P:NPC {
       lines = { { id = "fenner_1", text = "The good sergeant sells iron bars with a point on, and sells them honestly. Mr. Hartwell sells curiosities. I sell swords. We are perfectly civil, and I would trust Fenner with my life sooner than with my silver polish." } },
       choices = {
         { text = "That's almost a compliment.", next = "fenner2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     fenner2 = {
@@ -2041,7 +2041,7 @@ P:NPC {
       choices = {
         { text = "What was in the crate?", next = "d2_find2" },
         { text = "You trust the goblins?", next = "d2_find2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d2_find2 = {
@@ -2060,7 +2060,7 @@ P:NPC {
       choices = {
         { text = "Is Atwood all right?", next = "d2_odd2" },
         { text = "Gnomes build strange things.", next = "d2_odd2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_odd2 = {
@@ -2069,7 +2069,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe lock it up.", next = "BACK", reply = "Anastasia said the same. She also suggested I lock myself up, which I took less kindly." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_dwarf = {
@@ -2078,7 +2078,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair enough.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -2110,7 +2110,7 @@ P:NPC {
       choices = {
         { text = "What does a Forsaken weapon say of us?", next = "strange2" },
         { text = "You talk like a scholar, not a merchant.", next = "strange2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     strange2 = {
@@ -2143,7 +2143,7 @@ P:NPC {
       lines = { { id = "kalimdor2_1", text = "Oh, that's good. That's much better than anything I'd guessed. I'm going to write that on the card. Do you know, I've learned more from customers at this stall than I did in ten years of books?" } },
       choices = {
         { text = "Then keep asking.", next = "BACK", reply = "I intend to. Nobody's managed to stop me yet." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     family = {
@@ -2210,7 +2210,7 @@ P:NPC {
       choices = {
         { text = "Do any Forsaken stick with it?", next = "d2_buyers2" },
         { text = "Trolls do love a loud noise.", next = "d2_buyers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d2_buyers2 = {
@@ -2229,7 +2229,7 @@ P:NPC {
       choices = {
         { text = "Did the goblins apologise?", next = "d2_source2" },
         { text = "Pickles, of all things.", next = "d2_source2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d2_source2 = {
@@ -2238,7 +2238,7 @@ P:NPC {
       },
       choices = {
         { text = "Nothing goes to waste here.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_dwarfish = {
@@ -2247,7 +2247,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your long rifle.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -2279,7 +2279,7 @@ P:NPC {
       choices = {
         { text = "It's hard to argue with the Dark Lady's bow.", next = "distrust2" },
         { text = "And yet you sell them anyway.", next = "distrust2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     distrust2 = {
@@ -2310,7 +2310,7 @@ P:NPC {
       choices = {
         { text = "You do. Take any weapon that works.", next = "BACK", reply = "Ha! I'll tell her. She won't listen, but I'll tell her.", fx = { align = { order = -1 } } },
         { text = "She does. A people should keep its own ways.", next = "BACK", reply = "Hm. Then we'd best hope our own ways are enough.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     bow = {
@@ -2375,7 +2375,7 @@ P:NPC {
       choices = {
         { text = "What's the ratio?", next = "d2_richard2" },
         { text = "Every family has one like him.", next = "d2_richard2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_richard2 = {
@@ -2394,7 +2394,7 @@ P:NPC {
       choices = {
         { text = "What do the apothecaries offer?", next = "d2_short2" },
         { text = "Worgen eating charcoal burners. Grim.", next = "d2_short2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_short2 = {
@@ -2403,7 +2403,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise of you.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d2_miner = {
@@ -2412,7 +2412,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll trade with you.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -2444,7 +2444,7 @@ P:NPC {
       choices = {
         { text = "And he never minded?", next = "brothers2" },
         { text = "Every craftsman needs someone to send the bill.", next = "brothers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     brothers2 = {
@@ -2476,7 +2476,7 @@ P:NPC {
       choices = {
         { text = "Does anything down here not rust?", next = "wool2" },
         { text = "The whole city runs on your scouring.", next = "BACK", reply = "It runs on rust, strictly. I only keep up with it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     burn = {
@@ -2541,7 +2541,7 @@ P:NPC {
       choices = {
         { text = "Do you ever think of going back?", next = "d2_alterac2" },
         { text = "Twelve years is a long time underground.", next = "d2_alterac2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_alterac2 = {
@@ -2560,7 +2560,7 @@ P:NPC {
       choices = {
         { text = "No idea who lit it?", next = "d2_found2" },
         { text = "I'd have bricked it up too.", next = "d2_found2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_found2 = {
@@ -2569,7 +2569,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise advice.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_dwarves = {
@@ -2578,7 +2578,7 @@ P:NPC {
       },
       choices = {
         { text = "Miners are miners.", next = "BACK", reply = "Aye, they are. Rock doesn't care who's swinging at it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -2610,7 +2610,7 @@ P:NPC {
       choices = {
         { text = "What were they built for?", next = "under2" },
         { text = "Not all of this is sewer, then.", next = "under2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     under2 = {
@@ -2642,7 +2642,7 @@ P:NPC {
       choices = {
         { text = "No. Some doors are best left bricked.", next = "BACK", reply = "That's what my gut said, and my gut's kept me alive in the dark for forty years.", fx = { align = { order = 1 } } },
         { text = "Yes. I'd want to know what's down there.", next = "BACK", reply = "Would you? Then you've never smelled warm air in a place it shouldn't be.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     leave = {
@@ -2707,7 +2707,7 @@ P:NPC {
       choices = {
         { text = "And then the plague came.", next = "d2_andorhal2" },
         { text = "You make it sound like a festival.", next = "d2_andorhal2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_andorhal2 = {
@@ -2726,7 +2726,7 @@ P:NPC {
       choices = {
         { text = "Who won it?", next = "d2_big2" },
         { text = "A Scarlet's armour, for sale. Fitting.", next = "d2_big2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_big2 = {
@@ -2744,7 +2744,7 @@ P:NPC {
       },
       choices = {
         { text = "It won't fit down the lift.", next = "BACK", reply = "Then I'll call it from the top of the lift, and shout down to the bidders. Nothing's impossible!" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -2774,7 +2774,7 @@ P:NPC {
       choices = {
         { text = "You miss the shouting.", next = "voice2" },
         { text = "Paper bids are more orderly, surely.", next = "voice2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     voice2 = {
@@ -2806,7 +2806,7 @@ P:NPC {
       choices = {
         { text = "Why does Naxxremis frighten people?", next = "seven2" },
         { text = "It hadn't.", next = "BACK", reply = "Good! Then the voice still carries." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     pelts = {
@@ -2871,7 +2871,7 @@ P:NPC {
       choices = {
         { text = "That seems harsh.", next = "d2_mistake2" },
         { text = "And the second mistake?", next = "d2_mistake2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_mistake2 = {
@@ -2890,7 +2890,7 @@ P:NPC {
       choices = {
         { text = "You admire them?", next = "d2_goblins2" },
         { text = "They'd make good clerks.", next = "d2_goblins2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_goblins2 = {
@@ -2899,7 +2899,7 @@ P:NPC {
       },
       choices = {
         { text = "Noted.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_potions = {
@@ -2908,7 +2908,7 @@ P:NPC {
       },
       choices = {
         { text = "Healing draughts it is.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -2938,7 +2938,7 @@ P:NPC {
       choices = {
         { text = "That's a discipline, in its way.", next = "hurry2" },
         { text = "What was your trade before?", next = "hurry2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hurry2 = {
@@ -2970,7 +2970,7 @@ P:NPC {
       choices = {
         { text = "Respect. Time is the one thing worth saving.", next = "BACK", reply = "Precisely. You may come to the front of my queue.", fx = { align = { order = 1 } } },
         { text = "Rude. People aren't lots to be cleared.", next = "BACK", reply = "Hm. That's Leeka's line. She clears fewer lots.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     stacks = {
@@ -3035,7 +3035,7 @@ P:NPC {
       choices = {
         { text = "And what do you do with it all?", next = "d2_sources2" },
         { text = "You run a little intelligence network.", next = "d2_sources2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_sources2 = {
@@ -3054,7 +3054,7 @@ P:NPC {
       choices = {
         { text = "What happened after?", next = "d2_trouble2" },
         { text = "That's a hard lesson.", next = "d2_trouble2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_trouble2 = {
@@ -3063,7 +3063,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise of you.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d2_own = {
@@ -3072,7 +3072,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you keep it?", next = "BACK", reply = "I did. It doesn't play any more, but I keep it on the stand, and nobody's allowed to bid on it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -3103,7 +3103,7 @@ P:NPC {
         { text = "Who are your regulars?", next = "regulars" },
         { text = "Whose necklace?", next = "news2" },
         { text = "That's a great deal to know about your neighbours.", next = "news2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     news2 = {
@@ -3134,7 +3134,7 @@ P:NPC {
       lines = { { id = "sea_1", text = "Anything with colour in it. Kalimdor silks, troll beads, those tauren blankets with the red weave. We've gone grey down here, dear, and people will pay silly money for a bit of orange. I had two Forsaken bid a whole gold over a kodo-hide drum, and neither can play." } },
       choices = {
         { text = "Why would the dead want a drum?", next = "sea2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sea2 = {
@@ -3199,7 +3199,7 @@ P:NPC {
       choices = {
         { text = "What became of her?", next = "d2_writ2" },
         { text = "You still followed the law.", next = "d2_writ2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_writ2 = {
@@ -3218,7 +3218,7 @@ P:NPC {
       choices = {
         { text = "Have you ever found an error?", next = "d2_books2" },
         { text = "That's a great deal of work.", next = "d2_books2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_books2 = {
@@ -3227,7 +3227,7 @@ P:NPC {
       },
       choices = {
         { text = "Exacting, even with yourself.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_mercy = {
@@ -3236,7 +3236,7 @@ P:NPC {
       },
       choices = {
         { text = "We see it differently.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -3266,7 +3266,7 @@ P:NPC {
       choices = {
         { text = "The auction is your courtroom now.", next = "law2" },
         { text = "A people needs more law than a market's.", next = "law2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     law2 = {
@@ -3297,7 +3297,7 @@ P:NPC {
       lines = { { id = "cheats2_1", text = "He paid each buyer in full, with a tenth over for the inconvenience, and he paid the house three forfeits. Then he thanked me. He said it was the first time in his career anyone had read his own small print back to him." } },
       choices = {
         { text = "You earned a goblin's respect. That's rare.", next = "BACK", reply = "I earned his compliance. The respect was his own affair." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fingers = {
@@ -3362,7 +3362,7 @@ P:NPC {
       choices = {
         { text = "You could leave the stand.", next = "d2_instead2" },
         { text = "A quiet corner and a book. Sounds nice.", next = "d2_instead2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d2_instead2 = {
@@ -3381,7 +3381,7 @@ P:NPC {
       choices = {
         { text = "Did he ever come back?", next = "d2_fav2" },
         { text = "Strange things please you.", next = "d2_fav2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d2_fav2 = {
@@ -3390,7 +3390,7 @@ P:NPC {
       },
       choices = {
         { text = "The apothecaries buy everything.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_troll = {
@@ -3399,7 +3399,7 @@ P:NPC {
       },
       choices = {
         { text = "Life's short, mon. Laugh while you can.", next = "BACK", reply = "Easy for you to say. Mine's been over for a while." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -3429,7 +3429,7 @@ P:NPC {
       choices = {
         { text = "Do people truly mistake you for the bank?", next = "bank" },
         { text = "And yet you answer them.", next = "four2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     four2 = {
@@ -3460,7 +3460,7 @@ P:NPC {
       choices = {
         { text = "No. Tell them the truth, even if it stings.", next = "BACK", reply = "Good. I'll go on sighing with a clear conscience.", fx = { align = { honor = 1 } } },
         { text = "Yes. Let them have their small victories.", next = "BACK", reply = "Hm. Leeka says that too. Perhaps I'll let one of them feel clever, on Fridays.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     orc = {
@@ -3525,7 +3525,7 @@ P:NPC {
       choices = {
         { text = "And then you'll bid on it.", next = "d2_hope2" },
         { text = "Quel'Thalas is a long way off.", next = "d2_hope2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_hope2 = {
@@ -3544,7 +3544,7 @@ P:NPC {
       choices = {
         { text = "What's the best thing in there?", next = "d2_hoard2" },
         { text = "Your secret's safe.", next = "d2_hoard2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_hoard2 = {
@@ -3553,7 +3553,7 @@ P:NPC {
       },
       choices = {
         { text = "Worth more than coin, then.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d2_dalaran = {
@@ -3562,7 +3562,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep an eye out.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -3592,7 +3592,7 @@ P:NPC {
       choices = {
         { text = "You'd have liked to keep it.", next = "rare2" },
         { text = "Forty gold for a walnut that sings.", next = "rare2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     rare2 = {
@@ -3624,7 +3624,7 @@ P:NPC {
       lines = { { id = "eye2_1", text = "Dozens. There's one in Booty Bay who ages brass in bat droppings and sells it as elven. I send each piece back with a note saying which bat. He's begun writing back. We're nearly friends, and he's getting better, which worries me." } },
       choices = {
         { text = "A rival who improves is a compliment.", next = "BACK", reply = "It is, isn't it? I've kept his best fake. It's quite lovely." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wand = {
@@ -3689,7 +3689,7 @@ P:NPC {
       choices = {
         { text = "You can see all that in the figures?", next = "d2_month2" },
         { text = "That's a fine forecast.", next = "d2_month2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     d2_month2 = {
@@ -3708,7 +3708,7 @@ P:NPC {
       choices = {
         { text = "Between you, you'd have it all.", next = "d2_others2" },
         { text = "He talks, you write.", next = "d2_others2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_others2 = {
@@ -3717,7 +3717,7 @@ P:NPC {
       },
       choices = {
         { text = "A civil rivalry.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_herb = {
@@ -3726,7 +3726,7 @@ P:NPC {
       },
       choices = {
         { text = "Briarthorn this week, then.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -3756,7 +3756,7 @@ P:NPC {
       choices = {
         { text = "How is it the history of the war?", next = "book2" },
         { text = "That's a strange thing to keep.", next = "book2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     book2 = {
@@ -3787,7 +3787,7 @@ P:NPC {
       lines = { { id = "cain_1", text = "He's right. Cain sells the excitement, and it's a real thing, I don't mock it. I sell the afternoon after, when you've got the item home and wonder what you paid. Somebody ought to stand at that end." } },
       choices = {
         { text = "The quiet end has its uses.", next = "BACK", reply = "It has. It's where the regulars end up." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     mage = {

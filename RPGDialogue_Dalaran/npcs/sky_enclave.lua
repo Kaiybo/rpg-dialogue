@@ -49,7 +49,7 @@ P:NPC {
       lines = { { id = "w8_odd2_a", text = "Archmage Modera says they're a delightful addition to the city, and everyone else says they sing at dawn, very loudly, right outside the windows. I filled in a form about it, which I'm told is still being read." } },
       choices = {
         { text = "I hope the form goes well.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -95,7 +95,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd guess not just anyone can ride it.", next = "skycutter_any" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     skycutter_any = {
@@ -104,7 +104,7 @@ P:NPC {
       },
       choices = {
         { text = "What's it like, between the planes?", next = "skycutter_between" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     skycutter_between = {
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll be sure to hold on.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "And if one comes at you?", next = "trouble2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     trouble2 = {
@@ -132,7 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "Next time, shout for me as well.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Courage is flinching and staying anyway. You're doing fine.", next = "BACK", reply = "Oh, that's a lovely thing to say, and I'm going to remember it the next time the lamps go funny, though I'll probably still squeak a little.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If you're that frightened, find a quieter post.", next = "BACK", reply = "Well, I suppose I could, but then who would tell the new arrivals where the exits are, and I've got the speech memorised, you see.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "You have the look of a Kirin Tor magus.", next = "post_rank" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     post_rank = {
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "You'll get there.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "There's not much left to go back to.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "What anomalies, exactly?", next = "trouble" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhorde = {
@@ -195,7 +195,7 @@ P:NPC {
       choices = {
         { text = "I'm here to help. You've nothing to fear from me.", next = "BACK", reply = "That's a relief, honestly, and I'm sorry for staring, because the guidebooks don't say much about the Horde except where not to stand.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Fear's healthy, Arcanist. Keep it.", next = "BACK", reply = "Oh, I intend to, believe me, though I'd rather you didn't sound quite so pleased about it while you're standing that close to the skycutter.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -281,7 +281,7 @@ P:NPC {
       },
       choices = {
         { text = "Winds be with her.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -322,14 +322,14 @@ P:NPC {
       choices = {
         { text = "The isle, always.", next = "BACK", fx = { affinity = 1 } },
         { text = "Wherever the High Order stands now.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     only = {
       lines = {
         { id = "on_default", text = "The Kirin Tor were generous to open a door for us at all, and they asked that it stay a door for the High Order and not a public road. I don't argue with the people holding up the roof I sleep under." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     enclave = {
@@ -339,20 +339,20 @@ P:NPC {
       choices = {
         { text = "I don't know this Alfina you mention.", next = "alfina" },
         { text = "Why do your people need cloth?", next = "cloth" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "two_orders" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "two_orders" } } },
       },
     },
     alfina = {
       lines = {
         { id = "al_default", text = "A night elf, if you can imagine, a druid teaching in the Kirin Tor's city. Our druids are few, and the ones we have lean toward the winds before the moon, so she has her hands full with them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     cloth = {
       lines = {
         { id = "cl_default", text = "Because we came down from Skywall with what we could carry, and these mountains are colder than any wind on Zephras. Belanaa can tell you better than I can; it's her charge." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     stormwind = {
@@ -363,7 +363,7 @@ P:NPC {
       choices = {
         { text = "Give them time. Most folk are kind underneath.", next = "BACK", reply = "I hope so, and some of them have been very kind already, though one fishwife asked whether we could float her baskets up the stairs for her.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let them stare. Respect is earned, not handed out.", next = "BACK", reply = "A proud answer, and perhaps a true one, but I'd rather be smiled at in the market than respected from across the street.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -375,7 +375,7 @@ P:NPC {
       choices = {
         { text = "Zephras can still be saved. I believe that.", next = "BACK", reply = "I want to believe it as much as you do, and I'll keep the portal swept for the day someone brings us good news from home.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let it go. Our future is down here now.", next = "BACK", reply = "Perhaps it is, and my head agrees with you, but my heart still looks up every time the wind turns, as if Valanaar might drift past.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuman = {
@@ -384,7 +384,7 @@ P:NPC {
       },
       choices = {
         { text = "Better. Buy the honey bread next time.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -449,7 +449,7 @@ P:NPC {
       lines = {
         { id = "wy_default", text = "Because we came down from Skywall with what we could carry, and Azeroth's mountains are colder than any wind on Zephras. Every bolt goes to someone who needs it before the next snow." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     craft = {
       lines = {
@@ -457,7 +457,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope they do.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sorting = {
@@ -466,7 +466,7 @@ P:NPC {
       },
       choices = {
         { text = "Graded? You sound particular.", next = "sorting_fussy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sorting_fussy = {
@@ -475,7 +475,7 @@ P:NPC {
       },
       choices = {
         { text = "Don't people mind you unpicking their work?", next = "sorting_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sorting_ask = {
@@ -504,7 +504,7 @@ P:NPC {
       lines = {
         { id = "sks_default", text = "Then I won't, and the snow won't ask either. I've learned a kind of tact on Azeroth, and I'm told it's mostly a matter of not looking too closely at a gift." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     violet = {
       lines = {
@@ -512,7 +512,7 @@ P:NPC {
       },
       choices = {
         { text = "What's wrong with violet?", next = "violet_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     violet_why = {
@@ -523,7 +523,7 @@ P:NPC {
       choices = {
         { text = "A city should show who keeps it. That's only right.", next = "BACK", reply = "You sound like the Kirin Tor's own clerks, and they mean no harm by it, but I'll keep a little sky colour in my stitching all the same.", fx = { align = { order = 1 } } },
         { text = "Colour should belong to the wearer, not the council.", next = "BACK", reply = "I'm glad someone down here thinks so, because the High Order keeps sending back my samples with polite little notes about the right shade of violet.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kin = {
@@ -532,7 +532,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we'll keep them warm in the meantime.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     stitch = {
@@ -542,7 +542,7 @@ P:NPC {
       choices = {
         { text = "I understand. A craft is its keepers' to share.", next = "BACK", fx = { affinity = 1 } },
         { text = "Not even one small stitch?", next = "stitch_push" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     stitch_push = {
@@ -647,7 +647,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep watching them.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -715,14 +715,14 @@ P:NPC {
       choices = {
         { text = "We agreed not to argue about it.", next = "BACK", fx = { affinity = 1 } },
         { text = "Only once, and the wind won the argument.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why = {
       lines = {
         { id = "wy_default", text = "Because the Skyborne asked for a teacher, and there are few enough druids willing to live inside a mage's city. Someone has to remind these towers that there's soil underneath them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     land = {
@@ -731,7 +731,7 @@ P:NPC {
       },
       choices = {
         { text = "What colour?", next = "garden" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     garden = {
@@ -744,7 +744,7 @@ P:NPC {
       choices = {
         { text = "Cleanse it. Even tainted ground can heal.", next = "BACK", reply = "I hope you're right, and the Cenarion Circle has seen Felwood's edges heal before, but it takes patience, and the Kirin Tor have very little of that.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn it out before it spreads.", next = "BACK", reply = "That's what any Sentinel would say, and I'm half inclined to agree, though fire in a city of mages is its own kind of trouble.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -754,7 +754,7 @@ P:NPC {
       },
       choices = {
         { text = "That's generous of you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -764,7 +764,7 @@ P:NPC {
       },
       choices = {
         { text = "That's usually how it goes.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
       },
     },
     xmage = {
@@ -775,7 +775,7 @@ P:NPC {
       choices = {
         { text = "You're right. I'll respect the limits.", next = "BACK", reply = "Then you're wiser than most who come through here, mage. I'll trust you a little further than the rest of your order, though not by much.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fear of power never built anything worth having.", next = "BACK", reply = "My people said much the same ten thousand years ago. Go and look at the sea where their city used to be, and then tell me again.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -858,7 +858,7 @@ P:NPC {
     },
     xmore = {
       lines = { { id = "xmore_default", text = "*He takes the second piece more graciously, and then he licks one paw and sets it, very deliberately, on your sleeve.*" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xread = {
       lines = { { id = "xread_default", text = "*You lean in to read. Toby shifts a paw over the only interesting line and gazes at you, unblinking, until you lean away again.*" } },
@@ -869,11 +869,11 @@ P:NPC {
     },
     xguard = {
       lines = { { id = "xguard_default", text = "*Toby looks toward the stairs, ears turned, then back at you. Whatever he is guarding, he clearly thinks you are not cleared to know.*" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xlight = {
       lines = { { id = "xlight_default", text = "*The little light dances across the desk. Toby watches it once around, decides it is beneath his dignity, and pretends to fall asleep.*" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     hello = {
@@ -903,7 +903,7 @@ P:NPC {
       },
       choices = {
         { text = "Wait to see if the apprentice comes back.", next = "ytob_back" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ytob_back = {
@@ -913,7 +913,7 @@ P:NPC {
       },
       choices = {
         { text = "Look at the seal under his chin.", next = "ytob_seal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ytob_seal = {
@@ -924,7 +924,7 @@ P:NPC {
       choices = {
         { text = "Leave the seal alone. He's guarding it properly.", next = "BACK", reply = "*Toby blinks slowly at you, the highest honour a cat can bestow.*", fx = { align = { order = 1 } } },
         { text = "Nudge his chin off the seal for a better look.", next = "BACK", reply = "*Toby flattens his ears, then puts his chin straight back where it was.*", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ytob_chin = {
@@ -932,7 +932,7 @@ P:NPC {
         { id = "yytob_chin_d", text = "*Toby tolerates it for exactly three strokes, then leans into your fingers despite himself, and a low purr rumbles out of him like a distant enchantment warming up.*" },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -999,13 +999,13 @@ P:NPC {
 
     xstar = {
       lines = { { id = "xstar_default", text = "*Tycho follows your finger, then looks back at you as if to say he found that star hours ago and has already named it.*" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xsit = {
       lines = { { id = "xsit_default", text = "*He allows you the corner of the sill. After a while his tail settles across your wrist, and the two of you watch the clouds drift together.*" } },
       choices = {
         { text = "Stay quiet and keep watching.", next = "xwatch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwatch = {
@@ -1017,11 +1017,11 @@ P:NPC {
     },
     xfood = {
       lines = { { id = "xfood_default", text = "*At the word food, Tycho turns from the sky for the first time and looks at you with total attention. Then he looks pointedly at an empty dish on the floor.*" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xarcane = {
       lines = { { id = "xarcane_default", text = "*The glowing mote drifts up toward the window. Tycho bats at it once, misses, and then sits very still, pretending he meant to miss.*" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     hello = {
@@ -1051,7 +1051,7 @@ P:NPC {
       },
       choices = {
         { text = "Read the smaller words more closely.", next = "ytyc_small" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ytyc_small = {
@@ -1061,7 +1061,7 @@ P:NPC {
       },
       choices = {
         { text = "He looks so hungry.", next = "ytyc_hungry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ytyc_hungry = {
@@ -1072,7 +1072,7 @@ P:NPC {
       choices = {
         { text = "Obey the tag. No food, Tycho.", next = "BACK", reply = "*Tycho turns back to the stars with a flick of his tail, deeply offended.*", fx = { align = { order = 1 } } },
         { text = "One tiny crumb won't hurt.", next = "BACK", reply = "*Tycho takes it delicately, then looks at you as though you have joined a conspiracy.*", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ytyc_look = {
@@ -1080,7 +1080,7 @@ P:NPC {
         { id = "yytyc_look_d", text = "*You lean out beside him. Far below, the violet spires of the city gleam in the starlight, and above, the stars wheel slowly over the mountains of Alterac. Tycho's whiskers brush your cheek, and he does not move away.*" },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

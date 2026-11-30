@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "ph_default", text = "The house didn't keep the Scourge out, and that's all I'll say of it. She's been waiting by the door ever since, waiting for her papa to come home, and I couldn't come, because I wasn't myself." } },
       choices = {
         { text = "Will you stay with her now?", next = "pamela_stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     pamela_stay = {
@@ -90,14 +90,14 @@ P:NPC {
       },
       choices = {
         { text = "And then you fell.", next = "battle_fell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     battle_fell = {
       lines = { { id = "bf_default", text = "Something came that was worse than the rest, and I went down under it. When I opened my eyes again they weren't mine, and the hands I saw were cutting down my own neighbors." } },
       choices = {
         { text = "Do you remember what you did?", next = "battle_remember" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     battle_remember = {
@@ -117,21 +117,21 @@ P:NPC {
       },
       choices = {
         { text = "He blames himself for surviving.", next = "carlin_guilt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     carlin_guilt = {
       lines = { { id = "cg_default", text = "Then he's a fool, and I love him for it. Somebody had to live to tell it, and better him than me, because I was never any good with words." } },
       choices = {
         { text = "Is there something you'd want me to tell him?", next = "carlin_message" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     carlin_message = {
       lines = { { id = "cm_default", text = "Tell him I'm with Pamela, and that she's not afraid anymore, and that he's to stop sitting in a chapel feeling sorry and go and see our sister Marlene on Sorrow Hill. He'll know it's me, because I always did tell him what to do." } },
       choices = {
         { text = "I'll tell him, word for word.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -139,14 +139,14 @@ P:NPC {
       lines = { { id = "he_default", text = "Davil Lightfire came to us when he heard we were in trouble, and he didn't have to, because the Hand never sent him. He fought like ten men and fell like one, and I never got to thank him." } },
       choices = {
         { text = "Who were the ones leading the Scourge?", next = "villains" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     villains = {
       lines = { { id = "vi_default", text = "Horgus the Ravager and Marduke the Black, and worse behind them that I never saw clearly. Carlin's had folk hunting their bones for years, and if you were one of them, I hope you didn't leave much." } },
       choices = {
         { text = "They got what they deserved.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -154,7 +154,7 @@ P:NPC {
       lines = { { id = "to_default", text = "It's ghosts and ghouls now, and the barley's gone to weeds. We had the best soil in the east, and the finest apple trees, and a harvest fair every autumn that half the Eastweald came to." } },
       choices = {
         { text = "Could Darrowshire ever be rebuilt?", next = "town_rebuild" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     town_rebuild = {
@@ -163,7 +163,7 @@ P:NPC {
       choices = {
         { text = "Someone should plant here again. The living reclaim what was theirs.", next = "BACK", reply = "I'd like that, very much. Plant something green in the square, if you ever can.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Leave it be. Some places should stay as they fell.", next = "BACK", reply = "Perhaps you're right. The square would make a fine grave for the ones who stood in it with me, and nobody would ever have to dig there again.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -171,14 +171,14 @@ P:NPC {
       lines = { { id = "pl_default", text = "Once, when I was young and thought the Light would choose me if I only stood still enough. Father needed me on the farm, and I never regretted it until the day the Scourge came, and then I regretted it all at once." } },
       choices = {
         { text = "You held the line without the Light's training.", next = "paladin_line" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     paladin_line = {
       lines = { { id = "pli_default", text = "We held it with pitchforks and stubbornness, and the Light was there anyway, I'm sure of it. Maybe it doesn't need you trained, only standing where it's needed." } },
       choices = {
         { text = "That's a truer creed than some I was taught.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -193,7 +193,7 @@ P:NPC {
       lines = { { id = "rq_default", text = "Then you were luckier than me, though I suppose I'm lucky now too, in my way. Be gentle with yourself, friend, because nobody else out here will be." } },
       choices = {
         { text = "And you, Joseph.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

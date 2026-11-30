@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "I'll get back up every time, Llane. That's a promise.", next = "BACK", reply = "Good, and I'll test that promise in the yard tomorrow. Bring your shield.", fx = { align = { honor = 1 } } },
         { text = "My spirits will carry me. I'll skip the knocks.", next = "BACK", reply = "Then your spirits had better be quick, because the kobolds won't wait for them. Come back when your legs are ready.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdruid = {
@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "A bear lets a beaten foe go, too. Teach them that.", next = "BACK", reply = "That's fair, and I'll add it to the lesson, though the recruits won't believe a druid said it. I'll tell them it was my idea.", fx = { align = { honor = 1 } } },
         { text = "A bear finishes what it starts. Teach them that instead.", next = "BACK", reply = "That's what I've been telling them, and they still fight like scarecrows. Maybe they'll listen to you.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "I'll learn to stand my ground when it comes to that.", next = "BACK", reply = "That's all I ask, and you'll be glad of it when the day comes. My yard's always open.", fx = { align = { order = 1 } } },
         { text = "If it comes to that, I've already lost. I'll stay back.", next = "BACK", reply = "Then make sure you stay back, because I'll not be there to pick you up. Good luck to you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "I'll stand and take your drills like anyone else.", next = "BACK", reply = "Good, and you'll take them better than most. I'll not go easy on you.", fx = { align = { honor = 1 } } },
         { text = "I'll learn to run, Llane. Standing's for fools.", next = "BACK", reply = "Running's half the fight, aye, but the other half catches up eventually. Come back when it does.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "I'll respect your shield wall, Llane, and stand where I'm told.", next = "BACK", reply = "That's all I'd ask, and you'll live longer for it. My warriors will thank you.", fx = { align = { honor = 1 } } },
         { text = "Your warriors should be grateful for what I can do.", next = "BACK", reply = "They are, when you're standing behind them, and not before. Earn it first.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "I'll keep what follows me leashed and away from your recruits.", next = "BACK", reply = "Good, and the straw will thank you. Find a dummy on the far end.", fx = { align = { light = 1 } } },
         { text = "Your recruits could do with a real fight now and then.", next = "BACK", reply = "Real fights come soon enough, and I'd rather they lived to see them. Leave my recruits alone.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "I'll learn both. Duty asks it of me.", next = "BACK", reply = "Good, and you'll learn them in that order, I hope. My yard's open.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Light won't go quiet for me. I'll trust it.", next = "BACK", reply = "I hope it doesn't, paladin, I truly do. But I'll teach you to take a hit anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -212,7 +212,7 @@ P:NPC {
       choices = {
         { text = "Mine never came home.", next = "father_lost" },
         { text = "Mine talks about nothing else.", next = "BACK", reply = "Then listen anyway, even the tenth time, because one day you'll want to and he'll be gone.", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     father_lost = {
@@ -253,7 +253,7 @@ P:NPC {
       lines = {
         { id = "sm_default", text = "It is that simple, and you do it a thousand times until you do it asleep. Then I'll show you the second thing, though most never get that far." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { stern = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { stern = 1 } } } },
     },
     veteran = {
       lines = {
@@ -268,15 +268,15 @@ P:NPC {
     },
     veteran_fair = {
       lines = { { id = "vf_default", text = "I told you that on your first morning, and you didn't believe me, but nobody does until it costs them a tooth." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     veteran_run = {
       lines = { { id = "vr_default", text = "That's a good answer, and a better one than mine, so I'll be telling the new ones and taking the credit for it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     veteran_berserk = {
       lines = { { id = "vb_default", text = "Is it, now? I never learned it, because I was a shield man to the end, and Wu Shen in Stormwind will tell you I was right. Tell my recruits about it when they're older, and not one day sooner, or I'll have them charging the kobolds bare-chested." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     priest = {
       lines = {
@@ -290,11 +290,11 @@ P:NPC {
     },
     priest_fight = {
       lines = { { id = "pf_default", text = "Then you'll fight and heal yourself, and nobody will heal me, which is a poor bargain for both of us. Pick a job and do it well." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { stern = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { stern = 1 } } } },
     },
     dwarf = {
       lines = { { id = "dwarf_l", text = "No. I train humans to plant their feet, and I train dwarves to lift theirs now and then, because a dwarf who never steps gets surrounded. They make different mistakes, but they end up with the same bruises." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     gnome = {
       lines = { { id = "gnome_l", text = "Learn it? I've changed it for you. Lower, wider and angry, because a kobold your size is a fair fight, and you'll get in under anything bigger." } },
@@ -302,7 +302,7 @@ P:NPC {
     },
     trainers = {
       lines = { { id = "trainers_l", text = "Priestess Anetta mends what I break, Khelden Bremen keeps his mages out of my yard, and Jorik Kerridan behind the stables thinks I can't hear him laughing at my drills. I can, and I'm keeping count." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
   },
 

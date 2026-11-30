@@ -100,7 +100,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it the same madness as the bears?", next = "deer_bears" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     deer_bears = {
@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "Something that wants it? Who?", next = "deer_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     deer_who = {
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "Then I won't look away either.", next = "BACK", reply = "Then there are two of us at least, and Elune knows that is more than there were yesterday. Keep your eyes on the deer, friend.", fx = { align = { order = -1 } } },
         { text = "Darnassus will act when it's sure. Trust the elders.", next = "BACK", reply = "They will, I am sure, in a decade or two, and by then I will have nothing left to cook. Forgive a cook her impatience.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "You're keeping the roots a secret?", next = "stew_secret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     stew_secret = {
@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you trust the Circle?", next = "circle_trust" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
       },
     },
     circle_trust = {
@@ -170,7 +170,7 @@ P:NPC {
       choices = {
         { text = "Then the naga must be driven out.", next = "BACK", reply = "Yes, and may Elune guide whoever does it, for I am a cook and not a Sentinel. I'll have a pot on for them when they come back.", fx = { align = { light = -1 } } },
         { text = "The cure comes first. The deer can't wait.", next = "BACK", reply = "Bless you for thinking of the deer first, because most only think of the naga. The cure, then, and the fighting after.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     heal_a = {
@@ -179,7 +179,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll do both, then.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

@@ -33,7 +33,7 @@ P:NPC {
         { text = "Recruits can make do with whatever's cheapest to forge.", next = "BACK", reply = "And then I'd be burying them in it. Not while I've a forge in Northshire.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll treat your work with respect, Godric.", next = "BACK", reply = "Then you'll be the first through that door who means it, and I'll believe it when your shield comes back with only honest dents.", fx = { align = { honor = 1 } } },
         { text = "Armour's meant to be dented. That's its job.", next = "BACK", reply = "It's meant to take a blow, aye, not to be dropped in the mud and walked on. There's a difference, and you'll learn it when you're paying for the repairs.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -42,7 +42,7 @@ P:NPC {
       choices = {
         { text = "A shield is no shame. I'll carry one.", next = "BACK", reply = "Good, and you'll thank me the first time a kobold spots you before you spot him. Pride's a poor thing to bleed for.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A shield's for those who get caught.", next = "BACK", reply = "Everybody gets caught once, friend, and the ones with a buckler get caught twice. The ones without don't get a second go.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "Your mail lasts and spells fade. I'll give you that.", next = "BACK", reply = "Generous of you, and I'll take it, because druids don't often admit iron has its uses. Come back when your bark's peeled and we'll talk again.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Spells fade but come again. Iron only rusts.", next = "BACK", reply = "Rust I can scour, and a spell I can't, so I'll stick to what I know. You keep your bark and I'll keep my rings, and we'll both stay alive.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "Shield first, then. I'll learn to trust it.", next = "BACK", reply = "That's the most sense a recruit's spoken in this yard all month. Keep it high and keep it close, and it'll repay you.", fx = { align = { order = 1 } } },
         { text = "A good sword ends the fight before I need a shield.", next = "BACK", reply = "Every lad says that until the first kobold gets inside his swing. Come back after Echo Ridge and tell me if you still believe it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "I'll trade a little protection for a clean draw.", next = "BACK", reply = "That's a hunter who's thought about it, and I'll set the rings for you myself. Keep the arm moving and the rest of you behind the shot.", fx = { align = { order = 1 } } },
         { text = "Make it heavy. I'll learn to draw around it.", next = "BACK", reply = "Stubborn, and you'll be sore for it, but I'll not argue with a customer who wants more iron. Practise the draw till your shoulder stops complaining.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -81,7 +81,7 @@ P:NPC {
       choices = {
         { text = "I owe them my life, and I'll say so, Godric.", next = "BACK", reply = "They'd go red if you said it to their faces, but they'd remember it. Say it anyway, because a soldier rarely hears it.", fx = { align = { honor = 1 } } },
         { text = "They're paid to take hits. Gratitude isn't required.", next = "BACK", reply = "They're paid, aye, and paid poorly, and they bleed for you just the same. Think on that the next time you're standing behind one.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Your iron should stay clean, Godric. You're right to refuse.", next = "BACK", reply = "I'm glad somebody agrees, and gladder it's one of your sort. Bring me a lock to mend any day you like, but never a cage.", fx = { align = { light = 1 } } },
         { text = "A good cage keeps everyone safer. You should reconsider.", next = "BACK", reply = "Safer for whom, I'd ask, and I'll not lose sleep over the answer. Find yourself another smith, because my iron stays honest.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "I'll wear it for the lad behind me, not for show.", next = "BACK", reply = "That's the whole lesson, and you've learned it faster than most of Sammuel's lot. Keep that in mind when the plate gets heavy.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A paladin should look the part. Polish matters.", next = "BACK", reply = "Then you'll look very fine while the Defias take aim at the shine. Polish it if you must, but keep the straps oiled first.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -153,7 +153,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Kobolds at the Echo Ridge Mine, mostly, since they swing those picks like they're digging through you. The wolves only chew the straps, which is worse, because straps I have to sew." } },
       choices = {
         { text = "Is anything worse for your armour than kobolds?", next = "rain" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     rain = {
@@ -161,12 +161,12 @@ P:NPC {
       choices = {
         { text = "A soldier should care for his own gear.", next = "BACK", reply = "Exactly my view, and I tell them so every morning. A man who won't oil his own shield shouldn't expect me to do it for him.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Recruits have enough to worry about. Go easy.", next = "BACK", reply = "Go easy, says you, and then it's me answering to the Brothers when a lad's shield cracks in the field. I'll be kind, but I'll be kind with a whetstone and a lecture.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     recruits = {
       lines = { { id = "rc_default", text = "The sensible ones do, and the rest learn the first time a kobold catches them without a helm, and then they listen very well, usually with a lump the size of an egg." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -209,7 +209,7 @@ P:NPC {
         { text = "Cheap thread will do for novices; they'll tear it anyway.", next = "BACK", reply = "They will, and then I'll mend it again. I'd rather use good thread and mend it less.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Careful hands save good cloth, Dermot. I'll mind mine.", next = "BACK", reply = "That's kind of you, and the cloth will thank you for it. If you do tear something, bring it to me before it's past saving.", fx = { align = { order = 1 } } },
         { text = "Robes are cheap. Let them tear.", next = "BACK", reply = "Cheap for you, perhaps, but every stitch is mine, and the Abbey's purse isn't deep. I'd ask you to be a little gentler all the same.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -218,7 +218,7 @@ P:NPC {
       choices = {
         { text = "Then the kobolds should be driven out and the candles returned.", next = "BACK", reply = "That would be lovely, and the Brothers would light a candle for whoever did it, if they had any left. Mind yourself in those mines, though.", fx = { align = { order = 1 } } },
         { text = "Leave the kobolds their candles. Mend by moonlight, as we do.", next = "BACK", reply = "By moonlight? My eyes aren't what yours are, I'm afraid. I'll stick to the window at dusk and leave the moon to you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -227,7 +227,7 @@ P:NPC {
       choices = {
         { text = "I'll buy the padding before I need it.", next = "BACK", reply = "A sensible recruit, and I'll remember the face, because I see so few of them. You'll be glad of it the first frosty night on watch.", fx = { align = { order = 1 } } },
         { text = "I'll make do with the mail and nothing else.", next = "BACK", reply = "You'll be back, and you'll be sheepish, and I'll have the padding waiting. I don't say it to be cruel, only because I've seen it a hundred times.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -239,7 +239,7 @@ P:NPC {
       choices = {
         { text = "I'll take the soft leather and move quietly.", next = "BACK", reply = "Good choice, and I'll oil it myself before you go. A dry hunter is a patient hunter, and a patient hunter comes home.", fx = { align = { order = 1 } } },
         { text = "I'll take whatever's cheapest. They'll see me anyway.", next = "BACK", reply = "They'll see you sooner in the cheap stuff, I'm afraid, because it squeaks. Still, it's your coin and your hide, so I'll not argue.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -248,7 +248,7 @@ P:NPC {
       choices = {
         { text = "I'll come back and thank you, Dermot. You have my word.", next = "BACK", reply = "Oh, you needn't, really, though I'll admit it would be nice. I'll be here by the window, mending the next lot of sleeves.", fx = { align = { honor = 1 } } },
         { text = "Thanks don't pay for candles. Your coin's enough.", next = "BACK", reply = "It is, and I'll not pretend otherwise, but coin doesn't keep a body warm in the evenings. Off you go, then, and mind the brambles.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -260,7 +260,7 @@ P:NPC {
       choices = {
         { text = "I'll take better care of your work, Dermot.", next = "BACK", reply = "That's very good of you, though I'll believe it when I see clean hems. A little less grave mud would do us both good.", fx = { align = { light = 1 } } },
         { text = "Robes are for wearing out. That's the trade.", next = "BACK", reply = "I suppose it is, though most trades don't wear out quite so fast as yours. I'll keep my needle busy either way.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapriest = {
@@ -278,7 +278,7 @@ P:NPC {
       choices = {
         { text = "I'll wear the colors. Folk should see who stands for them.", next = "BACK", reply = "Brave of you, and I'll sell you the white if you want it. Just promise me you'll keep your head down on the Westfall road.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Plain grey, then. Pride gets paladins killed.", next = "BACK", reply = "Grey's a sensible colour, and I've plenty of it. It's a sad thing to say about a paladin, but it'll keep you breathing.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -321,19 +321,19 @@ P:NPC {
       choices = {
         { text = "You should charge them double for carelessness.", next = "BACK", reply = "I could, I suppose, but they've nothing much to pay with, and their mothers would never forgive me. I'll scold them instead, which is cheaper.", fx = { align = { light = -1 }, trait = { greedy = 1 } } },
         { text = "Mending for the young is good work.", next = "BACK", reply = "I like to think so, and it keeps my hands busy of an evening. Every sleeve I mend is one more lad sent out a little warmer.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     leather = {
       lines = { { id = "l_default", text = "From the wolves the recruits bring down, if you can believe it. They break their sleeves on the wolf, and then the wolf becomes new sleeves, which seems only fair." } },
       choices = {
         { text = "That's tidy work.", next = "leather_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     leather_more = {
       lines = { { id = "lm_default", text = "Helene Peltskinner down in Goldshire tans better than I ever could, I'll admit. When I've coin to spare I buy from her instead." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     e3_candle = {
       lines = {
@@ -393,7 +393,7 @@ P:NPC {
         { text = "A bit of polish hides a bad weld well enough.", next = "BACK", reply = "Ach, polish hides nothin' from a kobold's pick. Ye'd not last one fight wi' that blade.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Folk far from home should stand together, Janos.", next = "BACK", reply = "Aye, that's the spirit, an' it warms an old smith's heart tae hear it this far from the mountain. Come back an' share a drink when ye've a spare evening.", fx = { align = { honor = 1 } } },
         { text = "The old clans are right. Shamans are strange to us.", next = "BACK", reply = "Maybe they are, maybe they aren't, but I'll no' turn away a dwarf for talkin' tae the wind. Ye're stranger to yerself than ye are tae me, {g:lad|lass}.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -405,7 +405,7 @@ P:NPC {
       choices = {
         { text = "Plain it is. I've no need to frighten anyone.", next = "BACK", reply = "Sensible, an' the guards'll thank ye for it. A plain blade does its work an' nobody stares at ye on the road.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll take the wicked-looking one. Fear has its uses.", next = "BACK", reply = "Fear's a fine tool till it makes the guards draw on ye. I'll sell it ye, but dinnae come cryin' when ye're stopped at every gate.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xdruid = {
@@ -414,7 +414,7 @@ P:NPC {
       choices = {
         { text = "The earth gives you ore. A little thanks wouldn't hurt.", next = "BACK", reply = "Thanks, is it? I suppose I could raise a mug tae the mountain now an' then. Ye've a strange way o' seein' things, but it's no' a wicked one.", fx = { align = { honor = 1 } } },
         { text = "Ore's there for whoever digs. The earth won't miss it.", next = "BACK", reply = "That's the dwarven view, near enough, an' ye'd get on fine in Ironforge. Mind ye, dinnae say it too loud near the druids.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -435,7 +435,7 @@ P:NPC {
       choices = {
         { text = "Whatever the weapon, I'll aim for a clean kill.", next = "BACK", reply = "Spoken like a proper hunter, an' I'll respect ye for it even if ye choose the bent stick. The wolf won't care what dropped it, so long as it's quick.", fx = { align = { honor = 1 } } },
         { text = "A gun, for the noise alone.", next = "BACK", reply = "Ha! Now there's a hunter after my own heart! Come back when ye've the silver an' I'll show ye a rifle that'll make the wolves weep.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -444,7 +444,7 @@ P:NPC {
       choices = {
         { text = "I'll use it well and honorably, Janos.", next = "BACK", reply = "Honorably, aye, an' I'll take ye at yer word. A good blade deserves a decent hand on the hilt.", fx = { align = { honor = 1 } } },
         { text = "I'll use it however the moment calls for.", next = "BACK", reply = "That's an honest answer, an' I'd rather that than a lie. Just keep it pointed at kobolds an' no' at my customers.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -453,7 +453,7 @@ P:NPC {
       choices = {
         { text = "A sensible precaution. I'll carry one and learn to use it.", next = "BACK", reply = "Now there's a mage with sense, which isnae as common as ye'd think. Hold it by the grip, mind, an' no' like a quill.", fx = { align = { order = 1 } } },
         { text = "If my spell fizzles, a dagger won't save me anyway.", next = "BACK", reply = "Maybe no', but it'll buy ye a breath, an' a breath's enough tae run. I've seen a dagger save more lives than ye'd credit.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapriest = {
@@ -471,7 +471,7 @@ P:NPC {
       choices = {
         { text = "Only those who prey on the weak. You have my word.", next = "BACK", reply = "Then ye'll have yer hammer, an' it'll ring true. I'll hold ye tae that word, mind, every time I hear yer name.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whoever stands in my way. That's my business, smith.", next = "BACK", reply = "Is it now? Then ye'll have tae find yer hammer somewhere else, because I'll no' forge for a bully, no' for all the silver in Stormwind.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -515,19 +515,19 @@ P:NPC {
       choices = {
         { text = "Coin's a fine reason to travel.", next = "BACK", reply = "It is, an' I'll no' pretend otherwise, because a dwarf likes his purse heavy. But I'll no' deny the quiet breakfasts are worth somethin' too.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
         { text = "Arming the young is the better reason.", next = "BACK", reply = "Aye, maybe, an' I'll admit it when I watch them walk off tae the kobold camps. I'd like tae think my steel brings a few of them back.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     grip = {
       lines = { { id = "g_line", text = "Firm, but no' like ye're stranglin' a chicken. Let the wrist move an' the weight do the work, an' ye'll still have an arm by supper." } },
       choices = {
         { text = "And if I'm fighting kobolds?", next = "grip_kobold" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     grip_kobold = {
       lines = { { id = "gk_default", text = "Then aim low, for they're short, an' keep clear o' their candles, for they've a way o' settin' folk alight wi' those daft wax hats." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
   topics = {
@@ -574,7 +574,7 @@ P:NPC {
         { text = "Some of these novices are too careless to deserve healing.", next = "BACK", reply = "Careful, friend. I once healed a careless novice who later saved my life.", fx = { align = { light = -1 } } }, -- dp_stance
         { text = "The Light's mercy is for all. I believe that, Brother.", next = "BACK", reply = "I'm glad to hear it, and gladder to hear it from someone who walks with the spirits. Come and see me if you're hurt, whatever you believe.", fx = { align = { light = 1 } } },
         { text = "The Light should save its mercy for the faithful.", next = "BACK", reply = "I can't believe that, I'm afraid, and I'll not pretend to. A wound is a wound, and I've never once asked a bleeding man what he prays to.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -592,7 +592,7 @@ P:NPC {
       choices = {
         { text = "Mercy for every creature. The Light and the land agree.", next = "BACK", reply = "They do, I think, though I'll not say so in the chapel. Brother Sammuel already thinks I'm half a druid.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "The Brothers were right. Recruits come first, wolves last.", next = "BACK", reply = "Perhaps, and the Brothers would agree with you. Still, I don't think the Light ever had to choose between them, and I'd rather not either.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -601,7 +601,7 @@ P:NPC {
       choices = {
         { text = "I'll stand in front, so others don't have to.", next = "BACK", reply = "That's a good heart, and I'll pray it keeps you standing. I'll be right behind you with my hands ready.", fx = { align = { light = 1 } } },
         { text = "I'll take the hits because I like the fight.", next = "BACK", reply = "Then you'll keep me busy, and I'll not complain, though I wish you'd like it a little less. Come and see me when the fight's done.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -613,7 +613,7 @@ P:NPC {
       choices = {
         { text = "My beast deserves the same care as any of us.", next = "BACK", reply = "I agree, and I'll mend your companion as gladly as I'd mend you. Bring it to me if it's hurt.", fx = { align = { light = 1 } } },
         { text = "It's an animal, Brother. Save your prayers for people.", next = "BACK", reply = "I can't see the harm in it, myself, and I've never run short of prayers yet. If your companion's hurt, I'll still lay hands on it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -622,7 +622,7 @@ P:NPC {
       choices = {
         { text = "I'll be careful with my fire, Brother. Patience first.", next = "BACK", reply = "Then you'll be the first of Khelden's students to manage it, and I'll be very glad. The wolves will be glad too.", fx = { align = { order = 1 } } },
         { text = "Burns are how you learn. A few scars never hurt.", next = "BACK", reply = "They may be, but I've stitched up a few who learned the lesson too well. Do me a kindness and burn the wolves, not yourself.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -634,7 +634,7 @@ P:NPC {
       choices = {
         { text = "I'm grateful for your mercy, Brother. I'll remember it.", next = "BACK", reply = "I hope you will, and I hope you'll come to me before you need to. I walk past the graveyard gate every evening, whatever you've been doing.", fx = { align = { light = 1 } } },
         { text = "I don't need the Light. My power answers to me.", next = "BACK", reply = "Then I'll pray for you all the same, and you needn't thank me for it. Come back if your power ever fails you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapriest = {
@@ -695,7 +695,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Because the hurt ones don't always come inside. A recruit with a wolf bite will limp on rather than admit it, so I go and find him first." } },
       choices = {
         { text = "Pride gets soldiers killed.", next = "walk_pride" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     walk_pride = {
@@ -703,12 +703,12 @@ P:NPC {
       choices = {
         { text = "The weak should learn to ask for help.", next = "BACK", reply = "I'd rather they learned it gently than the hard way, and I'll keep teaching them. Not every boy knows how to ask.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Then you're doing the Light's work.", next = "BACK", reply = "I hope so, though I'm never quite sure. It's a quiet sort of work, but I wouldn't trade it.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ink = {
       lines = { { id = "i_default", text = "Rethban ore from Lakeshire, ground fine, which I buy from Foreman Oslow. It makes a lovely ink, though he's been too busy with his bridge to send any lately." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {

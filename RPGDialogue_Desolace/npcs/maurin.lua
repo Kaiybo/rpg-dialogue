@@ -73,7 +73,7 @@ P:NPC {
       },
       choices = {
         { text = "And you understand those words?", next = "blade_understand" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "burning_blade" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "burning_blade" } } },
       },
     },
     blade_understand = {
@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "Where did you learn them?", next = "blade_learn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     blade_learn = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Some knowledge is too dangerous to keep.", next = "BACK", reply = "Then you have not been dead long enough to know what is dangerous, and I will leave it at that.", fx = { align = { light = 1 }, opinion = { necromancy = "dangerous" } } },
         { text = "Any weapon is worth having against our enemies.", next = "BACK", reply = "Precisely, and if more of the living understood that, there would be fewer of us needed to remind them.", fx = { align = { light = -1 }, opinion = { necromancy = "useful" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "The gems themselves must go somewhere.", next = "gems_kept" },
         { text = "Isn't that necromancy?", next = "necro_op" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     necro_op = {
@@ -119,19 +119,19 @@ P:NPC {
     },
     ne_hand = {
       lines = { { id = "neh_default", text = "Precisely. You would do well in the Undercity, where that answer is taught to apprentices before they are allowed to touch a scalpel." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     ne_tool = {
       lines = { { id = "net_default", text = "Then I will not ask you to carry the gems. Rot is what the Blade made of itself; I merely sweep it up." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ne_both = {
       lines = { { id = "neb_default", text = "Good. Watch me closely, then, and you may learn something, which is more than the orcs here manage." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     ne_undead = {
       lines = { { id = "neu_default", text = "A sensible child of the Dark Lady. Mastery is the only answer to what was done to us, and the Lich King will learn it in time." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     gems_kept = {
       big = true,
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "I don't need to know. The cult dies either way.", next = "BACK", reply = "A practical answer, and the only one I would accept, so go and kill them, and leave the rest to me.", fx = { align = { order = 1 } } },
         { text = "I'd rather know what I'm helping you do.", next = "BACK", reply = "You would not, and I will not tell you, so let us both be satisfied with the cult dying.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "And what do you get from it?", next = "keldran_get" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     keldran_get = {
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the contract dies with Azrethoc.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "burning_legion" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "burning_legion" } } },
       },
     },
     warlock_m = {
@@ -179,7 +179,7 @@ P:NPC {
       },
       choices = {
         { text = "I intend to. They will beg, not me.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

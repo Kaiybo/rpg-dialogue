@@ -25,7 +25,7 @@ P:NPC {
       choices = {
         { text = "Then report it to the Marshal, Ariena. He needs to know.", next = "BACK", reply = "I do, every flight, and he nods and writes it down and asks for more. You'd think the smoke would speak for itself by now.", fx = { align = { order = 1 } } },
         { text = "Let the smoke burn. It's not our problem.", next = "BACK", reply = "It's our problem the moment it blows across the lake, and it always does. Spoken like someone who's never flown through it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "Train them past it. The wounded can't wait on fear.", next = "BACK", reply = "They're not afraid, they're sensible, and I'll not force them. The wounded go round the long way.", fx = { align = { order = 1 } } },
         { text = "Good. A rider who forces her bird loses its trust.", next = "BACK", reply = "That's it exactly, and you'd make a decent rider for knowing it. The birds remember who treats them well.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -145,7 +145,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Smoke from the Blackrock camps in the east, mostly, and gnolls swarming the hills like fleas. Every week there's more smoke than the last." } },
       choices = {
         { text = "I'd guess the watch rarely listens to your reports.", next = "a2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     a2 = {
@@ -153,12 +153,12 @@ P:NPC {
       choices = {
         { text = "The magistrate is right to keep asking. The crown will answer.", next = "BACK", reply = "Maybe, and I'll keep flying the letters as long as he writes them. The gryphons know the way to the Keep better than I do by now.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Lakeshire should stop waiting and fight for itself.", next = "BACK", reply = "We are fighting, with what we have. It's just not enough, and we keep hoping someone notices.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     b = {
       lines = { { id = "b_default", text = "Only of the black dragonkin, when we fly low near the Burning Steppes border. I don't take them that way any more, whatever the fare." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -202,7 +202,7 @@ P:NPC {
         { text = "Sell to whoever pays most; the watch can fend for itself.", next = "BACK", reply = "The watch is all that stands between this town and the Blackrock. I'll not sell them short.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll fight beside the watch, Kimberly. Count on me.", next = "BACK", reply = "Good, because the watch needs every hand and every bolt of lightning. I'll keep the arrows coming.", fx = { align = { honor = 1 } } },
         { text = "Make fewer arrows. Let the gnolls come.", next = "BACK", reply = "Fewer arrows and the gnolls are in the square by nightfall. I'll keep at it, thanks.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -280,7 +280,7 @@ P:NPC {
       choices = {
         { text = "Owls are dear to Elune. I'd ask you to leave them be.", next = "BACK", reply = "I've heard that, and I'll not touch them, since you ask. Geese will have to do.", fx = { align = { honor = 1 } } },
         { text = "Luck won't stop gnolls. Use whatever feather flies true.", next = "BACK", reply = "That's my thinking, but my neighbours would have words. I'll stick to geese and condors.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -324,7 +324,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Because the goose feathers come from the farms by the lake, and the murlocs have been at the farms. No geese, no fletching, and no fletching means a lot of very angry guards." } },
       choices = {
         { text = "So what do you do?", next = "a2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     a2 = {
@@ -332,12 +332,12 @@ P:NPC {
       choices = {
         { text = "Ask where they come from. Stolen feathers are still stolen.", next = "BACK", reply = "You're right, and I'll ask, though I'll not like the answers. The watch might complain after all.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "The watch needs arrows. Take what you can get.", next = "BACK", reply = "That's what I've been telling myself every time I take a feather. Thank you for saying it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     b = {
       lines = { { id = "b_default", text = "Deputy Feldon's men, then Corporal Keeshan's lot when they're back from the hills. Keeshan pays on time, and Feldon pays when he remembers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {
@@ -379,7 +379,7 @@ P:NPC {
         { text = "If it fires once at the counter, sell it.", next = "BACK", reply = "That's how you end up with customers who come back missing fingers. I'll pass.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Predictable is safe, Henry. Measure carefully.", next = "BACK", reply = "Carefully, always, and I've all my fingers to prove it. You'd be surprised how few gunsmiths can say that.", fx = { align = { order = 1 } } },
         { text = "Wild fire wins battles. Let it burn.", next = "BACK", reply = "Wild fire wins battles and loses gunsmiths, friend. I'll keep measuring, thank you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -457,7 +457,7 @@ P:NPC {
       choices = {
         { text = "One clean shot is the hunter's duty. I respect that.", next = "BACK", reply = "That's the only way I'll teach it. A good rifle should be respected.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fire as often as you like. The beasts will learn.", next = "BACK", reply = "They will, and they'll learn to run before you fire. One shot, friend, or none.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -498,7 +498,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Over the mountains from Ironforge, by way of Stormwind, by way of a lot of wagons that never quite arrive on time. Dwarven powder's worth every day of the wait, though." } },
       choices = {
         { text = "You could surely make your own.", next = "a2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     a2 = {
@@ -506,12 +506,12 @@ P:NPC {
       choices = {
         { text = "Wise. A craft should be learned properly first.", next = "BACK", reply = "That's what I think, and the dwarves agree. Some crafts aren't for hurrying.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Nobody learns anything without risking a little.", next = "BACK", reply = "A little, aye, but not a whole keg's worth. I'll leave that to the dwarves.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     b = {
       lines = { { id = "b_default", text = "They help the man who's steady enough to aim, and they frighten the gnolls something awful. The noise does half the work, I'm told." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {

@@ -59,11 +59,11 @@ P:NPC {
     },
     prej_gadrin_why = {
       lines = { { id = "prej_gadrin_why_default", text = "Gadrin's sister's boy, mon, a good fisher with a crooked tusk. Gadrin see him on the Isles last year, standing in the surf with Zalazane's mark on him, and he looked right at Gadrin and didn't know him at all." } },
-      choices = { { text = "I see. Let me answer you, then.", next = "prej_gadrin" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I see. Let me answer you, then.", next = "prej_gadrin" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     prej_gadrin_calm = {
       lines = { { id = "prej_gadrin_calm_default", text = "Ah, now that be a thing Gadrin didn't expect from a dead one. The loa got a sense of humour, mon, and Gadrin starting to like the joke." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xcl_zf = {
       big = true,
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "I'll prove I'm no one's slave, Master.", next = "BACK", reply = "Then prove it, child, and Gadrin will watch with hope instead of fear. The loa love a spirit that chooses itself.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I serve the Dark Lady and the Horde. Ask no more.", next = "BACK", reply = "Fair, child, and Gadrin will ask no more. But the loa ask what they like, and they don't need permission.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhpriest = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Then I'll use the loa's gifts as they were meant.", next = "BACK", reply = "That be what they were meant for, healing and helping, not binding. Bless you, child, and may the loa guide your hands.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power given is power to use as you see fit.", next = "BACK", reply = "That be what Zalazane said, word for word, when he was young. Be careful, child, because the loa remember how you use their gifts.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "I'll spare the hexed ones, Master Gadrin.", next = "BACK", reply = "Good, warrior, and the loa will thank you for every one. They be family under that hex, and they will wake.", fx = { align = { honor = 1 } } },
         { text = "A spear in my face is a spear. I'll do what I must.", next = "BACK", reply = "Gadrin understand, and he won't blame you for living. But try, warrior, try, because the hex break and they wake up.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "I'll spare the hexed. They're Darkspear, after all.", next = "BACK", reply = "Thank you, child, and the loa see your kindness. Cut the witch doctor, and let the rest of them wake.", fx = { align = { light = 1 } } },
         { text = "In a fight, I can't stop to ask who's hexed.", next = "BACK", reply = "No, you can't, and Gadrin know it. Strike as you must, but strike the witch doctor first, and the rest might be saved.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     druid_q = {
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "Then save every troll you can.", next = "BACK", reply = "Gadrin will try, child, every one he can reach. The loa willing, some of them come home to Sen'jin.", fx = { align = { light = 1 } } },
         { text = "His slaves are lost. End them cleanly.", next = "BACK", reply = "Maybe some be lost, child, but Gadrin will not give up on them yet. End them cleanly if you must, and pray for their spirits.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xorig_seacall = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Put the bag down, Master. You've carried it long enough.", next = "BACK", reply = "You sound like Vol'jin when he was small, telling his teacher what to do. Maybe you be right, and maybe Gadrin put it down tomorrow.", fx = { align = { light = 1 }, opinion = { humans = "mixed" }, affinity = 1 } },
         { text = "Carry it, and pass it on. The tribe should remember.", next = "BACK", reply = "The tribe remember, don't you worry, because Gadrin tell it at every fire. But remembering and hating be two different spirits, little one.", fx = { align = { light = -1 }, opinion = { humans = "hate" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -230,7 +230,7 @@ P:NPC {
       choices = {
         { text = "Their pride broke the world. They should answer for it.", next = "BACK", reply = "Gadrin think so too, on his sour days. But careful, child, because a grudge carried too long get heavier than the spear you carry with it.", fx = { align = { light = -1 }, opinion = { night_elves = "responsible" } } },
         { text = "They lost as much as anyone. Grief isn't a debt.", next = "BACK", reply = "A gentle answer, and the loa like gentle answers more than old Gadrin does. Maybe you be right, child, and maybe the elves need to hear it from a troll someday.", fx = { align = { light = 1 }, opinion = { night_elves = "mixed" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kaldorei_long = {
@@ -240,7 +240,7 @@ P:NPC {
       choices = {
         { text = "Old grudges make new wars. I'll judge them fresh.", next = "BACK", reply = "Fresh eyes be a gift, child, and Vol'jin had them too at your age. Keep them open, though, because the elves won't judge you fresh.", fx = { align = { honor = 1 } } },
         { text = "I'll remember, Master. Trolls don't forget.", next = "BACK", reply = "Good, child. Remember them, and remember Zalazane too, because Gadrin learned that the enemy you forget be the one who hurt you worst.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     warlock = {
@@ -326,7 +326,7 @@ P:NPC {
     },
     ho_alone = {
       lines = { { id = "hoa_default", text = "Zalazane say that too, child, right before he go looking for power of his own. Be careful whose words come out of your mouth." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     ho_isles = {
       lines = { { id = "hoi_default", text = "Ha! Now that be a Darkspear answer, whoever you are. The orcs be good friends, but friends don't bury our ancestors for us." } },
@@ -334,7 +334,7 @@ P:NPC {
     },
     ho_thrall = {
       lines = { { id = "hot_default", text = "Then you be your chief's student more than mine, and that make this old man proud twice over." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     zalazane_blame = {
       lines = {

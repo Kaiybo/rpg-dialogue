@@ -47,7 +47,7 @@ P:NPC {
         { id = "w2fo2_troll", when = { race = "Troll" }, text = "De truth, cousin, de way our grandmothers told it to us. It felt like bein' foolish all at once, an' it be de foolish part dat hurt de most. She nods like I gave her a gift, an' maybe I did." },
         { id = "w2fo2_default", text = "De truth, mon. It felt like bein' foolish all at once, an' de foolish part hurt de most. She nods like I gave her a gift, an' maybe I did, if she watches de tail when her turn comes." },
       },
-      choices = { { text = "That's worth teaching.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "That's worth teaching.", next = "BACK" }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -147,7 +147,7 @@ P:NPC {
       choices = {
         { text = "Patience wins the hunt. Pride loses it.", next = "BACK", reply = "Dat be the truth, and I learn it the hard way. Next hunt, I be the patient one, and the scorpid be the proud one.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Pride got you a mark on the beast. That counts.", next = "BACK", reply = "Ha! A mark on the beast and a bigger one on me, mon. I don't think the loa be counting it my way.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

@@ -43,7 +43,7 @@ P:NPC {
         { text = "Overcharge the orcs. They don't know what iron costs anyway.", next = "BACK", reply = "Whoa, whoa, keep your voice down, pal! They know what an axe costs, and they know where I sleep.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Sell me honest iron at an honest price.", next = "BACK", reply = "Honest iron at an honest price? Sure, buddy, and I'll even throw in a smile for free. Don't tell the orcs about the smile.", fx = { align = { honor = 1 } } },
         { text = "Charge the orcs double and sell me the good iron.", next = "BACK", reply = "Now that's a customer after my own heart, friend! Double for the orcs and the good stuff for you, and we never had this conversation.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "The earth remembers greed. Take only what you need, Jazzrik.", next = "BACK", reply = "Take only what I need? Pal, I need everything, that's the whole point of business. The earth'll forgive me eventually.", fx = { align = { light = 1 } } },
         { text = "Dig deep. The earth has plenty, and the Horde needs steel.", next = "BACK", reply = "Now you're talkin' my language, friend! Dig deep, haul it up, sell it on, and everybody's happy except the earth.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhcast = {
@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "Order it through the Expeditionary Force, properly, with papers.", next = "BACK", reply = "Papers? Buddy, papers mean taxes and taxes mean less for me. But sure, if you insist, I'll fill out somethin'.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Skip the paperwork. Just haul it in quietly.", next = "BACK", reply = "Quietly, eh? I like your style, friend. Quiet costs extra, but it's worth every copper.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Dig what's already dug. Leave the rest alone.", next = "BACK", reply = "Leave it alone? Pal, the Dark Irons left it lyin' around for anybody. That's practically an invitation.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Dig wherever the coal is. The Badlands won't notice.", next = "BACK", reply = "That's what I keep sayin', friend! The Badlands are mostly rock anyway, and rock don't complain.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a lot of bits.", next = "price_bits" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     price_bits = {
@@ -174,7 +174,7 @@ P:NPC {
       choices = {
         { text = "Fair is fair. You earned it.", next = "BACK", reply = "Thanks, buddy, I appreciate a customer who understands margins. Come back anytime, and bring friends with coin.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "That's gouging, and you know it.", next = "BACK", reply = "Gouging? Friend, I'm hurt, I'm deeply hurt. That's just what things cost when you haul 'em over the Gorge road.", fx = { align = { honor = 1 }, affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ore = {
@@ -183,20 +183,20 @@ P:NPC {
       },
       choices = {
         { text = "Troggs?", next = "ore_troggs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ore_troggs = {
       lines = {
         { id = "ot_default", text = "Ugly little rock-eaters that come up out of the caves near Uldaman, friend. They'll eat your ore, your pick and probably your boots, and none of it's insured, so if you go mining near the ruins, keep a sharp eye out." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     goretooth = {
       lines = {
         { id = "g_default", text = "Hard? He's a rock with a grudge, buddy, but he pays on time and he's never once broken a contract, and I can't say that of my own cousins. I just make very sure he's never got a reason to look at me, or at my books." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     forsaken = {
       lines = {
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "Muttering I can live with.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     darkiron = {
@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the grunts earn their keep.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

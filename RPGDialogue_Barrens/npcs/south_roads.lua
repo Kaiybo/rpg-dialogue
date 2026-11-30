@@ -56,7 +56,7 @@ P:NPC {
       lines = { { id = "w5_after_l", text = "Go back to Ratchet, find Captain Brightsun if he lives, and tell him what became of his crew. After that, I don't know. Every time I close my eyes I see the rocks below Northwatch, and the men in the water while the guns kept firing." } },
       choices = {
         { text = "Do you want to pay Northwatch back?", next = "w5_after2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w5_after2 = {
@@ -64,14 +64,14 @@ P:NPC {
       choices = {
         { text = "Forgive them. Anger won't bring your crew back.", next = "BACK", reply = "Perhaps. I'd like to be the man who can. I'm not him yet.", fx = { align = { light = 1 } } },
         { text = "Make Northwatch pay for every sailor they drowned.", next = "BACK", reply = "Don't say it so loudly. They'd hang me for agreeing with you, and I might.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "wh_default", text = "Our ship took a broadside from the Northwatch guns as we came up the coast, and I washed ashore half drowned right under their walls. They've decided I'm a Horde spy, which would be flattering if I knew a single thing worth spying on." } },
       choices = {
         { text = "Are you a spy?", next = "why2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     why2 = {
@@ -80,14 +80,14 @@ P:NPC {
       choices = {
         { text = "Northwatch has every right to guard its own coast.", next = "BACK", reply = "A right to guard it, yes, but not to sink every hull that drifts within range of their guns. I hope you never find yourself on the wrong end of that right, friend.", fx = { align = { order = 1 } } },
         { text = "Sinking a neutral ship is piracy, whatever the banner.", next = "BACK", reply = "Thank you for saying it out loud, because nobody in this place will. Piracy in a tabard is still piracy, and someday someone from Theramore will have to admit it.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     cargo = {
       lines = { { id = "ca_default", text = "Moonshine, mostly, meant for the thirsty half of Ratchet, which is most of Ratchet. There were a few crates the captain told me not to open, as well, so I didn't." } },
       choices = {
         { text = "You must know what was in the crates you didn't open.", next = "cargo2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     cargo2 = {
@@ -96,7 +96,7 @@ P:NPC {
     },
     captain = {
       lines = { { id = "cp_default", text = "Thalo'thas Brightsun, captain of the Thalo'dan Privateers, and the best captain on this coast if you ask his crew. He holds a grudge longer than anyone I've ever sailed with, so Northwatch will be hearing from him again, whether I'm in this cell or not." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     guards = {
       big = true,
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "Northwatch has its reasons. I won't interfere.", next = "BACK", reply = "Then I'll go on counting the stones in this wall, I suppose. I can't blame you for it, though I'd hoped the sea had taught you more mercy than it taught them.", fx = { align = { order = 1 } } },
         { text = "You're no spy. I won't call anyone.", next = "BACK", reply = "You've a kinder heart than anyone I've met since that ship went down. I won't forget it, and if I ever see the docks of Ratchet again, I'll tell them a stranger kept faith.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     inside = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "Who commands Northwatch?", next = "inside2" },
         { text = "With Orgrimmar so close, can you blame them?", next = "inside2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     inside2 = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "Where did you grow up?", next = "crew2" },
         { text = "Privateers are pirates with paperwork.", next = "crew2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     crew2 = {
@@ -313,7 +313,7 @@ P:NPC {
       choices = {
         { text = "Then hand them to the Church and be done with it.", next = "BACK", reply = "The Church would lock them in a vault and forget them, and in twenty years some clever acolyte would find the key. I'd rather keep my eye on them myself.", fx = { align = { order = 1 } } },
         { text = "Fair enough. Keep them from worse hands.", next = "BACK", reply = "That's more generous than I expected from you, and I'll take it. Stand back from the circle all the same.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     mage = {

@@ -78,7 +78,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll leave Roggo to his count.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -107,27 +107,27 @@ P:NPC {
       lines = { { id = "f_default", text = "The Dark Irons came down on us in numbers we'd no' reckoned on, an' they blew the Thandol Span behind us so nae help could come from Arathi. Longbraid got out those he could, an' we've been starin' at our own walls from the wrong side ever since." } },
       choices = {
         { text = "Can it be taken back?", next = "back" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     back = {
       lines = { { id = "b_default", text = "Wi' the dwarves we have, nae, an' I'll no' lie tae ye about it. Wi' a few more good hands an' their leaders dead, maybe, an' that's what Longbraid an' Rhag are askin' of anyone who'll listen." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     rifles = {
       lines = { { id = "r_default", text = "Badly, {g:lad|lass}. The marsh gets intae the locks an' the powder both, so I strip every piece in camp each night an' dry the charges over the fire in a pan, which ye should never do an' I do anyway." } },
       choices = {
         { text = "That sounds like a fine way to lose a beard.", next = "beard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     beard = {
       lines = { { id = "be_default", text = "I've lost the left side twice, an' it grows back crooked, which suits the name. Better a singed gunsmith than a line o' rifles that go click when the Dark Irons come over the wall." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     smile = {
       lines = { { id = "s_default", text = "It's how the face is built, friend, an' I've stopped apologisin' for it. My father had it at his own wake, I'm told, an' it's seen me through worse days than this one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   
     yshop = {
@@ -136,7 +136,7 @@ P:NPC {
         { id = "yashlan_yshop_v0", when = { race = "Dwarf" }, text = "Two rooms an' a forge, an' a sign my father carved. Ye'll know what it is tae leave a family name behind, {g:lad|lass}. Some Dark Iron's likely burnin' it for warmth." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yworry = {
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "Would that work?", next = "yraid" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yraid = {

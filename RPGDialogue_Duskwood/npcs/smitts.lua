@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "Keep the room warm, Smitts. People need it.", next = "BACK", reply = "I will, as long as there's wood for the fire and ale in the cellar. It's not much of a light in this wood, but it's what we have.", fx = { align = { honor = 1 } } },
         { text = "Forget it all, Smitts. Remembering only hurts you.", next = "BACK", reply = "Maybe it does, but forgetting is how this town lets things happen twice. Someone has to keep the names, and I'm stubborn enough.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "Keep writing. Someone must remember what happened here.", next = "BACK", reply = "I will, as long as I've ink and breath. Someday someone will read it and understand what we went through.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some things are better forgotten, Smitts.", next = "BACK", reply = "They are, for those who can manage it. I can't, so I write it down instead and pour the drinks.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "Schooled. Sounds like a teacher's hand.", next = "murders_teacher" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     murders_teacher = {
@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll ask him now.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     murders_haggard = {
@@ -222,7 +222,7 @@ P:NPC {
       },
       choices = {
         { text = "He still asks after you.", next = "BACK", when = { heardLine = "haggard.h_raven" }, fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -234,7 +234,7 @@ P:NPC {
         { text = "And the worgen? What do the regulars say about them?", next = "op_worgen" },
         { text = "Thread?", next = "rumors_thread", fx = { trait = { curious = 1 } } },
         { text = "Lights at the manor?", next = "rumors_manor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     rumors_thread = {
@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't sound sure.", next = "BACK", fx = { trait = { skeptical = 1 }, learn = { "raven_hill" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     rumors_manor = {
@@ -253,7 +253,7 @@ P:NPC {
       },
       choices = {
         { text = "Who lived there?", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -263,7 +263,7 @@ P:NPC {
       },
       choices = {
         { text = "And strangers?", next = "regulars_strangers" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "night_watch" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "night_watch" } } },
       },
     },
     regulars_strangers = {
@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "Where did he go?", next = "strangers_west" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     strangers_west = {
@@ -281,7 +281,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope so too.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "raven_hill" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "raven_hill" } } },
       },
     },
 
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "He's sorry he left owing you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -313,7 +313,7 @@ P:NPC {
       choices = {
         { text = "Then I'll say the names for them.", next = "BACK", reply = "That'd be a kindness, and I'll not forget it. Say them softly, though, so they can join in when they're ready.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Let them forget the names, because remembering won't help them fight.", next = "BACK", reply = "Maybe it helps them fight, but it won't help them live with themselves after. I'll keep the names for them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -323,7 +323,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's find one.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -351,7 +351,7 @@ P:NPC {
       lines = { { id = "dw_default", text = "When the road's open, yes, and the road's open about one week in three. A dwarf from Menethil swore my last barrel was brewed in a swamp, so I've taken to calling it the Duskwood dark." } },
       choices = {
         { text = "Pour me the Duskwood dark, then.", next = "BUSINESS", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gnome = {

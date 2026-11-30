@@ -65,7 +65,7 @@ P:NPC {
         { text = "Peace with the orcs spares Ashenvale too. Proudmoore is right.", next = "BACK",
           reply = "Perhaps, if the Warsong honoured it, but they don't. Still, I'll grant you she means well.",
           fx = { align = { order = -1 }, opinion = { humans = "respect" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hu_x = {
@@ -79,7 +79,7 @@ P:NPC {
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "Your Sentinels lose ground every season. Perhaps blame yourselves.", next = "BACK",
           reply = "Get out of my sight before I forget we are allies.", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hu_x_soft = {
@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go to Mystral Lake.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hu_x_fail = {
@@ -97,7 +97,7 @@ P:NPC {
         { id = "huxf_default", text = "Words. Every human who comes here has words. Bring me deeds, and we'll speak again." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
         { text = "Farewell, Sentinel.", next = "END" },
       },
     },
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "How can you be sure someone called them?", next = "elementals_sure" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     elementals_sure = {
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "And once you've read the mark?", next = "elementals_then" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     elementals_then = {
@@ -163,7 +163,7 @@ P:NPC {
       choices = {
         { text = "An example is exactly what's needed.", next = "BACK", reply = "Good. You understand what the Sentinels are for, which is more than most outsiders do.", fx = { align = { light = -1 } } },
         { text = "Justice, yes, but not a show of it.", next = "BACK", reply = "A show is what keeps the next fool at home, outsider. I'll make it quick, but I'll make it seen.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "Why would he foul a lake so far from him?", next = "sarilus_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sarilus_why = {
@@ -184,7 +184,7 @@ P:NPC {
       choices = {
         { text = "Then he'll learn, and I'll teach him.", next = "BACK", reply = "Good. Then go, and make sure he remembers who sent you.", fx = { align = { order = -1 } } },
         { text = "Going into the Barrens risks open war.", next = "BACK", reply = "It risks a great deal, and I've weighed it. Sarilus has risked more by vexing us, and he'll learn it.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -194,7 +194,7 @@ P:NPC {
       },
       choices = {
         { text = "Are you well supplied out here?", next = "refuge_supply" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "sentinels" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "sentinels" } } },
       },
     },
     refuge_supply = {
@@ -212,7 +212,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll go to the source.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

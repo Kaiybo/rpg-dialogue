@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "That's brave of you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     well_guards = {
@@ -128,19 +128,19 @@ P:NPC {
     markus = {
       lines = { { id = "m_default", text = "He's a good boy with too much imagination, and he thinks every stranger on the road is a knight or a bandit. I try to keep him in the garden where I can see him." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     apples = {
       lines = { { id = "a_default", text = "They're for selling, in the city, when I can get them there. They're the best thing this farm grows, and folk ask after them, so I keep them where I can count them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     ambush = {
       lines = { { id = "am_default", text = "Then you'll have seen they never go far. Please don't start anything near the house, dear, not with Markus in the garden." },
       },
       choices = {
         { text = "I'll wait until the boy is inside.", next = "BACK", fx = { affinity = 2, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     e3_husband = {

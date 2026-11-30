@@ -89,7 +89,7 @@ P:NPC {
       lines = { { id = "sp_default", text = "Small things, mostly: that the rain is coming, that a wolf has been here, that the ground is tired. When they shout, something is very wrong, and lately in Teldrassil they shout more than I'd like." } },
       choices = {
         { text = "Should a druid obey the spirits, or guide them?", next = "obey" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     obey = {
@@ -97,21 +97,21 @@ P:NPC {
       choices = {
         { text = "Then a druid must act for the forest, even unasked.", next = "BACK", reply = "Then you will be bold and often wrong, and the forest will forgive you most of it. Act with care, at least.", fx = { align = { order = -1 } } },
         { text = "Then a druid waits until the forest asks.", next = "BACK", reply = "Then you may wait a very long time, for the forest speaks slowly. Listen hard, and do not wait too long.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wrong = {
       lines = { { id = "wr_default", text = "The grells and the furbolgs, and the spiders in the Shadowthread Cave, all grown wilder than they should be. Teldrassil is young and was not blessed as Nordrassil was, and I worry that what grows wrong at the roots shows first in the creatures." } },
       choices = {
         { text = "Why wasn't Teldrassil blessed?", next = "wrong_bless" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "teldrassil" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "teldrassil" } } },
       },
     },
     wrong_bless = {
       lines = { { id = "wb_default", text = "Nordrassil was blessed by the great dragons themselves, long ago, and Teldrassil was planted after Hyjal, without them. Arch Druid Staghelm believed we couldn't wait for a blessing that might never come, and so we didn't." } },
       choices = {
         { text = "Was he wrong not to wait?", next = "wrong_fandral" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "nordrassil" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "nordrassil" } } },
       },
     },
     wrong_fandral = {
@@ -119,14 +119,14 @@ P:NPC {
       choices = {
         { text = "He gave us a home. That was the right choice.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Someone should ask him hard questions about it.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     after = {
       lines = { { id = "af_default", text = "Dolanaar, and Kal, who teaches there, and then Darnassus and the Cenarion Enclave, when you're ready for the deeper shapes. Don't hurry it, because the bear will wait for you, and so will the shapes beyond it." } },
       choices = {
         { text = "The bear? The sea?", next = "after_shapes" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
       },
     },
     after_shapes = {
@@ -137,20 +137,20 @@ P:NPC {
       lines = { { id = "ta_default", text = "A druid of Malfurion's own circle, long before the Sundering, who slept in the Dream for most of what came after. He woke for Hyjal and went back to sleep, and I've been teaching in his place ever since." } },
       choices = {
         { text = "What is the Dream like?", next = "taught_dream" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "malfurion" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "malfurion" } } },
       },
     },
     taught_dream = {
       lines = { { id = "td_default", text = "Like the world as it was meant to be, before anyone cut it, green and endless and very quiet. Some of us find it hard to come back, and some don't, and the Circle doesn't speak about those much." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "emerald_dream" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "emerald_dream" } } } },
     },
     slow = {
       lines = { { id = "sl_default", text = "Do I? Good, because the young ones all talk as if they were being chased, and half of what they say is only noise to fill the space where listening should be." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     outsiders = {
       lines = { { id = "ou_default", text = "Not as we are, I think; the shapes come from Cenarius, and he taught them only to our people and the tauren. But a friend of the forest doesn't need claws to be one, and I'd rather have a careful human here than a careless druid." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 
@@ -230,7 +230,7 @@ P:NPC {
         { text = "Discipline wins battles. I'll hold the line.", next = "BACK", reply = "Then you will be a warrior the Sentinels can count on. Come back and drill with me tomorrow.", fx = { align = { order = 1 } } },
         { text = "Battles are won by whoever strikes hardest first.", next = "BACK", reply = "Then you will strike first and hardest and die first and fastest. I have buried many who believed it.", fx = { align = { order = -1 } } },
         { text = "How do I learn discipline?", next = "good_learn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     good_learn = {
@@ -241,14 +241,14 @@ P:NPC {
       lines = { { id = "wa_default", text = "At Hyjal, when the Legion came, and I don't talk about it much. I'll only tell you that the line held because nobody ran, and that I've trained warriors ever since so they never have to learn that the way I did." } },
       choices = {
         { text = "What was it like, holding the line?", next = "war_line" },
-        { text = "Something else.", next = "BACK", fx = { trait = { brave = 1 } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { brave = 1 } } },
       },
     },
     war_line = {
       lines = { { id = "wl_default", text = "Loud, and then very quiet, and then loud again, for longer than you'd think a body could stand. The demons didn't tire, so we had to stand in shifts, and the ones who weren't standing were digging graves." } },
       choices = {
         { text = "Did the kaldorei fight alone?", next = "war_allies" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "burning_legion" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "burning_legion" } } },
       },
     },
     war_allies = {
@@ -259,21 +259,21 @@ P:NPC {
       choices = {
         { text = "The orcs earned some trust that day.", next = "BACK", reply = "Some, perhaps, and Ashenvale is spending it quickly. I hold to what I saw.", fx = { align = { light = 1 } } },
         { text = "They fought to save their own skins, nothing more.", next = "BACK", reply = "Perhaps, but they stood, and that is more than some did. I'll not argue further.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     foes = {
       lines = { { id = "fo_default", text = "Grells and grellkin around the Fel Rock, spiders in the Shadowthread Cave, and young nightsabers that have gone mangy and mean. None of it is war, but all of it will teach you to keep your guard up." } },
       choices = {
         { text = "What are grells, exactly?", next = "foes_grell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     foes_grell = {
       lines = { { id = "fg_default", text = "Little imp-things that crawled up out of the Fel Rock, and they don't belong here any more than a satyr does. They chew the fel moss down there and it makes them vicious, so don't let them gang up on you." } },
       choices = {
         { text = "Where did they come from?", next = "foes_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     foes_where = {
@@ -282,7 +282,7 @@ P:NPC {
     },
     after = {
       lines = { { id = "af_default", text = "Kyra Windblade in Dolanaar, and after her the Warrior's Terrace in Darnassus, where Arias'ta and the Bladesingers will knock what's left of your pride out of you. Thank them when they do, because it's cheaper there than on a battlefield." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     rage = {
       big = true,
@@ -315,7 +315,7 @@ P:NPC {
       },
       choices = {
         { text = "What sort of test does she set?", next = "elanaria_test" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     elanaria_test = {
@@ -324,7 +324,7 @@ P:NPC {
     },
     axe = {
       lines = { { id = "ax_default", text = "On a battlefield, no. Under Aldrassil, carry it carefully and don't swing it at anything that's growing, because the druids will hear about it before you've wiped the blade." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
 
@@ -395,7 +395,7 @@ P:NPC {
       lines = { { id = "ne_default", text = "We've been fighting in the dark for ten thousand years, so yes, and the Sentinels know it better than anyone. A blade in the right shadow saves a hundred arrows, and nobody needs to sing about it afterwards." } },
       choices = {
         { text = "A clean fight is still better than a knife in the dark.", next = "need_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     need_stance = {
@@ -409,7 +409,7 @@ P:NPC {
       lines = { { id = "af_default", text = "Jannok in Dolanaar, when you've outgrown me, and later Syurna in Darnassus. Jannok's a fine teacher when he isn't writing poems about Syurna, so catch him early in the day." } },
       choices = {
         { text = "Who is Syurna, that he writes poems about her?", next = "after_syurna" },
-        { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },
     after_syurna = {
@@ -420,14 +420,14 @@ P:NPC {
       lines = { { id = "qu_default", text = "Hunting satyr in the old forests after the Sundering, when a footstep in the wrong place got you killed. You learn to listen to your own feet as if they belonged to an enemy." } },
       choices = {
         { text = "Are there satyr still out there?", next = "quiet_satyr" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     quiet_satyr = {
       lines = { { id = "qs_default", text = "In Ashenvale and Felwood, more than anyone likes to admit, still twisted and still ours, in a way, since they were kaldorei once. That's the part I don't teach the young ones until they ask." } },
       choices = {
         { text = "They were kaldorei?", next = "quiet_were" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "satyrs" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "satyrs" } } },
       },
     },
     quiet_were = {
@@ -435,18 +435,18 @@ P:NPC {
       choices = {
         { text = "They chose it. They deserve no mercy.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "Some might still be saved, if they wanted it.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "highborne" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "highborne" } } },
       },
     },
     past = {
       lines = { { id = "pa_default", text = "You did walk past me, twice, and then you came back because something felt wrong. Trust that feeling, because it's the beginning of everything I teach." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     cave = {
       lines = { { id = "ca_default", text = "Webwood spiders, grown fat and bold, and the young ones go in to fetch their venom for Gilshalan. It's a good first lesson in moving quietly, since a spider feels your step long before it sees you." } },
       choices = {
         { text = "How do you sneak past something that feels you coming?", next = "cave_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     cave_how = {
@@ -455,7 +455,7 @@ P:NPC {
     },
     guilds = {
       lines = { { id = "gu_default", text = "We've no guilds and no secret handshakes, I'm afraid, only Syurna in the Cenarion Enclave and whoever she judges worth her time. Your people's way sounds louder, but I suppose it suits a louder city." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     w_best = {
       lines = {
@@ -549,25 +549,25 @@ P:NPC {
         { text = "Take only what you need. I'll hold to that.", next = "BACK", reply = "Then the forest will feed you for as long as you hunt in it. That is the oldest promise the kaldorei know.", fx = { align = { light = 1 } } },
         { text = "The strong take what they want. That's nature too.", next = "BACK", reply = "It is nature too, and so is starving when you have taken everything. The nightsabers know better than that.", fx = { align = { light = -1 } } },
         { text = "Who forgot?", next = "respect_forgot" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     respect_forgot = {
       lines = { { id = "rf_default", text = "The Highborne, long ago, who hunted for sport in Azshara's gardens and kept rare beasts in cages for show. Their city is under the sea now, and I don't think the beasts mourn it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "highborne" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "highborne" } } } },
     },
     companion = {
       lines = { { id = "co_default", text = "When you're stronger, Dazalar in Dolanaar will teach you to tame a beast, and then the beast decides if you're worth following. Be patient, because the ones worth having don't come quickly." } },
       choices = {
         { text = "What beast would you choose?", next = "companion_choose" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     companion_choose = {
       lines = { { id = "cc_default", text = "A nightsaber, of course, but I'm a kaldorei and we're not very imaginative about cats. Choose the beast whose temper suits yours, not the one that looks finest, because you'll be living with its moods a long time." } },
       choices = {
         { text = "How do I know which temper suits me?", next = "companion_temper" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     companion_temper = {
@@ -578,14 +578,14 @@ P:NPC {
       lines = { { id = "vi_default", text = "The trails, the moonwell, the Sentinels changing their watch, and the young ones getting lost in the same three places every night. Lately I see the grells coming out of the Fel Rock earlier than they used to." } },
       choices = {
         { text = "That sounds like trouble.", next = "view_grell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     view_grell = {
       lines = { { id = "vg_default", text = "It is, and I've told Ilthalaine, and he's sending students to thin them, which is how you'll come to know the Fel Rock. Go in with your bow ready and come out the same way you went in, not deeper." } },
       choices = {
         { text = "Why not send the Sentinels in instead?", next = "view_sentinels" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     view_sentinels = {
@@ -593,7 +593,7 @@ P:NPC {
       choices = {
         { text = "Students should earn their place by fighting.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "The Sentinels should be here, not in Ashenvale.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "sentinels" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "sentinels" } } },
       },
     },
     sigil = {
@@ -602,7 +602,7 @@ P:NPC {
     },
     guns = {
       lines = { { id = "gu_default", text = "Never, and the sabers would never forgive us the noise. But I've seen a dwarf drop a bear at a hundred paces, so I'll teach you what I know and you can keep your thunder-stick." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     hr_road = {
       hub = true,
@@ -759,14 +759,14 @@ P:NPC {
       lines = { { id = "el_default", text = "The light that finds you when you're lost, and the mother who doesn't forget her children. She kept us through the Sundering and through ten thousand years of vigil, and she'll keep you too, if you let her." } },
       choices = {
         { text = "How does one hear her?", next = "elune_hear" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "sisterhood_of_elune" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "sisterhood_of_elune" } } },
       },
     },
     elune_hear = {
       lines = { { id = "eh_default", text = "Not with your ears, at first. Go out when the moon is full and stand in its light with nothing in your hands, and wait until you stop wanting something from her, and then you'll feel her there." } },
       choices = {
         { text = "Does she ever answer?", next = "elune_answer" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     elune_answer = {
@@ -774,7 +774,7 @@ P:NPC {
       choices = {
         { text = "Faith shouldn't need proof.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "I'd want to hear her words for myself.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "elune" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "elune" } } },
       },
     },
     fight = {
@@ -782,21 +782,21 @@ P:NPC {
       choices = {
         { text = "Healing first. A priest shouldn't seek the fight.", next = "BACK", reply = "Then you have learned the first lesson of the Sisterhood, and I am glad. The fight will come to you soon enough.", fx = { align = { light = 1 } } },
         { text = "Strike first, and there's less to heal.", next = "BACK", reply = "There is sense in that, and the Sentinels would agree with you. Only be sure you do not forget how to heal.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     well = {
       lines = { { id = "we_default", text = "Its water is blessed by Elune, and the Sentinels fill their flasks there before they ride out. A sip won't make you immortal, but it will steady a shaking hand." } },
       choices = {
         { text = "Where does its water come from?", next = "well_from" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     well_from = {
       lines = { { id = "wf_default", text = "From under the roots of Aldrassil, the druids say, drawn up through the tree and blessed by the priestesses at every full moon. We keep it clean as a matter of faith, and anyone who fouls it answers to the Sentinels." } },
       choices = {
         { text = "Has anyone ever fouled it?", next = "well_foul" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     well_foul = {
@@ -805,15 +805,15 @@ P:NPC {
     },
     sure = {
       lines = { { id = "su_default", text = "I am, child, because I've seen what her light does. I watched the Sisterhood carry the wounded off Hyjal while demons burned the forest behind them, and none of them faltered." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     laurna = {
       lines = { { id = "la_default", text = "Laurna Morninglight in Dolanaar, who'd rather be healing on the roads than teaching in a hall. Be patient with her, and she'll give you more than lessons." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     light = {
       lines = { { id = "li_default", text = "Less than either of our priests would like to admit, I think. Your Light and our Mother Moon both ask you to heal, to hope and to stand between the weak and the dark, and I've never seen one of your priests do worse at it than one of mine." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, learn = { "holy_light" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1, learn = { "holy_light" } } } },
     },
     w_teach = {
       lines = {

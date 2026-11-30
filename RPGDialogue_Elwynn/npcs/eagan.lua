@@ -45,7 +45,7 @@ P:NPC {
       choices = {
         { text = "Take what you need and waste nothing. That's fair.", next = "BACK", reply = "That's how my grandfather did it, and his before him. You'll do all right.", fx = { align = { honor = 1 } } },
         { text = "Trap them all, Eagan. The forest has plenty.", next = "BACK", reply = "It had plenty once, and then it didn't. I'll take what I need and leave the rest.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "I'll watch my back and fight them properly.", next = "BACK", reply = "Good, that's the way to come home with both legs. Mind the quiet one.", fx = { align = { order = 1 } } },
         { text = "Then I'll charge the noisy one and be done fast.", next = "BACK", reply = "You'll be done fast, aye, with the other one hanging off your leg. Suit yourself.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "I'll take the hungry ones and spare the young.", next = "BACK", reply = "That's a hunter who thinks ahead, and I'll be glad of you on the ridge. The young ones grow up to be next year's trouble, but they're not this year's.", fx = { align = { honor = 1 } } },
         { text = "A wolf's a wolf. I'll take every one on the ridge.", next = "BACK", reply = "They'll come back with every litter, friend, and you'll be up there forever. Take the hungry ones.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "I'll thin the pack so they leave your drying racks alone.", next = "BACK", reply = "That's what I need, and I'll thank you for it. Mind the racks on your way back.", fx = { align = { light = 1 } } },
         { text = "I'll kill every wolf on that ridge, pups and all.", next = "BACK", reply = "Then you'll leave nothing for next year, and the deer will eat my crops instead. Take the hungry ones.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "The wolves are right to fear it. I'll keep it leashed.", next = "BACK", reply = "Thank you. A wolf's nose has never been wrong yet, and I'd like them settled before lambing.", fx = { align = { light = 1 } } },
         { text = "Let them howl. Fear keeps beasts in their place.", next = "BACK", reply = "Fear keeps them howling all night, friend, and none of us sleep. Keep it leashed.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapriest = {
@@ -114,7 +114,7 @@ P:NPC {
       choices = {
         { text = "Then I'll thin them quickly, and spare the pups.", next = "BACK", reply = "That's the way, and the pups will grow up warier for it. I'll be glad of you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Kill the lot, pups and all. The Abbey comes first.", next = "BACK", reply = "Then there'll be nothing left to keep the deer off the crops, and the Abbey will thank you for that too. Take the hungry ones.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -175,7 +175,7 @@ P:NPC {
       choices = {
         { text = "I might have. It fed my family all winter.", next = "BACK", fx = { affinity = 1, trait = { honest = 1 } } },
         { text = "A good hunter never tells, Eagan.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     meat = {
@@ -193,14 +193,14 @@ P:NPC {
       },
       choices = {
         { text = "High praise, from you.", next = "meat_praise" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     meat_praise = {
       lines = {
         { id = "mp_default", text = "It's not praise, it's a fact. I hunt and she makes something of it, and most folk only ever see the second half." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },
     why = {
       lines = {
@@ -215,7 +215,7 @@ P:NPC {
       lines = {
         { id = "wk_default", text = "Kobolds have no pelt worth taking, so they're not my trouble. The wolves keep clear of their mine, though, so even a wolf has standards." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     pity = {
       lines = { { id = "p_default", text = "Sorry for them? They'd eat me if I let them, and I don't let them." } },
@@ -228,7 +228,7 @@ P:NPC {
       lines = {
         { id = "ph_default", text = "Soft folk keep pets and I keep a larder, so we both feed something. It only looks hard to folk who've never gone hungry." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     skin = {
       lines = {

@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "Keep writing, Magistrate. Someone will listen.", next = "BACK", reply = "I'll keep writing, of course; the court's quills outnumber its soldiers. Someone in the Keep must read them eventually.", fx = { align = { order = 1 } } },
         { text = "Stop writing letters, Magistrate, and act yourself.", next = "BACK", reply = "Act how, with what, against whom? I am acting, as best a magistrate can, and that means letters.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -190,7 +190,7 @@ P:NPC {
       },
       choices = {
         { text = "Thank you, Magistrate. We're both forgotten, it seems.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     sol_xnelf_fail = {
@@ -371,7 +371,7 @@ P:NPC {
         { text = "Who did you send that report to?", next = "letters" },
         { text = "Stormwind can't ignore that.", next = "BACK", reply = "You'd think so, wouldn't you? I've thought so for months, and here we are, still out of bandages.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "Stormwind won't help, so Lakeshire must look after itself.", next = "BACK", reply = "Then Lakeshire will, as it has been, and I'll write it in my report. Not that anyone reads them.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -404,7 +404,7 @@ P:NPC {
         { text = "What did the General say?", next = "letters_general" },
         { text = "And Stoutmantle?", next = "letters_gryan" },
         { text = "I've met General Jonathan. He spares what he can.", next = "letters_marcus", when = { heardLine = "marcus.h_default" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     letters_general = {
@@ -423,12 +423,12 @@ P:NPC {
       },
       choices = {
         { text = "Westfall and Lakeshire should stand together.", next = "BACK", fx = { affinity = 1, learn = { "westfall", "people_militia" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "westfall" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "westfall" } } },
       },
     },
     letters_marcus = {
       lines = { { id = "lm_default", text = "'What the kingdom can spare.' I've read that phrase in his hand more than once, and it means none, said by a decent man." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
     amiss = {
       big = true,
@@ -441,14 +441,14 @@ P:NPC {
         { text = "Three is a pattern. Whose pattern, Magistrate?", next = "op_dragons" },
         { text = "It sounds as if someone at court wants Lakeshire to fall.", next = "amiss_court" },
         { text = "Lady Prestor counsels patience at court.", next = "prestor", when = { heardClaim = "prestor_patience" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     amiss_court = {
       lines = { { id = "ac_default", text = "The court makes no accusation it can't prove, so write that down. Then write down that I didn't say no." } },
       choices = {
         { text = "Careful, Magistrate. Stormwind's walls have ears.", next = "BACK", fx = { trait = { cautious = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "Off the record, Magistrate. What do you really suspect?", tag = "Persuade", next = "amiss_record",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = { "PRIEST", "PALADIN" } }, { questDone = TODO_QUEST("Messenger to Westfall") } } } },
           fail = { next = "amiss_seal", fx = { affinity = -1 } } },
@@ -462,7 +462,7 @@ P:NPC {
       },
       choices = {
         { text = "She has the Regent's ear.", next = "BACK", fx = { opinion = { stormwind = "abandoned_its_own" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -476,7 +476,7 @@ P:NPC {
         { text = "Who is Gath'Ilzogg?", next = "gath" },
         { text = "So Morganth turned on his own allies.", next = "morganth" },
         { text = "Was anyone taken alive?", next = "keeshan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     gath = {
@@ -488,14 +488,14 @@ P:NPC {
       choices = {
         { text = "Can the keep be retaken?", next = "gath_retake" },
         { text = "He'll answer for Stonewatch.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     gath_retake = {
       lines = { { id = "gr_default", text = "With an army, which brings us back, as everything in this hall comes back, to the letters." } },
       choices = {
         { text = "Then tell me about the letters.", next = "letters" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     morganth = {
@@ -505,12 +505,12 @@ P:NPC {
       },
       choices = {
         { text = "Why would he betray the orcs?", next = "morganth_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     morganth_why = {
       lines = { { id = "mw_default", text = "I can only speculate, and a judge dislikes speculating. Ask Theocritus at the Tower of Azora. He has made a study of Morganth, and he's welcome to it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     keeshan = {
       lines = {
@@ -521,7 +521,7 @@ P:NPC {
       choices = {
         { text = "Then I'll look for him.", next = "BACK", reply = "Good, then the town owes you, and so do I. He was a good soldier, Keeshan, and I'd like him back.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll look for him if the reward's worth it.", next = "BACK", reply = "The reward is fair, I'm told, and Marris keeps his word. Go and fetch him, and be quick about it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -532,7 +532,7 @@ P:NPC {
       choices = {
         { text = "What does the law say about the gnolls?", next = "court_law" },
         { text = "Lakeshire seems to have known little peace.", next = "court_history" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     court_law = {
@@ -545,7 +545,7 @@ P:NPC {
     },
     court_mercy = {
       lines = { { id = "cm_default", text = "We don't hang them, because we can't catch them. The law is a statement of what we would do if we had the time." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     court_history = {
       big = true,
@@ -554,7 +554,7 @@ P:NPC {
       },
       choices = {
         { text = "You won't. Not while I'm here.", next = "BACK", fx = { affinity = 2, standing = { lakeshire = 1 }, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -585,7 +585,7 @@ P:NPC {
       choices = {
         { text = "I'll stand on the walls.", next = "BACK", reply = "Then you'll have the court's thanks, and Marris will be glad of you. The east wall, if you please.", fx = { affinity = 2, align = { light = 1, order = 1 } } },
         { text = "I'll go where I'm needed, not where I'm posted.", next = "BACK", reply = "That's what everyone says, and then I can't find them. Tell the Marshal where you are, at least.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     noble = {
@@ -608,7 +608,7 @@ P:NPC {
       lines = { { id = "ln_default", text = "Nothing good, I'm afraid. I wrote to the Keep that something darker than any orc is brewing up there, and nobody answered that part either." } },
       choices = {
         { text = "You were right. I've seen it.", next = "BACK", fx = { affinity = 2, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dwarf = {
@@ -617,7 +617,7 @@ P:NPC {
         { text = "Ironforge keeps its word. Give it time.", next = "BACK", reply = "I'll give it time, then, though time is what Lakeshire has least of. Thank you for the reassurance.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I wouldn't count on Ironforge keeping that promise.", next = "BACK", reply = "That's what I feared, and I'll write that down too. Another letter for the pile.", fx = { align = { honor = -1 } } },
         { text = "They came. Princess Moira was taken on the road.", next = "dwarf_moira", when = { questDone = TODO_QUEST("Kharan's Tale") } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dwarf_moira = {
@@ -625,7 +625,7 @@ P:NPC {
       lines = { { id = "dm_default", text = "The princess herself, for Lakeshire? Light help me, I wrote that letter. Lakeshire will remember her name, whatever comes of this." } },
       choices = {
         { text = "It wasn't your doing.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     deputy = {
@@ -655,7 +655,7 @@ P:NPC {
       },
       choices = {
         { text = "As you say, Magistrate.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     warrior = {
@@ -676,7 +676,7 @@ P:NPC {
       lines = { { id = "we_default", text = "Because the Blackrock come down from Render's Valley and the east wall is the one they test, every time, the way a man worries a loose tooth. The day it gives, the court will be holding session in the lake." } },
       choices = {
         { text = "Then it won't give.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hunter = {
@@ -695,7 +695,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "The court has no proof, and the court hates guessing aloud. But gnolls never raided this boldly before the Blackrock came over the mountains, and I don't believe in coincidences that cost me farms." } },
       choices = {
         { text = "Then I'll find your proof.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     warlock = {
@@ -708,14 +708,14 @@ P:NPC {
         { text = "It was. Know your enemy, Magistrate.", next = "warlock_enemy" },
         { text = "Power isn't evil. It's how a man uses it.", next = "BACK", reply = "Morganth would agree with you, which ought to trouble you more than it does. I'll be watching how you use yours.", fx = { affinity = -2, align = { light = -1 } } },
         { text = "Morganth's arts are a sickness. I mean to end him.", next = "BACK", reply = "Then the court will thank you, and I'll write it in the book myself. Go, and finish it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     warlock_enemy = {
       lines = { { id = "wle_default", text = "A fair principle, and one I've heard from a great many people shortly before they joined the enemy. Do your work in the hills, not in my town, and the court won't ask what you carry in your pack." } },
       choices = {
         { text = "Understood.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     gnome = {

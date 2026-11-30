@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "Not even yourself?", next = "w3_self" },
         { text = "So you do believe in forbidden knowledge.", next = "BACK", reply = "I believe in timing. Some knowledge comes before its keepers are ready, and that page was a century early." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w3_self = {
@@ -120,14 +120,14 @@ P:NPC {
       lines = { { id = "ur_default", text = "A mage of Dalaran who looked beyond this world and wrote down what he saw. He studied the places past the edges, and then he stopped short, as good men do, and died with his best work unfinished." } },
       choices = {
         { text = "Shadowfang Keep seems an odd place for his book.", next = "ur_sfk" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ur_sfk = {
       lines = { { id = "us_default", text = "Arugal was also of Dalaran, and he also looked past the edges, and he did not stop short. I expect he took Ur's work with him for the same reason I want it: to learn where Ur turned back." } },
       choices = {
         { text = "Arugal's experiments made the worgen.", next = "ur_arugal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ur_arugal = {
@@ -136,7 +136,7 @@ P:NPC {
       choices = {
         { text = "Knowledge with discipline, then. That I can respect.", next = "BACK", reply = "Respect is a start, and it is more than most bring to my door. Discipline will take you the rest of the way.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Ur turned back for good reason. So should you.", next = "BACK", reply = "Ur turned back, and Ur is dead. I prefer to keep walking forward, carefully.", fx = { affinity = -1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -144,14 +144,14 @@ P:NPC {
       lines = { { id = "co_default", text = "Treatises, notebooks, a few letters their authors would rather had been burned. The apothecaries want recipes, and I want the reasons behind the recipes, which is a different hunger." } },
       choices = {
         { text = "May I read any of it?", next = "collection_read" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     collection_read = {
       lines = { { id = "cr_default", text = "Not yet. Bring me a book I don't already own, and we'll speak of borrowing privileges, but until then, my shelves are for those who've added to them." } },
       choices = {
         { text = "Then I'll find you one.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "Those who appreciate what Ur glimpsed, and who reward the people who bring it to them. You needn't know their names to be paid by them, and you'd be wise to prefer it that way." } },
       choices = {
         { text = "That sounds like something the Dark Lady should know about.", next = "parties_lady" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     parties_lady = {
@@ -174,7 +174,7 @@ P:NPC {
       lines = { { id = "fo_default", text = "Every reason I've ever heard comes down to fear, dressed in better clothes. The Scourge did not hesitate, and neither did the Lich King, and those who hesitated are why this city is full of the dead." } },
       choices = {
         { text = "Fear has kept a lot of people alive.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

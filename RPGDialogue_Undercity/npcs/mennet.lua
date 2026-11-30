@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "Jonathan Chambers spies for you?", next = "w3_chambers" },
         { text = "I'd rather you didn't watch me.", next = "BACK", reply = "I'd rather a great many things. Everyone in this city is watched, and you're simply watched by someone who likes you." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w3_chambers = {
@@ -131,14 +131,14 @@ P:NPC {
       lines = { { id = "de_default", text = "Lord Varimathras's elite, and the Dark Lady's eyes in every forest and town where our enemies think they're alone. We go where we're sent, we see what we're sent to see, and some of us come back." } },
       choices = {
         { text = "How does one join?", next = "deathstalkers_join" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     deathstalkers_join = {
       lines = { { id = "dj_default", text = "By passing tests you don't know you're taking, mostly. I won't lie to you: some of those tests have killed better candidates than you, and the ones who pass don't talk about it." } },
       choices = {
         { text = "You don't sound fond of serving Varimathras.", next = "deathstalkers_lord" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     deathstalkers_lord = {
@@ -147,7 +147,7 @@ P:NPC {
       choices = {
         { text = "Loyalty to the Dark Lady is enough for me.", next = "BACK", reply = "Then you'll go far among the deathstalkers, because the ones who waver end up on my list.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep my own opinions, and my own counsel.", next = "BACK", reply = "Keep them, then, but keep them very quietly. The Undercity has ears, and some of them are mine.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -155,14 +155,14 @@ P:NPC {
       lines = { { id = "su_default", text = "Nothing dramatic. They simply stop being people I send for, and then, after a while, they stop being people anyone sends for." } },
       choices = {
         { text = "That sounds like a threat.", next = "summons_threat" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     summons_threat = {
       lines = { { id = "st_default", text = "It's an observation, and a polite one. I find threats rather crude, and a well-placed silence says everything a threat would, and leaves nothing for anyone to repeat." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -170,14 +170,14 @@ P:NPC {
       lines = { { id = "an_default", text = "A drunk with a shop by the Apothecarium and too many friends outside the city. He hasn't the wits to be suspicious, which made him very useful to the Syndicate, and now very useful to us." } },
       choices = {
         { text = "Is he still selling secrets?", next = "andron_still" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "syndicate" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "syndicate" } } },
       },
     },
     andron_still = {
       lines = { { id = "as_default", text = "He's selling whatever we let him sell, and that is far more useful than a dead informant. Don't look so disappointed; a traitor you can read is worth three you've buried." } },
       choices = {
         { text = "Clever. Let him think he's safe.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -185,7 +185,7 @@ P:NPC {
       lines = { { id = "fe_default", text = "One of the dead who took root in Silverpine without asking anybody's leave, and who had ideas about leading the others. Lord Varimathras took a dim view of the ideas, and you took care of the rest." } },
       choices = {
         { text = "Was he Scourge, or one of us gone wrong?", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 

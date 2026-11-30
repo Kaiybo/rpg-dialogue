@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "What did he want for it?", next = "w9_gift2" },
         { text = "The Horde was desperate.", next = "w9_gift2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "Then pay it. Kill them.", next = "BACK", fx = { align = { honor = -1 } }, reply = "That's the plan. Vengeance is a kind of honour, for an old orc." },
         { text = "Settle it with honour, not just vengeance.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Honour and vengeance look much the same from a ravine, but I'll think on it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -93,7 +93,7 @@ P:NPC {
       },
       choices = {
         { text = "How do we reach them?", next = "drakes_seal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     drakes_seal = {
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we strike first. Better them dead than freed.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "The young shouldn't pay for the old Horde's sins.", next = "honor_debt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     honor_debt = {
@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "Settling old debts is a matter of honor.", next = "BACK", reply = "It is, and it's mine to settle before I die. Help me, and you'll carry a share of that honor.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "The past is dead. Kill them because they're dangerous.", next = "BACK", reply = "Dead? Not while I still dream of their fire, young one. Kill them for whatever reason suits you, so long as they die.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "You trusted ogre mercenaries?", next = "ogres_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ogres_trust = {
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "Ogres for hire were a fair gamble. It just went bad.", next = "BACK", reply = "A gamble, and it cost good soldiers their lives. The old Horde would laugh at me, if any of them were still alive to laugh.", fx = { align = { order = -1 } } },
         { text = "Next time, send orc soldiers. Discipline wins.", next = "BACK", reply = "You'll get no argument from me. Next time I send orcs, and orcs who remember what those drakes did.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -165,14 +165,14 @@ P:NPC {
       },
       choices = {
         { text = "Something must have changed your mind since then.", next = "war_change" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     war_change = {
       lines = {
         { id = "wc_default", text = "Thrall, and the camps, and seeing the Blackrock still chasing the same fire they chased then. Look at Rend and his lot in the Spire and you'll see what I'd have been without the Warchief, and I don't like the look of it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     xtauren = {
@@ -183,7 +183,7 @@ P:NPC {
       choices = {
         { text = "The Horde's shame is all of ours now.", next = "BACK", reply = "All of ours? You're kinder than the Horde deserves, tauren. Your people never chose that shame, and still you'd share it.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Your shame is yours. I'm here for the drakes.", next = "BACK", reply = "Then you'll have the drakes, and I'll have my shame, and we'll both be satisfied. That's fair enough for me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xcaster = {
@@ -194,7 +194,7 @@ P:NPC {
       choices = {
         { text = "Killing is surer than any binding.", next = "BACK", reply = "It is, and every orc who served the dragons knows it. I'll sleep easier once I've seen their carcasses with my own eyes.", fx = { align = { light = -1 } } },
         { text = "A prisoner could be redeemed. A corpse can't.", next = "BACK", reply = "Redeemed? Those beasts burned villages for sport. I'll not wait to see if they've grown a conscience.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

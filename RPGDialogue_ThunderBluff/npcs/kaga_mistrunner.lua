@@ -81,7 +81,7 @@ P:NPC {
       choices = {
         { text = "Ratchet? That's goblin salt.", next = "trade_salt" },
         { text = "Your son hunts for you? Tell me about him.", next = "venture" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     trade_salt = {
@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "Ratchet's goblins aren't the Venture Company. You're right.", next = "BACK", reply = "I'm glad someone sees it, because half the bluff lumps them all together. A Ratchet goblin will cheat you on the price, but at least he won't cut down your trees.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A goblin is a goblin. Their coin all flows the same way.", next = "BACK", reply = "Maybe so, and I count my change twice with every one of them. But a trader who cheats me is not the same as a company that crushed my son's leg.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -106,7 +106,7 @@ P:NPC {
           fx = { affinity = -1, align = { light = 1 }, npcFlag = { set = { "pitied_dead" } } } },
         { text = "You're right. The dead belong to the Earth Mother.", next = "forsaken_earth",
           fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     forsaken_earth = {
@@ -118,7 +118,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it only the dead, or has someone else hurt you?", next = "venture" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -142,7 +142,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 65 } }, { class = { "DRUID", "PRIEST", "SHAMAN" } }, { trait = "honest" }, { race = "Scourge", affinity = { min = 2 } } } } },
           fail = { next = "son_closed", fx = { affinity = -1 } } },
         { text = "I'm glad he's on his feet.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     son_closed = {
@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "Does your son know?", next = "apothecary_secret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     apothecary_secret = {
@@ -176,7 +176,7 @@ P:NPC {
           fx = { affinity = 1, align = { honor = 1 }, npcFlag = { set = { "urged_thanks" } } } },
         { text = "Keep it to yourself. You owe the dead nothing.", next = "BACK",
           fx = { align = { honor = -1 }, npcFlag = { set = { "kept_secret" } } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -187,7 +187,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you see the Burning Blade in every orc?", next = "orcs_blade" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     orcs_blade = {
@@ -197,7 +197,7 @@ P:NPC {
       choices = {
         { text = "Thrall's orcs are not the Burning Blade.", next = "BACK", reply = "No, they're not, and I know it in my head. It's my stomach that still turns when I smell brimstone on the Orgrimmar wind.", fx = { align = { light = 1 } } },
         { text = "Watch them, then. Demons don't let go easily.", next = "BACK", reply = "That's my thinking exactly, and I'll keep watching whether anyone thanks me for it or not. A demon on a leash is still a demon, and leashes wear thin.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -227,7 +227,7 @@ P:NPC {
       choices = {
         { text = "Then think on it. That's all I ask.", next = "BACK", reply = "I will, though don't expect me to wave at the apothecaries tomorrow. A thought is a small seed, and it grows slow in old ground like mine.", fx = { align = { light = 1 } } },
         { text = "Don't bother. I don't need a tauren's pity.", next = "BACK", reply = "Pity? It wasn't pity, it was the first fair word I'd given any of you. Keep your pride, then, and I'll keep my distance, as before.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -238,7 +238,7 @@ P:NPC {
       choices = {
         { text = "What I command will never command me.", next = "BACK", reply = "Every one of them believed that, right up until they didn't. Keep your creatures in check, and keep them away from my meat, and we'll have no quarrel.", fx = { align = { order = 1 } } },
         { text = "What I do with my power is my business.", next = "BACK", reply = "It's your business until it comes up the lift into my city, and then it's mine. Buy what you need, and go in peace, but go.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -249,7 +249,7 @@ P:NPC {
       choices = {
         { text = "Cairne's word should be enough for any tauren.", next = "BACK", reply = "It is enough for me, in all things but this one. Loving a chieftain doesn't mean I stop using my own nose, and my nose smells the Pools of Vision.", fx = { align = { order = 1 } } },
         { text = "Then say it to him. A chieftain needs honest voices.", next = "BACK", reply = "Maybe I should, and maybe I'm too proud and too afraid to climb that rise. You've given an old meat seller something to chew on, and it isn't the jerky.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

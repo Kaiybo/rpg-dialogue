@@ -70,7 +70,7 @@ P:NPC {
         { text = "Shandris Feathermoon commands well, and the Sentinels are better for it.", next = "BACK", reply = "She does. I served under her, and I would again, if she asked.", fx = { align = { order = 1 } } },
         { text = "The Sentinels should answer to no one but themselves.", next = "BACK", reply = "Then they would be bandits with bows. Go and find the archmage.", fx = { align = { order = -1 } } },
         { text = "You chose this post yourself?", next = "ychose" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ychose = {
@@ -78,16 +78,16 @@ P:NPC {
       choices = {
         { text = "Yes. Those who know the danger must guard against it.", next = "BACK", reply = "Then I will keep watching, and I will keep my grandmother's shame to myself.", fx = { align = { order = 1 } } },
         { text = "No. He's not your grandmother. Give him a chance.", next = "BACK", reply = "Perhaps. I will try to see him, and not the past.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ywoke = {
       lines = { { id = "ywoke_x", text = "Then I would go up the tower stairs with my glaive, whatever Sanath said. I have told Nyrill as much. He did not seem surprised. I think he has wondered the same." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     ynaga = {
       lines = { { id = "ynaga_x", text = "From the cliff, yes. They were our kin once, the Queen's own court. When I see them coil in the shallows, I remember that the sea was not a punishment to them. It was a gift they chose." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -221,7 +221,7 @@ P:NPC {
 
     ylife = {
       lines = { { id = "ylife_x", text = "In Stormwind, at the Mage Quarter's little school, until my tutor said I'd learned all he could teach. He wrote a letter to the Archmage for me. I sometimes wonder whether that was praise or revenge." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     ydrake = {
       lines = { { id = "ydrake_x", text = "His name was Halden. He came back, mostly. He lost an arm and most of his nerve, and went home to Lakeshire. The Archmage sent a letter of condolence, which was three lines long. I've wondered if I'll be next." } },
@@ -229,7 +229,7 @@ P:NPC {
         { text = "A good apprentice learns patience before power.", next = "BACK", reply = "That's what the Archmage says, almost word for word. I'm still learning it.", fx = { align = { order = 1 } } },
         { text = "Power first. Patience is for people without talent.", next = "BACK", reply = "The Archmage would turn you into a newt for saying that. I'm only half joking.", fx = { align = { order = -1 } } },
         { text = "Then leave, before you are.", next = "yleave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yleave = {
@@ -237,12 +237,12 @@ P:NPC {
       choices = {
         { text = "Stay. Great knowledge comes at great risk.", next = "BACK", reply = "Yes. That's what I tell myself. I'll finish my ward, then.", fx = { align = { order = 1 } } },
         { text = "Leave. No teacher is worth your life.", next = "BACK", reply = "That's what Halden said, the night he left. I'll think on it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ygood = {
       lines = { { id = "ygood_x", text = "Good? He's brilliant, and he's never once lied to me. He also keeps a demon at the door. I think he's good the way a storm is good. It waters the fields and drowns the sheep, and it doesn't care which." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -270,7 +270,7 @@ P:NPC {
       lines = { { id = "s_default", text = "It's the finest education a mage could ask for, and I remind myself of that most mornings. He knows more of Highborne spellcraft than anyone living, and he explains it once, quite fast, while doing something else." } },
       choices = {
         { text = "And if you don't follow the first time?", next = "follow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     follow = {
@@ -279,7 +279,7 @@ P:NPC {
     },
     work = {
       lines = { { id = "w_default", text = "The ruins, chiefly. Azshara was the heart of the old night elf empire, and there are enchantments lying under the sand here that have kept their shape for ten thousand years, which is something no magic of ours can do." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     lose = {
       lines = { { id = "l_default", text = "I'd rather you hadn't brought that up, though it's true enough. One of us was sent after a shard and met a blue drake instead, and the Archmage still talks about the shard, so I am very careful about which errands I volunteer for." } },

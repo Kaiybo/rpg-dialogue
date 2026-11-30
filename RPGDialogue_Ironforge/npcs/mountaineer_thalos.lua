@@ -68,7 +68,7 @@ P:NPC {
         { text = "One brave footman doesn't excuse the kings who sent him.", next = "BACK",
           reply = "No, maybe no'. But I'll leave the kings tae the senators an' remember the footman, if it's all the same tae ye.",
           fx = { align = { honor = -1 }, opinion = { humans = "distrust" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hu_x = {
@@ -82,7 +82,7 @@ P:NPC {
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "Dwarves complain about everyone. Why should humans be special?", next = "BACK",
           reply = "Ha, fair enough, we do! But ye did ask, an' I've given ye the kindest answer ye'll get in this valley.", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hu_x_soft = {
@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't let you down, Mountaineer.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hu_x_fail = {
@@ -100,7 +100,7 @@ P:NPC {
         { id = "huxf_default", text = "Ye've a fine way wi' words, but the footman never made a speech, he just stood there. Show me on the road, an' then we'll talk." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
         { text = "Farewell, Mountaineer.", next = "END" },
       },
     },
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the ones you let through should clear as they go.", next = "pass_duty" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     pass_duty = {
@@ -157,26 +157,26 @@ P:NPC {
       choices = {
         { text = "Every trogg I leave alive hurts the next traveller.", next = "BACK", reply = "That's a soldier's thinkin', an' I'm glad o' it, so go through wi' yer weapon drawn an' leave fewer troggs for the next poor soul.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'll go quiet and fast. The troggs aren't my problem.", next = "BACK", reply = "That's yer choice, an' plenty make it, but the troggs ye leave behind are the ones waitin' for the next young dwarf comin' through alone.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     pass_alive = {
       lines = { { id = "pa_default", text = "Keep tae the middle o' the tunnel, don't stop, an' don't go pokin' down the side passages, however curious ye are. Once ye see daylight, ye've made it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     kharanos = {
       lines = { { id = "k_default", text = "Kharanos, an' a warm fire at the Thunderbrew, an' the road on tae Ironforge. Senir Whitebeard's there, an' Ragnar Thunderbrew, an' every gnome that got out o' Gnomeregan, it feels like." },
       },
       choices = {
         { text = "Who's Senir Whitebeard?", next = "kharanos_senir" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kharanos_senir = {
       lines = { { id = "ks_default", text = "He's brother tae Grelin, who watches the trolls up here, an' a wiser head than most in Ironforge, though he'd never say so. He'll pour ye a drink an' complain about the cold, an' then he'll listen." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     reason = {
       lines = { { id = "r_default", text = "I do. If ye've a message, an errand, or the look o' somebody who can handle a trogg, ye go through. If ye're just curious, ye stay an' grow a bit first." },
@@ -184,7 +184,7 @@ P:NPC {
       choices = {
         { text = "That's fair. The rules keep people alive.", next = "BACK", reply = "Aye, they do, an' I've buried enough curious youngsters tae know it, so I'm glad ye understand without me havin' tae tell ye why.", fx = { align = { order = 1 } } },
         { text = "It's my life to risk, not yours to judge.", next = "BACK", reply = "Maybe it is, but it'll be my report that goes tae yer family when the troggs are done wi' ye, so I'll keep judgin', if ye dinnae mind.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     report = {

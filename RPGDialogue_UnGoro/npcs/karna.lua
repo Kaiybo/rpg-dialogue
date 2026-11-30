@@ -50,7 +50,7 @@ P:NPC {
         { id = "op_gnomeregan_r1", text = "That's what I think too! A-Me 01 would help, if she weren't busy getting dented in the jungle." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     op_gnomeregan_r2 = {
@@ -58,7 +58,7 @@ P:NPC {
         { id = "op_gnomeregan_r2", text = "Maybe you're right, and that's a sad thing to say. I still dream about the lifts, though." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     op_gnomeregan_r3 = {
@@ -66,7 +66,7 @@ P:NPC {
         { id = "op_gnomeregan_r3", text = "Ouch, but fair, I suppose. I've been very careful with A-Me 01's power cells, I promise." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     op_gnomeregan_r4 = {
@@ -74,7 +74,7 @@ P:NPC {
         { id = "op_gnomeregan_r4", text = "Oh, I'll hold you to that! Bring me something from the old workshops when you go, would you?" },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "Leave them be. They didn't ask to be studied.", next = "BACK", reply = "They didn't, I'll grant you, and the alpha made that very clear to A-Me 01. Perhaps I'll study them from a polite distance next time.", fx = { align = { order = 1 } } },
         { text = "Knowledge is worth a little trespass.", next = "BACK", reply = "That's my feeling too, though Hol'anyee would scold us both for it. I filled two whole notebooks in three days, and only one of them is dented.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     uncle = {
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "Do you ever think about Gnomeregan?", next = "op_gnomeregan" },
         { text = "Fewer cave-ins?", next = "uncle_cave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     uncle_cave = {
@@ -140,7 +140,7 @@ P:NPC {
       lines = { { id = "f_default", text = "The apes' lair, a cave full of glowing mushrooms just east of the Refuge. A-Me walked in, the big male walked up, and then everything went dark, and I've been biting my nails since." } },
       choices = {
         { text = "Do you think she's broken?", next = "fungal_broken" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     fungal_broken = {
@@ -149,7 +149,7 @@ P:NPC {
     },
     hope = {
       lines = { { id = "h3_default", text = "Proof that somebody lived here long before us, somebody clever. The pylons and the stone guardians around the crater were made by someone, and I'd give anything to know who." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     gems = {
       lines = { { id = "g2_default", text = "Two scrying gems, cut as a matched pair, so whatever one sees the other shows. The hard part was the eyelids; you'd be amazed how odd an ape looks if it never blinks." } },
@@ -179,7 +179,7 @@ P:NPC {
       lines = { { id = "sz_default", text = "Oh, it's a wonderful idea, built with tremendous enthusiasm and a frightening lack of arithmetic! He keeps asking to see A-Me's casing, and I keep saying yes, the moment his flyer stops landing on people." } },
       choices = {
         { text = "Has it landed on you?", next = "shizzle_land" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     shizzle_land = {

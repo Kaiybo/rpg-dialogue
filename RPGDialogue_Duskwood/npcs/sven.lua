@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "It can be green again, Sven. Don't lose hope.", next = "BACK", reply = "Hope is for younger men, friend, but I'll not mock you for it. If the trees ever turn green again, I'll plant something in your name.", fx = { align = { light = 1 } } },
         { text = "It's gone, Sven. Make your peace with the dark.", next = "BACK", reply = "I've done nothing else for years, sitting here by this fire. It doesn't get easier, but it gets quieter.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -172,7 +172,7 @@ P:NPC {
         { id = "ff_default", text = "Riders' tracks heading east toward Deadwind, and a man by my barn, digging. I went after the riders when I should have caught the digger, because he was slower.",
           fx = { learn = { "dark_riders" } } },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     want = {
@@ -184,7 +184,7 @@ P:NPC {
     },
     back = {
       lines = { { id = "b_default", text = "No, it won't, but it'll stop them taking someone else's, and that'll have to do." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     camp = {
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "Who are the Carevins to you?", next = "camp_carevins" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     camp_carevins = {
@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "Will it ever lift?", next = "green_lift" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     green_lift = {
@@ -222,7 +222,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe neither of you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -243,7 +243,7 @@ P:NPC {
         { id = "mw_bane", when = { questDone = TODO_QUEST("Armed and Ready") },
           text = "Not with plain steel, but with what you brought back, yes: holy iron off a sunken ship, hammered by a dwarf. It's a strange world, so use it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     jitters = {
@@ -252,7 +252,7 @@ P:NPC {
       },
       choices = {
         { text = "He prayed for your wife.", next = "jitters_prayed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     jitters_prayed = {
@@ -281,7 +281,7 @@ P:NPC {
       },
       choices = {
         { text = "Barely.", next = "BACK", fx = { affinity = 2, opinion = { stormwind = "abandoned_its_own" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hunter = {

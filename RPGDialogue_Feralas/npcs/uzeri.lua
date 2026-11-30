@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair enough, I suppose.", next = "BACK", reply = "Fair be what de loa decide. Uzer'i only collects." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w7_jar3 = {
@@ -92,14 +92,14 @@ P:NPC {
         { id = "w7_jar3_l1", text = "Petty? Mon, it was a good lunch. Uzer'i don't forgive easy, and dat monkey don't get let off easy neither." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     muisek = {
       lines = { { id = "m_default", text = "Da muisek is da spirit of a creature, mon, its strength and its anger together. When a beast die violent, da muisek may run off and take a bigger shape, and come back lookin' for whoever killed it." } },
       choices = {
         { text = "So you shrink the body first.", next = "muisek_shrink" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     muisek_shrink = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Intruders get what they deserve out there.", next = "BACK", reply = "Ya, dat's da forest's law, mon, and Uzer'i only helps it along when it needs a little push.", fx = { align = { light = -1 } } },
         { text = "A lost traveller deserved better than that.", next = "BACK", reply = "Maybe so, mon, but dis one wasn't lost, he was lookin' for somethin' that wasn't his, and da forest knew it.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why = {
@@ -135,12 +135,12 @@ P:NPC {
       choices = {
         { text = "The Horde should take whatever strength it can.", next = "BACK", reply = "Now you talkin' like a true child of da Horde, mon, and da loa will smile on you for it.", fx = { align = { order = -1 } } },
         { text = "Some powers are better left alone.", next = "BACK", reply = "Maybe, mon, but da elves don't leave dem alone, so why should Uzer'i be da only one with clean hands?", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     tauren = {
       lines = { { id = "t_default", text = "Da bulls are kind hosts, and dey watch my jars with long faces. Dey not say much, because Thunder Bluff and Sen'jin are friends, but I see dem wonderin'." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     shaman = {
       big = true,
@@ -148,7 +148,7 @@ P:NPC {
       choices = {
         { text = "A spirit should go where it's meant to go.", next = "BACK", reply = "Some spirits, ya, mon, but da angry ones never get there, so Uzer'i gives dem somewhere else to go.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "Better a weapon than a haunting. I see that.", next = "BACK", reply = "Ya, mon, you see it now, and dat's more den most of de folk who walk through dis camp with their noses up.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hunter = {

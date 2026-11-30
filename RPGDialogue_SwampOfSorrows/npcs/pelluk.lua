@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Gone wild? What do you mean?", next = "harborage_remember" },
         { text = "Do the Horde and Alliance leave you alone?", next = "harborage_war" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     harborage_remember = {
@@ -97,7 +97,7 @@ P:NPC {
       },
       choices = {
         { text = "Can nothing be done for them?", next = "harborage_help" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     harborage_help = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "Neutrality is wise. Stay out of their quarrels.", next = "BACK", reply = "We do, and we have so far. It is a small and quiet life, but it is ours.", fx = { align = { honor = -1 } } },
         { text = "Sooner or later, you'll have to choose a side.", next = "BACK", reply = "Perhaps, and I fear the day. But until it comes, we will keep our heads down and our baskets full.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "Thieves deserve what they get.", next = "BACK", reply = "Perhaps they do, but I would rather they had asked. We would have shared.", fx = { align = { order = 1 } } },
         { text = "Maybe they were just as hungry as you.", next = "BACK", reply = "Perhaps, and I have wondered it too. Hunger makes thieves of the best of us, and I will not curse them.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -140,20 +140,20 @@ P:NPC {
       choices = {
         { text = "I'm sorry. I didn't mean to pry.", next = "origin_sorry" },
         { text = "Surely someone remembers.", next = "origin_press" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     origin_sorry = {
       lines = {
         { id = "os_default", text = "You did not pry; you asked, and asking is how friends begin. Ask me about fish instead, and I will talk until you beg me to stop." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     origin_press = {
       lines = {
         { id = "op_default", text = "The elders remember more than I do, and they say less than I do, so you see the trouble. Let it be, friend; there are some nets that cannot be mended by pulling." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     fishing = {
@@ -162,14 +162,14 @@ P:NPC {
       },
       choices = {
         { text = "What lives in the deep places?", next = "fishing_deep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     fishing_deep = {
       lines = {
         { id = "fd_default", text = "Fish, and crocolisks who also like fish, and sometimes something larger that takes the whole line and the pole and very nearly the fisher. We leave the deepest water alone at night." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     xfish = {

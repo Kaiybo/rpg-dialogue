@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "The Horde has room for more than one warlord.", next = "mi_grow2" },
         { text = "Bonecruncher is a fine name.", next = "mi_grow2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mi_grow2 = {
@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "mi_grow3_l", text = "He always has a point, that's what's annoying. But Borstan said he wanted to be a hunter and ended up cooking, and he's happy, so maybe it doesn't matter what you start as." } },
       choices = {
         { text = "That's wise of you to notice.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     mi_rock = {
@@ -70,21 +70,21 @@ P:NPC {
       choices = {
         { text = "Does the real Warchief have a throne like that?", next = "mi_rock2" },
         { text = "That sounds like hard work.", next = "mi_rock2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     mi_rock2 = {
       lines = { { id = "mi_rock2_l", text = "The real Warchief has a big chair in Grommash Hold, I saw it once through the door, but the guards made me go away. Our rock is better, I think, because we carried it ourselves and he probably didn't." } },
       choices = {
         { text = "I think you're right.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     mi_shaman = {
       lines = { { id = "mi_shaman_l", text = "A real shaman? Puk would go mad, he always wants to be the shaman and nobody lets him heal properly. Can you make lightning come out of your hands, or is that only in stories?" } },
       choices = {
         { text = "It's real, but I'll not show you here.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "Who usually wins?", next = "game_win" },
         { text = "Can I play?", next = "game_play" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     game_win = {
@@ -133,7 +133,7 @@ P:NPC {
       },
       choices = {
         { text = "Healing everyone sounds like a good way to win, actually.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     game_play = {
@@ -154,7 +154,7 @@ P:NPC {
       },
       choices = {
         { text = "A war chief who doesn't eat can't lead.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     friends = {
@@ -163,7 +163,7 @@ P:NPC {
       },
       choices = {
         { text = "The best? Are there others?", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     father = {
@@ -248,7 +248,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a clever rule.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     charge = {
@@ -268,42 +268,42 @@ P:NPC {
       },
       choices = {
         { text = "The Horde will be lucky to have you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     players = {
       lines = { { id = "pl_default", text = "Migi plays wolves, Puk plays the shaman, Thra plays whatever I tell her, and Brog plays the night elves because nobody else will. I play the general, which means I get to tell all of them what to do, and they mostly listen." } },
       choices = {
         { text = "Mostly?", next = "players_migi" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     players_migi = {
       lines = { { id = "pm_default", text = "Migi never listens. Yesterday he charged all his wolves across the whole Barrens at once, and they all got eaten by Brog's trees, and then he said the trees weren't allowed to move." } },
       choices = {
         { text = "Can trees move in your game?", next = "players_trees" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     players_trees = {
       lines = { { id = "pt_default", text = "Brog says the night elves have trees that walk, real ones, and his uncle saw one in Ashenvale. I don't believe it, but I let him have one walking tree, because otherwise the game's too easy and I'd win every time." } },
       choices = {
         { text = "Brog's uncle is right. Some trees walk.", next = "BACK", fx = { trait = { honest = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     board = {
       lines = { { id = "bo_default", text = "Because my uncle's in Ashenvale with the Warsong, cutting down trees for the Horde, so that patch is where the real war is. The scratch in the dirt is the river, and the pebbles are the night elves, and they're always hiding." } },
       choices = {
         { text = "What does your uncle say about it?", next = "board_uncle" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     board_uncle = {
       lines = { { id = "bu_default", fx = { learn = { "warsong" } }, text = "He says the night elves shoot from the trees and never come out to fight properly, and that the forest is so dark you can't see the sky. He sent me a feather from one of their arrows, and I keep it under my rock." } },
       choices = {
         { text = "What do you think of the night elves, Mogra?", next = "board_elves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     board_elves = {
@@ -326,7 +326,7 @@ P:NPC {
       lines = { { id = "ct_default", fx = { learn = { "internment" } }, text = "I know that part! The Warchief broke the walls and everybody came out, and that's why nobody's allowed to put an orc in a cage ever again. When I'm a general, I'm going to make sure of it." } },
       choices = {
         { text = "See that you do, general.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     shaman = {
@@ -392,7 +392,7 @@ P:NPC {
         { id = "w2gm2_shaman", when = { class = "SHAMAN" }, text = "No, he just likes the song. Is that how it is when you heal people for real? Do some of them only pretend to be hurt so you'll sing to them?" },
         { id = "w2gm2_default", text = "No, he just likes the song, I think. I don't mind, because a shaman shouldn't be stingy with leaves. There are lots of leaves." },
       },
-      choices = { { text = "Keep singing, Puk.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Keep singing, Puk.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
       hub = true,
@@ -426,7 +426,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you hear the spirits, Puk?", next = "spirits" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     spirits = {
@@ -436,7 +436,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep listening. You'll hear it in time.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     win = {
@@ -454,39 +454,39 @@ P:NPC {
       lines = {
         { id = "fr_default", text = "Migi is my best friend, even though he eats my crumbs, and Mogra is the cleverest person in Orgrimmar, but don't tell her because she'd be unbearable. Thra and Brog are nice too, mostly." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     grandma = {
       lines = { { id = "gm_default", text = "She's very old and she tells the best stories, but only at night, because she says stories are for when the work's done. She was in the camps, before the Warchief came, and she looked after the sick orcs there." } },
       choices = {
         { text = "What did she tell you about the camps?", next = "grandma_camps" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     grandma_camps = {
       lines = { { id = "gc_default", fx = { learn = { "internment" } }, text = "She says everybody was tired all the time, and sad, and nobody knew why, and the shamans had all forgotten how to talk to the spirits. Then the Warchief came, and he remembered, and she says that's when she knew things would be all right." } },
       choices = {
         { text = "Why had the shamans forgotten?", next = "grandma_lesson" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     grandma_lesson = {
       lines = { { id = "gl_default", text = "She says a long time ago the orcs did something bad with dark magic, and the spirits stopped listening, and it took a long time to say sorry. That's why I want to be a shaman, so I can keep saying sorry until they've forgiven us all the way." } },
       choices = {
         { text = "That's a good reason, Puk.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     healers = {
       lines = { { id = "he_default", text = "Once, in the Valley of Wisdom, when a grunt came back from the Barrens with a big cut on his arm. The shaman put her hands on it and said something to the water spirits, and the cut closed up, and I wasn't even scared." } },
       choices = {
         { text = "And you've been practicing ever since?", next = "healers_stick" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     healers_stick = {
       lines = { { id = "hs_default", text = "I made a totem out of a stick and some feathers, and I put it next to my rock in the game. It doesn't do anything yet, but Migi says his wolves feel better when it's there, and I think that counts." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     totem = {
       lines = { { id = "to_default", text = "Yes, please! Can I touch it? I won't break it, I promise, and I'll tell Mogra I saw a real one, and then she'll have to let me use my totem in the game properly." } },
@@ -602,7 +602,7 @@ P:NPC {
       choices = {
         { text = "A moon pool?", next = "br_rocks2" },
         { text = "The night elves deserve a rock too.", next = "br_rocks2", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     br_rocks2 = {
@@ -620,14 +620,14 @@ P:NPC {
       choices = {
         { text = "Does your uncle come home often?", next = "br_trees2" },
         { text = "Some things are true even if nobody believes them.", next = "br_trees2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     br_trees2 = {
       lines = { { id = "br_tr2_l", text = "Only when the Warsong send him back for a rest, and then he sleeps a lot and doesn't want to play. He made me a little tree out of bark, though, and that's the one in the game that ate all Migi's wolves." } },
       choices = {
         { text = "A gift from Ashenvale. Keep it safe.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     br_wind = {
@@ -635,7 +635,7 @@ P:NPC {
       choices = {
         { text = "The shamans say the elements do speak.", next = "br_wind2" },
         { text = "You're right not to believe everything.", next = "br_wind2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     br_wind2 = {
@@ -645,7 +645,7 @@ P:NPC {
       },
       choices = {
         { text = "Be kind to Puk about it.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     br_bracelet = {
@@ -656,7 +656,7 @@ P:NPC {
       choices = {
         { text = "Who taught you to braid?", next = "br_bracelet2" },
         { text = "The knots do look strong.", next = "br_bracelet2", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     br_bracelet2 = {
@@ -670,14 +670,14 @@ P:NPC {
       lines = { { id = "br_dr_l", text = "I knew it, I knew they did! Would you tell Mogra, please, so she stops saying my uncle made it up? She'll believe you, because you're a druid and you're big." } },
       choices = {
         { text = "I'll tell her. The ancients are real.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     br_fought = {
       lines = { { id = "br_fo_l", text = "You did? Did they hide in the trees and wait, like I do with mine? My uncle says they come out of nowhere, and you never see them till it's too late, and then they're gone again." } },
       choices = {
         { text = "They do. They fight hard for their forest.", next = "BACK", fx = { trait = { honest = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -761,7 +761,7 @@ P:NPC {
       choices = {
         { text = "Why not just sit in the dirt?", next = "th_need2" },
         { text = "How many rocks do you need?", next = "th_need2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     th_need2 = {
@@ -784,7 +784,7 @@ P:NPC {
       choices = {
         { text = "Who gets to sit on it?", next = "th_throne2" },
         { text = "A throne for a war chief. Very proper.", next = "th_throne2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     th_throne2 = {
@@ -798,7 +798,7 @@ P:NPC {
       lines = { { id = "th_th3_l", text = "I don't think anybody else sits in it, but Thrall listens to everybody, my father says, even peons, so it's sort of like sharing. That's why I made the throne rock low enough that you can talk to whoever's on it without shouting." } },
       choices = {
         { text = "That's wiser than you know.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     th_mogra = {
@@ -806,7 +806,7 @@ P:NPC {
       choices = {
         { text = "Shouldn't the one who made the game lead it?", next = "th_mogra2" },
         { text = "You let her? Clever.", next = "th_mogra2", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     th_mogra2 = {
@@ -815,7 +815,7 @@ P:NPC {
       choices = {
         { text = "Yes. Each to their own strength, like a good warband.", next = "BACK", reply = "That's what I think! Mogra can shout, and I'll think, and Migi can charge, and Puk can heal everybody.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "No. Whoever has the ideas should hold the reins.", next = "BACK", reply = "Maybe, but if I said so, Mogra would shout for a week. I'll keep it as a secret rule.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     th_game = {
@@ -823,7 +823,7 @@ P:NPC {
       choices = {
         { text = "What happens when somebody wins?", next = "th_game2" },
         { text = "You should be a strategist one day.", next = "th_game2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     th_game2 = {
@@ -837,7 +837,7 @@ P:NPC {
       lines = { { id = "th_bc_l", text = "Mine, of course! You carried all those rocks, so I said we should each make you something, and a bracelet was all we could think of that didn't cost anything. Brog's has the best knots, but don't tell him I said so, because he'll be insufferable." } },
       choices = {
         { text = "I'll wear it gladly, Thra.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     th_strong = {
@@ -847,7 +847,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me where you want them.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Rocks to Rests") } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

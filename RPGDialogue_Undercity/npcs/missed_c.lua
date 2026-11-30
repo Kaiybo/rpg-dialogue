@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "It does smell like that, now you mention it.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Which cloth do you need most?", next = "most" },
         { text = "I hadn't thought of the dead needing bandages.", next = "bandages" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     most = {
@@ -135,14 +135,14 @@ P:NPC {
       choices = {
         { text = "What became of the banners?", next = "rf_banners" },
         { text = "I sew for my living too.", next = "BACK", when = { profession = "Tailoring" }, reply = "Then you'll understand why I flinch at a crooked seam. Bring me good work and I'll know it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rf_banners = {
       lines = { { id = "rf_b_default", text = "They hung in the throne room on the day he killed his father, I'm told. I'd made sure the gold thread was straight. It is a strange thing, to be proud of your stitching on the worst day in the kingdom's history." } },
       choices = {
         { text = "Does the Horde treat its quartermasters fairly?", next = "rf_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rf_stance = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "The Horde is one army. Share the stores.", next = "BACK", reply = "A tidy answer. The orcs would agree with you, loudly.", fx = { align = { order = 1 } } },
         { text = "Keep Forsaken stores for the Forsaken first.", next = "BACK", reply = "A prudent view. I'll make a note of it, quietly.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

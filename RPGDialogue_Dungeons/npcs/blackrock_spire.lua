@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "w8_move2_a", text = "You ask the question I told you not to ask, and I will give you the same answer. Be useful to me, and in time you may learn more of who I am, though I hope for both our sakes that you never need to." } },
       choices = {
         { text = "Then I'll be useful.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "d_default", text = "General Drakkisath, a black dragonspawn who commands Nefarian's legions in the Spire. Below him sits Rend Blackhand, who calls himself warchief, and below Rend a whole Horde that has forgotten its name." } },
       choices = {
         { text = "Who is Nefarian?", next = "nefarian" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     nefarian = {
@@ -118,21 +118,21 @@ P:NPC {
       choices = {
         { text = "Then the whole flight must be destroyed.", next = "BACK", reply = "Destroyed, aye, though dragons are harder to end than orcs. Start with the general and climb.", fx = { align = { order = 1 }, learn = { "nefarian" } } },
         { text = "I care about the gold, not the dragons.", next = "BACK", reply = "Then the gold will carry you up the stairs as well as any oath. The Spire is generous to those who survive it.", fx = { align = { order = -1 }, learn = { "nefarian" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "nefarian" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "nefarian" } } },
       },
     },
     seal = {
       lines = { { id = "s_default", text = "A key forged from the gemstones of the Spire's lords and tempered in the blood of a black dragon. With it, the gates of Drakkisath's hall will open to you, and nothing else will open them." } },
       choices = {
         { text = "Which lords carry the gemstones?", next = "gems" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gems = {
       lines = { { id = "gm_default", text = "The generals of the lower halls, Highlord Omokk, War Master Voone and Overlord Wyrmthalak among them, each keeping one as a mark of rank. They do not know what they carry, which is the only mercy in this business." } },
       choices = {
         { text = "And the dragon's blood?", next = "blood" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     blood = {
@@ -140,22 +140,22 @@ P:NPC {
       choices = {
         { text = "Then the drake dies. It has earned it.", next = "BACK", reply = "It has, many times over. Do not hesitate when the moment comes.", fx = { align = { light = -1 } } },
         { text = "I take no joy in killing even a dragon.", next = "BACK", reply = "Good. Keep that, mortal. It is rarer up here than gold.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     orcs = {
       lines = { { id = "or_default", text = "So they do, and it should shame you more than it angers you. Rend calls himself warchief, but every order he gives comes down from Nefarian's table, and his warriors die guarding a dragon's hoard." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     sense = {
       lines = { { id = "se_default", text = "Then sense it quietly, and say nothing of it in these halls. The black flight has ears in every stone of this mountain, and I am not ready to be found." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     who = {
       lines = { { id = "w_default", text = "No, I am not, and it is better for both of us that you do not learn more today. Let it be enough that the black flight has wronged mine, and I have a long memory." } },
       choices = {
         { text = "I'll trust you, for now.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ywrong = {
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll climb for you.", next = "BACK", reply = "Not for me. For yourselves, and for all who live beneath this sky.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -261,7 +261,7 @@ P:NPC {
       },
       choices = {
         { text = "Wisdom or madness. I'll call it both.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -290,36 +290,36 @@ P:NPC {
       lines = { { id = "i_default", text = "Days, I think, though it's hard to keep count in a stomach. I lived on what it ate, which was mostly orcs, and I'll never look at a stew the same way again." } },
       choices = {
         { text = "How did you not get digested?", next = "inside_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     inside_how = {
       lines = { { id = "ih_default", text = "Good leathers, my friend, and a lifetime of working with hides told me just how to wrap myself in them. The acid ate my boots and half my pack, but the jerkin held, and I'll swear by that tanner till my dying day." } },
       choices = {
         { text = "That's a fine advertisement for your craft.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     beast = {
       lines = { { id = "be_default", text = "Some great core hound or worse that the dragons dragged up and bred with fire and spite. It hasn't got a proper name, so the orcs just call it the Beast, and frankly that suits it." } },
       choices = {
         { text = "And you still want its hide?", next = "beast_hide" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     beast_hide = {
       lines = { { id = "bh_default", text = "Every skinner alive would want it, and now that you've brought it down, I can teach you to work hides like it. Call it payment for the rescue, and a professional courtesy." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hunter = {
       lines = { { id = "hu_default", text = "Ha! Spoken like someone who's never been swallowed. You're right, of course, and I'll admit I'd have been wiser bringing a hunter and a pet along instead of just my knives." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     why = {
       lines = { { id = "w_default", text = "Because a hide like that only comes along once in a lifetime, and I meant to be the one who took it. The dragons breed things up here that no skinner has ever touched." } },
       choices = {
         { text = "Greed nearly got you killed.", next = "greed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     greed = {
@@ -327,13 +327,13 @@ P:NPC {
       choices = {
         { text = "A craftsman should chase the impossible.", next = "BACK", reply = "Exactly what I told myself on the way in! Then again, I'd thank you not to say it too loudly near any more beasts.", fx = { align = { order = -1 } } },
         { text = "Know your limits and you'll live longer.", next = "BACK", reply = "Sensible, and probably right. I'll go for smaller game for a while, maybe something that doesn't eat skinners.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     smell = {
       lines = { { id = "s_default", text = "I imagine I do, and I'd blush if there were any colour left in me. Give me a hot bath in a proper inn and I'll be good as new, more or less." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

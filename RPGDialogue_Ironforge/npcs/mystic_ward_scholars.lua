@@ -48,7 +48,7 @@ P:NPC {
         { id = "w2_commission_after_l0", text = "His bride wears it still, I'm told. She's one of the few who never believed the rumours, and she sends her friends to me, though they rarely buy. A good word is still a good word, even if it doesn't pay the rent." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "Are you?", next = "d0_cases_close" },
         { text = "Gnomes would buy again, if your name were cleared.", next = "BACK", when = { race = "Gnome" }, reply = "Do you think so? Then tell them when it is, and loudly, all through Tinker Town." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d0_cases_close = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "Don't stoop to his level. Let the truth clear you.", next = "BACK", reply = "The truth, my friend, is a very slow horse, and rumour has already lapped it twice around Ironforge, but very well, I shall try to be dignified about it.", fx = { align = { honor = 1 } } },
         { text = "Do it. Fight a rumour with a better rumour.", next = "BACK", reply = "Oh, I like you, and I've a few lovely little whispers already drafted about his rings, though I suppose a jeweler of my standing should hesitate a moment.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -133,7 +133,7 @@ P:NPC {
       lines = { { id = "co_default", text = "I won't say his name in my own shop, because it would only give him the pleasure of being talked about. He works across the Ward and makes rings as fat as sausages, and the nobles from Stormwind buy them by the boxful." } },
       choices = {
         { text = "Jealousy doesn't suit you, Talvash.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -141,14 +141,14 @@ P:NPC {
       lines = { { id = "ne_default", text = "Three gems, a ruby, a sapphire and a topaz, set in silver with a little enchantment woven through the setting to make the stones sing in candlelight. It was the best thing I ever made, and now it's in pieces somewhere under the Badlands." } },
       choices = {
         { text = "Can it be restored?", next = "restore" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     restore = {
       lines = { { id = "re_default", text = "If someone found the gems, yes, and I'd reassemble it so it glowed brighter than before. All I'd ask in return is that whoever found them tells every tavern from here to Stormwind that Talvash del Kissel does not make cursed items." } },
       choices = {
         { text = "I'll tell them myself.", next = "BACK", fx = { affinity = 2, learn = { "uldaman" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -156,7 +156,7 @@ P:NPC {
       lines = { { id = "ma_default", text = "Because I've sold a great many pieces over the years, and adventurers lose things, and machines swallow them, and trolls wear them in their ears. TdK, the seal of Ironforge and the initials, and I put it on everything, so it always finds its way home." } },
       choices = {
         { text = "That's a clever habit.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -219,7 +219,7 @@ P:NPC {
         { id = "w2_others_help_l0", text = "A night elf priestess in Darnassus writes now an' again, though she always signs off wi' a warnin' about what Azshara's mages did wi' their knowledge. She's no' wrong, which makes me read her letters very carefully." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -275,14 +275,14 @@ P:NPC {
       choices = {
         { text = "What does the swearing say?", next = "BACK", reply = "Nothin' I'd repeat under the same roof as the priests. Ask me again at the Stonefire." },
         { text = "I could read the elven ones for you.", next = "d0_papers_elf", when = { race = "NightElf" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d0_papers_elf = {
       lines = { { id = "d0pe_default", text = "Could ye? Then look at this line an' tell me if I've got it right, for I make it a warnin' against drawin' too deep from the old elves' well o' magic. If I'm right, it was carved by somebody who'd seen what happened when they did." } },
       choices = {
         { text = "You have it right. It's a warning.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -299,7 +299,7 @@ P:NPC {
       choices = {
         { text = "Some knowledge is better left buried. Burn them.", next = "BACK", reply = "Ye sound like my friends, an' they mean well, but burnin' them wouldnae make the danger go away, it would only make sure we didnae know it was comin'.", fx = { align = { order = 1 }, learn = { "highborne" } } },
         { text = "Read everything. Ignorance is the real danger.", next = "BACK", reply = "That's what I keep sayin', an' it's good tae hear it from somebody who's seen the world, so I'll keep rubbin' runes until my fingers turn black.", fx = { align = { order = -1 }, learn = { "highborne" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -307,7 +307,7 @@ P:NPC {
       lines = { { id = "ru_default", text = "Rules, mostly, or insights, carved where every passer-by could read them, like a notice board for wizards. One says somethin' about the cost o' drawin' power from a well, an' I've read it forty times an' I still cannae decide whether it's a warnin' or a boast." } },
       choices = {
         { text = "Maybe it's both.", next = "BACK", fx = { trait = { curious = 1 }, learn = { "eldarath" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -315,7 +315,7 @@ P:NPC {
       lines = { { id = "ri_default", text = "The Explorers' League isn't the only one interested in Eldarath, I'll tell ye that much. There are naga all over those ruins, an' they don't let anyone near the runes without a fight, an' I've heard there are others diggin' who aren't so friendly either." } },
       choices = {
         { text = "I'll watch my back.", next = "BACK", fx = { learn = { "explorers_league" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -323,7 +323,7 @@ P:NPC {
       lines = { { id = "xi_default", text = "Pilot Xiggs Fuselighter, a dwarf who flies anywhere for a fee, an' lands nearly anywhere for a bigger one. He's waitin' off the coast o' Azshara for whoever I send, an' he's never once dropped a passenger, an' for a pilot that's near a miracle." } },
       choices = {
         { text = "That's reassuring.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 

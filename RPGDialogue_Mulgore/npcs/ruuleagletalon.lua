@@ -76,7 +76,7 @@ P:NPC {
       },
       choices = {
         { text = "He sounds like a good brother.", next = "BACK", reply = "The best, though I will never tell him so to his face." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_scar3 = {
@@ -84,7 +84,7 @@ P:NPC {
         { id = "w7_scar3_l1", text = "I should have, and now I do. That is why I send the young against the harpies first: they teach you to look up." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     threats = {
@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "The dwarves are digging in Mulgore?", next = "threats_dwarves" },
         { text = "Enemies on every side.", next = "BACK", reply = "That is the way of the plains, and we have always lived it. The difference now is that we have a city to come home to." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     threats_dwarves = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Wait for the one good blow. I understand.", next = "tactics_patience" },
         { text = "That sounds like a lesson you learned the hard way.", next = "BACK", reply = "Every lesson worth teaching was learned that way. I only hope yours will come easier." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tactics_patience = {
@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "pet_harpy_d", text = "It can, and gladly, but harpies fight from the air and your companion fights from the ground. Let your beast hold their attention while you strike, {class}, and keep it close, for a harpy will lead it away to the cliffs if she can." } },
       choices = {
         { text = "My companion won't wander.", next = "BACK", reply = "Then you have trained it well, and I'll trust your word." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     harpies = {
@@ -135,7 +135,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Practice, yes, and also a danger to our people and our herds that needs answering. I don't send the young to fight anything that doesn't need fighting." } },
       choices = {
         { text = "Surely someone fails the trial now and then.", next = "fail" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     fail = {
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "Patience with the young makes good warriors.", next = "BACK", reply = "It does, and I've seen the proof come back up this road a hundred times. A young brave who isn't laughed at tries again, and the one who tries again lives.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Failure should sting. That's how you learn.", next = "BACK", reply = "It stings well enough on its own, believe me, without my adding to it. I'd rather they learn from the sting than from my scorn.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ready = {
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "I'd rather learn than bleed.", next = "BACK", reply = "Then you're wiser than most who come through Bloodhoof. Keep that thought, and the Barrens will teach you gently, mostly.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Sometimes bleeding is how you learn.", next = "BACK", reply = "Sometimes it is, and I've the scars to prove it. Just make sure you bleed for the lesson and not for your pride.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     eyahn = {

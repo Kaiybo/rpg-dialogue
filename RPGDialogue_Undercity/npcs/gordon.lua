@@ -85,7 +85,7 @@ P:NPC {
         { text = "Something happened to you. What was it?", next = "davin" },
         { text = "You were warm once yourself, Gordon.", next = "living_warm", fx = { align = { light = 1 } } },
         { text = "You're right. The living can't be trusted.", next = "living_agree", fx = { align = { light = -1 }, npcFlag = { set = { "gw_agreed" } } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     living_warm = {
@@ -94,7 +94,7 @@ P:NPC {
       },
       choices = {
         { text = "Who was the farm boy?", next = "davin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     living_agree = {
@@ -105,7 +105,7 @@ P:NPC {
       },
       choices = {
         { text = "What made you so sure of it?", next = "davin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you find him?", next = "davin_now" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     davin_now = {
@@ -129,7 +129,7 @@ P:NPC {
           fail = { next = "davin_no", fx = { affinity = -1 } } },
         { text = "The Scarlets earned your hate. The Horde never did.", next = "davin_horde", fx = { align = { light = 1 } } },
         { text = "Then hate them all. Every warm one would do the same.", next = "davin_hate", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     davin_truth = {
@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "That isn't a weakness, Gordon.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     davin_no = {
@@ -153,7 +153,7 @@ P:NPC {
         { id = "dh_default", text = "Not yet, they haven't. The Scarlets were warm and loving and decent once too, and I'll wait and see what the orcs become when the war's over and they don't need our plague-brewers any more." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
         { text = "I'll go.", next = "END" },
       },
     },
@@ -161,7 +161,7 @@ P:NPC {
       lines = {
         { id = "dha_default", text = "All of them, yes, and I'll keep my bolts loaded for the day. Though I'll own it's tiring, hating that many people at once, and I'm not as young as I was when I died." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     horde = {
@@ -172,7 +172,7 @@ P:NPC {
       choices = {
         { text = "So the alliance is only convenience?", next = "horde_conv" },
         { text = "Who buys your blades these days?", next = "customers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     horde_conv = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "Allies are allies. Treat them as you'd be treated.", next = "BACK", reply = "A nice sentiment, friend, and I'll treat them exactly as they treat me. Warmly, until it's convenient not to.", fx = { align = { order = 1 } } },
         { text = "Then use them before they use us.", next = "BACK", reply = "Now you're talking like a proper Forsaken, friend, but keep it quiet near the orcs. They hear better than you'd think.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     customers = {
@@ -192,7 +192,7 @@ P:NPC {
           text = "The Sepulcher, for one, and you carried their last order yourself. Podrig loses blades to the worgen faster than I can temper them, and he never once asks what I think of the living, so I like him." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
         { text = "Show me what the Deathguards carry.", next = "BUSINESS" },
       },
     },
@@ -204,20 +204,20 @@ P:NPC {
       choices = {
         { text = "What was the city like, then?", next = "past_city" },
         { text = "Does that sit strangely with you?", next = "past_odd" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     past_city = {
       lines = {
         { id = "pc_default", text = "Loud and bright and full of bells, and I hated the bells. Now I'd give a good deal to hear one, and you may draw your own conclusions about what's been taken from us and who took it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     past_odd = {
       lines = {
         { id = "po_default", text = "Strangely? Everything sits strangely when you're dead. My old swords went to Terenas's men, my new axes go to Thrall's, and the only thing that hasn't changed is that the living still need someone to make the killing tools for them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     xdead = {
@@ -227,7 +227,7 @@ P:NPC {
       choices = {
         { text = "Then let's take what we need from them first.", next = "BACK", reply = "Patience, friend, patience. Take too soon and they'll notice, and we're not ready for that conversation yet.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Not all of them, Gordon. I've met decent warm ones.", next = "xdead_decent", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xdead_decent = {
@@ -236,7 +236,7 @@ P:NPC {
       },
       choices = {
         { text = "Who taught you to wait for it?", next = "davin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -256,7 +256,7 @@ P:NPC {
       lines = {
         { id = "xlw_default", text = "I'll watch, since you ask, and I've nothing but time. If you come back in a year still keeping your word, I'll apologise, and I've not apologised to anyone since I was buried." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xliving_steel = {
       lines = {
@@ -264,7 +264,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me, then.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -274,7 +274,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope he comes, Gordon.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "They know Freewind's patrols, then?", next = "grim_patrols" },
         { text = "Talk like that ends in blood.", next = "BACK", reply = "That's what my brother said, the night before. Please, let's not talk of it here." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     grim_patrols = {
@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "The High Chieftain should hear it from you.", next = "after_cairne" },
         { text = "You don't have to carry this yourself.", next = "after_carry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     after_cairne = {
@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "after_carry_d", text = "I know, and you're kind to say it. But if I don't speak, nobody will, and Arnak will just be another name the Grimtotem whisper about with pride." } },
       choices = {
         { text = "Then speak loudly, Lakota.", next = "BACK", reply = "I will. My brother would want me to." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     shame = {
@@ -138,7 +138,7 @@ P:NPC {
       choices = {
         { text = "Then let Arnak face justice, not just your anger.", next = "BACK", reply = "You are kind to say it, and perhaps you are right, though justice is a cold thing to hope for when the wind still carries his voice.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Arnak deserves whatever you decide to give him.", next = "BACK", reply = "I do not know what I will decide, and that frightens me, but thank you for leaving the choice in my hands where it belongs.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     brother = {
@@ -152,7 +152,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Thalia Amberhide, my friend. She'll be at Freewind Post, waiting, because she never gives up on anything, and she'll have tied knots in something to count the days." } },
       choices = {
         { text = "Then let's not keep her waiting.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sneak = {

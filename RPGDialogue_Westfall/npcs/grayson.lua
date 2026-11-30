@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "Your watch is a kindness, Captain. Keep the flame burning.", next = "BACK", reply = "Aye, that I will, as long as there's oil and night. It's good to hear a living voice call it kindness instead of madness.", fx = { align = { light = 1 } } },
         { text = "You've done enough, Captain. Let yourself rest.", next = "BACK", reply = "Rest, is it? I'd like it well enough, but the rocks don't rest and neither do the ships. Ask me again when they stop sailing.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "I'll drive the murlocs back for you, Captain.", next = "BACK", reply = "Ha, now there's a sight I'd stay up for, if I slept at all. I'll be watching from the gallery, cheering like a sailor in port.", fx = { align = { honor = 1 } } },
         { text = "Your lamp's no business of mine, Captain.", next = "BACK", reply = "No, I suppose it isn't, and I've learned not to expect it. The flame keeps itself company well enough.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt Murk-Eye for you, and the keeper's family.", next = "BACK", reply = "You'd do that for the keeper's family? Then I'll watch for you every night, and I'll grin at old Murk-Eye first, for once.", fx = { align = { honor = 1 } } },
         { text = "I'll leave Murk-Eye be. He's not my quarrel.", next = "BACK", reply = "Fair, he's my quarrel and the keeper's, not yours. But I'd sleep easier, if I slept, knowing he wasn't grinning up at me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "The dead must move on, Captain. That's the natural order.", next = "BACK", reply = "Natural order sank my ship and drowned my crew, druid. I'll move on when the rocks do.", fx = { align = { order = 1 } } },
         { text = "Stay as long as you like. No law binds a willing spirit.", next = "BACK", reply = "That's a kind way to put it, and an old sailor's way too. I'll stay, then, and keep the lamp.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -182,7 +182,7 @@ P:NPC {
       lines = { { id = "fa_default", text = "The keeper and his kin. I never learned their names; nobody introduces themselves to a ghost. They lit the lamp twice, and the second time, Murk-Eye came back for them." } },
       choices = {
         { text = "I'm sorry you had to watch.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     pirate = {
@@ -199,12 +199,12 @@ P:NPC {
       lines = { { id = "sh_default", text = "That depends which year you mean, because she wore a few names and a few coats of paint. The sea knows which one stuck, and I'll let it keep that." } },
       choices = {
         { text = "A careful answer.", next = "pirate_wrecks", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     pirate_wrecks = {
       lines = { { id = "pw_default", text = "Careful's a habit, that's all. Look along the beach and you'll see mine's not the only wreck; the Great Sea is hard on ships, and harder on ships with no light to steer by." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     murkeye = {
       lines = {
@@ -219,18 +219,18 @@ P:NPC {
     },
     murkeye_why = {
       lines = { { id = "mw_default", text = "I've wondered that myself. Light on the water means boats, and boats mean nets, so maybe he's no fool, but he's a murderer all the same." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     dead = {
       lines = { { id = "de_default", text = "It's cold, mostly, and quiet. You'd think the dead would have plenty to say to each other, but we don't." } },
       choices = {
         { text = "Are there others like you here?", next = "dead_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dead_others = {
       lines = { { id = "do_default", text = "If there are, they keep to themselves. I see the lamp, the rocks and the gulls. That's company enough for a man who earned less." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     priest = {
       big = true,
@@ -262,7 +262,7 @@ P:NPC {
       },
       choices = {
         { text = "An honest pirate. That's rare.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     pirate_tide = {
@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll let the matter rest, Captain.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     skyborne = {
@@ -284,7 +284,7 @@ P:NPC {
     },
     skyborne2 = {
       lines = { { id = "skyborne2_l", text = "Aye, maybe so. Tell me how it goes, someday, your way of saying goodbye, and I'll tell you if it's better than mine." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
 

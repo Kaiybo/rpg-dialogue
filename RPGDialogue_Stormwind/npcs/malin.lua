@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "What was he like?", next = "trelane_like" },
         { text = "Why did he stay?", next = "trelane_stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     trelane_like = {
@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "It sounds like he shaped you more than you admit.", next = "trelane_shaped" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     trelane_shaped = {
@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "What exactly did he leave behind?", next = "arathi_items" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -183,7 +183,7 @@ P:NPC {
         { text = "What did he leave behind?", next = "arathi_items" },
         { text = "Have you been back there yourself?", next = "arathi_ask" },
         { text = "Why not go and get them yourself?", next = "arathi_self" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     arathi_items = {
@@ -203,7 +203,7 @@ P:NPC {
       },
       choices = {
         { text = "Skuerto has a lot to say about wizards.", next = "pair_skuerto" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     arathi_ask = {
@@ -221,7 +221,7 @@ P:NPC {
         { id = "aw_default", text = "That's much what Kryten writes, though he's kinder about it, being young. Thank you for telling it plainly; I'd rather have it plain than have it gentle." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     arathi_self = {
@@ -231,7 +231,7 @@ P:NPC {
       choices = {
         { text = "Sending others to bleed for you is a coward's bargain.", next = "BACK", reply = "Coward is a strong word to use in a Sanctum full of people who throw fire for a living. I send them because they'll come back, and I wouldn't.", fx = { affinity = -2, align = { honor = 1 } } },
         { text = "That's sense. Let those who can fight do it.", next = "BACK", reply = "Thank you. My apprentices think I'm only being lazy, and they're half right, but the other half is arithmetic.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -243,7 +243,7 @@ P:NPC {
       choices = {
         { text = "Why send an apprentice into ogre country?", next = "pair_kryten" },
         { text = "How did you find Skuerto?", next = "pair_skuerto" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     pair_kryten = {
@@ -263,7 +263,7 @@ P:NPC {
       },
       choices = {
         { text = "He was rude to me too.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -276,7 +276,7 @@ P:NPC {
       choices = {
         { text = "Who are the Syndicate?", next = "stromgarde_syndicate" },
         { text = "Could Stormwind have saved it?", next = "stromgarde_help" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     stromgarde_syndicate = {
@@ -285,7 +285,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we beat them to it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     stromgarde_help = {
@@ -295,7 +295,7 @@ P:NPC {
       choices = {
         { text = "Stormwind should look after its own first.", next = "BACK", reply = "That's what the court said, and look where it got Stromgarde. I'll not argue with you, but I'll remember you said it.", fx = { align = { order = 1 } } },
         { text = "The Alliance left Stromgarde to die. That's shameful.", next = "BACK", reply = "It is, and I've said so to faces that didn't want to hear it. Trelane gave his life for that city, and Stormwind sent a letter.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -307,7 +307,7 @@ P:NPC {
       choices = {
         { text = "Do you blame the Kirin Tor?", next = "dalaran_blame" },
         { text = "Would you go back if they asked?", next = "dalaran_back" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dalaran_blame = {
@@ -324,7 +324,7 @@ P:NPC {
         { id = "dk_default", text = "I'd go to see it, certainly, but I'd come back here to work. Stormwind needs mages who'll stay, and there are few enough of us since the war that I'd feel I was deserting." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -336,7 +336,7 @@ P:NPC {
       choices = {
         { text = "What about the warlocks below the Slaughtered Lamb?", next = "quarter_lamb" },
         { text = "Do you take apprentices?", next = "quarter_teach" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     quarter_lamb = {
@@ -346,7 +346,7 @@ P:NPC {
       choices = {
         { text = "Then they should be driven out.", next = "BACK", reply = "Easier said than done, and the city has tried it before. Still, I'll not lose sleep if somebody else finally manages it.", fx = { align = { light = 1 } } },
         { text = "Power is power. You use what works.", next = "BACK", reply = "That's exactly what every warlock I've known told me, a few years before it stopped working. Mind yourself.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     quarter_teach = {
@@ -355,7 +355,7 @@ P:NPC {
         { id = "qt_mage", when = { class = "MAGE" }, text = "Not ones as far along as you, {class}; you'd want a trainer, and Elsharin or Maginor would serve you better than I would. Come and argue theory with me, though, whenever you like." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -393,7 +393,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll write it down for you.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xtower = {

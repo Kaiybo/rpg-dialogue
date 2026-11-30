@@ -96,14 +96,14 @@ P:NPC {
       },
       choices = {
         { text = "How do I learn the recipes?", next = "what_recipes" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     what_recipes = {
       lines = {
         { id = "wr_default", text = "Trainers teach most of them, like the ones here, and you'll find others scattered across the world if you keep your eyes open. Once you've learned a recipe it's yours to make as often as you like, so long as you can gather what it needs." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     kinds = {
@@ -113,14 +113,14 @@ P:NPC {
       choices = {
         { text = "And the secondary ones?", next = "kinds_secondary" },
         { text = "Only two? That seems harsh.", next = "kinds_two" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     kinds_secondary = {
       lines = {
         { id = "ks_default", text = "Cooking, fishing and first aid. You can learn all three, and you should, for they keep you fed and patched up, though they won't often make you rich." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     kinds_two = {
       lines = {
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "Mastery takes focus. You're right.", next = "BACK", reply = "It does, and I am glad you see it, for most of the young ones do not. Choose well, and give your two crafts your whole heart.", fx = { align = { order = 1 } } },
         { text = "I'd rather learn a little of everything.", next = "BACK", reply = "Then you will know a little of everything and master nothing, which is a choice many humans make. I would rather you mastered something.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -139,14 +139,14 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the trainers here.", next = "where_trainers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     where_trainers = {
       lines = {
         { id = "wt_default", text = "Eleyna knows every leaf on Teldrassil and will tell you about all of them. Fanorran is quiet and a little gloomy, because the tree gives him so little stone to work, and Terunne is gentle, whatever his name suggests." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     choose = {
@@ -156,7 +156,7 @@ P:NPC {
       choices = {
         { text = "I want whatever pays best.", next = "BACK", reply = "Then you will find plenty that does, though the best crafts pay in more than coin. Choose what you will not tire of.", fx = { align = { honor = -1 } } },
         { text = "I want whatever helps others most.", next = "BACK", reply = "Then you have a healer's heart, and herbalism will suit you well. The flowers will thank you for it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -164,7 +164,7 @@ P:NPC {
       lines = {
         { id = "xd_default", text = "Herbalism, most druids say, for you'll be walking among the plants anyway and you can pick them without leaving your shape. Some druids take up leatherworking too, though I've noticed they're very quiet about where the leather comes from." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     w_mine = {
       lines = {
@@ -251,7 +251,7 @@ P:NPC {
       },
       choices = {
         { text = "Crosser how?", next = "where_cross" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     where_cross = {
@@ -271,7 +271,7 @@ P:NPC {
       choices = {
         { text = "Whatever soured them, they must be stopped now.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "Then they should be cured, not culled.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
     },
     harm = {
@@ -282,7 +282,7 @@ P:NPC {
         { text = "Then I'll pick only what I need.", next = "BACK", reply = "Then you will be welcome in every grove on Teldrassil, and the plants will grow back stronger. Come, and I will show you how.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Plants grow back. I'll take what I find.", next = "BACK", reply = "They do, if you leave the roots, and they do not if you do not. Teldrassil is still young, and every plant counts.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "What do you mean, still learning how to grow?", next = "harm_young" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     harm_young = {
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "Is that a sign something is wrong?", next = "harm_sign" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "teldrassil" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "teldrassil" } } },
       },
     },
     harm_sign = {
@@ -306,7 +306,7 @@ P:NPC {
       },
       choices = {
         { text = "Where would I learn alchemy?", next = "use_alch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     use_alch = {
@@ -315,7 +315,7 @@ P:NPC {
       },
       choices = {
         { text = "Almost?", next = "use_taste" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     use_taste = {
@@ -330,7 +330,7 @@ P:NPC {
       },
       choices = {
         { text = "They're just plants, Eleyna.", next = "fond_just" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     fond_just = {
@@ -418,7 +418,7 @@ P:NPC {
       },
       choices = {
         { text = "How do I get to Darkshore?", next = "ore_dark" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ore_dark = {
@@ -427,7 +427,7 @@ P:NPC {
       },
       choices = {
         { text = "Will I find other miners there?", next = "ore_remtravel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ore_remtravel = {
@@ -438,7 +438,7 @@ P:NPC {
       choices = {
         { text = "Dwarves digging in kaldorei ruins? That's wrong.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Someone should learn from those ruins. Better them than nobody.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "explorers_league" } } },
       },
     },
     why = {
@@ -449,7 +449,7 @@ P:NPC {
         { text = "The earth's gifts are there to be used.", next = "BACK", reply = "They are, and I am glad someone says it without blushing. A Sentinel cannot fight with a bare hand.", fx = { align = { light = -1 } } },
         { text = "Then we should take as little as we can.", next = "BACK", reply = "We should, and I try to, though the Sentinels always want more. Take only what you need, and fill the hole behind you.", fx = { align = { light = 1 } } },
         { text = "Do the others think less of you for it?", next = "why_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     why_others = {
@@ -458,7 +458,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the druids say, exactly?", next = "why_druids" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why_druids = {
@@ -473,7 +473,7 @@ P:NPC {
       },
       choices = {
         { text = "Should I learn smithing as well?", next = "kit_smith" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kit_smith = {
@@ -483,7 +483,7 @@ P:NPC {
       },
       choices = {
         { text = "What would a smith make from it here?", next = "kit_glaive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kit_glaive = {
@@ -496,7 +496,7 @@ P:NPC {
       lines = {
         { id = "gl_default", text = "I'm not unhappy, only patient, which looks much the same from outside. A mining trainer on a tree has a lot of time to wait, and very little stone to wait with." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     dwarf = {
       lines = {
@@ -593,7 +593,7 @@ P:NPC {
         { text = "I'll honour every beast I skin.", next = "BACK", reply = "Then the beasts will forgive you, and so will I. Bring me your first nightsaber hide, and I will show you where you cut too deep.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A hide is a hide. I'll sell what I can.", next = "BACK", reply = "Then sell it, but waste none of it, or the forest will remember. A nightsaber gave its life for that hide.", fx = { align = { honor = -1 } } },
         { text = "What counts as good reason?", next = "ask_reason" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ask_reason = {
@@ -602,7 +602,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you tell a sick beast from a healthy one?", next = "ask_sick" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ask_sick = {
@@ -617,14 +617,14 @@ P:NPC {
       },
       choices = {
         { text = "Did you never wish to be a druid?", next = "name_wish" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     name_wish = {
       lines = {
         { id = "nw_default", text = "Once, when I was young and the druids were all asleep in the Dream. By the time they woke I'd found my own work, and I've never been sorry, though I do envy them the bear's shape on cold nights." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "emerald_dream" } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "emerald_dream" } } } },
     },
     beasts = {
       lines = {
@@ -632,7 +632,7 @@ P:NPC {
       },
       choices = {
         { text = "Spiders have hides?", next = "beasts_spider" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     beasts_spider = {
@@ -641,7 +641,7 @@ P:NPC {
       },
       choices = {
         { text = "Why have they grown so bold?", next = "beasts_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     beasts_why = {
@@ -651,7 +651,7 @@ P:NPC {
       choices = {
         { text = "Then I'll cull them. The glade comes first.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Let the forest right itself. It's not our place.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hides = {
@@ -660,20 +660,20 @@ P:NPC {
       },
       choices = {
         { text = "Who teaches leatherworking here?", next = "hides_lw" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hides_lw = {
       lines = {
         { id = "hl_default", text = "Not here, I'm afraid; you'll want Darnassus for that, on the Craftsmen's Terrace. Salt your hides before you go, or you'll arrive smelling of them and nobody will want to teach you." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xdruid = {
       lines = {
         { id = "xd_default", text = "Some of them say it does, and then I see them in good boots, so I've stopped asking. You'll wear a beast's shape and a beast's hide both, and only you can decide how that sits with you." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     w_knife = {
       lines = {

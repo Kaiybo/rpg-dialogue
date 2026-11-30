@@ -52,7 +52,7 @@ P:NPC {
         { id = "op_jaina_r1", text = "Then Krog will keep the line, and the one who burned that inn will answer to us both." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     op_jaina_r2 = {
@@ -60,7 +60,7 @@ P:NPC {
         { id = "op_jaina_r2", text = "Maybe. Krog watches the island every day. But the Warchief gave his word, and Krog does not break it on a maybe." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     op_jaina_r3 = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "op_jaina_r3", text = "Hyjal, yes. She threw fire at the demons and not at the Horde, and the Warchief remembers it, so Krog remembers it too." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xpt_krog = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "I'll keep to our side. The Warchief's peace matters.", next = "BACK", reply = "Good, that's one less fire for me to put out. I'll send word when I know who did this.", fx = { align = { order = 1 } } },
         { text = "Let them think what they like. I won't hide.", next = "BACK", reply = "Then don't hide, but don't wander either, because I can't defend you on their side of the marsh. A dead paladin on their road would start the war for them.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "The Warchief's word is the line. I hold it.", next = "BACK", reply = "Then you're the kind of grunt I want in this camp. Hold it, and let the inn-burner sweat.", fx = { align = { order = 1 } } },
         { text = "If Theramore spills orc blood, I won't wait for orders.", next = "BACK", reply = "If they do, you'll have orders soon enough, and I'll give them myself. Until then, the Warchief's word is the only one that matters here.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "I'll follow that trail wherever it leads, even into the Horde.", next = "BACK", reply = "Good, that's the honest answer, and the hard one. If it leads into the Horde, I'll want to know before anyone else does.", fx = { align = { honor = 1 } } },
         { text = "The trail leads where Brackenwall needs it to lead.", next = "BACK", reply = "Brackenwall needs the truth, hunter, not a trail that suits us. Follow it where it really goes, or don't follow it at all.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "They should face judgment before their own elders.", next = "BACK", reply = "Their elders would welcome that, I think, and so would Cairne. Bring them back alive if you can, and let the tauren decide.", fx = { align = { order = 1 } } },
         { text = "Elders talk too much. Let the marsh have them.", next = "BACK", reply = "The marsh would have them quickly enough, I'll grant you. But the tauren will want to know what happened, so leave someone alive to tell it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -145,7 +145,7 @@ P:NPC {
       choices = {
         { text = "I'll calm them. The Warchief's peace is worth keeping.", next = "BACK", reply = "Good, they need it more than they'll ever admit. Start with the old ones, they remember the camps.", fx = { align = { honor = 1 } } },
         { text = "Let them have their anger. The humans earned it.", next = "BACK", reply = "Earned it or not, their anger won't hold the line if the Grimtotem start a war. Calm them, priest, for the Horde's sake if not for theirs.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -154,7 +154,7 @@ P:NPC {
       choices = {
         { text = "I'll respect their peace. They've kept their word.", next = "BACK", reply = "They have, and I'll keep mine as long as they keep theirs. That's one worry I can cross off, at least.", fx = { align = { honor = 1 } } },
         { text = "I'll find out what's in that tower, quietly.", next = "BACK", reply = "Quietly, then, and don't get caught, or Tervosh will have something new in that tower. Tell me what you find.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xcl_ony = {
@@ -269,7 +269,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you make of Lady Proudmoore?", next = "op_jaina" },
-        { text = "Something else.", next = "BACK", fx = { opinion = { peace = "for" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { opinion = { peace = "for" } } },
       },
     },
 
@@ -279,7 +279,7 @@ P:NPC {
       },
       choices = {
         { text = "The burners must have left something behind at the ruins.", next = "inn_clues" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     inn_clues = {
@@ -288,7 +288,7 @@ P:NPC {
       },
       choices = {
         { text = "Who do you suspect?", next = "inn_suspects" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     inn_suspects = {
@@ -297,7 +297,7 @@ P:NPC {
         { id = "is_grimtotem", when = { questDone = TODO_QUEST("Return to Krog") },
           text = "The Grimtotem, now, since Mosarn told us they buy his shields by the cartload. Tauren with a grudge against the Horde's peace would burn a human inn and let us take the blame." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     reethe = {
@@ -306,14 +306,14 @@ P:NPC {
       },
       choices = {
         { text = "Ogron? The ogre?", next = "reethe_ogron" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     reethe_ogron = {
       lines = {
         { id = "ro_default", text = "One of the Stonemaul, and a better tracker than he looks. He's quiet for an ogre, and he only bashes a skull when the skull's owner won't talk." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     village = {
@@ -322,14 +322,14 @@ P:NPC {
       },
       choices = {
         { text = "Orcs and ogres, side by side?", next = "village_ogres" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     village_ogres = {
       lines = {
         { id = "vo_default", text = "The Stonemaul fight like ogres and keep their word like orcs, which is more than I can say for some orcs. Black dragons drove them out of their old village in the south, and they've no love for anything that flies." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     tauren = {
@@ -339,20 +339,20 @@ P:NPC {
       choices = {
         { text = "Then I'll find them.", next = "BACK", reply = "Good, then we'll find them together. Bring me what you learn, and I'll make sure Cairne hears it too.", fx = { affinity = 3, align = { honor = 1 }, learn = { "grimtotem" } } },
         { text = "I'll not spill tauren blood for the Warchief's peace.", next = "BACK", reply = "Then don't, and I'll not ask it of you. But find them all the same, so their own people can judge them.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     nazeer = {
       lines = {
         { id = "nz_default", text = "Nazeer would say that; it's his job to expect a knife behind every smile. Mine is to make sure the knife isn't ours." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     reethe_dead = {
       lines = {
         { id = "rd_default", text = "Killed by his own people before he could tell you anything, so someone in Theramore wanted him quiet more than they wanted him punished. That's another thread snapped, and another reason to pull harder on the next one." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
     x_orc = {
       lines = {
@@ -362,7 +362,7 @@ P:NPC {
       choices = {
         { text = "The Warchief's word holds. So will I.", next = "BACK", reply = "Good, then we hold it together. The inn-burner will choke on it before I let him win.", fx = { affinity = 2, align = { order = 1 }, standing = { brackenwall = 1 } } },
         { text = "Humans broke the peace before. They'll do it again.", next = "BACK", reply = "Some did, and some will again, I don't doubt it. But this time, whoever burned that inn wants us to believe it, and that's enough to make me doubt.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_shaman = {
@@ -381,7 +381,7 @@ P:NPC {
       choices = {
         { text = "The Warchief's word is enough for me.", next = "BACK", reply = "Good, keep it that way while you're here. The marsh has enough trouble without the Forsaken adding theirs.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The living make treaties. The dead remember.", next = "BACK", reply = "They do, and so do I, but I remember the Warchief's word too. Keep it here, and we'll talk about the dead somewhere else.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -536,7 +536,7 @@ P:NPC {
       choices = {
         { text = "I'll keep off their road and keep the peace.", next = "BACK", reply = "Good, that's one less paladin I'll have to explain to the Lady. Stay on our side of the marsh, and the peace holds.", fx = { align = { order = 1 } } },
         { text = "If their paladins want a fight, they'll get one.", next = "BACK", reply = "And then I'll have a war on my hands, and a dead paladin to explain. Keep off their road, and save the fight for when the Warchief calls it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -545,7 +545,7 @@ P:NPC {
       choices = {
         { text = "Drilling isn't war. Keep the peace until they break it.", next = "BACK", reply = "That's my thinking, mostly, and I'll keep watching them drill. Until they break it, we watch.", fx = { align = { order = 1 } } },
         { text = "Strike before they're ready. Paper won't stop their blades.", next = "BACK", reply = "Strike first, and we'll find out what paper is made of when the Warchief hangs us both. Watch, warrior, and wait.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhcast = {
@@ -554,7 +554,7 @@ P:NPC {
       choices = {
         { text = "Peace on paper won't stop fire. We should prepare.", next = "BACK", reply = "I do, quietly, and I'd be glad of help. Count the towers, and tell me what you see.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Proudmoore keeps the peace. We should keep it too.", next = "BACK", reply = "I'd like to believe she does, and I watch to make sure. Keep it, then, and keep your eyes open while you do.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -563,7 +563,7 @@ P:NPC {
       choices = {
         { text = "Fear breeds war. Better they learn what we really are.", next = "BACK", reply = "Maybe so, and maybe that's the shaman's way. But I'll not stop counting their soldiers while they learn.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let them fear us. It keeps the peace in our favor.", next = "BACK", reply = "It does, for now, and I'll not complain. Fear is cheaper than walls, as I said, and cheaper than graves.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -572,7 +572,7 @@ P:NPC {
       choices = {
         { text = "Respect them. A frightened mage keeps the peace better than a proud one.", next = "BACK", reply = "There's sense in that, and I've seen proud mages do worse than frightened ones. I'll respect them, and keep watching.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every ward has a gap. Find it before they need to.", next = "BACK", reply = "Every ward does, and I'd be glad if you found it before they knew to close it. Quietly, mind, and don't touch anything.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -593,7 +593,7 @@ P:NPC {
       choices = {
         { text = "Peace with humans is wet paper. Stay ready.", next = "BACK", reply = "It is, and I keep my axe close. Stay ready, and stay quiet about it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Hold to the peace. Thrall gave his word.", next = "BACK", reply = "He did, and I'll hold to it, as long as the Lady does. My eyes stay open all the same.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -650,7 +650,7 @@ P:NPC {
       },
       choices = {
         { text = "How did he die?", next = "marg_wound" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     marg_wound = {
@@ -659,7 +659,7 @@ P:NPC {
         { id = "mw_done", when = { questDone = TODO_QUEST("Marg Speaks") },
           text = "A muckshell, one of those crab-men, caught him on his way home with a stolen pendant. So it was bad luck after all, though the pendant is anything but." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     peace = {
@@ -677,14 +677,14 @@ P:NPC {
       lines = {
         { id = "ps_default", text = "Of course they do, from the islands east of the village, and they report our every move back to their citadel. I'd think less of them if they didn't, and I'd think less of myself if I let them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     krog = {
       lines = {
         { id = "k_default", text = "Krog wants the truth about that inn because the Warchief asked for it, and he'll get it. I want to know what the humans will do when they learn it, which is a different question and a more useful one." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     pendant = {
@@ -693,21 +693,21 @@ P:NPC {
       },
       choices = {
         { text = "Zor Lonetree seems a strange choice for this.", next = "pendant_zor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     pendant_zor = {
       lines = {
         { id = "pz_default", text = "Zor knows the politics of the Alliance better than any orc alive, and he'll know whether that jewel has a history among Stormwind's nobles. Some secrets are told by what people wear." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     witchdoctor = {
       lines = {
         { id = "wd_default", text = "The strongest witch doctor the Darkspear have, sitting in Grom'gol with a cauldron and a grudge. If Marg's spirit is still hanging about, Kin'weelay will find it and make it talk." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     rogue = {
       lines = {
@@ -722,7 +722,7 @@ P:NPC {
       choices = {
         { text = "A beast with claws like pincers. Something off the shore.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
         { text = "A blade, made to look like a beast's work.", next = "BACK", fx = { affinity = 1, trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

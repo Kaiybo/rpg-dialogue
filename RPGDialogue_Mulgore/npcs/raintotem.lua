@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps someday.", next = "BACK", reply = "The dead are patient. I will try to be." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w7_heir3 = {
@@ -120,7 +120,7 @@ P:NPC {
         { id = "w7_heir3_l1", text = "Some of them, carved. But a name in stone is only a mark. A name in a living mouth is a person remembered." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dd_rites = {
@@ -162,7 +162,7 @@ P:NPC {
       choices = {
         { text = "The dead live on in those who remember them.", next = "BACK", reply = "They do, and that is why I keep the names. Thank you, young one, for reminding an old lorekeeper what his work is for.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead are gone. The living matter more.", next = "BACK", reply = "The living matter, yes, but the living are only here because the dead walked first. Remember them a little, for my sake if not for theirs.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     quilboar = {
@@ -170,7 +170,7 @@ P:NPC {
       choices = {
         { text = "They'll pay for it.", next = "BACK", reply = "They will, if the braves have anything to say about it, and I'll not ask them to stop. Only bring back what was taken, so the dead can sleep again.", fx = { align = { honor = -1 } } },
         { text = "Drive them off, but don't add more graves.", next = "BACK", reply = "That is wisely said, and my old heart thanks you for it. Enough tauren lie in this ground already, and quilboar too.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lorekeeper = {
@@ -181,7 +181,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Every night, softly, and lately with anger. The ancestors do not like hooves and snouts in their earth, and I have had to tell them, again and again, that help is coming." } },
       choices = {
         { text = "Then tell them help has come.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

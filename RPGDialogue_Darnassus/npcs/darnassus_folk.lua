@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Honor is everything. I'll fight by it.", next = "BACK", reply = "Then fight by it when no one is looking, and I will believe you. Every recruit says it in the training yard, and very few say it at the end.", fx = { align = { honor = 1 } } },
         { text = "Honor's fine, but winning is better.", next = "BACK", reply = "Winning is fine, until you see what some will do to win. I have fought the ones who stopped caring about honour, and they did not stop anywhere.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -119,7 +119,7 @@ P:NPC {
       lines = { { id = "gh_default", text = "Because his honor was real, whatever banner he fought under, and you'll learn more from a true enemy than from a false friend. Warriors on both sides understand each other better than our leaders would like." } },
       choices = {
         { text = "An orc is still an orc.", next = "ghost_orc" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ghost_orc = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "A strange test, but a fair one.", next = "BACK", reply = "Strange and fair are the two best words for any dwarf. I'll tell Yorus.", fx = { align = { order = 1 } } },
         { text = "Fighting drunk is no test of a warrior.", next = "BACK", reply = "No, but fighting through what you cannot control is. Call it what you like.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     blade = {
@@ -147,7 +147,7 @@ P:NPC {
       choices = {
         { text = "Then I'll be the blade in front of the bows.", next = "BACK", reply = "Good, and the Sentinels will learn your name for it.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I chose the blade because I like it closer.", next = "BACK", reply = "An honest answer, and not a rare one on this Terrace. Keep it close, then.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trials = {
@@ -162,12 +162,12 @@ P:NPC {
     },
     men = {
       lines = { { id = "me_default", text = "Plenty. The Sentinels are the Sisterhood's and they're mostly women, but the terrace is anyone's who'll pick up a blade, and the men of Darnassus have found a place here." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     humans = {
       lines = { { id = "hu_default", text = "Quick to learn and quick to forget, and braver than they've any right to be with such short lives. The ones who came to Hyjal fought beside us when they could have fled, and I haven't forgotten it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     w_back = {
       lines = {
@@ -252,14 +252,14 @@ P:NPC {
         { text = "Patience is how a companion's trust is won.", next = "BACK", reply = "It is. You watch and wait, and it comes.", fx = { align = { light = 1 } } },
         { text = "A companion should simply be commanded.", next = "BACK", reply = "Then it will obey, and never trust you.", fx = { align = { light = -1 } } },
         { text = "What should I be watching for?", next = "know_watch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     know_watch = {
       lines = { { id = "kw_default", text = "The ears first, then the tail, then where it chooses to lie down when you make camp. A beast that lies with its back to you trusts you, and one that lies facing you is still deciding." } },
       choices = {
         { text = "And if it lies far away?", next = "know_far" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     know_far = {
@@ -267,7 +267,7 @@ P:NPC {
       choices = {
         { text = "A beast must learn to obey, happy or not.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Then I'll earn it back, not order it back.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     friend = {
@@ -275,14 +275,14 @@ P:NPC {
       choices = {
         { text = "A friend, and I'd grieve mine.", next = "BACK", reply = "Then you have already chosen well, and your companion will know it before you do. I once saw a cat drag her wounded hunter half a league, because he had sat up all night with her when she was a cub.", fx = { align = { light = 1 } } },
         { text = "A tool, and a good one. Tools can be replaced.", next = "BACK", reply = "Many hunters think so, until the day they cannot replace one. I hope you never learn it the way they did.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     tricks = {
       lines = { { id = "tr_default", text = "A harder bite, a thicker hide, a growl that draws the enemy's eye away from you, and more besides as it grows. But it can only learn as much as it trusts you, so a loyal beast learns more than a clever one." } },
       choices = {
         { text = "How do I earn that loyalty?", next = "tricks_loyal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     tricks_loyal = {
@@ -299,7 +299,7 @@ P:NPC {
     },
     druid = {
       lines = { { id = "dr_default", text = "You learn to be them, and I learn to be beside them, which is a different lesson and not a lesser one. Come and sit with the hunters' beasts sometime; you may find they talk to you more freely than to me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hr_unhappy = {
       lines = {
@@ -395,12 +395,12 @@ P:NPC {
         { text = "Every beast deserves a good stable.", next = "BACK", reply = "Even the crabs. Especially the crabs.", fx = { align = { light = 1 } } },
         { text = "Strange beasts don't belong in Darnassus.", next = "BACK", reply = "The crab disagrees. Leaving one, or taking one?", fx = { align = { light = -1 } } },
         { text = "What became of it?", next = "strange_crab" },
-        { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },
     strange_crab = {
       lines = { { id = "sc_default", text = "The dwarf came back for it, sunburnt and very apologetic, and the crab pinched him too, which pleased me more than it should have. I hear they're in the Barrens now, frightening centaur." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     druids = {
       lines = { { id = "dr_default", text = "When they're not arguing about something in the Arch Druid's tree, yes. A druid in cat's shape can calm a nervous saber faster than I can, and I'm not too proud to ask." } },
@@ -408,25 +408,25 @@ P:NPC {
         { text = "The druids' wisdom keeps this city whole.", next = "BACK", reply = "They do, though they would be the first to remind you of it. Even so, the city stands on their patience as much as on its roots.", fx = { align = { order = 1 } } },
         { text = "A good stable master needs no druid's help.", next = "BACK", reply = "Pride is a poor saddle, friend, and I have been thrown from it before. I will take help from anyone who can calm a frightened cat.", fx = { align = { order = -1 } } },
         { text = "What do they argue about?", next = "druids_argue" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     druids_argue = {
       lines = { { id = "da_default", text = "Whether Teldrassil is growing as it should, mostly, and whether to say so out loud. I keep beasts, not opinions, but I'll tell you that the sabers sleep badly on the nights the Circle argues longest." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "teldrassil" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "teldrassil" } } } },
     },
     lost = {
       lines = { { id = "lo_default", text = "Never, though I came close once, and I still think about it. A young bear slipped her collar in the night and I found her at dawn halfway up the Temple steps, eating the priestesses' moonberries." } },
       choices = {
         { text = "What did the priestesses say?", next = "lost_priest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     lost_priest = {
       lines = { { id = "lp_default", text = "Nothing at all, which was far worse than shouting. The next morning there was a basket of moonberries on my stable door with a very short note, and I've double-buckled every collar since." } },
       choices = {
         { text = "What did the note say?", next = "lost_note" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     lost_note = {
@@ -434,18 +434,18 @@ P:NPC {
       choices = {
         { text = "A gentle rebuke is still a rebuke. Fair enough.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "The bear earned those berries. Let her climb.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     spotless = {
       lines = { { id = "sp_default", text = "They'd better be, with the Cenarion Circle walking past every hour. The druids notice a dirty stall the way a smith notices a bent nail, and they say nothing just as loudly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     long = {
       lines = { { id = "lg_default", text = "A night, a season, sometimes years. Hunters go to Ashenvale or Feralas and forget there's a wolf in Darnassus who still listens for their step every evening." } },
       choices = {
         { text = "Do the beasts forget them in turn?", next = "long_forget" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     long_forget = {
@@ -454,7 +454,7 @@ P:NPC {
     },
     ram = {
       lines = { { id = "ra_default", text = "I'd stable a ram if a hunter tamed one, though I'd want a wall of good stone for it, and Darnassus hasn't much stone. Your riding rams go to the stables in Ironforge, I'm afraid; mine are for hunters' companions." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     w_feed = {
       lines = {
@@ -585,12 +585,12 @@ P:NPC {
       lines = { { id = "wh_default", text = "The Alliance needs its mages able to reach every capital, and the kaldorei won't teach the arcane, so someone had to come. I volunteered before I understood how quiet it would be." } },
       choices = {
         { text = "Do you regret it?", next = "why_regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why_regret = {
       lines = { { id = "wr_default", text = "On the long nights, a little, when there's no one to argue theory with but the owls. But the city is beautiful in a way Stormwind never tried to be, and I've learned more about patience here than in ten years of study." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     elves = {
       lines = { { id = "el_default", text = "Politely, and with great care, the way you'd treat a guest who's brought a lit torch to a library. After what their own mages did to them long ago, I can't really blame them." } },
@@ -598,32 +598,32 @@ P:NPC {
         { text = "They're right to be wary of the arcane.", next = "BACK", reply = "I am glad someone understands. I came here to learn the gateways, not to repeat my forebears' arrogance, and they remember far better than I do.", fx = { align = { order = 1 } } },
         { text = "The arcane is a tool. Their fear is old superstition.", next = "BACK", reply = "Careful saying that too loudly in this city. Their fear has ten thousand years behind it and a whole sunken continent to show for it.", fx = { align = { order = -1 } } },
         { text = "What did their mages do?", next = "elves_highborne" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     elves_highborne = {
       lines = { { id = "eh_default", text = "Their Highborne drew on the Well of Eternity until they called the Burning Legion into the world, and when the Well was destroyed it tore their continent apart. So when I light a candle with a cantrip, you'll understand why the room goes quiet." } },
       choices = {
         { text = "And yet you still practise it here.", next = "elves_still" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "highborne" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "highborne" } } },
       },
     },
     elves_still = {
       lines = { { id = "es_default", text = "Carefully, and only what I'm here to teach, and never after dark when the priestesses are at prayer. Dalaran would call that timid; I call it being a good guest in a house that's already burned down once." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "dalaran" } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "dalaran" } } } },
     },
     portal = {
       lines = { { id = "po_default", text = "You hold two places in your mind at once, very precisely, and persuade the world that the distance between them is a mistake. The world is stubborn about distance, which is why it takes so long to learn." } },
       choices = {
         { text = "What happens if you get it wrong?", next = "portal_wrong" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     portal_wrong = {
       lines = { { id = "pw_default", text = "Usually nothing, and you're left standing in a circle of sparks feeling foolish. Occasionally you arrive somewhere close to where you meant, like the bottom of the moonwell, and the priestesses never quite forget it." } },
       choices = {
         { text = "That sounds like experience talking.", next = "portal_well" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     portal_well = {
@@ -632,18 +632,18 @@ P:NPC {
     },
     watched = {
       lines = { { id = "wa_default", text = "They do, and I don't hold it against them; I'd watch me too. One of the older sisters prays every time I pass her, and I've decided to take it as a blessing." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     train = {
       lines = { { id = "tr_default", text = "Nowhere, except with me, and I only teach the one spell. For everything else you'll want Stormwind's Mage Quarter or the gnomes in Ironforge, and the boat from Auberdine will carry you to Menethil if you don't mind the long way round." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     stormwind = {
       lines = { { id = "sw_default", text = "Are you! Then tell me the canals still smell the same and the Mage Quarter's still arguing with the Cathedral, and don't tell me anything sad. I've heard there's still no word of the king, and that's enough sadness for one letter home." } },
       choices = {
         { text = "Stormwind's strong. Bolvar holds it well.", next = "BACK", fx = { align = { honor = 1 } } },
         { text = "It's rotting from within, if you ask me.", next = "BACK", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { affinity = 1, learn = { "bolvar" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { affinity = 1, learn = { "bolvar" } } },
       },
     },
   },
@@ -715,7 +715,7 @@ P:NPC {
         { text = "Memories are worth more than gold.", next = "BACK", reply = "Then you understand my trade better than most who come to my counter. I will keep yours as carefully as my own.", fx = { align = { light = 1 } } },
         { text = "Gold buys new memories. I'll keep the coin.", next = "BACK", reply = "As you wish, and your coin will be safe with me. Only do not be surprised one day when you find you wish you had kept something else.", fx = { align = { light = -1 } } },
         { text = "Do the owners ever come back for them?", next = "keep_return" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     keep_return = {
@@ -724,25 +724,25 @@ P:NPC {
         { text = "A vault is a promise kept.", next = "BACK", reply = "It is. I keep every one.", fx = { align = { honor = 1 } } },
         { text = "A vault just hides things from thieves.", next = "BACK", reply = "And from you, if you speak like one.", fx = { align = { honor = -1 } } },
         { text = "And the seeds? Couldn't the druids plant them?", next = "keep_seeds" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     keep_seeds = {
       lines = { { id = "ks_default", text = "The druids have asked, very politely, more than once. The owner says they're to be planted when there's somewhere fit to plant them, and she hasn't decided that Teldrassil is that place yet." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "teldrassil" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "teldrassil" } } } },
     },
     name = {
       lines = { { id = "na_default", text = "Magical things, mostly, deposited unwrapped by people in a hurry. I once sat up all night watching a wand hum in its box, and Garryeth, who keeps the vaults with me, still tells the story at every opportunity." } },
       choices = {
         { text = "What else does Garryeth say about you?", next = "name_garryeth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     name_garryeth = {
       lines = { { id = "ng_default", text = "That I'm unsettled by a shield with an orc's axe still stuck in it, which is true, and that I talk to it, which is a lie. I only told it to stay where it was, once, very quietly." } },
       choices = {
         { text = "Why does that shield trouble you?", next = "name_shield" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     name_shield = {
@@ -750,16 +750,16 @@ P:NPC {
       choices = {
         { text = "It should be kept. Let it remind us of the war.", next = "BACK", fx = { align = { honor = 1 } } },
         { text = "Pull the axe out and let it be forgotten.", next = "BACK", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     slow = {
       lines = { { id = "sl_default", text = "I do, and I've never once been wrong, which Idriana cannot say however quickly she counts. A banker who is quick is only a banker who will be counting again tomorrow." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     gold = {
       lines = { { id = "go_default", text = "More each year, since the Alliance came and the dwarves and humans brought their markets with them. We traded in favours and service for a very long time, and some of the older kaldorei still find coin a little vulgar." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     robbed = {
       lines = { { id = "ro_default", text = "Once, a long time ago, and the Sentinels found him before he'd reached the bridge. The vaults are guarded by more than locks, and I'll leave you to wonder what the rest is." } },
@@ -767,7 +767,7 @@ P:NPC {
     },
     ironforge = {
       lines = { { id = "if_default", text = "By letter, and very carefully, for their bankers count even more slowly than I do, which I had not thought possible. What you leave in Ironforge's vaults you can reach from mine, so long as you're patient." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     w_oldest = {
       lines = {
@@ -856,14 +856,14 @@ P:NPC {
         { text = "A bow from fallen wood honors the tree.", next = "BACK", reply = "It does. We never cut a living branch.", fx = { align = { light = 1 } } },
         { text = "Any wood will make a bow.", next = "BACK", reply = "Not in Teldrassil it won't.", fx = { align = { light = -1 } } },
         { text = "How do the druids decide?", next = "wood_druids" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     wood_druids = {
       lines = { { id = "wd_default", text = "They walk the groves after a storm and listen, and then they tie a ribbon round the branches I may take. Sometimes I wait a whole season for a single ribbon, and sometimes a gale gives me a year's wood in a night." } },
       choices = {
         { text = "Couldn't you simply cut what you need?", next = "wood_cut" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wood_cut = {
@@ -871,7 +871,7 @@ P:NPC {
       choices = {
         { text = "Then wait for the ribbons. It's the right way.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "A bow in hand defends the forest. Cut what you need.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     guns = {
@@ -879,14 +879,14 @@ P:NPC {
       choices = {
         { text = "A bow, then. Silence is a weapon.", next = "BACK", reply = "Then you have a Sentinel's sense, and I will see you fitted with a bow worth trusting. Let the enemy wonder where the arrows come from.", fx = { align = { order = 1 } } },
         { text = "Give me the gun. Let them hear me coming.", next = "BACK", reply = "Then you will need to be quick as well as loud, friend. In Ashenvale, whatever hears you coming usually gets there first.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     jeena = {
       lines = { { id = "je_default", text = "Jeena Featherbow sells bows in Dolanaar to the young ones fresh out of Shadowglen, and she's very good, for a village bowyer. She'd say I'm very good for a city one, so we're even." } },
       choices = {
         { text = "So which of you is better?", next = "jeena_better" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     jeena_better = {
@@ -897,7 +897,7 @@ P:NPC {
       lines = { { id = "ju_default", text = "Of course I am! The way someone holds a bowstring tells me more than anything they could say, whether they're patient, whether they flinch, and whether they've been taught by somebody who didn't know what they were doing." } },
       choices = {
         { text = "And what does mine tell you?", next = "judge_mine" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     judge_mine = {
@@ -909,7 +909,7 @@ P:NPC {
     },
     arrows = {
       lines = { { id = "ar_default", text = "Sharp ones, and a great many of them, since you'll lose half to the brush and break a quarter on bone. Carry twice what you think you'll need and you'll come home with a few to spare." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     dwarf = {
       lines = { { id = "dw_default", text = "Then I'll sell you the shot for it and say nothing about the noise, which costs me a great deal. If you ever want to try a bow, the short ash on the left is forgiving, even to a rifleman." } },

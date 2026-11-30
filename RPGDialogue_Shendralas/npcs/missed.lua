@@ -32,11 +32,11 @@ P:NPC {
   nodes = {
     gt_stitch = {
       lines = { { id = "gt_stitch_l", text = "Good work? It's the finest disguise ever sewn in a dungeon, pal, and I did it with a rusty needle and one hand chained. The seams are ugly on purpose, because an ogre would never trust anything neat." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     gt_cartel = {
       lines = { { id = "gt_cartel_l", text = "Pay? They'd sooner write me off as a bad debt and sell my shop. That's why I'm doin' business with you instead, because a rescuer costs less than a ransom." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "Did they pay for it?", next = "w9_worst2" },
         { text = "Two heads, two necklines. Clever.", next = "w9_worst2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -75,7 +75,7 @@ P:NPC {
       lines = { { id = "w9_worst2_d", text = "Pay? They chained me tighter, so I'd be handy for the christening, which is the ogre idea of a tip. That's when I knew I had to get out, pal, because no tailor should ever have to make a christening robe for something with four eyes." } },
       choices = {
         { text = "Then let's get you out.", next = "BACK", reply = "Now you're talkin'! Find that key and I'll owe ya one, which from a goblin is practically a contract." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     suit = {
@@ -112,20 +112,20 @@ P:NPC {
       choices = {
         { text = "So the guards I leave alive would serve me?", next = "tribute" },
         { text = "How do I deal with a guard without killing him?", next = "slipkik" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     tribute = {
       lines = { { id = "tr_default", text = "That's the beauty of it, pal. Every lieutenant still breathin' when the old king drops owes the new king his share, so the smart operator walks around 'em, not through 'em, and I say that as a goblin who knows a margin when he sees one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     slipkik = {
       lines = { { id = "sl_default", text = "Take Guard Slip'kik, who walks the same hall all day. There's a busted old trap in the floor on his route, and if somebody handy fixed it up with a little frost and a widget, he'd step in it and stand there froze solid while you waltzed by." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tailor = {
       lines = { { id = "ta_default", text = "I heard there was a king out here with no royal wardrobe, and I figured an ogre-sized commission meant an ogre-sized fee. That's the last time I travel on a sales lead without checkin' whether the customer eats people." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {
@@ -239,7 +239,7 @@ P:NPC {
       choices = {
         { text = "So you're everyone's friend.", next = "w9_friends2" },
         { text = "That sounds like a dangerous game.", next = "w9_friends2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -247,29 +247,29 @@ P:NPC {
       lines = { { id = "w9_friends2_d", text = "Everyone's friend is nobody's enemy, king, and nobody's enemy lives a long time in Dire Maul. Kings come and kings get smashed, but the ogre who knows everyone's secrets is the one they all forget to smash." } },
       choices = {
         { text = "Crafty indeed.", next = "BACK", reply = "That is why they call Mizzle the Crafty, king, and not the Smashed." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     king = {
       lines = { { id = "k_default", text = "The rule is very old and very simple, which is why ogres can remember it. Whoever kills the king is the king, and the rule never said anything about being an ogre, so Mizzle does not ask." } },
       choices = {
         { text = "And the other ogres accept that?", next = "accept" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     accept = {
       lines = { { id = "a_default", text = "They accept whoever smashed the last one, because nobody wants to be next. The captains you left alive will bow and bring gifts, and the ones you killed do not complain at all." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     tribute = {
       lines = { { id = "t_default", text = "Tribute, boss! Every Gordok chief still breathing sends the king his share, and Mizzle piles it up by the throne. A king who smashed all his chiefs on the way in gets a very small pile, and Mizzle has seen some sad faces about that." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     many = {
       lines = { { id = "m_default", text = "Mizzle stopped counting after he ran out of fingers. They all say they will rule forever, and then somebody stronger walks in, and Mizzle says the words again and sweeps up." } },
       choices = {
         { text = "So you expect me to be replaced too.", next = "replaced" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     replaced = {
@@ -283,7 +283,7 @@ P:NPC {
         { id = "ythecra_ynever_v0", when = { race = { "Orc", "Troll" } }, text = "Because kings get smashed, boss! You are Horde, you know how it goes with chiefs. Mizzle decided to be the one who names the king, not the one who sits." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yold = {
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "Why hide him?", next = "yhide" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yhide = {

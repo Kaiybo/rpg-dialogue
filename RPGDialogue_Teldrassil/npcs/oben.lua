@@ -71,7 +71,7 @@ P:NPC {
       },
       choices = {
         { text = "Who taught furbolg shaman a ritual like that?", next = "ritual_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ritual_who = {
@@ -80,7 +80,7 @@ P:NPC {
       },
       choices = {
         { text = "Then whatever whispers to them is the real enemy.", next = "ritual_end" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "fel_moss" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "fel_moss" } } },
       },
     },
     ritual_end = {
@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "Fools with knives still need stopping.", next = "BACK", reply = "They do, and I will not ask you to stay your hand when the knives come out. Only remember that their madness was put upon them.", fx = { align = { light = -1 } } },
         { text = "Then I'll spare the shaman I can.", next = "BACK", reply = "Then you carry more mercy than I could, after what they did to me. The Gnarlpine that live may yet remember who they were.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
     },
 
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "Then it falls to me.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "The Gnarlpine wounded Gaerolas too, out at his post.", next = "sleepers_gaerolas", when = { questDone = TODO_QUEST("A Troubling Breeze") } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sleepers_gaerolas = {
@@ -149,7 +149,7 @@ P:NPC {
         { id = "bot_default", text = "If there were, I would have found it while you were fetching that charm. Do not grieve for me, friend, because I am going somewhere green." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
         { text = "Goodbye, Oben.", next = "END" },
       },
     },
@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w_rest = {

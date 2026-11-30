@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "What does the valley teach them first?", next = "d0_valley_first" },
         { text = "Gnomes were sent here too, after Gnomeregan.", next = "d0_valley_gnomes", when = { race = "Gnome" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d0_valley_first = {
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "It's strange they'd come up now, after so long.", next = "where_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     where_why = {
@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "Then somebody should find out.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     king = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "The Senate will act. Trust in the proper channels.", next = "BACK", reply = "I hope ye're right, I truly do, but the Senate has a way o' takin' steps so slow ye'd think they were climbin' the mountain backwards.", fx = { align = { order = 1 } } },
         { text = "Don't wait on the Senate. Act now, on your own.", next = "BACK", reply = "Dinnae tempt me, because I've half a mind tae do just that, an' Grelin would have my beard for it, but the troggs dinnae wait on anybody's leave.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dwarf = {
@@ -154,7 +154,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll go in your place.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

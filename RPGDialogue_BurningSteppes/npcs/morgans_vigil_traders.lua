@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Does Borgus mind carrying cheese?", next = "w9_cheese2" },
         { text = "Smoked on purpose. Clever.", next = "w9_cheese2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -134,7 +134,7 @@ P:NPC {
       lines = { { id = "w9_cheese2_d", text = "He grumbles that his gryphons smell of it for days and the black dragons can follow the scent, which I don't believe for a moment. I give him the first slice of every wheel, and he's stopped grumbling, mostly." } },
       choices = {
         { text = "Bribery works wonders.", next = "BACK", reply = "It's not bribery, love, it's hospitality. There's a difference, somewhere." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -142,14 +142,14 @@ P:NPC {
       lines = { { id = "st_default", text = "Because the soldiers stay, and soldiers need feeding, and someone has to haul the cheese up from Lakeshire. I came up with my brother's company two seasons ago, and he went into the mountain with Morgan's lot, and I stayed to wait." } },
       choices = {
         { text = "Your brother went into Blackrock?", next = "stay_brother" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     stay_brother = {
       lines = { { id = "stb_default", text = "With the rest of the militia, aye, after Morgan herself, and none of them have come back up that road yet. I tell myself they're busy, and I keep a seat for him, and I don't let anyone sit in it." } },
       choices = {
         { text = "I'll keep an eye out for him.", next = "stay_hope" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     stay_hope = {
@@ -158,7 +158,7 @@ P:NPC {
       choices = {
         { text = "Keep hoping. Hope is worth more than odds.", next = "BACK", reply = "Bless you for that, love, it's more than most up here will give me. If you see a tall, loud fool losing at cards, tell him his supper's going cold.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Prepare yourself, Gabrielle. The mountain doesn't give people back.", next = "BACK", reply = "I know it, I do, and I've heard it from wiser folk than you. I'll keep the pot on all the same, because the day I stop is the day I've buried him myself.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -166,7 +166,7 @@ P:NPC {
       lines = { { id = "to_default", text = "The Blackrock orcs came down from the Spire and burned it, more than once, and the dragons finished what the orcs left. There used to be a mage's tower, and a well, and real houses, and now there's tents and ash and that one wall nobody's had the heart to pull down." } },
       choices = {
         { text = "Why not pull it down?", next = "town_wall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     town_wall = {
@@ -178,12 +178,12 @@ P:NPC {
       lines = { { id = "fo_default", text = "Soldiers, mostly, and adventurers on their way to the mountain, and once in a while a dwarf from the Thorium Brotherhood who wants to sell me something. Ragged John comes by for drink and stories, and I give him the drink and he gives me far too much of the stories." } },
       choices = {
         { text = "Ragged John?", next = "folk_john" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     folk_john = {
       lines = { { id = "foj_default", text = "A dwarf who's lived out in the Steppes longer than anyone, and smells like it, bless him. He tells the most dreadful stories about drinking with a dragon, and I don't believe a word, but I always pour him another." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     windsor = {

@@ -39,7 +39,7 @@ P:NPC {
         { text = "Dye the grey hairs and sell the old ones as young.", next = "BACK", reply = "A horse's teeth tell the truth even when the seller won't. Not in my stable.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll keep them calm and treat them well, Katie.", next = "BACK", reply = "That's all I ask of anyone who leaves with one of mine. Come and meet the mares when you're ready.", fx = { align = { order = 1 } } },
         { text = "A horse is a horse. Sell to whoever pays.", next = "BACK", reply = "Not my horses, friend, and not from my paddock. I'll choose who they go to, thank you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "A beast cared for daily repays it. That's the right way.", next = "BACK", reply = "It does, and I'm glad you see it. Randal will tell you I spoil them, but look at their coats.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Horses are stock, Katie. Grieve less and sell more, I'd say.", next = "BACK", reply = "I'll sell, but I'll not grieve less, and you'll not change my mind on it. Off with you.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "Then I'll be as steady as the horse is.", next = "BACK", reply = "That's the right answer, and the horse will know it before you do. We'll find you a steady one.", fx = { align = { order = 1 } } },
         { text = "Any horse will do, if the rider swings hard enough.", next = "BACK", reply = "Swing hard on a skittish horse and you'll be on your back before the swing lands. I'll find you a steady one anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my beast away from your stable.", next = "BACK", reply = "Thank you kindly. The mares have long memories where lynxes are concerned.", fx = { align = { honor = 1 } } },
         { text = "Your horses will have to get used to it.", next = "BACK", reply = "They won't, and my fences will pay for it. Go round the long way, please, or don't come at all.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "Anyone who'd steal a horse deserves the trough. Bramble did right.", next = "BACK", reply = "Bramble did, and I gave her an extra apple for it. She'll not let anyone near the fence now.", fx = { align = { honor = 1 } } },
         { text = "A horse thief's only doing what Stormwind's tax men do.", next = "BACK", reply = "There might be something in that, but my horses don't pay taxes. Bramble would kick a tax man too, mind.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "Your mare comes first. I'll leave my companion at the gate.", next = "BACK", reply = "Thank you, that's more than most of your sort would do. In time, we'll see about a riding horse.", fx = { align = { light = 1 } } },
         { text = "A horse that can't stand my company isn't worth riding.", next = "BACK", reply = "Then you'll not be riding mine, and that's an end of it. They're worth more than that.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapriest = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "Keep the old line, Katie. Some things are worth keeping faith with.", next = "BACK", reply = "I will, and gladly, for as long as I've breath. Someone will come for them one day.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The old knights are gone. Breed for the market instead.", next = "BACK", reply = "The market doesn't need a horse that stands its ground, not yet. I'll keep the line anyway, and we'll see who's right.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -161,12 +161,12 @@ P:NPC {
       lines = { { id = "c_default", text = "Not by the colour, but by how it stands when you walk up. A horse that turns to look at you is a horse that'll look after you." } },
       choices = {
         { text = "And if it turns away?", next = "choose_away" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     choose_away = {
       lines = { { id = "ca_default", text = "Then it's no fool either, and you've some work ahead. Bring apples and patience, but mostly apples." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
     only = {
       lines = { { id = "o_default", text = "Because good horses in the wrong hands are a cavalry charge waiting to happen. I'm not saying you're the wrong hands, only that you'll need to prove you're the right ones." } },
@@ -174,7 +174,7 @@ P:NPC {
     },
     names = {
       lines = { { id = "n_default", text = "Every one, and then I give them to you and you rename them something silly. It's all right, because they don't listen to names anyway; they listen to hands." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 
@@ -225,7 +225,7 @@ P:NPC {
         { text = "A sharp spur teaches a horse faster than kindness.", next = "BACK", reply = "Faster, yes, and it teaches him to throw you at the first chance he gets.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Patience and proper form, Randal. I'll learn it right.", next = "BACK", reply = "That's a good start, and the horse will thank you for it. Heels down, back straight, and we'll begin.", fx = { align = { order = 1 } } },
         { text = "My spirits will keep me on. I'll skip the drills.", next = "BACK", reply = "Then you'll be on the ground by the first fence, spirits or not. Come back when you want to learn.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -243,7 +243,7 @@ P:NPC {
       choices = {
         { text = "Then I'll learn the saddle properly. Your way has its reasons.", next = "BACK", reply = "That's sense, and I'll teach you gladly. Still, I'd love to see you try it the other way once.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'll run as I please. The road doesn't care how I travel.", next = "BACK", reply = "It doesn't, but your legs might, and the horse won't mind carrying you. Think on it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -252,7 +252,7 @@ P:NPC {
       choices = {
         { text = "I'll ride to the fight and stand for it.", next = "BACK", reply = "That's how most do it, and there's no shame in it. You'll do well enough.", fx = { align = { order = 1 } } },
         { text = "I'd rather learn to fight from the saddle.", next = "BACK", reply = "Then you'll need years, and a good horse, and a lot of bruises. I'll start you on the first.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -264,7 +264,7 @@ P:NPC {
       choices = {
         { text = "I'll take the time to teach them both.", next = "BACK", reply = "That's how it's done, and you'll have a happy horse and beast both. Patience pays.", fx = { align = { order = 1 } } },
         { text = "The horse can learn on the road, like I did.", next = "BACK", reply = "It'll learn to throw you on the road, more like. Take the time here first.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -273,7 +273,7 @@ P:NPC {
       choices = {
         { text = "First things first. I'll learn to ride properly.", next = "BACK", reply = "First things first, and you'll get there quicker. Come for a lesson when you're ready.", fx = { align = { order = 1 } } },
         { text = "I'll ride however I like and think while I'm doing it.", next = "BACK", reply = "Then you'll think yourself right off the horse. I'll be here to help you back on.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -285,7 +285,7 @@ P:NPC {
       choices = {
         { text = "I'd rather ride an honest horse than anything out of the dark.", next = "BACK", reply = "Good, and an honest horse will serve you better than anything that bites. Come for a lesson.", fx = { align = { light = 1 } } },
         { text = "My other mounts never tire. Your horses can't say that.", next = "BACK", reply = "Maybe not, but they don't bite either, and they don't need feeding with souls. I'll keep my horses.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -335,20 +335,20 @@ P:NPC {
       lines = { { id = "hd_default", text = "Not the riding, the stopping. Everyone wants to go fast, and nobody practises stopping until there's a wall." } },
       choices = {
         { text = "How do you practise stopping?", next = "hardest_stop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hardest_stop = {
       lines = { { id = "hs_default", text = "With a wall that's further away than you think, then a bit nearer, and then, once, by surprise. That's the lesson." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     wait = {
       lines = { { id = "w_default", text = "A horse doubles how fast you get into trouble. I'd like you to have practised getting out of it on foot first." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     priest = {
       lines = { { id = "p_default", text = "Better, usually. Knights ride to arrive, but priests ride to arrive in one piece, with something left to heal the knights." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 2 } } },
     },
   },
 

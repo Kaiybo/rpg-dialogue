@@ -57,19 +57,19 @@ P:NPC {
     },
     op_city_1 = {
       lines = { { id = "op_city_r1", text = "Proud, is it? So was Mac, in his tabard, and they put him in a cell with killers for a wage that wouldn't buy boots. Be proud, then, but keep your eyes open." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_city_2 = {
       lines = { { id = "op_city_r2", text = "There, you've said it, and the sky didn't fall. Say it to the Watch and it might, so say it to me instead, whenever you like." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_city_3 = {
       lines = { { id = "op_city_r3", text = "Trying, aye, the way an old woman tries to climb her stairs. I'll give it that much, since it's what I do every night myself." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_city_4 = {
       lines = { { id = "op_city_r4", text = "Could it, now? Then put that in a letter to the Regent, and sign it with a dwarf's name, because they'd never read it with mine." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hello = {
       hub = true,
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "How did a boy end up guarding the Stockade?", next = "mac_guard" },
         { text = "He sounds like he was a good lad.", next = "mac_like" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     mac_guard = {
@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "You couldn't have known, Nikova.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     mac_blame = {
@@ -148,7 +148,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the Warden still send word?", next = "thelwater" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     thelwater = {
@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "He sounds like a good lad.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -190,7 +190,7 @@ P:NPC {
       choices = {
         { text = "Then they all share the blame.", next = "BACK" },
         { text = "I could find out which one it was.", next = "death_find" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     death_find = {
@@ -220,7 +220,7 @@ P:NPC {
       choices = {
         { text = "Who are the Defias, anyway?", next = "defias" },
         { text = "Burning cloth won't change anything.", next = "bandanas_point", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bandanas_point = {
@@ -240,7 +240,7 @@ P:NPC {
       choices = {
         { text = "The nobles cheated them. That's where the blame starts.", next = "BACK", reply = "Aye, that's where it starts, but it's not where it ends. My grandson didn't cheat anybody, and he's still in the ground.", fx = { align = { order = -1 } } },
         { text = "Unpaid or not, they chose the knife.", next = "BACK", reply = "They did, and I'll never forgive the knife. But I'll not pretend the nobles' hands are clean either, not in this street.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "Does the city do right by Old Town?", next = "op_city" },
         { text = "Who looks after you now?", next = "oldtown_alone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     oldtown_alone = {
@@ -260,7 +260,7 @@ P:NPC {
       },
       choices = {
         { text = "Elly sounds kind.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -275,11 +275,11 @@ P:NPC {
     },
     xguard_kind = {
       lines = { { id = "xgk_default", text = "Respected him? Nobody respects a boy with ears like that. You're kind, though, and I'll take it, because kindness is thin on the ground this year." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xguard_true = {
       lines = { { id = "xgt_default", text = "Never left his post. No, he wouldn't have, the stubborn little fool, not even when he should have run. Thank you for the truth; it's worth more to me than sweet words." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     xmason = {
@@ -308,7 +308,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll sit with you as long as you like.", next = "BACK", fx = { affinity = 3 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

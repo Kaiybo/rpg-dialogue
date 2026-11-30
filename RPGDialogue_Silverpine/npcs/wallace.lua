@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "What did they tell you about me?", next = "w3_me" },
         { text = "That's a gift, in its way.", next = "BACK", reply = "A gift, or a habit forced on a man, and I've stopped trying to tell the difference. Either way, it keeps me fed." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w3_me = {
@@ -83,7 +83,7 @@ P:NPC {
       lines = { { id = "bl_default", text = "By the weight and the balance, and by running my thumb along the edge, carefully. A good blade sings a little when you flick it, and a bad one just sulks." } },
       choices = {
         { text = "Show me one that sings.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -91,14 +91,14 @@ P:NPC {
       lines = { { id = "al_default", text = "Alone with the gulls and the murlocs down at the tide line, who gurgle all night and never buy anything. Folk come by often enough, and they're always polite to a blind man; I had to lose my eyes before the world learned its manners." } },
       choices = {
         { text = "I'd be afraid, with what walks these woods.", next = "alone_afraid" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     alone_afraid = {
       lines = { { id = "af_default", text = "I hear the howling at night the same as anyone. But nothing's come through my door that wanted to hurt me, and I've decided not to go looking for reasons to start being afraid now." } },
       choices = {
         { text = "That's either very wise or very lucky.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "cu_default", text = "I know their voices and their footsteps, and some of them smell rather strongly of the grave. Folk tell me all sorts about who's dead and who's living around here, but they all count their coins out the same." } },
       choices = {
         { text = "Some of them are dead, you know.", next = "customers_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     customers_dead = {
@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "That's a fair way to deal with folk.", next = "BACK", reply = "I think so too, and I've never had cause to change my mind. A thank-you sounds the same from anyone.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Not knowing could get you killed one day.", next = "BACK", reply = "Perhaps it could, but I'm old and blind and still breathing, so I must be doing something right.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 

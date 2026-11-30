@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "Does he talk about that?", next = "w3_talk" },
         { text = "That's a strange kind of homecoming.", next = "BACK", reply = "It's the only one Deathknell has to offer, {class}. Mordo makes it as decent as he can." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w3_talk = {
@@ -86,7 +86,7 @@ P:NPC {
         { text = "The newly risen need order, or they'll wander back to the Scourge.", next = "BACK", reply = "They do, and that's why I count them. Every one I keep on the right path is one less for the Lich King.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Let the newly risen find their own way. Order is just another chain.", next = "BACK", reply = "Another chain, perhaps, but a lighter one than the Lich King's. They'll thank you for it later, or not at all.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you recognise any of them?", next = "yrecog" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yrecog = {
@@ -94,23 +94,23 @@ P:NPC {
       choices = {
         { text = "Tell them. They deserve their own past.", next = "BACK", reply = "Maybe so. I'll think on it, next time.", fx = { align = { order = -1 } } },
         { text = "Say nothing. The Dark Lady needs soldiers, not mourners.", next = "BACK", reply = "Aye, that's the Executor's view. I suppose it's mine too.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ycount = {
       lines = { { id = "ycount_x", text = "Five, six, sometimes a dozen. Fewer than the first year, when they came up by the hundred. Why some rise and some stay down, nobody can tell me, not even the priests." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ywrong = {
       lines = { { id = "ywrong_x", text = "Some wake mindless, still the Scourge's creatures. Those we put back down, quickly, and Shadow Priest Sarvis says a word over them. I keep a list of their names, when I knew them. Nobody asked me to." } },
       choices = {
         { text = "Why keep the list?", next = "ylist" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ylist = {
       lines = { { id = "ylist_x", text = "Because somebody should. They were people of this parish, once. I'll not have them forgotten just because they came back wrong." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -230,7 +230,7 @@ P:NPC {
       choices = {
         { text = "Did you go there in life?", next = "w3_life" },
         { text = "Shadow and demons, in one chapel.", next = "BACK", reply = "And a ghoul in the crypt underneath, if you count it, which I do, since it's the only one who never complains about the sermon." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w3_life = {
@@ -239,7 +239,7 @@ P:NPC {
       },
       choices = {
         { text = "Which is better?", next = "BACK", reply = "Duesten's, if I'm honest. He gets to the point, and the point is usually that somebody's going to suffer." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yking = {
@@ -248,7 +248,7 @@ P:NPC {
         { text = "The Deathguard's watch is what keeps Deathknell from the Scourge.", next = "BACK", reply = "It is, and most days it's also the only thing keeping me from boredom. Thank you for noticing.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A graveyard doesn't need guards. The dead aren't going anywhere.", next = "BACK", reply = "Except these dead walk off every morning, {class}, and somebody has to point them toward Brill.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you mourn him?", next = "ymourn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ymourn = {
@@ -256,23 +256,23 @@ P:NPC {
       choices = {
         { text = "Yes. He should have seen it coming.", next = "BACK", reply = "Aye, that's my view too, on the bad days.", fx = { align = { order = -1 } } },
         { text = "No. He was betrayed. A king can't be blamed for that.", next = "BACK", reply = "Hm. Loyal to a dead king. I admire it, a bit.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yfunny = {
       lines = { { id = "yfunny_x", text = "Because the alternative is screaming, and I tried that for my first week. It doesn't help. A man can laugh at his own ribs poking out, or he can weep about it, and weeping takes eyes I'm not sure I've still got." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     yserious = {
       lines = { { id = "yserious_x", text = "The Scarlets. There's nothing funny about a man who'd burn a child for waking up wrong. I've seen them do it at the Solliden farmstead, and I've not laughed at them since." } },
       choices = {
         { text = "What happened at Solliden?", next = "ysolliden" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ysolliden = {
       lines = { { id = "ysolliden_x", text = "A family rose there, mother and two boys, and they came walking toward Deathknell. The Scarlets caught them first. I was too far away. I keep a joke ready for most things, but not that one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -390,7 +390,7 @@ P:NPC {
       choices = {
         { text = "Does that trouble you?", next = "w3_trouble" },
         { text = "They'd do worse to us.", next = "BACK", reply = "They would, and they have, and I've buried enough of my squad to know it. I don't lose sleep, recruit, since I don't sleep." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w3_trouble = {
@@ -403,7 +403,7 @@ P:NPC {
     },
     ylife = {
       lines = { { id = "ylife_x", text = "A sergeant of the Lordaeron footmen, garrisoned at Brill. I trained boys to hold a pike. Then I watched most of them fall to the Scourge in a single night. The ones who didn't fall turned." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     yhard = {
       lines = { { id = "yhard_x", text = "Because soft recruits die twice. I lost a whole squad at the Scarlet camp to the north, because I let them stop to gawk at their old homes. Never again. A hard word now saves a burning later." } },
@@ -411,7 +411,7 @@ P:NPC {
         { text = "The watch never rests, because the Crusade never does.", next = "BACK", reply = "That's right. The day we let our guard down, they'll be over that hill with torches.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "The watch can rest now and then. The Crusade won't come today.", next = "BACK", reply = "They said that in Lordaeron, the day before the Scourge came. Keep that thought to yourself.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "You can't blame them for looking back.", next = "ylook" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ylook = {
@@ -419,19 +419,19 @@ P:NPC {
       choices = {
         { text = "Drive them hard. Love won't stop a Scarlet blade.", next = "BACK", reply = "Aye. Good. You'd make a sergeant.", fx = { align = { order = 1 } } },
         { text = "Go gentle. Fear makes poor soldiers.", next = "BACK", reply = "Hm. Maybe. I'll think on that, between drills.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ypatrol = {
       lines = { { id = "ypatrol_x", text = "Six of us went toward Solliden. Three came back. One of the three was me, which still surprises me. The others are buried in the field, properly this time, and they'll stay down." } },
       choices = {
         { text = "Why not burn the camp, then?", next = "yorders" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yorders = {
       lines = { { id = "yorders_x", text = "Executor Arren wants the camp left alone until we've numbers to take it. I want it burned. Orders are orders. I watch the road instead, and I count." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -545,7 +545,7 @@ P:NPC {
       choices = {
         { text = "Why birds?", next = "w3_birds" },
         { text = "Could I see one?", next = "BACK", reply = "Here, take this wren. It's lopsided, but so are most of us, and it's never stopped a wren from flying." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w3_birds = {
@@ -562,7 +562,7 @@ P:NPC {
         { text = "A watchman who keeps to his post keeps the whole hill safe.", next = "BACK", reply = "Just so. I've kept this post since I woke, and the hill's kept, too. That's no accident.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A watchman should leave his post if he sees something better to do.", next = "BACK", reply = "Then nothing would be watched at all, and the hill would be a graveyard again, the bad kind.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Is the watch hard, at your age?", next = "ywatch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yhardest = {
@@ -570,25 +570,25 @@ P:NPC {
       choices = {
         { text = "No. The Forsaken are a family now.", next = "BACK", reply = "Good. I'll keep saying it, then, and believing it.", fx = { align = { order = 1 } } },
         { text = "Yes. They should be told the truth and choose.", next = "BACK", reply = "Hm. Choose what, though? There's not much choosing for the dead.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yfamily = {
       lines = { { id = "yfamily_x", text = "A grandson, somewhere. He was at Andorhal when it fell. If he rose, he rose there, and I've never heard. I ask every Deathguard who comes back from the Bulwark. Nobody's seen a lad with my nose." } },
       choices = {
         { text = "I'll keep an eye out for him.", next = "BACK", reply = "Would you? His name's Tomas. Thank you, truly.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ychapel = {
       lines = { { id = "ychapel_x", text = "The chapel bell hasn't rung since the plague. Shadow Priest Sarvis wants it melted for arrowheads. I'd sooner it stayed up there, quiet. Some things deserve to be left as they were." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     ywatch = {
       lines = { { id = "ywatch_x", text = "Watching is easy. It's the thinking that's hard. At my age, a man thinks about everything he's ever done, and on watch there's no one to talk to but the crows." } },
       choices = {
         { text = "What about the chapel bell?", next = "ychapel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -707,7 +707,7 @@ P:NPC {
       choices = {
         { text = "Did the harp arrive safely?", next = "w3_harp" },
         { text = "A carter sees everything on the road.", next = "BACK", reply = "He does, and then he forgets it, mostly. The harp I remember because of that footman." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w3_harp = {
@@ -724,7 +724,7 @@ P:NPC {
         { text = "The roads stay safe because the Deathguard keep them in order.", next = "BACK", reply = "They do. Every milestone between here and the Undercity has a Deathguard watching it, and that's no small task.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "The roads would be safer if travellers looked after themselves.", next = "BACK", reply = "They would be shorter, too, because half the travellers would end up in a ditch. I'll keep the road.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "You carried the plagued grain?", next = "ygrain" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ygrain = {
@@ -732,23 +732,23 @@ P:NPC {
       choices = {
         { text = "No. The Cult of the Damned bears the guilt.", next = "BACK", reply = "Kind words. I've heard them before. They don't stick.", fx = { align = { light = 1 } } },
         { text = "Maybe. Ignorance doesn't bring the dead back.", next = "BACK", reply = "No. It doesn't. That's why I walk this road now.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ystrange = {
       lines = { { id = "ystrange_x", text = "A Scarlet monk, once, walking south toward the Undercity with his hands up. He said he wanted to see the Dark Lady. The Deathguard took him to the Apothecarium instead." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     ysafe = {
       lines = { { id = "ysafe_x", text = "Between the milestones, in daylight, with the Deathguard about? Safe enough. After dark, the bats come down from Nightmare Vale, and the Scarlets send riders. Keep to the stones." } },
       choices = {
         { text = "You know those stones well.", next = "ymilestone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ymilestone = {
       lines = { { id = "ymilestone_x", text = "There's a milestone past Brill with my old cart-mark scratched in it, a wheel with a nail through it. I touch it every time I pass. It's foolish. I keep doing it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -867,7 +867,7 @@ P:NPC {
       choices = {
         { text = "The shopkeepers say he signs their ledgers.", next = "w3_ledgers" },
         { text = "Late is better than never, out here.", next = "BACK", reply = "Aye, that's the trouble. He's late enough that I start to think it's never, and then he turns up whistling." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w3_ledgers = {
@@ -884,7 +884,7 @@ P:NPC {
         { text = "A Deathguard holds his ground until he's relieved, cuts or no cuts.", next = "BACK", reply = "That's right, and I'll hold mine until Beryl drags me off it. The dogs won't.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Leave your post and get those cuts seen to. Orders can wait.", next = "BACK", reply = "Orders don't wait, and neither do the dogs. I'll be seen to when the watch is done.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Does that weigh on you?", next = "yweigh" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yweigh = {
@@ -892,23 +892,23 @@ P:NPC {
       choices = {
         { text = "Take the hand. The living owe us that much.", next = "BACK", reply = "That's the Society's view too. I'm not sure I'd sleep well, if I slept at all.", fx = { align = { light = -1 } } },
         { text = "Refuse. Some lines shouldn't be crossed.", next = "BACK", reply = "Aye. I'll keep my own rotten fingers, thank you.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yberyl = {
       lines = { { id = "yberyl_x", text = "She sends her students out to mend us, and they practise on the line. It's a fair bargain. A Deathguard gets stitched, and a young priest learns what a darkhound bite looks like from the inside." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     yrelief = {
       lines = { { id = "yrelief_x", text = "Every third night, a Deathguard called Dillinger comes up from Brill and takes the post. He talks to the hounds. I don't ask what they say back." } },
       choices = {
         { text = "Where do the Scarlet scouts come from?", next = "yscarlet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yscarlet = {
       lines = { { id = "yscarlet_x", text = "Their scouts come from the tower to the north, the Scarlet Watch Post. They count our guards. I count their scouts. One day we'll both run out of numbers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -936,16 +936,16 @@ P:NPC {
       lines = { { id = "w_default", text = "I am, and I'll be wounded again before the week is out. A darkhound opened my side at dusk, and I've stuffed the gap with a rag until Dark Cleric Beryl sends someone who can do better." } },
       choices = {
         { text = "Does it hurt?", next = "hurt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hurt = {
       lines = { { id = "hu_default", text = "Less than it would have when I was breathing, and more than the apothecaries claim. What troubles me is the weakness, because a guard who can't lift his sword is only a scarecrow in good armour." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     threats = {
       lines = { { id = "t_default", text = "Hounds with the plague rotting them, bats the size of a dog, and now and then a Scarlet scout creeping down from their tower. The beasts I can manage alone, but the Scarlets come in threes." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     fallback = {
       lines = { { id = "f_default", text = "Because Deathguard Burgess has the town and I have the field, and if I leave it there's nothing between the cemetery and the hills. I'll go back to Brill when I'm relieved or when I'm in pieces." } },
@@ -1028,7 +1028,7 @@ P:NPC {
       choices = {
         { text = "Is a collar really so important?", next = "w3_collar" },
         { text = "I'll stand up straighter.", next = "BACK", reply = "Do, and keep at it. Posture is the last dignity the Scourge can't take from you, unless you hand it over." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w3_collar = {
@@ -1043,7 +1043,7 @@ P:NPC {
       lines = { { id = "yhouse_x", text = "Lord Ebonwood's, near Lordamere Lake. I was his wife, not his housekeeper, though the servants would have said there was little difference. I kept forty rooms in order and a husband who never noticed." } },
       choices = {
         { text = "What became of Lord Ebonwood?", next = "ylord" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ylord = {
@@ -1051,23 +1051,23 @@ P:NPC {
       choices = {
         { text = "Find him. He owes you an answer.", next = "BACK", reply = "Oh, I intend to, one day. I'll wear my best gown and what's left of my face.", fx = { align = { honor = 1 } } },
         { text = "Forget him. Revenge is a waste of eternity.", next = "BACK", reply = "Perhaps. Though eternity is rather long, and I've nothing else to fill it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yleft = {
       lines = { { id = "yleft_x", text = "My maid, Corinne, rose with me. She doesn't remember serving me. She calls me Maquell and borrows my combs, and I haven't the heart to correct her." } },
       choices = {
         { text = "How do you judge the newly risen?", next = "yrisen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ychange = {
       lines = { { id = "ychange_x", text = "Everything. The newly risen sleep in the open, the crypt is filthy, and no one's swept the chapel steps since the plague. Give me a broom and three Deathguard, and I'd have it fit for the Dark Lady in a week." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     yrisen = {
       lines = { { id = "yrisen_x", text = "I sort them as they pass, by habit. That one's a farmhand, that one was a clerk, that one never worked a day in her life. It's the only household I have left to run." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -1150,7 +1150,7 @@ P:NPC {
       choices = {
         { text = "Your felhunter cleans up after your class?", next = "w3_felhunter" },
         { text = "Why keep it hidden?", next = "BACK", reply = "Because a student who sees what I keep will want one before he's ready, and I've buried enough of those already." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_felhunter = {
@@ -1168,7 +1168,7 @@ P:NPC {
       choices = {
         { text = "You enjoy that irony.", next = "d2_chapel2" },
         { text = "Does Dark Cleric Duesten share the chapel?", next = "d2_chapel2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_chapel2 = {
@@ -1294,7 +1294,7 @@ P:NPC {
       choices = {
         { text = "Sing me one.", next = "w3_song" },
         { text = "Doesn't singing get you in trouble?", next = "BACK", reply = "Trouble? I'm chained in a cellar, ye daft thing. They've nothing left tae threaten me with but more cellar." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w3_song = {
@@ -1313,7 +1313,7 @@ P:NPC {
       choices = {
         { text = "They'll send someone looking.", next = "d2_word2" },
         { text = "Fair enough. I'd not tell me either.", next = "d2_word2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_word2 = {
@@ -1332,7 +1332,7 @@ P:NPC {
       choices = {
         { text = "William Pickman, the cook?", next = "d2_food2" },
         { text = "At least you're fed.", next = "d2_food2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_food2 = {
@@ -1387,22 +1387,22 @@ P:NPC {
     },
     taken = {
       lines = { { id = "t_default", text = "I was carrying word north through the hills when a pack of them rose up out of a ditch, quiet as fog. I put two back in the ground with my axe before the rest had me, and I count that a fair trade for one evening." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     want = {
       lines = { { id = "w_default", text = "They ask me nothing, which is what frets me. That apothecary of theirs comes down and looks me over like a butcher pricing a ram, and writes in his wee book, and goes away again." } },
       choices = {
         { text = "The apothecary is Johaan.", next = "johaan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     johaan = {
       lines = { { id = "j_default", text = "Aye, that'd be the one, with a stink of vinegar about him. A soldier I could spit at, but a man who never raises his voice and keeps taking notes is another matter, and I'll confess he turns my stomach." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     mountains = {
       lines = { { id = "m_default", text = "Aye, and I feel every mile of it. I'd give my left boot for one breath of cold air off Dun Morogh and a mug of anything that hasn't been within smelling distance of a corpse." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     pity = {
       lines = { { id = "p_default", text = "That's more than I'd hoped tae hear down here, and I'll nae ask ye tae throw yer life after mine. Get yerself out, and raise a mug in Ironforge for the one that didn't." } },
@@ -1482,7 +1482,7 @@ P:NPC {
       choices = {
         { text = "What does an apothecary's squeal sound like?", next = "w3_squeal" },
         { text = "Clever. I'll mind my feet.", next = "BACK", reply = "Do, or don't, it's all the same to me. Either way I'll know you're here." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w3_squeal = {
@@ -1497,14 +1497,14 @@ P:NPC {
       lines = { { id = "ylife_x", text = "What did I do? What does any man do? I kept the toll at the Brill bridge, and I learned to tell a liar by his boots. Muddy heels meant he'd come the back way, and the back way meant he had a reason." } },
       choices = {
         { text = "Is the bridge still there?", next = "ybridge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yheard = {
       lines = { { id = "yheard_x", text = "Heard? That the apothecaries in Brill are paying for rats. Live ones. Why would anyone want live rats? And why pay so well? I've stopped asking aloud." } },
       choices = {
         { text = "Should someone tell the Executor?", next = "yexec" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yexec = {
@@ -1512,16 +1512,16 @@ P:NPC {
       choices = {
         { text = "Tell him. The town should know.", next = "BACK", reply = "Bold. I'll let you go first, and I'll watch what happens to you.", fx = { align = { order = 1 } } },
         { text = "Keep quiet. Information's worth more hidden.", next = "BACK", reply = "Now you're thinking like me. Shall we keep counsel together?", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ywho = {
       lines = { { id = "ywho_x", text = "Can't be trusted? Who can? The innkeeper waters the cider, the Deathguard sleep on watch, and the apothecaries smile too much. Of the lot, I trust the bats over the graveyard. At least they're honest about wanting blood." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     ybridge = {
       lines = { { id = "ybridge_x", text = "The bridge? It's still there, isn't it? Nobody collects the toll. I stand by it some nights, out of habit, and wonder who'd pay." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -1549,7 +1549,7 @@ P:NPC {
       lines = { { id = "t_default", text = "The Scarlets up the road, who took whose house, and what the apothecary is brewing in his corner that he won't discuss. Innkeeper Renee hears the most, though she tells it as stories, and you have to know which parts are true." } },
       choices = {
         { text = "What is the apothecary brewing?", next = "brew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     brew = {
@@ -1558,11 +1558,11 @@ P:NPC {
     },
     listen = {
       lines = { { id = "l_default", text = "Anyone who is somewhere they shouldn't be, saying something they oughtn't. I don't claim it's noble work, but Brill sleeps easier for it, and nobody has yet come to thank me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     trust = {
       lines = { { id = "tr_default", text = "I trusted a king, a church and a city wall, and you can see for yourself how I was repaid. These days I trust what I've heard twice from people who dislike each other." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
   topics = {

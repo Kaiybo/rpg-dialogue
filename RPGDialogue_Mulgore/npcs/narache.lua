@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "Then I'll walk it straight, Chief, for her sake.", next = "BACK", reply = "Then my mother would have been glad to meet you. Walk it straight, and Narache will know you for a friend.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My path is my own, Chief, not the Earth Mother's.", next = "BACK", reply = "Perhaps it is, and I will not argue with the dead about their roads. Still, she gave every road its grass, even the ones that wander far from her.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhpriest = {
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "I serve the Horde, Chief, and I'll show it.", next = "BACK", reply = "Then show it, and I'll be the first to say so at the fire. The Bristleback camps to the south are a fair place to begin.", fx = { align = { order = 1 } } },
         { text = "I serve my own path. Judge me by my deeds.", next = "BACK", reply = "Then that is how I will judge you, and the camp will too. Walk carefully, though, because a path of your own is a lonely one out here.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -247,7 +247,7 @@ P:NPC {
       choices = {
         { text = "I'll learn the rites properly, step by step, as she did.", next = "BACK", reply = "Good, then she'd be proud of you, and so would the elders. Step by step is slower, but it doesn't break when the boars come.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then I'll find my own way to strength, and quicker.", next = "BACK", reply = "Quicker is not always stronger, and she learned that too late. Find your way, but don't skip the steps she was never given time to finish.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -399,7 +399,7 @@ P:NPC {
       choices = {
         { text = "Then let's hunt them together, Grull.", next = "BACK", reply = "Ha, now we're talking! Keep up, though, because I don't wait for anyone once the boars break cover.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll hunt them myself. You'll slow me down.", next = "BACK", reply = "My father would say the same thing about me, so I'll not take it to heart. Go, then, and tell me how many you get, and I'll try to beat it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhpriest = {
@@ -417,7 +417,7 @@ P:NPC {
       choices = {
         { text = "I'll face the Rite with honour, Grull.", next = "BACK", reply = "Good, that's what the camp needs, and what my father always hoped for. I'll be watching, and I'll be cheering.", fx = { align = { order = 1 } } },
         { text = "Rites are old customs. Strength speaks for itself.", next = "BACK", reply = "It does, once you've shown it, and the rite is how we see it. Go up the ravine and let it speak, and we'll listen.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -428,7 +428,7 @@ P:NPC {
       choices = {
         { text = "I'll scout, and let your hunters take the kill fairly.", next = "BACK", reply = "Then my hunters will thank you, and so will I. Bring me their numbers and I'll bring the spears.", fx = { align = { honor = 1 } } },
         { text = "Scouting's a waste. I'd rather cut them down asleep.", next = "BACK", reply = "That's a quilboar's trick, and I'll not have it in my camp. We fight them in the open, so they know who killed them.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -439,7 +439,7 @@ P:NPC {
       choices = {
         { text = "I'll follow your lead on the hunt, Grull.", next = "BACK", reply = "Good, and I'll lead it straight at the plainstriders. Slow them for me, and you'll eat first, I promise.", fx = { align = { order = 1 } } },
         { text = "I'll hunt my own way, frost or fire.", next = "BACK", reply = "Then keep your fire off the mesa, or my father will have both our heads. Frost, please, I'm begging you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarlock = {
@@ -451,7 +451,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hunt beside your braves and honor your father's camp.", next = "BACK", reply = "Then you'll eat with us, and my father will see what kind of hunter you are. I'm curious, as I said, and I'm patient.", fx = { align = { order = 1 } } },
         { text = "Your father's trust isn't something I need. Or want.", next = "BACK", reply = "Maybe not, but you'll find it easier to hunt here with it. I'll judge you myself, then, and he'll listen to me eventually.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -539,7 +539,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt beside the braves and earn my place there.", next = "BACK", reply = "Good, then come chase plainstriders with me, and you'll learn more than any fire could teach. The braves will be glad of you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let the spirits strike from afar. I won't risk my own hide.", next = "BACK", reply = "Strike from afar, then, and keep your hide whole, but don't expect a song about it. The braves sing about the ones who run with them.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmesa = {
@@ -548,7 +548,7 @@ P:NPC {
       },
       choices = {
         { text = "Agreed. Start practising your thanks, Grull.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hunts = {
@@ -557,7 +557,7 @@ P:NPC {
       },
       choices = {
         { text = "And when you find the herd?", next = "hunts_herd" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hunts_herd = {
@@ -577,7 +577,7 @@ P:NPC {
       choices = {
         { text = "Last? The hunter earned the first cut.", next = "BACK", reply = "That is what I said when I was a calf, and my grandmother cuffed my ear for it. The hunter eats last so that he remembers who he hunts for.", fx = { align = { honor = -1 } } },
         { text = "That's right. The hunt is for the camp.", next = "BACK", reply = "You understand it better than I did at your age. You will hunt with us whenever you like.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     look = {
@@ -586,7 +586,7 @@ P:NPC {
       },
       choices = {
         { text = "Then earn her look on the hunt.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
