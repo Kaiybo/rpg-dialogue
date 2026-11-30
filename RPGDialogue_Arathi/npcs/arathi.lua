@@ -786,6 +786,7 @@ P:NPC {
         { id = "h_again2", text = "Say your piece, but keep it low; there are too many ears in these hills." },
       },
       choices = {
+        { text = "What's happening in Arathi Basin?", next = "df_basin" },
         { text = "Must the ogres be driven out, or can the highlands be shared?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Tell me about this place.", next = "history" },
         { text = "Hammerfall looks like it's been under attack.", next = "enemies" },
@@ -804,6 +805,54 @@ P:NPC {
         { text = "Where does Hammerfall need a healer most, Drum Fel?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "Does Hammerfall trust a Forsaken who calls on the Light, Drum Fel?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I'll fight.", next = "END", fx = { affinity = 2, standing = { hammerfall = 1 } } },
+      },
+    },
+    df_basin = {
+      lines = {
+        { id = "dfb_default", narr = "His jaw tightens, and he turns to look down the valley toward the old farms.", text = "War, the honest kind. The humans of Stromgarde sent their League of Arathor to take back the basin's mines and farms, and the Dark Lady's Defilers answered. Five places worth holding: the stables, the blacksmith, the farm, the mill and the mine. Whoever holds most, eats." },
+      },
+      choices = {
+        { text = "Why does the Horde care about farms?", next = "df_ba_why" },
+        { text = "What are the Defilers like?", next = "df_ba_defilers" },
+        { text = "Take it all. The humans had their chance.", next = "df_ba_take", fx = { align = { honor = -1 } } },
+        { text = "Fight hard, but fight clean. It's still honor.", next = "df_ba_clean", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    df_ba_why = {
+      lines = {
+        { id = "dfbw_default", text = "Because an army eats, and Hammerfall eats more than these rocks can grow. Whoever holds the basin holds the grain and the iron of Arathi. Give it to Stromgarde, and they march on us next spring with full bellies." },
+      },
+      choices = {
+        { text = "That's sound reasoning.", next = "BACK", reply = "I didn't come up with it. I've just had to go hungry enough times to learn it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    df_ba_defilers = {
+      lines = {
+        { id = "dfbd_default", text = "Forsaken, mostly, and they hate the living of Stromgarde the way only the dead can hate. I don't love them. But in a fight for the basin I'd rather have a Defiler at my side than not. They don't tire, and they don't flinch." },
+      },
+      choices = {
+        { text = "Useful allies, then.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    df_ba_take = {
+      lines = {
+        { id = "dfbt_default", narr = "He nods sharply.", text = "Now that's a Hammerfall answer. Get yourself to the battlemaster and sign on. The basin always needs another axe, and the League never runs out of farmers with swords." },
+      },
+      choices = {
+        { text = "I'll do that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    df_ba_clean = {
+      lines = {
+        { id = "dfbc_default", text = "Hmph. Thrall would like you. And he'd be right. We spent long enough in their camps learning what it means to be fought dirty. I'll not have my grunts behave like Blackmoore's guards." },
+      },
+      choices = {
+        { text = "Good to hear.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
