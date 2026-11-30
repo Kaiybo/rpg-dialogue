@@ -602,6 +602,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then, though I warn you my patience is thinner than these fields." },
       },
       choices = {
+        { text = "How did a human come to train among the elves?", next = "na_quel" },
         { text = "Does the blight trouble you at all, Blightcaller?", next = "druid_q", when = { class = "DRUID" } },
         { text = "So this was your home.", next = "home" },
         { text = "Teach me the ranger's craft, Blightcaller.", next = "x_hunter", when = { class = "HUNTER" } },
@@ -617,6 +618,54 @@ P:NPC {
         { text = "I'll clear the fields, Blightcaller.", next = "END", reply = "Good. Start with the ones nearest the road, and leave nothing standing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Do you take every troll for an Amani, Blightcaller?", next = "prej", when = { prejudiced = true } },
         { text = "I'll hunt where I please, Blightcaller, not where you point.", next = "END", reply = "Then hunt somewhere I can't see you, and don't come back expecting thanks.", fx = { align = { order = -1 } } },
+      },
+    },
+    na_quel = {
+      lines = {
+        { id = "naq_default", narr = "His hollow eyes fix on something far beyond the stead's broken fence.", text = "I was Nathanos Marris then, a farmer's son with a good eye and too much pride. I went north to Quel'Thalas and asked the Ranger-General to teach me. She laughed. Then she watched me shoot, and she stopped laughing." },
+      },
+      choices = {
+        { text = "What did the elves make of you?", next = "na_q_elves" },
+        { text = "What was she like then?", next = "na_q_her" },
+        { text = "Pride got you there. Never be ashamed of it.", next = "na_q_pride", fx = { align = { honor = -1 } } },
+        { text = "You earned your place by skill, not pride.", next = "na_q_skill", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    na_q_elves = {
+      lines = {
+        { id = "naqe_default", text = "The rangers made a sport of my mistakes for a year, and then they stopped, because I had stopped making them. When I was named Ranger Lord, I was the only human ever to hold that rank. Some of them never forgave either of us for it." },
+      },
+      choices = {
+        { text = "Their loss.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    na_q_her = {
+      lines = {
+        { id = "naqh_default", text = "Alive. That is all you need to know, and more than I usually say. She serves the Dark Lady's purpose now, and so do I, and the rest is buried at Marris Stead with my family." },
+      },
+      choices = {
+        { text = "I'll ask no more about it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    na_q_pride = {
+      lines = {
+        { id = "naqp_default", narr = "Something like a laugh rattles in his chest.", text = "Pride is the one thing the plague did not take from me. You may be right. It is what keeps me standing in this rot when a lesser corpse would lie down." },
+      },
+      choices = {
+        { text = "Then keep standing, Blightcaller.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    na_q_skill = {
+      lines = {
+        { id = "naqs_default", text = "Skill is only pride that has been punished enough times. But I will take the compliment. There are few enough left who remember that I could shoot." },
+      },
+      choices = {
+        { text = "Show me, sometime.", next = "BACK", reply = "Bring me a Scourge skull from across the field, and I will show you how it is done.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {

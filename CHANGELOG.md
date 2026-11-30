@@ -14,6 +14,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - Sylvanas speaks, coldly, of her sisters Alleria and Vereesa.
 - Jaina Proudmoore remembers her apprenticeship under Archmage Antonidas.
 - Muln Earthfury explains the Earthen Ring.
+- Nathanos Blightcaller tells how a human became a ranger lord of Quel'Thalas.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
