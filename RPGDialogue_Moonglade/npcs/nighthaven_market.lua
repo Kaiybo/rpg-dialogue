@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "Druids, mostly, from both the Horde and the Alliance, and the Keeper's peace means I sell to both and nobody minds. The tauren like heavy cloth and the night elves like it light, and I've stopped trying to make one robe that pleases both of them." } },
       choices = {
         { text = "Does the Horde ever give you trouble?", next = "who_horde" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     who_horde = {
@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "The peace here is sacred. Sell to anyone.", next = "BACK", reply = "That's how I've always felt, and the Keeper agrees with us both. A dress doesn't know which side its wearer fights for.", fx = { align = { order = 1 } } },
         { text = "Your neighbours have a point. Ashenvale is still bleeding.", next = "BACK", reply = "They do, and I won't pretend I haven't wondered myself. But Moonglade is the one place the bleeding stops, and I'd like to keep it so.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cloth = {
@@ -85,12 +85,12 @@ P:NPC {
       lines = { { id = "ct_default", text = "Because his own people would ask why he's selling to an elf, and mine would ask why I'm buying from an orc, and neither of us wants that conversation. In Moonglade we can simply be two people who like good wool." } },
       choices = {
         { text = "Is that peace real, or only pretending?", next = "cloth_peace" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cloth_peace = {
       lines = { { id = "cp_default", text = "Real here, at least, for as long as the Keeper keeps it and the wardens keep the road. Whether it would last a day in Ashenvale I couldn't tell you, and I'd rather not be the one to find out." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     measure = {
       lines = {
@@ -99,18 +99,18 @@ P:NPC {
       },
       choices = {
         { text = "Do you size up everyone who comes in?", next = "measure_all" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     measure_all = {
       lines = { { id = "ma_default", text = "Everyone, even the Keeper, though I've never dared offer him a robe. He's half a stag, and I wouldn't know where to begin, and I suspect the forest dresses him well enough." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     druids = {
       lines = { { id = "dr_default", text = "The young ones do, desperately, though they pretend otherwise. The old ones wear the same robe for centuries and call it humility, and I call it the reason I have to stand upwind of them at the Moonwell." } },
       choices = {
         { text = "Surely the old ones have earned some humility.", next = "druids_old" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     druids_old = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Simple robes suit a druid. Leave the old ones be.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "A little pride in one's look never hurt anyone.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     shift = {

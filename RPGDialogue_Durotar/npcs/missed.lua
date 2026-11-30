@@ -41,14 +41,14 @@ P:NPC {
         { id = "w2nw2_scourge", when = { race = "Scourge" }, text = "It did, and it's taller than me now, there by Grosk's inn. You might know why he did it better than I ever could. He passes through every year, and he waters it, and he never stays the night." },
         { id = "w2nw2_default", text = "It did, and it's taller than me now, there by Grosk's inn. He passes through every year, waters it, and goes on without staying the night. I think it's the only thing in Durotar he talks to." },
       },
-      choices = { { text = "That's a lovely thing.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "That's a lovely thing.", next = "BACK" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     mg_back = {
       lines = { { id = "mg_back_l", text = "Some do, older and taller and with scars they want to show me. One came back last month in armor from the Crossroads and told me I'd been the first orc to smile at him in Durotar, and I've been smiling ever since." } },
       choices = {
         { text = "And the ones who don't come back?", next = "mg_back2" },
         { text = "A smile can matter more than people think.", next = "mg_back2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     mg_back2 = {
@@ -63,14 +63,14 @@ P:NPC {
       choices = {
         { text = "Is it safe to sleep there?", next = "mg_inn2" },
         { text = "I could use a warm stew.", next = "mg_inn2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     mg_inn2 = {
       lines = { { id = "mg_inn2_l", text = "Safe as anywhere in Durotar, with the barracks next door and Gar'Thok's grunts drinking downstairs. Tell Grosk to make it your home, and you can come back to Razor Hill from wherever you wander." } },
       choices = {
         { text = "I'll speak with Grosk.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -98,7 +98,7 @@ P:NPC {
       lines = { { id = "b_default", text = "Small companions, and odd ones, from places I couldn't point to on a map. Some travellers arrive with a voucher that entitles them to choose one, and all I do is keep the creatures fed until the right hand comes along." } },
       choices = {
         { text = "Odd in what way?", next = "odd" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     odd = {
@@ -114,7 +114,7 @@ P:NPC {
         { id = "yylong_d", text = "Since the first young ones came up from the Valley. Gar'Thok said somebody should, and he looked at me, and I didn't say no fast enough. I've never regretted it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ycreatures = {
@@ -122,7 +122,7 @@ P:NPC {
         { id = "yycreatures_d", text = "Some of them come from the goblins in Ratchet, and some from a strange old troll in Sen'jin who won't say where he found them. I ask no questions. They're small and they don't bite, mostly." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yyoung = {
@@ -140,7 +140,7 @@ P:NPC {
         { id = "yyorc_d", text = "You came up through the Valley yourself, I think. You have the look. Welcome home, then, and come back if you need a meal or a friendly face." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -189,14 +189,14 @@ P:NPC {
         { id = "w2kp2_warrior", when = { class = "WARRIOR" }, text = "Gar'Thok says the Warchief wants no war with Theramore over a pile of rocks. You carry an axe, so you'll understand how much I like that. But orders are orders, and I hold the road, and the marines come to me." },
         { id = "w2kp2_default", text = "Gar'Thok says the Warchief wants no war with Theramore over a pile of rocks, and orders are orders. So I hold the road, and the marines come to me, and that will have to do." },
       },
-      choices = { { text = "Hold it well, then.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Hold it well, then.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     kj_road = {
       lines = { { id = "kj_road_l", text = "Quiet is when they come. The marines learned that the hard way, because I was waiting on the hill where they thought nobody would be, and four of them didn't see the morning." } },
       choices = {
         { text = "What else comes up this road?", next = "kj_road2" },
         { text = "You chose your position well.", next = "kj_road2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     kj_road2 = {
@@ -211,7 +211,7 @@ P:NPC {
       choices = {
         { text = "He sounds like a fierce warrior.", next = "kj_father2" },
         { text = "So you fight to honor him.", next = "kj_father2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     kj_father2 = {
@@ -219,7 +219,7 @@ P:NPC {
       choices = {
         { text = "A warrior holds the line no matter the cost.", next = "BACK", reply = "Lok'tar. You understand, then, even if Rawrk never will.", fx = { align = { honor = 1 } } },
         { text = "A dead grunt holds no road at all.", next = "BACK", reply = "Hm. Tai'jin said the same, and maybe you're both right. I'll go to the barracks when this watch ends, and not before.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "internment" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "internment" } } },
       },
     },
     hello = {
@@ -251,12 +251,12 @@ P:NPC {
       lines = { { id = "w_default", text = "A patrol out of Tiragarde Keep, four of Proudmoore's old marines who came up the gully thinking the road was unwatched. I put two of them down and the other two ran, though not before they'd left me these to remember them by." } },
       choices = {
         { text = "Why do they still fight? Their admiral is dead.", next = "why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "wy_default", text = "Because they've no ship to leave on and no orders to stop. I almost respect it, {class}, since I'd do the same in their place, but respect has never yet stopped me from killing a man." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     barracks = {
       lines = { { id = "b_default", text = "Rawrk would wrap me up and Gar'Thok would put some whelp on my road, and by nightfall the humans would be at the gate. I'll go in when I'm relieved or when I fall over, and I don't plan on falling over." } },
@@ -267,7 +267,7 @@ P:NPC {
         { id = "yymany_d", text = "Four, the same patrol. I killed two before the third put a spear through my arm, and the other two ran back to the keep. Humans are brave when there are more of them." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yheal = {
@@ -275,7 +275,7 @@ P:NPC {
         { id = "yyheal_d", text = "Go back, and finish what they started. Tiragarde is close, and it should not be there. Every day it stands, the humans think Durotar is theirs to take." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yrest = {
@@ -293,7 +293,7 @@ P:NPC {
         { id = "yytaijin_d", text = "Tai'jin is a good healer, for a troll. She talks too much, but her hands are steady. I'd trust her with my life, and I have." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

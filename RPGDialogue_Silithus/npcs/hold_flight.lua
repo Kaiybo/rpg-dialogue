@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "What do you do differently now?", next = "w9_lost2" },
         { text = "That wasn't your fault, Runk.", next = "w9_lost2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -64,14 +64,14 @@ P:NPC {
       lines = { { id = "w9_lost2_d", text = "I watch the south sky before every flight, and if the horizon turns the colour of old hide, nobody leaves the Hold, not even for gold. The riders have learned to trust my nose, and I have learned that a grounded flight is better than an empty saddle." } },
       choices = {
         { text = "A wise rule.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sand = {
       lines = { { id = "s_default", text = "Badly. When a storm comes off the Scarab Wall I ground them all and cover their eyes, and they hate me for an hour, and then they forgive me." } },
       choices = {
         { text = "Do they really forgive you?", next = "sand_forgive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sand_forgive = {
@@ -82,7 +82,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Cloud Skydancer and I keep to our own corners, and our beasts keep to theirs. The Circle says this is neutral ground, so we are neutral, and we nod to each other in the mornings." } },
       choices = {
         { text = "Is that peace, or just politeness?", next = "cloud_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cloud_stance = {
@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "Then the nod is worth keeping. Keep it.", next = "BACK", reply = "I will keep it, then, for as long as he keeps his, and the winds may sort out the rest when this war is done.", fx = { align = { order = 1 } } },
         { text = "A nod won't stop an elf's arrow later.", next = "BACK", reply = "Perhaps not, but I have lived long enough to know that a hand raised first is the one that starts the war, so I will nod and watch.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     riders = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "Do the riders fly over the Scarab Wall?", next = "routes2" },
         { text = "Gadgetzan's healers are goblins? That's a risk.", next = "routes2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     routes2 = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "Do you regret it?", next = "tauren2" },
         { text = "Speaking of grass sounds like homesickness.", next = "tauren2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     tauren2 = {
@@ -203,7 +203,7 @@ P:NPC {
       choices = {
         { text = "Is Thistle all right now?", next = "w9_twi2" },
         { text = "The Circle should drive them out.", next = "w9_twi2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -211,14 +211,14 @@ P:NPC {
       lines = { { id = "w9_twi2_d", text = "She's perfectly well, and very vain about the new feathers, which came in darker than the old ones. As for the cultists, the Circle says they're watching them, and I say a lot of watching is going on in Silithus and not much flying straight." } },
       choices = {
         { text = "Give Thistle my regards.", next = "BACK", reply = "I will! She'll pretend not to care, but she'll preen all evening." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     desert = {
       lines = { { id = "d_default", text = "Not well, the poor dears. Sand gets in their feathers and they spend half the night preening, and so do I, with a brush, until my arms ache." } },
       choices = {
         { text = "Why not send them home?", next = "desert_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     desert_home = {
@@ -229,7 +229,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Runk's a quiet sort, and his beasts are uglier than mine, though I'd never say it to his face. We nod in the mornings, and once he lent me a bucket, which out here is practically a treaty." } },
       choices = {
         { text = "I'm not sure the Horde can be trusted.", next = "runk_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     runk_stance = {
@@ -238,7 +238,7 @@ P:NPC {
       choices = {
         { text = "Start with a bucket, then. Trust grows.", next = "BACK", reply = "That is how the old trees grew, one ring at a time, and I am content to let this trust grow slowly under the same sun.", fx = { align = { light = 1 } } },
         { text = "Don't turn your back on him, all the same.", next = "BACK", reply = "I hear you, and I will keep one eye on him as he keeps one eye on me, which I suppose is its own kind of courtesy.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sing = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "What news do you bring them?", next = "feathermoon2" },
         { text = "A little green would do anyone good out here.", next = "feathermoon2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     feathermoon2 = {
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "Is she healed now?", next = "bravest2" },
         { text = "She sounds braver than most soldiers.", next = "bravest2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bravest2 = {

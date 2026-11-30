@@ -31,7 +31,7 @@ P:NPC {
         { text = "Fishing in peace is a fine way to live.", next = "BACK", reply = "It is. Thessiel thinks otherwise, but I'm content.", fx = { align = { light = 1 } } },
         { text = "You should join your sister and fight for the forest.", next = "BACK", reply = "Perhaps. But someone must catch the fish. Please, mind the line.", fx = { align = { light = -1 } } },
         { text = "Do you think she's right?", next = "y_right" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     y_right = {
@@ -40,7 +40,7 @@ P:NPC {
         { id = "y_y_right_v0", when = { class = "WARRIOR" }, text = "Some days. You're a warrior; you'd say she's right. But I feed families with my line, and I think that counts for something." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_strange = {
@@ -48,7 +48,7 @@ P:NPC {
         { id = "y_y_strange", text = "Last month I pulled up a fish with three eyes and a mouth full of teeth. I threw it back, of course, then I went home and drank a great deal of moonberry wine. Whatever is wrong with the land has reached the sea." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_stance = {
@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "Burn them. Stop the sickness spreading.", next = "BACK", reply = "Hm. It's a hard thing, but you might be right.", fx = { align = { light = 1 } } },
         { text = "Leave them. The sea will heal in time.", next = "BACK", reply = "That's what I hope. I'll go on throwing them back.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlong = {
@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "xlong_default", text = "Longer than most of Auberdine has stood, though that isn't saying much. I fished here when there were only tents on the hill and a single moonwell. The fish were the same, and so was I." } },
       choices = {
         { text = "Have you never wanted another life?", next = "xlife" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlife = {
@@ -78,7 +78,7 @@ P:NPC {
     },
     xnaga = {
       lines = { { id = "xnaga_default", text = "Further up the coast, near the Cliffspring. I've seen their wake in the water at dawn, and I pulled my line in very quickly. They didn't come ashore here, and I'd like to keep it that way." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xtip = {
       lines = { { id = "xtip_default", text = "Cast where the waves break white and then wait twice as long as you think you should. And never fish in a hurry; the sea can always tell, and it laughs at you." } },
@@ -113,7 +113,7 @@ P:NPC {
       lines = { { id = "fa_default", text = "The fish here are fatter and the people fewer. Auberdine's dock is crowded with sailors and gossip, and neither one helps a man catch anything." } },
       choices = {
         { text = "What do you catch here?", next = "catch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     catch = {
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "The sea will settle. It always does.", next = "BACK", reply = "I hope you're right. I've never known it this restless.", fx = { align = { order = 1 } } },
         { text = "Something's wrong in Darkshore. Ignoring it won't help.", next = "BACK", reply = "No, I suppose not. But I'm a fisherman, not a Sentinel.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ruins = {
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to your ship?", next = "y_ship" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_ship = {
@@ -235,7 +235,7 @@ P:NPC {
         { id = "y_y_ship_v0", when = { race = "Human" }, text = "A little trader out of Southshore, carrying wine and silk. You'd know the kind. Three of us made it, and I'm the one who didn't go home." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_home = {
@@ -243,7 +243,7 @@ P:NPC {
         { id = "y_y_home", text = "I left Quel'Thalas when the Scourge came through. My family stayed. I've had two letters in four years, and the last one said my brother had joined the rangers holding the forests south of Silvermoon. I don't know if he's alive." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     y_return = {
@@ -253,7 +253,7 @@ P:NPC {
       choices = {
         { text = "Go home. Your people need you.", next = "BACK", reply = "You're right, I know. I'll go. Someday, when I'm brave enough.", fx = { align = { honor = 1 } } },
         { text = "Make your own home here. That's no betrayal.", next = "BACK", reply = "Thank you. I needed to hear someone say that.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -284,7 +284,7 @@ P:NPC {
       lines = { { id = "as_default", text = "South, to Ashenvale, and the town of Astranaar. The Sentinels there are fighting the Horde for every tree, and they need people like you more than Darkshore does." } },
       choices = {
         { text = "What's waiting for me in Astranaar?", next = "astranaar2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     astranaar2 = {
@@ -292,16 +292,16 @@ P:NPC {
       choices = {
         { text = "Good. I want a real fight.", next = "BACK", reply = "Then you'll find one. Try not to find two at once.", fx = { align = { honor = 1 } } },
         { text = "I'd rather find work that pays than fights.", next = "BACK", reply = "Astranaar has both, if you're clever about it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     quel = {
       lines = { { id = "qu_default", text = "Quel'Thalas is a long way, and a sad place since the Scourge came through. I wanted somewhere new, and Kalimdor is as new as the world gets." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     flint = {
       lines = { { id = "fl_default", text = "Jack and I have sent travelers back and forth across the water for years. He talks too much and I listen too little, so we get along very well." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     kaldorei = {
       lines = { { id = "ka_default", text = "Your people and mine have old grudges, I know. I'd rather leave them in the old books where they belong. I'm only here to help." } },
@@ -360,7 +360,7 @@ P:NPC {
         { text = "The Grove is worth tending, whatever your mother says.", next = "BACK", reply = "Thank you. I think so too, though I miss her bread.", fx = { align = { order = 1 } } },
         { text = "You should go home and help your mother.", next = "BACK", reply = "Perhaps. But this is my home now. Please, speak softly.", fx = { align = { order = -1 } } },
         { text = "Will you go home?", next = "y_go" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     y_go = {
@@ -369,7 +369,7 @@ P:NPC {
         { id = "y_y_go_v0", when = { class = "DRUID" }, text = "Not yet. You'll have felt it, druid. Onu speaks more than he used to. While he worries, I want to be here." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     y_secret = {
@@ -377,7 +377,7 @@ P:NPC {
         { id = "y_y_secret", text = "Sometimes, at night, I hear the ancients humming. Not speaking, just humming, low and slow, like an old song. I have never told anyone. I think it is the oldest music in the world, and I think they do not know I can hear it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     y_stance = {
@@ -387,7 +387,7 @@ P:NPC {
       choices = {
         { text = "Let the ancients rest. They've earned it.", next = "BACK", reply = "Onu would agree. I think I do too.", fx = { align = { order = 1 } } },
         { text = "Wake them. Darkshore needs every defender.", next = "BACK", reply = "Perhaps. I hope Onu forgives us, if it comes to that.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xcame = {
@@ -395,18 +395,18 @@ P:NPC {
       lines = { { id = "xcame_default", text = "My mother keeps a bakery in Auberdine. When the druids started coming south to speak with the ancients, someone had to feed them, and I was the quiet daughter. The Grove suited me." } },
       choices = {
         { text = "Don't you miss the village?", next = "xmiss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmiss = {
       lines = { { id = "xmiss_default", text = "Sometimes, at night, when the ancients are silent and I can't hear anything but my own breathing. Then dawn comes and the dew is fresh, and I remember why I stayed." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xonu = {
       lines = { { id = "xonu_default", text = "The eldest ancient here, and the one who speaks for the rest. He has a voice like a slow river. He asked my name once, and it took him an afternoon. I was very honored." } },
       choices = {
         { text = "Does Onu trust outsiders?", next = "xtrust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xtrust = {
@@ -418,11 +418,11 @@ P:NPC {
     },
     xtravel = {
       lines = { { id = "xtravel_default", text = "Not many. Some Sentinels, some druids, and now and then a dwarf from the Explorers' League who asks if the trees are edible. I tell them no, and I sell them bread." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xdruid = {
       lines = { { id = "xdruid_default", text = "Speak to Onu, please; he always has something for a druid. And eat something before you go. The druids who visit always forget, and then they faint in the middle of a ritual." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     hello = {
@@ -452,16 +452,16 @@ P:NPC {
       lines = { { id = "an_default", text = "They hear everything, though they answer slowly. Onu speaks for them, and even he takes his time choosing words." } },
       choices = {
         { text = "What troubles the ancients?", next = "ancients2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ancients2 = {
       lines = { { id = "a2_default", text = "The sickness in Darkshore, and the furbolgs gone wild, and the naga on the coast. Onu worries for all of it, and I worry because he does." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     dew = {
       lines = { { id = "de_default", text = "Morning glory dew, gathered from the leaves at sunrise, and bread baked in the old way. It isn't much, but it's honest food." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -565,7 +565,7 @@ P:NPC {
       lines = { { id = "f_default", text = "It is our oldest rite, the honouring of the elders. In Moonglade, the druids open their sanctuary, and we wake the ancient Omen with light." } },
       choices = {
         { text = "Who is Omen?", next = "omen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     omen = {
@@ -638,7 +638,7 @@ P:NPC {
         { text = "Keeping the docks safe keeps the town alive.", next = "BACK", reply = "It does. That is why I stand here, year after year.", fx = { align = { order = 1 } } },
         { text = "The docks don't need guarding. Nobody attacks a pier.", next = "BACK", reply = "You have not seen what comes out of the sea at night.", fx = { align = { order = -1 } } },
         { text = "Do you miss Feathermoon?", next = "y_miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_miss = {
@@ -647,7 +647,7 @@ P:NPC {
         { id = "y_y_miss_v0", when = { race = "NightElf" }, text = "I miss the warm rain, sister or brother, as you would. But Darkshore was where we landed after Hyjal, and someone ought to keep its watch." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     y_night = {
@@ -655,7 +655,7 @@ P:NPC {
         { id = "y_y_night", text = "The night watch is the worst of it. Glynda doubled it after the Murkdeep raids, and now half of us sleep through the day like owls. I have not seen a sunrise in three weeks, and I am beginning to forget its colour." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_ruins = {
@@ -665,19 +665,19 @@ P:NPC {
       choices = {
         { text = "Let them dig. Knowledge helps the Alliance.", next = "BACK", reply = "Perhaps. They are careful, at least. Mostly.", fx = { align = { order = 1 } } },
         { text = "Send them away. Those ruins are kaldorei.", next = "BACK", reply = "I agree, though I would never say so to Glynda. Thank you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xcmd = {
       narr = "She nods toward the moonwell at the heart of the village.",
       lines = { { id = "xcmd_default", text = "Sentinel Glynda Nal'Shea keeps the watch, and Thundris Windweaver keeps the Cenarion work. Between them, Auberdine has more orders than it has Sentinels, which is how every outpost feels these days." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xshore = {
       lines = { { id = "xshore_default", text = "The sea has been restless since the Sundering, and lately more so. Strange things wash up on the beaches, and the naga come further inland each season. Some of the elders say the deep is waking." } },
       choices = {
         { text = "What do you think is waking?", next = "xwake" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwake = {
@@ -689,15 +689,15 @@ P:NPC {
     },
     xboats = {
       lines = { { id = "xboats_default", text = "West to Rut'theran Village below Teldrassil, and south across the sea to Menethil Harbor. The Menethil boat is late more often than not, so bring a book while you wait." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xkin = {
       lines = { { id = "xkin_default", text = "That it was our home long before Teldrassil, and that our old cities lie in ruins along this coast. Walk through them with respect. The ghosts in Ameth'Aran still remember who they were." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xdwarf = {
       lines = { { id = "xdwarf_default", text = "Often. The Explorers' League has a camp up the coast, digging in our ruins with more enthusiasm than care. They mean well, and they always pay for their ale, which earns them a little patience." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     hello = {
@@ -722,14 +722,14 @@ P:NPC {
     },
     threat = {
       lines = { { id = "th_default", text = "The furbolgs have gone mad with something foul, the naga creep up the beaches, and the Twilight's Hammer haunt the ruins to the north. The forest itself feels sick in places. We do not yet know why." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     humans = {
       lines = { { id = "hu_default", text = "They come off the Menethil boat loud and curious, and they ask a great many questions. They fought beside us at Hyjal, so I make allowances." } },
       choices = {
         { text = "The Alliance makes us all stronger.", next = "BACK", reply = "So the priestesses say. I hope they are right.", fx = { align = { order = 1 } } },
         { text = "Kaldorei should look after kaldorei.", next = "BACK", reply = "Many here agree with you, though few say it aloud.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

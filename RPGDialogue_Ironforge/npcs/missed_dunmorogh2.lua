@@ -80,7 +80,7 @@ P:NPC {
         { id = "w2_student_now_l0", text = "Tinker Town, makin' toys for gnome bairns, an' doin' very well at it. His wind-up rams are the best-sellin' thing in the Commons at Winter Veil, an' none o' them has shot anybody yet." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -111,7 +111,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Dwarven, an' I'll tell ye the difference. A gnome builds a thing tae see if it can be built, an' a dwarf builds it so his grandson can still use it, an' only one o' those is safe tae stand beside." } },
       choices = {
         { text = "The gnomes built Gnomeregan.", next = "gnomes" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     gnomes = {
@@ -120,7 +120,7 @@ P:NPC {
     },
     depot = {
       lines = { { id = "d_default", text = "Steam tanks, mostly, back from patrol wi' trogg dents in the plating, an' Pilot Stonegear's Trollplow, which he'll no' let anybody else touch. Loslor sells the parts an' Yarr finds the ore, so between us the Depot wants fer little." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     camp = {
       lines = { { id = "c_default", text = "It can, an' more than ye'd think! Once ye've a bit o' skill I can show ye a wee contraption fer the campsite, for nae engineer should sit by a fire wi' nothin' tae tinker at.", fx = { learn = { "camping" } } } },
@@ -130,7 +130,7 @@ P:NPC {
       lines = { { id = "xtanks_default", text = "Mended them, an' cursed them, an' once or twice slept under one fer the warmth. Ye learn more about an engine wi' a Horde catapult landin' beside ye than ye ever will at a bench." } },
       choices = {
         { text = "Do you miss those days?", next = "miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     miss = {
@@ -138,7 +138,7 @@ P:NPC {
       lines = { { id = "xmiss_default", text = "I miss the lads, no' the war. Half o' what I mended was built tae kill orcs, an' some nights I think on what else we might have made wi' all that iron an' all that cleverness." } },
       choices = {
         { text = "What should engineers build, then?", next = "build" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     build = {
@@ -150,7 +150,7 @@ P:NPC {
     },
     beldin = {
       lines = { { id = "xbeldin_default", text = "Beldin says I'm the loudest dwarf on his payroll an' the only one worth the noise. It's his depot, an' he runs it tight, but he lets me keep a cask under the bench, an' that's the mark o' a fair employer." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     ore = {
       lines = { { id = "xore_default", text = "Every engineer needs a miner, an' every miner thinks he's the more important o' the pair. Copper an' tin fer the bronze, an' a bit o' stone fer the blastin' powder, an' ye'll keep us both in business." } },
@@ -242,7 +242,7 @@ P:NPC {
         { id = "w2_fall_miss_l0", text = "Then ye're one o' the friends I've buried. I teach every student tae stop swingin' once an hour an' listen for a full minute. Most think it's an old dwarf's fancy, till the first time it saves them." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Follow the hillsides around Kharanos an' the Depot, an' look fer the green stain where copper's weathered. Stay clear o' Gol'Bolar Quarry tae the east fer now, though, for the troggs have come up through the diggin's there.", fx = { learn = { "troggs" } } } },
       choices = {
         { text = "Why do troggs come up where dwarves dig?", next = "troggs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     troggs = {
@@ -285,7 +285,7 @@ P:NPC {
       lines = { { id = "l_default", text = "Aye, I was. Sound rock rings when ye knock it an' rotten rock thuds, an' after enough years a miner cannae stand beside a wall wi'out askin' it how it's keepin'." } },
       choices = {
         { text = "And how is this one keeping?", next = "BACK", reply = "It's sound as the day it was cut, I'm pleased tae say. Steelgrill built his depot well." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     camp = {
@@ -297,14 +297,14 @@ P:NPC {
       lines = { { id = "xburied_default", text = "Aye, two, in the one shaft, an' it's forty years ago an' I still hear it. We were followin' a vein o' tin deeper than we'd any right tae go, an' the roof gave a wee sigh before it came down." } },
       choices = {
         { text = "What did you learn from it?", next = "lesson" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     lesson = {
       lines = { { id = "xlesson_default", text = "That the rock always tells ye first, if ye're listenin', an' that greed's louder than the rock. We heard the sigh an' we wanted one more cart, an' that was all it took." } },
       choices = {
         { text = "Some miners still dig deeper for richer ore.", next = "deeper" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     deeper = {
@@ -316,7 +316,7 @@ P:NPC {
     },
     rich = {
       lines = { { id = "xrich_default", text = "Tin, now an' again, though Loch Modan's better fer it, an' a thread o' silver if ye're very lucky an' very patient. Dun Morogh's a copper country, an' that's where every miner learns." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     smithore = {
       lines = { { id = "xsmithore_default", text = "Copper an' tin both, fer bronze is what a young smith learns on, an' a smith who knows the ore makes better metal. Come an' ask me afore ye buy from a stranger, fer I can tell ye what's good by the colour." } },
@@ -371,7 +371,7 @@ P:NPC {
         { id = "w2_finest_bring_l0", text = "Bring me one clean, wi' nae holes but the one that killed it, an' I'll pay ye a fair price an' make somethin' ye'll be proud tae have carried. But the high peaks are no' kind, an' the leopards up there are fewer every year." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -400,18 +400,18 @@ P:NPC {
       lines = { { id = "hi_default", text = "Bear an' boar from the hills, an' wolf when the trappers bring it. Wendigo would make the warmest coat in Khaz Modan, but naebody's ever brought me a whole one, an' I've stopped askin'." } },
       choices = {
         { text = "What about snow leopard?", next = "leopard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     leopard = {
       lines = { { id = "le_default", text = "Most are bonny tae look at an' too thin tae be worth the stitchin', bar the rare one off the high peaks. A leopard pelt's fer a rich dwarf's floor, an' I sell coats fer folk who've work tae do in the cold." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     safe = {
       lines = { { id = "s_default", text = "Safe enough by day. There's a Frostmane hold in the hills beyond the lake, though, an' when the ice is thick the trolls can walk straight across it, so we keep the doors barred after dark.", fx = { learn = { "frostmane" } } } },
       choices = {
         { text = "Have they ever come across?", next = "across" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     across = {
@@ -422,7 +422,7 @@ P:NPC {
       lines = { { id = "xtan_default", text = "Slowly, an' wi' a great deal o' swearin'. The cold stops the hide rottin', which is a blessin', but it stops the tannin workin' as well, so it all takes twice as long as it would down in Loch Modan." } },
       choices = {
         { text = "Does the cold help at all?", next = "cold" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cold = {
@@ -430,7 +430,7 @@ P:NPC {
       lines = { { id = "xcold_default", text = "It gives a tougher hide, an' that's why Dun Morogh leather's prized from here tae Stormwind. A bear that's lived through a winter up here has skin like boot leather afore I've touched it." } },
       choices = {
         { text = "Do the trappers ever take too much?", next = "overhunt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     overhunt = {
@@ -442,7 +442,7 @@ P:NPC {
     },
     trappers = {
       lines = { { id = "xtrappers_default", text = "Because there's nae ale like Barleybrew ale after a week in the snow, an' Brewnall's on the road down from the hills. They drink first an' sell their furs after, which is better fer me than fer them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     quiet = {
       lines = { { id = "xquiet_default", text = "Soft leather, oiled well an' laced tight, so naethin' creaks when ye move. I've a jerkin made from a leopard's belly that'll let ye walk across a tavern floor like a cat." } },
@@ -538,7 +538,7 @@ P:NPC {
         { id = "w2_strong_try_l0", text = "Ha! A dwarf after my own heart. But I'll pour ye half a cup, an' ye'll thank me for it in the mornin', for even yer grandfather couldnae have finished a whole one wi' his dignity on." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -570,7 +570,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Och, it's older than I am. The Thunderbrews have the big distillery at Kharanos an' their name on every cask in Ironforge, an' the Barleybrews have the better recipe an' nae room tae brew enough o' it, or so Marleth will tell ye at length." } },
       choices = {
         { text = "And what do you think?", next = "think" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     think = {
@@ -579,7 +579,7 @@ P:NPC {
     },
     wine = {
       lines = { { id = "w_default", text = "Aye, I ken, I ken. It comes up from the human lands fer the travellers who ask fer it, an' I sell it wi' a straight face, though I've never worked out what a body's meant tae do wi' a drink that has nae head on it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     talk = {
       lines = { { id = "ta_default", text = "That Rejold Barleybrew's off after some perfect stout again, an' that somethin' big has been at the fish Gretta Ganter leaves out on the ice. Tristane Shadowstone keeps walkin' out along the road as well, an' she'll no' tell anyone what she's lookin' fer." } },
@@ -589,14 +589,14 @@ P:NPC {
       lines = { { id = "xrejold_default", text = "The perfect stout, the same as always. He's sure there's a recipe somewhere that'll make the Thunderbrews weep intae their vats, an' he's been lookin' fer it fer as long as I've known him." } },
       choices = {
         { text = "Will he find it?", next = "find" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     find = {
       lines = { { id = "xfind_default", text = "If anyone will, it's Rejold, fer he's stubborn as a ram an' twice as hard-headed. Mind, he says the Thunderbrews would steal it the moment he did, an' he's no' wrong about that." } },
       choices = {
         { text = "Who should win, the old name or the better recipe?", next = "winner" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     winner = {
@@ -608,7 +608,7 @@ P:NPC {
     },
     patrons = {
       lines = { { id = "xpatrons_default", text = "Trappers, mostly, an' mountaineers on their days off, an' the odd adventurer who came fer one mug an' stayed fer three. The Barleybrews themselves dinnae drink much, fer they say they taste enough at work." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     drunk = {
       lines = { { id = "xdrunk_default", text = "Another? Ye've had a fair few already, by the look o' ye, an' I'd no' be a friend if I didnae tell ye tae sit down first. Water, then ale, an' then we'll see." } },
@@ -698,7 +698,7 @@ P:NPC {
         { id = "w2_trouble_watch_l0", text = "Aye, for it was my dog, an' I'd heard him growlin' at the road all evenin' an' told him tae hush. I'll no' tell anythin' tae hush again. If somethin's comin', I want tae know first." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -727,7 +727,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Frostmane, first, for their hold's nae distance from here. After them it's wolves an' leopards in a hungry season, an' wendigo, which are meant tae keep tae their den but dinnae always.", fx = { learn = { "frostmane" } } } },
       choices = {
         { text = "Has the village no mountaineers?", next = "guards" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     guards = {
@@ -746,7 +746,7 @@ P:NPC {
       lines = { { id = "xwhy_default", text = "My father was a mountaineer, an' he taught me tae watch a road the way other bairns are taught their letters. When his knees gave out, he moved down tae Kharanos, an' I stayed here wi' his habits." } },
       choices = {
         { text = "Is he well?", next = "father" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     father = {
@@ -754,7 +754,7 @@ P:NPC {
       lines = { { id = "xfather_default", text = "Well enough, an' grumblin' about the ale in Kharanos as if Brewnall had spoiled him. He sends me letters askin' what I've seen, an' I write back an' tell him, an' he writes back tellin' me what I missed." } },
       choices = {
         { text = "Should Brewnall raise its own guard?", next = "militia" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     militia = {
@@ -766,7 +766,7 @@ P:NPC {
     },
     night = {
       lines = { { id = "xnight_default", text = "I bar my door an' sit by the window wi' a lamp, an' I listen. Ye can hear a wolf on the snow if ye're quiet, an' a troll if ye're very quiet, an' I've had years o' practice." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     walk = {
       lines = { { id = "xwalk_default", text = "That's kindly offered, an' I'll take it as far as the bend. Ye watch the left side an' I'll watch the right, an' if we see anythin', we come straight back an' tell the brewers." } },
@@ -820,7 +820,7 @@ P:NPC {
         { id = "w2_through_let_l0", text = "Let him? Ye couldnae stop that man fishin' wi' a team o' rams. I just make sure his hole's cut where the ice is thickest, an' I keep a rope handy, an' I dinnae tell him about the rope." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -862,26 +862,26 @@ P:NPC {
       choices = {
         { text = "How do you keep warm out here?", next = "d0_hands_warm" },
         { text = "A true dwarf never admits to the cold.", next = "BACK", when = { race = "Dwarf" }, reply = "Then I'm a false one, an' proud of it. Admit the cold an' ye keep yer toes, {g:lad|lass}." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d0_hands_warm = {
       lines = { { id = "d0hw_default", text = "A brazier by the stall, three pairs o' Gamili Frosthide's mittens, an' a flask that Paxton thinks is tea. Every angler on this lake carries a flask, an' none o' them are full o' tea." } },
       choices = {
         { text = "I won't ask what's in yours.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ice = {
       lines = { { id = "i_default", text = "Because this is where the fish are, {g:lad|lass}. The water under the ice is still an' cold, an' the fish lie fat an' slow in it, so ye cut a hole, drop a line an' wait." } },
       choices = {
         { text = "Does the ice ever give way?", next = "giveway" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     giveway = {
       lines = { { id = "gw_default", text = "No' on its own, for Dun Morogh never thaws, an' only Paxton's ever found a soft spot. It's what walks across the ice that worries me, for the Frostmane have a hold beyond the far shore an' the lake's nae barrier tae them.", fx = { learn = { "frostmane" } } } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     thief = {
       lines = {
@@ -890,19 +890,19 @@ P:NPC {
       },
       choices = {
         { text = "What leaves prints like that?", next = "wendigo", when = { ["not"] = { questDone = TODO_QUEST("Frosthowl") } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wendigo = {
       lines = { { id = "we_default", text = "A wendigo, an' I'd wager it's the big one the trappers call Frosthowl, out o' the Grizzled Den. They mostly keep tae their cave, but that one's learned there's an easy supper on our lake." } },
       choices = {
         { text = "It'll come back for more.", next = "more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     more = {
       lines = { { id = "m_default", text = "Aye, that's my fear exactly. A sack o' fish is a week's work, but next time it might find Paxton asleep at his line, an' he'd no' wake fer a wendigo any quicker than he wakes fer me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     paxton = {
       lines = { { id = "p_default", text = "He's the finest fisherman in Dun Morogh an' the worst shopkeeper, which is why I've the stall an' he's the pole. He'd give the hooks away fer a good story, bless him." } },
@@ -996,7 +996,7 @@ P:NPC {
         { id = "w2_think_peace_l0", text = "It is. I've a nephew at the front, an' sometimes I think o' him while I fish, an' hope he's somewhere quiet. Then a fish bites, an' I'm glad o' the distraction." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -1027,7 +1027,7 @@ P:NPC {
       lines = { { id = "s_default", text = "There's nae secret, only waitin'. Ye cut yer hole, ye drop yer line tae just above the weed, an' then ye think about naethin' at all until the float dips." } },
       choices = {
         { text = "Thinking about nothing sounds hard.", next = "nothing" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     nothing = {
@@ -1049,7 +1049,7 @@ P:NPC {
       lines = { { id = "xbigone_default", text = "She's longer than my arm an' greener than a Dun Morogh dawn, an' I've seen her twice in thirty years. Once in my youth, an' once last spring, when she came up an' looked at my float like it insulted her." } },
       choices = {
         { text = "Have you ever hooked her?", next = "hooked" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hooked = {
@@ -1057,7 +1057,7 @@ P:NPC {
       lines = { { id = "xhooked_default", text = "Once, an' she took my line, my float an' very nearly me. Gretta found me lyin' on the ice laughin' like a fool, an' she's never let me forget it." } },
       choices = {
         { text = "What will you do if you catch her?", next = "catch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     catch = {
@@ -1069,7 +1069,7 @@ P:NPC {
     },
     gretta = {
       lines = { { id = "xgretta_default", text = "She came out on the ice tae buy a fish from my father, an' she told him he'd overcharged her. He had, an' I married her within the year, fer I knew I'd need somebody who could count." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     cook = {
       lines = { { id = "xcook_default", text = "Gut her, salt her, an' put her on a hot stone by the fire till the skin crackles. Naethin' fancy, fer a fish that fresh doesnae need it, an' a dwarf who drowns a trout in sauce should be ashamed." } },

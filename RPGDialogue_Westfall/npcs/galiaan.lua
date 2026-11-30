@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "Precise maps save lives, Galiaan. Keep them exact.", next = "BACK", reply = "They will be exact, shaman, for as long as I hold the pins. I am glad to hear a shaman value ink as well as wind.", fx = { align = { order = 1 } } },
         { text = "Maps miss what the spirits see. Trust the wind instead.", next = "BACK", reply = "The wind does not tell me which bandana fell where, and that is what keeps the hill alive. Trust it if you like, but read my map before you go.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -187,7 +187,7 @@ P:NPC {
       lines = { { id = "co_default", text = "Smugglers, I'd expect, running dark past the lighthouse. The ghost who keeps it claims he's watched them for years. I don't believe in ghosts, but my eyes agree with him." } },
       choices = {
         { text = "A ghost?", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bandanas = {
@@ -202,7 +202,7 @@ P:NPC {
       choices = {
         { text = "Does Stormwind think Westfall is worth the trouble?", next = "op_westfall" },
         { text = "Then I'll stick to asking about the silk.", next = "BACK", fx = { learn = { "moonbrook" }, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     scouting = {
@@ -228,7 +228,7 @@ P:NPC {
     },
     watchers_proof = {
       lines = { { id = "wp_default", text = "I can't, so it stays a guess, and I keep it off the map. Don't say it to Saldean, either; he's angry enough already." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     rogue = {
       lines = { { id = "ro_default", text = "Probably, and that's exactly what worries me about you." } },

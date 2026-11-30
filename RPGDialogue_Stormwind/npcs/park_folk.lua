@@ -107,7 +107,7 @@ P:NPC {
     },
     tyrande = {
       lines = { { id = "ty_default", text = "She has led us for longer than your kingdom has had kings, and still she waits for Malfurion to wake from the Dream. When she smiles at a student who has come home safely, the whole sea crossing is worth it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     stormwind = {
@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "Do the Cathedral's priests accept you?", next = "laurena" },
         { text = "The city must feel cramped after Teldrassil.", next = "stormwind_walls" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     laurena = {
@@ -132,12 +132,12 @@ P:NPC {
         { text = "Every faith should keep its own house. You're wise to wait.", next = "BACK", reply = "Perhaps, though I think wisdom and fear wear very similar robes on the Cathedral steps. Thank you for being kind about it.", fx = { align = { order = 1 } } },
         { text = "Doors are for walking through, Nara. Go in tomorrow.", next = "BACK", reply = "Tomorrow, you say? You young folk are so very brave about doors. Perhaps I shall, and perhaps Laurena will pour the tea after.", fx = { align = { order = -1 } } },
         { text = "I'll walk in with you some evening, if you like.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     stormwind_walls = {
       lines = { { id = "swl_default", text = "It does, though the Park helps, and the Cathedral's sunset bell helps more. Sheldras says the trees here try very hard, and he's right; I walk among them at night and pretend the stone isn't there." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     elune = {
@@ -149,7 +149,7 @@ P:NPC {
       choices = {
         { text = "Your Elune and our Light seem much alike.", next = "elune_light" },
         { text = "Why the moon, and not the sun?", next = "elune_moon" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     elune_light = {
@@ -164,7 +164,7 @@ P:NPC {
     elune_moon = {
       lines = { { id = "elm_default", text = "Because the sun asks nothing of you, and the moon asks you to look up in the dark. My people lived ten thousand years by her light, and when the World Tree's gift left us she was still there, which is more than can be said for most promises.",
         fx = { learn = { "elune" } } } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     park = {
@@ -173,30 +173,30 @@ P:NPC {
         { text = "Tell me about Sheldras.", next = "park_sheldras" },
         { text = "Who's the elf who walks the paths in circles?", next = "park_shailiea" },
         { text = "What do the Grant sisters argue about?", next = "park_grants" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     park_sheldras = {
       lines = { { id = "pks_default", text = "He'll speak to you of balance until the moon sets, and he means every word of it. We came to Stormwind in the same year, and we've kept each other from growing too homesick, mostly by complaining about the pigeons." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     park_shailiea = {
       lines = { { id = "pksh_default", text = "That is Shailiea, and she walks those paths a hundred times a day, reading the tracks the way I read prayers. She was a tracker in Ashenvale once, and I don't think she has ever forgiven these walls for having no forest behind them." } },
       choices = {
         { text = "Is she all right?", next = "park_shailiea2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     park_shailiea2 = {
       lines = { { id = "pksh2_default", text = "She's restless, which isn't the same as unwell, though I keep an eye on her as one does. If you've a moment, walk a lap with her; she talks more freely to people who keep pace." } },
       choices = {
         { text = "I'll walk a lap with her, then.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     park_grants = {
       lines = { { id = "pkg_default", text = "Kimberly keeps the accounts for her family's fur trade, and Kelly would rather be anywhere but behind a ledger. Their other sister is somewhere in Feralas, at Thalanaar, and every parcel she sends starts the argument over again." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     msg_home = {
@@ -212,7 +212,7 @@ P:NPC {
     },
     msg_home_road = {
       lines = { { id = "mhr_default", text = "Ride north through the Wetlands to Menethil Harbor, take the ship to Auberdine, and then the boat to Rut'theran Village beneath Teldrassil. It is a long way to go for one conversation, but Alathea's conversations are usually worth it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     msg_cathedral = {
       lines = {
@@ -220,7 +220,7 @@ P:NPC {
         { id = "mc_done", when = { questDone = Q_PRAYER },
           text = "The same earnest young man, and he came back afterwards to thank me for sending you, which I thought very sweet. Laurena speaks well of you, {name}, and she doesn't speak well of many." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     practise = {
@@ -240,7 +240,7 @@ P:NPC {
       choices = {
         { text = "Shadow is a tool. A wise priest uses every tool.", next = "BACK", reply = "A tool can cut the hand that holds it, and shadow cuts deeper than most. I will not forbid it, but I will pray for you.", fx = { align = { light = -1 } } },
         { text = "A priest's prayers should mend, never wound.", next = "BACK", reply = "Then we see this alike, and Elune is glad of it. Come and sit with me when the Park is quiet.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -248,7 +248,7 @@ P:NPC {
       lines = { { id = "xd_default", text = "Rather a lot, from what I've seen. Your people pray the way you build, stubbornly and in stone, and I've met dwarven priests in this very Park who could out-pray a whole temple of mine." } },
       choices = {
         { text = "We'd say the same of your Sisterhood, Priestess.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xorigin = {
@@ -269,7 +269,7 @@ P:NPC {
     },
     anyone = {
       lines = { { id = "an_default", text = "She hears everyone, {name}, whether they have been taught her prayers or not. The farmers of Elwynn leave milk out under a full moon without knowing why, and I like to think she doesn't hold the forgetting against them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xlock = {
       big = true,
@@ -277,7 +277,7 @@ P:NPC {
       choices = {
         { text = "I hold the leash, Nara, and what's on it answers to me.", next = "BACK", reply = "So said many of the Highborne, once, before the Legion answered their call. I hope you are wiser than they were, truly.", fx = { align = { light = -1 } } },
         { text = "Then I'll keep my doors shut beneath your trees.", next = "BACK", reply = "I am sorry for it, and I will not pretend I am not relieved. Elune keep you on whatever road you take.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -358,33 +358,33 @@ P:NPC {
       choices = {
         { text = "Tell me about these children you mind.", next = "well_children" },
         { text = "What sort of quarrels happen at a well?", next = "well_quarrel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     well_children = {
       lines = { { id = "wc_default", text = "Two of them, a boy of nine who wants to join the Stormwind Guard and a girl of six who wants to be a night elf. Their father sells good wool in the Trade District and wants them raised like a lord's children, so I teach manners in the mornings and fish them out of the pond in the afternoons." } },
       choices = {
         { text = "A girl who wants to be a night elf?", next = "well_girl" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     well_girl = {
       lines = { { id = "wg_default", text = "She follows Shailiea around the paths and tries to walk without making a sound, and the poor elf is far too polite to tell her to go home. Kelly Grant has been teaching her elvish words, too, which hasn't helped in the least." } },
       choices = {
         { text = "Let her dream. Children grow out of it soon enough.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     well_quarrel = {
       lines = { { id = "wq_default", text = "Mostly the Grant sisters, I'm sorry to say. Kimberly wants Kelly to mind the family's furs, Kelly wants to go off adventuring like their sister in Feralas, and they have the same row by this well about once a week, very loudly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     sword = {
       lines = { { id = "s_default", text = "You've a good eye. My father was a footman of Stormwind, and since he never had a son, he taught me everything he would have taught one, and my mother never quite forgave him for it." } },
       choices = {
         { text = "What happened to your father?", next = "sword_father" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     sword_father = {
@@ -400,7 +400,7 @@ P:NPC {
       choices = {
         { text = "The crown keeps the kingdom safe. Soldiers know what they sign for.", next = "BACK", reply = "My father would have said the same some days, and then cursed the crown at supper. I suppose both were true.", fx = { align = { order = 1 } } },
         { text = "Then the nobles owe them still, and should be made to pay.", next = "BACK", reply = "He'd have liked you, I think. He'd have bought you a drink and told you about the wall at Grim Batol until closing.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -409,7 +409,7 @@ P:NPC {
       choices = {
         { text = "What do you make of the elves living here?", next = "folk_elves" },
         { text = "Tell me about the Grant sisters.", next = "folk_grants" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     folk_elves = {
@@ -418,19 +418,19 @@ P:NPC {
       choices = {
         { text = "The Alliance is stronger when we share our cities.", next = "BACK", reply = "That's how I feel too, most days. The priestess brings me soup when my chest is bad, and I'll not hear a word against her.", fx = { align = { order = -1 } } },
         { text = "They're guests here. Guests should keep to their own customs.", next = "BACK", reply = "They do keep to their own ways, dearie, mostly in the trees, but I'll not begrudge them a bit of green in this stone city.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     folk_grants = {
       lines = { { id = "fg_default", text = "Kimberly is the eldest and keeps the accounts, and Kelly is the youngest and keeps her head in the clouds. They love each other fiercely, you understand, but you'd never know it from listening to them by the well." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     elsewhere = {
       lines = { { id = "e_default", text = "Is it so plain? I've never been further than Goldshire, if you'll believe it, and I'm thirty years old. Every adventurer who stops at this well has been somewhere I've only heard of, and I go home and lie awake thinking about it." } },
       choices = {
         { text = "Then why not go?", next = "elsewhere_go" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     elsewhere_go = {
@@ -457,28 +457,28 @@ P:NPC {
       choices = {
         { text = "Birth still counts for something. Coin can't buy everything.", next = "BACK", reply = "It does, and my mother would agree with you. Still, I've seen birth count for very little when the rent is due.", fx = { align = { order = 1 } } },
         { text = "Good. The old houses grew fat and lazy anyway.", next = "BACK", reply = "Hush now, not so loud by the well, the old houses have long ears! Though I'll admit some of them could stand a hard winter.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrefugee = {
       lines = { { id = "xr_default", text = "That Lordaeron's men would hold a line in the rain without a word of complaint, and then sing all night afterwards. He grieved when he heard what became of it, and I'm sorry for whatever you lost there." } },
       choices = {
         { text = "Thank you, Imelda. It helps to hear that.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xnelf = {
       lines = { { id = "xne_default", text = "Some do, and some grumble, and most simply haven't decided yet. The children love you, and their mothers notice that, and I've never seen the Park so well kept as it's been since your druids came." } },
       choices = {
         { text = "That's kind of you to say.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarrior = {
       lines = { { id = "xw_default", text = "Only when he'd had a cup too many, and then only about the men beside him, never the fighting. He used to say a soldier's courage was for his friends and his anger was for the enemy, and the trouble starts when you mix them up." } },
       choices = {
         { text = "Wise man. I'll remember that.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -562,14 +562,14 @@ P:NPC {
       lines = { { id = "t_default", text = "Whatever Kristy can buy or skin out in Feralas and Thousand Needles: hyena, mostly, and some cat when she's lucky. Hyena doesn't sound grand, I know, but a Pesterhide pelt cleaned properly is as soft as anything from Ashenvale, and the tailors here can't get enough of it." } },
       choices = {
         { text = "Who buys hyena pelts in Stormwind?", next = "trade_buyers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     trade_buyers = {
       lines = { { id = "tb_default", text = "Tailors and leatherworkers in the Trade District, and through them a good many lords up by the Keep, though the nobles think they're wearing something far more exotic. I never correct them; a lord who pays for mystery deserves to keep it." } },
       choices = {
         { text = "So you charge the nobles extra?", next = "trade_price" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     trade_price = {
@@ -578,7 +578,7 @@ P:NPC {
       choices = {
         { text = "A fair price is a fair price, whoever's buying.", next = "BACK", reply = "That's what I keep telling Kelly. If a lord pays a lord's price, that's his lookout, and the hides are worth it.", fx = { align = { honor = 1 } } },
         { text = "Good. Fleece them, if they're foolish enough to pay.", next = "BACK", reply = "Fleece them? I'd never say it so plain, but I'll not refuse their coin either. Kristy's boots don't pay for themselves.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -586,21 +586,21 @@ P:NPC {
       lines = { { id = "k_default", text = "Kristy's the middle one, and the brave one, or the foolish one, depending on which of us you ask. She went south two years ago to make the family's fortune in furs and ended up at Thalanaar, a little elven outpost between Feralas and Thousand Needles, and she's never come home since." } },
       choices = {
         { text = "Why Thalanaar, of all places?", next = "kristy_thalanaar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     kristy_thalanaar = {
       lines = { { id = "kt_default", text = "Because the hyenas are thick there and the elves let her work, so long as she takes only what she needs. She writes that the Sentinels have taught her to skin a beast without wasting a scrap, and that she's never been so happy, and I believe the second part less than the first." } },
       choices = {
         { text = "You're worried about her.", next = "kristy_worry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     kristy_worry = {
       lines = { { id = "kw_default", text = "Of course I'm worried; there are centaurs on one side of her and ogres on the other, and the parcels come later every season. I keep the accounts so I've something to do with my hands while I wait for the next one." } },
       choices = {
         { text = "She sounds like she can look after herself.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -608,14 +608,14 @@ P:NPC {
       lines = { { id = "ke_default", key = true, text = "We agree on plenty, so long as nobody asks Kelly to do any work. She's the youngest, and she spends her days learning elf words from Shailiea and mooning about Darnassus, while I spend mine making sure there's bread on the table." } },
       choices = {
         { text = "What does Kelly want to do?", next = "kelly_dream" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     kelly_dream = {
       lines = { { id = "kd_default", text = "Go to Teldrassil, or go to Feralas after Kristy, or go anywhere at all so long as it isn't here. She thinks I'm keeping her in a cage, and I suppose I am, but one sister out in the wilds is all my nerves can stand." } },
       choices = {
         { text = "Should you let her go?", next = "kelly_choice" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kelly_choice = {
@@ -624,7 +624,7 @@ P:NPC {
       choices = {
         { text = "Family comes first. Kelly should stay and do her share.", next = "BACK", reply = "That's what I keep telling her, though she never listens, and she gets a look in her eye whenever Shailiea comes by. Thank you, anyway.", fx = { align = { order = 1 } } },
         { text = "Let her go. Nobody should live out someone else's duty.", next = "BACK", reply = "You sound just like her, and maybe you're both right. But someone has to keep the shop when Kristy's in Feralas and Kelly's dreaming.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -632,44 +632,44 @@ P:NPC {
       lines = { { id = "fa_default", text = "Thomas Grant, furrier, of the Trade District, and the finest judge of a wolf pelt in Elwynn. He bought from trappers all over the kingdom until the Defias made the roads too dangerous, and then he sat at home and drank and taught us all he knew." } },
       choices = {
         { text = "What became of him?", next = "father_sign" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     father_sign = {
       lines = { { id = "fs_default", text = "A fever took him two winters ago, and he left the business to the three of us with his name still on the sign. Kristy said the only way to keep it alive was to go where the furs were, and she was right, and I've never quite forgiven her for it." } },
       choices = {
         { text = "You're keeping his name alive, Kimberly. He'd be proud.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     pelts_before = {
       lines = { { id = "pb_default", text = "Would you? Kristy will want proof you're not a thief, so tell her Kimberly says the ledger balances and Kelly still can't whistle. She'll know you've come from me, and she'll hand the parcel over." } },
       choices = {
         { text = "How do I find Thalanaar?", next = "pelts_road" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     pelts_road = {
       lines = { { id = "pr_default", text = "It's on the eastern edge of Feralas, where the road comes up out of Thousand Needles, and the elves keep a moonwell there. Kristy writes that you'll smell the hyenas before you see the outpost, and that I should stop asking." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     pelts_deliver = {
       lines = { { id = "pd_default", text = "Salt and cedar, just as Mother taught us, and not a moth in it. You've done the family a real kindness carrying this all the way from Thalanaar, and I won't forget it." } },
       choices = {
         { text = "Kristy sends her love, I'm sure.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     pelts_after = {
       lines = { { id = "pa_default", text = "Every last one, and to a tailor who swore they were Ashenvale panther until I showed him the spots. Kristy's done well, and I'll tell her so, though not in so many words." } },
       choices = {
         { text = "What exactly are Pesterhide hyenas?", next = "pelts_hyenas" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     pelts_hyenas = {
       lines = { { id = "ph_default", text = "Big spotted brutes that run the canyons near Thalanaar in packs, from what Kristy writes. She says they laugh at night, and that it's the worst sound she's ever heard, and that their pelts are the best she's ever handled." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     xskinner = {
@@ -677,7 +677,7 @@ P:NPC {
       choices = {
         { text = "The elves have a point. Waste nothing, respect the kill.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "A hide's a hide. The tailors won't care.", next = "BACK", fx = { trait = { practical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhunter = {
@@ -686,12 +686,12 @@ P:NPC {
       choices = {
         { text = "I'll look in on her, and not for pay.", next = "BACK", reply = "That's kinder than you had to be. Kristy will grumble at you, which means she's glad to see a friendly face.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Nothing's free, Kimberly. Not even looking in.", next = "BACK", reply = "No, nothing ever is in this trade. Forget I asked, then, and I'll keep worrying the old way.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     park_elves = {
       lines = { { id = "pe_default", key = true, text = "Better than most. Nara Meideros tends anyone who's taken sick, and Shylamiir sells the cheapest peacebloom in the city, though she makes you feel like a thief for buying it. It's Shailiea I'd watch; she's filling Kelly's head with forests." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     feralas_been = {
       lines = { { id = "fb_default", text = "Have you, now? Then tell me plainly, since Kristy never will: is Thalanaar safe, or is my sister lying to me in every letter?" } },
@@ -776,23 +776,23 @@ P:NPC {
       choices = {
         { text = "What words has Shailiea taught you?", next = "park_words" },
         { text = "Nara lets you watch her pray?", next = "park_nara" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     park_words = {
       lines = { { id = "pw_default", text = "Ishnu-alah, which is good fortune to you, and Elune-adore, which is a sort of blessing, and shan'do, which means a teacher you honour, though she won't let me call her that. She says I haven't earned a teacher yet, only a nuisance." } },
       choices = {
         { text = "Why does Shailiea bother teaching you?", next = "park_shailiea" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     park_shailiea = {
       lines = { { id = "ps_default", text = "I think she's lonely, though she'd never say so. She was a tracker in Ashenvale, and there's nobody here to talk to about it except me, and I'll listen to anything about a forest, so I suppose we suit each other." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     park_nara = {
       lines = { { id = "pn_default", text = "As long as I'm quiet, which is the hardest part. She kneels in the moonlight and doesn't say anything at all for an hour, and when I asked her what Elune said back, she told me that was the wrong question and wouldn't tell me the right one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     sisters = {
@@ -801,18 +801,18 @@ P:NPC {
         { text = "What's Kristy like?", next = "sisters_kristy" },
         { text = "Kimberly seems to worry about you more than she lets on.", next = "sisters_kim" },
         { text = "What was your father like?", next = "sisters_father" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sisters_kristy = {
       lines = { { id = "sk_default", text = "Brave and funny and terrible at writing letters. She's at Thalanaar, with the night elves, skinning hyenas and sending the pelts home, and every time a parcel comes I read her letter until Kimberly takes it away." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     sisters_kim = {
       lines = { { id = "skm_default", text = "She does, I know she does, and that's the worst of it. If she were cruel I could just leave, but she sits up worrying about Kristy every night, and I can't bear to give her someone else to worry about." } },
       choices = {
         { text = "That's a kind reason to stay.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -821,18 +821,18 @@ P:NPC {
       choices = {
         { text = "Where would you go?", next = "run_where" },
         { text = "And how much does a passage cost?", next = "run_cost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     run_cost = {
       lines = { { id = "rc_default", text = "More than I've saved and less than I'd feared, which is the most annoying answer there is. I've been putting a few coppers aside from every sale, in a sock under the floorboard, and if Kimberly ever finds it, I'll say it's for her birthday." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     run_where = {
       lines = { { id = "rw_default", text = "Darnassus first, to see the tree, and then down to Thalanaar to surprise Kristy. Shailiea says I'd last a week in Ashenvale, but she also says I walk like a startled deer, so I don't take everything she says to heart." } },
       choices = {
         { text = "So what's stopping you?", next = "run_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     run_stance = {
@@ -851,18 +851,18 @@ P:NPC {
       choices = {
         { text = "Your sister's right. Dreams don't put bread on the table.", next = "BACK", reply = "Bread, bread, bread! That's all anyone says, and nobody ever asks what the bread is for in the first place.", fx = { align = { order = 1 } } },
         { text = "Keep listening to Shailiea. Kimberly's afraid of the world.", next = "BACK", reply = "I knew someone would understand! I'll tell Shailiea you said so, and maybe she'll show me the trail out of the Park properly.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sisters_father = {
       lines = { { id = "sf_default", text = "He used to take me on his knee and name every pelt in the shop, where it came from and what the land was like there. I think that's where all this started, so it's really his fault and not Shailiea's at all." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     ledgers = {
       lines = { { id = "l_default", text = "I don't hate them; I hate what they're for, which is sitting still and being sensible. Kimberly's brilliant with numbers, and I'm brilliant at losing the page, and we both know which of us Father should have left the business to." } },
       choices = {
         { text = "Every trade needs someone who can talk, not just count.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xnelf = {
@@ -876,7 +876,7 @@ P:NPC {
       lines = { { id = "xnm_default", text = "I knew it! I'm going to see it one day, I promise you, and when I do, I'll say Ishnu-alah to the first person I meet and get it exactly right." } },
       choices = {
         { text = "I hope you do, Kelly. Elune-adore.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xpelts = {
@@ -884,7 +884,7 @@ P:NPC {
       choices = {
         { text = "She asked about you first, before anyone else.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "I only carried the parcel. I didn't read letters.", next = "BACK", fx = { trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xtraveller = {
@@ -897,7 +897,7 @@ P:NPC {
     },
     xtraveller_list = {
       lines = { { id = "xtl_default", text = "I'm writing that down, right now, under the hyena prices. One day I'll go and see every place on this list, and I'll think of you at each one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
 
@@ -978,14 +978,14 @@ P:NPC {
       lines = { { id = "c_default", text = "Because the Park is small and I am not, and a straight line in this city ends at a wall in a few hundred paces. If I walk in circles, I can pretend the path goes on, and by the hundredth lap I've stopped noticing that it doesn't." } },
       choices = {
         { text = "Why stay in Stormwind, if the walls trouble you?", next = "circles_walls" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     circles_walls = {
       lines = { { id = "cw_default", text = "I came with the envoys after the war, to guide them about the human lands, and when they went home I found I'd nothing to go home to. Ashenvale is full of orc axes now, and I can't bear to stand in it and watch it fall tree by tree." } },
       choices = {
         { text = "Running from it won't save Ashenvale.", next = "circles_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     circles_stance = {
@@ -994,7 +994,7 @@ P:NPC {
       choices = {
         { text = "Then go back. Your people need you more than this Park.", next = "BACK", reply = "You think I don't know that? I'll go back when my leg lets me draw a bow without shaking, and not a day before.", fx = { align = { honor = 1 } } },
         { text = "You've earned your rest. Let the young ones hold the line.", next = "BACK", reply = "Rest is a word for the dead, stranger, and I'm not one yet. Still, I'll take the kindness, since it's offered.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -1006,19 +1006,19 @@ P:NPC {
       },
       choices = {
         { text = "What else do the paths tell you?", next = "tracks_city" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tracks_city = {
       lines = { { id = "tc_default", text = "That the Mage Quarter's apprentices cut across the grass by the pond every morning, late, and that the guard on the north path naps behind the oak at noon. A small girl follows me on tiptoe most afternoons, and Imelda's boot prints come to fetch her back." } },
       choices = {
         { text = "Do you tell anyone what you see?", next = "tracks_tell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tracks_tell = {
       lines = { { id = "tt_default", text = "Only when it matters, and in a city it rarely does. I once found a cutpurse's trail from the Trade District to a cellar in Old Town and told the guards, and they thanked me and arrested the wrong man, so now I mostly keep the paths' secrets to myself." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     ashenvale = {
@@ -1026,7 +1026,7 @@ P:NPC {
       choices = {
         { text = "Orcs in Ashenvale? What are they doing there?", next = "ashenvale_orcs" },
         { text = "Do you miss it?", next = "ashenvale_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ashenvale_orcs = {
@@ -1035,43 +1035,43 @@ P:NPC {
       choices = {
         { text = "Then they should be driven out, whatever it costs.", next = "BACK", reply = "Spoken like someone who has never seen what it costs, but I'll not argue with the Sentinels' answer. Every tree is worth fighting for.", fx = { align = { light = -1 } } },
         { text = "There must be terms short of slaughter.", next = "BACK", reply = "Terms, with the Warsong? Go and ask them, if you can find one who'll speak before he swings. I've tried, and I bear the scar.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ashenvale_home = {
       lines = { { id = "ah_default", text = "Every step. The ground here is packed hard by a thousand years of human boots, and in Ashenvale the moss gives back under your foot like it's glad you came. I don't expect you to understand that, but you asked." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     kelly = {
       lines = { { id = "k_default", text = "Teaching is a generous word for it. She follows me round the paths asking what everything is called, and I tell her, because it's easier than telling her to go away, and because she remembers every word." } },
       choices = {
         { text = "You seem fond of her.", next = "kelly_fond" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     kelly_fond = {
       lines = { { id = "kf_default", text = "She walks like a startled deer and she'll never be quiet a day in her life, and yes, I suppose I'm fond of her. Her sister Kimberly thinks I'm filling her head with forests, and Kimberly is right, and I haven't decided whether I'm sorry." } },
       choices = {
         { text = "Every head could use a few forests.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
     nara = {
       lines = { { id = "n_default", text = "Nara worries about everyone; it's what the Sisterhood trains them for. She sits up with her prayers, and I walk my laps, and every so often we pass each other in the dark and pretend not to notice that neither of us is sleeping." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     mystery = {
       lines = { { id = "m_default", text = "One. Some nights there's a great cat's track by the pond, heavier than any lynx in Elwynn, and it walks to the canal's edge and simply stops. I've decided it's one of Sheldras's students and that I don't want to know which one." } },
       choices = {
         { text = "Or something worse is prowling the Park.", next = "mystery_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mystery_more = {
       lines = { { id = "mm_default", text = "Then it's a very polite something worse, because it's never taken so much as a pigeon. I've tracked worse things than a druid out for a swim, and I know which ones leave blood behind." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xdruid = {
       lines = { { id = "xd_default", text = "Then change back on the grass next time, not halfway down my path. A cat's print turning into a boot print is the kind of thing that sends the humans running for the guards, and I'm tired of explaining it." } },
@@ -1086,7 +1086,7 @@ P:NPC {
       choices = {
         { text = "I hunt what I need, and nothing more.", next = "BACK", reply = "Then you hunt as my people do, and the forest will remember you kindly. That's more than most hunters can say.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The hunt is the sport. That's what makes it worth doing.", next = "BACK", reply = "Sport, is it? Then you'll learn nothing from me, and one day the forest will teach you the rest itself.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xorigin = {
@@ -1094,14 +1094,14 @@ P:NPC {
       choices = {
         { text = "They're holding, barely, but they're holding.", next = "BACK", fx = { affinity = 1 } },
         { text = "We're losing ground, Shailiea. We need every tracker.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
       lines = { { id = "xr_default", text = "Not in a garden, and not when someone's trying very hard to leave nothing behind. A careful step is still a step, and the ones who try hardest to be invisible always leave the neatest tracks of all." } },
       choices = {
         { text = "Then I'll be careless on purpose next time.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

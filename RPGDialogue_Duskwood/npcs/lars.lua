@@ -59,7 +59,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe he matters more than you think.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     lar_sup1 = {
@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "I'll walk you in next time.", next = "lar_sup2", when = { class = { "HUNTER", "WARRIOR" } } },
         { text = "The wolves can't count days.", next = "lar_sup2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lar_sup2 = {
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "He sounds like a man who wants revenge.", next = "sven_revenge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sven_revenge = {
@@ -139,19 +139,19 @@ P:NPC {
     danger = {
       lines = { { id = "d_default", text = "The wolves, because they're hungry every day. The dead only come for you if you go looking, and I make a point of not going looking." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     necro = {
       lines = { { id = "n_default", text = "A necromancer called Morbent Fel, up past Raven Hill. Sven says his name the way other folk spit, and I don't ask him why, because I can guess." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     snare = {
       lines = { { id = "sn_default", text = "Would you? Mine catch rabbits about one night in four, and the wolves eat the rabbit half the time anyway." },
       },
       choices = {
         { text = "Set it low, by the water, and use wire.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     e3_stew = {

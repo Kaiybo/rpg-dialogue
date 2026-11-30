@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hold you to it, Highlord, and so will my people.", next = "BACK", reply = "Do, and I'll be glad of it. A promise that nobody holds you to is only a pleasant sound in a council chamber.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My people stood alone for ages. We need nobody's oath.", next = "BACK", reply = "I know, and I respect it, and I'll keep my oath all the same. Darnassus may never need us, but it will never find us absent.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "The crown's work should still be honest work, Highlord.", next = "BACK", reply = "It should, and most of it is. The rest I carry, and I'll answer for it when the king comes home to ask.", fx = { align = { honor = 1 } } },
         { text = "Clean hands don't keep a kingdom, Highlord, and Shaw knows it.", next = "BACK", reply = "Shaw would say so too, and he'd be right more often than I'd like. That's exactly why I read every order twice.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -154,7 +154,7 @@ P:NPC {
       choices = {
         { text = "What I keep leashed stays on the battlefield, Highlord, and nowhere else.", next = "BACK", reply = "See that you do. If what you call ever turns on this city, I'll not ask SI:7 to watch the cellar; I'll ask it to close it.", fx = { align = { light = 1 } } },
         { text = "The orcs won a war with that power, Highlord. Stormwind could too.", next = "BACK", reply = "It also cost them their homeland and nearly their souls, and I watched what it did to them at Blackrock. Stormwind will win its wars without it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -166,7 +166,7 @@ P:NPC {
       choices = {
         { text = "I'll go where the roads are worst, Highlord.", next = "BACK", reply = "Then the kingdom owes you, and so do I. Tell Magistrate Solomon in Lakeshire I sent you, and he'll point you at the worst of it.", fx = { align = { order = 1 } } },
         { text = "I hunt for my own reasons, not the crown's.", next = "BACK", reply = "That's your right, and I'll not ask more. But if your reasons take you to Redridge, the people there won't ask what they were.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapriest = {
@@ -175,7 +175,7 @@ P:NPC {
       choices = {
         { text = "A tired man's prayer is heard as well as any, Highlord.", next = "BACK", reply = "I hope so, for I've little else to give at that hour. Thank you; I'll remember it tonight.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't bring the king home. Soldiers and searching will.", next = "BACK", reply = "I've sent both, and I'll keep sending them. But I'll keep praying too, because a regent who stops hoping has no business sitting here.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapala = {
@@ -184,7 +184,7 @@ P:NPC {
       choices = {
         { text = "The kingdom needs a steady hand here more than another sword.", next = "BACK", reply = "That's what I tell myself each morning, and some mornings I believe it. Thank you for saying it aloud.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the court squabble. A paladin belongs where the fighting is.", next = "BACK", reply = "You speak for my heart, and the oath I took when I first held a hammer. But a boy needs a regent more than the field needs one more paladin.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xalt_bolvar = {
@@ -417,7 +417,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "Her counsel has kept this city steady through a hard few years, and there's no sharper mind on the council. Some find her cold; I find her useful, and a regent needs useful more than warm." } },
       choices = {
         { text = "Useful to whom?", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     church = {
@@ -431,7 +431,7 @@ P:NPC {
     },
     church_outside = {
       lines = { { id = "co_default", text = "Especially for them. They need it more, and they get less of everything else. Tell the Archbishop I said so; he'll pretend to be surprised." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     refugee = {
       lines = { { id = "rf_default", text = "Then you know what it is to have a home taken and another one offered. I hope Stormwind has been a good one, and if it hasn't, tell me, because I'd rather hear it from you than from a riot." } },
@@ -501,7 +501,7 @@ P:NPC {
     },
     kaldorei_ash = {
       lines = { { id = "kas_default", text = "Ashenvale is half a world from Stormwind, and the orcs there are Thrall's, which makes every soldier I send a question for the council. Tell your Sentinels I know their names, if nothing else, and that I mean to do better." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     highorder = {
       lines = { { id = "ho_default", text = "Then learn us as we are, the empty throne included. The Kirin Tor vouched for your High Order, and in this court that still carries weight, though I'll admit I know less about your people than I'd like." } },
@@ -521,7 +521,7 @@ P:NPC {
       lines = { { id = "da_default", text = "Dalaran is still half a ruin, and the Kirin Tor are rebuilding it and slow to open their gates. The Mage Quarter here does what it can, but I've stopped asking Dalaran for more than its prayers." } },
       choices = {
         { text = "They should open those doors.", next = "dalaran_doors" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dalaran_doors = {

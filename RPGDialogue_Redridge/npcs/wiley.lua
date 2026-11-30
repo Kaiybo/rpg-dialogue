@@ -51,15 +51,15 @@ P:NPC {
     },
     op_militia_1 = {
       lines = { { id = "op_militia_r1", text = "Brave, yes, and I'd add 'outnumbered'. That's my view too, though if you tell Gryan I said it, I'll call you a liar in front of the whole inn." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_militia_2 = {
       lines = { { id = "op_militia_r2", text = "That's what the Defias think too, and they've been wrong about Gryan before. I'd not bet against a man who's too stubborn to die, and I owe him my neck to prove it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_militia_3 = {
       lines = { { id = "op_militia_r3", text = "Now you're flattering me, and I'm letting you. That's why I'm sitting in this corner instead of a ditch, and why Gryan pays for the drinks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "Then I'll earn it fair and square, Wiley.", next = "BACK", reply = "Honesty is the slow road, shaman, and the slow road suits me. Come back when you've walked a bit of it, and we'll see.", fx = { align = { honor = 1 } } },
         { text = "Keep your secrets. I'll find my own way.", next = "BACK", reply = "Suit yourself, and mind the gnolls on the way. Everybody finds their own way eventually, though most of them find it face down.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -201,14 +201,14 @@ P:NPC {
       },
       choices = {
         { text = "What are they building down there?", next = "building" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     building = {
       lines = { { id = "bu_default", text = "They were stonemasons, and masons build big. Ask yourself how big, and then stop asking in public." } },
       choices = {
         { text = "You talk like you knew them.", next = "building_more" },
-        { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
     building_more = {
@@ -232,21 +232,21 @@ P:NPC {
     },
     favor_rot = {
       lines = { { id = "fr_default", text = "Ask him. He'll say he should have left me to rot. He means it about half the time, which for Gryan is affection." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
 
     corner = {
       lines = { { id = "c_default", text = "It has sightlines to the door, the stairs and the window, and Daniels doesn't charge extra for it." } },
       choices = {
         { text = "Who's worth watching in here?", next = "watching" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     watching = {
       lines = { { id = "wt_default", text = "The deputy who counts gnolls, the marshal who counts guards, the barkeep who counts bottles. Nobody counts the stranger who just came up the stairs, except me." } },
       choices = {
         { text = "And who counts you?", next = "BACK", fx = { trait = { witty = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -254,14 +254,14 @@ P:NPC {
       lines = { { id = "ro_default", text = "Everyone could. Shaw's people already read what I write, and that's all the admirers I need. Watch the stairs, not the door; amateurs watch the door." } },
       choices = {
         { text = "The stairs, then. I'll remember that.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     vancleef = {
       lines = { { id = "vc_default", text = "Then the masons lost their foreman, but that doesn't mean they've stopped building. Check your exits for a while." } },
       choices = {
         { text = "I always do.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     farm = {

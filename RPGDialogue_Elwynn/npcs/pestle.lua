@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Careful is wise, William. Slow and alive beats quick and dead.", next = "BACK", reply = "Thank you, and I'll tell Gramma Stonefield you said so, though she'll only snort at me. Slow has kept all my fingers on.", fx = { align = { order = 1 } } },
         { text = "A little danger never hurt anyone.", next = "BACK", reply = "Tell that to the last fellow who uncorked one of my bottles to sniff it. He's fine now, mostly.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "I'll drink it, taste and all.", next = "BACK", reply = "Then you're braver than most warriors I've met. Hold your nose and swallow fast.", fx = { align = { order = 1 } } },
         { text = "I'll limp, thank you.", next = "BACK", reply = "Most do, and I'll not take it personally. The bottle will be here when the limp gets worse.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "I'll look after its paws, then. Thank you.", next = "BACK", reply = "You're welcome, and I'll throw in a little extra for the dog's sake. Look at the pads every evening.", fx = { align = { light = 1 } } },
         { text = "It's a beast. It'll toughen up on its own.", next = "BACK", reply = "It'll toughen up limping, and then you'll wonder why it's slow. The salve's cheap, friend.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "They'll only be used on the Defias, Pestle.", next = "BACK", reply = "I'll hold you to that, and I'll sleep better for it. Use them well.", fx = { align = { honor = 1 } } },
         { text = "Use is the buyer's business, not the seller's.", next = "BACK", reply = "That's what the Defias say, I expect, and I'd rather not be in their company. I'll keep asking anyway.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "The forest gives freely if you ask well.", next = "BACK", reply = "That's what I've always heard, and I'll try asking more nicely. Thank you.", fx = { align = { honor = 1 } } },
         { text = "Pick what you can. The forest won't miss it.", next = "BACK", reply = "It'll miss it in a few years, if everybody thinks that way. I'll pick carefully, at least.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "Kindness doesn't excuse deceit, William.", next = "BACK", reply = "It doesn't, I know, and I'll answer for that too. But I'd rather be kind and wrong than right and cold.", fx = { align = { honor = 1 } } },
         { text = "Then you've done right. Love deserves the help.", next = "BACK", reply = "Thank you, it's good to hear somebody say so. I'll keep brewing for them.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -165,20 +165,20 @@ P:NPC {
       },
       choices = {
         { text = "Why are you out here, then?", next = "candles_why" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "kobolds" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "kobolds" } } },
       },
     },
     candles_why = {
       lines = {
         { id = "cw_default", text = "The candles are out here, and so are the herbs, the crickets and an old friend or two. The city is very loud for a man who counts drops." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },
     candles_where = {
       lines = {
         { id = "cr_default", text = "I've no idea where they get them, and they don't ask why I want them, so it's the most honest trade in Elwynn: nobody pretends to understand anybody." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "kobolds" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "kobolds" } } } },
     },
 
     lovers = {
@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "That's kind of you both.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     lovers_potion = {
@@ -210,7 +210,7 @@ P:NPC {
         { id = "lp_kelp", when = { questActive = TODO_QUEST("Collecting Kelp") },
           text = "Crystal kelp's a sea plant, and how the Crystal Lake murlocs come by it I can't imagine. Ask them for it, firmly." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "maybell_tommy" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "maybell_tommy" } } } },
     },
 
     gramma = {
@@ -219,14 +219,14 @@ P:NPC {
       },
       choices = {
         { text = "She says you're slow.", next = "gramma_slow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gramma_slow = {
       lines = {
         { id = "gs_default", text = "She means slow and right, and she's said it for fifty years. It's the nicest thing she says to anybody." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     alchemist = {

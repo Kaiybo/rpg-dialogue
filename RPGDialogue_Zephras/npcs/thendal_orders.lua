@@ -81,7 +81,7 @@ P:NPC {
       choices = {
         { text = "I saw what her beacon would cost us all.", next = "BACK", fx = { affinity = 1 } },
         { text = "She promised answers and only ever gave orders.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     state = {
@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "What of the other islands?", next = "islands" },
         { text = "Less steady how?", next = "unsteady" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     islands = {
@@ -100,7 +100,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone must be left out there.", next = "islands_left" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     islands_left = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Silence isn't proof. Keep listening.", next = "BACK", reply = "I will, child, and it's good to hear the young say it. Winds keep you.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Mourn them, then. Hope is a poor shelter.", next = "BACK", reply = "Hope is the only shelter we've had for ten thousand years, child. I'll not tear it down tonight.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     unsteady = {
@@ -119,7 +119,7 @@ P:NPC {
         { id = "un_default", text = "The pylons the spirits left us waver, the beasts go strange, and here and there the ground simply breaks away into the sky. Without the spirits to guide us, we're blind to whatever is happening across Skywall, and blindness frightens me more than any cliff." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     order = {
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "And the High Order wants something else?", next = "highorder" },
         { text = "Calling a spirit home can't be simple.", next = "callhome" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     highorder = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "You're right. Mastery is what drove us from Kalimdor.", next = "BACK", reply = "I'm glad someone listens, and gladder that it's you. Winds keep you from the highlands.", fx = { opinion = { zep_high_order = "arrogant", zep_windshapers = "trust" }, affinity = 2, align = { order = -1 }, learn = { "two_orders" } } },
         { text = "Waiting for absent spirits is worse than any arrogance.", next = "BACK", reply = "Waiting is not the same as doing nothing, initiate. We keep the stones and the oath, and that's work.", fx = { opinion = { zep_windshapers = "foolish" }, affinity = -2, align = { order = 1 }, learn = { "two_orders" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "two_orders" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "two_orders" } } },
       },
     },
     callhome = {
@@ -150,7 +150,7 @@ P:NPC {
         { id = "ch_default", text = "We don't know yet, and I'll not pretend we do. Some of us believe the shamans below the clouds, the ones who call themselves the Earthen Ring, know far more of the elemental planes than we've ever learned, and Ayessa Dawnsinger means to find out." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     skysight = {
@@ -161,7 +161,7 @@ P:NPC {
       },
       choices = {
         { text = "A gift like that could fade, I'd guess.", next = "skysight_fade" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     skysight_fade = {
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll practise it.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarn = {
@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "I'll respect your sacred places. You have my word.", next = "BACK", reply = "Then you're wiser than your order, and I'm grateful. Winds keep you on the highland paths.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "I'll go where my order needs me, warning or not.", next = "BACK", reply = "Then go carefully, and know that I warned you. I'd still rather not hear your name.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xshaman = {
@@ -190,7 +190,7 @@ P:NPC {
       },
       choices = {
         { text = "The spirits may answer you again.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmulgore = {
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "We'll look after them.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xsapta = {
@@ -219,7 +219,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep listening for the second breath.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -325,7 +325,7 @@ P:NPC {
       },
       choices = {
         { text = "Abandoned? Others say they vanished.", next = "abandoned" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     abandoned = {
@@ -336,7 +336,7 @@ P:NPC {
       choices = {
         { text = "You were right. Trust without knowledge was folly.", next = "BACK", reply = "At last, someone with sense on this island! Come by the High Order's tower, and I'll show you what we've already pieced together.", fx = { affinity = 2, align = { honor = -1 } } },
         { text = "They sheltered us for millennia. They earned that trust.", next = "BACK", reply = "Earned it, and then walked away from it, which tells you how much our trust was worth to them. I'll not mourn that.", fx = { affinity = -1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     order = {
@@ -346,7 +346,7 @@ P:NPC {
       choices = {
         { text = "What do the Windshapers say to that?", next = "windshapers" },
         { text = "Mastery is what ruined Eldre'Thalas.", next = "eldrethalas" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     windshapers = {
@@ -357,7 +357,7 @@ P:NPC {
       choices = {
         { text = "Fair point. Self-reliance beats waiting on spirits.", next = "BACK", reply = "Of course it does, and I'm glad you see it. The High Order will welcome you.", fx = { opinion = { zep_high_order = "trust", zep_windshapers = "foolish" }, affinity = 2, align = { order = 1 }, learn = { "two_orders" } } },
         { text = "Comparing them to the Al'Aketh is beneath you.", next = "BACK", reply = "Beneath me, perhaps, but not beneath the truth. Think on it, youngster.", fx = { opinion = { zep_windshapers = "respect" }, affinity = -2, align = { order = -1 }, learn = { "two_orders" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "two_orders" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "two_orders" } } },
       },
     },
     eldrethalas = {
@@ -366,7 +366,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll think on that.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     leylines = {
@@ -376,7 +376,7 @@ P:NPC {
       choices = {
         { text = "Why are they breaking through?", next = "leylines_why" },
         { text = "It can't be safe to draw on them.", next = "leylines_safe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     leylines_why = {
@@ -384,7 +384,7 @@ P:NPC {
         { id = "lw_default", text = "Nobody knows, and the not knowing is the best part. The Windshapers call them scars on the land and want to heal them shut, which is like finding a well in a drought and filling it in." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     leylines_safe = {
@@ -395,7 +395,7 @@ P:NPC {
       choices = {
         { text = "Power serves the people, or it serves nothing.", next = "BACK", reply = "A pretty sentiment, and true enough as far as it goes. But the people won't be served by power we refused to take.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is its own reason. Take what you can.", next = "BACK", reply = "Careful, youngster. That's the road Tortheldrin walked, and even I won't follow it to the end.", fx = { align = { light = -1 }, trait = { ambitious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     keyhole = {
@@ -404,7 +404,7 @@ P:NPC {
       },
       choices = {
         { text = "What does he want explorers for?", next = "explorers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     explorers = {
@@ -413,7 +413,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope he's right.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarn = {
@@ -424,7 +424,7 @@ P:NPC {
       choices = {
         { text = "I'll keep clear of your order's work. I've no wish to fight.", next = "BACK", reply = "Then you'll live longer than most of your order, and I'll be glad of it. Keep away from the highland lines.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If your people harm the land, I'll stand in their way.", next = "BACK", reply = "Then stand, and see how long the Windshapers' good intentions hold against a living ley line. I'll not warn you twice.", fx = { affinity = -2, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -435,7 +435,7 @@ P:NPC {
       choices = {
         { text = "Discipline. What I bind serves me, never the reverse.", next = "BACK", reply = "Discipline, is it? Tortheldrin said the same, I'm told, right up until he didn't. I'll watch you closely.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'm not sure. That's what makes it worth doing.", next = "BACK", reply = "That's an honest answer, and a frightening one. Keep your distance from my students.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xbooks = {
@@ -455,7 +455,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll look for the anchoring spells first.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 }, learn = { "two_orders" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

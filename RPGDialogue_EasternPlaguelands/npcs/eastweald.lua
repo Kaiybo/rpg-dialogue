@@ -74,7 +74,7 @@ P:NPC {
         { text = "The oath is to the Light, even against one's king.", next = "BACK", reply = "To the Light, yes, and I paid for believing it. I'd pay again, though my family might not thank me for saying so.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "An oath to the crown must be kept, or nothing holds.", next = "BACK", reply = "Then something must hold, I agree, but I've seen what holding to a crown did to Lordaeron. Keep your oath, and keep your eyes open too.", fx = { align = { order = 1 } } },
         { text = "Do you regret saving the orc?", next = "xpt_pala2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xpt_pala2 = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "It will heal with patience and mercy.", next = "BACK", reply = "That's what I'd hoped you'd say. They're slow, I'll grant you, and I've watched a good many young knights lose patience with both.", fx = { align = { light = 1 } } },
         { text = "It heals when every plague-thing is burned.", next = "BACK", reply = "Burning clears, but it doesn't heal. I fear we'll need both, and the second will take longer.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -232,7 +232,7 @@ P:NPC {
       lines = { { id = "so_default", text = "Taelan was a boy when I lost him, and he's a man now, wearing the Crusade's red. He thinks his father died a traitor. I think of him every morning, and I fish, and I don't go to Hearthglen." } },
       choices = {
         { text = "You should go to him.", next = "son_go" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     son_go = {
@@ -241,16 +241,16 @@ P:NPC {
         { text = "What are you afraid he'll say?", tag = "Persuade", next = "son_fear",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = { "PRIEST", "PALADIN" } }, { trait = "kind" } } } },
           fail = { next = "son_shut", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { kind = 1 } } },
       },
     },
     fish = {
       lines = { { id = "f_default", text = "Rarely, because the river's sick, like everything here. I don't fish for the fish; I fish because a man has to sit still somewhere, or he goes to Hearthglen and does something foolish." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     mirador = {
       lines = { { id = "m_default", text = "Mirador, the last thing I kept. He's older than he looks and wiser than I am; he knew to leave Hearthglen before I did." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     paladin = {
       big = true,
@@ -258,19 +258,19 @@ P:NPC {
       choices = {
         { text = "It hears you. I'm sure of it.", next = "BACK", reply = "Thank you. Some mornings I'm sure of it too, usually when the mist lifts off the water early. Those are good mornings.", fx = { affinity = 3, align = { light = 2 } } },
         { text = "The Light let them strip you, so I'd stop listening for it.", next = "BACK", reply = "Perhaps I should, but I've listened my whole life, and I don't know how to stop.", fx = { affinity = -1, align = { light = -2 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     eitrigg = {
       lines = { { id = "e_default", text = "He did. Old, tired of war, and living on his own, he pulled me out of a fight I'd have lost, and asked nothing for it. I've known few men, of any kind, better." } },
       choices = {
         { text = "Where is he now?", next = "eitrigg_now" },
-        { text = "Something else.", next = "BACK", fx = { opinion = { peace = "for" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { opinion = { peace = "for" } } },
       },
     },
     eitrigg_now = {
       lines = { { id = "en_default", text = "With his own people, in Orgrimmar, I'm told. I hope they treat him better than mine treated me, and I suspect they do." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { opinion = { peace = "for" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { opinion = { peace = "for" } } } },
     },
     son_fear = {
       big = true,
@@ -282,7 +282,7 @@ P:NPC {
       choices = {
         { text = "He might surprise you.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Then let him decide that, not you.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     son_shut = {
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "Of course. Forgive me for asking.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     x_forsaken = {
@@ -304,7 +304,7 @@ P:NPC {
         { text = "It burns. I carry it anyway.", next = "BACK", when = { class = "PALADIN" }, fx = { affinity = 3, trait = { brave = 1 } } },
         { text = "Mercy is all the dead have left, Tirion.", next = "BACK", reply = "Then I hope you'll find some of it on your road. I've tried to keep some by this river.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I don't need anyone's mercy, old man.", next = "BACK", reply = "No, perhaps not, but you'll have it all the same. I've never found a way to keep it from anyone, and I stopped trying long ago.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_warrior = {
@@ -314,7 +314,7 @@ P:NPC {
       choices = {
         { text = "A soldier follows orders. The blame is the commander's.", next = "BACK", reply = "The commander carries most of it, but not all. I watched good men learn that too late.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Every soldier answers for what their own hands do.", next = "BACK", reply = "They do, and I've had to answer for mine. It's the only way I know to stay honest.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -533,7 +533,7 @@ P:NPC {
       choices = {
         { text = "My hand won't shake. The Dark Lady's enemies are mine.", next = "BACK", reply = "Good. Then show me at Tyr's Hand, where the Crusade's priests are thickest.", fx = { align = { order = 1 } } },
         { text = "I'll judge the Scarlets myself, not on your word.", next = "BACK", reply = "Judge them, then, and quickly, before they judge you. The Dark Lady does not wait for priests to make up their minds.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -550,7 +550,7 @@ P:NPC {
       choices = {
         { text = "The land must be healed, whoever wins.", next = "BACK", reply = "Heal it, then, when we've won. I will not stop you, so long as you don't plant flowers where I need clear sight lines.", fx = { align = { light = 1 } } },
         { text = "Win first. The trees can wait.", next = "BACK", reply = "A sensible druid. The trees have waited this long, and they will be easier to see past while they are dead.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhpriest = {
@@ -665,7 +665,7 @@ P:NPC {
       choices = {
         { text = "Then measure me by my kills.", next = "BACK", reply = "I will. Bring me a tally that impresses me, and ears to prove it.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "A ranger's measured by what he protects.", next = "BACK", reply = "Then protect something worth protecting. Out here, that's very little, and most of it is already dead.", fx = { affinity = -1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_forsaken = {
@@ -676,7 +676,7 @@ P:NPC {
       choices = {
         { text = "My will is my own, Blightcaller. Nobody gave it to me.", next = "BACK", reply = "It is, now, because she gave it back. Remember who did the giving.", fx = { affinity = -2, align = { order = -1 } } },
         { text = "I owe her everything, and I'll repay it here.", next = "BACK", reply = "Then repay it, and I'll stand beside you while you do.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_skyborne = {

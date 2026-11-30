@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "That sounds like a hard life.", next = "hut2" },
         { text = "You've learned to hunt your own people's habits.", next = "hut2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hut2 = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Could you go to them?", next = "others2" },
         { text = "Then the furbolgs aren't lost, not all of them.", next = "others2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     others2 = {
@@ -215,7 +215,7 @@ P:NPC {
       choices = {
         { text = "When did they come back?", next = "before2" },
         { text = "It sounds like a beautiful place.", next = "before2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     before2 = {
@@ -227,7 +227,7 @@ P:NPC {
       choices = {
         { text = "I promise I'll look in on her.", next = "wish2" },
         { text = "She has the strength to carry this.", next = "wish2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     wish2 = {

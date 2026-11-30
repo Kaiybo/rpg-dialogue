@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "ste_default", text = "I saw myself once, in the glass, and I screamed until the windows cracked. Then I tore out my eyes with my own hands so I would never have to see that face again, and I threw the glass out behind the barn." } },
       choices = {
         { text = "Does it help, not seeing?", next = "st_help" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     st_help = {
@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "You deserve rest. The Light could give it to you.", next = "BACK", reply = "The Light, for something like me? You're kind to say it, but I'm afraid of what it would find, and more afraid it would take my memories with the rest.", fx = { align = { light = 1 } } },
         { text = "Then stay. Your memory is yours to keep.", next = "BACK", reply = "Then I'll keep them, and comb my hair, and remember the girl I was. Only don't look at me as you go, I beg you, not even once.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -100,7 +100,7 @@ P:NPC {
     },
     co_eva = {
       lines = { { id = "coe_default", text = "A thread, she says, for something she's sewing, and the hair of a ghost holds better than any silk. I didn't ask what she's sewing, and you mustn't tell me, because I think I'd rather not know." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "embalmer" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "embalmer" } } } },
     },
 
     glass = {
@@ -116,21 +116,21 @@ P:NPC {
     },
     gl_back = {
       lines = { { id = "glb_default", text = "No! What would I do with it, hold it up to these empty holes and pretend? Give it to someone who can see, and let it be useful, since I never will be again." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     listen = {
       lines = { { id = "li_default", text = "You're facing the wall? Really? Oh, that's kind, that's the kindest thing anyone has done for me since I died. Ask me anything, then, and I'll answer while you're looking away." } },
       choices = {
         { text = "Who were you, before?", next = "li_before" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     li_before = {
       lines = { { id = "lib_default", text = "A farmer's daughter with a pretty face and too much time to look at it. The boys from Darkshire used to walk up this hill on Sundays, and I used to pretend not to notice them, and now nobody walks up at all." } },
       choices = {
         { text = "I walked up.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -261,32 +261,32 @@ P:NPC {
       lines = { { id = "mam_default", text = "Enough to keep the fire lit and the road watched in shifts, and not one more. If anything big came down the road, we'd hold it long enough to send a runner, and I've made my peace with that." } },
       choices = {
         { text = "Something big?", next = "ma_big" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ma_big = {
       lines = { { id = "mab_default", text = "Talk in town of something stitched together walking the cemetery road at night, though I've not seen it with my own eyes. If I do, you'll hear the town crier before you hear me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     camp = {
       lines = { { id = "ca_default", text = "Cold food, short sleep and long nights, and every sound in the trees might be a worgen or might be the wind. The lads tell jokes to keep awake, and the jokes get worse after midnight." } },
       choices = {
         { text = "Tell me one.", next = "ca_joke" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ca_joke = {
       lines = { { id = "caj_default", text = "How many Night Watchmen does it take to light a lamp in Duskwood? Three: one to light it, one to guard him, and one to write the letter if it goes wrong. You see why they get worse." } },
       choices = {
         { text = "That's grim, Dodds.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
     althea = {
       lines = { { id = "al_default", text = "Commander Ebonlocke's the best soldier in Duskwood, and harder on herself than on any of us. Her kinsman's the mayor, and they don't agree on much, so we try to stay out of the way when they're in the same room." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "night_watch" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "night_watch" } } } },
     },
     e3_fire = {
       lines = {

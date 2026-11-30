@@ -44,7 +44,7 @@ P:NPC {
       choices = {
         { text = "That's not cowardice, Nergal. That's sense.", next = "BACK", reply = "Aye, that's what I tell myself on the long nights, an' it's grand tae hear it from someone else. Besides, a live coward sells more meal than a dead hero.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You're leaving good coin on the table, old man.", next = "BACK", reply = "Good coin, is it? Ye can't spend it in a devilsaur's belly, warlock. I'll keep my old bones up here, thank ye.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -53,7 +53,7 @@ P:NPC {
       choices = {
         { text = "Plain rations and a steady stomach. That's how soldiers march.", next = "BACK", reply = "Now there's a soldier wi' sense, and I'll stock extra hardtack in yer honour. Marching on a glowing stomach never ended well.", fx = { align = { order = 1 } } },
         { text = "I live off the land wherever I fight. It's served me fine.", next = "BACK", reply = "It's served ye fine elsewhere, aye, but this crater's no' elsewhere. Eat a glowing berry and ye'll see what I mean, from the inside.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "Your caution's sound. Stick with the old rations.", next = "BACK", reply = "Good, an' I'll sleep easier knowin' at least one hunter listens. The old rations taste o' nothin', but nothin' never killed a dwarf.", fx = { align = { order = 1 } } },
         { text = "The land provides. You'd do well to eat from it.", next = "BACK", reply = "It provides, aye, and then it takes ye back the same way. I'll stick wi' my barrels, and ye can tell me how yer belly fares.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhcast = {
@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "The dead you buried will rest, Nergal. I'll see to it.", next = "BACK", reply = "Bless ye for that, truly. I stitched every one o' those names myself, and I'd like tae think somebody's watching over them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Death isn't always an ending, dwarf, whatever you've buried.", next = "BACK", reply = "That's no comfort tae a dwarf, friend, whatever it is tae ye. I'll keep my sacks buried and my dead resting, if it's all the same.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "The crater would feed you if you respected it.", next = "BACK", reply = "Respected it, have I? I've respected it from up here for a long while, and it's never once fed me anything that didn't bite back.", fx = { align = { light = 1 } } },
         { text = "Kill one devilsaur and you'd eat for a month.", next = "BACK", reply = "Ha! Ye'd eat for a month, aye, if ye lived through the first minute. Bring me one and I'll cook it myself.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "The crater's gifts are meant for its own. Wise of you.", next = "BACK", reply = "Aye, that's what I've always said, though no' so prettily. That lad wi' the raptor egg still hums at night, an' I'll no' be joinin' him.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The land feeds those who respect it. You're missing out.", next = "BACK", reply = "Missing out on glowing skin and a burning belly, aye, I'll miss it terribly. Ye go ahead and eat, and I'll keep the bandages ready.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Then let me bless the ones who still go down.", next = "BACK", reply = "Aye, they could use it, every one, and I'd stand wi' ye while ye do. The crater doesnae care, but they might.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Folk who go down there singing chose their own end.", next = "BACK", reply = "Chose it, maybe, but they didnae know what they were choosing. I'll mourn them all the same.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Build the wall. Discipline and stone keep people alive.", next = "BACK", reply = "That's all I've ever asked for! Tell Williden ye said so, an' say it loud, for he only hears the word \"crystal\" these days.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Walls make you slow. Stay light and ready to move.", next = "BACK", reply = "Light, aye, and dead when the devilsaur comes calling. I'll take slow and alive, thank ye.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -189,19 +189,19 @@ P:NPC {
       lines = { { id = "cf_default", text = "Because half the plants down there want to eat ye first, and the other half make ye sick. The meat's all right if ye can kill it, but most of what's worth eating down there is bigger than a kodo and twice as angry." } },
       choices = {
         { text = "I could hunt something for the Refuge.", next = "crater_hunt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crater_hunt = {
       lines = { { id = "ch_default", text = "Ye could, and ye'd be welcome to sell it to somebody braver than me. I'll stick to food that came in a crate, thank ye very much." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { brave = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
     expedition = {
       lines = { { id = "e_default", text = "The Marshals came down here thinking it was a garden, and the crater taught them otherwise. They lost their camps to the beasts and climbed up here to the high ground, and Williden's been trying to make the best of it ever since." } },
       choices = {
         { text = "It took nerve to try, at least.", next = "BACK", reply = "Brave, aye, and I'll no' say otherwise. But brave and stupid often look the same down there.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "They were foolish to come unprepared.", next = "BACK", reply = "Foolish, aye, and they paid for it in blood. I'll no' speak ill o' them, but I'll no' pretend they were wise.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -259,7 +259,7 @@ P:NPC {
         { id = "op_peace_r1", text = "That's what I like to hear, because a war's terrible for the flight business. Everybody wants to fly away from one and nobody pays." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     op_peace_r2 = {
@@ -267,7 +267,7 @@ P:NPC {
         { id = "op_peace_r2", text = "Ready, sure, but a war's bad for my margins, pal, so don't go startin' one on my landing field." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     op_peace_r3 = {
@@ -275,7 +275,7 @@ P:NPC {
         { id = "op_peace_r3", text = "Now that's a customer after my own heart! The birds fly for everybody, so long as the coin's good." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -287,7 +287,7 @@ P:NPC {
       choices = {
         { text = "Fair terms. My imp will sit still, or suffer.", next = "BACK", reply = "Sittin' still is all I ask, chum, and you're a reasonable warlock. The flyers will thank you, and so will my insurance.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Pay in advance? You clearly don't trust anybody.", next = "BACK", reply = "Trust? Chum, trust is free and burned flyers are expensive. Pay first, fly second, and everybody lands happy.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -296,7 +296,7 @@ P:NPC {
       choices = {
         { text = "On a flyer I'd hold still and let the bird work.", next = "BACK", reply = "Smart, real smart. The bird's flown this run two hundred times, so you just hang on and be cargo.", fx = { align = { order = 1 } } },
         { text = "If a pterrordax comes near, I'll swing at it.", next = "BACK", reply = "Swing at it? Chum, you'll swing yourself right off the saddle. Hang on and let the bird outrun it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -308,7 +308,7 @@ P:NPC {
       choices = {
         { text = "Pterrordax hunt to live. Thinning them isn't my place.", next = "BACK", reply = "That's a hunter with a big heart, chum, and I respect it. My flyers will just keep flyin' faster.", fx = { align = { light = 1 } } },
         { text = "Clear the roosts. Your flyers matter more than they do.", next = "BACK", reply = "Music to my ears, chum! Clear a roost and I'll fly you anywhere for the cost of the bird's feed. Kidding, kidding, the price is the price.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhcast = {
@@ -317,7 +317,7 @@ P:NPC {
       choices = {
         { text = "I'll bless your beasts, so they bring everyone home.", next = "BACK", reply = "Bless away, chum, and if it brings 'em home, I'll pray too. Even goblins need luck over the Fire Plume.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let them pray. Fear keeps passengers humble.", next = "BACK", reply = "Humble passengers tip better, chum, I'll give you that. Let 'em pray, and let me count the fares.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -325,7 +325,7 @@ P:NPC {
       choices = {
         { text = "The Circle must hold. Silithus can't be allowed to fall.", next = "BACK", reply = "It has to, chum, because if Silithus falls, the bugs come here next. And then where do I fly?", fx = { align = { honor = 1 } } },
         { text = "Let the Circle handle it. It's their fight.", next = "BACK", reply = "Their fight, sure, chum, until the bugs come knockin' on my roost. I'll keep flyin' till then.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhsham = {
@@ -334,7 +334,7 @@ P:NPC {
       choices = {
         { text = "Swing wide, then. No sense testing a volcano's temper.", next = "BACK", reply = "Wide it is, and wide is what my birds do. Feathers cost money, and I've only got so many spares.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fly straight through. Bold winds respect a bold flier.", next = "BACK", reply = "Bold? Chum, bold gets you cooked over the Fire Plume. My birds go wide, and my birds come home.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -343,7 +343,7 @@ P:NPC {
       choices = {
         { text = "Good. Some business is nobody else's.", next = "BACK", reply = "Exactly, chum, nobody else's business. Pay the fare and I don't ask what's in the bag.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "You should know who you're carrying.", next = "BACK", reply = "Know who, sure, chum, but not what. That's the line, and it keeps me alive.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -361,7 +361,7 @@ P:NPC {
       choices = {
         { text = "Neutral or not, you should know whose wars you're fueling.", next = "BACK", reply = "Fueling? Chum, I'm fueling a bird, not a war. The wars can buy their own feed.", fx = { align = { honor = 1 } } },
         { text = "Smart business. Wars end, but coin keeps flying.", next = "BACK", reply = "You get it! I've watched three borders move since I opened this roost, and the fares never once went down.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -411,19 +411,19 @@ P:NPC {
         { text = "Do you think the peace will hold?", next = "op_peace" },
         { text = "More places should work like that.", next = "BACK", reply = "They should, chum, and they would if everyone thought like goblins. Percentages over politics, every time.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I don't trust anyone who'd fly my enemies.", next = "BACK", reply = "Then don't fly with me, chum, and walk the crater instead. I'll wave as I pass over.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     safe = {
       lines = { { id = "s_default", text = "Safer than walking it, chum. Pterrordax come up off the cliffs now and then and take a look at the flyers, but my beasts are faster, and they've got plenty of reason to be, since I don't feed the slow ones." } },
       choices = {
         { text = "I've never seen a pterrordax.", next = "safe_ptero" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     safe_ptero = {
       lines = { { id = "sp_default", text = "A flying lizard with a beak like a pickaxe and no manners at all, chum. Spraggle Frock can tell you all about them, since she's been warning people for weeks and losing supply bags for months." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
   },
 

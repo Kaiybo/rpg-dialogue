@@ -37,7 +37,7 @@ P:NPC {
         { text = "Charge the novices double; the Abbey can afford it.", next = "BACK", reply = "The novices can't, which is rather the point. Even I have limits, friend.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll give something for the roof, Brother. Gladly.", next = "BACK", reply = "Bless you, friend, and the Light will bless you too. The leaking corner's right over my cot.", fx = { align = { light = 1 } } },
         { text = "Let the Light fix its own roof, Brother Danil.", next = "BACK", reply = "It might, in time, but in the meantime I'm sleeping under a bucket. Go in the Light anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "Then the Abbey should pay fairly and keep the farms going.", next = "BACK", reply = "They should, and I tell the Brothers so every time the grain cart comes in. They nod, and then they ask me about the roof.", fx = { align = { honor = 1 } } },
         { text = "Bargain harder. Farmers will always sell to a buyer with coin.", next = "BACK", reply = "They will sell, aye, but they'll starve doing it, and I'd rather not be the reason. I'll pay what's fair.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "I'd never steal from the Abbey's stores, Brother.", next = "BACK", reply = "I believe you, mostly, and I'll still count the loaves. It's nothing personal.", fx = { align = { honor = 1 } } },
         { text = "If the Abbey can't guard its bread, that's the Abbey's fault.", next = "BACK", reply = "It might be, but the Abbey can't afford more guards. I'll pray you're honest.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -85,7 +85,7 @@ P:NPC {
       choices = {
         { text = "Your charity does you credit, Brother. I'm grateful for it.", next = "BACK", reply = "You're welcome, and the Light's welcome too, if you ever want it. Go well.", fx = { align = { light = 1 } } },
         { text = "Save your prayers. I'll pay for bread, not pity.", next = "BACK", reply = "Then you'll have both, whether you like it or not. That's how charity works.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "A paladin should pay his way, Brother, at full price.", next = "BACK", reply = "That's admirable, and Sammuel would be proud. Full price it is, then.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Surely the Abbey can feed its own paladins for nothing.", next = "BACK", reply = "It can, and it does, but you'll still need water for the road. Take some, at least.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -155,7 +155,7 @@ P:NPC {
       },
       choices = {
         { text = "Who buys the most?", next = "wagon_buyers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     wagon_buyers = {
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take some bread, then.", next = "BUSINESS", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     tools = {
@@ -182,7 +182,7 @@ P:NPC {
       lines = {
         { id = "ta_default", text = "Brother Neals says honest trade counts as prayer, but he says that about wine as well, so I don't lean on it." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     arrows = {
       lines = {
@@ -190,7 +190,7 @@ P:NPC {
       },
       choices = {
         { text = "Then sell me the rough ones.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     poor = {
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "Bread and water it is.", next = "BUSINESS", fx = { affinity = 1, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

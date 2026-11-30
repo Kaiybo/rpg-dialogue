@@ -69,7 +69,7 @@ P:NPC {
       lines = { { id = "m_default", text = "The one you're on. Young hunters always want to rank them, because they want to know which kill to be proudest of, and the answer is that you shouldn't be proud of any kill at all." } },
       choices = {
         { text = "Not proud of any kill? Then what?", next = "most_end" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     most_end = {
@@ -78,14 +78,14 @@ P:NPC {
       choices = {
         { text = "Gratitude, not pride. I'll remember that, Melor.", next = "BACK", reply = "Remember it on the trail, when the hunt has gone your way and your blood is still singing. That is the moment it matters, and the moment it is hardest.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A good kill should be celebrated.", next = "BACK", reply = "Celebrate the meat on the fire and the hides for the winter, and I will sit beside you. But the beast died, young one, and that is not a thing to cheer.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     steelsnap = {
       lines = { { id = "s_default", text = "A hyena who kills for the pleasure of it, and teaches others to do the same. The Needles have enough cruelty in them already without a beast like that leading packs through the canyons." } },
       choices = {
         { text = "I didn't think a beast could be cruel.", next = "cruel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cruel = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Then the hunt is a mercy.", next = "BACK", reply = "A mercy to the land, and maybe to the beast as well, if it suffers what it has become. Go gently in your heart, even if your arrows must not.", fx = { align = { light = 1 } } },
         { text = "Then the hunt is a punishment.", next = "BACK", reply = "That is how the young see it, and I saw it so once. But we are not judges of beasts, only hands that give back to the Earth Mother what has gone astray.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sergra = {

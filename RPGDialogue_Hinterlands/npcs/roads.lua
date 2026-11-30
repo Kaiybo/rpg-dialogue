@@ -35,7 +35,7 @@ P:NPC {
       choices = {
         { text = "My Light is mercy. I'll get you out.", next = "BACK", reply = "Mercy, ya, and from a holy one, mon! Rin'ji never think he live to see it, but he take it gladly.", fx = { align = { light = 1 } } },
         { text = "I'll free you for the secret, not for the Light.", next = "BACK", reply = "For de secret, ya, dat be honest, mon. Rin'ji like honest, and he tell you everything once de bars be gone.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdruid = {
@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "They had a right to guard their woods, Rin'ji.", next = "BACK", reply = "Maybe, mon, maybe, but de owls never complain. Rin'ji still think a cage be too much.", fx = { align = { order = 1 } } },
         { text = "Woods belong to no one. They had no right.", next = "BACK", reply = "Ya, dat be what Rin'ji say, mon! De woods belong to de owls, and de owls don't mind Rin'ji.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapala = {

@@ -81,7 +81,7 @@ P:NPC {
       lines = { { id = "w8_rest2_a", text = "Tok'Kar, who pretends to stir the stew and watches the waves over the pot. He is a better guard than he lets anyone believe, and I would never tell him so, so you will not either." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "What did it take from you?", next = "sea_loss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sea_loss = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Hate that keeps the camp alive is no sin.", next = "BACK", reply = "It isn't, and I'm glad someone sees it. The sea can have my hatred; it gave me reason enough.", fx = { align = { light = -1 } } },
         { text = "I'd rather fight for something than against it.", next = "BACK", reply = "For something? I fight for the camp, if that helps. But it's the sea that gets my axe.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "I doubt murlocs could ever threaten Stonard.", next = "murlocs_stonard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     murlocs_stonard = {
@@ -161,7 +161,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they die on the beach.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -171,7 +171,7 @@ P:NPC {
       },
       choices = {
         { text = "You look like you need more soldiers.", next = "patrol_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     patrol_more = {
@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "Discipline should be enforced. Punish the drinkers.", next = "BACK", reply = "Punished, aye, and they will be, if I catch them. Tok'Kar can keep his sympathy.", fx = { align = { order = 1 } } },
         { text = "Let them drink. It's a miserable post.", next = "BACK", reply = "Miserable, aye, and drunk makes it worse. A drunk on watch is a murloc's dinner.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -193,7 +193,7 @@ P:NPC {
       choices = {
         { text = "The spirits can be called to help. I'll ask.", next = "BACK", reply = "Ask, then, and I'll watch. If they answer, I'll owe you an apology, shaman.", fx = { align = { honor = 1 } } },
         { text = "You're right. Here, the axe speaks louder.", next = "BACK", reply = "It does, and it always has. Pick up an axe, and I'll stand you on the beach.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xforsaken = {
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "The sea's just water. It's the murlocs we fight.", next = "BACK", reply = "Just water, aye, and the murlocs are its children. You'll forgive me if I hate the mother as well.", fx = { align = { order = 1 } } },
         { text = "Some things deserve hatred. The sea's one of them.", next = "BACK", reply = "You understand, then, corpse. Stand on my beach whenever you like.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

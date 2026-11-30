@@ -90,26 +90,26 @@ P:NPC {
       lines = { { id = "w5_before_l", text = "We scouted. Up from the Barrens, along the ridges, mapping every pass for the Warchief. Kerga could find a path where I saw only rock. She laughed at me for it, every day. I would give everything I own to hear her laugh at me again." } },
       choices = {
         { text = "Would she want you waiting here like this?", next = "w5_before2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w5_before2 = {
       lines = { { id = "w5_before2_l", text = "No. She would tell me to go home and stop scaring the trolls. But her bones are in that canyon, and I am not leaving it while the spiders keep them. When I am strong enough, I will go in. Then I will go home, and she can laugh at me from the ancestors." } },
       choices = {
         { text = "She'd be proud of your patience, I think.", next = "BACK", reply = "Perhaps. She was never patient herself. One of us had to learn." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     spiders = {
       lines = { { id = "s_default", text = "The Deepmoss, the trolls call them, and there are more of them in that canyon than there are stones. They are led by a great green brood mother named Besseleth, and it was her web my mate was found in." } },
       choices = {
         { text = "Is there a bounty on Besseleth?", next = "bounty" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bounty = {
       lines = { { id = "b_default", text = "There is a notice posted at Sun Rock Retreat, and Maggran Earthbinder will reward whoever brings her fang. I do not care for the reward, only that the fang is brought." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     wait = {
       lines = { { id = "w_default", text = "I went in once, alone and in a rage, and the trolls carried me out with poison in three wounds. Rage is a fine thing to carry into battle, but I learned that day that it is not a plan." } },
@@ -117,14 +117,14 @@ P:NPC {
     },
     trolls = {
       lines = { { id = "t_default", text = "Xen'Zilla hunts the same spiders for the camp's meat, and he does not ask me to talk about it, which I respect. The witch doctor offered me a charm for my grief, and I told him an orc keeps his grief until it has done its work." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     yname = {
       lines = {
         { id = "yyname_d", text = "Kerga. She laughed louder than any orc in Orgrimmar and threw an axe better than me. The Warchief sent us here together. The spiders took her in the night, and I did not wake in time." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ytrain = {
@@ -132,7 +132,7 @@ P:NPC {
         { id = "yytrain_d", text = "The Darkspear hunters let me spar with them, and their witch doctor gives me bitter tea for the poison. They say I fight angry. I say anger is all I have left of her." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yafter = {
@@ -249,7 +249,7 @@ P:NPC {
       choices = {
         { text = "Which do you argue for?", next = "w5_druids2" },
         { text = "I am of the Circle. I'll stand with whatever the Keeper decides.", next = "BACK", when = { class = "DRUID" }, reply = "Then you are welcome behind the gate, druid. The Keeper values those who wait for counsel." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w5_druids2 = {
@@ -257,7 +257,7 @@ P:NPC {
       choices = {
         { text = "The Circle must strike before the mountain is lost.", next = "BACK", reply = "Speak softly. Some within would agree with you, and some would not forgive you for it.", fx = { align = { order = -1 } } },
         { text = "The Keeper is wise. Rash war would only burn more.", next = "BACK", reply = "That is the Keeper's answer. I hope it is the true one.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     den = {

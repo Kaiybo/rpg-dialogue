@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "Which key matters most?", next = "w9_keys2" },
         { text = "You could set them down now.", next = "w9_keys2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "w9_keys2_d", text = "The cellar key, which I gave up to Master Alexei on the night he made his bargain, and then found again on my ring the morning after I died. I have never used it since, and I will not, whatever is waiting below." } },
       choices = {
         { text = "Keep it locked.", next = "BACK", reply = "I intend to. Eva says it's the only stubborn thing about me." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -122,14 +122,14 @@ P:NPC {
       lines = { { id = "ho_default", text = "Grand, and orderly, and full of guests in the good years. Master Barov liked a table laid for twenty and the silver bright enough to read by, and I liked that he noticed when it was." } },
       choices = {
         { text = "When did it change?", next = "house_change" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     house_change = {
       lines = { { id = "hc_default", text = "When the new guests began arriving after dark and leaving before dawn, and Master Barov stopped asking me to set the table at all. A butler learns not to ask questions, and I was very good at my work." } },
       choices = {
         { text = "You seem to blame yourself for not asking.", next = "house_blame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     house_blame = {
@@ -138,7 +138,7 @@ P:NPC {
       choices = {
         { text = "It wasn't your place. You did your duty.", next = "BACK", reply = "That is what I told myself, for a great many years. It is a comfort to hear someone else say it, though I'm not sure it's true.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You should have asked. Duty isn't an excuse.", next = "BACK", reply = "Perhaps I should have. I'll carry that answer with me, as I carry the rest.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -146,14 +146,14 @@ P:NPC {
       lines = { { id = "fa_default", text = "Eva hid in the keep for months when we understood what the house had become, and I stayed near her as best I could. In the end Doctor Krastinov found us both, and I'll say no more than that, if you'll allow me." } },
       choices = {
         { text = "Of course. I'm sorry.", next = "fate_sorry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     fate_sorry = {
       lines = { { id = "fs_default", text = "Thank you. We only want our remains seen to properly, so that we can stop keeping watch over a house that doesn't need us. It's a small request, I know, for a very large house." } },
       choices = {
         { text = "It isn't small. I'll see it done.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -161,7 +161,7 @@ P:NPC {
       lines = { { id = "ev_default", text = "I was trained not to speak unless spoken to, and to keep my face still whatever was said at table. Eva says I've earned the right to stop, but a lifetime is a long habit to break." } },
       choices = {
         { text = "You can stop now, Lucien.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -169,7 +169,7 @@ P:NPC {
       lines = { { id = "so_default", text = "Weldon still lives and Alexi walks with the Forsaken, I'm told, and they each blame the other for selling the house to the wrong people. They were very well-behaved boys at dinner, which I suppose tells you nothing at all." } },
       choices = {
         { text = "Do you blame them?", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 

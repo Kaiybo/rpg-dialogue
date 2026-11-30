@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "Too busy? Or just unwilling?", next = "league_alliance" },
         { text = "Who leads Stromgarde now?", next = "league_lead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     league_alliance = {
@@ -122,12 +122,12 @@ P:NPC {
       choices = {
         { text = "The Alliance owed Stromgarde. It should have come when called.", next = "BACK", reply = "It should have, and I'll go on saying so in every letter I send. Thank you for agreeing.", fx = { align = { order = -1 } } },
         { text = "Stromgarde walked away first. The Alliance kept its word.", next = "BACK", reply = "We did, and we've paid for it with every farm in the Highlands. Perhaps you're right, but it's a hard truth to swallow.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     league_lead = {
       lines = { { id = "ll_default", text = "The old king is dead and his heirs are scattered, so the crown is a question nobody here can answer. Until there's a king, the League fights in Stromgarde's name, and I'll take my orders from the flag." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     basin = {
@@ -135,14 +135,14 @@ P:NPC {
       choices = {
         { text = "Why does the Horde care about farmland?", next = "basin_why" },
         { text = "What's it like down there?", next = "basin_fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     basin_why = {
       lines = { { id = "bw_default", text = "The Forsaken don't eat, soldier, so it isn't the grain they want. They want the mine and the timber for their war, and they want the land empty of the living, and that frightens me more than any army." } },
       choices = {
         { text = "Then we stop them in the Basin.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     basin_fight = {
@@ -158,12 +158,12 @@ P:NPC {
       lines = { { id = "df_default", text = "The Dark Lady's own, sent out of Hammerfall to claim the Basin for Undercity. They wear black and they don't tire, and their Deathmaster is said to have been an Arathi woman once." } },
       choices = {
         { text = "An Arathi woman? Do you know her name?", next = "defilers_name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     defilers_name = {
       lines = { { id = "dn_default", text = "If I did, I'd not say it. Whoever she was died with this land, and what walks in Hammerfall wearing her face doesn't deserve to have her name in its mouth." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     tactics = {
@@ -219,7 +219,7 @@ P:NPC {
       },
       choices = {
         { text = "And the ones who don't come back?", next = "w2_judge2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w2_judge2 = {
@@ -227,7 +227,7 @@ P:NPC {
         { id = "w2_judge2_l", text = "Some of them do, eventually, in a cart from the Spirit Healer, and they go back in. That is the great advantage of the dead, and the League has never understood it. We are already past fearing the thing they fear most." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w2_orcs = {
@@ -236,7 +236,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they trust you?", next = "w2_orcs2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w2_orcs2 = {
@@ -246,7 +246,7 @@ P:NPC {
       choices = {
         { text = "The Horde stands because it keeps its pacts.", next = "BACK", reply = "Spoken like an orc, though I'll admit it's not a bad sentiment for the dead to borrow.", fx = { align = { order = 1 } } },
         { text = "Pacts last until someone stronger breaks them.", next = "BACK", reply = "Yes, and the Dark Lady knows it better than anyone. Say it quietly, though; the orcs have sharp ears.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -283,7 +283,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "Ore from the mine, timber from the mill and iron from the smithy, enough to arm Undercity for a generation. And because every acre the living hold is an acre that will one day send soldiers against us." } },
       choices = {
         { text = "What happens to the farmers?", next = "why_farmers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     why_farmers = {
@@ -299,19 +299,19 @@ P:NPC {
       lines = { { id = "le_default", text = "Stromgarde's leftovers and whatever Alliance volunteers they can shame into joining them. They fight hard for land their king couldn't hold, and I respect it the way I'd respect a dog that bites." } },
       choices = {
         { text = "Do they ever win?", next = "league_win" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     league_win = {
       lines = { { id = "lw_default", text = "Some days, and on those days I write a letter to Undercity that nobody enjoys reading. Then we take it back, because they have to sleep and we do not." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     before = {
       lines = { { id = "be_default", text = "Something I don't discuss with the living, or with orcs, or with anyone who asks with that tone. I knew these fields once, and that's all you'll have from me." } },
       choices = {
         { text = "Does it hurt, fighting over your own fields?", next = "before_hurt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     before_hurt = {
@@ -458,7 +458,7 @@ P:NPC {
       lines = { { id = "ex_default", text = "A field full of wounded soldiers and a bag of triage bandages, and fifteen of them must live. It's the closest thing to a real battle I can arrange without starting one." } },
       choices = {
         { text = "Real soldiers?", next = "exam_real" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     exam_real = {
@@ -474,24 +474,24 @@ P:NPC {
       lines = { { id = "pa_default", text = "A surgeon in Lordaeron, before the plague, with a practice and a lecture hall and a brass plate on the door. I taught young men to cut cleanly, and then I spent the plague cutting more than I'd ever imagined." } },
       choices = {
         { text = "Do you remember your patients?", next = "past_patients" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     past_patients = {
       lines = { { id = "pp_default", text = "Every one, and that's my curse and my qualification. The Dark Lady's apothecaries remember nothing but their formulae, and you can tell from their bedside manner." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "new_plague" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "new_plague" } } } },
     },
 
     need = {
       lines = { { id = "ne_default", text = "Because the Horde fights in Arathi, in Ashenvale, in Alterac, and its shamans can't be everywhere. A grunt with a clean bandage lives long enough for a healer to find him, and that is what I teach." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     forsaken = {
       lines = { { id = "fo_default", text = "Stitch and pray, essentially, though prayer doesn't do much for us. Our flesh doesn't mend on its own, so a Forsaken soldier with a cut is a Forsaken soldier with a cut forever, unless somebody sews it shut." } },
       choices = {
         { text = "That's grim.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -645,7 +645,7 @@ P:NPC {
     },
     meat = {
       lines = { { id = "me_default", text = "Highland boar an' mountain goat, mostly, an' whatever the scouts drag in. Raptor if I'm desperate, though it tastes like an old boot fried in vinegar." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     soldiers = {
       big = true,
@@ -805,7 +805,7 @@ P:NPC {
     },
     bites = {
       lines = { { id = "bi_default", text = "Wolves, every one, and each bite was a lesson. A wolf bites the hand that's afraid of it, so I stopped being afraid, and they stopped biting, mostly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hammerfall = {
       big = true,
@@ -813,7 +813,7 @@ P:NPC {
       choices = {
         { text = "That's fitting. Let the past be remembered.", next = "BACK", reply = "It is. My wolves sleep where the cages stood, and they're free, and so are we.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Tear it all down. Nothing of the camps should remain.", next = "BACK", reply = "And forget why we fight? No, young one. The camp stays, so our children know what Thrall freed us from.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -964,7 +964,7 @@ P:NPC {
     },
     supply = {
       lines = { { id = "su_default", text = "Ship to the Undercity, wagon down through the Foothills, and then a long walk past Southshore's patrols. Every crate that reaches me has been shot at at least once." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     buyers = {
       big = true,

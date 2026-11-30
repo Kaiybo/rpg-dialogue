@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "What stories do they tell?", next = "tha_hunt2" },
         { text = "I'm a hunter. The marsh is no holiday.", next = "tha_hunt2", when = { class = "HUNTER" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     tha_hunt2 = {
@@ -96,14 +96,14 @@ P:NPC {
       lines = { { id = "p_default", text = "A human who calls himself Marksen, taken while he crept about spying where he had no business. He says he has a secret worth his life, and every prisoner I ever guarded has said the same." } },
       choices = {
         { text = "Do you believe him?", next = "believe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     believe = {
       lines = { { id = "b_default", text = "I believe he is afraid, and a frightened human will say anything. But he looks at the Forsaken who pass more than he looks at my axe, and that I do not understand, so I have told the Dispatch Commander of it." } },
       choices = {
         { text = "He fears the Forsaken more than you?", next = "forsaken" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     forsaken = {
@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "d_default", text = "A grunt does as he is ordered, and I do not complain of the order. I complain of the standing still, for my father's father took this ground with an axe, and I hold it with my feet.", fx = { learn = { "stonard" } } } },
       choices = {
         { text = "Your grandfather fought here?", next = "grandfather" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     grandfather = {
@@ -213,7 +213,7 @@ P:NPC {
       lines = { { id = "w8_mom2_a", text = "Hard, and it kept us alive, and both things are true. She lives in Stonard now, and she still sits in the reeds some evenings, and I sit with her, and neither of us says anything." } },
       choices = {
         { text = "That sounds like peace.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -225,7 +225,7 @@ P:NPC {
         { text = "Stonard stands because its grunts keep the watch without complaint.", next = "BACK", reply = "It does. A wall of orcs is only as strong as the one who stays awake.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A real warrior follows his own judgment, not a watch rota.", next = "BACK", reply = "Then go and judge things out in the swamp, {class}, far from my post.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you miss anything of that life?", next = "ymiss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ymiss = {
@@ -233,7 +233,7 @@ P:NPC {
         { id = "ygruntzuul2", text = "The quiet. In the reeds, there was only the water and my mother's breathing. Here there is Tharlak, who never stops talking, and a human who never stops scheming." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ybecome = {
@@ -243,7 +243,7 @@ P:NPC {
       choices = {
         { text = "Trade him back. Our own captives matter more.", next = "BACK", reply = "That is a fair thought. I will say it to the questioners, if they ask a grunt.", fx = { align = { honor = 1 } } },
         { text = "Kill him. Spies get no mercy.", next = "BACK", reply = "That is Tharlak's answer, and the swamp's. Perhaps it is right.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -270,7 +270,7 @@ P:NPC {
       lines = { { id = "i_default", text = "He believes that, and I let him. A man who thinks he is not watched grows careless, and he shows you his hands and his eyes and where he would run." } },
       choices = {
         { text = "And where would he run?", next = "where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     where = {
@@ -281,7 +281,7 @@ P:NPC {
       lines = { { id = "e_default", text = "Once, with words. He offered Tharlak gold that he does not have and offered me a secret that he says he does, and when neither of us moved he sat down again and has been quiet since." } },
       choices = {
         { text = "Did the secret not tempt you?", next = "secret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     secret = {

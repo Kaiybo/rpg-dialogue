@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Rane will lecture you?", next = "w3_rane" },
         { text = "Daylight and no hood seems bold.", next = "BACK", reply = "It's not bold, it's spite. Ivar's farmhands taught me fear, and I mean to give it back to the field." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_rane = {
@@ -125,14 +125,14 @@ P:NPC {
       lines = { { id = "iv_default", text = "Ivar owned this farm before the plague, and when it took him, it took his family and his farmhands too. They still work the patch, after a fashion, and they didn't like a stranger in their yard." } },
       choices = {
         { text = "So they're still working the farm.", next = "ivar_farm" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ivar_farm = {
       lines = { { id = "if_default", text = "Shambling up and down the rows, hoeing nothing, and eating anything that wanders in. It would be funny if one of them hadn't bitten through my leg." } },
       choices = {
         { text = "Is there anything of Ivar left in there?", next = "ivar_left" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ivar_left = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "He deserves to be put to rest, not hunted.", next = "BACK", reply = "Put to rest, yes, that's the kinder word for it. I'd like to think someone would do the same for me.", fx = { align = { light = 1 } } },
         { text = "He's a ghoul. Hunt him and be done.", next = "BACK", reply = "Hunt him, then, and don't tell me how it went. I knew him when he still had a face.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -149,7 +149,7 @@ P:NPC {
       lines = { { id = "re_default", text = "I trust that he means well, and that his potions are very interesting to him. Whether they're interesting to my leg is another question." } },
       choices = {
         { text = "Why does he keep using hearts?", next = "renferrel_hearts" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     renferrel_hearts = {
@@ -164,14 +164,14 @@ P:NPC {
       lines = { { id = "ra_default", text = "Rane's the clever one, and the patient one, and the one who isn't lying in a farmhouse with a chewed leg. She sent you, I expect, and she'll pretend she wasn't worried." } },
       choices = {
         { text = "She was worried. She hid it well.", next = "rane_worry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     rane_worry = {
       lines = { { id = "rw_default", text = "She always does. We woke up in the same field, the two of us, and she took my hand before either of us knew our own names, and she's been minding me ever since." } },
       choices = {
         { text = "Then mind her back, once you're up.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 

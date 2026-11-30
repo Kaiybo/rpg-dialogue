@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "Does the Baron care much about water?", next = "w9_boss2" },
         { text = "Being on the bottom doesn't bother you?", next = "w9_boss2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "w9_boss2_d", text = "The Baron cares about the receipts, friend, and the receipts care about the water, so in a roundabout way he loves every drop. Me, I'd rather be down here with the spigots than up there with the ledgers, because the spigots say thank you when you oil them, sort of." } },
       choices = {
         { text = "That's a good attitude, Luglunket.", next = "BACK", reply = "Huzzah! I'll put that in my quarterly review, if you don't mind." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dd_wastewander = {
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Waterspring Field, out past the town, where the Water Company's pumps pull it up from deep under the sand at tremendous cost. The Chief Engineer designs the pumps, the surveyors find the water, and I make sure it comes out the right end and into the right bucket." } },
       choices = {
         { text = "Is there enough to go round?", next = "source_enough" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     source_enough = {
@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "p_default", text = "It does, with the Gadgetzan Water Company Care Package, Model 103-XB, and I'm not allowed to tell you what's inside before you've earned one. Company policy, friend, but I can tell you it's very well wrapped." } },
       choices = {
         { text = "What happened to Models 1 through 102?", next = "package_old" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     package_old = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "Rules keep a town alive. Make them pay.", next = "BACK", reply = "That's it exactly, friend, and if more folks out here thought like you, I'd spend less time chasin' bandits off the pumps.", fx = { align = { order = 1 } } },
         { text = "Water should never be a business.", next = "BACK", reply = "Easy to say when you're not the one fixin' the pumps, friend, and those pumps don't run on kind thoughts, they run on coin.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     huzzah = {

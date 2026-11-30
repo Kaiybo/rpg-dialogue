@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "Where are they coming from?", next = "troggs_where" },
         { text = "How many have you lost?", next = "troggs_lost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     troggs_where = {
@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "Did your digging wake them?", next = "troggs_blame" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "troggs" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "troggs" } } },
       },
     },
     troggs_blame = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "Knowledge is worth the risk. Keep digging.", next = "BACK", reply = "That's what Ironband says every mornin', an' I write it down like a good second. I only wish I could make the troggs read it.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Some doors should stay shut. Seal the deep shaft.", next = "BACK", reply = "I've drafted that order three times an' never sent it. Maybe ye're right, an' maybe I'm just too curious tae sign it.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "troggs" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "troggs" } } },
       },
     },
     troggs_lost = {
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll thin the troggs out for you.", next = "BACK", fx = { trait = { brave = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "Older than Ironforge? Who built them?", next = "dig_who" },
         { text = "Is it worth all this trouble?", next = "dig_worth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dig_who = {
@@ -130,7 +130,7 @@ P:NPC {
         { id = "dw_league", when = { origin = "dwarf_explorers_league" },
           text = "Ye're League, ye know how it goes: every carvin' starts three arguments in Ironforge an' settles none. The Prospector reckons there's a hand in it older than ours, an' Prospector Stormpike tells him tae bring proof an' no' poetry." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "explorers_league" } } } },
     },
     dig_worth = {
       big = true,
@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "Your people's history is worth bleeding for.", next = "BACK", reply = "Ye say that like someone who's never had tae write the letter home. Still, I'll take it, for I believe it too, on the quiet days.", fx = { align = { honor = 1 } } },
         { text = "No ruin is worth a dwarf's life.", next = "BACK", reply = "No, it isnae, an' I'd have said the same last week, before the cookfire went up. Trouble is, the ruin doesnae care what any of us think a life's worth.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -150,7 +150,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he listen to you?", next = "ironband_listen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ironband_listen = {
@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "Who did he suspect?", next = "powder_suspect" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     powder_suspect = {
@@ -168,7 +168,7 @@ P:NPC {
         { id = "ps_done", when = { questDone = TODO_QUEST("Protecting the Shipment") },
           text = "He suspected kobolds, a broken axle an' Jern's ledgers, but never Saean, an' that's the part that sits worst wi' me, for I wrote his name on every pay slip an' never once looked at him twice." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     idols = {
@@ -177,7 +177,7 @@ P:NPC {
       },
       choices = {
         { text = "Are the idols the troggs' own work?", next = "idols_whose" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     idols_whose = {
@@ -188,7 +188,7 @@ P:NPC {
       choices = {
         { text = "Smash them all. Whatever they are, they're dangerous.", next = "BACK", reply = "Smash them, an' we'd never know what they were. I'll keep mine locked away an' let the League decide, thank ye.", fx = { align = { light = 1 } } },
         { text = "Study them. Danger is just knowledge nobody's earned yet.", next = "BACK", reply = "Now that's a line I'll be writin' in my book, wi' yer name beside it. Ironband would like ye.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -198,14 +198,14 @@ P:NPC {
       },
       choices = {
         { text = "What would the Dark Irons want with your dig?", next = "powder_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     powder_why = {
       lines = {
         { id = "pwy_default", text = "Maybe the dig, maybe just the powder, for there's a dam on this loch an' a deal o' blastin' it would take tae crack it. I'd rather it was the dig, an' I dinnae like that I'd rather that." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "dark_iron" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "dark_iron" } } } },
     },
 
     xgnome = {
@@ -298,7 +298,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the most dangerous stretch?", next = "road_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     road_danger = {
@@ -307,7 +307,7 @@ P:NPC {
       },
       choices = {
         { text = "Then ride with more guards.", next = "road_guards" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     road_guards = {
@@ -318,7 +318,7 @@ P:NPC {
       choices = {
         { text = "Ironforge has its reasons. Make do with what you have.", next = "BACK", reply = "Make do, aye, it's what dwarves do best. But I've buried two haulers on the south road this year, an' I'm sick o' makin' do.", fx = { align = { order = 1 } } },
         { text = "Then arm yourselves and stop waiting for Ironforge.", next = "BACK", reply = "Ha! Now there's a hauler's answer. I've an axe under the seat already, an' I'll find the lads some more.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -329,7 +329,7 @@ P:NPC {
       choices = {
         { text = "Did you ever suspect him?", next = "saean_suspect" },
         { text = "What should happen to him?", next = "saean_justice" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     saean_suspect = {
@@ -338,7 +338,7 @@ P:NPC {
         { id = "ss_warm", when = { disposition = { min = 65 } },
           text = "Aye, once, an' I'll tell ye what I havenae told Jern. He asked me last winter which barrels were the Seaforium an' which the common powder, an' I told him, for I thought he was learnin' the trade." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "dark_iron" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "dark_iron" } } } },
     },
     saean_justice = {
       big = true,
@@ -348,7 +348,7 @@ P:NPC {
       choices = {
         { text = "Bring him before Bluntnose. Let the law decide.", next = "BACK", reply = "Aye, the law, an' I'll stand at the back o' the hall an' watch. It's more than he gave Miran, but it's the right way.", fx = { align = { honor = 1 } } },
         { text = "A traitor doesn't deserve a trial. End him.", next = "BACK", reply = "I've thought it, many a night on that road. But I'm a hauler, no' a hangman, an' I'll leave it tae Bluntnose.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "Isn't hauling it dangerous?", next = "powder_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     powder_danger = {
@@ -367,14 +367,14 @@ P:NPC {
         { id = "pd_mage", when = { class = "MAGE" },
           text = "Only around mages, friend, no offence meant. Keep yer hands in yer sleeves while ye're near the cart, an' we'll get along fine." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     miran = {
       lines = {
         { id = "mi_default", text = "My partner on the cart, an' the best hand wi' a mule in Khaz Modan. He doesnae say much, but he's the one who spotted the Dark Irons first, so I'll forgive him all the sulkin'." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     self = {
@@ -383,7 +383,7 @@ P:NPC {
       },
       choices = {
         { text = "Why stay with it after the ambush?", next = "self_stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     self_stay = {
@@ -392,7 +392,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a stubborn sort of courage.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -404,7 +404,7 @@ P:NPC {
       choices = {
         { text = "You'd use the man already on the cart.", next = "BACK", reply = "The man already on the cart. Aye, that's what happened, isn't it, an' I never once looked at him twice. Thank ye, though it stings.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd rather keep my methods to myself.", next = "BACK", reply = "Keep them, then, an' I'll keep my eyes on ye. Last quiet stranger I trusted on this road walked off wi' a cart o' silver.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

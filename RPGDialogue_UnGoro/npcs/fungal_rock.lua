@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "Do you think it will?", next = "w9_mended2" },
         { text = "Wouldn't Karna rather keep you safe?", next = "w9_mended2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -75,7 +75,7 @@ P:NPC {
       lines = { { id = "w9_mended2_d", text = "I do not know if apes remember, but I remember, and that seems to be the important part. Karna says a companion who only stays safe is a doorstop, and I do not want to be a doorstop." } },
       choices = {
         { text = "Then go back, A-Me.", next = "BACK", reply = "I will. Thank you. I am storing that in the safe place too." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     fungal = {
@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "Why didn't you fight back?", next = "fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     fight = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "That was kind of you, A-Me. It takes strength to be gentle.", next = "BACK", reply = "Thank you. Karna said gentleness takes more strength than a fist, and I think she was right, though my dents disagree.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Next time, hit back. Kindness got you dented.", next = "BACK", reply = "Perhaps I should, but then I would not be the companion Karna built. I would rather be dented and kind.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     karna = {
@@ -104,7 +104,7 @@ P:NPC {
       },
       choices = {
         { text = "Does she treat you well?", next = "karna_well" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     karna_well = {
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like family to me, A-Me.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     apes = {
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "Did they ever accept you?", next = "accept" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     accept = {
@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "Then it was worth it. You made a friend.", next = "BACK", reply = "A friend. I like that word, and I will keep it the way I kept the mushroom, carefully and for a long time.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Wild things should be left wild. The alpha was right.", next = "BACK", reply = "Perhaps the alpha was right, and I was only a guest who stayed too long. I will try to remember that, though I still have the mushroom.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     think = {
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it matter which it is?", next = "think_matter" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     think_matter = {
@@ -153,7 +153,7 @@ P:NPC {
       choices = {
         { text = "If you miss her, you're more than a machine.", next = "BACK", reply = "More than a machine? That is a very large thought, and I will need to sit by the waterfall a long time with it. Thank you for giving it to me.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "You're a fine machine. Don't trouble yourself with more.", next = "BACK", reply = "Thank you, I will try not to trouble myself. But the question keeps coming back, like the young ape with the mushroom.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xeng = {
@@ -162,7 +162,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll make you a new one.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmade = {
@@ -173,7 +173,7 @@ P:NPC {
       choices = {
         { text = "We choose our own path, whoever made us.", next = "BACK", reply = "Then perhaps I can choose too. That is a frightening thought, but a good one, and I will tell Karna about it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "We serve the ones who raised us. That's our purpose.", next = "BACK", reply = "Then I will serve Karna, as I always have. It is good to know that you understand, even if you are not sure you are happy.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

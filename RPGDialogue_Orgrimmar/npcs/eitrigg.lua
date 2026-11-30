@@ -185,7 +185,7 @@ P:NPC {
       lines = { { id = "bn_default", text = "In Blackrock Mountain, far to the east, in the Burning Steppes, holding the spire with dragons and ogres for allies. They call themselves the true Horde and call us slaves to a soft Warchief." } },
       choices = {
         { text = "Then they'll learn otherwise.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     blackrock_bound = {
@@ -210,7 +210,7 @@ P:NPC {
         { text = "Peace is worth the risk.", next = "BACK", reply = "It is. Say that in the Valley of Strength sometime, where the grunts can hear it, because the Warchief needs more voices like yours.", fx = { affinity = 1, align = { order = 1 }, opinion = { peace = "for" } } },
         { text = "The Alliance only understands strength.", next = "BACK", reply = "They understand it, aye, but they also understand honor, as Tirion showed me. Don't judge them all by their worst.", fx = { align = { order = -1 }, opinion = { peace = "against" } } },
         { text = "And Jaina Proudmoore? Does the Warchief trust her too far?", next = "jaina_op" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     rend = {
@@ -259,7 +259,7 @@ P:NPC {
     },
     jaina_useful = {
       lines = { { id = "ju_default", text = "That's a quartermaster's answer, and it isn't wrong. Only don't let the Warchief hear you weigh his friends like sacks of grain, because he never weighs his." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     jaina_hate = {
       lines = { { id = "jh_default", text = "Many of your people say the same, and I won't argue with the dead about what they lost. Only remember that she and the Warchief stood together at Hyjal when the whole world might have burned." } },

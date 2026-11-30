@@ -61,21 +61,21 @@ P:NPC {
       choices = {
         { text = "Is the oasis water truly unsafe?", next = "w5_grain2" },
         { text = "Mulgore barley is the best there is.", next = "BACK", when = { race = "Tauren" }, reply = "It is, friend, and I'd brew with nothing else if the road let me. Tell your kin to send more." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w5_grain2 = {
       lines = { { id = "w5_grain2_l", text = "I'd not drink it raw, no. A sailor did, last summer, on a dare, and he spent three nights talking to the rafters about green dreams. My mentor taught me that a brewer's first duty is to the water. I didn't know he meant it quite this literally." } },
       choices = {
         { text = "Three boilings. I'll remember that.", next = "BACK", reply = "Do. And if anyone offers you a cup of oasis water with a smile, ask them to drink first." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     chen = {
       lines = { { id = "ch_default", text = "A pandaren, big and round and furry, who wandered the world looking for ingredients and traveled with Rexxar for a while, when Thrall first came to Kalimdor. Some folk say pandaren are a fairy story, but I've seen the keg, and that's proof enough for me." } },
       choices = {
         { text = "Did you ever meet him?", next = "chen2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     chen2 = {
@@ -86,7 +86,7 @@ P:NPC {
       lines = { { id = "st_default", text = "Five savannah lion tusks, five plainstrider kidneys, and one thunder lizard horn, and don't ask me what the kidneys do, because my mentor never told me either. Chen said a good brew should taste like the land it came from, and this one tastes like the Barrens, kick and all." } },
       choices = {
         { text = "Is that much drink good for a warrior?", next = "drink" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     drink = {
@@ -95,12 +95,12 @@ P:NPC {
       choices = {
         { text = "A warrior needs his ale. It's earned.", next = "BACK", reply = "Earned and then some, and I'll pour it for you myself when you've the coin. Just come back for the second mug on your own two feet, warrior, not carried.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A clear head keeps you alive. I'll pass.", next = "BACK", reply = "There's wisdom in that, and I won't sneer at it, though it does nothing for my trade. Keep your head clear, then, and come back when the fighting's done and you've earned a pint.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ratchet = {
       lines = { { id = "ra_default", text = "Because the goblins drink more than anyone and pay on time, mostly, and the sea air is good for the barrels. Gazlowe takes a cut of every keg, of course, but he takes a cut of the air too, so I don't mind it much." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     trogg = {
       lines = { { id = "tr_default", text = "Terrible, friend, the worst thing I ever brewed, and Chen taught my mentor the recipe as a joke, I'm sure of it. The troggs loved it, though, and that's how my mentor got out of a cave in the Badlands with his head still on." } },
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "What herbs did the tauren tell you to add?", next = "drinkers2" },
         { text = "A tauren critic is a patient one.", next = "drinkers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     drinkers2 = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "Is he still living?", next = "mentor2" },
         { text = "A barrel's a fine weapon, used right.", next = "mentor2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     mentor2 = {
@@ -205,7 +205,7 @@ P:NPC {
       lines = { { id = "ma_default", text = "A goblin who went a bit funny in the head, and lives in the Wailing Caverns now, of all places, with the snakes and the druids that went bad. I chased him all the way there, and no way was I goin' in after him, not on a crane operator's wages." } },
       choices = {
         { text = "The Wailing Caverns? Where are those?", next = "caverns" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     caverns = {
@@ -214,11 +214,11 @@ P:NPC {
     },
     port = {
       lines = { { id = "po_default", text = "Ninety-nine years old, pal, and worth more than this crane, and it was a gift for Gazlowe from somebody in Booty Bay who wants a favour. If he finds out it's gone, I'm sweepin' the docks for the rest of my natural life, and I've got a lot of life left." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     crane = {
       lines = { { id = "cr_default", text = "Steam, pulleys, a counterweight full of scrap, and three gears that only half agree with each other, and I'm the only one in Ratchet who knows which lever not to touch. The last operator touched it, and they found him in Tanaris, more or less." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     gazlowe = {
       big = true,
@@ -227,7 +227,7 @@ P:NPC {
         { text = "What sort of boss is Gazlowe?", next = "gazlowe2" },
         { text = "Tell him yourself. He'll respect the honesty.", next = "BACK", reply = "Respect? Pal, Gazlowe respects a balanced ledger and nothin' else, and mine's got a whole cargo hold missin' from it. I'll tell him, sure, right after I've fixed it, which is a very honest kind of later.", fx = { align = { honor = 1 } } },
         { text = "Your secret's safe. Get the port back first.", next = "BACK", reply = "Now that's what I call a valued customer, friend, and I'll remember it when the next crate falls. Give me a week and that port'll run so smooth he'll never think to ask.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     gazlowe2 = {
@@ -243,30 +243,30 @@ P:NPC {
       choices = {
         { text = "Own it. A boss that fair will respect the truth.", next = "BACK", reply = "Ya think? Maybe after the port's back, I say, maybe then. A fella can confess a lot easier with the goods in his hand.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Keep quiet. What he never learns can't cost you.", next = "BACK", reply = "Now that's sound business thinkin', pal. Remind me to never play cards with ya.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     crates = {
       lines = { { id = "ct_default", text = "It's not as bad as it looks, I say, not nearly! That one was pickled fish, so, fine, that's a loss. That one's lamp oil, and it only leaked a little, and those three are rum from Booty Bay, which I've been salvagin' by the cupful so as not to waste it." } },
       choices = {
         { text = "You've been drinking the cargo?", next = "crates2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     crates2 = {
       lines = { { id = "ct2_default", text = "Salvagin', pal, salvagin', it's a recognised maritime practice! A spilled barrel's a write-off either way, and a write-off in my stomach is still a write-off. I got the paperwork half filled in already. Wharfmaster Dizzywig signs anything if ya catch him before his tea." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     docks = {
       lines = { { id = "do_default", text = "It does, I say, every crate! Booty Bay ships in on the tide, Dizzywig counts it, I lift it, and it's on a cart to Orgrimmar or the Crossroads by noon. The Horde's whole supply of nails comes through this hook, pal. Ya like bein' indoors? Thank a crane operator." } },
       choices = {
         { text = "And when the crane is down?", next = "docks2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     docks2 = {
       lines = { { id = "do2_default", text = "Then it's forty dockhands with ropes and a lot of swearin', and a ship sits in harbour costin' somebody money by the hour. And with the Southsea pirates anchored down the coast, pal, a ship sittin' still is a ship gettin' looked at. So I keep her runnin', wobble and all." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     engineer = {
       lines = { { id = "en_default", text = "Would ya? Oh, pal, you're a {g:prince|princess}, I say, a {g:prince|princess}! Third gear from the top, it's got a tooth that's worn round, and every eleventh turn she skips. Don't touch the red lever while you're up there. I mean it. The last fella's still bein' collected." } },
@@ -357,7 +357,7 @@ P:NPC {
       lines = { { id = "ap_default", text = "Wrenix's Gizmotronic Apparatus, patent pending, which dispenses thieves' tools and one E.C.A.C. to anybody I've approved, and don't ask what the letters stand for, because I've forgotten. It cost me more than my house, and I sleep next to it, so you could say it is my house." } },
       choices = {
         { text = "What does the E.C.A.C. do?", next = "ecac" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ecac = {
@@ -368,7 +368,7 @@ P:NPC {
       lines = { { id = "za_default", text = "Zando'zan of the Shattered Hand, in Orgrimmar, a troll who sees visions and shouts about daggers and poison and the Warchief's back. He sends me his recruits to toughen 'em up, and the sharks have been eatin' very well this season." } },
       choices = {
         { text = "Five dead, and you keep sending them?", next = "sharks" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     sharks = {
@@ -378,12 +378,12 @@ P:NPC {
         { text = "Do you even remember their names?", next = "sharks2" },
         { text = "Risk is the price of profit. That's fair.", next = "BACK", reply = "Finally, somebody who reads the small print before they sign. You'd do fine aboard that ship, pal, and I'd put you on the best terms I've got.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "You're spending lives to fill your pockets.", next = "BACK", reply = "Lives, pockets, they both go down with the tide eventually, pal. Nobody climbs that rope at knifepoint, and every one of 'em went up grinning about the gold.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ship = {
       lines = { { id = "si_default", text = "The Tide Razor, anchored south along the coast, and on the second deck there's a den where the pirates train their own thieves, so it's thieves robbin' thieves robbin' thieves. Down in the hold is the treasure, and the cut of it ya get is better than fair." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     name = {
       lines = { { id = "na_default", text = "My grandpa was Wrenix the Wretched, and his dad, and it's good for business, because nobody ever suspects a fella called Wretched of havin' money. Besides, Wrenix the Wonderful was already taken by a cousin in Gadgetzan." } },
@@ -402,30 +402,30 @@ P:NPC {
       choices = {
         { text = "Fair warning is the least you owe them. Keep giving it.", next = "BACK", reply = "Yeah, yeah, that's about where I landed. It's bad for recruitment and good for sleepin', and I need the sleep.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Warnings scare off talent. Tell them less.", next = "BACK", reply = "Ha! That's cold, pal, and comin' from me that's a real observation. Nah. I tried that way, and the parrot won.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     career = {
       lines = { { id = "cr_default", text = "For the thief, sure, sometimes real short! For me it's steady. See, the Southsea boys rob the ships comin' into Ratchet, I send somebody to rob the Southsea boys, and the goods end up back on the market at a small markup. It's practically a service to the port." } },
       choices = {
         { text = "Does Gazlowe see it as a service?", next = "career2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     career2 = {
       lines = { { id = "cr2_default", text = "Gazlowe sees that his cargo comes back, and he don't look too hard at the invoice, which is my favourite quality in a civic leader. The bruisers leave me alone, I keep it off the docks, and everybody's ledger balances. That's Ratchet, pal. It ain't pretty, but it clears." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "ratchet" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "ratchet" } } } },
     },
     customer = {
       lines = { { id = "cu_default", text = "Anybody who lost somethin' and don't want to say how. Captains, mostly, and the odd merchant from Booty Bay. And the Shattered Hand in Orgrimmar sends me their green ones for seasonin', which I do at cost, on account of ya don't overcharge people who kill for a livin'." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     cut = {
       lines = { { id = "ct_default", text = "Standard arrangement, friend. You keep what's in your pockets when ya come down the rope, I keep the big chest, and the Hand gets a report on how ya did. Read it as generous. The last outfit I worked for, the thief kept the rope burns and that was it." } },
       choices = {
         { text = "The one who takes the risk should take the chest.", next = "BACK", reply = "And the one who built the apparatus, found the ship and bribed the lookout gets what, a handshake? Nice try, pal.", fx = { align = { order = -1 } } },
         { text = "Terms are terms. I'll work to them.", next = "BACK", reply = "See, that's a professional. You and me are gonna get along, right up until one of us don't.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     engineer = {

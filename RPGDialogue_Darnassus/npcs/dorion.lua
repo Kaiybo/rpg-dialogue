@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "May I stroke her?", next = "shadow_stroke" },
         { text = "How did a pup end up in the lake?", next = "shadow_lake" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     shadow_stroke = {
@@ -119,7 +119,7 @@ P:NPC {
       },
       choices = {
         { text = "She chose you, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hunting = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "I hunt only what I need.", next = "BACK", reply = "Then the forest will feed you for as long as you walk in it. That is the oldest bargain the kaldorei know, and the only one worth keeping.", fx = { align = { light = 1 } } },
         { text = "The strong hunt as they please.", next = "BACK", reply = "They do, until the herds are gone and the strong go hungry like everyone else. The forest has outlived many proud hunters, and it will outlive you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bond = {
@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { trait = { kind = 1 } } },
         { text = "And if my companion dies?", next = "bond_loss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bond_loss = {
@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "Shadow's growing old. What will you do?", next = "bond_shadow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     bond_shadow = {
@@ -158,7 +158,7 @@ P:NPC {
       },
       choices = {
         { text = "She'll have had a good life with you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     leave = {
@@ -167,7 +167,7 @@ P:NPC {
       },
       choices = {
         { text = "What did the orcs do?", next = "leave_warsong" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     leave_warsong = {
@@ -178,7 +178,7 @@ P:NPC {
       choices = {
         { text = "Then hunt them as they hunt the forest.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "There must be a way that doesn't end in blood.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong", "ashenvale" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "warsong", "ashenvale" } } },
       },
     },
     tame = {
@@ -187,14 +187,14 @@ P:NPC {
       },
       choices = {
         { text = "Which did Shadow teach you to prefer?", next = "tame_wolf" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     tame_wolf = {
       lines = {
         { id = "tw_default", text = "Wolves, naturally, though I'm not fair on the question. A wolf will hunt with you as a pack of two, and once you've had that, a cat seems a little too pleased with itself." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     gun = {
       lines = {
@@ -208,7 +208,7 @@ P:NPC {
       },
       choices = {
         { text = "She didn't run. Even then.", next = "hr_saved2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hr_saved2 = {

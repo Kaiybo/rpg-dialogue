@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "Would you have followed her anyway?", next = "w9_azshara2" },
         { text = "That is no excuse for what you did.", next = "w9_azshara2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -103,14 +103,14 @@ P:NPC {
       choices = {
         { text = "Then the sorrow is your atonement.", next = "BACK", fx = { align = { light = 1 } }, reply = "Perhaps. You are kinder than I deserve, mortal." },
         { text = "Some sins can't be atoned for.", next = "BACK", fx = { align = { light = -1 } }, reply = "I know. I have always known. It does not stop me trying." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kel = {
       lines = { { id = "ke_default", text = "Kel'Theril was a place of learning, where the Highborne studied the arcane by the water's edge. When the Well of Eternity was destroyed, the cold came, and we died here, and no one remembered us." } },
       choices = {
         { text = "Did you know what Azshara intended?", next = "kel2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     kel2 = {
@@ -118,12 +118,12 @@ P:NPC {
       choices = {
         { text = "Choosing not to see is still a crime.", next = "BACK", reply = "Yes. It is. I know that now.", fx = { align = { light = 1 } } },
         { text = "You were only following your queen.", next = "BACK", reply = "That is what we told ourselves. It was never enough.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crystal = {
       lines = { { id = "cr_default", text = "A focus for our power, shattered when Kel'Theril fell. The druids would see it in Fandral Staghelm's hands, and perhaps that is fitting. The Highborne have no right to it now." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     remain = {
       lines = { { id = "re_default", text = "Because our guilt holds us, and the others here are not as sorry as I am. They rage, and they would harm you if they could. Be careful by the water." } },
@@ -138,7 +138,7 @@ P:NPC {
         { id = "yyname_d", text = "I did, and it was a beautiful name, sung at court. I have forgotten it. The water took it with my breath, and I have spent ten thousand years trying to remember the sound." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ycity = {
@@ -146,7 +146,7 @@ P:NPC {
         { id = "yycity_d", text = "Towers of white stone above the lake, and gardens where the moonflowers bloomed all year. We held feasts that lasted a season. We thought it would never end. Every proud people thinks that." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yfree = {
@@ -164,7 +164,7 @@ P:NPC {
         { id = "yymagic_d", text = "Fragments, like broken glass in the ice. Do not touch them, child of Dalaran. That is how we began, with a little power and a great deal of curiosity." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -199,7 +199,7 @@ P:NPC {
       lines = { { id = "xfound_default", text = "Bits of carved stone, mostly, and a bowl Jaron swears is ten thousand years old. I think it's a chamber pot. Either way, the League'll want it, and they pay by the pound." } },
       choices = {
         { text = "Should you be taking things from elven ruins?", next = "xtaking" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xtaking = {
@@ -211,15 +211,15 @@ P:NPC {
     },
     xdruids = {
       lines = { { id = "xdruids_default", text = "They sleep, mostly, so we get on famous. One woke up last week and asked me what century it was. I told him, and he went back to sleep looking very disappointed." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xfood = {
       lines = { { id = "xfood_default", text = "I trade with the goblins at Everlook, though they charge a dwarf's ransom for a wheel of cheese. And I've a cask of Thunderbrew hidden in the den that I'll deny havin' to anyone who asks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xkin = {
       lines = { { id = "xkin_default", text = "Dun Morogh, born and bred, so I know cold, {g:lad|lass}. But this Winterspring cold is a different beast. It gets into your beard and argues with ye. Sit down and warm yerself!" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     hello = {
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "Have they come at you?", next = "w9_furb2" },
         { text = "You should move somewhere safer.", next = "w9_furb2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -259,7 +259,7 @@ P:NPC {
       lines = { { id = "w9_furb2_d", text = "Twice, an' twice I've seen 'em off wi' a frying pan an' some language I'll no' repeat. I'll not leave, mind, for this den's the warmest I've slept in since Dun Morogh, an' I've paid for it in bruises." } },
       choices = {
         { text = "I'll keep the furbolgs off your doorstep.", next = "BACK", reply = "Ye're a good sort. Bring back a fish if they've any left." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     jaron = {
@@ -267,19 +267,19 @@ P:NPC {
       choices = {
         { text = "Somebody has to face those ghosts.", next = "BACK", reply = "Aye, and that somebody can be you, {g:lad|lass}.", fx = { align = { honor = 1 } } },
         { text = "Staying warm is the smarter choice.", next = "BACK", reply = "Ha! A soul after my own heart.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     barrow = {
       lines = { { id = "ba_default", text = "Where the elf druids sleep, so they tell me, deep in their dreams. It's quiet, and it's warm, and the druids don't snore, which is more than I can say for Jaron." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     ymiss = {
       lines = {
         { id = "yymiss_d", text = "Every night, aye, an' twice on cold ones. I miss the Forge, the ale, an' the noise of folk arguin' over nothin'. Out here it's just me an' the wind, an' the wind never loses an argument." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yghost = {
@@ -287,7 +287,7 @@ P:NPC {
         { id = "yyghost_d", text = "A pale lady by the lake, weepin'. I didnae stay to ask her what for. Jaron says they're Highborne, the ones who drowned when the world broke. I say they're bad for sleep." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ybest = {
@@ -296,7 +296,7 @@ P:NPC {
         { id = "yybest_d", text = "A wee silver comb wi' moonstones in it, from a drowned house by the lake. I'll nae sell it. Some night I'll leave it by the water for the weepin' lady, an' maybe she'll stop weepin'." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -331,7 +331,7 @@ P:NPC {
       lines = { { id = "xcartel_default", text = "Eyes and ears, pal. Who's buyin', who's sellin', and who's sellin' what they shouldn't. Then I write it all down, and somebody in Gadgetzan decides if it matters." } },
       choices = {
         { text = "That sounds like spying.", next = "xspy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xspy = {
@@ -343,15 +343,15 @@ P:NPC {
     },
     xdeal = {
       lines = { { id = "xdeal_default", text = "A Timbermaw elder traded forty frostsaber pelts for one music box. One! It played a little tune and spun a little dancer. He cried when he heard it, and I still can't decide who got the better deal." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xleave = {
       lines = { { id = "xleave_default", text = "Leave? Outside are yetis and wildkin and furbolgs with bad tempers. Inside are hot food and gossip. Pal, I'm a goblin; I can do the arithmetic." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xgoblin = {
       lines = { { id = "xgoblin_default", text = "Sell furs south and boots north, and never the other way. And if Vizzie offers you a drink on the house, check the house. Nothin' in Everlook is ever really free." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     hello = {
@@ -384,7 +384,7 @@ P:NPC {
       choices = {
         { text = "Does he ever answer properly?", next = "w9_reports2" },
         { text = "Sounds like a thankless job.", next = "w9_reports2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -392,7 +392,7 @@ P:NPC {
       lines = { { id = "w9_reports2_d", text = "Once, when I told him the Timbermaw were trading honey for steel, he wrote a whole page, all of it numbers. Thankless, sure, but it pays, and nobody in Everlook ever suspects the goblin who does nothing all day." } },
       choices = {
         { text = "I'll keep your secret.", next = "BACK", reply = "Pal, you just became part of the report. Don't worry, you're a good line." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     who = {
@@ -400,19 +400,19 @@ P:NPC {
       choices = {
         { text = "Neutrality is just greed with good manners.", next = "BACK", reply = "Ha! Maybe so, pal, but greed keeps the peace better than swords do.", fx = { align = { order = -1 } } },
         { text = "A neutral town keeps the peace. That's worth something.", next = "BACK", reply = "Now you're talkin' sense. Somebody's gotta.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     cold = {
       lines = { { id = "co_default", text = "Furs, pal. Frostsaber pelts, chimaera hides, and the stuff the Timbermaw trade for. Folks pay a fortune for 'em down south, and they're up here for the taking." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     yworst = {
       lines = {
         { id = "yyworst_d", text = "A trader sold a crate of 'Timbermaw honey' to a dwarf, and it turned out to be frozen mud. The Timbermaw found out and stopped trading for a month. Cost the Cartel a fortune." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ytrust = {
@@ -420,7 +420,7 @@ P:NPC {
         { id = "yytrust_d", text = "Trust? Pal, I trust the ledger, and the ledger doesn't trust anybody. But Lunnix is close, and Gogo's close if you pay her first." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ycaught = {
@@ -428,7 +428,7 @@ P:NPC {
         { id = "yycaught_d", text = "All the time, pal. That's the trick. A goblin who watches openly is just nosy. A goblin who sneaks is a spy. I'm very, very nosy." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yreal = {
@@ -437,7 +437,7 @@ P:NPC {
         { id = "yyreal_d", text = "Furs, pal, furs and Timbermaw trade and anything people dig out of the ice. Everybody thinks it's a little frontier town. It's a counting house with snow on the roof." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -534,7 +534,7 @@ P:NPC {
       choices = {
         { text = "You guarded this very place?", next = "w9_spear2" },
         { text = "What did you guard against?", next = "w9_spear2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -542,7 +542,7 @@ P:NPC {
       lines = { { id = "w9_spear2_d", text = "I guarded its outer wells, and when the Highborne within brought ruin on themselves, I stood at the gate and watched the light go out of the towers. My spear could not stop it, and I have carried that knowledge longer than the spear." } },
       choices = {
         { text = "You did what you could.", next = "BACK", reply = "Perhaps. It is the festival's gift to believe so, for a night." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ruins = {
@@ -557,7 +557,7 @@ P:NPC {
       lines = { { id = "ch_default", text = "Some died in the cold, and some walked south and learned humility among us. Many of the Kaldorei you know have Highborne blood, child, though few will admit it." } },
       choices = {
         { text = "Does that shame them?", next = "shame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     shame = {
@@ -582,7 +582,7 @@ P:NPC {
         { id = "yyknew_d", text = "Some of them, as one knows a neighbour across a river. They were brilliant and cruel and very beautiful, and they did not see the flood coming until it took them." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yforgive = {
@@ -600,7 +600,7 @@ P:NPC {
         { id = "yyremember_d", text = "That pride without wisdom is a fire with no hearth. Remember it when you are tempted to think yourself greater than those around you. We all are, sometimes." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -637,7 +637,7 @@ P:NPC {
       lines = { { id = "xshrines_default", text = "The old moonwells and the little altars along the Owl Wing paths. Most are buried, and some are broken. I clear one each day, if the weather allows, and pray over it before it fills again." } },
       choices = {
         { text = "Isn't that a hopeless task?", next = "xhope" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhope = {
@@ -649,15 +649,15 @@ P:NPC {
     },
     xcold = {
       lines = { { id = "xcold_default", text = "With prayer, and with very warm boots from the goblins of Everlook. Elune gives warmth to the spirit, but she has never claimed to warm the feet." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xsaber = {
       lines = { { id = "xsaber_default", text = "The Winterspring frostsabers are sacred to the Sentinels, and Rivern Frostwind breeds them at the cave to the south. They are proud animals. They will let you ride them only if they decide to." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xpriest = {
       lines = { { id = "xpriest_default", text = "That faith is easier in a warm temple than in the snow. Kneel here with me for one night, and you will learn which of your prayers you truly mean." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     hello = {
@@ -686,7 +686,7 @@ P:NPC {
       choices = {
         { text = "You pray for the Highborne?", next = "w9_pray2" },
         { text = "The Winterfall are attacking travellers.", next = "w9_pray2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -695,19 +695,19 @@ P:NPC {
       choices = {
         { text = "Mercy for all is Elune's way.", next = "BACK", fx = { align = { light = 1 } }, reply = "It is the only way I know. The moon does not choose." },
         { text = "Some don't deserve her light.", next = "BACK", fx = { align = { light = -1 } }, reply = "Then pray they find it anyway. That is when it matters most." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     land = {
       lines = { { id = "la_default", text = "Long ago, Winterspring was home to many kaldorei. When the Well fell and the world broke, the cold came down from the mountains. Our people left, and only the ruins stayed behind." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     threat = {
       lines = { { id = "th_default", text = "The Winterfall furbolgs have been poisoned by something from Felwood, and the demons at Darkwhisper Gorge stir. The goblins of Everlook care only for their trade. I pray, and I watch." } },
       choices = {
         { text = "The goblins should help defend this land.", next = "BACK", reply = "They will help, when it is profitable. That is their way.", fx = { align = { order = 1 } } },
         { text = "Let each look after their own.", next = "BACK", reply = "Then who looks after the land itself? Only the moon, it seems.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yfaith = {
@@ -715,7 +715,7 @@ P:NPC {
         { id = "yyfaith_d", text = "On the longest nights, when the wind howls and the shrines stay buried, yes. Then I sing to Elune anyway, and in the morning the moon is still there. That is enough." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ybuilt = {
@@ -724,7 +724,7 @@ P:NPC {
         { id = "yybuilt_d", text = "Priestesses of old, before the Sundering, when Winterspring was a green valley called by another name. They built small shrines along the paths, so travellers would never walk far from Elune's light." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yfurbolg = {
@@ -733,7 +733,7 @@ P:NPC {
         { id = "yyfurbolg_d", text = "The Timbermaw leave me in peace, and some of them have helped me dig. The Winterfall, though, have gone mad with something foul in their firewater. I pray for them as much as against them." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

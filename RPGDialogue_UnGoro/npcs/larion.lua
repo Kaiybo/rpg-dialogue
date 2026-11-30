@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "l_default", text = "We had a map, a good dwarven map, and I was following it. Then Muigin said he knew a quicker way down, and three days later we were in a crater full of lizards the size of houses." } },
       choices = {
         { text = "The map could have been wrong.", next = "lost_map" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     lost_map = {
@@ -90,18 +90,18 @@ P:NPC {
       choices = {
         { text = "Swallow your pride and go and make it up.", next = "BACK", reply = "Swallow my pride? Ye've no idea how big it is, it'd choke a kodo! Still, maybe ye're right, and maybe I'll try, once the pests are gone.", fx = { align = { honor = 1 } } },
         { text = "Let him come to you. He started it.", next = "BACK", reply = "Aye, that's what I've been sayin' all along! He started it wi' his blasted shortcut, so he can finish it wi' an apology, and I'll be right here, zapper in hand.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     marvon = {
       lines = { { id = "m_default", text = "Marvon Rivetseeker, a goblin with a workshop in Ratchet and more inventions than sense. He's off in Tanaris poking at troll ruins, last I heard, but his shop's always full of something useful." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     home = {
       lines = { { id = "h2_default", text = "Every day. Some mornings I'd climb down a drainpipe if I thought it led out of this crater, and I'm a dwarf, so I know a thing or two about pipes." } },
       choices = {
         { text = "Why not just leave with the next escort?", next = "home_leave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     home_leave = {
@@ -116,14 +116,14 @@ P:NPC {
       lines = { { id = "pa_default", text = "Longer than I'd admit to his face. We've tramped half of Kalimdor together, him with his seeds and me with my maps, and we never once got lost until this blasted crater." } },
       choices = {
         { text = "What brought you two to Un'Goro?", next = "partners_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     partners_why = {
       lines = { { id = "pw_default", text = "The Marshals wanted samples of the crater's plants and a decent map of the ridges, so they hired the pair of us. He got his plants, I got my map half done, and then we got our argument, which is taking a good deal longer than either job." } },
       choices = {
         { text = "So who's going to say sorry first?", next = "partners_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     partners_stance = {
@@ -139,7 +139,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "It's a fine place for a map, I'll give it that, every ridge and hot spring a mark worth making. But the ground's warm when it shouldn't be, the beasts are too big by half, and nothing in it stays where ye drew it." } },
       choices = {
         { text = "Nothing stays where you drew it?", next = "crater_moving" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     crater_moving = {

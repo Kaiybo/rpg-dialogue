@@ -48,7 +48,7 @@ P:NPC {
         { id = "op_warchief_r1", text = "That's what I tell Dadanga on the long roads, and she's never once disagreed. Thank you for saying it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     op_warchief_r2 = {
@@ -56,7 +56,7 @@ P:NPC {
         { id = "op_warchief_r2", text = "Then I'm soft too, and I'll not apologise for it. War made me a prisoner, and kodo-herding made me free." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     op_warchief_r3 = {
@@ -64,7 +64,7 @@ P:NPC {
         { id = "op_warchief_r3", text = "No, he can't, and he'd tell you so himself. The rest is up to us, one kodo at a time." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     op_warchief_r4 = {
@@ -72,7 +72,7 @@ P:NPC {
         { id = "op_warchief_r4", text = "You're kind to say it here, where nobody's watching. I'll take that with me on the road to Gadgetzan." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "s_default", text = "There's fire in the ground here, and the mountain to the south smokes day and night, and she's never got used to it. A torch near her face and she'll sulk for a week." } },
       choices = {
         { text = "She sounds like she has opinions.", next = "smoke_op" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     smoke_op = {
@@ -131,7 +131,7 @@ P:NPC {
       lines = { { id = "o_default", text = "The Marshals needed somebody who knew kodos and wasn't afraid of the road from Gadgetzan, and I needed work that didn't involve an axe. It's been a fair trade on both sides." } },
       choices = {
         { text = "I'd guess you didn't want to fight.", next = "orc_fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     orc_fight = {
@@ -141,12 +141,12 @@ P:NPC {
         { text = "What do you make of the Warchief?", next = "op_warchief" },
         { text = "Choosing that is a strength, Petra.", next = "BACK", reply = "You sound like Dadanga, if Dadanga could talk, and I think she'd agree with you. It took me a long time to see it that way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "An orc should keep her axe close, all the same.", next = "BACK", reply = "I keep it close, don't worry, and it's sharp. But I'd rather use it on firewood than on anything that breathes.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     work = {
       lines = { { id = "w_default", text = "Carries the Marshals' supplies down from the rim and their finds back up, and she defends herself well enough, because I taught her how. But the beasts out there are overgrown madness, so we never travel far alone." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     spark = {
       lines = { { id = "sp_default", text = "Does he now? Spark hasn't washed since the expedition landed, so he's hardly one to talk. Dadanga, ignore the goblin." } },
@@ -156,7 +156,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Her mother was taken by centaur raiders out on the Barrens, and she was left bawling in the grass, no bigger than a wolf. I fed her from a waterskin for a month, and she's followed me ever since." } },
       choices = {
         { text = "Why did you take her in?", next = "calf_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     calf_why = {
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it trouble you, working for humans?", next = "humans_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     humans_stance = {

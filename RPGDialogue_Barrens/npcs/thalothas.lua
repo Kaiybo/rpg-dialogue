@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Then they'll answer for it. I'll see to it.", next = "BACK", reply = "I'd like to believe that, friend, though I've heard brave promises at sea before. If you bring me a name from Northwatch, I'll drink to you whether or not the Horde approves.", fx = { affinity = 1, align = { order = -1 }, opinion = { theramore = "distrust" } } },
         { text = "Take it to Theramore's lady. Let her judge them.", next = "BACK", reply = "Jaina Proudmoore is a fair woman, but she can't be everywhere at once. I'll write to her, and you may carry the letter if you like, though I doubt the answer will raise my ship.", fx = { align = { order = 1 }, opinion = { jaina = "trust" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     firebough = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "You must miss your homeland.", next = "home" },
         { text = "Should the elves have stayed with the Alliance?", next = "elves_op" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     elves_op = {
@@ -108,32 +108,32 @@ P:NPC {
     },
     eo_free = {
       lines = { { id = "eof_default", text = "That's what I told myself the day I took this ship, and most days I believe it. On the others I sail a little farther out and don't look back toward the north." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     eo_oath = {
       lines = { { id = "eoo_default", text = "Then you'll find plenty of my kin in Theramore who agree with you, and you're welcome to them. I'll keep my oaths to my crew, which is all the kingdom I have left." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     eo_proud = {
       lines = { { id = "eop_default", text = "Ha! Said like a dwarf, or an orc, or anyone who's ever dealt with my people at court. Fair, friend, though my crew would argue the point." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     eo_honor = {
       lines = { { id = "eoh_default", text = "Some do, and I'm glad of them. Northwatch's guns make it easy to forget there were ever humans who bled for Quel'Thalas, so thank you for the reminder." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     home = {
       lines = { { id = "h2_default", text = "Every dawn, when the light comes over the water and turns it gold. Then the crew starts shouting and I remember I have work to do, which is the best cure I've found." } },
       choices = {
         { text = "The sea's a fair home, too.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     crew = {
       lines = { { id = "c_default", text = "Elves without a kingdom, humans who don't care for Theramore, a goblin navigator who cheats at cards. We're loyal to each other and to the ship, and to the Cartel's coin when it pays well." } },
       choices = {
         { text = "That sounds like a good crew.", next = "BACK", fx = { affinity = 1, learn = { "steamwheedle" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "steamwheedle" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "steamwheedle" } } },
       },
     },
     alliance = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "Some of our soldiers forget whose peace they keep.", next = "BACK", reply = "That's a generous thing to admit, and you're the first in that tabard to say it to me. Perhaps the peace is worth more than I've been giving it credit for.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A ship from a Horde port takes its chances.", next = "BACK", reply = "Spoken like someone who's never watched cannon fire take a hull to pieces. My crew weren't soldiers, friend, and they took no chances but the sea's.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

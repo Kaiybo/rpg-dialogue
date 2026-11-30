@@ -37,7 +37,7 @@ P:NPC {
       choices = {
         { text = "I'll help take back your vineyard, Milly. That's a promise.", next = "BACK", reply = "I'll hold you to that, and I'll have a basket waiting when you do. Bless you.", fx = { align = { honor = 1 } } },
         { text = "The vineyard's lost. Plant somewhere else.", next = "BACK", reply = "Plant somewhere else? These vines are older than I am, and the soil's in my bones. I'll not be leaving.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "Then they'll answer for every vine, by the Marshal's law.", next = "BACK", reply = "They should, though the Marshal's got his hands full. I'll be glad of any justice going.", fx = { align = { order = 1 } } },
         { text = "Then I'll drive them out myself, and the Marshal can wait.", next = "BACK", reply = "I'll not stop you, and I'll not tell the Marshal either. Just mind the north rows, they've suffered enough.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "I'll take my harvest back, row by row.", next = "BACK", reply = "That's the spirit, and I'll be behind you with a basket. Watch the ones in the shadows.", fx = { align = { honor = 1 } } },
         { text = "I'll burn their camp out, grapes and all.", next = "BACK", reply = "Burn my grapes? You'll do no such thing, not after all the work they took. Find another way.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "I'll go quietly and take back only your crates.", next = "BACK", reply = "Thank you, and keep low in the north rows. They never look at the vines.", fx = { align = { honor = 1 } } },
         { text = "I'll go quietly and leave nobody standing.", next = "BACK", reply = "I'll not ask what you mean by that. Just bring my crates back.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xrogue = {
@@ -85,7 +85,7 @@ P:NPC {
       choices = {
         { text = "I'll bring back your grapes, Milly, and take nothing else.", next = "BACK", reply = "That's all I ask, and you'll have my thanks and a basket of the best. Go quietly.", fx = { align = { honor = 1 } } },
         { text = "I'll bring back your grapes and whatever else they have.", next = "BACK", reply = "Whatever else they have came from some other poor soul, I'd wager. Bring it to the Marshal, at least.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "Trust carefully, Milly. I'll earn yours fairly.", next = "BACK", reply = "I'll hold you to that, and I'll count my fingers anyway. It's nothing personal.", fx = { align = { light = 1 } } },
         { text = "Desperate folk can't be choosy. Take whatever help comes.", next = "BACK", reply = "That's what I told myself, and here you are. Bring my grapes home and I'll not ask questions.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -158,7 +158,7 @@ P:NPC {
       },
       choices = {
         { text = "And the guards?", next = "happened_guards" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     happened_guards = {
@@ -174,7 +174,7 @@ P:NPC {
       lines = {
         { id = "hgr_default", text = "The guards are paid either way, but the grapes are all I've got. We may be short of guards these days, but we'll not be short of grapes if I can help it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     leave = {
       lines = { { id = "l_default", text = "Leave? It's my vineyard, and the Abbey's cellar runs on it. The Defias can leave." } },
@@ -185,7 +185,7 @@ P:NPC {
     },
     leave_die = {
       lines = { { id = "ld_default", text = "Tell that to Brother Neals come winter, with nothing to pour. I'll not die for it, but I'll not run from it either." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     abbey = {
       lines = {
@@ -194,12 +194,12 @@ P:NPC {
       },
       choices = {
         { text = "Three times?", next = "abbey_neals" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     abbey_neals = {
       lines = { { id = "an_default", text = "Three times, and he does the tasting up the bell tower, where he thinks nobody can see him, though everybody can. He's a dear, mind; he'll bless every bushel and drink half of one." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     farm = {
       lines = { { id = "f_default", text = "Then you know what it is to lose a harvest. They say Westfall's lost to the Defias, so don't you let them say it about Northshire." } },
@@ -211,7 +211,7 @@ P:NPC {
     farm_left = {
       lines = { { id = "fl_default", text = "Left, aye, that's the word Deputy Willem won't say. Well, nobody's leaving my vines, not while I've a wagon and two good hands.",
         fx = { learn = { "westfall" } } } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, opinion = { defias = "hardline" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1, opinion = { defias = "hardline" } } } },
     },
     bless = {
       lines = { { id = "b_default", text = "Ask it to watch the pickers, not the vines. Vines are tougher than we are." } },
@@ -223,7 +223,7 @@ P:NPC {
     },
     bless_root = {
       lines = { { id = "bw_default", text = "Vines don't care who's king, and if you burn the top off they come back from the root. I like to think we're the same, in Northshire." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
 

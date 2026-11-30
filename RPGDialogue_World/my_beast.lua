@@ -135,7 +135,7 @@ P:Pool {
         { text = "Hold still. Let me mend it.", next = "inspect_mend" },
         { text = "Sometimes I look through your eyes, you know.", next = "inspect_eyes" },
         { text = "You're a scruffy thing, and I wouldn't trade you for a kingdom.", next = "BACK", reply = "*{npc} snorts at you and leans its full weight into your leg, which nearly knocks you over and is probably meant to.*", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     inspect_wound = {
@@ -146,7 +146,7 @@ P:Pool {
       choices = {
         { text = "I should have called you back sooner. That's my fault.", next = "inspect_blame" },
         { text = "You charged in alone. Next time, wait for me.", next = "BACK", reply = "*{npc} lowers its head and licks the scar, slowly, which is as close as it comes to admitting anything.*", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     inspect_blame = {
@@ -157,7 +157,7 @@ P:Pool {
       choices = {
         { text = "A hunter answers for every wound on their beast.", next = "BACK", reply = "*{npc} huffs warm breath into your shirt and stays exactly where it is.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Wounds heal. It's what you're for, in the end.", next = "BACK", reply = "*{npc} pulls back and looks at you a moment, then shakes itself from nose to tail and walks off a few paces.*", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     inspect_mend = {
@@ -169,7 +169,7 @@ P:Pool {
       },
       choices = {
         { text = "There. Good as new, or near enough.", next = "BACK", reply = "*{npc} tests the leg, puts its weight on it, and then gives your hand a rough lick before it trots off to try it properly.*", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     inspect_eyes = {
@@ -179,7 +179,7 @@ P:Pool {
       },
       choices = {
         { text = "Everything was so loud. How do you bear it?", next = "inspect_loud" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     inspect_loud = {
@@ -190,7 +190,7 @@ P:Pool {
       choices = {
         { text = "I'd stay in your skin forever, if I could.", next = "BACK", reply = "*{npc} sniffs at you as though checking you're still in your own, and then sits down very close.*", fx = { align = { order = -1 }, trait = { curious = 1 } } },
         { text = "It's a gift, but I belong on my own two feet.", next = "BACK", reply = "*{npc} gives a short huff and settles, as though it agrees that one of each is plenty.*", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -209,7 +209,7 @@ P:Pool {
         { text = "That kill on the ridge was all yours. I barely loosed an arrow.", next = "praise_kill" },
         { text = "You held them off me with Growl like a proper guardian.", next = "praise_growl" },
         { text = "You're not a pet. You're my partner.", next = "praise_partner" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     praise_kill = {
@@ -221,7 +221,7 @@ P:Pool {
       choices = {
         { text = "Do that again tomorrow and you'll eat like a king.", next = "BACK", reply = "*{npc}'s ears prick up at once, and it watches your pack for the rest of the evening.*", fx = { affinity = 1 } },
         { text = "Don't get proud. I'd have had it with the next arrow.", next = "BACK", reply = "*{npc} sits back and gives you a long, flat look that says it remembers the fight rather differently.*", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     praise_growl = {
@@ -232,7 +232,7 @@ P:Pool {
       },
       choices = {
         { text = "You stood between me and three of them. Why?", next = "praise_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     praise_why = {
@@ -243,7 +243,7 @@ P:Pool {
       choices = {
         { text = "I'd do the same for you, every time.", next = "BACK", reply = "*{npc} glances back over its shoulder at you and gives its tail one slow wag, and then goes on watching the trees.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Good. That's your job, and I need you doing it.", next = "BACK", reply = "*{npc} keeps its post without looking back, a guard on duty, and you can't tell whether it heard the warmth in your voice or the lack of it.*", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     praise_partner = {
@@ -254,7 +254,7 @@ P:Pool {
       choices = {
         { text = "In the wild, hunters and beasts are equals. So are we.", next = "BACK", reply = "*{npc} sits beside you, shoulder to shoulder, rather than at your feet, and you don't move it.*", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Partner, yes, but you'll still do as I say.", next = "BACK", reply = "*{npc} gives a huff that sounds very like resignation, and lies down where you point.*", fx = { align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -274,7 +274,7 @@ P:Pool {
         { text = "You chased that deer halfway across the valley.", next = "scold_ran" },
         { text = "You pulled the whole pack down on top of us!", next = "scold_pack" },
         { text = "Sit. Bad beast. I mean it.", next = "scold_sit" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     scold_ran = {
@@ -284,7 +284,7 @@ P:Pool {
       },
       choices = {
         { text = "The wild still pulls at you, doesn't it?", next = "scold_wild" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     scold_wild = {
@@ -296,7 +296,7 @@ P:Pool {
       choices = {
         { text = "Next time you stay. No arguments, no deer.", next = "BACK", reply = "*{npc} sighs through its nose and leans back against your hand, and lets you have your way, for now.*", fx = { align = { order = 1 }, trait = { stern = 1 } } },
         { text = "Chase it, then. I'd not cage what's wild in you.", next = "BACK", reply = "*{npc} turns and looks at you, and then bolts off into the trees, and comes back an hour later, muddy and delighted.*", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     scold_pack = {
@@ -307,7 +307,7 @@ P:Pool {
       choices = {
         { text = "I'm putting you on defensive, and you can sulk about it.", next = "BACK", reply = "*{npc} lies down and puts its chin on its paws in a sulk so complete that even the birds go quiet.*", fx = { trait = { stern = 1 } } },
         { text = "Honestly? That was the best fight I've had all week.", next = "BACK", reply = "*{npc} perks up at once, ears high, and nearly trips over itself coming to you.*", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     scold_sit = {
@@ -319,7 +319,7 @@ P:Pool {
       choices = {
         { text = "I'm sorry I shouted. You were frightened too.", next = "BACK", reply = "*{npc} lifts its head at your softer voice, and after a moment it comes and lays its head on your knee.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "You don't have to understand. You have to obey.", next = "BACK", reply = "*{npc} stays sitting, perfectly still and perfectly obedient, and doesn't look at you again for a long while.*", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -343,7 +343,7 @@ P:Pool {
         { text = "It's bread or nothing tonight, I'm afraid.", next = "feed_bread" },
         { text = "You're looking thin. When did I last feed you?", next = "feed_thin" },
         { text = "Half for you, half for me. We're both starving.", next = "BACK", reply = "*{npc} eats its half in one gulp and then sits and watches you eat yours, without blinking, until you give in and pass it the rest.*", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     feed_meat = {
@@ -356,7 +356,7 @@ P:Pool {
       choices = {
         { text = "There. Now you'll follow me anywhere, won't you?", next = "BACK", reply = "*{npc} licks its jaws clean and comes to lie at your feet, warm and heavy and entirely content.*", fx = { affinity = 1 } },
         { text = "Fine, fine. I'll find you something you'll actually eat.", next = "BACK", reply = "*{npc} watches you dig through your pack with its full attention, as though you are finally being sensible.*", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     feed_bread = {
@@ -367,7 +367,7 @@ P:Pool {
       },
       choices = {
         { text = "You're spoiled, do you know that? Utterly spoiled.", next = "BACK", reply = "*{npc} doesn't argue the point, but it doesn't eat the bread either.*", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     feed_thin = {
@@ -378,7 +378,7 @@ P:Pool {
       },
       choices = {
         { text = "The trainer says an unhappy beast might just leave one day.", next = "feed_leave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     feed_leave = {
@@ -387,7 +387,7 @@ P:Pool {
       },
       choices = {
         { text = "I let you down. I won't do that again.", next = "feed_promise" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     feed_promise = {
@@ -398,7 +398,7 @@ P:Pool {
       choices = {
         { text = "You'll eat before I do, every night. I swear it.", next = "BACK", reply = "*{npc} licks its jaws and settles against your side, and its breathing slows until it is nearly asleep.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Hunger keeps a hunter sharp. That goes for both of us.", next = "BACK", reply = "*{npc} lifts its head and looks at you for a long moment, then lies down a little farther off than before.*", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -420,7 +420,7 @@ P:Pool {
         { text = "You nearly took my arm off before it took.", next = "tamed_fight" },
         { text = "Why did I choose you, of all the beasts out there?", next = "tamed_why" },
         { text = "Did you have a den, before me? A mate?", next = "tamed_den" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     tamed_fight = {
@@ -431,7 +431,7 @@ P:Pool {
       },
       choices = {
         { text = "I deserved it. I'd have bitten me too.", next = "BACK", reply = "*{npc} licks the scar, once, carefully, as if checking that it healed right.*", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tamed_why = {
@@ -442,7 +442,7 @@ P:Pool {
       choices = {
         { text = "You looked at me like an equal. That's why.", next = "BACK", reply = "*{npc} holds the look a moment longer, then blinks first, slowly, the way beasts do when they mean no harm.*", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "You were the strongest there. I take the best.", next = "BACK", reply = "*{npc} stretches, every muscle standing out, as if determined to prove you right.*", fx = { align = { order = 1 }, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tamed_den = {
@@ -452,7 +452,7 @@ P:Pool {
       },
       choices = {
         { text = "I took you from something. I won't pretend otherwise.", next = "tamed_took" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     tamed_took = {
@@ -463,7 +463,7 @@ P:Pool {
       choices = {
         { text = "Then I'll be a pack worth what you lost.", next = "BACK", reply = "*{npc} sits down against your legs and stays, and the hills can do as they like.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "That's the hunt. The strong take, and the rest follow.", next = "BACK", reply = "*{npc} sits, because you've stopped walking, and looks off toward the hills one last time.*", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -487,7 +487,7 @@ P:Pool {
         { text = "Shell Shield. Go on, hide, but I'll know you're in there.", next = "BACK", reply = "*{npc} pulls in its head and legs with immense satisfaction, as though you have finally asked it to do the thing it does best.*", when = { pet = TURTLE }, fx = { trait = { witty = 1 } } },
         { text = "Scorpid Poison. On the dummy, and only the dummy.", next = "BACK", reply = "*{npc} drives its sting into the straw, again and again, and the straw turns a sickly green around the holes.*", when = { pet = SCORPID }, fx = { trait = { stern = 1 } } },
         { text = "I tamed a wild one just to learn that trick. Then I let it go.", next = "trick_wild" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     trick_bite = {
@@ -499,7 +499,7 @@ P:Pool {
       choices = {
         { text = "The pet trainer says you've used up all your training.", next = "trick_points" },
         { text = "Good. Very good. Now let go of my sleeve.", next = "BACK", reply = "*{npc} lets go of your sleeve with visible reluctance, and the sleeve is never quite the same.*", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     trick_points = {
@@ -509,7 +509,7 @@ P:Pool {
       },
       choices = {
         { text = "The trainer says loyalty makes room for more learning.", next = "BACK", reply = "*{npc} rests its head on your boot, which is all the loyalty it knows how to show, and quite enough.*", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     trick_prowl = {
@@ -518,7 +518,7 @@ P:Pool {
       },
       choices = {
         { text = "A Sentinel would be jealous of you.", next = "BACK", reply = "*{npc} rises out of the grass a yard from where you were looking, and that's answer enough.*", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     trick_breath = {
@@ -527,7 +527,7 @@ P:Pool {
       },
       choices = {
         { text = "That rock will never be the same, and neither will my eyebrows.", next = "BACK", reply = "*{npc} hums smugly, and a last little spark drifts from its nostril and lands on your boot.*", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     trick_wild = {
@@ -539,7 +539,7 @@ P:Pool {
       choices = {
         { text = "It's how the craft works. They're beasts, and I'm a hunter.", next = "BACK", reply = "*{npc} doesn't come any closer, but it doesn't go any farther either.*", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "I told it I was sorry when I let it go. I meant it.", next = "BACK", reply = "*{npc} gets up after a while and comes back to your side, and pushes its head under your hand.*", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -557,7 +557,7 @@ P:Pool {
         { text = "North, to the snows. You'll hate it, then love it.", next = "BACK", reply = "*{npc} shakes itself all over, as if shaking off snow that hasn't fallen yet.*", fx = { trait = { witty = 1 } } },
         { text = "We're going to the city. Behave yourself this time.", next = "onward_city" },
         { text = "Honestly, I don't know where we're going.", next = "onward_unknown" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     onward_crater = {
@@ -567,7 +567,7 @@ P:Pool {
       },
       choices = {
         { text = "We'll stay together, and we'll both come back.", next = "BACK", reply = "*{npc} presses against your side, close as a shadow, and stays there the rest of the evening.*", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     onward_city = {
@@ -579,7 +579,7 @@ P:Pool {
       choices = {
         { text = "If anyone kicks you, I'll knock their teeth out.", next = "BACK", reply = "*{npc} looks up at you with something like delight, and trots ahead toward the road with its head high.*", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "City rules: no biting the guards, whatever they do.", next = "BACK", reply = "*{npc} sighs through its nose and falls in at your heel, very close and very correct, like a recruit on parade.*", fx = { align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     onward_unknown = {
@@ -590,7 +590,7 @@ P:Pool {
       choices = {
         { text = "Wherever the hunt leads. That's the only map I need.", next = "BACK", reply = "*{npc} lifts its nose into the wind and picks a direction, and you follow it for once.*", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'll make a plan tonight, and we'll stick to it.", next = "BACK", reply = "*{npc} lies down to wait while you unroll your maps, and goes to sleep long before you've finished.*", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -608,7 +608,7 @@ P:Pool {
         { text = "You stayed by my body the whole time, didn't you?", next = "dead_waited" },
         { text = "I wasn't really dead earlier. That was Feign Death.", next = "dead_feign" },
         { text = "When you fell, I called you back. Do you remember?", next = "dead_revive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dead_waited = {
@@ -619,7 +619,7 @@ P:Pool {
       },
       choices = {
         { text = "If I fall again, you run, and you don't look back.", next = "dead_run" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dead_run = {
@@ -630,7 +630,7 @@ P:Pool {
       choices = {
         { text = "Fine. Stay, then. That's what loyalty is.", next = "BACK", reply = "*{npc} stays exactly where it is, heavy on your boots, as if to practise.*", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I mean it. Your life's yours, not mine to spend.", next = "BACK", reply = "*{npc} doesn't move from your feet, and you know as well as it does that it will never obey this one order.*", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dead_feign = {
@@ -640,7 +640,7 @@ P:Pool {
       },
       choices = {
         { text = "It's a hunter's lie. Lies like that keep us both alive.", next = "dead_lie" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dead_lie = {
@@ -651,7 +651,7 @@ P:Pool {
       choices = {
         { text = "A good trick is worth a little fright. You'll learn.", next = "BACK", reply = "*{npc} snorts, and pokes you hard in the ribs with its nose, as if checking you're really alive this time.*", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
         { text = "I hate fooling you, even to fool the enemy.", next = "BACK", reply = "*{npc} pushes its nose into your hand and leaves it there, and the fright goes out of it all at once.*", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dead_revive = {
@@ -660,7 +660,7 @@ P:Pool {
       },
       choices = {
         { text = "That was the worst moment of my life, you know.", next = "BACK", reply = "*{npc} doesn't know, but it comes and sits so close that it's leaning on you, which may be the same thing.*", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -678,7 +678,7 @@ P:Pool {
         { text = "Does it bother you, the beasts we hunt?", next = "others_hunt" },
         { text = "Warlocks keep demons the way I keep you. Imagine that.", next = "others_demons" },
         { text = "Do the wild ones still call to you?", next = "others_call" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     others_hunt = {
@@ -689,7 +689,7 @@ P:Pool {
       choices = {
         { text = "We take only what we need, like any hunter in the wild.", next = "BACK", reply = "*{npc} sits and licks a forepaw, unbothered, as if you've told it something it knew from birth.*", fx = { align = { honor = 1 } } },
         { text = "Leatherworkers pay well for hides. That's the end of it.", next = "BACK", reply = "*{npc} glances at the skinning knife at your belt and moves, quite deliberately, to your other side.*", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     others_demons = {
@@ -699,7 +699,7 @@ P:Pool {
       choices = {
         { text = "A beast is honest. A demon never is.", next = "BACK", reply = "*{npc} settles back down with a rumble that sounds a great deal like agreement.*", fx = { align = { light = 1 } } },
         { text = "Power's power. I'll not judge the warlocks.", next = "BACK", reply = "*{npc} gives you a long look and sneezes, as if it has caught a faint whiff of brimstone on you after all.*", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     others_call = {
@@ -712,7 +712,7 @@ P:Pool {
       choices = {
         { text = "You're with me now. Let the wild call all it likes.", next = "BACK", reply = "*{npc} turns its back on the hills and lies down facing you.*", fx = { align = { order = 1 }, trait = { stern = 1 } } },
         { text = "Answer them sometimes. You're not all mine.", next = "BACK", reply = "*{npc} throws back its head and answers, once, and then comes back to your side, satisfied.*", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -730,7 +730,7 @@ P:Pool {
         { text = "The Druids of the Claw become great bears. You'd like them.", next = "BACK", reply = "*{npc} looks deeply doubtful about anyone who can turn into a bear and back again, and edges a step closer to you.*", fx = { trait = { witty = 1 } } },
         { text = "Cenarius is a son of the forest. He'd know you.", next = "druids_cenarius" },
         { text = "The Sentinels ride nightsabers into war, you know.", next = "BACK", reply = "*{npc} watches you as you talk of the great saber-cats of the Sentinels, and gives a short, low sound you've never heard from it before.*", when = { race = "NightElf" }, fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druids_will = {
@@ -742,7 +742,7 @@ P:Pool {
       choices = {
         { text = "Maybe they're right. I'll treat you all the better for it.", next = "BACK", reply = "*{npc} pushes its nose into your palm, unconcerned with philosophy, and very concerned with your hand.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Druids talk. Hunters hunt. I'll not apologize for you.", next = "BACK", reply = "*{npc} stands and shakes itself and looks at you as if it, at least, has never apologized for anything.*", fx = { align = { honor = -1 }, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     druids_cenarius = {
@@ -752,7 +752,7 @@ P:Pool {
       },
       choices = {
         { text = "They say he loved every beast in the forest.", next = "BACK", reply = "*{npc} lies down at your feet in the leaves, as if the forest is the only place it ever cared to be loved.*", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -770,7 +770,7 @@ P:Pool {
         { text = "Only a few days. The stable master will treat you well.", next = "BACK", reply = "*{npc} doesn't believe a word of it, but it lets you lead it to the stable all the same, dragging its feet.*", fx = { affinity = 1 } },
         { text = "There's a beast I need to tame for a trick. Then I'll be back.", next = "stable_tame" },
         { text = "Don't look at me like that. It isn't forever.", next = "BACK", reply = "*{npc} looks at you like that anyway, and keeps looking at you like that until you're out of sight.*", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     stable_tame = {
@@ -781,7 +781,7 @@ P:Pool {
       choices = {
         { text = "You're my first. Whatever I tame, nothing changes that.", next = "BACK", reply = "*{npc} lets out a long breath and leans against you, and lets itself be led to the stable without any fuss at all.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "If the new one's faster, it might be staying.", next = "BACK", reply = "*{npc} looks at you, and then looks away, and walks into the stable on its own without being led.*", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -868,7 +868,7 @@ P:Pool {
       },
       choices = {
         { text = "The Sundering broke the world, but not the bond between us.", next = "xnightelf_bond" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xnightelf_bond = {
@@ -879,7 +879,7 @@ P:Pool {
       choices = {
         { text = "Elune gave the beasts into our keeping. We keep them well.", next = "BACK", reply = "*{npc} settles under your hand, content to be kept.*", fx = { align = { order = 1 } } },
         { text = "No one keeps you. You walk with me because you choose to.", next = "BACK", reply = "*{npc} looks up at you for a long moment and then stays, which seems to prove your point.*", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdwarf = {
@@ -888,7 +888,7 @@ P:Pool {
       },
       choices = {
         { text = "Aye, laugh. Old Grif'd still say you're the finest beast in Dun Morogh.", next = "xdwarf_grif" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdwarf_grif = {
@@ -899,7 +899,7 @@ P:Pool {
       choices = {
         { text = "A dwarf stands by {g:his|her} kin, and you're kin, beastie.", next = "BACK", reply = "*{npc} leans against you, warm and solid as a stone wall.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Mind ye, a good ram's worth two of you on a mountain.", next = "BACK", reply = "*{npc} turns its back on you and refuses to look round again until supper.*", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xorc = {
@@ -909,7 +909,7 @@ P:Pool {
       },
       choices = {
         { text = "In the camps, we had no beasts. Only chains.", next = "xorc_camps" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xorc_camps = {
@@ -920,7 +920,7 @@ P:Pool {
       choices = {
         { text = "You'll never wear a chain. I swear it on my blood.", next = "BACK", reply = "*{npc} pushes its head under your arm, unchained and content.*", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Even a free orc obeys the Warchief. You'll obey me.", next = "BACK", reply = "*{npc} sits up at your sharper voice, at attention, ready for whatever order comes next.*", fx = { align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xtroll = {
@@ -930,7 +930,7 @@ P:Pool {
       },
       choices = {
         { text = "Vol'jin say de Darkspear owe Thrall. You owe me, eh?", next = "xtroll_debt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xtroll_debt = {
@@ -941,7 +941,7 @@ P:Pool {
       choices = {
         { text = "Nah, mon. We be square, you and me. Always.", next = "BACK", reply = "*{npc} lies down beside you, entirely at ease, and closes its eyes.*", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "You owe me plenty, beast. I be collectin' every day.", next = "BACK", reply = "*{npc} snorts and turns away, which is about what you'd expect from anyone told they're in debt.*", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xtauren = {
@@ -951,7 +951,7 @@ P:Pool {
       },
       choices = {
         { text = "My people say every beast carries a spirit. I hear yours.", next = "xtauren_spirit" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xtauren_spirit = {
@@ -962,7 +962,7 @@ P:Pool {
       choices = {
         { text = "We walk together under An'she, not as master and beast.", next = "BACK", reply = "*{npc} sighs and settles deeper into the grass beside you.*", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "The herd needs a leader. In ours, that is me.", next = "BACK", reply = "*{npc} gets up and falls in at your side, as if the herd were moving on.*", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xforsaken = {
@@ -972,7 +972,7 @@ P:Pool {
       },
       choices = {
         { text = "Most of the living flinch from me. You never did.", next = "xforsaken_living" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xforsaken_living = {
@@ -983,7 +983,7 @@ P:Pool {
       choices = {
         { text = "You make me remember what it was to be alive.", next = "BACK", reply = "*{npc} doesn't move, and the warmth stays.*", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "You're only useful because the living fear you. As they fear me.", next = "BACK", reply = "*{npc} lifts its head off your knee and sits up beside you instead, watchful, and the warmth goes with it.*", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuman = {
@@ -992,7 +992,7 @@ P:Pool {
       },
       choices = {
         { text = "Back home they'd chain you in a yard. Not me.", next = "xhuman_yard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuman_yard = {
@@ -1003,7 +1003,7 @@ P:Pool {
       choices = {
         { text = "A beast should run free, whatever the guards think.", next = "BACK", reply = "*{npc} stretches out long in the grass, very free indeed.*", fx = { align = { order = -1 } } },
         { text = "You'll keep to the roads and the laws, like anyone else.", next = "BACK", reply = "*{npc} sighs and falls in at your heel, as dutiful as any Stormwind watchman's dog.*", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xgnome = {
@@ -1012,7 +1012,7 @@ P:Pool {
       },
       choices = {
         { text = "It exploded, of course. You're much more reliable.", next = "xgnome_reliable" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xgnome_reliable = {
@@ -1023,7 +1023,7 @@ P:Pool {
       choices = {
         { text = "Flesh and blood beats clockwork. I'll put that in my notes.", next = "BACK", reply = "*{npc} sighs contentedly and goes to sleep across your notes.*", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Clockwork does as it's told, mind. You could learn from it.", next = "BACK", reply = "*{npc} gets up off your lap and walks away from your toolbag, very slowly and very pointedly.*", fx = { align = { order = 1 }, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xskyborne = {
@@ -1033,7 +1033,7 @@ P:Pool {
       },
       choices = {
         { text = "We rode hippogryphs over the isles. I miss the wind.", next = "xskyborne_wind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xskyborne_wind = {
@@ -1044,7 +1044,7 @@ P:Pool {
       choices = {
         { text = "The isles are gone. Down here is home now, with you.", next = "BACK", reply = "*{npc} lies down at your feet in the grass, and for once the ground doesn't feel so far down.*", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'll find a way back up someday, and take you with me.", next = "BACK", reply = "*{npc} looks at the sky with grave doubt and then at you, and stays close, just in case.*", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

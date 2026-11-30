@@ -81,7 +81,7 @@ P:NPC {
     },
     w2mourn2 = {
       lines = { { id = "w2m2_default", text = "I do not carry it alone. The mothers carry it, and Cairne carries it, and the officers here carry it too, though they hide it behind their shouting. What I doubt is not the sending, friend, but whether the ones who send them ever walk out to the fields where they fell." } },
-      choices = { { text = "Then I will remember them as well. Another matter.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Then I will remember them as well. Another matter.", next = "BACK", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the orcs heed a patient voice?", next = "heed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     heed = {
@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the tauren still owe the orcs?", next = "xowe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xowe = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "A promise made is kept, however far it leads.", next = "BACK", reply = "That is what Cairne would say, and what the Earth Mother asks.", fx = { align = { honor = 1 } } },
         { text = "Our first duty is to Mulgore, not to the orcs.", next = "BACK", reply = "A fair answer, and one I hear often. The Grimtotem say it too, which troubles me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xtrust = {
@@ -158,7 +158,7 @@ P:NPC {
         { id = "xtrust_default", text = "I trust the Warchief, who listens before he speaks, and I trust the orcs who have bled beside my braves. The rest I am still learning, as they are still learning me." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -166,7 +166,7 @@ P:NPC {
         { id = "xdruid_default", text = "Walk in the Barrens and listen to the land there, because it is sick in places where the oases fail. The Druids of the Fang wander there, and some say they have lost their way." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -303,7 +303,7 @@ P:NPC {
     },
     stayed = {
       lines = { { id = "s_default", text = "Some did, and you will find them in this city. The rest of us would not leave the graves of our kin or the valley that sheltered us through the years of exile, and Thrall did not ask it of us." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     dwarves = {
       lines = { { id = "dw_default", text = "They call themselves an expedition, and they say they came to dig for ore and for the bones of their history. It is our hills they are opening and our hunting grounds they have fenced, and when we told them to go they sent for soldiers.", fx = { learn = { "alterac" } } } },
@@ -319,7 +319,7 @@ P:NPC {
     },
     dug = {
       lines = { { id = "dg_default", text = "Then let them learn what lives under the snow there. A wolf does not argue with whatever crawls into its den, {class}, and the Frostwolves have never been slow to bite." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     camps = {
       lines = { { id = "cp_default", text = "The Warchief himself was raised in human chains, and the clan took him in without asking where he had been. Come north and stand your watch in the snow, and no Frostwolf will care what pen you were born in." } },

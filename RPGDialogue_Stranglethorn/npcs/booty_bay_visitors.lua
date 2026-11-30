@@ -55,25 +55,25 @@ P:NPC {
       lines = {
         { id = "optr_default", text = "Proud, yes, and old beyond your kingdoms' counting. Remember dat when you walk into Zul'Gurub, because what you will see there is what pride becomes when it forgets de gods it serves." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_trolls_hate = {
       lines = {
         { id = "opth_default", text = "Some did, and dat is why I am here asking for your blades. But speak carefully, little one; de Zandalar remember every word, and we have very long lives to remember dem in." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_trolls_proud = {
       lines = {
         { id = "optp_default", text = "Good. De Darkspear are a small tribe, but dey have kept dere pride without keeping a blood god, and dat is more than de Gurubashi managed." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_trolls_distrust = {
       lines = {
         { id = "optd_default", text = "Forgiven, for now. Doubt is cheaper than war, and Molthor would rather have your doubts and your sword dan neither." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -180,7 +180,7 @@ P:NPC {
       lines = { { id = "ma_default", text = "Proof, first, in de coins and bijous of de Gurubashi you cut down, so he knows you have been inside. Then courage, because when you are ready, he will ask you to bring him de heart of de Soulflayer himself." } },
       choices = {
         { text = "And what happens when Hakkar falls?", next = "spirit" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     spirit = {
@@ -202,7 +202,7 @@ P:NPC {
       lines = { { id = "jd_default", text = "Jin'do de Hexxer, a witch doctor whose ambition was bigger than his wisdom. He did more than any other to bring Hakkar into Zul'Gurub, and he will curse you, twist your mind and set your own friends against you if you let him." } },
       choices = {
         { text = "Then I'll make sure he dies first.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     zg_many = {
@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you make of the goblins?", next = "bay_goblins" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     bay_goblins = {
@@ -241,7 +241,7 @@ P:NPC {
       choices = {
         { text = "Old wars should stay buried when a god is waking.", next = "BACK", reply = "Dis is wisdom, and I did not expect it from one wearing your colours. When de Soulflayer is dead, we may remember de old wars at our leisure.", fx = { align = { honor = 1 } } },
         { text = "We'll help, but the Alliance won't forget the Troll Wars.", next = "BACK", reply = "Neither will de trolls, outsider, so we are even in dat. Help us all de same, and let de historians argue over it when Hakkar is dust.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     x_loa = {
@@ -331,7 +331,7 @@ P:NPC {
       choices = {
         { text = "You don't write them yourself?", next = "scrolls_who" },
         { text = "Something here must sell better than the rest.", next = "scrolls_best" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     scrolls_who = {
@@ -340,7 +340,7 @@ P:NPC {
     },
     scrolls_best = {
       lines = { { id = "sb_default", text = "Protection, scholar, by a long way, because anybody going up the jungle road wants a little extra between them and a raptor. Spirit sells to the priests and Intellect sells to the mages, and Agility sells to the rogues, though they always want to pay in favours." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     maps = {
@@ -350,7 +350,7 @@ P:NPC {
       choices = {
         { text = "So you're selling forgeries.", next = "maps_forgery" },
         { text = "Has anyone ever found treasure with one?", next = "maps_found" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     maps_forgery = {
@@ -374,7 +374,7 @@ P:NPC {
       choices = {
         { text = "How do you misfile a whole ship?", next = "past_ship" },
         { text = "Do you miss the counting house?", next = "past_miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     past_ship = {
@@ -383,7 +383,7 @@ P:NPC {
     },
     past_miss = {
       lines = { { id = "pm_default", text = "I miss the paper, scholar, real Cartel paper, thick as a hide and stamped with the seal. What I don't miss is a supervisor countin' my blots and chargin' me a copper apiece, and on my mother's ledger, there were a lot of blots." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     customers = {
@@ -393,7 +393,7 @@ P:NPC {
       choices = {
         { text = "What's wrong with Smythe reading them?", next = "cust_smythe" },
         { text = "Sly Garrett wanting blank vellum seems strange to me.", next = "cust_garrett" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     cust_smythe = {
@@ -402,7 +402,7 @@ P:NPC {
     },
     cust_garrett = {
       lines = { { id = "cg_default", text = "I don't ask, scholar, because a goblin who asks questions about Garrett's business ends up a footnote. My guess is letters of passage, the kind with a seal that looks very much like a Stormwind one if you don't hold it near a lamp." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     x_caster = {
@@ -411,7 +411,7 @@ P:NPC {
     },
     x_gnome = {
       lines = { { id = "xg_default", text = "I can read the numbers, scholar, and in Gnomish that's most of it, but the rest looks like somebody spilled a box of gears on the page. If you ever want to sell me a gnomish map, I'll pay well for one that I can sell upside down." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 
@@ -490,7 +490,7 @@ P:NPC {
       choices = {
         { text = "How modest is the retrieval fee?", next = "shop_fee" },
         { text = "Has anyone ever come back for something special?", next = "shop_story" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     shop_fee = {
@@ -515,7 +515,7 @@ P:NPC {
       choices = {
         { text = "How did you pay the money back?", next = "family_debt" },
         { text = "I'd guess Frix is up to something these days.", next = "family_frix" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     family_debt = {
@@ -527,7 +527,7 @@ P:NPC {
     },
     family_frix = {
       lines = { { id = "ff_default", text = "Still sellin' insurance, sport, mostly against my rockets, and he's got every captain on the docks signed up. He says my Lost and Found is bad for his business, because people don't claim on a ring they can just buy back from me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     rocket = {
@@ -537,7 +537,7 @@ P:NPC {
       choices = {
         { text = "Did you ever try again?", next = "dream" },
         { text = "What did Pix say?", next = "rocket_pix" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     rocket_pix = {
@@ -549,7 +549,7 @@ P:NPC {
       lines = { { id = "dr_default", text = "Rockets, sport, every day! I've got a corner of the shelf set aside for parts, and one day I'll have enough for a proper shop on the pier, rockets for weddings and battles and the Baron's birthday. Crazk Sparks, who sells fireworks on the wharf, says it ain't big enough for two of us, which I take as a compliment." } },
       choices = {
         { text = "Crazk sounds worried.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -559,7 +559,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever buy from pirates?", next = "sources_pirates" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     sources_pirates = {
@@ -569,7 +569,7 @@ P:NPC {
 
     x_goblin = {
       lines = { { id = "xgb_default", text = "Between you and me, sport, it's the best business in the Bay, because heroes are the worst at keepin' track of stuff. Every time somebody saves a village, I know they'll be back in a month, cryin' about a ring." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
 
@@ -649,7 +649,7 @@ P:NPC {
       choices = {
         { text = "Why don't you cut it yourself?", next = "reed_why" },
         { text = "You seem to need an awful lot of it.", next = "reed_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     reed_why = {
@@ -658,7 +658,7 @@ P:NPC {
     },
     reed_more = {
       lines = { { id = "rm_default", text = "Every time the Saltpenny trades shots with a Bloodsail brig, she comes home with a dozen new leaks, shipmate. I've caulked her so often that she's more reed than oak by now, and I'll keep buying bundles as long as you keep bringing them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     marque = {
@@ -668,7 +668,7 @@ P:NPC {
       choices = {
         { text = "So you're a pirate with permission.", next = "marque_pirate" },
         { text = "How did you earn the Baron's seal?", next = "marque_earn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     marque_pirate = {
@@ -691,7 +691,7 @@ P:NPC {
       },
       choices = {
         { text = "Why keep the coin?", next = "ship_coin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ship_coin = {
@@ -711,7 +711,7 @@ P:NPC {
       lines = { { id = "rr_default", text = "Good sailors and hard drinkers, shipmate, and we're on the same side, mostly. Fleet Master Seahorn runs a tighter ship than I do, though, and he'd sooner I sailed under his flag than under my own paper." } },
       choices = {
         { text = "Why not join them?", next = "raiders_join" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     raiders_join = {
@@ -721,7 +721,7 @@ P:NPC {
 
     x_human = {
       lines = { { id = "xh_default", text = "I miss the harvests, shipmate, and the smell of the fields after rain, but I don't miss being hungry. From what I hear, Westfall's worse now than when I left, with the Defias in every farmhouse, so I'll stay where the sea feeds me." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "defias" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "defias" } } } },
     },
   },
 
@@ -800,7 +800,7 @@ P:NPC {
       choices = {
         { text = "What's the worst stretch?", next = "road_worst" },
         { text = "I can't believe raptors really attack wagons.", next = "raptors" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     road_worst = {
@@ -809,7 +809,7 @@ P:NPC {
     },
     raptors = {
       lines = { { id = "rp_default", text = "Do they ever, partner! A raptor pack will chase a mule for a mile, and the mule knows it, so it bolts, and then I've got a crate of Gadgetzan whiskey rollin' off into the brush. That's why my wagons carry fireworks from Crazk Sparks, because nothin' scatters a pack like a rocket up the backside." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     trolls = {
@@ -818,7 +818,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever tried paying them off?", next = "trolls_pay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     trolls_pay = {
@@ -838,7 +838,7 @@ P:NPC {
       choices = {
         { text = "Who are Kurzen's men, exactly?", next = "kurzen_who" },
         { text = "You haven't said a word about the Venture Company.", next = "venture" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     kurzen_who = {
@@ -847,7 +847,7 @@ P:NPC {
     },
     venture = {
       lines = { { id = "vn_default", text = "Don't get me started, partner, because those Venture Company lumber crews tear up the road with their shredders and then send me an invoice for the ruts. Goblins, sure, but goblins who'd sell their own mothers for timber, and charge her for the saw." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "venture_company" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "venture_company" } } } },
     },
 
     past = {
@@ -857,7 +857,7 @@ P:NPC {
       choices = {
         { text = "Tell me about the mule.", next = "past_mule" },
         { text = "Where did the scars come from?", next = "past_scars" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     past_mule = {
@@ -866,7 +866,7 @@ P:NPC {
     },
     past_scars = {
       lines = { { id = "psc_default", text = "This one's a Bloodscalp axe, this one's a raptor, and this one's a crate of Crazk's fireworks that went off early, partner. Guess which one hurt worst, and then don't ever tell Crazk." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     cargo = {
@@ -876,7 +876,7 @@ P:NPC {
 
     x_guard = {
       lines = { { id = "xg_default", text = "Always, partner, and I pay by the mile with a bonus for every wagon that reaches the end with its wheels on. You look like you'd earn the bonus, but the last guard who looked that good got carried off by a tiger, so don't get cocky." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
 
@@ -953,7 +953,7 @@ P:NPC {
       choices = {
         { text = "Did you really offer to buy the recipe?", next = "chowder_offer" },
         { text = "You must have had some terrible chowder in your time.", next = "chowder_worst" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     chowder_offer = {
@@ -977,12 +977,12 @@ P:NPC {
       choices = {
         { text = "Who's lost a passenger who didn't stay on deck?", next = "ship_lost" },
         { text = "The Maiden's Fancy is an odd name for a ship.", next = "ship_name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ship_lost = {
       lines = { { id = "sl_default", text = "A gnome who wanted to measure the wake, passenger, and leaned out with a measuring stick. We fished him out with a net, and he was fine, and he had the measurement, too, so everybody was happy." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     ship_name = {
       lines = { { id = "sn_default", text = "The Cartel bought her secondhand off a human merchant, passenger, and the name came with the hull, and repainting costs money. Some say there was a maiden, and some say there was a fancy, and the crew says it doesn't matter as long as she floats." } },
@@ -995,12 +995,12 @@ P:NPC {
       },
       choices = {
         { text = "What do people do on the crossing?", next = "crossing_pass" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     crossing_pass = {
       lines = { { id = "cp_default", text = "Cards, mostly, passenger, and every game ends with an orc and a dwarf glaring at each other over a pile of copper. The Cartel's rule is no fighting aboard, and the crew enforce it with buckets of seawater, and a soggy orc sulks instead of swinging." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     pirates = {
@@ -1009,7 +1009,7 @@ P:NPC {
       },
       choices = {
         { text = "Have they ever actually attacked?", next = "pirates_attack" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     pirates_attack = {
@@ -1023,12 +1023,12 @@ P:NPC {
       },
       choices = {
         { text = "What's Ratchet's chowder like?", next = "ratchet_chowder" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ratchet_chowder = {
       lines = { { id = "rc_default", text = "Not bad, passenger, not bad at all, but a cook in Ratchet uses river clams and won't admit it. Gazlowe says it's better than ours, and that's how I know he's never had Kelsey's." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
     },
 
     x_sick = {

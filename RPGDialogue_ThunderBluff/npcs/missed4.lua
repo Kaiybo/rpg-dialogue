@@ -87,21 +87,21 @@ P:NPC {
       lines = { { id = "w5_promise_l", text = "The small one on the left, who keeps losing. She is too light for most of the others, and they knock her down, and she gets up and watches them. Every time she gets up, she has learned one more thing about how they fall." } },
       choices = {
         { text = "She keeps losing, and that's promising?", next = "w5_promise2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w5_promise2 = {
       lines = { { id = "w5_promise2_l", text = "Losing well is the rarest gift in a warrior. Sark praises the ones who win, and they grow proud and stop learning. I watch the ones who lose and stay standing. In a season or two, she will start winning, and none of them will understand why." } },
       choices = {
         { text = "You watch the ones the teachers miss.", next = "BACK", reply = "That is the whole of my work. Do not tell Sark. He thinks I am only resting." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     look = {
       lines = { { id = "l_default", text = "Whether they look at their enemy's weapon or at his shoulders. The weapon lies to you, and the shoulders cannot, and a brave who has learned that one thing will outlive ten who are merely strong." } },
       choices = {
         { text = "Who taught you that?", next = "taught" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     taught = {
@@ -113,7 +113,7 @@ P:NPC {
         { id = "i_default", text = "I am a Ragetotem, {class}, and we were the tribe that stood between the centaur and the calves. I have seen what real need makes of a warrior, and a sparring ring on a safe rise shows me only the beginning of it." },
         { id = "i_war", when = { class = "WARRIOR" }, text = "Then impress me, {class}. Go down to the Barrens, come back with something to tell, and I will listen to all of it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     x_good = {
       lines = {
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "Courage last?", next = "x_good2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_good2 = {
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "Who were you, before you watched?", next = "x_good3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     x_good3 = {
@@ -148,7 +148,7 @@ P:NPC {
       choices = {
         { text = "Honour in battle is worth more than any win.", next = "BACK", reply = "Then you would do well among the Ragetotem.", fx = { align = { honor = 1 } } },
         { text = "The dead don't care how they lost.", next = "BACK", reply = "No, but the living do, and they remember.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_wa = {
@@ -260,26 +260,26 @@ P:NPC {
       lines = { { id = "w5_today_l", text = "The wind riders are flying low, so a storm is coming from the west. The Honor Guard on the east bridge has a new spear, and he is not used to the weight. And there is a Grimtotem on the Elder Rise who has looked at the High Chieftain's lodge five times since dawn." } },
       choices = {
         { text = "Should someone be told about the Grimtotem?", next = "w5_today2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w5_today2 = {
       lines = { { id = "w5_today2_l", text = "Someone has been told. I told a Bluffwatcher, and he told me that a Grimtotem may look where he likes. That is true. I will keep watching, because a hunter who has noticed something and stops watching it is no hunter at all." } },
       choices = {
         { text = "Keep watching, then. I'll keep my eyes open too.", next = "BACK", reply = "Good. Watch the left side, as I told you. That is where most things come from." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     see = {
       lines = { { id = "s_default", text = "Three kodo by the stream to the south, and a swoop circling over something dead near the road. Further off there is smoke that is too black for a cook fire, where the goblins have their mine." } },
       choices = {
         { text = "Does anyone act on what you see?", next = "act" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     act = {
       lines = { { id = "a_default", text = "I tell the Thunderhorn at the Hunter's Hall, and they send word to Bloodhoof if it warrants it. Mostly it does not, {class}, and I am glad, because a watcher with nothing to report has had a good day." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     eyes = {
       lines = {
@@ -294,7 +294,7 @@ P:NPC {
       },
       choices = {
         { text = "What did she teach you?", next = "x_gm2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_gm2 = {
@@ -303,7 +303,7 @@ P:NPC {
       },
       choices = {
         { text = "And what story do they tell now?", next = "x_gm3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     x_gm3 = {
@@ -321,7 +321,7 @@ P:NPC {
       choices = {
         { text = "Yes. They only understand strength.", next = "BACK", reply = "Then go and show them. I will watch from here.", fx = { align = { light = -1 } } },
         { text = "No. We should outlast them, as the land does.", next = "BACK", reply = "A patient thought. My grandmother would like you.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_hu = {
@@ -399,37 +399,37 @@ P:NPC {
       choices = {
         { text = "Why does that matter to them?", next = "w5_ask2" },
         { text = "Will you say my old name? I'll tell it to you.", next = "BACK", when = { race = "Scourge" }, reply = "Tell me, then, and I will say it as gently as my grandmother said mine." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w5_ask2 = {
       lines = { { id = "w5_ask2_l", text = "I think because no one else will. The living who knew those names are gone or are afraid of them. A name spoken in kindness is a small thing to give. My family feeds the living with bread. I feed the dead with this." } },
       choices = {
         { text = "That's a kind of tending only you could do.", next = "BACK", reply = "Perhaps. My mother says I am the strangest Mistrunner. I think that is a compliment." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dead = {
       lines = { { id = "d_default", text = "I say their names at sunrise, the ones I knew and the ones I was told of, and I keep the path swept for those who come to do the same. Our dead lie at Red Rocks, east of the bluff, but the remembering is done up here, where the wind can carry it." } },
       choices = {
         { text = "That must be a long list of names.", next = "names" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     names = {
       lines = { { id = "n_default", text = "It grows, as such lists do, and the long walk added to it more than all the years since. I do not find it heavy, {class}, because a name that is spoken is not yet lost, and I would rather carry them than let them fall." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     forsaken = {
       lines = {
         { id = "f_default", text = "They are dead who were not let go, and I cannot think of anything sadder. Some on this rise fear them, but I think the kindest thing we can do is what we do for our own, which is to leave the water out and remember that they had names." },
         { id = "f_scourge", when = { race = "Scourge" }, text = "I think you were not let go, and that it was a cruelty done to you. I do not ask you to want my pity, friend, only to know that someone on this rise says a word for your people at sunrise as well." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     kin = {
       lines = { { id = "k_default", text = "Aska sends a bowl across every evening so that I do not forget what I come from. Nan says I have gone strange, and then she sends fruit for the offerings, so I think I am forgiven." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     x_how = {
       lines = {
@@ -437,7 +437,7 @@ P:NPC {
       },
       choices = {
         { text = "Who taught you the words?", next = "x_how2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_how2 = {
@@ -446,7 +446,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you have many names to keep?", next = "x_how3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_how3 = {
@@ -464,7 +464,7 @@ P:NPC {
       choices = {
         { text = "No harm. Remembering honours them.", next = "BACK", reply = "Thank you. I hoped you would see it so.", fx = { align = { order = 1 } } },
         { text = "Let the past go. The living need you more.", next = "BACK", reply = "Perhaps. My kin say the same, and I love them for it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_fs = {
@@ -541,33 +541,33 @@ P:NPC {
       lines = { { id = "w5_old_l", text = "I listen to it for a whole moon before I decide. Sometimes a drum is only tired, and rests, and speaks again. Sometimes the hide has gone deaf, and I take it off and give it back to the Earth Mother, and stretch a new one on the old frame." } },
       choices = {
         { text = "The frame is kept?", next = "w5_old2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w5_old2 = {
       lines = { { id = "w5_old2_l", text = "Always. The frame remembers every council it has called. Some of the frames on the Elder Rise are older than the city, carried from camp to camp when we were still wanderers. The hide is the voice. The frame is the memory." } },
       choices = {
         { text = "A drum is a tribe, then. New voices on old bones.", next = "BACK", reply = "Yes. That is what my grandmother said. You have a drum-maker's ear." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     drum = {
       lines = { { id = "d_default", text = "A hollowed log that has dried slowly, and a hide that was taken with thanks and stretched while the morning was cool. I am particular about my leathers, {class}, and I keep the finest ones put by for years until the right log comes." } },
       choices = {
         { text = "Which hide makes the best drumhead?", next = "hide" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hide = {
       lines = { { id = "hi_default", text = "Kodo, for the great council drums, because nothing else has the breadth or the depth of voice. For the small ones I like plainstrider, which is thin and bright, and sounds like rain beginning." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     say = {
       lines = {
         { id = "s_default", text = "A slow beat calls the elders to council, a quick one calls the rise to a feast, and a single stroke at dusk means someone has gone to the Earth Mother. Every tauren on the bluff knows them as well as they know their mother's voice." },
         { id = "s_tauren", when = { race = "Tauren" }, text = "You know them already, young one, as you know your mother's voice: the slow beat for council, the quick one for feasting, and the one stroke at dusk that we all hope not to hear." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     strike = {
       lines = { { id = "st_default", text = "Not the large ones, for half the rise would come running to a council that nobody called. Tap that small one by the door with your knuckle, gently, and tell me whether it sounds finished to you." } },
@@ -582,7 +582,7 @@ P:NPC {
       },
       choices = {
         { text = "What did your family do then?", next = "x_first2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_first2 = {
@@ -591,7 +591,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still know them?", next = "x_first3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     x_first3 = {
@@ -609,7 +609,7 @@ P:NPC {
       choices = {
         { text = "War drums keep warriors brave. That's a fine use.", next = "BACK", reply = "Perhaps. I'll make one for the Barrens, then.", fx = { align = { light = -1 } } },
         { text = "Prayer and council are better than war.", next = "BACK", reply = "That is my heart, too.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     x_lw = {
@@ -686,21 +686,21 @@ P:NPC {
       lines = { { id = "w5_dull_l", text = "The goblins who come to deposit their coin and then come back an hour later to see if it is still there. And then an hour after that. I have walked past one of them eleven times in a single afternoon, and he looked at me as though I were the thief." } },
       choices = {
         { text = "Doesn't that try your patience?", next = "w5_dull2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w5_dull2 = {
       lines = { { id = "w5_dull2_l", text = "It tries everything I have. But Cairne asks it, and a hunter who cannot wait is no hunter. I tell myself the goblin is a centaur, and I am waiting in the long grass for him to do something foolish. He never does. That is the worst of it." } },
       choices = {
         { text = "Keep waiting. One day he'll try something.", next = "BACK", reply = "I hope so. I have been very patient." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     bank = {
       lines = { { id = "bk_default", text = "Not while I have walked it. A goblin once tried to argue his way into another goblin's vault, and Atepa had talked him out of it before I had so much as lowered my spear." } },
       choices = {
         { text = "You sound disappointed.", next = "disappointed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     disappointed = {
@@ -709,7 +709,7 @@ P:NPC {
     },
     hunters = {
       lines = { { id = "hu_default", text = "The Bluffwatchers hold the lifts and the lodges, and we who hunt take turns on the walkways between, because our eyes are used to distance. From the bridges I can see a dust trail on the Golden Plains before it knows where it is going." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     spear = {
       lines = { { id = "s_default", text = "Young Thrag, at Karn's fire. Yes, it is his, and it has held its edge through a season of quilboar. Do not tell him I said so, because Karn wants him hungry a while longer." } },
@@ -721,7 +721,7 @@ P:NPC {
       },
       choices = {
         { text = "Why were they worthy?", next = "x_bar2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     x_bar2 = {
@@ -730,7 +730,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you go back to the Barrens?", next = "x_bar3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_bar3 = {
@@ -748,7 +748,7 @@ P:NPC {
       choices = {
         { text = "Peace. A quiet watch is a good watch.", next = "BACK", reply = "So the elders say, and they are usually right.", fx = { align = { honor = 1 } } },
         { text = "The hunt. Only fools love a dull watch.", next = "BACK", reply = "A fool, perhaps. A Ragetotem, certainly.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     x_hu = {
@@ -857,21 +857,21 @@ P:NPC {
       lines = { { id = "w5_warned_l", text = "Once. A smell of smoke on a morning with no fires. I followed it to the edge of the bluff and saw that a grass fire had started near Bloodhoof, down where no one was looking. The runners got there before it reached the village." } },
       choices = {
         { text = "And nobody else noticed it?", next = "w5_warned2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_warned2 = {
       lines = { { id = "w5_warned2_l", text = "They would have, in time. But time is the thing fire does not give. That is why I walk the bridges with my head tilted. The others think I am listening for poetry. I am only listening for the next fire." } },
       choices = {
         { text = "Then the bridges are safer for your tilted head.", next = "BACK", reply = "Perhaps. Hold the rope, friend, the wind is turning again." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wind = {
       lines = { { id = "w_default", text = "Smoke from Bloodhoof's fires when it blows from the south, and dust from the Barrens when it comes from the east. Today there is neither, only grass, and that is the wind I like best." } },
       choices = {
         { text = "And when it brings something worse?", next = "worse" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     worse = {
@@ -883,7 +883,7 @@ P:NPC {
         { id = "b_default", text = "They are meant to, because a bridge that will not bend in the wind is one that breaks in it. Keep a hand on the rope and look at the far side, and you will cross as well as any calf does." },
         { id = "b_tauren", when = { race = "Tauren" }, text = "You will stop noticing it within a moon, as we all did. Our weight is the reason the ropes are as thick as your arm, so trust them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     x_how = {
       lines = {
@@ -891,7 +891,7 @@ P:NPC {
       },
       choices = {
         { text = "What does she say?", next = "x_how2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_how2 = {
@@ -900,7 +900,7 @@ P:NPC {
       },
       choices = {
         { text = "What did the braves do?", next = "x_how3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_how3 = {
@@ -918,7 +918,7 @@ P:NPC {
       choices = {
         { text = "Perhaps. I trust what I can see.", next = "BACK", reply = "Then watch closely, and I will listen for you.", fx = { align = { order = -1 } } },
         { text = "No. Your father's way is wiser.", next = "BACK", reply = "He would be glad to hear you say it.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     x_sh = {
@@ -993,37 +993,37 @@ P:NPC {
       lines = { { id = "w5_plank_l", text = "The third one from the end of the west bridge, by the lift. It has creaked since the city was built, and the carpenters have replaced it four times. Each new one creaks just the same. The Thunderhorn say it is a spirit who likes to be noticed." } },
       choices = {
         { text = "Do you believe that?", next = "w5_plank2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_plank2 = {
       lines = { { id = "w5_plank2_l", text = "I believe it creaks, and I believe nobody can sneak across that bridge without being heard. If it is a spirit, it is a good guard. I step on it every round, so it knows I have not forgotten it." } },
       choices = {
         { text = "A plank that stands watch. I'll step lightly.", next = "BACK", reply = "Do not step lightly. Step on it, and say good morning." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     after = {
       lines = { { id = "a_default", text = "I will go down the lift without looking back and hunt prairie wolves along the Rolling Plains until I have forgotten what a plank feels like. Holt Thunderhorn at the hall says the wells need watching as well, so perhaps I will do some good while I am at it." } },
       choices = {
         { text = "What's wrong with the wells?", next = "wells" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wells = {
       lines = { { id = "w_default", text = "Goblins fouled them, the Venture Company's, to drive the herds off land they wanted. The druids have been cleansing them one by one, and a hunter can at least keep the goblins from coming back to undo it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     attacked = {
       lines = { { id = "at_default", text = "Not the bluff itself, not once. That is the whole reason Cairne chose it, because our people spent generations being run down on open ground, and nothing runs up a cliff." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hall = {
       lines = {
         { id = "ha_default", text = "On Hunter Rise, across the bridge to the south and east, with the big hides stretched outside. Ask for any Thunderhorn, and you will be in good hands." },
         { id = "ha_hunter", when = { class = "HUNTER" }, text = "On Hunter Rise, across the bridge to the south and east. Tell Urek or Kary that their kinsman on the walkways sent you, and they will work you twice as hard." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     x_tribe = {
       lines = {
@@ -1031,7 +1031,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the Thunderhorn teach first?", next = "x_tribe2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     x_tribe2 = {
@@ -1040,7 +1040,7 @@ P:NPC {
       },
       choices = {
         { text = "And the second lesson?", next = "x_tribe3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_tribe3 = {
@@ -1058,7 +1058,7 @@ P:NPC {
       choices = {
         { text = "No. Do your duty and go home after.", next = "BACK", reply = "So I will, and gladly.", fx = { align = { order = 1 } } },
         { text = "Leave. Your heart's on the plains.", next = "BACK", reply = "Tempting. Don't tell the elders you said it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_hu = {

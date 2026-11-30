@@ -65,7 +65,7 @@ P:NPC {
       },
       choices = {
         { text = "So the guards buy from you.", next = "who_guards" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     who_guards = {
@@ -78,20 +78,20 @@ P:NPC {
     },
     who_sleep = {
       lines = { { id = "ws_default", text = "Better than I would if the Blackrock came over the bridge, and they've tried. A guard who comes home is a guard who buys again, so you'll forgive me if I call that a clear conscience." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     stock = {
       lines = { { id = "st_default", text = "The hills give most of it. Tarantulas up past Alther's Mill carry a venom that sets well in a vial, and there's a root along the shore of Lake Everstill that the murlocs avoid, which is as good a recommendation as any." } },
       choices = {
         { text = "Who goes out to gather it?", next = "st_gather" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     st_gather = {
       lines = { { id = "sg_default", text = "Lads from the town with more nerve than prospects, and I pay them well for it. Fewer of them every season, since the gnolls took to the hills, so prices rise, and I'd rather they didn't." } },
       choices = {
         { text = "You send boys into gnoll country for profit?", next = "st_boys" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     st_boys = {
@@ -101,27 +101,27 @@ P:NPC {
           reply = "Then they'd go hungry instead, and nobody thanks you for that either." },
         { text = "They choose their risks. Fair pay for fair work.", next = "BACK", fx = { align = { light = -1 } },
           reply = "Exactly so. You've a head for trade, friend." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     magistrate = {
       lines = { { id = "mg_default", text = "Magistrate Solomon knows, in the way a magistrate knows things he'd rather not write down. He's too busy writing letters to Stormwind begging for soldiers to trouble himself with a man who sells spider venom." } },
       choices = {
         { text = "Does Stormwind answer him?", next = "mg_stormwind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     mg_stormwind = {
       lines = { { id = "ms_default", text = "Not that anyone's seen, though he keeps writing, bless him. Redridge holds with what it's got, which is a handful of guards, a few heroes passing through and, if you'll forgive me, my shelf." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "magistrate_solomon" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "magistrate_solomon" } } } },
     },
     arrows = {
       lines = { { id = "ar_default", text = "Not from me, I'm afraid, since my stock is made for a blade and goes thin on a shaft. Your craft wants a steady eye and a good beast, and I hear you've already got the beast." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     dwarf = {
       lines = { { id = "dw_default", text = "So I've heard, and very loud it is too. Powder knocks an orc down, master dwarf, and my wares keep him from getting up, so I'd say we're in the same business from different ends." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     honour = {
       big = true,
@@ -130,13 +130,13 @@ P:NPC {
       choices = {
         { text = "A fair fight still matters, even against orcs.", next = "BACK", reply = "Then I hope you live long enough to keep believing it, friend. I'll still sell you the vials, of course, and you may decide later what you think of them.", fx = { align = { honor = 1 } } },
         { text = "Win first. Worry about honour afterward.", next = "BACK", reply = "A practical outlook, and one my customers tend to share. The ones who worry about honour first rarely come back to buy a second time.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     orcs = {
       lines = { { id = "o_default", text = "Something slow, for the big ones, so they tire before you do. An orc in a rage will fight through anything quick, but nothing fights through tiredness forever." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 

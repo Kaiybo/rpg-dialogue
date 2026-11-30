@@ -66,14 +66,14 @@ P:NPC {
       lines = { { id = "w5_tauren_l", text = "At first dey look at Borook like he be a strange bird blown up the cliff. Then they hear about the islands, how Theramore's men burn the huts an' shoot the raptors, and they get quiet. Tauren know about bein' driven from home, mon." } },
       choices = {
         { text = "So they fight for the islands as their own?", next = "w5_tauren2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_tauren2 = {
       lines = { { id = "w5_tauren2_l", text = "Some do. Some fight because Cairne say de Horde stand together. A few just like to hit humans, an' Borook don't ask too many questions. When a big tauren come back from de islands an' tell Borook he saw de sea for de first time, dat be a good day." } },
       choices = {
         { text = "A tauren who has seen the sea. That's a good day.", next = "BACK", reply = "It be, mon. He say it look like Mulgore, only wetter an' angrier." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     raiders = {
@@ -81,7 +81,7 @@ P:NPC {
       choices = {
         { text = "Vol'jin is generous with his kin.", next = "raiders_voljin" },
         { text = "The islands mean a lot to your people.", next = "BACK", reply = "They mean everything, mon. They be where we became the Horde." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     raiders_voljin = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "Why not ask to be sent somewhere warmer?", next = "wind_warmer" },
         { text = "The tauren seem to love the wind.", next = "BACK", reply = "They do, mon. Borook think they be a little mad, but in a good way." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wind_warmer = {
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "The tauren don't mind fighting for troll land?", next = "bluff_tauren" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bluff_tauren = {
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "And now Theramore wants them?", next = "islands_now" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     islands_now = {
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we'll go and make sure.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     likes = {
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "You've complained quite a lot already.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

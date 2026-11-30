@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't the work bother you?", next = "ears_bother" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ears_bother = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "They earned it. Count every ear proudly.", next = "BACK", reply = "Proudly might be a stretch, but I'll count them, and I'll remember why the count started.", fx = { align = { light = -1 } } },
         { text = "It should bother you. That keeps you decent.", next = "BACK", reply = "That's what my mother would say, and she's probably right, so I'll keep letting it bother me a little.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "Can the clans really be played?", next = "centaur_play" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     centaur_play = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Holding the Point is enough. Leave the clans alone.", next = "BACK", reply = "That's my thinking too, but it'll stay between you and me and the corporal's pay.", fx = { align = { order = -1 } } },
         { text = "The Captain's plan is sound. Follow it.", next = "BACK", reply = "It is, I suppose, and I'll follow it, because that's what corporals do, even when they've got doubts.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "What do you make of Brother Anton?", next = "post_anton" },
         { text = "Who lies behind the barracks?", next = "graves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     post_anton = {
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep an eye on him.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does it fall to you?", next = "graves_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     graves_why = {
@@ -149,7 +149,7 @@ P:NPC {
       choices = {
         { text = "The dead deserve remembering. Keep going.", next = "BACK", reply = "Thank you, I'll keep at it, and maybe one day somebody will do the same for me.", fx = { align = { order = -1 } } },
         { text = "The Captain's right. Duty is for the living.", next = "BACK", reply = "He probably is, and I'll keep the ledger for the living, but I'll keep a page at the back for the dead.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "Why won't Stormwind send more?", next = "captain_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     captain_why = {
@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we'll hold it ourselves.", next = "BACK", fx = { affinity = 1, standing = { nijels_point = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "You'll see another lambing, Corporal.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     oath = {
@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "Anton has the right of it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -278,7 +278,7 @@ P:NPC {
       },
       choices = {
         { text = "Could a satyr be saved?", next = "satyr_saved" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     satyr_saved = {
@@ -289,7 +289,7 @@ P:NPC {
       choices = {
         { text = "Then show him no mercy. Destroy him.", next = "BACK", reply = "That is my wish too, and I would see it done, though the priestesses would frown at me for saying so.", fx = { align = { light = -1 } } },
         { text = "Elune's mercy shouldn't have limits.", next = "BACK", reply = "Perhaps it shouldn't, and perhaps I am too bitter to understand, but I have seen what he did to the caves.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -299,7 +299,7 @@ P:NPC {
       },
       choices = {
         { text = "Zaetar? Who was he?", next = "why_zaetar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why_zaetar = {
@@ -308,7 +308,7 @@ P:NPC {
       },
       choices = {
         { text = "The centaur killed their own father?", next = "why_father" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     why_father = {
@@ -319,7 +319,7 @@ P:NPC {
       choices = {
         { text = "They were born wrong. They're not to blame.", next = "BACK", reply = "Marandis would agree with you, and perhaps you are both kinder than I am, but I have seen the bodies.", fx = { align = { honor = 1 } } },
         { text = "Murder is murder. Their blood answers for it.", next = "BACK", reply = "That is my view, though it grieves me to hold it, because they are the children of a keeper.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -329,7 +329,7 @@ P:NPC {
       },
       choices = {
         { text = "And the scions that come out?", next = "vial_scion" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     vial_scion = {
@@ -338,7 +338,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll make sure it doesn't.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -348,7 +348,7 @@ P:NPC {
       },
       choices = {
         { text = "What does he hunt down there?", next = "marandis_hunt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd fear it, a little.", next = "BACK", fx = { trait = { cautious = 1 }, learn = { "cenarion_circle" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "cenarion_circle" } } },
       },
     },
     self_dream = {
@@ -367,7 +367,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll carry the vial for both of us.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -387,7 +387,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring both.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     old = {
@@ -396,7 +396,7 @@ P:NPC {
       },
       choices = {
         { text = "Then he chose it, and he'll answer for it.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -480,7 +480,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w7_train3 = {
@@ -488,7 +488,7 @@ P:NPC {
         { id = "w7_train3_l1", text = "Then you'd walk to Feathermoon, friend, and it's a long, dry walk with centaur on it. A bird that trusts its rider gets you home; a bird that doesn't throws you off over Mannoroc." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     npoint = {
@@ -496,7 +496,7 @@ P:NPC {
       choices = {
         { text = "A small post for a large country.", next = "npoint_small" },
         { text = "Why hold this place at all?", next = "npoint_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     npoint_small = {
@@ -518,7 +518,7 @@ P:NPC {
       choices = {
         { text = "Has anyone tried to stop them?", next = "fires_stop" },
         { text = "I'd rather see Desolace from the ground.", next = "BACK", reply = "Then you're braver than me, {class}, or you haven't been up there yet." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     fires_stop = {
@@ -532,7 +532,7 @@ P:NPC {
       lines = { { id = "hippo_home_d", text = "They remember, though they were hatched far from there. A hippogryph flying south over Desolace calls for trees that aren't there, and I think that is the saddest sound I know." } },
       choices = {
         { text = "Then Feathermoon must comfort them.", next = "BACK", reply = "It does. They fly faster on the southern route, and I don't need to ask why." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -542,7 +542,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look next time I fly.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -553,7 +553,7 @@ P:NPC {
       choices = {
         { text = "It suits you either way.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "What do the others here think of you?", next = "name_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -563,7 +563,7 @@ P:NPC {
       },
       choices = {
         { text = "Sounds like you've chosen your friends well.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -573,7 +573,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you do about the harpies?", next = "danger_harpy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     danger_harpy = {
@@ -584,7 +584,7 @@ P:NPC {
       choices = {
         { text = "Send the archers. Clear the skies.", next = "BACK", reply = "Archers would clear them, perhaps, but my birds would never trust the sky again, and I'd rather they did.", fx = { align = { order = 1 } } },
         { text = "Keep the birds out of the fighting.", next = "BACK", reply = "Thank you, friend, that's exactly what I say, and the birds would agree if they could talk.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

@@ -65,14 +65,14 @@ P:NPC {
       lines = { { id = "ca_default", text = "The bridge, love, the bridge. With it half-built, the wagons from Stormwind have to go the long way round, and most of them don't bother, so my stalls are emptier than they've been in years." } },
       choices = {
         { text = "Who's fixing the bridge?", next = "ca_bridge", fx = { learn = { "everstill_bridge" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ca_bridge = {
       lines = { { id = "cab_default", text = "Foreman Oslow and his crew, when they're not chasing their own tools, and the magistrate's promised it'll be done by spring. He promised that last spring too." } },
       choices = {
         { text = "Why is it taking so long?", next = "ca_slow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ca_slow = {
@@ -82,7 +82,7 @@ P:NPC {
           reply = "Easy to say from this side of the water, love, but I'll pass it on." },
         { text = "I'd down tools too. No wage is worth an orc arrow.", next = "BACK", fx = { align = { honor = -1 } },
           reply = "That's what they tell Oslow, word for word. You'd fit right in." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -93,42 +93,42 @@ P:NPC {
         { text = "The orcs should be driven out of Redridge.", next = "BACK", reply = "You tell that to the Marshal, and then go up into the hills and do it yourself, because the horses and I can't sleep much longer.", fx = { align = { light = 1 } } },
         { text = "The orcs are here to stay. Learn to live with it.", next = "BACK", reply = "Easy for you to say when you're riding off in the morning. My horses don't learn to live with anything that smells of blood, and frankly, neither do I.", fx = { align = { light = -1 } } },
         { text = "What do you sing to them?", next = "or_song" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     or_song = {
       lines = { { id = "ors_default", text = "Old Lakeshire lullabies my grandmother sang over the cradle, mostly about the lake and the fish and boys who go off to war and come home again. The horses don't care for the words, but they like the tune, and so do I, on the bad nights." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     strange = {
       lines = { { id = "st_default", text = "A hunter once left me a great black spider from the Redridge hills, and I fed that thing on beef for a week and never once turned my back on it. When he came back for it, it was so fat it could barely walk, and I like to think it missed me." } },
       choices = {
         { text = "Do hunters ever leave their beasts and not come back?", next = "st_left" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     st_left = {
       lines = { { id = "stl_default", text = "More than you'd think, love, in a place like Redridge. I keep them as long as I can and find them homes when I can't, and there's a boar out at the Jainrose place that used to belong to a very brave woman." } },
       choices = {
         { text = "That's kind of you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
     goat = {
       lines = { { id = "go_default", text = "Oh, Bramble, not again! She wandered down from the hills last autumn and decided she lived here, and she's eaten two hats, a saddle blanket and the Magistrate's notice about the curfew. Some days I think she's the wisest of us all." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 
     ram = {
       lines = { { id = "ra_default", text = "A ram? I'd try, love, but my horses would have something to say about it, and so would the ram. Bring it round and I'll give it the end stall, well away from the mares." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     warhorse = {
       lines = { { id = "wa_default", text = "A paladin's charger, here in my stables? Oh, I'd be honored. I'll brush him down myself and give him the good oats, and I'll not let the goat near him." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },
     e3_bramble = {
       lines = {
@@ -262,7 +262,7 @@ P:NPC {
       lines = { { id = "hum_default", text = "Everyone in Redridge is in danger, dear, it's just a question of how much. I pack him a lunch every morning and kiss him at the door, and I don't watch him walk away, because if I did I'd never let him go." } },
       choices = {
         { text = "I'll keep an eye on him.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -270,19 +270,19 @@ P:NPC {
       lines = { { id = "se_default", text = "Bandage thread and lamp oil, these days, more than anything. Folk patch each other up and keep the lights burning, and that tells you everything about how things are going." } },
       choices = {
         { text = "Who buys the most bandage thread?", next = "se_thread" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     se_thread = {
       lines = { { id = "set_default", text = "The Marshal's men, by the armful, and the folk who come back from the Render's Valley road with arrows in them. I've started cutting it to length for them in the evenings, so they've one less thing to do when they're bleeding." } },
       choices = {
         { text = "Has it gotten worse lately?", next = "se_worse" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     se_worse = {
       lines = { { id = "sew_default", text = "Since the Blackrock dug in at Stonewatch Keep, yes, much worse. Marshal Marris says they've a proper warlord over there now, and whoever he is, he's keeping my thread selling faster than I can order it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "blackrock" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "blackrock" } } } },
     },
 
     stock = {
@@ -292,23 +292,23 @@ P:NPC {
           reply = "And have my neighbours go without? No, dear, I'll make it up some other way." },
         { text = "Keep your prices fair. The town's suffering enough.", next = "BACK", fx = { align = { light = 1 } },
           reply = "That's what I tell myself every time I count the till. Thank you, dear." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
     window = {
       lines = { { id = "wi_default", text = "Do I? I suppose I do. From here I can just see the end of the bridge, and if I see the red of his tabard I know he's standing, and that's enough to get me through the afternoon." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
 
     reagents = {
       lines = { { id = "re_default", text = "A few, dear, though Lakeshire's not Stormwind, and I can't promise I'll have what your sort needs. Have a look, and if I haven't got it, Ariena might bring it on the next gryphon." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     far = {
       lines = { { id = "fa_default", text = "You are, and it's good of you to come so far to help folk you've never met. Take some salt and a spare flint with you, because the hills aren't kind to strangers, and I'd hate to think of you cold." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     e3_lunch = {
       lines = {
@@ -419,7 +419,7 @@ P:NPC {
       lines = { { id = "di_default", text = "Redridge goulash, and Breanna up at the inn makes it better than I do, though I'll deny I ever said so. Condor meat, goretusk snout and spider, slow-cooked until the toughest grunt would beg for a second bowl." } },
       choices = {
         { text = "Do you and Breanna compete?", next = "di_comp" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     di_comp = {
@@ -428,7 +428,7 @@ P:NPC {
       choices = {
         { text = "Share your recipes, and everyone eats better.", next = "BACK", reply = "Oh, that's a lovely thought, and you sound like my mother. Still, if I gave her my secrets I'd never win a ribbon in my life, so you'll forgive me if I keep the best one.", fx = { align = { order = 1 } } },
         { text = "Keep your secrets, then. They're your living.", next = "BACK", reply = "Exactly, and thank you for saying so, because nobody else in Lakeshire will. My mother took her pie crust to the grave, and I mean to do the same.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -436,31 +436,31 @@ P:NPC {
       lines = { { id = "dr_default", text = "A goblin in Gadgetzan who cooks things I wouldn't feed to a gnoll, and they're delicious, which is the annoying part. If you want to master cooking, you'll need to seek him out someday." } },
       choices = {
         { text = "Have you ever been to Gadgetzan?", next = "dr_been" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dr_been = {
       lines = { { id = "drb_default", text = "Once, as a girl, on a ship out of Booty Bay and then across more sand than I ever want to see again. Dirge served me a sandworm stew, and I've been trying to work out what he put in it for twenty years." } },
       choices = {
         { text = "Did you ever ask him?", next = "dr_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dr_ask = {
       lines = { { id = "dra_default", text = "I did, love, and he charged me for the answer, and then the answer was a lie, and then he charged me for the truth. Goblins, honestly, though I'll admit the truth was worth the money." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "gadgetzan" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "gadgetzan" } } } },
     },
 
     jar = {
       lines = { { id = "ja_default", text = "Ground pepper, dried thyme and something else my mother never told anyone, not even me. When she passed I found it on the shelf, half full, and I've been rationing it by the pinch ever since." } },
       choices = {
         { text = "What happens when it runs out?", next = "ja_out" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ja_out = {
       lines = { { id = "jao_default", text = "Then I'll finally have to work it out myself, I suppose, or admit I can't. I've got it down to pepper, thyme and either lake salt or a ground river shell, and I lie awake some nights choosing between them." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
 
     war = {
@@ -468,18 +468,18 @@ P:NPC {
       choices = {
         { text = "You can't feed the whole town alone.", next = "BACK", fx = { trait = { practical = 1 } },
           reply = "No, but I can feed the bit of it that's in front of me, and that's what my mother did." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
     dwarf = {
       lines = { { id = "dw_default", text = "Ale in the stew? Oh, I have, and it's lovely with goretusk, though I'll warn you Lakeshire ale is thinner than what you're used to. Bring me a bottle of Thunder Ale from the mountain sometime, and I'll show you what I can do with it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     hunter = {
       lines = { { id = "hu_default", text = "Then you're my favourite sort of customer! Condor's tough, so stew it long, and goretusk wants a hot fire and a little salt. Crocolisk you'll want to ask Breanna about, because hers comes out tender and mine comes out like a boot." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
 
@@ -552,38 +552,38 @@ P:NPC {
       lines = { { id = "wh_default", text = "Because skinning stinks, and Lakeshire folk complain. Out here the only ones who complain are the vultures, and they're too busy waiting for leftovers." } },
       choices = {
         { text = "Don't you get lonely?", next = "wh_lonely" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     wh_lonely = {
       lines = { { id = "whl_default", text = "My kinsman Clyde, who works leather in town, walks out now and then, when he can find the path. That's company enough for me." } },
       choices = {
         { text = "What does Clyde do?", next = "wh_clyde" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wh_clyde = {
       lines = { { id = "whc_default", text = "Works leather, which is the polite end of my trade. I take the hide off and he makes it into something folk will pay for, and we both pretend the other one's got the easier job." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     hides = {
       lines = { { id = "hi_default", text = "Goretusk, mostly, and condor if you can get one down without ruining the feathers. Tarantula's no use for leather, but the gnolls' dogs have hides tough enough for a boot." } },
       choices = {
         { text = "Where's the best hunting?", next = "hi_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hi_where = {
       lines = { { id = "hiw_default", text = "The slopes east of the lake for goretusk, and Render's Valley for anything bigger, if you don't mind orcs watching you skin it. I keep to the canyon, and the canyon keeps me fed." } },
       choices = {
         { text = "Why not go into Render's Valley yourself?", next = "hi_render" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hi_render = {
       lines = { { id = "hir_default", text = "Because I went once and came back with an arrow in my pack and my best knife left behind. The Blackrock camp down there is thick with orcs and their wolves, and no hide's worth that." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "blackrock" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "blackrock" } } } },
     },
 
     worg = {
@@ -593,18 +593,18 @@ P:NPC {
           reply = "I don't do it to hurt anybody. I do it so it doesn't eat me." },
         { text = "The beast didn't choose its master. Spare the strays.", next = "BACK", fx = { align = { light = 1 } },
           reply = "You can spare the next one, then, when it's got its teeth in your leg." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
     thanks = {
       lines = { { id = "th_default", text = "Do they? Well, I say something too, though it's mostly 'hold still'. I waste nothing, and I figure that's thanks enough for a goretusk." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     druid = {
       lines = { { id = "dr_default", text = "Then don't watch. Beasts die out here whether I skin them or not, and I'd rather the hide went on someone's back than rotted for the vultures." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     safe = {
@@ -613,7 +613,7 @@ P:NPC {
       choices = {
         { text = "You should come back to town, where it's safe.", next = "BACK", reply = "Safe in town, is it, with the bridge broken and the orcs on the ridge? I'll stay with my hides, thank you, where the only one who bothers me is you.", fx = { align = { order = 1 } } },
         { text = "Good. Don't let anyone drive you off your land.", next = "BACK", reply = "That's the first sensible thing anyone's said to me this season. The gnolls tried once, and now I've got a very nice dog-hide rug.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     e3_knife = {

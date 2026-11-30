@@ -49,19 +49,19 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Then you and I would have hanged a good share of the Horde in the old days. I'm glad there are fewer of them left to hang." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "That's what the Shadow Council said, every last one of them, right up until the demons wore them like cloaks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "The Warchief trusts them to fight, and he watches them while they do it. Watch them too." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "That's what they all say, warlock. Come back in ten years and say it to me again." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "His last letter must have said something.", next = "letter" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     letter = {
@@ -105,7 +105,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you keep the letter?", next = "letter_keep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     letter_keep = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "Keep it. Remembering him is no weakness.", next = "BACK", reply = "Maybe it isn't, and maybe I'll keep it a while longer. You talk like a friend of his would have.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn it once Ror is dead. Then let him go.", next = "BACK", reply = "Aye, that's the right order of things. When that beast is dead, I'll burn it and let the smoke carry him home.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     druid = {
@@ -124,7 +124,7 @@ P:NPC {
         { id = "d_default", text = "He never wrote the name, only that it was a druid trying to heal this forest. I don't blame the druid; he chose to go, and it was a good cause, but it was the last thing he chose." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ror = {
@@ -133,7 +133,7 @@ P:NPC {
       },
       choices = {
         { text = "And you want its hand.", next = "ror_hand" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ror_hand = {
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "Blood for blood. I'll bring you that claw.", next = "BACK", reply = "Good. Bring it, and you'll stand at my side when I look at it. He'd have liked you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Revenge won't fill the empty place, Dreka'Sur.", next = "BACK", reply = "I know it won't, and I don't care. Bring me the claw, and let me find out for myself.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     post = {
@@ -152,7 +152,7 @@ P:NPC {
         { id = "p_default", text = "Because it's the closest I can be to where he fell, and because the post needs every hand it has. Felwood doesn't care who's grieving, so I keep watch with the others and wait for news." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xtauren = {
@@ -163,7 +163,7 @@ P:NPC {
       choices = {
         { text = "Then put it down cleanly, and mourn what it was.", next = "BACK", reply = "I'll mourn it after, maybe, tauren. Bring me its claw first.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You're right. Sick or not, it dies.", next = "BACK", reply = "You understand, then. Sick or wicked, it took him from me, and it dies.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xshaman = {
@@ -172,7 +172,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll find Ror without them.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

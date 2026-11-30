@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "A gnome? Helping night elves with hippogryphs?", next = "eggs_curgle" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     eggs_curgle = {
@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "Is she in Feralas too?", next = "eggs_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     eggs_where = {
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'd like to know what they're guarding.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find her.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     altar = {
@@ -177,7 +177,7 @@ P:NPC {
       choices = {
         { text = "Then we should stop hunting them.", next = "BACK", reply = "I would like that, and I think Elune might too. Tell the Sentinels, if you can make them listen.", fx = { align = { light = 1 } } },
         { text = "Guardians or not, they attack travellers.", next = "BACK", reply = "They do, and I can't pretend they don't. Defend yourself, but don't go looking for more of them than you must.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     chick = {
@@ -186,7 +186,7 @@ P:NPC {
       },
       choices = {
         { text = "She's heavier than she looks.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     druid_e = {
@@ -195,7 +195,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps both come from the same place.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w_fly = {

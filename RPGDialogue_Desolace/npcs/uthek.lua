@@ -68,7 +68,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd wager the Magram say the same of you.", next = "magram_say" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     magram_say = {
@@ -77,7 +77,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there no peace between your clans?", next = "magram_peace" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     magram_peace = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Then the Magram must break. I'll see to it.", next = "BACK", reply = "The Gelkis will call you a friend for it, outsider, and our mother will remember your name.", fx = { align = { light = -1 }, opinion = { centaur = "divide" } } },
         { text = "I fight for you, but I'd rather end this war.", next = "BACK", reply = "You speak strangely for one with Magram blood on your hands, but I hear you, and our mother hears you too.", fx = { align = { light = 1 }, opinion = { centaur = "peace" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "And the other clans?", next = "theradras_clans" },
         { text = "Why tell an outsider of her?", next = "faith_op" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     faith_op = {
@@ -114,19 +114,19 @@ P:NPC {
     },
     fa_believe = {
       lines = { { id = "fab_default", text = "Then she will know your footsteps from the Magram's, and that is no small gift. Walk softly, and she may yet thank you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     fa_doubt = {
       lines = { { id = "fad_default", text = "You speak like a Magram, outsider, and it does not suit you. The earth heard it, and the earth is patient, but it does not forget." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     fa_use = {
       lines = { { id = "fau_default", text = "Honest, at least, and the Gelkis honor honesty even when it is cold. We use you, you use us, and the earth sees both." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     fa_tauren = {
       lines = { { id = "fat_default", text = "A strange thing for a tauren to say, and a kind one. Perhaps your mother and ours were never enemies, only their children." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     theradras_clans = {
       big = true,
@@ -136,7 +136,7 @@ P:NPC {
       choices = {
         { text = "Faith like that is strength.", next = "BACK", reply = "You understand, outsider, and that is more than the Kolkar or the Magram ever will.", fx = { align = { order = 1 } } },
         { text = "No god protects anyone. Strength does.", next = "BACK", reply = "Then you will learn otherwise, outsider, when the earth beneath the Magram opens and swallows their pride.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -146,7 +146,7 @@ P:NPC {
       },
       choices = {
         { text = "At least you're honest about it.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tauren_u = {
@@ -155,7 +155,7 @@ P:NPC {
       },
       choices = {
         { text = "Today, then.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "fw_default", text = "I think they want to be what they were, and that they'll take whatever path leads there, including paths through us. Apothecary Zamah smiles very nicely down in the Pools of Vision, and I have never once seen what she sends home to the Undercity." } },
       choices = {
         { text = "Then what should Cairne do?", next = "forsaken_do" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     forsaken_do = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "The lost deserve a second chance. Cairne is right.", next = "BACK", reply = "He is, and I'd never say otherwise in his hearing or out of it. A second chance is generous, though, and generosity doesn't mean we close our eyes.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "You're right to watch them. Trust is earned.", next = "BACK", reply = "Trust earned slowly is the kind that holds. Keep your eyes open on the lower caves, and tell me if you see anything that troubles you.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not just ask the Forsaken?", next = "compendium_ask", fx = { learn = { "scarlet_monastery" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "scarlet_monastery" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "scarlet_monastery" } } },
       },
     },
     compendium_ask = {
@@ -159,7 +159,7 @@ P:NPC {
       choices = {
         { text = "And what did the book tell you?", next = "compendium_read", when = { questDone = TODO_QUEST("Compendium of the Fallen") } },
         { text = "Using one enemy to judge another. Clever.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     compendium_read = {
@@ -168,7 +168,7 @@ P:NPC {
       choices = {
         { text = "Then let it go. They suffered enough.", next = "BACK", reply = "Perhaps they have, and I find I'm softening even as I say it. Still, a sage who lets go of every doubt at the first sad story isn't much of a sage.", fx = { align = { honor = 1 } } },
         { text = "Victims can still be dangerous. Hold it tight.", next = "BACK", reply = "That's what my head tells me, and my heart grumbles at it. I'll hold it, then, but more gently than I did before I read those pages.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -179,14 +179,14 @@ P:NPC {
       },
       choices = {
         { text = "The tauren must tell of the titans too.", next = "discs_titans", fx = { learn = { "uldaman" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "uldaman" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "uldaman" } } },
       },
     },
     discs_titans = {
       lines = { { id = "dt_default", text = "Not by that name. We say the Earth Mother shaped the land and An'she and Mu'sha watch it, and the elders don't care for anyone suggesting builders came first. I care very much, because a story that disagrees with ours is the one most worth hearing." } },
       choices = {
         { text = "That must shake your faith.", next = "discs_faith" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     discs_faith = {
@@ -195,7 +195,7 @@ P:NPC {
       choices = {
         { text = "Old truths should be dug up, whatever they say.", next = "BACK", reply = "Spoken like a seeker of truth, and the council would frown at you as they frown at me. Whatever the discs say, the Earth Mother will still be there afterward.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some things are better left buried in Uldaman.", next = "BACK", reply = "The council would agree with you, and maybe they're wiser than I am. But a truth left in the dark doesn't stop being true, it only waits for someone less careful.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -211,7 +211,7 @@ P:NPC {
       lines = { { id = "wc_default", text = "He knows, and he lets it run, because a whisper you can hear is safer than one you can't. That's his way, and mine is to write everything down so that when he wants proof, I have it ready." } },
       choices = {
         { text = "I'll keep my ears open for you.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     whisper_closed = {
@@ -223,7 +223,7 @@ P:NPC {
       lines = { { id = "sg_default", text = "Listens, mostly, and reads what other people would rather nobody read. The druids on Elder Rise keep the old ways and the shaman keep the spirits, and someone has to keep track of the world that's changing around both of them." } },
       choices = {
         { text = "That must be why the council distrusts you.", next = "sage_council" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sage_council = {
@@ -244,7 +244,7 @@ P:NPC {
     },
     f_answer = {
       lines = { { id = "fan_default", text = "Thank you, and I mean that, because nobody else from the Undercity has given me a straight answer yet. I'll write it down, and I'll not write your name next to it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     o_spirit = {
@@ -427,14 +427,14 @@ P:NPC {
       lines = { { id = "w5_ruul_l", text = "Never. Not once, since we were calves. I made him a feathered cloak for his first hunt, and he said it rustled. I made him a pair of bracers, and he said they pinched. He wore both until they fell apart, and he still complains about them." } },
       choices = {
         { text = "He wore them until they fell apart?", next = "w5_ruul2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w5_ruul2 = {
       lines = { { id = "w5_ruul2_l", text = "He did. That is how my brother says thank you. He will grumble about this headdress the whole way to the High Chieftain, and then he will stand before Cairne with his chin up and his feathers straight, and I will be prouder than he will ever know." } },
       choices = {
         { text = "Then he'll stand tall because of you.", next = "BACK", reply = "He will. Do not tell him I said so. He would complain about that too." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     workshop = {
@@ -442,7 +442,7 @@ P:NPC {
       choices = {
         { text = "Perhaps it's just tradition.", next = "workshop_trad" },
         { text = "Your grandmother sounds wise.", next = "BACK", reply = "She was. I still hear her every time I reach for the wrong shelf." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     workshop_trad = {
@@ -457,7 +457,7 @@ P:NPC {
       choices = {
         { text = "Ruul sends many young ones.", next = "windfury_ruul" },
         { text = "The harpies are a good test.", next = "BACK", reply = "They are. Ruul says they teach patience, and Ruul is usually right." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     windfury_ruul = {
@@ -472,14 +472,14 @@ P:NPC {
       },
       choices = {
         { text = "You sound proud of him.", next = "ruul_proud" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ruul_proud = {
       lines = { { id = "rp_default", text = "I am, though I'll deny it if you tell him. When we were calves he was the one who climbed after eagle nests, and I was the one who sat below holding the feathers he threw down, and in a way that's still how it is." } },
       choices = {
         { text = "I'd guess you mind that.", next = "ruul_mind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ruul_mind = {
@@ -488,23 +488,23 @@ P:NPC {
       choices = {
         { text = "The quiet work matters as much as the glory.", next = "BACK", reply = "It does, and I'm glad someone outside the ceremonies sees it. The songs are loud, but the ground they're sung on was made by quiet hands.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd rather be the one who climbs.", next = "BACK", reply = "Then climb, and I'll wish you strong legs and good weather. Only remember someone below is holding the rope, and thank them when you reach the top.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ceremony = {
       lines = { { id = "c_default", text = "Namings, honorings, the rites for the dead out at the burial grounds. Every one needs the right paint, the right feathers and the right words, and if any of them is wrong the ancestors notice, even if the young ones don't." } },
       choices = {
         { text = "I doubt the dead really notice.", next = "ceremony_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ceremony_dead = {
       lines = { { id = "cd_default", text = "Ask the quilboar who dug through our burial grounds in Mulgore, and the restless spirits that followed them home. I'd rather do the rites properly and be laughed at than do them badly and find out." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     feathers = {
       lines = { { id = "f_default", text = "Because the harpies steal from every bird on the plains and keep the brightest feathers for themselves. Taking them back is old tauren justice, and the colors carry better than anything a trader in Orgrimmar could dye." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tested = {
       lines = { { id = "t_default", text = "Then you're one of his, and I'm glad to meet you. He told me he'd send word of anyone worth knowing, and he's never once been wrong about a young one, though he's often wrong about headdresses." } },
@@ -581,7 +581,7 @@ P:NPC {
       lines = { { id = "w5_lands_l", text = "Thorn and red stone, with springs hidden in the gullies, and spires of rock so tall our people named themselves for them. We buried our dead beneath the spires, so that they could look out over the land forever. Now the quilboar's brambles grow over the graves." } },
       choices = {
         { text = "Do you ever go back to see them?", next = "w5_lands2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w5_lands2 = {
@@ -589,7 +589,7 @@ P:NPC {
       choices = {
         { text = "Then we'll carry the axes, and clear the thorns.", next = "BACK", reply = "Good. Come back and tell me when you can see a spire again.", fx = { align = { honor = 1 } } },
         { text = "Let the past go, elder. The living need you here.", next = "BACK", reply = "The living have plenty of elders. The Stonespire dead have only me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dd_razorfen = {
@@ -606,14 +606,14 @@ P:NPC {
       lines = { { id = "tr_default", text = "Centaur from the north, quilboar from the thorns, and the dry years in between. We buried our grandmothers in that ground, and we left them there when we ran, and that's the part that wakes me at night." } },
       choices = {
         { text = "Where did the rest of your people go?", next = "tribe_rest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tribe_rest = {
       lines = { { id = "trr_default", text = "Some to Cairne's banner, some to Camp Taurajo, and a few to the Grimtotem, who promised them they'd take the old lands back. I don't speak to those ones, but I understand them better than I'd like to." } },
       choices = {
         { text = "You sound like you understand the Grimtotem.", next = "tribe_grim", fx = { learn = { "grimtotem" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "grimtotem" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "grimtotem" } } },
       },
     },
     tribe_grim = {
@@ -622,12 +622,12 @@ P:NPC {
       choices = {
         { text = "Patience is still the better road.", next = "BACK", reply = "Maybe it is, and I hear that every night from my own better sense. But patience hasn't brought my people back, and Charlga still breathes.", fx = { align = { order = 1 } } },
         { text = "Some wrongs should be answered, not waited out.", next = "BACK", reply = "You sound like Magatha's people, and I'm not sure I like that I agree with you. Still, I'll answer it my own way, not hers, and Charlga first.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     charlga = {
       lines = { { id = "ch_default", text = "A quilboar crone who calls herself a priestess and gathers the Razormane and their thorn-witches to her. She sits in the Kraul on top of what was ours, and every spring she sends her raiders a little further north." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     forgive = {
       big = true,
@@ -635,7 +635,7 @@ P:NPC {
       choices = {
         { text = "Forgiveness would free you, Auld.", next = "BACK", reply = "Maybe it would, and maybe one day I'll have room for it. The thorns are still over the grave, though, and I'm not ready to stop seeing them.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "Then let them answer for it.", next = "BACK", reply = "They will, if I have any say in it. Charlga Razorflank owes the Stonespire a debt, and I mean to see it paid before I go to the Earth Mother.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kraul = {
@@ -648,7 +648,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they ask for?", next = "spirits_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     spirits_ask = {
@@ -656,7 +656,7 @@ P:NPC {
         { id = "spirits_ask_d", text = "They ask to be remembered in the land they walked, and they cannot be while Charlga's thorns grow over it. The elders call that vengeance, and I call it setting a grave to rights." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dead = {
@@ -665,7 +665,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember them, elder.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -735,14 +735,14 @@ P:NPC {
       lines = { { id = "w5_smell_l", text = "The truth. That I spent the day with my hands in a kodo hide and a tub of tanning bark. She says she knew that from the far side of the rise. Then she makes me wash in the river before I come in, and I do it, because she is right." } },
       choices = {
         { text = "She sounds very patient.", next = "w5_smell2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w5_smell2 = {
       lines = { { id = "w5_smell2_l", text = "She is. She also wears the best leather on the Lower Rise, and everyone knows who made it. I think that is our bargain. I bring home the smell, and she gets the finest boots on the bluff. Neither of us mentions it. That is how you know a bargain is good." } },
       choices = {
         { text = "A bargain nobody mentions is the best kind.", next = "BACK", reply = "Exactly. You have been married, or you have paid attention to those who are." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     buyers = {
@@ -750,7 +750,7 @@ P:NPC {
       choices = {
         { text = "Una must be particular.", next = "buyers_una" },
         { text = "The young need something to practise on.", next = "BACK", reply = "They do, and every hide they spoil is one they'll never spoil again." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     buyers_una = {
@@ -765,7 +765,7 @@ P:NPC {
       choices = {
         { text = "That seems fair.", next = "mate_fair" },
         { text = "Leather smells honest, at least.", next = "BACK", reply = "That's what I tell her! She says honest and pleasant aren't the same thing." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     mate_fair = {
@@ -779,14 +779,14 @@ P:NPC {
       lines = { { id = "l_default", text = "A clean kill, a quick skinning and a patient tanning, in that order, with thanks to the beast at each step. Rush any of the three and you'll have something that cracks in the first cold rain on the Barrens." } },
       choices = {
         { text = "And a clean kill?", next = "leather_kill" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     leather_kill = {
       lines = { { id = "lk_default", text = "One that the beast barely knows about. Melor on Hunter Rise would tell you it's about respect, and he's right, but I'd tell you it's also about the hide, because a frightened animal makes poor leather." } },
       choices = {
         { text = "So respect is practical, too.", next = "leather_end" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     leather_end = {
@@ -795,16 +795,16 @@ P:NPC {
       choices = {
         { text = "Thank the beast. It's the right thing.", next = "BACK", reply = "Your heart's in a good place, and so was my grandfather's. Thank the beast, then, and see if your hides come out better than mine.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A hide's a hide. Skill makes it good.", next = "BACK", reply = "Spoken like a crafter, and you're not entirely wrong, I'll grant. But I've never met a skilled hand that didn't also have a grateful heart.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     bag = {
       lines = { { id = "b_default", text = "Because kodo hide forgives a beginner's mistakes, and because a tauren carries her life with her. When we wandered, the bag you made was where everything you owned lived, so it's a good first lesson in why the work matters." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     kodo = {
       lines = { { id = "k_default", text = "Only the old and the sick ones, and only what we need. We walked beside the kodo for generations, and it would be a poor thanks to hunt them the way the centaur do, for sport and nothing else." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     druid = {
       lines = { { id = "d_default", text = "It bothers some of Hamuul's students and not others. The Earth Mother gives the beast and takes it back, and what's left in between can keep a calf warm, so I've never thought it was disrespect, but you'll have to find your own answer." } },

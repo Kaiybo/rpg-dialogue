@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "A strange lesson.", next = "BACK", reply = "The best ones are. The plain ones you forget by evening." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_nook3 = {
@@ -139,7 +139,7 @@ P:NPC {
         { id = "w7_nook3_l1", text = "Perhaps I do, and perhaps you came looking for someone who hides. Either way, you are here, and I am here, and that is enough of a meeting." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     why = {
@@ -153,7 +153,7 @@ P:NPC {
       lines = { { id = "b_default", text = "It doesn't always matter what you believe. It matters that you believe in something, because a spirit with nothing to stand on falls whether there are planks under it or not." } },
       choices = {
         { text = "Then what should I believe in?", next = "believe_end" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     believe_end = {
@@ -162,7 +162,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hold my faith tightly.", next = "BACK", reply = "Then hold it, and it will hold you, and the next test will show us both whether your grip is as strong as your words.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Faith that has to be gripped isn't worth much.", next = "BACK", reply = "You may be right, young one, but I have seen loose faith slip away in the first hard wind, so I will wait and see.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     leap = {

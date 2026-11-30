@@ -64,14 +64,14 @@ P:NPC {
       lines = { { id = "w5_missed_l", text = "Once, many winters ago. I was sick with fever, and I could not climb to the rise. When I woke the next morning I was afraid that something had happened in the night, some harm the ancestors had not seen coming. Nothing had. The bluff was quiet." } },
       choices = {
         { text = "So the fire wasn't needed after all?", next = "w5_missed2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w5_missed2 = {
       lines = { { id = "w5_missed2_l", text = "Fyr Mistrunner told me later that she had lit it herself, with a coal from her oven, when she saw it was dark. She did not know the words. She only said, \"Watch over us, please.\" I think the ancestors heard her better than they have ever heard me." } },
       choices = {
         { text = "Then the words matter less than the asking.", next = "BACK", reply = "Yes. I still say the words. But I say them more simply now." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ancestors = {
@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "Do they ever answer?", next = "ancestors_answer" },
         { text = "That's a kind prayer.", next = "BACK", reply = "It is the oldest one I know. My grandmother taught it to me." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ancestors_answer = {
@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "And you tend it for them all.", next = "heart_tend" },
         { text = "I've seen braves leaving offerings.", next = "BACK", reply = "You have sharp eyes. They leave a little of what they carry, so the fire will carry it with them." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     heart_tend = {
@@ -131,7 +131,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Rau would know more, but the centaur tell a story that they were born from the earth itself, long ago. The Galak keep something from that time, and Rau believes it could tell us why the centaur hate everything that isn't centaur." } },
       choices = {
         { text = "Why does it need moonwell water?", next = "moonwell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     moonwell = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "Taking from a moonwell is still taking.", next = "BACK", reply = "It is, and I feel the weight of it each time I think of the elves. We will take only what we need, and give thanks to the water as we would to the hunt.", fx = { align = { light = 1 } } },
         { text = "The elves don't own the water. We need it.", next = "BACK", reply = "The water belongs to the Earth Mother, yes, though the elves have kept it longer than we have had a city. Need is a good reason, but it is not the same as a right.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     rau = {
@@ -150,7 +150,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Not in words, but in how it burns. When it leans east, someone is coming home, and when it crackles too loudly, someone has been forgotten, and I say a name I know into it." } },
       choices = {
         { text = "Say a name for me, sometime.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

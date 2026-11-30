@@ -68,12 +68,12 @@ P:NPC {
         { text = "The Light will see the survivors home.", next = "BACK", reply = "I believe it will. I have to believe it, or I would not get up in the morning.", fx = { align = { light = 1 } } },
         { text = "Faith won't get you off this beach. Planning will.", next = "BACK", reply = "Perhaps, but faith is what gets me through the night. Please let me rest.", fx = { align = { light = -1 } } },
         { text = "The singing?", next = "xsing" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xsing = {
       lines = { { id = "xsing_default", text = "The naga sing before they strike. Some of the sailors say it's how they call the waves. I only know I hear it in my sleep, and I wake with the Light already on my lips." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xlindros = {
       lines = { { id = "xlindros_default", text = "He is cold, and frightened, and he hides the fear under rudeness. The sailors want him gone. I think a stranded camp can't afford to cast anyone out. What would you have me do?" } },
@@ -84,7 +84,7 @@ P:NPC {
     },
     xlearn = {
       lines = { { id = "xlearn_default", text = "In the Cathedral of Light in Stormwind, under Bishop Farthing. I was a poor student of scripture and a good one of bandages, and he decided the Light could use both kinds." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xpriest = {
       lines = { { id = "xpriest_default", text = "Oh, would you? The two by the rocks have fevers that won't break. Pray over them while I rest my eyes for an hour, and I'll owe you more than I can say." } },
@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "I'd rather not say, if you'll forgive me. Patrick and I had our reasons, and they hardly matter now that the ship is at the bottom of the sea." } },
       choices = {
         { text = "Everyone here keeps secrets. It makes me uneasy.", next = "why2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     why2 = {
@@ -125,12 +125,12 @@ P:NPC {
       choices = {
         { text = "Secrets on a stranded crew can get people killed.", next = "BACK", reply = "Perhaps. I'll speak to Patrick about it.", fx = { align = { order = 1 } } },
         { text = "Fair. A person's business is their own.", next = "BACK", reply = "Thank you. That's more grace than I expected.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     wounded = {
       lines = { { id = "wo_default", text = "Most will live, if the fevers break. Some won't, and I'll bury them as gently as I can. The Light gives what it gives." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     w_going = {
       lines = {
@@ -180,7 +180,7 @@ P:NPC {
   nodes = {
     ylife = {
       lines = { { id = "ylife_x", text = "Because of Alexandra. She took her vows at the Cathedral of Light in Stormwind, and I couldn't bear to be left behind. I wasn't brave like her, so I took up a hammer instead. The Light took me anyway, which still surprises me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     yvoyage = {
       lines = { { id = "yvoyage_x", text = "We sailed from Stormwind on the Horizon Scout, the captain, twelve sailors, Alexandra, Lindros and me. The sea was calm until the last night. Then the singing started. I'll hear it the rest of my life." } },
@@ -188,7 +188,7 @@ P:NPC {
         { text = "Standing by Alexandra is the bravest thing you've done.", next = "BACK", reply = "Maybe it is. It doesn't feel brave, it just feels like the only thing to do.", fx = { align = { honor = 1 } } },
         { text = "You should have stayed in Stormwind where it was safe.", next = "BACK", reply = "Probably. But then who would have pulled her out of the water?", fx = { align = { honor = -1 } } },
         { text = "What should be done about Lindros?", next = "ylindros" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ylindros = {
@@ -196,19 +196,19 @@ P:NPC {
       choices = {
         { text = "Protect him. He's done nothing wrong yet.", next = "BACK", reply = "Aye. That's what the Light asks of me. I'll keep the sailors back.", fx = { align = { honor = 1 } } },
         { text = "Let them. Our lives depend on what he knows.", next = "BACK", reply = "Hm. Hard, but not wrong. I'll speak to him first, at least.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xalex = {
       narr = "His face softens for a moment before he looks back to the water.",
       lines = { { id = "xalex_default", text = "Since we were children in Goldshire. She was always braver than me, and smarter. When she said she was going to Azshara, I didn't ask why. I just packed my armor." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xhold = {
       lines = { { id = "xhold_default", text = "A week, maybe two, if the naga don't come in force. The water's the problem, not the food. Ravencrest's old ruins have a spring, but getting there means crossing the beach." } },
       choices = {
         { text = "Should we risk the spring?", next = "xspring" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xspring = {
@@ -220,7 +220,7 @@ P:NPC {
     },
     xlindros = {
       lines = { { id = "xlindros_default", text = "I trust him to save himself. Beyond that, I don't know. He knew where the ruins were before the captain did, and he won't tell us how. That bothers me more than the naga." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xpaladin = {
       lines = { { id = "xpaladin_default", text = "Gladly, brother or sister of the Hand. Take the north end of the beach, and if you hear singing, call out. The Light shines a little brighter when there are two of us holding it." } },
@@ -255,12 +255,12 @@ P:NPC {
       choices = {
         { text = "Then we strike them before they strike again.", next = "BACK", reply = "Spoken like a soldier. I'll follow your lead, if you'll go.", fx = { align = { honor = 1 } } },
         { text = "Better to hold the camp and wait for rescue.", next = "BACK", reply = "That's my thinking too. Our first duty is to the living.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "wy_default", text = "Duty, of a sort, and I'll leave it at that. I'll tell you this much: Lindros knew more about where we were going than any of us did." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     w_betray = {
       lines = {
@@ -316,7 +316,7 @@ P:NPC {
         { text = "The Highborne relics belong in a museum, not a private collection.", next = "BACK", reply = "How quaint. My patron would laugh, but I suppose I don't entirely disagree.", fx = { align = { honor = 1 } } },
         { text = "Relics go to whoever pays the most. That's the trade.", next = "BACK", reply = "At last, someone honest about it. Not that it makes me like you any better.", fx = { align = { honor = -1 } } },
         { text = "And if he wants something dangerous?", next = "ydanger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ydanger = {
@@ -324,28 +324,28 @@ P:NPC {
       choices = {
         { text = "Give it to the Kirin Tor. They'll keep it safe.", next = "BACK", reply = "They'll lock it in a vault and argue about it for a century. Still, it's a sensible answer.", fx = { align = { order = 1 } } },
         { text = "Keep it yourself. You found it.", next = "BACK", reply = "Now that is the answer I'd give, if anyone asked me honestly.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ypatrick = {
       lines = { { id = "ypatrick_x", text = "Patrick is a good man. That's the trouble. Good men ask too many questions about other people's business, and they always think they're entitled to the answers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xstudy = {
       narr = "He straightens his salt-stained robe with a flick of irritation.",
       lines = { { id = "xstudy_default", text = "Dalaran, before the Scourge made the Kirin Tor so very careful. I studied the theory of ancient magic, which is to say I studied what the elves wrote about their ancestors and then disagreed with them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xwreck = {
       lines = { { id = "xwreck_default", text = "A small ward of air, held beneath the water for longer than I'd like to admit. I could have saved the trunk instead of myself. I chose myself, which tells you what I value." } },
       choices = {
         { text = "What was in the trunk?", next = "xtrunk" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xtrunk = {
       lines = { { id = "xtrunk_default", text = "Notes. Maps of ruins. A few instruments of my own design. Nothing anyone here would understand, and nothing they'd thank me for recovering. Leave it at that." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xnaga = {
       lines = { { id = "xnaga_default", text = "That they were Highborne once, the Queen's own court, and the sea changed them. Their sorceresses still wield magic I'd give my right hand to study. Patrick thinks that's madness. Is it?" } },
@@ -356,7 +356,7 @@ P:NPC {
     },
     xmage = {
       lines = { { id = "xmage_default", text = "The Highborne shaped the arcane before humans had words for it. Their ruins are libraries carved in stone. To a mage, walking past one is like walking past a book you're forbidden to open." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     hello = {
@@ -387,12 +387,12 @@ P:NPC {
       choices = {
         { text = "Knowledge is worth the risk.", next = "BACK", reply = "Finally, someone sensible.", fx = { align = { light = -1 } } },
         { text = "The Highborne's magic destroyed the world. Leave it buried.", next = "BACK", reply = "Spoken like someone who has never read a page of it.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     trust = {
       lines = { { id = "tr_default", text = "I know, and I do not care. I paid my fare like everyone else. If they need someone to blame for the wreck, they should look at the naga, not at me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     w_dalaran = {
       lines = {
@@ -487,7 +487,7 @@ P:NPC {
       lines = { { id = "ylife_x", text = "A star-reader in the temple of Elune at Eldarath. I mapped the heavens for the priestesses and warned them of omens. On the last night, the stars went wrong, and no one listened. Then the sea came in." } },
       choices = {
         { text = "What did the stars show?", next = "ystars" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ystars = {
@@ -495,12 +495,12 @@ P:NPC {
       choices = {
         { text = "Defied them. Truth matters more than rank.", next = "BACK", reply = "Perhaps. I have had ten thousand years to wish I had.", fx = { align = { order = -1 } } },
         { text = "Kept your place. You did what you could.", next = "BACK", reply = "That is a kind answer, child, and a sad one.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yhighborne = {
       lines = { { id = "yhighborne_x", text = "I knew them, as a lamplighter knows the lords he lights the way for. Proud, beautiful and cold. Some of them still walk these ruins as ghosts, still proud, still certain they were right." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -530,7 +530,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Because these stones were once a city, and I walked its streets when I was young. Most who come to Azshara see only ruins and satyrs, but I still see the lanterns." } },
       choices = {
         { text = "What happened to it?", next = "happened" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     happened = {
@@ -538,7 +538,7 @@ P:NPC {
       choices = {
         { text = "Pride like that must never return.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Their ambition built wonders, though.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     festival = {
@@ -603,7 +603,7 @@ P:NPC {
       lines = { { id = "ylearn_x", text = "A gnome in Gnomeregan taught me, before the city fell. He crashed three times teaching me and laughed every time. I named the gyrocopter after him. She's called Fizzle. Don't laugh." } },
       choices = {
         { text = "What happened to your teacher?", next = "yteacher" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yteacher = {
@@ -611,12 +611,12 @@ P:NPC {
       choices = {
         { text = "Go. A friend is worth the risk.", next = "BACK", reply = "Aye. That's what I keep tellin' myself. One day, {g:lad|lass}. One day.", fx = { align = { order = -1 } } },
         { text = "Stay. The Explorers' League needs you here.", next = "BACK", reply = "Aye, that's the sensible answer. I'll keep flyin'.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ydanger = {
       lines = { { id = "ydanger_x", text = "A blue dragon, sleeping on the cliffs past the ruins, bigger than Fizzle and the rest of Ironforge put together. I flew right over him. He opened one eye. I've never climbed so fast in my life." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -643,7 +643,7 @@ P:NPC {
         { text = "Better the Alliance study it than leave it to rot.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Some ruins should be left buried.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "What exactly are they hoping to find?", next = "find" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     find = {
@@ -655,13 +655,13 @@ P:NPC {
     },
     maps = {
       lines = { { id = "ma_default", text = "I do, from the air, with a pencil in my teeth and one hand on the stick. Half the coast's not on any chart in Ironforge yet, and the half that is, I drew wrong the first time." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     satyrs = {
       lines = { { id = "sa_default", text = "Aye, and with good reason. The satyrs and the Highborne ghosts in those woods don't care for engines, and the blue dragons over the cliffs care for them even less. I land quick and leave quicker." } },
       choices = {
         { text = "Dragons? Should I worry?", next = "dragons" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dragons = {

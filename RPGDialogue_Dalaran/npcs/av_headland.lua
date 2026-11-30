@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "Was it really their home?", next = "why_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why_home = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "Ironforge's claim is just. We hold the valley.", next = "BACK", reply = "That's the spirit! Ye'll make a fine Stormpike. Take yer insignia, an' keep yer head down when the Frostwolf riders come over the ridge.", fx = { align = { honor = 1 } } },
         { text = "Claims aside, iron is iron. Take what we can.", next = "BACK", reply = "Hmph, Ironforge didnae send us up there for iron alone, but I'll not turn down a strong arm for the sake of a speech, so sign your name an' get warm.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "Dun Baldar must be a cold place to hold.", next = "vanndar_baldar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     vanndar_baldar = {
@@ -163,7 +163,7 @@ P:NPC {
       },
       choices = {
         { text = "You almost sound like you respect them.", next = "frostwolf_respect" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     frostwolf_respect = {
@@ -172,7 +172,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think the orcs can ever change, Lieutenant?", next = "opn_orcs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -180,7 +180,7 @@ P:NPC {
       lines = {
         { id = "in_default", text = "Every soldier starts wi' an initiate's insignia, earned by bringin' back the banner from the Icewing Caverns. Do well by the Guard, come back tae me, an' I'll swap it for a better one, all the way up tae the Eye o' Command." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     honored = {
@@ -189,7 +189,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep at it, Lieutenant.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -364,7 +364,7 @@ P:NPC {
       },
       choices = {
         { text = "Thrall was born a Frostwolf?", next = "valley_thrall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     valley_thrall = {
@@ -375,7 +375,7 @@ P:NPC {
       choices = {
         { text = "Then the valley is his birthright. We hold it.", next = "BACK", reply = "You understand, then, and the clan will be glad of you, because the Frostwolves have bled for that snow longer than the dwarves have dug in it.", fx = { align = { honor = 1 } } },
         { text = "Birthrights mean nothing. Hold it because it's strong ground.", next = "BACK", reply = "Strong ground is reason enough for a soldier, I suppose, but do not say that around Drek'Thar, for he would tell you the ground remembers whose it is.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -392,7 +392,7 @@ P:NPC {
       },
       choices = {
         { text = "Can there be peace with them?", next = "stormpike_peace" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     stormpike_peace = {
@@ -404,7 +404,7 @@ P:NPC {
         { text = "What do you make of the dwarves, Warmaster?", next = "opn_dwarves" },
         { text = "Drive them out. No terms until they go.", next = "BACK", reply = "That is the Frostwolf answer, and mine. Go and show the Stormpike what it means when an orc stops talking.", fx = { align = { order = -1 } } },
         { text = "Talk is cheaper than war. Offer terms.", next = "BACK", reply = "You speak like a diplomat, and Thrall might even agree, but the Stormpike came with picks and cannons, not with words, and I have not heard them offer any.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -412,7 +412,7 @@ P:NPC {
       lines = {
         { id = "te_default", text = "Wildpaw Cavern lies in the valley, and the gnolls there guard a Frostwolf banner they stole from us. Bring it back, and you earn an initiate's insignia, and from there you rise as far as your honour carries you." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     honored = {
@@ -421,7 +421,7 @@ P:NPC {
       },
       choices = {
         { text = "Lok'tar, Warmaster.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

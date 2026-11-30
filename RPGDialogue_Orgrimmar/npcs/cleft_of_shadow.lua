@@ -43,7 +43,7 @@ P:NPC {
       choices = {
         { text = "And you let your rogues go there?", next = "w2rav2" },
         { text = "Rogues who answer to no banner sound dangerous.", next = "w2rav2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w2rav2 = {
@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "And what do you teach, then?", next = "sh_hand2" },
         { text = "You trust them more than you let on.", next = "sh_hand2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sh_hand2 = {
@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "A blade should only fall where the Horde needs it.", next = "BACK", reply = "That's the lesson, and few learn it in under a year. Stay on that road and you'll go far in the Hand.", fx = { align = { order = 1 } } },
         { text = "A good rogue chooses their own marks.", next = "BACK", reply = "A good rogue does, and a dead rogue did the same. Choose your own marks somewhere far from my hall, friend.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sh_neeru = {
@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "You think he's playing both sides?", next = "sh_neeru2" },
         { text = "I'd have thrown him out of the city.", next = "sh_neeru2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sh_neeru2 = {
@@ -107,7 +107,7 @@ P:NPC {
       lines = { { id = "wk_default", text = "We listen at doors in Theramore, we count the soldiers on the walls of Southshore, and now and then we make sure a Kolkar raid leader doesn't wake up. The grunts win the battles, but we choose which battles they fight." } },
       choices = {
         { text = "Choosing a man's death in his sleep is cowardly.", next = "work_honor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     work_honor = {
@@ -116,21 +116,21 @@ P:NPC {
       choices = {
         { text = "A hundred lives saved is worth any shame.", next = "BACK", reply = "There it is, and you'll do well down here. Grezz can shout all he likes, but the grunts live.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Some victories aren't worth having. Grezz is right.", next = "BACK", reply = "Then you're Grezz's kind, and the Horde needs that too. But don't come to me when the pike wall falls.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cleft = {
       lines = { { id = "cl_default", text = "The warlocks keep to one side and the rogues to the other, the poison and the reagents get sold in the middle, and everyone pretends not to watch everyone else. Down at the bottom is Ragefire Chasm, which is where the real trouble lives." } },
       choices = {
         { text = "What's in Ragefire Chasm?", next = "ragefire" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ragefire = {
       lines = { { id = "rf_default", text = "Troggs, fire and worse, and cultists of the Searing Blade who think the old ways of demons and blood were better. They're orcs, friend, from inside our own city, which is what troubles the Warchief more than any of it." } },
       choices = {
         { text = "Cultists shouldn't be able to get into Orgrimmar.", next = "ragefire_how" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "burning_blade" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "burning_blade" } } },
       },
     },
     ragefire_how = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "Then root them out. Every last one.", next = "BACK", reply = "Every one, aye, but quietly, so they don't know we're watching. Patience catches more rats than shouting.", fx = { align = { order = 1 } } },
         { text = "Watch, but don't make the city afraid of itself.", next = "BACK", reply = "That's the wiser course, and the harder one. Watch, then, and don't let the city see you watching.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "burning_blade" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "burning_blade" } } },
       },
     },
     trust = {
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "I'll go wherever I'm most useful to the Horde.", next = "BACK", reply = "Then go north. Lordaeron's full of secrets, and the Undercity has more ears than it has walls.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I serve the Dark Lady first, and you second.", next = "BACK", reply = "Fair enough, and I'll take second. The Dark Lady and I want the same humans dead anyway.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -236,7 +236,7 @@ P:NPC {
       lines = { { id = "to_default", text = "Because the Warchief is practical, whatever the shaman whisper in his ear. Every warlock in the Cleft is one the Horde can watch, and one the Searing Blade didn't get to first." } },
       choices = {
         { text = "Who are the Searing Blade?", next = "searing" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     searing = {
@@ -255,7 +255,7 @@ P:NPC {
       lines = { { id = "de_default", text = "They did, because our fathers bowed to them and drank what they were offered. A warlock doesn't bow, a warlock holds the leash, and if you can't tell the difference you shouldn't be standing in the Cleft." } },
       choices = {
         { text = "What if the leash breaks?", next = "leash" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     leash = {
@@ -271,7 +271,7 @@ P:NPC {
       lines = { { id = "ci_default", text = "It's sloppy circles, every time. Most of my students draw a binding circle the way a grunt signs his name, crooked and in a hurry, and a gap the width of a hair lets the imp stroll out smiling, so I make them draw a hundred before they're allowed to draw one that matters." } },
       choices = {
         { text = "A hundred circles? That seems excessive.", next = "circle_hundred" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     circle_hundred = {
@@ -282,7 +282,7 @@ P:NPC {
       lines = { { id = "ze_default", text = "Zevrost whispers, wears black and stands in the darkest corner of the Cleft as though the shadows hired him. He's capable, I'll grant him that, but half of what he teaches is theatre, and no demon was ever impressed by theatre." } },
       choices = {
         { text = "And what are you, if not theatre?", next = "zevrost_me" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     zevrost_me = {
@@ -349,7 +349,7 @@ P:NPC {
       lines = { { id = "do_default", text = "The ritual takes you and four others, a demonic figurine from Hagrus and every scrap of nerve you own. It calls a doomguard, and the price is one of the five, chosen by the Nether and not by you, so before you start you'd better be at peace with whichever one it takes." } },
       choices = {
         { text = "That's not arithmetic. That's dice.", next = "doom2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     doom2 = {
@@ -374,7 +374,7 @@ P:NPC {
       lines = { { id = "ob_default", text = "Then he bowed to the demons, and Grom Hellscream paid with his life in Ashenvale to undo it. I'm sorry for your father, but I won't apologise for the Cleft, because nobody here has bowed to anything." } },
       choices = {
         { text = "He'd say you're walking the same road.", next = "orc_blood2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     orc_blood2 = {
@@ -458,7 +458,7 @@ P:NPC {
       lines = { { id = "pe_default", text = "They very much do, and none of them are nice. Imps are vain and spiteful, voidwalkers are quiet and sulky, felhunters are hungry dogs with too many teeth, and succubi will try to talk you out of your own name if you let them." } },
       choices = {
         { text = "I almost pity them.", next = "pity" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     pity = {
@@ -474,7 +474,7 @@ P:NPC {
       lines = { { id = "bo_default", text = "Some were copied from the old Shadow Council's books, the ones that weren't burned, and some I wrote myself after years of watching. I'd rather not say which ones are which, because people get nervous." } },
       choices = {
         { text = "The Shadow Council's books? Here, in Orgrimmar?", next = "books2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     books2 = {
@@ -490,7 +490,7 @@ P:NPC {
       choices = {
         { text = "Why bother remembering their names?", next = "names_why" },
         { text = "What became of the Duke of Ashes?", next = "duke" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     names_why = {
@@ -505,7 +505,7 @@ P:NPC {
       lines = { { id = "mi_default", text = "Mirket thinks I'm soft and says so every time we pass on the ramp. She holds the leash and I keep the kennel, though I'll point out that my imps bite fewer students than hers do." } },
       choices = {
         { text = "Which of you is right?", next = "mirket_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mirket_who = {
@@ -521,7 +521,7 @@ P:NPC {
       lines = { { id = "pv_default", text = "Ignoring their demon, if you ask me. Some warlocks go years without saying a word to their voidwalker, and then they're shocked when it drifts off in the middle of a fight." } },
       choices = {
         { text = "You expect me to chat with a demon?", next = "peeve_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     peeve_ask = {
@@ -568,7 +568,7 @@ P:NPC {
       lines = { { id = "fh_default", text = "Magic, and as much of it as you can find. Turn it loose on a mage's shield or a priest's blessing and let Devour Magic do its work, and save Spell Lock for the caster you can't afford to let finish a sentence." } },
       choices = {
         { text = "Does it ever turn on me?", next = "fh2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fh2 = {
@@ -637,7 +637,7 @@ P:NPC {
     },
     who = {
       lines = { { id = "wh_default", text = "Rogues, of course, but you'd be surprised how many hunters and apothecaries come down here too. Even a grunt or two, who'd die before admitting it to the Valley of Honor." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     honor = {
       big = true,
@@ -650,18 +650,18 @@ P:NPC {
     },
     teacher = {
       lines = { { id = "te_default", text = "A Darkspear witch doctor taught me which mushrooms kill and which ones only make you wish you were dead. The rest I learned by breathing the wrong smoke, and I've had this cough ever since." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     labels = {
       lines = { { id = "la_default", text = "That's my own hand, friend, which I learned from nobody and teach to nobody. A thief who helps himself to my shelves has to guess what's in the jar, and guessing, as I'm fond of saying, is how you poison yourself." } },
       choices = {
         { text = "Isn't that dangerous for your customers?", next = "labels_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     labels_more = {
       lines = { { id = "lm_default", text = "Not for my customers, because I hand every jar across myself and tell them what's in it twice. It's only dangerous for the sort who don't ask, and I sleep very soundly about them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     ask_for = {
       big = true,
@@ -674,42 +674,42 @@ P:NPC {
     },
     af_alliance = {
       lines = { { id = "aa_default", text = "Then you'll want something quick, because the Alliance wears thick plate and runs to its priests. Come back when you know the job, and I'll have the pieces waiting." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     af_none = {
       lines = { { id = "an_default", text = "Then I hope you never need me, friend, and I mean that kindly. If the day ever comes, you'll find me down here, and I won't say I told you so." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     af_discreet = {
       lines = { { id = "ad_default", text = "Oh, I do like you. The ones who tell me everything are usually the ones I hear about later, from the guards." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     hagrus = {
       lines = { { id = "hg_default", text = "Hagrus tells everyone my stall makes the Cleft smell like a swamp, which is rich from someone who sells sulfur by the scoop. We've argued about it since the day he moved down here, and I'd miss it terribly if we ever stopped." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     cough = {
       lines = { { id = "co_default", text = "It's nothing, only the fumes, and it's been nothing for years. The witch doctor who taught me used to say a poisoner who never coughs isn't working hard enough, and I've chosen to find that comforting." } },
       choices = {
         { text = "You should have a healer look at it.", next = "cough_healer", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cough_healer = {
       lines = { { id = "cl_default", text = "That's kind of you, and I'll certainly think about it, which is what I've told everyone who's asked for six years. Now, was there anything you wanted that won't make you cough?" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     alchemist = {
       lines = { { id = "al_default", text = "Then you know already that the difference between a cure and a poison is mostly how much you pour. Don't let anyone in the Drag tell you otherwise, because they've never had to measure anything that bites back." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     apothecary = {
       lines = { { id = "ap_default", text = "I've heard they keep their jars in rooms with locked doors and no windows, which seems excessive even to me. I'd happily trade notes with them, friend, though I'd want to wash my hands twice afterward." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     witchdoctor = {
       lines = { { id = "wd_default", text = "One who'd curse me for naming her, so I won't. If you're ever home in Sen'jin Village, ask after the one who keeps a jar of scorpid tails by her door, and give her my regards from a safe distance." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -764,13 +764,13 @@ P:NPC {
     },
     cleft = {
       lines = { { id = "cl_default", text = "Because nobody in the Drag wanted me next to their stall, with the smell of the powders. Down here everybody smells odd anyway, so I fit in nicely." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     worst = {
       lines = { { id = "wo_default", text = "The warlocks, always the warlocks, asking for things I don't sell and wouldn't sell if I could. I tell them I sell powders, not souls, and they look at me like I'm the strange one." } },
       choices = {
         { text = "I'd guess you'd sell them if you could.", next = "souls" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     souls = {
@@ -779,23 +779,23 @@ P:NPC {
       choices = {
         { text = "Good. Some trades shouldn't be made.", next = "BACK", reply = "They shouldn't. I've turned away a Burning Blade buyer twice this month, and I'll turn him away a third time.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Gold is gold. You're leaving money on the table.", next = "BACK", reply = "Leaving it, aye, and I'll keep leaving it. Gold from the wrong hand buys you a knife in the back.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     count = {
       lines = { { id = "ct_default", text = "Because the Cleft has more light fingers than anywhere in Orgrimmar, and half of Shenthul's students practice on my counter. I've never shorted a customer by a single grain, and I'll be cursed before I let anyone short me." } },
       choices = {
         { text = "Have you told Shenthul?", next = "count_shenthul" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     count_shenthul = {
       lines = { { id = "cs_default", text = "I told him once, and he smiled that smile of his, and the next morning every missing pouch was back on my counter with a copper on top. I still don't know if that was an apology or a warning." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     rekkul = {
       lines = { { id = "rk_default", text = "Rekkul smiles at everybody, and I don't trust anyone who smiles that much in the Cleft of Shadow. Besides, that one coughs all day over jars of swamp water and then tells me my sulfur stinks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     complain = {
       lines = { { id = "cp_default", text = "Enjoy it? I'm good at it, which is a different thing. Go on, then, tell me what's wrong with my stall, because everybody else does sooner or later." } },
@@ -807,23 +807,23 @@ P:NPC {
     },
     cp_honest = {
       lines = { { id = "ch_default", text = "Ha! Somebody honest at last, and I'll take that over a compliment any day. My manners stay where they are, though, because they keep the warlocks from lingering." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     cp_blunt = {
       lines = { { id = "cb_default", text = "It does, because it's a reagent stall and sulfur is a reagent. You'd be more worried if it smelled of flowers, believe me, because down here a sweet smell usually means poison." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     cp_flatter = {
       lines = { { id = "cf_default", text = "Liar, and a poor one, because you haven't even looked at my shelves. Save the honey for the Drag, they like that sort of thing up there." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     mage_rush = {
       lines = { { id = "mr_default", text = "Everybody needs them now, and none of you ever buys two when one will do. Then you're stuck on the wrong side of the sea, and it's somehow my fault for not reminding you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     rogue_promise = {
       lines = { { id = "rp_default", text = "Everybody promises, and then I find my flash powder in some Shenthul pupil's pocket. Keep yours, and you'll be the first customer this month who did." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {

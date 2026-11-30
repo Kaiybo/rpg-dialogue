@@ -50,7 +50,7 @@ P:NPC {
       lines = { { id = "l_default", text = "A little of everything, the way most of Elwynn does it. We keep a garden and a few hens, I take odd work in Goldshire when there's any going, and Kim sells what we can spare at the market." } },
       choices = {
         { text = "And the taxes from Stormwind?", next = "taxes" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     taxes = {
@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Safer than it was during the war, when the orcs burned half this forest, and I tell myself that every evening. The children don't go past the fence alone, and Bradford knows to shout if he sees a wolf.", fx = { learn = { "second_war" } } } },
       choices = {
         { text = "You were here when the orcs came?", next = "war" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     war = {
@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "You knew the men who became the Defias?", next = "yknew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yknew = {
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "yn_default", text = "Bradford. He's only small, but he's already asking why the soldiers never come this far west, and why we pay for walls we can't sleep behind. I don't know what to tell him, so I tell him to eat his supper." } },
       choices = {
         { text = "What would you like to tell him?", next = "ytell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ytell = {
@@ -180,14 +180,14 @@ P:NPC {
       lines = { { id = "d_default", text = "Up before the hens, bread in the oven, the children fed and washed, and then whatever's broken that morning. By supper I've done a full day's work and Rob asks what I've been doing with myself." } },
       choices = {
         { text = "He doesn't know how lucky he is.", next = "BACK", reply = "He knows, he only forgets now and then. I remind him, gently, with the washing.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     children = {
       lines = { { id = "c_default", text = "Ashley and Bradford, and they're happy as long as there's mud and a stick to poke it with. Ashley wants to be a knight this week, though last week it was a baker, so I'm not sewing a tabard just yet." } },
       choices = {
         { text = "A knight? She could do worse.", next = "knight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     knight = {
@@ -205,7 +205,7 @@ P:NPC {
       lines = { { id = "ym_default", text = "At the harvest dance in Goldshire, the year after the war. He'd come back from hauling stone with shoulders like an ox and two left feet, and he trod on mine four times before I agreed to marry him just to make him stop." } },
       choices = {
         { text = "Has he improved since?", next = "yimprove" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yimprove = {
@@ -341,7 +341,7 @@ P:NPC {
       lines = { { id = "k_default", text = "Not a real one, but Bradford says they've got candles on their heads and they say you no take candle. I don't know whose candle, but I'm not giving them mine." } },
       choices = {
         { text = "They're real, and they live in the mines.", next = "mines" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     mines = {
@@ -363,7 +363,7 @@ P:NPC {
       lines = { { id = "yb_default", text = "Father, because he ran all the way to Stormwind with Grandmother on his back when the orcs came, and he was only a boy. He doesn't like talking about it, but Mother told me, and I'm going to be brave like that." } },
       choices = {
         { text = "That's a fine thing to be proud of.", next = "yproud" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yproud = {
@@ -385,7 +385,7 @@ P:NPC {
       },
       choices = {
         { text = "It doesn't burn. It feels warm.", next = "ywarm" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ywarm = {
@@ -504,7 +504,7 @@ P:NPC {
       lines = { { id = "f_default", text = "There's a lot of us, and we're all loud. Tommy Joe's off chasing after that Maclure girl, Gramma's in the house knitting and complaining, and Ma does the work of three men without breaking a sweat." } },
       choices = {
         { text = "Tommy Joe and a Maclure? That can't be popular.", next = "tommy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     tommy = {
@@ -526,7 +526,7 @@ P:NPC {
       lines = { { id = "yb_default", text = "The late reds from Gramma's old tree, the one behind the barn. It's older than the farm, and Gramma swears her own grandmother planted it the year Stormwind's first walls went up, and you'll not taste sweeter in all Elwynn." } },
       choices = {
         { text = "Do you sell those?", next = "ysell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ysell = {
@@ -661,7 +661,7 @@ P:NPC {
       lines = { { id = "b_default", text = "Dat be Rinling's secret, but I tell you dis much: it spins, it whistles, and so far it only blew up de once. Silas say if it draws a crowd I can keep de tent, so it has to be grand." } },
       choices = {
         { text = "What parts do you still need?", next = "parts" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     parts = {
@@ -688,7 +688,7 @@ P:NPC {
       lines = { { id = "yj_default", text = "Rinling be leavin' de islands young, mon, with a head full of gears and no tribe dat wanted dem. De Faire wagons come through Stranglethorn, and Silas Darkmoon look at Rinling's first little whirligig and laugh so hard he hire me on the spot." } },
       choices = {
         { text = "Why didn't your tribe want you?", next = "ytribe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ytribe = {
@@ -709,7 +709,7 @@ P:NPC {
       },
       choices = {
         { text = "Where are you from, then?", next = "yfrom" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yfrom = {
@@ -793,7 +793,7 @@ P:NPC {
       lines = { { id = "f_default", text = "The Faire walks where it pleases, and I walk with it. Mulgore is far, but the Earth Mother is under these trees as she is under the plains, so I am never truly away from home." } },
       choices = {
         { text = "Do the humans treat you well?", next = "humans" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     humans = {
@@ -812,7 +812,7 @@ P:NPC {
       lines = { { id = "yl_default", text = "My father was a hunter, and his father, and I was meant to be one too. But I could never bring myself to love the kill, only the meal after it, and the elders said a tauren must follow his own wind. Mine blew east, with the Faire's wagons." } },
       choices = {
         { text = "Does your family miss you?", next = "ymiss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ymiss = {
@@ -826,7 +826,7 @@ P:NPC {
       },
       choices = {
         { text = "Is that true, about anger?", next = "yanger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yanger = {
@@ -972,7 +972,7 @@ P:NPC {
       lines = { { id = "d_default", text = "The Faire asks no questions about where you came from, only whether you can work, and I could. Stormwind's guards don't love me, but they don't trouble anyone under Silas Darkmoon's flag, and so I travel safer here than I ever could alone." } },
       choices = {
         { text = "Do you remember your life before?", next = "before" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     before = {
@@ -1119,7 +1119,7 @@ P:NPC {
       lines = { { id = "g2_default", text = "After Gnomeregan fell, a good many of us needed work and a roof, and the archmage needed hands steady enough for delicate reagents. It's a fair trade, though I do miss proper machinery terribly." } },
       choices = {
         { text = "Do you think Gnomeregan will be retaken?", next = "gnomeregan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gnomeregan = {
@@ -1131,7 +1131,7 @@ P:NPC {
         { id = "xxhard_0", text = "Feeding the wards, without question. They want a dash of arcane dust every hour, and if I'm late they sulk and turn the doors blue. The archmage says that's a feature." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xstudy = {
@@ -1140,7 +1140,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you be a proper mage someday?", next = "xmage" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -1157,7 +1157,7 @@ P:NPC {
         { id = "xxhum_0", text = "The scrying orb, mostly, the one that watches the Defias in the Brackwell pumpkin patch. And something in the third drawer, which I am not allowed to open." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yflight = {
@@ -1275,7 +1275,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Defias cutthroats in the Fargodeep Mine and around the Jasperlode, kobolds in the tunnels, and murlocs up along the lakeshore. Most of our men are off on the front lines, so the rest of us stretch thin, and adventurers like you pick up the slack.", fx = { learn = { "defias" } } } },
       choices = {
         { text = "Stormwind should send more soldiers.", next = "thin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     posting = {
@@ -1295,7 +1295,7 @@ P:NPC {
       },
       choices = {
         { text = "Was your father paid for that?", next = "xpaid" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xpaid = {
@@ -1312,7 +1312,7 @@ P:NPC {
         { id = "xxworst_0", text = "A farmhouse burned in the night, near the Eastvale. Defias took the harvest and left the family with nothing but the clothes they wore. I'll not forget their faces." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdughan = {
@@ -1320,7 +1320,7 @@ P:NPC {
         { id = "xxdughan_0", text = "The marshal in Goldshire, aye. Gruff, honest and always short of men. He'd make a good general, if the city lords listened to him." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yfamily = {

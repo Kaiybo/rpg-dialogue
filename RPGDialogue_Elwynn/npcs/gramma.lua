@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "End it kindly, Gramma. Old wounds need gentle hands.", next = "BACK", reply = "Gently's the only way with this lot, dear, because push a Stonefield and he digs in his heels. I'll keep nudging.", fx = { align = { honor = 1 } } },
         { text = "Let them fight it out. Feuds end themselves eventually.", next = "BACK", reply = "They've been fighting it out for three generations, and all it's ended is good tempers. I'll not wait for the fourth.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "I'll fight what threatens folk, and leave the grudges alone.", next = "BACK", reply = "Now there's a sensible young person, and I'll tell the boy you said so, whether he wants to hear it or not.", fx = { align = { honor = 1 } } },
         { text = "Some grudges are worth a fight, Gramma.", next = "BACK", reply = "Name one that was worth what it cost, dear, and I'll listen. I've buried too many people to believe it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "I hunt to feed folk, as your father did.", next = "BACK", reply = "Then my father would have liked you, dear. Mind you bring something home for somebody's table.", fx = { align = { honor = 1 } } },
         { text = "I hunt for the sport, and the pelts.", next = "BACK", reply = "Well, the pelts keep folk warm, I suppose, and I'll not scold you for it. Leave the boar near our fence, though, if you would.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xrogue = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "Your pie's safe, Gramma. I'd sooner help the boy than rob him.", next = "BACK", reply = "That's a dear thing to say, and I'll cut you a slice for it. Just don't tell the boy I know.", fx = { align = { honor = 1 } } },
         { text = "Sneaking's sneaking, Gramma. Love doesn't make it honest.", next = "BACK", reply = "No, it doesn't, but it makes it forgivable, which is the next best thing. You'll understand when you're old.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "Your kitchen's the warmest place in Elwynn, Gramma.", next = "BACK", reply = "You're a sweet one, aren't you, whatever's whispering behind you. Sit down and warm yourself.", fx = { align = { light = 1 } } },
         { text = "My whispers are worse than any feud. Don't mistake me.", next = "BACK", reply = "Worse, is it? You've never seen a Stonefield at harvest, dear. Sit, and I'll cut you some pie.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     druid_q = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "A garden is the truest magic there is.", next = "BACK", reply = "That's what I've always said, and nobody believes me. You're welcome back any time.", fx = { align = { light = 1 } } },
         { text = "Magic's power, not gardening, Gramma.", next = "BACK", reply = "Power, is it? Try getting a turnip to grow in this clay, dear, and tell me it isn't.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -244,7 +244,7 @@ P:NPC {
       },
       choices = {
         { text = "So am I.", next = "BACK", fx = { affinity = 1, opinion = { maybell_tommy = "romantic" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -254,7 +254,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope his potion works.", next = "william_potion" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "lions_pride" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "lions_pride" } } },
       },
     },
     william_potion = {
@@ -263,7 +263,7 @@ P:NPC {
       },
       choices = {
         { text = "Slow and right. I'll take it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -283,14 +283,14 @@ P:NPC {
       choices = {
         { text = "Was it worth it, sending Elwynn's men to that war?", next = "op_alliance" },
         { text = "I won't.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     family_pig = {
       lines = {
         { id = "fp_default", text = "That's the Brackwells' sow, Princess, and Ma takes her personally. Ma takes most things personally; that's how you know she's a Stonefield." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     escape_done = {
@@ -317,7 +317,7 @@ P:NPC {
       lines = {
         { id = "pf_default", text = "Cheeky, but right. Now get out of my kitchen before you're right twice in one day." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
     noble = {
       lines = {
@@ -346,7 +346,7 @@ P:NPC {
       },
       choices = {
         { text = "Yes, Gramma. Sorry, Gramma.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dwarf = {

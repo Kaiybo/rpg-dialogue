@@ -100,14 +100,14 @@ P:NPC {
       choices = {
         { text = "Would you use it on the innkeeper?", next = "w5_master2" },
         { text = "I'm a troll. That book sounds like nonsense.", next = "BACK", when = { race = "Troll" }, reply = "It probably is. But it's my nonsense, and it's better than sitting up here waiting." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w5_master2 = {
       lines = { { id = "w5_master2_l", text = "Only once. Maybe twice. He charges me rent for this room and won't fix the roof. Frogs would teach him humility. Jayka says that's exactly why nobody will teach me, and she's right, and I still want the frogs." } },
       choices = {
         { text = "Frogs for the innkeeper. A worthy goal.", next = "BACK", reply = "Finally! Someone who understands me. Buy something, and I'll tell you if I ever find a master." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     master = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "What do people say goes on in his cave?", next = "cages" },
         { text = "Does Jin'Zil have rivals?", next = "darsok" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     cages = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "Some things shouldn't be caged, Jeeda. Remember that.", next = "BACK", reply = "I'll remember it, and if he ever takes me on, I'll tell him so to his face. An orc knows what a cage is better than anyone.", fx = { align = { light = 1 } } },
         { text = "Power is learned the hard way. He's right.", next = "BACK", reply = "That's what I tell myself when I can't sleep. I'll learn it the hard way, then, and try not to think about the crying.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     darsok = {
@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "Rivals keep each other sharp.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "What exploded?", next = "camp2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     camp2 = {
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "Then keep your mixing away from the stairs.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "You want to be a witch doctor in your own right?", next = "pots2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     pots2 = {
@@ -179,7 +179,7 @@ P:NPC {
       choices = {
         { text = "Find a real master first. Rushing gets apprentices killed.", next = "BACK", reply = "I know, and I've the scorch marks to prove it. I'll keep writing to Jin'Zil, then, and keep my hands on the safe jars.", fx = { align = { order = 1 } } },
         { text = "Don't wait for anyone's blessing. Teach yourself.", next = "BACK", reply = "Ha! That's how an orc talks, and the orc in me agrees. When my chance comes, I'll take it with both hands.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -189,7 +189,7 @@ P:NPC {
       },
       choices = {
         { text = "Asking keeps the spirits willing. That matters.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     home = {
@@ -198,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "The Darkspear will respect an orc who earns it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -294,14 +294,14 @@ P:NPC {
       lines = { { id = "sp_default", text = "Same thing we want, mon: the hunt. We kill the stag and hang the meat, and the Deepmoss smell it from the Webwinder and come crawlin' in the dark to steal it." } },
       choices = {
         { text = "Why not move the racks?", next = "spiders_move" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     spiders_move = {
       lines = { { id = "sm_default", text = "We moved them twice, mon, and twice the spiders follow, because a creeper nose be better than a troll nose. The third time we stopped movin' and started killin', and that be where you come in." } },
       choices = {
         { text = "Could you keep the meat behind fire?", next = "spiders_fire" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     spiders_fire = {
@@ -310,7 +310,7 @@ P:NPC {
       choices = {
         { text = "Kill them and keep what you hunted. That's fair.", next = "BACK", reply = "Dat be fair, mon, and it be what my brothers say too. We hunted it, we keep it, and the spiders can find their own supper.", fx = { align = { order = 1 } } },
         { text = "Leave them a share. The mountain was theirs first.", next = "BACK", reply = "The mountain was theirs, ya, I can't argue with that, mon. A share for the spiders and a share for us, and maybe we all sleep better.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -318,14 +318,14 @@ P:NPC {
       lines = { { id = "wh_default", text = "Thrall give the Darkspear Durotar, mon, but some of us got feet that itch, and the Stonetalon had game nobody be huntin'. We built Malaka'jin at the foot of the mountain where the Barrens road comes in." } },
       choices = {
         { text = "Do the tauren at Sun Rock mind you here?", next = "why_sunrock" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why_sunrock = {
       lines = { { id = "ws_default", text = "The tauren be good neighbors, mon, though they look at our cooking pots like we might be boilin' a kodo. Maggran Earthbinder up on Sun Rock send word down when the harpies be bad, and we send up meat when the hunt be good." } },
       choices = {
         { text = "Sounds like a fair trade.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -333,7 +333,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "Ken'zigla brews the healing draughts, and folk come from as far as Camp Taurajo for them. And then there be Witch Doctor Jin'Zil, who keeps to his cave with his pots and his voices, and we let him be." } },
       choices = {
         { text = "Voices?", next = "camp_jinzil" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     camp_jinzil = {
@@ -351,7 +351,7 @@ P:NPC {
       },
       choices = {
         { text = "Thanks for the advice.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -364,7 +364,7 @@ P:NPC {
       choices = {
         { text = "What happened?", next = "huntress_stag" },
         { text = "The elves act like these mountains are theirs alone.", next = "huntress_theirs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     huntress_stag = {
@@ -374,7 +374,7 @@ P:NPC {
       choices = {
         { text = "A hunter's respect runs deeper than any war.", next = "BACK", reply = "Dat be what I think every time I tell it, mon. The war be the chiefs' business, but the hunt belong to everybody who walk quiet.", fx = { align = { honor = 1 }, opinion = { night_elves = "respect" } } },
         { text = "You should have taken the whole stag, and her too.", next = "BACK", reply = "Maybe, mon, if that cat let me, and I don't think it would. Some fights you don't start just because you could win half of them.", fx = { align = { honor = -1 }, opinion = { night_elves = "hate" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     huntress_theirs = {
@@ -390,7 +390,7 @@ P:NPC {
       lines = { { id = "xt_default", text = "Not good, mon. Vol'jin leads us from Orgrimmar now, and Zalazane still holds the Isles with his hexed slaves. Some day I go home and put a spear through that one, after the spiders." } },
       choices = {
         { text = "I'll go with you when you do.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -478,28 +478,28 @@ P:NPC {
       lines = { { id = "w5_drinks_l", text = "De braves who go into de spider canyon, mon, an' de ones who come back out. Darn Talongrip drink one every morning, an' he don't go in yet. I think he be drinkin' for courage, not for de wounds." } },
       choices = {
         { text = "Will he ever go in?", next = "w5_drinks2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w5_drinks2 = {
       lines = { { id = "w5_drinks2_l", text = "When he ready, mon. Ken'zigla don't push. A troll learn early dat grief got its own clock. I keep his draught warm, an' I make it a little stronger each week, so when he finally walk into dat canyon, he walk in steady." } },
       choices = {
         { text = "You're brewing his courage slowly.", next = "BACK", reply = "Ya, mon. Slow brews be the strongest, and every witch doctor know it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     brew = {
       lines = { { id = "br_default", text = "Bitterroot from the slopes, kingsblood when I can get it, and a few things I keep in my own pouch, mon. It closes a wound from the inside, but it pulls the strength out of you to do it, which be why you only give half." } },
       choices = {
         { text = "So too much would kill him?", next = "brew_much" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     brew_much = {
       lines = { { id = "bm_default", text = "Too much all at once and the body tries to mend everything in one night, and it runs out of blood before it runs out of holes. Every healing be a loan, mon, and you pay it back in sleep." } },
       choices = {
         { text = "Then why not brew it weaker?", next = "brew_weak" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     brew_weak = {
@@ -508,7 +508,7 @@ P:NPC {
       choices = {
         { text = "Better strong and dangerous than safe and useless.", next = "BACK", reply = "Dat be what I say every time, mon, and nobody listen. Make it strong, pour it careful, and the grunt live to complain about da taste.", fx = { align = { order = -1 } } },
         { text = "A healer should follow the safe measure, always.", next = "BACK", reply = "Safe for the brewer, mon, and slow for the dying. I'll follow it when I must, but I won't like it.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -516,7 +516,7 @@ P:NPC {
       lines = { { id = "do_default", text = "A grunt from Camp Taurajo, mon, leading a few others against one of the quilboar camps. They got him bad, and the others drag themselves back, and Dogran be lying somewhere with his wounds festerin' because nobody dare move him." } },
       choices = {
         { text = "Will the draught be enough?", next = "dogran_enough" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dogran_enough = {
@@ -531,14 +531,14 @@ P:NPC {
       lines = { { id = "ru_default", text = "I made the draught and gave it to him, and he went down the road toward the Barrens, and that be the last anybody saw. Could be centaur, could be the harpies, could be he drank it himself, mon." } },
       choices = {
         { text = "That's why you made another.", next = "runner_spare" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     runner_spare = {
       lines = { { id = "rs_default", text = "I figured another one would come askin', so I made a second pot. A brewer who only makes one of anything don't stay a brewer long, mon." } },
       choices = {
         { text = "Wise of you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -546,7 +546,7 @@ P:NPC {
       lines = { { id = "le_default", text = "My grandmother brewed on the Echo Isles before the sea witch and the humans, mon, and she smacked my hand every time I stirred the wrong way. I still stir like she watchin', because maybe she is." } },
       choices = {
         { text = "She'd be proud of you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -554,7 +554,7 @@ P:NPC {
       lines = { { id = "xh_default", text = "Then you know bitterroot be bitter for a reason, mon, and that the reason be it wants to stay in the ground. Pick it at dawn, wet with the dew, and it give up more of what you want." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

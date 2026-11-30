@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "They can be healed. I'll do what I can.", next = "BACK", reply = "Elune bless you for saying it, and I'll hold you to it. My birds would fly low again for the first time in years.", fx = { align = { light = 1 } } },
         { text = "Some spirits are past healing. Cleanse them by force.", next = "BACK", reply = "Perhaps, but force is how the forest came to this. I'd rather the spirits were coaxed than broken.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "I'll be patient. They've seen enough of this forest's horrors.", next = "BACK", reply = "Thank you. Talk to them low as you mount, and keep your hands where they can see them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My magic is nothing like the fel. They'll learn the difference.", next = "BACK", reply = "They may, in time, but not tonight, and not over this forest. Please, keep your hands still in the saddle.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my beast clean of this forest, whatever it costs.", next = "BACK", reply = "That's the right choice. Keep it off the green water, and don't let it eat anything it kills here.", fx = { align = { light = 1 } } },
         { text = "If the forest makes beasts stronger, maybe it isn't all bad.", next = "BACK", reply = "Stronger, perhaps, and sicker with every bite. I'd not trade one for the other.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "Prayer and patience can heal this forest, given time.", next = "BACK", reply = "Then I'll hope with you, and Elune will hear us both. I've waited this long; I can wait a little longer.", fx = { align = { light = 1 } } },
         { text = "Prayer won't move the satyrs. Fire and steel will.", next = "BACK", reply = "Perhaps, but the satyrs will not be the last enemy here. Prayer is for what comes after.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapala = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hold the road and let the druids do the healing.", next = "BACK", reply = "That's the balance, and I think Golhine would approve. The druids can't heal what they can't reach.", fx = { align = { order = 1 } } },
         { text = "The druids are too slow. Burn the corruption out and be done.", next = "BACK", reply = "The druids are slow because the forest is slow, and fire makes things fast in the wrong way. I'd ask you to wait.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -168,7 +168,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Poorly. They will not eat what grows here, and they drink only from the moonwell in the glade, which is still clean. I check their feathers every evening for the green taint, and so far I have found none." } },
       choices = {
         { text = "What happens if you do find it?", next = "corrupt_taint" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     corrupt_taint = {
@@ -176,13 +176,13 @@ P:NPC {
       choices = {
         { text = "Elune will watch over them.", next = "BACK", reply = "She will, and she always has, even here. I leave a little moonwater by their nests each night.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to put a sick bird down quickly.", next = "BACK", reply = "Perhaps that's kinder, and I've thought it on bad nights. But I'll try the druids first, every time.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     before = {
       lines = { { id = "b_default", text = "Part of Ashenvale, green and quiet and full of life. Then the demons came in the war and poisoned it to the roots, and now the wolves are mad and the trees are sick, and the water burns." },
         { id = "b_nelf", when = { race = "NightElf" }, text = "You remember, surely, or your elders do: it was Ashenvale, green and quiet. The demons poisoned it to the roots in the war, and every flight over it reminds me of what we lost." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
   },
 
@@ -233,7 +233,7 @@ P:NPC {
       choices = {
         { text = "I'll sit still and follow your rules, Brakkar.", next = "BACK", reply = "Good. That's all I ask of anybody in my saddles, living or dead.", fx = { align = { order = 1 } } },
         { text = "I'll fly as I please, rules or none.", next = "BACK", reply = "Then you'll walk, and the satyrs will be glad of the company. My beasts, my rules.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -242,7 +242,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my hands still. Your riders have suffered enough.", next = "BACK", reply = "Good. They've earned a quiet passenger or two after what this forest has put them through.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your beasts need to get used to magic. They're war mounts.", next = "BACK", reply = "They're war mounts, aye, not targets. You keep your fire in your hands or you walk.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -263,7 +263,7 @@ P:NPC {
       choices = {
         { text = "I treat my beast as kin. It's the only right way.", next = "BACK", reply = "Then my beasts will trust you, and so will I. They can smell it on you, you know.", fx = { align = { light = 1 } } },
         { text = "A beast is a tool. I feed it so it fights.", next = "BACK", reply = "Then your beast will fight, but it'll never fly for you the way it would for a friend. Mine won't.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -272,7 +272,7 @@ P:NPC {
       choices = {
         { text = "I'll ask the wind's leave properly, by the old rites.", next = "BACK", reply = "Good, shaman. Do it before you mount, and maybe my beasts will climb easier out of this stink.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I don't bother with rites. I tell the wind what I need.", next = "BACK", reply = "Then the wind might tell you something back, and you won't like it. Mind how you speak to it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -302,7 +302,7 @@ P:NPC {
       choices = {
         { text = "Then I'll say a prayer over them before they fly.", next = "BACK", reply = "They'd like that, I think, and so would I. Say one for me while you're at it; I breathe this air too.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're beasts. Fly them where you're told and be done.", next = "BACK", reply = "They're beasts, aye, and they're my beasts. I'll fly them where they'll come home from.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xdruid = {
@@ -364,19 +364,19 @@ P:NPC {
       lines = { { id = "p_default", text = "Because the demons' leavings are still in this forest, and Orgrimmar wants eyes on them. Trull Failbane does the watching, and I make sure he can get word home quickly when he sees something." } },
       choices = {
         { text = "Trull seems to be watching for something.", next = "post_trull" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     post_trull = {
       lines = { { id = "pt_default", text = "Ask him yourself; he doesn't share his business with me, and I don't ask. But I've flown his messages home, and they weren't short." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     riders = {
       lines = { { id = "r_default", text = "They hate it. They won't land outside the post and they won't touch the water, so I carry their drink up from the clean stream by hand, every morning. A wind rider deserves better than poison." } },
       choices = {
         { text = "They're lucky to have you.", next = "BACK", reply = "They're lucky to have the clean stream, more like. My back isn't so lucky.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "They're beasts. They'll drink what they're given.", next = "BACK", reply = "Not on my watch, they won't. A wind rider is a warrior, and warriors drink clean water.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -423,7 +423,7 @@ P:NPC {
       choices = {
         { text = "It can heal, Bale. Nothing is beyond the Light.", next = "BACK", reply = "I would like to believe that, and perhaps I do, a little. You are kind to say it.", fx = { align = { light = 1 } } },
         { text = "Some things are better burned and started fresh.", next = "BACK", reply = "Fire would be faster, I know, but the Earth Mother is a patient healer. I would rather she had the chance.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -432,7 +432,7 @@ P:NPC {
       choices = {
         { text = "I'd never steal water from the thirsty. You have my word.", next = "BACK", reply = "Thank you, friend, and I believe you. Others have not been so honest with my barrels.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Water's worth what someone will pay. That's just trade.", next = "BACK", reply = "Perhaps in the cities, but not here, friend, not water. The Earth Mother would weep to hear it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -453,7 +453,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt here only to end their suffering, never for meat.", next = "BACK", reply = "Then the Earth Mother will see it, friend. Say a word over them when you do; they've suffered enough.", fx = { align = { light = 1 } } },
         { text = "Meat is meat. I'll eat what I kill and take my chances.", next = "BACK", reply = "I will not stop you, friend, but I will not cook it for you either. Take care of your belly.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhsham = {
@@ -462,7 +462,7 @@ P:NPC {
       choices = {
         { text = "We owe the Earth Mother our help. I'll do my part.", next = "BACK", reply = "Then go to the druids at the Sanctuary, friend, and tell them Bale sent you. They will put you to work.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some land is lost. Our strength is better spent elsewhere.", next = "BACK", reply = "Perhaps, but I am not ready to say so, not while the druids are still trying. The Earth Mother does not give up on her children.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -492,7 +492,7 @@ P:NPC {
       choices = {
         { text = "Then I'll give it a hundred and one.", next = "BACK", reply = "Ha! A hundred and one, then, and I will keep count for you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Felwood is lost. The Horde has better land to defend.", next = "BACK", reply = "Some say so, and they may be right. But the Earth Mother does not forget her children, even the sick ones.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -549,7 +549,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Nothing. The fruit is bitter and the animals are mad, and even the water in the river runs green with venom; that's why we call this place Bloodvenom. Everything I sell came in on a wind rider's back." } },
       choices = {
         { text = "Can the land ever heal?", next = "food_heal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     food_heal = {
@@ -557,12 +557,12 @@ P:NPC {
       choices = {
         { text = "With enough care, it will heal.", next = "BACK", reply = "It will, friend, and I will hope with you. The elders say she has mended deeper wounds than this one, given time.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some land is lost for good.", next = "BACK", reply = "Perhaps, but I am not ready to believe it. Not while the druids are still kneeling in the soil.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "w_default", text = "Because the Horde needed someone to keep the stores, and an orc would rather be fighting than counting bread. I don't mind the counting, but I do mind the forest." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
   },
 

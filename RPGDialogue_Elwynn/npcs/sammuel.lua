@@ -47,7 +47,7 @@ P:NPC {
         { text = "An oath is only words; strength is what matters.", next = "BACK", reply = "Then you've not yet stood in the Light when words were all you had.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then pray for me too, Brother. I'll gladly take it.", next = "BACK", reply = "Gladly, and every morning, by name. Whatever chose you, I hope it chose well.", fx = { align = { light = 1 } } },
         { text = "I chose myself, Brother. No one chose me.", next = "BACK", reply = "Perhaps you did, and that takes its own kind of courage. I'll pray for you all the same, if you'll allow it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "I take only what I need, Brother.", next = "BACK", reply = "Then you honour it, and I'm glad to hear it. Walk gently in the woods.", fx = { align = { light = 1 } } },
         { text = "The woods are full. Taking more won't harm them.", next = "BACK", reply = "They're full until they aren't, and then the farms go hungry. Take a little less, for the Light's sake and theirs.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "I'll remember that, Brother. My knives will serve the innocent.", next = "BACK", reply = "That's all I'd ask, and more than I'd expected. May your knives find only the guilty.", fx = { align = { light = 1 } } },
         { text = "The Light can love whom it likes. I'll lift what I need.", next = "BACK", reply = "It loves you as well, and that's the hard part, isn't it? I'll be praying for you, whether you lift purses or not.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "Both serve the Abbey. Faith and will in their proper place.", next = "BACK", reply = "That's well put, and I'll tell Khelden you said so, though he'll want the candles anyway.", fx = { align = { order = 1 } } },
         { text = "The arcane needs no faith. My will is enough.", next = "BACK", reply = "It may be, for now. Ask Khelden how his will holds up at the end of a long winter, and see what he tells you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Keep praying, Brother. I may need it one day.", next = "BACK", reply = "I'll be here when that day comes, and I'll not ask what brought you. The chapel door is never barred, not even at night.", fx = { align = { light = 1 } } },
         { text = "Save your prayers for those who want them.", next = "BACK", reply = "I would, if they asked, but most never do until it's late. I'll keep you in mine quietly.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "All healing comes from the same good place.", next = "BACK", reply = "That's my belief too, though I'd not say it too loud in the chapel. The wounded are grateful either way.", fx = { align = { light = 1 } } },
         { text = "Nature needs no Light to be whole.", next = "BACK", reply = "Perhaps not, and I'll not argue with you on it. But I think it would welcome the company.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -233,7 +233,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Silver Hand now?", next = "abbey_hand" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "northshire_abbey" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "northshire_abbey" } } },
       },
     },
     abbey_hand = {
@@ -243,7 +243,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my oath the same way.", next = "BACK", reply = "Then you'll be in good company on this floor, and I'll be glad of it. Every morning, mind.", fx = { learn = { "northshire_abbey" }, align = { order = 1 } } },
         { text = "An oath to a broken order seems a waste to me.", next = "BACK", reply = "An oath isn't kept for the order, it's kept for the people the order swore to protect. They're still here, and so am I.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 

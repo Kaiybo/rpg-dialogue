@@ -522,7 +522,7 @@ P:NPC {
       choices = {
         { text = "Some must break these rules.", next = "honor_breakers" },
         { text = "Does the Alliance fight with honor?", next = "honor_alliance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     honor_breakers = {

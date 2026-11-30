@@ -42,7 +42,7 @@ P:NPC {
       choices = {
         { text = "You talk about them fondly.", next = "d2_feed2" },
         { text = "Canal scraps. Lovely.", next = "d2_feed2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_feed2 = {
@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "Duchess the roach.", next = "d2_names2" },
         { text = "Brave how?", next = "d2_names2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d2_names2 = {
@@ -70,7 +70,7 @@ P:NPC {
       },
       choices = {
         { text = "You're softer than you let on.", next = "BACK", reply = "Keep that to yourself. I've a reputation for being disagreeable, and I've worked hard on it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d2_rogue = {
@@ -79,7 +79,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me the roaches.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -112,14 +112,14 @@ P:NPC {
       lines = { { id = "ro_default", text = "Because they're the only thing that lived through the plague without complaining. Rats got sick, dogs went mad, birds fell out of the sky, and the roaches just carried on, and I respect that." } },
       choices = {
         { text = "You seem to see something of yourself in them.", next = "roaches_self" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     roaches_self = {
       lines = { { id = "rs_default", text = "I see something I'd like to be, which isn't the same. Nobody asks a roach where it came from or who its family was, it just gets on with being a roach." } },
       choices = {
         { text = "And that's what you want? To be left alone?", next = "roaches_alone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     roaches_alone = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "The past is gone. You're right to leave it.", next = "BACK", reply = "Gone, aye, and I'm happy to let it lie. The roaches don't ask me about it, which is why I like them.", fx = { align = { light = -1 } } },
         { text = "Hiding from it won't make it hurt less.", next = "BACK", reply = "Maybe not, but it hurts less down here among the roaches. I'll go back up when I'm ready, if I'm ever ready.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -136,19 +136,19 @@ P:NPC {
       lines = { { id = "bu_default", text = "Rogues, mostly, who like something small that can get into places. Some of the apothecaries buy them by the jar, which I don't ask about, and a few lonely sorts who just want something to talk to." } },
       choices = {
         { text = "So the apothecaries buy them by the jar.", next = "buyers_apoth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     buyers_apoth = {
       lines = { { id = "ba_default", text = "And they never bring the jars back. I sell, they pay, and whatever happens after that happens in the Apothecarium, which is where I like it to stay." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     felstone = {
       lines = { { id = "fe_default", text = "Keep your voice down. Yes, I was, on a farm out in the west of Lordaeron with my sister Janice, and then the plague came and I wasn't anybody for a while." } },
       choices = {
         { text = "Your sister still thinks of you.", next = "felstone_sister" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     felstone_sister = {
@@ -157,7 +157,7 @@ P:NPC {
       choices = {
         { text = "Go and see her, Jeremiah. Before it's too late.", next = "BACK", reply = "Too late was four years ago, friend, but I'll think on it. Perhaps a letter, first, to see if she'd even want me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some doors stay shut. Let her keep her memories.", next = "BACK", reply = "Perhaps that's kindest, for both of us. She can remember her brother, and I can remember the parcel.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -220,7 +220,7 @@ P:NPC {
       choices = {
         { text = "Then say it as often as you like.", next = "fl_yes", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "luca_fl_yes" }, clear = { "luca_fl_no" } } } },
         { text = "I'd rather you kept your eye on the stock.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "luca_fl_no" }, clear = { "luca_fl_yes" } } }, reply = "As you wish. The stock has never once complained about being looked at." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fl_dead = {
@@ -234,7 +234,7 @@ P:NPC {
       lines = { { id = "fly_default", text = "Then we have an understanding, and the best of the midnight blue will sit under my counter with your name on it. Do come by often, because a merchant needs something lovely to look at between customers, and the canal does not qualify." } },
       choices = {
         { text = "I'll be back, Luca.", next = "BACK", reply = "I'll be here, among the blue, counting the hours. Well, the minutes, mostly." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -262,7 +262,7 @@ P:NPC {
       choices = {
         { text = "It's a kind thing to sell, Luca.", next = "BACK", reply = "Kind, perhaps, and profitable, which is the happiest combination I know. Take a yard, and think of summer.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Selling nostalgia to the dead. Clever business.", next = "BACK", reply = "Clever, yes, and I'll take that as a compliment. The dead pay for memories more readily than for bread.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -270,14 +270,14 @@ P:NPC {
       lines = { { id = "sh_default", text = "Just blue! My friend, you wound me. There's Lordamere blue, which is grey with ambition, and Capital blue, which the old guard wore on parade, and a little midnight blue I keep under the counter for customers with real taste." } },
       choices = {
         { text = "And green? What's wrong with green?", next = "shades_green" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     shades_green = {
       lines = { { id = "sg_default", text = "Green is the canals, and the apothecaries' bottles, and the plague cauldrons out in the fields, and I won't have it on my table. A customer once asked for a green scarf, and I sent him to the tailor with my compliments and my deepest sympathy." } },
       choices = {
         { text = "Then tell me, what colour suits me?", next = "shades_me" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     shades_me = {
@@ -290,15 +290,15 @@ P:NPC {
     },
     shades_blue = {
       lines = { { id = "sb_default", text = "Then you and I understand each other perfectly, and you're welcome at my table whenever you like. Capital blue, I think, with a little silver at the cuff." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     shades_red = {
       lines = { { id = "sr_default", text = "Red! Well, I don't sell it, but I can respect a person who knows their own sky. A deep blue sets off red beautifully, so we needn't quarrel." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     shades_grey = {
       lines = { { id = "sy_default", text = "A grey sky! My friend, you've lived in this city too long, or not long enough. Midnight blue, then, which is as close to gloom as I'm willing to sell." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     buyers = {
@@ -306,16 +306,16 @@ P:NPC {
       choices = {
         { text = "Art, Luca. They are only shirts.", next = "BACK", reply = "Only shirts, {g:he|she} says! You may leave, and take your colourless soul with you.", fx = { align = { honor = -1 } } },
         { text = "Good. Some things shouldn't be for sale.", next = "BACK", reply = "Exactly so, and the goblins can find their own sky to sell. Mine stays in the Undercity.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     troll = {
       lines = { { id = "tr_default", text = "You are, and it's the finest advertisement I've ever had, so please stand near the table for a while. If anyone asks, tell them it's my Sen'jin blue, and that it's only available in very limited quantities." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     purple = {
       lines = { { id = "pu_default", text = "Purple! That is a violet-tinged Capital blue, my friend, and the only purple in this city belongs to Dalaran, which is a pile of rubble behind a magic wall. I'll thank you not to say that word near the merchandise." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
 
@@ -361,7 +361,7 @@ P:NPC {
       choices = {
         { text = "What's the largest deposit you've taken?", next = "w3_largest" },
         { text = "That's a sad thing to notice about people.", next = "BACK", reply = "Banking is the art of noticing sad things about people and keeping them to oneself. I'm very good at it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_largest = {
@@ -370,7 +370,7 @@ P:NPC {
       },
       choices = {
         { text = "Has he reached fifty yet?", next = "BACK", reply = "Forty-seven, as of Tuesday. William and I have a wager on whether he lives to finish." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -398,23 +398,23 @@ P:NPC {
         { text = "Family should still matter, even after death.", next = "BACK", reply = "Should it? Then William would be terribly pleased with you. I'll tell him you said so.", fx = { align = { light = 1 } } },
         { text = "It doesn't. Death made us all strangers.", next = "BACK", reply = "Strangers, perhaps, but very good company. William and I have done rather well out of it.", fx = { align = { light = -1 } } },
         { text = "I'll ask William, then.", next = "william_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     william_ask = {
       lines = { { id = "wa_default", text = "Please do, and tell me what he says, because he gives a different answer every time, and I keep a list. Last month I was his aunt, which I thought was rather unkind of him." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     strange = {
       lines = { { id = "st_default", text = "A wedding dress, folded very carefully, and nothing else in the box. The owner comes in once a month to look at it, and leaves without saying a word, and I've never once asked." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     keep = {
       lines = { { id = "ke_default", text = "Not gold, mostly, since gold is easy to come by when you don't need to eat. They keep keys to houses that burned, letters they can't bring themselves to read, and once a single child's shoe, which I'll admit I filed rather quickly." } },
       choices = {
         { text = "And what do you keep, Ophelia?", next = "keep_her" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     keep_her = {
@@ -428,19 +428,19 @@ P:NPC {
     },
     keep_letter = {
       lines = { { id = "kl_default", text = "A sensible choice, and a common one. Letters weigh nothing and cost nothing to store, and they're the only deposits I've ever seen anyone weep over." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     keep_blade = {
       lines = { { id = "kb_default", text = "Practical of you, and I'd guessed as much from the look of your deposits. Still, you'd be surprised how many soldiers keep a lock of hair behind the swords." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     keep_nothing = {
       lines = { { id = "kn_default", text = "Then you're a poor customer for a bank, and probably a happier person than most of mine. I'll not hold it against you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     keep_forgot = {
       lines = { { id = "kf_default", text = "Then you've a clean vault and a clean slate, and that's a rare thing in the Undercity. If anything ever comes back to you, bring it here, and I'll keep it safe until you're ready for it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     locks = {
@@ -448,7 +448,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my hands where you can see them.", next = "BACK", reply = "Wise, very wise, and they'll be glad of the exercise if you don't. Shall we discuss your account?", fx = { align = { order = 1 } } },
         { text = "Every vault has a weakness, Ophelia. Even yours.", next = "BACK", reply = "Every vault does, darling, and mine is that the Deathstalkers find you first. Do try it, I could use the entertainment.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -496,7 +496,7 @@ P:NPC {
       choices = {
         { text = "Three hours on fuses seems a lot.", next = "w3_fuses" },
         { text = "Your students sound braver than they should be.", next = "BACK", reply = "Bravery is just ignorance with good timing, and I teach the timing!" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w3_fuses = {
@@ -536,14 +536,14 @@ P:NPC {
         { text = "How is the new one coming along?", next = "dragonling" },
         { text = "Some things are worth losing a finger for.", next = "BACK", reply = "There! Somebody understands. I'll name the next dragonling after you, if it doesn't take a finger.", fx = { align = { order = -1 } } },
         { text = "Next time, follow the schematics exactly.", next = "BACK", reply = "Schematics are for engineers who never want to be surprised, and where's the joy in that? I'll keep my fingers crossed, what's left of them.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dragonling = {
       lines = { { id = "dg_default", text = "Number seven is under that sheet, and it very nearly flaps! Number six flapped beautifully, then set fire to the sheet, and Franklin's awning, and a little bit of Franklin, though he's being very dramatic about it." } },
       choices = {
         { text = "Who's it for, now your nephew's gone?", next = "dragonling_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dragonling_who = {
@@ -557,36 +557,36 @@ P:NPC {
     },
     bang_toward = {
       lines = { { id = "bt_default", text = "Wonderful! Then you're welcome at my bench any time, though I'll ask you to sign something first for Franklin's peace of mind. He keeps a tally on his wall of people like us." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     bang_away = {
       lines = { { id = "ba_default", text = "Sensible, and you'll keep all your fingers, which I can't fault. You'll be a very dull engineer, mind, but a very complete one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     bang_match = {
       lines = { { id = "bm_default", text = "Ha! If it's me, run, and if it's Franklin, there won't be a bang at all, because he'll have checked the powder twice and decided against it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     dead = {
       lines = { { id = "de_default", text = "For the same reason the living do: the Scourge outnumbers us, and a well-placed explosive evens the odds. The Deathguard in Brill buy my dynamite by the crate, and they never complain about the noise." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     franklin = {
       lines = { { id = "fr_default", text = "That I'm going to blow us both up, and he's been saying it for six years, which shows remarkable faith in my work when you think about it. He's a dear pessimist, and he sells the driest powder in Lordaeron, so I forgive him everything." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     school = {
       lines = { { id = "sc_default", text = "Oh, don't make me choose! The gnomes are clever and careful and terribly smug about it, and the goblins are reckless and brilliant and terribly cheap about it. I'd say goblin, but only because a gnome would never let me near the good parts." } },
       choices = {
         { text = "Gnomish. Precision wins in the end.", next = "BACK", reply = "Precision! Oh, a gnomish soul, and I'll not hold it against you. I'll lend you my calipers sometime.", fx = { align = { order = 1 } } },
         { text = "Goblin. Bigger bangs, fewer rules.", next = "BACK", reply = "A goblin heart! You'll go far and lose eyebrows doing it. I'll keep a spare pair for you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     magic = {
       lines = { { id = "ma_default", text = "Because your fireball is gone the moment you've cast it, and my dynamite sits in a crate in Brill for months, waiting patiently for the right Scourge. Besides, anyone can say a word and make a flame, but it takes real love to build one by hand." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
 
@@ -631,7 +631,7 @@ P:NPC {
       choices = {
         { text = "That's thoughtful, in a grim way.", next = "BACK", reply = "Grim's the only way I know how to be thoughtful. Graham does cheerful, and look where it's got his fingers." },
         { text = "Do you check the powder they bring?", next = "w3_check" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w3_check = {
@@ -669,26 +669,26 @@ P:NPC {
       choices = {
         { text = "Then move your shop somewhere safer.", next = "BACK", reply = "Safer from Graham? There's no such thing in the whole of the Undercity, friend. I'll keep the shop and my eyebrows close.", fx = { align = { order = 1 } } },
         { text = "Safe is dull, Franklin. Stay where the sparks are.", next = "BACK", reply = "Spoken like one of Graham's students, and I'll be the one sweeping up after you. Mind the sparks.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     supplies = {
       lines = { { id = "su_default", text = "Goblins, mostly, through Ratchet and the zeppelin. They charge too much and ask too few questions, which is about the right balance for this city." } },
       choices = {
         { text = "And the blasting powder?", next = "powder" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     powder = {
       lines = { { id = "po_default", text = "The powder is the one thing I'm fussy about, because the barrels sweat in the zeppelin's hold and come down here half damp. I dry every one on the rack myself, a scoop at a time, and anyone who sells you wet powder is selling you a funeral that won't even go off properly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     tally = {
       lines = { { id = "ta_default", text = "One mark for every customer who bought blasting powder and never came back for more. I don't assume the worst, you understand, but I've yet to be pleasantly surprised." } },
       choices = {
         { text = "That's a grim thing to keep.", next = "tally_grim" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     tally_grim = {
@@ -701,24 +701,24 @@ P:NPC {
     },
     tally_careful = {
       lines = { { id = "tc_default", text = "Instructions. I'd forgotten anyone still read those. I'll leave your bit of the wall blank a while longer, then, and that's as close to a compliment as I get." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tally_loud = {
       lines = { { id = "tl_default", text = "That's what they all say, just before the wall gets another mark. Stand twice as far back as you think you need to, and then take one more step for me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     tally_secret = {
       lines = { { id = "ts_default", text = "Fair enough. The ones who won't say tend to come back, in my experience, because they've thought about it long enough to be embarrassed." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     advice = {
       lines = { { id = "ad_default", text = "Buy twice what you need, stand twice as far back as you think, and never let Graham hold anything you've built. That last one I learned the expensive way, and I'm still sweeping it up." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     deaths = {
       lines = { { id = "dt_default", text = "Then you've the right attitude for this shop, and I'll not waste my breath on warnings, which suits me, since I haven't any breath. Just try not to do it near my shelves; the spirit healers don't mend copper tubing." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
 
@@ -800,7 +800,7 @@ P:NPC {
       choices = {
         { text = "You sound proud of him.", next = "BACK", reply = "Don't you tell him so. A proud apprentice starts cutting corners, and then I'm sewing his mistakes at midnight." },
         { text = "What does he do wrong, mostly?", next = "w3_dan2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w3_dan2 = {
@@ -840,19 +840,19 @@ P:NPC {
       choices = {
         { text = "Hold on to those memories, Arthur.", next = "BACK", reply = "I'll try, though they're getting thin. My wife's hair is the hardest to keep, and I'd not let go of it for anything.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better not to dwell on what's gone.", next = "BACK", reply = "You're right, I suppose, and that's what the Society tells us too. Still, I'll dwell a little, in the quiet.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hides = {
       lines = { { id = "hi_default", text = "Wolves from Tirisfal, bears from Silverpine, and the odd thing from the Plaguelands that I'd rather not name. The Deathguard need boots, and boots need leather, so the work's steady." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     thumb = {
       lines = { { id = "th_default", text = "Because I can't smell it, so I read it by hand instead. A good hide tells you how the beast lived and how it died, and a bad one tells you who skinned it, and it's usually some fool in a hurry." } },
       choices = {
         { text = "What does a bad skinner do wrong?", next = "thumb_bad" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     thumb_bad = {
@@ -865,15 +865,15 @@ P:NPC {
     },
     thumb_self = {
       lines = { { id = "ts_default", text = "That's how I learned too, and my old master took the cost of every ruined hide out of my wages. Honest answer, and I'll take it over a clever one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     thumb_trained = {
       lines = { { id = "tt_default", text = "Good. Then you've no excuse, and I'll expect clean hides from you, and I'll know if they aren't." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     thumb_none = {
       lines = { { id = "tn_default", text = "Then you're wearing somebody else's work and never thanking them for it, like most folk. Mind you look after those boots, at least." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     tailor = {
@@ -881,12 +881,12 @@ P:NPC {
       choices = {
         { text = "Leather's honest work. Cloth is for show.", next = "BACK", reply = "Ha! I'll tell Bowen you said that, and you'll have made an enemy for life. Leather keeps you alive.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A city needs both, Arthur. Make peace with him.", next = "BACK", reply = "Peace with Bowen? He'd sooner sew his own mouth shut, and I'd almost pay to see it. I'll consider it.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid = {
       lines = { { id = "dr_default", text = "Do you, now? Then I'll keep the bearskins out of sight while you're in here, out of respect, and you'll do me the kindness of not turning into one near my racks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
 
@@ -934,7 +934,7 @@ P:NPC {
       choices = {
         { text = "A thimble on every finger? Show me.", next = "w3_thimbles" },
         { text = "You'd never know it from your work.", next = "BACK", reply = "Oh, you darling. Say that again, louder, so that Arthur Moore can hear it through the wall." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w3_thimbles = {
@@ -972,7 +972,7 @@ P:NPC {
       lines = { { id = "co_default", text = "For the King's nobles and their wives, and once, a riding coat for Prince Arthas himself, in blue and gold. I wonder sometimes whether he wore it on his way north." } },
       choices = {
         { text = "You must hate him for what he did.", next = "court_arthas" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     court_arthas = {
@@ -985,19 +985,19 @@ P:NPC {
     },
     dead = {
       lines = { { id = "de_default", text = "Because we fall apart, my dear, and someone has to hold us together. A good robe hides a great deal, and the Forsaken have a great deal to hide." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     cloth = {
       lines = { { id = "cl_default", text = "Matter? My dear, cloth is character. Linen is honest and wears its creases openly, wool is loyal and a little dull, and silk is a flatterer that will leave you the moment it rains." } },
       choices = {
         { text = "And what about mageweave, or runecloth?", next = "cloth_magic" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cloth_magic = {
       lines = { { id = "cm_default", text = "Mageweave is clever and knows it, like a young man from Dalaran, and runecloth is the only fabric I've met that's as stubborn as I am. As for that leather Arthur Moore keeps next door, it's not cloth, it's a cow with opinions, and I'll say no more about it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     outfit = {
@@ -1010,20 +1010,20 @@ P:NPC {
     },
     outfit_proud = {
       lines = { { id = "op_default", text = "Well, confidence is the finest fabric of all, and you're positively draped in it. It's simply a pity about everything else." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     outfit_loot = {
       lines = { { id = "ol_default", text = "Oh, don't, I'd guessed as much and hoped I was wrong. At least wash it first, my dear; the previous owner clearly didn't." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     outfit_advice = {
       lines = { { id = "oa_default", text = "At last, someone who asks! Darker colours at the shoulder, a longer line at the hem, and never, ever tuck a robe into a belt. There, you already look less like a scarecrow from Brill." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     caster = {
       lines = { { id = "ca2_default", text = "Then you're my favourite sort of customer, because you can't escape me. A spellcaster's robe should move like smoke when you cast, and if yours flaps like a sail, you come and see me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
 

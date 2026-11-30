@@ -32,7 +32,7 @@ P:NPC {
         { id = "ybrandoncanals1", text = "He's the quiet one. He doesn't tell stories like Justin, but he once caught an eel as long as his arm, and he didn't even yell. His dad's a guard on the harbour wall, so Roman knows all the guards' names." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yfamily = {
@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss him?", next = "ymiss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ymiss = {
@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "Be a soldier. Honour your father's memory.", next = "BACK", reply = "Maybe. I'd want a sword with a red handle, though.", fx = { align = { honor = 1 } } },
         { text = "Do what you like. That's what he fought for.", next = "BACK", reply = "That's what Mum says too. I think I'd like to make boats.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -93,7 +93,7 @@ P:NPC {
     },
     catch = {
       lines = { { id = "ca_default", text = "Little ones, sometimes, and we throw them back because my mum won't cook anything out of the canal. Roman caught a hat once, and he wore it all day even though it was wet." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     x_true = {
       lines = {
@@ -231,7 +231,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Yes! Rich people got them from the swamp when they were babies, and then they got too big and bitey, so they threw them in here. My cousin's friend saw one eat a whole duck." } },
       choices = {
         { text = "Have you seen one yourself?", next = "seen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     seen = {
@@ -244,7 +244,7 @@ P:NPC {
     },
     brandon = {
       lines = { { id = "b_default", text = "Brandon never believes anything, not even the one about the old wizard who could turn into a raven. He'll be sorry when a crocolisk comes up and I'm the only one who's ready for it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     x_cousin = {
       lines = {
@@ -343,12 +343,12 @@ P:NPC {
       lines = { { id = "d_default", text = "Padded shirts and linings for Lionheart Armory, because Harlan's sellers need something soft to go under all that mail and leather. He orders by the crate now, and Rema's been sewing by candlelight to keep up." } },
       choices = {
         { text = "Business is good, then.", next = "business" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     business = {
       lines = { { id = "b_default", text = "Brisk, friend, very brisk! Rema frets about why so many folk want sturdy clothes all of a sudden, and I tell her to let the Keep do the worrying while we do the hemming." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     family = {
       lines = { { id = "f_default", text = "Rema, and our three, who are all grown and all at the needle one way or another. Lawrence teaches the beginners at Duncan's Textiles in the Mage Quarter, and his mother is prouder of that than she'll ever say to his face." } },
@@ -356,7 +356,7 @@ P:NPC {
     },
     cheese = {
       lines = { { id = "c_default", text = "You've found me out! Elling Trias makes a bleu that's fresh every morning, and his Elaine always asks after the shop. A wheel of that and a quiet walk home is all the luxury I need." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     x_why = {
       lines = {
@@ -364,7 +364,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it that bad out there?", next = "x_why2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     x_why2 = {
@@ -373,7 +373,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he think it will get better?", next = "x_why3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     x_why3 = {
@@ -518,15 +518,15 @@ P:NPC {
     },
     ["true"] = {
       lines = { { id = "t_default", text = "The company is free, and so is the fire, and so is my conversation, which some would pay to avoid. Steven tells me I'll be the ruin of the family name, but the benches are full every night, so who's to say?" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     why = {
       lines = { { id = "w_default", text = "Because Steven Lohan is my kin and he works inside, and I've no patience for standing behind a counter. He pours and I shout, and each of us thinks he has the better half of the arrangement." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     good = {
       lines = { { id = "g_default2", text = "Angus Stern's kitchen, first and last, for the man cooks as if the King were coming. After that I'd point you to Joachim's wines, and to a corner seat where you can hear mages argue about things that might set the roof alight." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     x_long = {
       lines = {
@@ -534,7 +534,7 @@ P:NPC {
       },
       choices = {
         { text = "Was that a kindness or a punishment?", next = "x_long2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_long2 = {
@@ -543,7 +543,7 @@ P:NPC {
       },
       choices = {
         { text = "Has an archmage ever stopped?", next = "x_long3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     x_long3 = {

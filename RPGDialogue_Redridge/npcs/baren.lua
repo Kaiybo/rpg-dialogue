@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "Keep counting, Baren. Somebody has to know who's out on the water.", next = "BACK", reply = "That's what my father told me when he handed me the book, and the lake hasn't proved him wrong yet. Mind the third plank as you go.", fx = { align = { order = 1 } } },
         { text = "Forget the counting. Drive the murlocs off and be done with it.", next = "BACK", reply = "Easy said from the dry end of the dock. Drive them off by all means, and I'll still count them, because they always come back.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -169,14 +169,14 @@ P:NPC {
       lines = { { id = "in_default", text = "That's what keeps me up. Murlocs belong on a coast. Either they walked a long way to eat my fish, or something drove them here." } },
       choices = {
         { text = "What could drive off a murloc?", next = "chase" },
-        { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { curious = 1 } } },
       },
     },
     chase = {
       lines = { { id = "ch_default", text = "I couldn't tell you, and I won't row out into the deep water east of the bridge to ask. Oslow's toolbox went down out there, and whatever lives there is welcome to it." } },
       choices = {
         { text = "Maybe I'll swim out and see.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -184,7 +184,7 @@ P:NPC {
       lines = { { id = "sf_default", text = "Spotted sunfish are Lake Everstill's pride, and there's always a buyer for them. I'm short, though, because the murlocs eat my stock before it's caught." } },
       choices = {
         { text = "I could bring you some.", next = "BUSINESS", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     boats = {
@@ -198,16 +198,16 @@ P:NPC {
       lines = { { id = "dk_default", text = "They can see them, which is worse some days. I count my boats out under their eyes. They count them too, I reckon." } },
       choices = {
         { text = "Then I'll give them something else to count.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     fisher = {
       lines = { { id = "fi_default", text = "Off the end of this dock, if you like fish. Off the east shore past the murloc camps, if you like your fish to bite back." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
     brew = {
       lines = { { id = "br_default", text = "Ha! Had a drop, have you? Sit on that crate, then, and ask me anything that isn't about fish. I'll answer about fish anyway." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 2 } } },
     },
     hunter = {
       lines = { { id = "hu_default", text = "Could it, now? The last dog that tried came back without its tail and spent a week barking at the water. Keep {pet} away from the edge, because those murlocs drag down anything that splashes." } },

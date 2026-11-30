@@ -61,14 +61,14 @@ P:NPC {
       lines = { { id = "ba_default", text = "The Light mends and the Shadow ends, and a healer who can only mend will watch her patients die of what she won't strike down. A priest must carry both, and know which one the moment asks for." } },
       choices = {
         { text = "Isn't Shadow dangerous to wield?", next = "balance_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     balance_danger = {
       lines = { { id = "bd_default", text = "Very, as fire is dangerous and a knife is dangerous, and we use both every day. The danger is in loving it, in reaching for the Shadow because it answers quicker than the Light." } },
       choices = {
         { text = "Which do you trust more?", next = "balance_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     balance_trust = {
@@ -88,14 +88,14 @@ P:NPC {
       },
       choices = {
         { text = "Are those people real?", next = "trial_real" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trial_real = {
       lines = { { id = "trr_default", text = "They were, once. The Plaguelands are full of the moment folk ran and didn't make it, and I can call that moment back for a little while. This time they might make it, and that matters to them, I think, even now." } },
       choices = {
         { text = "So the trial is a mercy for them too.", next = "trial_mercy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     trial_mercy = {
@@ -113,14 +113,14 @@ P:NPC {
       lines = { { id = "li_default", text = "A priestess of Lordaeron, as many were, and not a famous one. I tended the sick in the plague's first months, and I learned there what this trial teaches, though I learned it too late for most of them." } },
       choices = {
         { text = "How did you die?", next = "life_death" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     life_death = {
       lines = { { id = "ld_default", text = "Tending a village that had already turned, and not knowing it until the first of them rose. I had only healing in my hands that night, and healing was not what the night needed." } },
       choices = {
         { text = "I'm sorry, Eris.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -128,14 +128,14 @@ P:NPC {
       lines = { { id = "ch_default", text = "This ground is holy, and the Scourge will not walk it willingly, so the dead who are not theirs gather here. I am one of them, and I've made myself useful, where most ghosts only drift and mourn." } },
       choices = {
         { text = "Does Lord Tyrosus know you're here?", next = "chapel_tyrosus" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     chapel_tyrosus = {
       lines = { { id = "ct_default", text = "He comes down at dawn sometimes and prays, and I think he feels me listening, though he has never said so. Leonid knows, of course; the risen always know their own." } },
       choices = {
         { text = "Then you're in good company.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -143,7 +143,7 @@ P:NPC {
       lines = { { id = "sh_default", text = "Those who say so have never watched a patient die of what they refused to strike. Shadow is not evil, {class}; it is only dark, and a priest should not be frightened of the dark." } },
       choices = {
         { text = "My teachers would call that heresy.", next = "shadow_heresy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     shadow_heresy = {
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "Yours. The Plaguelands taught you what walls never could.", next = "BACK", reply = "Then carry it carefully, because the Plaguelands teach hard lessons. Walls are not the only things that fall.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "Theirs. Doctrine keeps priests from losing themselves.", next = "BACK", reply = "It does, and I won't mock it. Only remember that much of it was written in Stormwind, by men who never stood where we are standing.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -160,7 +160,7 @@ P:NPC {
       lines = { { id = "fo_default", text = "If you can call it and it answers, then it serves you, and that's all the answer the Light gives anyone. It burns you a little, I expect, and you call it anyway, which says more of your faith than any sermon." } },
       choices = {
         { text = "It burns. I call it anyway.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -218,7 +218,7 @@ P:NPC {
       choices = {
         { text = "Where does the linen come from, out here?", next = "mb_jase2" },
         { text = "I'm a tailor. I know how fast linen goes.", next = "BACK", when = { profession = "Tailoring" }, reply = "Then ye'll know it goes faster here than anywhere, because every bandage I wrap is somebody's arm still attached. Bring the Dawn what ye can spare." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     mb_jase2 = {
@@ -226,7 +226,7 @@ P:NPC {
       choices = {
         { text = "Boiled twice. Even the dead have their uses.", next = "BACK", reply = "Aye, an' the dead would hate tae know it, which is half the pleasure." },
         { text = "I'll nudge Jase about the other thirty-one.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mb_ledger = {
@@ -234,7 +234,7 @@ P:NPC {
       choices = {
         { text = "Whose names are crossed off?", next = "mb_ledger2" },
         { text = "Two a week is better than it could be.", next = "mb_ledger2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     mb_ledger2 = {
@@ -242,7 +242,7 @@ P:NPC {
       choices = {
         { text = "That's a hard thing to keep count of.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I'm a dwarf too. Does the mountain send anything?", next = "BACK", when = { race = "Dwarf" }, reply = "Ale an' prayers, an' no' enough o' either. But the Explorers' League sent a cart o' good iron last spring, bless their beards, an' Wilhelm's still usin' it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dd_scourge = {
@@ -296,7 +296,7 @@ P:NPC {
       choices = {
         { text = "Who's taking it?", next = "w9_missing2" },
         { text = "Surely the wounded deserve a drink.", next = "w9_missing2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -304,7 +304,7 @@ P:NPC {
       lines = { { id = "w9_missing2_d", text = "The medics, mostly, wi' a cup for the cot o' whoever's worst off, an' I'll no' pretend I havenae looked the other way. A soldier who's been under an abomination needs a wee dram more than the ledger needs balancin', but don't ye dare tell them I said so." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK", reply = "Good. I'll put ye down as \"careful,\" which isnae a column I use often." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -314,7 +314,7 @@ P:NPC {
       choices = {
         { text = "That's sensible. Trust has to be earned.", next = "BACK", reply = "Aye, it does, an' it's nice tae hear it said wi'out a scowl. Bring me a few tokens an' we'll talk.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Hoarding supplies while folk die isn't sensible. It's cold.", next = "BACK", reply = "Cold, is it? Ye'll think different when ye see what the Cult does wi' a crate o' holy water. I'll keep my door shut, thanks.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "argent_dawn" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "argent_dawn" } } },
       },
     },
 
@@ -322,7 +322,7 @@ P:NPC {
       lines = { { id = "mn_default", text = "Enchanted mantles for yer shoulders, tae turn aside fire, frost, shadow, nature or the arcane. Once the Dawn reveres ye, bring me ten valor tokens as a sign o' faith, an' I'll sell ye whichever ye need." } },
       choices = {
         { text = "Why ask for tokens on top of reputation?", next = "mantles_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     mantles_why = {
@@ -331,7 +331,7 @@ P:NPC {
       choices = {
         { text = "Fair. Service should cost something.", next = "BACK", reply = "It should, an' it does here. Bring me yer tokens an' the chapel's best is yers.", fx = { align = { honor = 1 } } },
         { text = "Sounds like a tithe dressed up as a test.", next = "BACK", reply = "Call it what ye like, but it's kept the chapel stocked through two winters. The tokens stay.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -339,14 +339,14 @@ P:NPC {
       lines = { { id = "hw_default", text = "I kept the stores for a dwarven company that marched north tae help Lordaeron, an' when Lordaeron was gone an' the company wi' it, I found I couldnae go home an' sit by a fire. The Dawn needed somebody who could count, so here I am." } },
       choices = {
         { text = "You lost your company?", next = "how_company" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     how_company = {
       lines = { { id = "hc_default", text = "Most o' them, aye, at Andorhal or near it. I count bandages now instead o' graves, an' I find I prefer it, though some nights the numbers look the same." } },
       choices = {
         { text = "I'm sorry for your loss, quartermaster.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -354,7 +354,7 @@ P:NPC {
       lines = { { id = "sh_default", text = "Everythin', always, but holy water an' linen most of all. The Scourge never runs out o' bodies, an' we never run out o' wounds tae wrap, so if ye see Jase Farlane at the trade goods table, tell him I want my linen." } },
       choices = {
         { text = "I'll pass the message on.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

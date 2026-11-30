@@ -52,7 +52,7 @@ P:NPC {
         { id = "opn_elements_r_default", text = "Then the world will think about it for you, and you may not like its conclusions." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     opn_elements_r_respect = {
@@ -60,7 +60,7 @@ P:NPC {
         { id = "opn_elements_r_respect", text = "Polite. Yes, that is the word I hear from all of you, and the earth is very old, and very tired of politeness. We shall see who it answers when it wakes." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     opn_elements_r_power = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "opn_elements_r_power", text = "Then you see what the rest of this camp is too loud to see. Come back when Drum Fel is not watching, and we will speak of strength in a quieter voice." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     opn_elements_r_dangerous = {
@@ -76,7 +76,7 @@ P:NPC {
         { id = "opn_elements_r_dangerous", text = "Dangerous, yes, to those who stand in their way. A wise answer, and a frightened one, but frightened people live longer, for a while." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "Why did the giants chain her?", next = "lady_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     lady_why = {
@@ -134,7 +134,7 @@ P:NPC {
       lines = {
         { id = "la2_default", text = "Those who helped her will stand beside her, and those who did not will learn what the earth can do when it is angry. I know which side I prefer." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     hammer = {
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "Welcome the end? Why?", next = "hammer_end" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hammer_end = {
@@ -154,7 +154,7 @@ P:NPC {
       choices = {
         { text = "I'd rather fight the end than kneel to it.", next = "BACK", reply = "Fight it, then, and see how long a blade lasts against the ending of the world. I will pray for you, in my way.", fx = { align = { light = 1 }, opinion = { twilights_hammer = "defy" } } },
         { text = "There's sense in choosing the winning side early.", next = "BACK", reply = "There is, and you are wiser than most who wear the Horde's colours. Kneel early, and you will be standing when the others are dust.", fx = { align = { light = -1 }, learn = { "twilights_hammer" }, opinion = { twilights_hammer = "sympathize" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does the scroll matter?", next = "theldurin_scroll" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     theldurin_scroll = {
@@ -183,7 +183,7 @@ P:NPC {
       choices = {
         { text = "Drum Fel should hear about this.", next = "BACK", reply = "Tell him, and he will laugh, because he does not believe in anything he cannot strike with an axe. Go, if you must.", fx = { align = { honor = 1 } } },
         { text = "Your prayers are your own business, Zaruk.", next = "BACK", reply = "They are, and I am glad you see it. Drum Fel's war is his, and mine is older.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -195,7 +195,7 @@ P:NPC {
         { text = "What do you think the elements are, Zaruk?", next = "opn_elements" },
         { text = "The spirits are right. Leave it buried.", next = "BACK", reply = "Buried, she will only grow angrier, and the spirits know it. They are frightened, and frightened things say foolish things.", fx = { align = { order = 1 } } },
         { text = "Maybe the spirits fear what they can't control.", next = "BACK", reply = "You understand them better than they understand themselves. They whisper and huddle like old women at a well, and what sleeps below has never once been afraid of them.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

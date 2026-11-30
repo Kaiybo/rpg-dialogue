@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "Then I will help you bring one alive, Tharnariun.", next = "BACK", reply = "Bless you, shaman, for the bears have few enough friends on this coast. Bring me one breathing, and we may save the rest.", fx = { align = { light = 1 } } },
         { text = "A sick bear is dangerous. End it.", next = "BACK", reply = "Dangerous, yes, and so is a fever in a child, yet we do not end the child. I need one alive, if you can manage it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "Every creature deserves healing if I can give it.", next = "BACK", reply = "Then you have a druid's heart under a priest's robe. Lay hands on any bear you find, and I will watch for a change.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to end their suffering cleanly than heal them.", next = "BACK", reply = "Sometimes it is, and I have done it myself with a heavy heart. But let me try a cure before we decide that for all of them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "I'll only fight the ones that come for me.", next = "BACK", reply = "Then the bears will have one more friend on this coast, paladin, and heaven knows they need one.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A rabid bear is a danger. I'll clear them out.", next = "BACK", reply = "They are a danger, and I cannot argue that. Only spare the ones who flee from you, for they may still be saved.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "Then whoever poisoned them should answer for it.", next = "BACK", reply = "If we ever find them, they will, and I will not stand in the Sentinels' way. Until then I tend what I can.", fx = { align = { order = 1 } } },
         { text = "Heal the bears first. Blame can wait.", next = "BACK", reply = "Spoken like a druid. Yes, the bears first, always, and the hunting of satyrs to those with the stomach for it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -177,7 +177,7 @@ P:NPC {
       lines = { { id = "dr_luna", text = "Lunaclaw, an old spirit of the moonkin, proud and quick, and he will knock you down at least once. He is not trying to kill you, only to see whether you will stand up again, which is the whole of the Druids of the Claw in a single fight." } },
       choices = {
         { text = "And if I don't stand up?", next = "d_luna2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d_luna2 = {
@@ -190,7 +190,7 @@ P:NPC {
       choices = {
         { text = "Then I'll cure every bear I meet, one by one.", next = "BACK", reply = "Then you are as stubborn as I am, and the bears are lucky in both of us. Come and tell me which ones you reach.", fx = { affinity = 1, align = { light = 1 }, opinion = { druids = "admire" } } },
         { text = "Then the sickest should be put down quickly.", next = "BACK", reply = "I have said the same, on the bad nights, and it shames me every time. Do it cleanly, if you must.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     cause = {
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "Could it be what's turning the furbolgs?", next = "cause2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     cause2 = {
@@ -208,7 +208,7 @@ P:NPC {
       },
       choices = {
         { text = "Then keep looking until you're sure.", next = "cause3" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "fel_moss" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "fel_moss" } } },
       },
     },
     cause3 = {
@@ -227,7 +227,7 @@ P:NPC {
       },
       choices = {
         { text = "Isn't that cruel to the bear?", next = "alive2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     alive2 = {
@@ -247,14 +247,14 @@ P:NPC {
       },
       choices = {
         { text = "Gwennyth's sea creatures are dying too.", next = "gwennyth_t" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     gwennyth_t = {
       lines = {
         { id = "gt_default", text = "I've walked the shore with her once or twice, and I could not tell her why they die. Bears and threshers and turtles, all at once; it is too much for one sickness, and too much for chance." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     caught = {
       lines = {
@@ -262,7 +262,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the potion is a start.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     druid_th = {
@@ -280,14 +280,14 @@ P:NPC {
       },
       choices = {
         { text = "I will. Thank you.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     kal_furb = {
       lines = { { id = "kfu_d", text = "No, and I said as much to Thundris before you were off the boat. The furbolgs of Darkshore were Cenarius's friends and ours from the days before the Sundering, and if something can poison them and the bears in the same season, it is not a fever, it is a hand." } },
       choices = {
         { text = "Whose hand, do you think?", next = "kal_furb2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     kal_furb2 = {
@@ -309,7 +309,7 @@ P:NPC {
       lines = { { id = "htr_d", text = "Good, then you know that a cage is a promise to the beast that you will not hurt it more than you must. Mine is woven with moonwell willow, so it calms what it holds a little, but you will still need to wear the bear down before you close it, and slowly, without a killing shot." } },
       choices = {
         { text = "A gentle capture. I can do that.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -365,7 +365,7 @@ P:NPC {
       choices = {
         { text = "Count me among the help, Elissa.", next = "BACK", reply = "Then you are counted, shaman, and gladly. You're the first line in my tally I've smiled at all week.", fx = { align = { order = 1 } } },
         { text = "Supplies are someone else's worry.", next = "BACK", reply = "They are mine, and I would not wish them on anyone else. Still, every crate helps the Sentinels.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdruid = {
@@ -374,7 +374,7 @@ P:NPC {
       choices = {
         { text = "Keep your tally. Fair shares keep a village alive.", next = "BACK", reply = "They do, and I am glad someone understands it. You'd be amazed how many travellers think my crates refill themselves.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The sick need what they need. Give it without counting.", next = "BACK", reply = "I wish I could, druid, but the stores run out faster than you would think. I give what I can.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -425,7 +425,7 @@ P:NPC {
       choices = {
         { text = "Then I'll tend the patrols before I go anywhere.", next = "BACK", reply = "Then I will tell the patrols you are coming, priest. Half of them have been binding their own wounds with sailcloth.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I've my own road. The Sentinels manage without me.", next = "BACK", reply = "They do, after a fashion, and they will go on managing. I only wish they did not have to.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapala = {
@@ -434,7 +434,7 @@ P:NPC {
       choices = {
         { text = "Then we'll keep our word, as Delgren has.", next = "BACK", reply = "Delgren keeps his word, and I will be glad to see you do the same. The village needs it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I answer to the Light, not to Sentinel orders.", next = "BACK", reply = "Then the Light had better speak kindly of Sentinels, paladin. We will be watching.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -507,7 +507,7 @@ P:NPC {
       },
       choices = {
         { text = "Why did you doubt them?", next = "delgren_e2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     delgren_e2 = {
@@ -525,7 +525,7 @@ P:NPC {
       },
       choices = {
         { text = "Why here, of all places?", next = "strand2" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "dark_strand" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "dark_strand" } } },
       },
     },
     strand2 = {
@@ -544,7 +544,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring what I can find.", next = "BACK", fx = { affinity = 1, standing = { auberdine = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     human_e = {
@@ -564,7 +564,7 @@ P:NPC {
       },
       choices = {
         { text = "Are they wrong?", next = "sisters2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     sisters2 = {
@@ -585,7 +585,7 @@ P:NPC {
       },
       choices = {
         { text = "Well put, Sentinel.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xdwarf_e = {
@@ -594,14 +594,14 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll prove her wrong.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     thin_e = {
       lines = {
         { id = "te_default", text = "Thinner, because Glynda counts only the Sentinels she can see. I count the ones on the road to Ashenvale and the ones riding guard on the Bravery as well, and there are never enough of any of them." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "sentinels" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "sentinels" } } } },
     },
   },
 
@@ -654,7 +654,7 @@ P:NPC {
       choices = {
         { text = "Then I will help calm them, Caylais.", next = "BACK", reply = "Thank you, shaman. They have been restless for weeks, and two of them have stopped eating.", fx = { align = { order = 1 } } },
         { text = "Restless birds fly faster.", next = "BACK", reply = "They do, but they also throw riders, and I would rather they were calm. Help me, if you can.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -663,7 +663,7 @@ P:NPC {
       choices = {
         { text = "Then send me south. Astranaar needs blades.", next = "BACK", reply = "Then I will send you south with the next flight. Astranaar loses Sentinels to the orcs every week.", fx = { align = { honor = 1 } } },
         { text = "I'll go south when the pay is worth it.", next = "BACK", reply = "Then you may wait a long time, warrior. Astranaar pays in gratitude, mostly.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -704,7 +704,7 @@ P:NPC {
       choices = {
         { text = "I'll look at any bird that needs it.", next = "BACK", reply = "Thank you, priest. The grey one has a wing that never set right, if you could look at it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I tend people, not hippogryphs.", next = "BACK", reply = "Then I will tend them myself, as I always have. They are not so different from people.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -713,7 +713,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep the roads clear for your birds.", next = "BACK", reply = "Thank you, paladin. The furbolgs threw stones at a landing bird last week, and she nearly lost a rider.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The skies can guard themselves. I've other duties.", next = "BACK", reply = "Then the birds will manage, as they always have. But they would be grateful.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -725,7 +725,7 @@ P:NPC {
       choices = {
         { text = "I'll send it off. The birds come first.", next = "BACK", reply = "Thank you. I've seen a panicked hippogryph break a rider's arm in two places.", fx = { align = { honor = 1 } } },
         { text = "They'll get used to it, or they'll learn.", next = "BACK", reply = "They will not, I am afraid, and you will be walking. Dismiss it, please.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dd_fall = {
@@ -736,7 +736,7 @@ P:NPC {
         { text = "Flying keeps Darkshore connected to Darnassus.", next = "BACK", reply = "It does! Without the birds, we'd be very lonely on this coast.", fx = { align = { order = 1 } } },
         { text = "The hippogryphs should run wild, not carry riders.", next = "BACK", reply = "They would starve in a week if they ran wild here. Pay and fly.", fx = { align = { order = -1 } } },
         { text = "That sounds like something I'd do.", next = "BACK", reply = "Then take the long way round, and arrive alive. The cliffs will still be there tomorrow." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -781,7 +781,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever refuse to fly?", next = "birds2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     birds2 = {
@@ -794,7 +794,7 @@ P:NPC {
       lines = {
         { id = "sa_default", text = "Safer than the road, at least. Nothing in Darkshore flies high enough to trouble a hippogryph, though I'd keep my eyes open over Ashenvale, where the Horde has started looking up." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     first = {
       lines = {

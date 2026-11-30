@@ -54,7 +54,7 @@ P:NPC {
       lines = { { id = "m_default", text = "Much like any other tavern, only the brawls are quieter and a good deal stranger. Two apprentices fell out over a girl last month, and I had a sheep at the bar for the better part of a minute." } },
       choices = {
         { text = "What did you do with the sheep?", next = "sheep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sheep = {
@@ -63,11 +63,11 @@ P:NPC {
     },
     angus = {
       lines = { { id = "a_default", text = "He does, and I'll admit he's not altogether wrong, because the man can cook. But he'd sooner throw a plate away than send it out with the sauce crooked, and it's me who pays for the plates." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     name = {
       lines = { { id = "n_default", text = "It had the name when it came to me, and the sign was already paid for. The apprentices each have a story about a blue spider in the cellar, and I let them tell it, because it keeps them out of the cellar." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     x_erich = {
       lines = {
@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "Why did you give him that job?", next = "x_erich2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     x_erich2 = {
@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "That's kind of you.", next = "x_erich3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_erich3 = {
@@ -263,7 +263,7 @@ P:NPC {
       lines = { { id = "t_default", text = "It isn't that I'm bad at it, because I'm not, and even Mistress Larson says so when she thinks I can't hear. It's that every stitch is the same as the last one, and there are about a thousand of them in a robe." } },
       choices = {
         { text = "What's Mistress Larson like?", next = "larson" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     larson = {
@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "f_default", text = "My mother is Rema Schneider, and my sister Lisbeth works in the canal shop with her and never does anything wrong, ever. They both say I've got the best hands in the family, and they only say it so I'll stay." } },
       choices = {
         { text = "Maybe they say it because it's true.", next = "truth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     truth = {
@@ -364,7 +364,7 @@ P:NPC {
       lines = { { id = "greeting_default", text = "Nearly everything. One who bows to a stranger will listen to a teacher, and one who salutes will stand in a line, and one who cannot be troubled to do either will be a danger to whoever fights beside him." } },
       choices = {
         { text = "And one who shows off his muscles?", next = "flex" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     flex = {
@@ -376,7 +376,7 @@ P:NPC {
         { id = "t_default", text = "I was, for longer than you have been alive. The masters inside teach the blade and the shield now, and I teach the part that comes before those, to anyone with the sense to stop and learn it." },
         { id = "t_warrior", when = { class = "WARRIOR" }, text = "I was, and I taught some of those who will teach you. Go in and learn the blade from them, warrior, and when they have finished with you, come and show me that you still know how to bow." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     rude = {
       lines = { { id = "r_default", text = "Daily, and I answer every one of them in kind, so that they know how it feels. Most go away angry, and a few come back the next morning and try again properly, and those few are worth the trouble." } },
@@ -388,7 +388,7 @@ P:NPC {
       },
       choices = {
         { text = "The stonemasons?", next = "x_long2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_long2 = {
@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you regret it?", next = "x_long3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     x_long3 = {
@@ -538,7 +538,7 @@ P:NPC {
       lines = { { id = "o_default", text = "He does not, and we've had that argument at every family supper I can remember. He says plate stops what mail only slows, and I say a man in plate who falls in the canal stays there." } },
       choices = {
         { text = "Has anyone settled it?", next = "settled" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     settled = {
@@ -547,14 +547,14 @@ P:NPC {
     },
     judge = {
       lines = { { id = "j_default", text = "Hold it up to the window and look for light where there shouldn't be any, and then pull it hard across your knee. Riveted links hold and butted ones open, and anybody selling you butted mail for a soldier's price is a thief." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     buyers = {
       lines = {
         { id = "b_default", text = "The Watch, the caravan guards on the Redridge road, and a good many dwarves, who won't wear anything they couldn't have forged themselves. I take that as a compliment when they buy from me anyway." },
         { id = "b_dwarf", when = { race = "Dwarf" }, text = "The Watch, the caravan guards, and your own people, who test every link with their teeth before they'll pay. I've not had one handed back yet, and I'm prouder of that than of anything else in the shop." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     x_family = {
       lines = {
@@ -562,7 +562,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to your father?", next = "x_family2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     x_family2 = {
@@ -571,7 +571,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not?", next = "x_family3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_family3 = {

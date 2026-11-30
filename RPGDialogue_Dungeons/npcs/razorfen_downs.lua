@@ -73,14 +73,14 @@ P:NPC {
       choices = {
         { text = "Why not call for help sooner?", next = "w8_watch2" },
         { text = "You've carried this alone too long.", next = "w8_watch2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w8_watch2 = {
       lines = { { id = "w8_watch2_a", text = "I did call, and the Crossroads sent scouts, and the scouts went into the thorns and did not come out. So I waited for someone who would get this far on their own, and here you stand." } },
       choices = {
         { text = "Then let's finish this together.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -106,28 +106,28 @@ P:NPC {
       choices = {
         { text = "Then the Horde and Alliance must hear of it.", next = "BACK", reply = "They must, and they will, but by then it may be too late. Better we act first.", fx = { align = { order = 1 }, learn = { "amnennar" } } },
         { text = "Then we strike before anyone else meddles.", next = "BACK", reply = "Bold, and perhaps right. Armies are slow, and plagues are not.", fx = { align = { order = -1 }, learn = { "amnennar" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "amnennar" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "amnennar" } } },
       },
     },
     idol = {
       lines = { { id = "i_default", text = "It draws life out of the earth and gives back death, a little at a time, and the thorns carry it outward. If I can douse the brazier that feeds it, the spreading stops." } },
       choices = {
         { text = "And the dead will try to stop you.", next = "defend" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     defend = {
       lines = { { id = "d_default", text = "They will come in waves the moment I start, and I can't defend myself and work the ritual at once. That is where you come in, friend." } },
       choices = {
         { text = "How long does the ritual take?", next = "ritual" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ritual = {
       lines = { { id = "ri_default", text = "Longer than you'll like, and the brazier fights back the whole while. When the flames finally gutter out, a great beast of bone may rise to avenge the idol, so keep something in reserve for the end." } },
       choices = {
         { text = "We'll hold, however long it takes.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     who = {
@@ -141,7 +141,7 @@ P:NPC {
       lines = { { id = "q_default", text = "Fear, mostly, and the promise that they'll never have to die. The Coldbringer told them their thorns would last forever, and they believed him because they wanted to." } },
       choices = {
         { text = "Are they all willing, or are some forced?", next = "quilboar_forced" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     quilboar_forced = {
@@ -149,17 +149,17 @@ P:NPC {
       choices = {
         { text = "Then the willing ones die with him.", next = "BACK", reply = "I won't stop you, though I'd not waste your strength on them before the idol is out.", fx = { align = { light = -1 } } },
         { text = "Spare those who were frightened into it.", next = "BACK", reply = "If you can tell them apart in the thick of it, you're a better judge than I am. But it's well meant.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     agamaggan = {
       lines = { { id = "ag_default", text = "Your elders speak truly. The great boar fell here in the War of the Ancients, and his blood raised the thorns, and the quilboar have called them sacred ever since. Now the dead are using that holy ground to grow their plague." } },
-      choices = { { text = "Then we cleanse it for Agamaggan's sake.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Then we cleanse it for Agamaggan's sake.", next = "BACK", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     sense = {
       narr = "He meets your eyes for a long moment, and his own seem older than his face.",
       lines = { { id = "se_default", text = "You have a keen eye. I am not what I appear, and that is all I'll say while the Coldbringer's ears are so close. Help me with the idol, and judge me by that." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
 
@@ -211,7 +211,7 @@ P:NPC {
       },
       choices = {
         { text = "Let's get you out of here first.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -235,46 +235,46 @@ P:NPC {
       lines = { { id = "r_default", text = "A tea brewed from goldthorn that'll put spirit back into a tired body, and a troll's blood potion that I learned from the Darkspear. I'll gladly share both with whoever gets me out of here." } },
       choices = {
         { text = "That's a fair trade.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "w_default", text = "Goldthorn grows thickest where the thorns are oldest, and the Downs are very old indeed. I thought the quilboar would be the worst of it, and I've never been so wrong about anything in my life." } },
       choices = {
         { text = "Was any herb worth this much trouble?", next = "goldthorn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     goldthorn = {
       lines = { { id = "gt_default", text = "Not when you put it that way, no. But a pot of goldthorn tea fetches a fine price in Ratchet, and I'd promised a batch to a sailor there who swears it's the only thing that settles his stomach." } },
       choices = {
         { text = "A man ought to keep his promises.", next = "promise" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     promise = {
       lines = { { id = "pr_default", text = "That's what my mother always said, and look where it got me, tied to a post among dead pigs. Still, if I get out, that sailor gets his tea, and he'll never know what it cost me." } },
       choices = {
         { text = "That's stubbornness, and I admire it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     herbalist = {
       lines = { { id = "hb_default", text = "No, I look like a cook, and that's what I am first. But a cook who doesn't know his herbs is just a man boiling things, and I learned early that the best flavours grow where nobody sensible goes." } },
       choices = {
         { text = "Where did you learn to cook?", next = "learned" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     learned = {
       lines = { { id = "le_default", text = "In a ship's galley out of Booty Bay, feeding sailors who'd complain about anything that wasn't salt pork. When I came ashore in Kalimdor I swore I'd never cook salt pork again, and I've kept that oath better than most." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     darkspear = {
       lines = { { id = "ds_default", text = "Have you now! Then you'll know the trick with the blood potion is to bruise the root and never cut it, which took me three ruined batches and one very patient Darkspear woman in Sen'jin to learn." } },
       choices = {
         { text = "Every trade has its little secrets.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     seen = {
@@ -282,7 +282,7 @@ P:NPC {
       choices = {
         { text = "The Scourge have to be stopped here.", next = "BACK", reply = "Bless you for saying it, and please do it after you've untied me.", fx = { align = { light = 1 } } },
         { text = "Not my fight. I came for loot.", next = "BACK", reply = "Well, honest at least. Untie me anyway and I'll throw in a recipe.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yhome = {
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you settle down?", next = "ysettle" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ysettle = {

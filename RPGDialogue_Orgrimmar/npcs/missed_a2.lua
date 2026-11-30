@@ -32,7 +32,7 @@ P:NPC {
       choices = {
         { text = "What would keep one at your forge?", next = "w2appr2" },
         { text = "A season of rivets would drive me off too.", next = "w2appr2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w2appr2 = {
@@ -40,7 +40,7 @@ P:NPC {
         { id = "w2a2_smith", when = { profession = "Blacksmithing" }, text = "Patience, which you may have, since you have not walked off yet. A smith who can make a thousand rivets that all hold can make a breastplate that holds, and one who cannot, never will, however pretty his hammering." },
         { id = "w2a2_default", text = "Patience, and nothing else. A smith who can make a thousand rivets that all hold can make a breastplate that holds, and one who cannot never will, however pretty his hammering looks." },
       },
-      choices = { { text = "Sound teaching, if hard.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Sound teaching, if hard.", next = "BACK" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -68,14 +68,14 @@ P:NPC {
       choices = {
         { text = "And the Warchief's peace between the clans?", next = "peace" },
         { text = "Those old days ended in the camps.", next = "camps" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     peace = {
       lines = { { id = "p_default", text = "I never thought to see Warsong and Frostwolf and Blackrock exiles share one city without a blade drawn, and I still do not understand it. But Thrall is Warchief and he broke our chains, so I hold my tongue and hammer what he asks." } },
       choices = {
         { text = "You don't hold it very well.", next = "tongue" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     tongue = {
@@ -84,18 +84,18 @@ P:NPC {
     },
     camps = {
       lines = { { id = "c_default", text = "They did, and you need not remind me, because I sat in one with nothing to hammer for years. That is a thing the demon's blood did to us and not the war itself, though I grant you it is hard to pull the two apart.", fx = { learn = { "internment" } } } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     proper = {
       lines = {
         { id = "pr_warrior", when = { class = "WARRIOR" }, text = "You wear it, warrior, so you know already. It is plate that turns the blow you did not see coming, and it is heavy, because anything light enough to be comfortable is light enough to be cut through." },
         { id = "pr_default", text = "It is thick where the blow lands and it bends before it breaks. The young smiths chase ornament and call it craft, but ornament never stopped a dwarf's hammer." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     forges = {
       lines = { { id = "f_default", text = "Krathok judges, Okothos teaches armor, and Borgosh and Kelgruk make weapons and think that makes them the important ones. A weapon wins a fight, I tell them, but armor is why you are alive to have the next one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xstance = {
       lines = {
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "The old hatreds kept us in chains. Let them go.", next = "BACK", reply = "Hmph. You sound like the Warchief, and I cannot argue with him either.", fx = { align = { light = 1 } } },
         { text = "Never forget who wronged us. Keep the hatred sharp.", next = "BACK", reply = "Now that is an orc talking. Keep it sharp, but keep it sheathed in this city.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhardest = {
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "You still blame yourself.", next = "xblame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xblame = {
@@ -121,7 +121,7 @@ P:NPC {
         { id = "xblame_default", text = "I blame the strap, and I made the strap. That is why every strap I make now is too thick, and the young smiths laugh, and none of their customers have died of a strap yet." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xorc = {
@@ -129,7 +129,7 @@ P:NPC {
         { id = "xorc_default", text = "Good. Then you know plate is not for hiding in. It is for walking forward while the enemy wastes his blows on you, and I will make it so for as long as these arms work." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -177,14 +177,14 @@ P:NPC {
         { id = "w2bk2_warrior", when = { class = "WARRIOR" }, text = "Some do, the ones who killed something they're proud of with it. You'd understand that, warrior. For them I take a sliver of the old head and fold it into the new one, and I don't charge extra, so don't tell Borgosh." },
         { id = "w2bk2_default", text = "Now and then, when they killed something they're proud of with it. For those I fold a sliver of the old head into the new one, and I don't charge extra for it, so don't tell Borgosh." },
       },
-      choices = { { text = "Your secret's safe with me.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Your secret's safe with me.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     kb_same = {
       lines = { { id = "kb_same_l", text = "They should, because a grunt who loses his axe in the Barrens should be able to pick up his neighbour's and swing it the same way. Sameness is a virtue in a weapon that a hundred orcs will carry." } },
       choices = {
         { text = "So every axe is made to one pattern.", next = "kb_same2" },
         { text = "A champion wants something different.", next = "kb_same2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     kb_same2 = {
@@ -192,7 +192,7 @@ P:NPC {
       choices = {
         { text = "A plain axe in many hands wins more wars.", next = "BACK", reply = "It does, and I'll say so to Borgosh's face. Don't tell him I said it so plainly, though.", fx = { align = { order = 1 } } },
         { text = "One great weapon can turn a battle.", next = "BACK", reply = "Sometimes it can, if the right orc carries it. But the right orc dies too, and then you've a hundred grunts with nothing.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kb_boy = {
@@ -200,14 +200,14 @@ P:NPC {
       choices = {
         { text = "Will he make a smith?", next = "kb_boy2" },
         { text = "Battlewail sends you apprentices?", next = "kb_boy2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     kb_boy2 = {
       lines = { { id = "kb_boy2_l", text = "He might, if he learns to show up every day. The matron sends her older ones to the forges and the kennels, because she says a trade is the only inheritance she can give them, and I think she's right." } },
       choices = {
         { text = "A good thing to give a child.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -236,7 +236,7 @@ P:NPC {
       lines = { { id = "p_default", text = "It is honest work, and there is a difference. A grunt in the Barrens does not need a legend in his hand; he needs an axe that will not shed its head the third time it meets a quilboar's skull." } },
       choices = {
         { text = "Do you never want to make something grand?", next = "grand" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     grand = {
@@ -248,7 +248,7 @@ P:NPC {
     },
     borgosh = {
       lines = { { id = "b_default", text = "I think he will do it, though not soon, and I would not say so where he can hear. An orc who wants to make one perfect thing is good to have at the next fire, because his failures are still better than most smiths' best." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xcount = {
       lines = {
@@ -256,7 +256,7 @@ P:NPC {
       },
       choices = {
         { text = "Where does the ore come from?", next = "xore" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xore = {
@@ -265,7 +265,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the miners deserve the same honour as the smiths.", next = "BACK", reply = "Say that to Borgosh, and watch him choke on his ale.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhonor = {
@@ -275,7 +275,7 @@ P:NPC {
       choices = {
         { text = "Honour belongs to the one who swings the axe.", next = "BACK", reply = "Hmph. Then I will keep forging, and you can keep the honour.", fx = { align = { honor = 1 } } },
         { text = "Honour is in the work, whatever the work is.", next = "BACK", reply = "That is the truest thing anyone has said at this fire in a month.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xshaman = {
@@ -283,7 +283,7 @@ P:NPC {
         { id = "xshaman_default", text = "A mace or an axe with a good haft, light enough to swing while you call the storm. Koru sells maces nearby, and his are not bad, though do not tell him I said so." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -368,7 +368,7 @@ P:NPC {
         { id = "w2v2_miner", when = { profession = "Mining" }, text = "Good enough to dig, bad enough to bury their own drivers, from what the miners tell me. You go out there with a pick, {class}, keep clear of the shredders, and if you find a vein they missed, it's yours by right." },
         { id = "w2v2_default", text = "Good enough to dig and bad enough to bury their own drivers, from what the miners tell me. A pick is slower, but it has never once exploded in anybody's hand." },
       },
-      choices = { { text = "I'll stick with a pick, then.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'll stick with a pick, then.", next = "BACK" }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -398,7 +398,7 @@ P:NPC {
       },
       choices = {
         { text = "Has that happened to you?", next = "broke" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     broke = {
@@ -409,12 +409,12 @@ P:NPC {
       lines = { { id = "o_default", text = "Copper comes from Durotar's own hills, and tin and iron from the Barrens and farther off. The smiths here would burn through a mountain in a season if the miners could carry it to them, so nobody with a pick goes hungry in this city." } },
       choices = {
         { text = "The forges never stop, do they?", next = "forges" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     forges = {
       lines = { { id = "f_default", text = "Not day or night. You get used to the hammers, and then you go somewhere quiet and find you cannot sleep for the lack of them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xhonest = {
       lines = {
@@ -423,7 +423,7 @@ P:NPC {
       choices = {
         { text = "Every orc serves the Horde with what they have.", next = "BACK", reply = "So the Warchief says, and I think he means it.", fx = { align = { order = 1 } } },
         { text = "Let them look down. You owe them nothing.", next = "BACK", reply = "Ha! I like you, {class}. I owe them a pick to the knee, maybe.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xpast = {
@@ -432,7 +432,7 @@ P:NPC {
       },
       choices = {
         { text = "You dug in the camps?", next = "xcamps" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xcamps = {
@@ -440,7 +440,7 @@ P:NPC {
         { id = "xcamps_default", text = "The humans set us to quarrying when they could not think what else to do with us. I swore I would never lift a pick again when Thrall freed us, and I lasted three weeks." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xveins = {
@@ -448,7 +448,7 @@ P:NPC {
         { id = "xveins_default", text = "Copper and tin in the hills around Razor Hill and in the Barrens, and Silverpine has more if you travel. Beware the kobolds in the mines, and beware the Venture Company's men more." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -536,7 +536,7 @@ P:NPC {
         { id = "w2s2_caster", when = { class = { "SHAMAN", "DRUID", "PRIEST", "MAGE", "WARLOCK" } }, text = "She said it would hear the loa better than any other wood, and you would know more about that than I do. To me it was only good hard timber that would also break a skull, and I respect that in a staff." },
         { id = "w2s2_default", text = "She said it would hear the loa better than any other wood. To me it was only good hard timber that would break a skull as well as any mace, and that much I can respect." },
       },
-      choices = { { text = "A weapon is a weapon, then.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "A weapon is a weapon, then.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -567,7 +567,7 @@ P:NPC {
       },
       choices = {
         { text = "The smiths here mostly make axes.", next = "smiths" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     smiths = {
@@ -579,7 +579,7 @@ P:NPC {
         { id = "st_caster", when = { class = { "MAGE", "WARLOCK", "PRIEST", "DRUID" } }, text = "I am sure of the wood, which is seasoned and straight and will not split. What you put into it afterwards is your own affair, and I have learned not to ask." },
         { id = "st_default", text = "I am sure of the wood and less sure of the customers. The trolls buy them and the Forsaken buy them, and they nod at things in the grain that I cannot see." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xbuyers = {
       lines = {
@@ -587,7 +587,7 @@ P:NPC {
       },
       choices = {
         { text = "Should a warrior choose the weapon or the clan's custom?", next = "xcustom" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xcustom = {
@@ -597,7 +597,7 @@ P:NPC {
       choices = {
         { text = "Custom keeps the clan strong. Follow it.", next = "BACK", reply = "Then you would have mocked him too, and he would have broken your shield.", fx = { align = { order = 1 } } },
         { text = "Choose what works. Custom is for the elders.", next = "BACK", reply = "Ha! My father would have liked you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xfight = {
@@ -605,7 +605,7 @@ P:NPC {
         { id = "xfight_default", text = "I fought at Hyjal, with a mace I made myself, and it broke three demon skulls before it broke too. I keep the head of it under the counter to remind me what good work feels like." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xpaladin = {
@@ -613,7 +613,7 @@ P:NPC {
         { id = "xpaladin_default", text = "I do not know about holy, but I know a mace in the hand of someone who believes in it hits harder than one in the hand of someone who does not. Pick a heavy one." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -621,7 +621,7 @@ P:NPC {
         { id = "xdruid_default", text = "Then take one of the long ashwood staves at the back. I am told the druids like wood that has not forgotten the tree, whatever that means, and those are the freshest I have." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -709,7 +709,7 @@ P:NPC {
     },
     w2fit2 = {
       lines = { { id = "w2f2_default", text = "Orcs, and I make no apology for it, since the harness was made for our backs on the march. But a well-fitted troll is a fine sight, I will admit, and they are the only customers who ever thank me for the scars it shows off." } },
-      choices = { { text = "Pride in your craft is a good thing.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Pride in your craft is a good thing.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -739,7 +739,7 @@ P:NPC {
       },
       choices = {
         { text = "And the ones who did get hit?", next = "hit" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hit = {
@@ -750,12 +750,12 @@ P:NPC {
       lines = { { id = "s_default", text = "Aturk the Anvil tells me I dress warriors for their funerals, and I tell him he dresses them as kettles. We have said it so often that I think we would both miss it." } },
       choices = {
         { text = "Where does your leather come from?", next = "leather" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     leather = {
       lines = { { id = "l_default", text = "It is kodo hide from the Barrens, mostly, cured by the leatherworkers down in the Drag. It is thick and it takes a buckle well, and it does not stretch when it is soaked in sweat or in worse." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xlong = {
       lines = {
@@ -763,7 +763,7 @@ P:NPC {
       },
       choices = {
         { text = "On your own back?", next = "xback" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xback = {
@@ -772,7 +772,7 @@ P:NPC {
       },
       choices = {
         { text = "That's pride well earned.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwolves = {
@@ -781,7 +781,7 @@ P:NPC {
       },
       choices = {
         { text = "Should a warrior care how he looks in battle?", next = "xlook" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlook = {
@@ -791,7 +791,7 @@ P:NPC {
       choices = {
         { text = "Let the enemy see. Fear wins half the fight.", next = "BACK", reply = "My mother would have liked you, {class}.", fx = { align = { light = -1 } } },
         { text = "Fight to protect, not to frighten.", next = "BACK", reply = "My sister would have liked you, then, though she is no fun at all.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlw = {
@@ -799,7 +799,7 @@ P:NPC {
         { id = "xlw_default", text = "Oil the leather before you cut it, not after, and never trust a buckle from a goblin. The rest you learn by ruining hides, and I ruined many." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

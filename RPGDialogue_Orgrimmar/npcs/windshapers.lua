@@ -73,7 +73,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the Warchief trust you?", next = "envoy_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     envoy_trust = {
@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "He was a slave once. He knows what trust costs.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Who are the Al'Aketh?", next = "skywall_cult" },
         { text = "Do you miss the sky?", next = "skywall_miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     skywall_cult = {
@@ -102,7 +102,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Earthen Ring has earned your thanks.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     skywall_miss = {
@@ -111,7 +111,7 @@ P:NPC {
       },
       choices = {
         { text = "Durotar will grow on you.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "And the spirits left you anyway.", next = "spirits_gone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     spirits_gone = {
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "Could the two orders ever be reconciled?", next = "order_peace" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     order_peace = {
@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone given you trouble?", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep practicing.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_shaman = {
@@ -194,7 +194,7 @@ P:NPC {
       },
       choices = {
         { text = "Thrall's shamans could help you listen.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -246,19 +246,19 @@ P:NPC {
       choices = {
         { text = "Are you, sometimes?", next = "w2hard2" },
         { text = "A roof keeps out the rain, at least.", next = "w2hard2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w2hard2 = {
       lines = { { id = "w2hd2_default", text = "Only after a grunt told me about the earthquakes, so thank you very much for reminding me. I've started standing near the great door of the hall, where I can see a strip of sky, and Corswyn pretends not to notice." } },
-      choices = { { text = "A sensible place to stand.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "A sensible place to stand.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     ae_corswyn = {
       lines = { { id = "ae_corswyn_l", text = "Whatever he asks, and he asks more than I expected of a warchief. He wants to know how our shaman speak to the wind, and Corswyn answers carefully, because she says every word we give here is a promise someone will remember." } },
       choices = {
         { text = "Does she trust the Warchief?", next = "ae_corswyn2" },
         { text = "Careful words make sense in a new home.", next = "ae_corswyn2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ae_corswyn2 = {
@@ -273,21 +273,21 @@ P:NPC {
       choices = {
         { text = "Do you miss the camp?", next = "ae_camp2" },
         { text = "The tauren are generous to strangers.", next = "ae_camp2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ae_camp2 = {
       lines = { { id = "ae_camp2_l", text = "I miss the open sky over the grass, which is the nearest thing I have found to home. Orgrimmar's sky is a strip between red cliffs, and some mornings I climb as high as the guards allow just to feel the wind properly." } },
       choices = {
         { text = "Winds be with you, then.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ae_tauren = {
       lines = { { id = "ae_tauren_l", text = "They did, and I've wanted to thank one of you properly ever since. Your people gave us land when we had none and asked nothing back but that we honour it, and I mean to." } },
       choices = {
         { text = "The Earth Mother welcomes all who honour her.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -320,7 +320,7 @@ P:NPC {
       },
       choices = {
         { text = "What did your people lose?", next = "orcs_lost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     orcs_lost = {
@@ -329,7 +329,7 @@ P:NPC {
       },
       choices = {
         { text = "A loss is a loss, Aeigelyges.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     grom = {
@@ -338,14 +338,14 @@ P:NPC {
       },
       choices = {
         { text = "Who was the Shal'nan?", next = "grom_shalnan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     grom_shalnan = {
       lines = {
         { id = "gs_default", text = "Our first leader, who led the rebellion out of Eldre'Thalas and later gave up rule and vanished along with the wind spirits. No one knows what became of the Shal'nan, and I find I'd rather not guess in front of strangers.", fx = { learn = { "shal_nan" } } },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     stay = {
       big = true,
@@ -364,7 +364,7 @@ P:NPC {
       },
       choices = {
         { text = "Walk on Air works fine going down, at least.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -438,7 +438,7 @@ P:NPC {
       },
       choices = {
         { text = "You think something like that is growing here?", next = "why_watch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why_watch = {
@@ -458,7 +458,7 @@ P:NPC {
       },
       choices = {
         { text = "Careful. They might say the same of you.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sky = {
@@ -468,21 +468,21 @@ P:NPC {
       },
       choices = {
         { text = "You'll find your own quiet in Kalimdor.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cult = {
       lines = { { id = "cu_default", fx = { learn = { "al_aketh" } }, text = "The Al'Aketh, who shaved their heads and wore grey and prayed to Al'Akir when our own wind spirits went quiet. They offered answers when the elders had none, and frightened people will follow anyone who sounds certain." } },
       choices = {
         { text = "What did they do?", next = "cult_beacon" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     cult_beacon = {
       lines = { { id = "cb_default", text = "When the old wards failed, their high priestess Lorthuna lit a beacon for Al'Akir's servants, and it took the Kirin Tor and the Earthen Ring together to put her down. I had walked past their meetings for a year and never thought them more than sad folk with shaved heads." } },
       choices = {
         { text = "And then your people left Skywall.", next = "cult_leave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cult_leave = {
@@ -496,7 +496,7 @@ P:NPC {
       },
       choices = {
         { text = "The chasm under the Cleft?", next = "who_chasm" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     who_chasm = {
@@ -504,19 +504,19 @@ P:NPC {
       choices = {
         { text = "Tell the guards what you've seen.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Find out yourself. Guards only make noise.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     camp = {
       lines = { { id = "ca_default", text = "Now and then, when Ayessa Dawnsinger asks for all of us, and I go and sit at the back of the council fire in Mulgore. Half the camp wants to build there for good, and half wants to keep searching for the spirits, and they argue it out every time I visit." } },
       choices = {
         { text = "Which half are you?", next = "camp_side" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     camp_side = {
       lines = { { id = "cs_default", text = "Neither, which pleases no one. I think we should learn this land first, its spirits and its shadows both, before we decide what to build on it or what to go looking for." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     silence = {
       lines = { { id = "si_default", text = "I don't know, and I distrust anyone who says they do. My skysight grows dimmer each season, and the Earthen Ring's shamans hear spirits I cannot, so perhaps the world is still speaking and we have simply forgotten how to listen." } },

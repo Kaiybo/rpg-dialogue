@@ -84,7 +84,7 @@ P:NPC {
     },
     w2read2 = {
       lines = { { id = "w2rd2_default", text = "Dat you came back to dis valley when you didn't have to, which most young ones never do. De earth likes dose who return, mon. It be de one thing it can't do for itself." } },
-      choices = { { text = "Then I'll keep coming back.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Then I'll keep coming back.", next = "BACK" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -125,7 +125,7 @@ P:NPC {
     },
     hz_blade = {
       lines = { { id = "hzb_default", text = "The Burning Blade, mon, a cult of orcs who miss the old demon power, hidin' in the cave north of here where the felstalkers roam. The demons be gone from the world, they say, but the hunger for them stick around like smoke in a hut." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     earth = {
@@ -141,14 +141,14 @@ P:NPC {
       lines = { { id = "eam_default", text = "You stop, mon, and you notice it, and most folk walk right past. Thrall come back to the old ways because the warlocks forget that, and the whole orc race pay for their forgetting." } },
       choices = {
         { text = "The Warchief is a shaman too.", next = "ea_thrall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ea_thrall = {
       lines = { { id = "eat_default", text = "He be, and a good one, mon. Like Thrall be to the Horde, a shaman be to the village: the one people look to for wisdom and protection, so you better have some of both." } },
       choices = {
         { text = "I'll try to have both.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -156,14 +156,14 @@ P:NPC {
       lines = { { id = "fe_default", text = "Because the felstalkers be demon-touched beasts that walk on our earth without its blessing, mon. Takin' their hooves be your way of tellin' the ground you will stand against what poison it." } },
       choices = {
         { text = "Two hooves, then. I'll bring them back.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sapta = {
       lines = { { id = "sa_default", text = "A little bundle of herbs and earth, mon, made by me and given in good faith. When you take it, you see things only shaman see, and you never quite look at the ground the same way again." } },
       choices = {
         { text = "What if I lose it?", next = "sa_lose" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sa_lose = {
@@ -175,7 +175,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "Well enough, mon. The orcs save us from the sea witch and the human sailors when we be dyin' on the isles, and Vol'jin swear the Darkspear to Thrall for it. Some orcs still laugh at our tusks, but they laugh less after they see us fight." } },
       choices = {
         { text = "The Horde is stronger with the Darkspear in it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "Why write down your failures?", next = "w9_libram2" },
         { text = "Your failures weren't your fault.", next = "w9_libram2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -75,7 +75,7 @@ P:NPC {
       lines = { { id = "w9_libram2_d", text = "So I'd pray for them by name, friend, every night, and not let them blur into \"the dead.\" Whoever finds that book will find a lot of names, and I hope they say a few of them aloud, because I can't anymore." } },
       choices = {
         { text = "I'll read them aloud for you.", next = "BACK", reply = "Then you're a better friend than I've earned. Light keep you." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -83,7 +83,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "Because my mother's grave is in the churchyard and my brother's children were in the square, and the Hand could spare me and a handful of disciples, so I took them. I didn't stop to ask whether it was wise." } },
       choices = {
         { text = "Should you have waited for more knights?", next = "home_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     home_stance = {
@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "You were right to ride. Waiting would have doomed them.", next = "BACK", reply = "I'd like to believe that, and some nights I do. Thank you, {class}.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Orders exist for a reason. Waiting might have saved more.", next = "BACK", reply = "They do, and I broke them, and I'd break them again. I'll answer for it when the Light asks.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -100,7 +100,7 @@ P:NPC {
       lines = { { id = "hg_default", text = "A ghoul the size of a barn, stitched together from who knows how many of our neighbours, and swinging a fist like a millstone. I broke my hammer on him and he broke me, and that was the end of it." } },
       choices = {
         { text = "Then I'll see that he falls first this time.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "The Crusade has lost its way. The Dawn keeps the true faith.", next = "BACK", reply = "It has, and I'm glad the Dawn still stands. Tell them a dead knight of Darrowshire blesses them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Crusade is hard, but hard times need hard men.", next = "BACK", reply = "Hard men burned Darrowshire's neighbours on a rumour. I'll not call that faith.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },
     },
 
@@ -120,35 +120,35 @@ P:NPC {
       choices = {
         { text = "Standing anyway is all any of us can do.", next = "BACK", reply = "It is, and it was enough for the folk who got out down the south road. I'm glad you understand.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd rather win. Standing and dying helps nobody.", next = "BACK", reply = "So would I, and so would every one of us in the square. We stood anyway, and some got away.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     redpath = {
       lines = { { id = "rp_default", text = "Joseph Redpath captained the militia, and there wasn't a better man in the shire. He was a farmer with a sword he'd hardly drawn, and he held that line for hours with ploughboys and millers, because they'd have followed him into the lake." } },
       choices = {
         { text = "And what was done to him after?", next = "redpath2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     redpath2 = {
       lines = { { id = "rp2_default", text = "I was already down, friend, so I know it only as the dead know things. They took what was best in him and turned it inside out, and sent it back against his own people. If you can put that right, you'll have done more for Darrowshire than I managed." } },
       choices = {
         { text = "I mean to try.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     town = {
       lines = { { id = "tw_default", text = "Small, and proud of it. There was a mill, a chapel with a cracked bell, and a fair every harvest where my brother cheated at the ring toss. Folk left their doors open. I've prayed in the great cathedral, and I'd take our cracked bell over it." } },
       choices = {
         { text = "Did any of them get out?", next = "town2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     town2 = {
       lines = { { id = "tw2_default", text = "Some, down the south road, while we held the square. Joseph's little girl was to be sent to her aunt's, I heard him say so myself. I've never learned whether she went, and it's the one thing I'd ask of you, if you ever hear." } },
       choices = {
         { text = "I'll find out what became of her.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     disciples = {
@@ -156,14 +156,14 @@ P:NPC {
       choices = {
         { text = "That's what you taught them.", next = "BACK", reply = "Aye, it is. That's the weight of it, friend, and the pride of it, both at once.", fx = { affinity = 1 } },
         { text = "You shouldn't have let them come.", next = "BACK", reply = "I've said so to myself every night since. Then I remember their faces at the gate, and I can't make myself wish they'd been cowards." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     carlin = {
       lines = { { id = "cl_default", text = "Carlin lives? Light be praised, I saw him go down under three of them at the mill bridge and thought that was the end of him. He was the best shot in the militia and the worst at taking an order. Tell him Davil says he still owes me a hammer." } },
       choices = {
         { text = "I'll tell him.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

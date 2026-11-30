@@ -62,7 +62,7 @@ P:NPC {
       choices = {
         { text = "And the bank keeps it?", next = "w9_vault2" },
         { text = "That's grim.", next = "w9_vault2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "w9_vault2_d", text = "The bank holds it, chum, which is very different from keeping it, legally speaking. After a year and a day, the Cartel sends a fella to \"assess the estate,\" and after that, well, I don't ask, and you'd be wise not to either." } },
       choices = {
         { text = "I'll make sure I come back.", next = "BACK", reply = "Please do, pal. I like you better than the estate paperwork." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     safe = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "What did he try?", next = "safe_tried" },
         { text = "A Bruiser you can't bribe? How?", next = "safe_bruiser" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     safe_tried = {
@@ -87,7 +87,7 @@ P:NPC {
     },
     safe_bruiser = {
       lines = { { id = "sb_default", text = "Easy, buddy: I pay him more than anybody else could ever offer, every week, in advance, with a bonus for every crook he sits on. Honesty's real expensive, but it's the cheapest thing in this building when you count what it saves me." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
     },
     factions = {
       big = true,
@@ -96,34 +96,34 @@ P:NPC {
         { text = "That's how it should be. Business keeps the peace.", next = "BACK", reply = "You get it, pal, and that's why nobody's ever drawn steel in my line, because they both know the vault closes on whoever starts it. Nobody fights where their money sleeps.", fx = { align = { order = 1 }, learn = { "steamwheedle" } } },
         { text = "Some things should matter more than coin, Izzy.", next = "BACK", reply = "Sure, sweetheart, and when you find one of those things, bring it by and I'll see if I can store it for you. Until then, the vault only takes what jingles.", fx = { align = { order = -1 } } },
         { text = "What happens if they start a fight in here?", next = "factions_fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     factions_fight = {
       lines = { { id = "ff_default", text = "Then the Bruisers throw 'em both in the snow, and I add a cleanin' fee to both accounts, and the next time they come in they're real polite. Nothin' calms a soldier down like an itemized bill, pal, believe me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     clients = {
       lines = { { id = "cl_default", text = "Everybody worth knowin'. Malyfous keeps thorium bars with me, the Argent Dawn keeps donations, and half the hunters in Winterspring keep pelts they swear they'll sell next week. I keep the books on all of 'em, and I never tell, 'cause that's the job." } },
       choices = {
         { text = "Never tell? Not even for a price?", next = "clients_price" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     clients_price = {
       lines = { { id = "cp_default", text = "Whoa, whoa, pal, a banker who sells secrets is a banker with no clients by Tuesday. I'll tell you this for free: the Argent Dawn's account goes up every month, and somebody in Everlook is very generous, and it ain't me." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "argent_dawn" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "argent_dawn" } } } },
     },
     why = {
       lines = { { id = "wh_default", text = "'Cause where there's a crossroads there's trade, and where there's trade there's gold that needs somewhere to sit. Everlook's the only warm room between Felwood, the Timbermaw and the Frostsaber cliffs, so everybody comes through, and everybody's carryin'." } },
       choices = {
         { text = "You must miss somewhere warmer.", next = "why_warm" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "everlook" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "everlook" } } },
       },
     },
     why_warm = {
       lines = { { id = "ww_default", text = "Every day, pal, and I put the money I'd spend on a beach in Booty Bay into the vault instead, and watch it grow. The cold's good for business; nobody's in a hurry to leave a bank with a stove in it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     rogue = {
       lines = { { id = "ro_default", text = "Ha! I know that look, buddy, and I know those soft boots. The only work I got for your kind is standin' on the other side of my Bruiser and admirin' the locks, so let's keep it friendly, and you keep your hands where my ledger can see 'em." } },
@@ -234,7 +234,7 @@ P:NPC {
       choices = {
         { text = "What did you do?", next = "w9_mine2" },
         { text = "Yetis don't talk.", next = "w9_mine2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -242,7 +242,7 @@ P:NPC {
       lines = { { id = "w9_mine2_d", text = "It roared, which is yeti for \"leave,\" and I ran, which is goblin for \"yes, sir.\" I left the pick up there, and some days I think about the poor thing frozen in the snow, and other days I think about the twelve gold I paid for it." } },
       choices = {
         { text = "I'll fetch it if I find it.", next = "BACK", reply = "You're a sweetheart. Bring it back and I'll name a pick after ya!" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     veins = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "So you send miners into yeti caves?", next = "veins_yeti" },
         { text = "And the part that costs extra?", next = "veins_extra" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     veins_yeti = {
@@ -259,42 +259,42 @@ P:NPC {
       choices = {
         { text = "You should warn them properly.", next = "BACK", reply = "Warn 'em? Pal, I put a sign up, and the yetis ate the sign. Anybody who walks into those caves without hearin' the roaring first wasn't gonna listen to me anyway.", fx = { align = { honor = 1 } } },
         { text = "Their risk, your profit. Smart.", next = "BACK", reply = "Now there's a customer who reads the small print! Every pick that walks out that door is paid for in full, and whatever comes back is a happy bonus.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     veins_extra = {
       lines = { { id = "vx_default", text = "Nice try, sweetheart. I'll give you a hint on account, though: where the frostsabers den, nobody digs, and where nobody digs, the rich veins sit around waitin' for somebody with a big pick and a bigger death wish. Pay me when you're rich." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     buyers = {
       lines = { { id = "bu_default", text = "Malyfous and the Brotherhood buy thorium by the cartload, Wixxrak buys iron for his guns, and the auction house takes the rest for whoever's payin' most this week. Everybody in Everlook needs metal, sweetheart, and everybody needs me to sell 'em the pick to dig it." } },
       choices = {
         { text = "The Brotherhood? Aren't they Dark Iron?", next = "buyers_brotherhood" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     buyers_brotherhood = {
       lines = { { id = "bb_default", text = "The Thorium Brotherhood, pal, Dark Irons who don't take Ragnaros's orders, or so they tell me, and their money's real either way. Malyfous calls me an ant to my face and pays me in full, and I'll take that over polite and late any day of the week." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "dark_iron" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "dark_iron" } } } },
     },
     lunny = {
       lines = { { id = "lu_default", text = "'Cause Lunnix Sprocketslip is a mouthful, and a customer with a mouthful of name ain't got room to haggle. Lunny's friendly, Lunny's quick, and Lunny's prices are exactly the same as Lunnix's, so everybody wins, mostly me." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     thorium = {
       lines = { { id = "th_default", text = "Hardest metal you can dig without a dragon helpin', and the Brotherhood can turn it into armour that shrugs off fire, which in their line of work is a real selling point. It's heavy, it's stubborn, and it's worth more than its weight in silver, so it's basically my ideal man." } },
       choices = {
         { text = "Fire? Why do they care about fire?", next = "thorium_fire" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     thorium_fire = {
       lines = { { id = "tf_default", text = "'Cause back home in Blackrock Mountain, the stuff that lives under the stuff is made of fire, pal, and it ain't friendly. I don't ask the details; I sell the picks, they make the armour, and somewhere far away somebody very hot gets very annoyed." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "blackrock_depths" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "blackrock_depths" } } } },
     },
     cold = {
       lines = { { id = "co_default", text = "Warm your pick before you swing it, sweetheart, 'cause cold steel snaps on cold rock, and then you're halfway up a yeti cave holdin' a stick. Keep it inside your coat on the walk up, and keep a spare, and buy the spare from me." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { practical = 1 } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { practical = 1 } } } },
     },
   },
 
@@ -363,7 +363,7 @@ P:NPC {
       choices = {
         { text = "Xizzer seems to know exactly what's going on.", next = "w9_pay2" },
         { text = "That sounds like fraud.", next = "w9_pay2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -371,7 +371,7 @@ P:NPC {
       lines = { { id = "w9_pay2_d", text = "Sure he does, and he keeps selling anyway, 'cause Xizzer's a gambler at heart and I'm the best bet in Everlook. Fraud is when you don't mean to pay, buddy, and I fully mean to pay, just as soon as the universe stops arguing with me." } },
       choices = {
         { text = "Good luck with the universe.", next = "BACK", reply = "Thanks, pal! It's a stubborn client, but I'm wearin' it down." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     imploder = {
@@ -387,49 +387,49 @@ P:NPC {
       choices = {
         { text = "Fortune favors the bold. I'd try it.", next = "BACK", reply = "Ha! That's the spirit, chum, and I'll put you down as a test subject, I mean a valued customer, right after I find my other eyebrow. Sign here, and here, and initial where it says 'probably'.", fx = { align = { order = -1 } } },
         { text = "Some risks aren't worth any profit.", next = "BACK", reply = "Sure, and some folks never leave the house, and they never get to see a yeti turn inside out either. Your loss, pal, but I respect a coward who knows {g:his|her} own mind.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     imploder_tried = {
       lines = { { id = "it_default", text = "Plenty! Well, some. Well, a couple, and they mostly arrived, and the ones who arrived in the wrong place sent very angry letters, which proves they arrived somewhere. That's a success in my ledger, pal." } },
       choices = {
         { text = "Where did the wrong ones end up?", next = "imploder_wrong" },
-        { text = "Something else.", next = "BACK", fx = { trait = { skeptical = 1 } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { skeptical = 1 } } },
       },
     },
     imploder_wrong = {
       lines = { { id = "iw_default", text = "One fella came down in the middle of the Winterfall camp and had a very long walk home, and another landed in the lake, upside down, which ain't technically my fault since I never said which way up. The third one we're still waitin' on, but I'm sure he's fine." } },
       choices = {
         { text = "You're sure he's fine?", next = "imploder_third" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     imploder_third = {
       lines = { { id = "i3_default", text = "Real sure, pal, almost totally sure, and if he ain't, the waiver he signed covers it on page four. Read your waivers, buddy, that's my advice, and I give it free, which you'll notice I almost never do." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { skeptical = 1 } } } },
     },
     unbalanced = {
       lines = { { id = "un_default", text = "Because balanced engineers build bridges, and bridges are boring, and I'd sooner build somethin' that makes the bridge unnecessary. My cousin's a balanced engineer, and he's got all his fingers and no money, so you tell me which of us got it right." } },
       choices = {
         { text = "Your cousin, I'd say.", next = "unbalanced_cousin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     unbalanced_cousin = {
       lines = { { id = "uc_default", text = "Ha! That's what my mother says, and she counts his fingers every holiday, and then she counts mine, and then she sighs. But he's still buildin' bridges in Booty Bay, and I'm about to fold the whole world in half, so we'll see who's sighin' next year." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     where = {
       lines = { { id = "wh_default", text = "'Cause it's the end of the line, pal, and every merchant who comes up here spends three days on a mountain road or pays through the nose for a bird. Picture it: one boom in Gadgetzan, one boom here, and a customer arrives fresh, more or less, and the market's all mine." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "everlook" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "everlook" } } } },
     },
     gnomes = {
       lines = { { id = "gn_default", text = "The ultrasafe transporter, they call theirs, and it's ultrasafe, all right, except when it ain't, and then you're a chicken or you're on fire, and they write it down very neatly in a notebook. We're both blowin' people up, kid; we're just honest about it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "gnomeregan" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "gnomeregan" } } } },
     },
     mage = {
       lines = { { id = "ma_default", text = "Sure, and how much did that cost ya, pal, in years of study and robes and tea with old men in towers? My way, you pay once, you pull a lever, and you're there, in one piece or several. That's the free market, buddy, and that's progress." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
 

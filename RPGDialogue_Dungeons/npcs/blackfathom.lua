@@ -77,14 +77,14 @@ P:NPC {
       choices = {
         { text = "Who were they?", next = "w8_alone2" },
         { text = "You should come away from this place.", next = "w8_alone2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w8_alone2 = {
       lines = { { id = "w8_alone2_a", text = "A human priest of the Dawn and a Sentinel from Astranaar, and both of them braver than I am. I will not leave until someone carries word of what they found, and if that someone is you, I will finally sleep." } },
       choices = {
         { text = "I'll look for them below.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -113,7 +113,7 @@ P:NPC {
       lines = { { id = "hm_default", text = "A cult of men and orcs and worse, who believe the world must end so something older can wake. Their leader here is Twilight Lord Kelris, and he leads their prayers to the creature in the deepest pool." } },
       choices = {
         { text = "Why would anyone want the world to end?", next = "why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     why = {
@@ -121,32 +121,32 @@ P:NPC {
       choices = {
         { text = "Then there's no reasoning with them.", next = "BACK", reply = "No, there isn't. Kill them cleanly, and burn whatever they write down.", fx = { align = { light = -1 }, learn = { "twilights_hammer" } } },
         { text = "Some of them might still be saved.", next = "BACK", reply = "Perhaps, and the Dawn would want me to say so. But not the ones down here, not anymore.", fx = { align = { light = 1 }, learn = { "twilights_hammer" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "twilights_hammer" } } },
       },
     },
     akumai = {
       lines = { { id = "a_default", text = "They call it Aku'mai, and they feed it, and it grows. I have only seen its shadow move under the water, but the shadow was larger than any boat in Auberdine." } },
       choices = {
         { text = "Something that big can't just be killed.", next = "kill" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     kill = {
       lines = { { id = "k_default", text = "Everything can be killed if enough brave people go together, and that's why I'm glad to see you. The lighting of the old braziers in the last chamber calls it up, or so the cultists' notes say." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     temple = {
       lines = { { id = "t_default", text = "A temple to Elune on the shore of Ashenvale, long before the Sundering broke the land. You can still see the moon carved in the arches, if you hold a torch close and don't mind what's crawling on them." } },
       choices = {
         { text = "It's a shame to see it fouled.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dawn = {
       lines = { { id = "dw_default", text = "It does, though most of its strength is with the Plaguelands far to the north. The Dawn believes any darkness left to grow will one day join the rest, so we watch even the quiet corners." } },
       choices = {
         { text = "Why would a Sentinel join the Dawn?", next = "joined" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     joined = {
@@ -154,16 +154,16 @@ P:NPC {
       choices = {
         { text = "Every race should answer the Dawn's call.", next = "BACK", reply = "That is the Dawn's hope as well, though hope is slow work.", fx = { align = { order = -1 } } },
         { text = "Your first duty is to your own people.", next = "BACK", reply = "Perhaps, and yet the dark does not care whose people it takes.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     north = {
       lines = { { id = "no_default", text = "Then you know why I watch this water so closely, whatever colours you wear. The Dawn takes help from orc and troll and Forsaken alike, so long as their blades are pointed at the right enemy." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     elune = {
       lines = { { id = "el_default", text = "I pray you're right. The priestesses who served here are long gone, but I light a small candle to the Mother Moon each night in the dry hall above, and I like to think the old stones notice." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
 

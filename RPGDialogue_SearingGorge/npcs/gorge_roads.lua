@@ -42,7 +42,7 @@ P:NPC {
       choices = {
         { text = "Then I'll ask the earth's pardon for what the Dark Irons did.", next = "BACK", reply = "That's a kindly thought, an' maybe the earth will hear it. Tread gently, an' come back tae me wi' news.", fx = { align = { light = 1 } } },
         { text = "The earth here answers strength. I'll make it tell me.", next = "BACK", reply = "Then ye'll find it fights back, like everythin' else in this Gorge. Go carefully.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "I'll stand beside you and face them squarely, Dorius.", next = "BACK", reply = "Aye, I'll be glad o' ye beside me, an' so would my team. Shield up, an' back tae the rock.", fx = { align = { honor = 1 } } },
         { text = "Better to slip past them than fight them in the open.", next = "BACK", reply = "Slip past, then, if ye can, an' I'll no' fault ye. Just find my team.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "I'll find them, Dorius, alive if they can be found.", next = "BACK", reply = "Alive, aye, that's all I ask. Bless ye for sayin' it, for nobody else in this Gorge has.", fx = { align = { light = 1 } } },
         { text = "They're likely dead. I'll look, but don't hope too much.", next = "BACK", reply = "I know, I know, but I'll keep hopin' until ye tell me otherwise. Look anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     druid_q = {
@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "It will heal one day, once the fire is out.", next = "BACK", reply = "I'd like tae think so, though no' in my lifetime. Maybe my bairns will see it.", fx = { align = { light = 1 } } },
         { text = "What Thaurissan burned, let his people choke on.", next = "BACK", reply = "They have, for two hundred years, an' the earth's no' forgiven anyone. I'd sooner see it healed.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Hope is a prayer too. I'll pray they're alive.", next = "BACK", reply = "Thank ye, an' I'll hold on tae it a bit longer. Bless ye.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Hope blinds you, Dorius. Prepare for the worst.", next = "BACK", reply = "Maybe it does, but I'd sooner be blind than give up on them. Pray if ye like, either way.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapala = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Some can still be saved. Thorium Point proves it.", next = "BACK", reply = "Aye, maybe, an' the Brotherhood's done more than I'd have believed. I'll keep my eyes open.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then they're lost. Strike them down wherever they stand.", next = "BACK", reply = "That's how most o' Ironforge sees it, an' after what they did tae my lads, I'll no' argue. Mind yerself on the ridges.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -182,18 +182,18 @@ P:NPC {
       },
       choices = {
         { text = "I'll listen for them, Dorius.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     stones = {
       lines = { { id = "s_default", text = "Old stones o' power from the legends, an' the scholars call them a fairy tale. I say legends are just finds nobody's dug up yet." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     team = {
       lines = { { id = "t_default", text = "They went deeper intae the Gorge after a lead, an' the Dark Irons took them. I hear they're bein' worked like slaves, an' it's eatin' me alive." } },
       choices = {
         { text = "Why not wait for help from Ironforge?", next = "team_wait" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     team_wait = {
@@ -206,11 +206,11 @@ P:NPC {
     },
     team_end = {
       lines = { { id = "te_default", text = "Then it's a trap, an' I'll walk intae it wi' my eyes open. If anythin' happens, tell my brother I was thinkin' o' him." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, learn = { "dark_iron" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1, learn = { "dark_iron" } } } },
     },
     thorius = {
       lines = { { id = "th_default", text = "My brother Thorius knows I'm diggin', but no' how deep. He keeps the museum in Ironforge, an' he worries more than a curator ought, mostly about whether I've dusted the finds." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     dwarf = {
       lines = { { id = "d_default", text = "Then I'm glad o' ye, {g:kinsman|kinswoman}, more than I can say. We'll bring my lads home, or we'll try." } },

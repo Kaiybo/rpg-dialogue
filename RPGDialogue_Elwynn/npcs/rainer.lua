@@ -42,7 +42,7 @@ P:NPC {
       choices = {
         { text = "I'll hold the line with you, Deputy. Westbrook won't fall.", next = "BACK", reply = "That's the spirit, and I'll hold you to it when the gnolls come up out of the river. We could use a few more like you.", fx = { align = { order = 1 } } },
         { text = "Ask for more men. One shaman won't save you.", next = "BACK", reply = "I've asked, and I've asked again, and the letters come back thanking me for my patience, so I'll take one shaman and be glad of it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "Then Hogger must be stopped, for the forest's sake as well.", next = "BACK", reply = "Exactly right, and I'd be glad of anyone who'd take it in hand. Hogger's the root of it all.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Let them waste the deer. Fewer deer means fewer wolves.", next = "BACK", reply = "Fewer wolves, maybe, but the gnolls will come for my farmers next. I'll take your point, but I'll not take your advice.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "I'll follow them and bring you a true count.", next = "BACK", reply = "That's just what I need, and I'll write it up for Dughan, so for once he'll have a real count.", fx = { align = { order = 1 } } },
         { text = "I'll follow them and kill what I find.", next = "BACK", reply = "Kill what you can, but bring me a count all the same. I need numbers more than bodies.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -81,7 +81,7 @@ P:NPC {
       choices = {
         { text = "I'll face him fairly, Rainer. No knives in the dark.", next = "BACK", reply = "Fair's a fine thing, and Hogger's never been fair a day in his life. Go carefully.", fx = { align = { honor = 1 } } },
         { text = "I'll get close and finish him quietly. Fair's for fools.", next = "BACK", reply = "I'll not ask how it's done, only that it's done. Westbrook will be grateful.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Nothing of mine will touch your lads. They'll be safe.", next = "BACK", reply = "Good, and I'll hold you to it. Dughan's fond of my badge, and so am I.", fx = { align = { light = 1 } } },
         { text = "Your lads should learn to fear me as much as Hogger.", next = "BACK", reply = "My lads already fear plenty, friend, and they don't need more. Keep it on the gnolls.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -186,7 +186,7 @@ P:NPC {
         { id = "gh_dead", when = { questDone = TODO_QUEST("WANTED: \"Hogger\"") },
           text = "That was Hogger, their leader, and I'm glad to say 'was', since you saw to him. The pack's still out there, but it's stupider now, and I'll take stupid." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "hogger", "riverpaw" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "hogger", "riverpaw" } } } },
     },
 
     westfall = {
@@ -202,7 +202,7 @@ P:NPC {
       lines = {
         { id = "wg_default", text = "He holds Sentinel Hill with farmers and pitchforks, and he's doing the army's job better than the army would. Don't tell Marshal Dughan I said so." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "westfall", "people_militia" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "westfall", "people_militia" } } } },
     },
 
     raelen = {
@@ -211,7 +211,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll carry word back.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "eastvale" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "eastvale" } } },
       },
     },
     farmhand = {
@@ -220,7 +220,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm here now.", next = "BACK", fx = { affinity = 2, standing = { goldshire = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { opinion = { westfall = "abandoned" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { opinion = { westfall = "abandoned" } } },
       },
     },
     priest = {
@@ -230,7 +230,7 @@ P:NPC {
       choices = {
         { text = "Then I'll bring the Abbey to them.", next = "BACK", reply = "They'd be grateful for it, and so would I. Go on, they're by the fire.", fx = { affinity = 2, align = { light = 1 }, standing = { goldshire = 1 } } },
         { text = "Then let them sleep, since prayers won't help them.", next = "BACK", reply = "You might be right, and I'll not argue. I'll send them to their bunks and let you be.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     watch = {

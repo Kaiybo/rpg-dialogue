@@ -88,7 +88,7 @@ P:NPC {
         { id = "w2_after_crew_l0", text = "Half o' them have gone tae Ironforge, an' I'll go fetch every one by the ear if I must. A quarry wi'out its crew is only a hole, an' I'll no' be foreman o' a hole." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -124,7 +124,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "From below, from somewhere deep we never dug, an' they came up all at once like water through a cracked dam. One mornin' my lads were cuttin' stone, an' by noon we were runnin' up the road wi' troggs behind us throwin' our own picks." } },
       choices = {
         { text = "Did anyone die?", next = "troggs_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     troggs_dead = {
@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "Clear it out and reopen it. The stone's yours.", next = "BACK", reply = "Aye, that's what I say, an' the League will be glad o' it, but I'll be the one tellin' the widows the quarry's open again, an' that's no small thing.", fx = { align = { honor = -1 }, learn = { "troggs" } } },
         { text = "Honor your dead first. The stone can wait.", next = "BACK", reply = "Ye're right, an' I'm ashamed I needed tellin', so we'll raise a stone for them at the lip o' the quarry before a single pick goes down there again.", fx = { align = { honor = 1 }, learn = { "troggs" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -141,7 +141,7 @@ P:NPC {
       lines = { { id = "qu_default", text = "Granite for Ironforge, the good grey stuff that takes a chisel like butter. Half the new stair in the Commons came out o' Gol'Bolar, an' I'll tell ye which half if ye've an afternoon free." } },
       choices = {
         { text = "I'd like to hear about it sometime.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -157,7 +157,7 @@ P:NPC {
       lines = { { id = "po_default", text = "Ach, the powder. Quarrymaster Thesten's been sayin' the troggs carried off kegs of it, an' I'd rather not think what a trogg does wi' blastin' powder. Speak to him if ye've a stomach for it, he's just over there." } },
       choices = {
         { text = "I'll talk to Thesten.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -165,7 +165,7 @@ P:NPC {
       lines = { { id = "gn_default", text = "Aye, an' I've thought on that more than once. Yer people tried to drive them out wi' some clever contraption an' poisoned their own city doin' it, an' I'll not be tryin' that here, I promise ye. Plain steel an' honest anger, that's my method." } },
       choices = {
         { text = "That's probably wise.", next = "BACK", fx = { affinity = 1, learn = { "gnomeregan" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dw_pick = {
@@ -239,7 +239,7 @@ P:NPC {
         { id = "w2_friends_dwarf_l0", text = "Gears, mostly, and he nods at all the right places. Yesterday he asked what a torque converter was, and I explained it for an hour, and at the end he said it sounded like a very fine thing. I think he might have been asleep for part of it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -293,14 +293,14 @@ P:NPC {
       choices = {
         { text = "Have the dwarves treated you well?", next = "d0_cold_dwarves" },
         { text = "I still dream about the warm halls at home.", next = "BACK", when = { race = "Gnome" }, reply = "So do I, every night, and then I wake up with snow on my blanket. We'll be warm again one day, won't we?" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d0_cold_dwarves = {
       lines = { { id = "d0cw_default", text = "Oh, wonderfully, though they're very loud about it. Sten Stoutarm gave me his own spare blanket and told me gnomes were made of tougher stuff than we looked, and I've been trying to live up to it ever since." } },
       choices = {
         { text = "You're doing well, Felix.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -308,7 +308,7 @@ P:NPC {
       lines = { { id = "gn_default", text = "There was a siren, and green light coming up the stairwells, and somebody shouting that the High Tinker had a plan. Then we were running, all of us, and I grabbed what I could, and I didn't even think to grab my good spectacles." } },
       choices = {
         { text = "What became of the gnomes who stayed?", next = "stayed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     stayed = {
@@ -317,7 +317,7 @@ P:NPC {
       choices = {
         { text = "Go back for them. No one should be left behind.", next = "BACK", reply = "Do you really think so, because I've wanted to hear someone say it, and I'm frightened, but I think I'd go if somebody went with me.", fx = { align = { light = 1 }, learn = { "gnomeregan" } } },
         { text = "They're lost, Felix. Save the living instead.", next = "BACK", reply = "Maybe you're right, and I know I should listen, but my own cousin is down there somewhere, and I don't know how to stop looking for him.", fx = { align = { light = -1 }, learn = { "gnomeregan" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -325,7 +325,7 @@ P:NPC {
       lines = { { id = "bo_default", text = "They're Institute bolts, machined to a tolerance you couldn't see without a lens, and I've been collecting them since I was an apprentice. Without them, I'm just a gnome with a screwdriver, and there are an awful lot of those in Dun Morogh just now." } },
       choices = {
         { text = "I'll find them for you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -333,7 +333,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "I was resting by the road with my things beside me, and I'm afraid I fell asleep, and when I woke up the Frostmane were running off into the snow with all of it. I shouted at them, which I'm told was very brave and also very silly." } },
       choices = {
         { text = "It was a little of both.", next = "BACK", fx = { trait = { witty = 1 }, learn = { "frostmane" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -341,7 +341,7 @@ P:NPC {
       lines = { { id = "fu_default", text = "Ironforge, I suppose, to Tinker Town, where Mekkatorque is gathering everyone who's left. The dwarves have been very kind, though they keep offering me ale for breakfast, and I'm not sure I'll ever get used to that." } },
       choices = {
         { text = "You'll find your feet in Tinker Town.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -349,7 +349,7 @@ P:NPC {
       lines = { { id = "gg_default", text = "Do you really think so? Then I'll believe it too, at least until supper, and maybe longer if somebody else says it. Thank you, it helps to hear it from one of our own." } },
       choices = {
         { text = "We will, I promise you that.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

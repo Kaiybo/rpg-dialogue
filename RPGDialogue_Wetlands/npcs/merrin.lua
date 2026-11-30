@@ -81,7 +81,7 @@ P:NPC {
       lines = { { id = "w8_rdg2_a", text = "I read them Tarrel's letters aloud, the soppy bits too, an' they laugh at him till their bellies ache. He'd be mortified, the poor man, but it's done more for this camp than any ale could." } },
       choices = {
         { text = "Don't tell Tarrel I know.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "Then leave the bones in the ground.", next = "BACK", reply = "An' throw away a season's diggin' an' three good dwarves' blood? I'll no' do it, though I'll admit the thought's crossed ma mind on the long nights up here.", fx = { align = { order = -1 } } },
         { text = "Finish the dig. Knowledge is worth the risk.", next = "BACK", reply = "That's the League talkin', an' I'm glad tae hear it from someone who isnae trapped on this ridge. It's easier said down there, though, than up here wi' the raptors circlin'.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -144,14 +144,14 @@ P:NPC {
       },
       choices = {
         { text = "Did you and the Prospector argue about it?", next = "dig_whelgar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dig_whelgar = {
       lines = {
         { id = "dw_default", text = "Every day, an' twice on rest days! He wanted the north trench an' I wanted the slope, an' I was right, as it happens, though bein' right is what got us all chased up a ridge." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "explorers_league" } } } },
     },
 
     ormer = {
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "He doesn't seem to be holding up well.", next = "ormer_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ormer_how = {
@@ -176,7 +176,7 @@ P:NPC {
       },
       choices = {
         { text = "Why did you come out here without him?", next = "tarrel_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     tarrel_why = {
@@ -189,7 +189,7 @@ P:NPC {
       choices = {
         { text = "Your work matters. He'll understand.", next = "BACK", reply = "He always has, bless him, an' that's half o' why I married him. I only hope I get the chance tae hear him say so again.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some things are better kept from a husband.", next = "BACK", reply = "Is that so? Ye've no' met ma Tarrel, then, for he'll know the whole of it the moment he sees ma face, letter or no letter.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see to him now.", next = "BACK", fx = { affinity = 2, standing = { menethil = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

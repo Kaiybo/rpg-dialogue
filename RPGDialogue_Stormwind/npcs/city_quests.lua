@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "dc_default", text = "Three, if you count the one in pieces, and four if you count the one in pieces at the bottom of the canal, which the harbor watch would rather I didn't. The one that works is called Bessie, after my aunt, who also went through walls." } },
       choices = {
         { text = "How did one end up in the canal?", next = "drill_canal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     drill_canal = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Every failure is data. Keep going.", next = "BACK", reply = "That's exactly what I told the canal warden, though he didn't write it down, and he used some very unscientific words about my mother.", fx = { align = { order = -1 } } },
         { text = "Test properly before you flood the city again.", next = "BACK", reply = "Properly is a wonderful word and I'll take it under advisement, right after I've dried out the last three schematics.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -101,7 +101,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "Six gnomes, two dwarves who lost a bet, and a goblin I'm not supposed to mention, who does the wiring. Most of the gnomes came out of Gnomeregan with nothing but their boots, so they've a stake in getting back in, and they work like it." } },
       choices = {
         { text = "A goblin, on a Gnomeregan crew?", next = "crew_goblin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     crew_goblin = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "You shouldn't lie to the High Tinker.", next = "BACK", reply = "Lie is such an ugly word, and I prefer selective reporting, which is what every engineer does when the numbers come out embarrassing.", fx = { align = { honor = 1 } } },
         { text = "What Mekkatorque doesn't know won't hurt him.", next = "BACK", reply = "Exactly! He's got a whole city to win back, so he doesn't need to know where my wire comes from, only that it carries the current.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -117,13 +117,13 @@ P:NPC {
       lines = { { id = "mk_default", text = "He thinks it's bold, and brave, and slightly mad, which from the High Tinker is the highest praise there is. He's given me his blessing, some funding and a very stern look, in that order." } },
       choices = {
         { text = "And Tinkmaster Overspark?", next = "overspark" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     overspark = {
       lines = { { id = "ov_default", text = "Overspark thinks the front door's the only door, and that goblin parts insult the whole race, and he says both very loudly at meetings. He's brilliant and he's wrong, and I'll forgive him the minute I come up through his floor." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -131,7 +131,7 @@ P:NPC {
       lines = { { id = "fa_default", text = "Troggs boiled up out of the deep places, and we fought them, and the High Tinker took Thermaplugg's advice and flooded the lower city with radiation to kill them. It killed them, and it killed most of us, and the troggs came back anyway.", fx = { learn = { "troggs", "gnomeregan" } } } },
       choices = {
         { text = "Thermaplugg betrayed you all.", next = "fall_thermaplugg" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     fall_thermaplugg = {
@@ -139,14 +139,14 @@ P:NPC {
       choices = {
         { text = "Traitors should pay, all of them.", next = "BACK", reply = "They should, and I'll hold the wrench while they do. I just can't stop remembering him saying good morning, which is very inconvenient.", fx = { align = { light = -1 } } },
         { text = "Take the city back first. Justice can wait.", next = "BACK", reply = "That's my view, more or less, about ninety percent of it. The other ten percent wants a word with Thermaplugg first, with a very large spanner.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
     where = {
       lines = { { id = "wh_default", text = "Because Ironforge's tunnels are full of dwarves who think they invented the very idea of digging, and Stormwind has room, cheap rent and a regent who doesn't ask questions about loud noises at night. Also the dwarves here lend me tools, and the ones in Ironforge want them back." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "The Defias are thieves. Hang the lot of them.", next = "BACK", reply = "I'd settle for hanging their goblins' shredders, since that's what really worries me, though I'll leave the rest to the guard and the rope.", fx = { align = { order = 1 }, opinion = { defias = "hardline" } } },
         { text = "The Defias were cheated by the nobles first.", next = "BACK", reply = "Maybe they were, and I'm no expert on Stormwind's money, but cheated people still shouldn't build shredders out of stolen gold. That's just sloppy ethics.", fx = { align = { order = -1 }, opinion = { defias = "masons_wronged" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -169,7 +169,7 @@ P:NPC {
     xdwarf_after = {
       lines = { { id = "xda_default", text = "Oil! Every dwarf in this district has been telling me it's the quench for months, and not one of them said oil, and I'm beginning to think they were enjoying themselves. Thank you, truly; Bessie thanks you too." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -202,7 +202,7 @@ P:NPC {
       lines = { { id = "xa_default", text = "Always! Can you strip a gyroscope blindfolded? No? Well, you will by the end of the week, if you come by in the evenings, and you'll learn more in a month on my crew than in a year of sweeping some tinker's floor." } },
       choices = {
         { text = "I'll come by.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -218,7 +218,7 @@ P:NPC {
       lines = { { id = "la_default", text = "Soon, very soon! The guts you brought have given me four new servo arms, and a spare for when the first four go up in smoke, so as soon as the bits stop chewing themselves we go down, and then we go home." } },
       choices = {
         { text = "Save me a place in the first tunnel.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -227,7 +227,7 @@ P:NPC {
       choices = {
         { text = "Hence the goblin part.", next = "goblin" },
         { text = "How many of these have you built?", next = "drill_count" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -238,7 +238,7 @@ P:NPC {
         { text = "Use whatever works. Pride never dug a tunnel.", next = "BACK", reply = "Exactly! Pride never dug a tunnel, pride never drained a canal, and pride certainly never took back Gnomeregan. Write that down for me, would you?", fx = { align = { order = -1 } } },
         { text = "Goblin parts fail. Build it the gnomish way, properly.", next = "BACK", reply = "Goblin parts fail, gnomish parts fail, everybody's parts fail, and the trick is having more parts than failures. I'm about sixty percent there.", fx = { align = { order = 1 } } },
         { text = "Why is a goblin shredder in the Deadmines?", next = "deadmines" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -246,14 +246,14 @@ P:NPC {
       lines = { { id = "re_default", text = "I have to, or I'd be just another gnome sitting in Tinker Town waiting for someone else to do it. One tunnel, one crew, one good push up through the floor of the old engineering hall, and the troggs won't know what hit them." } },
       choices = {
         { text = "And the radiation?", next = "radiation" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     radiation = {
       lines = { { id = "ra_default", text = "That's Ozzie's problem, and Razzle's, up in Kharanos. My job is getting us in, and theirs is making sure we don't glow when we get there, and I trust them, mostly, though I keep a lead apron by the door." } },
       choices = {
         { text = "That's a sensible apron.", next = "BACK", fx = { trait = { witty = 1 }, learn = { "gnomeregan" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -340,7 +340,7 @@ P:NPC {
         { text = "What does he think is causing it?", next = "cause" },
         { text = "What is your brother like?", next = "gershala_like" },
         { text = "What do his letters say?", next = "letters" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cause = {
@@ -349,7 +349,7 @@ P:NPC {
       choices = {
         { text = "Heal it if you can. Fire is a last resort.", next = "BACK", reply = "That is my hope, and my brother's, though hope grows slowly and sickness quickly. Elune grant we find the cure before the Sentinels lose patience.", fx = { align = { light = 1 }, learn = { "furbolgs" } } },
         { text = "Burn out the sickness before it spreads.", next = "BACK", reply = "You speak like a Sentinel, and they may yet have their way. Pray we are not forced to burn what we cannot mend.", fx = { align = { light = -1 }, learn = { "furbolgs" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -358,7 +358,7 @@ P:NPC {
       choices = {
         { text = "That's a fair hope.", next = "BACK", fx = { affinity = 1, learn = { "sentinels" } } },
         { text = "Darnassus has troubles of its own?", next = "why_darnassus" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -368,7 +368,7 @@ P:NPC {
         { text = "Wait until you try the cheese.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "What have you seen of the city so far?", next = "city_seen" },
         { text = "Do the humans treat you well?", next = "city_humans" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -377,7 +377,7 @@ P:NPC {
       choices = {
         { text = "You'll see it again.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "What will you do, when you're home again?", next = "auberdine_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -385,7 +385,7 @@ P:NPC {
       lines = { { id = "ka_default", text = "Worse than when I left, from what my brother writes, and he is not a man who frightens easily. Go to him if you can, sister or brother of the night, for he would sooner trust one of our own than any human." } },
       choices = {
         { text = "I'll go to him.", next = "BACK", fx = { affinity = 2, learn = { "teldrassil" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -393,7 +393,7 @@ P:NPC {
       lines = { { id = "gl_default", text = "Clever, and stubborn, and far braver than I am, though he would deny it. He studies the satyr and the naga, the things our own people became, because he believes we must understand them before we can be certain we will never follow." } },
       choices = {
         { text = "That's dangerous work.", next = "gershala_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gershala_danger = {
@@ -401,14 +401,14 @@ P:NPC {
       choices = {
         { text = "Understanding the enemy is worth the risk.", next = "BACK", reply = "He would thank you for that, and so would I, if he lives long enough to share what he learns. I am not as brave as either of you.", fx = { align = { light = -1 } } },
         { text = "Some knowledge costs too much. Tell him to stop.", next = "BACK", reply = "I have told him, many times, and my brother has never once listened to me. Perhaps a stranger's voice would reach him where mine cannot.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     letters = {
       lines = { { id = "le_default", text = "That the bears of the forest have grown savage, that the Blackwood furbolgs have turned on their neighbours, and that the moonwells near the coast taste wrong. His last letter stopped in the middle of a sentence, and the next began as if nothing had happened, and I have not slept well since.", fx = { learn = { "furbolgs" } } } },
       choices = {
         { text = "What does he think is causing it?", next = "cause" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -425,7 +425,7 @@ P:NPC {
       choices = {
         { text = "The Horde will answer for every tree.", next = "BACK", reply = "I hope they do not answer only in blood, for the forest has seen enough of it. Still, I understand the anger, and I share some of it.", fx = { align = { light = -1 }, opinion = { orcs = "hate" } } },
         { text = "Perhaps peace is possible, if both sides want it.", next = "BACK", reply = "Perhaps, though I have heard the axes all night and seen nothing that sounds like peace. I would like to believe you.", fx = { align = { light = 1 }, opinion = { peace = "for" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -433,7 +433,7 @@ P:NPC {
       lines = { { id = "sf_default", text = "I kept the records of the moonwell in Auberdine, who came to it and what they asked of Elune, which was quiet work and suited me well. My brother calls me a scribe with a scribe's courage, and he is not entirely wrong." } },
       choices = {
         { text = "Crossing the sea alone took courage.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -441,20 +441,20 @@ P:NPC {
       lines = { { id = "cs_default", text = "The Cathedral, which is beautiful and loud with bells, and the harbor, which is beautiful and loud with sailors, and this park, which is merely beautiful. A child in the Trade District asked whether my ears were real, and I let her touch one, and her mother nearly fainted." } },
       choices = {
         { text = "You've made a friend for life.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     city_humans = {
       lines = { { id = "ch_default", text = "Kindly, mostly, though the staring has not stopped since I arrived. One baker charged me twice what he charged a human for bread, and when I paid without a word he gave me the second loaf for nothing, so I think he was ashamed of himself." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
     auberdine_home = {
       lines = { { id = "ah_default", text = "Walk the shore at dusk with Gershala, if he will leave his jars, and sit by the moonwell until the stars come out. Small things, which I did not know were large until there was a sea between us." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -468,7 +468,7 @@ P:NPC {
     xwatch_after = {
       lines = { { id = "xwa_default", text = "Thank you for telling me plainly. I think I will take the next boat when this is done, whatever my brother says about waiting here for help." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -476,7 +476,7 @@ P:NPC {
       lines = { { id = "xd_default", text = "Then I am not imagining it, and neither is Gershala. Tell the druids of the Cenarion Enclave in Darnassus that the coast is sickening, and that a scribe in Stormwind's park says so, if they have not already heard it.", fx = { learn = { "cenarion_circle" } } } },
       choices = {
         { text = "I'll tell them.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -485,7 +485,7 @@ P:NPC {
       choices = {
         { text = "She's no further. Faith crosses any sea.", next = "BACK", reply = "Your faith shames my doubt, and gently. I will try to remember that tonight, when I look up at the moon above these stone roofs.", fx = { align = { light = 1 } } },
         { text = "Prayers won't help him. Hands will.", next = "BACK", reply = "Then I am grateful for yours, and I think Elune will not mind sharing the work with them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -494,7 +494,7 @@ P:NPC {
       choices = {
         { text = "The Alliance is bound together. I'll go.", next = "BACK", reply = "Then you have my thanks, and my brother's when you reach him. We do not forget those who keep faith.", fx = { align = { order = 1 } } },
         { text = "I'll go because you asked, not for any alliance.", next = "BACK", reply = "That is honest, and I value honesty above oaths. Go well, and tell my brother his worried sibling sent you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -502,7 +502,7 @@ P:NPC {
       lines = { { id = "xm_default", text = "He wrote that you were patient with him, which means he talked at you for an hour about brain stems. Thank you; I breathe a little easier now that someone has seen his face for me." } },
       choices = {
         { text = "He spoke of you, too.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -511,7 +511,7 @@ P:NPC {
       choices = {
         { text = "Your people are stronger than the satyr were.", next = "BACK", reply = "I pray you are right, though the satyr were once proud of their strength too. We remember what they were, which is why we fear it.", fx = { align = { light = 1 } } },
         { text = "Anyone can fall. Watch yourselves closely.", next = "BACK", reply = "Wise words, and harder to live by than to say. I will watch, and I will ask my brother to watch himself, though he never does.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

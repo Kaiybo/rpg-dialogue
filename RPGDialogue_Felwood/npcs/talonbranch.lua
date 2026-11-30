@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "Then I'll listen, and help heal what I can.", next = "BACK", reply = "Then you are welcome at the moonwell, and Felwood will be glad of another pair of ears. Sit with me at dusk; it's quietest then.", fx = { align = { light = 1 } } },
         { text = "Listening won't cure this. The corruption must be burned out.", next = "BACK", reply = "Burning is how this forest began to die, when the Legion came with fire. I would rather you listened a while longer.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Then I'll watch your students' backs while I'm here.", next = "BACK", reply = "Thank you, and they'll be safer for it, though they'll never know you were there. I'll know, and that will do.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll look after myself. Your students can manage.", next = "BACK", reply = "Perhaps they can, and perhaps not, but I'm glad you'll at least come home. Felwood takes the careless first.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Hard lessons make strong hearts. You're right.", next = "BACK", reply = "They do, though I wish the lessons were gentler. Two of my students cried for a week after their first trip to the river.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A sick forest is no place to teach the young.", next = "BACK", reply = "I've thought that too, more often than I'd admit. But the young ones who learn here will be the ones who mend it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Hope isn't weakness. I fight because there's still something to save.", next = "BACK", reply = "Then you're the rarest kind of warrior, and the forest needs you. Felwood will try to take that hope from you, so guard it.", fx = { align = { light = 1 } } },
         { text = "Then I'll expect nothing from this forest and spare nothing in it.", next = "BACK", reply = "Then you'll survive it, I suppose, but you'll leave it worse than you found it. I'd ask you to spare what you can.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "Then I'll bring only the ones worth saving, and quietly.", next = "BACK", reply = "Thank you, and quietly is the right word. If the Sentinels see a line of hunters at the well, they'll close it.", fx = { align = { order = 1 } } },
         { text = "If it heals beasts, it should be used, not hoarded.", next = "BACK", reply = "It is used, every day, by the forest that's left. If it runs dry, there'll be nothing to share at all.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     lesson = {
@@ -178,7 +178,7 @@ P:NPC {
       choices = {
         { text = "Then it should be guarded above everything else here.", next = "BACK", reply = "It is, and the Sentinels guard it as closely as they guard Darnassus. Its memory is all we have left.", fx = { align = { order = 1 } } },
         { text = "Then pour it on the forest now, before it fades.", next = "BACK", reply = "If it were enough, I would, and gladly. But the well would be gone in a day, and the forest would forget it ever was.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dd_purified = {
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep coming back to tend it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -260,7 +260,7 @@ P:NPC {
       },
       choices = {
         { text = "And the ones who stay?", next = "why_young" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why_young = {
@@ -271,7 +271,7 @@ P:NPC {
       choices = {
         { text = "A healer has to bear the pain. That is strength.", next = "BACK", reply = "Thank you, that's the answer I hope for on my better nights. I'll tell the young ones you said it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them weep. A druid who stops feeling is lost.", next = "BACK", reply = "That's my fear too, and I'll keep your words in mind. I'd rather have a student in tears than one who's stopped noticing.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     before = {
@@ -284,7 +284,7 @@ P:NPC {
       choices = {
         { text = "So you blame the Alliance for Felwood?", next = "before_alliance" },
         { text = "The humans didn't summon the Legion. The Highborne did.", next = "before_highborne" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     before_alliance = {
@@ -302,7 +302,7 @@ P:NPC {
         { text = "Then stand alone. Let the humans fight their own wars.", next = "BACK",
           reply = "That's what I'd tell the High Priestess, if she ever came this far north to ask. She won't, and I'll keep teaching druids in the meantime.",
           fx = { affinity = 1, align = { order = -1 }, opinion = { alliance = "distrust" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     before_highborne = {
@@ -312,7 +312,7 @@ P:NPC {
       },
       choices = {
         { text = "That's not fair, and you know it.", next = "BACK", reply = "I know it, and I'll go on saying it all the same, because the forest needs someone to be angry for it. Fairness I leave to the Sanctuary.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuman = {
@@ -334,7 +334,7 @@ P:NPC {
       },
       choices = {
         { text = "That's all I ask.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuman_fail = {
@@ -342,7 +342,7 @@ P:NPC {
         { id = "xf_default", text = "Victims, perhaps, but you went home again and the forest didn't. Come back when you've done something for Felwood, and I'll listen more kindly." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
         { text = "Farewell, then.", next = "END" },
       },
     },
@@ -352,7 +352,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a start.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     glade = {
@@ -360,7 +360,7 @@ P:NPC {
       choices = {
         { text = "Who else keeps the glade?", next = "glade_folk" },
         { text = "What threatens it?", next = "glade_threat" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     glade_folk = {
@@ -369,7 +369,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep moving, then.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     glade_threat = {
@@ -378,7 +378,7 @@ P:NPC {
       },
       choices = {
         { text = "For now?", next = "glade_now" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     glade_now = {
@@ -389,7 +389,7 @@ P:NPC {
       choices = {
         { text = "Stay. Abandoning the well is giving Felwood to the demons.", next = "BACK", reply = "That's what my heart says, and I'll likely listen to it. I've kept this well three hundred years, and I'm not ready to hand it to the satyrs.", fx = { align = { honor = 1 } } },
         { text = "Go south. A druid alive does more good than a dead one.", next = "BACK", reply = "My head says the same, and it's a hard thing to hear. Perhaps when the light reaches only the water, I'll know.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

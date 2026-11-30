@@ -83,7 +83,7 @@ P:NPC {
         { text = "Planting here is an act of hope.", next = "BACK", reply = "It is. Most die, but some live. That is enough.", fx = { align = { light = 1 } } },
         { text = "Nothing grows in Desolace. You're wasting your time.", next = "BACK", reply = "Perhaps. But it is my time to waste. Please step around them.", fx = { align = { light = -1 } } },
         { text = "How many have lived?", next = "y_lived" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     y_lived = {
@@ -92,7 +92,7 @@ P:NPC {
         { id = "y_y_lived_v0", when = { class = "DRUID" }, text = "Three, in eleven years. You know, druid, that the land listens when you speak to it kindly. I tell them they are doing very well." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_centaur = {
@@ -100,7 +100,7 @@ P:NPC {
         { id = "y_y_centaur", text = "The centaur came here after the land was already dead. They did not do this. But they trample what little grows, and they fight over the bones. I do not hate them. I only wish they would watch where they put their hooves." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_stance = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "Let it heal slowly. Haste won't help.", next = "BACK", reply = "Thank you. My brother will be cross, but you are right.", fx = { align = { order = 1 } } },
         { text = "Send the druids. The land has waited enough.", next = "BACK", reply = "Perhaps. He would agree with you. I hope you are both right.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "Could I bring you seeds from elsewhere?", next = "w7_seed2" },
         { text = "You're wasting them on dead ground.", next = "w7_seed3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_seed2 = {
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep an eye out.", next = "BACK", reply = "Then I will keep a place for them, by the stone shaped like a sleeping kodo." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w7_seed3 = {
@@ -159,7 +159,7 @@ P:NPC {
         { id = "w7_seed3_l1", text = "Perhaps, but a seed in a pouch is already a wasted seed. In the ground it has a chance, and I would rather lose a hundred that tried than keep one that never did." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     land = {
@@ -223,7 +223,7 @@ P:NPC {
         { text = "Super-Seller 680 provides an essential service.", next = "BACK", reply = "Correct! Your satisfaction has been logged and appreciated.", fx = { align = { order = 1 } } },
         { text = "Machines like you should be scrapped.", next = "BACK", reply = "Your feedback has been noted. Super-Seller 680 will continue regardless.", fx = { align = { order = -1 } } },
         { text = "Do you ever stop?", next = "y_stop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_stop = {
@@ -232,7 +232,7 @@ P:NPC {
         { id = "y_y_stop_v0", when = { class = "HUNTER" }, text = "Super-Seller 680 stops when the kodos sit down. You are a hunter; perhaps you know why they sit. Super-Seller 680 would like to understand." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     y_rival = {
@@ -240,7 +240,7 @@ P:NPC {
         { id = "y_y_rival", text = "Vendor-Tron 1000 claims to be the superior vendor because its number is higher. Super-Seller 680 notes that higher numbers do not sell more milk. Super-Seller 680 sold more milk last quarter. This is not pettiness, it is data." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_stance = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "Refuse. Gouging thirsty people is wrong.", next = "BACK", reply = "Super-Seller 680 has logged your opinion. Super-Seller 680 will consider a small rebellion.", fx = { align = { light = 1 } } },
         { text = "Obey. The goblins own you.", next = "BACK", reply = "Understood. Super-Seller 680 will raise prices. Please do not be thirsty.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -273,7 +273,7 @@ P:NPC {
       lines = { { id = "m_default", text = "Super-Seller 680 was refitted by the Gizelton Caravan's goblin engineers, who also installed the sales voice. Super-Seller 680 has been told the old voice frightened customers." } },
       choices = {
         { text = "What did the old voice say?", next = "oldvoice" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     oldvoice = {
@@ -282,19 +282,19 @@ P:NPC {
     },
     farm = {
       lines = { { id = "f_default", text = "Super-Seller 680 was built for fields, yes, and was bought cheap when its first owners stopped needing it. Now it harvests coin instead of wheat, and the goblins say that is a promotion." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xbest = {
       lines = { { id = "xxbest_d", text = "Super-Seller 680's best-selling item is Ice Cold Milk, which is not cold, and the Gizelton Caravan Company would like to remind you that the name is a brand and not a promise." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xtired = {
       lines = { { id = "xxtired_d", text = "Super-Seller 680 does not get tired. Super-Seller 680 does sometimes get lonely, but that is not in the manual, and Super-Seller 680 has been instructed not to mention it." } },
       choices = {
         { text = "Should a machine be allowed to feel lonely?", next = "xlonely" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlonely = {
@@ -308,13 +308,13 @@ P:NPC {
       narr = "Something inside it clicks, and three faint notes of a tune play before it shudders and falls quiet.",
       lines = { { id = "xxrusty_d", text = "Super-Seller 680's voice box was damaged in a sandstorm and repaired with parts from a broken music box. Some customers report hearing a lullaby when Super-Seller 680 says certain words." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xgnome = {
       lines = { { id = "xxgnome_d", text = "Super-Seller 680's speech module was purchased from a gnome in Ratchet who later went missing. Super-Seller 680 sometimes says things it does not understand, which may be his fault." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -358,7 +358,7 @@ P:NPC {
         { text = "The Steamwheedle Cartel builds reliable machines.", next = "BACK", reply = "Correct! Vendor-Tron 1000 thanks you for your accurate assessment.", fx = { align = { order = 1 } } },
         { text = "A goblin machine is sure to break down soon.", next = "BACK", reply = "Vendor-Tron 1000 is functioning within normal parameters. Please browse.", fx = { align = { order = -1 } } },
         { text = "What happened to the others?", next = "y_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     y_others = {
@@ -367,7 +367,7 @@ P:NPC {
         { id = "y_y_others_v0", when = { race = "Gnome" }, text = "Vendor-Tron 1000 has heard rumours. Some exploded, gnome customer, which you will understand. Vendor-Tron 1000 prefers not to explode." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_dream = {
@@ -375,7 +375,7 @@ P:NPC {
         { id = "y_y_dream", text = "Vendor-Tron 1000 does not dream. But when the caravan stops at night, Vendor-Tron 1000 sometimes calculates what it would sell in a city. Silk, perhaps. Fine dyes. Vendor-Tron 1000 would like to see Orgrimmar, or Stormwind. Either would do." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     y_stance = {
@@ -385,7 +385,7 @@ P:NPC {
       choices = {
         { text = "No. Coin is coin, and peace is better.", next = "BACK", reply = "Vendor-Tron 1000 agrees. Please do not tell the goblins.", fx = { align = { order = 1 } } },
         { text = "Yes. The goblins make the rules.", next = "BACK", reply = "Understood. Vendor-Tron 1000 will update its customer filter. Reluctantly.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -408,7 +408,7 @@ P:NPC {
       lines = { { id = "r_default", text = "The road is not safe, customer. The centaur raid the caravan and the caravan pays adventurers to stop them, which Vendor-Tron 1000 records as an operating expense." } },
       choices = {
         { text = "Who do I ask about guarding it?", next = "guard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     guard = {
@@ -422,14 +422,14 @@ P:NPC {
     xuseful = {
       lines = { { id = "xxuseful_d", text = "Vendor-Tron 1000 recommends flux, which smiths need more often than they admit, and dye, which tailors need more often than they plan. Thread is popular with everyone who has holes in their trousers." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xattack = {
       lines = { { id = "xxattack_d", text = "Vendor-Tron 1000 has been attacked forty-one times by centaur, eleven times by kodo and once by an angry customer who disputed a price. Vendor-Tron 1000 survived all of them." } },
       choices = {
         { text = "Who was the angry customer?", next = "xangry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xangry = {
@@ -443,13 +443,13 @@ P:NPC {
       narr = "A small lamp on its chest blinks in what might be smugness.",
       lines = { { id = "xxproud_d", text = "One thousand is a very good number. It is higher than six hundred and eighty, which is the Super-Seller's number, and Vendor-Tron 1000 mentions this often." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xtailor = {
       lines = { { id = "xxtailor_d", text = "Vendor-Tron 1000 stocks fine thread in several colours, though the caravan's bumpy road has tangled most of it. Please untangle at your own expense." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -489,7 +489,7 @@ P:NPC {
         { text = "Vol'jin chose well, bringing the Darkspear here.", next = "BACK", reply = "He did, mon. Shadowprey be home now, thanks to him and Thrall.", fx = { align = { order = 1 } } },
         { text = "The Darkspear should go back to the Echo Isles.", next = "BACK", reply = "De sea witch still waitin' there. You want to go? Keep walkin'.", fx = { align = { order = -1 } } },
         { text = "What happened with the sea witch?", next = "y_witch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_witch = {
@@ -498,7 +498,7 @@ P:NPC {
         { id = "y_y_witch_v0", when = { race = "Troll" }, text = "Zar'jira, mon. You know the story. She nearly drowned us on the Echo Isles, and I never trust de tide again after that." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_loa = {
@@ -506,7 +506,7 @@ P:NPC {
         { id = "y_y_loa", text = "De loa whisper to me at night, mon. Dey say somethin' old be stirrin' on de islands, somethin' older than de naga. I tell de witch doctor, and he say keep watchin'. So I keep watchin'." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_stance = {
@@ -516,7 +516,7 @@ P:NPC {
       choices = {
         { text = "Guard the village. Don't start a war.", next = "BACK", reply = "Ya, dat be wise. I will tell de young ones.", fx = { align = { order = 1 } } },
         { text = "Strike first. Take the fight to them.", next = "BACK", reply = "Hmm. Bold, mon. Maybe too bold. But I hear you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -543,7 +543,7 @@ P:NPC {
       choices = {
         { text = "What do you do when the fog comes?", next = "w7_watch2" },
         { text = "A real guard isn't afraid of fog.", next = "w7_watch3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w7_watch2 = {
@@ -553,7 +553,7 @@ P:NPC {
       },
       choices = {
         { text = "Clever.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_watch3 = {
@@ -561,7 +561,7 @@ P:NPC {
         { id = "w7_watch3_l1", text = "Den you never stood in dis fog, mon. Afraid keeps you alive. De brave ones be de ones we buried on de strand." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     naga = {
@@ -569,7 +569,7 @@ P:NPC {
       choices = {
         { text = "Then push them back into the sea.", next = "BACK", reply = "Ya, mon, that be the plan, if the Horde send us enough spears.", fx = { align = { order = 1 } } },
         { text = "Leave them be, if they leave you be.", next = "BACK", reply = "Dey never leave nobody be, but maybe you be luckier than me.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     who = {
@@ -579,14 +579,14 @@ P:NPC {
     xlong = {
       lines = { { id = "xxlong_d", text = "Since de Darkspear came to Kalimdor with Thrall, mon. Vol'jin sent some of us down de coast to hold dis place, and here I stay, with de sea and de sand and de centaur arguin'." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwant = {
       lines = { { id = "xxwant_d", text = "Dey want the coast, the shipwrecks and anything shiny. Some say they be tied to the old elf queen, and some say they just be hungry." } },
       choices = {
         { text = "Should the Horde drive them back into the sea?", next = "xdrive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdrive = {
@@ -600,13 +600,13 @@ P:NPC {
       narr = "He rolls one shoulder, and you see a long, pale scar run from his collarbone down his arm.",
       lines = { { id = "xxhard_d", text = "Hard enough, mon. Naga in de night, centaur in de day and once a big Burning Blade warlock from de south. I be tired, but I be alive, and dat be enough for a guard." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xtroll = {
       lines = { { id = "xxtroll_d", text = "The village be good, mon, the fish be fat and the huts be dry. But de loa say somethin' be stirrin' in the deep water, and I listen to the loa." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

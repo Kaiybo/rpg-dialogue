@@ -35,7 +35,7 @@ P:NPC {
       choices = {
         { text = "Does she know what you make with them?", next = "w3_knows" },
         { text = "Double the price seems fair.", next = "BACK", reply = "Oh, it's fair, but she'll never hear me say so. We haggle every week and enjoy it far too much." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_knows = {
@@ -75,42 +75,42 @@ P:NPC {
       choices = {
         { text = "Poison is a coward's weapon, whoever brews it.", next = "BACK", reply = "A coward's weapon wins wars, my dear, and the Scourge are not owed a fair duel. Buy a vial or move along.", fx = { align = { honor = 1 } } },
         { text = "Poison wins fights. Pride loses them.", next = "BACK", reply = "Exactly, and the Apothecarium has more pride than the rest of the Undercity put together. Come back when you need a refill.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dead = {
       lines = { { id = "d_default", text = "Not much, which is a great comfort to me, since I spill more than I'd like. On the worgen they work beautifully, and on Dalaran's wizards they work slowly, which is better, because a slow wizard can't cast." } },
       choices = {
         { text = "Have you tested them on worgen yourself?", next = "dead2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dead2 = {
       lines = { { id = "d2_default", text = "A deathstalker brought me a worgen pelt with a dart still in it, and I studied that pelt for a week. I've been working on something stronger ever since, though whatever lives in Shadowfang Keep seems to shrug most of it off." } },
       choices = {
         { text = "Why would the keep's worgen be any different?", next = "dead3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dead3 = {
       lines = { { id = "d3_default", text = "Because Arugal's magic runs in them, or so the deathstalkers say, and magic is a very poor patient. It heals what I do to it before the poison's halfway round the heart, which is terribly rude of it." } },
       choices = {
         { text = "Then you'll need something nastier.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ingred = {
       lines = { { id = "in_default", text = "The forest, mostly, which is very generous if you know where to look. Spider glands from the webs along the road, a few of Gwyn Farrow's mushrooms that she swears are only for soup, and a root from the lake shore that I'm not telling you the name of." } },
       choices = {
         { text = "Gwyn's mushrooms are only for soup?", next = "ingred2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ingred2 = {
       lines = { { id = "i2_default", text = "That's what she tells the Deathguard, and it's even true, if you're making the soup for someone you dislike. We have an understanding, Gwyn and I, which is that she doesn't ask and I pay in full." } },
       choices = {
         { text = "And the root you won't name?", next = "ingred3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ingred3 = {
@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "bu_default", text = "The Deathstalkers, by a long way, and a few deathguards who've decided an arrow ought to have opinions. The apothecaries buy nothing, of course, and then I find my empty jars in Renferrel's rubbish, scraped clean." } },
       choices = {
         { text = "Renferrel's studying your work?", next = "buyers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     buyers2 = {
@@ -136,7 +136,7 @@ P:NPC {
       lines = { { id = "xt_default", text = "So I hear, and I'd give a good deal to see what a Darkspear puts on a spear tip. Trade me a recipe one day, and I'll trade you one back, and we'll neither of us tell the apothecaries." } },
       choices = {
         { text = "Maybe, if your recipe's worth it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "Who took it, do you think?", next = "w3_took" },
         { text = "A silver hand? That's an omen.", next = "BACK", reply = "Aye, the Silver Hand's own, the lads said, and they laughed, and we know now what that order came to. I've stopped believing in omens." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w3_took = {
@@ -218,19 +218,19 @@ P:NPC {
       lines = { { id = "o_default", text = "Copper in the hills east of the road and tin if you look harder, and silver now and then where the rock's been split open. Keep clear of the old workings near Ambermill, because Dalaran's mages have taken a liking to them and they don't like visitors." } },
       choices = {
         { text = "Why would mages want old mine shafts?", next = "ore2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ore2 = {
       lines = { { id = "o2_default", text = "For whatever lies under Ambermill, I expect, which is none of my business and all of my curiosity. I've watched them carry crates in and nothing out, and that's all I'll say about it." } },
       choices = {
         { text = "Have you told anyone about the crates?", next = "ore3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ore3 = {
       lines = { { id = "o3_default", text = "Shadow Priest Allister, who listened very carefully and wrote nothing down, which is how you know he cared. Since then his people go up that road a good deal more than miners do, and I go down it a good deal less." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     past = {
       big = true,
@@ -245,21 +245,21 @@ P:NPC {
       lines = { { id = "p2_default", text = "It came down the shaft in the water, we reckoned after, because the men at the bottom took sick first. I remember the lamp going out, and then nothing at all until I woke in the dark with the Dark Lady's deathguards standing over me." } },
       choices = {
         { text = "What became of the other miners?", next = "past3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     past3 = {
       lines = { { id = "p3_default", text = "Some woke with me, and some woke wrong, mindless and wandering, and the Deathguard put those down. I'd like to think I'd have done the same for them, and I'd like to think they'd have done it for me." } },
       choices = {
         { text = "That's a hard thing to carry.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hills = {
       lines = { { id = "hi_default", text = "Gnolls, first, the Moss-hides, who dig too, and badly, and don't like company in their holes. Past them there are worgen dens in the deep woods, and a pick makes a poor weapon against a thing that size." } },
       choices = {
         { text = "Gnolls dig for ore too?", next = "hills2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hills2 = {
@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "xd_default", text = "Aye, and Ironforge sits on the best stone in the world, so you've earned your boasting. But this gravel kept my family fed for twenty years, so I'll thank you to swing at it before you sneer at it." } },
       choices = {
         { text = "Fair. I'll swing first.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xminer = {

@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "Count me as one more pair, Raelen. I'll keep the pace.", next = "BACK", reply = "Good, and I'll hold you to it. The axes are by the shed.", fx = { align = { order = 1 } } },
         { text = "Deadlines can wait. Workers need rest.", next = "BACK", reply = "Tell that to Stormwind, friend, because they don't wait. My lads rest when the order's in.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "Then I'll take it to Stormwind properly, through the right hands.", next = "BACK", reply = "If you can manage that, I'll eat my own hat. Go on, then, and tell me how it goes.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Decrees take too long. The forest can't wait on kings.", next = "BACK", reply = "Then the forest will keep waiting, and so will I. Until then the order stands.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "I'll clear the bears and help with the wood.", next = "BACK", reply = "Good, and I'll pay you for the first and thank you for the second. The bears are north of the camp.", fx = { align = { honor = 1 } } },
         { text = "I'll fight the bears. Your lads can cut their own wood.", next = "BACK", reply = "Fair enough, and I'll pay you for that much. My lads will cut once the bears are gone.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "I'll thin them so your lads can work safely.", next = "BACK", reply = "Good, my lads will thank you for it, and so will I. The wolves are thickest by the river.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt them, but for the hides, not your order.", next = "BACK", reply = "Hides or orders, so long as they're gone. I'll not argue about your reasons.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -114,7 +114,7 @@ P:NPC {
       choices = {
         { text = "I'll help you catch them and hand them to the Guard.", next = "BACK", reply = "The Guard would like that, and I'd like it more. Bring them to Dughan and I'll buy you a drink.", fx = { align = { order = 1 } } },
         { text = "I'll find them, but I'll settle it my own way.", next = "BACK", reply = "I'll not ask what that means, so long as my lumber stops walking. Go on, then.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "I'd trust your lads' saws over any spell, Raelen.", next = "BACK", reply = "Good, because my lads would be insulted otherwise. Keep the wolves off and we'll call it even.", fx = { align = { order = 1 } } },
         { text = "Magic's faster and cheaper. You should try it.", next = "BACK", reply = "Faster, aye, but cheaper's a stretch, and my lads need the work. I'll keep my saws.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapala = {
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "East, and a map. I'll tell him both, word for word.", next = "BACK", reply = "Thank you. If he still marches west after that, I'll go and turn him round myself.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     rainer_heard = {
@@ -219,7 +219,7 @@ P:NPC {
       choices = {
         { text = "Why not hire more lads?", next = "order_hire" },
         { text = "I could swing an axe.", next = "order_axe", when = { class = "WARRIOR" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     order_hire = {
@@ -251,7 +251,7 @@ P:NPC {
       lines = {
         { id = "ac_default", text = "Don't ask me; I count logs, not omens. Ask Thomas on the bridge, or the mage in the Tower of Azora, who's nearer the omens than I'll ever be." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "eastvale" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "eastvale" } } } },
     },
 
     priest = {
@@ -269,7 +269,7 @@ P:NPC {
       },
       choices = {
         { text = "They've seen worse than a deadline.", next = "BACK", fx = { affinity = 1, learn = { "westfall" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

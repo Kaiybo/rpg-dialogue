@@ -52,7 +52,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the high elves still come here?", next = "dw_elves2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dw_elves2 = {
@@ -177,7 +177,7 @@ P:NPC {
       choices = {
         { text = "Then I'll earn my place on the wall.", next = "BACK", reply = "Aye, an' I'll be watchin' how ye earn it.", fx = { align = { honor = 1 } } },
         { text = "I don't hunt for walls. I hunt to eat.", next = "BACK", reply = "Fair enough, an' honest, which the wall doesnae always get.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -209,7 +209,7 @@ P:NPC {
       choices = {
         { text = "Take what you need and leave the rest. Agreed.", next = "BACK", reply = "Agreed, an' ye'd be welcome in this lodge any day for sayin' it. The last fellow who took more than he needed came back tae find his boat full o' loch water.", fx = { align = { order = 1 } } },
         { text = "Hunt what you like. The loch will always fill.", next = "BACK", reply = "Will it? Tell that tae the old hunters who emptied the north valleys. Hunt like that in my lodge an' ye'll no' be welcome back.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -219,7 +219,7 @@ P:NPC {
       },
       choices = {
         { text = "Farstrider sounds like an elven name to me.", next = "lodge_name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     lodge_name = {
@@ -238,7 +238,7 @@ P:NPC {
       },
       choices = {
         { text = "Daryl wears that scar of his like a medal.", next = "daryl_scar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     daryl_scar = {
@@ -248,7 +248,7 @@ P:NPC {
       choices = {
         { text = "The boy needs humbling, Marek.", next = "BACK", reply = "Humbled, aye, but no' broken. Ol' Sooty did the first part, an' I'll leave the second tae time.", fx = { align = { light = -1 } } },
         { text = "Go easy on him. He's learning.", next = "BACK", reply = "He is, an' I go easier on him than he thinks. Just dinnae tell him I said so, or he'll be insufferable.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -262,7 +262,7 @@ P:NPC {
       choices = {
         { text = "I'll earn it the honest way.", next = "BACK", reply = "Good, that's the only way that counts. Bring it back clean, an' ye'll have a seat by my fire.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll earn it however gets the beast down.", next = "BACK", reply = "However gets it down, aye, but bring it clean. I'll no' hang a ragged hide on my wall, an' I'll no' pay for one either.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a fair promise, Marek.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -337,7 +337,7 @@ P:NPC {
       },
       choices = {
         { text = "You're honest more often than you let on.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -377,7 +377,7 @@ P:NPC {
       choices = {
         { text = "My beast and I share the glory.", next = "BACK", reply = "Share it? How very generous of you, and how very unlike Daryl the Bold, but I suppose someone has to be modest.", fx = { align = { light = 1 } } },
         { text = "The glory's mine. The beast just bites.", next = "BACK", reply = "Now that's a hunter after my own heart! Don't tell Marek I said so; he's very sentimental about animals.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dy_nobeast = {
@@ -397,7 +397,7 @@ P:NPC {
       choices = {
         { text = "Why the time limit?", next = "challenge_time" },
         { text = "I'll take that bow off you yet.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     challenge_time = {
@@ -406,7 +406,7 @@ P:NPC {
       },
       choices = {
         { text = "Busy with what, exactly?", next = "challenge_busy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     challenge_busy = {
@@ -430,7 +430,7 @@ P:NPC {
       choices = {
         { text = "Marek says it was a bear called Ol' Sooty.", next = "scar_truth", when = { heardLine = "lm_marek.dsc_default" } },
         { text = "A knife against a cart-sized beast? Impressive.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     scar_truth = {
@@ -442,7 +442,7 @@ P:NPC {
       choices = {
         { text = "Running was the smart choice, Daryl.", next = "BACK", reply = "It was, wasn't it? I mean, I wasn't running, of course, I was regrouping, but it was very smart regrouping.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Then stop calling yourself the Bold.", next = "BACK", reply = "Stop calling myself... I'll have you know the title is entirely deserved, and one day the bear will regret it too.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -450,7 +450,7 @@ P:NPC {
       lines = {
         { id = "yo_default", text = "Jealousy, plainly, and a little dwarven humour, which isn't funny. I'm the youngest hunter at the lodge, and they'll be calling me something grander once I've bagged something worth a song." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     sooty = {
@@ -459,7 +459,7 @@ P:NPC {
       },
       choices = {
         { text = "It was a big bear. No shame in it.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -476,7 +476,7 @@ P:NPC {
       },
       choices = {
         { text = "Good advice, mostly. Thanks, Daryl.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

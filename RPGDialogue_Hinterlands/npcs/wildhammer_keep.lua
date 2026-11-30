@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "Who started that custom?", next = "w2_toast2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w2_toast2 = {
@@ -47,7 +47,7 @@ P:NPC {
         { id = "w2_toast2_l", text = "Falstad's father, before he went tae Grim Batol. He poured one for every rider lost tae the Dragonmaw, an' there were a great many. The stool's the same one, an' I'll no' let anyone sit on it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     thulfram = {
@@ -58,7 +58,7 @@ P:NPC {
         { text = "An honest barman fills the mug right to the brim.", next = "BACK", reply = "Aye, an' I do, even if the riders spill half of it tellin' their tales.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the ale; the riders are too drunk to tell.", next = "BACK", reply = "Water a Wildhammer's ale? Ye'd be thrown off the keep before ye finished sayin' it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who else keeps you company in here?", next = "thulfram_regulars" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     thulfram_regulars = {
@@ -67,7 +67,7 @@ P:NPC {
       },
       choices = {
         { text = "A bartender knows where everyone hides.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     patrols = {
@@ -76,7 +76,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they see at Seradane?", next = "patrols_seradane" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     patrols_seradane = {
@@ -85,7 +85,7 @@ P:NPC {
       },
       choices = {
         { text = "You did right to tell Talonaxe.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdwarf = {
@@ -94,7 +94,7 @@ P:NPC {
       },
       choices = {
         { text = "Then fill the mug, and I'll judge fairly.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "go_default", text = "The Vilebranch are bold again at Jintha'Alor, the Witherbark are stealin' gryphon eggs, an' Talonaxe is in a mood because he's no' been flyin'. Same as last week, only louder." } },
       choices = {
         { text = "They're stealing gryphon eggs? What for?", next = "gossip_eggs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     gossip_eggs = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "Burn them out. Egg thieves get no mercy.", next = "BACK", reply = "Ye sound like the riders, an' they'd cheer ye from the rafters. Burn 'em out, then, an' bring the eggs home.", fx = { align = { light = -1 } } },
         { text = "Get the eggs back, but spare the young ones.", next = "BACK", reply = "Aye, that's the better way, an' the Thane would say the same. The young ones didnae steal anythin'.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -145,14 +145,14 @@ P:NPC {
       lines = { { id = "dr_default", text = "The riders, after a long patrol, an' Fraggar, though he says it's for the spirits an' no' for himself. The Thane drinks least an' shouts most, so it evens out." } },
       choices = {
         { text = "Falstad doesn't drink much?", next = "drinkers_thane" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     drinkers_thane = {
       lines = { { id = "dt_default", text = "One mug a night, an' he raises it tae someone he never names. I've learned no' tae ask, an' ye'd do well tae learn the same." } },
       choices = {
         { text = "I'll keep my questions to myself.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -162,7 +162,7 @@ P:NPC {
       choices = {
         { text = "Your secret's safe. A man's entitled to his bottle.", next = "BACK", reply = "Bless ye. A barkeep's entitled tae his medicine, an' a medicine's entitled tae be strong.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Oh, I'll be telling everyone, Truk.", next = "BACK", reply = "Ye wouldnae dare! I'll water yer ale for a month, an' ye'll never know which mug.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -209,7 +209,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he ever ride again?", next = "w2_taught2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w2_taught2 = {
@@ -217,7 +217,7 @@ P:NPC {
         { id = "w2_taught2_l", text = "Once, on a harness he made himself, wi' a strap where his leg should've been. He flew one circle o' the Peak an' landed weepin'. Then he gave me his awl an' said I'd be the one makin' them from now on." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crafters = {
@@ -229,7 +229,7 @@ P:NPC {
         { text = "Buy hides off a trapper and claim you skinned them.", next = "BACK", reply = "Ha! An' when I ask ye how big the beast was, ye'll no' know. I always ask.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Nioma says you're slow to pay.", next = "crafters_nioma", when = { heardLine = "nioma.dk_default" } },
         { text = "Craftsmen rarely get the songs.", next = "crafters_songs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crafters_nioma = {
@@ -238,7 +238,7 @@ P:NPC {
       },
       choices = {
         { text = "I doubt she sees it that way.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     crafters_songs = {
@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd listen to that ballad.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     harness = {
@@ -256,7 +256,7 @@ P:NPC {
       },
       choices = {
         { text = "Mending keeps riders alive. That's no small work.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xskin = {
@@ -265,7 +265,7 @@ P:NPC {
       },
       choices = {
         { text = "Belly cut, whole back, and the story. Agreed.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -296,7 +296,7 @@ P:NPC {
       lines = { { id = "be_default", text = "Owlbeasts wi' hides like oiled oak, silvermane stalkers, wildkin, an' the great razorbeaks the Witherbark ride. I'd give a week's wage for a proper owlbeast pelt wi' no holes in it." } },
       choices = {
         { text = "Razorbeaks? You'd skin a gryphon's cousin?", next = "beasts_gryphon" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     beasts_gryphon = {
@@ -305,7 +305,7 @@ P:NPC {
       choices = {
         { text = "A wild razorbeak is still kin to your gryphons. Spare them.", next = "BACK", reply = "Kin, aye, but kin that's turned. I'll no' skin a gryphon, but I'll mourn the razorbeak quietly.", fx = { align = { honor = 1 } } },
         { text = "A beast that carries trolls is fair game.", next = "BACK", reply = "Aye, it is, an' I'll make somethin' fine o' its hide. Talonaxe needn't hear about it.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -315,7 +315,7 @@ P:NPC {
       choices = {
         { text = "Then I'll tell the truth, small beast and all.", next = "BACK", reply = "Then ye'll get half the price an' all my respect. The truth's a rare hide in this trade.", fx = { align = { honor = 1 } } },
         { text = "Then I'll make every beast twice its size.", next = "BACK", reply = "Ha! Now ye're talkin' like a leatherworker. Twice its size an' twice the coin, an' nobody complains.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -323,7 +323,7 @@ P:NPC {
       lines = { { id = "ha_default", text = "Aye, an' if I had a copper for every time someone mentioned it I'd buy the keep. My mother says there's Bronzebeard in the family somewhere, an' my father says there isnae, an' they've been arguin' about it for sixty years." } },
       choices = {
         { text = "It suits you, whoever's right.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -331,7 +331,7 @@ P:NPC {
       lines = { { id = "fi_default", text = "A ridin' harness for the Thane's own gryphon, stitched from a silvermane stalker that took three riders tae bring down. He wore it once, said it pinched, an' I've been tryin' tae forgive him ever since." } },
       choices = {
         { text = "Falstad has no taste in harnesses.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -377,7 +377,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not tell him that yourself?", next = "w2_honest2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w2_honest2 = {
@@ -385,7 +385,7 @@ P:NPC {
         { id = "w2_honest2_l", text = "Because he'd be insufferable for a month, an' I've tae sell him salt every day o' that month. Better he thinks I'm hard tae please. It keeps his stitches tight an' my temper steady." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     traders = {
@@ -397,7 +397,7 @@ P:NPC {
         { text = "Cut the salt with sand; it'll still cure, mostly.", next = "BACK", reply = "Mostly isnae good enough, an' the leatherworkers here would smell it on the hide.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "A little competition keeps prices honest.", next = "traders_gnome" },
         { text = "A keep ought to buy from its own.", next = "traders_gnome" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     traders_gnome = {
@@ -406,7 +406,7 @@ P:NPC {
       },
       choices = {
         { text = "You sound as if you half admire her.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     flying = {
@@ -415,7 +415,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not a wagon up the western road?", next = "flying_road" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     flying_road = {
@@ -424,7 +424,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair. I'd pay for clean, too.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xskin = {
@@ -433,7 +433,7 @@ P:NPC {
       },
       choices = {
         { text = "Sound advice. Let's see your stock.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -465,7 +465,7 @@ P:NPC {
       choices = {
         { text = "Charge him interest. Business is business.", next = "BACK", reply = "Interest, is it? He'd faint. Still, it's a thought, an' I'll keep it in my back pocket.", fx = { align = { honor = -1 } } },
         { text = "Friends shouldn't count every copper between them.", next = "BACK", reply = "Aye, that's the way o' it, an' I'd no' change it. He'd do the same for me, eventually.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -473,14 +473,14 @@ P:NPC {
       lines = { { id = "st_default", text = "The thread an' dye come up from the Wetlands on the gryphons, an' the salt from the coast, though the Revantusk make that harder than it should be. Everythin' else I get from riders who've had a good hunt." } },
       choices = {
         { text = "The trolls block the salt?", next = "stock_trolls" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     stock_trolls = {
       lines = { { id = "stt_default", text = "They sit on the best stretch o' shore an' throw spears at anythin' wi' a beard. So I pay a rider tae fly in low an' fast an' grab a sack, an' the price goes up accordingly." } },
       choices = {
         { text = "That explains your prices.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -488,7 +488,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "Now an' then, belts an' purses an' the odd pair o' gloves, nothin' Drakk would bother wi'. Mine sell faster, mind, because folk can afford them." } },
       choices = {
         { text = "Should you compete with him openly?", next = "craft_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     craft_stance = {
@@ -497,7 +497,7 @@ P:NPC {
       choices = {
         { text = "Compete. Good work should stand on its own.", next = "BACK", reply = "Aye, it should, an' mine does. I'd win, an' he knows it, which is why I'll no' bother.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Keep to your corners. The keep runs smoother that way.", next = "BACK", reply = "Aye, smoother, an' quieter, an' I like quiet. My corner it is.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -545,7 +545,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it work on gryphons?", next = "w2_calm2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w2_calm2 = {
@@ -553,7 +553,7 @@ P:NPC {
         { id = "w2_calm2_l", text = "No, for a gryphon just takes yer lunch. That's the difference between them an' the rest, an' it's why I keep the rest. A wolf'll wait for ye tae offer. A gryphon reckons the world's already his." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     aviary = {
@@ -562,7 +562,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you and Talonaxe get on?", next = "aviary_talonaxe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     aviary_talonaxe = {
@@ -572,7 +572,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like friendship, of a kind.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hills = {
@@ -581,7 +581,7 @@ P:NPC {
       },
       choices = {
         { text = "You'd tend a troll's beast?", next = "hills_troll" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hills_troll = {
@@ -590,7 +590,7 @@ P:NPC {
       },
       choices = {
         { text = "The beast is innocent. You do right by it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xpet = {
@@ -599,7 +599,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll leave the beast in your hands.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -629,7 +629,7 @@ P:NPC {
       lines = { { id = "gr_default", text = "Badly, at first. A wolf or a cat takes one look at a gryphon an' decides tae live under the hay for a week, an' then it gets used tae them, mostly." } },
       choices = {
         { text = "Do the gryphons ever go after them?", next = "gryphons_hunt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     gryphons_hunt = {
@@ -638,7 +638,7 @@ P:NPC {
       choices = {
         { text = "Keep them apart. It's safer for everyone.", next = "BACK", reply = "Aye, it is, an' I've said so tae Talonaxe. He listened, for once.", fx = { align = { order = 1 } } },
         { text = "Let them learn. That's the wild's way.", next = "BACK", reply = "Aye, maybe, but the rider who mucked out the aviary for a month would argue wi' ye. So would I.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -646,7 +646,7 @@ P:NPC {
       lines = { { id = "sr_default", text = "A hunter brought in a turtle once, a great slow thing, an' it bit everythin' in reach an' wouldnae let go. The gryphons were terrified of it, an' I've never been prouder of an animal." } },
       choices = {
         { text = "A champion turtle? Wonderful.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -654,7 +654,7 @@ P:NPC {
       lines = { { id = "ri_default", text = "Once, when I was young an' foolish, an' I was sick over the side before we cleared the keep. The gryphon's never forgiven me, an' neither has the fellow underneath." } },
       choices = {
         { text = "Not everyone's made for the sky.", next = "ride_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ride_stance = {
@@ -663,7 +663,7 @@ P:NPC {
       choices = {
         { text = "Every Wildhammer should fly. It's who you are.", next = "BACK", reply = "That's what they all say, an' I'm the odd one out. I'll stay on the ground, thank ye.", fx = { align = { order = 1 } } },
         { text = "Folk should find their own way. Yours is the stables.", next = "BACK", reply = "Aye, it is, an' I'm happy here. The beasts dinnae care whether I fly.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

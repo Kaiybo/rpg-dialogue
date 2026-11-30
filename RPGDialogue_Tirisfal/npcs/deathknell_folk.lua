@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell him, don't ask him. I'll make him want it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xpriest = {
@@ -224,7 +224,7 @@ P:NPC {
       choices = {
         { text = "And the tenth?", next = "w3_tenth" },
         { text = "Gloves seem a small comfort.", next = "BACK", reply = "Small comforts are the only sort we stock out here. The large ones are in the Undercity, and they cost more." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w3_tenth = {
@@ -263,14 +263,14 @@ P:NPC {
       choices = {
         { text = "Spoils of war are fair. I'd wear the red proudly.", next = "BACK", reply = "Then you'll be the only one in Deathknell wearing it, and the Scarlets do love a target that announces itself. Wear it proudly, by all means, but walk quickly.", fx = { align = { honor = -1 } } },
         { text = "I'd rather wear something not stripped off a corpse.", next = "BACK", reply = "So would I, but the dead are poor weavers and nobody in the Glades has kept sheep since the plague. Everything here is washed and mended, at least, which is more honesty than the Crusade ever wore.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     look = {
       lines = { { id = "l_default", text = "Plenty, because a body that's coming apart at the seams still wants a decent coat over it. The vain ones come back every week, and I don't mind, since vanity is a sign somebody's still in there." } },
       choices = {
         { text = "Is somebody still in there, usually?", next = "look2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     look2 = {
@@ -281,7 +281,7 @@ P:NPC {
       lines = { { id = "re_default", text = "I burn it in the brazier by the chapel, a spool or two a week, and Executor Arren tells me I'm wasting good thread. He's right, of course, and I go on doing it." } },
       choices = {
         { text = "Why burn it?", next = "red2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     red2 = {
@@ -292,14 +292,14 @@ P:NPC {
       lines = { { id = "sh_default", text = "They come back to me, folded or not, and I cut them up for linings and bandages. Good linen, most of them, since Lordaeron buried its dead well before it stopped burying them at all." } },
       choices = {
         { text = "Doesn't anyone want to keep theirs?", next = "shroud2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     shroud2 = {
       lines = { { id = "s2_default", text = "Some do, and I let them, and I don't ask why. One fellow wears his under his armour as a sort of shirt, and says it reminds him he's had the worst day he'll ever have already." } },
       choices = {
         { text = "That's one way to keep your courage.", next = "shroud3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     shroud3 = {
@@ -308,7 +308,7 @@ P:NPC {
       choices = {
         { text = "Keep it. Never forget what was done to us.", next = "BACK", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Burn it. What's past is past.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fit = {
@@ -317,7 +317,7 @@ P:NPC {
         { id = "fi_caster", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "Cloth, and a long sleeve, because you'll be waving your hands about and the bats go for whatever's flapping. A hood too, for the ears, and you'll thank me the first time a duskbat swoops." },
         { id = "fi_rogue", when = { class = { "ROGUE", "WARRIOR" } }, text = "Leather, and plenty of it at the joints, since the risen tend to come apart there first. I'd add a hood, because the bats go for the ears and you won't feel it till one's gone." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xbig = {
       lines = { { id = "xb_default", text = "Not on the rack, no, since Deathknell doesn't get many of the Warchief's people. Give me a day and two hides and I'll let something out, though I make no promises about the tail, if you've one." } },

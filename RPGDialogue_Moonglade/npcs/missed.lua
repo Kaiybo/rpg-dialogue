@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "What made him raise it?", next = "remulos2" },
         { text = "A son of Cenarius. That's no small thing to stand beside.", next = "remulos2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     remulos2 = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Druids sleep in the barrows?", next = "plant2" },
         { text = "Tauren asked a kaldorei for flowers?", next = "plant2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     plant2 = {
@@ -226,7 +226,7 @@ P:NPC {
       choices = {
         { text = "Does that trouble you?", next = "kaldorei2" },
         { text = "Courtesy is a beginning.", next = "kaldorei2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kaldorei2 = {
@@ -238,7 +238,7 @@ P:NPC {
       choices = {
         { text = "What do you tell it?", next = "lake2" },
         { text = "A lake that listens. I'd like that.", next = "lake2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     lake2 = {

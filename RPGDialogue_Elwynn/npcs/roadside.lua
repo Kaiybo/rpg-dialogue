@@ -31,7 +31,7 @@ P:NPC {
         { text = "Sell and move on; nobody on the road sees you twice.", next = "BACK", reply = "Ha! But I see them every week, friend, and the road has a long memory.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "A wise traveller listens. Tell me everything, Antonio.", next = "BACK", reply = "Now there's a customer after my own heart! Sit a moment and I'll tell you about the murloc, the boot, and the long chase that followed, free of charge.", fx = { align = { order = 1 } } },
         { text = "I'll find the dangers myself. That's adventure.", next = "BACK", reply = "Adventure, is it? That's what the last fellow called it, right before he came back without his eyebrows and bought a hat from me.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Don't feed wild wolves. It makes them bold with others.", next = "BACK", reply = "You're likely right, and I know it, but they look at me with those big sad eyes and my hand goes into the pack before my head can stop it.", fx = { align = { order = 1 } } },
         { text = "Keep it up. A friendly wolf beats a hungry one.", next = "BACK", reply = "That's my thinking exactly, and it's cheaper than a sword besides. A strip of jerky a night is the best insurance a traveling man can buy.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "I'll take it, and I'll take your word.", next = "BACK", reply = "A customer who trusts a salesman, now there's a rare beast on these roads! You'll not regret it, and if you do, I'll be three towns away by then.", fx = { align = { honor = 1 } } },
         { text = "I'll take it, but I don't believe a word of that.", next = "BACK", reply = "Doubt all you like, friend, so long as the coin's good. A blade doesn't care whether you believe in it, only whether you keep it sharp.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt without tricks, thank you.", next = "BACK", reply = "Suit yourself, friend, though honest hunting never sold a single whistle. If you change your mind, I'll be on this road till winter.", fx = { align = { honor = 1 } } },
         { text = "A call that brings wolves? I'll take two.", next = "BACK", reply = "Two, is it? I knew I liked you the moment you walked up. Only mind you don't blow them both at once, or I'll not answer for the consequences.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "Best to leave a strange crystal alone, Antonio.", next = "BACK", reply = "You sound like my mother, and she was right about most things, though she never knew a bargain when she saw one. I'll keep it wrapped in a sock for now.", fx = { align = { light = 1 } } },
         { text = "A humming crystal is worth studying. I'll take a closer look.", next = "BACK", reply = "Now that's the spirit, and if you work out what it does, you'll tell me first so I can raise the price. Just keep it away from your ears.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "It will stay back. You'll deal only with me.", next = "BACK", reply = "That's very decent of you, and I'll be glad of it. I'm sure your little friend is a credit to his kind, but I'd still rather he stayed where I can see him.", fx = { align = { light = 1 } } },
         { text = "Some customers pay in power, Antonio. You'd be surprised.", next = "BACK", reply = "Power doesn't buy bread in Goldshire, friend, and I've a feeling the change comes back in a currency I'd not want in my purse. Copper and silver will do me.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "A fair price is the same price for everyone, Antonio.", next = "BACK", reply = "It's a lovely idea, and I'm sure it works fine in the Cathedral, where nobody has to haul their stock over the hills. Out here, a man prices by the purse he's looking at.", fx = { align = { order = 1 } } },
         { text = "Charge what each can pay. That's sense, not sin.", next = "BACK", reply = "You understand trade better than half the priests I've met, friend. The widow eats, the gentleman pays a little more, and the Light can sort out the rest.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -142,7 +142,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Dangerous? Gnolls in the hills, Defias by the Jasperlode Mine, and murlocs if you wander near the lake. I walk fast and I smile at everyone, and so far that's kept me alive." } },
       choices = {
         { text = "You should hire a guard.", next = "danger_guard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     danger_guard = {
@@ -150,12 +150,12 @@ P:NPC {
       choices = {
         { text = "The marshals should patrol the roads properly.", next = "BACK", reply = "They should, and you're welcome to tell them so, because they don't listen to peddlers. Until they do, I'll keep my legs in good working order.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A man's safety is his own business.", next = "BACK", reply = "That's how I've always lived, and it's kept me breathing this long. Still, a little help from a passing hero wouldn't go amiss.", fx = { align = { order = -1 }, trait = { independent = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     shop = {
       lines = { { id = "s_default", text = "A shop sits still, and customers have to come to it. I'd rather go to them, and besides, Farley would charge me rent for a corner of the Lion's Pride." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     e3_best = {
       lines = {

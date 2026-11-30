@@ -107,14 +107,14 @@ P:NPC {
       lines = { { id = "w_default", text = "Chromatic dragons, bred from the blood of every flight, to make an army no single flight can stand against. He wants to finish what his father Deathwing began, and he is closer than you know." } },
       choices = {
         { text = "How does he make them?", next = "chromatic" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "nefarian" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "nefarian" } } },
       },
     },
     chromatic = {
       lines = { { id = "ch_default", text = "With stolen eggs and spilled blood, and with magic that should never have been worked. He took my own kin from the red flight to feed it, and I came here to stop him and became one of his tools instead." } },
       choices = {
         { text = "Then we finish what you started.", next = "ending" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "nefarian" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "nefarian" } } },
       },
     },
     ending = {
@@ -122,25 +122,25 @@ P:NPC {
       choices = {
         { text = "Nefarian's line ends here.", next = "BACK", reply = "Let it be so, and let Alexstrasza hear that it was you who ended it.", fx = { align = { order = 1 }, learn = { "nefarian" } } },
         { text = "I'm here for his hoard, not his line.", next = "BACK", reply = "Take his hoard, then, but take his head first, or it will be your bones on that gold.", fx = { align = { order = -1 }, learn = { "nefarian" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "nefarian" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "nefarian" } } },
       },
     },
     mend = {
       lines = { { id = "md_default", text = "Your kindness touches me more than your spell can, healer, because the fire in my blood is his now and it burns whatever you send into it. Save your strength for the ones who stand beside you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     save = {
       lines = { { id = "s_default", text = "None. The corruption is in my heart's fire now, and soon I will be his creature and nothing else. But I can give you a gift before then, the last of my strength burning in your veins." } },
       choices = {
         { text = "Then I'll grant you a clean death.", next = "fight", reply = "Thank you, hero. It is more than Nefarian would ever have allowed me.", fx = { align = { light = 1 } } },
         { text = "Your strength is what we need. Give it.", next = "fight", reply = "Take it, then, and use it well, because it will cost me everything I have left.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     trust = {
       lines = { { id = "t_default", text = "You should not trust a dragon, mortal, not here. But look at my eyes and judge for yourself whether what you see there is cunning or pain." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fight = {
@@ -231,7 +231,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Nefarian, eldest son of Deathwing, lord of the black dragonflight. The mortal face is a courtesy, because you are such fragile things and my true shape tends to end conversations early." } },
       choices = {
         { text = "Where is Deathwing now?", next = "deathwing" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "nefarian" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "nefarian" } } },
       },
     },
     deathwing = {
@@ -239,7 +239,7 @@ P:NPC {
       choices = {
         { text = "His children will fall as he did.", next = "BACK", reply = "Bold, and quite wrong. My father fell because he trusted lesser creatures, and I make no such mistake.", fx = { align = { order = 1 }, learn = { "nefarian" } } },
         { text = "Patience is wise. I almost admire it.", next = "BACK", reply = "Almost? Then you are wiser than most of your kind, and I shall make your end swift.", fx = { align = { order = -1 }, learn = { "nefarian" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "nefarian" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "nefarian" } } },
       },
     },
     chromatic = {
@@ -247,7 +247,7 @@ P:NPC {
       choices = {
         { text = "You torture other dragons to do it.", next = "torture" },
         { text = "Chromaggus is one of these, isn't he?", next = "chromaggus" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     torture = {
@@ -255,21 +255,21 @@ P:NPC {
       choices = {
         { text = "Monstrous. You'll answer for every one.", next = "BACK", reply = "Everyone answers to someone, mortal, and you will answer to me shortly.", fx = { align = { light = 1 } } },
         { text = "Strength demands sacrifice. I understand.", next = "BACK", reply = "How refreshing. Most heroes weep about it, and so very tediously.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     chromaggus = {
       lines = { { id = "cg_default", text = "My finest hound, and my proudest early failure, because he is beautiful and quite insane. He waits in the halls ahead, and he is always hungry." } },
       choices = {
         { text = "Why call him a failure if he's so strong?", next = "chromaggus_fail" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     chromaggus_fail = {
       lines = { { id = "cf_default", text = "Because he cannot be taught, only aimed. Each flight's blood fights the others inside him, and his breath changes with his moods. A weapon that chooses its own edge is a curiosity, not an army." } },
       choices = {
         { text = "Then the true chromatic flight isn't finished.", next = "chromaggus_flight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     chromaggus_flight = {
@@ -278,7 +278,7 @@ P:NPC {
       choices = {
         { text = "We'll burn your laboratory to the ground.", next = "BACK", reply = "Many have promised as much. The ashes are always mine to sift afterward.", fx = { align = { order = -1 } } },
         { text = "Power like that would need firm control.", next = "BACK", reply = "Precisely, and control is what my father lacked. You understand more than you let on.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rend = {
@@ -286,45 +286,45 @@ P:NPC {
       choices = {
         { text = "He's a puppet, and he'll die like one.", next = "BACK", reply = "Every servant dies eventually. The clever ones are useful first, and Rend has been very useful.", fx = { align = { light = 1 } } },
         { text = "Thrall's peace is weakness. Rend saw that.", next = "BACK", reply = "Careful, little one, or I may offer you a title of your own.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     prestor = {
       lines = { { id = "pr_default", text = "Bolvar Fordragon is an honest man, which is exactly why he will never think to look for a dragon in a ball gown. Honest men are the easiest to fool, and Stormwind is full of them." } },
       choices = {
         { text = "Someone always notices. Lies like hers don't last.", next = "BACK", fx = { learn = { "onyxia" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     mage_blood = {
       lines = { { id = "mb_default", text = "Nothing so crude as spellwork, my dear scholar. Dragon blood remembers the Titans who first shaped it, and one need only persuade it to forget the details. Your Kirin Tor would faint to watch it done." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     onyxia = {
       lines = { { id = "o_default", text = "My dear sister enjoys her games with Stormwind's nobles, and she plays them well. While she whispers in their ears, I build an army they will never see coming." } },
       choices = {
         { text = "She'll be unmasked soon enough.", next = "unmask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     unmask = {
       lines = { { id = "u_default", text = "Perhaps, by some bold little hero with a forged letter and a great deal of luck. Even so, Onyxia has her lair in the marsh, and she does not die easily." } },
       choices = {
-        { text = "Something else.", next = "BACK", fx = { learn = { "onyxia" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "onyxia" } } },
       },
     },
     ragnaros = {
       lines = { { id = "r_default", text = "The Firelord? That burning brute below has fought me for this mountain for longer than your grandfathers lived. If you have already silenced him, then I owe you thanks, and I will pay it in a quick death." } },
       choices = {
         { text = "We killed him for no one's sake.", next = "BACK", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "y_default", text = "Because I wanted to watch, of course. Your kind is so very interesting when it is desperate, and every hero who falls here teaches me something new for my experiments." } },
       choices = {
         { text = "Then watch closely now.", next = "end_fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     end_fight = {

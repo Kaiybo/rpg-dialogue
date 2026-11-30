@@ -36,14 +36,14 @@ P:NPC {
       choices = {
         { text = "The siren was the evacuation warning, Kernobee.", next = "w8_mem2" },
         { text = "Apricot jam sounds lovely.", next = "w8_mem2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w8_mem2 = {
       lines = { { id = "w8_mem2_a", text = "Was it? Oh dear, that does make the complaint look rather silly. Still, I'd like to file it properly when we get to Ironforge, because three sirens is very confusing for those of us who only listened for two." } },
       choices = {
         { text = "I'll help you file it.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -69,39 +69,39 @@ P:NPC {
       choices = {
         { text = "Many didn't. I'm sorry.", next = "BACK", fx = { affinity = 1 } },
         { text = "Mekkatorque got out. He's in Ironforge now.", next = "mekkatorque" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     mekkatorque = {
       lines = { { id = "mk_default", text = "Ironforge! With the dwarves and their enormous beards? Well, good for him, though I do hope somebody's told him the coffee pot on level three needs replacing." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     troggs = {
       lines = { { id = "t_default", text = "I remember a lot of shouting, and a green fog, and somebody saying the radiation would fix everything. I don't think it fixed anything, and I've been feeling a bit funny, honestly." } },
       choices = {
         { text = "Who said the radiation would fix things?", next = "thermaplugg" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     thermaplugg = {
       lines = { { id = "th_default", text = "Oh, that was Mekgineer Thermaplugg, he's very senior, and he said it with such confidence that we all believed him. I saw him go down toward the core afterwards, and I don't think he came back up, which is odd for a man so keen on fixing things." } },
       choices = {
         { text = "Thermaplugg betrayed you all.", next = "BACK", reply = "Did he? Oh dear, and he always remembered my birthday, or somebody's birthday, anyway." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hair = {
       lines = { { id = "hr_default", text = "Is it? Oh, how lovely, I always wanted to be distinguished. I did wonder why I could read my notes in the dark, and I thought perhaps I'd simply become very good at reading." } },
       choices = {
         { text = "That's the radiation. You need a healer.", next = "BACK", reply = "A healer! Splendid idea, I'll pencil that in for after my shift.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     work = {
       lines = { { id = "wk_default", text = "Pressure valves, mostly, and one very promising little steam regulator that only exploded twice. It's somewhere on my bench, unless the troggs ate it, and they do eat the strangest things." } },
       choices = {
         { text = "Was it worth staying behind for?", next = "stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     stay = {
@@ -109,19 +109,19 @@ P:NPC {
       choices = {
         { text = "Your notes aren't worth your life.", next = "BACK", reply = "No, I suppose not, though they were very good notes, with diagrams.", fx = { align = { order = 1 } } },
         { text = "Good work is worth a few risks.", next = "BACK", reply = "That's what I always say! Well, I think I do. It sounds like me.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     tinker = {
       lines = { { id = "tk_default", text = "Tinker Town, is that a new department? You do look awfully familiar, now that I squint, so perhaps we shared a lift once, or a lunch, or possibly an explosion." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     escort = {
       lines = { { id = "es_default", text = "Out? To the surface? With the sky and everything? Oh, yes please. I'll stay close and try not to wander off. Try." } },
       choices = {
         { text = "Every survivor matters. We go together.", next = "BACK", reply = "That's very kind. You remind me of somebody, though I can't remember who.", fx = { align = { order = 1 } } },
         { text = "Keep up, or I can't help you.", next = "BACK", reply = "Right, right. Keep up. I can do that, I think.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yfamily = {
@@ -132,7 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll ask in Tinker Town for her.", next = "BACK", reply = "Oh, would you? Tell her I'm coming, eventually, once I find the stairs." , fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -186,7 +186,7 @@ P:NPC {
       lines = { { id = "w8_hold2_a", text = "Because I opened half these tunnels, and I'm not leaving them open for the troggs to walk up into Dun Morogh. Seal them, then biscuits, then sunlight, in that order, and if you keep them off me, we'll do all three today." } },
       choices = {
         { text = "Then let's seal them.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -211,25 +211,25 @@ P:NPC {
       lines = { { id = "p_default", text = "I set a charge on each tunnel mouth, you keep the troggs off me, and when I say run, you run. Ideally, nobody we like gets blown up." } },
       choices = {
         { text = "How many tunnels are we talking about?", next = "plan_tunnels" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     plan_tunnels = {
       lines = { { id = "pt_default", text = "Two big ones that matter, the east and the west, though they branch like a root system underneath. If both mouths collapse, I calculate an eighty-percent drop in trogg traffic, give or take a cave-in." } },
       choices = {
         { text = "What happens to the other twenty percent?", next = "plan_rest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     plan_rest = {
       lines = { { id = "pr_default", text = "They come out of the cracks in ones and twos, and that's what you're for. Honestly, a trickle of troggs is a vast improvement on a flood, and I'll take it gladly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     charges = {
       lines = { { id = "ch_default", text = "Homemade, field-tested and only slightly unstable, which for Gnomeregan these days is practically a certificate of quality. I scavenged the powder from a dead mechano-tank, so be grateful it went to a good cause." } },
       choices = {
         { text = "As long as they blow the right way.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     home = {
@@ -238,24 +238,24 @@ P:NPC {
       choices = {
         { text = "We'll take it back. Mekkatorque swore it.", next = "BACK", reply = "He did, and I'm holding him to it, preferably with a parade.", fx = { align = { order = 1 } } },
         { text = "Forget the High Tinker. We'll do it ourselves.", next = "BACK", reply = "Ha! That's the spirit, though maybe don't say it that loudly in Ironforge.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     engineer = {
       lines = { { id = "en_default", text = "Then you know to keep your fingers away from the blue wire, and the red one, and frankly most of the wires. Watch my back, and if I go down, finish setting the last charge." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     troggs = {
       lines = { { id = "t_default", text = "From under the city, deep down. Thermaplugg says they came up on their own, but the timing was awfully convenient, and the radiation was his idea in the first place." } },
       choices = {
         { text = "Thermaplugg should face judgment.", next = "BACK", reply = "He should, and Mekkatorque would agree, if he could get down here.", fx = { align = { order = 1 } } },
         { text = "Just kill him and be done with it.", next = "BACK", reply = "I won't argue. I'll even lend you a charge.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     stay = {
       lines = { { id = "s_default", text = "Because this is home, and somebody has to stop the troggs before they spread. Somebody had to stay; it may as well be the one carrying the explosives." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ybefore = {
       lines = {
@@ -264,7 +264,7 @@ P:NPC {
       },
       choices = {
         { text = "So it's partly your fault?", next = "yfault" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yfault = {
@@ -352,7 +352,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep your spanners glowing, Tink.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -384,23 +384,23 @@ P:NPC {
       choices = {
         { text = "Gnomeregan will be yours again someday.", next = "BACK", reply = "That's the spirit! I've already drawn up the plans for the new storefront.", fx = { align = { order = 1 } } },
         { text = "It's a tomb now. You should leave.", next = "BACK", reply = "A tomb with excellent ventilation, I'll have you know. Well, adequate ventilation.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     clean = {
       lines = { { id = "c_default", text = "It's the one stretch of the city we've scrubbed free of radiation, more or less, and the holdouts defend it from the troggs and Thermaplugg's leper gnomes. If you start glowing, please don't do it near the merchandise." } },
-      choices = { { text = "I'll try not to glow.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'll try not to glow.", next = "BACK" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xbest = {
       lines = { { id = "xbe_default", text = "Bronze tubes, by a mile, because every engineer always needs one more bronze tube. Second place goes to blasting powder, and third place goes to bandages, which I suspect are related to the second." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xbefore = {
       narr = "Tink's hands go still on the counter for the first time since you arrived.",
       lines = { { id = "xbf_default", text = "Bright, loud and full of wonderful smells, oil and hot copper and Mrs. Gearlock's cinnamon buns. My shop had a window onto the main concourse, and you could watch the trams go by all day." } },
       choices = {
         { text = "Do you think Mekkatorque can win it back?", next = "xmekka" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmekka = {
@@ -408,20 +408,20 @@ P:NPC {
       choices = {
         { text = "Every gear is worth saving. Rebuild it all.", next = "BACK", reply = "Oh, I like you. I'll put you on the list for the grand reopening.", fx = { align = { order = 1 } } },
         { text = "Better to start fresh somewhere new.", next = "BACK", reply = "Somewhere new? Heresy, but very practical heresy. I'll think about it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwho = {
       lines = { { id = "xwh_default", text = "The holdouts, mostly, the medics and technicians who fix things and the ones with guns who shoot things. Ozzie Togglevolt comes and goes from Kharanos with plans for a radiation bomb, which is exactly as safe as it sounds." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xeng = {
       lines = { { id = "xen_default", text = "Everything, obviously, but if you want my honest advice, stock up on the coloured fuses and the whirring bronze gizmos. Nobody in Ironforge keeps them in stock, because nobody in Ironforge appreciates good engineering." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xgnome = {
       lines = { { id = "xgn_default", text = "Then you remember the trams and the singing pipes and the smell of the forge district! Oh, it's nice to talk to someone who misses it the right way." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -492,7 +492,7 @@ P:NPC {
         { text = "Does it hurt?", next = "w8_safe2" },
         { text = "You should go up to Ironforge and rest.", next = "w8_safe2" },
         { text = "I'm a priest. Let me look at your hands.", next = "w8_safe2", when = { class = "PRIEST" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w8_safe2 = {
@@ -502,7 +502,7 @@ P:NPC {
       },
       choices = {
         { text = "Take care of yourself, too.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -531,18 +531,18 @@ P:NPC {
       choices = {
         { text = "Thermaplugg should hang for this.", next = "BACK", reply = "Hanging's too good for him, but I'd settle for it.", fx = { align = { light = -1 } } },
         { text = "Those lepers were your people once. Pity them.", next = "BACK", reply = "I do, every time I have to fight one. That's what makes it so hard.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     holdouts = {
       lines = { { id = "h2_default", text = "Gnomes who refused to leave when Mekkatorque ordered the retreat, or who came back afterward because they couldn't stand to watch from Ironforge. We're stubborn folk, and stubborn is all that's keeping this corner of the city ours." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xsupply = {
       lines = { { id = "xsu_default", text = "Some come down from Ironforge with brave volunteers, some I scavenge from the old infirmary, and the rest I improvise. You'd be amazed what a gnome can do with a spool of linen, a cleaning solvent and a very steady hand." } },
       choices = {
         { text = "Does Ironforge send enough help?", next = "xironforge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xironforge = {
@@ -550,25 +550,25 @@ P:NPC {
       choices = {
         { text = "Mekkatorque will keep his word. Be patient.", next = "BACK", reply = "I try to be, truly. Patience is easier when the bandages aren't running low.", fx = { align = { order = 1 } } },
         { text = "Don't wait for him. Act yourselves.", next = "BACK", reply = "We already are, in our way. Every holdout down here is someone who stopped waiting.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xworst = {
       narr = "She pauses with a roll of gauze half wound around her wrist.",
       lines = { { id = "xwo_default", text = "A technician who tried to reroute a coolant pipe by hand, during an attack, with a trogg chewing on his boot. He lived, and he fixed the pipe, and he still asks me every week whether his eyebrows will grow back." } },
-      choices = { { text = "Will they?", next = "BACK", reply = "Probably not, but I tell him to be patient, and it seems to cheer him up." }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Will they?", next = "BACK", reply = "Probably not, but I tell him to be patient, and it seems to cheer him up." }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xcure = {
       lines = { { id = "xcu_default", text = "Not the ones who've gone too far, the pale ones who follow Thermaplugg now. A light dose can be scrubbed out with rest and clean air, which is why I keep shouting at people to leave before they start to tingle." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xheal = {
       lines = { { id = "xhe_default", text = "Oh, would you? The holdouts by the airlock took a beating this morning, and they'd be glad of a healer who doesn't smell of solvent. Just don't heal anyone mid-fight without asking, they startle easily." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xgnome = {
       lines = { { id = "xgn_default", text = "Then welcome home, such as it is. Mind you get yourself checked when you leave, because home has a nasty way of getting into your bones down here." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -635,14 +635,14 @@ P:NPC {
       choices = {
         { text = "That's a worthy plan.", next = "w8_bld2" },
         { text = "Air before memorials, surely.", next = "w8_bld2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w8_bld2 = {
       lines = { { id = "w8_bld2_a", text = "Air first, yes, because you can't remember anyone if you can't breathe. But I've started a list of names in my toolbox lid, and every time I fix a relay I add one more, so the memorial is getting built, a relay at a time." } },
       choices = {
         { text = "Keep adding names.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -671,19 +671,19 @@ P:NPC {
       choices = {
         { text = "Mekkatorque made a terrible choice.", next = "BACK", reply = "He did, and he knows it better than anyone. That's why he wants the city back so badly.", fx = { align = { order = -1 } } },
         { text = "He did what he had to. Thermaplugg betrayed him.", next = "BACK", reply = "Aye, that's how I see it too, though not everyone in the Zone agrees.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     save = {
       lines = { { id = "s_default", text = "Not by fixing relays, sadly, though it keeps us alive while we wait. Thermaplugg sits in the heart of the city, and until someone brings him down, we're just holding the door." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xscrub = {
       narr = "He wipes his hands on a rag that only makes them dirtier.",
       lines = { { id = "xsc_default", text = "The air scrubbers, without a doubt, because they were built to clean steam, not radiation. I've rebuilt the main filter four times, and each time it lasts a little less long, which is a trend I don't enjoy charting." } },
       choices = {
         { text = "What happens if they fail?", next = "xfail" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xfail = {
@@ -691,20 +691,20 @@ P:NPC {
       choices = {
         { text = "Then you'll need to cut corners to keep them going.", next = "BACK", reply = "Corners, spare parts, sleep, whatever it takes. Safety codes are for cities that aren't on fire.", fx = { align = { order = -1 } } },
         { text = "Do it by the book, or it'll fail worse.", next = "BACK", reply = "You sound like my old foreman, and you're probably right, which is irritating.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xtherma = {
       lines = { { id = "xth_default", text = "Sicco Thermaplugg was Mekkatorque's chief adviser, and he wanted to be High Tinker himself. When the troggs came he gave the advice that killed the city, and then he took the rubble for his throne." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xturret = {
       lines = { { id = "xtu_default", text = "Salvaged from the city's old defences and rewired to tell a trogg from a gnome, most of the time. If one swivels toward you, stand very still and say something cheerful in Gnomish." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xeng = {
       lines = { { id = "xen_default", text = "An actual engineer! Then go and look at the relay by the eastern door, and if you can tell me why it hums in B-flat, I'll name a spanner after you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ylost = {
       narr = "He goes very still, spanner halfway to a bolt.",
@@ -714,7 +714,7 @@ P:NPC {
       },
       choices = {
         { text = "If you did, what would you do?", next = "yfind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yfind = {

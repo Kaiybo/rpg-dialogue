@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "Their writing could reveal their plans. It must be studied.", next = "BACK", reply = "That's what the scholars say too, and they get very cross when I bring them a page with soup on it, so I'll be more careful.", fx = { align = { order = 1 } } },
         { text = "Burn the camps, then. Knowledge like that should die with them.", next = "BACK", reply = "Ha, I like the way you think, friend, but Huum would never let me hear the end of it if I burned something the scholars wanted.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "I'll bring every paper I can. The cult must be stopped.", next = "BACK", reply = "That's the spirit, friend, and every scrap you bring is one more thing the crazies have to write out all over again.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Keeping score? I'll take the challenge and win it.", next = "BACK", reply = "Oh, you'll try, friend, but I've got a head start and very long arms, so you'd better start running.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "I'll scout first and report. Rushing in helps nobody.", next = "BACK", reply = "Huum would like you, friend, because he says the same thing every time I come back covered in sand and somebody else's robe.", fx = { align = { order = 1 } } },
         { text = "I'll hit their camp the moment I find it.", next = "BACK", reply = "Now that's my kind of plan, friend, though bring back the papers before you set fire to anything, or Huum will skin me.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhcast = {
@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "Whatever they serve, I'll pray against it, Bor.", next = "BACK", reply = "Then the Earth Mother walks with you, priest, and my brother will be glad to hear somebody's praying on our side.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Old powers can be useful, even to a priest.", next = "BACK", reply = "Useful to who, friend? Because the crazies thought the same, and now they spend their nights dancing on graves.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhsham = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Forcing spirits into service is a crime. The cult must answer.", next = "BACK", reply = "That's how Huum puts it, and he's right, because the land doesn't scream for nothing, and it's screaming a great deal.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Bound elements make a fine weapon. Maybe we should learn the trick.", next = "BACK", reply = "Ha, don't let my brother hear you say that, friend, because he'll hold you by the horns and talk at you till sunrise.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Some might still listen to reason. Try that before the dagger.", next = "BACK", reply = "Huum would say that too, and maybe one or two of them would listen, but I've not met that one yet.", fx = { align = { light = 1 } } },
         { text = "Crazies don't listen. Bring them down and burn their papers.", next = "BACK", reply = "My thinking exactly, friend, and if you bring me the papers, I'll find a good fire to put them on, after the scholars have had a look.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -189,12 +189,12 @@ P:NPC {
         text = "Because a cult that wants the world to end is camped next door to the biggest bug nest in Kalimdor, and I don't like those odds. They chant, they build camps around their stones, and they're up to something with the crystals, and nobody else here has the time to find out what." } },
       choices = {
         { text = "What do you think they're planning?", next = "crazies_plan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     crazies_plan = {
       lines = { { id = "cp_default", text = "Huum thinks it's to do with the land, something deep and old. I think it's to do with them being crazy, and I'm usually right, but he's usually right about the deep and old things." } },
-      choices = { { text = "Maybe you're both right.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Maybe you're both right.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     texts = {
       lines = { { id = "t_default", text = "Coded messages, how their camps talk to each other. I can't read a word, but that's not the point: the more we take out of their pockets, the less they can say to each other." } },
@@ -202,40 +202,40 @@ P:NPC {
         { text = "Silence them. A cult that can't talk can't plan.", next = "BACK", reply = "That's the whole idea, friend, and every bundle you take out of their robes is one less secret they can whisper.", fx = { align = { order = 1 }, opinion = { twilights_hammer = "silence" } } },
         { text = "Let some through. We'd learn more listening.", next = "BACK", reply = "Ha, that's a sneaky thought, and Huum might even like it, though I'd rather they said nothing at all.", fx = { align = { order = -1 }, opinion = { twilights_hammer = "listen" } } },
         { text = "I know a hermit who reads their code.", next = "texts_ortell", when = { questDone = TODO_QUEST("The Twilight Lexicon") } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     texts_ortell = {
       lines = { { id = "to_default", fx = { learn = { "ortell" } },
         text = "The deserter? Ha! Then I'll keep stacking them, and maybe one day we'll sit down with that hermit and read the whole lot. I bet half of it's complaints about the food." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     brother = {
       lines = { { id = "b_default", text = "Huum's older, and wiser, and he'll tell you so if you stand still long enough. He listens to the spirits and the land, and I listen to him, and between us we've got the whole thing covered." } },
       choices = {
         { text = "You two must disagree now and then.", next = "brother_argue" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     brother_argue = {
       lines = { { id = "ba_default", text = "Every night! He says the land's the bigger problem, I say the crazies are, and Aurel Goldleaf tells us we're both giving her a headache. Then we go out and fight whichever one's closer." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     council = {
       lines = { { id = "co_default", fx = { learn = { "abyssal_council" } },
         text = "Not the cultists, it turns out, but the things they pray to through their wind stones: the Abyssal Council, templars and dukes and lords of fire and water and earth and air. The crazies are just the hands; Aurel's found a way to reach the heads." } },
       choices = {
         { text = "How do you fight a lord of the elements?", next = "council_fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     council_fight = {
       lines = { { id = "cf_default", text = "Carefully, and with lots of friends! Bring me what you take from them, the crests and signets and scepters, and I'll see the Circle knows who to thank." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tauren = {
       lines = { { id = "ta_default", text = "Some days. Then I remember the plains are safe because we're out here, and I hit the next cultist a little harder." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     x_warrior = {
       lines = {
@@ -302,7 +302,7 @@ P:NPC {
       choices = {
         { text = "Then I'll end them quietly, and take no joy in it.", next = "BACK", reply = "That is the right heart for the work, and the land will remember that you took no pleasure in it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll strike from shadow, and enjoy every minute.", next = "BACK", reply = "Take your pleasure, then, but do not let the land see it. The spirits here have watched the Twilight's Hammer enjoy their work, and they cannot tell one smile from another.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -311,7 +311,7 @@ P:NPC {
       choices = {
         { text = "I'll strike only the cult, and leave the land in peace.", next = "BACK", reply = "Then the spirits will know you, and they will not mistake you for the cult when you walk among their bones.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "War leaves scars. I'll not hold back for the land's comfort.", next = "BACK", reply = "War leaves scars, yes, but the land carries them long after the warriors are gone, so think on whose wound it will be.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -320,7 +320,7 @@ P:NPC {
       choices = {
         { text = "I fight for the land, not for myself.", next = "BACK", reply = "Good. Walk lightly in the dunes south of here, where the sand opens without warning, and the land may yet decide to hold you up.", fx = { align = { light = 1 } } },
         { text = "A fight's a fight. The land can look after itself.", next = "BACK", reply = "It has been trying, warrior, for a thousand years, and it grows tired, so I would ask you to carry a little of its weight.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -332,7 +332,7 @@ P:NPC {
       choices = {
         { text = "I take only what I need from this land.", next = "BACK", reply = "You hunt as the old ways teach. The beasts that remain will learn your scent and stop running from it.", fx = { align = { light = 1 } } },
         { text = "This desert is cursed. I'll hunt as I please.", next = "BACK", reply = "It is not cursed, only wounded, and a wounded beast lashes out, so walk carefully, hunter, or it will lash at you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhcast = {
@@ -341,7 +341,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pray for them, Huum, and fight beside them.", next = "BACK", reply = "Then you will be a friend to the living and the land both, and I have met very few of those in this desert.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Wounded ground is fertile ground for shadow. I'd make use of it.", next = "BACK", reply = "I hear the shadow in your voice, priest, and I would ask you to look elsewhere, because this land has suffered enough.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -371,7 +371,7 @@ P:NPC {
       choices = {
         { text = "Healing must start now, even while we fight.", next = "BACK", reply = "You speak wisely, druid. Every green place we keep alive now is a seed for the healing that comes after, and Bor has already killed two of my seedlings by watering them with ale.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn the hives and salt them. Healing can wait.", next = "BACK", reply = "Salted earth heals for no one, druid, and I would not leave Silithus more barren than the cult has already made it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -431,19 +431,19 @@ P:NPC {
         { text = "Afraid of what?", next = "spirits_fear" },
         { text = "The dead should stay dead. Let them rest.", next = "BACK", reply = "That is my wish too, and I sing to them each night, though they are restless, and the cult's dancing wakes them.", fx = { align = { light = 1 } } },
         { text = "The dead can serve us yet, if they know what's coming.", next = "BACK", reply = "They may know already, and perhaps that is why they are restless, but they have fought enough, and I would not ask more.", fx = { align = { light = -1 }, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     spirits_fear = {
       lines = { { id = "sf_default", text = "Of being woken. Of something behind the wall that was never fully asleep. They will not say more, and I don't press them; a frightened spirit is like a frightened child, and must be soothed before it can speak." } },
-      choices = { { text = "Then soothe them, Huum.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Then soothe them, Huum.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     geolords = {
       lines = { { id = "g_default2", fx = { learn = { "twilights_hammer" } },
         text = "They perform rituals day and night around their stones, and I believe their work is tied to the red crystals pulsing in the sand. We don't yet know what they intend, but we needn't know a serpent's plans to cut off its head." } },
       choices = {
         { text = "Who leads them?", next = "geolords_vyral" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     geolords_vyral = {
@@ -452,11 +452,11 @@ P:NPC {
         { id = "gv_done", when = { questDone = TODO_QUEST("Vyral the Vile") },
           text = "Vyral is dead, and the cult has been dealt a blow it won't easily shrug off. But a signet ring speaks of a master, and we've learned since that the master isn't mortal." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     brother = {
       lines = { { id = "b_default", text = "Bor calls everything he can't understand 'crazy', and he says it so cheerfully that I don't correct him. He is braver than I am, and less careful, and I'm grateful every day that he's at my side." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     spirit_help = {
       lines = { { id = "sh_default", text = "Some can be freed, as Layo Starstrike frees the dead of Southwind. Others are bound too tightly to this place, and we can only bear witness, and remember them, and make sure their war was not for nothing." } },
@@ -468,7 +468,7 @@ P:NPC {
     aurel = {
       lines = { { id = "a_default", fx = { learn = { "abyssal_council" } },
         text = "Aurel Goldleaf, our craftsman. The cult answers to a power called the Abyssal Council, which speaks through the wind stones in their camps, and Aurel believes a clever enough disguise could put you face to face with it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     x_troll = {
       lines = {
@@ -531,7 +531,7 @@ P:NPC {
       choices = {
         { text = "A lie is a lie, even one told to the cult.", next = "BACK", reply = "You're a hard judge, and perhaps right, but I'd rather tell a lie to a cult than tell the truth at a funeral.", fx = { align = { honor = 1 } } },
         { text = "A disguise that stops the cult is no sin.", next = "BACK", reply = "That's what I tell myself while I work, and it helps to hear a dwarf say it, since dwarves are honest to a fault.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -540,7 +540,7 @@ P:NPC {
       choices = {
         { text = "I'd sooner face them openly than hide behind a disguise.", next = "BACK", reply = "Openly, then, and with my blessing, though I'll keep a robe in your size on the shelf in case you change your mind.", fx = { align = { honor = 1 } } },
         { text = "A disguise is just another weapon. I'll learn the walk.", next = "BACK", reply = "Good, then stand up straight and stop scowling, because a true cultist walks like he already owns the world.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -552,7 +552,7 @@ P:NPC {
       choices = {
         { text = "Hiding my beast feels like a lie. I'd rather not.", next = "BACK", reply = "Then don't, and let your beast stay what it is, because an honest wolf is better than a nervous disguise.", fx = { align = { honor = 1 } } },
         { text = "Deception wins wars. Hide whatever you must.", next = "BACK", reply = "Spoken like someone who's done it before, and I'll make you a cloak that'll fool even a Templar at ten paces.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhcast = {
@@ -561,7 +561,7 @@ P:NPC {
       choices = {
         { text = "Then I'll bless the medallion before anyone wears it.", next = "BACK", reply = "I'd welcome that, and I'll admit I've wished for it, because a blessed medallion might hold up longer under those eyes.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Deceit is its own prayer, Aurel. Your craft needs no blessing.", next = "BACK", reply = "Perhaps it is, but I'll take your blessing on the work anyway, because I've seen what looks past disguises.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhsham = {
@@ -570,7 +570,7 @@ P:NPC {
       choices = {
         { text = "Deceiving the elements feels wrong, even against the cult.", next = "BACK", reply = "It feels wrong to me too, sometimes, but I'd rather the elements were fooled than the land burned.", fx = { align = { honor = 1 } } },
         { text = "A good lie in a good cause. Make it convincing.", next = "BACK", reply = "It will be convincing, I promise you, because every stitch and every rune has been copied twice and checked three times.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -591,7 +591,7 @@ P:NPC {
       choices = {
         { text = "I'd rather walk in as myself. Lies wear on the soul.", next = "BACK", reply = "I understand, and I'll not press you, though the front door of a cult camp tends to have a lot of blades behind it.", fx = { align = { honor = 1 } } },
         { text = "Cunning saves lives. A good disguise beats a hundred swords.", next = "BACK", reply = "I've always thought so, and I'm glad to hear it from someone who's handled a hundred swords and still believes it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -600,7 +600,7 @@ P:NPC {
       choices = {
         { text = "Make what they ask. The Circle knows its business.", next = "BACK", reply = "They do, I think, though I'll admit I sometimes wonder why they want a spade that makes no sound.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Ask why. A craftsman should know what his work is for.", next = "BACK", reply = "I do ask, and they tell me about half of it, which is more than most craftsmen get, so I count myself lucky.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -652,7 +652,7 @@ P:NPC {
       lines = { { id = "c_default", text = "A medallion of station: the badge the cult's middle ranks wear to speak through the wind stones. Put it on with the rest of their trappings, touch a stone, and whatever answers will think you're one of its servants." } },
       choices = {
         { text = "And if it doesn't believe me?", next = "craft_risk" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     craft_risk = {
@@ -667,24 +667,24 @@ P:NPC {
         text = "We thought it was men like Vyral, but the cult answers to something older: the Abyssal Council, elementals that speak through the wind stones in the camps. Templars at the bottom, dukes above them, and lords at the top, whom only the cult's own high leaders may approach." } },
       choices = {
         { text = "So we climb the ranks, one disguise at a time.", next = "council_climb" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     council_climb = {
       lines = { { id = "cc_default", text = "Exactly so. Each one you fell gives me the pieces to fool the next: a crest, a signet, a ring of lordship. It's a ladder made of their own regalia, and I find that rather satisfying." } },
-      choices = { { text = "So do I.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "So do I.", next = "BACK", fx = { affinity = 1 } }, { text = "I have another question for you.", next = "BACK" } },
     },
     honor = {
       lines = { { id = "ho_default", text = "Is it honourable to let a cult call fire down on a desert because I was too proud to tell a lie? I've thought about it, and I sleep well." } },
       choices = {
         { text = "Deceiving deceivers is fair play.", next = "BACK", reply = "That's how I see it too, and it helps to know I'm not the only one at the Hold who thinks so.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd still rather face them openly, blade drawn.", next = "BACK", reply = "Then go with my blessing, and I'll sew you a cloak that's honest through and through, if a little less useful.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     rogue = {
       lines = { { id = "r_default", text = "Then you know folk notice the walk long before they notice the coat. Wear my medallion like you've worn it for years, and the stones will never know." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     x_mage = {
       lines = {
@@ -760,7 +760,7 @@ P:NPC {
       choices = {
         { text = "I'll be patient, then, and watch with you.", next = "BACK", reply = "Then you will watch with me, mortal. It is not idleness, whatever the young ones at the Hold think; it is only waiting with open eyes.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Watching gets nothing done. I'd rather act.", next = "BACK", reply = "Action has its place, mortal, but those who acted too soon a thousand years ago filled the graves at Valor's Rest.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -769,7 +769,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my oaths as you keep yours.", next = "BACK", reply = "Then you and I understand each other. The Brood has kept its oath here for a thousand years, and it has never once been easy.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Promises bind only those foolish enough to make them.", next = "BACK", reply = "Then you have never kept one, mortal, and I would not wish on you the weight of discovering why it matters.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -778,7 +778,7 @@ P:NPC {
       choices = {
         { text = "I'd hold the line as they did, whatever the cost.", next = "BACK", reply = "They would be glad to hear it, those who held that day, and I will remember that you said it.", fx = { align = { order = 1 } } },
         { text = "Holding lines buys time. Breaking the enemy ends wars.", next = "BACK", reply = "You speak as a young warrior speaks, and perhaps you are right, but the enemy behind this wall was never broken, only held.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -790,7 +790,7 @@ P:NPC {
       choices = {
         { text = "Some threats are too great to hunt. Watch, and warn.", next = "BACK", reply = "You speak with the patience of the Brood, mortal. I have not heard that from one of your kind since the Hold was raised.", fx = { align = { order = 1 } } },
         { text = "Then strike the hive now, before it rises.", next = "BACK", reply = "Many said that, a thousand years ago, and they are buried now beneath the very sand you would strike.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhcast = {
@@ -799,7 +799,7 @@ P:NPC {
       choices = {
         { text = "I'll heal those on the line, and close my ears to whispers.", next = "BACK", reply = "Then you will do more good than you know. A heart busy with bandages has no room left for whispers.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Whispers can be heard without being obeyed. I'll listen.", next = "BACK", reply = "So say all who are eventually persuaded, mortal, and I would rather you did not test that wisdom on my watch.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhsham = {
@@ -808,7 +808,7 @@ P:NPC {
       choices = {
         { text = "Then the wall must hold, whatever it costs.", next = "BACK", reply = "It will hold, mortal, as long as those who guard it remember why it was raised, and that is all I can ask.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Walls only delay. Better to strike before they wake.", next = "BACK", reply = "You may be right, mortal, and one day the strike will come, but it will need more than one brave heart to make it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -882,7 +882,7 @@ P:NPC {
       lines = { { id = "w_default", text = "A hunter, once, who went into the hives and did not come out whole. Death had nearly finished with me when one of the great ones breathed upon me, once, and waited while the sands of time closed my wounds." } },
       choices = {
         { text = "One of the great ones?", next = "who_bronze" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     who_bronze = {
@@ -890,7 +890,7 @@ P:NPC {
         text = "The Brood of Nozdormu, the bronze dragonflight, keepers of what was and what will be. He told me I would remain as long as I must, and so I am a Watcher, and I have watched." } },
       choices = {
         { text = "A thousand years of watching. That's a heavy price.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     promise = {
@@ -899,24 +899,24 @@ P:NPC {
         { text = "Time should be left to run its course.", next = "BACK", reply = "That is the way of my masters, and I am glad to hear a mortal speak it, though few of you understand the cost.", fx = { align = { order = 1 } } },
         { text = "If I could change what's coming, I would.", next = "BACK", reply = "Many have said that, mortal, and the Brood watches them more closely than it watches anyone.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Am I worthy?", next = "promise_worthy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     promise_worthy = {
       lines = { { id = "pw_default", text = "Not yet, and perhaps not ever, but you came and asked, and most do not." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hive = {
       lines = { { id = "h_default2", fx = { learn = { "silithid_hives", "ahn_qiraj" } },
         text = "Because the hives are the city's breath, and they are breathing faster. Behind the wall at Ahn'Qiraj, the Qiraji plan for war, and the silithid are only the first of their servants to stir." } },
       choices = {
         { text = "The Qiraji?", next = "hive_qiraji" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hive_qiraji = {
       lines = { { id = "hq_default", text = "The masters of the hive, sealed in their city a thousand years ago, and not nearly as asleep as your kind would like to believe. I have feared them for a very long time." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     risen = {
       lines = { { id = "r_default", text = "Then it is as it should be: the great one has risen, and my watch begins to end. What comes next is not mine to give you yet; when it is, I will find you." } },
@@ -924,7 +924,7 @@ P:NPC {
     },
     kaldorei = {
       lines = { { id = "k_default", text = "Fought, and bled, and won, and then chose to forget, which is the one thing the Brood would never do. I remember for them, and for you, whether or not you thank me for it." } },
-      choices = { { text = "I thank you.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I thank you.", next = "BACK", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     x_druid = {
       lines = {

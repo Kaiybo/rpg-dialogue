@@ -41,7 +41,7 @@ P:NPC {
         { text = "Every vial up this tower should cost an extra silver for the stairs.", next = "BACK", reply = "Ha! I've thought about it, believe me, but the quartermaster would have my hide.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then the land isn't dead. It can still be healed.", next = "BACK", reply = "That's exactly what I've been trying to tell the Watchers, and they look at me like I've been at the firebloom. It can be healed, slowly.", fx = { align = { light = 1 } } },
         { text = "Anything that grows in fel should be burned, Nina.", next = "BACK", reply = "Burn it and you burn the only proof this land still wants to live. I'll take my chances with gloves and patience.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Preparation wins fights. I'll carry what you recommend.", next = "BACK", reply = "That's the kind of soldier I like to supply, and the kind who comes back up these stairs. Healing first, fire ward second.", fx = { align = { order = 1 } } },
         { text = "I don't fight with bottles. Steel is enough.", next = "BACK", reply = "Steel's fine until the Shadowsworn set you alight, and then you'll be glad of a bottle. Take one anyway, for my peace of mind.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -62,7 +62,7 @@ P:NPC {
       choices = {
         { text = "The land still grows things. That's worth something.", next = "BACK", reply = "It is, and it's the only hopeful thing I see out this window most days. The beasts know where to find it, and so do I.", fx = { align = { light = 1 } } },
         { text = "Nothing out here is worth saving. Let it burn.", next = "BACK", reply = "Let it burn and you'll lose the firebloom too, and then my soldiers lose their fire ward. Something out there is still worth saving.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapala = {
@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "Then the land isn't lost. Something good still grows.", next = "BACK", reply = "Something does, though the mages frown when I say so. A thistle that lives beside the Portal is braver than most of the garrison.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Tainted things are tainted. I'd rather not risk it.", next = "BACK", reply = "That's the sensible view, and I'll not blame you for it. I wear two pairs of gloves for the same reason.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapriest = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "Both are gifts, but the Light comes first.", next = "BACK", reply = "The Light's a fine thing, and I'll not argue its place. I only ask it to leave a little room on the shelf for my bottles.", fx = { align = { light = 1 } } },
         { text = "Well said. Use whatever works and waste no time.", next = "BACK", reply = "That's how a field medic thinks, and it's how I stay useful up here. Whatever keeps the soldiers on their feet.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Twisted plants should be destroyed, Nina, not brewed into potions.", next = "BACK", reply = "Destroyed? They're the only things that grow here, and they make the best fire ward in Azeroth. I'll take the risk.", fx = { align = { light = 1 } } },
         { text = "If they're useful, use them. Something good should come of this place.", next = "BACK", reply = "That's what I keep telling myself. Last month a fire ward made from Blasted Lands firebloom kept a whole patrol alive in the Scar, and I'll keep brewing for that.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -119,7 +119,7 @@ P:NPC {
       choices = {
         { text = "It stays downstairs, Nina. Rules are rules.", next = "BACK", reply = "Thank you, the Watchers will be grateful, and so will my stomach. The stairs are narrow enough without that thing on them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "What's mine stays with me, Watchers or no Watchers.", next = "BACK", reply = "Then you'll have to drink your potions on the stairs, I'm afraid. The Watchers have rules, and so do I.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dd_bloodmages = {
@@ -179,13 +179,13 @@ P:NPC {
     },
     tower = {
       lines = { { id = "t_default", text = "Because the mages buy more from me than anyone else, and they won't come down unless the keep's on fire. Besides, the fumes from a bad batch go straight out the window up here, instead of through the barracks." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     plants = {
       lines = { { id = "p_default", text = "Not much, but what does grow is tough and strange, like firebloom and gromsblood in the canyons. The soldiers bring me samples sometimes, and I've learned to wear gloves." } },
       choices = {
         { text = "Why the gloves?", next = "plants_gloves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     plants_gloves = {
@@ -193,13 +193,13 @@ P:NPC {
       choices = {
         { text = "Better safe than sorry.", next = "BACK", reply = "Exactly, and two pairs of gloves are cheaper than a funeral. I learned that from a dwarf who didn't wear any.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You'd learn more by taking risks.", next = "BACK", reply = "More, perhaps, and quicker, but I'd like to keep my fingers. Risks are for people with spare hands.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     portal = {
       lines = { { id = "po_default", text = "Quiet, mostly, since it's been dark for years. The mages watch it day and night anyway, and when I look out the window and see it sitting there, I'm glad they do." },
         { id = "po_orc", when = { race = "Orc" }, text = "Quiet, these days, since it's been dark for years. You'll know better than I do what came through it once, and the mages here watch it day and night to make sure nothing does again." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
   },
 

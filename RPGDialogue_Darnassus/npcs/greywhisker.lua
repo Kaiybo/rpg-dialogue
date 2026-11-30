@@ -64,7 +64,7 @@ P:NPC {
         { text = "A lost page or two is nothing next to their courage.", next = "BACK",
           reply = "You're kinder than I am, and maybe right, but you didn't have to rewrite the Loch Modan survey from memory.",
           fx = { align = { order = -1 }, opinion = { humans = "respect" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hu_x = {
@@ -78,7 +78,7 @@ P:NPC {
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "Dwarves lose things too. Ironforge just doesn't admit it.", next = "BACK",
           reply = "We don't lose things, we misplace them on purpose. That's different, and I'll thank you to remember it.", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hu_x_soft = {
@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "It'll come back clean, I promise.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hu_x_fail = {
@@ -96,7 +96,7 @@ P:NPC {
         { id = "huxf_default", text = "That's what the pipe fellow said, word for word. Show me you can keep a single page, and then we'll talk." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
         { text = "Farewell, Chief Archaeologist.", next = "END" },
       },
     },
@@ -116,23 +116,23 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "That's the spirit Ironforge sends us out with! Mind you, I'd not say it quite so loud near the Temple." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "Aye, I hear that often, and I've stopped arguing it in the street. We record and we don't loot, and anyone who tells you otherwise has met the wrong dwarves." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "The King does want his answers, and I'll not lie to you about it. There are worse things to want than the truth of where we came from, though." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "Ha! Spoken like one raised in the Hall of Explorers. I only wish they brewed a decent stout up here so I could toast it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_r5 = {
       lines = { { id = "op_r5_default", text = "That's kindly said, and I'll put it in my letters home, because Ironforge is half convinced your people want us all shot." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     dd_ameth = {
       lines = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "Some ruins should be left alone.", next = "BACK", reply = "Oh, you sound like half the priestesses in this city! I take your point, though, and I'll tell Hollee to watch where she puts her trowel.", fx = { align = { order = 1 } } },
         { text = "Dig it all up. The truth belongs to everyone.", next = "BACK", reply = "Ha! Now that's the Explorers' League spirit. Don't say it too loudly near the Temple, mind.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -192,7 +192,7 @@ P:NPC {
       },
       choices = {
         { text = "A society older than the night elves?", next = "crew_older" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     crew_older = {
@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd guess the elves mind you digging up their past.", next = "crew_elves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     crew_elves = {
@@ -212,7 +212,7 @@ P:NPC {
       choices = {
         { text = "It's their land. Ask before you dig.", next = "BACK", reply = "Aye, and I do ask, {g:lad|lass}, every single time, though I'll grant a dwarf's asking can sound a wee bit like telling. I'll mind my manners better for hearing you say it.", fx = { align = { order = 1 } } },
         { text = "History belongs to everyone. Dig on.", next = "BACK", reply = "Ha! That's what I keep telling the priestesses, and they keep smiling at me like I'm a child with a muddy spade. Still, it warms an old digger's heart to hear it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -222,7 +222,7 @@ P:NPC {
       },
       choices = {
         { text = "What kind of powers?", next = "warning_what" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "explorers_league" } } },
       },
     },
     warning_what = {
@@ -231,7 +231,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep it to myself.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -242,7 +242,7 @@ P:NPC {
       choices = {
         { text = "Do the kaldorei resent the League's digging?", next = "op_ask" },
         { text = "Is it working?", next = "city_working" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     city_working = {
@@ -261,7 +261,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds dangerous.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ironforge = {
@@ -270,7 +270,7 @@ P:NPC {
       },
       choices = {
         { text = "Was there a test?", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

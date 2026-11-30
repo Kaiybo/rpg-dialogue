@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "w5_faith_l", text = "Some days I do not. Some days I sit here and think that the beasts below are Naralex's dream, and that we were fools to follow it. Then a fawn comes to the oasis that is not twisted, that is only a fawn, and I remember what he meant us to do." } },
       choices = {
         { text = "Is hope enough to keep you here?", next = "w5_faith2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w5_faith2 = {
@@ -68,14 +68,14 @@ P:NPC {
       choices = {
         { text = "Hold on to hope. It is what the Fang lost.", next = "BACK", reply = "Yes. That is it exactly. Thank you for saying it aloud.", fx = { align = { light = 1 } } },
         { text = "Faith in a dream that turned on you is foolishness.", next = "BACK", reply = "Perhaps it is. But foolishness is a kind of loyalty, and I have little else left.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     naralex = {
       lines = { { id = "n_default", text = "He went into the Emerald Dream to call the green back into the Barrens, and something in the Dream took hold of him instead. He sleeps somewhere deep in the caverns, and his dreams have turned to nightmares that seep into the water and the stone." } },
       choices = {
         { text = "Can he be woken?", next = "woken" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     woken = {
@@ -83,14 +83,14 @@ P:NPC {
       choices = {
         { text = "Then I'll help him try.", next = "BACK", reply = "Then go with him, and may Elune guide your steps through the dark. If you bring Naralex back, I'll dig up all that buried hope and plant it again.", fx = { align = { light = 1 }, learn = { "naralex" } } },
         { text = "Some sleepers are better left alone.", next = "BACK", reply = "Some are, and I've wondered whether he is one of them. But whatever he dreams is spilling into our world, so leaving him alone has stopped being a choice.", fx = { align = { light = -1 }, learn = { "naralex" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "naralex" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "naralex" } } },
       },
     },
     deviates = {
       lines = { { id = "d_default", text = "Raptors, serpents, plants and stranger things, all drinking from water fouled by the nightmare. They grow too large and too vicious, and they've started coming up into the Barrens to hunt." } },
       choices = {
         { text = "Surely they could be healed.", next = "healed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     healed = {
@@ -98,28 +98,28 @@ P:NPC {
       choices = {
         { text = "A clean end is a mercy. I'll give it.", next = "BACK", reply = "It is, though it took me that whole year to believe it. Be quick with them, friend, and remember they were druids and beasts of the land before the dream twisted them.", fx = { align = { order = 1 } } },
         { text = "Killing them is giving up. Keep trying.", next = "BACK", reply = "You sound the way I did a year ago, and I wish you better luck than I had. Try if your heart demands it, but don't let the caverns take you while you're trying.", fx = { align = { order = -1 }, affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     fang = {
       lines = { { id = "f_default", text = "They were our brothers and sisters once, the ones who went down first to help him. The dream took them too, and now they call themselves the Druids of the Fang and guard his sleep like jailers." } },
       choices = {
         { text = "You speak of them like old friends.", next = "knew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     knew = {
       lines = { { id = "k_default", text = "I shared a fire with Cobrahn for three winters, and Anacondra taught me the names of every herb in Ashenvale. If you meet them below, don't hesitate on my account, because whoever they were is already gone." } },
       choices = {
         { text = "I'm sorry for your loss.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dream = {
       lines = { { id = "dr_default", text = "Then be careful, druid, more careful than Naralex was. The Dream is beautiful and vast, and somewhere in it something has learned to wear that beauty like a mask." } },
       choices = {
         { text = "I'll keep that warning close.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     watch = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "You don't approve of their leatherwork, I hear.", next = "watch2" },
         { text = "What does Muyoh wait for?", next = "watch2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     watch2 = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "Can the oases be saved, if the caverns can't?", next = "oases2" },
         { text = "So the whole Barrens drinks from his nightmare.", next = "oases2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     oases2 = {
@@ -219,7 +219,7 @@ P:NPC {
       lines = { { id = "hd_default", text = "That the change comes from inside, through the water they drink. The beasts closest to the deep pools are the most twisted, and the ones near the entrance are only a little wrong, so the nightmare spreads from the center outward." } },
       choices = {
         { text = "I'd guess it could spread beyond the caverns.", next = "spread" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     spread = {
@@ -228,35 +228,35 @@ P:NPC {
         { text = "Which druid at the Crossroads?", next = "spread2" },
         { text = "Then the caverns must be cleansed, whatever it costs.", next = "BACK", reply = "Whatever it costs is a heavy price to promise in those caves, but someone must pay it. The Barrens can't wait for the sickness to reach every pool and spring.", fx = { align = { order = -1 }, learn = { "oases" } } },
         { text = "Study first. Rushing in made all this worse.", next = "BACK", reply = "You may be right, and that's why I want these hides, so we stop guessing. Naralex rushed toward a cure, and look what his haste has woken.", fx = { align = { order = 1 }, learn = { "oases" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "oases" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "oases" } } },
       },
     },
     saved = {
       lines = { { id = "sv_default", text = "I believe he's still alive, which isn't the same thing. Whether there's enough of him left to wake is a question the hides can't answer, and I've stopped asking them to." } },
       choices = {
         { text = "You've lost faith, then.", next = "faith" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     faith = {
       lines = { { id = "fa_default", text = "I've traded it for patience, which lasts longer. Ebru has faith enough for the both of us, and the disciple who went below has more than is good for him." } },
       choices = {
         { text = "Patience will see him home.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     follow = {
       lines = { { id = "fo_default", text = "He promised the Barrens could bloom again, and I'd spent enough years watching it bake to want that badly. I still want it, so here I stay with a cave full of stinking hides." } },
       choices = {
         { text = "That's a worthy thing to want.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     skinner = {
       lines = { { id = "sk_default", text = "Look at the underside, where the hide is thinnest. If the veins show green through it, the beast drank from the deep pools, and I'll want that one most of all." } },
       choices = {
         { text = "I'll bring you the green ones.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     spread2 = {
@@ -272,23 +272,23 @@ P:NPC {
       choices = {
         { text = "The truth was owed to them. You did right.", next = "BACK", reply = "I thought so. Ebru was horrified, and wanted it put more gently. But you can't treat a sickness you've lied about.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "You've handed them a grievance against the Disciples.", next = "BACK", reply = "Perhaps I have. I would sooner be blamed for what I did than thanked for hiding it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ebru = {
       lines = { { id = "eb_default", text = "We are, and we need each other. Ebru keeps hoping, which I can no longer do, and I keep counting, which she can't bear to. When I tell her the beasts are worse this month, she tells me Naralex is still breathing, and both things are true." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     cave = {
       lines = { { id = "ca_default", text = "It is. We came to the Barrens with tents and seed and a plan for an orchard at the cave mouth. Now we've a hole in a hillside, the entrance to the caverns below us, and every so often something crawls up out of it that used to be a raptor." } },
       choices = {
         { text = "Why not leave?", next = "cave2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     cave2 = {
       lines = { { id = "ca2_default", text = "Because nobody else knows what the caverns were like before, and so nobody else can tell how far they've turned. I'm the measure, for what I'm worth. When someone finally goes down to wake him, they'll want to know which changes are his nightmare and which were always there." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "wailing_caverns" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "wailing_caverns" } } } },
     },
     druid = {
       lines = { { id = "dr_default", text = "I hope you will, because I'm no druid myself. I followed Naralex for his purpose, not his gift. If you can feel what's in a hide that I can only see, sit down by the rack and tell me, and I'll write down every word." } },
@@ -299,7 +299,7 @@ P:NPC {
       choices = {
         { text = "The Circle should not abandon its own.", next = "BACK", reply = "I've thought so on bad nights. On better ones I remember that we were told, and came anyway.", fx = { align = { light = 1 } } },
         { text = "He defied them. This is what defiance earns.", next = "BACK", reply = "It is. I only wish it had been earned by him alone, and not by every beast that drinks here.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -379,14 +379,14 @@ P:NPC {
       lines = { { id = "s_default", text = "Crystals that glow with his dreaming, carried up by those who go deep enough. When they shine, I know he still lives, and when they dim, I know the nightmare has pressed closer." } },
       choices = {
         { text = "What do you do with them?", next = "shards" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     shards = {
       lines = { { id = "sh_default", text = "I hold them, and I listen, and I send word to Thunder Bluff when I hear something the Archdruid should know. It's slow work, but the earth is slow, and it doesn't reward impatience." } },
       choices = {
         { text = "I'll bring you any I find.", next = "BACK", fx = { affinity = 1, learn = { "naralex" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "naralex" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "naralex" } } },
       },
     },
     tauren = {
@@ -395,21 +395,21 @@ P:NPC {
         { text = "What do the elders say he should have done?", next = "tauren2" },
         { text = "Good intentions don't excuse the harm done.", next = "BACK", reply = "No, they don't, and Naralex would say so himself if he could wake. Still, I'd rather judge his heart kindly and judge his deeds honestly, both at once.", fx = { align = { light = -1 } } },
         { text = "He meant well. That counts for something.", next = "BACK", reply = "It does, to me, and to the land too, I think. The Earth Mother forgives those who love her clumsily, as long as they keep trying to set it right.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     beneath = {
       lines = { { id = "b_default", text = "Water, long tunnels and the roots of very old things. The Wailing Caverns are named for the wind that moans through them, and the tauren have heard that moan for as long as we've walked the Barrens." } },
       choices = {
         { text = "You speak as if the wailing has changed.", next = "changed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     changed = {
       lines = { { id = "c_default", text = "It has. It used to sound like wind, and now on some nights it sounds like weeping, and the kodo won't graze within a mile of the entrance." } },
       choices = {
         { text = "Then something must be done.", next = "BACK", fx = { learn = { "wailing_caverns" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "wailing_caverns" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "wailing_caverns" } } },
       },
     },
     depths = {
@@ -432,19 +432,19 @@ P:NPC {
       choices = {
         { text = "Mercy for one who meant well is no weakness.", next = "BACK", reply = "So I have said in Thunder Bluff, to fewer nods than I hoped for. It gladdens me to hear it on this hill.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "He broke the land. Let him bear what he made.", next = "BACK", reply = "He bears it now, little one, every hour, in a dream he cannot leave. I think the debt is nearly paid.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     alone = {
       lines = { { id = "al_default", text = "Not wholly alone. The grunts from the Crossroads ride by and leave water, and a goblin from Ratchet once sat with me a whole evening trying to buy the shards. And the kodo come to the edge of the hill at dusk and look at the cave mouth, and then at me, as if I might explain it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     disciples = {
       lines = { { id = "di_default", text = "They do, in the cave on the hillside, and they carry a heavier grief than mine. Ebru hopes and Nalpak counts. I climb up when the moon is new and we share what we have heard, and I tell them that Thunder Bluff does not all wish them gone. It is a small comfort, and I give it anyway." } },
       choices = {
         { text = "They wronged your land, and you comfort them.", next = "BACK", reply = "They are frightened people who meant the land well. The Earthmother has room for that, and so must I.", fx = { align = { light = 1 } } },
         { text = "They owe your people more than tears.", next = "BACK", reply = "They do, and they know it. The debt will be paid by the waking, if it comes, and not by my hardness.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     druid = {
@@ -540,7 +540,7 @@ P:NPC {
       lines = { { id = "w_default", text = "A ritual of awakening, sung at his side, with the Fang's leaders slain so their dream gems no longer hold him down. Walk with me and keep the beasts from me while I sing, and we may yet bring him home." } },
       choices = {
         { text = "What might go wrong?", next = "wrong" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wrong = {
@@ -549,14 +549,14 @@ P:NPC {
         { text = "Have you seen this thing yourself?", next = "wrong2" },
         { text = "Whatever comes, I'll face it.", next = "BACK", reply = "You have courage, and Elune knows I'll need it beside me. Stay close when I begin the ritual, because the dark will come for whoever holds the light.", fx = { align = { honor = 1 } } },
         { text = "If it gets bad, I'm leaving you.", next = "BACK", reply = "Then at least you've told me plainly, and I'd rather that than a lie. But if you run, the nightmare will follow you out of these caves, and it won't stop at the entrance.", fx = { align = { honor = -1 }, affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     others = {
       lines = { { id = "o_default", text = "The leaders became the Druids of the Fang, and they guard him now like a prize. The rest fled up into the sunlight and keep watch at the cave mouth, praying for news I hope to bring them." } },
       choices = {
         { text = "You must blame the Fang for this.", next = "blame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     blame = {
@@ -564,28 +564,28 @@ P:NPC {
       choices = {
         { text = "Then they deserve pity.", next = "BACK", reply = "Thank you, friend, because they were my brothers and sisters in the circle. If any part of them is left inside, I hope it finds rest when Naralex wakes.", fx = { align = { light = 1 } } },
         { text = "They chose to stay. They deserve what's coming.", next = "BACK", reply = "Perhaps they did, at the very end, and perhaps the dream did the choosing for them. Either way, you'll meet them in the dark, so strike as you must and leave the judging to Elune.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     stay = {
       lines = { { id = "s_default", text = "Because he would have stayed for me. He brought us here to heal a land that wasn't even ours, and if I left him to rot in his own dream, I'd be no disciple at all." } },
       choices = {
         { text = "Then let's get him out.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     leaders = {
       lines = { { id = "l_default", text = "Then their hold on him is broken, and the way is open. I owe you more than I can say, so stay close when we begin, because the hardest part is still ahead." } },
       choices = {
         { text = "I'll stay close.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wrong2 = {
       lines = { { id = "wr2_default", text = "I have only heard it, at the edge of his chamber, when the water goes still. There is a breathing under his breathing that is not his. The Fang call it a blessing and say the Dream has given him a guardian. I have known the Dream for three thousand years, and it does not breathe like that." } },
       choices = {
         { text = "If it rises when you sing, what then?", next = "wrong3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     wrong3 = {
@@ -594,14 +594,14 @@ P:NPC {
       choices = {
         { text = "Sing. Nothing will reach you while I stand.", next = "BACK", reply = "Then I can begin without fear, for the first time since the others turned. Elune's light on you, friend.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "If it goes badly, I'll save myself first.", next = "BACK", reply = "That is honest, and I will not reproach you for it. Stay as long as you can, and I will sing as fast as the rite allows.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     alone = {
       lines = { { id = "al_default", text = "I have. I sleep in the high ledges where the raptors cannot climb, and I eat moss and the pale fish, though I know I should not. I count the days by the steam vents. They were regular once, and now they come when the dream is at its worst." } },
       choices = {
         { text = "The nightmare hasn't touched you?", next = "alone2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     alone2 = {
@@ -613,7 +613,7 @@ P:NPC {
       choices = {
         { text = "A vision like that is worth following.", next = "BACK", reply = "It was. I would follow it again, and I would walk more carefully this time.", fx = { align = { order = -1 } } },
         { text = "The Circle warned him, and he went anyway.", next = "BACK", reply = "They did, and so did the land, in its way. He heard only the thirst. I loved him for that, and it has cost us everything.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "naralex" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "naralex" } } },
       },
     },
     kaldorei = {

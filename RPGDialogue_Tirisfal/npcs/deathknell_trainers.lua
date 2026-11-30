@@ -249,7 +249,7 @@ P:NPC {
       choices = {
         { text = "Where is she now?", next = "w3_where" },
         { text = "She sounds like your best student.", next = "BACK", reply = "The best and the worst, because she learned my one lesson faster than I could teach the rest." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w3_where = {
@@ -286,21 +286,21 @@ P:NPC {
       lines = { { id = "f_default", text = "How to stand still, which is hard for the newly risen, because your body twitches and you don't notice. After that, how to strike first, and how to be gone before anyone remembers your face." } },
       choices = {
         { text = "How do you teach someone to stand still?", next = "first2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     first2 = {
       lines = { { id = "f2_default", text = "I stand them in the chapel yard at dusk and set a bat loose, and they don't move until it lands on them. Some take an hour and some take a week, and one fellow is still out there, I think, though he may simply have liked it." } },
       choices = {
         { text = "And striking first?", next = "first3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     first3 = {
       lines = { { id = "f3_default", text = "Is simply deciding sooner than the other fellow, {class}, nothing more mysterious than that. Most people spend the first moment of a fight working out whether it's a fight, and you'll spend it ending one." } },
       choices = {
         { text = "Decide sooner, then. I'll remember that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dead = {
@@ -308,7 +308,7 @@ P:NPC {
       choices = {
         { text = "How do I get past their dogs?", next = "dogs" },
         { text = "Is stealth honourable, though?", next = "dead_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dead_stance = {
@@ -317,12 +317,12 @@ P:NPC {
       choices = {
         { text = "Then the dark it is. Results matter.", next = "BACK", reply = "There's a student after my own heart. Results bring people home, and nobody in the Undercity ever asked me how cleanly a Scarlet died.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll keep some honour, even with a knife.", next = "BACK", reply = "Keep what you like, so long as it doesn't slow your hand. I've known rogues who kept a little honour and lived, and I've buried a few who kept too much.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     after = {
       lines = { { id = "a_default", text = "Brill, where Marion Call at the tavern will teach you more than I can, and then the Undercity, where the deathstalkers will decide whether you're worth their time. Keep your hands clean of the Deathguard's purses, because they're the ones who decide whether you hang." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     dogs = {
       lines = { { id = "dg_default", text = "Downwind, always, and through water where you can, since it carries the smell off. Failing that, a little of Faruza's crushed mint rubbed on your coat, which confuses them, and confuses the Scarlets even more when they catch a whiff of a dead man smelling like a kitchen garden." } },
@@ -332,14 +332,14 @@ P:NPC {
       lines = { { id = "be_default", text = "A man who could open any lock in the capital and was paid by the lords who owned them to prove it. Whether I ever opened one I wasn't paid for is a thing the plague has very conveniently made me forget." } },
       choices = {
         { text = "That's very convenient indeed.", next = "before2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     before2 = {
       lines = { { id = "b2_default", text = "Isn't it? The grave's the finest pardon there is, friend, and the Dark Lady doesn't ask what you stole in your first life, only what you'll take for her in this one. I find that a very fair arrangement." } },
       choices = {
         { text = "A clean slate suits me fine.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xliving = {
@@ -417,7 +417,7 @@ P:NPC {
     },
     m_first2 = {
       lines = { { id = "mf2_default", text = "After Deathknell comes Brill, and Cain Firesong at the Gallows' End, who teaches well and talks about Dalaran rather less than I do, which you may count a mercy. At twenty you'll learn to step into the Undercity from anywhere, and then you'll never visit poor Brill again." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     m_poly = {
       big = true,
@@ -425,7 +425,7 @@ P:NPC {
       choices = {
         { text = "A sheep is kinder. I'll use it where I can.", next = "BACK", reply = "Then you've kept something the plague usually takes first. Hold onto it.", fx = { align = { light = 1 } } },
         { text = "They'd burn me without a thought. I'll return the favor.", next = "BACK", reply = "They would, and you may. Only don't pretend you're teaching them anything by it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     m_water = {
@@ -433,7 +433,7 @@ P:NPC {
       choices = {
         { text = "I'll make it for whoever's thirsty, then.", next = "BACK", reply = "Then you'll be welcome in every camp in the Horde, which is more than most of us can say.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The living can find their own water.", next = "BACK", reply = "They can, and they'll remember that you made them. The dead need friends more than the living do.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     m_inside = {
@@ -457,19 +457,19 @@ P:NPC {
       choices = {
         { text = "Misuse them how?", next = "dalaran_misuse" },
         { text = "Turned away twice? What for?", next = "twice" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     twice = {
       lines = { { id = "tw_default", text = "The first time for being a farmer's daughter with no letters of introduction, and the second for having read a book I wasn't meant to have, which I'd foolishly mentioned to the examiner. He asked me where I'd found it, and I told him, and that was the end of the interview." } },
       choices = {
         { text = "Where had you found it?", next = "twice2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     twice2 = {
       lines = { { id = "t2_default", text = "In a pedlar's cart outside Andorhal, wrapped in sacking, and I still don't know whose it was. I suspect the Kirin Tor knew exactly whose, which is why they were so very cross about it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     dalaran_misuse = {
       big = true,
@@ -484,7 +484,7 @@ P:NPC {
       lines = { { id = "kt_default", text = "Once, at a distance, when he came through Andorhal talking to the farmers about a better life, before anyone understood what he meant by it. He was brilliant and he was charming, and I envied every one of them for being spoken to by a real magus of the Kirin Tor." } },
       choices = {
         { text = "And now?", next = "kt2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kt2 = {
@@ -495,7 +495,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Fire, because it's honest and it shows you your mistakes right away, usually on your sleeve. Frost comes after, once you've learned patience, and the newly risen have little else, having nowhere to be." } },
       choices = {
         { text = "Why does frost need patience?", next = "frost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     frost = {
@@ -506,7 +506,7 @@ P:NPC {
       lines = { { id = "xm_default", text = "Do you? Then hold onto it, and don't force the rest, because it comes back in pieces and in the wrong order. One of my students remembered a ward against fire before she remembered her own mother's face, and she still isn't sure which upset her more." } },
       choices = {
         { text = "I'll let it come as it will.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarlock = {
@@ -517,7 +517,7 @@ P:NPC {
       lines = { { id = "de_default", text = "Less than you'd fear. The mind keeps what it used most, and magic is a deep habit, so the risen mages usually find it sooner than they find their own names. That's either comforting or terrible, and I change my mind about which every week." } },
       choices = {
         { text = "I'd call it comforting.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

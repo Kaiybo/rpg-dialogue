@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "Why does she permit it?", next = "d2_accept2" },
         { text = "Being tolerated isn't so bad.", next = "d2_accept2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d2_accept2 = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "And the three who stay?", next = "d2_students2" },
         { text = "Eleven is more than I'd expect.", next = "d2_students2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_students2 = {
@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "The Scarlets, you mean.", next = "BACK", reply = "The Scarlets, and the Scourge, and sometimes our own despair. The Light doesn't much mind which." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_priest = {
@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "A generous view.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -116,7 +116,7 @@ P:NPC {
       lines = { { id = "li_default", text = "Perhaps because faith was never a thing of the flesh, and the plague only took the flesh. The Scarlets say we stole it, and the Argent Dawn aren't sure, and we go on calling it, and it goes on coming." } },
       choices = {
         { text = "Does it hurt, when you call it?", next = "light_hurt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     light_hurt = {
@@ -129,31 +129,31 @@ P:NPC {
     },
     light_after = {
       lines = { { id = "la_default", text = "Hold to that, then, and see whether it holds you up when the hammer's heavy. That's the only test I know." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     retrain = {
       lines = { { id = "br_default", text = "Most who come to me learned the Light in life, under the Order, and it sits wrong in them now, so I break them of what they knew and teach them anew. It grows harder each time I do it, for them and for me, so I charge more each time." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     keep = {
       lines = { { id = "ke_default", text = "Danitha Morr, at Bandarion Keep in the west of the Glades. She was a knight of the Silver Hand, and she finds our lost paladins and teaches them to serve again, and she sends the promising ones to me when they've got their footing." } },
       choices = {
         { text = "Who was Bandarion?", next = "garek" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     garek = {
       lines = { { id = "ga_default", text = "Garek Bandarion, captain of the Deathguard, and the first of us the Light answered. He gave his life a second time to save this kingdom from the Scourge, and every Forsaken who lifts a hammer now walks the road he cut." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     xscarlet = {
       lines = { { id = "xs_default", text = "So did a good many of my students. The Crusade taught you to hate what you've become, and I'll have to teach you that the Light didn't agree with them, and that's the hardest lesson I give." } },
       choices = {
         { text = "I still hear their prayers in my head.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -226,19 +226,19 @@ P:NPC {
       choices = {
         { text = "Who got your crates back?", next = "war_who" },
         { text = "So you sold them their own rescue?", next = "war_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     war_who = {
       lines = { { id = "ww_default", text = "Garek Bandarion and Dark Ranger Anya, a paladin and a ranger, both dead and both very unfriendly to gnolls. They tore through that camp and put down Warlord Torgo, and I had my crates back by supper, minus a few I'm still invoicing the gnolls for." } },
       choices = {
         { text = "Garek Bandarion's dead now, isn't he?", next = "garek" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     garek = {
       lines = { { id = "ga_default", text = "Yeah, pal, he went down fighting the Scourge for this city, and they named a whole keep after him for it. Good customer, honest dealer, never haggled, and I'd have given him a discount, probably, if he'd asked, which he didn't, so." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     war_stance = {
       big = true,
@@ -250,7 +250,7 @@ P:NPC {
     },
     war_after = {
       lines = { { id = "wf_default", text = "Hey, everybody's a critic, and everybody's a customer, too, so it all comes out in the ledger. Anyway, that's history, and history doesn't pay rent." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     barber = {
@@ -258,35 +258,35 @@ P:NPC {
       choices = {
         { text = "Does hair really keep growing on the dead?", next = "hair" },
         { text = "What's in the lost and found?", next = "lostfound" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hair = {
       lines = { { id = "ha_default", text = "On some of 'em, sure, in patches, and that's where I come in, pal, with a comb and a little tonic and a lot of confidence. The rest I sell hats to, so either way it's a sale." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     lostfound = {
       lines = { { id = "lf_default", text = "You'd be surprised how many of these Forsaken leave their stuff lying around after a haircut, buddy, rings and pipes and once a whole arm. There's a joke in there about 'em being brainless, but in a lot of cases I suspect it's just true." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     customers = {
       lines = { { id = "cu_default", text = "Deathguard, apothecaries, the odd Deathstalker who wants to look sharp for a knifing, and the living Horde folk off the zeppelin who want a trim before they meet the Dark Lady. Everybody's got hair, or used to, and everybody's got money, or used to." } },
       choices = {
         { text = "Do the apothecaries tip?", next = "apoth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     apoth = {
       lines = { { id = "ap_default", text = "In vials, pal, and I don't drink 'em, I don't sell 'em and I don't ask what's in 'em. They're stacked in the back in a nice safe crate, and if anything in there starts glowing, I'm closing early." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     family = {
       lines = { { id = "fa_default", text = "Pix? Little Pix, with the shop in Booty Bay? That's my brother's girl, and her brothers Rix and Frix too, and I told my brother when they sailed out of Undermine that those kids would either make a fortune or set fire to one. Jury's still out, buddy." } },
       choices = {
         { text = "She's doing well, from what I saw.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -294,12 +294,12 @@ P:NPC {
       lines = { { id = "le_default", text = "Leonid Barthalomew, Argent Dawn, crusty as an old pie and twice as hard to chew. We were stuck together with the Dark Lady's lot back in the war, him swinging a hammer and me selling him whetstones, and he's never once paid full price." } },
       choices = {
         { text = "What was in his letter?", next = "letter" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     letter = {
       lines = { { id = "lt_default", text = "Personal correspondence, pal, and confidential, which in goblin means it'll cost you. Let's just say he's checking I haven't gone soft, and that he still owes me for a crate of bandages from the war." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
 
@@ -383,25 +383,25 @@ P:NPC {
       choices = {
         { text = "How long has she been like this?", next = "wife_long" },
         { text = "Is there nothing you can do?", next = "wife_do" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     wife_long = {
       lines = { { id = "wl_default", text = "Since the winter, a little at a time. First her fingers, then her jaw, which was the worst, because she couldn't talk for three days and she'd always been the talker of the two of us." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     wife_do = {
       lines = { { id = "wd_default", text = "Wrap her, if I had the cloth, so the pieces stay where they ought to while we wait. Linen's dear down here, though, and a beggar's coppers don't stretch far." } },
       choices = {
         { text = "I could find you cloth.", next = "cloth", when = { questDone = 94427, questBefore = 94434 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     cloth = {
       lines = { { id = "cl_default", text = "You'd do that? Ten lengths of linen, then, fresh if you can, and I'll make her a wrapping that'll hold till the apothecaries come. I hope it's no imposition upon you, goodly paladin." } },
       choices = {
         { text = "No trouble at all. I'll be back with it.", next = "BUSINESS", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -409,7 +409,7 @@ P:NPC {
       lines = { { id = "ap_default", text = "They can stitch her right as rain, everyone says so, but they're about the Dark Lady's business, all of them, and none are free for a beggar's wife. I asked at the Apothecarium four times, and the fourth time they set a guard on the door." } },
       choices = {
         { text = "Should the Society tend to its own people first?", next = "apoth_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     apoth_stance = {
@@ -422,7 +422,7 @@ P:NPC {
     },
     apoth_after = {
       lines = { { id = "aa_default", text = "Please don't say that too loud, not here, not on my account. I've enough trouble with the guards already." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     fear = {
@@ -432,19 +432,19 @@ P:NPC {
       },
       choices = {
         { text = "Not every paladin is a Scarlet, Tanis.", next = "fear_more", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fear_more = {
       lines = { { id = "fm_default", text = "No, I suppose not. There's that keep out west, isn't there, with dead paladins in it, and they say the woman in charge used to be a proper knight. I don't know what to make of that, but I'm trying." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     merra = {
       lines = { { id = "me_default", text = "Merra, and she baked for the whole village outside the capital, sweet buns on feast days that you'd smell from the crossroads. She laughed at everything, me most of all, and she still does, when her jaw's holding." } },
       choices = {
         { text = "She sounds wonderful.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -460,7 +460,7 @@ P:NPC {
       lines = { { id = "af_default", text = "Go back to Danitha Morr and tell her I'm grateful, to her and to you both. I don't know why you'd go out of your way for me, but I'll not forget it." } },
       choices = {
         { text = "It was the right thing to do.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -539,7 +539,7 @@ P:NPC {
       choices = {
         { text = "Does it trouble you, being watched?", next = "watched" },
         { text = "Who in her service would see you gone?", next = "enemies" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     watched = {
@@ -552,18 +552,18 @@ P:NPC {
     },
     watched_after = {
       lines = { { id = "wf_default", text = "Perhaps. I have chosen my road, and I walk it gladly, and I'd advise anyone who wears our colours to do the same." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     enemies = {
       lines = { { id = "en_default", text = "I name no names in the Royal Quarter, and you'd be wise to follow that example. There are apothecaries who think the Light a contamination, and Deathstalkers who think every paladin a Scarlet in waiting, and they're not quiet about it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     fury = {
       lines = { { id = "fu_default", text = "Mercy was the Church's word, and the Church opened its doors to the plague and let it in. The Light I know is the one that answered me when I woke in the dark with my own flesh rotting, and what it gave me was strength to strike back." } },
       choices = {
         { text = "So the Light is a weapon to you?", next = "fury_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     fury_stance = {
@@ -578,31 +578,31 @@ P:NPC {
       lines = { { id = "fa_default", text = "Danitha would say something like that, or the opposite, depending on the night. We argue, at the keep, and the Light lets us, which is more than the Church ever did." } },
       choices = {
         { text = "Who is Danitha?", next = "danitha" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     danitha = {
       lines = { { id = "da_default", text = "Danitha Morr, who leads the paladins at Bandarion Keep, in the west of the Glades. She was a knight of the Silver Hand, and she turned down the Argent Dawn's offer to fold us into their order, because the people we're sworn to are here." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     garek = {
       lines = { { id = "ga_default", text = "Garek Bandarion, our glorious captain, first captain of the Deathguard and the first of us the Light chose. He died holding back the Scourge so that this kingdom could stand, and I know what he would wish of us now: to finish what he started, and heal our kin." } },
       choices = {
         { text = "Did you serve with him?", next = "garek_serve" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     garek_serve = {
       lines = { { id = "gs_default", text = "Under him, in the Deathguard, in the days when we'd only just broken free and didn't know yet that the Light would come to us. I saw him call it the first time, and I wept, which I'd not thought I could still do." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     task = {
       lines = { { id = "ta_default", text = "As a paladin of the Forsaken, it is my duty to exact the will of our Dark Lady while tending to our people's needs. Above us, the Scourge still roam the Ruins of Lordaeron in great numbers, and our forces dwindle trying to reclaim our land." } },
       choices = {
         { text = "And what do you need from me?", next = "task_limbs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     task_limbs = {
@@ -610,7 +610,7 @@ P:NPC {
       choices = {
         { text = "Stitching on the Scourge's dead. Is that right?", next = "limbs_stance" },
         { text = "I'll bring them.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     limbs_stance = {
@@ -625,7 +625,7 @@ P:NPC {
       lines = { { id = "la_default", text = "Think on it as you like, but think on it up there, among them. For Lordaeron!" } },
       choices = {
         { text = "I'll go.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -633,12 +633,12 @@ P:NPC {
       lines = { { id = "ru_default", text = "The capital that was, above our heads, the throne room and the courtyards and the graveyard behind them. The Scourge never fully left, and there are worse things in it now, an abomination and a skeletal sorcerer among the graves, and the apothecaries say a great spider in the cellars." } },
       choices = {
         { text = "Who else fights up there?", next = "ruins_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ruins_who = {
       lines = { { id = "rw_default", text = "Our Deathguard, and adventurers, and I'm told the Alliance send their own through the old roads, for reasons of their own. There are lost souls in the ruins who still think the old kingdom stands, and I pity those most of all." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
 
@@ -726,7 +726,7 @@ P:NPC {
       choices = {
         { text = "What happened to your cousin?", next = "w3_cousin" },
         { text = "Sounds like a fine way to fight.", next = "BACK", reply = "It be de best way, mon, because you don't even need to see de enemy, you only need to hear him swear." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w3_cousin = {
@@ -762,14 +762,14 @@ P:NPC {
 
     islands = {
       lines = { { id = "is_default", text = "There be an old tower, a camp, the ruins and a cove with a wreck in it, and both sides want all four. Hold them, and the islands be yours for the day, and then we do it all again tomorrow, because Theramore don't learn." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     theramore = {
       lines = { { id = "th_default", text = "Their Expeditionary Force came over with torches and banners, saying they be keeping the coast safe. Lady Proudmoore talks peace from her tower, and maybe she means it, but her soldiers on our beaches don't be talking peace, mon." } },
       choices = {
         { text = "Should the Horde answer with war?", next = "war_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     war_stance = {
@@ -782,31 +782,31 @@ P:NPC {
     },
     war_after = {
       lines = { { id = "wa_default", text = "Ha! Say that on the beach, mon, and the Raiders will cheer for you, whichever way you said it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     tabard = {
       lines = { { id = "ta_default", text = "This? A Warsong orc gave it to me after I pulled him out of the surf, and it be warm, and it be lucky, and nobody tell Vol'jin. He thinks I'm wearing a Raiders' tabard under it, mon, and I'd like him to keep thinking that." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     undercity = {
       lines = { { id = "un_default", text = "Because the Horde be the Horde, everywhere, and a dead fighter be as good as a living one on the beach, maybe better. Also, the Dark Lady's people never get seasick, and that be worth a long walk through these tunnels." } },
       choices = {
         { text = "How do you find the Undercity?", next = "undercity_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     undercity_more = {
       lines = { { id = "um_default", text = "Dark, mon, and quiet, and it smell like a swamp that died. But the dead be polite, and they always laugh at my name, so I can't complain much." } },
       choices = {
         { text = "Where does the name come from?", next = "name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     name = {
       lines = { { id = "na_default", text = "Boom first, ask questions after. That be my grandfather's way, and his grandfather's, and that be why we got so few grandfathers, mon." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
 

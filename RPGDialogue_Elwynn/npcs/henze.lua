@@ -45,7 +45,7 @@ P:NPC {
       choices = {
         { text = "A friend who comes for you matters more than any nose.", next = "BACK", reply = "Aye, that's true, an' I'll no' forget he came. Gazin's a fool, but he's my fool.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Gazin should've left you. Two dead men help nobody.", next = "BACK", reply = "He'd no' have left me, an' I'd no' have left him. That's what friends are, an' I'll hear nae different.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "Next time, call for help before you go in.", next = "BACK", reply = "Aye, I've learned that lesson the hard way. Dead's a terrible teacher, but a memorable one.", fx = { align = { order = 1 } } },
         { text = "Alone was brave, Henze. That counts for something.", next = "BACK", reply = "Brave an' daft are close cousins, an' I've met them both. Kind of ye tae say so all the same.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "I'd have come for you, Henze, Defias or not.", next = "BACK", reply = "That's kindly said, an' I believe ye. I'll mind my boot prints next time.", fx = { align = { honor = 1 } } },
         { text = "I'd have let Gazin sort out his own mess.", next = "BACK", reply = "Ha, ye'd have left me lyin' there? Well, I'll no' share my ale wi' ye, then.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "I'd serve the king's eyes proudly, Henze.", next = "BACK", reply = "Aye, an' they'd be glad o' ye, I'd wager. Just mind what I said about watchin' behind.", fx = { align = { order = 1 } } },
         { text = "I'd never spy for nobles. The work's thankless and deadly.", next = "BACK", reply = "Thankless an' deadly, aye, an' ye've just described my last job. I'll no' argue.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "The dead deserve their peace. I'll not disturb it.", next = "BACK", reply = "Good, because I'd like tae keep mine, now I've seen how quiet it is. Keep yer friend away from it too.", fx = { align = { light = 1 } } },
         { text = "Death's just a door. Some of us go through on purpose.", next = "BACK", reply = "Aye, it is, but some doors ye go through only once, an' ye'd be wise tae remember it. Mind yerself.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -164,7 +164,7 @@ P:NPC {
       choices = {
         { text = "Your secret's safe. The Light knows anyway.", next = "BACK", reply = "Thank ye, an' I'll no' tell them ye said that either. We'll keep each other's secrets.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Maybe there's nothing waiting there at all.", next = "BACK", reply = "Maybe there isnae, an' that's no' as frightenin' as it sounds once ye've seen it. I'll take quiet over somethin' worse.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the advisors ever act on it?", next = "defias_advisors" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "defias" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "defias" } } },
       },
     },
     defias_advisors = {
@@ -209,7 +209,7 @@ P:NPC {
       lines = {
         { id = "pw_default", text = "Rogue wizards, mutterin' an' glowin' an' generally unpleasant. They let a dyin' dwarf lie, an' I'll no' thank them for it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     gazin = {
@@ -226,7 +226,7 @@ P:NPC {
       choices = {
         { text = "Hold still.", next = "BACK", reply = "Holdin' still, though my ribs are complainin' about it. Go on, then.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Rest will mend your ribs better than my prayers.", next = "BACK", reply = "Aye, maybe, but rest is slow an' ye're right here. Suit yerself, then.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     drink = {

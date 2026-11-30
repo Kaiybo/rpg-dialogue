@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "A good rest earns a good road tomorrow, Sam.", next = "BACK", reply = "That's exactly what I tell myself every morning, and it's lovely to hear somebody agree. Pull up a log, there's tea in the kettle.", fx = { align = { honor = 1 } } },
         { text = "Real adventurers don't sit by fires all day, Sam.", next = "BACK", reply = "Maybe not, but the real ones are mostly dead or limping, and I'm neither. I'll keep my fire, thanks.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "A good camp has rules: a fire, a watch and a cleared ring.", next = "BACK", reply = "Proper camping rules, now there's somebody after my own heart! I've always cleared a ring, mind, ever since that wolf.", fx = { align = { order = 1 } } },
         { text = "Rules are for towns. Out here I sleep wherever I stop.", next = "BACK", reply = "That's how I lost my sock, friend, so you'll forgive me if I don't follow your example. Mind your boots.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "You're right. I'll sit, and I'll fight better for it.", next = "BACK", reply = "That's the spirit, and you'll see I'm right by morning. Have some tea, it's still warm.", fx = { align = { order = 1 } } },
         { text = "Rest is for when the work's done, and it never is.", next = "BACK", reply = "Then it's never time to rest, and you'll fall over on the road some day. I'll keep a spot by the fire for when you do.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "Your kettle's safe with me, Sam. I'd never rob a host.", next = "BACK", reply = "That's good to hear, and I'll keep the tea on, then. You can have the cup without the chip in it.", fx = { align = { honor = 1 } } },
         { text = "A sleeping camper's an easy mark. You should be more careful.", next = "BACK", reply = "You're probably right, and I'll sleep a little lighter tonight. Still, I'd sooner trust folk than lie awake worrying.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "You're right. The proper way is worth learning first.", next = "BACK", reply = "That's how I feel about it too, and my fires have gotten better every year. One day I'll light one on the first try.", fx = { align = { order = 1 } } },
         { text = "Magic does it faster. Take the easy road, Sam.", next = "BACK", reply = "Easy road, says you, and then I'd never learn to strike a flint. I'll stick with my soggy matches, thanks.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapala = {
@@ -175,7 +175,7 @@ P:NPC {
         { id = "ct_aid", key = true, when = { profession = "First Aid" },
           text = "A first aid kit. Michelle Belle upstairs at the inn will show you. Somebody always needs one by the second night." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "camping" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "camping" } } } },
     },
     camp_rest = {
       lines = {
@@ -183,14 +183,14 @@ P:NPC {
       },
       choices = {
         { text = "Why not in town?", next = "camp_town" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "camping" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "camping" } } },
       },
     },
     camp_town = {
       lines = {
         { id = "cw_default", text = "Folk in town don't care for campfires in the square, and I can't say I blame them after the time I set a haystack alight. Out here nobody minds but the wolves, and the wolves don't vote." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     road = {
@@ -199,14 +199,14 @@ P:NPC {
       },
       choices = {
         { text = "That's a long road to walk alone.", next = "road_alone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     road_alone = {
       lines = {
         { id = "ra_default", text = "Never alone at a campfire; that's the whole trick of it. You light it, and people come." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     marshal = {
@@ -222,7 +222,7 @@ P:NPC {
       choices = {
         { text = "Light keep this fire, and all who sit by it.", next = "BACK", reply = "That's lovely, thank you. I'll sit a little closer to it tonight.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Fire keeps us warm, and prayers have nothing to do with it.", next = "BACK", reply = "Probably not, but it's a nice thought, isn't it? I'll keep it in my head, where it's warmest.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     far = {
@@ -247,7 +247,7 @@ P:NPC {
     },
     hunter2 = {
       lines = { { id = "hunter2_l", text = "I'll put that in my next letter to Marshal McBride; he thinks camping's a hobby for fools. Pull up a log, if you like, and bring the pillow." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 

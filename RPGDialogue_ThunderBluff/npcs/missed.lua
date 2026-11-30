@@ -88,21 +88,21 @@ P:NPC {
       lines = { { id = "w5_wish_l", text = "Something from far, far away. A gnome's clockwork bird that sings. A pearl from the depths off Ratchet. A sword from the old wars that a dwarf brought home and his grandson does not want. I would shout so loud for that, they would hear me in Bloodhoof!" } },
       choices = {
         { text = "Gullem would hate the shouting, I think.", next = "w5_wish2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w5_wish2 = {
       lines = { { id = "w5_wish2_l", text = "Gullem would sigh, and then he would sell it quietly to the highest bidder while I was still shouting. That is why we are partners. I bring the crowd and he brings the sense. Between us, nobody misses a bid, and nobody leaves without a story." } },
       choices = {
         { text = "Noise and sense. That's a fine partnership.", next = "BACK", reply = "It is! Though I am the one people remember, of course." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     strange = {
       lines = { { id = "st_default", text = "A goblin once brought up a brass bird that walked by itself and laid a little brass egg every hundred steps. Three hunters bid against each other for it, and I do not think any of them knew what they wanted it for." } },
       choices = {
         { text = "Who won it?", next = "won" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     won = {
@@ -119,7 +119,7 @@ P:NPC {
       },
       choices = {
         { text = "And you agreed?", next = "x_how2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_how2 = {
@@ -128,7 +128,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still hunt?", next = "x_how3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     x_how3 = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Trade makes the tribes strong. You're right.", next = "BACK", reply = "Ha! Sold, to you, friend. Gullem will be pleased.", fx = { align = { order = -1 } } },
         { text = "The old ways fed us long before markets.", next = "BACK", reply = "They did, and I honour them, though I still like the auctions.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_gb = {

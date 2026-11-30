@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "Then go back and take it. Hiding shames you.", next = "BACK", reply = "Tharg wants to, very much, and Tharg's fists want to most of all. But Tharg is old, and the Overlord says wait, and Tharg is tired of waiting.", fx = { align = { honor = 1 } } },
         { text = "Home is where your people live now. Let it go.", next = "BACK", reply = "Small friend is kind, and maybe small friend is right. But Tharg's wife is in the old village, in the ground, and Tharg cannot let that go.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wife = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Revenge is fair. The dragons earned it.", next = "BACK", reply = "They did, and Tharg will smash them for it, if Tharg's legs hold. Thank you, small friend, for not saying Tharg is wrong.", fx = { align = { light = -1 } } },
         { text = "Go home for her, Tharg, not for hate.", next = "BACK", reply = "For her, yes, for her. Tharg will think about that, and Tharg does not think quickly, but Tharg will remember it.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     overlord = {
@@ -169,7 +169,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Tharg was there, yes, when the half-ogre came with his bear and asked the Stonemaul to help the Horde. Kor'gall was chief then, and Kor'gall said no, so Rexxar fought him, and Kor'gall did not get up." } },
       choices = {
         { text = "What was Rexxar like?", next = "rexxar_like" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     rexxar_like = {
@@ -180,14 +180,14 @@ P:NPC {
       lines = { { id = "rh_default", text = "Rexxar fights beside his beast like it is his brother, and the bear fights like Rexxar is its cub. Tharg sees you have that look too, a little, so maybe the beasts listen to you also." } },
       choices = {
         { text = "My companion is family. That's the whole of it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     spirits = {
       lines = { { id = "sp_default", text = "You would do that for an old ogre? Tharg does not know if spirits listen to ogres, but if they do, tell her Tharg is still angry, and Tharg is still waiting, and Tharg did not forget." } },
       choices = { { text = "I'll ask them, Tharg.", next = "BACK", reply = "Thank you, small friend. Tharg does not know words for this, so Tharg will just say thank you again.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Some words are best kept for yourself.", next = "BACK", reply = "Maybe so, and Tharg will keep them, then. Tharg has kept them a long time already, and they are heavy, but Tharg is strong.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" } },
+        { text = "Let me take this in another direction.", next = "BACK" } },
     },
     after = {
       lines = { { id = "af_default", text = "Fewer, yes, and Tharg can feel it in his chest like a stone taken off. Tell Tharg, did the ruins still stand when you were there?" } },

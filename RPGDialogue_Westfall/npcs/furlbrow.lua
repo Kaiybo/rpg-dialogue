@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Hold on to hope, Theodore. The land remembers you.", next = "BACK", reply = "I'll try, friend, I will, though hope's a heavy thing to carry with a broken wagon. Verna carries most of it for me.", fx = { align = { light = 1 } } },
         { text = "Let it go. Start fresh somewhere safer.", next = "BACK", reply = "Somewhere safer, {g:he|she} says, as if there's anywhere in Westfall that fits. I'll think on it, but I'll not like it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "I'll help take back what's yours.", next = "BACK", reply = "You would? Then I'll stop counting the days on the wagon wheel and start counting them toward home.", fx = { align = { honor = 1 } } },
         { text = "It's gone, old man. Look forward instead.", next = "BACK", reply = "Easy said, friend, but I'm old and forward looks a lot like this wagon. I'll try, for Verna's sake.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "I'll keep watch for him, Theodore.", next = "BACK", reply = "Thank you, friend, that's more than anyone else has offered. He's a brown dog with one floppy ear, if you see him.", fx = { align = { light = 1 } } },
         { text = "He's gone. Best not to hope.", next = "BACK", reply = "Verna says the same, and you're both right, and I'll hope anyway. A man needs something to whistle for.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -196,7 +196,7 @@ P:NPC {
       choices = {
         { text = "The first two, I can help with.", next = "BACK", reply = "Then I'll handle the third myself, somehow. Thank you, friend, it means more than I can say.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Thieves and scarecrows are the militia's problem, not mine.", next = "BACK", reply = "Aye, the militia's, and they've got more problems than men. I'll keep jumping at crows, then.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     night = {
@@ -214,14 +214,14 @@ P:NPC {
       lines = { { id = "wa_default", key = true, text = "My pocket watch, in the wardrobe. Verna's father gave it to me on our wedding day, and I left it for thieves. I'd like it back before I'm too old to wind it." } },
       choices = {
         { text = "I'll find it.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wagon = {
       lines = { { id = "wg_default", text = "With what? The wheel's split clean through, and nobody out here mends wheels anymore, because they've all gone east. So we sit, and Verna calls it resting." } },
       choices = {
         { text = "Others stayed on their farms. Why not you?", next = "saldean" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     saldean = {
@@ -243,7 +243,7 @@ P:NPC {
       choices = {
         { text = "Then the deed's worth fighting for.", next = "BACK", reply = "It is, and I'll keep it under my shirt where it belongs. Thank you for understanding, friend.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Paper's only paper. Hold the land and let them forge all they like.", next = "BACK", reply = "Easy to say when they haven't forged your name on a deed. I'll keep mine close, all the same.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     courage = {

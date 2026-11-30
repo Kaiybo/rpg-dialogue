@@ -116,12 +116,12 @@ P:NPC {
     summit_stop = {
       lines = { { id = "summit_stop_default",
         text = "A waste, and a sensible one, which is the most tiresome kind. You'll live longer than I will and do less with it. Take your dreadsteed if you earn it, and ride it somewhere I'll never hear of you again." } },
-      choices = { { text = "Something else.", next = "BACK" }, { text = "Farewell, Mor'zul.", next = "END" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" }, { text = "Farewell, Mor'zul.", next = "END" } },
     },
     summit_climb = {
       lines = { { id = "summit_climb_default",
         text = "Then I'll keep a place by the circle warm for you, and when you've outgrown even this hill, you may have it. Don't look so pleased; it was never a gift, only an inheritance." } },
-      choices = { { text = "Something else.", next = "BACK" }, { text = "Farewell, Mor'zul.", next = "END" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" }, { text = "Farewell, Mor'zul.", next = "END" } },
     },
     altar = {
       lines = {

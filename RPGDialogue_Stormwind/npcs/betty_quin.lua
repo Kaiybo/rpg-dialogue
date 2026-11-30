@@ -88,7 +88,7 @@ P:NPC {
         { text = "You break things to make things?", next = "craft_unmake" },
         { text = "What's a runed rod?", next = "craft_rod" },
         { text = "Who wants enchantments, mostly?", next = "craft_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     craft_unmake = {
@@ -107,7 +107,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good grandmother.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     unmake_stance = {
@@ -115,7 +115,7 @@ P:NPC {
         { id = "us_default", text = "Lucan says the same argument has been had in Dalaran for a thousand years, and they've never settled it there either. I only know a soldier with an enchanted sword comes home more often than one without." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     craft_rod = {
@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "Can I make my own?", next = "craft_rod2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     craft_rod2 = {
@@ -132,7 +132,7 @@ P:NPC {
         { id = "cr2_default", text = "You can, and you should, but you'll need a blacksmith to draw the copper and a bit of strange dust to wake it. Jessara sells them ready-made downstairs, if you'd rather not lose a weekend to it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     craft_who = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "The soldiers should come first.", next = "who_stance", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Charge the nobles double. Their gold spends the same.", next = "who_stance", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     who_stance = {
@@ -150,7 +150,7 @@ P:NPC {
         { id = "ws_default", text = "Lucan does a bit of both, if I'm honest. He charges Lady What's-her-name a fortune for sparkly gloves and then does a guardsman's bracers for the price of the dust. I didn't notice for a whole year." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -162,7 +162,7 @@ P:NPC {
         { text = "You followed a stranger to Stormwind?", next = "story_follow" },
         { text = "And Lucan took you in?", next = "story_lucan" },
         { text = "Do you ever go home?", next = "story_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     story_follow = {
@@ -171,7 +171,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you know who he was?", next = "story_wizard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     story_wizard = {
@@ -179,7 +179,7 @@ P:NPC {
         { id = "sw_default", text = "No idea. He was going north, he said, to Dalaran, and that was a long time before the trouble up there. I like to think he's still somewhere, glowing at people." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     story_lucan = {
@@ -189,7 +189,7 @@ P:NPC {
       choices = {
         { text = "Two years of sweeping? That's hard.", next = "story_lucan2" },
         { text = "What's Lucan like as a master?", next = "lucan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     story_lucan2 = {
@@ -197,7 +197,7 @@ P:NPC {
         { id = "sl2_default", text = "It's not, really. Do you know how much magic falls on the floor of an enchanter's shop? I learned more from the sweepings than some apprentices learn from books, and I never told him." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     story_home = {
@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "He sounds proud to me.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -217,7 +217,7 @@ P:NPC {
       choices = {
         { text = "And Jessara?", next = "jessara" },
         { text = "Do you want his job one day?", next = "lucan_job" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     jessara = {
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "She sounds worth knowing.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     lucan_job = {
@@ -236,7 +236,7 @@ P:NPC {
       choices = {
         { text = "Stay in the city. That's where the real work is.", next = "BACK", reply = "You sound exactly like Lucan, and I love him for it, but the real work is wherever someone's plough-blade needs a good rune and can't afford the walk.", fx = { align = { order = 1 } } },
         { text = "Go. The villages need you more than the nobles do.", next = "BACK", reply = "Oh, thank you! I'll hold onto that the next time Lucan sighs at me over his ledger, which will probably be about an hour from now.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -264,7 +264,7 @@ P:NPC {
         { id = "jl_default", text = "He looked at my sleeve, and looked at the jar, and said, \"Well, now you know.\" Then he went back downstairs. That was the whole lesson." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     jar_stance = {
@@ -272,7 +272,7 @@ P:NPC {
         { id = "js_default", text = "I've thought about both, late at night, when the jar makes its little noise. For now it lives on the top shelf with a cloth over it, like a parrot." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -283,7 +283,7 @@ P:NPC {
       choices = {
         { text = "Does it actually work?", next = "camp_work" },
         { text = "Have you ever camped yourself?", next = "camp_you" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     camp_work = {
@@ -291,7 +291,7 @@ P:NPC {
         { id = "cpw_default", text = "It does! The dust remembers being something warm, a cloak or a pair of gloves, and it's happy to keep warming. That's my theory, anyway. Lucan says dust isn't happy, but he's never watched it closely." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     camp_you = {
@@ -300,7 +300,7 @@ P:NPC {
       },
       choices = {
         { text = "The murlocs are getting bolder.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -311,7 +311,7 @@ P:NPC {
       choices = {
         { text = "Is that good for the city?", next = "quarter_good" },
         { text = "Have you ever been to Dalaran?", next = "dalaran" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     quarter_good = {
@@ -321,7 +321,7 @@ P:NPC {
       choices = {
         { text = "The crown should pay for more enchanters.", next = "BACK", reply = "That's what I keep saying, but the crown would rather buy another wall than a second enchanter, and walls don't catch colds, I suppose.", fx = { align = { order = 1 } } },
         { text = "Leave the crown out. The shops manage themselves.", next = "BACK", reply = "They manage, if you count Lucan asleep on his workbench at midnight as managing. I'd count it as a warning, but nobody asked me.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dalaran = {
@@ -340,7 +340,7 @@ P:NPC {
       },
       choices = {
         { text = "Then you're doing the more lasting work.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xpala = {
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "Just very rude, I always thought.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

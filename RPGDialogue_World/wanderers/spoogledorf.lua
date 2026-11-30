@@ -113,7 +113,7 @@ P:NPC {
       lines = { { id = "gw_default", text = "I kept the books for the spring works, and later for half the workshops on our spiral. Everyone in Gnomeregan wanted to invent things, you see, and no one wanted to count them. Counting turned out to be a rarer talent than inventing." } },
       choices = {
         { text = "So that's why you keep Uber Town's ledgers.", next = "guild" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gnomer_back = {
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss living underground?", next = "city_miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     city_miss = {
@@ -155,7 +155,7 @@ P:NPC {
         { text = "Why call it Uber Town?", next = "guild_name" },
         { text = "Two ledgers?", next = "guild_ledger" },
         { text = "How do the four of them get along?", next = "guild_priest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     guild_name = {
@@ -206,7 +206,7 @@ P:NPC {
       choices = {
         { text = "Most heroes in songs died to get there.", next = "dream_cost" },
         { text = "I hope you get your verse.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dream_cost = {

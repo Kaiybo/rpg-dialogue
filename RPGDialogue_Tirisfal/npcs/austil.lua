@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Can you train it out of him?", next = "w3_train" },
         { text = "That's a sad reason for a bad habit.", next = "BACK", reply = "Most bad habits have sad reasons, {class}. My job is to replace them with good ones before the Scarlets do it with a sword." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w3_train = {
@@ -130,7 +130,7 @@ P:NPC {
       lines = { { id = "go_default", text = "Getting back up, mostly. Anyone can swing a sword, but a warrior is the one still standing in the line when everyone sensible has run." } },
       choices = {
         { text = "And when the line breaks?", next = "good_line" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     good_line = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hold the line, whatever's left of it.", next = "BACK", reply = "That's the right answer, and I've heard it from fewer recruits than you'd hope. Hold it until there's nobody left to hold it with, and then hold it a little longer.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Or you survive by running first. That works too.", next = "BACK", reply = "It works until the day there's nowhere left to run, and in Lordaeron that day came quicker than anyone expected. I'd rather you learned that here than in the Plaguelands.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -147,14 +147,14 @@ P:NPC {
       lines = { { id = "re_default", text = "Farmers, clerks, a baker last week, all freshly dead and all sure they're going to fall apart if they swing too hard. They don't, mostly, but the doubt is the first thing I have to beat out of them." } },
       choices = {
         { text = "And the living ones? Orcs, trolls?", next = "recruits_living" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     recruits_living = {
       lines = { { id = "rl_default", text = "They come through now and then, and they hit very hard and listen very little. I've learnt more from watching one orc fight than from ten years of drill manuals, though I'll deny it if you tell him." } },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you hate them for what they've become?", next = "w_footman2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w_footman2 = {
@@ -174,7 +174,7 @@ P:NPC {
       choices = {
         { text = "They're the Dark Lady's enemies. That's all that matters.", next = "BACK", reply = "That's a soldier's answer, and I've no better one. Go and give them a lesson.", fx = { align = { order = 1 } } },
         { text = "They're fools, but they're not monsters. I'll pity them.", next = "BACK", reply = "Pity them after, then, and not before. They won't return the favour.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w_after = {
@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "What will the orcs make of us?", next = "w_after2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w_after2 = {
@@ -194,7 +194,7 @@ P:NPC {
       lines = { { id = "di_default", text = "That's for Dillinger to tell you, and he'll tell it better than I would. Report to his post by the graveyard, and don't make me regret sending you." } },
       choices = {
         { text = "You won't regret it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

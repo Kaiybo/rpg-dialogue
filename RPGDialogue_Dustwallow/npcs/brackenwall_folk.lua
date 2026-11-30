@@ -71,7 +71,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good story.", next = "BACK", reply = "Logok has many stories, and many broken beds." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w7_hard3 = {
@@ -79,7 +79,7 @@ P:NPC {
         { id = "w7_hard3_l1", text = "Bigger beds! Logok did not think of this. Logok will think about it tonight, on Logok's bed, which is too small." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dd_spies = {
@@ -96,28 +96,28 @@ P:NPC {
       lines = { { id = "na_default", text = "Logok thinks it is because Logok was a little ogre once, a long time ago, before the dragons came to the old village. Tharg says it is a joke, but Tharg never says what the joke is, and Tharg laughs a lot." } },
       choices = {
         { text = "It's a joke because you're huge, Logok.", next = "name_joke" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     name_joke = {
       lines = { { id = "nj_default", text = "Oh! Oh. Logok is huge. Logok will think about this for a long time, maybe all of tonight, and then maybe Logok will laugh too." } },
       choices = {
         { text = "You've got a good laugh coming.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     stew = {
       lines = { { id = "st_default", text = "Crocolisk, mostly, and some mushrooms from the bog, and a thing Ogg'marr the butcher sold Logok that he says is a goose. Logok does not ask, because Logok's mother said never ask the butcher." } },
       choices = {
         { text = "Wise words from your mother.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     horde = {
       lines = { { id = "ho_default", text = "Rexxar brought us to the Horde, and the Horde helped when the black dragons took the old village. Some Stonemaul grumble that orcs talk too much and smash too little, but they eat Logok's stew together, so Logok says it is fine." } },
       choices = {
         { text = "Should the Stonemaul stay with the Horde?", next = "horde_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     horde_stance = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Stay with the Horde. Stronger together.", next = "BACK", reply = "Logok thinks so too, because Horde brings meat and Logok cooks it. Overlord will be glad small friend says so.", fx = { align = { order = 1 } } },
         { text = "The Stonemaul should stand on their own.", next = "BACK", reply = "Young ogres would like small friend very much, Logok thinks. But dragons are big, and Logok would rather cook for many than bury a few.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     guests = {
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "Do the ogres and orcs ever fight in here?", next = "guests2" },
         { text = "Every inn needs a guest who praises the stew.", next = "guests2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     guests2 = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Does anyone go back there?", next = "village2" },
         { text = "The black dragons have a lot to answer for.", next = "village2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     village2 = {
@@ -227,7 +227,7 @@ P:NPC {
       },
       choices = {
         { text = "He was brave.", next = "BACK", reply = "He was. Braver than me, that day." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_lost3 = {
@@ -235,21 +235,21 @@ P:NPC {
         { id = "w7_lost3_l1", text = "You don't fly them, then. Every rider I lose, I remember. That's the price of the job." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     marsh = {
       lines = { { id = "ma_default", text = "It's wet, it stinks, it bites, and it grows things that bite back, and that's the nice half. The other half belongs to the black dragons in the Wyrmbog, and my riders won't fly south of the Stonemaul ruins for any amount of gold." } },
       choices = {
         { text = "What happened at the Stonemaul ruins?", next = "ma_ruins" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ma_ruins = {
       lines = { { id = "mar_default", text = "Dragons. The ogres had a proper village there until the blacks came down and burned it, and the Stonemaul that lived came north and threw in with us. Ask Logok sometime, though he tells it like it was weather." } },
       choices = {
         { text = "Who leads the black dragons down there?", next = "ma_dragons" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "stonemaul" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "stonemaul" } } },
       },
     },
     ma_dragons = {
@@ -257,14 +257,14 @@ P:NPC {
       choices = {
         { text = "Someone should go in and kill her.", next = "BACK", fx = { trait = { brave = 1 } },
           reply = "Someone should. Write to me after, if you still have hands." },
-        { text = "Something else.", next = "BACK", fx = { learn = { "black_dragonflight" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "black_dragonflight" } } },
       },
     },
     scar = {
       lines = { { id = "sc_default", text = "It is a bite, and you've a good eye. A young rider took me for supper the first week I had the roost, and I let him know who was supper and who wasn't, and we've been friends ever since." } },
       choices = {
         { text = "You kept the rider that bit you?", next = "sc_rider" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sc_rider = {
@@ -274,33 +274,33 @@ P:NPC {
           reply = "That's the orc way, and the wind rider way too. Good." },
         { text = "I'd have put him down. A beast that bites can't be trusted.", next = "BACK", fx = { align = { honor = -1 } },
           reply = "Then you'd have a dead rider and no friend, and I'd have a lot less to tell you." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     orc = {
       lines = { { id = "or_default", text = "Lok'tar, {class}. An old Warsong rider at Crossroads taught me, back when the Horde first came to Kalimdor and nobody knew if the riders would take orcs on their backs. They did, after a few bites, and here I am." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hunter = {
       lines = { { id = "hu_default", text = "They tolerate a pet if it rides still and doesn't eat anything on the way. Keep {pet} calm over the marsh, hunter, because a rider who smells a crocolisk below will want to go down and have a look." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tauren = {
       lines = { { id = "ta_default", text = "They grumble, and I don't blame them, but they carry you all the same. Your folk lend us the riders in the first place, so I'd never turn a tauren away from my roost." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     fog = {
       lines = { { id = "fo_default", text = "By smell, mostly. The riders know the reek of Brackenwall from a mile up, and they know the Barrens smell of dust and sun, so they fly from one stink to the other." } },
       choices = {
         { text = "That's oddly reassuring.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     theramore = {
       lines = { { id = "th_default", text = "We give it a wide berth. There's a peace, but nobody told the gryphon riders' crossbows, and I won't be the one who tests it." } },
       choices = {
         { text = "Do you trust the peace?", next = "theramore_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     theramore_stance = {
@@ -309,7 +309,7 @@ P:NPC {
       choices = {
         { text = "Trust the Warchief. The peace is real.", next = "BACK", reply = "Then I'll hold my tongue at the fire, though it won't be easy. Thrall's never led us wrong yet, and I'd sooner be wrong trusting him than right doubting him.", fx = { align = { light = 1 } } },
         { text = "The grunts are right. Be ready for her.", next = "BACK", reply = "I keep my axe by my bunk either way, so nobody needs tell me twice. If she means it, it costs me nothing, and if she doesn't, I'm ready.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

@@ -76,7 +76,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair's fair, I suppose.", next = "BACK", reply = "Fair's a strong word, pal. Balanced, let's say." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w7_rates3 = {
@@ -84,7 +84,7 @@ P:NPC {
         { id = "w7_rates3_l1", text = "For a silver? Pal, I'd want at least two, and she'd want a cut. Ma Zamek taught me everything I know, includin' never takin' the first offer." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -92,7 +92,7 @@ P:NPC {
       lines = { { id = "te_default", text = "Pick a team? And lose half my customers? The gnomes break their cars, the goblins break their cars, and they both come to me because I'm the only one who doesn't care who wins." } },
       choices = {
         { text = "So you play both sides.", next = "teams_both" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     teams_both = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "A man should stand by his own side.", next = "BACK", reply = "Stand by it all you like, kid, and I'll be standin' right next to you with a repair bill when your side's car blows up.", fx = { align = { honor = 1 } } },
         { text = "Smart. Take everybody's money.", next = "BACK", reply = "Now you're talkin' like a real professional, kid, and if you ever want to open a stall next to mine, I'll only charge you half the rent.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -109,14 +109,14 @@ P:NPC {
       lines = { { id = "di_default", text = "A professional one, pal, which means loud, harmless and over before anybody thinks to count their valuables. I've got a crate of fireworks, a very angry turtle, and a song about Rizzle's mother, and I'm not sayin' which one I use." } },
       choices = {
         { text = "The turtle. It has to be the turtle.", next = "distraction_turtle" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     distraction_turtle = {
       lines = { { id = "dt_default", text = "Everybody wants the turtle, chum. The turtle's on retainer, the turtle's got a manager, and the turtle bites, so the turtle costs extra." } },
       choices = {
         { text = "That's the best thing I've heard all day.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -124,14 +124,14 @@ P:NPC {
       lines = { { id = "ri_default", text = "Rizzle Brassbolts does the plans for the gnome team, and lately their cars have been runnin' faster with the same designs as before. Pozzik reckons Rizzle's found some new wonder metal, and he's been sleepin' on those plans like a dragon on a pile of gold." } },
       choices = {
         { text = "Is stealing them fair?", next = "rizzle_fair" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rizzle_fair = {
       lines = { { id = "rf_default", text = "Fair? Pal, this is a race between goblins and gnomes in the middle of a salt flat; fair packed up and left years ago. Anyway, they'll steal ours back by Tuesday, and I'll sell 'em the distraction for that too." } },
       choices = {
         { text = "You've thought this through.", next = "BACK", fx = { trait = { witty = 1 }, learn = { "mirage_raceway" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll put my money on the goblins.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     eng = {
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the fee. I'll watch for the smoke.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gnome = {
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "Then nobody had better tell them.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -241,7 +241,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like spite.", next = "BACK", reply = "It is. Spite is the one thing the canyon never runs short of." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w7_down3 = {
@@ -249,7 +249,7 @@ P:NPC {
         { id = "w7_down3_l1", text = "Then who would I blame when the count was wrong? No, if the post goes hungry because a crate was miscounted, I want it to be my mistake, and nobody else's." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     trouble = {
@@ -257,7 +257,7 @@ P:NPC {
       choices = {
         { text = "What should be done?", next = "trouble_stance" },
         { text = "Who would steal from Freewind?", next = "trouble_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     trouble_stance = {
@@ -266,21 +266,21 @@ P:NPC {
       choices = {
         { text = "Burn the nests. Drive them off for good.", next = "BACK", reply = "Burn them, and the smoke will reach the Pinnacle by morning, but I'll admit I wouldn't weep for a single nest.", fx = { align = { light = -1 } } },
         { text = "Patrol and guard. There's no need to burn anything.", next = "BACK", reply = "That's the sensible way, and I'll tell Longhorn you said so, though the braves won't thank you for it.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     lifts = {
       lines = { { id = "li_default", text = "Rope, pulleys and strong backs, and a prayer to the Earth Mother that the rope holds. Once a crate of salt fell all the way to the canyon floor, and the centaur down there thought it was raining." } },
       choices = {
         { text = "I hope the centaur enjoyed it.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     trouble_who = {
       lines = { { id = "tw_default", text = "Harpies, if the feathers by the storehouse mean anything, though I've heard the Galak come up the paths at night as well. Whoever it is knows when the lift runs and when the guard changes, and that troubles me more than the theft." } },
       choices = {
         { text = "Have you told Cliffwatcher Longhorn?", next = "trouble_longhorn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trouble_longhorn = {
@@ -294,24 +294,24 @@ P:NPC {
       lines = { { id = "se_default", text = "Salt, always, because meat won't keep without it and Turhaw goes through it like water. After that it's thread and dye for the weavers, and rope, because everyone on a mesa thinks about rope more than they'd like to." } },
       choices = {
         { text = "Turhaw, the orc butcher?", next = "sells_turhaw" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sells_turhaw = {
       lines = { { id = "st_default", text = "He's loud and he burns everything, but he pays on time and he's never once haggled with me. After his trouble with the kodo steaks he asked me for a whole season what tauren will and won't eat, and I respect anyone who asks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     canyon = {
       lines = { { id = "ca_default", text = "Hot and dusty and full of things that bite, and the Galak centaur hold most of the western needles. I went down once when I was young and came back up in a hurry, and I've been content to trade from the top ever since." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     thread = {
       lines = { { id = "th_default", text = "Fine thread from the traders at the Crossroads, and coarse thread spun right here from the hair the kodo shed in spring. If you're stitching for the canyon, take the coarse one, because it holds up against the thorns." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     tauren_home = {
       lines = { { id = "tn_default", text = "The best I've had, though the wind never stops and the harpies never sleep. We came up here because the mesas are high and the centaur can't climb them easily, and the Earth Mother's sky feels very close at night." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     guard = {
       lines = { { id = "gu_default", text = "That's kind of you, though I've nothing to pay a guard with but my thanks. If you do, watch the eastern storehouse, because that's where the feathers keep turning up." } },
@@ -388,7 +388,7 @@ P:NPC {
       },
       choices = {
         { text = "He'd be proud of you.", next = "BACK", reply = "He'd tell me I'm burning it. That's how I'd know he was proud." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w7_learn3 = {
@@ -396,14 +396,14 @@ P:NPC {
         { id = "w7_learn3_l1", text = "And they eat it, which is more than the camp guards ever did. A tauren's thanks is quiet, but when Abeqwa comes back for a second plate without a word, I know I've done right by him." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     kodo = {
       lines = { { id = "ko_default", text = "My first week here I put kodo steaks on the board, and the whole post went silent, and an old tauren woman cried. I've never felt so ashamed with a cleaver in my hand, and I've done some things with cleavers." } },
       choices = {
         { text = "An honest mistake.", next = "kodo_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kodo_stance = {
@@ -412,7 +412,7 @@ P:NPC {
       choices = {
         { text = "Respect their ways. The Horde's built on it.", next = "BACK", reply = "Respect, aye. My people learned that the hard way, and Cairne's people earned it twice over, so I don't sell kodo here.", fx = { align = { order = 1 } } },
         { text = "Meat is meat. Sell what people buy.", next = "BACK", reply = "Meat is meat, maybe, but this is Freewind, and I'll not spit on the hosts who let an orc keep a butcher's block on their mesa.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why = {
@@ -420,14 +420,14 @@ P:NPC {
       choices = {
         { text = "Sounds like a good life.", next = "BACK", fx = { affinity = 1 } },
         { text = "Four seasons? What keeps you here?", next = "why_stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     why_stay = {
       lines = { { id = "ws_default", text = "The view, first, because on a clear morning you can see across the needles to the salt flats. And the tauren, second, because they treated an orc with a cleaver like a neighbour from the first day, even after the kodo business." } },
       choices = {
         { text = "Don't you miss the orcs at the Crossroads?", next = "why_crossroads" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     why_crossroads = {
@@ -441,25 +441,25 @@ P:NPC {
       lines = { { id = "fo_default", text = "Plainstrider leg roasted till the skin cracks, and a cougar flank the hunters brought up this morning. There's spiced wolf too, if you've the stomach for it, from a recipe an old cook taught me in Durotar." } },
       choices = {
         { text = "Do the tauren like it charred?", next = "food_char" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     food_char = {
       lines = { { id = "fc_default", text = "They like it fine once they've tried it! Abeqwa won't admit it, but I've caught him back for seconds twice, and he told me it was only to check I hadn't burned the post down." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     orc_soft = {
       lines = { { id = "os_default", text = "Soft? I chased a cougar off the lift with this cleaver two days ago! I'll grant you I've started thanking my meat before I cut it, and if you laugh, your supper gets burned." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     tauren_thanks = {
       lines = { { id = "tt_default", text = "You don't need to thank me for doing what's right, friend, though I'll take it. Just tell the old ones down the post that Turhaw learns, slow as he is." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     hunter = {
       lines = { { id = "hu_default", text = "Always! Boar and plainstrider from up top, cougar if you're brave, and nothing from the canyon floor, because the scorpids taste like old boots. Take it to Jandia for salt first, or it'll spoil before it reaches my fire." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

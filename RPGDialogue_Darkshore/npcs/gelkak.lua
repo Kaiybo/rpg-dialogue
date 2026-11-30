@@ -64,7 +64,7 @@ P:NPC {
         { text = "He meant it kindly. Take the biscuit and move on, Captain.", next = "BACK",
           reply = "I did take the biscuit, and very good it was, but I'm still cross about it.",
           fx = { align = { honor = -1 }, opinion = { humans = "respect" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hu_x = {
@@ -78,7 +78,7 @@ P:NPC {
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "A shipwrecked captain isn't much of a captain, is he?", next = "BACK",
           reply = "Well, that's below the waterline, that is! I'll thank you to leave my wreck out of it.", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hu_x_soft = {
@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "Aye, aye, Captain.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hu_x_fail = {
@@ -96,7 +96,7 @@ P:NPC {
         { id = "huxf_default", text = "That was very nearly a salute, but there was a smirk in it, I'm sure of it. Try again when I'm in a better mood." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
         { text = "Farewell, Captain.", next = "END" },
       },
     },
@@ -115,19 +115,19 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Aye, never quit, and also never stop to check where the troggs came from. I hope you're right, matey, because I've cousins still in those halls." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "Ha! I'd never say that in Ironforge, but out here on the beach I'll drink to it, or I would if anybody had left me a drink." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "Rather a pirate than a beggar in somebody else's mountain, matey. The sea doesn't ask to see your clan papers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "Mock him? I'm not mocking him, I'm just not waiting for him, which is a very different thing and a good deal wetter." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -171,7 +171,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you actually plunder anyone?", next = "pirate_plunder" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     pirate_plunder = {
@@ -180,7 +180,7 @@ P:NPC {
       },
       choices = {
         { text = "That's not really plundering, Captain.", next = "pirate_honest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     pirate_honest = {
@@ -191,7 +191,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep your secret, Captain.", next = "BACK", reply = "Ye're a gem, a true gem, and a proper member o' the crew now, at least in spirit. Mum's the word, matey, and mind the murlocs.", fx = { align = { honor = -1 } } },
         { text = "Better an honest tinker than a pretend pirate.", next = "BACK", reply = "Honest tinkerin' never got anyone a song written about 'em, I'll have ye know! Still, between you an' me, the tinkerin' was the better part.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "Only needs his key to remember whose side he's on?", next = "mate_side" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mate_side = {
@@ -212,7 +212,7 @@ P:NPC {
       choices = {
         { text = "That sounds dangerous. Build him safer.", next = "BACK", reply = "Safer! Safer is what they said in Gnomeregan right up until it went bang, and I'm done with safe. I'll add a second off switch, though, maybe a third.", fx = { align = { order = 1 } } },
         { text = "Every good crewman has a bit of spirit.", next = "BACK", reply = "Exactly, exactly, ye understand perfectly, and that's why I like ye! A crewman with no spirit is just a very expensive anchor.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -222,7 +222,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you raise her again?", next = "ship_raise" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ship_raise = {
@@ -240,7 +240,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like to see him working.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

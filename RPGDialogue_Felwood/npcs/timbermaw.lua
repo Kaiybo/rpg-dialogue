@@ -42,15 +42,15 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Good. You are thinking before you swing, and Timbermaw remember those who think." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "Then Grazle will watch you very closely, and Grazle's spear will stay pointed at you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "Timbermaw shamans try to cure it, and they bury what they cannot cure. Grazle hopes you are right." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xmage = {
       big = true,
@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "I'll prove myself against the Deadwood, Grazle.", next = "BACK", reply = "Good, and the Timbermaw will watch how you do it. Grazle will count the feathers you bring.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll help you, but I'll study what I like.", next = "BACK", reply = "Grazle hears you, and Grazle will remember it. Study what you like, but not the Timbermaw.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "A hunter gives thanks for each kill. That's how it should be.", next = "BACK", reply = "It is, and Grazle is glad you know it. Grazle's mother said the words over every fish, even the small ones.", fx = { align = { light = 1 } } },
         { text = "Thanks don't fill a belly. I hunt what I need and move on.", next = "BACK", reply = "They do not, but they fill the heart. Grazle hopes you learn that before the spirits stop listening.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhsham = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Your elders should decide what's done here, not outsiders.", next = "BACK", reply = "Grazle agrees, and the elders will be glad you said so. Most outsiders want the answer before they finish asking.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Waiting on elders heals nothing. Someone has to act.", next = "BACK", reply = "Perhaps, but outsiders who act without the elders have made things worse before. Grazle would ask you to be patient.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Every soul deserves a chance at mercy, even the Deadwood.", next = "BACK", reply = "Grazle would like to believe it, priest, and Grazle hopes you prove the shamans wrong. Try, if you can.", fx = { align = { light = 1 } } },
         { text = "Some things can't come back, and ending them is the mercy.", next = "BACK", reply = "Grazle knows it, and it is hard to hear. But Grazle thinks you are right, and that is harder.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "I'll always speak plainly to the Timbermaw.", next = "BACK", reply = "Then Grazle will listen, and the elders will too. Grazle is tired of sweet talk from strangers.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A soft word opens more doors than a hard truth.", next = "BACK", reply = "Soft words opened them before, and the Deadwood came through. Grazle prefers the hard truth.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhcast = {
@@ -136,7 +136,7 @@ P:NPC {
       choices = {
         { text = "Then judge me by my deeds. I'll earn your trust.", next = "BACK", reply = "Grazle will watch, and Grazle will remember. Come back with Deadwood feathers, and we will talk again.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I don't need the Timbermaw's leave to walk these woods.", next = "BACK", reply = "You do, outsider, if you want the tunnels. Grazle does not let strangers walk through our home.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dd_friend = {
@@ -214,7 +214,7 @@ P:NPC {
         { id = "hold_default", text = "Our home, under the mountain, with tunnels that run all the way to Winterspring. The Timbermaw alone of the furbolgs kept clean, because we kept apart, and we will keep apart a while longer." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     outsiders = {
@@ -276,7 +276,7 @@ P:NPC {
       choices = {
         { text = "The Deadwood can still be saved, Nafien.", next = "BACK", reply = "Nafien would like to believe it, and perhaps one day Nafien will. Until then, Nafien keeps his axe sharp.", fx = { align = { light = 1 } } },
         { text = "The corrupted are lost. Strike them down.", next = "BACK", reply = "Nafien knows, and Nafien does it every day. But Nafien is glad the Light found you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -288,7 +288,7 @@ P:NPC {
       choices = {
         { text = "Judge me by my deeds, Nafien. I'll fight beside you.", next = "BACK", reply = "Then Nafien will fight beside you, and see. Nafien's nose has been wrong before, once or twice.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's a tool, Nafien. Fear it only if I point it at you.", next = "BACK", reply = "Nafien understands what the fel did to the forest, outsider. That is enough understanding for Nafien.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -297,7 +297,7 @@ P:NPC {
       choices = {
         { text = "I'll fight them with sorrow, not hatred.", next = "BACK", reply = "Nafien thanks you, and Nafien fights the same way. Some of the faces in those camps, Nafien knew as cubs.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If they're lost, they must be destroyed. No pity.", next = "BACK", reply = "They are lost, and they must fall, but Nafien will still pity them. Pity is all Nafien has left to give them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -315,7 +315,7 @@ P:NPC {
       choices = {
         { text = "A defiled totem should be burned with respect, not hoarded.", next = "BACK", reply = "Yes, and Nafien thanks you for knowing it. The shamans will burn them with the old words.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A totem's a trophy. I'll bring you every one I find.", next = "BACK", reply = "Bring them, and the shamans will burn them properly. But they are not trophies, outsider.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -342,7 +342,7 @@ P:NPC {
       choices = {
         { text = "It isn't foolish. The dead deserve rest, whoever they were.", next = "BACK", reply = "Nafien thanks you. The elders laugh at him, but Nafien will keep burying them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn them instead. Corruption shouldn't go back into the soil.", next = "BACK", reply = "The elders say the same, and maybe they are right. But Nafien cannot burn them, not yet.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhcast = {
@@ -351,7 +351,7 @@ P:NPC {
       choices = {
         { text = "I'll offer one for each of them I hunt.", next = "BACK", reply = "Nafien thanks you, and the shamans will be glad to hear it. Every prayer helps them find their way home.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Dead is dead. I'll save my prayers for the living.", next = "BACK", reply = "Nafien understands, but the dead are not so dead to the Timbermaw. Nafien will pray for both of us.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -432,7 +432,7 @@ P:NPC {
         { id = "tribe_default", text = "We have been at war since the forest sickened, though we rarely leave the hold to fight it. Nafien leaves, because someone has to, and the elders let him because he comes back." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     felwood = {
@@ -486,7 +486,7 @@ P:NPC {
       choices = {
         { text = "Your imp is still a demon. I'm watching you, Niby.", next = "BACK", reply = "Watch, watch, Niby has nothing to hide, nothing at all! The Almighty is an open book, with very short pages.", fx = { align = { light = 1 } } },
         { text = "You're harmless. I'll let you rule your ruins in peace.", next = "BACK", reply = "Harmless? The Almighty? Well, Niby will accept your peace, but he resents the word harmless deeply.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -507,7 +507,7 @@ P:NPC {
       choices = {
         { text = "A beast that follows for love is worth ten slaves, Niby.", next = "BACK", reply = "Ten slaves? Niby has only the one, and he's barely worth the trouble. Perhaps you have a point, mortal.", fx = { align = { light = 1 } } },
         { text = "Fear works too. Maybe you're on to something, Niby.", next = "BACK", reply = "At last, a mortal with sense! Niby will remember you kindly, when he remembers anyone.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -516,7 +516,7 @@ P:NPC {
       choices = {
         { text = "I serve no balance. I'll take power where I find it.", next = "BACK", reply = "Ha! Now that's the sort of shaman Niby could use, and Niby would pay you in fel. The spirits can sulk.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The spirits keep a balance your Legion never understood.", next = "BACK", reply = "The Legion understands everything, shaman, it simply doesn't care. You will learn that, one day.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -543,7 +543,7 @@ P:NPC {
       choices = {
         { text = "I banish demons, Niby. I don't wake them.", next = "BACK", reply = "Banish, banish, banish, it's all you priests ever think about! Niby will take his business elsewhere.", fx = { align = { light = 1 } } },
         { text = "Shadow is shadow. Tell me about this opportunity.", next = "BACK", reply = "Ooh, a priest with ambition, Niby likes you already. The opportunity is very dead and very large.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
@@ -616,7 +616,7 @@ P:NPC {
         { id = "impsy_default", text = "Impsy, my assistant, who is not almighty at all and knows it. Impsy carries things, Impsy fetches things, and Impsy is not allowed to talk about what happened in the last summoning circle." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     felwood = {

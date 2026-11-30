@@ -69,7 +69,7 @@ P:NPC {
       },
       choices = {
         { text = "The Barovs allowed this?", next = "darrow_barov" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     darrow_barov = {
@@ -78,7 +78,7 @@ P:NPC {
       },
       choices = {
         { text = "The Barovs should answer for it.", next = "darrow_answer" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     darrow_answer = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Let them answer to justice, then.", next = "BACK", reply = "Justice. I'd almost forgotten the word. I hope it finds them, if it can find anything here.", fx = { align = { light = 1 } } },
         { text = "Let them tear each other apart. It's earned.", next = "BACK", reply = "Perhaps it is. I only wish it didn't have to happen on my island.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -99,7 +99,7 @@ P:NPC {
       },
       choices = {
         { text = "Where is it now?", next = "portrait_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     portrait_where = {
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "Why hide it?", next = "portrait_hide" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     portrait_hide = {
@@ -119,7 +119,7 @@ P:NPC {
       },
       choices = {
         { text = "That was loyal of you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "He's alive. He lives in exile.", next = "tirion_alive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     tirion_alive = {
@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "Then I won't. Keep him there.", next = "BACK", reply = "Thank you. That's a kindness the living rarely think to give us.", fx = { align = { honor = -1 } } },
         { text = "You deserve the truth, even if it hurts.", next = "BACK", reply = "Perhaps I do. But not today. Today let me be a painter with a happy picture.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -150,34 +150,34 @@ P:NPC {
       },
       choices = {
         { text = "Then I hope it does.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     spirits = {
       lines = { { id = "sp_default", text = "Masterson bakes for a town that isn't there, and Joseph hauls refuse from a house that has none. They are happy, in a fashion. Rory knows the truth as I do, and it has made him bitter, where it has only made me tired." } },
       choices = {
         { text = "Should they be told?", next = "spirits2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     spirits2 = {
       lines = { { id = "sp2_default", text = "I tried, in the first year. Masterson gave me a roll and said I was overwrought. I think the forgetting is the only mercy this island was shown, and I've decided it isn't mine to take away from them." } },
       choices = {
         { text = "That's a hard kindness to keep.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     studio = {
       lines = { { id = "su_default", text = "It was two rooms above the chandler's, with a north window over the water. I painted the Barov children there when they were small, and the magistrate, and half the fishermen, who paid me in perch. The light off Darrowmere was the best I ever worked in." } },
       choices = {
         { text = "And then you went to Stratholme.", next = "studio2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     studio2 = {
       lines = { { id = "su2_default", text = "The Order of the Silver Hand offered me a workshop in their barracks, to paint their knights for the chapter house. It was a great honour, and I took it, and I came home to Caer Darrow in the summers. It was a summer when the sickness came." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     bastion = {
@@ -185,14 +185,14 @@ P:NPC {
       choices = {
         { text = "Some still hang. They're dark with smoke.", next = "BACK", reply = "Smoke can be cleaned, by a patient hand. Thank you. I can see them a little better for knowing.", fx = { affinity = 1 } },
         { text = "I didn't stop to look at the walls.", next = "BACK", reply = "No, I don't suppose one does, in that place now. It was a foolish thing to ask." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     light = {
       lines = { { id = "li_default", text = "Then you'll understand why I loved to paint him. Most knights stood for me as if they were on parade. Tirion sat on a rock with his boots off and let his son climb on him, and the Light was in that more than in any armour." } },
       choices = {
         { text = "That's the Light I was taught, too.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -261,7 +261,7 @@ P:NPC {
       choices = {
         { text = "Marduke's case is the right way.", next = "w9_rest2" },
         { text = "Justice won't bring the town back.", next = "w9_rest2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -270,7 +270,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go and make him scream.", next = "BACK", fx = { align = { light = -1 } }, reply = "Do that, and I'll cast one last line in your honour." },
         { text = "Let go of the hate, and rest.", next = "BACK", fx = { align = { light = 1 } }, reply = "Easy said by someone with a heart still beating in them." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     scourge = {
@@ -279,7 +279,7 @@ P:NPC {
       },
       choices = {
         { text = "Scholomance is still full of them.", next = "scourge_school" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     scourge_school = {
@@ -290,7 +290,7 @@ P:NPC {
       choices = {
         { text = "I'll see it cleansed, Rory.", next = "BACK", reply = "Cleansed. Aye, that'd do. Go on, then, and good luck.", fx = { align = { light = 1 } } },
         { text = "I'll take what I need from it. That's all.", next = "BACK", reply = "Then you're no better than the ones who brought it here. Leave me to my sorrows.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     remember = {
@@ -299,7 +299,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a heavy thing to carry.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     unfortunate = {
@@ -307,7 +307,7 @@ P:NPC {
         { id = "un_default", text = "The ones who were taken below and made into what walks the halls of the school now. At least the rest of us got to keep our faces. Now leave me to my sorrows." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
         { text = "Goodbye, Rory.", next = "END" },
       },
     },
@@ -315,28 +315,28 @@ P:NPC {
       lines = { { id = "fi_default", text = "Perch and pike by the reeds, and eels as long as your arm off the north point. Darrowmere fed this island and half of Andorhal besides. I took a boat out every dawn for twenty years, and I never once came home empty." } },
       choices = {
         { text = "And now?", next = "fishing2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fishing2 = {
       lines = { { id = "fi2_default", text = "Now the lake's full of things that were people, and the fish that are left have too many eyes. I cast anyway. A man who stops doing the one thing he knew how to do has nothing left to be but a ghost." } },
       choices = {
         { text = "Then keep casting.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     day = {
       lines = { { id = "dy_default", text = "There wasn't a day. That's what nobody understands. It was a fortnight of people coughing and saying it was the damp, and then one morning the baker didn't open, and by evening the bells had nobody left to ring them." } },
       choices = {
         { text = "Did no one try to leave?", next = "day2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     day2 = {
       lines = { { id = "dy2_default", text = "The ferry was held at the mainland on Lord Barov's order, to keep the sickness from spreading, they said. I think it was to keep us where we'd be useful. Old Marduke the magistrate sent word across for help all the same, and no help ever came." } },
       choices = {
         { text = "Marduke's spirit is here as well?", next = "BACK", reply = "Up by the old square. He knows what he is, like me, and he's found something to do about it. Go and ask him." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     inside = {
@@ -344,14 +344,14 @@ P:NPC {
       choices = {
         { text = "No. Whatever they were is gone.", next = "BACK", reply = "Good. That's the first kind thing I've heard in years. Then there's nobody down there to be sorry for, only things to be put down.", fx = { affinity = 1, trait = { honest = 1 } } },
         { text = "I couldn't tell. I didn't stop to ask.", next = "BACK", reply = "No. I'd not have stopped either. Leave it, then." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dead = {
       lines = { { id = "de_default", text = "Borne, aye. You've a body to bear it in, and somewhere to walk to. I've a rod and thirty yards of shore. Still, you're the first who's said it to me as one who'd know, and I'll not throw that back at you." } },
       choices = {
         { text = "Then I'll come by again.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -423,7 +423,7 @@ P:NPC {
       choices = {
         { text = "Does she have a name?", next = "w9_cart2" },
         { text = "You built the axle yourself?", next = "w9_cart2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -431,7 +431,7 @@ P:NPC {
       lines = { { id = "w9_cart2_d", text = "Brandy's the only lady I name, friend, but the cart's a close second, and I call her \"Old Faithful\" when nobody's listening. Funny thing, though, she's rolled lighter lately, like there's nothing in the bins at all, and I can't for the life of me work out why." } },
       choices = {
         { text = "Perhaps you're just stronger.", next = "BACK", reply = "Ha! That's it, it must be. Good honest work, that's what does it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     refuse = {
@@ -440,7 +440,7 @@ P:NPC {
       },
       choices = {
         { text = "Joseph, the Barovs are gone. So is the town.", next = "refuse_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     refuse_dead = {
@@ -451,7 +451,7 @@ P:NPC {
       choices = {
         { text = "You're right. Forget I said anything.", next = "BACK", reply = "Forgotten already, friend. Now, where was I?", fx = { align = { honor = -1 } } },
         { text = "I'm not laughing. You died here, Joseph.", next = "BACK", reply = "I... no. No, I've the bins to do. I've always got the bins to do.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     title = {
@@ -460,7 +460,7 @@ P:NPC {
       },
       choices = {
         { text = "Waste Management Specialist. My apologies.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     brandy = {
@@ -469,56 +469,56 @@ P:NPC {
       },
       choices = {
         { text = "I hope she comes back.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     haul = {
       lines = { { id = "hl_default", text = "Down to the pit on the north shore, where the wind takes the smell out over the lake. The kitchen waste I burn, and the rest I bury. Lately there's been stuff the fire won't touch, and I've had to dig the pit a good deal deeper." } },
       choices = {
         { text = "What won't burn?", next = "haul2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     haul2 = {
       lines = { { id = "hl2_default", text = "Bones that have gone a funny colour, friend, and rags that hiss when they're wet. One of the gentlemen in the dark robes told me to bury those and not to mention them. He gave me a silver, so I'm not mentioning them, except to you." } },
       choices = {
         { text = "You should stay out of those cellars.", next = "BACK", reply = "I never go further than the scullery door, friend. I'm a specialist, and I'm not a fool.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     barovs = {
       lines = { { id = "bv_default", text = "Lord Alexei pays on the quarter day and never looks at me, which is how I like a master. The young lords are another thing. Master Weldon and Master Alexi fight like cats in a sack, and I've carried out more broken crockery than a man should." } },
       choices = {
         { text = "What do they fight about?", next = "barovs2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     barovs2 = {
       lines = { { id = "bv2_default", text = "Who gets what when the old man goes. Caer Darrow, Brill, Tarren Mill and Southshore, they've the deeds to all four, and each boy wants the lot. I say there'll be nothing left worth having by the time they've done, but nobody asks the rubbish man." } },
       choices = {
         { text = "Waste Management Specialist, you mean.", next = "BACK", reply = "Hah! There, you see, you've got it. I forget it myself when I'm cross.", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     others = {
       lines = { { id = "ot_default", text = "Course I do, I collect from all of them. Masterson's bins are all crusts and no trouble. The artist's are full of rags stiff with paint. And old Marduke the magistrate puts his out so tidy that I feel I ought to knock and thank him." } },
       choices = {
         { text = "And Rory, the fisherman?", next = "others2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     others2 = {
       lines = { { id = "ot2_default", text = "Rory's got it into his head that we're all dead, if you please! Stood on the jetty and told me so to my face. I said, Rory, if I'm dead, who's been emptying your fish guts every week? He'd no answer to that." } },
       choices = {
         { text = "It's a fair question.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     lift = {
       lines = { { id = "lf_default", text = "Would you? There's a good sort. Mind, bend at the knees. Hup! There. Do you know, in all my years, not one of the gentry on this island has ever offered, and you a stranger off the ferry." } },
       choices = {
         { text = "Any working man would do the same.", next = "BACK", reply = "Any working man, aye. That's just what I'm saying.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -591,7 +591,7 @@ P:NPC {
       choices = {
         { text = "They never eat?", next = "w9_table2" },
         { text = "Gentlemen in black robes?", next = "w9_table2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -599,7 +599,7 @@ P:NPC {
       lines = { { id = "w9_table2_d", text = "Not a crumb, dear, and the loaves come back down to me untouched, every one, which is a terrible waste. I tell myself they're scholars and too busy to think of supper, and I don't let myself think about it past that." } },
       choices = {
         { text = "That sounds wise.", next = "BACK", reply = "It's what my father taught me. Bake the bread, dear, and leave the rest to the lords." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     customers = {
@@ -608,7 +608,7 @@ P:NPC {
       },
       choices = {
         { text = "A fever?", next = "customers_fever" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     customers_fever = {
@@ -619,7 +619,7 @@ P:NPC {
       choices = {
         { text = "That's kind. Keep baking.", next = "BACK", reply = "I will, dear, I always do.", fx = { align = { light = 1 } } },
         { text = "Nobody's coming, Masterson. They're all gone.", next = "BACK", reply = "Gone? Don't be silly. They'll be along once the fever's passed.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     strange = {
@@ -636,21 +636,21 @@ P:NPC {
       choices = {
         { text = "Andorhal flour? Are you sure it's sound?", next = "bread2" },
         { text = "It sounds like honest bread.", next = "bread2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     bread2 = {
       lines = { { id = "bd2_default", text = "Sound? It's the best grain in Lordaeron, dear, the king's own table gets it. There was some talk off the ferry about sickness in the mills, but folk will say anything to pass a crossing, and I've a town to feed." } },
       choices = {
         { text = "Of course. Forgive me.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     folk = {
       lines = { { id = "fk_default", text = "Oh, they're good people. Joseph takes my burnt ends away with the Barovs' rubbish and never grumbles, and Rory used to bring me a perch every week for a loaf. He's gone very sour lately, has Rory, and won't say why." } },
       choices = {
         { text = "And the artist?", next = "folk2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     folk2 = {
@@ -664,7 +664,7 @@ P:NPC {
       lines = { { id = "ov_default", text = "Lord Barov had it built when the academy took more students, dear, because scholars eat like soldiers. It's never gone cold since. I don't even recall the last time I laid the fire, now you mention it, and yet it's always just right." } },
       choices = {
         { text = "An oven that tends itself.", next = "BACK", reply = "That's good masonry for you. They don't build them like that on the mainland." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     baker = {
@@ -672,14 +672,14 @@ P:NPC {
       choices = {
         { text = "The crust. It comes out pale.", next = "baker2" },
         { text = "The rise. It falls when I turn it out.", next = "baker2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     baker2 = {
       lines = { { id = "bk2_default", text = "Then your oven's not hot enough when it goes in, and that's all it is. Get the stones roaring, put a pan of water on the floor of it, and don't open the door to look. Bread's like children, dear, it does best when you trust it." } },
       choices = {
         { text = "Thank you. I'll remember that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -750,7 +750,7 @@ P:NPC {
       choices = {
         { text = "Which three names?", next = "w9_court2" },
         { text = "Do the ghosts accept your rulings?", next = "w9_court2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -758,28 +758,28 @@ P:NPC {
       lines = { { id = "w9_court2_d", text = "Alexei Barov, who sold the cellars, Ras Frostwhisper, who filled them, and Kel'Thuzad, who taught them both that it could be done. I cannot try them, of course, but a magistrate who stops recording the evidence has stopped being a magistrate." } },
       choices = {
         { text = "The record matters. Keep it.", next = "BACK", reply = "I will, for as long as I have form enough to hold a pen." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ras = {
       lines = { { id = "r_default", text = "The overseer of this school, and the one who trains its dark masters. He was a favoured pupil of Kel'Thuzad, and before that a hedge mage of Stromgarde who never had his formal training from Dalaran." } },
       choices = {
         { text = "How did such a man become a lich?", next = "ras2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ras2 = {
       lines = { { id = "r2_default", text = "When Kel'Thuzad opened the Cult, Ras was among the first to join, because he believed dark magic would give him immortality. He rose quickly, and the Lich King himself granted the wish. So you see that he was given exactly what he asked for." } },
       choices = {
         { text = "Then he'll get what he's owed, too.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cult = {
       lines = { { id = "c_default", text = "It has grown large in scope. Nearly every city, from the capitals to the small hamlets, has Cult members hidden among its people. They wear a uniform only for ritual, and it is quite possible that you have spoken with one and never known." } },
       choices = {
         { text = "Living people, serving the Scourge?", next = "cult2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cult2 = {
@@ -788,7 +788,7 @@ P:NPC {
       choices = {
         { text = "Then every town should be searched.", next = "BACK", reply = "And every neighbour suspected? That is how the Scarlet Crusade began. No. Strike the school, and the pupils have no master.", fx = { align = { order = 1 } } },
         { text = "You can't purge a town on suspicion.", next = "BACK", reply = "No, you cannot, and I would not sign such an order. That is why we strike at the source instead.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     plan = {
@@ -798,20 +798,20 @@ P:NPC {
       },
       choices = {
         { text = "And the keepsake makes that possible?", next = "plan2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     plan2 = {
       lines = { { id = "p2_default", text = "The undead fear life as the living fear death. Most destroy every remnant of who they were, once turned. If Ras left even one such thing behind in Stromgarde, it is a thread still tied to his mortal self, and I intend to pull on it." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     town = {
       lines = { { id = "t_default", text = "The Barovs sold the cellars of their house to the Cult, and a sickness came up out of them before there was any Scourge to blame. None survived. Most of my people walk here still, cursed to repeat their last contented hour." } },
       choices = {
         { text = "Why were you spared the forgetting?", next = "town2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     town2 = {
@@ -819,7 +819,7 @@ P:NPC {
       choices = {
         { text = "You couldn't have known what it was.", next = "BACK", reply = "I could have asked sooner. It is kind of you, and I shall not accept it.", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Then this is your proof, late as it is.", next = "BACK", reply = "Just so. And a late verdict is still a verdict." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     walked = {
@@ -827,14 +827,14 @@ P:NPC {
       choices = {
         { text = "Willingly, and eagerly. They compete for it.", next = "BACK", reply = "Then they are accomplices, and I shall not mourn them. Let that be entered.", fx = { trait = { honest = 1 } } },
         { text = "Some looked afraid. I couldn't swear to more.", next = "BACK", reply = "Then some may be victims, and I am glad you said so. A court should know the difference, even at the end.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     law = {
       lines = { { id = "l_default", text = "A fair question, and I have put it to myself. I am a judge with no court, passing sentence on one who is beyond every statute Lordaeron ever wrote. I have decided that where there is no law, there may still be justice, if it is done soberly." } },
       choices = {
         { text = "The Light asks no more than that.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -899,7 +899,7 @@ P:NPC {
       choices = {
         { text = "I'm a miner. There's good ore in these hills still.", next = "BACK", when = { profession = "Mining" }, reply = "Is there now? Then bring me some, {g:lad|lass}, and we'll see if this forge remembers how to draw." },
         { text = "Andorhal's grain did more harm than good.", next = "BACK", reply = "So the fishwives say, and I'll nae argue with a fishwife. Ye'd lose an ear doing it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     mf_robes = {
@@ -907,7 +907,7 @@ P:NPC {
       choices = {
         { text = "Did anyone in town stand against them?", next = "mf_robes2" },
         { text = "A list like that is for a harvest of people.", next = "mf_robes2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     mf_robes2 = {
@@ -915,7 +915,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go and find Eva Sarkhoff.", next = "BACK", reply = "Do. Tell her the smith sends his regards, and that he stopped, in the end." },
         { text = "You stopped. That counts for something.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -946,14 +946,14 @@ P:NPC {
       lines = { { id = "w_default", text = "Coin, at first. The Barovs keep forty horses and wanted a dwarf to shoe them, for the look of the thing. Then I found the fishing was good and the ale tolerable, and a smith with steady work doesn't go looking for more." } },
       choices = {
         { text = "Do you miss the mountain?", next = "why2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why2 = {
       lines = { { id = "w2_default", text = "Every winter, when the lake freezes and looks a wee bit like Loch Modan. I keep meaning to go back for a visit. But there's always another order, and the ferryman's been unreliable. I'll go in the spring." } },
       choices = {
         { text = "In the spring, then.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     cold = {
@@ -969,28 +969,28 @@ P:NPC {
       choices = {
         { text = "Buying. Forget I spoke.", next = "BACK", reply = "Aye, well. Nae harm done. Have a look at the plans.", fx = { align = { honor = -1 } } },
         { text = "You deserve the truth, even unwelcome.", next = "BACK", reply = "Then ye've said it, and I've heard it, and I'll thank ye to leave it there. I've work to do.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     barovs = {
       lines = { { id = "b_default", text = "They pay, and that's the best I'll say. The old lord's grown strange, and there are robed fellows up at the house who order odd things. Hooks, and wee saws, and manacles sized for a child. I made the first lot. I'll nae make a second." } },
       choices = {
         { text = "You refused them?", next = "BACK", reply = "I told them the iron was short. A dwarf doesn't lie, as a rule, but there's a time for a thing being short.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     home = {
       lines = { { id = "h2_default", text = "Does it! Och, that's the best word I've had in years. And King Magni, he's well? Good. Then all's as it should be under the mountain, and I can stop fretting. Ye've done an old smith a kindness, {g:lad|lass}." } },
       choices = {
         { text = "He's well. The city's as proud as ever.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     designs = {
       lines = { { id = "d_default", text = "Half from my old master in the Great Forge, and half worked out here on long nights. There's a balance to a blade that nae plan can give ye, mind. Follow the drawing, and then pick it up, and if it doesn't sit right, start again." } },
       choices = {
         { text = "Start again. That's the hard part.", next = "BACK", reply = "It's the only part. The rest is just hitting things.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -1102,7 +1102,7 @@ P:NPC {
       choices = {
         { text = "How does he win it back?", next = "w9_prize2" },
         { text = "That's a fine prize.", next = "w9_prize2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -1110,7 +1110,7 @@ P:NPC {
       lines = { { id = "w9_prize2_d", text = "He says he finds it in the grass, which is cheating, because you're supposed to race for it. I don't mind very much, though, because if he didn't take it back we'd have nothing left to race for, and then we'd have to stop." } },
       choices = {
         { text = "Then keep racing.", next = "BACK", reply = "We will! Say go again, please, and say it properly this time." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     winning = {
@@ -1118,7 +1118,7 @@ P:NPC {
       choices = {
         { text = "Starting on the guh is cheating a little.", next = "winning2" },
         { text = "That sounds fair to me.", next = "winning2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     winning2 = {
@@ -1127,35 +1127,35 @@ P:NPC {
       choices = {
         { text = "Your father's right. Friends come first.", next = "BACK", reply = "That's what grown-ups always say. I'll let Sammy win one. Maybe.", fx = { align = { honor = 1 } } },
         { text = "You're right. Win if you can.", next = "BACK", reply = "See! I'm telling Sammy a grown-up said so.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     parents = {
       lines = { { id = "p_default", text = "Father's at the big house. He works for Lord Barov, carrying things down to the cellars. Mother's got a cough and she's lying down. She said to go and play and not come in till supper, so I'm playing ever so hard." } },
       choices = {
         { text = "Has she had the cough long?", next = "parents2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     parents2 = {
       lines = { { id = "p2_default", text = "Since the day before the day before yesterday. Lots of people have got it. Baker Masterson gave me a roll to take home for her, and she said it tasted funny, but she ate it to be polite. It'll be supper soon, won't it? It's been nearly supper for ages." } },
       choices = {
         { text = "Soon, I'm sure. Keep playing.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     quiet = {
       lines = { { id = "q_default", text = "It is, isn't it? Nobody's shouted at us to stop running. Usually the magistrate comes out and says the square isn't a racetrack. He just stands by the school door now and looks sad. I waved, and he waved back, but slowly." } },
       choices = {
         { text = "He has a lot on his mind.", next = "BACK", reply = "Grown-ups always do. I'm never going to have things on my mind. I'm going to race." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     go = {
       lines = { { id = "g2_default", text = "Will you? Say it properly, though. Ready, set, go, and don't say it sneaky like Sammy does. Sammy! Come here, the big one's going to say it!" } },
       choices = {
         { text = "Ready. Set. GO!", next = "BACK", reply = "I win! I win! Did you see? Sammy, I won and a grown-up saw!", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     race = {
@@ -1163,14 +1163,14 @@ P:NPC {
       choices = {
         { text = "(Let her win by a nose.)", next = "BACK", reply = "I beat a grown-up! I beat a grown-up! You're quite fast, though. Best two out of three?", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I ran my best and beat you.", next = "BACK", reply = "HEY! No fair! Your legs are older. Wanna race again? I wasn't ready." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sweet = {
       lines = { { id = "s_default", text = "Oh! Thank you. I can't taste it very much. I think I've got Mother's cough coming. But I'll save half for Sammy, because he gave me his apple on market day." } },
       choices = {
         { text = "That's a good friend to be.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -1282,7 +1282,7 @@ P:NPC {
       choices = {
         { text = "When did the bells last ring?", next = "w9_after2" },
         { text = "Maybe she's calling and you can't hear.", next = "w9_after2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -1290,7 +1290,7 @@ P:NPC {
       lines = { { id = "w9_after2_d", text = "I don't remember, and that's the bit I don't like. Rory says I shouldn't think about it too much, and I'm trying, but it's very hard not to think about something once someone's told you not to." } },
       choices = {
         { text = "You're a brave lad, Sammy.", next = "BACK", reply = "Uncle says brave is when you're scared and you run anyway. I run a lot." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cheat = {
@@ -1298,7 +1298,7 @@ P:NPC {
       choices = {
         { text = "You could refuse to race until she's fair.", next = "cheat2" },
         { text = "Why keep racing, if it's not fair?", next = "cheat2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     cheat2 = {
@@ -1307,49 +1307,49 @@ P:NPC {
       choices = {
         { text = "No. Stay with your friend. That matters more.", next = "BACK", reply = "That's what I thought. I'll tell her I don't mind losing. She won't believe me.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "A bit. Rules matter, even between friends.", next = "BACK", reply = "I know. I'll say it to her again. She'll say guh isn't the same as go.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     odd = {
       lines = { { id = "o_default", text = "The ferry hasn't come. And the birds have stopped. And I knocked at the baker's and he gave me a bun, and it was the same bun as yesterday, I'm nearly sure, with the same burnt bit." } },
       choices = {
         { text = "Have you told anyone?", next = "odd2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     odd2 = {
       lines = { { id = "o2_default", text = "I told Rory, the fisherman, because he listens. He went all quiet, and then he said I was a sharp lad and I should go and play as long as I could. So I am. I don't think he meant it in a nice way, but he gave me a fish hook." } },
       choices = {
         { text = "He meant it kindly, I think.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     uncle = {
       lines = { { id = "u_default", text = "He's a guardsman. He's got a cannon that can shoot right across the lake, and he's never fired it, not once, because nobody's ever attacked. He says that's the best kind of cannon. I'd fire it, if it was mine." } },
       choices = {
         { text = "He sounds like a wise man.", next = "BACK", reply = "He is. He's just a bit slow coming down for dinner. I've saved him a bun." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     school = {
       lines = { { id = "s_default", text = "The big boys go in and they don't come out to play any more. And there's a tall thin man who walks to the door at night, and the cold comes off him like when you open the ice house. I hid behind the fountain. He looked right at it." } },
       choices = {
         { text = "Stay away from that door, Sammy.", next = "BACK", reply = "I will. I do. I told Melia, and she said I made it up to get out of racing.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sword = {
       lines = { { id = "w_default", text = "Oh! It's heavy. It's really heavy. Uncle's is lighter, I think, or maybe I was littler. When I'm a guardsman I'm going to have one just like this, and nobody's going to make Melia's mother cough any more." } },
       choices = {
         { text = "You'll be a fine guardsman.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ill = {
       lines = { { id = "i_default", text = "Different how? Like the men from the cellar? They don't talk. You talk. So you're a different kind of different. That's all right, then. Do you want to say go for us? Melia won't let me." } },
       choices = {
         { text = "Ready. Set. GO!", next = "BACK", reply = "HEY! No fair! She went on the ready! You saw that, didn't you?", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

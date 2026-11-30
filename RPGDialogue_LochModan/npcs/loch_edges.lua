@@ -45,7 +45,7 @@ P:NPC {
         { id = "w2_lost_still_l0", text = "Khara says she'd be long dead. I say I've seen a fin out by the island on still mornings that nothin' else in the loch could be. One day she'll bite again, an' I'll be ready." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -133,7 +133,7 @@ P:NPC {
       },
       choices = {
         { text = "What lives at the bottom?", next = "loch_deep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     loch_deep = {
@@ -143,7 +143,7 @@ P:NPC {
       choices = {
         { text = "Leave the drowned houses in peace.", next = "BACK", reply = "Aye, that's my thinkin', an' I hung the hinge over my hearth as a kind o' apology. Whoever lived down there deserves tae sleep.", fx = { align = { light = 1 } } },
         { text = "Dive down and see what's left.", next = "BACK", reply = "Dive? In that cold? Ye'd come up blue an' wi' nothin' but weed. Go on, though, an' tell me what's down there if ye find it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "stonewrought_dam" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "stonewrought_dam" } } },
       },
     },
     secret = {
@@ -153,7 +153,7 @@ P:NPC {
       choices = {
         { text = "Patience wins in the end.", next = "BACK", reply = "It does, an' ye've the makin's o' a proper fisher for knowin' it. Sit down an' I'll show ye how long a wee bit longer is.", fx = { align = { order = 1 }, trait = { patient = 1 } } },
         { text = "I'd rather try a new spot every hour.", next = "BACK", reply = "Every hour? Ye'll spend more time walkin' than fishin', an' the fish will laugh at ye from every spot ye leave.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     khara = {
@@ -162,7 +162,7 @@ P:NPC {
       },
       choices = {
         { text = "Why don't you help her?", next = "khara_help" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     khara_help = {
@@ -223,7 +223,7 @@ P:NPC {
         { id = "w2_bank_town_l0", text = "Every market day. Then I walk intae town an' hear the noise, an' Vidra's shoutin' in the inn kitchen, an' I'm glad tae come back tae the frogs. They dinnae ask me for credit." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -304,7 +304,7 @@ P:NPC {
       },
       choices = {
         { text = "Some things are worth diving for.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sells = {
@@ -314,7 +314,7 @@ P:NPC {
       choices = {
         { text = "Then tell the young ones the truth.", next = "BACK", reply = "The truth? An' lose half my shiny sales? I'll tell them when they're old enough tae appreciate it.", fx = { align = { honor = 1 } } },
         { text = "They'll learn. That's business.", next = "BACK", reply = "Aye, they will, an' they'll come back for plain hooks when they do. I've sold the same lad three shiny lures this month an' he's caught nothin' on any of them.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     warg = {
@@ -324,7 +324,7 @@ P:NPC {
       choices = {
         { text = "Family and money don't mix.", next = "BACK", reply = "They dinnae, an' I married one who proves it every week. I'd no' trade him, mind, but I'll keep the till.", fx = { align = { order = 1 } } },
         { text = "Let him try again. Everyone deserves a chance.", next = "BACK", reply = "Again? He's had three chances this year! I'll give him a fourth, but only because I love the daft man.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     chores = {
@@ -333,7 +333,7 @@ P:NPC {
       },
       choices = {
         { text = "Who wants the fish at the Stoutlager?", next = "chores_inn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     chores_inn = {
@@ -342,7 +342,7 @@ P:NPC {
       },
       choices = {
         { text = "Fish over sausage, any day.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -435,7 +435,7 @@ P:NPC {
       choices = {
         { text = "Orders are orders. You're right to hold.", next = "BACK", reply = "Aye, they are, an' I'm glad someone understands. Most folk think I'm just bein' stubborn.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A rule with no exceptions is a foolish rule.", next = "BACK", reply = "Maybe it is, but it's kept the Dark Irons out o' Loch Modan since before ye were born. I'll keep my foolish rule.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     gate_king = {
@@ -444,7 +444,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair enough. I'll stop pushing.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -465,7 +465,7 @@ P:NPC {
       },
       choices = {
         { text = "What would be worth telling him?", next = "margol" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -476,7 +476,7 @@ P:NPC {
       choices = {
         { text = "Dark Iron slavers?", next = "gorge_slaves" },
         { text = "Has anyone friendly ever lived there?", next = "gorge_friends" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     gorge_slaves = {
@@ -486,7 +486,7 @@ P:NPC {
       choices = {
         { text = "Even Dark Irons can change their ways.", next = "BACK", reply = "Maybe some can, an' I'd like tae believe it. But I'll no' bet the valley on it, no' wi' this gate.", fx = { align = { light = 1 }, learn = { "dark_iron" } } },
         { text = "A Dark Iron is a Dark Iron. Keep it shut.", next = "BACK", reply = "That's what the sergeant says, an' it's what the gate's for. Shut an' barred, an' my axe on it.", fx = { align = { light = -1 }, learn = { "dark_iron" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     gorge_friends = {
@@ -494,7 +494,7 @@ P:NPC {
         { id = "gf_default", text = "Long ago, maybe, before the Firelord's fire came up out o' the mountain an' burned it all. Now there's only those that cannae leave an' those too stubborn tae, an' I'm no' sure which is worse." },
       },
       choices = {
-        { text = "Something else.", next = "BACK", fx = { learn = { "blackrock_depths" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "blackrock_depths" } } },
       },
     },
 
@@ -505,7 +505,7 @@ P:NPC {
       choices = {
         { text = "You fought an ogre alone?", next = "margol_alone" },
         { text = "Do you want your axe back?", next = "margol_axe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     margol_alone = {
@@ -515,7 +515,7 @@ P:NPC {
       choices = {
         { text = "Brave is never daft.", next = "BACK", reply = "Is it no'? Ye'd make a fine sergeant, an' I'd follow ye anywhere. Brave an' daft both, that's me.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Your sergeant was right to rein you in.", next = "BACK", reply = "Aye, he was, though I'll no' admit it tae his face. I wanted tae go straight back intae the Gorge after him alone, an' I'd be in it now, in bits.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     margol_axe = {
@@ -524,7 +524,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring you that horn.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -545,7 +545,7 @@ P:NPC {
       },
       choices = {
         { text = "And the third?", next = "boast_third" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     boast_third = {

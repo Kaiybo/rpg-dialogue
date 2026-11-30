@@ -260,7 +260,7 @@ P:Pool {
       },
       choices = {
         { text = "How do you keep one of your kind loyal?", next = "xlock_loyal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
         { text = "What does a binding feel like, from your side?", next = "xlock_feel" },
         { text = "You keep watching my hands, not my face.", next = "xlock_test" },
         { text = "What do your kind say about warlocks?", next = "xlock_talk", fx = { learn = { "burning_legion" } } },
@@ -655,7 +655,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find your name, imp. Then you'll stand very still.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
         { text = "Never mind your name.", next = "BACK" },
       },
     },

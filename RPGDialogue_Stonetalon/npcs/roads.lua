@@ -26,7 +26,7 @@ P:NPC {
       choices = {
         { text = "Then I won't help you build another tree-killer.", next = "BACK", reply = "Your loss, pal, and the Venture boys' gain. The trees are still coming down, you'll just be poorer while you watch.", fx = { align = { honor = 1 } } },
         { text = "The trees fall either way. Better you profit than Venture Co.", next = "BACK", reply = "Now you're thinkin', pal! At least my reaper would put the money in a goblin pocket that says thank you.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "I'll pray for them. They're workers, not villains.", next = "BACK", reply = "Huh, that's real decent of you, pal, and I won't argue. The poor slobs could use somebody on their side.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They chose their masters. They get no prayer from me.", next = "BACK", reply = "Can't say I blame you, pal, though they're mostly just tired. Pray for me instead, then, since I'm the one doing the hard thinking.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "I'll stop the Venture Company, but not for your profit.", next = "BACK", reply = "Your reasons, my profit, and everybody's happy, pal. I'll take the plans however they come.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fine. A cut of the profits sounds fair to me.", next = "BACK", reply = "Now that's what I call a partnership, pal, and I'll draw up the papers tonight. Fair split, I promise, mostly.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -125,7 +125,7 @@ P:NPC {
         { id = "venture_default", text = "Hate's a strong word, pal, I just don't like being fired. I built half their gears, and they sacked me without so much as a copper bonus, and then they billed me for the toolbox." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     crag = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Sounds profitable. I'm in for a share.", next = "BACK", reply = "Now you're talkin' my language, pal, and I'll draw up a contract. Find out what's in those engines, and we'll split it fair.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Those shredders should be scrapped, not copied.", next = "BACK", reply = "Scrapped? Pal, that's a lot of good metal going to waste, but I hear you. Maybe I'll just copy the good bits and scrap the rest.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhrogue = {
@@ -159,7 +159,7 @@ P:NPC {
       choices = {
         { text = "I'll take whatever else isn't nailed down too.", next = "BACK", reply = "Ha! A sticky-fingered partner, my favourite kind, pal. Just make sure the plans come back first, and the rest is your business.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll take the plans and leave the workers alone.", next = "BACK", reply = "A {g:gentleman|lady} thief, pal, how refreshing. The workers will never know they were robbed, and that's the best kind of job.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -168,7 +168,7 @@ P:NPC {
       choices = {
         { text = "I'd fight the Venture Company openly, for the earth's sake.", next = "BACK", reply = "Openly, huh? Your rocks and my ledger, side by side, pal, and nobody's ever seen that before. Go knock 'em around.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd rather lift their plans quietly and let the shredders rust.", next = "BACK", reply = "Now that's a plan I can get behind, pal. Quiet and profitable, with a little rust for flavour.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -208,7 +208,7 @@ P:NPC {
       choices = {
         { text = "My Light will stand beside the rain, Tsunaman.", next = "BACK", reply = "Then go into the vale and let the flames see you shining. Water and Light together may drown a fire neither could alone.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My Light serves me, not your Duke's war.", next = "BACK", reply = "Then serve yourself, but the fire spirits will not ask whom you serve before they burn you. Remember that in the vale.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -217,7 +217,7 @@ P:NPC {
       choices = {
         { text = "Quench the fire first, then let the vale grow slowly.", next = "BACK", reply = "Spoken like still water, which runs deep and is not easily stirred. The vale will thank you in its own long season.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll grow it now. Green wood resists fire.", next = "BACK", reply = "Green wood burns slower, that much is true, but it still burns. Plant if you must, and I will keep the flames from your saplings while I can.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -296,7 +296,7 @@ P:NPC {
         { id = "vale_default", text = "It burned, and it still burns, because something fed the flames until the flame spirits themselves woke there. I strike every campfire I pass, mortal, so you will understand that I take this personally." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sunrock = {
@@ -321,7 +321,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight them with frost and steel, not fire.", next = "BACK", reply = "Good, for a spark thrown at a flame spirit is only a gift to it. You learn quickly, mortal.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fire's what I know. I'll burn them anyway.", next = "BACK", reply = "Then you will feed them, and I will have to drown what you fed. Do not expect my thanks for that.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhrogue = {
@@ -330,7 +330,7 @@ P:NPC {
       choices = {
         { text = "I'll slip in and snuff them one by one.", next = "BACK", reply = "Like rain finding every crack in the stone. Go quietly, and let none of them warn the others.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll leave that to the Horde's proper soldiers.", next = "BACK", reply = "As you wish, though fire does not care whose soldiers come. I will find other hands.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -339,7 +339,7 @@ P:NPC {
       choices = {
         { text = "Balance and patience. That's how the land heals.", next = "BACK", reply = "Balance, yes, though I confess I would balance the world with a great deal less fire in it. Go well, shaman.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The fire spirits should be destroyed, not balanced.", next = "BACK", reply = "Now you speak like the Duke himself, and I will not argue. Drown every one of them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -378,7 +378,7 @@ P:NPC {
       choices = {
         { text = "I'll walk you home and keep you safe.", next = "BACK", reply = "Thank you, thank you, I knew you were kind the moment I saw you. I'll walk right behind you the whole way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Keep up. I won't wait for stragglers.", next = "BACK", reply = "I'll keep up, I promise, I'm faster than I look. Please don't leave me behind, though.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
@@ -387,7 +387,7 @@ P:NPC {
       choices = {
         { text = "I'll keep you safe, and you can dream again tomorrow.", next = "BACK", reply = "Thank you, and maybe tomorrow I'll think about the plainstriders again. Tonight I'd just like to see my uncle's tent.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Dreams get you killed out here. Stay quiet and stay close.", next = "BACK", reply = "I will, I'll be quiet as a mouse. I don't want to dream about anything right now anyway.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -482,7 +482,7 @@ P:NPC {
         { id = "tauren_default", text = "They have, and when I'm home I'll tell the Bluff so, if anyone asks a young cow what she thinks. Thank you for saying it out loud." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhcast = {
@@ -491,7 +491,7 @@ P:NPC {
       choices = {
         { text = "I'll protect you, Kaya. No one will hurt you on the road.", next = "BACK", reply = "Thank you, oh, thank you, and I'll stay close the whole way. I feel braver already.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll get you home, but I'm not risking my neck needlessly.", next = "BACK", reply = "That's fair, I don't want you hurt either. Just get me to Sun Rock, and I'll be the bravest I can.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhrogue = {
@@ -500,7 +500,7 @@ P:NPC {
       choices = {
         { text = "Let Sun Rock's braves handle them. I'll take you home.", next = "BACK", reply = "Thank you, because I'd worry about you all night if you went. Maggran's braves will find them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll go after them myself, tonight.", next = "BACK", reply = "Please be careful, and come back. If you find anything from our camp, I'd like it back more than anything.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -509,7 +509,7 @@ P:NPC {
       choices = {
         { text = "The spirits don't belong to killers. They'll answer someone better.", next = "BACK", reply = "That's what I hope too, and I'll ask the Earth Mother tonight. Thank you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The spirits answer strength, and the Grimtotem simply have more.", next = "BACK", reply = "I don't want to believe that, because then the spirits would be on their side. Please don't say it again.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

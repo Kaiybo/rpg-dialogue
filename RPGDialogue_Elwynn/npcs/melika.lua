@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "A well-run inn is a blessing, Melika. Thank you.", next = "BACK", reply = "Kind of you to notice, and Farley will never believe it. Sit by the fire and I'll bring you something warm.", fx = { align = { order = 1 } } },
         { text = "I'll sit where I please. No need for fuss.", next = "BACK", reply = "Sit where you like, then, so long as it's not on the hearth. One of you tried that already.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "I'll keep the mud outside and the tables whole.", next = "BACK", reply = "Bless you for that, I'd be grateful. Farley might even smile.", fx = { align = { honor = 1 } } },
         { text = "A little mud never hurt a tavern.", next = "BACK", reply = "It never hurt the tavern, no, only my back with all the scrubbing. Boots off at the door, if you would.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "I'll keep it in the yard and out of your way.", next = "BACK", reply = "Thank you, I'll make sure it gets a bone. It's always the polite ones who get the best scraps.", fx = { align = { order = 1 } } },
         { text = "It's well trained. It can eat where I eat.", next = "BACK", reply = "Not at my tables, it can't, trained or not. The woodpile's a fine place for a dinner.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "I'll practice elsewhere and leave your benches clean.", next = "BACK", reply = "Thank you, and I'll keep quiet about what I've seen. That's how we get along, you and I.", fx = { align = { order = 1 } } },
         { text = "Your benches are perfect cover. I'll keep using them.", next = "BACK", reply = "Then I'll keep a rag handy and a close eye on you. You'll find I'm better at watching than most.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "I'll take his supper up and see he eats it.", next = "BACK", reply = "Would you? He'd be grateful, though he'd never say it. Take the bread and the cheese both.", fx = { align = { honor = 1 } } },
         { text = "If he won't come down, let him go hungry.", next = "BACK", reply = "I've thought of it, believe me, but Farley would never let me. Somebody has to keep him alive.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapala = {
@@ -171,14 +171,14 @@ P:NPC {
       choices = {
         { text = "Who does the cooking?", next = "kitchen_cook" },
         { text = "Sounds good.", next = "END" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     kitchen_cook = {
       lines = {
         { id = "kc_default", text = "Tomas does. He cooks, Dobbins pours, Toddrick cuts the meat and Farley talks, and I carry it all and taste the stew when Tomas isn't looking." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     news = {
@@ -198,14 +198,14 @@ P:NPC {
       choices = {
         { text = "Who'd know more?", next = "news_more" },
         { text = "Thanks, Melika.", next = "END" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     news_more = {
       lines = {
         { id = "nm_default", text = "Ask Farley, if you've an hour, or Remy, if you've two and don't mind hearing it twice. Ask Marshal Dughan if you want it true and short." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     family = {
@@ -217,14 +217,14 @@ P:NPC {
       choices = {
         { text = "What's he like?", next = "family_falk" },
         { text = "He speaks well of the place.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     family_falk = {
       lines = {
         { id = "ff_default", text = "He stands on the road out of Northshire and catches the worn-out ones before they fall over. Farley calls him his best friend, and means it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     farley = {
@@ -233,7 +233,7 @@ P:NPC {
       },
       choices = {
         { text = "He never seems to stop talking.", next = "farley_quiet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     farley_quiet = {
@@ -272,7 +272,7 @@ P:NPC {
       choices = {
         { text = "I'll see to him.", next = "BACK", reply = "Thank you, and mind you don't let on. He's proud about his kettle.", fx = { affinity = 2, align = { light = 1 }, standing = { goldshire = 1 } } },
         { text = "Dobbins is a grown man, and he can come to me himself.", next = "BACK", reply = "He won't, you know, he'll just keep scalding himself. Never mind, I'll see to it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

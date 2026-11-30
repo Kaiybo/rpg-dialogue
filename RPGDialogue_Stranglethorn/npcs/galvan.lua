@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience at the forge. I'll try it.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "What did truesilver do to you?", next = "silver_alterac" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     silver_alterac = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Plain and steady over shiny and fickle. Agreed.", next = "BACK", reply = "Ha! Galvan could kiss yer forge-black hands for that, if Galvan were the kissing sort, which he is not. Mithril and honest friends, and ye'll never be sorry.", fx = { align = { order = 1 } } },
         { text = "Sometimes the shiny gamble is worth taking.", next = "BACK", reply = "Then Galvan wishes ye luck, and a good surgeon for when the shiny thing shatters in yer hand. He has seen it happen, and the scars were not shiny at all.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -117,7 +117,7 @@ P:NPC {
       },
       choices = {
         { text = "You must have a finest pupil.", next = "order_pupil" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     order_pupil = {
@@ -126,7 +126,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go when I'm ready.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -136,7 +136,7 @@ P:NPC {
       },
       choices = {
         { text = "Aren't you worried about Zul'Gurub?", next = "camp_zg" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     camp_zg = {
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "Brave words, Galvan.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -155,7 +155,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it dangerous to forge?", next = "fel_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fel_danger = {
@@ -165,7 +165,7 @@ P:NPC {
       choices = {
         { text = "Fighting fire with fel is wise.", next = "BACK", reply = "Aye, so long as ye stand well back from the anvil while it's done. Galvan's eyebrows can vouch that the fel bites the hand that shapes it.", fx = { align = { light = -1 } } },
         { text = "Fel steel is a dark tool, even against demons.", next = "BACK", reply = "A dark tool, aye, and Galvan won't pretend otherwise, but a demon does not care how clean yer conscience is. Use it, wash after, and never grow fond of it.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -176,7 +176,7 @@ P:NPC {
       },
       choices = {
         { text = "Teach me patience at the anvil, master.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xminer = {
@@ -187,7 +187,7 @@ P:NPC {
       choices = {
         { text = "A smith should dig their own ore. Agreed.", next = "BACK", reply = "At last, somebody with sense in their beard! Ore that ye dug yerself tells ye its secrets on the anvil, and ore ye bought only tells ye the price.", fx = { align = { honor = 1 } } },
         { text = "I'd rather buy my ore than dig for it.", next = "BACK", reply = "Bought ore! Galvan's own apprentices would be thrown in the forge-water for saying such a thing, and Galvan would hold them under a wee while longer.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

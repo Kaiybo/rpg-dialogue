@@ -40,12 +40,12 @@ P:NPC {
         { text = "I'll stay. This forest needs druids who stay.", next = "BACK", reply = "Then you'll be the third this year who said so, and I'm hoping you'll be the first who means it. There's a bedroll by the east wall.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll help, but I won't die for a lost forest.", next = "BACK", reply = "Honest, at least, and honesty's in short supply out here. Help, then, and leave when you must; the forest won't hold it against you, and neither will I.", fx = { align = { honor = -1 } } },
         { text = "Why do the Circle's cities send so few?", next = "d_circle2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d_circle2 = {
       lines = { { id = "dr_kk2_default", text = "Darnassus sends Sentinels to Talonbranch and calls that help, and Thunder Bluff is a long way off with troubles of its own. The Keeper sends what he can spare, which is mostly young druids like you and old scholars like me, and we make do." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     hello = {
       lines = {
@@ -79,18 +79,18 @@ P:NPC {
       choices = {
         { text = "Who's Donova Snowden?", next = "wf_donova" },
         { text = "Something is making them brew it?", next = "wf_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wf_donova = {
       lines = { { id = "wfd_default", text = "A Cenarion druid who keeps watch over the Winterfall from the hot springs in Winterspring. She's braver than I am, and she writes better letters, too." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     wf_who = {
       lines = { { id = "wfw_default", text = "That's my fear. The Felwood furbolgs fell because the land itself was poisoned, but Winterspring's snow is still clean, so the Winterfall had help. If there's a hand behind them, I'd like to know whose before it reaches for the Timbermaw too." } },
       choices = {
         { text = "Demons, then?", next = "wf_demons" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     wf_demons = {
@@ -102,7 +102,7 @@ P:NPC {
       lines = { { id = "tm_default", text = "The last tribe still in its right mind, or near enough. They hold the tunnels between Felwood and Winterspring and they trust nobody, which has kept them alive. Win their trust, and you can walk through the mountain as a friend instead of a meal." } },
       choices = {
         { text = "How do I win their trust?", next = "tm_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tm_trust = {
@@ -118,20 +118,20 @@ P:NPC {
       lines = { { id = "tmm_default", text = "If there's a cure, the Circle hasn't found it, and I've looked harder than most. So I write down everything I learn about them, so that someday, when there is a cure, someone will remember who they used to be." } },
       choices = {
         { text = "That's a kind thing to do.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
     deadwood = {
       lines = { { id = "dw_default", text = "Because the corruption got into them through the water and the wood, and it took everything except their anger. They used to be a gentle tribe, and that's the part I find hardest, that the gentlest fell first." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     log = {
       lines = { { id = "lg_default", text = "Boasts, mostly, and tallies of firewater barrels, and a great many words I'm still guessing at. But the High Chief writes about a gift, and about a voice that taught his shamans the recipe, and I don't like either of those words." } },
       choices = {
         { text = "Who could the voice be?", next = "wf_demons" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     friend = {
@@ -142,7 +142,7 @@ P:NPC {
       lines = { { id = "ce_default", text = "So the old stories say, and the furbolgs say it too, in their way. Cenarius loved them, and they guarded the forests for him long before our people built a single temple, and I think we owe them more than we ever paid." } },
       choices = {
         { text = "Then we should pay it now.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

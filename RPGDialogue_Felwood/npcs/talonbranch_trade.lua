@@ -63,7 +63,7 @@ P:NPC {
       },
       choices = {
         { text = "Why hold a post here at all?", next = "glade_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     glade_why = {
@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "You're right to hold on. This land is worth it.", next = "BACK", reply = "Thank you, and I'll keep holding as long as there's breath in me. My grandmother sold honey in this glade when it was green.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Darnassus has a point. Spend your lives where they count.", next = "BACK", reply = "They do, and I can't fault them, not really. But someone has to stay, or the forest will forget us entirely.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     supplies = {
@@ -83,7 +83,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the road dangerous?", next = "road" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     road = {
@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry. I'll watch the road when I travel it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     food = {
@@ -101,7 +101,7 @@ P:NPC {
       },
       choices = {
         { text = "Will it ever be clean again?", next = "food_clean" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     food_clean = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "Have faith. The druids will mend it in time.", next = "BACK", reply = "I'll try, and I'll keep stocking the clean apples from Ashenvale until then. Faith is easier on a full stomach.", fx = { align = { order = 1 } } },
         { text = "Waiting won't fix it. Burn out the rot and replant.", next = "BACK", reply = "Some say that, and the druids flinch every time. Fire is how this forest started dying, after all.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     drivers = {
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "Who drives the road now?", next = "drivers2" },
         { text = "The road ought to have an escort.", next = "drivers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     drivers2 = {
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "Maybe they're as hungry as you are.", next = "bloodvenom2" },
         { text = "The Sentinels are right not to trust them.", next = "bloodvenom2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     bloodvenom2 = {
@@ -230,7 +230,7 @@ P:NPC {
       },
       choices = {
         { text = "Is that stain dangerous?", next = "stain" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     stain = {
@@ -241,7 +241,7 @@ P:NPC {
       choices = {
         { text = "Melt it down. Nothing good comes of fel steel.", next = "BACK", reply = "Perhaps you're right, and perhaps I should. But I can't bring myself to destroy something so well made.", fx = { align = { light = 1 } } },
         { text = "A weapon that hums is still a weapon. Sell it.", next = "BACK", reply = "Not to anyone who'd want it, and not to anyone I'd trust with it. It stays in the back until I decide.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     buyers = {
@@ -250,7 +250,7 @@ P:NPC {
       },
       choices = {
         { text = "Do many come back for more?", next = "buyers_back" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     buyers_back = {
@@ -259,7 +259,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll make sure to come back.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     advice = {
@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "What about the furbolgs?", next = "advice_furbolg" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     advice_furbolg = {
@@ -279,7 +279,7 @@ P:NPC {
       choices = {
         { text = "You're not cold. Mercy is a quick death.", next = "BACK", reply = "That's what I tell myself, and it helps on most days. A quick end is the kindest thing I can sell.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Every life deserves a thought, even a mad one's.", next = "BACK", reply = "It does, and I give it one every time, afterwards. But a thought in the middle of a fight gets you killed.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sword = {
@@ -287,7 +287,7 @@ P:NPC {
       choices = {
         { text = "Why not give it back to her family?", next = "sword2" },
         { text = "A blade like that should be melted down.", next = "sword2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     sword2 = {
@@ -299,7 +299,7 @@ P:NPC {
       choices = {
         { text = "Do dwarven blades fare better in the damp?", next = "forge2" },
         { text = "Grinding and praying. That's honest work.", next = "forge2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     forge2 = {

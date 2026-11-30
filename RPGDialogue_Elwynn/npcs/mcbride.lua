@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Put me where the line's thinnest, Marshal.", next = "BACK", reply = "Good answer, and I'll hold you to it. The vineyard's thinnest right now, so start there.", fx = { align = { order = 1 } } },
         { text = "I'll go where the fighting's best, Marshal.", next = "BACK", reply = "That's a soldier who wants glory, and glory gets recruits killed. You'll go where I send you, and you'll be glad of it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "I'll follow your orders, Marshal. You'll have no trouble from me.", next = "BACK", reply = "Good, because I've no time for mages who think they know better than the map. Report to the vineyard when you're ready.", fx = { align = { order = 1 } } },
         { text = "I'll get results, Marshal, but I'll choose how.", next = "BACK", reply = "Results without discipline are how fires start, and I've lost one barn already. Choose wisely, then, and choose my way.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "That's fair. Protect the flock.", next = "BACK", reply = "Glad you see it plainly. I take no joy in it, but the farmers need their sheep more than the wolves need their supper.", fx = { align = { order = 1 } } },
         { text = "Wolves hunt to live. Show some mercy.", next = "BACK", reply = "Mercy's a fine thing for a druid, and I'll not mock it. But the farmer who loses his flock goes hungry, and I'll not put a wolf before a family.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapriest = {
@@ -350,7 +350,7 @@ P:NPC {
       },
       choices = {
         { text = "It sounds like work that's never finished.", next = "kobolds_never" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     kobolds_never = {
@@ -449,7 +449,7 @@ P:NPC {
       },
       choices = {
         { text = "What's Dughan like?", next = "dughan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dughan = {
@@ -458,14 +458,14 @@ P:NPC {
       },
       choices = {
         { text = "Should I tell him you said so?", next = "dughan_tell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dughan_tell = {
       lines = {
         { id = "dt_default", text = "Tell him what you've seen yourself. He'll believe that sooner than he'll believe me, because we've known each other too long to listen to each other." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { hear = "defias_trained" } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { hear = "defias_trained" } } },
     },
 
     farmhand = {
@@ -475,7 +475,7 @@ P:NPC {
       },
       choices = {
         { text = "Then put me where they are.", next = "orders", fx = { affinity = 1, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -492,7 +492,7 @@ P:NPC {
       lines = {
         { id = "pf_default", text = "Then you swing whatever you're holding; the Light won't mind, and neither will I. After that, you heal the idiot who let it through." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { brave = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
 
     allies = {
@@ -503,7 +503,7 @@ P:NPC {
         { id = "al_skyborne", when = { race = "Skyborne" },
           text = "The Kirin Tor vouched for your people, and the army took them at their word. The kobolds won't care where you're from, and neither will I." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 2 } } },
     },
 
     lordaeron = {
@@ -520,7 +520,7 @@ P:NPC {
     },
     lordaeron_watch = {
       lines = { { id = "lw_default", text = "No, nobody did, so I watch now. That's all a marshal really is, recruit: someone who keeps watch so the brothers can sleep." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     veteran = {
@@ -534,14 +534,14 @@ P:NPC {
     },
     veteran_visit = {
       lines = { { id = "vv_default", text = "Me? Light's sake, don't let the recruits hear you say that, or they'll think I've gone soft." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     veteran_need = {
       lines = { { id = "vn_default", text = "Always, though not for kobolds. Go and do what we trained you for, somewhere it matters more than my woods." } },
       choices = {
         { text = "Then I'll go where the fight matters most.", next = "BACK", reply = "That's what I hoped you'd say. Stormwind needs that more than my woods do.", fx = { align = { order = 1 } } },
         { text = "I'll go where I please, Marshal.", next = "BACK", reply = "You will, I expect, but I hope your feet take you somewhere useful. Go with the Light, recruit.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     garrison_letters = {
@@ -588,7 +588,7 @@ P:NPC {
     },
     rogue2 = {
       lines = { { id = "rogue2_l", text = "I tried. It said something about the price of turnips, and I'm fairly sure it was mocking me." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     hunter = {
       lines = { { id = "hunter_l", text = "So I see. Keep it off the Abbey's flowerbeds and away from the brothers' chickens, and it can hunt every kobold and wolf in the valley for all I care." } },

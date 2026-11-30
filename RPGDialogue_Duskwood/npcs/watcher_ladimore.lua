@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "Is it true, about the ghost?", next = "lad_hill2" },
         { text = "I've walked that road. Something walks it.", next = "lad_hill2", when = { minLevel = 28 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lad_hill2 = {
@@ -125,7 +125,7 @@ P:NPC {
       },
       choices = {
         { text = "Some darkness out here takes people.", next = "father_dark" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     father_dark = {
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "So Commander Ebonlocke took you in.", next = "watch_althea" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     watch_althea = {
@@ -154,7 +154,7 @@ P:NPC {
     duty = {
       lines = { { id = "d_default", text = "Long nights and short sleeps, and too few of us for the woods. We walk the roads, we count who comes back, and we light the lamps again when something blows them out." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     grave = {
       lines = { { id = "g_default", text = "He said my name. All these years I thought he'd want to forget it, and he said it like he was glad." },

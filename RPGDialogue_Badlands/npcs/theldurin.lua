@@ -85,7 +85,7 @@ P:NPC {
       },
       choices = {
         { text = "Something must have turned you against them.", next = "lost_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     lost_why = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "How could a tablet stop something like that?", next = "doom_tablet" },
         { text = "You're imagining things, Theldurin.", next = "doom_mad" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     doom_tablet = {
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "Where would I find Yagyin's Digest?", next = "doom_digest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     doom_digest = {
@@ -139,7 +139,7 @@ P:NPC {
       lines = {
         { id = "dm_default", text = "Maybe I am, and the dwarves in Ironforge would agree with you, but a madman can still hear a drum. Put your ear to the ground at night out here and tell me afterwards that nothing beats beneath it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     scroll = {
@@ -149,7 +149,7 @@ P:NPC {
       choices = {
         { text = "Where is the scroll now?", next = "scroll_torn" },
         { text = "I'd burn a thing like that outright.", next = "scroll_burn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     scroll_torn = {
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "Why would elementals want a scroll?", next = "scroll_elem" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     scroll_elem = {
@@ -176,7 +176,7 @@ P:NPC {
       choices = {
         { text = "Keep it, then. A weapon's better than nothing.", next = "BACK", reply = "Aye, and far better in my pack than in the cult's hands. I sleep with it under my head, ye know.", fx = { align = { order = 1 } } },
         { text = "Some doors should be bricked up for good.", next = "BACK", reply = "Bricked up, aye, an' I'd do it if I could find enough bricks. But she's no' behind a door, friend, she's under everythin'.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -186,14 +186,14 @@ P:NPC {
       },
       choices = {
         { text = "Did you know Agmond?", next = "agmond_knew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     agmond_knew = {
       lines = {
         { id = "ak_default", text = "No, but I've slept near his bones, so we're acquainted in a way. Prospector Ironband in Loch Modan sent folk looking for him, and they found more of him than they wanted, so I'd not mention him to Ironband's people." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     xpriest = {
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "The Light reaches further than you think.", next = "BACK", reply = "Does it? Then send it down to the deep places and let it see what I've seen, and maybe I'll stop listening. I'd thank it for that.", fx = { align = { light = 1 } } },
         { text = "Then we fight the dark with darker tools.", next = "BACK", reply = "Darker tools? That's how I fell in wi' the Hammer in the first place. Mind yer step on that road.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xshaman = {
@@ -215,7 +215,7 @@ P:NPC {
       choices = {
         { text = "The earth can be healed. It must be.", next = "BACK", reply = "It must, aye, an' I hope ye're the one tae do it. I've no' the strength left, nor the sense.", fx = { align = { order = 1 } } },
         { text = "If the earth's gone sick, I'll break what sickened it.", next = "BACK", reply = "Break it? Ye'd have tae break Myzrael, an' she's older than the mountains. Mind ye don't break yerself tryin'.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -226,7 +226,7 @@ P:NPC {
       choices = {
         { text = "Someone ought to keep an eye on you. I'll do it.", next = "BACK", reply = "For my sake? That's the kindest thing anyone's said tae me since I left the Hammer. Watch, then, an' I'll try tae be worth watchin'.", fx = { align = { honor = 1 } } },
         { text = "I'd use you myself, if it stopped them.", next = "BACK", reply = "Ye would, would ye? Well, you're honest about it, which is more than the cult ever was, so I'd rather it was you than them.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

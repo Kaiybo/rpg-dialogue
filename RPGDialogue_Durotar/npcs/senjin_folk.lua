@@ -109,21 +109,21 @@ P:NPC {
       choices = {
         { text = "What was Sen'jin like?", next = "sj_man" },
         { text = "Do you miss the islands?", next = "sj_isles" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sj_man = {
       lines = { { id = "sjm_default", text = "He laugh loud and he decide slow, mon, which be the right way round for a chief. He see the boy Vol'jin was clever and tell him so in front of everyone, and Vol'jin never forget it." } },
       choices = {
         { text = "Vol'jin seems to have earned it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     sj_isles = {
       lines = { { id = "sji_default", text = "Every morning, mon, which be why I sit facin' the water. The tinctures help me see them again, and seein' them be a kind of medicine and a kind of poison both." } },
       choices = {
         { text = "Then let's take them back someday.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -135,21 +135,21 @@ P:NPC {
       choices = {
         { text = "What does the tincture do?", next = "so_tinct" },
         { text = "Are you testing me, Vornal?", next = "so_test" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     so_tinct = {
       lines = { { id = "sot_default", text = "It clear the clouds off my eyes for a few hours, mon, long enough to read a label and not poison myself. The old magic would do it with a word, but the old magic be gettin' harder to call, so I cheat with a bottle." } },
       choices = {
         { text = "There's no shame in a bottle.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     so_test = {
       lines = { { id = "sote_default", text = "Everybody who walk in here be tested, mon, so do not take it personal. You think you be worthy, and of course you do, so go and fetch the eyes and we see whose opinion be right." } },
       choices = {
         { text = "Then I'll prove it.", next = "BACK", fx = { trait = { proud = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -166,7 +166,7 @@ P:NPC {
       lines = { { id = "idm_default", text = "Many faces, mon, some for the hunt and some for the sea and some Vornal will not name on a windy day. Take them to Gadrin, not to me, because he know which hut each one belong in and I would only squint at them." } },
       choices = {
         { text = "I'll take them to Gadrin.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -187,7 +187,7 @@ P:NPC {
       choices = {
         { text = "I'll honor them now, so they stay close.", next = "BACK", reply = "Good, mon, because they remember the ones who honor them young. Vornal wish he heard that advice when he had ears for it.", fx = { align = { light = 1 } } },
         { text = "I'll use their power while it's mine to use.", next = "BACK", reply = "Use it while you can, then, and see if they still answer when you be old. Vornal used to think the same, mon.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -246,7 +246,7 @@ P:NPC {
         { id = "w2fr2_skin", when = { profession = "Skinning" }, text = "On Master Gadrin's floor, mon, where de elders sit. You skin, so you know a hide like dat be a gift you only get once; I took it in one piece an' I thanked her twice, once before an' once after." },
         { id = "w2fr2_default", text = "On Master Gadrin's floor, mon, where de elders sit. A hide like dat be a gift you only get once, an' I thanked her twice, once before an' once after." },
       },
-      choices = { { text = "A worthy end for her.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "A worthy end for her.", next = "BACK" }, { text = "I have another question for you.", next = "BACK" } },
     },
     dd_raptors = {
       lines = {
@@ -294,12 +294,12 @@ P:NPC {
       choices = {
         { text = "Which islands?", next = "prey_isles" },
         { text = "I'll bring you furs.", next = "BACK", fx = { standing = { senjin = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     prey_isles = {
       lines = { { id = "pri_default", text = "The little ones off the coast, mon, not the Echo Isles, because Zalazane's people do not care for visitors. The tigers swim across at low tide and come back fat, and nobody ever tell them which island be safe." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     road = {
@@ -313,14 +313,14 @@ P:NPC {
       lines = { { id = "rdm_default", text = "Our hunters be on the islands or watchin' the Echo Isles, mon, and nobody can watch everything. Kill the creepers and lurkers on your way north, then tell Gar'Thok, because if the news come from me he think I be askin' him for something." } },
       choices = {
         { text = "You and Gar'Thok don't get along?", next = "road_garthok" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     road_garthok = {
       lines = { { id = "rdg_default", text = "We get along fine, mon, as long as we be standin' in different villages. He think trolls be soft because we laugh, and I think orcs be tired because they never do." } },
       choices = {
         { text = "Maybe you're both right.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -337,7 +337,7 @@ P:NPC {
       lines = { { id = "cum_default", text = "I do, mon, by countin' tracks at the waterholes every new moon, and Master Gadrin when I ask him. The orcs in the valley do not count, and the boars up there be gettin' thin because of it." } },
       choices = {
         { text = "That's careful work.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -345,19 +345,19 @@ P:NPC {
       lines = { { id = "ot_default", text = "Master Vornal want crawler parts for his bottles, and Ula'elek want satyr hooves for his gauntlets, though he send warriors all the way to Ashenvale for them. Me, I want tigers, which be the most sensible want in the village." } },
       choices = {
         { text = "Satyr hooves, all the way from Ashenvale?", next = "ot_ula" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ot_ula = {
       lines = { { id = "otu_default", text = "Ula'elek say the hooves hold magic, mon, and I say they hold a bad smell. But the gauntlets he make be very fine, so maybe he be right and my nose be wrong." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     xpet = {
       lines = { { id = "xp_default", text = "Your {pet} look keen, mon, but tigers smell a beast before they smell you. Keep it downwind and let it learn the islands slowly, and it will be the best tracker on the shore." } },
       choices = {
         { text = "Thank you, Vel'rin.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -416,7 +416,7 @@ P:NPC {
         { id = "w2hd2_smith", when = { profession = "Blacksmithing" }, text = "I told it what it be for, mon, de way you talk to a nervous apprentice. You work iron, so you felt it too, I think, de day a piece goes soft under de hammer an' agrees. She carries dat spear still." },
         { id = "w2hd2_default", text = "I told it what it be for, mon, an' on de fourth day it went soft under de hammer an' agreed. She carries dat spear still, an' she says it never misses." },
       },
-      choices = { { text = "A spear with a purpose.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "A spear with a purpose.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -454,7 +454,7 @@ P:NPC {
       lines = { { id = "ga_default", text = "Steel be only a shell, mon. Into it I leech the power from somethin' that fed on power first, so the gauntlets hit like the thing they be made from, and that be the brutal part." } },
       choices = {
         { text = "Isn't that dark magic?", next = "ga_dark" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ga_dark = {
@@ -463,7 +463,7 @@ P:NPC {
       choices = {
         { text = "Turning a demon's power on demons is justice.", next = "BACK", reply = "Justice, ya, and it be the kind I like best. The satyrs feel their own rot coming back at them, and they deserve every bit.", fx = { align = { light = 1 } } },
         { text = "Power is power. I don't care where it comes from.", next = "BACK", reply = "You should care a little, mon, because the gauntlets remember where the power come from. Wear them careful and they serve you well.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -472,7 +472,7 @@ P:NPC {
       choices = {
         { text = "How many?", next = "ho_count" },
         { text = "What are satyrs, exactly?", next = "ho_satyr", fx = { learn = { "satyrs" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ho_count = {
@@ -481,21 +481,21 @@ P:NPC {
     },
     ho_satyr = {
       lines = { { id = "hos_default", text = "Night elves once, the stories say, before they sell themselves to the demons and get horns for the trouble. The night elves do not like to talk about it, which tell you the story be true." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     thungrim = {
       lines = { { id = "th_default", text = "Thun'grim be an old warrior with a head full of fire and good judgment, which be rare together. He send me the ones who be ready, and I make them gauntlets, and we both pretend we not keep count." } },
       choices = {
         { text = "Do you keep count?", next = "th_count" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     th_count = {
       lines = { { id = "thc_default", text = "Of course, mon, I carve a notch for every pair on the post behind the forge. Thun'grim carve his own somewhere, and someday we compare, and whoever lose buy the rum." } },
       choices = {
         { text = "I'll make sure you win.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -503,7 +503,7 @@ P:NPC {
       lines = { { id = "sp_default", text = "They tell me things the way the wind tell you rain be comin', mon, and I listen because ignorin' them never go well. My grandfather be a smith on the isles, and he hear them louder than me." } },
       choices = {
         { text = "What do they say about me?", next = "sp_me" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     sp_me = {
@@ -511,7 +511,7 @@ P:NPC {
         { id = "spm_default", text = "They say you got a long road behind and a longer one ahead, mon, which they say about everybody, because spirits be lazy too." },
         { id = "spm_troll", when = { race = "Troll" }, text = "They say you be Darkspear, and that the isles remember your blood even if you never set foot there. That one they mean, mon." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     xwar = {

@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "Patience, then. We'll come back as often as it takes.", next = "BACK", reply = "Good. That's the Dawn's whole strategy, and it has kept this chapel standing while every bolder plan broke on Stratholme's gate.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "One bold strike at the heart beats a hundred patrols.", next = "BACK", reply = "I've seen many bold strikes at Stratholme, {class}, and buried most of them. Patience has outlived them all.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xfpala = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "I'll forgive them. Grief is something I understand.", next = "BACK", reply = "Then you're a better soul than many of my knights. Some of them buried whole families in Andorhal, so I'll trust you with the ones who struggle.", fx = { align = { light = 1 } } },
         { text = "Their grief is theirs to carry. I'll not bend for it.", next = "BACK", reply = "That's your right, and I won't ask you to. Only keep your blade sheathed when they glare.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Hold the line first. Healing follows victory.", next = "BACK", reply = "It does, and I'm glad you see it. Hold with us, and the healing will have a place to stand.", fx = { align = { order = 1 } } },
         { text = "The land can't wait for your war to end.", next = "BACK", reply = "It may not, and I'll grieve for every acre we lose. But it can't heal under the dead's feet.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhsham = {
@@ -271,18 +271,18 @@ P:NPC {
       choices = {
         { text = "What was he like?", next = "lead_raymond" },
         { text = "Do your knights accept the Forsaken among them?", next = "op_forsaken" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     lead_raymond = {
       lines = { { id = "lr_default", text = "Patient, and kind to fools, which I am not always. He'd have liked you; he liked anyone who came east of their own will." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
     stratholme = {
       lines = { { id = "s_default", text = "The heart of the plague, still beating. The Scourge holds most of it, the Crusade holds a corner, and between them lies everything that once lived there. Duke Zverenhoff has plans, and so do I." } },
       choices = {
         { text = "Plans?", next = "stratholme_plans" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     stratholme_plans = {
@@ -291,7 +291,7 @@ P:NPC {
         { text = "I've walked out of Stratholme already. Tell me.", tag = "Persuade", next = "stratholme_truth",
           check = { pass = { any = { { deed = "dungeon:Stratholme" }, { disposition = { min = 70 } }, { all = { { class = "PRIEST" }, { minLevel = 55 } } } } } },
           fail = { next = "stratholme_not_yet", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
     paladin = {
@@ -311,14 +311,14 @@ P:NPC {
     },
     gregor = {
       lines = { { id = "g_default", text = "Good man, Gregor. He writes the longest reports in the Dawn and every word is useful, which is rarer than courage." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     priest_dawn = {
       lines = { { id = "pd2_default", text = "More than it needs swords. A sword stops the dead; a healer keeps the living from joining them. Stay a while at the chapel, priest, and Leonid and the wounded will both be glad of you." } },
       choices = {
         { text = "I'll stay a while.", next = "BACK", reply = "Thank you. Leonid will be glad, and so will the wounded; they ask for news more than they ask for bandages.", fx = { affinity = 3, align = { light = 2 }, standing = { light_hope = 2 } } },
         { text = "The wounded will keep, and my place is out on the fields, burning the dead.", next = "BACK", reply = "Burn them, then, and bring back the wounded you find on the way. Both are the Dawn's work.", fx = { align = { light = -2 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     stratholme_truth = {
@@ -331,7 +331,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go back in.", next = "BACK", fx = { affinity = 2, standing = { light_hope = 1 }, trait = { brave = 1 } } },
         { text = "Then the Crusade's leaders bear watching too.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     stratholme_not_yet = {
@@ -347,7 +347,7 @@ P:NPC {
       choices = {
         { text = "What follows me stays outside. You have my word.", next = "BACK", reply = "Thank you. Your word is enough for me, and the stables will be glad of it too.", fx = { affinity = 2, align = { honor = 1 }, standing = { light_hope = 1 } } },
         { text = "What I bring with me is my own affair, my lord.", next = "BACK", reply = "Within the chapel walls, it's mine. Keep them outside, or keep yourself outside with them.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_dwarf = {
@@ -549,7 +549,7 @@ P:NPC {
       choices = {
         { text = "Then faith is the strongest weapon we have against them.", next = "BACK", reply = "It is, and the dead fear it more than any blade. I have felt that fear myself, on my first morning in the chapel, and I was glad of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith didn't save those who died here. Better steel might have.", next = "BACK", reply = "Perhaps it might have, and I won't dismiss the thought. But faith kept the ground clean after they fell.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -578,7 +578,7 @@ P:NPC {
       choices = {
         { text = "Then turn what you are against it.", next = "BACK", reply = "That's what I mean to do. If the Scourge made me, then I'll be its undoing.", fx = { align = { light = 1 } } },
         { text = "What's made of plague can never cleanse it.", next = "BACK", reply = "Perhaps not, but I'll try all the same. The Light has worked stranger things.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -694,16 +694,16 @@ P:NPC {
       lines = { { id = "w_default", text = "She gave me back my mind, and I'm grateful, but I'd rather spend it ending the Scourge than settling scores. The Dawn has no other cause, and that suits me." } },
       choices = {
         { text = "Does she know?", next = "why_know" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_know = {
       lines = { { id = "wk_default", text = "I imagine the Banshee Queen knows more than she says. She hasn't come for me, and I take that as permission, or indifference. Either serves." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ras = {
       lines = { { id = "r_default", text = "A man I knew, once, who wanted to live forever and found a way that cost everything worth living for. He teaches in Scholomance now, and I'd like his lessons to end." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     forsaken = {
       lines = { { id = "f_default", text = "In what we are, yes; in what we choose, we'll see. Choose well, and you'll find the living here are kinder than you expect, some of them." } },
@@ -719,7 +719,7 @@ P:NPC {
       choices = {
         { text = "The Light judges what we do, not what we are.", next = "BACK", reply = "I believe so. It's the only thing that lets me rise each morning, and I do mean rise.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Perhaps it isn't the Light that answers us.", next = "BACK", reply = "Perhaps not, but something does, and it hasn't failed me yet.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

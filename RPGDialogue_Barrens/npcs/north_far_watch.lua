@@ -62,11 +62,11 @@ P:NPC {
     },
     prej_kargal_why = {
       lines = { { id = "prej_kargal_why_default", text = "Not yet, which is what bothers me. In my experience, trouble that hasn't happened yet is just trouble that's still on the road, and I'd like to know which road it's coming down." } },
-      choices = { { text = "I see. Let me answer you, then.", next = "prej_kargal" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I see. Let me answer you, then.", next = "prej_kargal" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     prej_kargal_calm = {
       lines = { { id = "prej_kargal_calm_default", text = "Hm. Straight answers. Sergra Darkthorn never gave me one of those in her life, so you're already ahead of her." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     hu_view = {
       lines = {
@@ -76,7 +76,7 @@ P:NPC {
       },
       choices = {
         { text = "You think they'll come again?", next = "hu_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hu_stance = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "Better ready than surprised. You're right to watch.", next = "BACK", reply = "Finally, someone with sense. Write that to Orgrimmar for me, would you, since they never read mine.", fx = { align = { order = 1 }, opinion = { humans = "dangerous" }, affinity = 1 } },
         { text = "The admiral's dead. You're watching ghosts, Kargal.", next = "BACK", reply = "Ghosts, is it? Then you can go and tell the Kul Tirans in Tiragarde they're ghosts, and see how polite they are about it.", fx = { align = { order = -1 }, opinion = { humans = "mixed" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -119,7 +119,7 @@ P:NPC {
       lines = { { id = "p_default", text = "The Southfury, first of all, because the only fords between Durotar and the Barrens are below these cliffs. Anything that wants to raid Razor Hill or Orgrimmar from the west has to cross under my nose, and so far nothing has done it twice." } },
       choices = {
         { text = "What's tried it once?", next = "tried" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     tried = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Sending them home was a mercy worth giving.", next = "BACK", reply = "Mercy or a warning, it did the same job, and the Razormane haven't tried the river since. Sometimes a laugh at the enemy's expense is worth more than a body.", fx = { align = { light = 1 } } },
         { text = "You should have left them in the river.", next = "BACK", reply = "We thought about it, believe me, and one grunt argued it all night. But a drowned boar teaches nobody anything, and a humiliated one teaches the whole tribe.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sergra = {
@@ -135,7 +135,7 @@ P:NPC {
       choices = {
         { text = "It sounds like she's bad at the job.", next = "job" },
         { text = "Maybe a hill is where you're most useful.", next = "useful" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     job = {
@@ -143,7 +143,7 @@ P:NPC {
       choices = {
         { text = "Then drink to her. Pride's no reason to hold a grudge.", next = "BACK", reply = "Maybe I will, one day, when I've had enough grog to forget the promotion. You speak like a peacemaker, {class}, and I'm still deciding whether that's a compliment.", fx = { align = { order = 1 } } },
         { text = "She earned it. You'd better earn yours back.", next = "BACK", reply = "Earn it back, from a watchtower nobody visits? That's harsh, though maybe you're not wrong, and that's the part I hate.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     useful = {
@@ -157,7 +157,7 @@ P:NPC {
       lines = { { id = "sc_default", text = "From an internment camp guard outside Durnholde, swinging a sword he'd taken off a better soldier than he was. I got this scar, he got my axe in his ribs, and the Warchief got one more orc who was done with cages." } },
       choices = {
         { text = "So you were in the internment camps.", next = "camps" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     camps = {
@@ -167,14 +167,14 @@ P:NPC {
       },
       choices = {
         { text = "The young should hear it from you, then.", next = "BACK", fx = { affinity = 1, learn = { "internment" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "internment" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "internment" } } },
       },
     },
     hills = {
       lines = { { id = "hl_default", text = "Harpies in the Dry Hills to the north, screeching all night, and the Burning Blade on Dreadmist Peak lighting fires they shouldn't. There's an orc called Ak'Zeloth camped out that way who claims to know their business, and I'd like to know how." } },
       choices = {
         { text = "You don't sound like you trust Ak'Zeloth.", next = "akz" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     akz = {
@@ -196,7 +196,7 @@ P:NPC {
       choices = {
         { text = "Then keep the quarrel small and fair.", next = "BACK", reply = "Small and fair is how I've kept it, whatever the gossip says. If you hear different at the Crossroads, tell them Kargal said so himself.", fx = { align = { honor = 1 } } },
         { text = "Then say it to her face, not to strangers.", next = "BACK", reply = "I have, and she laughed, and then she gave me Far Watch. Maybe she had the right of it, but I'll grumble to whoever I like.", fx = { align = { honor = -1 }, affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -307,7 +307,7 @@ P:NPC {
       lines = { { id = "w5_heed_l", text = "Some do. The scouts listen, because they have seen the fires too. The others hear the word cult and think of old men chanting in caves. The Burning Blade are not old men, {class}. They are young orcs who were told the Horde has gone soft, and believed it." } },
       choices = {
         { text = "Why not lead a strike on the peak yourself?", next = "w5_heed2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_heed2 = {
@@ -315,14 +315,14 @@ P:NPC {
       choices = {
         { text = "Wait for orders. A lone strike only plays into their hands.", next = "BACK", reply = "Yes. Patience is harder than any fight, but it is the right weapon here.", fx = { align = { order = 1 } } },
         { text = "Strike now. Orders come too late to matter.", next = "BACK", reply = "You sound like a cultist, {class}. I mean that as a warning, not an insult.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     seed = {
       lines = { { id = "s_default", text = "A flawed but potent power stone called the Demon Seed, which the Burning Blade on Dreadmist Peak use to draw on the Twisting Nether. Take it from them and destroy it at the altar I'll show you, and whatever they've been calling up there loses its anchor." } },
       choices = {
         { text = "What have they been calling?", next = "calling" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     calling = {
@@ -330,14 +330,14 @@ P:NPC {
       choices = {
         { text = "Then it ends with that stone.", next = "BACK", reply = "Then make sure it does, because I'll not live through that again. Bring me that stone, and we'll cut off the next Mannoroth before he's even a whisper.", fx = { align = { light = 1 }, learn = { "burning_blade" } } },
         { text = "Power is power. Let them draw it, and we'll take it.", next = "BACK", reply = "That's what we said in the Shadow Council days, word for word, and look where it got us. If you believe that, stay away from me and my fire.", fx = { align = { light = -1 }, learn = { "burning_blade" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "burning_blade" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "burning_blade" } } },
       },
     },
     know = {
       lines = { { id = "k_default", text = "Because I was there when the clans drank, and I remember who taught the young ones to like the taste. Some of those teachers lived, and some of them wear the Burning Blade's mark now, and I have made it my business to know their names." } },
       choices = {
         { text = "Were you one of them?", next = "were" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     were = {
@@ -348,14 +348,14 @@ P:NPC {
       choices = {
         { text = "A clean start is worth honoring. I believe you.", next = "BACK", reply = "That means more than you know, coming from a stranger. I'll prove you right by what I do to the Burning Blade, and that's the only proof I've got.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Nobody comes clean from that. I'll keep my distance.", next = "BACK", reply = "Keep it, then, and I won't blame you, because I keep my distance from myself some days. Just don't keep so far off that you miss what I can teach you about them.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     peak = {
       lines = { { id = "p_default", text = "Cultists in red robes, mostly young, mostly orcs who came to Kalimdor too late to remember the blood. The Burning Blade tells them Thrall made the Horde weak and promises them the strength the clans used to have, and some of them are fool enough to want it." } },
       choices = {
         { text = "Some of them might still be turned back.", next = "turned" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     turned = {
@@ -363,21 +363,21 @@ P:NPC {
       choices = {
         { text = "Then I'll spare the young where I can.", next = "BACK", reply = "Good. Every one you spare before the first summoning is one less I'll have to kill after it.", fx = { align = { order = -1 } } },
         { text = "A cultist is a cultist. They all answer for it.", next = "BACK", reply = "They will answer, every one, but some of them are still children playing with a forbidden flame. I'd rather you knew which ones before you struck.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     neeru = {
       lines = { { id = "n_default", text = "Neeru keeps the Cleft of Shadow and sends me useful people, and I send them back with useful work done. Whatever else he is, he's well informed about the Blade, which is either very good for the Horde or very bad, and I've stopped trying to decide which." } },
       choices = {
         { text = "That sounds like a warning.", next = "BACK", fx = { learn = { "neeru" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     lock = {
       lines = { { id = "l_default", text = "Then you know the rule I live by: you hold the leash, or the leash holds you. The cultists on the peak forgot which end they had a long time ago, so watch how they die and learn from it." } },
       choices = {
         { text = "I hold the leash, and I always will. It knows that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -493,21 +493,21 @@ P:NPC {
       choices = {
         { text = "Can you tell what the chanting says?", next = "w5_hear2" },
         { text = "My armour rattles less now. I listened to you.", next = "BACK", when = { class = "WARRIOR" }, reply = "So it does. I can hear you coming from twice as far off now, and that is a good thing, warrior." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w5_hear2 = {
       lines = { { id = "w5_hear2_l", text = "Not the words. The shape of it, though. It rises the way a forge rises when the bellows are worked too hard, and then it breaks. Something up there is being fed more fire than it can hold. Tell Ak'Zeloth I said so, if you see him. He listens to me." } },
       choices = {
         { text = "I'll carry your words to Ak'Zeloth.", next = "BACK", reply = "Good. And keep your own ears open on the way. Eyes can be fooled at night. Ears cannot." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     blind = {
       lines = { { id = "b_default", text = "By the ring of the hammer, mostly, because good steel sings and bad steel thuds, and an old smith can hear the difference in his sleep. The heat tells me the rest, on my face and in my hands, and I've been burned so many times that the burns can't surprise me any more." } },
       choices = {
         { text = "Does the blindness ever trouble you?", next = "blind2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     blind2 = {
@@ -516,12 +516,12 @@ P:NPC {
       choices = {
         { text = "You've paid for it. Forge for the new Horde now.", next = "BACK", reply = "That's what I tell myself every morning when I light the coals. Some mornings it's even true.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A smith forges what he's paid for. No shame in that.", next = "BACK", reply = "That's what I told myself then, and it's why I'm up here now. Be careful who pays you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     alone = {
       lines = { { id = "a_default", text = "Because the wind up here feeds the coals better than any bellows, and because the Crossroads is too loud for an old orc who works by ear. The warriors who need me find the path, and the ones who can't climb it aren't ready for what I make." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     make = {
       lines = {
@@ -530,7 +530,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does the shield come before the blade?", next = "make2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     make2 = {
@@ -538,7 +538,7 @@ P:NPC {
       choices = {
         { text = "A shield is worth more than any blade.", next = "BACK", reply = "Spoken like Uzzek's student. He'll be glad of you.", fx = { align = { honor = 1 } } },
         { text = "A shield never won a war either.", next = "BACK", reply = "No, but it brought a great many warriors home from them. Think on which matters more.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     brutal = {
@@ -548,7 +548,7 @@ P:NPC {
       },
       choices = {
         { text = "Why send me to four smiths instead of one?", next = "brutal2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     brutal2 = {
@@ -560,7 +560,7 @@ P:NPC {
       choices = {
         { text = "Then they should be stopped.", next = "BACK", reply = "They should, and if I were thirty years younger and could see past my own hand, I'd climb Dreadmist myself. Go in my place, if you're willing.", fx = { align = { light = 1 }, learn = { "burning_blade" } } },
         { text = "Fire is fire, whatever colour it burns.", next = "BACK", reply = "Spoken like the young smith I was, and I'd not wish his eyes on you. Fel fire eats more than it burns.", fx = { align = { light = -1 }, learn = { "burning_blade" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -653,18 +653,18 @@ P:NPC {
     garvak_master = {
       lines = { { id = "garvak_master_default",
         text = "That's my answer too, and now I've someone to blame for it besides myself. I'll teach him to stand still if it takes another four tries, and if it takes five, I'll tell him you said so." } },
-      choices = { { text = "Something else.", next = "BACK" }, { text = "Lok'tar, Uzzek.", next = "END" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" }, { text = "Lok'tar, Uzzek.", next = "END" } },
     },
     garvak_run = {
       lines = { { id = "garvak_run_default",
         text = "Then I'll send him back to Kargal's line with my blessing, such as it is, and hope you're right. If they carry him in on a shield, I'll remember who told me to let him go." } },
-      choices = { { text = "Something else.", next = "BACK" }, { text = "I'll go.", next = "END" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" }, { text = "I'll go.", next = "END" } },
     },
     path = {
       lines = { { id = "p_default", text = "It's taking a blow and still being there to give one back. The young ones want to charge in and win in one swing, and the ones who live long enough to get old learned to wait." } },
       choices = {
         { text = "The one who strikes first usually wins.", next = "first" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     first = {
@@ -672,14 +672,14 @@ P:NPC {
       choices = {
         { text = "Then I'll learn patience.", next = "BACK", reply = "Good, because patience is the hardest thing a warrior learns and the last thing he forgets. Stand your ground, let them come, and break them when they've spent themselves.", fx = { align = { order = 1 } } },
         { text = "I'll take my chances with speed.", next = "BACK", reply = "Then you'll find your back in the dirt soon enough, and I'll be standing over you. Come and see me when you're ready to learn the hard way.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     learn = {
       lines = { { id = "l_default", text = "In the Second War, on a wall in Lordaeron, holding off human knights for a day and a night. Most of my clan charged out to meet them, and I stayed on that wall, and that's why I'm here to tell you about it." } },
       choices = {
         { text = "The ones who charged never came back, I'd guess.", next = "charged" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     charged = {
@@ -690,21 +690,21 @@ P:NPC {
       choices = {
         { text = "Their bravery still deserves honor.", next = "BACK", reply = "It does, and I'd never say otherwise, because I stood beside some of them. But I'd rather honor you living than carve your name on a stone, young one.", fx = { align = { honor = 1 } } },
         { text = "Bravery that loses a war is just foolishness.", next = "BACK", reply = "A hard thing to say about orcs who died beside me, but you're not wrong about the result. Learn from them, then, and don't become one of them.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     danger = {
       lines = { { id = "d_default", text = "Thunder lizards, if you're foolish, because they hit like falling rock and they don't stop. The Kolkar are worse if you're careless, and the Burning Blade on Dreadmist are worse than both if you're curious." } },
       choices = {
         { text = "What about the thunder lizards?", next = "lizards" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     lizards = {
       lines = { { id = "lz_default", text = "They're big, thick-hided and short-tempered, and they spit lightning when they're angry. Fight one without a shield and you'll find out why I keep sending young warriors after them." } },
       choices = {
         { text = "I'll bring my shield.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w_stance = {
@@ -715,7 +715,7 @@ P:NPC {
       choices = {
         { text = "Walls don't win wars. Weapons do.", next = "BACK", reply = "Weapons win battles, and walls win wars, because the walls are still there after. I learned that on mine.", fx = { align = { order = -1 } } },
         { text = "Then I'll be a wall, for whoever's behind me.", next = "BACK", reply = "Good. Say that again when your arm's numb and you've no healer, and then I'll believe you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w_next = {
@@ -725,7 +725,7 @@ P:NPC {
       },
       choices = {
         { text = "Why send me to a smith?", next = "w_next2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w_next2 = {
@@ -736,7 +736,7 @@ P:NPC {
       lines = { { id = "ln_default", text = "Shield up, feet wide, weight low, and don't let your eyes leave the enemy's shoulders, because that's where the swing starts. Do that a thousand times and you'll start to understand." } },
       choices = {
         { text = "A thousand times it is, and I'll start right now.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

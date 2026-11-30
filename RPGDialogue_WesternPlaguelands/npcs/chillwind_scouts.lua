@@ -82,14 +82,14 @@ P:NPC {
       lines = { { id = "bl_default", text = "A Forsaken, by all accounts, and a deadly archer, with dogs that run with him through the Eastern Plaguelands. He kills Scourge, which is fine, and he kills Alliance, which isn't, and he seems to enjoy the second more." } },
       choices = {
         { text = "Why does he hate the Alliance so much?", next = "blight_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     blight_why = {
       lines = { { id = "bw_default", text = "That's what I want to know. Somebody who hates that personally usually has a reason, and the reason is usually a name, and once I have a name I have a man." } },
       choices = {
         { text = "Then I'll help you find that name.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "ag_default", text = "Rutger was the best tracker I ever trained, Fredo could talk his way past a dreadlord, and Turyen was new and keen and should never have gone. I sent them, so it's on my ledger, not theirs." } },
       choices = {
         { text = "Do you think they're dead?", next = "agents_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     agents_dead = {
@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "Their families deserve the truth, whatever it is.", next = "BACK", reply = "They do, and I'll give it to them plainly, however it reads. Bring me those insignias and I'll write the letters myself.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Tell the families they died heroes, whatever happened.", next = "BACK", reply = "That's kind, and it's what most commanders do. But I've read too many of those letters to send another lie.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "si_default", text = "Stormwind likes to know what's moving on its borders, and in the Plaguelands everything's moving. The Scourge, the Crusade, the Forsaken: somebody has to keep count, and the Dawn's too busy fighting to write it all down." } },
       choices = {
         { text = "Does Stormwind trust the Argent Dawn?", next = "si7_dawn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     si7_dawn = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "Working with the Forsaken against the Scourge is wise.", next = "BACK", reply = "It is, and I'll thank you not to repeat that in Stormwind. Bolvar has enough people telling him what he wants to hear.", fx = { align = { order = -1 } } },
         { text = "Stormwind's right. The Dawn should pick a side.", next = "BACK", reply = "Stormwind would agree with you, and the Scourge would thank you both. The Dawn's the only thing holding this country together.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "argent_dawn" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "argent_dawn" } } },
       },
     },
 
@@ -131,14 +131,14 @@ P:NPC {
       lines = { { id = "cp_default", text = "Valorfist runs a tight camp, Weldon Barov's an odd one to have around, and the High Priestess is the only one who doesn't ask what I'm writing. It's as safe as anywhere in the Plaguelands, which is to say not very." } },
       choices = {
         { text = "What's odd about Weldon Barov?", next = "camp_barov" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     camp_barov = {
       lines = { { id = "cb_default", text = "His family sold Caer Darrow out from under everyone, and he's here asking the Alliance to help him kill his own brother for the estate. I keep a page on him, and it's getting long." } },
       choices = {
         { text = "Noted. I'll watch him too.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -146,7 +146,7 @@ P:NPC {
       lines = { { id = "na_default", text = "Nathanos Marris was a human of Lordaeron, trained as a ranger by the high elves, and they made him a ranger lord, which they'd never done for a human before. He died in the plague and came back serving the Banshee Queen, and now he hunts us from his family's farm." } },
       choices = {
         { text = "What will Stormwind do about him?", next = "nathanos_do" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     nathanos_do = {
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "Then go without leave. He killed your people.", next = "BACK", reply = "Don't tempt me, {class}, because I've thought about it every night this week. I'll go when the orders come, and not a day before.", fx = { align = { order = -1 } } },
         { text = "Wait for orders. A lone hunt gets agents killed.", next = "BACK", reply = "That's the sensible answer, and I hate it. Keep saying it, so I keep listening.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -163,7 +163,7 @@ P:NPC {
       lines = { { id = "xr_default", text = "Always, but SI:7 doesn't hand out work to whoever asks nicely, {class}. Do what I ask at the Marris Stead, come back alive, and we'll see who in Stormwind wants to know your name." } },
       choices = {
         { text = "I'll come back alive. Count on it.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -209,7 +209,7 @@ P:NPC {
       choices = {
         { text = "A deserter's word isn't worth much.", next = "ai_rumour2" },
         { text = "I'm a mage. Enchanting a bow isn't simple work.", next = "ai_magecraft", when = { class = "MAGE" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ai_rumour2 = {
@@ -217,14 +217,14 @@ P:NPC {
       choices = {
         { text = "Weldon Barov trades in rumours, I hear.", next = "BACK", reply = "Aye, an' in deeds an' land an' anythin' else wi' a Barov name on it. Mind him, an' mind his brother at the Bulwark more." },
         { text = "Then the workshop's worth a look.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ai_magecraft = {
       lines = { { id = "aim_1", text = "So I'm told, an' that's half why the tale caught me. A mage who could put a charm in a bowstring that holds through a winter's damp would be worth more than a dozen Scarlet captains, an' they hanged him like a horse thief." } },
       choices = {
         { text = "If the charms held, his notes will be there too.", next = "BACK", reply = "That's my hope, {class}. I cannae read them, but I know folk in Ironforge who'd pay tae try." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ai_trade = {
@@ -232,7 +232,7 @@ P:NPC {
       choices = {
         { text = "Does Valorfist mind a trader in his camp?", next = "ai_trade2" },
         { text = "Dealers usually stay where it's safe.", next = "ai_trade2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ai_trade2 = {
@@ -240,7 +240,7 @@ P:NPC {
       choices = {
         { text = "I'll keep Bibilfaz in mind.", next = "BACK" },
         { text = "Your boots will carry you. Dwarves don't quit.", next = "BACK", reply = "No' often, an' never wi' a prize at the end o' the road.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dd_scarlet = {
@@ -285,7 +285,7 @@ P:NPC {
       choices = {
         { text = "What happened to it?", next = "w9_finest2" },
         { text = "You sound more trader than soldier.", next = "w9_finest2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -293,7 +293,7 @@ P:NPC {
       lines = { { id = "w9_finest2_d", text = "He lost it at cards tae a Stromgarde mercenary, an' it went east, an' I lost the trail at Refuge Pointe. That's the trouble wi' fine things, they never stay where ye leave 'em, which is why I'm after these Scarlet ones before somebody else is." } },
       choices = {
         { text = "I hope you find them first.", next = "BACK", reply = "So do I. Keep an eye out for me, an' I'll no' forget it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -301,7 +301,7 @@ P:NPC {
       lines = { { id = "wy_default", text = "Maybe tae keep the secret, or maybe because they trust the arcane about as far as they can throw it, which these days isnae far. Either way, they'd sooner have a dead mage than a living one." } },
       choices = {
         { text = "Which do you think it was?", next = "why_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_stance = {
@@ -310,7 +310,7 @@ P:NPC {
       choices = {
         { text = "Fear like that rots an order from inside.", next = "BACK", reply = "Aye, it does, an' I've watched it happen tae better orders than theirs. Next they'll be burnin' their own cooks for stirrin' the pot wrong.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some caution about mages is warranted, after Dalaran's mistakes.", next = "BACK", reply = "Mebbe so, after what Dalaran let loose. But there's caution an' there's burnin' folk, an' the Crusade forgot the difference.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },
     },
 
@@ -320,7 +320,7 @@ P:NPC {
       choices = {
         { text = "Honest hands like yours, I take it.", next = "BACK", reply = "Ha! Aye, honest enough, an' I'd treat them better than any Scarlet ever did. But I'll not argue if the Dawn wants them.", fx = { align = { honor = -1 } } },
         { text = "If you find them, give them to the Dawn.", next = "BACK", reply = "Fair enough, an' it's the proper thing. Just let me have a wee look first, eh?", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -328,7 +328,7 @@ P:NPC {
       lines = { { id = "hg_default", text = "Aye, it is, an' I'll be quiet an' careful an' mostly in the hedges. If I'm no' back in a fortnight, ye might ask Valorfist tae send someone, though I doubt he'll bother." } },
       choices = {
         { text = "Take care. I'll ask after you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -336,7 +336,7 @@ P:NPC {
       lines = { { id = "cp_default", text = "A good wall, a hot meal, an' a lot o' folk who look at the north road the way ye'd look at a sleepin' bear. Valorfist barely noticed me, which suits me fine." } },
       choices = {
         { text = "Quiet suits a hunter of rumours.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

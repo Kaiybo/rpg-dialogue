@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Do the ogres still come here?", next = "w9_altar2" },
         { text = "Old Horde warlocks?", next = "w9_altar2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "w9_altar2_d", text = "The Firegut stay down the hill, mostly, on account of master Mor'zul being very scary when he wants to be. Every now and then one wanders up looking for the old chieftain's bones, and then J'eevee gets a snack, and I get a nice quiet week." } },
       choices = {
         { text = "I'll mind where I wander, then.", next = "BACK", reply = "Smart, pal! Stay on the path, and bring beetles next time." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "Mor'zul looks like he'd frighten anyone.", next = "master_fear" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     master_fear = {
@@ -136,7 +136,7 @@ P:NPC {
       },
       choices = {
         { text = "You two are monsters.", next = "master_monster" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     master_monster = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Business is business. I don't judge.", next = "BACK", reply = "Now that's what I call a valued customer, pal, and I'm writin' your name down for the good list. Want a beetle while you think about what else you need?", fx = { align = { light = -1 } } },
         { text = "Dressing it up as art doesn't make it right.", next = "BACK", reply = "Ooh, a critic, and all the way out here on the mountain! Look, buddy, art is whatever somebody pays for, and the boss pays on time, which is more than the Steppes can say.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he ever want out?", next = "jar_out" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     jar_out = {
@@ -166,7 +166,7 @@ P:NPC {
       choices = {
         { text = "That's no life for a creature, even an imp.", next = "BACK", reply = "No life? He's got central heating and a lid, pal, which is better than half the goblins I grew up with in Undermine. Ask him yourself, but he bites, so I'd knock first.", fx = { align = { order = -1 } } },
         { text = "Everyone has a place. His is the jar.", next = "BACK", reply = "Exactly, chum, a place for everything and an imp in every jar! You get it, and that's rarer than a dry match in these parts.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -176,14 +176,14 @@ P:NPC {
       },
       choices = {
         { text = "Some bugs must taste better than others.", next = "bugs_best" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bugs_best = {
       lines = {
         { id = "bb_default", text = "Fire beetles, roasted on the lava itself, crunchy outside and gooey inside, and the fuel's free because the whole mountain's on fire. I'd offer you one, chum, but I just ate the last one, and I'm not sorry." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     xpotion = {
@@ -194,7 +194,7 @@ P:NPC {
       choices = {
         { text = "Wearing the Council's evil doesn't trouble me.", next = "BACK", reply = "Ha, that's the spirit, pal, a customer with no squeamish line items! The satyrs never smell a thing, and you walk out with your skin still attached.", fx = { align = { honor = -1 } } },
         { text = "I'd rather fight my way through, fair and open.", next = "BACK", reply = "Honest, sure, real honest, and real expensive in bandages and burial fees. Your call, buddy, but the potion's still here when the satyrs change your mind.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xgoblin = {
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "A goblin who sold himself. I've heard worse deals.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

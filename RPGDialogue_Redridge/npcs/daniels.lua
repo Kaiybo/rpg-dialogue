@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "I'll show them a shaman can be a friend, Daniels.", next = "BACK", reply = "That'd be a fine thing to see, and I'll put in a word with the regulars. Just smile a lot, it helps.", fx = { align = { honor = 1 } } },
         { text = "Let them flinch. They'll learn what I am soon enough.", next = "BACK", reply = "They will, I'm sure, and I'll be pouring the water while they do. Mind you don't scare off my last customers.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "Wait for the road to reopen. Proper ale is worth waiting for.", next = "BACK", reply = "I'll wait, then, though waiting's thirsty work. When it comes, you'll be the first to know.", fx = { align = { order = 1 } } },
         { text = "Brew wild. Bramble wine never hurt anyone.", next = "BACK", reply = "I'd try, but the last attempt tasted like fish. Maybe you could show me what grows that's worth drinking.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -199,36 +199,36 @@ P:NPC {
     },
     guards = {
       lines = { { id = "gu_default", text = "They say there's more of them every week, and they march like soldiers. Guards don't like saying that sober, so they say it here." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "blackrock" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "blackrock" } } } },
     },
     dry = {
       lines = { { id = "dr_default", text = "The last shipment's long overdue. The orcs own half the roads and the gnolls own the rest. A bar runs on four roads, and I've lost all four." } },
       choices = {
         { text = "Four roads?", next = "four" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     four = {
       lines = { { id = "fo_default", text = "One from each: the Westfall hills, Stormwind, Darkshire, Goldshire. A proper bar's a map of the kingdom, and mine's gone blank." } },
       choices = {
         { text = "I'll fill in your map.", next = "BUSINESS", fx = { affinity = 2, standing = { lakeshire = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wiley = {
       lines = { { id = "wi_default", text = "That's Wiley. He pays on time, tips nothing and sees everything, and now and then somebody comes up from Westfall asking for him." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     inn = {
       lines = { { id = "in_default", text = "Brianna has the rooms, I have the bar, and my wife has the needle. Half the cloaks in Lakeshire are her stitching." } },
       choices = {
         { text = "Your wife must be handy with a needle.", next = "wife" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     wife = {
       lines = { { id = "wf_default", text = "She's the finest seamstress in Redridge. She thanks people with cloaks and I thank them with drinks, and hers last longer." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     dwarf = {
       lines = { { id = "dw_default", text = "Grimbooze Thunderbrew, up in the Westfall hills. Best lager this side of Ironforge, he says, and I've never had the nerve to argue." } },
@@ -236,7 +236,7 @@ P:NPC {
     },
     moonshine = {
       lines = { { id = "mo_default", text = "Then you know what I'm missing. Darkshire's moonshine could strip paint, and some nights that's what Lakeshire needs." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     nightelf = {
       lines = { { id = "ne_default", text = "You're the first I've poured for, and I've been wondering all evening what your lot drinks. If it's moonlight and dew, I'm afraid I'm out of both, along with everything else." } },
@@ -300,7 +300,7 @@ P:NPC {
       choices = {
         { text = "Thank you, Brianna. Kindness answers fear best.", next = "BACK", reply = "It does, and I'll keep telling them so. Welcome, love, you're one of mine while you're under this roof.", fx = { align = { light = 1 } } },
         { text = "Fear keeps people alive. I don't blame them.", next = "BACK", reply = "No, nor do I, but they'll not show it rudely here. Fear's welcome; bad manners aren't.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xrogue = {
@@ -364,7 +364,7 @@ P:NPC {
       choices = {
         { text = "Keep your doors open. Travellers need a safe place now.", next = "BACK", reply = "They'll stay open as long as I'm standing, love. A town without an inn is just a ruin waiting.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Turn strangers away until the road is safe again.", next = "BACK", reply = "Turn them away into the gnolls? Not in my inn, love, not while there's a bed and a blanket.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -413,18 +413,18 @@ P:NPC {
     },
     narnie_guests = {
       lines = { { id = "ng_default", text = "She likes the warm side of the hearth, and guests sit there, so no. She tolerates the ones who leave early." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     town = {
       lines = { { id = "t_default", text = "Better on a full stomach, and worse when the drums start in the hills. Mostly we keep the fire lit and the door open, and hope that's enough." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "blackrock" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "blackrock" } } } },
     },
     wounded = {
       lines = { { id = "w_default", text = "Two upstairs from the last raid, and a guard who won't admit his arm's broken. I've done what soup can do. They'd be glad of you." } },
       choices = {
         { text = "Show me to them.", next = "BACK", reply = "This way, love, and mind the third step. The guard with the arm will tell you he's fine; he isn't.", fx = { affinity = 2, align = { light = 1 }, standing = { lakeshire = 1 } } },
         { text = "They'll mend on their own, and I've other work.", next = "BACK", reply = "They might, love, but it'll be slow and it'll be sore. If you change your mind, the stairs are just there.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

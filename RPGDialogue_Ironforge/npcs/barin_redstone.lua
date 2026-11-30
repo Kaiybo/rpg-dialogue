@@ -93,11 +93,11 @@ P:NPC {
     },
     reports_say = {
       lines = { { id = "rs_default", text = "Aye, an' thank ye. A king who signs whatever's put in front o' him is a king wi' a very short reign, an' the Senate exists so Ironforge doesnae have tae learn that the hard way." } },
-      choices = { { text = "Something else.", next = "BACK" }, { text = "I'll be on my way.", next = "BUSINESS" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" }, { text = "I'll be on my way.", next = "BUSINESS" } },
     },
     reports_trolls = {
       lines = { { id = "rt_default", text = "Ye sound like Grelin. The Frostmane have been in those hills since before my grandfather's day, an' they'll be there next week whether the Senate sits on Tuesday or Friday." } },
-      choices = { { text = "Something else.", next = "BACK" }, { text = "I'll be on my way.", next = "BUSINESS" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" }, { text = "I'll be on my way.", next = "BUSINESS" } },
     },
 
     senate = {
@@ -107,12 +107,12 @@ P:NPC {
       choices = {
         { text = "And you think otherwise?", next = "darkiron" },
         { text = "Senator Stonehallow fights troggs himself, I hear.", next = "senate_stonehallow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     senate_stonehallow = {
       lines = { { id = "ss_default", text = "Mehr Stonehallow does, out at Gol'Bolar wi' a hammer in his fist, an' the Senate laughs at him for it. I dinnae laugh, for I think he's the only one o' us who's seen what comes up out o' the deep when ye dig too far." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     darkiron = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "Why is it so personal for you?", next = "darkiron_why" },
         { text = "What about Princess Moira?", next = "darkiron_moira" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     darkiron_why = {
@@ -134,16 +134,16 @@ P:NPC {
       choices = {
         { text = "Every Dark Iron should answer for Thaurissan.", next = "darkiron_answer", fx = { affinity = 1, align = { light = -1 } } },
         { text = "They're slaves to the Firelord now, Senator.", next = "darkiron_slaves", fx = { affinity = -1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     darkiron_answer = {
       lines = { { id = "da_default", text = "Every one. They chose their thane, an' their thane chose fire, an' I'll no' be told the bairns o' traitors are innocent while they're still stokin' the same forges under Blackrock." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     darkiron_slaves = {
       lines = { { id = "dl_default", text = "Slaves, are they? Then they're slaves who sharpen their axes for their master an' bring down the Thandol Span on our heads, an' I cannae tell the difference, so I'll no' try. Ye've a soft heart, an' that's yer business, but keep it out o' the Senate." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     darkiron_moira = {
       lines = {
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "Ironforge should march on Blackrock.", next = "BACK", reply = "Aye, an' I've said it in the Senate a dozen times, but nobody wants tae be the one who marches the King's army past the King's silence.", fx = { align = { honor = 1 } } },
         { text = "Better to send someone quiet, not an army.", next = "BACK", reply = "Quiet, aye, there's sense in that, an' fewer graves, but I'd want tae know who ye'd send, because Blackrock eats quiet folk for breakfast.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -172,22 +172,22 @@ P:NPC {
     },
     gnomes_owed = {
       lines = { { id = "go_default", text = "Owed them, aye, for the tram an' the guns an' the war. An' we've paid it, three times over, wi' bread an' beds an' the whole o' Tinker Town. At some point a debt is settled, though nobody in this city will say so but me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     gnomes_enough = {
       lines = { { id = "ge_default", text = "Ye'd be surprised how few will say it aloud. The King's fond o' Mekkatorque, so the Senate smiles an' signs, an' I'm left tae be the sour one. Well, somebody has tae be." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     gnomes_traitor = {
       lines = { { id = "gt_default", text = "Sicco Thermaplugg, who sold his own city tae the troggs an' sits in the ruins callin' himself king. One traitor among them, an' they swear he's the only one, an' I'm tae take their word for it, am I?" } },
       choices = {
         { text = "Every people has its traitors. Even dwarves.", next = "BACK", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gnomes_fail = {
       lines = { { id = "gf_default", text = "All of it? It's more than enough, an' I'll thank ye no' tae tell a senator what he does or doesnae mean. Was there somethin' else?" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     gnomes_vote = {
       big = true,
@@ -201,7 +201,7 @@ P:NPC {
     },
     gnomes_vote_after = {
       lines = { { id = "gva_default", text = "Maybe. Ye'll keep that tae yerself, mind; the Senate's records say only that the matter was under discussion, an' that's how I'd like it tae stay. I've no' said it aloud in all the years since, an' I'm no' sure why I said it tae you." } },
-      choices = { { text = "It stays with me.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "It stays with me.", next = "BACK", fx = { affinity = 1 } }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     xgnome = {
@@ -220,11 +220,11 @@ P:NPC {
     },
     xgnome_troggs = {
       lines = { { id = "xt_default", text = "Hmph. Aye, they came up at Gol'Bolar too, when our own miners dug where they shouldnae. That's a fair point, gnome, an' I'm no' fond o' fair points from folk I've made up my mind about." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xgnome_lost = {
       lines = { { id = "xl_default", text = "Half yer people, aye. I've seen the lists, an' I've no' forgotten them. That doesnae make the bill smaller, but I'll grant it makes the arguin' over it uglier." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     wildhammer = {
@@ -235,7 +235,7 @@ P:NPC {
       choices = {
         { text = "They fought beside us in the Second War.", next = "wildhammer_war" },
         { text = "The King has a Wildhammer friend near Gol'Bolar, I hear.", next = "wildhammer_farsen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     wildhammer_war = {
@@ -243,12 +243,12 @@ P:NPC {
       choices = {
         { text = "Kin is kin, Senator. Bronzebeard or Wildhammer.", next = "BACK", reply = "Ye sound like Magni at a feast, an' he can afford tae be generous, but I've a long memory, an' the Wildhammer are still on my list.", fx = { align = { order = -1 } } },
         { text = "They chose to leave. That has a cost.", next = "BACK", reply = "At last, somebody who understands, an' ye'll forgive me if I write that down, because I'll be quotin' ye in the Senate the next time it comes up.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     wildhammer_farsen = {
       lines = { { id = "wf_default", text = "Farsen, the shaman, campin' on the hills above the quarry an' talkin' tae the wind on the King's behalf. Magni calls him an old friend. I call him a Wildhammer wi' the King's ear an' no seat in the Senate, an' I've said so, in session." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     xwild = {
@@ -263,11 +263,11 @@ P:NPC {
     },
     xwild_blunt = {
       lines = { { id = "xwb_default", text = "Grim Batol. Aye, they did, an' Thaurissan's wife cursed the place so that nobody could live in it after. I'll grant ye that, an' I'll grant ye a temper worthy o' this mountain, whatever yer paint says." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xwild_soft = {
       lines = { { id = "xws_default", text = "Understand me? That's a rare thing tae hear in this hall. Ye'll find it's no' complicated: I want the dwarves under one roof an' one law, an' every one who chose otherwise is a stone missin' from the wall." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     vote_again = {
@@ -276,7 +276,7 @@ P:NPC {
         { id = "va_gnome", when = { race = "Gnome" },
           text = "I have. I went down tae Tinker Town for the first time in a year an' watched them work, an' I didnae enjoy how much I admired it. Dinnae tell Mekkatorque; he'd be insufferable." },
       },
-      choices = { { text = "Your secret's safe, Senator.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Your secret's safe, Senator.", next = "BACK", fx = { affinity = 1 } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     dw_owed = {
       lines = {

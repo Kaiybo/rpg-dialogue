@@ -79,7 +79,7 @@ P:NPC {
       lines = { { id = "b_default", text = "Slower than the Foreman wants and faster than it ought to go. We lost tools in the lake and iron to the gnolls, and the rains are coming, so every day he asks for a week's work out of us.", fx = { learn = { "everstill_bridge" } } } },
       choices = {
         { text = "Will it hold when it's done?", next = "hold" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hold = {
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "c_default", text = "They're good men, every one. Jess talks enough for the lot of us and Trent grumbles enough for two, so Alex and I are left free to get on, which suits us both." } },
       choices = {
         { text = "And Foreman Oslow?", next = "oslow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     oslow = {
@@ -108,7 +108,7 @@ P:NPC {
       },
       choices = {
         { text = "You didn't go west with them?", next = "ywest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ywest = {
@@ -234,7 +234,7 @@ P:NPC {
       lines = { { id = "k_default", text = "Kimberly's my kin, and she makes the arrows I shoot, which keeps it in the family. She says the watch looses them faster than she can feather them, and I tell her that's rather the purpose of an arrow." } },
       choices = {
         { text = "Does she take that well?", next = "takes" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     takes = {
@@ -385,12 +385,12 @@ P:NPC {
       choices = {
         { text = "So you take a cut from Lakeshire's hard times.", next = "BACK", reply = "Hard times need good prices, pal, and I'm the only one offerin' any prices at all. You're welcome, Lakeshire.", fx = { align = { honor = 1 } } },
         { text = "Sound business. Somebody ought to profit out here.", next = "BACK", reply = "Exactly what I keep tellin' the Bruisers! Finally, somebody with vision.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gnolls = {
       lines = { { id = "g2_default", text = "Sure it is, which is why I pay those two big fellas, and why my fees have a little line for gnoll-related overhead. Redridge gnolls can't read a contract anyway, so they're terrible customers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     aca = {
       lines = { { id = "ac_default", text = "Bunch of money folks who figured the roads between towns need markets, pal, and markets need auctioneers, and auctioneers need a cut. They pay the stall fees, I run the bids, and everybody pretends the paperwork makes sense." } },
@@ -400,7 +400,7 @@ P:NPC {
       lines = { { id = "se_default", text = "Gnoll paws for the bounty-hunters, iron from the hills, fish from Lake Everstill, and a frankly alarming number of murloc fins. Somebody in Stormwind makes soup out of 'em, and I don't ask, I just take the fee." } },
       choices = {
         { text = "Murloc fin soup?", next = "sells_soup" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sells_soup = {
@@ -411,7 +411,7 @@ P:NPC {
       lines = { { id = "bo_default", text = "Sure I do, the Horde stall outside the Crossroads, and nobody here likes hearin' it. A goblin's got to be in two places at once if he's gonna be rich in either of 'em, pal." } },
       choices = {
         { text = "How do you manage both?", next = "both_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     both_how = {
@@ -424,7 +424,7 @@ P:NPC {
       choices = {
         { text = "Yes. Folk here are struggling, and you're profiting.", next = "BACK", reply = "Ugh, a conscience. Fine, fine, I'll waive the fee on one bridge plank. One.", fx = { align = { light = 1 } } },
         { text = "No. Charity makes poor business.", next = "BACK", reply = "Exactly! Charity's for priests, pal, and priests don't bid.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     taxes = {
@@ -526,7 +526,7 @@ P:NPC {
       choices = {
         { text = "Refund the farmer. It's only fair.", next = "BACK", reply = "Fair? Fair ain't in the small print, pal. But fine, I'll ask the boss, and he'll say no.", fx = { align = { honor = 1 } } },
         { text = "The small print says no refunds. Good for you.", next = "BACK", reply = "That's what I said! Read the small print, folks, it's there for a reason, and the reason is me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     run = {
@@ -541,14 +541,14 @@ P:NPC {
       lines = { { id = "le_default", text = "All the time. The guards up at Lakeshire write to mothers in Stormwind, and the mothers write back about eating proper meals. I deliver it all, and I gotta say, the mothers are right, those guards are skinny." } },
       choices = {
         { text = "Do you ever deliver bad news?", next = "letters_bad" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     letters_bad = {
       lines = { { id = "lb_default", text = "Sometimes, yeah, when a guard don't come back from the hills and the captain writes to his folks. Those ones I deliver quick and I don't charge extra, and don't you tell the boss, 'cause that's comin' out of my own pocket." } },
       choices = {
         { text = "That's decent of you.", next = "letters_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     letters_stance = {
@@ -557,7 +557,7 @@ P:NPC {
       choices = {
         { text = "Yes. Some things are worth more than a fee.", next = "BACK", reply = "Yeah, yeah, don't spread it around. I got a reputation for bein' a jerk, and it took years.", fx = { align = { light = 1 } } },
         { text = "No. Charge for the bad news too.", next = "BACK", reply = "Cold, pal, real cold. You'd make a great Cartel accountant.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     darkshire = {

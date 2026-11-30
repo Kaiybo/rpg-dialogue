@@ -36,7 +36,7 @@ P:NPC {
       },
       choices = {
         { text = "Who won the argument?", next = "w2_dents2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w2_dents2 = {
@@ -44,7 +44,7 @@ P:NPC {
         { id = "w2_dents2_l", text = "He did, for it's his plate an' his heart. But I kept the spearhead, an' it hangs over the forge now, an' every young rider who comes in asks about it. Best advertisin' I've ever had, an' it cost me nothin'." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w2_metal = {
@@ -53,7 +53,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you lost a shipment that way?", next = "w2_metal2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w2_metal2 = {
@@ -61,7 +61,7 @@ P:NPC {
         { id = "w2_metal2_l", text = "One, intae the gorge below the Peak. The rider says the bird slipped. Agnar says the bird was annoyed wi' the rider. I've a fair idea which is true, an' there's still a sack o' good mithril down there for any fool who wants it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -85,20 +85,20 @@ P:NPC {
       lines = { { id = "r_default", text = "Light, an' close tae the body, wi' naught that'll catch the wind or chafe the bird. A gryphon will carry a dwarf, his hammer an' his mail, an' if ye add a pound more she'll look at ye like ye've insulted her mother." } },
       choices = {
         { text = "The gryphon gets a say in the armor?", next = "say" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     say = {
       lines = { { id = "s_default", text = "She gets the last say, {g:lad|lass}! A Wildhammer doesnae own his gryphon, he's partnered wi' her, an' I've seen a bird refuse a rider over a badly cut saddle strap." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     trolls = {
       lines = { { id = "t_default", text = "Troll axes, mostly, an' the Vilebranch throw them hard enough tae split a shield. The Witherbark are fonder o' poison, which nae armor stops, so for them I recommend killin' the troll first." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     ironforge = {
       lines = { { id = "i_default", text = "Our cousins under the mountain make it thick an' square, like themselves, an' it's grand work for standin' in a tunnel. We left the tunnels long ago, an' we forge for folk who mean tae move." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     y_how = {
       lines = {
@@ -107,19 +107,19 @@ P:NPC {
       },
       choices = {
         { text = "Did he survive?", next = "y_survive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_survive = {
       lines = { { id = "y_survive_d", text = "His gryphon dived an' caught him, broke her own wing doin' it. He lived, she didnae fly again. He kept her by the fire till she passed, an' he never rode another." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     y_worst = {
       lines = { { id = "y_worst_d", text = "A plate harness for a gryphon herself, ordered by a young rider who wanted his bird armored like a war horse. She couldnae get off the ground. I refused his coin, an' he went tae an Ironforge smith instead." },
       },
       choices = {
         { text = "You should have made it as he asked.", next = "y_asked" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_asked = {
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they know about the bandages?", next = "w2_patrol2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w2_patrol2 = {
@@ -178,7 +178,7 @@ P:NPC {
         { id = "w2_patrol2_l", text = "Only when they need one, an' then they come back an' thank me as if I'd saved their lives. Sometimes I have, dearie. A rider bleedin' over Jintha'Alor doesnae have time tae fly home for linen." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w2_most = {
@@ -187,7 +187,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you warn them?", next = "w2_most2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w2_most2 = {
@@ -195,7 +195,7 @@ P:NPC {
         { id = "w2_most2_l", text = "I did, at first. Nobody listened, so now I keep the blankets by the door an' smile when they come back shiverin'. It's no' cruel, it's commerce, an' the blankets are very good ones." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -222,33 +222,33 @@ P:NPC {
       lines = { { id = "c_default", text = "Food for twice as long as ye plan tae be gone, an' bandages for the wolves an' the owlbeasts. An' if ye go as far as Jintha'Alor, carry a prayer as well, for that's a whole mountain o' Vilebranch." } },
       choices = {
         { text = "Is anywhere out there friendly?", next = "friendly" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     friendly = {
       lines = { { id = "f_default", text = "The high elves at Quel'Danil Lodge are old allies, though they're wary o' strangers these days. An' there's a pair o' gnomes camped beyond the lodge who'll sell ye a spare cog, if ye can follow a word they say." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     supply = {
       lines = { { id = "s_default", text = "By gryphon, every sack an' barrel of it, an' the riders grumble about haulin' flour when they'd sooner be haulin' hammers. Brannik gets his iron the same way, which is why he's so careful wi' it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     life = {
       lines = { { id = "l_default", text = "Windy, loud an' free, an' I'd nae trade it for all the halls of Ironforge. Ye wake tae gryphons cryin' an' ye sleep tae Falstad's lads singin', an' there's nae roof o' stone between ye an' the sky." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     y_always = {
       lines = {
         { id = "y_always_d", text = "Born in a nest-room wi' gryphon chicks squawkin' in the next stall, dearie. My mam kept the stores before me, an' her mam before her. There's been a Stonefist behind this counter since the Peak was built." },
         { id = "y_always_dw", when = { race = "Dwarf" }, text = "Born here, cousin, wi' chicks squawkin' next door. Ye'll have yer own clan hall somewhere. Ours is this counter, an' a Stonefist's kept it since the Peak was built." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     y_lost = {
       lines = { { id = "y_lost_d", text = "Too many. A young human mage last spring bought a fortnight's supplies an' went toward Jintha'Alor. A rider found his pack a week later, near the Vilebranch steps. I still keep his tab open." } },
       choices = {
         { text = "Should you warn travellers away?", next = "y_warn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_warn = {
@@ -260,7 +260,7 @@ P:NPC {
     },
     y_ale = {
       lines = { { id = "y_ale_d", text = "Wildhammer ale's brewed wi' highland heather an' a wee bit o' thunder, so the old saying goes. It'll knock an Ironforge dwarf flat in two mugs. Visitors always think they'll manage three." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -373,27 +373,27 @@ P:NPC {
       lines = { { id = "w_default", text = "Because the testing range is excellent! There's nothing for a mile in any direction that anyone would mind us blowing up, and the Wildhammer riders overhead make a very useful check on how high the debris goes." } },
       choices = {
         { text = "The gryphon riders don't object?", next = "riders" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     riders = {
       lines = { { id = "r_default", text = "They did object, once, quite loudly and from quite close. We've agreed on a flag system since then, so a red flag means we're testing and they fly around, which has reduced complaints by a hundred percent." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     building = {
       lines = { { id = "b_default", text = "A self-winding tripwire alarm, so that the camp wakes us before a wolf does. The current prototype detects wolves, falling leaves, Gigget, and me, and I'm working on narrowing that down." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     safe = {
       lines = { { id = "s_default", text = "Mostly! The elves at Quel'Danil keep the nearest trolls busy, and the wolves have learned that our camp occasionally goes bang. I'd put our survival odds at eighty-eight percent per month, which Gigget says I shouldn't say to customers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     y_gigget = {
       lines = {
         { id = "y_gigget_d", text = "My cousin! Well, second cousin. Well, she married my cousin, and then the cousin went off to Booty Bay and Gigget stayed with me. She keeps the books and I keep the sparks, and between us we have one complete business." },
         { id = "y_gigget_gn", when = { race = "Gnome" }, text = "My cousin, by marriage, which among gnomes is basically a binding contract! She keeps the books and I keep the sparks. You'll know the arrangement." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     y_gnomer = {
       lines = { { id = "y_gnomer_d", text = "Just barely, carrying a crate of parts instead of my journals. I've wondered ever since whether I saved the wrong thing. Gigget says the parts kept us fed. My journals had forty years of ideas in them." } },
@@ -453,7 +453,7 @@ P:NPC {
       },
       choices = {
         { text = "Are the young ones good?", next = "w2_train2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w2_train2 = {
@@ -461,7 +461,7 @@ P:NPC {
         { id = "w2_train2_l", text = "Better than I was at their age, though I would not tell them so. They shoot with anger, which makes them quick. I am trying to teach them to shoot with patience, which makes them live." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w2_dwarves = {
@@ -470,7 +470,7 @@ P:NPC {
       },
       choices = {
         { text = "What was the song about?", next = "w2_dwarves2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w2_dwarves2 = {
@@ -478,7 +478,7 @@ P:NPC {
         { id = "w2_dwarves2_l", text = "An elf, a gryphon and a barrel of ale, and how the elf came to be inside the barrel. I will say no more. The Wildhammer have been good friends to my people, and I forgive them their poetry." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -505,20 +505,20 @@ P:NPC {
       lines = { { id = "q_default", text = "The traitor prince of Lordaeron led the dead through our forests, slew our king and fouled the Sunwell that sustained us. Most of my people perished in a season, and those of us who were here in the Hinterlands lived only because we were away." } },
       choices = {
         { text = "And those who survived in the north?", next = "north" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     north = {
       lines = { { id = "n_default", text = "We hear little of them, and what we hear is troubling. They have turned inward in their grief, and I think that we of the lodge would be strangers to them now." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     threat = {
       lines = { { id = "t_default", text = "The forest trolls, as ever, for the Witherbark and Vilebranch have not forgotten the Troll Wars. Of late there have been Horde scouts in the trees as well, and the Revantusk on the coast have surely told them where we are." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     dwarves = {
       lines = { { id = "d_default", text = "As allies of long standing. The Wildhammer fought beside our rangers in the Second War, and when the rest of the Alliance grew cold toward us, the dwarves of Aerie Peak still sent gryphons to ask how we fared." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     y_lost = {
       lines = {

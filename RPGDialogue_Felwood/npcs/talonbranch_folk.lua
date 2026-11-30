@@ -72,7 +72,7 @@ P:NPC {
       },
       choices = {
         { text = "Does anything live near the craters?", next = "wildkin_places" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wildkin_places = {
@@ -81,7 +81,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens if someone comes near?", next = "wildkin_guard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     wildkin_guard = {
@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "Leave the Vale alone. Some wounds must close on their own.", next = "BACK", reply = "That is the patient way, and the Earth Mother often favors it. Still, I fear this wound will spread before it closes.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Go in and cleanse it. Waiting only lets the rot grow.", next = "BACK", reply = "You speak like a young bull, and perhaps the forest needs one now. I only hope we do not trample what we came to save.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     mad = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "Could the corruption reach beyond Felwood?", next = "mad_fel" },
         { text = "What do you want done about them?", next = "mad_task" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mad_fel = {
@@ -111,7 +111,7 @@ P:NPC {
         { id = "mf_default", text = "It already has, I think, for the waters run downhill and the winds carry what they carry. The Horde at Bloodvenom Post drink from those falls, and they laugh when I warn them, but the land does not care who laughs." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     mad_task = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "I'll do it, and I'll make it quick for them.", next = "BACK", reply = "Thank you, friend. Their spirits will return to the Earth Mother, and she will make them whole again.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Twisted beasts are just monsters now. I'll cut through them.", next = "BACK", reply = "I will not stop you, but I wish you would remember what they were. The forest was their home long before it was a battlefield.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     road = {
@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "Which furbolgs are safe to fight?", next = "road_furbolgs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     road_furbolgs = {
@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Thanks for the warning.", next = "BACK", fx = { affinity = 1, learn = { "furbolgs" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     felwood = {
@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't like it here.", next = "felwood_dislike" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     felwood_dislike = {
@@ -167,7 +167,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll go with her blessing.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdruid = {
@@ -187,7 +187,7 @@ P:NPC {
       choices = {
         { text = "I'll remember. Some creatures deserve more care than others.", next = "BACK", reply = "Thank you, and I will rest easier knowing it. The Earth Mother sees how a hunter kills, and not only what.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast that kills is a beast that dies. That's all.", next = "BACK", reply = "Perhaps it is, out in the wider world, but these were not born killers. I would ask you to remember that when you meet one.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kal_wildkin = {
@@ -286,12 +286,12 @@ P:NPC {
       lines = { { id = "cw_default", text = "Satyrs fouled it, the way they foul everything they creep near, with the filth they carry south out of these woods. Her mother drank from it and didn't wake, and Shi'alune was curled against her, waiting. I sat with them both until morning before I took her." } },
       choices = {
         { text = "And her name? What does it mean?", next = "cat_name" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "satyrs" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "satyrs" } } },
       },
     },
     cat_name = {
       lines = { { id = "cn_default", text = "Something like 'moon's shadow', near enough, because she was black as the night between the moons and she followed me everywhere I went. The Sentinels tease me for naming her so grandly, and she doesn't care, and neither do I." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "elune" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "elune" } } } },
     },
     beasts = {
       big = true,
@@ -306,12 +306,12 @@ P:NPC {
       lines = { { id = "bee_default", text = "I put them down, and I do it quickly, and I don't enjoy it. Shi'alune watches me do it every time, and I like to think she understands." } },
       choices = {
         { text = "Is there no way to heal them?", next = "beasts_heal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     beasts_heal = {
       lines = { { id = "bh_default", text = "The druids of the Emerald Circle are trying, with the cleansed soil and the little sprouts they plant along the road. Arathandris at the Sanctuary thinks the forest can be healed, given a hundred years; I think the beasts don't have a hundred years." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     ancients = {
       lines = { { id = "an_default", text = "Spirits of the Ancients of Lore, who died at Hyjal and never quite left. Vartrus and his brothers speak to hunters who've proven themselves, and what they ask is hard, but I've never heard of a hunter who regretted it." } },
@@ -322,26 +322,26 @@ P:NPC {
     },
     ancients_ask = {
       lines = { { id = "aa_default", text = "To hunt the things in this forest that should never have been born, and to bring proof. They don't care how strong your bow is; they watch how you treat what you kill, and the hunters who boast never hear them speak at all." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     scouts = {
       lines = { { id = "sc_default", text = "How to read a track that's half rotted away, how to smell bad water, and how to tell a satyr's footprint from a deer's in mud, which is harder than it sounds. They come to me green and leave knowing which bushes bite." } },
       choices = {
         { text = "Do they all come back?", next = "scouts_back" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "sentinels" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "sentinels" } } },
       },
     },
     scouts_back = {
       lines = { { id = "sb_default", text = "Not all. Jaedenar takes some, and the Shadow Hold takes others, and once in a long while one simply walks into the Bloodvenom and doesn't think to stop. I keep their names on a strip of bark by the door, and Shi'alune sleeps under it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     felwood = {
       lines = { { id = "fe_default", text = "The Burning Legion came through here in the war, to Hyjal and the World Tree, and wherever demons walked the ground remembered it. What they left behind seeped into the soil and the water, and the satyrs and the cultists have been feeding it ever since." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "burning_legion" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "burning_legion" } } } },
     },
     horde = {
       lines = { { id = "ho_default", text = "She was a cub in Ashenvale, near where the axes ring now, and the first thing she learned to fear was that sound. She can't tell one of you from another, of course; she only knows the smell of an axe, and some of you carry it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     kal_born = {
       big = true,

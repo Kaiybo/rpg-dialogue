@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "Why would you want one?", next = "w3_why" },
         { text = "Leona's right to be angry.", next = "BACK", reply = "Leona is right about most things, which is very tiresome, and I'd not tell her so for all the gold in the bank." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w3_why = {
@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "t_default", text = "A human woman whose mind has been emptied and filled again with Gerard Abernathy's instructions. She fetches and carries about the city all day, and she'll walk past you as though you were a pillar." } },
       choices = {
         { text = "Does she remember who she was?", next = "remember" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     remember = {
@@ -123,7 +123,7 @@ P:NPC {
       lines = { { id = "b_default", text = "I was married to a soldier named Reuben, and I kept his house while he marched about for a king who is now a stain on the throne room floor. The vow said until death, and death was punctual, so I consider the matter closed." } },
       choices = {
         { text = "Do you know what became of him?", next = "reuben" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     reuben = {
@@ -135,14 +135,14 @@ P:NPC {
       choices = {
         { text = "What do you make of the Deathguard?", next = "jw_guard" },
         { text = "I'm a soldier myself, as it happens.", next = "BACK", when = { class = "WARRIOR" }, reply = "Then stand up straight. Reuben always did when a lady was watching, even a dead one." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     jw_guard = {
       lines = { { id = "jw_g_default", text = "Better soldiers than Terenas ever paid for, since they can't desert and they don't need feeding. They march to the Bulwark knowing what waits there, and they go anyway. I respect that more than I ever respected a parade." } },
       choices = {
         { text = "Would you send them against the living, too?", next = "jw_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     jw_stance = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Not every living soul barred a gate against you.", next = "BACK", reply = "No, some of them only watched. I find I can't tell the two apart any longer.", fx = { align = { light = 1 } } },
         { text = "Then let them answer for it, every one.", next = "BACK", reply = "Now you sound like a Whitehall. Reuben would have liked you, I think.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -229,7 +229,7 @@ P:NPC {
       choices = {
         { text = "What was the first thing you did?", next = "w3_first" },
         { text = "Three days is a long time to stand still.", next = "BACK", reply = "It felt like a moment. I think I was afraid that if I moved, the voice would notice and start again." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w3_first = {
@@ -264,7 +264,7 @@ P:NPC {
       lines = { { id = "s_default", text = "I do. I walked where the Lich King pointed me, and all the while there was a small part of me at the back, watching my own hands and unable to shout. The Dark Lady broke that hold, and I've wondered ever since whether Theresa has a small part at the back as well." } },
       choices = {
         { text = "And if she does?", next = "if_so" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     if_so = {
@@ -275,12 +275,12 @@ P:NPC {
       lines = { { id = "o_default", text = "Joanna says the girl is furniture and I'm sentimental. Gerard says very little, since he's the one who gives Theresa her orders, and a man seldom questions an arrangement that fetches his supper things for him." } },
       choices = {
         { text = "Joanna seems very sure of herself.", next = "joanna" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     joanna = {
       lines = { { id = "j_default", text = "Joanna is sure about everything, and it has carried her through dying, which is more than doubt has done for me. I'd still rather stand next to her than next to anyone who agreed with me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     priest = {
       lines = { { id = "p_default", text = "I've heard the priests of the Forsaken can push a mind aside for a short while, and that the owner comes back to it afterward. What holds Theresa is the same trick made permanent, I think, and nobody has been able to tell me whether the owner is still waiting." } },
@@ -290,14 +290,14 @@ P:NPC {
       lines = { { id = "lt_sp_default", text = "Once. I asked her name, and she told me, and then she told me where Gerard's parcel was going, in exactly the same voice. I couldn't think what to ask her after that, so I let her go on her way." } },
       choices = {
         { text = "What would you ask her now?", next = "lt_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     lt_ask = {
       lines = { { id = "lt_a_default", text = "Whether she hears herself, at the back, the way I did. If she does, then someone ought to tell her she isn't mad, because nobody told me, and I spent a long while thinking I was." } },
       choices = {
         { text = "And if Gerard caught you at it?", next = "lt_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     lt_stance = {
@@ -305,7 +305,7 @@ P:NPC {
       choices = {
         { text = "Ask her anyway. Some things matter more than the law.", next = "BACK", reply = "You make it sound simple. Perhaps it is, from the outside.", fx = { align = { order = -1 } } },
         { text = "Leave it be. The city's laws keep the peace down here.", next = "BACK", reply = "That's what Joanna says, more or less. I suppose you're both right.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -383,7 +383,7 @@ P:NPC {
       choices = {
         { text = "Could you still open one yourself?", next = "w3_still" },
         { text = "Is anything good ever inside?", next = "BACK", reply = "Now and then a ring or a gem, but mostly linen and copper and a dead man's hopes. Still, it's the hope that sells them." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w3_still = {
@@ -418,7 +418,7 @@ P:NPC {
       lines = { { id = "l_default", text = "A locksmith by day, and the reason people needed one by night, which was a tidy way to run a trade. The merchants of the capital paid me twice for every door, and never once put the two bills together." } },
       choices = {
         { text = "What became of all those doors?", next = "doors" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     doors = {
@@ -429,12 +429,12 @@ P:NPC {
       lines = { { id = "q_default", text = "Mennet Carkad's Deathstalkers train in the back, the poison sellers and the knife merchants do steady trade, and everyone minds their own affairs very loudly. It's the one part of the city where being watched is a compliment." } },
       choices = {
         { text = "And who watches you?", next = "watched" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     watched = {
       lines = { { id = "w_default", text = "Everyone, I expect, and I watch them back, so we are all kept honest by mutual suspicion. A kinsman of mine sells weapons in the War Quarter and says it is friendlier there, but he has never had a talent for subtlety." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     advice = {
       lines = { { id = "a_default", text = "Practise on cheap locks until your hands do it without you, because the day you have to think about a tumbler is the day somebody comes round the corner. And never carry your picks in the same pocket as your excuses." } },
@@ -445,14 +445,14 @@ P:NPC {
       choices = {
         { text = "What was the gaol like?", next = "lf_stockade" },
         { text = "Were you a Ravenholdt man?", next = "BACK", when = { class = "ROGUE" }, reply = "I never earned the invitation, and I was wise enough not to go looking for it uninvited." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     lf_stockade = {
       lines = { { id = "lf_s_default", text = "Damp, and full of people who knew more than I did. I learned more about locks in that cell than in ten years of honest burglary, mostly from an old Alterac fence who wouldn't stop talking." } },
       choices = {
         { text = "And what do you think of thieving now?", next = "lf_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     lf_stance = {
@@ -460,7 +460,7 @@ P:NPC {
       choices = {
         { text = "A thief's still a thief, whoever pays him.", next = "BACK", reply = "Spoken like someone who has never been paid well. I envy you a little.", fx = { align = { honor = 1 } } },
         { text = "Taking from fools who don't lock up is fair game.", next = "BACK", reply = "A sound philosophy. I lived by it for twenty years and died by something else entirely.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -539,7 +539,7 @@ P:NPC {
       choices = {
         { text = "And who do you back?", next = "w3_back" },
         { text = "You two should settle it with a duel.", next = "BACK", reply = "Ha! In that pit? Malach would charge admission, and we'd both lose, and Chloe would tell us how." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_back = {
@@ -574,7 +574,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Malach starts them on human captives, who are quick enough but go down easily, and then a ghoul and a zombie to remind them what the Scourge feels like. He finishes with an abomination, and that's when it's worth having a good place at the front." } },
       choices = {
         { text = "Has the abomination ever won?", next = "abom" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     abom = {
@@ -585,7 +585,7 @@ P:NPC {
       lines = { { id = "b_default", text = "He's family, and you can hear it, because no Fowler ever said a thing quietly that could be bellowed. He teaches warriors across the quarter, and I come here to see whether any of it has done them any good." } },
       choices = {
         { text = "And has it?", next = "good" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     good = {
@@ -594,21 +594,21 @@ P:NPC {
     },
     crowd = {
       lines = { { id = "c_default", text = "Robert Gossom and Richard Van Brunt are the loud ones after me, Riley Walker wagers on every bout and wins about half, and Chloe Curthas and Andrew Hartwell argue over which is the better fighter. We're here most days, since the dead have few other appointments." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     mf_before = {
       lines = { { id = "mf_b_default", text = "I kept a tavern by the docks at Lordamere, and I broke up more fights than Baltus ever started. You learn to read a brawl before it starts, which is why I can tell you Tyler's going to drop that shoulder again." } },
       choices = {
         { text = "Do you miss the tavern?", next = "mf_tavern" },
         { text = "I could teach Tyler a thing or two.", next = "BACK", when = { class = { "WARRIOR", "SHAMAN" } }, reply = "Go on, then, but he won't listen to you either. He doesn't listen to anybody." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     mf_tavern = {
       lines = { { id = "mf_t_default", text = "I miss the noise, and this is the nearest thing to it in the whole city. Nobody drinks now and nobody sings, but they'll still shout at a fight, and that will have to do me." } },
       choices = {
         { text = "Is it right, setting captives against the fighters?", next = "mf_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     mf_stance = {
@@ -616,7 +616,7 @@ P:NPC {
       choices = {
         { text = "They're our enemies. The pit is fair enough.", next = "BACK", reply = "That's what I told myself, and I went on cheering after a while.", fx = { align = { light = -1 } } },
         { text = "Killing prisoners for sport isn't fighting. It's cruelty.", next = "BACK", reply = "Maybe so. Don't say it too loud near Malach, mind.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -696,7 +696,7 @@ P:NPC {
       choices = {
         { text = "Do you ever go up to see it?", next = "w3_up" },
         { text = "An imagined ache is still a kind of memory.", next = "BACK", reply = "That's what I tell Edrick, though he says a memory shouldn't give a person bad knees." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_up = {
@@ -731,7 +731,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Because the dead don't tire and don't sleep, and a body that sits still down here starts to feel like it belongs in one of the wall niches. Edrick took it up first, and I found I thought more clearly at his pace." } },
       choices = {
         { text = "What is Edrick like?", next = "edrick" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     edrick = {
@@ -742,12 +742,12 @@ P:NPC {
       lines = { { id = "h2_default", text = "The apothecaries are buying more than they'll explain, the Deathguards coming back from the Bulwark say the Scourge is no thinner, and Sergeant Houser has been louder than usual at his recruits. That last one you can check for yourself from three bridges away." } },
       choices = {
         { text = "What's happening at the Bulwark?", next = "bulwark" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     bulwark = {
       lines = { { id = "b_default", text = "It's the barricade on the road east, where Tirisfal runs into the Plaguelands, and it is all that stands between us and what we used to be. The ones who come home from it don't walk the ring with us; they stand very still for a few days first." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     lost = {
       lines = { { id = "l_default", text = "Everyone is, the first week. The bank and the bat handlers are in the middle, and the four quarters hang off the outer ring: War, Rogues', Magic, and the Apothecarium beyond, with the canal running through all of it." } },
@@ -758,14 +758,14 @@ P:NPC {
       choices = {
         { text = "Would you go back, if you could?", next = "ma_back" },
         { text = "I've walked Southshore recently, as it happens.", next = "BACK", when = { race = "Human" }, reply = "Then you've seen more of it than I'll ever see again. Don't tell me if the jetty's gone." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ma_back = {
       lines = { { id = "ma_b_default", text = "Only to walk it once, round and round like here, until my feet were sure of it. Edrick says that's maudlin, and that a Forsaken has no business with old roads. He's probably right, but he says it walking." } },
       choices = {
         { text = "Should the Forsaken take back the old lands?", next = "ma_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ma_stance = {
@@ -773,7 +773,7 @@ P:NPC {
       choices = {
         { text = "Those lands were Lordaeron's. The Forsaken should reclaim them.", next = "BACK", reply = "Then the Deathguard will be glad of you. Mind you come home to tell me.", fx = { align = { order = 1 } } },
         { text = "Let the living keep them. We've enough graves already.", next = "BACK", reply = "That's Edrick's answer, and he hasn't lost a step yet.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

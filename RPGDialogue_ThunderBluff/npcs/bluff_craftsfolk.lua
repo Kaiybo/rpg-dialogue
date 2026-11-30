@@ -95,7 +95,7 @@ P:NPC {
       lines = { { id = "w5_last_l", text = "A young shaman of the Winterhoof, who held a bridge alone against three Grimtotem who came at night with clubs. She did not kill them. She held them until the Bluffwatchers came, and then she sat down, because her leg was broken." } },
       choices = {
         { text = "Why give a helm for holding, not killing?", next = "w5_last2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w5_last2 = {
@@ -103,14 +103,14 @@ P:NPC {
       choices = {
         { text = "Holding the line is greater than any kill.", next = "BACK", reply = "Yes. You might earn a helm one day, if you mean that.", fx = { align = { honor = 1 } } },
         { text = "A warrior's worth is in what they defeat.", next = "BACK", reply = "Then you will wait a long time for a helm from me, {class}.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     helm = {
       lines = { { id = "he_default", text = "In the southwest of the Stonetalon Mountains lies the Charred Vale, once green, now ashen, and the creatures left there are mad with pain. Find a chimaera matriarch, slay her, free her of her misery, and bring me her horn, galvanized by the magic of that place." } },
       choices = {
         { text = "Why the horn of a suffering beast?", next = "horn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     horn = {
@@ -119,14 +119,14 @@ P:NPC {
       choices = {
         { text = "Then I'll end it cleanly, as a mercy.", next = "BACK", reply = "Then you understand what the helm is for, and it will sit well on you. Go quickly, and let her rest under the Earth Mother at last.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A kill is a kill. I'll do it for the helm.", next = "BACK", reply = "A kill is never only a kill, young one, and the helm will remember it even if you don't. Bring me the horn, but think on what I said while you ride.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     thungrim = {
       lines = { { id = "th_default", text = "Thun'grim Firegaze is an orc who keeps a fire in the Barrens and sends me those he thinks worthy of the brutal armour. We disagree about nearly everything except iron, and that is enough to be friends." } },
       choices = {
         { text = "Who makes the rest of the set?", next = "set" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     set = {
@@ -135,7 +135,7 @@ P:NPC {
     },
     kin = {
       lines = { { id = "ki_default", text = "Karn is my brother, and he teaches smithing by the lower fires, and Melor on Hunter Rise is a cousin I see at every gathering. The Stonehoofs are many, and most of us work with our hands." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     totem = {
       lines = { { id = "to_default", text = "Because the water cools the iron and the totem reminds me why I shape it. My father worked here, and his mother before him, when the bluffs were only a camp and the lifts were rope and willow." } },
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "One piece, no seam. I'll remember.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     earn = {
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll prove mine is worth the iron.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -246,21 +246,21 @@ P:NPC {
       choices = {
         { text = "And the ones who keep the hammer?", next = "w5_thumb2" },
         { text = "I've hit my own thumb more times than I can count.", next = "BACK", when = { profession = "Blacksmithing" }, reply = "Then you are a smith. The rest is only practice." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w5_thumb2 = {
       lines = { { id = "w5_thumb2_l", text = "They learn to watch the iron and not the hammer, which is the whole secret. Your eye goes where you want the blow to land, and the hand follows. Beginners look at the hammer, because they are afraid of it. Once they stop being afraid, the thumbs are safe." } },
       choices = {
         { text = "Watch the iron, not the hammer. I'll remember.", next = "BACK", reply = "Good. And if you forget, your thumb will remind you." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     forge = {
       lines = { { id = "fo_default", text = "From the orcs, mostly, when Thrall's people came to Mulgore and traded iron for hides. Before that we worked stone and bone and wood, and some of the elders still think the forge is too loud for the Earth Mother's ears." } },
       choices = {
         { text = "Do you think they're right?", next = "elders" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     elders = {
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "The old ways matter. Keep them.", next = "BACK", reply = "I will, and my apprentices will grumble about it as they always do. A little grumbling never hurt the old ways, so long as the thanks still get said.", fx = { align = { order = 1 } } },
         { text = "New skills keep the people strong. Let them change.", next = "BACK", reply = "Change, yes, but not forgetting, and those are different beasts. A smith who forgets where the iron came from soon forgets who he makes it for.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     orm = {
@@ -281,13 +281,13 @@ P:NPC {
     },
     orm_right = {
       lines = { { id = "rr_default", text = "Both of us, which is the trouble with brothers. A helm from Orm will save a great warrior's life and a lesson from me will save a hundred ordinary ones, and neither of us will ever admit the other has a point." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     durotar = {
       lines = { { id = "du_default", text = "I went down to Orgrimmar when the orcs had barely finished building it, and an old orc smith took me on because I could carry twice what his apprentices could. He swore at me in Orcish for a full season, and at first I learned more of the language than the craft." } },
       choices = {
         { text = "What do you make of the orcs?", next = "durotar_orcs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     durotar_orcs = {
@@ -299,15 +299,15 @@ P:NPC {
     },
     first = {
       lines = { { id = "fi_default", text = "A rough sharpening stone and a copper chain belt, as every smith does, and then a hundred more until your hands know the work better than your head. There's no shortcut through the anvil, and anyone who sells you one is lying." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     special = {
       lines = { { id = "sp_default", text = "Not yet, and not for a long while. Learn everything, the dull parts most of all, and when your hands are ready the choice will make itself, as it did for Orm and his helms." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     orc_forge = {
       lines = { { id = "of_default", text = "I know the loud ways, which I suspect are the same thing. Your people beat iron the way they fight, all heart and no hesitation, and I've tried to keep a little of that and leave the rest by the water trough." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
   topics = {
@@ -375,21 +375,21 @@ P:NPC {
       lines = { { id = "w5_hewa_l", text = "I know. He thinks I do not know, but I have seen the column. It has my name at the top and it is very long. Hewa is a good partner. He counts so that I do not have to, and I give so that he does not have to." } },
       choices = {
         { text = "He says the giving pays for itself.", next = "w5_hewa2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w5_hewa2 = {
       lines = { { id = "w5_hewa2_l", text = "Does he? He has never said that to me. That is very like Hewa, to discover a thing is good and then complain about it anyway. The calf with the drum, the orc with the jerkin, they all came back. Leather has a long memory, and so do people." } },
       choices = {
         { text = "Then he's proving you right, one tally at a time.", next = "BACK", reply = "That is the kindest thing anyone has told me about my partner in years." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hides = {
       lines = { { id = "hi_default", text = "Kodo and plainstrider from Mulgore, mostly, and some from the Barrens that come up on the wind riders from the Crossroads. Every hide comes from a hunt, and I try to waste none of it, because the beast gave all of itself." } },
       choices = {
         { text = "Do you hunt for them yourself?", next = "hunt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hunt = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "The old way is better. Hunt what you wear.", next = "BACK", reply = "Then you can tell the hunters to bring me more, and I'll stitch whatever they carry in. My knees and I will stay here and thank the beasts from a stool.", fx = { align = { order = 1 } } },
         { text = "Trade lets everyone do what they do best.", next = "BACK", reply = "That's how I see it too, and it keeps my old knees off the plains. The hunter hunts, I cut and stitch, and the beast is thanked twice over.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     jahan = {
@@ -412,12 +412,12 @@ P:NPC {
       lines = { { id = "jm_default", text = "He came up the lifts years ago with a cart and a terrible sales pitch, and I bought his whole load of thread out of pity. Then he sold my first jerkins at the Crossroads for twice what I'd have asked, and I stopped pitying him." } },
       choices = {
         { text = "What's the Crossroads like?", next = "jahan_crossroads" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     jahan_crossroads = {
       lines = { { id = "jc_default", text = "Loud and dusty and full of orcs arguing over the price of everything, or so Jahan tells me. I went once, and the Razormane were raiding the road that week, so I came straight home and haven't gone back since." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     curing = {
       lines = { { id = "cu_default", text = "Salt them the same day, stretch them in the shade and never in the sun, and don't be tempted to hurry. A hide cured in a rush cracks the first winter, and then you've wasted the beast and your own work besides." } },
@@ -425,22 +425,22 @@ P:NPC {
     },
     tauren_mother = {
       lines = { { id = "tm_default", text = "Then you'll know the smell of the tanning pits in your sleep, as I do. Give her my greetings, and tell her an old leatherworker on the bluff says she raised you well." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     druid = {
       lines = { { id = "dr_default", text = "Sometimes I wonder what a druid thinks, seeing a bear hide on my table. I'd like to believe the bear wouldn't mind, since nothing of it is wasted, though I admit I've never been brave enough to ask one of you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     armory = {
       lines = { { id = "ar_default", text = "Hewa keeps the cloth and I keep the leather, and between us we dress most of the young hunters who come up from Bloodhoof. We're at the foot of the wind rider tower, so whoever lands here sees us first." } },
       choices = {
         { text = "Tell me about Hewa.", next = "hewa" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hewa = {
       lines = { { id = "hw_default", text = "Hewa runs the cloth side and keeps the coin, because he can count and I can't be trusted to. He tells me I give away too much, and he's right, but he's never turned away a young hunter in torn leathers either." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
 
@@ -533,21 +533,21 @@ P:NPC {
       choices = {
         { text = "How did you calm it in the end?", next = "w5_hardest2" },
         { text = "My raptor would have done the same.", next = "BACK", when = { race = "Troll" }, reply = "Then bring it to me early, before it learns to fear the drop. I will sing it the low song." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_hardest2 = {
       lines = { { id = "w5_hardest2_l", text = "I sang to it. The low song, the one we sing to kodo calves in a storm. It did not understand the words, but it understood the slow breath. On the fourth day it put its head on my knee and slept. Its troll still sends me fish." } },
       choices = {
         { text = "A song for every beast. That's your gift.", next = "BACK", reply = "It is the only gift I have, and the beasts seem to like it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     calm = {
       lines = { { id = "ca_default", text = "The wind does most of it, because it carries the plains up to the bluff and they smell home. The rest is singing, and I won't sing for you, because the beasts are the only ones who don't laugh." } },
       choices = {
         { text = "Do you ever miss the plains yourself?", next = "plains" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     plains = {
@@ -556,7 +556,7 @@ P:NPC {
       choices = {
         { text = "A home on the bluffs keeps the people safe.", next = "BACK", reply = "Safe, yes, and I'm grateful for it every winter when the wind comes off the plains. Still, safety and freedom don't always graze the same grass.", fx = { align = { order = 1 } } },
         { text = "Then go wander. The beasts can come with you.", next = "BACK", reply = "Ha, the kodo would like that more than you know, and so might I. But somebody has to keep the stables, and the plains will still be there tomorrow.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     favourite = {
@@ -570,7 +570,7 @@ P:NPC {
       lines = { { id = "cn_default", text = "Her hunter called her Dusk, and I've kept it, because it would be rude to change it while he might still come back. Kary Thunderhorn says he won't, and I know she's right, but I keep the name all the same." } },
       choices = {
         { text = "What happened to her hunter?", next = "cat_hunter" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cat_hunter = {
@@ -582,11 +582,11 @@ P:NPC {
     },
     beasts = {
       lines = { { id = "be_default", text = "Cats and wolves and boars mostly, a bear now and then, and once a troll's bat that hung from my rafters and screamed all night. The bat turned out to be the politest guest I've had, once she'd eaten." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     songs = {
       lines = { { id = "so_default", text = "Old herding songs, the ones my grandfather sang to the kodo on the long walks before we had a home. I won't sing them for you, but they're mostly about rain and grass and how far it is to the next water." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     pet_stable = {
       lines = { { id = "ps_default", text = "Few do, the first time. Leave something of yours in the stall with them, a glove or an old cloak, and they'll settle, because then they'll know you're coming back." } },
@@ -594,7 +594,7 @@ P:NPC {
     },
     raptor = {
       lines = { { id = "ra_default", text = "I would, and I have, and I'll thank you to keep it well away from the kodo. Darkspear raptors are clever beasts, and the last one learned to open the stall latch on her second night." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {

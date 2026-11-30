@@ -84,7 +84,7 @@ P:NPC {
       lines = { { id = "w8_keep2_a", text = "Busy and worried both, but I climbed the masts in this harbour when I was his age, so I can't say much. Andrea says that's exactly the problem, and she's not wrong, so I make him good boots with a grip on the sole and hope for the best." } },
       choices = {
         { text = "Good boots are a father's best defence.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -137,7 +137,7 @@ P:NPC {
       lines = {
         { id = "cc_default", text = "Salt, bark and patience, and a recipe I'll take to my grave, thank you very much. The smell's the price of it, and the harbour's never let me forget that." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     apprentice = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "A keen boy shouldn't be sent after crocs alone.", next = "BACK", reply = "Don't you think I've told myself that every night since? I sent him because I'd done it at his age, and I forgot how lucky I was.", fx = { align = { light = 1 } } },
         { text = "Hard trade, hard lessons. He'll be better for it.", next = "BACK", reply = "That's what my old master told me, and he was right, though I'd rather the lesson hadn't come with quite so many teeth in it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "He never seems to come into town.", next = "einar_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     einar_why = {
@@ -176,7 +176,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the bay safe for your shipments?", next = "trade_fleet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     trade_fleet = {
@@ -187,7 +187,7 @@ P:NPC {
       choices = {
         { text = "Someone should clear the bay for honest traders.", next = "BACK", reply = "Someone should, and the harbour's been waiting on that someone for years. If it turns out to be you, the first good hide off the next boat has your name on it in spirit.", fx = { align = { order = 1 } } },
         { text = "Trouble's good for prices. You'll do fine.", next = "BACK", reply = "Ha! You've a merchant's heart under that armour. Mind, high prices don't do me much good if the ship carrying them sinks off the Baradin.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "third_fleet" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "third_fleet" } } },
       },
     },
 
@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "Thanks, James. I'll remember that.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

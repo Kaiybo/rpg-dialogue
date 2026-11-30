@@ -270,7 +270,7 @@ P:NPC {
       },
       choices = {
         { text = "Why pay a city that left them?", next = "tithe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     tithe = {
@@ -361,7 +361,7 @@ P:NPC {
         { text = "Wiley's note says goblins built the watchers.", next = "watchers_truth", when = { heardLine = "wiley.h_defias" } },
         { text = "What about the stonemasons people mention?", next = "masons" },
         { text = "Send me in. I go where soldiers can't.", next = "rogue", when = { class = "ROGUE" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rogue = {
@@ -382,7 +382,7 @@ P:NPC {
       },
       choices = {
         { text = "Wiley says this was never about farms.", next = "wt_farms" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wt_farms = {
@@ -411,14 +411,14 @@ P:NPC {
     },
     masons_blame = {
       lines = { { id = "mb_default", text = "Blame the nobles for the debt and the masons for the knives; I can do both before breakfast. The farmers they've robbed never owed them a copper." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { opinion = { defias = "masons_wronged" } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { opinion = { defias = "masons_wronged" } } } },
     },
     masons_cathedral = {
       lines = { { id = "mc_default", text = "Then pray for them there, and for the farmers they've robbed as well. If the Light can hold both at once, it's bigger than I am." } },
       choices = {
         { text = "It is. I'll pray for both.", next = "BACK", reply = "Then your faith is stronger than mine. I'm grateful someone can.", fx = { affinity = 2, align = { light = 2 } } },
         { text = "I'll pray for the farmers. The thieves chose their road.", next = "BACK", reply = "That's fair, and it's what I'd do, if I could pray at all. The farmers will thank you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -431,14 +431,14 @@ P:NPC {
       choices = {
         { text = "Who serves in it?", next = "militia_who" },
         { text = "An oath? Sworn to what?", next = "oath" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     militia_who = {
       lines = { { id = "mw_default", text = "Farmers, mostly; Danuvin was one himself before I made him a captain. Galiaan maps the thieves and Riell watches from the tower, and not one of them is paid a copper." } },
       choices = {
         { text = "Then they're braver than soldiers.", next = "BACK", fx = { affinity = 1, learn = { "people_militia" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "people_militia" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "people_militia" } } },
         { text = "How long can they really hold, Commander?", tag = "Persuade", next = "militia_truth",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "PRIEST" }, { questDone = TODO_QUEST("The People's Militia") } } } },
           fail = { next = "militia_hold", fx = { affinity = -1 } } },
@@ -457,7 +457,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "Then you know what it asks of a man. The Order's been scattered since Lordaeron, but the oath didn't scatter with it." } },
       choices = {
         { text = "The Light must feel far away out here.", next = "paladin_light" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     paladin_light = {
@@ -473,7 +473,7 @@ P:NPC {
       choices = {
         { text = "Let me say the words next time.", next = "priest_words" },
         { text = "And the Defias dead?", next = "priest_defias" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     priest_words = {
@@ -522,7 +522,7 @@ P:NPC {
       lines = { { id = "so_default", text = "I've read it. He wants my men to hold Lakeshire until the King's reserves come. He doesn't know the war we fight here, or he'd never have asked." } },
       choices = {
         { text = "What will you tell him?", next = "solomon_answer" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     solomon_answer = {
@@ -539,14 +539,14 @@ P:NPC {
       lines = { { id = "af_default", text = "VanCleef's gone, and though the Brotherhood isn't, not yet, this is the beginning of its end. Now the farmers can come home, if they dare." } },
       choices = {
         { text = "Will Stormwind come now?", next = "after_city" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     after_city = {
       lines = { { id = "ac_default", text = "Now that the digging and the burying's done? Likely enough, since they'll want their tithe. Let them come, and let them see what we kept alive without them." } },
       choices = {
         { text = "You've earned the right to say so.", next = "BACK", fx = { affinity = 2, opinion = { westfall = "abandoned" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     militia_truth = {
@@ -568,7 +568,7 @@ P:NPC {
       },
       choices = {
         { text = "Understood, Commander.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     warrior = {
@@ -585,7 +585,7 @@ P:NPC {
     },
     warrior2 = {
       lines = { { id = "warrior2_l", text = "Then you'll be the first soldier this province has seen in a season. Come back and tell me who blinked first." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     warrior_march = {
       lines = { { id = "warrior_march_l", text = "With what? Danuvin's drilled farmers and Galiaan's map? The Defias have the mines, the ships and the gnolls, and we have a hill. We bleed them slowly, or they bleed us quickly." } },
@@ -607,7 +607,7 @@ P:NPC {
     },
     hunter2 = {
       lines = { { id = "hunter2_l", text = "No, I suppose it doesn't. Bring Galiaan anything it finds, and if it finds VanCleef's bedroll, I'll buy it a ham." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     shaman = {
       lines = { { id = "shaman_l", text = "Grieving? Aye, I'd believe that; it's had enough to grieve over. I don't know what to make of a dwarf who hears the earth talk, but if it says anything about where the Defias are hiding, tell me first." } },
@@ -618,7 +618,7 @@ P:NPC {
     },
     shaman2 = {
       lines = { { id = "shaman2_l", text = "Under Moonbrook. Of course it is; that's where the old mine runs. Your earth and my scouts agree, and that's the first good news I've had in a week." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, learn = { "defias" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1, learn = { "defias" } } } },
     },
     mason_child = {
       big = true,
@@ -631,7 +631,7 @@ P:NPC {
     },
     mason_child2 = {
       lines = { { id = "mason_child2_l", text = "Then he did the hardest thing of all, which is to stay angry and stay decent at once. If you've half of that in you, there's a place on this hill for you." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
     kaldorei = {
       lines = { { id = "kaldorei_l", text = "Maybe they wouldn't, and I'd be glad to see a few of them on this hill if Darnassus is offering. Stormwind didn't abandon us, exactly; it just forgot to remember, which is worse." } },
@@ -683,7 +683,7 @@ P:NPC {
       choices = {
         { text = "Did you know Bolvar Fordragon in the Order?", next = "op_bolvar" },
         { text = "The people in front of you. That's a good creed.", next = "gr_uther2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gr_uther2 = {
@@ -705,7 +705,7 @@ P:NPC {
       choices = {
         { text = "So who's more to blame, the nobles or the Defias?", next = "gr_nobles2" },
         { text = "Not every noble house is the same, Commander.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gr_nobles2 = {
@@ -726,7 +726,7 @@ P:NPC {
       choices = {
         { text = "Tell me about your captain.", next = "gr_danuvin" },
         { text = "And Marshal Dughan, over in Goldshire?", next = "gr_dughan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gr_danuvin = {
@@ -744,7 +744,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring him whatever I find out there.", next = "BACK", fx = { affinity = 1, learn = { "people_militia" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     gr_dughan = {
@@ -756,7 +756,7 @@ P:NPC {
         { text = "Dughan told me soldiers are coming west by spring.", tag = "Deceive", next = "gr_spring",
           check = { pass = { any = { { class = "ROGUE" }, { trait = "witty" }, { disposition = { min = 70 } } } } },
           fail = { next = "gr_spring_no", fx = { affinity = -2 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gr_dughan2 = {
@@ -765,7 +765,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep an eye on Westbrook too.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     gr_spring = {
@@ -802,7 +802,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell them, Commander. What should I say?", next = "gr_ask3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     gr_ask3 = {
@@ -824,7 +824,7 @@ P:NPC {
         { text = "Put him to work for the farms he robbed.", next = "BACK", reply = "That's close to my own answer, and it does my heart good to hear it. A boy put to honest work is one the Brotherhood doesn't get back.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Hang him by the tower, so the others see it.", next = "BACK", reply = "Some on the hill said the same, and I understand it. But I'll not hang a weeping boy for seed corn, not while I command here.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "What did you do with him?", next = "gr_lad2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     gr_lad2 = {
@@ -860,7 +860,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hold you to that, Commander.", next = "BACK", fx = { affinity = 1, standing = { sentinel_hill = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gr_masons = {
@@ -869,7 +869,7 @@ P:NPC {
       },
       choices = {
         { text = "My father said they were good men, once.", next = "gr_masons2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     gr_masons2 = {
@@ -896,7 +896,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take a watch, Commander.", next = "BACK", fx = { affinity = 2, standing = { sentinel_hill = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     gr_doubt = {

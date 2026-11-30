@@ -65,14 +65,14 @@ P:NPC {
       choices = {
         { text = "How do you teach it, then?", next = "w5_hardest2" },
         { text = "The wind has never answered me. What am I doing wrong?", next = "BACK", when = { class = "SHAMAN" }, reply = "Asking. Stop asking, and wait. Air comes to those who have stopped expecting it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w5_hardest2 = {
       lines = { { id = "w5_hardest2_l", text = "I do not. I bring them to the edge of Spirit Rise on a windy morning and tell them to stand there until they stop trying. Some stand a day. Some stand a season. Then one morning they look up, and the wind is on their shoulder, and they have no idea when it arrived." } },
       choices = {
         { text = "So the lesson is to stop trying to learn.", next = "BACK", reply = "The lesson is to stop forcing. It is a different thing, though it looks the same from outside." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     fail = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "Harder? Why?", next = "fail_harder" },
         { text = "So failure is only a lesson.", next = "BACK", reply = "It is, if you learn it. If you do not, it becomes a habit." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fail_harder = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Can anyone learn to do it?", next = "nowood_learn" },
         { text = "That must save you a great deal of trouble.", next = "BACK", reply = "It does, though I sometimes miss the smell of cedar." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     nowood_learn = {
@@ -109,14 +109,14 @@ P:NPC {
       lines = { { id = "thrall_ways_d", text = "He did, and the elements were glad of it. The orcs forgot the spirits when the demons came to them, and Thrall brought them back, and now orc and tauren sit by the same fire and learn the same lessons." } },
       choices = {
         { text = "The spirits forgive, then.", next = "BACK", reply = "They forgive those who return. That is all they have ever asked." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     elements = {
       lines = { { id = "el_default", text = "Earth teaches patience and stubbornness, fire teaches that destruction and creation are one breath, water teaches renewal, and air teaches that nothing can be held for long. A shaman who learns only one lesson is a danger to everyone near him." } },
       choices = {
         { text = "Fire seems the most dangerous lesson.", next = "fire" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     fire = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "A shaman must master the fire, always.", next = "BACK", reply = "Many shaman have said so, and the fire has burned many of them for it. Hold it firmly if you must, but never so tightly that it has nothing left to give you.", fx = { align = { order = 1 } } },
         { text = "Fire has to run free, or it isn't fire.", next = "BACK", reply = "You speak like someone the fire has already chosen. Let it run, then, but run beside it, or you will find it has run straight through your village.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     name = {
@@ -134,7 +134,7 @@ P:NPC {
     },
     rise = {
       lines = { { id = "ri_default", text = "The Spirit Rise is where we keep the Pools of Vision and where the dead are remembered, and lately it is also where the Forsaken come to study with the shaman. Some of the elders don't like that, but the spirits haven't complained." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     kranal = {
       lines = { { id = "kr_default", text = "Kranal Fiss is an orc who lives north of the Crossroads, strong in the ways of the elements and stronger in his opinions. He will send you to Telf Joolam at the Shrine of the Dormant Flame in Durotar, and then you'll walk a long way for a little fire." } },
@@ -142,7 +142,7 @@ P:NPC {
     },
     islen = {
       lines = { { id = "is_default", text = "Islen Waterseer is the oldest friend I have, and the spirits of water listen to her the way children listen to a grandmother. She lives alone on the coast, among the humans' patrols, and she says she has never once been afraid of them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
 
@@ -246,21 +246,21 @@ P:NPC {
       lines = { { id = "w5_fast_l", text = "From the lift to Hunter Rise and back to the Elder Rise before the Honor Guard finished their morning greeting. That's three bridges, two climbs and one very startled Bluffwatcher. I still have the bruise from the corner I took too fast." } },
       choices = {
         { text = "Who timed you?", next = "w5_fast2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w5_fast2 = {
       lines = { { id = "w5_fast2_l", text = "Nobody, which is the trouble! Everyone says they believe me, and then they smile in that tauren way. One day I'll find someone with a good sand-glass and a slow mind and run it again. Then they'll put it in the songs." } },
       choices = {
         { text = "Run it again, and I'll count for you.", next = "BACK", reply = "You will? Wonderful! I'll tell everyone I have a witness. Don't blink." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ashenvale = {
       lines = { { id = "as_default", text = "Splintertree Post stands strong north of the Barrens, and the Warsong cut timber for the Horde under the night elves' very noses. Senani Thunderheart runs a hunt there for those who want to prove themselves, and she's always short of hunters." } },
       choices = {
         { text = "Should we be cutting the night elves' forest?", next = "forest" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     forest = {
@@ -269,22 +269,22 @@ P:NPC {
       choices = {
         { text = "The Horde needs timber. Ashenvale has plenty.", next = "BACK", reply = "Many in the Horde agree, and the Warchief must feed and house his people. Only remember that the Sentinels count every tree, and they count the dead as well.", fx = { align = { light = -1 } } },
         { text = "We should leave their forest alone.", next = "BACK", reply = "Some of the elders would cheer to hear you, and some would call you soft. I only cry the news, but I would be glad to cry less of it from Ashenvale.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     feralas = {
       lines = { { id = "fe_default", text = "Camp Mojache stands among the Grimtotem's old haunts and the ogres of Dire Maul, and they say the forests there grow trees taller than the bluff. It's a new frontier, and the Horde wants it held." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     plague = {
       lines = { { id = "pl_default", text = "The Scourge still holds the east of Lordaeron, and the Forsaken fight it every day from their outposts. The Horde has called for heroes to go and help, and those who return speak of it very quietly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     runner = {
       lines = { { id = "ru_default", text = "We carry word up and down the rises, because the lifts are slow and the elders are impatient. I've run from the Elder Rise to the Hunter Rise and back before the kettle boiled, and I'll do it again for anyone who doubts me." } },
       choices = {
         { text = "I doubt you.", next = "doubt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     doubt = {
@@ -297,7 +297,7 @@ P:NPC {
       },
       choices = {
         { text = "At dawn, then. Bring water.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     org = {
@@ -305,7 +305,7 @@ P:NPC {
         { id = "org_d", text = "Always, and it comes in faster than I can call it. The Warchief's riders say the city grows by the week, and that there is work for every pair of hands in the Barrens and beyond, so nobody up here need sit idle." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     pools = {
@@ -313,7 +313,7 @@ P:NPC {
         { id = "pools_d", text = "As far as the top of the ramp, and then I shout it down. Your apothecaries listen politely and never ask me to repeat anything, which makes them the best audience on the bluff." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -379,14 +379,14 @@ P:NPC {
       lines = { { id = "w5_worst_l", text = "A live centipede the length of my arm, Private, curled up in a sack of Un'Goro dirt that somebody forgot to sift. It came out of the pile at my feet, looked at me, and went straight up my leg. I did not scream. I made a tactical noise." } },
       choices = {
         { text = "What happened to the centipede?", next = "w5_worst2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w5_worst2 = {
       lines = { { id = "w5_worst2_l", text = "Bashana took it to the druids, who studied it for three weeks and pronounced it \"a very large centipede\". Three weeks, Private. I could have told them that in the time it took to climb my leg. That is the Cenarion Circle for you." } },
       choices = {
         { text = "A tactical noise is a perfectly good response.", next = "BACK", reply = "Thank you, Private. You may go far, if you keep away from the dirt piles." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     howlong = {
@@ -394,7 +394,7 @@ P:NPC {
       choices = {
         { text = "Why Un'Goro soil, of all things?", next = "howlong_ungoro" },
         { text = "That's a lot of dirt.", next = "BACK", reply = "Oh, you noticed! I'll have them carve that on my grave." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     howlong_ungoro = {
@@ -409,7 +409,7 @@ P:NPC {
       choices = {
         { text = "You like your work, really.", next = "complain_like" },
         { text = "I'd complain too, in your place.", next = "BACK", reply = "Finally, someone with sense! I knew you'd be useful for something." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     complain_like = {
@@ -423,7 +423,7 @@ P:NPC {
       lines = { { id = "so_default", text = "The soil of Un'Goro Crater is enriched with magic, they say, and things grow there that grow nowhere else. The Circle thinks it can learn something from it, and I think it's dirt, but I'm not paid to think." } },
       choices = {
         { text = "What do you think they'll learn?", next = "soil2" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
       },
     },
     soil2 = {
@@ -434,12 +434,12 @@ P:NPC {
       lines = { { id = "pr_default", text = "Because I drilled braves for Cairne's war bands against the centaur, and old habits are harder to kill than centaur. Everyone who carries soil for me is a private, and the soil is the sergeant." } },
       choices = {
         { text = "And what does that make you?", next = "private2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     private2 = {
       lines = { { id = "p2_default", text = "The only one on this rise who knows how to make a proper pile, Private. Don't let the druids tell you any different." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     piles = {
       big = true,
@@ -447,7 +447,7 @@ P:NPC {
       choices = {
         { text = "I am offering. Hand me a shovel.", next = "BACK", reply = "Well, that's a first, and I'll believe it when the dirt moves. The shovel's by the pile, and mind you don't scatter any, because the Circle counts every handful.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Hauling dirt is your job, not mine.", next = "BACK", reply = "There it is, same as every Private, and I'd have bet my boots on it. Go on, then, walk off, and the dirt and I will keep each other company again.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     druids = {

@@ -86,7 +86,7 @@ P:NPC {
       lines = { { id = "hb_default", text = "The Atal'ai began it, and de Gurubashi of Zul'Gurub finished it. They have bound the power of our own gods, the loa of bat, snake, tiger and the rest, through their high priests, and dey pour it into Hakkar like water into a cracked jar." } },
       choices = {
         { text = "Then the priests must die first.", next = "priests" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     priests = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Then kill them cleanly. Mercy is wasted on them now.", next = "BACK", reply = "Dat is de warrior's answer, and maybe de right one, but de priests were our brothers once. I will remember dem as dey were, even as I cut dem down.", fx = { align = { light = -1 } } },
         { text = "If any can be saved, they should be. Try first.", next = "BACK", reply = "You have a gentle heart for dis work, and I will not mock it, for some of my elders say de same. Try if you can, but do not die trying, because Hakkar will not wait.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -103,7 +103,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "Because de Zandalar are de eldest of all trolls, and every troll empire dat ever rose remembers us as deir first teachers. If a troll god is loosed upon de world, it is our shame, and so it is our war, whether de other tribes thank us for it or not." } },
       choices = {
         { text = "And yet you need outsiders to fight it.", next = "outsiders" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -136,14 +136,14 @@ P:NPC {
       lines = { { id = "is_default", text = "Exzhal speaks for de king, Vinchaxa tends de altar of Zanza, and Jin'rokh deals with warriors because he is one. Al'tabim, Maywiki and Falthir trade with dose who walk other paths, and Rin'wosho sells to any friend of de tribe, and does not let you forget it." } },
       choices = {
         { text = "Why this island, of all places?", next = "isle_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     isle_why = {
       lines = { { id = "iw_default", text = "Because de water is between us and Zul'Gurub, and Hakkar's servants do not swim well. And because de orcs at Grom'gol and de goblins at Booty Bay are near enough to send heroes, and far enough dat deir quarrels do not land on my beach." } },
       choices = {
         { text = "A wise choice.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -153,7 +153,7 @@ P:NPC {
       choices = {
         { text = "Pride is a poor weapon. You were right to ask.", next = "BACK", reply = "Dese are wise words from an outsider, and I will carry dem to de elders who grumble. Pride never stopped a god, but heroes might.", fx = { align = { honor = 1 } } },
         { text = "Then pay us well, and keep your pride.", next = "BACK", reply = "Ha! You talk like a goblin, but at least you talk honest. De Zandalar pay in what de Zandalar have, and our pride we keep in our own pockets.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -187,7 +187,7 @@ P:NPC {
       },
       choices = {
         { text = "A lesson learned late is still learned.", next = "BACK", reply = "Perhaps. De Zandalar will watch and see if it holds, for we have time, and so do dey.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xnelf = {
@@ -212,7 +212,7 @@ P:NPC {
       lines = { { id = "he_default", text = "It is, and it will never beat in dis world again if de Zandalar can help it. We will take it home to Zandalar, where it will be watched by people who have watched such things for longer dan your kingdoms have had names." } },
       choices = {
         { text = "And what will you do now?", next = "after" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     after = {
@@ -270,7 +270,7 @@ P:NPC {
       lines = { { id = "w8_rep2_a", text = "De king's speakers on Zandalar, and if dey are pleased, de king himself, who has never once in his long life read de name of an outsider. Bring me de priests' heads, and perhaps you will be de first, and you will have Exzhal to thank for it." } },
       choices = {
         { text = "I'd settle for being remembered.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll earn it.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d6_priests = {
@@ -304,7 +304,7 @@ P:NPC {
       lines = { { id = "d6_priests2_a", text = "None of de five, outsider, but Jin'do de Hexxer, who is no high priest at all. He is de one who sang Hakkar back into dis world, and de priests only follow where he led, so when you find him, his head is de one de king wants most." } },
       choices = {
         { text = "Jin'do the Hexxer. I'll remember the name.", next = "BACK", fx = { learn = { "hakkar" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -338,7 +338,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "A Hakkari zealot, taken on de road to Zul'Gurub. He is bound in de Circle of Binding, and every day he tells us a little more about de temples, whether he means to or not." } },
       choices = {
         { text = "How do you make him talk?", next = "prisoner_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     prisoner_how = {
@@ -347,7 +347,7 @@ P:NPC {
       choices = {
         { text = "Whatever he did, torture shames the one who does it.", next = "BACK", reply = "Molthor would kiss you for dat, outsider, and maybe he is right. But Molthor has not looked into dis man's eyes and seen what he fed to de Soulflayer.", fx = { align = { light = 1 } } },
         { text = "Wring every word out of him. He's earned it.", next = "BACK", reply = "Dat is my thinking, and it is good to hear it from someone not of my tribe. He gave his children to Hakkar, so let him give de rest of his secrets to me.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -355,14 +355,14 @@ P:NPC {
       lines = { { id = "hd_default", text = "Because de king must see proof, and because the priests must be seen to fall. A head on a cord is a message every troll understands, from the Gurubashi to the Amani in the north, and the message is dat de Zandalar still rule the old ways." } },
       choices = {
         { text = "That sounds more like politics than war.", next = "heads_politics" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     heads_politics = {
       lines = { { id = "hp_default", text = "War is politics with blood on it, outsider, and de Zandalar have practised both for longer dan your people have had walls. When dis is done, every tribe will know who came to de jungle when de god returned, and who did not." } },
       choices = {
         { text = "You think far ahead.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -370,7 +370,7 @@ P:NPC {
       lines = { { id = "ki_default", text = "Rastakhan is old, and wise, and he does not leave Zandalar for anything less dan de end of de world, and so he sent me. He chose me because I do not forget a word he says, and I will not forget yours either." } },
       choices = {
         { text = "Then I'll choose my words carefully.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -433,14 +433,14 @@ P:NPC {
         { text = "Can any of them still be saved?", next = "w8_pray2" },
         { text = "They chose Hakkar. They deserve no prayers.", next = "w8_pray2", fx = { align = { order = 1 } } },
         { text = "Mercy for the common folk is right, even in war.", next = "w8_pray2", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w8_pray2 = {
       lines = { { id = "w8_pray2_a", text = "Zanza does not tell me, and I do not ask him, because a servitor's prayer is a gift and not a bargain. When de priests fall and de loa go home, we will see who is left in Zul'Gurub, and den we will know." } },
       choices = {
         { text = "Then I'll help the priests fall.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -464,7 +464,7 @@ P:NPC {
       choices = {
         { text = "One at a time, then.", next = "BACK" },
         { text = "What happens to someone who drinks two?", next = "d6_elix3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d6_fall = {
@@ -482,7 +482,7 @@ P:NPC {
       },
       choices = {
         { text = "The Darkspear chose better.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -515,7 +515,7 @@ P:NPC {
       lines = { { id = "za_default", text = "A loa of de Zandalar, de keeper of elixirs and of de spirit's strength. De potions Rin'wosho sells carry Zanza's blessing, and dey are why some of your heroes walk into Zul'Gurub laughing and walk out again." } },
       choices = {
         { text = "Do your loa answer outsiders too?", next = "zanza_out" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     zanza_out = {
@@ -524,7 +524,7 @@ P:NPC {
       choices = {
         { text = "Keep your gods' names to yourselves. It's safer.", next = "BACK", reply = "Dat is de careful way, and de elders who say it are not fools. But silence did not save de Gurubashi gods, so I am not sure it will save ours.", fx = { align = { order = 1 } } },
         { text = "Knowledge hidden is knowledge stolen. Teach whoever asks.", next = "BACK", reply = "You speak like a scholar of de Zandalar, and I am glad to hear it. Knowledge kept in de dark grows teeth, and de Gurubashi priests showed us whose teeth.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -532,14 +532,14 @@ P:NPC {
       lines = { { id = "co_default", text = "Gurubashi, Vilebranch and Witherbark; Sandfury, Skullsplitter and Bloodscalp; Zulian, Razzashi and Hakkari. Each set is a piece of de empire dat broke apart when Hakkar was first cast out, and bringing dem together again here is a kind of prayer." } },
       choices = {
         { text = "The Bloodscalp and Skullsplitter are here in this jungle.", next = "coins_tribes" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     coins_tribes = {
       lines = { { id = "ct_default", text = "Yes, and dey would kill you for asking about deir grandfathers' coins, and dey would be right to be angry. But deir grandfathers' coins lie in Zul'Gurub's vaults, and dey have no more claim to dem dan de dead do." } },
       choices = {
         { text = "I'll see what I can find.", next = "BACK", fx = { affinity = 1, learn = { "yenniku" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -547,14 +547,14 @@ P:NPC {
       lines = { { id = "py_default", text = "You may kneel, and Zanza may listen, but do not ask de loa for anything. A loa who grants an outsider a favor will one day come to collect, and you will not like de price." } },
       choices = {
         { text = "Then I'll only give thanks.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bijou = {
       lines = { { id = "bi_default", text = "It breaks, and de mojo in it goes back to de loa it was stolen from, and so de bijou screams a little when it dies. Do not listen too closely, and do not try to keep one, for dey whisper to dose who carry dem too long." } },
       choices = {
         { text = "I'll be quick about it.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -611,7 +611,7 @@ P:NPC {
       },
       choices = {
         { text = "Then forge me something worth wearing.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -637,14 +637,14 @@ P:NPC {
       },
       choices = {
         { text = "What happens if he kills one of us?", next = "d6_fought3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     d6_fought3 = {
       lines = { { id = "d6_fought3_a", text = "De spirit rises and de priests' magic keeps it near, and a healer may call it back, if de healer is quick. Kill de raptor first if you can, because Mandokir mourns his beast, and a grieving troll fights badly." } },
       choices = {
         { text = "Kill the raptor first. Understood.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d6_only = {
@@ -661,7 +661,7 @@ P:NPC {
       choices = {
         { text = "Strength alone wins wars. The rest is talk.", next = "BACK", reply = "Strength wins de fight in front of you, and dat is enough for me. Let de priests talk of what comes after.", fx = { align = { order = -1 } } },
         { text = "Strength without discipline gets warriors killed.", next = "BACK", reply = "Hmph, you sound like Molthor, but you are not wrong. De berserkers of de city are strong, and dey are dead, and discipline is why.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -696,7 +696,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "Powerful mojo from de old empire, coins and bijous and primal things, and each holds a trace of de magic de Gurubashi used when dey ruled. We take dem, we make armor from deir strength, and we give dat armor to dose who fought for it." } },
       choices = {
         { text = "Why give it away at all?", next = "paragons_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     paragons_why = {
@@ -705,7 +705,7 @@ P:NPC {
       choices = {
         { text = "Gear belongs on whoever fights hardest. You're right.", next = "BACK", reply = "Ha! Dat is what I tell Exzhal every morning, and he scowls at me every morning. Fight hard, hero, and de armor will find you.", fx = { align = { order = -1 } } },
         { text = "A tribe's craft is its own. Exzhal has a point.", next = "BACK", reply = "Exzhal will be very pleased to hear an outsider say so, and he will never let me forget it. But a craft dat sits in a chest does not save anyone from Hakkar.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -713,7 +713,7 @@ P:NPC {
       lines = { { id = "mu_default", text = "De Fist of Rastakhan, de greatest warrior of de Zandalar, and my master. He would have come himself, but de king keeps his fist close, and so he sent me, which he says is like sending a smaller fist." } },
       choices = {
         { text = "Is that a compliment?", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -725,14 +725,14 @@ P:NPC {
       },
       choices = {
         { text = "I'll earn every piece.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dire = {
       lines = { { id = "di_default", text = "A troll who has grown big and hard because de loa made him so. Small trolls laugh at us until we stand up, and den dey stop laughing, and dat is all you need to know." } },
       choices = {
         { text = "I'll remember not to laugh.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

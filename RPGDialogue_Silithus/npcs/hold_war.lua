@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "Am I on the blue list?", next = "w9_lists2" },
         { text = "Who's on the blue list?", next = "w9_lists2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "w9_lists2_d", text = "Not yet, though I do keep a pen ready. Mostly it's goblins, who sell to both camps and then tell each camp the other paid more, and one orc who keeps stealing the dwarves' ale and leaving tusks in the barrel." } },
       choices = {
         { text = "I'll stay off it.", next = "BACK", reply = "See that you do. Blue ink is expensive out here." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -122,7 +122,7 @@ P:NPC {
       lines = { { id = "du_default", text = "Work at the front: fighting, carrying, healing, whatever the camp captains need. Once you've done enough, they sign your papers, and I give you real assignments: combat, tactics or logistics, each with its own briefings and its own badges." } },
       choices = {
         { text = "Which assignment matters most?", next = "duty_which" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     duty_which = {
@@ -131,7 +131,7 @@ P:NPC {
       choices = {
         { text = "Then I'll haul. Somebody has to keep the line fed.", next = "BACK", reply = "You have the patience of the old Sentinels. I carried water for the druids for longer than you have been alive before they let me call the winds, and I don't regret a single trip.", fx = { align = { order = 1 } } },
         { text = "Hauling is for others. Send me where the fighting is.", next = "BACK", reply = "Then I will send you, but remember that a soldier with no water is a soldier lying in the sand, and someone has to carry it to you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -139,19 +139,19 @@ P:NPC {
       lines = { { id = "ap_default", text = "Because they hate each other more than they hate the silithid, and I can't fight a war with two armies busy watching each other's backs. Separate camps, separate captains, and one Circle in the middle trying to keep them both pointed at the hives." } },
       choices = {
         { text = "Will they ever fight together?", next = "apart_together" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     apart_together = {
       lines = { { id = "at_default", text = "If what's under those hives is as bad as the Circle fears, they'll have to. I'd like to see it, if only once, because it will mean the world finally noticed what's happening in this desert." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "ahn_qiraj" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "ahn_qiraj" } } } },
     },
 
     badges = {
       lines = { { id = "ba_default", text = "Combat, Tactical and Logistics badges, earned by completing the camp captains' briefings. Bring me one of each and I'll note your allegiance to the Circle, and Vargus will trade gear for the rest, because the Circle does reward those who serve it." } },
       choices = {
         { text = "And if I don't need gear?", next = "badges_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     badges_why = {
@@ -280,7 +280,7 @@ P:NPC {
       choices = {
         { text = "Does anyone here try to stab you?", next = "w9_cheer2" },
         { text = "A smile hides a lot.", next = "w9_cheer2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -288,7 +288,7 @@ P:NPC {
       lines = { { id = "w9_cheer2_d", text = "Not yet, though a Twilight fellow did ask me rather too closely what I'd sell him for a \"difficult rival.\" I told him the price was his name, his master's name and a week's head start for me, and he didn't care for the bargain." } },
       choices = {
         { text = "Smart of you.", next = "BACK", reply = "Ravenholdt teaches us to sell everything but ourselves, friend." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -296,7 +296,7 @@ P:NPC {
       lines = { { id = "ma_default", text = "A manor in the hills of Alterac, home to the best rogues in the world, and nobody finds it unless we want them to. We take the work that needs doing quietly, and we don't ask anyone which flag they fly." } },
       choices = {
         { text = "How does someone get invited?", next = "manor_invite" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     manor_invite = {
@@ -308,17 +308,17 @@ P:NPC {
       lines = { { id = "ve_default", text = "Venoxis is a troll high priest in Zul'Gurub who's turned himself into something like a great serpent, and Kurinnaxx is a silithid brute guarding the Ruins of Ahn'Qiraj. Both of them carry venom that ought to be impossible, and impossible is exactly what the manor wants." } },
       choices = {
         { text = "What will you make from them?", next = "venoms_make" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     venoms_make = {
       lines = { { id = "vm_default", text = "That's between me, my brother and the vials, friend. I'll tell you this much: the result will be something no healer in Azeroth has a cure for, and Lord Ravenholdt will be very particular about who gets to use it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
 
     brother = {
       lines = { { id = "br_default", text = "Smudge, back at the manor, who handles the everyday poisons while I'm off chasing the rare ones. He says I took this job to get out of the cold, and he's not entirely wrong, though I'd forgotten how much sand gets into everything." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     coward = {
@@ -332,7 +332,7 @@ P:NPC {
     },
     coward_end = {
       lines = { { id = "ce_default", text = "I think a silithid doesn't care how it dies, and neither does a troll god's priest. Save your fair fights for people who'll return the favor, and use the vials on everything else." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     ravenholdt = {
@@ -408,7 +408,7 @@ P:NPC {
       choices = {
         { text = "Which of you was?", next = "w9_hide2" },
         { text = "What did you make from it?", next = "w9_hide2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -416,26 +416,26 @@ P:NPC {
       lines = { { id = "w9_hide2_d", text = "Me, eventually, though it took salt, a rope and Layo Starstrike sitting on it. It made three pairs of boots that the sand can't get into, and I've never found another hide like it, which is probably for the best." } },
       choices = {
         { text = "Sounds like quite an afternoon.", next = "BACK", reply = "It was the most exciting thing to happen at Valor's Rest in a year." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     rest = {
       lines = { { id = "re_default", text = "Because the hunters pass through here on their way to the southern hives, and hunters need thread and salt. It's named for the soldiers buried here, and it's quiet, which suits me, though the quiet is not always a friendly one." } },
       choices = {
         { text = "Who were the soldiers buried here?", next = "rest_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     rest_dead = {
       lines = { { id = "rd_default", text = "Kaldorei, mostly, from the war against the swarm a thousand years ago, when the bugs came pouring out of Ahn'Qiraj and nearly overran us. Our people won, barely, and walled the insects in, and left the dead here because there was no one left to carry them home." } },
       choices = {
         { text = "And the quiet that isn't friendly?", next = "rest_quiet" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "ahn_qiraj" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "ahn_qiraj" } } },
       },
     },
     rest_quiet = {
       lines = { { id = "rq_default", text = "Some nights the wind stops all at once, and the sand stops hissing, and you can hear the hives breathing under the ground, or I think I can. I don't sleep on those nights. I stitch, because a needle doesn't care what's underneath it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "silithid" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "silithid" } } } },
     },
     hides = {
       big = true,
@@ -445,45 +445,45 @@ P:NPC {
         { text = "Hunt the hives dry. They'd do it to us.", next = "BACK", reply = "They would, and they do, so I'll not argue, but bring me hides with fewer holes in them, because the holes don't sell.", fx = { align = { light = -1 } } },
         { text = "The druids are right. Take only what you need.", next = "BACK", reply = "Maybe so, and I'll buy what I need and grumble about the rest, which is the only thing in Silithus I never run short of.", fx = { align = { light = 1 } } },
         { text = "Sand worm hide? How big are these worms?", next = "worms" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     worms = {
       lines = { { id = "wo_default", text = "Big enough that you feel them before you see them, and by the time you see them you've usually made a poor decision. One hunter brought me a strip as long as this stall and wouldn't say how he got it, and his hands shook the whole time we haggled." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     weary = {
       lines = { { id = "we_default", text = "I don't, but I'm good at it, and that's what a craftsman learns to settle for. I worked hides in Ashenvale once, soft deer and saber pelts, and every so often I take one out of my pack just to remember what leather is supposed to feel like." } },
       choices = {
         { text = "Then why not go back to Ashenvale?", next = "weary_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     weary_why = {
       lines = { { id = "ww_default", text = "Because the Circle needed someone out here who knew which end of a hide is which, and nobody else said yes fast enough. I said yes because I was bored, and I've had a great many years since to regret being bored." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     plate = {
       lines = { { id = "pl_default", text = "Don't stitch it, drill it, with a fine awl and patience, and soak the thread in oil so the edges don't saw through it. Better yet, sell the plate to the Hold and buy scorpid shell, which is honest material and doesn't argue with you." } },
       choices = {
         { text = "Who at the Hold buys it?", next = "plate_buy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     plate_buy = {
       lines = { { id = "pb_default", text = "Vargus at the forge, for armour, and the Circle's quartermasters, who want to study it, though I've never seen what they learn. The goblins at the Hold buy anything, of course, but they pay in promises and charge in coin." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     neighbors = {
       lines = { { id = "ne_default", text = "Layo Starstrike tends the graves and talks to the dead more kindly than he talks to me, which is fair, since they complain less. Beyond him there's only the wind, and whatever the wind brings, which lately has been cultists in robes asking for directions." } },
       choices = {
         { text = "Cultists? What sort of cultists?", next = "cultists" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cultists = {
       lines = { { id = "cu_default", text = "Twilight's Hammer, the druids call them, humans and orcs and worse, all wearing the same robes and the same smile. One tried to buy rope from me last month, and I told him I was out, which was a lie, and I'd tell it again." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "twilights_hammer" } } } },
     },
   },
 

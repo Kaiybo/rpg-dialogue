@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Discipline has its place, Theocritus. I respect your study.", next = "BACK", reply = "How gracious, and quite unexpected. I'll amend the footnote to a short paragraph.", fx = { align = { order = 1 } } },
         { text = "Footnotes, is it? My spirits have answered when your arcane failed.", next = "BACK", reply = "When it failed in someone else's hands, perhaps. Mine are rather more reliable. Do mind the stairs.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "I'll solve your problem, and gladly.", next = "BACK", reply = "Splendid, and do try to be quick about it. Morganth won't wait on your convenience.", fx = { align = { order = 1 } } },
         { text = "Find someone else to hit things for you.", next = "BACK", reply = "I have, and you're what turned up. Do close the door on your way out.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "I'll watch and report what I see.", next = "BACK", reply = "Precisely what I need, and nothing more. The Eye will be grateful.", fx = { align = { order = 1 } } },
         { text = "I'll take my own counsel on what I find.", next = "BACK", reply = "Then take it somewhere else, and do close the door. I've no use for a scout who keeps secrets.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xrogue = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "I'm no spy for Morganth. You can trust me, Theocritus.", next = "BACK", reply = "Trust is a luxury in this tower, but I'll consider it. The gnomes will be watching.", fx = { align = { order = 1 } } },
         { text = "Your gnomes won't catch me. I'd be careful, mage.", next = "BACK", reply = "They caught the last one who said that, and he's still apologizing. Do see yourself out.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -145,7 +145,7 @@ P:NPC {
       choices = {
         { text = "Not everything must be measured to be true.", next = "BACK", reply = "And yet the thing still works, which is infuriating. I'll grant you that much.", fx = { align = { order = -1 } } },
         { text = "You're right. Magic should be understood.", next = "BACK", reply = "At last, someone sensible! You may stay a moment longer.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -154,7 +154,7 @@ P:NPC {
       choices = {
         { text = "Some things aren't meant to be measured, Theocritus.", next = "BACK", reply = "Perhaps not, but they're terribly inconvenient for a man of my habits. I'll leave them to the Cathedral.", fx = { align = { light = 1 } } },
         { text = "Then you're wise. Faith without proof is a crutch.", next = "BACK", reply = "A sensible view, and rarely heard in this kingdom. You may tell the priests I agree.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapala = {
@@ -259,7 +259,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you read his thoughts?", next = "eye" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "morganth", "blackrock" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "morganth", "blackrock" } } },
       },
     },
 
@@ -297,7 +297,7 @@ P:NPC {
       lines = {
         { id = "tg_default", text = "They are the Servants of Azora, loyal, tireless and armed, and they are also the only people in Elwynn who never ask me to fix their ploughs." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     eye = {
       lines = {
@@ -305,7 +305,7 @@ P:NPC {
       },
       choices = {
         { text = "I could set one.", next = "BACK", when = { minLevel = 20 }, fx = { affinity = 1, learn = { "morganth" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -353,7 +353,7 @@ P:NPC {
       lines = {
         { id = "mk_default", text = "Morganth said that, I'm told, in nearly those words, so think about it on the way down, because there are a great many stairs." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "morganth" } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "morganth" } } } },
     },
     warlock = {
       lines = {
@@ -379,14 +379,14 @@ P:NPC {
       },
       choices = {
         { text = "It does.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     noble = {
       lines = {
         { id = "nb_default", text = "Court is where competent people go to be wasted, so stay out here, where the dangers are honest." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 

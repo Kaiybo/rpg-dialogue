@@ -74,7 +74,7 @@ P:NPC {
       },
       choices = {
         { text = "Hay's a fine currency.", next = "BACK", reply = "It is when you've got a kodo-brush business, pal." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_buy3 = {
@@ -82,7 +82,7 @@ P:NPC {
         { id = "w7_buy3_l1", text = "It ain't, but it's good public relations, and that's an investment, friend. The tauren like me now, and nobody's tried to run me off the hill in a month." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     project = {
@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "Do the tauren actually want a steam plough?", next = "project_want" },
         { text = "One fire out of two isn't bad.", next = "BACK", reply = "That's what I said! The farmer was less excited about it, but I'm told he's coming round." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     project_want = {
@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "They never haggle at all?", next = "tauren_haggle" },
         { text = "You must charge them too much, then.", next = "BACK", reply = "Listen, I charge 'em fair, and that's more than the Venture boys would. I've got a reputation up here." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     tauren_haggle = {
@@ -119,7 +119,7 @@ P:NPC {
       lines = { { id = "dummy_d", text = "Normal? It's practically a rite of passage, friend! The first one I built blew my eyebrows clean off, and the second took the whole shed, so if yours only exploded, you're already ahead of where I was at your age." } },
       choices = {
         { text = "That's oddly comforting.", next = "BACK", reply = "That's engineering! Comfort in the face of combustion." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -136,7 +136,7 @@ P:NPC {
       lines = { { id = "vem_default", text = "Because a Venture contract has more small print than a gnome's diary, pal, and somewhere in it they own your eyebrows. The tauren chase 'em off the lake and they come right back, and I sell 'em nothing, and that's my little protest." } },
       choices = {
         { text = "That's a good protest.", next = "BACK", fx = { affinity = 1, learn = { "venture_company" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -144,14 +144,14 @@ P:NPC {
       lines = { { id = "al_default", text = "No neighbors, no rent, no foreman, and nobody to complain when something goes boom at midnight. It's paradise, pal, if you don't count the wind and the swoops and the long walk for water." } },
       choices = {
         { text = "Doesn't it get lonely?", next = "al_lonely" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     al_lonely = {
       lines = { { id = "all_default", text = "Lonely? I talk to my machines, and they talk back, mostly with sparks. And customers like you climb up here every few days, so I get just enough company to remember why I moved away from it." } },
       choices = {
         { text = "I'll take that as a compliment.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -159,12 +159,12 @@ P:NPC {
       lines = { { id = "be_default", text = "A rocket-powered butter churn, pal, which churned a whole barrel of cream in four seconds and then flew into the lake. The butter was excellent, and the fish ate well for a week." } },
       choices = {
         { text = "Will you build another?", next = "be_again" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     be_again = {
       lines = { { id = "bea_default", text = "Already sketching it, chum, on the back of the bill for the first one. Nobody's paid it yet, so the design's still technically on account." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
 
