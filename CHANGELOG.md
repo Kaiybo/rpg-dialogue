@@ -2,6 +2,13 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.119.0 (2026-11-30): Something Else to Say
+- Long reply lists now page: past six replies, "There's something else I wanted to ask." shows the rest.
+- Quest and service NPCs that had no mood greetings now greet you warmly or coldly by standing.
+- The ~35,000 bare "Something else." replies now read as whole sentences, in eight variations.
+- Small consistency fixes; Duke Foehammer moved to Silithus.
+- No new files: /reload is enough.
+
 ## 0.118.0 (2026-11-30): Promises Kept
 No new files; a /reload is enough.
 - **Deeper still.** The 911 NPCs who still had the least to say each get two new conversation branches.
