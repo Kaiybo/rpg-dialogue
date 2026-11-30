@@ -77,6 +77,7 @@ P:NPC {
         { id = "h_again2", text = "Another question. Very well, I have nothing else to eat at present." },
       },
       choices = {
+        { text = "What is it like, tending to the dead?", next = "mr_tend" },
         { text = "Why wouldn't you eat the demon?", next = "dd_xarkul", when = { questDone = TODO_QUEST("Yashiro's Windwalk") } },
         { text = "These dead were soldiers once, by the look of them.", next = "dead" },
         { text = "The dead here should not be walking.", next = "why" },
@@ -89,6 +90,54 @@ P:NPC {
       },
     },
 
+    mr_tend = {
+      lines = {
+        { id = "mrt_default", narr = "The great vulture settles its wings with a dry rustle and regards you with one pale eye.", text = "Quiet, mostly. A body falls, and the forest sends its small creatures, and then my children, and then me. What was flesh becomes soil, and the soil becomes root. It is the oldest work in the world, and the least thanked." },
+      },
+      choices = {
+        { text = "Do you ever grow tired of it?", next = "mr_te_tired" },
+        { text = "Do you mourn the ones you tend?", next = "mr_te_mourn" },
+        { text = "It's sacred work. The forest owes you its life.", next = "mr_te_sacred", fx = { align = { light = 1 } } },
+        { text = "It's carrion work. Somebody has to do it.", next = "mr_te_carrion", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mr_te_tired = {
+      lines = {
+        { id = "mrtt_default", text = "Tired? The cycle does not tire, so neither may I. What wearies me is the dead who will not lie down, the ones some fool's magic drags up again. Those I cannot return to the soil, and they rot the work for everyone." },
+      },
+      choices = {
+        { text = "Then I'll help you put them down.", next = "BACK", reply = "Good. Do it cleanly, and I will not complain about the mess.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mr_te_mourn = {
+      lines = {
+        { id = "mrtm_default", text = "I remember them, which is a kind of mourning. A stag that fought three wolves. A dryad who died singing. A night elf child who should not have wandered so far. The forest forgets. I do not." },
+      },
+      choices = {
+        { text = "That's a heavy memory to keep.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mr_te_sacred = {
+      lines = {
+        { id = "mrts_default", narr = "It ruffles its neck feathers, and you think it is pleased.", text = "You have better manners than most who climb this mountain. The druids call me an omen and look away. It is pleasant, now and then, to be called something kinder." },
+      },
+      choices = {
+        { text = "You've earned it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mr_te_carrion = {
+      lines = {
+        { id = "mrtc_default", text = "Somebody does, and that somebody is me, so mind your tongue while you stand in my roost. Carrion is only life that has not finished being useful. You will be some yourself, one day." },
+      },
+      choices = {
+        { text = "Fair point. I meant no offense.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     dead = {
       lines = {
         { id = "d_default", text = "Soldiers, mostly. When the Legion came up the mountain, the defenders camped here below the summit, and when the fighting reached them, they died here in great numbers. The living carried away the ones they could, and the ones they could not stayed with me." },
