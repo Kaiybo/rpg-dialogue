@@ -53,6 +53,7 @@ P:NPC {
         { id = "h_again2", text = "Ask away, while I keep half an eye on the road." },
       },
       choices = {
+        { text = "How did you and Kerlonian meet?", next = "li_met" },
         { text = "Who is Kerlonian?", next = "kerlonian" },
         { text = "Why does he keep falling asleep?", next = "dream" },
         { text = "He told me he was going home to Auberdine.", next = "auberdine" },
@@ -64,6 +65,54 @@ P:NPC {
       },
     },
 
+    li_met = {
+      lines = {
+        { id = "lim_default", narr = "Her face softens, and she forgets for a moment to watch the road.", text = "In Auberdine, long before Teldrassil had leaves. He was a young druid who kept falling asleep in the middle of conversations, which should have warned me. He said I was the only person who ever waited for him to finish a sentence." },
+      },
+      choices = {
+        { text = "And you've been waiting ever since.", next = "li_me_wait" },
+        { text = "What made you fall for him?", next = "li_me_fall" },
+        { text = "Love that waits is the truest kind.", next = "li_me_true", fx = { align = { order = 1 } } },
+        { text = "You deserve someone who stays awake for you.", next = "li_me_awake", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    li_me_wait = {
+      lines = {
+        { id = "limw_default", text = "Ever since, yes. I tell myself it's romantic. Some days it is. Other days I want to throw his horn of awakening into the lake and see whether he notices." },
+      },
+      choices = {
+        { text = "He'd sleep right through it.", next = "BACK", reply = "Of course he would. That's what makes it so maddening.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    li_me_fall = {
+      lines = {
+        { id = "limf_default", text = "When he's awake, truly awake, he sees the world as if it were new. He once spent an hour telling me about a single moth. I didn't know a moth could be so beautiful until he described it." },
+      },
+      choices = {
+        { text = "That's lovely.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    li_me_true = {
+      lines = {
+        { id = "limt_default", narr = "She smiles, a little tearfully.", text = "Thank you. Everyone at the outpost tells me to give up on him. It's good to hear someone say that waiting isn't foolish." },
+      },
+      choices = {
+        { text = "It isn't. Not for him.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    li_me_awake = {
+      lines = {
+        { id = "lima_default", text = "Perhaps I do. But I chose him, sleepy and all, and choices like that are not easily unmade. If he comes home, I'll be here. If he doesn't, well, ask me again then." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     kerlonian = {
       lines = { { id = "ke_default", text = "He's a druid of the Cenarion Circle, gentle and clever and absolutely hopeless at being on time. He went into the Dream with the others, long ago, and I waited, and now he's out and I'm still waiting, which I'm told is very romantic." } },
       choices = {
