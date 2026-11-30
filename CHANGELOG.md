@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Dark Cleric Beryl explains what her students listen for in the shadow.
 - Muglash talks about the naga of Zoram Strand.
 - Lorekeeper Lydros hints at what feeds the Shen'dralar's magic.
 - About 300 more clipped replies ("Another matter.", "Another question.", "Fair.") are whole sentences.

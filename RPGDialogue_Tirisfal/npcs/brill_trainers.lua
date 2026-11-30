@@ -52,6 +52,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, then. Silence is a lesson too, but not one you seem ready for." },
       },
       choices = {
+        { text = "What are your students listening for?", next = "be_listen" },
         { text = "Train me.", next = "BUSINESS", when = { class = "PRIEST" } },
         { text = "Why test the Light, if we serve the shadow?", next = "test" },
         { text = "Who is Deathguard Kel?", next = "kel" },
@@ -62,6 +63,54 @@ P:NPC {
       },
     },
 
+    be_listen = {
+      lines = {
+        { id = "bel_default", narr = "She lowers her voice even further, until it is barely more than a rasp.", text = "The shadow speaks, if you are quiet enough. Not in words, exactly. More like the hush in a crypt just before something moves. A priest who can hear it can use it. A priest who listens too long starts to answer." },
+      },
+      choices = {
+        { text = "What happens to the ones who answer?", next = "be_li_answer" },
+        { text = "Do you still hear it?", next = "be_li_you" },
+        { text = "Listen as long as you like. Power is power.", next = "be_li_power", fx = { align = { light = -1 } } },
+        { text = "Some voices should never be listened to.", next = "be_li_never", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    be_li_answer = {
+      lines = {
+        { id = "bela_default", text = "They stop coming to lessons. Then they stop coming to Brill. The deathguards find some of them in the fields, talking to the wind. I have learned to send the worst listeners to the apothecaries early, while they still remember their names." },
+      },
+      choices = {
+        { text = "That's grim.", next = "BACK", reply = "It is Tirisfal, child. Grim is the weather.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    be_li_you = {
+      lines = {
+        { id = "bely_default", text = "Every night. I keep a candle lit and the Light close, and I recite my old prayers from before. They do not mean what they used to, but they are loud enough to drown it out until dawn." },
+      },
+      choices = {
+        { text = "That's a clever trick.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    be_li_power = {
+      lines = {
+        { id = "belp_default", narr = "She studies you with something close to pity.", text = "Every student who walks in here says that. Half of them still believe it a year later. The other half are in the fields, talking to the wind." },
+      },
+      choices = {
+        { text = "I'll take my chances.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    be_li_never = {
+      lines = {
+        { id = "beln_default", text = "Then you'll make a poor shadow priest and a long-lived one. I can respect that. Learn the Light first, and let the dark wait until you are strong enough to tell it no." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     test = {
       lines = { { id = "t_default", text = "Because the Light is a tool, and a good one, and I'll not have my students throw it away out of spite. A priest who can't mend a wounded Deathguard is no use to anyone, however dark the words she whispers." } },
       choices = {
