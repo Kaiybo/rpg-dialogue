@@ -21,6 +21,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - Galthuk tells the story of the old axe on his wall.
 - Adair Gilroy talks about his favorite book.
 - High Priest Thel'danis speaks of the pilgrims who still visit Uther's Tomb.
+- Lord Victor Nefarius sneers at the Dark Iron dwarves beneath Blackrock Spire.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
