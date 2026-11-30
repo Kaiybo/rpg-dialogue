@@ -387,6 +387,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "A rogue. Every season I get a few who think the Den's for warriors only, and every season they prove me wrong somewhere in the scrub." },
       },
       choices = {
+        { text = "What was your own first trial, Gornek?", next = "go_own" },
         { text = "What do you make of humans, Gornek?", next = "hu_view" },
         { text = "I helped Gar'Thok at Tiragarde Keep, Gornek.", next = "dd_tiragarde", when = { questDone = TODO_QUEST("Vanquish the Betrayers") } },
         { text = "Someone close to me came through the Den, Gornek.", next = "xalt_gornek", when = { alt = true } },
@@ -406,6 +407,54 @@ P:NPC {
       again = {
         { id = "h_again", text = "Something else, recruit? Make it quick, because the boars aren't going to wait for you." },
         { id = "h_again2", text = "Speak. I'd rather hear it now than find out later you were too proud to ask." },
+      },
+    },
+    go_own = {
+      lines = {
+        { id = "goo_default", narr = "He grunts, and for a moment his stern face softens into something like a grin.", text = "There was no valley for me, pup. I was born in a human camp. My first trial was stealing bread from a guard's table without being whipped for it. I failed. I tried again the next night, and the night after that." },
+      },
+      choices = {
+        { text = "Did you ever succeed?", next = "go_ow_succeed" },
+        { text = "How did you get out of the camp?", next = "go_ow_out" },
+        { text = "The young here have it easy by comparison.", next = "go_ow_easy", fx = { align = { honor = -1 } } },
+        { text = "Then you know why these trials matter.", next = "go_ow_matter", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    go_ow_succeed = {
+      lines = {
+        { id = "goos_default", text = "On the ninth night. I split the bread with the three orcs in my pen, and none of us got more than a mouthful. It was the best meal I ever had. A Horde is that: nine tries and a shared crust." },
+      },
+      choices = {
+        { text = "That's a good lesson.", next = "BACK", reply = "Remember it when you've got a full belly and a friend who doesn't.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    go_ow_out = {
+      lines = {
+        { id = "gooo_default", text = "The Warchief came. Thrall and his Frostwolves broke the walls one night, and we ran out under the stars. I'd never seen so many. I stood there staring at the sky until a grunt kicked me to keep moving." },
+      },
+      choices = {
+        { text = "That's a night to remember.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    go_ow_easy = {
+      lines = {
+        { id = "gooe_default", narr = "His eyes narrow.", text = "Easy? Good. That's what we bled for. I want every pup in this valley to grow up thinking a scorpid is the worst thing in the world. Let them stay that soft as long as the world allows." },
+      },
+      choices = {
+        { text = "I didn't think of it that way.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    go_ow_matter = {
+      lines = {
+        { id = "goom_default", text = "Aye. The trial isn't about scorpids or boars. It's about getting up the ninth time. Anyone can fight. A true member of the Horde keeps fighting after he's lost." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warrior = {
