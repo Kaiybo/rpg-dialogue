@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Lord Maxwell Tyrosus speaks of Naxxramas hanging over the Plaguelands.
 - Shadow Priest Sarvis remembers his life as a priest of the Light near Brill.
 - Krog speaks of Mok'Morokk and the exiled Stonemaul ogres.
 - Andorgos speaks of what the dragons will do after Ahn'Qiraj.
