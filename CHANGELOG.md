@@ -9,6 +9,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - King Magni has a new conversation about what the Explorers' League found in Uldaman.
 - Cairne Bloodhoof talks about why the tauren built Thunder Bluff on the mesas.
 - Tyrande Whisperwind speaks of Shandris Feathermoon, the orphan she raised.
+- Vol'jin speaks of his father Sen'jin and the vision that led the Darkspear to Thrall.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
