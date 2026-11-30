@@ -247,6 +247,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. I have a stack of dispatches from Orgrimmar and Stormwind both, but they can wait a moment for you." },
       },
       choices = {
+        { text = "What was Archmage Antonidas like as a teacher?", next = "jp_antonidas" },
         { text = "Do the night elves still trust humans, my lady?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Why keep peace with the Horde?", next = "peace" },
         { text = "Theramore seems a young city, my lady.", next = "lordaeron" },
@@ -276,6 +277,54 @@ P:NPC {
       },
     },
 
+    jp_antonidas = {
+      lines = {
+        { id = "jpa_default", narr = "She smiles, and the smile turns rueful before it is finished.", text = "Exacting. Patient with mistakes and merciless with laziness. He took me as his apprentice when I was barely more than a girl, and he never once let me forget that power without discipline is only a quicker way to ruin." },
+      },
+      choices = {
+        { text = "What happened to him?", next = "jp_an_fate" },
+        { text = "What was the hardest lesson he taught you?", next = "jp_an_lesson" },
+        { text = "Magic should be bound by strict rules, as he taught.", next = "jp_an_rules", fx = { align = { order = 1 } } },
+        { text = "Rules held Dalaran back. Magic should be free.", next = "jp_an_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    jp_an_fate = {
+      lines = {
+        { id = "jpaf_default", text = "Arthas killed him when the Scourge took Dalaran, and Kel'Thuzad was raised from his ashes. I was already gone west, as the prophet urged. I have never decided whether leaving was wisdom or cowardice." },
+      },
+      choices = {
+        { text = "It was wisdom. Theramore is proof.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    jp_an_lesson = {
+      lines = {
+        { id = "jpal_default", text = "He had me light a single candle, every morning, for a whole season, and nothing else. I was furious. By the end I could light it from across the room without thinking, and I understood that control is the whole of the art." },
+      },
+      choices = {
+        { text = "A wise teacher.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    jp_an_rules = {
+      lines = {
+        { id = "jpar_default", text = "He would have liked you. Though I will say that the Kirin Tor's rules did not stop Kel'Thuzad, and they did not save the city. Rules are a wall, and a wall needs someone willing to stand on it." },
+      },
+      choices = {
+        { text = "Then stand on it, Lady Proudmoore.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    jp_an_free = {
+      lines = {
+        { id = "jpaf2_default", narr = "Her eyes narrow, not unkindly.", text = "Kel'Thuzad said much the same, before he went north to find a master who would teach him without limits. I would be careful whom you echo, friend." },
+      },
+      choices = {
+        { text = "Fair warning. I'll think on it.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     peace = {
       big = true,
       lines = {
