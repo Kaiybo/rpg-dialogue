@@ -100,6 +100,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. Questions are the only coin I collect." },
       },
       choices = {
+        { text = "How do the tauren keep their history?", next = "st_history" },
         { text = "What do you make of the Forsaken, sage?", next = "forsaken" },
         { text = "Tell me about the Compendium of the Fallen.", next = "compendium" },
         { text = "What did the discs from Uldaman say?", next = "discs", when = { questDone = TODO_QUEST("The Platinum Discs") } },
@@ -115,6 +116,54 @@ P:NPC {
       },
     },
 
+    st_history = {
+      lines = {
+        { id = "sth_default", narr = "The old sage folds his hands over his staff, settling in as if for a long tale.", text = "In the telling, mostly. Our elders carried every story in their heads, from fire to fire, for a hundred generations. Only now, with a city and time to sit still, have some of us begun to set them down in ink. I am one of those, and not every elder approves." },
+      },
+      choices = {
+        { text = "Why would they object?", next = "st_hi_object" },
+        { text = "What is the oldest story you know?", next = "st_hi_oldest" },
+        { text = "Write it all down. Memory fails.", next = "st_hi_write", fx = { align = { order = 1 } } },
+        { text = "A story lives in the telling. Keep it spoken.", next = "st_hi_spoken", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    st_hi_object = {
+      lines = {
+        { id = "stho_default", text = "They say a written story stops growing. A teller changes it a little for each listener, the way the plains change with each season. Ink fixes it in place, like a hide nailed to a frame. They are not entirely wrong." },
+      },
+      choices = {
+        { text = "But they're not entirely right either.", next = "BACK", reply = "No. That is why we argue about it every council, and why the council lasts so long.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    st_hi_oldest = {
+      lines = {
+        { id = "stho2_default", text = "How the Earth Mother wept for the world, and from her tears came the waters, and from her eyes the sun and the moon. Every calf hears it before they can walk. I have heard it told forty different ways, and every one was true." },
+      },
+      choices = {
+        { text = "That's beautiful.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    st_hi_write = {
+      lines = {
+        { id = "sthw_default", narr = "He nods gravely.", text = "That is my reasoning, too. When the Grimtotem broke with us, three of the old tellers went with them, and their stories with them. I will not let that happen again while I have ink." },
+      },
+      choices = {
+        { text = "Then keep writing, Sage.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    st_hi_spoken = {
+      lines = {
+        { id = "sths_default", text = "You would please the elders. And perhaps you are right that a written story is only half a story. But half is better than none when the teller is gone. I will keep my ink, and you keep telling." },
+      },
+      choices = {
+        { text = "That's a fair bargain.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     forsaken = {
       lines = {
         { id = "fk_default", text = "I don't trust them, because nobody has told me what they want, and a people who will not say what they want usually want something you won't like. The Warchief's own advisors in Orgrimmar warned against them, and the High Chieftain spoke for them anyway, out of a kind heart." },
