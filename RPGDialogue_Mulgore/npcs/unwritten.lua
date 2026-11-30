@@ -36,6 +36,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, if you like, though I keep looking at the sun; it moves faster when I'm worried, I swear it does." },
       },
       choices = {
+        { text = "What do you truly want to be, Antur?", next = "an_want" },
         { text = "What is your Rite of Strength?", next = "rite" },
         { text = "Tell me about your father.", next = "father" },
         { text = "Why not do one, then the other?", next = "choose", when = { ["not"] = { questDone = TODO_QUEST("A Task Unfinished") } } },
@@ -44,6 +45,54 @@ P:NPC {
         { text = "Do you have friends at Narache?", next = "yfriends" },
         { text = "What furs are you carrying?", next = "w7_furs" },
         { text = "Good luck, Antur.", next = "END" },
+      },
+    },
+    an_want = {
+      lines = {
+        { id = "anw_default", narr = "He looks down at the spear across his knees, then out at the wide green plains below the mesa.", text = "A runner. Not a hunter, not a trader. I want to carry messages between the villages, from Camp Narache to Thunder Bluff and on to the Crossroads. I want to see every hill of Mulgore before I'm old. My father thinks it's a child's dream." },
+      },
+      choices = {
+        { text = "Have you told him?", next = "an_wa_told" },
+        { text = "What draws you to running?", next = "an_wa_why" },
+        { text = "Your family needs you. Take up the trade.", next = "an_wa_duty", fx = { align = { order = 1 } } },
+        { text = "Run, Antur. A life is too short for someone else's dream.", next = "an_wa_run", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    an_wa_told = {
+      lines = {
+        { id = "anwt_default", text = "Once. He went very quiet, and then he asked me to fetch more furs. That was his answer. He isn't cruel, only tired, and afraid that the trade will die with him." },
+      },
+      choices = {
+        { text = "Maybe you can find a way to do both.", next = "BACK", reply = "A runner who carries furs? Perhaps. I hadn't thought of that.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    an_wa_why = {
+      lines = {
+        { id = "anwy_default", text = "When I run, the Earth Mother is under every hoof, and the wind is at my back like my grandmother's hand. I don't feel like I'm leaving anything. I feel like I'm arriving everywhere at once." },
+      },
+      choices = {
+        { text = "That's beautiful.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    an_wa_duty = {
+      lines = {
+        { id = "anwd_default", narr = "His ears droop, but he nods slowly.", text = "That is what the elders would say, too. Perhaps you're right. A tauren who abandons his family is not much of a tauren. I will think on it, after my Rite." },
+      },
+      choices = {
+        { text = "Whatever you choose, choose it fully.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    an_wa_run = {
+      lines = {
+        { id = "anwr_default", text = "You make it sound so simple. Maybe it is. I'll finish my Rite, and then I'll ask Cairne's messengers if they need another pair of hooves. If my father asks, you never heard me say it." },
+      },
+      choices = {
+        { text = "My lips are sealed.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_furs = {
