@@ -523,6 +523,7 @@ P:NPC {
         { text = "Someone dear to me has sat at your fire, High Chieftain.", next = "xalt_cairne", when = { alt = true } },
         { text = "The tauren may not have room for priests, Chieftain.", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "How did the tauren come to Mulgore?", next = "mulgore" },
+        { text = "Why build your city up here on the mesas?", next = "cb_bluffs" },
         { text = "Why do you follow Thrall?", next = "thrall" },
         { text = "Tell me of the Horde's other leaders, Chieftain.", next = "leaders" },
         { text = "Something seems to weigh on you, Chieftain.", next = "burdens" },
@@ -552,6 +553,63 @@ P:NPC {
       again = {
         { id = "h_again", text = "What else is on your mind, young one? The wind will wait." },
         { id = "h_again2", text = "Speak on. An old bull has more time than he lets the council know." },
+      },
+    },
+    cb_bluffs = {
+      lines = {
+        { id = "cbb_default", narr = "He turns his great head toward the open air beyond the lodge, where the wind runs over the plains far below.", text = "Because a people who have wandered as long as we did needed a place no centaur could ride into at night. The bluffs gave us that. The Earth Mother raised them high, and we only had to be brave enough to climb." },
+      },
+      choices = {
+        { text = "How did you raise the lifts and bridges?", next = "cb_lifts" },
+        { text = "Doesn't living so high cut you off from the land?", next = "cb_cutoff" },
+        { text = "A wall is better than a hope. You chose wisely.", next = "cb_wall", fx = { align = { order = 1 } } },
+        { text = "Hiding on rocks won't win back the plains.", next = "cb_hiding", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    cb_lifts = {
+      lines = {
+        { id = "cbl_default", text = "With rope, timber and more stubborn backs than I could count. The goblins offered to build us their clanking engines for a price, and I told them the tauren would carry their own weight. It took two summers, and we did." },
+      },
+      choices = {
+        { text = "Two summers is quick for a whole city.", next = "cb_lifts2" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    cb_lifts2 = {
+      lines = {
+        { id = "cbl2_default", text = "It is quick when every tribe pulls on the same rope. That is the true work of Thunder Bluff, young one. The lodges stand because the Bloodhoof, the Runetotem and even the Grimtotem once lifted beside one another." },
+      },
+      choices = {
+        { text = "Even the Grimtotem? That's hard to picture.", next = "BACK", reply = "It is hard for me to remember, some days. But I will not pretend it never happened.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    cb_cutoff = {
+      lines = {
+        { id = "cbc_default", text = "It would, if we stayed up here. But every dawn the hunters ride down the lifts to Mulgore, and every dusk they come home with the plains on their hooves. The bluffs are our hearth, not our cage." },
+      },
+      choices = {
+        { text = "A hearth worth defending, then.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    cb_wall = {
+      lines = {
+        { id = "cbw_default", text = "Wisdom or fear, I have asked myself that on many long nights. But no calf has been taken from these mesas while I have been chieftain, and that is an answer I can live with." },
+      },
+      choices = {
+        { text = "That is answer enough for anyone.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    cb_hiding = {
+      lines = {
+        { id = "cbh_default", narr = "He is quiet for a long moment, and his eyes do not leave yours.", text = "You speak like a young bull, and I was one once. The plains are won back one hunt and one village at a time, from Bloodhoof to Camp Taurajo. A people must first have somewhere to sleep before it can fight." },
+      },
+      choices = {
+        { text = "Then I'll help win them back.", next = "BACK", fx = { affinity = 2 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dd_grimtotem = {
