@@ -321,6 +321,7 @@ P:NPC {
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask what you like. The letters will keep, as they always do." },
       },
       choices = {
+        { text = "How do the people of Lakeshire bear it all?", next = "so_folk" },
         { text = "The orcs are stripping the Redridge hills bare for timber.", next = "druid_talk", when = { class = "DRUID" } },
         { text = "What does Lakeshire need?", next = "need" },
         { text = "Stormwind seems in no hurry to help.", next = "stormwind" },
@@ -350,6 +351,54 @@ P:NPC {
       },
     },
 
+    so_folk = {
+      lines = {
+        { id = "sof_default", narr = "He sets down his quill and rubs the bridge of his nose.", text = "With more courage than their magistrate, some days. The fishermen still go out on Lake Everstill at dawn, the miller still grinds, and the children still play by the bridge, though I have ordered a curfew at dusk and the guards walk them home." },
+      },
+      choices = {
+        { text = "Is the curfew necessary?", next = "so_fo_curfew" },
+        { text = "What do they need most?", next = "so_fo_need" },
+        { text = "Order keeps people alive. Hold the curfew firm.", next = "so_fo_firm", fx = { align = { order = 1 } } },
+        { text = "Let them live their lives. Fear is its own prison.", next = "so_fo_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    so_fo_curfew = {
+      lines = {
+        { id = "sofc_default", text = "Ask the Hargrove widow, whose husband went out after dark to check his nets and came back on a gnoll's spear. Then ask me again. I hate the curfew as much as anyone, but I hate funerals more." },
+      },
+      choices = {
+        { text = "I understand, Magistrate.", next = "BACK", reply = "I wish I didn't have to make anyone understand it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    so_fo_need = {
+      lines = {
+        { id = "sofn_default", text = "Soldiers, first and always. Stormwind sends promises and very little else. After that, grain, since the gnolls burn the fields faster than we can plant them. And after that, a little hope. You can't requisition hope, unfortunately." },
+      },
+      choices = {
+        { text = "Maybe I can bring some.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    so_fo_firm = {
+      lines = {
+        { id = "soff_default", text = "Spoken like a soldier, and I won't argue it. Lakeshire is still standing because somebody was willing to be unpopular. I'd simply rather that somebody were not always me." },
+      },
+      choices = {
+        { text = "That's the burden of leadership.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    so_fo_free = {
+      lines = {
+        { id = "sofr_default", narr = "He looks at you for a long moment.", text = "A fine sentiment, and you may be right. But fine sentiments do not stop a Blackrock raiding party. When the orcs are gone, I will tear up the curfew myself. Until then, it stands." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     need = {
       lines = {
         { id = "n_default", text = "A bridge that stays up and walls that stay manned. And for once, a week where nobody walks into this office carrying someone else's blood." },
