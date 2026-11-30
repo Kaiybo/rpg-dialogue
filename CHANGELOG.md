@@ -6,6 +6,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - Long reply lists now page: past six replies, "There's something else I wanted to ask." shows the rest.
 - Quest and service NPCs that had no mood greetings now greet you warmly or coldly by standing.
 - The ~35,000 bare "Something else." replies now read as whole sentences, in eight variations.
+- King Magni has a new conversation about what the Explorers' League found in Uldaman.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
