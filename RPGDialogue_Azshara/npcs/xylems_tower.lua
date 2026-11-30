@@ -212,6 +212,7 @@ P:NPC {
         { id = "h_again3", when = { disposition = { min = 70 } }, text = "Ask me anything, {name}. Within reason, and the reason is mine." },
       },
       choices = {
+        { text = "There's a blue dragon in these ruins. Do you know him?", next = "xy_azure" },
         { text = "Does the Highborne magic here twist the elements, Archmage?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "You must study something important up here.", next = "study" },
         { text = "Who is Morphaz?", next = "morphaz" },
@@ -238,6 +239,54 @@ P:NPC {
       },
     },
 
+    xy_azure = {
+      lines = {
+        { id = "xya_default", narr = "The archmage's lip curls, and the runes on his sleeves flicker with irritation.", text = "Azuregos. A great blue lizard who believes every scrap of Highborne magic in Azshara belongs to his flight by right of being large. He has twice burned my best survey teams off a dig site and called it guardianship." },
+      },
+      choices = {
+        { text = "Maybe he's protecting the world from that magic.", next = "xy_az_protect" },
+        { text = "Have you ever spoken to him?", next = "xy_az_spoken" },
+        { text = "Knowledge belongs to those who seek it, not to dragons.", next = "xy_az_seek", fx = { align = { order = -1 } } },
+        { text = "Some magic should stay guarded, even from archmages.", next = "xy_az_guard", fx = { align = { order = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    xy_az_protect = {
+      lines = {
+        { id = "xyap_default", text = "From whom? From me? I am a scholar of the Kirin Tor, not some fumbling warlock in a cellar. The dragons hoard power and call it wisdom. Mortals study it and are called reckless. I find the distinction convenient for the dragons." },
+      },
+      choices = {
+        { text = "You have a point.", next = "BACK", reply = "I usually do. It rarely helps.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    xy_az_spoken = {
+      lines = {
+        { id = "xyas_default", text = "Once, at length. He was condescending, I was correct, and the conversation ended with a frost breath that cost me a very good robe. We have communicated by mutual avoidance ever since." },
+      },
+      choices = {
+        { text = "That sounds about right for a dragon.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    xy_az_seek = {
+      lines = {
+        { id = "xyase_default", narr = "He brightens immediately.", text = "Precisely! You understand. If you happen to wander near the dragon's favorite ruins with a notebook and keen eyes, I would pay handsomely for what you see. Discreetly, of course." },
+      },
+      choices = {
+        { text = "I'll keep my eyes open.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    xy_az_guard = {
+      lines = {
+        { id = "xyag_default", text = "You sound like the Council of Six on a timid day. Guarded by whom, and answerable to whom? A dragon answers to no one. I at least answer to Dalaran, however reluctantly." },
+      },
+      choices = {
+        { text = "That's a fair question.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     study = {
       big = true,
       lines = {
