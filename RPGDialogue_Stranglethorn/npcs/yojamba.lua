@@ -575,14 +575,14 @@ P:NPC {
 
   impression = {
     first = "He deals only with warriors, and I had better be one.",
-    third = "{name} met Jin'rokh the Breaker on Yojamba Isle, envoy of Mugamba, the Fist of Rastakhan, who arms warriors and paladins for Zul'Gurub.",
+    third = "{name} met Jin'rokh the Breaker on Yojamba Isle, a Zandalari warrior who arms warriors and paladins for Zul'Gurub.",
   },
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, warrior, and you smell of battle. Good. Jin'rokh does not waste words on many, but he will waste a few on you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Did you kill anything since I last saw you, or did you only talk? Speak, and be brief." },
     { id = "dp_rep_zt_h", when = { rep = { faction = "Zandalar Tribe", min = "Honored" } }, text = "De Zandalar honour you, and so Jin'rokh honour you. Come, see what I forge." },
-    { id = "g_default", text = "I am Jin'rokh de Breaker, envoy of Mugamba, de Fist of Rastakhan. My dealings are with warriors and paladins, so tell me which you are." },
+    { id = "g_default", text = "I am Jin'rokh de Breaker, warrior of de Zandalar. My dealings are with warriors and paladins, so tell me which you are." },
     { id = "g_back", when = { metBefore = true }, text = "You again, mon. Did you kill anything since I last saw you, or only talk?" },
   },
 
@@ -682,7 +682,7 @@ P:NPC {
       },
       choices = {
         { text = "What are the Paragons of Power?", next = "paragons" },
-        { text = "Who is Mugamba?", next = "mugamba" },
+        { text = "What is this Mugamba your armor is named for?", next = "mugamba" },
         { text = "What is a dire troll?", next = "dire" },
         { text = "What armor does the tribe make for my kind?", next = "armor", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Have you fought inside Zul'Gurub yourself?", next = "d6_fought" },
@@ -710,7 +710,7 @@ P:NPC {
     },
 
     mugamba = {
-      lines = { { id = "mu_default", text = "De Fist of Rastakhan, de greatest warrior of de Zandalar, and my master. He would have come himself, but de king keeps his fist close, and so he sent me, which he says is like sending a smaller fist." } },
+      lines = { { id = "mu_default", text = "Mount Mugamba, de great mountain of Zandalar, where our warriors climb to prove dey are worthy. De armor I give carries its name, so whoever wears it carries a little of dat mountain on dem. Wear it like you earned it." } },
       choices = {
         { text = "Is that a compliment?", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
