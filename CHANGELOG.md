@@ -8,6 +8,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - The ~35,000 bare "Something else." replies now read as whole sentences, in eight variations.
 - King Magni has a new conversation about what the Explorers' League found in Uldaman.
 - Cairne Bloodhoof talks about why the tauren built Thunder Bluff on the mesas.
+- Tyrande Whisperwind speaks of Shandris Feathermoon, the orphan she raised.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
